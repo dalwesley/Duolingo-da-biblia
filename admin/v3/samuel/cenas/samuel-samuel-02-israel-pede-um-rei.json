@@ -194,24 +194,24 @@
       "options": [
         {
           "id": "a",
-          "text": "voz do povo"
+          "text": "o Senhor"
         },
         {
           "id": "b",
-          "text": "eles"
+          "text": "voz do povo"
         },
         {
           "id": "c",
-          "text": "o Senhor"
+          "text": "eles"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E o Senhor disse a Samuel",
       "feedbackCorrect": "É o Senhor quem fala com Samuel e explica o pedido do povo.",
       "feedbackWrong": {
-        "a": "A voz do povo é o pedido que Samuel deve atender, não quem fala aqui.",
-        "b": "Eles são o povo mencionado na fala, não quem se dirige a Samuel."
+        "b": "A voz do povo é o pedido que Samuel deve atender, não quem fala aqui.",
+        "c": "Eles são o povo mencionado na fala, não quem se dirige a Samuel."
       },
       "hint": "Procure quem diz a frase a Samuel.",
       "learningObjective": "Identificar o Senhor como quem interpreta o pedido do povo.",
@@ -242,21 +242,21 @@
         },
         {
           "id": "c",
-          "text": "Ao Senhor como rei"
+          "text": "Aos filhos de Samuel"
         },
         {
           "id": "d",
-          "text": "Aos filhos de Samuel"
+          "text": "Ao Senhor como rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que eu não reine sobre eles",
       "feedbackCorrect": "Deus afirma que, no fundo, o povo o rejeita para que ele não reine sobre Israel.",
       "feedbackWrong": {
         "a": "Eli pertence à cena anterior e não é citado neste versículo.",
         "b": "Deus diz que não é a Samuel que estão rejeitando.",
-        "d": "O texto não cita os filhos de Samuel nesta fala de Deus."
+        "c": "O texto não cita os filhos de Samuel nesta fala de Deus."
       },
       "hint": "Leia a explicação que Deus dá depois da vírgula.",
       "learningObjective": "Observar o alvo real da rejeição do povo.",
@@ -324,24 +324,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dã"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Berseba"
+          "text": "Dã"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "Berseba"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E todo o Israel, desde Dã até Berseba, reconheceu",
       "feedbackCorrect": "De norte a sul, todo o Israel reconheceu que Samuel era profeta do Senhor.",
       "feedbackWrong": {
-        "a": "Dã é o outro extremo citado para mostrar a extensão do país.",
-        "b": "Berseba é um dos extremos do país, não quem reconhece."
+        "b": "Dã é o outro extremo citado para mostrar a extensão do país.",
+        "c": "Berseba é um dos extremos do país, não quem reconhece."
       },
       "hint": "Procure o sujeito coletivo do versículo.",
       "learningObjective": "Lembrar a extensão do reconhecimento de Samuel.",
@@ -372,24 +372,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Atenda: Samuel deve ouvir o povo"
-        },
-        {
-          "id": "b",
           "text": "Rejeitar: a mesma raiz nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Povo: quem pede um rei a Samuel"
+        },
+        {
+          "id": "c",
+          "text": "Atenda: Samuel deve ouvir o povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estão rejeitando",
       "feedbackCorrect": "Rejeitar aparece nos dois versos: Israel rejeita o reinado de Deus, e Saul rejeitou a palavra do Senhor.",
       "feedbackWrong": {
-        "a": "Atenda está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos.",
-        "c": "Povo está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos."
+        "b": "Povo está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos.",
+        "c": "Atenda está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que está sendo rejeitado.",
       "learningObjective": "Ligar a rejeição de Israel à rejeição da palavra do Senhor.",
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sobre"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -473,7 +473,7 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "sobre"
         }
       ],
       "correctOptionId": "b",
@@ -481,8 +481,8 @@
       "evidenceSpan": "pois não é a você que estão rejeitando",
       "feedbackCorrect": "A palavra introduz o motivo, pois a rejeição do povo é contra o próprio Deus.",
       "feedbackWrong": {
-        "a": "Essa palavra indica sobre quem Deus reinaria, não introduz o motivo.",
-        "c": "Essa palavra marca contraste mais adiante, não abre a explicação."
+        "a": "Essa palavra marca contraste mais adiante, não abre a explicação.",
+        "c": "Essa palavra indica sobre quem Deus reinaria, não introduz o motivo."
       },
       "hint": "Procure uma palavra curta antes da explicação.",
       "learningObjective": "Reconhecer a palavra que marca a causa no texto.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É uma troca de Samuel por outro profeta"
-        },
-        {
-          "id": "b",
-          "text": "É uma aceitação plena do governo de Deus"
-        },
-        {
-          "id": "c",
           "text": "É um pedido sem nenhum sentido espiritual"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "É uma rejeição do reinado de Deus"
+        },
+        {
+          "id": "c",
+          "text": "É uma troca de Samuel por outro profeta"
+        },
+        {
+          "id": "d",
+          "text": "É uma aceitação plena do governo de Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que eu não reine sobre eles",
       "feedbackCorrect": "Deus lê o pedido por dentro e mostra que ele recusa o reinado dele sobre Israel.",
       "feedbackWrong": {
-        "a": "O povo não pede outro profeta; Deus fala da rejeição a ele.",
-        "b": "O texto afirma o contrário, pois fala em não deixar Deus reinar.",
-        "c": "Deus dá ao pedido um sentido claro diante dele."
+        "a": "Deus dá ao pedido um sentido claro diante dele.",
+        "c": "O povo não pede outro profeta; Deus fala da rejeição a ele.",
+        "d": "O texto afirma o contrário, pois fala em não deixar Deus reinar."
       },
       "hint": "Busque a interpretação que o próprio Deus faz.",
       "learningObjective": "Compreender o significado do pedido segundo Deus.",
@@ -596,24 +596,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvindo"
-        },
-        {
-          "id": "b",
           "text": "rejeitando"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seguindo"
+        },
+        {
+          "id": "c",
+          "text": "ouvindo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não é a você que estão rejeitando",
       "feedbackCorrect": "Deus usa esse verbo para mostrar que a rejeição do povo chega até ele.",
       "feedbackWrong": {
-        "a": "Quem deve atender e ouvir, aqui, é Samuel diante do povo.",
-        "c": "O povo não está seguindo a Deus neste pedido, segundo a fala dele."
+        "b": "O povo não está seguindo a Deus neste pedido, segundo a fala dele.",
+        "c": "Quem deve atender e ouvir, aqui, é Samuel diante do povo."
       },
       "hint": "Procure o verbo que Deus repete sobre a atitude do povo.",
       "learningObjective": "Lembrar o verbo que resume a atitude do povo.",
@@ -644,7 +644,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel dispensa qualquer governo"
+          "text": "O Senhor governa Israel"
         },
         {
           "id": "b",
@@ -652,16 +652,16 @@
         },
         {
           "id": "c",
-          "text": "O Senhor governa Israel"
+          "text": "Israel dispensa qualquer governo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que eu não reine sobre eles",
       "feedbackCorrect": "Gideão já apontava o mesmo governo, pois o Senhor é quem deve dominar Israel.",
       "feedbackWrong": {
-        "a": "Os dois textos tratam justamente de quem governa o povo.",
-        "b": "Em nenhum dos textos o povo governa sobre Deus."
+        "b": "Em nenhum dos textos o povo governa sobre Deus.",
+        "c": "Os dois textos tratam justamente de quem governa o povo."
       },
       "hint": "Veja quem Gideão diz que dominará Israel.",
       "learningObjective": "Relacionar o reinado de Deus em Juízes e em Samuel.",
@@ -785,11 +785,11 @@
         },
         {
           "id": "c",
-          "text": "Mostra apenas queda de popularidade de Samuel"
+          "text": "Prova que Deus abandonou Israel para sempre"
         },
         {
           "id": "d",
-          "text": "Prova que Deus abandonou Israel para sempre"
+          "text": "Mostra apenas queda de popularidade de Samuel"
         }
       ],
       "correctOptionId": "b",
@@ -798,8 +798,8 @@
       "feedbackCorrect": "O texto sustenta que, por trás do pedido, há recusa de deixar Deus reinar.",
       "feedbackWrong": {
         "a": "Deus dá ao pedido um peso diante dele, não o trata como detalhe comum.",
-        "c": "Deus diz que a rejeição não é pessoal contra Samuel.",
-        "d": "Deus continua falando e guiando Samuel diante do povo."
+        "c": "Deus continua falando e guiando Samuel diante do povo.",
+        "d": "Deus diz que a rejeição não é pessoal contra Samuel."
       },
       "hint": "Compare cada opção com a explicação do próprio Deus.",
       "learningObjective": "Escolher a interpretação do pedido que o texto sustenta.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor reina para sempre"
+          "text": "O povo reina sobre Deus"
         },
         {
           "id": "b",
-          "text": "Samuel reina sobre Israel"
+          "text": "O Senhor reina para sempre"
         },
         {
           "id": "c",
-          "text": "O povo reina sobre Deus"
+          "text": "Samuel reina sobre Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que eu não reine sobre eles",
       "feedbackCorrect": "Êxodo celebra o reinado eterno do Senhor, o mesmo reinado recusado em Samuel.",
       "feedbackWrong": {
-        "b": "Samuel é profeta e juiz, não o rei celebrado em Êxodo.",
-        "c": "Êxodo atribui o reinado ao Senhor, não ao povo."
+        "a": "Êxodo atribui o reinado ao Senhor, não ao povo.",
+        "c": "Samuel é profeta e juiz, não o rei celebrado em Êxodo."
       },
       "hint": "Veja quem reina no cântico depois da travessia.",
       "learningObjective": "Ligar a rejeição do reinado à celebração do rei eterno.",

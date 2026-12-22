@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "instrumento escolhido"
+        "text": "filhos de Israel"
       },
       {
         "id": "b",
-        "text": "gentios"
+        "text": "instrumento escolhido"
       },
       {
         "id": "c",
-        "text": "filhos de Israel"
+        "text": "gentios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é um instrumento escolhido",
     "feedbackCorrect": "O Senhor não chama Saulo pelo passado, mas pela tarefa que lhe dá.",
     "feedbackWrong": {
-      "b": "Os gentios são parte de quem ouviria; não é como Saulo é chamado.",
-      "c": "Os filhos de Israel também ouviriam; não é o nome dado a Saulo."
+      "a": "Os filhos de Israel também ouviriam; não é o nome dado a Saulo.",
+      "c": "Os gentios são parte de quem ouviria; não é como Saulo é chamado."
     },
     "hint": "Procure o que o Senhor diz que Saulo é.",
     "learningObjective": "Identificar como o Senhor apresenta Saulo.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele parte para Jerusalém"
+        "text": "Ele volta a ver"
       },
       {
         "id": "b",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Ele volta a ver"
+        "text": "Ele parte para Jerusalém"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele passou a ver",
     "feedbackCorrect": "Como escamas caem dos olhos de Saulo, ele volta a ver e é batizado.",
     "feedbackWrong": {
-      "a": "A ida a Jerusalém só acontece mais tarde, em Atos 9:26.",
       "b": "Ananias vem em obediência, e Saulo o recebe.",
-      "c": "Saulo não foge; ele fica e depois prega em Damasco."
+      "c": "Saulo não foge; ele fica e depois prega em Damasco.",
+      "d": "A ida a Jerusalém só acontece mais tarde, em Atos 9:26."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar a recuperação da vista de Saulo.",
@@ -179,11 +179,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nuvem"
+        "text": "voz"
       },
       {
         "id": "b",
-        "text": "voz"
+        "text": "nuvem"
       },
       {
         "id": "c",
@@ -195,8 +195,8 @@
     "evidenceSpan": "foi rodeado por uma luz brilhante que veio do céu",
     "feedbackCorrect": "De repente, uma vinda do céu cerca Saulo e muda a viagem.",
     "feedbackWrong": {
-      "a": "O texto não fala de nuvem; fala do que veio do céu.",
-      "b": "A voz vem depois, quando Saulo já caiu por terra."
+      "a": "A voz vem depois, quando Saulo já caiu por terra.",
+      "b": "O texto não fala de nuvem; fala do que veio do céu."
     },
     "hint": "Veja o que veio do céu de repente.",
     "learningObjective": "Lembrar o sinal que cerca Saulo no caminho.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 9:15 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 9:15 comunica que se liga a este contexto?",
-    "cue": "O que Atos 9:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 9:15 a Efésios 1:4?",
+    "prompt": "Que palavra liga Atos 9:15 a Efésios 1:4?",
+    "cue": "Que palavra liga Atos 9:15 a Efésios 1:4?",
     "verseRef": "Atos 9:15",
     "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo foi alcançado por Cristo e enviado para anunciar o evangelho entre os povos."
+      "ref": "Efésios 1:4",
+      "text": "Assim como nos escolheu nele antes da fundação do mundo, para que fôssemos santos e irrepreensíveis diante dele em amor"
     },
     "options": [
       {
         "id": "a",
-        "text": "Chamado para perseguir cristãos"
+        "text": "Gentios: Paulo vai só aos judeus"
       },
       {
         "id": "b",
-        "text": "Enviado aos gentios e reis"
+        "text": "Reis: Paulo prega diante de reis"
       },
       {
         "id": "c",
-        "text": "Enviado apenas a Jerusalém"
+        "text": "Escolhido: Deus escolheu Paulo para a missão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "para levar o meu nome diante dos gentios, dos reis",
-    "feedbackCorrect": "O Senhor envia Saulo a gentios, reis e filhos de Israel.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "um instrumento escolhido",
+    "feedbackCorrect": "Escolhido aparece nos dois textos: Deus escolhe e envia.",
     "feedbackWrong": {
-      "a": "Perseguir era o passado de Saulo; agora ele é enviado a anunciar.",
-      "c": "A missão alcança gentios e reis, não só uma cidade."
+      "a": "Gentios está só em Atos 9:15. Procure a palavra que está nos dois textos.",
+      "b": "Reis está só em Atos 9:15. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja diante de quem Saulo levaria o nome.",
-    "learningObjective": "Ligar Atos 9:15 à missão entre os povos.",
+    "hint": "Quem Deus escolhe?",
+    "learningObjective": "Ligar o envio de Paulo à escolha de Deus.",
     "evidence": [
-      "Atos 9:15"
-    ]
+      "Atos 9:15",
+      "Efésios 1:4"
+    ],
+    "link": {
+      "a": [
+        "instrumento escolhido",
+        "gentios",
+        "reis"
+      ],
+      "b": [
+        "escolheu",
+        "santos",
+        "irrepreensíveis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Atos 9:15 chama Paulo de instrumento escolhido; Efésios 1:4 diz que Deus escolheu."
+    }
   },
   {
     "id": "cartas-paulo-cam-cp-01-apostolo-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "porém"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Disse-lhe, porém, o Senhor",
     "feedbackCorrect": "Apesar do que Ananias ouviu sobre Saulo, o Senhor o apresenta de outro modo.",
     "feedbackWrong": {
-      "a": "Esse é quem fala; a virada está na palavrinha que liga as ideias.",
-      "b": "Essa é a ordem dada a Ananias; a virada vem logo depois dela."
+      "b": "Essa é a ordem dada a Ananias; a virada vem logo depois dela.",
+      "c": "Esse é quem fala; a virada está na palavrinha que liga as ideias."
     },
     "hint": "Procure uma palavra curta logo depois de quem fala.",
     "learningObjective": "Reconhecer a palavra que marca a virada na fala do Senhor.",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ananias volta e obriga todos a aceitar Saulo"
+        "text": "Saulo prova sua fé pagando aos discípulos"
       },
       {
         "id": "b",
@@ -350,11 +368,11 @@
       },
       {
         "id": "c",
-        "text": "Os apóstolos prendem Saulo para testar sua fé"
+        "text": "Ananias volta e obriga todos a aceitar Saulo"
       },
       {
         "id": "d",
-        "text": "Saulo prova sua fé pagando aos discípulos"
+        "text": "Os apóstolos prendem Saulo para testar sua fé"
       }
     ],
     "correctOptionId": "b",
@@ -362,9 +380,9 @@
     "evidenceSpan": "Mas Barnabé, levando-o, apresentou-o aos apóstolos",
     "feedbackCorrect": "Onde havia medo, Barnabé faz a ponte e apresenta Saulo aos apóstolos.",
     "feedbackWrong": {
-      "a": "Quem age em Jerusalém é Barnabé, não Ananias.",
-      "c": "Ninguém prende Saulo; Barnabé o apresenta aos apóstolos.",
-      "d": "Não há pagamento; há o testemunho do que Jesus fez."
+      "a": "Não há pagamento; há o testemunho do que Jesus fez.",
+      "c": "Quem age em Jerusalém é Barnabé, não Ananias.",
+      "d": "Ninguém prende Saulo; Barnabé o apresenta aos apóstolos."
     },
     "hint": "Veja quem toma a iniciativa no versículo 27.",
     "learningObjective": "Relacionar o medo dos discípulos à acolhida de Barnabé.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sofra"
+        "text": "viva"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "viva"
+        "text": "sofra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quanto é necessário que ele sofra por causa do meu nome",
     "feedbackCorrect": "A missão dada a Saulo inclui pagar um preço pelo nome do Senhor.",
     "feedbackWrong": {
-      "b": "Saulo não é chamado a fugir; ele enfrentará o custo.",
-      "c": "O Senhor fala do preço da missão, não só de viver por ele."
+      "a": "O Senhor fala do preço da missão, não só de viver por ele.",
+      "b": "Saulo não é chamado a fugir; ele enfrentará o custo."
     },
     "hint": "Veja o preço ligado à missão no versículo.",
     "learningObjective": "Compreender que a missão de Saulo inclui sofrimento.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Saulo desiste da missão"
+        "text": "O enviado começa a pregar"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "O enviado começa a pregar"
+        "text": "Saulo desiste da missão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pregava a Jesus, afirmando que Ele é o Filho de Deus",
     "feedbackCorrect": "O instrumento escolhido já aparece pregando Jesus em Damasco.",
     "feedbackWrong": {
-      "a": "Saulo faz o contrário; logo prega nas sinagogas.",
-      "b": "Quem prega em Atos 9:20 é Saulo, não Ananias."
+      "b": "Quem prega em Atos 9:20 é Saulo, não Ananias.",
+      "c": "Saulo faz o contrário; logo prega nas sinagogas."
     },
     "hint": "Compare a tarefa anunciada com o que Saulo faz.",
     "learningObjective": "Relacionar a escolha de Saulo ao início da sua pregação.",
     "evidence": [
       "Atos 9:20",
       "Atos 9:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pregava a Jesus",
+        "nas sinagogas",
+        "Filho de Deus"
+      ],
+      "b": [
+        "meu nome",
+        "gentios",
+        "instrumento escolhido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo começa a pregar Jesus; Atos 9:15 diz que ele deve levar o nome de Cristo."
+    }
   },
   {
     "id": "cartas-paulo-pro-cp-01-apostolo-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sinagogas"
+        "text": "Filho de Deus"
       },
       {
         "id": "b",
-        "text": "Jesus"
+        "text": "sinagogas"
       },
       {
         "id": "c",
-        "text": "Filho de Deus"
+        "text": "Jesus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "afirmando que Ele é o Filho de Deus",
     "feedbackCorrect": "O antigo perseguidor agora anuncia quem Jesus é.",
     "feedbackWrong": {
-      "a": "Esse é o lugar da pregação, não o título de Jesus.",
-      "b": "Esse é o nome; o título afirmado vem no fim do versículo."
+      "b": "Esse é o lugar da pregação, não o título de Jesus.",
+      "c": "Esse é o nome; o título afirmado vem no fim do versículo."
     },
     "hint": "Procure o que Saulo afirma que Jesus é.",
     "learningObjective": "Sustentar com o texto a confissão de Saulo sobre Jesus.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus o escolhe e o envio inclui sofrimento"
+        "text": "Saulo se escolhe e garante uma vida sem dor"
       },
       {
         "id": "b",
-        "text": "O envio vale apenas para os de Israel"
-      },
-      {
-        "id": "c",
         "text": "Deus o escolhe só porque ele era justo"
       },
       {
+        "id": "c",
+        "text": "O envio vale apenas para os de Israel"
+      },
+      {
         "id": "d",
-        "text": "Saulo se escolhe e garante uma vida sem dor"
+        "text": "Deus o escolhe e o envio inclui sofrimento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "este é um instrumento escolhido para levar o meu nome",
     "feedbackCorrect": "A escolha é de Deus, o alcance é amplo e o caminho inclui sofrimento.",
     "feedbackWrong": {
-      "b": "Gentios e reis também estão entre os que ouviriam.",
-      "c": "Saulo perseguia os discípulos; a escolha vem da graça do Senhor.",
-      "d": "Quem escolhe é o Senhor, e ele anuncia sofrimento, não conforto."
+      "a": "Quem escolhe é o Senhor, e ele anuncia sofrimento, não conforto.",
+      "b": "Saulo perseguia os discípulos; a escolha vem da graça do Senhor.",
+      "c": "Gentios e reis também estão entre os que ouviriam."
     },
     "hint": "Junte quem escolhe, quem ouvirá e o que custará.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o chamado.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rei"
+        "text": "Cristo"
       },
       {
         "id": "b",
@@ -694,16 +729,16 @@
       },
       {
         "id": "c",
-        "text": "Cristo"
+        "text": "rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "demonstrando que Jesus é o Cristo",
     "feedbackCorrect": "Saulo passa a demonstrar às pessoas o que antes combatia.",
     "feedbackWrong": {
-      "a": "O texto não usa esse título aqui; veja o fim do versículo.",
-      "b": "O título demonstrado em Damasco é mais específico."
+      "b": "O título demonstrado em Damasco é mais específico.",
+      "c": "O texto não usa esse título aqui; veja o fim do versículo."
     },
     "hint": "Veja o título no fim do versículo.",
     "learningObjective": "Lembrar o título que carrega a confissão sobre Jesus.",
@@ -718,9 +753,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Atos 9:15 a Gálatas 1:15?",
-    "prompt": "O que liga Atos 9:15 a Gálatas 1:15?",
-    "cue": "O que liga Atos 9:15 a Gálatas 1:15?",
+    "question": "O que liga Atos 9:15 a Romanos 15:16?",
+    "prompt": "O que liga Atos 9:15 a Romanos 15:16?",
+    "cue": "O que liga Atos 9:15 a Romanos 15:16?",
     "verseRef": "Atos 9:15",
     "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
     "passageA": {
@@ -728,8 +763,8 @@
       "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
     },
     "passageB": {
-      "ref": "Gálatas 1:15",
-      "text": "Mas, quando agradou a Deus, que me separou desde o ventre de minha mãe e me chamou pela sua graça, aprouve"
+      "ref": "Romanos 15:16",
+      "text": "Para que eu seja ministro de Cristo Jesus entre os gentios, no sagrado encargo de proclamar o evangelho de Deus, a fim de que a oferta deles seja aceitável, santificada pelo Espírito Santo."
     },
     "options": [
       {
@@ -748,17 +783,35 @@
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "para levar o meu nome diante dos gentios",
-    "feedbackCorrect": "Paulo relê o próprio chamado como graça de Deus para anunciar Cristo.",
+    "feedbackCorrect": "Paulo vê o chamado de Atos cumprido: ministro de Cristo entre os gentios.",
     "feedbackWrong": {
-      "a": "Nos dois textos, quem chama e separa é Deus.",
+      "a": "Em Atos 9:15 é o Senhor quem escolhe Paulo, não os apóstolos.",
       "b": "O alcance inclui gentios e reis, não uma só cidade."
     },
-    "hint": "Veja para quem Paulo diz que foi separado.",
-    "learningObjective": "Ligar o chamado de Atos à leitura que Paulo faz dele.",
+    "hint": "Veja entre quem Paulo diz ser ministro de Cristo.",
+    "learningObjective": "Ligar o chamado de Atos ao serviço que Paulo descreve em Romanos.",
     "evidence": [
       "Atos 9:15",
-      "Gálatas 1:15"
-    ]
+      "Romanos 15:16"
+    ],
+    "link": {
+      "a": [
+        "instrumento escolhido",
+        "reis",
+        "filhos de Israel"
+      ],
+      "b": [
+        "ministro de Cristo",
+        "oferta",
+        "santificada"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Atos 9:15 escolhe Paulo como instrumento; Romanos 15:16 o mostra ministro de Cristo entre os gentios.",
+      "ask": true
+    }
   },
   {
     "id": "cartas-paulo-sem-cp-02-evangelho-01",
@@ -814,11 +867,11 @@
       },
       {
         "id": "b",
-        "text": "tão rapidamente"
+        "text": "outro evangelho"
       },
       {
         "id": "c",
-        "text": "outro evangelho"
+        "text": "tão rapidamente"
       }
     ],
     "correctOptionId": "a",
@@ -826,8 +879,8 @@
     "evidenceSpan": "os chamou na graça de Cristo",
     "feedbackCorrect": "Os gálatas foram chamados sem merecer, pelo favor de Cristo.",
     "feedbackWrong": {
-      "b": "Isso diz a velocidade do afastamento, não como foram chamados.",
-      "c": "Isso é para onde eles estavam indo, não como foram chamados."
+      "b": "Isso é para onde eles estavam indo, não como foram chamados.",
+      "c": "Isso diz a velocidade do afastamento, não como foram chamados."
     },
     "hint": "Procure o meio pelo qual eles foram chamados.",
     "learningObjective": "Identificar o meio pelo qual os gálatas foram chamados.",
@@ -854,25 +907,25 @@
       },
       {
         "id": "b",
-        "text": "Um líder da sinagoga"
+        "text": "Um anjo vindo do céu"
       },
       {
         "id": "c",
-        "text": "Um viajante estrangeiro"
+        "text": "Um líder da sinagoga"
       },
       {
         "id": "d",
-        "text": "Um anjo vindo do céu"
+        "text": "Um viajante estrangeiro"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ainda que nós ou mesmo um anjo vindo do céu",
     "feedbackCorrect": "Nem a autoridade mais alta imaginável pode trocar o evangelho.",
     "feedbackWrong": {
       "a": "O texto sobe a aposta até alguém vindo do céu.",
-      "b": "O texto não cita esse líder; cita até um anjo.",
-      "c": "O ponto é que ninguém, nem do céu, pode mudar a mensagem."
+      "c": "O texto não cita esse líder; cita até um anjo.",
+      "d": "O ponto é que ninguém, nem do céu, pode mudar a mensagem."
     },
     "hint": "Veja quem Paulo cita além de si mesmo.",
     "learningObjective": "Observar o alcance do aviso de Paulo.",
@@ -944,11 +997,11 @@
       },
       {
         "id": "b",
-        "text": "anunciar"
+        "text": "defender"
       },
       {
         "id": "c",
-        "text": "defender"
+        "text": "anunciar"
       }
     ],
     "correctOptionId": "a",
@@ -956,8 +1009,8 @@
     "evidenceSpan": "querem perverter o evangelho de Cristo",
     "feedbackCorrect": "A intenção era virar o evangelho do avesso, não só explicá-lo.",
     "feedbackWrong": {
-      "b": "Anunciar é o que Paulo fazia; o grupo queria outra coisa.",
-      "c": "Defender é o papel de Paulo aqui, não o desse grupo."
+      "b": "Defender é o papel de Paulo aqui, não o desse grupo.",
+      "c": "Anunciar é o que Paulo fazia; o grupo queria outra coisa."
     },
     "hint": "Veja a intenção desse grupo no versículo.",
     "learningObjective": "Lembrar a intenção de quem perturbava os gálatas.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 1:6 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 1:6 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 1:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
+    "prompt": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
+    "cue": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
     "verseRef": "Gálatas 1:6",
     "passageText": "Estou surpreso de que vocês tenham se afastado tão rapidamente daquele que os chamou na graça de Cristo para seguir um outro evangelho.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Estou surpreso de que vocês tenham se afastado tão rapidamente daquele que os chamou na graça de Cristo para seguir um outro evangelho."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os gálatas estavam deixando rapidamente quem os chamou pelo favor de Cristo."
+      "ref": "Romanos 8:30",
+      "text": "E aos que predestinou, a esses também chamou; e aos que chamou, a esses também justificou; e aos que justificou, a esses também glorificou."
     },
     "options": [
       {
         "id": "a",
-        "text": "Firmeza dos gálatas na fé"
+        "text": "Graça: a graça de Cristo foi trocada"
       },
       {
         "id": "b",
-        "text": "Paulo aprova a mudança"
+        "text": "Evangelho: uma mensagem diferente"
       },
       {
         "id": "c",
-        "text": "Afastamento rápido do evangelho"
+        "text": "Chamou: Deus chama, e os gálatas se afastam"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "tenham se afastado tão rapidamente",
-    "feedbackCorrect": "A surpresa de Paulo é com a velocidade da troca de mensagem.",
+    "evidenceSpan": "daquele que os chamou",
+    "feedbackCorrect": "Chamou aparece nos dois textos: Deus chama, e os gálatas deixam quem os chamou.",
     "feedbackWrong": {
-      "a": "O problema é justamente a falta de firmeza dos gálatas.",
-      "b": "Paulo está surpreso e corrige; ele não aprova a troca."
+      "a": "Graça está só em Gálatas 1:6. Procure a palavra que está nos dois textos.",
+      "b": "Evangelho está só em Gálatas 1:6. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja a velocidade com que eles mudaram.",
-    "learningObjective": "Ligar Gálatas 1:6 ao afastamento rápido dos gálatas.",
+    "hint": "Quem chamou os gálatas?",
+    "learningObjective": "Ligar o chamado de Deus ao afastamento dos gálatas.",
     "evidence": [
-      "Gálatas 1:6"
-    ]
+      "Gálatas 1:6",
+      "Romanos 8:30"
+    ],
+    "link": {
+      "a": [
+        "os chamou",
+        "graça de Cristo",
+        "outro evangelho"
+      ],
+      "b": [
+        "chamou",
+        "justificou",
+        "glorificou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gálatas 1:6 fala de quem os chamou; Romanos 8:30 mostra o chamado de Deus."
+    }
   },
   {
     "id": "cartas-paulo-cam-cp-02-evangelho-01",
@@ -1067,11 +1138,11 @@
       },
       {
         "id": "b",
-        "text": "céu"
+        "text": "nós"
       },
       {
         "id": "c",
-        "text": "nós"
+        "text": "céu"
       }
     ],
     "correctOptionId": "a",
@@ -1079,8 +1150,8 @@
     "evidenceSpan": "ou mesmo um anjo vindo do céu",
     "feedbackCorrect": "Paulo fecha todas as portas, até a de uma mensagem vinda do céu.",
     "feedbackWrong": {
-      "b": "Esse é o lugar de onde viria o mensageiro citado.",
-      "c": "Esse pronome é o próprio Paulo e sua equipe, citados antes."
+      "b": "Esse pronome é o próprio Paulo e sua equipe, citados antes.",
+      "c": "Esse é o lugar de onde viria o mensageiro citado."
     },
     "hint": "Procure o mensageiro mais inesperado do versículo.",
     "learningObjective": "Reconhecer quem Paulo inclui no aviso.",
@@ -1103,7 +1174,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra que é uma distorção feita por pessoas"
+        "text": "Mostra que é uma versão mais madura da fé"
       },
       {
         "id": "b",
@@ -1111,21 +1182,21 @@
       },
       {
         "id": "c",
-        "text": "Mostra que Paulo mudou de ideia depois"
+        "text": "Mostra que é uma distorção feita por pessoas"
       },
       {
         "id": "d",
-        "text": "Mostra que é uma versão mais madura da fé"
+        "text": "Mostra que Paulo mudou de ideia depois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Que não é outro, mas há alguns que vos perturbam",
     "feedbackCorrect": "Não existe um segundo evangelho; existe gente virando o único do avesso.",
     "feedbackWrong": {
+      "a": "Paulo não trata a troca como amadurecimento, mas como distorção.",
       "b": "A mensagem é uma só e já foi recebida pelas igrejas.",
-      "c": "Paulo repete o mesmo aviso, sem mudar de posição.",
-      "d": "Paulo não trata a troca como amadurecimento, mas como distorção."
+      "d": "Paulo repete o mesmo aviso, sem mudar de posição."
     },
     "hint": "Veja a palavrinha que corrige a ideia anterior.",
     "learningObjective": "Compreender a correção que Paulo faz sobre outro evangelho.",
@@ -1265,7 +1336,24 @@
     "evidence": [
       "Gálatas 1:8",
       "1 Coríntios 15:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "anunciado",
+        "anjo",
+        "anátema"
+      ],
+      "b": [
+        "Entreguei",
+        "recebi",
+        "pecados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo diz que anunciou o evangelho; em 1 Coríntios ele diz que entregou o que recebeu."
+    }
   },
   {
     "id": "cartas-paulo-pro-cp-02-evangelho-01",
@@ -1321,20 +1409,20 @@
       },
       {
         "id": "b",
-        "text": "sepultado"
+        "text": "terceiro dia"
       },
       {
         "id": "c",
-        "text": "terceiro dia"
+        "text": "sepultado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
     "feedbackCorrect": "A ressurreição tem tempo marcado no evangelho entregue por Paulo.",
     "feedbackWrong": {
       "a": "Esse é o fato; o tempo dele vem logo em seguida.",
-      "b": "Isso é o que acontece antes, com o corpo de Cristo."
+      "c": "Isso é o que acontece antes, com o corpo de Cristo."
     },
     "hint": "Procure a marca de tempo do versículo.",
     "learningObjective": "Sustentar com o texto o tempo da ressurreição.",
@@ -1361,7 +1449,7 @@
       },
       {
         "id": "b",
-        "text": "A mensagem recebida é a medida das outras"
+        "text": "Quem prega com autoridade pode inovar"
       },
       {
         "id": "c",
@@ -1369,17 +1457,17 @@
       },
       {
         "id": "d",
-        "text": "Quem prega com autoridade pode inovar"
+        "text": "A mensagem recebida é a medida das outras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se alguém vos pregar um evangelho diferente do que já recebestes",
     "feedbackCorrect": "O evangelho já recebido mede qualquer mensagem que chegue depois.",
     "feedbackWrong": {
       "a": "Os gálatas eram maioria mudando, e Paulo os corrige.",
-      "c": "Paulo manda rejeitar o que difere do evangelho recebido.",
-      "d": "Nem um anjo pode anunciar algo diferente do recebido."
+      "b": "Nem um anjo pode anunciar algo diferente do recebido.",
+      "c": "Paulo manda rejeitar o que difere do evangelho recebido."
     },
     "hint": "Veja com o que Paulo compara toda nova pregação.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre novidades.",
@@ -1495,31 +1583,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo morreu por nós"
+        "text": "Nós morremos por Cristo"
       },
       {
         "id": "b",
-        "text": "O perdão depende de nós"
+        "text": "Cristo morreu por nós"
       },
       {
         "id": "c",
-        "text": "Nós morremos por Cristo"
+        "text": "O perdão depende de nós"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cristo morreu por nossos pecados, conforme as Escrituras",
     "feedbackCorrect": "Nos dois textos, a iniciativa do amor é de Deus em Cristo.",
     "feedbackWrong": {
-      "b": "Os dois textos põem o peso no que Cristo fez, não em nós.",
-      "c": "A direção é contrária; Cristo é quem morre pelo seu povo."
+      "a": "A direção é contrária; Cristo é quem morre pelo seu povo.",
+      "c": "Os dois textos põem o peso no que Cristo fez, não em nós."
     },
     "hint": "Veja quem morre e por quem, nos dois textos.",
     "learningObjective": "Ligar a morte de Cristo ao amor de Deus em Romanos.",
     "evidence": [
       "1 Coríntios 15:3",
       "Romanos 5:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Cristo morreu",
+        "conforme as Escrituras",
+        "Entreguei"
+      ],
+      "b": [
+        "seu próprio amor",
+        "Deus demonstra",
+        "pecadores"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A morte de Cristo em 1 Coríntios é a prova do amor próprio de Deus em Romanos.",
+      "ask": true
+    }
   },
   {
     "id": "cartas-paulo-sem-cp-03-desafio-01",
@@ -1571,23 +1677,23 @@
     "options": [
       {
         "id": "a",
-        "text": "gentios"
+        "text": "instrumento escolhido"
       },
       {
         "id": "b",
-        "text": "instrumento escolhido"
+        "text": "gentios"
       },
       {
         "id": "c",
         "text": "reis"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "este é um instrumento escolhido",
     "feedbackCorrect": "Saulo é apresentado pela tarefa que o Senhor lhe confia.",
     "feedbackWrong": {
-      "a": "Os gentios são parte de quem ouviria a mensagem.",
+      "b": "Os gentios são parte de quem ouviria a mensagem.",
       "c": "Os reis também ouviriam; não é como Saulo é chamado."
     },
     "hint": "Procure o que o Senhor diz que Saulo é.",
@@ -1615,15 +1721,15 @@
       },
       {
         "id": "b",
-        "text": "Ele ficou no sepulcro"
-      },
-      {
-        "id": "c",
         "text": "Ele apareceu só em sonho"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ele foi levado a Damasco"
+      },
+      {
+        "id": "d",
+        "text": "Ele ficou no sepulcro"
       }
     ],
     "correctOptionId": "a",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
     "feedbackCorrect": "O evangelho entregue por Paulo não para no sepulcro.",
     "feedbackWrong": {
-      "b": "O texto afirma que ele ressuscitou ao terceiro dia.",
-      "c": "Paulo anuncia um fato, não um sonho dos discípulos.",
-      "d": "Damasco pertence à história de Saulo, não a este versículo."
+      "b": "Paulo anuncia um fato, não um sonho dos discípulos.",
+      "c": "Damasco pertence à história de Saulo, não a este versículo.",
+      "d": "O texto afirma que ele ressuscitou ao terceiro dia."
     },
     "hint": "Leia o versículo até o fim.",
     "learningObjective": "Revisar a ressurreição no evangelho anunciado.",
@@ -1701,23 +1807,23 @@
     "options": [
       {
         "id": "a",
-        "text": "voz"
+        "text": "luz"
       },
       {
         "id": "b",
-        "text": "luz"
+        "text": "voz"
       },
       {
         "id": "c",
         "text": "poeira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "foi rodeado por uma luz brilhante que veio do céu",
     "feedbackCorrect": "Algo vindo do céu cerca Saulo e interrompe a viagem.",
     "feedbackWrong": {
-      "a": "A voz vem depois que Saulo cai por terra.",
+      "b": "A voz vem depois que Saulo cai por terra.",
       "c": "O texto fala do que veio do céu, não da poeira do caminho."
     },
     "hint": "Veja o que veio do céu de repente.",
@@ -1753,25 +1859,42 @@
       },
       {
         "id": "b",
-        "text": "Firmeza exemplar da igreja"
+        "text": "Troca rápida de mensagem"
       },
       {
         "id": "c",
-        "text": "Troca rápida de mensagem"
+        "text": "Firmeza exemplar da igreja"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tenham se afastado tão rapidamente",
     "feedbackCorrect": "Paulo estranha a velocidade com que a igreja mudava de mensagem.",
     "feedbackWrong": {
       "a": "Paulo corrige a troca; ele não a aprova.",
-      "b": "O problema é justamente a falta de firmeza da igreja."
+      "c": "O problema é justamente a falta de firmeza da igreja."
     },
     "hint": "Veja a velocidade da mudança citada.",
     "learningObjective": "Ligar Gálatas 1:6 à troca rápida de mensagem.",
     "evidence": [
       "Gálatas 1:6"
+    ],
+    "pairs": [
+      {
+        "left": "Paulo",
+        "right": "Instrumento escolhido para o meu nome",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Gálatas",
+        "right": "Afastaram-se de quem os chamou",
+        "ref": "Gálatas 1:6"
+      },
+      {
+        "left": "Cristo",
+        "right": "Morreu por nossos pecados",
+        "ref": "1 Coríntios 15:3"
+      }
     ]
   },
   {
@@ -1789,11 +1912,11 @@
     "options": [
       {
         "id": "a",
-        "text": "batizado"
+        "text": "olhos"
       },
       {
         "id": "b",
-        "text": "olhos"
+        "text": "batizado"
       },
       {
         "id": "c",
@@ -1805,8 +1928,8 @@
     "evidenceSpan": "como que umas escamas caíram dos seus olhos",
     "feedbackCorrect": "Como escamas caem, e Saulo volta a ver o mundo ao redor.",
     "feedbackWrong": {
-      "a": "O batismo vem depois que Saulo volta a ver.",
-      "b": "Os olhos são de onde algo cai, não o que cai."
+      "a": "Os olhos são de onde algo cai, não o que cai.",
+      "b": "O batismo vem depois que Saulo volta a ver."
     },
     "hint": "Procure a comparação usada no versículo.",
     "learningObjective": "Revisar a recuperação da vista de Saulo.",
@@ -1912,20 +2035,20 @@
       },
       {
         "id": "b",
-        "text": "outro"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "outro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Que não é outro, mas há alguns",
     "feedbackCorrect": "Não existe outro evangelho; o que existe são pessoas que perturbam.",
     "feedbackWrong": {
       "a": "Esses são os que perturbam; a virada vem logo antes deles.",
-      "b": "Essa palavra é justamente a ideia que Paulo corrige."
+      "c": "Essa palavra é justamente a ideia que Paulo corrige."
     },
     "hint": "Procure a palavra que muda o rumo da frase.",
     "learningObjective": "Reconhecer a correção de Paulo sobre outro evangelho.",
@@ -1948,29 +2071,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O escolhido já anuncia Jesus ao povo"
-      },
-      {
-        "id": "b",
-        "text": "Saulo volta a perseguir os discípulos"
-      },
-      {
-        "id": "c",
         "text": "Ananias assume a pregação por Saulo"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "O escolhido já anuncia Jesus ao povo"
+      },
+      {
+        "id": "c",
         "text": "Saulo adia a missão por muitos anos"
+      },
+      {
+        "id": "d",
+        "text": "Saulo volta a perseguir os discípulos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pregava a Jesus, afirmando que Ele é o Filho de Deus",
     "feedbackCorrect": "A tarefa anunciada começa a se cumprir logo em Damasco.",
     "feedbackWrong": {
-      "b": "Saulo faz o contrário do seu passado de perseguidor.",
-      "c": "Quem prega nas sinagogas aqui é Saulo, não Ananias.",
-      "d": "O texto diz logo, sem demora, Saulo pregava a Jesus."
+      "a": "Quem prega nas sinagogas aqui é Saulo, não Ananias.",
+      "c": "O texto diz logo, sem demora, Saulo pregava a Jesus.",
+      "d": "Saulo faz o contrário do seu passado de perseguidor."
     },
     "hint": "Compare a tarefa recebida com a primeira ação.",
     "learningObjective": "Relacionar o chamado de Saulo ao início da pregação.",
@@ -2110,6 +2233,23 @@
     "evidence": [
       "Atos 9:15",
       "Gálatas 1:15"
+    ],
+    "pairs": [
+      {
+        "left": "Paulo",
+        "right": "Pregava Jesus nas sinagogas",
+        "ref": "Atos 9:20"
+      },
+      {
+        "left": "Gentios",
+        "right": "Levar diante deles o meu nome",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Anjo do céu",
+        "right": "Evangelho diferente, seja anátema",
+        "ref": "Gálatas 1:8"
+      }
     ]
   },
   {
@@ -2127,7 +2267,7 @@
     "options": [
       {
         "id": "a",
-        "text": "apóstolos"
+        "text": "Senhor"
       },
       {
         "id": "b",
@@ -2135,7 +2275,7 @@
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "apóstolos"
       }
     ],
     "correctOptionId": "b",
@@ -2143,8 +2283,8 @@
     "evidenceSpan": "Mas Barnabé, levando-o, apresentou-o aos apóstolos",
     "feedbackCorrect": "Um irmão corajoso faz a ponte quando todos ainda temiam Saulo.",
     "feedbackWrong": {
-      "a": "Esses são os que recebem Saulo, não quem o apresenta.",
-      "c": "O Senhor aparece na história contada, não como quem apresenta."
+      "a": "O Senhor aparece na história contada, não como quem apresenta.",
+      "c": "Esses são os que recebem Saulo, não quem o apresenta."
     },
     "hint": "Procure o nome próprio no começo do versículo.",
     "learningObjective": "Reconhecer quem acolheu Saulo em Jerusalém.",
@@ -2246,24 +2386,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Escrituras"
+        "text": "nossos pecados"
       },
       {
         "id": "b",
-        "text": "primeiro lugar"
+        "text": "Escrituras"
       },
       {
         "id": "c",
-        "text": "nossos pecados"
+        "text": "primeiro lugar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cristo morreu por nossos pecados, conforme as Escrituras",
     "feedbackCorrect": "A morte de Cristo tem endereço certo, os nossos pecados.",
     "feedbackWrong": {
-      "a": "Isso mostra que a morte cumpre o que estava escrito.",
-      "b": "Isso diz a importância do que Paulo entregou às igrejas."
+      "b": "Isso mostra que a morte cumpre o que estava escrito.",
+      "c": "Isso diz a importância do que Paulo entregou às igrejas."
     },
     "hint": "Procure o motivo da morte de Cristo.",
     "learningObjective": "Sustentar com o texto o motivo da morte de Cristo.",
@@ -2286,7 +2426,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Escolhido por Deus para anunciar Cristo"
+        "text": "Enviado apenas aos que já criam nele"
       },
       {
         "id": "b",
@@ -2294,21 +2434,21 @@
       },
       {
         "id": "c",
-        "text": "Enviado apenas aos que já criam nele"
+        "text": "Criador de uma mensagem só dele"
       },
       {
         "id": "d",
-        "text": "Criador de uma mensagem só dele"
+        "text": "Escolhido por Deus para anunciar Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "este é um instrumento escolhido para levar o meu nome",
     "feedbackCorrect": "Paulo é mensageiro escolhido, e a mensagem que anuncia não é dele.",
     "feedbackWrong": {
+      "a": "Ele é enviado a gentios, reis e filhos de Israel.",
       "b": "Ele rejeita até um anjo que pregue algo diferente.",
-      "c": "Ele é enviado a gentios, reis e filhos de Israel.",
-      "d": "Ele entregou o que também recebeu, sem inventar a mensagem."
+      "c": "Ele entregou o que também recebeu, sem inventar a mensagem."
     },
     "hint": "Junte o chamado de Atos com a entrega de Coríntios.",
     "learningObjective": "Escolher a interpretação que o conjunto sustenta.",
@@ -2376,7 +2516,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mestre"
+        "text": "apóstolo"
       },
       {
         "id": "b",
@@ -2384,7 +2524,7 @@
       },
       {
         "id": "c",
-        "text": "apóstolo"
+        "text": "mestre"
       }
     ],
     "correctOptionId": "b",
@@ -2392,8 +2532,8 @@
     "evidenceSpan": "que seja considerado anátema",
     "feedbackCorrect": "Trocar o evangelho é grave demais para ser tratado como detalhe.",
     "feedbackWrong": {
-      "a": "Quem distorce a mensagem não recebe título de honra aqui.",
-      "c": "Esse é o título de Paulo, não o de quem distorce a mensagem."
+      "a": "Esse é o título de Paulo, não o de quem distorce a mensagem.",
+      "c": "Quem distorce a mensagem não recebe título de honra aqui."
     },
     "hint": "Veja a palavra forte no fim do versículo.",
     "learningObjective": "Lembrar o termo que mostra a gravidade da distorção.",
@@ -2424,7 +2564,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo morreu por nós"
+        "text": "O perdão depende de nós"
       },
       {
         "id": "b",
@@ -2432,22 +2572,44 @@
       },
       {
         "id": "c",
-        "text": "O perdão depende de nós"
+        "text": "Cristo morreu por nós"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Cristo morreu por nossos pecados, conforme as Escrituras",
     "feedbackCorrect": "Nos dois textos, o amor de Deus age antes da nossa resposta.",
     "feedbackWrong": {
-      "b": "A direção é contrária; Cristo morre pelo seu povo.",
-      "c": "Os dois textos põem o peso no que Cristo fez por nós."
+      "a": "Os dois textos põem o peso no que Cristo fez por nós.",
+      "b": "A direção é contrária; Cristo morre pelo seu povo."
     },
     "hint": "Veja quem morre e por quem, nos dois.",
     "learningObjective": "Ligar a morte de Cristo ao amor de Deus.",
     "evidence": [
       "1 Coríntios 15:3",
       "Romanos 5:8"
+    ],
+    "pairs": [
+      {
+        "left": "Paulo",
+        "right": "Separado desde o ventre",
+        "ref": "Gálatas 1:15"
+      },
+      {
+        "left": "Gentios",
+        "right": "Levar o nome diante deles",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Gálatas",
+        "right": "Seguir outro evangelho",
+        "ref": "Gálatas 1:6"
+      },
+      {
+        "left": "Cristo",
+        "right": "Morreu por nossos pecados",
+        "ref": "1 Coríntios 15:3"
+      }
     ]
   },
   {
@@ -2465,24 +2627,24 @@
     "options": [
       {
         "id": "a",
-        "text": "consolação"
+        "text": "paz"
       },
       {
         "id": "b",
-        "text": "número"
+        "text": "consolação"
       },
       {
         "id": "c",
-        "text": "paz"
+        "text": "número"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "na consolação do Espírito Santo",
     "feedbackCorrect": "As igrejas cresciam com o consolo dado pelo Espírito Santo.",
     "feedbackWrong": {
-      "b": "O número é o resultado do crescimento das igrejas.",
-      "c": "A paz é o cenário; o acompanhamento vem no fim do versículo."
+      "a": "A paz é o cenário; o acompanhamento vem no fim do versículo.",
+      "c": "O número é o resultado do crescimento das igrejas."
     },
     "hint": "Procure o que vem do Espírito Santo.",
     "learningObjective": "Sustentar com o texto a ação do Espírito nas igrejas.",

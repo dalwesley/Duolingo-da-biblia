@@ -234,29 +234,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente em segredo pelos anciãos"
-        },
-        {
-          "id": "b",
           "text": "Só pela geração de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Apenas pelos sacerdotes do Egito"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "De geração em geração"
+        },
+        {
+          "id": "d",
+          "text": "Somente em segredo pelos anciãos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim serei lembrado de geração em geração",
       "feedbackCorrect": "O nome de Deus deve atravessar as gerações do povo.",
       "feedbackWrong": {
-        "a": "O nome deve ser dito ao povo, não escondido.",
-        "b": "O texto estende a lembrança a todas as gerações.",
-        "c": "O anúncio é para os filhos de Israel."
+        "a": "O texto estende a lembrança a todas as gerações.",
+        "b": "O anúncio é para os filhos de Israel.",
+        "d": "O nome deve ser dito ao povo, não escondido."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar a duração da lembrança do nome.",
@@ -372,23 +372,23 @@
       "options": [
         {
           "id": "a",
-          "text": "EU SOU: Deus fala de si, só em Êxodo"
+          "text": "Moisés: o mesmo nome nos dois versos"
         },
         {
           "id": "b",
-          "text": "Moisés: o mesmo nome nos dois versos"
+          "text": "EU SOU: Deus fala de si, só em Êxodo"
         },
         {
           "id": "c",
           "text": "Lei: a lei dada em Horebe, só em Malaquias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "me enviou a vocês",
       "feedbackCorrect": "Moisés aparece nos dois versos: é o servo a quem Deus confiou a sua lei.",
       "feedbackWrong": {
-        "a": "EU SOU está só em Êxodo 3:14. Procure a palavra que está nos dois versos.",
+        "b": "EU SOU está só em Êxodo 3:14. Procure a palavra que está nos dois versos.",
         "c": "Lei está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem Deus envia ao povo.",
@@ -465,24 +465,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Farei vocês subir"
+          "text": "leite e mel"
         },
         {
           "id": "b",
-          "text": "Por isso"
+          "text": "Farei vocês subir"
         },
         {
           "id": "c",
-          "text": "leite e mel"
+          "text": "Por isso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por isso, eu disse",
       "feedbackCorrect": "Essa expressão liga a promessa à aflição que Deus viu.",
       "feedbackWrong": {
-        "a": "Isso já é a promessa, não a ligação com o que veio antes.",
-        "c": "Isso descreve a terra prometida, não a ligação."
+        "a": "Isso descreve a terra prometida, não a ligação.",
+        "b": "Isso já é a promessa, não a ligação com o que veio antes."
       },
       "hint": "Procure as duas primeiras palavras do versículo.",
       "learningObjective": "Reconhecer a ligação entre ver e prometer.",
@@ -505,7 +505,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus recusa dizer quem o enviou"
+          "text": "Deus revela o nome que Moisés deve anunciar"
         },
         {
           "id": "b",
@@ -517,17 +517,17 @@
         },
         {
           "id": "d",
-          "text": "Deus revela o nome que Moisés deve anunciar"
+          "text": "Deus recusa dizer quem o enviou"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim dirás aos filhos de Israel",
       "feedbackCorrect": "Moisés pergunta o que dizer, e Deus lhe dá o nome a anunciar.",
       "feedbackWrong": {
-        "a": "Deus se apresenta em vez de se recusar.",
         "b": "Deus responde na hora, antes da missão começar.",
-        "c": "A resposta vem de Deus, não da imaginação de Moisés."
+        "c": "A resposta vem de Deus, não da imaginação de Moisés.",
+        "d": "Deus se apresenta em vez de se recusar."
       },
       "hint": "Junte a pergunta de um versículo à resposta do outro.",
       "learningObjective": "Relacionar a pergunta de Moisés à resposta de Deus.",
@@ -643,11 +643,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Um nome só de Moisés"
+          "text": "Um nome esquecido depressa"
         },
         {
           "id": "b",
-          "text": "Um nome esquecido depressa"
+          "text": "Um nome só de Moisés"
         },
         {
           "id": "c",
@@ -659,8 +659,8 @@
       "evidenceSpan": "este é o meu nome eternamente",
       "feedbackCorrect": "Os dois textos ligam o nome de Deus à permanência.",
       "feedbackWrong": {
-        "a": "O nome é anunciado ao povo inteiro.",
-        "b": "Os dois textos falam de lembrança duradoura."
+        "a": "Os dois textos falam de lembrança duradoura.",
+        "b": "O nome é anunciado ao povo inteiro."
       },
       "hint": "Compare quanto tempo dura essa lembrança.",
       "learningObjective": "Relacionar a permanência do nome de Deus.",
@@ -776,29 +776,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um enigma sem relação com a missão de Moisés"
-        },
-        {
-          "id": "b",
           "text": "Deus se apresenta presente para enviar e libertar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma fórmula para controlar o poder de Deus"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Um código secreto que a tradução esconde"
+        },
+        {
+          "id": "d",
+          "text": "Um enigma sem relação com a missão de Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "EU SOU me enviou a vocês",
       "feedbackCorrect": "O nome aparece ligado ao envio de Moisés e ao povo no Egito.",
       "feedbackWrong": {
-        "a": "O nome responde à missão que Moisés vai cumprir.",
-        "c": "O nome revela Deus; não é instrumento de controle.",
-        "d": "Deus manda dizer o nome abertamente a Israel."
+        "b": "O nome revela Deus; não é instrumento de controle.",
+        "c": "Deus manda dizer o nome abertamente a Israel.",
+        "d": "O nome responde à missão que Moisés vai cumprir."
       },
       "hint": "Veja o que Deus manda fazer com esse nome.",
       "learningObjective": "Escolher a interpretação sustentada pelo contexto.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus troca o nome de Deus"
-        },
-        {
-          "id": "b",
           "text": "Jesus declara EU SOU"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jesus nega o Deus de Moisés"
+        },
+        {
+          "id": "c",
+          "text": "Jesus troca o nome de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "EU SOU O QUE SOU",
       "feedbackCorrect": "Jesus retoma a mesma declaração usada por Deus com Moisés.",
       "feedbackWrong": {
-        "a": "Ele retoma a declaração, não a substitui.",
-        "c": "Jesus se liga ao Deus de Moisés, não o nega."
+        "b": "Jesus se liga ao Deus de Moisés, não o nega.",
+        "c": "Ele retoma a declaração, não a substitui."
       },
       "hint": "Compare a declaração central dos dois trechos.",
       "learningObjective": "Ligar a declaração de Deus à de Jesus.",

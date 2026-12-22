@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "livro"
+        "text": "Esdras"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "Esdras"
+        "text": "livro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Esdras abriu o livro",
     "feedbackCorrect": "Foi Esdras quem abriu o livro à vista de todo o povo.",
     "feedbackWrong": {
-      "a": "O livro é o que foi aberto, não quem abriu.",
-      "b": "O povo ouvia a leitura; quem abriu o livro vem antes."
+      "b": "O povo ouvia a leitura; quem abriu o livro vem antes.",
+      "c": "O livro é o que foi aberto, não quem abriu."
     },
     "hint": "Procure quem faz a ação no começo do versículo.",
     "learningObjective": "Identificar quem conduz a leitura em Neemias 8:5.",
@@ -89,28 +89,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Explicavam o texto ao povo"
-      },
-      {
-        "id": "b",
         "text": "Liam apenas para os levitas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Pulavam os trechos difíceis"
+      },
+      {
+        "id": "c",
+        "text": "Explicavam o texto ao povo"
       },
       {
         "id": "d",
         "text": "Liam depressa para terminar cedo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "dando explicações e declarações",
     "feedbackCorrect": "Além de ler, davam explicações para o povo compreender a leitura.",
     "feedbackWrong": {
-      "b": "A leitura era para todo o povo compreender, não só levitas.",
-      "c": "Nada era pulado; o texto era explicado ao povo.",
+      "a": "A leitura era para todo o povo compreender, não só levitas.",
+      "b": "Nada era pulado; o texto era explicado ao povo.",
       "d": "O texto não fala de pressa; fala de explicar ao povo."
     },
     "hint": "Veja o que acompanhava a leitura no versículo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Neemias 8:8 comunica que se liga a este contexto?",
-    "prompt": "O que Neemias 8:8 comunica que se liga a este contexto?",
-    "cue": "O que Neemias 8:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Neemias 8:8 a Josué 1:8?",
+    "prompt": "Que palavra liga Neemias 8:8 a Josué 1:8?",
+    "cue": "Que palavra liga Neemias 8:8 a Josué 1:8?",
     "verseRef": "Neemias 8:8",
     "passageText": "E leram no Livro, na Lei de Deus; e, dando explicações e declarações, faziam com que todos compreendessem o que estava sendo lido.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E leram no Livro, na Lei de Deus; e, dando explicações e declarações, faziam com que todos compreendessem o que estava sendo lido."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo precisava entender a Lei que estava ouvindo."
+      "ref": "Josué 1:8",
+      "text": "Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
     },
     "options": [
       {
         "id": "a",
-        "text": "Leitura sem qualquer explicação"
+        "text": "Medita: o verbo aparece só em Josué 1:8"
       },
       {
         "id": "b",
-        "text": "Explicar até o povo compreender"
+        "text": "Explicações: aparece só em Neemias 8:8"
       },
       {
         "id": "c",
-        "text": "Ouvir sem prestar atenção"
+        "text": "Livro: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
-    "feedbackCorrect": "A leitura era explicada até que todos compreendessem o que ouviam.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "no Livro, na Lei de Deus",
+    "feedbackCorrect": "Livro aparece nos dois versos: o povo ouve o Livro da Lei, e Josué manda meditar nele.",
     "feedbackWrong": {
-      "a": "O texto mostra explicação junto da leitura, não leitura sozinha.",
-      "c": "O alvo era que o povo compreendesse, não ouvisse distraído."
+      "a": "Medita está só em Josué 1:8. Procure a palavra que está nos dois versos.",
+      "b": "Explicações está só em Neemias 8:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o resultado da explicação no fim do versículo.",
-    "learningObjective": "Ligar Neemias 8:8 à necessidade de compreender a leitura.",
+    "hint": "Veja qual livro o povo ouve.",
+    "learningObjective": "Ligar a leitura pública da Lei ao chamado a meditar nela.",
     "evidence": [
-      "Neemias 8:8"
-    ]
+      "Neemias 8:8",
+      "Josué 1:8"
+    ],
+    "link": {
+      "a": [
+        "Livro",
+        "explicações",
+        "compreendessem"
+      ],
+      "b": [
+        "Livro",
+        "medita",
+        "escrito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo ouvia o Livro da Lei; Josué manda meditar nele, como Neemias explicava."
+    }
   },
   {
     "id": "hermeneutica-cam-hm-01-leitura-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "explicações"
+        "text": "Lei"
       },
       {
         "id": "b",
-        "text": "Lei"
+        "text": "explicações"
       },
       {
         "id": "c",
         "text": "Livro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "dando explicações e declarações",
     "feedbackCorrect": "Junto da leitura, davam o que ajudava o povo a entender o texto.",
     "feedbackWrong": {
-      "b": "A Lei é o conteúdo lido; o acompanhamento vem depois da leitura.",
+      "a": "A Lei é o conteúdo lido; o acompanhamento vem depois da leitura.",
       "c": "O Livro é o que era lido; o acompanhamento vem depois."
     },
     "hint": "Procure o que era dado junto com a leitura.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A explicação servia para o povo compreender a leitura"
-      },
-      {
-        "id": "b",
         "text": "A leitura servia só de abertura para um discurso"
       },
       {
+        "id": "b",
+        "text": "A explicação era reservada a poucos ouvintes"
+      },
+      {
         "id": "c",
-        "text": "A explicação substituía a leitura do Livro"
+        "text": "A explicação servia para o povo compreender a leitura"
       },
       {
         "id": "d",
-        "text": "A explicação era reservada a poucos ouvintes"
+        "text": "A explicação substituía a leitura do Livro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
     "feedbackCorrect": "Ler e explicar caminhavam juntos para que todos compreendessem.",
     "feedbackWrong": {
-      "b": "A leitura era o centro; explicar ajudava a compreendê-la.",
-      "c": "O Livro era lido de verdade; a explicação acompanhava a leitura.",
-      "d": "O alvo era que todos compreendessem, não poucos ouvintes."
+      "a": "A leitura era o centro; explicar ajudava a compreendê-la.",
+      "b": "O alvo era que todos compreendessem, não poucos ouvintes.",
+      "d": "O Livro era lido de verdade; a explicação acompanhava a leitura."
     },
     "hint": "Veja o resultado pretendido no fim do versículo.",
     "learningObjective": "Relacionar leitura e explicação em Neemias 8:8.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir apenas por costume"
+        "text": "Entender o que se lê"
       },
       {
         "id": "b",
-        "text": "Ler sem buscar sentido"
+        "text": "Ouvir apenas por costume"
       },
       {
         "id": "c",
-        "text": "Entender o que se lê"
+        "text": "Ler sem buscar sentido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
     "feedbackCorrect": "Nos dois textos, a pergunta central é se quem lê entende o texto.",
     "feedbackWrong": {
-      "a": "Filipe pergunta pelo entendimento; Neemias mostra explicação.",
-      "b": "Nos dois textos, ler pede entendimento, não leitura vazia."
+      "b": "Filipe pergunta pelo entendimento; Neemias mostra explicação.",
+      "c": "Nos dois textos, ler pede entendimento, não leitura vazia."
     },
     "hint": "Compare a pergunta de Filipe com o alvo de Neemias 8:8.",
     "learningObjective": "Relacionar Neemias 8:8 à pergunta de Filipe em Atos 8.",
     "evidence": [
       "Neemias 8:8",
       "Atos 8:30"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dando explicações",
+        "Lei de Deus",
+        "Livro"
+      ],
+      "b": [
+        "Compreendes",
+        "correndo Filipe",
+        "ouviu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem explica o texto ajuda a entender; Filipe pergunta se o leitor compreende o que lê."
+    }
   },
   {
     "id": "hermeneutica-pro-hm-01-leitura-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "compreendessem"
+        "text": "lido"
       },
       {
         "id": "b",
-        "text": "lido"
+        "text": "compreendessem"
       },
       {
         "id": "c",
         "text": "leram"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
     "feedbackCorrect": "O alvo era que todos entendessem o que estava sendo lido.",
     "feedbackWrong": {
-      "b": "Esse termo fecha o versículo; o alvo vem logo antes dele.",
+      "a": "Esse termo fecha o versículo; o alvo vem logo antes dele.",
       "c": "Esse verbo mostra a leitura; o alvo aparece mais adiante."
     },
     "hint": "Procure o verbo ligado a todos no fim do versículo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A compreensão leva à alegria que fortalece"
+        "text": "Chorar para sempre é a única resposta fiel"
       },
       {
         "id": "b",
-        "text": "A alegria vem de esquecer o que foi lido"
-      },
-      {
-        "id": "c",
         "text": "Quem compreendeu dispensa partilhar com outros"
       },
       {
+        "id": "c",
+        "text": "A alegria vem de esquecer o que foi lido"
+      },
+      {
         "id": "d",
-        "text": "Chorar para sempre é a única resposta fiel"
+        "text": "A compreensão leva à alegria que fortalece"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a alegria do Senhor é a sua força",
     "feedbackCorrect": "Quem compreende a palavra responde com alegria e partilha, não com tristeza sem fim.",
     "feedbackWrong": {
-      "b": "A alegria nasce de ouvir a Lei, não de esquecê-la.",
-      "c": "O mesmo versículo manda enviar porções a quem não tem.",
-      "d": "O povo é chamado a não se entristecer naquele dia santo."
+      "a": "O povo é chamado a não se entristecer naquele dia santo.",
+      "b": "O mesmo versículo manda enviar porções a quem não tem.",
+      "c": "A alegria nasce de ouvir a Lei, não de esquecê-la."
     },
     "hint": "Veja o convite feito ao povo que chorava.",
     "learningObjective": "Interpretar a resposta de alegria após compreender a Lei.",
@@ -687,24 +722,24 @@
     "options": [
       {
         "id": "a",
-        "text": "triste"
-      },
-      {
-        "id": "b",
         "text": "santo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "comum"
+      },
+      {
+        "id": "c",
+        "text": "triste"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque este dia é santo",
     "feedbackCorrect": "O dia da palavra ouvida é separado para o Senhor, dia de alegria e calma.",
     "feedbackWrong": {
-      "a": "Os levitas pedem calma e que não se entristeçam.",
-      "c": "O dia é consagrado ao Senhor, não um dia qualquer."
+      "b": "O dia é consagrado ao Senhor, não um dia qualquer.",
+      "c": "Os levitas pedem calma e que não se entristeçam."
     },
     "hint": "Veja como os levitas descrevem o dia.",
     "learningObjective": "Lembrar o caráter do dia da leitura em Neemias 8.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardar o livro fechado"
-      },
-      {
-        "id": "b",
         "text": "Ler sem deixar-se guiar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Compreender para andar na luz"
+      },
+      {
+        "id": "c",
+        "text": "Guardar o livro fechado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
     "feedbackCorrect": "A palavra compreendida em Neemias é a mesma que guia os passos no Salmo.",
     "feedbackWrong": {
-      "a": "Nos dois textos o livro é aberto e ouvido, não guardado fechado.",
-      "b": "O Salmo mostra a palavra guiando; Neemias mostra compreendê-la."
+      "a": "O Salmo mostra a palavra guiando; Neemias mostra compreendê-la.",
+      "c": "Nos dois textos o livro é aberto e ouvido, não guardado fechado."
     },
     "hint": "Veja o que a palavra faz pelos passos no Salmo.",
     "learningObjective": "Ligar a compreensão da palavra à vida guiada por ela.",
     "evidence": [
       "Neemias 8:8",
       "Salmos 119:105"
-    ]
+    ],
+    "link": {
+      "a": [
+        "compreendessem",
+        "Livro",
+        "leram"
+      ],
+      "b": [
+        "luz",
+        "pés",
+        "meu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Compreender a palavra é andar na luz: o salmo diz que ela ilumina o caminho.",
+      "ask": true
+    }
   },
   {
     "id": "hermeneutica-sem-hm-02-contexto-01",
@@ -811,23 +864,23 @@
     "options": [
       {
         "id": "a",
-        "text": "estrela da alva"
+        "text": "candeia"
       },
       {
         "id": "b",
-        "text": "candeia"
+        "text": "estrela da alva"
       },
       {
         "id": "c",
         "text": "lugar tenebroso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como a uma candeia que brilha em lugar tenebroso",
     "feedbackCorrect": "A palavra é comparada a uma luz acesa em lugar escuro.",
     "feedbackWrong": {
-      "a": "Essa imagem aparece no fim, ligada ao dia que clareia.",
+      "b": "Essa imagem aparece no fim, ligada ao dia que clareia.",
       "c": "Esse é o lugar onde a luz brilha, não a própria comparação."
     },
     "hint": "Procure a imagem logo depois de prestemos atenção.",
@@ -855,7 +908,7 @@
       },
       {
         "id": "b",
-        "text": "Reis reunidos no monte"
+        "text": "Homens santos de Deus"
       },
       {
         "id": "c",
@@ -863,17 +916,17 @@
       },
       {
         "id": "d",
-        "text": "Homens santos de Deus"
+        "text": "Reis reunidos no monte"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "homens santos de Deus falaram movidos pelo Espírito Santo",
     "feedbackCorrect": "O texto nomeia homens santos de Deus conduzidos pelo Espírito.",
     "feedbackWrong": {
       "a": "Pedro escreve no plural sobre quem Deus moveu a falar.",
-      "b": "O monte aparece no relato da voz, não como quem falou a profecia.",
-      "c": "As multidões ouvem; quem falou a profecia vem nomeado no texto."
+      "c": "As multidões ouvem; quem falou a profecia vem nomeado no texto.",
+      "d": "O monte aparece no relato da voz, não como quem falou a profecia."
     },
     "hint": "Leia a segunda metade do versículo.",
     "learningObjective": "Observar quem falou a profecia segundo Pedro.",
@@ -941,11 +994,11 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "vergonha"
       },
       {
         "id": "b",
-        "text": "vergonha"
+        "text": "medo"
       },
       {
         "id": "c",
@@ -957,8 +1010,8 @@
     "evidenceSpan": "recebeu do Pai honra e glória",
     "feedbackCorrect": "Do Pai, Cristo recebeu honra e o segundo termo ligado a ela.",
     "feedbackWrong": {
-      "a": "O texto fala do que o Pai deu ao Filho no monte.",
-      "b": "A voz do céu honra o Filho; não há vergonha no relato."
+      "a": "A voz do céu honra o Filho; não há vergonha no relato.",
+      "b": "O texto fala do que o Pai deu ao Filho no monte."
     },
     "hint": "Veja o par de palavras logo após do Pai.",
     "learningObjective": "Lembrar o que Cristo recebeu do Pai.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
-    "cue": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
+    "prompt": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
+    "cue": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
     "verseRef": "2 Pedro 1:19",
     "passageText": "Temos, com certeza, a palavra profética confirmada, à qual é bom que prestemos atenção, como a uma candeia que brilha em lugar tenebroso, até que o dia clareie e a estrela da alva nasça em nossos corações.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Temos, com certeza, a palavra profética confirmada, à qual é bom que prestemos atenção, como a uma candeia que brilha em lugar tenebroso, até que o dia clareie e a estrela da alva nasça em nossos corações."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A palavra de Deus merece atenção cuidadosa de quem a ouve."
+      "ref": "Hebreus 4:12",
+      "text": "Porque a palavra de Deus é viva e eficaz, e mais cortante do que qualquer espada de dois gumes, e penetra até ao ponto de dividir alma e espírito, juntas e medulas, e é apta para discernir os pensamentos e propósitos do coração."
     },
     "options": [
       {
         "id": "a",
-        "text": "Ouvir sem qualquer atenção"
+        "text": "Candeia: aparece só em 2 Pedro 1:19"
       },
       {
         "id": "b",
-        "text": "Prestar atenção à palavra"
+        "text": "Palavra: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Ignorar a palavra profética"
+        "text": "Atenção: aparece só em 2 Pedro 1:19"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "à qual é bom que prestemos atenção",
-    "feedbackCorrect": "Pedro diz que é bom prestar atenção à palavra profética.",
+    "evidenceSpan": "a palavra profética confirmada",
+    "feedbackCorrect": "Palavra aparece nos dois versos: Pedro fala da palavra profética, Hebreus da palavra viva de Deus.",
     "feedbackWrong": {
-      "a": "A candeia pede atenção de quem está no escuro.",
-      "c": "Pedro recomenda o contrário: atenção cuidadosa à palavra."
+      "a": "Candeia está só em 2 Pedro 1:19. Procure a palavra que está nos dois versos.",
+      "c": "Atenção está só em 2 Pedro 1:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Pedro diz ser bom fazer.",
-    "learningObjective": "Ligar 2 Pedro 1:19 à atenção devida à palavra.",
+    "hint": "Compare o que os dois versos dizem sobre a mensagem de Deus.",
+    "learningObjective": "Ligar a palavra profética de Pedro à palavra de Deus viva e eficaz em Hebreus.",
     "evidence": [
-      "2 Pedro 1:19"
-    ]
+      "2 Pedro 1:19",
+      "Hebreus 4:12"
+    ],
+    "link": {
+      "a": [
+        "palavra",
+        "lugar tenebroso",
+        "prestemos atenção"
+      ],
+      "b": [
+        "palavra",
+        "viva",
+        "eficaz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra aparece nos dois: a profética que Pedro manda ouvir e a de Deus, viva e eficaz."
+    }
   },
   {
     "id": "hermeneutica-cam-hm-02-contexto-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque"
+        "text": "vontade humana"
       },
       {
         "id": "b",
-        "text": "ao contrário"
+        "text": "Porque"
       },
       {
         "id": "c",
-        "text": "vontade humana"
+        "text": "ao contrário"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ao contrário, homens santos de Deus falaram",
     "feedbackCorrect": "Esse trecho vira a frase: não vontade humana, mas homens movidos por Deus.",
     "feedbackWrong": {
-      "a": "Essa palavra abre a explicação; a virada vem depois do ponto e vírgula.",
-      "c": "Isso é o que Pedro nega; a virada aponta o outro lado."
+      "a": "Isso é o que Pedro nega; a virada aponta o outro lado.",
+      "b": "Essa palavra abre a explicação; a virada vem depois do ponto e vírgula."
     },
     "hint": "Procure o trecho logo após o ponto e vírgula.",
     "learningObjective": "Reconhecer o marcador de contraste em 2 Pedro 1:21.",
@@ -1194,23 +1265,23 @@
     "options": [
       {
         "id": "a",
-        "text": "obrigados"
+        "text": "movidos"
       },
       {
         "id": "b",
-        "text": "movidos"
+        "text": "obrigados"
       },
       {
         "id": "c",
         "text": "apressados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "homens santos de Deus falaram movidos pelo Espírito Santo",
     "feedbackCorrect": "Eles falaram conduzidos pelo Espírito Santo, não por impulso próprio.",
     "feedbackWrong": {
-      "a": "O texto fala de condução do Espírito, não de obrigação.",
+      "b": "O texto fala de condução do Espírito, não de obrigação.",
       "c": "Nada no versículo fala de pressa de quem profetizou."
     },
     "hint": "Leia como o versículo termina.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "A palavra esconde o caminho"
-      },
-      {
-        "id": "b",
         "text": "A palavra ilumina quem ouve"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ouvir dispensa prestar atenção"
+      },
+      {
+        "id": "c",
+        "text": "A palavra esconde o caminho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como a uma candeia que brilha em lugar tenebroso",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus funciona como luz para quem ouve.",
     "feedbackWrong": {
-      "a": "Nos dois textos a palavra ilumina, não esconde.",
-      "c": "Pedro pede atenção; o Salmo mostra a palavra guiando."
+      "b": "Pedro pede atenção; o Salmo mostra a palavra guiando.",
+      "c": "Nos dois textos a palavra ilumina, não esconde."
     },
     "hint": "Compare a imagem de luz nos dois trechos.",
     "learningObjective": "Relacionar a palavra como luz em Pedro e no Salmo.",
     "evidence": [
       "2 Pedro 1:19",
       "Salmos 119:105"
-    ]
+    ],
+    "link": {
+      "a": [
+        "candeia",
+        "prestemos atenção",
+        "corações"
+      ],
+      "b": [
+        "lâmpada",
+        "pés",
+        "meu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A candeia de Pedro é a lâmpada do salmo: a palavra ilumina quem a ouve."
+    }
   },
   {
     "id": "hermeneutica-pro-hm-02-contexto-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Escrituras"
+        "text": "interpretação privada"
       },
       {
         "id": "b",
-        "text": "profecia"
+        "text": "Escrituras"
       },
       {
         "id": "c",
-        "text": "interpretação privada"
+        "text": "profecia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nenhuma profecia das Escrituras provém de interpretação privada",
     "feedbackCorrect": "Pedro nega que a profecia provenha de um sentido fechado pelo leitor.",
     "feedbackWrong": {
-      "a": "As Escrituras contêm a profecia; a origem negada vem no fim.",
-      "b": "Esse é o assunto do versículo, não a origem negada."
+      "b": "As Escrituras contêm a profecia; a origem negada vem no fim.",
+      "c": "Esse é o assunto do versículo, não a origem negada."
     },
     "hint": "Procure o fim do versículo, depois de provém de.",
     "learningObjective": "Sustentar com o texto a negação da leitura isolada.",
@@ -1358,7 +1446,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada leitor pode fechar o sentido sozinho"
+        "text": "Prestar atenção à palavra é desnecessário"
       },
       {
         "id": "b",
@@ -1370,7 +1458,7 @@
       },
       {
         "id": "d",
-        "text": "Prestar atenção à palavra é desnecessário"
+        "text": "Cada leitor pode fechar o sentido sozinho"
       }
     ],
     "correctOptionId": "b",
@@ -1378,9 +1466,9 @@
     "evidenceSpan": "Sabendo, antes de tudo, que nenhuma profecia das Escrituras provém de interpretação privada",
     "feedbackCorrect": "Quem lê respeita que o texto veio de Deus e busca o que ele diz.",
     "feedbackWrong": {
-      "a": "Pedro nega o sentido fechado por um leitor sozinho.",
+      "a": "O versículo 19 recomenda prestar atenção à palavra.",
       "c": "O versículo 21 nega a vontade humana como fonte.",
-      "d": "O versículo 19 recomenda prestar atenção à palavra."
+      "d": "Pedro nega o sentido fechado por um leitor sozinho."
     },
     "hint": "Compare cada opção com o que Pedro nega e afirma.",
     "learningObjective": "Escolher a interpretação sustentada por 2 Pedro 1.",
@@ -1449,11 +1537,11 @@
     "options": [
       {
         "id": "a",
-        "text": "inventada"
+        "text": "esquecida"
       },
       {
         "id": "b",
-        "text": "esquecida"
+        "text": "inventada"
       },
       {
         "id": "c",
@@ -1465,8 +1553,8 @@
     "evidenceSpan": "Temos, com certeza, a palavra profética confirmada",
     "feedbackCorrect": "A palavra recebida é firme e pede atenção, como luz no escuro.",
     "feedbackWrong": {
-      "a": "Sua origem está em Deus, não em invenção humana.",
-      "b": "Pedro a apresenta como presente e digna de atenção."
+      "a": "Pedro a apresenta como presente e digna de atenção.",
+      "b": "Sua origem está em Deus, não em invenção humana."
     },
     "hint": "Veja o adjetivo logo após palavra profética.",
     "learningObjective": "Lembrar o termo que mostra a firmeza da palavra.",
@@ -1521,7 +1609,25 @@
     "evidence": [
       "2 Pedro 1:21",
       "2 Timóteo 3:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vontade humana",
+        "homens santos",
+        "falaram"
+      ],
+      "b": [
+        "inspirada",
+        "útil",
+        "instrução"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Profecia não nasce da vontade humana: a Escritura é inspirada por Deus, diz Paulo.",
+      "ask": true
+    }
   },
   {
     "id": "hermeneutica-sem-hm-03-cristo-01",
@@ -1573,24 +1679,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sepulcro"
+        "text": "exatidão"
       },
       {
         "id": "b",
-        "text": "mulheres"
+        "text": "sepulcro"
       },
       {
         "id": "c",
-        "text": "exatidão"
+        "text": "mulheres"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "foram ao sepulcro",
     "feedbackCorrect": "Eles foram conferir no lugar onde Jesus tinha sido posto.",
     "feedbackWrong": {
-      "b": "As mulheres são quem deu o relato conferido por eles.",
-      "c": "Isso é o que verificaram do relato, não o lugar aonde foram."
+      "a": "Isso é o que verificaram do relato, não o lugar aonde foram.",
+      "c": "As mulheres são quem deu o relato conferido por eles."
     },
     "hint": "Procure o lugar logo depois de foram ao.",
     "learningObjective": "Identificar o lugar visitado em Lucas 24:24.",
@@ -1613,15 +1719,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Pelos reis de Israel apenas"
+        "text": "Por um único salmo isolado"
       },
       {
         "id": "b",
-        "text": "Pelos apóstolos reunidos"
+        "text": "Pelos reis de Israel apenas"
       },
       {
         "id": "c",
-        "text": "Por um único salmo isolado"
+        "text": "Pelos apóstolos reunidos"
       },
       {
         "id": "d",
@@ -1633,9 +1739,9 @@
     "evidenceSpan": "começando por Moisés e por todos os profetas",
     "feedbackCorrect": "Jesus percorreu desde Moisés por todos os profetas ao explicar as Escrituras.",
     "feedbackWrong": {
-      "a": "O texto começa mais atrás, em Moisés, e inclui os profetas.",
-      "b": "Quem ouvia eram dois discípulos no caminho, não apóstolos reunidos.",
-      "c": "Jesus percorreu o conjunto, não um salmo isolado."
+      "a": "Jesus percorreu o conjunto, não um salmo isolado.",
+      "b": "O texto começa mais atrás, em Moisés, e inclui os profetas.",
+      "c": "Quem ouvia eram dois discípulos no caminho, não apóstolos reunidos."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar o ponto de partida da explicação de Jesus.",
@@ -1703,7 +1809,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fuga"
+        "text": "vergonha"
       },
       {
         "id": "b",
@@ -1711,7 +1817,7 @@
       },
       {
         "id": "c",
-        "text": "vergonha"
+        "text": "fuga"
       }
     ],
     "correctOptionId": "b",
@@ -1719,8 +1825,8 @@
     "evidenceSpan": "chegasse à sua glória",
     "feedbackCorrect": "O caminho anunciado passa pelo sofrimento e chega ao destino do Cristo.",
     "feedbackWrong": {
-      "a": "Jesus não fala de escapar, mas de um caminho necessário.",
-      "c": "O texto aponta um destino honroso depois do sofrimento."
+      "a": "O texto aponta um destino honroso depois do sofrimento.",
+      "c": "Jesus não fala de escapar, mas de um caminho necessário."
     },
     "hint": "Leia o fim da pergunta de Jesus no versículo.",
     "learningObjective": "Lembrar o destino do Cristo em Lucas 24:26.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 24:27 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 24:27 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 24:27 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
+    "prompt": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
+    "cue": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
     "verseRef": "Lucas 24:27",
     "passageText": "E, começando por Moisés e por todos os profetas, explicou-lhes o que a seu respeito estava escrito em todas as Escrituras.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "E, começando por Moisés e por todos os profetas, explicou-lhes o que a seu respeito estava escrito em todas as Escrituras."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus ajudou discípulos tristes a entender as Escrituras."
+      "ref": "Romanos 15:4",
+      "text": "Pois tudo o que foi escrito no passado foi escrito para nosso ensino, a fim de que, pela paciência e pelo consolo das Escrituras, tenhamos esperança."
     },
     "options": [
       {
         "id": "a",
-        "text": "Escrituras ficam fechadas"
+        "text": "Profetas: aparecem só em Lucas 24:27"
       },
       {
         "id": "b",
-        "text": "Discípulos dispensam explicação"
+        "text": "Escrituras: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jesus explica as Escrituras"
+        "text": "Moisés: aparece só em Lucas 24:27"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
-    "feedbackCorrect": "No caminho, Jesus abre as Escrituras para discípulos que não entendiam.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "em todas as Escrituras",
+    "feedbackCorrect": "Escrituras aparece nos dois versos: Jesus as explica e elas dão consolo e esperança.",
     "feedbackWrong": {
-      "a": "Jesus abriu o sentido do texto, não o deixou fechado.",
-      "b": "Eles precisavam justamente da explicação de Jesus."
+      "a": "Profetas está só em Lucas 24:27. Procure a palavra que está nos dois versos.",
+      "c": "Moisés está só em Lucas 24:27. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Jesus fez pelos discípulos no versículo.",
-    "learningObjective": "Ligar Lucas 24:27 à explicação das Escrituras.",
+    "hint": "Compare o que os dois versos dizem sobre o que está escrito.",
+    "learningObjective": "Ligar as Escrituras que Jesus explicou às Escrituras que dão esperança.",
     "evidence": [
-      "Lucas 24:27"
-    ]
+      "Lucas 24:27",
+      "Romanos 15:4"
+    ],
+    "link": {
+      "a": [
+        "Escrituras",
+        "Moisés",
+        "profetas"
+      ],
+      "b": [
+        "Escrituras",
+        "consolo",
+        "esperança"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As Escrituras que Jesus explicou são as que Romanos diz dar consolo e esperança."
+    }
   },
   {
     "id": "hermeneutica-cam-hm-03-cristo-01",
@@ -1870,25 +1994,25 @@
       },
       {
         "id": "b",
-        "text": "O sofrimento prova o fracasso do Cristo"
+        "text": "A glória dispensa qualquer sofrimento do Cristo"
       },
       {
         "id": "c",
-        "text": "O sofrimento do Cristo vem antes da sua glória"
+        "text": "O sofrimento prova o fracasso do Cristo"
       },
       {
         "id": "d",
-        "text": "A glória dispensa qualquer sofrimento do Cristo"
+        "text": "O sofrimento do Cristo vem antes da sua glória"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o Cristo padecesse estas coisas e chegasse à sua glória",
     "feedbackCorrect": "No anúncio, padecer vem primeiro e a glória é o destino do Cristo.",
     "feedbackWrong": {
       "a": "Jesus repreende os discípulos por demorarem a crer nos profetas.",
-      "b": "O sofrimento faz parte do caminho anunciado, não de fracasso.",
-      "d": "Jesus apresenta os dois ligados, sofrimento e depois glória."
+      "b": "Jesus apresenta os dois ligados, sofrimento e depois glória.",
+      "c": "O sofrimento faz parte do caminho anunciado, não de fracasso."
     },
     "hint": "Veja a ordem entre padecer e chegar no versículo.",
     "learningObjective": "Relacionar sofrimento e glória em Lucas 24:26.",
@@ -1956,7 +2080,7 @@
     "options": [
       {
         "id": "a",
-        "text": "firmes"
+        "text": "prontos"
       },
       {
         "id": "b",
@@ -1964,7 +2088,7 @@
       },
       {
         "id": "c",
-        "text": "prontos"
+        "text": "firmes"
       }
     ],
     "correctOptionId": "b",
@@ -1972,8 +2096,8 @@
     "evidenceSpan": "insensatos e lentos de coração para crer",
     "feedbackCorrect": "A demora em crer é o problema que Jesus corrige abrindo as Escrituras.",
     "feedbackWrong": {
-      "a": "A firmeza viria depois da explicação; aqui há demora.",
-      "c": "Jesus diz o contrário sobre a prontidão deles para crer."
+      "a": "Jesus diz o contrário sobre a prontidão deles para crer.",
+      "c": "A firmeza viria depois da explicação; aqui há demora."
     },
     "hint": "Veja o adjetivo ligado a coração no versículo.",
     "learningObjective": "Compreender a demora dos discípulos em crer.",
@@ -2004,23 +2128,23 @@
     "options": [
       {
         "id": "a",
-        "text": "As Escrituras falam de Cristo"
+        "text": "Examinar dispensa ouvir Jesus"
       },
       {
         "id": "b",
-        "text": "Examinar dispensa ouvir Jesus"
+        "text": "As Escrituras falam de Cristo"
       },
       {
         "id": "c",
         "text": "Moisés nada diz de Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
     "feedbackCorrect": "Nos dois textos, as Escrituras antigas apontam para Cristo.",
     "feedbackWrong": {
-      "b": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto.",
+      "a": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto.",
       "c": "Jesus começa justamente por Moisés ao explicar as Escrituras."
     },
     "hint": "Veja de quem as Escrituras falam nos dois trechos.",
@@ -2028,7 +2152,24 @@
     "evidence": [
       "Lucas 24:27",
       "João 5:39"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a seu respeito",
+        "Moisés",
+        "todos os profetas"
+      ],
+      "b": [
+        "testemunham de mim",
+        "vida eterna",
+        "examinam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O que Moisés e os profetas escreveram fala de Jesus, como diz João 5:39."
+    }
   },
   {
     "id": "hermeneutica-pro-hm-03-cristo-01",
@@ -2080,24 +2221,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todas as Escrituras"
-      },
-      {
-        "id": "b",
         "text": "todos os profetas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Moisés"
+      },
+      {
+        "id": "c",
+        "text": "todas as Escrituras"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "em todas as Escrituras",
     "feedbackCorrect": "O alcance é amplo: o que dele estava escrito em todo o texto sagrado.",
     "feedbackWrong": {
-      "b": "Os profetas fazem parte do percurso; o alcance vem no fim.",
-      "c": "Moisés é o começo do percurso, não seu alcance total."
+      "a": "Os profetas fazem parte do percurso; o alcance vem no fim.",
+      "b": "Moisés é o começo do percurso, não seu alcance total."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar com o texto o alcance da explicação.",
@@ -2120,29 +2261,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um verso isolado basta sem olhar o conjunto"
-      },
-      {
-        "id": "b",
         "text": "Jesus lê Moisés e os profetas apontando para si"
       },
       {
+        "id": "b",
+        "text": "O Antigo Testamento nada diz sobre Cristo"
+      },
+      {
         "id": "c",
-        "text": "Sofrimento prova que Jesus não era o Cristo"
+        "text": "Um verso isolado basta sem olhar o conjunto"
       },
       {
         "id": "d",
-        "text": "O Antigo Testamento nada diz sobre Cristo"
+        "text": "Sofrimento prova que Jesus não era o Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "começando por Moisés e por todos os profetas",
     "feedbackCorrect": "Jesus percorre o conjunto antigo mostrando o que foi escrito dele.",
     "feedbackWrong": {
-      "a": "Jesus percorre Moisés e todos os profetas, não um verso solto.",
-      "c": "Em 24:26 o sofrimento faz parte do caminho até a glória.",
-      "d": "Ele encontra em todas as Escrituras o que foi escrito dele."
+      "b": "Ele encontra em todas as Escrituras o que foi escrito dele.",
+      "c": "Jesus percorre Moisés e todos os profetas, não um verso solto.",
+      "d": "Em 24:26 o sofrimento faz parte do caminho até a glória."
     },
     "hint": "Veja o percurso que Jesus faz no trecho.",
     "learningObjective": "Escolher a interpretação sustentada por Lucas 24:26–27.",
@@ -2211,24 +2352,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cedo"
-      },
-      {
-        "id": "b",
         "text": "frio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tarde"
+      },
+      {
+        "id": "c",
+        "text": "cedo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Fica conosco, pois já é tarde",
     "feedbackCorrect": "O dia declinava, e eles queriam continuar com quem abriu as Escrituras.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário sobre a hora do dia.",
-      "b": "O motivo dado é a hora, não a temperatura."
+      "a": "O motivo dado é a hora, não a temperatura.",
+      "c": "O texto diz o contrário sobre a hora do dia."
     },
     "hint": "Veja o motivo depois de Fica conosco.",
     "learningObjective": "Lembrar o motivo do pedido dos discípulos.",
@@ -2283,7 +2424,25 @@
     "evidence": [
       "Lucas 24:27",
       "Atos 8:35"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a seu respeito",
+        "Moisés",
+        "profetas"
+      ],
+      "b": [
+        "anunciou-lhe a Jesus",
+        "Filipe",
+        "abriu a boca"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Lucas diz que Jesus explicou as Escrituras a seu respeito; Filipe anunciou Jesus por elas.",
+      "ask": true
+    }
   },
   {
     "id": "hermeneutica-sem-hm-boss-01",
@@ -2335,7 +2494,7 @@
     "options": [
       {
         "id": "a",
-        "text": "livro"
+        "text": "Esdras"
       },
       {
         "id": "b",
@@ -2343,16 +2502,16 @@
       },
       {
         "id": "c",
-        "text": "Esdras"
+        "text": "livro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Esdras abriu o livro",
     "feedbackCorrect": "Foi Esdras quem abriu o livro à vista de todo o povo.",
     "feedbackWrong": {
-      "a": "O livro é o que foi aberto, não quem abriu.",
-      "b": "O povo ouvia; quem abriu o livro vem no começo."
+      "b": "O povo ouvia; quem abriu o livro vem no começo.",
+      "c": "O livro é o que foi aberto, não quem abriu."
     },
     "hint": "Procure quem faz a ação no começo do versículo.",
     "learningObjective": "Revisar quem conduz a leitura em Neemias 8.",
@@ -2375,29 +2534,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A partilha do pão à mesa"
+        "text": "A chegada de Jesus à aldeia"
       },
       {
         "id": "b",
-        "text": "O relato das mulheres sobre o sepulcro"
-      },
-      {
-        "id": "c",
         "text": "O pedido para ficar com eles"
       },
       {
+        "id": "c",
+        "text": "O relato das mulheres sobre o sepulcro"
+      },
+      {
         "id": "d",
-        "text": "A chegada de Jesus à aldeia"
+        "text": "A partilha do pão à mesa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "verificaram a exatidão do que as mulheres disseram",
     "feedbackCorrect": "Eles conferiram o que as mulheres tinham dito sobre o sepulcro.",
     "feedbackWrong": {
-      "a": "O pão partido aparece no fim do caminho, em Lucas 24:30.",
-      "c": "Esse pedido vem depois da explicação das Escrituras.",
-      "d": "A aldeia aparece depois, quando já se aproximavam dela."
+      "a": "A aldeia aparece depois, quando já se aproximavam dela.",
+      "b": "Esse pedido vem depois da explicação das Escrituras.",
+      "d": "O pão partido aparece no fim do caminho, em Lucas 24:30."
     },
     "hint": "Leia o que eles conferiram logo após irem ao sepulcro.",
     "learningObjective": "Revisar o fato observado em Lucas 24:24.",
@@ -2465,11 +2624,11 @@
     "options": [
       {
         "id": "a",
-        "text": "tristeza"
+        "text": "fraqueza"
       },
       {
         "id": "b",
-        "text": "fraqueza"
+        "text": "tristeza"
       },
       {
         "id": "c",
@@ -2481,8 +2640,8 @@
     "evidenceSpan": "a alegria do Senhor é a sua força",
     "feedbackCorrect": "Depois de compreender a Lei, o povo é chamado à alegria que fortalece.",
     "feedbackWrong": {
-      "a": "O povo é chamado a não se entristecer naquele dia.",
-      "b": "O texto diz o contrário: essa alegria sustenta o povo."
+      "a": "O texto diz o contrário: essa alegria sustenta o povo.",
+      "b": "O povo é chamado a não se entristecer naquele dia."
     },
     "hint": "Leia o fim da fala em Neemias 8:10.",
     "learningObjective": "Revisar a resposta do povo após a leitura.",
@@ -2513,29 +2672,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Explicar até compreender"
+        "text": "Ler sem qualquer explicação"
       },
       {
         "id": "b",
-        "text": "Ler sem qualquer explicação"
+        "text": "Explicar até compreender"
       },
       {
         "id": "c",
         "text": "Ouvir sem prestar atenção"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
     "feedbackCorrect": "A leitura era explicada até que todos compreendessem o que ouviam.",
     "feedbackWrong": {
-      "b": "O texto mostra explicação junto da leitura.",
+      "a": "O texto mostra explicação junto da leitura.",
       "c": "O alvo era compreender, não ouvir distraído."
     },
     "hint": "Veja o resultado da explicação no fim do versículo.",
     "learningObjective": "Revisar a ligação entre leitura e compreensão.",
     "evidence": [
       "Neemias 8:8"
+    ],
+    "pairs": [
+      {
+        "left": "Filipe",
+        "right": "Pergunta o que se lê",
+        "ref": "Atos 8:30"
+      },
+      {
+        "left": "Lei de Deus",
+        "right": "Lida e explicada a todos",
+        "ref": "Neemias 8:8"
+      },
+      {
+        "left": "Escrituras",
+        "right": "Testemunham de Jesus",
+        "ref": "João 5:39"
+      }
     ]
   },
   {
@@ -2557,11 +2733,11 @@
       },
       {
         "id": "b",
-        "text": "Livro"
+        "text": "Lei"
       },
       {
         "id": "c",
-        "text": "Lei"
+        "text": "Livro"
       }
     ],
     "correctOptionId": "a",
@@ -2569,8 +2745,8 @@
     "evidenceSpan": "dando explicações e declarações",
     "feedbackCorrect": "Junto da leitura, davam o que ajudava o povo a entender o texto.",
     "feedbackWrong": {
-      "b": "O Livro é o que era lido; o acompanhamento vem depois.",
-      "c": "A Lei é o conteúdo lido; o acompanhamento vem depois."
+      "b": "A Lei é o conteúdo lido; o acompanhamento vem depois.",
+      "c": "O Livro é o que era lido; o acompanhamento vem depois."
     },
     "hint": "Procure o que era dado junto com a leitura.",
     "learningObjective": "Revisar o papel da explicação em Neemias 8:8.",
@@ -2672,23 +2848,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vontade humana"
+        "text": "ao contrário"
       },
       {
         "id": "b",
-        "text": "ao contrário"
+        "text": "vontade humana"
       },
       {
         "id": "c",
         "text": "Porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ao contrário, homens santos de Deus falaram",
     "feedbackCorrect": "Esse trecho vira a frase: não vontade humana, mas homens movidos por Deus.",
     "feedbackWrong": {
-      "a": "Isso é o que Pedro nega; a virada aponta o outro lado.",
+      "b": "Isso é o que Pedro nega; a virada aponta o outro lado.",
       "c": "Essa palavra abre a explicação; a virada vem depois."
     },
     "hint": "Procure o trecho logo após o ponto e vírgula.",
@@ -2712,29 +2888,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nos dois, a leitura dispensa explicação"
-      },
-      {
-        "id": "b",
-        "text": "Nos dois, o texto é explicado a quem ouve"
-      },
-      {
-        "id": "c",
         "text": "Nos dois, o texto antigo fica de lado"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Nos dois, a leitura dispensa explicação"
+      },
+      {
+        "id": "c",
         "text": "Nos dois, cada ouvinte fecha seu sentido"
+      },
+      {
+        "id": "d",
+        "text": "Nos dois, o texto é explicado a quem ouve"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "dando explicações e declarações",
     "feedbackCorrect": "Em Neemias e no caminho de Emaús, o texto é aberto a quem ouve.",
     "feedbackWrong": {
-      "a": "Nos dois casos há explicação cuidadosa do texto.",
-      "c": "Jesus percorre justamente o texto antigo com os discípulos.",
-      "d": "O sentido vem do texto explicado, não do ouvinte sozinho."
+      "a": "Jesus percorre justamente o texto antigo com os discípulos.",
+      "b": "Nos dois casos há explicação cuidadosa do texto.",
+      "c": "O sentido vem do texto explicado, não do ouvinte sozinho."
     },
     "hint": "Compare o que acontece com quem ouve nos dois textos.",
     "learningObjective": "Relacionar a leitura explicada nas duas cenas.",
@@ -2803,11 +2979,11 @@
     "options": [
       {
         "id": "a",
-        "text": "prontos"
+        "text": "firmes"
       },
       {
         "id": "b",
-        "text": "firmes"
+        "text": "prontos"
       },
       {
         "id": "c",
@@ -2819,8 +2995,8 @@
     "evidenceSpan": "insensatos e lentos de coração para crer",
     "feedbackCorrect": "A demora em crer é o que Jesus corrige abrindo as Escrituras.",
     "feedbackWrong": {
-      "a": "Jesus diz o contrário sobre a prontidão deles para crer.",
-      "b": "A firmeza viria depois da explicação; aqui há demora."
+      "a": "A firmeza viria depois da explicação; aqui há demora.",
+      "b": "Jesus diz o contrário sobre a prontidão deles para crer."
     },
     "hint": "Veja o adjetivo ligado a coração no versículo.",
     "learningObjective": "Revisar a demora dos discípulos em crer.",
@@ -2851,30 +3027,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés nada diz de Cristo"
+        "text": "Examinar dispensa ouvir Jesus"
       },
       {
         "id": "b",
-        "text": "As Escrituras falam de Cristo"
+        "text": "Moisés nada diz de Cristo"
       },
       {
         "id": "c",
-        "text": "Examinar dispensa ouvir Jesus"
+        "text": "As Escrituras falam de Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
     "feedbackCorrect": "Nos dois textos, as Escrituras antigas apontam para Cristo.",
     "feedbackWrong": {
-      "a": "Jesus começa justamente por Moisés ao explicar as Escrituras.",
-      "c": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto."
+      "a": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto.",
+      "b": "Jesus começa justamente por Moisés ao explicar as Escrituras."
     },
     "hint": "Veja de quem as Escrituras falam nos dois trechos.",
     "learningObjective": "Revisar a ligação entre Lucas 24 e João 5.",
     "evidence": [
       "Lucas 24:27",
       "João 5:39"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Por onde Jesus começou",
+        "ref": "Lucas 24:27"
+      },
+      {
+        "left": "Filipe",
+        "right": "Anuncia Jesus a partir do texto",
+        "ref": "Atos 8:35"
+      },
+      {
+        "left": "Escrituras",
+        "right": "Testemunham de Jesus",
+        "ref": "João 5:39"
+      }
     ]
   },
   {
@@ -2892,7 +3085,7 @@
     "options": [
       {
         "id": "a",
-        "text": "profetas"
+        "text": "Moisés"
       },
       {
         "id": "b",
@@ -2900,7 +3093,7 @@
       },
       {
         "id": "c",
-        "text": "Moisés"
+        "text": "profetas"
       }
     ],
     "correctOptionId": "b",
@@ -2908,8 +3101,8 @@
     "evidenceSpan": "começando por Moisés e por todos os profetas",
     "feedbackCorrect": "Essa palavra marca onde a explicação de Jesus tem início.",
     "feedbackWrong": {
-      "a": "Os profetas vêm depois no percurso explicado por Jesus.",
-      "c": "Moisés é o primeiro nome do percurso, não a marca de início."
+      "a": "Moisés é o primeiro nome do percurso, não a marca de início.",
+      "c": "Os profetas vêm depois no percurso explicado por Jesus."
     },
     "hint": "Procure a primeira palavra da ação de Jesus.",
     "learningObjective": "Revisar o início da explicação de Jesus.",
@@ -3055,15 +3248,15 @@
       },
       {
         "id": "b",
-        "text": "Isolar um verso e dispensar o conjunto"
-      },
-      {
-        "id": "c",
         "text": "Trocar o texto pelo que o leitor prefere"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ouvir depressa e fechar o sentido sozinho"
+      },
+      {
+        "id": "d",
+        "text": "Isolar um verso e dispensar o conjunto"
       }
     ],
     "correctOptionId": "a",
@@ -3071,9 +3264,9 @@
     "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
     "feedbackCorrect": "As três cenas ensinam atenção ao texto, respeito à origem e Cristo no centro.",
     "feedbackWrong": {
-      "b": "Jesus percorre Moisés e os profetas, não um verso isolado.",
-      "c": "Os três textos mandam ouvir o que Deus diz, não preferências.",
-      "d": "Pedro nega o sentido fechado sozinho; Neemias pede atenção."
+      "b": "Os três textos mandam ouvir o que Deus diz, não preferências.",
+      "c": "Pedro nega o sentido fechado sozinho; Neemias pede atenção.",
+      "d": "Jesus percorre Moisés e os profetas, não um verso isolado."
     },
     "hint": "Junte o cuidado de cada uma das três cenas.",
     "learningObjective": "Reunir a interpretação das três cenas da trilha.",
@@ -3191,30 +3384,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Anunciar Jesus a partir do texto"
+        "text": "Explicar sem falar de Jesus"
       },
       {
         "id": "b",
-        "text": "Isolar um verso do conjunto"
+        "text": "Anunciar Jesus a partir do texto"
       },
       {
         "id": "c",
-        "text": "Explicar sem falar de Jesus"
+        "text": "Isolar um verso do conjunto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
     "feedbackCorrect": "Como Jesus no caminho, Filipe parte do texto para anunciar Jesus.",
     "feedbackWrong": {
-      "b": "Jesus e Filipe partem do texto dentro do seu sentido.",
-      "c": "Nos dois textos, a explicação do texto anuncia Jesus."
+      "a": "Nos dois textos, a explicação do texto anuncia Jesus.",
+      "c": "Jesus e Filipe partem do texto dentro do seu sentido."
     },
     "hint": "Veja quem Filipe anuncia a partir da Escritura lida.",
     "learningObjective": "Revisar Jesus anunciado a partir do texto.",
     "evidence": [
       "Lucas 24:27",
       "Atos 8:35"
+    ],
+    "pairs": [
+      {
+        "left": "Candeia",
+        "right": "Brilha em lugar tenebroso",
+        "ref": "2 Pedro 1:19"
+      },
+      {
+        "left": "Escritura",
+        "right": "Útil para ensinar e corrigir",
+        "ref": "2 Timóteo 3:16"
+      },
+      {
+        "left": "Livro",
+        "right": "Lido e explicado a todos",
+        "ref": "Neemias 8:8"
+      },
+      {
+        "left": "Filipe",
+        "right": "Anuncia Jesus a partir do texto",
+        "ref": "Atos 8:35"
+      }
     ]
   },
   {
@@ -3232,24 +3447,24 @@
     "options": [
       {
         "id": "a",
-        "text": "interpretação privada"
-      },
-      {
-        "id": "b",
         "text": "profecia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Escrituras"
+      },
+      {
+        "id": "c",
+        "text": "interpretação privada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nenhuma profecia das Escrituras provém de interpretação privada",
     "feedbackCorrect": "Pedro nega que a profecia provenha de um sentido fechado pelo leitor.",
     "feedbackWrong": {
-      "b": "Esse é o assunto do versículo, não a origem negada.",
-      "c": "As Escrituras contêm a profecia; a origem negada vem no fim."
+      "a": "Esse é o assunto do versículo, não a origem negada.",
+      "b": "As Escrituras contêm a profecia; a origem negada vem no fim."
     },
     "hint": "Procure o fim do versículo, depois de provém de.",
     "learningObjective": "Revisar a negação da leitura isolada.",

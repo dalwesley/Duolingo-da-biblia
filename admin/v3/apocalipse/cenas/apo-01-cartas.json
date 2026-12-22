@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "primeiro amor"
+          "text": "contra você"
         },
         {
           "id": "b",
@@ -208,16 +208,16 @@
         },
         {
           "id": "c",
-          "text": "contra você"
+          "text": "primeiro amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deixou o seu primeiro amor",
       "feedbackCorrect": "A igreja deixou o amor do começo, e Jesus a chama de volta.",
       "feedbackWrong": {
-        "b": "Isso é o começo da fala, não o que foi deixado.",
-        "c": "Isso introduz a repreensão, não diz o que foi deixado."
+        "a": "Isso introduz a repreensão, não diz o que foi deixado.",
+        "b": "Isso é o começo da fala, não o que foi deixado."
       },
       "hint": "Procure o fim do versículo.",
       "learningObjective": "Identificar o que Éfeso perdeu.",
@@ -244,7 +244,7 @@
         },
         {
           "id": "b",
-          "text": "Um lugar entre os reis"
+          "text": "Uma vida sem sofrimento"
         },
         {
           "id": "c",
@@ -252,7 +252,7 @@
         },
         {
           "id": "d",
-          "text": "Uma vida sem sofrimento"
+          "text": "Um lugar entre os reis"
         }
       ],
       "correctOptionId": "c",
@@ -261,8 +261,8 @@
       "feedbackCorrect": "A promessa ao fiel que sofre é a coroa da vida dada por Jesus.",
       "feedbackWrong": {
         "a": "Esmirna é pobre por fora; a riqueza prometida é outra.",
-        "b": "A promessa citada é a coroa da vida, não um trono terreno.",
-        "d": "O texto fala de tribulação e prisão, não de ausência de sofrimento."
+        "b": "O texto fala de tribulação e prisão, não de ausência de sofrimento.",
+        "d": "A promessa citada é a coroa da vida, não um trono terreno."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar a promessa a Esmirna.",
@@ -334,11 +334,11 @@
         },
         {
           "id": "b",
-          "text": "prisão"
+          "text": "morte"
         },
         {
           "id": "c",
-          "text": "morte"
+          "text": "prisão"
         }
       ],
       "correctOptionId": "a",
@@ -346,8 +346,8 @@
       "evidenceSpan": "eu lhe darei a coroa da vida",
       "feedbackCorrect": "Ao fiel até a morte, Jesus promete a coroa da vida.",
       "feedbackWrong": {
-        "b": "A prisão é a provação citada antes, não o presente de Jesus.",
-        "c": "A morte é o limite da fidelidade, não o que Jesus dá."
+        "b": "A morte é o limite da fidelidade, não o que Jesus dá.",
+        "c": "A prisão é a provação citada antes, não o presente de Jesus."
       },
       "hint": "Veja o presente prometido no fim.",
       "learningObjective": "Lembrar a promessa a Esmirna.",
@@ -378,7 +378,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vencer: a promessa é para quem vence"
+          "text": "Paraíso: o lugar da promessa em Apocalipse"
         },
         {
           "id": "b",
@@ -386,7 +386,7 @@
         },
         {
           "id": "c",
-          "text": "Paraíso: o lugar da promessa em Apocalipse"
+          "text": "Vencer: a promessa é para quem vence"
         }
       ],
       "correctOptionId": "b",
@@ -394,8 +394,8 @@
       "evidenceSpan": "árvore da vida",
       "feedbackCorrect": "Árvore aparece nos dois versos: a árvore da vida volta ao jardim da promessa.",
       "feedbackWrong": {
-        "a": "Vencer aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos.",
-        "c": "Paraíso aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos."
+        "a": "Paraíso aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos.",
+        "c": "Vencer aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja qual árvore Deus promete e onde ela estava.",
       "learningObjective": "Ligar a árvore da vida de Apocalipse ao jardim do começo.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "quais"
-        },
-        {
-          "id": "b",
           "text": "também"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "quais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Você, porém, tem isso",
       "feedbackCorrect": "Depois da repreensão, Jesus reconhece também um ponto bom em Éfeso.",
       "feedbackWrong": {
-        "a": "Essa palavra apenas retoma as obras citadas.",
-        "b": "Essa palavra liga Jesus à igreja, mas não abre o contraste."
+        "a": "Essa palavra liga Jesus à igreja, mas não abre o contraste.",
+        "c": "Essa palavra apenas retoma as obras citadas."
       },
       "hint": "Procure a palavra curta após a vírgula inicial.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Troca a igreja por outra mais fiel"
-        },
-        {
-          "id": "b",
-          "text": "Adia a correção para o fim dos tempos"
-        },
-        {
-          "id": "c",
           "text": "Chama a lembrar, se arrepender e voltar a agir com amor"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Troca a igreja por outra mais fiel"
+        },
+        {
+          "id": "c",
           "text": "Manda esquecer o passado e seguir sem mudar"
+        },
+        {
+          "id": "d",
+          "text": "Adia a correção para o fim dos tempos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Lembre-se, portanto, de onde você caiu, arrependa-se",
       "feedbackCorrect": "A resposta à perda do amor é lembrar, se arrepender e voltar às primeiras obras.",
       "feedbackWrong": {
-        "a": "Jesus corrige a mesma igreja, não a substitui ali.",
-        "b": "A vinda anunciada é em breve se não houver arrependimento.",
-        "d": "Jesus manda lembrar de onde caiu, não esquecer."
+        "b": "Jesus corrige a mesma igreja, não a substitui ali.",
+        "c": "Jesus manda lembrar de onde caiu, não esquecer.",
+        "d": "A vinda anunciada é em breve se não houver arrependimento."
       },
       "hint": "Compare o problema de 2:4 com os verbos de 2:5.",
       "learningObjective": "Relacionar repreensão e chamado ao arrependimento.",
@@ -601,23 +601,23 @@
       "options": [
         {
           "id": "a",
-          "text": "acomode-se"
+          "text": "arrependa-se"
         },
         {
           "id": "b",
-          "text": "arrependa-se"
+          "text": "acomode-se"
         },
         {
           "id": "c",
           "text": "esqueça-se"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "arrependa-se e volte a praticar as primeiras obras",
       "feedbackCorrect": "Lembrar leva a se arrepender, e só então a voltar às primeiras obras.",
       "feedbackWrong": {
-        "a": "A acomodação é o contrário do arrependimento pedido.",
+        "b": "A acomodação é o contrário do arrependimento pedido.",
         "c": "Jesus manda lembrar, não esquecer de onde caiu."
       },
       "hint": "É o verbo central do versículo.",
@@ -649,7 +649,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Prisão sem propósito algum"
+          "text": "Coroa da vida ao fiel"
         },
         {
           "id": "b",
@@ -657,16 +657,16 @@
         },
         {
           "id": "c",
-          "text": "Coroa da vida ao fiel"
+          "text": "Prisão sem propósito algum"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu lhe darei a coroa da vida",
       "feedbackCorrect": "Nos dois textos, quem persevera aprovado recebe a coroa da vida.",
       "feedbackWrong": {
-        "a": "Tiago chama de bem-aventurado quem suporta a provação.",
-        "b": "Nos dois textos a promessa vem após a provação suportada."
+        "b": "Nos dois textos a promessa vem após a provação suportada.",
+        "c": "Tiago chama de bem-aventurado quem suporta a provação."
       },
       "hint": "Compare a promessa final dos dois trechos.",
       "learningObjective": "Relacionar a promessa de Apocalipse e de Tiago.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "diz às igrejas"
-        },
-        {
-          "id": "b",
           "text": "tem ouvidos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "árvore da vida"
+        },
+        {
+          "id": "c",
+          "text": "diz às igrejas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que se alimente da árvore da vida",
       "feedbackCorrect": "A promessa ao vencedor é comer da árvore da vida no paraíso de Deus.",
       "feedbackWrong": {
-        "a": "Isso diz a quem o Espírito fala, não o que é prometido.",
-        "b": "Isso é o chamado a ouvir, não a promessa."
+        "a": "Isso é o chamado a ouvir, não a promessa.",
+        "c": "Isso diz a quem o Espírito fala, não o que é prometido."
       },
       "hint": "Procure o que o vencedor recebe.",
       "learningObjective": "Sustentar a promessa ao vencedor com o texto.",
@@ -782,11 +782,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus ignora a falta de amor se há obras"
+          "text": "Perder o primeiro amor exige arrependimento e retorno"
         },
         {
           "id": "b",
-          "text": "Atividade basta, mesmo sem amor no coração"
+          "text": "Jesus ignora a falta de amor se há obras"
         },
         {
           "id": "c",
@@ -794,17 +794,17 @@
         },
         {
           "id": "d",
-          "text": "Perder o primeiro amor exige arrependimento e retorno"
+          "text": "Atividade basta, mesmo sem amor no coração"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "arrependa-se e volte a praticar as primeiras obras",
       "feedbackCorrect": "Jesus une as duas coisas: voltar ao amor e às primeiras obras, com arrependimento.",
       "feedbackWrong": {
-        "a": "Ele diz ter algo contra a igreja por essa perda.",
-        "b": "Jesus repreende justamente a perda do primeiro amor.",
-        "c": "Ele manda voltar às primeiras obras, não abandoná-las."
+        "b": "Ele diz ter algo contra a igreja por essa perda.",
+        "c": "Ele manda voltar às primeiras obras, não abandoná-las.",
+        "d": "Jesus repreende justamente a perda do primeiro amor."
       },
       "hint": "Veja o remédio que Jesus dá ao problema.",
       "learningObjective": "Escolher a interpretação sustentada pela carta.",
@@ -872,7 +872,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvidos"
+          "text": "igrejas"
         },
         {
           "id": "b",
@@ -880,7 +880,7 @@
         },
         {
           "id": "c",
-          "text": "igrejas"
+          "text": "ouvidos"
         }
       ],
       "correctOptionId": "b",
@@ -888,8 +888,8 @@
       "evidenceSpan": "ouça o que o Espírito diz às igrejas",
       "feedbackCorrect": "O chamado é ouvir o que o Espírito diz às igrejas.",
       "feedbackWrong": {
-        "a": "Ouvidos são quem deve ouvir, não quem fala.",
-        "c": "As igrejas são quem ouve; quem fala é outro."
+        "a": "As igrejas são quem ouve; quem fala é outro.",
+        "c": "Ouvidos são quem deve ouvir, não quem fala."
       },
       "hint": "Veja quem diz algo às igrejas.",
       "learningObjective": "Lembrar quem fala às igrejas.",
@@ -920,7 +920,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida longe do paraíso"
+          "text": "Árvore da vida restaurada"
         },
         {
           "id": "b",
@@ -928,16 +928,16 @@
         },
         {
           "id": "c",
-          "text": "Árvore da vida restaurada"
+          "text": "Vida longe do paraíso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que se alimente da árvore da vida",
       "feedbackCorrect": "A árvore prometida ao vencedor reaparece na nova criação, curando as nações.",
       "feedbackWrong": {
-        "a": "Nos dois textos a árvore está onde Deus habita com o seu povo.",
-        "b": "A promessa de 2:7 se cumpre no fim do livro, em 22:2."
+        "b": "A promessa de 2:7 se cumpre no fim do livro, em 22:2.",
+        "c": "Nos dois textos a árvore está onde Deus habita com o seu povo."
       },
       "hint": "Compare a árvore citada nos dois trechos.",
       "learningObjective": "Ligar a promessa ao vencedor ao fim do livro.",

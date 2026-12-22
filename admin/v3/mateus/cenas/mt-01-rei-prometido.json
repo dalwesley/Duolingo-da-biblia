@@ -248,15 +248,15 @@
         },
         {
           "id": "b",
-          "text": "Um sacerdote do templo"
+          "text": "Um profeta de Israel"
         },
         {
           "id": "c",
-          "text": "Um parente de Davi"
+          "text": "Um sacerdote do templo"
         },
         {
           "id": "d",
-          "text": "Um profeta de Israel"
+          "text": "Um parente de Davi"
         }
       ],
       "correctOptionId": "a",
@@ -264,9 +264,9 @@
       "evidenceSpan": "lhe apareceu um anjo do Senhor",
       "feedbackCorrect": "Enquanto José refletia, um anjo do Senhor lhe apareceu em sonho.",
       "feedbackWrong": {
-        "b": "Nenhum sacerdote aparece nesta cena do sonho.",
-        "c": "Filho de Davi é José, a quem o mensageiro se dirige.",
-        "d": "Quem aparece em sonho é um mensageiro do Senhor, não um profeta."
+        "b": "Quem aparece em sonho é um mensageiro do Senhor, não um profeta.",
+        "c": "Nenhum sacerdote aparece nesta cena do sonho.",
+        "d": "Filho de Davi é José, a quem o mensageiro se dirige."
       },
       "hint": "Veja quem surge enquanto José reflete.",
       "learningObjective": "Observar quem fala com José no sonho.",
@@ -338,20 +338,20 @@
         },
         {
           "id": "b",
-          "text": "Jesus"
+          "text": "Davi"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você lhe porá o nome de Jesus",
       "feedbackCorrect": "O anjo manda pôr no filho um nome ligado à sua missão de salvar.",
       "feedbackWrong": {
         "a": "José é quem recebe a ordem de dar o nome.",
-        "c": "Davi é o antepassado de José, não o nome do filho."
+        "b": "Davi é o antepassado de José, não o nome do filho."
       },
       "hint": "Veja o nome anunciado pelo anjo.",
       "learningObjective": "Lembrar o nome anunciado para o filho de Maria.",
@@ -475,24 +475,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "anjo"
         },
         {
           "id": "b",
-          "text": "sonho"
+          "text": "porque"
         },
         {
           "id": "c",
-          "text": "anjo"
+          "text": "sonho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque o que nela foi gerado",
       "feedbackCorrect": "Essa palavra abre a explicação do anjo sobre a gravidez de Maria.",
       "feedbackWrong": {
-        "b": "O sonho é o meio da revelação, não a explicação.",
-        "c": "O anjo é quem fala; a explicação vem depois dessa palavra."
+        "a": "O anjo é quem fala; a explicação vem depois dessa palavra.",
+        "c": "O sonho é o meio da revelação, não a explicação."
       },
       "hint": "Procure uma palavra curta antes da explicação.",
       "learningObjective": "Reconhecer a palavra que introduz a explicação do anjo.",
@@ -515,11 +515,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome marca a cidade onde ele nasceria"
+          "text": "O nome homenageia um antepassado de José"
         },
         {
           "id": "b",
-          "text": "O nome homenageia um antepassado de José"
+          "text": "O nome foi escolhido para honrar Maria"
         },
         {
           "id": "c",
@@ -527,7 +527,7 @@
         },
         {
           "id": "d",
-          "text": "O nome foi escolhido para honrar Maria"
+          "text": "O nome marca a cidade onde ele nasceria"
         }
       ],
       "correctOptionId": "c",
@@ -535,9 +535,9 @@
       "evidenceSpan": "ele salvará o seu povo dos seus pecados",
       "feedbackCorrect": "O nome é explicado pela missão do filho em favor do seu povo.",
       "feedbackWrong": {
-        "a": "Nenhuma cidade é citada como motivo do nome.",
-        "b": "O texto liga o nome à missão do filho, não a uma homenagem.",
-        "d": "Quem anuncia o nome é o anjo, ligando-o à missão."
+        "a": "O texto liga o nome à missão do filho, não a uma homenagem.",
+        "b": "Quem anuncia o nome é o anjo, ligando-o à missão.",
+        "d": "Nenhuma cidade é citada como motivo do nome."
       },
       "hint": "Ligue o nome ao motivo apresentado pelo anjo.",
       "learningObjective": "Relacionar o nome do filho à sua missão anunciada.",
@@ -657,20 +657,20 @@
         },
         {
           "id": "b",
-          "text": "O nome anunciado pelo anjo"
+          "text": "Dois filhos com nomes trocados"
         },
         {
           "id": "c",
-          "text": "Dois filhos com nomes trocados"
+          "text": "O nome anunciado pelo anjo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você lhe porá o nome de Jesus",
       "feedbackCorrect": "Nos dois relatos, um mensageiro anuncia antes o nome do filho.",
       "feedbackWrong": {
         "a": "Nos dois textos o nome vem anunciado, não escolhido pela família.",
-        "c": "Os dois relatos anunciam o mesmo filho e o mesmo nome."
+        "b": "Os dois relatos anunciam o mesmo filho e o mesmo nome."
       },
       "hint": "Compare quem anuncia o nome nos dois trechos.",
       "learningObjective": "Relacionar os anúncios do nome do filho em Mateus e Lucas.",
@@ -693,7 +693,7 @@
           0,
           0
         ],
-        "why": "Quem dá o nome é o anjo: a ordem de nomear o filho vem de Lucas 1:31."
+        "why": "Nos dois textos, o anjo manda dar ao filho o nome que Deus escolheu."
       }
     },
     {
@@ -746,24 +746,24 @@
       "options": [
         {
           "id": "a",
-          "text": "filho"
-        },
-        {
-          "id": "b",
           "text": "Emanuel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "virgem"
+        },
+        {
+          "id": "c",
+          "text": "filho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele será chamado pelo nome de Emanuel",
       "feedbackCorrect": "Esse é o nome explicado no texto como Deus presente com o povo.",
       "feedbackWrong": {
-        "a": "Filho descreve quem nasce; o nome próprio vem em seguida.",
-        "c": "A virgem é quem concebe; o nome do filho vem depois."
+        "b": "A virgem é quem concebe; o nome do filho vem depois.",
+        "c": "Filho descreve quem nasce; o nome próprio vem em seguida."
       },
       "hint": "Procure o nome próprio no fim do versículo.",
       "learningObjective": "Sustentar com o texto a presença de Deus no filho.",
@@ -786,29 +786,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um sinal sem ligação com os profetas"
-        },
-        {
-          "id": "b",
           "text": "Uma história criada apenas por José"
         },
         {
+          "id": "b",
+          "text": "Um sinal sem ligação com os profetas"
+        },
+        {
           "id": "c",
-          "text": "Um acaso que Mateus tenta explicar depois"
+          "text": "O cumprimento do que Deus já havia dito"
         },
         {
           "id": "d",
-          "text": "O cumprimento do que Deus já havia dito"
+          "text": "Um acaso que Mateus tenta explicar depois"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que se cumprisse o que havia sido dito pelo Senhor",
       "feedbackCorrect": "Mateus apresenta o nascimento como realização da palavra anterior de Deus.",
       "feedbackWrong": {
-        "a": "O versículo cita justamente o que foi dito pelo profeta.",
-        "b": "José obedece, mas a palavra citada é anterior a ele.",
-        "c": "O texto fala de propósito e cumprimento, não de acaso."
+        "a": "José obedece, mas a palavra citada é anterior a ele.",
+        "b": "O versículo cita justamente o que foi dito pelo profeta.",
+        "d": "O texto fala de propósito e cumprimento, não de acaso."
       },
       "hint": "Veja a finalidade que Mateus atribui ao acontecimento.",
       "learningObjective": "Escolher a interpretação que Mateus dá ao nascimento.",
@@ -876,24 +876,24 @@
       "options": [
         {
           "id": "a",
-          "text": "julgará"
+          "text": "salvará"
         },
         {
           "id": "b",
-          "text": "conduzirá"
+          "text": "julgará"
         },
         {
           "id": "c",
-          "text": "salvará"
+          "text": "conduzirá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele salvará o seu povo dos seus pecados",
       "feedbackCorrect": "A missão do filho é voltada aos pecados do seu povo.",
       "feedbackWrong": {
-        "a": "O anúncio fala de resgate dos pecados, não de juízo aqui.",
-        "b": "Conduzir é vago; o texto nomeia uma ação ligada aos pecados."
+        "b": "O anúncio fala de resgate dos pecados, não de juízo aqui.",
+        "c": "Conduzir é vago; o texto nomeia uma ação ligada aos pecados."
       },
       "hint": "Veja a ação ligada aos pecados do povo.",
       "learningObjective": "Lembrar a ação que define a missão do filho.",
@@ -928,20 +928,20 @@
         },
         {
           "id": "b",
-          "text": "Emanuel anunciado pelo profeta"
+          "text": "Um sonho contado por José"
         },
         {
           "id": "c",
-          "text": "Um sonho contado por José"
+          "text": "Emanuel anunciado pelo profeta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele será chamado pelo nome de Emanuel",
       "feedbackCorrect": "Mateus cita o anúncio anterior do filho chamado por esse nome.",
       "feedbackWrong": {
         "a": "Mateus cita um texto anterior ao apresentar esse nome.",
-        "c": "O sonho é de José; a ponte aqui é o anúncio do profeta."
+        "b": "O sonho é de José; a ponte aqui é o anúncio do profeta."
       },
       "hint": "Veja de onde Mateus tira as palavras citadas.",
       "learningObjective": "Ligar o nascimento à palavra do profeta citada por Mateus.",

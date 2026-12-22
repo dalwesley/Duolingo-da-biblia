@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "governador"
-        },
-        {
-          "id": "b",
           "text": "se prostraram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "todos os povos"
+        },
+        {
+          "id": "c",
+          "text": "governador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os irmãos de José vieram e se prostraram diante dele",
       "feedbackCorrect": "Os irmãos se prostram com o rosto em terra diante de José sem o reconhecer.",
       "feedbackWrong": {
-        "a": "Governador é o cargo dele, não o que eles fazem.",
-        "c": "Esses são os compradores de cereal, não o que os irmãos fazem."
+        "b": "Esses são os compradores de cereal, não o que os irmãos fazem.",
+        "c": "Governador é o cargo dele, não o que eles fazem."
       },
       "hint": "Procure a ação dos irmãos diante dele.",
       "learningObjective": "Identificar o gesto dos irmãos no Egito.",
@@ -257,11 +257,11 @@
         },
         {
           "id": "c",
-          "text": "Onze irmãos"
+          "text": "Nove irmãos"
         },
         {
           "id": "d",
-          "text": "Nove irmãos"
+          "text": "Onze irmãos"
         }
       ],
       "correctOptionId": "b",
@@ -270,8 +270,8 @@
       "feedbackCorrect": "Dez irmãos descem; Benjamim fica com o pai e José já está no Egito.",
       "feedbackWrong": {
         "a": "Os doze incluem José no Egito e Benjamim em Canaã.",
-        "c": "José e Benjamim completam os doze, mas não descem com eles.",
-        "d": "Um irmão fica a menos na conta de quem desce primeiro."
+        "c": "Um irmão fica a menos na conta de quem desce primeiro.",
+        "d": "José e Benjamim completam os doze, mas não descem com eles."
       },
       "hint": "Leia o número de quem desce.",
       "learningObjective": "Observar quem vai na primeira viagem.",
@@ -339,7 +339,7 @@
       "options": [
         {
           "id": "a",
-          "text": "espiões"
+          "text": "pastores"
         },
         {
           "id": "b",
@@ -347,16 +347,16 @@
         },
         {
           "id": "c",
-          "text": "pastores"
+          "text": "espiões"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vocês são espiões e vieram para examinar os pontos fracos da terra",
       "feedbackCorrect": "José acusa os irmãos de serem espiões vindos para examinar a terra.",
       "feedbackWrong": {
-        "b": "Ladrões não é a acusação que ele faz ao recebê-los.",
-        "c": "Pastores é a ocupação da família, não a acusação dele."
+        "a": "Pastores é a ocupação da família, não a acusação dele.",
+        "b": "Ladrões não é a acusação que ele faz ao recebê-los."
       },
       "hint": "Veja a acusação que abre a prova.",
       "learningObjective": "Lembrar a acusação de José aos irmãos.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espiar: homens são vistos como espiões"
+          "text": "Rei: o rei de Jericó recebe a notícia"
         },
         {
           "id": "b",
-          "text": "Sonhos: José se lembra deles"
+          "text": "Espiar: homens são vistos como espiões"
         },
         {
           "id": "c",
-          "text": "Rei: o rei de Jericó recebe a notícia"
+          "text": "Sonhos: José se lembra deles"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vocês são espiões",
       "feedbackCorrect": "Espiões e espiar vêm da mesma ideia: homens acusados de olhar a terra.",
       "feedbackWrong": {
-        "b": "Sonhos está só em Gênesis 42:9. Procure a palavra que está nos dois textos.",
-        "c": "Rei está só em Josué 2:2. Procure a palavra que está nos dois textos."
+        "a": "Rei está só em Josué 2:2. Procure a palavra que está nos dois textos.",
+        "c": "Sonhos está só em Gênesis 42:9. Procure a palavra que está nos dois textos."
       },
       "hint": "Procure o que os homens estão fazendo na terra nos dois textos.",
       "learningObjective": "Ligar a acusação de espionagem contra os irmãos à espionagem em Jericó.",
@@ -480,23 +480,23 @@
       "options": [
         {
           "id": "a",
-          "text": "irmão"
+          "text": "culpados"
         },
         {
           "id": "b",
-          "text": "culpados"
+          "text": "irmão"
         },
         {
           "id": "c",
           "text": "angústia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Na verdade, somos culpados a respeito de nosso irmão",
       "feedbackCorrect": "Eles se declaram culpados pelo que fizeram ao irmão que rogava por socorro.",
       "feedbackWrong": {
-        "a": "Irmão é a vítima, não como eles se declaram.",
+        "b": "Irmão é a vítima, não como eles se declaram.",
         "c": "Angústia é o que viram na alma dele, não a declaração sobre si."
       },
       "hint": "Procure como eles se avaliam.",
@@ -520,11 +520,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele solta todos sem nenhuma condição"
+          "text": "Ele pergunta o nome do pai deles"
         },
         {
           "id": "b",
-          "text": "Ele pergunta o nome do pai deles"
+          "text": "Ele solta todos sem nenhuma condição"
         },
         {
           "id": "c",
@@ -540,8 +540,8 @@
       "evidenceSpan": "vocês não sairão daqui até que seu irmão mais novo chegue",
       "feedbackCorrect": "José detém os irmãos e exige Benjamim para provar a verdade do que dizem.",
       "feedbackWrong": {
-        "a": "Há prisão e condição clara antes de qualquer soltura.",
-        "b": "Saber o nome do pai não é a prova que ele estabelece.",
+        "a": "Saber o nome do pai não é a prova que ele estabelece.",
+        "b": "Há prisão e condição clara antes de qualquer soltura.",
         "d": "Nenhuma escolta até Canaã é enviada nesta prova."
       },
       "hint": "Veja a condição que José impõe.",
@@ -610,7 +610,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Benjamim"
+          "text": "Simeão"
         },
         {
           "id": "b",
@@ -618,16 +618,16 @@
         },
         {
           "id": "c",
-          "text": "Simeão"
+          "text": "Benjamim"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tomou a Simeão dentre eles e o algemou diante deles",
       "feedbackCorrect": "José toma Simeão e o algema diante dos irmãos antes de eles voltarem a Canaã.",
       "feedbackWrong": {
-        "a": "Benjamim nem viajou com eles nesta primeira descida.",
-        "b": "Rúben fala na confissão, mas quem fica algemado é outro."
+        "b": "Rúben fala na confissão, mas quem fica algemado é outro.",
+        "c": "Benjamim nem viajou com eles nesta primeira descida."
       },
       "hint": "Veja quem fica preso no Egito.",
       "learningObjective": "Compreender quem garante o retorno deles.",
@@ -658,7 +658,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os irmãos nunca admitem culpa"
+          "text": "José nunca fala do passado"
         },
         {
           "id": "b",
@@ -666,7 +666,7 @@
         },
         {
           "id": "c",
-          "text": "José nunca fala do passado"
+          "text": "Os irmãos nunca admitem culpa"
         }
       ],
       "correctOptionId": "b",
@@ -674,8 +674,8 @@
       "evidenceSpan": "somos culpados a respeito de nosso irmão",
       "feedbackCorrect": "A culpa confessada aqui será respondida por José com preservação e perdão em 45.",
       "feedbackWrong": {
-        "a": "A confissão deste capítulo é justamente uma admissão de culpa.",
-        "c": "Ele mesmo trará o passado à tona ao se revelar."
+        "a": "Ele mesmo trará o passado à tona ao se revelar.",
+        "c": "A confissão deste capítulo é justamente uma admissão de culpa."
       },
       "hint": "Compare a culpa aqui com a resposta futura.",
       "learningObjective": "Relacionar a confissão à futura revelação de José.",
@@ -751,23 +751,23 @@
       "options": [
         {
           "id": "a",
-          "text": "falou"
+          "text": "chorou"
         },
         {
           "id": "b",
-          "text": "chorou"
+          "text": "falou"
         },
         {
           "id": "c",
           "text": "algemou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E afastou-se deles e chorou; depois voltou e lhes falou",
       "feedbackCorrect": "José se afasta e chora ao ouvir os irmãos confessarem a culpa antiga.",
       "feedbackWrong": {
-        "a": "Falar é o que ele faz depois de voltar, não ao se afastar.",
+        "b": "Falar é o que ele faz depois de voltar, não ao se afastar.",
         "c": "Algemar Simeão vem depois do choro escondido."
       },
       "hint": "Procure a reação escondida dele.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele teme que Faraó descubra tudo"
-        },
-        {
-          "id": "b",
           "text": "Ele desiste de ver Benjamim um dia"
         },
         {
+          "id": "b",
+          "text": "Ele os solta por esquecer o passado"
+        },
+        {
           "id": "c",
-          "text": "Ele os prova sem deixar de temer a Deus"
+          "text": "Ele teme que Faraó descubra tudo"
         },
         {
           "id": "d",
-          "text": "Ele os solta por esquecer o passado"
+          "text": "Ele os prova sem deixar de temer a Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Façam o seguinte e viverão, pois temo a Deus",
       "feedbackCorrect": "José declara temer a Deus ao mudar a prisão e manter a prova sobre Benjamim.",
       "feedbackWrong": {
-        "a": "O temor citado é a Deus, não a Faraó nesta fala.",
-        "b": "Ele mantém a exigência de trazer Benjamim a ele.",
-        "d": "Ele lembra dos sonhos e da angústia, sem esquecer o passado."
+        "a": "Ele mantém a exigência de trazer Benjamim a ele.",
+        "b": "Ele lembra dos sonhos e da angústia, sem esquecer o passado.",
+        "c": "O temor citado é a Deus, não a Faraó nesta fala."
       },
       "hint": "Veja a razão que o próprio José declara.",
       "learningObjective": "Escolher a interpretação sustentada sobre José.",
@@ -882,7 +882,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Faraó"
+          "text": "Deus"
         },
         {
           "id": "b",
@@ -890,16 +890,16 @@
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O que é isso que Deus nos fez",
       "feedbackCorrect": "Ao ver o dinheiro devolvido, eles temem e perguntam o que Deus lhes fez.",
       "feedbackWrong": {
-        "a": "Faraó nem aparece nesta conversa entre os irmãos.",
-        "b": "José no Egito é chamado por eles de senhor da terra."
+        "b": "José no Egito é chamado por eles de senhor da terra.",
+        "c": "Faraó nem aparece nesta conversa entre os irmãos."
       },
       "hint": "Veja a quem eles atribuem o acontecido.",
       "learningObjective": "Lembrar a reação de temor dos irmãos.",

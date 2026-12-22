@@ -183,7 +183,15 @@
       ],
       "correctOptionId": "b",
       "feedbackCorrect": "Paulo repete o mesmo ensino: honrar pai e mãe é obedecer a eles, e isso agrada ao Senhor.",
-      "hint": "Compare o que se pede aos filhos nos dois trechos."
+      "hint": "Compare o que se pede aos filhos nos dois trechos.",
+      "feedbackWrong": {
+        "a": "Esquecer os pais é o contrário de honrá-los.",
+        "c": "Colossenses diz \"em tudo\", não só quando convém."
+      },
+      "evidence": [
+        "Efésios 6:2",
+        "Colossenses 3:20"
+      ]
     },
     "familia-pro-fm-02-pais-filhos-06": {
       "link": {

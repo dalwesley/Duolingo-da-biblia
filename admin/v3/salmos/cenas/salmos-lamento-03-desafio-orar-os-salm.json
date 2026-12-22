@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "tristeza"
         },
         {
           "id": "c",
-          "text": "tristeza"
+          "text": "coração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com tristeza no coração",
       "feedbackCorrect": "O lamento nomeia a tristeza diária sem disfarçar a dor.",
       "feedbackWrong": {
         "a": "O inimigo é citado depois, como ameaça ao redor dele.",
-        "b": "Coração é onde o sentimento está, não o sentimento citado."
+        "c": "Coração é onde o sentimento está, não o sentimento citado."
       },
       "hint": "Procure o sentimento nomeado.",
       "learningObjective": "Identificar o sentimento do lamento.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os seus pecados"
-        },
-        {
-          "id": "b",
-          "text": "A sua tristeza"
-        },
-        {
-          "id": "c",
           "text": "Os seus inimigos"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Teu Santo Espírito"
+        },
+        {
+          "id": "c",
+          "text": "Os seus pecados"
+        },
+        {
+          "id": "d",
+          "text": "A sua tristeza"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem me tires o Teu Santo Espírito",
       "feedbackCorrect": "Ele pede para não perder a presença do Santo Espírito de Deus.",
       "feedbackWrong": {
-        "a": "Os pecados ele pede que sejam apagados em Salmos 51:9.",
-        "b": "A tristeza é de Salmos 13:2, não deste pedido.",
-        "c": "Inimigos aparecem em Salmos 13, não neste versículo."
+        "a": "Inimigos aparecem em Salmos 13, não neste versículo.",
+        "c": "Os pecados ele pede que sejam apagados em Salmos 51:9.",
+        "d": "A tristeza é de Salmos 13:2, não deste pedido."
       },
       "hint": "Leia a segunda parte do versículo.",
       "learningObjective": "Observar o pedido pela presença do Espírito.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sempre"
+          "text": "graça"
         },
         {
           "id": "b",
-          "text": "noite"
+          "text": "sempre"
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Esquecer-te-ás de mim para sempre",
       "feedbackCorrect": "O temor dele é ser esquecido para sempre por Deus.",
       "feedbackWrong": {
-        "b": "Noite não é citada neste temor de Salmos 13:1.",
-        "c": "Graça é a confiança do fim do Salmo, não este temor."
+        "a": "Graça é a confiança do fim do Salmo, não este temor.",
+        "c": "Noite não é citada neste temor de Salmos 13:1."
       },
       "hint": "Veja a duração citada na pergunta.",
       "learningObjective": "Lembrar o temor expresso no lamento.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Da oração ao silêncio"
+          "text": "Do lamento à confiança"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Do lamento à confiança"
+          "text": "Da oração ao silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas eu confio na tua graça",
       "feedbackCorrect": "O Salmo caminha das perguntas honestas à confiança na graça.",
       "feedbackWrong": {
-        "a": "Ele continua falando com Deus até o fim do Salmo.",
-        "b": "O caminho é o contrário: do desespero sentido à confiança."
+        "b": "O caminho é o contrário: do desespero sentido à confiança.",
+        "c": "Ele continua falando com Deus até o fim do Salmo."
       },
       "hint": "Veja como a oração termina.",
       "learningObjective": "Ligar Salmos 13:5 ao caminho do lamento à confiança.",
@@ -559,7 +559,7 @@
       "options": [
         {
           "id": "a",
-          "text": "transgressores"
+          "text": "Então"
         },
         {
           "id": "b",
@@ -567,16 +567,16 @@
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "transgressores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, ensinarei",
       "feedbackCorrect": "Essa palavra liga a renovação pedida ao ensino que virá depois.",
       "feedbackWrong": {
-        "a": "Esses são quem será ensinado, não a marca do passo seguinte.",
-        "b": "Esses são os caminhos de Deus ensinados, citados depois."
+        "b": "Esses são os caminhos de Deus ensinados, citados depois.",
+        "c": "Esses são quem será ensinado, não a marca do passo seguinte."
       },
       "hint": "Procure a palavra que liga o pedido ao que vem depois.",
       "learningObjective": "Reconhecer o marcador de resultado em Salmos 51:13.",
@@ -599,7 +599,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A alegria restaurada dispensa ensinar alguém"
+          "text": "Renovado, ele passa a ensinar outros"
         },
         {
           "id": "b",
@@ -607,21 +607,21 @@
         },
         {
           "id": "c",
-          "text": "Renovado, ele passa a ensinar outros"
+          "text": "Outros se convertem longe dos caminhos de Deus"
         },
         {
           "id": "d",
-          "text": "Outros se convertem longe dos caminhos de Deus"
+          "text": "A alegria restaurada dispensa ensinar alguém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, ensinarei aos transgressores os teus caminhos",
       "feedbackCorrect": "O ensino aparece como fruto seguinte da renovação e da alegria pedidas.",
       "feedbackWrong": {
-        "a": "A alegria pedida leva ao ensino, não o dispensa.",
         "b": "O Então mostra o ensino depois do pedido de restauração.",
-        "d": "Ele ensinará justamente os caminhos de Deus a outros."
+        "c": "Ele ensinará justamente os caminhos de Deus a outros.",
+        "d": "A alegria pedida leva ao ensino, não o dispensa."
       },
       "hint": "Veja a ordem entre restauração e ensino.",
       "learningObjective": "Relacionar renovação e ensino neste desafio.",
@@ -690,24 +690,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inabalável"
+          "text": "puro"
         },
         {
           "id": "b",
-          "text": "voluntário"
+          "text": "inabalável"
         },
         {
           "id": "c",
-          "text": "puro"
+          "text": "voluntário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sustenta-me com um espírito voluntário",
       "feedbackCorrect": "Ele pede um espírito disposto, sustentado pelo próprio Deus.",
       "feedbackWrong": {
-        "a": "Inabalável é o espírito de Salmos 51:10, não o deste pedido.",
-        "c": "Puro descreve o coração de Salmos 51:10, não este espírito."
+        "a": "Puro descreve o coração de Salmos 51:10, não este espírito.",
+        "b": "Inabalável é o espírito de Salmos 51:10, não o deste pedido."
       },
       "hint": "Veja o adjetivo do fim do versículo.",
       "learningObjective": "Compreender o pedido por um espírito disposto.",
@@ -796,24 +796,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
-        },
-        {
-          "id": "b",
           "text": "graça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mas"
+        },
+        {
+          "id": "c",
+          "text": "coração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas eu confio na tua graça",
       "feedbackCorrect": "Essa palavra abre a virada: depois da dor, ele afirma sua confiança.",
       "feedbackWrong": {
-        "a": "Essa palavra fala de quem se alegrará, citada depois.",
-        "b": "Essa palavra diz o apoio da confiança, não marca a virada."
+        "a": "Essa palavra diz o apoio da confiança, não marca a virada.",
+        "c": "Essa palavra fala de quem se alegrará, citada depois."
       },
       "hint": "Procure a palavra que muda o tom da oração.",
       "learningObjective": "Reconhecer o marcador de contraste neste desafio.",
@@ -920,20 +920,20 @@
         },
         {
           "id": "b",
-          "text": "coração puro"
+          "text": "Cria em mim"
         },
         {
           "id": "c",
-          "text": "Cria em mim"
+          "text": "coração puro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cria em mim, ó Deus",
       "feedbackCorrect": "O pedido coloca Deus como quem cria o coração novo no salmista.",
       "feedbackWrong": {
         "a": "Isso diz onde a renovação acontece, citada na segunda parte.",
-        "b": "Isso é o que será criado, não a ação pedida a Deus."
+        "c": "Isso é o que será criado, não a ação pedida a Deus."
       },
       "hint": "Procure o verbo dirigido a Deus.",
       "learningObjective": "Sustentar com o texto que Deus cria o coração novo.",
@@ -956,29 +956,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar exige negar qualquer sofrimento"
+          "text": "A renovação depende só do esforço humano"
         },
         {
           "id": "b",
-          "text": "Orar é esconder de Deus dor e culpa"
-        },
-        {
-          "id": "c",
           "text": "Deus ouve lamento e renova o coração"
         },
         {
+          "id": "c",
+          "text": "Orar é esconder de Deus dor e culpa"
+        },
+        {
           "id": "d",
-          "text": "A renovação depende só do esforço humano"
+          "text": "Confiar exige negar qualquer sofrimento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas eu confio na tua graça",
       "feedbackCorrect": "Um Salmo leva a dor a Deus; o outro leva a culpa e pede coração novo.",
       "feedbackWrong": {
-        "a": "Salmos 13 confia sem negar a tristeza citada antes.",
-        "b": "Os dois Salmos expõem dor e culpa a Deus com palavras claras.",
-        "d": "Salmos 51 pede que Deus crie o coração, não o esforço sozinho."
+        "a": "Salmos 51 pede que Deus crie o coração, não o esforço sozinho.",
+        "c": "Os dois Salmos expõem dor e culpa a Deus com palavras claras.",
+        "d": "Salmos 13 confia sem negar a tristeza citada antes."
       },
       "hint": "Junte o tema das duas orações.",
       "learningObjective": "Escolher a interpretação conjunta dos dois Salmos.",
@@ -1160,7 +1160,7 @@
       "options": [
         {
           "id": "a",
-          "text": "me tires"
+          "text": "Tua presença"
         },
         {
           "id": "b",
@@ -1168,7 +1168,7 @@
         },
         {
           "id": "c",
-          "text": "Tua presença"
+          "text": "me tires"
         }
       ],
       "correctOptionId": "b",
@@ -1176,8 +1176,8 @@
       "evidenceSpan": "nem me tires o Teu Santo Espírito",
       "feedbackCorrect": "Ele pede para não perder o Santo Espírito, a presença de Deus com ele.",
       "feedbackWrong": {
-        "a": "Isso faz parte do pedido, mas não nomeia quem ele pede não perder.",
-        "c": "Da presença ele pede para não ser afastado; o tirar é dito do Espírito."
+        "a": "Da presença ele pede para não ser afastado; o tirar é dito do Espírito.",
+        "c": "Isso faz parte do pedido, mas não nomeia quem ele pede não perder."
       },
       "hint": "Veja o objeto do verbo tirar.",
       "learningObjective": "Sustentar com o texto o pedido pela presença do Espírito.",

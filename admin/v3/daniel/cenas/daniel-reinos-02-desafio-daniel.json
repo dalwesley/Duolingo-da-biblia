@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "uma pedra"
+          "text": "o ouro"
         },
         {
           "id": "c",
-          "text": "o ouro"
+          "text": "uma pedra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "do monte foi cortada uma pedra, sem auxílio de mãos",
       "feedbackCorrect": "Sem mãos humanas, a pedra é cortada e esmiúça a estátua.",
       "feedbackWrong": {
         "a": "O ferro é um dos materiais esmiuçados, não o que é cortado do monte.",
-        "c": "O ouro também é esmiuçado; quem o vence vem do monte."
+        "b": "O ouro também é esmiuçado; quem o vence vem do monte."
       },
       "hint": "Procure o que sai do monte.",
       "learningObjective": "Identificar a pedra do sonho.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um reino unido e inabalável"
+          "text": "Um reino dividido, com alguma firmeza"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Um reino dividido, com alguma firmeza"
+          "text": "Um reino unido e inabalável"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isso será um reino dividido",
       "feedbackCorrect": "A mistura nos pés anuncia divisão, mesmo havendo firmeza do ferro.",
       "feedbackWrong": {
-        "a": "O anúncio é de divisão, não de unidade inabalável.",
         "b": "O texto fala da unidade do reino, não da falta de rei.",
-        "c": "Os pés têm ferro e barro juntos, não só barro."
+        "c": "Os pés têm ferro e barro juntos, não só barro.",
+        "d": "O anúncio é de divisão, não de unidade inabalável."
       },
       "hint": "Leia o significado dado no próprio versículo.",
       "learningObjective": "Observar o sentido dos pés da estátua.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ofertas"
+          "text": "visitas"
         },
         {
           "id": "b",
-          "text": "perguntas"
+          "text": "ofertas"
         },
         {
           "id": "c",
-          "text": "visitas"
+          "text": "perguntas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ordenou que lhe fossem feitas ofertas de manjares",
       "feedbackCorrect": "O rei honra Daniel após a interpretação, mandando fazer-lhe ofertas.",
       "feedbackWrong": {
-        "b": "As perguntas já foram respondidas pelo sonho interpretado.",
-        "c": "Não é visita que o rei ordena, e sim honra a Daniel."
+        "a": "Não é visita que o rei ordena, e sim honra a Daniel.",
+        "c": "As perguntas já foram respondidas pelo sonho interpretado."
       },
       "hint": "Veja a ordem do rei no fim de 2:46.",
       "learningObjective": "Lembrar a reação de Nabucodonosor.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "O sonho é certo e fiel"
+          "text": "A interpretação depende do rei"
         },
         {
           "id": "c",
-          "text": "A interpretação depende do rei"
+          "text": "O sonho é certo e fiel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Certo é o sonho, e fiel é a sua interpretação",
       "feedbackCorrect": "Daniel encerra garantindo o sonho e sua interpretação ao rei.",
       "feedbackWrong": {
         "a": "Daniel atribui o sonho e seu sentido a Deus, não a si mesmo.",
-        "c": "A certeza vem de Deus, não da aprovação do rei."
+        "b": "A certeza vem de Deus, não da aprovação do rei."
       },
       "hint": "Leia o fecho do versículo 45.",
       "learningObjective": "Ligar Daniel 2:45 à certeza do sonho.",
@@ -440,24 +440,24 @@
       "options": [
         {
           "id": "a",
-          "text": "forte"
-        },
-        {
-          "id": "b",
           "text": "de ferro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "frágil"
+        },
+        {
+          "id": "c",
+          "text": "forte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
       "feedbackCorrect": "De um lado o reino será forte, sustentado pela parte de ferro.",
       "feedbackWrong": {
-        "b": "Isso indica o material, não a qualidade citada primeiro.",
-        "c": "Essa palavra descreve o outro lado do mesmo reino."
+        "a": "Isso indica o material, não a qualidade citada primeiro.",
+        "b": "Essa palavra descreve o outro lado do mesmo reino."
       },
       "hint": "Leia a primeira qualidade citada em 2:42.",
       "learningObjective": "Observar os dois lados do reino dos pés.",
@@ -559,24 +559,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em parte"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "de um lado"
+          "text": "em parte"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "de um lado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
       "feedbackCorrect": "Entre forte e frágil, uma palavrinha vira o sentido da frase.",
       "feedbackWrong": {
-        "a": "Isso indica mistura parcial, não o contraste entre qualidades.",
-        "b": "Isso apresenta um dos lados, mas não marca a virada."
+        "b": "Isso indica mistura parcial, não o contraste entre qualidades.",
+        "c": "Isso apresenta um dos lados, mas não marca a virada."
       },
       "hint": "É a palavra mais curta do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -599,28 +599,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o barro vencendo o ferro depressa"
+          "text": "Mostra força e fragilidade no mesmo reino"
         },
         {
           "id": "b",
-          "text": "Mostra um reino sem mistura alguma"
+          "text": "Mostra o barro vencendo o ferro depressa"
         },
         {
           "id": "c",
-          "text": "Mostra força e fragilidade no mesmo reino"
+          "text": "Mostra um reino sem mistura alguma"
         },
         {
           "id": "d",
           "text": "Mostra reinos distantes um do outro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
       "feedbackCorrect": "O v. 42 traduz a mistura dos pés: um reino, duas faces.",
       "feedbackWrong": {
-        "a": "O texto não anuncia vitória rápida do barro sobre o ferro.",
-        "b": "A mistura de ferro e barro é justamente o centro do sinal.",
+        "b": "O texto não anuncia vitória rápida do barro sobre o ferro.",
+        "c": "A mistura de ferro e barro é justamente o centro do sinal.",
         "d": "Ferro e barro estão no mesmo reino, não em reinos distantes."
       },
       "hint": "Veja as duas qualidades citadas em 2:42.",
@@ -689,23 +689,23 @@
       "options": [
         {
           "id": "a",
-          "text": "consumirá"
+          "text": "poupará"
         },
         {
           "id": "b",
-          "text": "poupará"
+          "text": "consumirá"
         },
         {
           "id": "c",
           "text": "unirá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esmiuçará e consumirá todos esses reinos",
       "feedbackCorrect": "Os reinos da estátua serão consumidos; o de Deus subsiste.",
       "feedbackWrong": {
-        "b": "O texto anuncia o fim desses reinos, não sua preservação.",
+        "a": "O texto anuncia o fim desses reinos, não sua preservação.",
         "c": "Unir é o que ferro e barro tentam e não conseguem."
       },
       "hint": "É o segundo verbo aplicado aos reinos em 2:44.",
@@ -737,23 +737,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Domínio humano sem fim"
+          "text": "Reino que não será destruído"
         },
         {
           "id": "b",
-          "text": "Reino que não será destruído"
+          "text": "Domínio humano sem fim"
         },
         {
           "id": "c",
           "text": "Reino passado a outro povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um reino que nunca será destruído",
       "feedbackCorrect": "Em outra visão, Daniel ouve do mesmo reino que nunca será destruído.",
       "feedbackWrong": {
-        "a": "O domínio sem fim no texto é o de Deus, não o humano.",
+        "b": "O domínio sem fim no texto é o de Deus, não o humano.",
         "c": "Daniel 2:44 diz justamente que ele não será passado a outro povo."
       },
       "hint": "Compare o destino do reino nos dois textos.",
@@ -795,24 +795,24 @@
       "options": [
         {
           "id": "a",
-          "text": "suaves perfumes"
-        },
-        {
-          "id": "b",
           "text": "se prostrou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ofertas de manjares"
+        },
+        {
+          "id": "c",
+          "text": "suaves perfumes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o rei Nabucodonosor se inclinou e se prostrou rosto em terra diante de Daniel",
       "feedbackCorrect": "O rei se prostra rosto em terra: a grandeza dele se curva.",
       "feedbackWrong": {
-        "a": "Isso acompanha as ofertas ordenadas, não a reverência do rei.",
-        "c": "Isso é o que ele ordena fazer, não a postura do próprio corpo."
+        "b": "Isso é o que ele ordena fazer, não a postura do próprio corpo.",
+        "c": "Isso acompanha as ofertas ordenadas, não a reverência do rei."
       },
       "hint": "Veja a postura do rei no começo de 2:46.",
       "learningObjective": "Relacionar a postura do rei com a interpretação.",
@@ -918,20 +918,20 @@
         },
         {
           "id": "b",
-          "text": "nunca será destruído"
+          "text": "desses reis"
         },
         {
           "id": "c",
-          "text": "desses reis"
+          "text": "nunca será destruído"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um reino que nunca será destruído",
       "feedbackCorrect": "A negação é direta: esse reino nunca será destruído.",
       "feedbackWrong": {
         "a": "Isso fala da sucessão do reino, não diretamente de sua duração.",
-        "c": "Isso situa o tempo dos reis humanos, não a permanência."
+        "b": "Isso situa o tempo dos reis humanos, não a permanência."
       },
       "hint": "Procure a negação sobre o destino do reino.",
       "learningObjective": "Sustentar com o texto a eternidade do reino.",
@@ -954,29 +954,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Daniel deve ser adorado como um deus"
+          "text": "O sonho perde importância após a interpretação"
         },
         {
           "id": "b",
-          "text": "O mistério veio só da sabedoria humana"
-        },
-        {
-          "id": "c",
           "text": "Até o rei reconhece o Deus revelador"
         },
         {
+          "id": "c",
+          "text": "O mistério veio só da sabedoria humana"
+        },
+        {
           "id": "d",
-          "text": "O sonho perde importância após a interpretação"
+          "text": "Daniel deve ser adorado como um deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois você pôde desvendar este mistério",
       "feedbackCorrect": "A confissão final aponta para Deus como revelador, não para Daniel.",
       "feedbackWrong": {
-        "a": "O rei honra Daniel, mas confessa o Deus de Daniel.",
-        "b": "O rei conclui que Deus revelou o mistério por meio de Daniel.",
-        "d": "A reação do rei mostra o peso que o sonho ganha para ele."
+        "a": "A reação do rei mostra o peso que o sonho ganha para ele.",
+        "c": "O rei conclui que Deus revelou o mistério por meio de Daniel.",
+        "d": "O rei honra Daniel, mas confessa o Deus de Daniel."
       },
       "hint": "Leia para quem aponta a última frase do rei.",
       "learningObjective": "Interpretar a confissão de Nabucodonosor.",
@@ -1096,11 +1096,11 @@
         },
         {
           "id": "b",
-          "text": "Reino humano sem fim algum"
+          "text": "Jesus recebe reino passageiro"
         },
         {
           "id": "c",
-          "text": "Jesus recebe reino passageiro"
+          "text": "Reino humano sem fim algum"
         }
       ],
       "correctOptionId": "a",
@@ -1108,8 +1108,8 @@
       "evidenceSpan": "um reino que nunca será destruído",
       "feedbackCorrect": "O reino anunciado a Maria não terá fim, como o de Daniel 2:44.",
       "feedbackWrong": {
-        "b": "Os reinos humanos da estátua são consumidos no texto.",
-        "c": "Lucas anuncia um reino sem fim para Jesus."
+        "b": "Lucas anuncia um reino sem fim para Jesus.",
+        "c": "Os reinos humanos da estátua são consumidos no texto."
       },
       "hint": "Compare a duração do reino nos dois anúncios.",
       "learningObjective": "Ligar o reino de Daniel ao de Jesus.",
@@ -1155,24 +1155,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor dos reis"
-        },
-        {
-          "id": "b",
           "text": "revelador de mistérios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus dos deuses"
+        },
+        {
+          "id": "c",
+          "text": "Senhor dos reis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor dos reis e o revelador de mistérios",
       "feedbackCorrect": "Acima de todos os reis, inclusive Nabucodonosor, está o Senhor.",
       "feedbackWrong": {
-        "b": "Esse título fala de mistérios revelados, não do governo sobre reis.",
-        "c": "Esse título fala da grandeza de Deus sobre outros deuses, não sobre reis."
+        "a": "Esse título fala de mistérios revelados, não do governo sobre reis.",
+        "b": "Esse título fala da grandeza de Deus sobre outros deuses, não sobre reis."
       },
       "hint": "Procure o título que cita reis diretamente.",
       "learningObjective": "Sustentar o senhorio de Deus sobre reis.",

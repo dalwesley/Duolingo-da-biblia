@@ -53,20 +53,20 @@
       },
       {
         "id": "b",
-        "text": "ventre do abismo"
+        "text": "minha angústia"
       },
       {
         "id": "c",
-        "text": "minha angústia"
+        "text": "ventre do abismo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "do ventre do abismo, gritei",
     "feedbackCorrect": "Do ventre do abismo ele gritou, e Deus ouviu a sua voz.",
     "feedbackWrong": {
       "a": "A voz é o que Deus ouve, não o lugar de onde grita.",
-      "c": "Angústia é o sentimento dele, não o lugar do grito."
+      "b": "Angústia é o sentimento dele, não o lugar do grito."
     },
     "hint": "Procure o lugar citado antes do grito.",
     "learningObjective": "Identificar o lugar do clamor de Jonas.",
@@ -93,11 +93,11 @@
       },
       {
         "id": "b",
-        "text": "Só ouviu depois do templo"
+        "text": "Mandou Jonas calar no peixe"
       },
       {
         "id": "c",
-        "text": "Mandou Jonas calar no peixe"
+        "text": "Só ouviu depois do templo"
       },
       {
         "id": "d",
@@ -110,8 +110,8 @@
     "feedbackCorrect": "Jonas afirma que o Senhor respondeu e ouviu a sua voz.",
     "feedbackWrong": {
       "a": "Ele diz o contrário, que Deus ouviu a voz dele.",
-      "b": "A resposta acontece ao clamor do fundo, não depois.",
-      "c": "Nenhuma ordem de silêncio aparece na oração de Jonas."
+      "b": "Nenhuma ordem de silêncio aparece na oração de Jonas.",
+      "c": "A resposta acontece ao clamor do fundo, não depois."
     },
     "hint": "Leia as duas metades do versículo.",
     "learningObjective": "Observar a resposta de Deus ao clamor.",
@@ -183,20 +183,20 @@
       },
       {
         "id": "b",
-        "text": "águas"
+        "text": "algas"
       },
       {
         "id": "c",
-        "text": "algas"
+        "text": "águas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "as algas se enrolaram na minha cabeça",
     "feedbackCorrect": "As algas se enrolaram na cabeça dele, no fundo do abismo.",
     "feedbackWrong": {
       "a": "Ondas passaram sobre ele no versículo três da oração.",
-      "b": "As águas o cercaram até à alma, antes dessa imagem."
+      "c": "As águas o cercaram até à alma, antes dessa imagem."
     },
     "hint": "Leia a imagem final do versículo cinco.",
     "learningObjective": "Lembrar a imagem do fundo em Jonas 2:5.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 2:2 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 2:2 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 2:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
+    "prompt": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
+    "cue": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
     "verseRef": "Jonas 2:2",
     "passageText": "E disse: Na minha angústia, clamei ao Senhor, e ele me respondeu; do ventre do abismo, gritei, e tu ouviste a minha voz.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E disse: Na minha angústia, clamei ao Senhor, e ele me respondeu; do ventre do abismo, gritei, e tu ouviste a minha voz."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jonas está no fundo, dentro do peixe, longe de qualquer templo."
+      "ref": "Salmos 130:1",
+      "text": "Das profundezas clamo a ti, ó Senhor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus ouve no fundo"
+        "text": "Ventre: Jonas fala do ventre do peixe"
       },
       {
         "id": "b",
-        "text": "Jonas desiste de orar"
+        "text": "Voz: Deus ouve a voz de Jonas"
       },
       {
         "id": "c",
-        "text": "Deus só ouve no templo"
+        "text": "Clamar: Jonas e o salmista clamam a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "e tu ouviste a minha voz",
-    "feedbackCorrect": "Mesmo do ventre do abismo, Deus ouve a voz de Jonas.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Na minha angústia, clamei ao Senhor",
+    "feedbackCorrect": "Clamei e clamo têm a mesma raiz: Jonas clama do abismo, e o salmista, das profundezas.",
     "feedbackWrong": {
-      "b": "Ele clama e grita, não desiste de falar com Deus.",
-      "c": "Ele é ouvido do fundo, antes de qualquer templo."
+      "a": "Ventre está só em Jonas 2:2. Procure a palavra que está nos dois versos.",
+      "b": "Voz está só em Jonas 2:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Deus fez com a voz dele.",
-    "learningObjective": "Ligar o clamor do fundo à escuta de Deus.",
+    "hint": "Veja como os dois clamam a quem está no fundo.",
+    "learningObjective": "Ligar o clamor de Jonas no peixe ao clamor do salmo.",
     "evidence": [
-      "Jonas 2:2"
-    ]
+      "Jonas 2:2",
+      "Salmos 130:1"
+    ],
+    "link": {
+      "a": [
+        "clamei",
+        "respondeu",
+        "ouviste"
+      ],
+      "b": [
+        "clamo",
+        "profundezas",
+        "Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas clama ao Senhor do ventre do abismo, e o salmo clama das profundezas."
+    }
   },
   {
     "id": "jonas-cam-jonas-03-ventre-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "presença"
+        "text": "lançado"
       },
       {
         "id": "b",
@@ -310,7 +328,7 @@
       },
       {
         "id": "c",
-        "text": "lançado"
+        "text": "presença"
       }
     ],
     "correctOptionId": "b",
@@ -318,8 +336,8 @@
     "evidenceSpan": "contudo, ainda verei o teu santo templo",
     "feedbackCorrect": "Contudo vira a frase do fundo para a esperança do templo.",
     "feedbackWrong": {
-      "a": "Presença é de onde ele se sente lançado, não a virada.",
-      "c": "Lançado descreve a queda dele, não a virada de esperança."
+      "a": "Lançado descreve a queda dele, não a virada de esperança.",
+      "c": "Presença é de onde ele se sente lançado, não a virada."
     },
     "hint": "Procure a palavra curta após o ponto e vírgula.",
     "learningObjective": "Reconhecer o marcador de contraste em Jonas 2:4.",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele espera ver o templo mesmo lançado fora"
+        "text": "Ele promete nunca mais falar com Deus"
       },
       {
         "id": "b",
@@ -350,20 +368,20 @@
       },
       {
         "id": "c",
-        "text": "Ele promete nunca mais falar com Deus"
+        "text": "Ele espera ver o templo mesmo lançado fora"
       },
       {
         "id": "d",
         "text": "Ele nega que esteja no fundo do mar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "contudo, ainda verei o teu santo templo",
     "feedbackCorrect": "Depois do fundo do verso três, surge a esperança do verso quatro.",
     "feedbackWrong": {
+      "a": "Toda a cena é ele falando com Deus na oração.",
       "b": "O contudo abre esperança, não desistência final dele.",
-      "c": "Toda a cena é ele falando com Deus na oração.",
       "d": "Ele descreve o fundo com detalhes, sem negá-lo aqui."
     },
     "hint": "Veja a virada depois da descrição do fundo.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cabeça"
+        "text": "angústia"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "angústia"
+        "text": "cabeça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Na minha angústia, clamei ao Senhor",
     "feedbackCorrect": "É na angústia que ele clama, e o Senhor lhe responde.",
     "feedbackWrong": {
-      "a": "Cabeça é da imagem das algas, no fim do trecho.",
-      "b": "Presença aparece depois, quando ele se sente lançado."
+      "b": "Presença aparece depois, quando ele se sente lançado.",
+      "c": "Cabeça é da imagem das algas, no fim do trecho."
     },
     "hint": "Pense no aperto de quem está no fundo.",
     "learningObjective": "Compreender a angústia como berço do clamor.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Clamor ouvido na angústia"
+        "text": "Silêncio total de Deus"
       },
       {
         "id": "b",
-        "text": "Oração só no templo"
+        "text": "Clamor ouvido na angústia"
       },
       {
         "id": "c",
-        "text": "Silêncio total de Deus"
+        "text": "Oração só no templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Na minha angústia, clamei ao Senhor",
     "feedbackCorrect": "Nos dois textos, quem clama na angústia é ouvido pelo Senhor.",
     "feedbackWrong": {
-      "b": "Jonas é ouvido do fundo, longe de qualquer templo.",
-      "c": "Nos dois, Deus ouve e responde ao clamor feito."
+      "a": "Nos dois, Deus ouve e responde ao clamor feito.",
+      "c": "Jonas é ouvido do fundo, longe de qualquer templo."
     },
     "hint": "Compare o motivo e a resposta nos textos.",
     "learningObjective": "Relacionar o clamor de Jonas ao salmo da angústia.",
     "evidence": [
       "Jonas 2:2",
       "Salmos 120:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "respondeu",
+        "ventre do abismo",
+        "clamei"
+      ],
+      "b": [
+        "me ouviu",
+        "Senhor",
+        "angústia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus responde ao clamor na angústia: em Jonas ele responde, no salmo ele ouve."
+    }
   },
   {
     "id": "jonas-pro-jonas-03-ventre-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ventre do abismo"
+        "text": "minha angústia"
       },
       {
         "id": "b",
-        "text": "ele me respondeu"
+        "text": "ventre do abismo"
       },
       {
         "id": "c",
-        "text": "minha angústia"
+        "text": "ele me respondeu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "clamei ao Senhor, e ele me respondeu",
     "feedbackCorrect": "Ele me respondeu é a afirmação de Jonas sobre a escuta de Deus.",
     "feedbackWrong": {
-      "a": "Isso é o lugar do grito, não a resposta recebida.",
-      "c": "Isso é o sentimento dele, não a resposta de Deus."
+      "a": "Isso é o sentimento dele, não a resposta de Deus.",
+      "b": "Isso é o lugar do grito, não a resposta recebida."
     },
     "hint": "Procure o que o Senhor fez pelo clamor.",
     "learningObjective": "Sustentar a resposta de Deus com o texto da oração.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Orar no fundo é sinal de abandono total"
-      },
-      {
-        "id": "b",
-        "text": "Deus ouve o clamor feito no fundo"
-      },
-      {
-        "id": "c",
         "text": "Só o templo torna a oração válida"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Orar no fundo é sinal de abandono total"
+      },
+      {
+        "id": "c",
         "text": "É preciso sair do fundo para Deus ouvir"
+      },
+      {
+        "id": "d",
+        "text": "Deus ouve o clamor feito no fundo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "do ventre do abismo, gritei, e tu ouviste a minha voz",
     "feedbackCorrect": "Do ventre do peixe e do abismo, a voz de Jonas é ouvida.",
     "feedbackWrong": {
-      "a": "O clamor ouvido mostra busca de Deus, não abandono.",
-      "c": "A oração nasce no peixe, longe do templo citado depois.",
-      "d": "Ele é ouvido ainda dentro, antes de qualquer saída."
+      "a": "A oração nasce no peixe, longe do templo citado depois.",
+      "b": "O clamor ouvido mostra busca de Deus, não abandono.",
+      "c": "Ele é ouvido ainda dentro, antes de qualquer saída."
     },
     "hint": "Junte o lugar da oração e a resposta dada.",
     "learningObjective": "Escolher a leitura sustentada sobre orar no fundo.",
@@ -688,24 +723,24 @@
     "options": [
       {
         "id": "a",
-        "text": "navio"
+        "text": "peixe"
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "navio"
       },
       {
         "id": "c",
-        "text": "peixe"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ainda verei o teu santo templo",
     "feedbackCorrect": "Mesmo no fundo, ele espera ainda ver o santo templo de Deus.",
     "feedbackWrong": {
-      "a": "O navio ficou para trás na tempestade do capítulo um.",
-      "c": "O peixe é o lugar presente dele, não a esperança citada."
+      "a": "O peixe é o lugar presente dele, não a esperança citada.",
+      "b": "O navio ficou para trás na tempestade do capítulo um."
     },
     "hint": "É o lugar ligado à presença de Deus.",
     "learningObjective": "Lembrar a esperança de Jonas no fundo.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Três dias no ventre"
+        "text": "Um jejum em Nínive"
       },
       {
         "id": "b",
-        "text": "Um jejum em Nínive"
+        "text": "Jonas, sinal do Filho do Homem"
       },
       {
         "id": "c",
         "text": "Uma fuga para Társis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "do ventre do peixe",
-    "feedbackCorrect": "Jesus liga o tempo de Jonas no peixe aos seus três dias.",
+    "feedbackCorrect": "Jesus aponta o ventre do peixe como sinal: o Filho do Homem estará no coração da terra.",
     "feedbackWrong": {
-      "b": "O jejum é de Nínive depois, não do tempo no peixe.",
+      "a": "O jejum é de Nínive depois, não do sinal que Jesus cita.",
       "c": "Társis pertence à fuga, não ao sinal citado por Jesus."
     },
-    "hint": "Compare o tempo citado por Jesus.",
+    "hint": "Veja de quem Jesus diz que Jonas é sinal.",
     "learningObjective": "Ligar a oração no peixe ao sinal de Jonas em Jesus.",
     "evidence": [
       "Jonas 2:1",
       "Mateus 12:40"
-    ]
+    ],
+    "link": {
+      "a": [
+        "orou ao SENHOR",
+        "seu Deus",
+        "ventre do peixe"
+      ],
+      "b": [
+        "coração da terra",
+        "Filho do Homem",
+        "estará"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "O ventre do peixe aponta para o coração da terra: sinal de Jonas, realidade de Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-04-ira-01",
@@ -856,25 +909,25 @@
       },
       {
         "id": "b",
-        "text": "Que mande outra tempestade"
+        "text": "Que destrua Nínive na hora"
       },
       {
         "id": "c",
-        "text": "Que lhe tire a vida"
+        "text": "Que mande outra tempestade"
       },
       {
         "id": "d",
-        "text": "Que destrua Nínive na hora"
+        "text": "Que lhe tire a vida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "tira-me a vida, pois é melhor para mim morrer do que viver",
     "feedbackCorrect": "Ele pede a própria morte, achando melhor morrer do que viver.",
     "feedbackWrong": {
       "a": "Ele não pede viagem; pede que Deus lhe tire a vida.",
-      "b": "Nenhuma tempestade é pedida nesta oração de queixa.",
-      "d": "Ele pede contra si mesmo, não um novo juízo imediato."
+      "b": "Ele pede contra si mesmo, não um novo juízo imediato.",
+      "c": "Nenhuma tempestade é pedida nesta oração de queixa."
     },
     "hint": "Veja o pedido dirigido contra ele mesmo.",
     "learningObjective": "Observar o pedido de morte de Jonas.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "irritação"
-      },
-      {
-        "id": "b",
         "text": "fuga"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sombra"
+      },
+      {
+        "id": "c",
+        "text": "irritação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "É razoável essa tua irritação",
     "feedbackCorrect": "Deus questiona a irritação dele diante da cidade poupada.",
     "feedbackWrong": {
-      "b": "A fuga já passou; agora Deus trata da ira presente.",
-      "c": "A sombra da enramada só aparece no versículo seguinte."
+      "a": "A fuga já passou; agora Deus trata da ira presente.",
+      "b": "A sombra da enramada só aparece no versículo seguinte."
     },
     "hint": "Veja o sentimento nomeado pelo Senhor.",
     "learningObjective": "Lembrar o que Deus questiona em Jonas.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 4:2 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 4:2 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 4:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
+    "prompt": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
+    "cue": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
     "verseRef": "Jonas 4:2",
     "passageText": "E orou ao Senhor e disse: Ah! Senhor! Não foi isso a palavra que eu disse, estando eu ainda na minha terra? Por isso, me antecipei, fugindo para Társis, pois sabia que Tu és Deus clemente, e misericordioso, tardio em irar-se, e grande em benignidade, e que Te arrependes do mal.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "E orou ao Senhor e disse: Ah! Senhor! Não foi isso a palavra que eu disse, estando eu ainda na minha terra? Por isso, me antecipei, fugindo para Társis, pois sabia que Tu és Deus clemente, e misericordioso, tardio em irar-se, e grande em benignidade, e que Te arrependes do mal."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus poupou Nínive arrependida, e Jonas ficou furioso com isso."
+      "ref": "Salmos 103:8",
+      "text": "O Senhor é misericordioso e compassivo; é longânimo e assaz benigno."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jonas desconhecia Deus"
+        "text": "Clemente: Deus é clemente com quem se arrepende"
       },
       {
         "id": "b",
-        "text": "Jonas temia a cidade"
+        "text": "Misericordioso: o Senhor é misericordioso nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jonas conhecia a clemência"
+        "text": "Terra: Jonas volta para a sua terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "pois sabia que Tu és Deus clemente",
-    "feedbackCorrect": "Ele fugiu justamente porque conhecia a clemência de Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Deus clemente, e misericordioso",
+    "feedbackCorrect": "Misericordioso aparece nos dois versos: Jonas confessa o Deus que o salmo também descreve.",
     "feedbackWrong": {
-      "a": "Ele conhecia bem o caráter de Deus e o cita aqui.",
-      "b": "O motivo confessado é a clemência, não medo da cidade."
+      "a": "Clemente está só em Jonas 4:2. Procure a palavra que está nos dois versos.",
+      "c": "Terra está só em Jonas 4:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que ele diz que já sabia.",
-    "learningObjective": "Ligar a fuga ao conhecimento da clemência de Deus.",
+    "hint": "Veja como Jonas descreve o caráter de Deus.",
+    "learningObjective": "Ligar a misericórdia de Deus que Jonas confessa ao salmo.",
     "evidence": [
-      "Jonas 4:2"
-    ]
+      "Jonas 4:2",
+      "Salmos 103:8"
+    ],
+    "link": {
+      "a": [
+        "misericordioso",
+        "terra",
+        "palavra"
+      ],
+      "b": [
+        "misericordioso",
+        "Senhor",
+        "longânimo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas confessa o Deus misericordioso que o salmo também descreve com a mesma palavra."
+    }
   },
   {
     "id": "jonas-cam-jonas-04-ira-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "antecipei"
-      },
-      {
-        "id": "b",
         "text": "sabia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fugindo"
+      },
+      {
+        "id": "c",
+        "text": "antecipei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois sabia que Tu és Deus clemente",
     "feedbackCorrect": "Saber quem Deus é explica a fuga antecipada de Jonas.",
     "feedbackWrong": {
-      "a": "Antecipar é a ação dele, não o conhecimento de Deus.",
-      "c": "Fugir é o ato; o motivo está no que ele sabia."
+      "b": "Fugir é o ato; o motivo está no que ele sabia.",
+      "c": "Antecipar é a ação dele, não o conhecimento de Deus."
     },
     "hint": "Procure o verbo do conhecimento dele.",
     "learningObjective": "Reconhecer o saber de Jonas sobre Deus.",
@@ -1105,28 +1176,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Jonas celebra porque a cidade foi poupada"
+        "text": "Jonas se ira porque Deus poupou a cidade"
       },
       {
         "id": "b",
-        "text": "Jonas é preso pelo rei de Nínive"
+        "text": "Jonas celebra porque a cidade foi poupada"
       },
       {
         "id": "c",
-        "text": "Jonas se ira porque Deus poupou a cidade"
+        "text": "Jonas é preso pelo rei de Nínive"
       },
       {
         "id": "d",
         "text": "Jonas volta a fugir para Társis de novo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Jonas ficou extremamente desgostoso com isso",
     "feedbackCorrect": "Deus não destrói a cidade, e Jonas responde com desgosto e ira.",
     "feedbackWrong": {
-      "a": "O texto mostra desgosto e ira, não celebração dele.",
-      "b": "Nenhuma prisão acontece depois da pregação em Nínive.",
+      "b": "O texto mostra desgosto e ira, não celebração dele.",
+      "c": "Nenhuma prisão acontece depois da pregação em Nínive.",
       "d": "Ele sai da cidade para esperar, não embarca de novo."
     },
     "hint": "Ligue o isso de 4:1 ao desfecho anterior.",
@@ -1195,23 +1266,23 @@
     "options": [
       {
         "id": "a",
-        "text": "irar-se"
+        "text": "ouvir"
       },
       {
         "id": "b",
-        "text": "ouvir"
+        "text": "irar-se"
       },
       {
         "id": "c",
         "text": "perdoar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tardio em irar-se, e grande em benignidade",
     "feedbackCorrect": "Ele é tardio em irar-se e grande em benignidade, diz Jonas.",
     "feedbackWrong": {
-      "b": "Ouvir não é o adjetivo usado nesta confissão dele.",
+      "a": "Ouvir não é o adjetivo usado nesta confissão dele.",
       "c": "Perdoar é o efeito temido, não a frase citada aqui."
     },
     "hint": "Leia a lista do caráter de Deus.",
@@ -1243,7 +1314,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus clemente e misericordioso"
+        "text": "Deus lento para se irar"
       },
       {
         "id": "b",
@@ -1257,17 +1328,34 @@
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "Tu és Deus clemente, e misericordioso",
-    "feedbackCorrect": "Jonas ecoa a confissão de Êxodo sobre o Deus clemente.",
+    "feedbackCorrect": "Jonas ecoa a confissão de Êxodo: Deus é tardio em irar-se, longânime.",
     "feedbackWrong": {
       "b": "Nos dois, Deus se revela perto e cheio de bondade.",
       "c": "Os dois textos dizem tardio em irar-se, não apressado."
     },
-    "hint": "Compare os adjetivos dados a Deus.",
+    "hint": "Compare como os dois descrevem a ira de Deus.",
     "learningObjective": "Relacionar a confissão de Jonas à de Êxodo.",
     "evidence": [
       "Jonas 4:2",
       "Êxodo 34:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tardio em irar-se",
+        "palavra",
+        "arrependes do mal"
+      ],
+      "b": [
+        "longânime",
+        "Senhor Deus",
+        "fidelidade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tardio em irar-se e longânime: o mesmo caráter de Deus, em Jonas e em Êxodo."
+    }
   },
   {
     "id": "jonas-pro-jonas-04-ira-01",
@@ -1319,24 +1407,24 @@
     "options": [
       {
         "id": "a",
-        "text": "minha terra"
+        "text": "orou ao Senhor"
       },
       {
         "id": "b",
-        "text": "grande em benignidade"
+        "text": "minha terra"
       },
       {
         "id": "c",
-        "text": "orou ao Senhor"
+        "text": "grande em benignidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "grande em benignidade, e que Te arrependes do mal",
     "feedbackCorrect": "A grande benignidade de Deus é o que Jonas temia por Nínive.",
     "feedbackWrong": {
-      "a": "A terra dele é cenário da fala, não o motivo da fuga.",
-      "c": "Orar é a forma da queixa, não o motivo confessado."
+      "a": "Orar é a forma da queixa, não o motivo confessado.",
+      "b": "A terra dele é cenário da fala, não o motivo da fuga."
     },
     "hint": "Procure a bondade de Deus citada por ele.",
     "learningObjective": "Sustentar o motivo da fuga com a confissão de Jonas.",
@@ -1359,11 +1447,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele queria que Deus perdoasse Nínive logo"
+        "text": "Ele nunca entendeu o chamado de Deus"
       },
       {
         "id": "b",
-        "text": "Ele resistia à compaixão de Deus por Nínive"
+        "text": "Ele queria que Deus perdoasse Nínive logo"
       },
       {
         "id": "c",
@@ -1371,17 +1459,17 @@
       },
       {
         "id": "d",
-        "text": "Ele nunca entendeu o chamado de Deus"
+        "text": "Ele resistia à compaixão de Deus por Nínive"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Por isso, me antecipei, fugindo para Társis",
     "feedbackCorrect": "Ele foge porque não quer a compaixão de Deus sobre Nínive.",
     "feedbackWrong": {
-      "a": "Ele foge para evitar esse perdão, não para apressá-lo.",
-      "c": "Ele afirma saber que Deus é clemente e misericordioso.",
-      "d": "Ele entendeu o chamado; o problema é o desfecho dele."
+      "a": "Ele entendeu o chamado; o problema é o desfecho dele.",
+      "b": "Ele foge para evitar esse perdão, não para apressá-lo.",
+      "c": "Ele afirma saber que Deus é clemente e misericordioso."
     },
     "hint": "Junte o que ele sabia com a fuga dele.",
     "learningObjective": "Escolher a leitura sustentada sobre Jonas e a compaixão.",
@@ -1455,20 +1543,20 @@
       },
       {
         "id": "b",
-        "text": "ira"
+        "text": "benignidade"
       },
       {
         "id": "c",
-        "text": "benignidade"
+        "text": "ira"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "grande em benignidade",
     "feedbackCorrect": "Ele é grande em benignidade, e é isso que incomoda Jonas.",
     "feedbackWrong": {
       "a": "Furor é o que Deus afasta de Nínive arrependida.",
-      "b": "Da ira ele é tardio, não grande, nesta confissão."
+      "c": "Da ira ele é tardio, não grande, nesta confissão."
     },
     "hint": "Leia o adjetivo ligado à bondade dele.",
     "learningObjective": "Lembrar o termo central da clemência de Deus.",
@@ -1523,7 +1611,25 @@
     "evidence": [
       "Jonas 4:1",
       "Mateus 12:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se irou grandemente",
+        "desgostoso",
+        "Jonas ficou"
+      ],
+      "b": [
+        "se arrependeram",
+        "juízo",
+        "esta geração"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas se irou, e Nínive se arrependeu: a graça alcança quem o profeta não queria.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-05-cidade-01",
@@ -1575,24 +1681,24 @@
     "options": [
       {
         "id": "a",
-        "text": "um verme"
-      },
-      {
-        "id": "b",
         "text": "a planta"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "dia seguinte"
+      },
+      {
+        "id": "c",
+        "text": "um verme"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "enviou um verme, que feriu a planta",
     "feedbackCorrect": "Deus enviou um verme, que feriu a planta e ela secou.",
     "feedbackWrong": {
-      "b": "A planta é o que foi ferido, não quem a feriu.",
-      "c": "Isso marca o tempo, não o que feriu a planta seca."
+      "a": "A planta é o que foi ferido, não quem a feriu.",
+      "b": "Isso marca o tempo, não o que feriu a planta seca."
     },
     "hint": "Procure o enviado de Deus no versículo.",
     "learningObjective": "Identificar o verme que feriu a planta.",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nasceu e pereceu em uma noite"
-      },
-      {
-        "id": "b",
-        "text": "Um ano inteiro de sombra"
-      },
-      {
-        "id": "c",
         "text": "Quarenta dias inteiros"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Três dias e três noites"
+      },
+      {
+        "id": "c",
+        "text": "Um ano inteiro de sombra"
+      },
+      {
+        "id": "d",
+        "text": "Nasceu e pereceu em uma noite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "que em uma noite nasceu e em uma noite pereceu",
     "feedbackCorrect": "A planta nasceu em uma noite e em uma noite pereceu.",
     "feedbackWrong": {
-      "b": "O texto resume a vida dela a uma única noite.",
-      "c": "Quarenta dias era o prazo anunciado contra Nínive.",
-      "d": "Três dias foi o tempo de Jonas no ventre do peixe."
+      "a": "Quarenta dias era o prazo anunciado contra Nínive.",
+      "b": "Três dias foi o tempo de Jonas no ventre do peixe.",
+      "c": "O texto resume a vida dela a uma única noite."
     },
     "hint": "Leia o fim da fala sobre a planta.",
     "learningObjective": "Observar a brevidade da planta de Jonas.",
@@ -1705,7 +1811,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sol"
+        "text": "vento"
       },
       {
         "id": "b",
@@ -1713,16 +1819,16 @@
       },
       {
         "id": "c",
-        "text": "vento"
+        "text": "sol"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o sol bateu na cabeça de Jonas",
     "feedbackCorrect": "O sol bateu na cabeça dele, e Jonas desfalecia de calor.",
     "feedbackWrong": {
-      "b": "O verme feriu a planta no dia anterior à cena.",
-      "c": "O vento quente sopra, mas quem bate na cabeça é outro."
+      "a": "O vento quente sopra, mas quem bate na cabeça é outro.",
+      "b": "O verme feriu a planta no dia anterior à cena."
     },
     "hint": "Leia o que age sobre a cabeça dele.",
     "learningObjective": "Lembrar o que fez Jonas desfalecer.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 4:11 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 4:11 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 4:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
+    "prompt": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
+    "cue": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
     "verseRef": "Jonas 4:11",
     "passageText": "E eu não deveria ter compaixão da grande cidade de Nínive, onde há mais de cento e vinte mil pessoas que não sabem discernir entre a mão direita e a mão esquerda, e também muitos animais?",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "E eu não deveria ter compaixão da grande cidade de Nínive, onde há mais de cento e vinte mil pessoas que não sabem discernir entre a mão direita e a mão esquerda, e também muitos animais?"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jonas teve compaixão de uma planta que durou apenas uma noite."
+      "ref": "Salmos 103:13",
+      "text": "Como um pai se compadece de seus filhos, assim o Senhor se compadece dos que o temem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus tem compaixão da cidade"
+        "text": "Animais: Nínive tem muitos animais"
       },
       {
         "id": "b",
-        "text": "A planta vale mais que pessoas"
+        "text": "Compaixão: Deus se compadece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Deus ignora a cidade grande"
+        "text": "Pessoas: cento e vinte mil em Nínive"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
-    "feedbackCorrect": "Se Jonas tem pena da planta, Deus tem compaixão da cidade.",
+    "feedbackCorrect": "Compaixão e compadece têm a mesma raiz: Deus se compadece da cidade e dos que o temem.",
     "feedbackWrong": {
-      "b": "A planta de uma noite não vale mais que a cidade.",
-      "c": "A pergunta de Deus afirma o cuidado dele pela cidade."
+      "a": "Animais está só em Jonas 4:11. Procure a palavra que está nos dois versos.",
+      "c": "Pessoas está só em Jonas 4:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare planta de uma noite e cidade.",
-    "learningObjective": "Ligar a planta à compaixão de Deus por Nínive.",
+    "hint": "Veja de quem Deus tem pena nesse versículo.",
+    "learningObjective": "Ligar a compaixão de Deus pela cidade ao cuidado de pai no salmo.",
     "evidence": [
-      "Jonas 4:11"
-    ]
+      "Jonas 4:11",
+      "Salmos 103:13"
+    ],
+    "link": {
+      "a": [
+        "compaixão",
+        "mão direita",
+        "animais"
+      ],
+      "b": [
+        "compadece",
+        "filhos",
+        "temem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus tem compaixão da cidade, como um pai se compadece dos filhos: mesma raiz."
+    }
   },
   {
     "id": "jonas-cam-jonas-05-cidade-01",
@@ -1828,23 +1952,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pessoas"
+        "text": "compaixão"
       },
       {
         "id": "b",
-        "text": "compaixão"
+        "text": "pessoas"
       },
       {
         "id": "c",
         "text": "animais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
     "feedbackCorrect": "Compaixão é a palavra que Deus usa para o seu olhar a Nínive.",
     "feedbackWrong": {
-      "a": "Pessoas são quem está na cidade, não o sentimento dele.",
+      "b": "Pessoas são quem está na cidade, não o sentimento dele.",
       "c": "Animais ampliam o cuidado, não nomeiam o sentimento."
     },
     "hint": "Procure o sentimento na pergunta de Deus.",
@@ -1868,29 +1992,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus manda Jonas plantar outra planta"
-      },
-      {
-        "id": "b",
-        "text": "Deus aprova Jonas amar só a planta"
-      },
-      {
-        "id": "c",
         "text": "Deus compara a planta à cidade inteira"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Deus desiste de falar com Jonas aqui"
+      },
+      {
+        "id": "c",
+        "text": "Deus aprova Jonas amar só a planta"
+      },
+      {
+        "id": "d",
+        "text": "Deus manda Jonas plantar outra planta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Você teve compaixão da planta",
     "feedbackCorrect": "Da planta de uma noite, Deus leva Jonas à cidade de milhares.",
     "feedbackWrong": {
-      "a": "Nenhum novo plantio é ordenado nesta fala de Deus.",
-      "b": "A comparação confronta o coração dele, não o aprova.",
-      "d": "Deus continua falando e faz a pergunta final do livro."
+      "b": "Deus continua falando e faz a pergunta final do livro.",
+      "c": "A comparação confronta o coração dele, não o aprova.",
+      "d": "Nenhum novo plantio é ordenado nesta fala de Deus."
     },
     "hint": "Compare os tamanhos nos dois versículos.",
     "learningObjective": "Relacionar a planta de Jonas à cidade de Deus.",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cidade"
+        "text": "sombra"
       },
       {
         "id": "b",
-        "text": "morte"
+        "text": "cidade"
       },
       {
         "id": "c",
-        "text": "sombra"
+        "text": "morte"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "É justa a minha ira até à morte",
     "feedbackCorrect": "Ele defende a ira até à morte, sem voltar atrás dela.",
     "feedbackWrong": {
-      "a": "Cidade é o outro lado da comparação feita por Deus.",
-      "c": "Sombra era o bem perdido, não o limite da ira dele."
+      "a": "Sombra era o bem perdido, não o limite da ira dele.",
+      "b": "Cidade é o outro lado da comparação feita por Deus."
     },
     "hint": "Leia a resposta final de Jonas a Deus.",
     "learningObjective": "Compreender a dureza da ira de Jonas.",
@@ -2006,31 +2130,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Nínive se arrependeu com Jonas"
+        "text": "Jonas amou Nínive de coração"
       },
       {
         "id": "b",
-        "text": "Nínive nunca ouviu Jonas"
+        "text": "Jesus fala da gente de Nínive"
       },
       {
         "id": "c",
-        "text": "Jonas amou Nínive de coração"
+        "text": "Nínive nunca ouviu Jonas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "compaixão da grande cidade de Nínive",
-    "feedbackCorrect": "A cidade da compaixão de Deus é a que se arrependeu com Jonas.",
+    "feedbackCorrect": "As pessoas da grande cidade de Jonas 4:11 são os ninivitas que Jesus cita.",
     "feedbackWrong": {
-      "b": "Jesus afirma que eles se arrependeram com a pregação.",
-      "c": "Jonas se ira pela cidade poupada; não a ama aqui."
+      "a": "Jonas se ira pela cidade poupada; não a ama aqui.",
+      "c": "Jesus afirma que eles se arrependeram com a pregação."
     },
-    "hint": "Veja o que Jesus diz dos ninivitas.",
+    "hint": "Veja de quem Jesus fala em Mateus.",
     "learningObjective": "Relacionar a compaixão por Nínive ao ensino de Jesus.",
     "evidence": [
       "Jonas 4:11",
       "Mateus 12:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pessoas",
+        "compaixão",
+        "animais"
+      ],
+      "b": [
+        "ninivitas",
+        "condenarão",
+        "aqui está"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As pessoas da grande cidade são os ninivitas, que Mateus diz terem se arrependido."
+    }
   },
   {
     "id": "jonas-pro-jonas-05-cidade-01",
@@ -2086,20 +2227,20 @@
       },
       {
         "id": "b",
-        "text": "mão direita"
+        "text": "grande cidade"
       },
       {
         "id": "c",
-        "text": "grande cidade"
+        "text": "mão direita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "compaixão da grande cidade de Nínive",
     "feedbackCorrect": "É a grande cidade inteira, com milhares de pessoas e animais.",
     "feedbackWrong": {
       "a": "Isso completa a mesma descrição, não nomeia a cidade.",
-      "b": "Isso descreve quem não sabe discernir, não o tamanho total."
+      "c": "Isso descreve quem não sabe discernir, não o tamanho total."
     },
     "hint": "Procure como Deus chama Nínive aqui.",
     "learningObjective": "Sustentar a compaixão ampla de Deus com o texto.",
@@ -2122,7 +2263,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele prefere plantas a pessoas perdidas"
+        "text": "Ele se importa só com o povo dele"
       },
       {
         "id": "b",
@@ -2130,7 +2271,7 @@
       },
       {
         "id": "c",
-        "text": "Ele se importa só com o povo dele"
+        "text": "Ele prefere plantas a pessoas perdidas"
       },
       {
         "id": "d",
@@ -2142,8 +2283,8 @@
     "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
     "feedbackCorrect": "A pergunta final revela compaixão pela cidade estrangeira inteira.",
     "feedbackWrong": {
-      "a": "A planta serve de comparação; o foco são as pessoas.",
-      "c": "Nínive é estrangeira, e Deus defende sua compaixão dela.",
+      "a": "Nínive é estrangeira, e Deus defende sua compaixão dela.",
+      "c": "A planta serve de comparação; o foco são as pessoas.",
       "d": "A ira de Jonas não muda a compaixão afirmada por Deus."
     },
     "hint": "Junte a planta pequena e a cidade grande.",
@@ -2218,11 +2359,11 @@
       },
       {
         "id": "b",
-        "text": "navios"
+        "text": "plantas"
       },
       {
         "id": "c",
-        "text": "plantas"
+        "text": "navios"
       }
     ],
     "correctOptionId": "a",
@@ -2230,8 +2371,8 @@
     "evidenceSpan": "e também muitos animais",
     "feedbackCorrect": "O cuidado de Deus alcança pessoas e também muitos animais.",
     "feedbackWrong": {
-      "b": "Navios pertencem à fuga do capítulo um, não a Nínive.",
-      "c": "Planta é a comparação anterior, não o fim deste verso."
+      "b": "Planta é a comparação anterior, não o fim deste verso.",
+      "c": "Navios pertencem à fuga do capítulo um, não a Nínive."
     },
     "hint": "Leia o acréscimo no fim do livro.",
     "learningObjective": "Lembrar o alcance da compaixão na pergunta final.",
@@ -2262,31 +2403,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Alegria por quem se arrepende"
+        "text": "Ira justa até à morte"
       },
       {
         "id": "b",
-        "text": "Pena só de coisas pequenas"
+        "text": "Alegria por quem se arrepende"
       },
       {
         "id": "c",
-        "text": "Ira justa até à morte"
+        "text": "Pena só de coisas pequenas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Você teve compaixão da planta",
     "feedbackCorrect": "Jesus fala da alegria por quem se arrepende, coração oposto ao de Jonas.",
     "feedbackWrong": {
-      "b": "Deus amplia o olhar da planta para pessoas arrependidas.",
-      "c": "Essa é a fala de Jonas, confrontada pela compaixão de Deus."
+      "a": "Essa é a fala de Jonas, confrontada pela compaixão de Deus.",
+      "c": "Deus amplia o olhar da planta para pessoas arrependidas."
     },
     "hint": "Compare o coração de Deus nos dois textos.",
     "learningObjective": "Ligar a compaixão de Deus ao arrependimento em Jesus.",
     "evidence": [
       "Jonas 4:10",
       "Lucas 15:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "teve compaixão",
+        "planta",
+        "uma noite"
+      ],
+      "b": [
+        "júbilo no céu",
+        "noventa e nove",
+        "pecador"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus tem compaixão de uma planta; no céu, há alegria por um pecador que volta.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-fuga-01-jonas-foge-01",
@@ -2338,7 +2497,7 @@
     "options": [
       {
         "id": "a",
-        "text": "presença do Senhor"
+        "text": "Jope"
       },
       {
         "id": "b",
@@ -2346,7 +2505,7 @@
       },
       {
         "id": "c",
-        "text": "Jope"
+        "text": "presença do Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -2354,8 +2513,8 @@
     "evidenceSpan": "partiu para Társis",
     "feedbackCorrect": "Jonas partiu para Társis, longe da presença do Senhor.",
     "feedbackWrong": {
-      "a": "Isso é aquilo de que ele foge, não o lugar de destino.",
-      "c": "Jope é o porto onde ele embarca, não o destino final."
+      "a": "Jope é o porto onde ele embarca, não o destino final.",
+      "c": "Isso é aquilo de que ele foge, não o lugar de destino."
     },
     "hint": "Veja o destino repetido no versículo.",
     "learningObjective": "Identificar Társis como destino da fuga.",
@@ -2378,29 +2537,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque a malícia dela subiu até Deus"
-      },
-      {
-        "id": "b",
-        "text": "Porque a cidade pediu um profeta"
-      },
-      {
-        "id": "c",
         "text": "Porque Jonas queria morar lá"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Porque o rei chamou Jonas"
+      },
+      {
+        "id": "c",
+        "text": "Porque a malícia dela subiu até Deus"
+      },
+      {
+        "id": "d",
+        "text": "Porque a cidade pediu um profeta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque a sua malícia subiu até mim",
     "feedbackCorrect": "Deus envia Jonas porque a malícia de Nínive subiu até ele.",
     "feedbackWrong": {
-      "b": "Nínive não pede profeta; quem envia é Deus.",
-      "c": "Jonas não quer ir a Nínive; ele foge dela.",
-      "d": "Nenhum rei chama Jonas neste trecho."
+      "a": "Jonas não quer ir a Nínive; ele foge dela.",
+      "b": "Nenhum rei chama Jonas neste trecho.",
+      "d": "Nínive não pede profeta; quem envia é Deus."
     },
     "hint": "Leia o motivo no fim do versículo.",
     "learningObjective": "Observar o motivo do chamado a Nínive.",
@@ -2468,7 +2627,7 @@
     "options": [
       {
         "id": "a",
-        "text": "navio"
+        "text": "vento"
       },
       {
         "id": "b",
@@ -2476,16 +2635,16 @@
       },
       {
         "id": "c",
-        "text": "vento"
+        "text": "navio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lançou um forte vento sobre o mar",
     "feedbackCorrect": "O Senhor lançou um forte vento, e a tempestade veio sobre o mar.",
     "feedbackWrong": {
-      "a": "O navio já está no mar; quem é lançado é outra coisa.",
-      "b": "Peso é o que os marinheiros tentam aliviar depois."
+      "b": "Peso é o que os marinheiros tentam aliviar depois.",
+      "c": "O navio já está no mar; quem é lançado é outra coisa."
     },
     "hint": "Olhe a ação do Senhor no início.",
     "learningObjective": "Lembrar o que o Senhor lançou sobre o mar.",
@@ -2500,9 +2659,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
+    "prompt": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
+    "cue": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
     "verseRef": "Jonas 1:3",
     "passageText": "Jonas se dispôs a fugir da presença do Senhor e partiu para Társis. Desceu a Jope, onde encontrou um navio que ia para Társis. Pagou a passagem e embarcou, com a intenção de ir com eles para Társis, distante da presença do Senhor.",
     "passageA": {
@@ -2510,36 +2669,54 @@
       "text": "Jonas se dispôs a fugir da presença do Senhor e partiu para Társis. Desceu a Jope, onde encontrou um navio que ia para Társis. Pagou a passagem e embarcou, com a intenção de ir com eles para Társis, distante da presença do Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus chamou Jonas para ir a Nínive, não para longe dele."
+      "ref": "Gênesis 4:16",
+      "text": "E Caim afastou-se da presença do Senhor e foi residir na terra de Node, ao oriente do Éden."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jonas obedece ao chamado"
+        "text": "Presença: Jonas foge da presença do Senhor"
       },
       {
         "id": "b",
-        "text": "Jonas foge da presença"
+        "text": "Társis: Jonas foge para a cidade de Társis"
       },
       {
         "id": "c",
-        "text": "Jonas prega em Nínive"
+        "text": "Navio: Jonas embarca num navio para Társis"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Jonas se dispôs a fugir da presença do Senhor",
-    "feedbackCorrect": "Em vez de ir a Nínive, Jonas foge da presença do Senhor.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "fugir da presença do Senhor",
+    "feedbackCorrect": "Presença aparece nos dois versos: Jonas e Caim se afastam da presença do Senhor.",
     "feedbackWrong": {
-      "a": "Ele faz o contrário do chamado, fugindo para Társis.",
-      "c": "Ele ainda não prega; está embarcando para fugir."
+      "b": "Társis está só em Jonas 1:3. Procure a palavra que está nos dois versos.",
+      "c": "Navio está só em Jonas 1:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare o destino escolhido com o chamado.",
-    "learningObjective": "Ligar a fuga de Jonas ao chamado que ele recusa.",
+    "hint": "Veja o que Jonas quer deixar para trás.",
+    "learningObjective": "Ligar a fuga de Jonas à fuga de Caim da presença do Senhor.",
     "evidence": [
-      "Jonas 1:3"
-    ]
+      "Jonas 1:3",
+      "Gênesis 4:16"
+    ],
+    "link": {
+      "a": [
+        "presença",
+        "Társis",
+        "navio"
+      ],
+      "b": [
+        "presença",
+        "Caim",
+        "Éden"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas foge da presença do Senhor, como Caim, que se afasta dela para residir em Node."
+    }
   },
   {
     "id": "jonas-cam-jonas-fuga-01-jonas-foge-01",
@@ -2591,11 +2768,11 @@
     "options": [
       {
         "id": "a",
-        "text": "apavorados"
+        "text": "mercadorias"
       },
       {
         "id": "b",
-        "text": "mercadorias"
+        "text": "apavorados"
       },
       {
         "id": "c",
@@ -2607,8 +2784,8 @@
     "evidenceSpan": "enquanto isso, Jonas desceu ao porão",
     "feedbackCorrect": "Enquanto eles clamam e lutam, Jonas desce e dorme no porão.",
     "feedbackWrong": {
-      "a": "Isso descreve os marinheiros, não marca o contraste.",
-      "b": "Isso é o que eles lançam ao mar, não o marcador."
+      "a": "Isso é o que eles lançam ao mar, não o marcador.",
+      "b": "Isso descreve os marinheiros, não marca o contraste."
     },
     "hint": "Procure a palavra que vira a cena para Jonas.",
     "learningObjective": "Reconhecer o marcador de contraste em Jonas 1:5.",
@@ -2631,11 +2808,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele ora mais alto que todos no convés"
+        "text": "Ele assume o comando do navio na tempestade"
       },
       {
         "id": "b",
-        "text": "Ele assume o comando do navio na tempestade"
+        "text": "Ele ajuda a lançar as mercadorias ao mar"
       },
       {
         "id": "c",
@@ -2643,7 +2820,7 @@
       },
       {
         "id": "d",
-        "text": "Ele ajuda a lançar as mercadorias ao mar"
+        "text": "Ele ora mais alto que todos no convés"
       }
     ],
     "correctOptionId": "c",
@@ -2651,9 +2828,9 @@
     "evidenceSpan": "Jonas desceu ao porão, deitou-se e dormia profundamente",
     "feedbackCorrect": "Eles clamam e lutam contra o peso; Jonas dorme no porão.",
     "feedbackWrong": {
-      "a": "Quem clama são os marinheiros; Jonas está dormindo.",
-      "b": "Quem procura Jonas é o capitão; ele não comanda nada.",
-      "d": "Quem lança as mercadorias são os marinheiros."
+      "a": "Quem procura Jonas é o capitão; ele não comanda nada.",
+      "b": "Quem lança as mercadorias são os marinheiros.",
+      "d": "Quem clama são os marinheiros; Jonas está dormindo."
     },
     "hint": "Compare o que cada um faz no mesmo versículo.",
     "learningObjective": "Relacionar as reações opostas na tempestade.",
@@ -2725,20 +2902,20 @@
       },
       {
         "id": "b",
-        "text": "Levanta-te"
+        "text": "Embarca"
       },
       {
         "id": "c",
-        "text": "Embarca"
+        "text": "Levanta-te"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Levanta-te, clama ao teu deus",
     "feedbackCorrect": "O capitão manda Jonas se levantar e clamar ao seu Deus.",
     "feedbackWrong": {
       "a": "Dormir é o que Jonas já está fazendo no porão.",
-      "c": "Jonas já embarcou; agora precisa se levantar e orar."
+      "b": "Jonas já embarcou; agora precisa se levantar e orar."
     },
     "hint": "É a primeira ordem do capitão a Jonas.",
     "learningObjective": "Compreender o apelo do capitão a Jonas.",
@@ -2769,7 +2946,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não há fuga de Deus"
+        "text": "Deus mora só em Israel"
       },
       {
         "id": "b",
@@ -2777,23 +2954,40 @@
       },
       {
         "id": "c",
-        "text": "Deus mora só em Israel"
+        "text": "Não há fuga de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "fugir da presença do Senhor",
     "feedbackCorrect": "O salmo pergunta para onde fugir do Senhor; Jonas tenta e não consegue.",
     "feedbackWrong": {
-      "b": "O Senhor age também no mar, com vento e tempestade.",
-      "c": "O salmo mostra Deus presente em todo lugar."
+      "a": "O salmo mostra Deus presente em todo lugar.",
+      "b": "O Senhor age também no mar, com vento e tempestade."
     },
     "hint": "Veja a pergunta do salmo sobre fugir.",
     "learningObjective": "Relacionar a fuga de Jonas à presença de Deus em todo lugar.",
     "evidence": [
       "Jonas 1:3",
       "Salmos 139:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "distante",
+        "Társis",
+        "desceu a Jope"
+      ],
+      "b": [
+        "ausentarei",
+        "teu Espírito",
+        "poderei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas tenta ficar distante de Deus; o salmo diz que nenhum lugar lhe dá ausência dele."
+    }
   },
   {
     "id": "jonas-pro-jonas-fuga-01-jonas-foge-01",
@@ -2845,24 +3039,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o navio"
+        "text": "o Senhor"
       },
       {
         "id": "b",
-        "text": "forte vento"
+        "text": "o navio"
       },
       {
         "id": "c",
-        "text": "o Senhor"
+        "text": "forte vento"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Senhor lançou um forte vento",
     "feedbackCorrect": "Quem lança o vento é o Senhor; a fuga não escapa dele.",
     "feedbackWrong": {
-      "a": "O navio sofre a tempestade, não a provoca.",
-      "b": "O vento é o que é lançado, não quem lança."
+      "b": "O navio sofre a tempestade, não a provoca.",
+      "c": "O vento é o que é lançado, não quem lança."
     },
     "hint": "Procure quem faz a ação no versículo.",
     "learningObjective": "Sustentar que o Senhor alcança Jonas no mar.",
@@ -2981,20 +3175,20 @@
       },
       {
         "id": "b",
-        "text": "malícia"
+        "text": "presença"
       },
       {
         "id": "c",
-        "text": "presença"
+        "text": "malícia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque a sua malícia subiu até mim",
     "feedbackCorrect": "O que subiu até Deus foi a malícia de Nínive, motivo do chamado.",
     "feedbackWrong": {
       "a": "Passagem é o que Jonas paga no porto de Jope.",
-      "c": "Presença é palavra da fuga de Jonas, não do motivo."
+      "b": "Presença é palavra da fuga de Jonas, não do motivo."
     },
     "hint": "É o motivo que Deus dá para o chamado.",
     "learningObjective": "Lembrar o termo que explica o juízo sobre Nínive.",
@@ -3029,27 +3223,45 @@
       },
       {
         "id": "b",
-        "text": "Nínive ignorou o profeta"
+        "text": "Nínive ouviu a pregação"
       },
       {
         "id": "c",
-        "text": "Nínive ouviu a pregação"
+        "text": "Nínive ignorou o profeta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vá à grande cidade de Nínive",
     "feedbackCorrect": "Jesus diz que os ninivitas se arrependeram com a pregação de Jonas.",
     "feedbackWrong": {
       "a": "Jonas acaba indo, e Jesus confirma o efeito da pregação.",
-      "b": "Jesus afirma o contrário, que eles se arrependeram."
+      "c": "Jesus afirma o contrário, que eles se arrependeram."
     },
     "hint": "Veja o que Jesus diz dos ninivitas.",
     "learningObjective": "Ligar o chamado a Nínive ao ensino de Jesus.",
     "evidence": [
       "Jonas 1:2",
       "Mateus 12:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "clame contra ela",
+        "malícia subiu",
+        "grande cidade"
+      ],
+      "b": [
+        "pregação de Jonas",
+        "aqui está",
+        "se levantarão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas recebe ordem de clamar contra Nínive; Mateus diz que a pregação foi ouvida.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-fuga-02-no-ventre-do-peixe-01",
@@ -3101,24 +3313,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jonas"
+        "text": "três dias"
       },
       {
         "id": "b",
-        "text": "grande peixe"
+        "text": "Jonas"
       },
       {
         "id": "c",
-        "text": "três dias"
+        "text": "grande peixe"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor designou um grande peixe",
     "feedbackCorrect": "O Senhor designou um grande peixe para engolir Jonas.",
     "feedbackWrong": {
-      "a": "Jonas é quem é engolido, não quem engole.",
-      "c": "Isso é o tempo que Jonas fica no ventre, não o designado."
+      "a": "Isso é o tempo que Jonas fica no ventre, não o designado.",
+      "b": "Jonas é quem é engolido, não quem engole."
     },
     "hint": "Procure o que o Senhor designou.",
     "learningObjective": "Identificar o grande peixe designado pelo Senhor.",
@@ -3141,29 +3353,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O rei de Nínive"
-      },
-      {
-        "id": "b",
         "text": "O Senhor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O capitão do navio"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Os marinheiros apavorados"
+      },
+      {
+        "id": "d",
+        "text": "O rei de Nínive"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor designou um grande peixe",
     "feedbackCorrect": "É o Senhor quem designa o peixe, como antes lançou o vento.",
     "feedbackWrong": {
-      "a": "O rei de Nínive nem aparece neste capítulo.",
-      "c": "O capitão só acorda Jonas durante a tempestade.",
-      "d": "Os marinheiros clamam aos deuses deles, não designam peixe."
+      "b": "O capitão só acorda Jonas durante a tempestade.",
+      "c": "Os marinheiros clamam aos deuses deles, não designam peixe.",
+      "d": "O rei de Nínive nem aparece neste capítulo."
     },
     "hint": "Veja quem é o sujeito no início do versículo.",
     "learningObjective": "Observar que o Senhor designou o peixe.",
@@ -3231,7 +3443,7 @@
     "options": [
       {
         "id": "a",
-        "text": "convés"
+        "text": "ventre"
       },
       {
         "id": "b",
@@ -3239,16 +3451,16 @@
       },
       {
         "id": "c",
-        "text": "ventre"
+        "text": "convés"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "no ventre do peixe",
     "feedbackCorrect": "Jonas ficou no ventre do peixe por três dias e três noites.",
     "feedbackWrong": {
-      "a": "O texto não coloca Jonas no convés durante a tempestade.",
-      "b": "O porão é onde ele dormiu no navio, antes do peixe."
+      "b": "O porão é onde ele dormiu no navio, antes do peixe.",
+      "c": "O texto não coloca Jonas no convés durante a tempestade."
     },
     "hint": "Leia o lugar nomeado no fim do versículo.",
     "learningObjective": "Lembrar onde Jonas permaneceu três dias.",
@@ -3263,9 +3475,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 1:17 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 1:17 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 1:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
+    "prompt": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
+    "cue": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
     "verseRef": "Jonas 1:17",
     "passageText": "O Senhor designou um grande peixe para que engolisse Jonas; e ele ficou três dias e três noites no ventre do peixe.",
     "passageA": {
@@ -3273,36 +3485,54 @@
       "text": "O Senhor designou um grande peixe para que engolisse Jonas; e ele ficou três dias e três noites no ventre do peixe."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jonas fugiu pelo mar, mas o Senhor continuou agindo sobre ele."
+      "ref": "Jonas 2:10",
+      "text": "Então o Senhor falou ao peixe, e ele vomitou a Jonas na terra."
     },
     "options": [
       {
         "id": "a",
-        "text": "O Senhor guardou Jonas"
+        "text": "Engolir: o peixe engole Jonas por ordem"
       },
       {
         "id": "b",
-        "text": "O mar venceu o Senhor"
+        "text": "Vomitar: o peixe vomita Jonas"
       },
       {
         "id": "c",
-        "text": "Jonas escapou do Senhor"
+        "text": "Peixe: o peixe aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "O Senhor designou um grande peixe",
-    "feedbackCorrect": "Mesmo no mar da fuga, o Senhor designa o peixe e guarda Jonas.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "ficou três dias e três noites no ventre do peixe",
+    "feedbackCorrect": "Peixe aparece nos dois versos: o peixe engole Jonas e depois o vomita na terra.",
     "feedbackWrong": {
-      "b": "Quem age no mar é o Senhor, com vento e peixe.",
-      "c": "Ele não escapa; o Senhor o alcança também no mar."
+      "a": "Engolir está só em Jonas 1:17. Procure a palavra que está nos dois versos.",
+      "b": "Vomitar está só em Jonas 2:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem designa o peixe no versículo.",
-    "learningObjective": "Ligar o grande peixe à ação do Senhor na fuga.",
+    "hint": "Veja o animal que guarda Jonas e depois o solta.",
+    "learningObjective": "Ligar a estadia de Jonas no peixe à oração feita de lá.",
     "evidence": [
-      "Jonas 1:17"
-    ]
+      "Jonas 1:17",
+      "Jonas 2:10"
+    ],
+    "link": {
+      "a": [
+        "peixe",
+        "designou",
+        "engolisse"
+      ],
+      "b": [
+        "peixe",
+        "Senhor",
+        "terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mesmo peixe engole Jonas em 1:17 e o vomita na terra em 2:10."
+    }
   },
   {
     "id": "jonas-cam-jonas-fuga-02-no-ventre-do-peixe-01",
@@ -3354,7 +3584,7 @@
     "options": [
       {
         "id": "a",
-        "text": "noites"
+        "text": "ficou"
       },
       {
         "id": "b",
@@ -3362,7 +3592,7 @@
       },
       {
         "id": "c",
-        "text": "ficou"
+        "text": "noites"
       }
     ],
     "correctOptionId": "b",
@@ -3370,8 +3600,8 @@
     "evidenceSpan": "O Senhor designou um grande peixe",
     "feedbackCorrect": "Designou mostra escolha do Senhor, não encontro ao acaso.",
     "feedbackWrong": {
-      "a": "Noites mede o tempo no ventre, não a designação.",
-      "c": "Ficou fala do tempo de Jonas, não da escolha do Senhor."
+      "a": "Ficou fala do tempo de Jonas, não da escolha do Senhor.",
+      "c": "Noites mede o tempo no ventre, não a designação."
     },
     "hint": "Procure o verbo ligado ao Senhor.",
     "learningObjective": "Reconhecer a ação deliberada do Senhor no peixe.",
@@ -3398,25 +3628,25 @@
       },
       {
         "id": "b",
-        "text": "Mostra Jonas chegando a Társis em segurança"
-      },
-      {
-        "id": "c",
         "text": "Mostra o fim do interesse de Deus por Jonas"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Mostra o Senhor alcançando o fugitivo no mar"
+      },
+      {
+        "id": "d",
+        "text": "Mostra Jonas chegando a Társis em segurança"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jonas se dispôs a fugir da presença do Senhor",
     "feedbackCorrect": "Jonas foge pelo mar, mas o Senhor age ali e designa o peixe.",
     "feedbackWrong": {
       "a": "O peixe designado prova que ele não saiu do alcance de Deus.",
-      "b": "Jonas não chega a Társis; o peixe o detém no caminho.",
-      "c": "Designar o peixe é continuar tratando com Jonas, não desistir."
+      "b": "Designar o peixe é continuar tratando com Jonas, não desistir.",
+      "d": "Jonas não chega a Társis; o peixe o detém no caminho."
     },
     "hint": "Pense em quem continua agindo depois da fuga.",
     "learningObjective": "Relacionar a fuga pelo mar à ação do Senhor.",
@@ -3488,20 +3718,20 @@
       },
       {
         "id": "b",
-        "text": "tempestade"
+        "text": "passagem"
       },
       {
         "id": "c",
-        "text": "passagem"
+        "text": "tempestade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "houve uma tempestade tão intensa",
     "feedbackCorrect": "Ao vento do Senhor segue uma tempestade intensa sobre o mar.",
     "feedbackWrong": {
       "a": "Mercadorias são lançadas ao mar durante a crise do navio.",
-      "c": "Passagem é o que Jonas pagou em Jope para embarcar."
+      "b": "Passagem é o que Jonas pagou em Jope para embarcar."
     },
     "hint": "Leia o resultado do vento no versículo.",
     "learningObjective": "Compreender o resultado do vento lançado pelo Senhor.",
@@ -3532,7 +3762,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Três dias no ventre"
+        "text": "Um navio na tempestade"
       },
       {
         "id": "b",
@@ -3540,23 +3770,40 @@
       },
       {
         "id": "c",
-        "text": "Um navio na tempestade"
+        "text": "Três dias no ventre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "três dias e três noites no ventre do peixe",
     "feedbackCorrect": "Jesus liga os três dias de Jonas no peixe aos seus três dias.",
     "feedbackWrong": {
-      "b": "Társis é a fuga de Jonas, não o que Jesus cita aqui.",
-      "c": "Jesus cita o tempo no ventre, não a tempestade do navio."
+      "a": "Jesus cita o tempo no ventre, não a tempestade do navio.",
+      "b": "Társis é a fuga de Jonas, não o que Jesus cita aqui."
     },
     "hint": "Compare o tempo citado nos dois textos.",
     "learningObjective": "Relacionar os três dias de Jonas ao sinal citado por Jesus.",
     "evidence": [
       "Jonas 1:17",
       "Mateus 12:40"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ventre do peixe",
+        "designou",
+        "engolisse"
+      ],
+      "b": [
+        "coração da terra",
+        "Filho do Homem",
+        "estará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O ventre do peixe e o coração da terra são o mesmo lugar de espera, dizem os dois versos."
+    }
   },
   {
     "id": "jonas-pro-jonas-fuga-02-no-ventre-do-peixe-01",
@@ -3608,7 +3855,7 @@
     "options": [
       {
         "id": "a",
-        "text": "grande peixe"
+        "text": "engolisse Jonas"
       },
       {
         "id": "b",
@@ -3616,7 +3863,7 @@
       },
       {
         "id": "c",
-        "text": "engolisse Jonas"
+        "text": "grande peixe"
       }
     ],
     "correctOptionId": "b",
@@ -3624,8 +3871,8 @@
     "evidenceSpan": "ele ficou três dias e três noites",
     "feedbackCorrect": "Ele ficou três dias no ventre; permaneceu vivo ali dentro.",
     "feedbackWrong": {
-      "a": "Isso nomeia o peixe, não a permanência viva de Jonas.",
-      "c": "Isso diz a ação do peixe, não o tempo de Jonas vivo."
+      "a": "Isso diz a ação do peixe, não o tempo de Jonas vivo.",
+      "c": "Isso nomeia o peixe, não a permanência viva de Jonas."
     },
     "hint": "Procure o tempo de permanência de Jonas.",
     "learningObjective": "Sustentar com o texto a permanência de Jonas no peixe.",
@@ -3648,29 +3895,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Foi prova de que Deus abandonou Jonas"
+        "text": "Foi designado pelo Senhor para Jonas"
       },
       {
         "id": "b",
-        "text": "Foi enviado pelos deuses dos marinheiros"
-      },
-      {
-        "id": "c",
         "text": "Foi um encontro casual durante a viagem"
       },
       {
+        "id": "c",
+        "text": "Foi enviado pelos deuses dos marinheiros"
+      },
+      {
         "id": "d",
-        "text": "Foi designado pelo Senhor para Jonas"
+        "text": "Foi prova de que Deus abandonou Jonas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor designou um grande peixe",
     "feedbackCorrect": "O texto atribui o peixe à designação do Senhor, não ao acaso.",
     "feedbackWrong": {
-      "a": "Guardar Jonas vivo três dias não é abandono dele.",
-      "b": "Os deuses dos marinheiros não agem neste relato.",
-      "c": "O verbo do texto é designar, ligado ao Senhor."
+      "b": "O verbo do texto é designar, ligado ao Senhor.",
+      "c": "Os deuses dos marinheiros não agem neste relato.",
+      "d": "Guardar Jonas vivo três dias não é abandono dele."
     },
     "hint": "Volte ao sujeito e ao verbo do versículo.",
     "learningObjective": "Escolher a interpretação sustentada sobre o peixe.",
@@ -3787,31 +4034,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Não há fuga de Deus"
+        "text": "Deus só está no templo"
       },
       {
         "id": "b",
-        "text": "Fugir de Deus é possível"
+        "text": "Não há fuga de Deus"
       },
       {
         "id": "c",
-        "text": "Deus só está no templo"
+        "text": "Fugir de Deus é possível"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fugir da presença do Senhor",
     "feedbackCorrect": "O salmo pergunta para onde fugir do Senhor; Jonas tenta em vão.",
     "feedbackWrong": {
-      "b": "A história mostra Jonas alcançado no mar e no peixe.",
-      "c": "O salmo mostra o Senhor presente em todo lugar."
+      "a": "O salmo mostra o Senhor presente em todo lugar.",
+      "c": "A história mostra Jonas alcançado no mar e no peixe."
     },
     "hint": "Veja a pergunta do salmo sobre fugir.",
     "learningObjective": "Ligar a fuga de Jonas à presença de Deus em todo lugar.",
     "evidence": [
       "Jonas 1:3",
       "Salmos 139:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "partiu para Társis",
+        "desceu a Jope",
+        "pagou a passagem"
+      ],
+      "b": [
+        "ausentarei",
+        "teu Espírito",
+        "poderei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jonas parte para Társis, mas o salmo diz: não há lugar onde se ausentar de Deus.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-ninive-01-a-cidade-se-arrepend-01",
@@ -3903,29 +4168,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cobriu-se de pano de saco e sentou nas cinzas"
-      },
-      {
-        "id": "b",
         "text": "Fugiu do palácio para o campo"
       },
       {
+        "id": "b",
+        "text": "Ignorou a mensagem do profeta"
+      },
+      {
         "id": "c",
-        "text": "Mandou prender Jonas na cidade"
+        "text": "Cobriu-se de pano de saco e sentou nas cinzas"
       },
       {
         "id": "d",
-        "text": "Ignorou a mensagem do profeta"
+        "text": "Mandou prender Jonas na cidade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cobriu-se com pano de saco e sentou-se sobre cinzas",
     "feedbackCorrect": "O rei desce do trono, cobre-se de saco e senta sobre cinzas.",
     "feedbackWrong": {
-      "b": "Ele não foge; levanta-se do trono para se humilhar.",
-      "c": "O rei não prende Jonas; ele mesmo se humilha diante de Deus.",
-      "d": "Ele responde com pano de saco, cinzas e um decreto."
+      "a": "Ele não foge; levanta-se do trono para se humilhar.",
+      "b": "Ele responde com pano de saco, cinzas e um decreto.",
+      "d": "O rei não prende Jonas; ele mesmo se humilha diante de Deus."
     },
     "hint": "Veja o que ele faz com as vestes reais.",
     "learningObjective": "Observar a reação do rei de Nínive.",
@@ -3993,11 +4258,11 @@
     "options": [
       {
         "id": "a",
-        "text": "jejum"
+        "text": "cinzas"
       },
       {
         "id": "b",
-        "text": "cinzas"
+        "text": "jejum"
       },
       {
         "id": "c",
@@ -4009,8 +4274,8 @@
     "evidenceSpan": "se vestiram de panos de saco",
     "feedbackCorrect": "Eles se vestiram de panos de saco, sinal visível de luto.",
     "feedbackWrong": {
-      "a": "Jejum é proclamado, não vestido pelo corpo.",
-      "b": "Cinzas são onde o rei se senta no versículo seguinte."
+      "a": "Cinzas são onde o rei se senta no versículo seguinte.",
+      "b": "Jejum é proclamado, não vestido pelo corpo."
     },
     "hint": "Pense na roupa de luto citada aqui.",
     "learningObjective": "Lembrar o sinal visível da resposta de Nínive.",
@@ -4025,9 +4290,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jonas 3:5 comunica que se liga a este contexto?",
-    "prompt": "O que Jonas 3:5 comunica que se liga a este contexto?",
-    "cue": "O que Jonas 3:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jonas 3:5 a Joel 2:12?",
+    "prompt": "Que palavra liga Jonas 3:5 a Joel 2:12?",
+    "cue": "Que palavra liga Jonas 3:5 a Joel 2:12?",
     "verseRef": "Jonas 3:5",
     "passageText": "Os habitantes de Nínive creram em Deus, proclamaram um jejum e se vestiram de panos de saco, desde o maior até o menor.",
     "passageA": {
@@ -4035,36 +4300,54 @@
       "text": "Os habitantes de Nínive creram em Deus, proclamaram um jejum e se vestiram de panos de saco, desde o maior até o menor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jonas pregou juízo em Nínive e a cidade inteira respondeu."
+      "ref": "Joel 2:12",
+      "text": "Agora, assim, diz o Senhor: Convertei-vos a Mim de todo o vosso coração; e isso com jejum, com choro e com lamento."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jonas fugiu da cidade"
+        "text": "Panos: Nínive se veste de panos de saco"
       },
       {
         "id": "b",
-        "text": "A cidade creu em Deus"
+        "text": "Creram: Nínive crê em Deus"
       },
       {
         "id": "c",
-        "text": "A cidade ignorou a pregação"
+        "text": "Jejum: a palavra que aparece nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Os habitantes de Nínive creram em Deus",
-    "feedbackCorrect": "A pregação curta de Jonas leva a cidade inteira a crer em Deus.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "proclamaram um jejum",
+    "feedbackCorrect": "Jejum aparece nos dois versos: Nínive jejua, e Joel chama o povo ao jejum e ao choro.",
     "feedbackWrong": {
-      "a": "Desta vez Jonas entra na cidade e prega nela.",
-      "c": "Ela responde com fé, jejum e pano de saco."
+      "a": "Panos está só em Jonas 3:5. Procure a palavra que está nos dois versos.",
+      "b": "Creram está só em Jonas 3:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o primeiro verbo dos habitantes.",
-    "learningObjective": "Ligar a pregação de Jonas à fé de Nínive.",
+    "hint": "Veja o gesto que a cidade faz para mostrar arrependimento.",
+    "learningObjective": "Ligar o jejum de Nínive ao chamado de Joel à conversão.",
     "evidence": [
-      "Jonas 3:5"
-    ]
+      "Jonas 3:5",
+      "Joel 2:12"
+    ],
+    "link": {
+      "a": [
+        "jejum",
+        "creram em Deus",
+        "proclamaram"
+      ],
+      "b": [
+        "jejum",
+        "choro",
+        "lamento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nínive faz jejum, e Joel chama o povo ao jejum: sinal de conversão ao Senhor."
+    }
   },
   {
     "id": "jonas-cam-jonas-ninive-01-a-cidade-se-arrepend-01",
@@ -4120,20 +4403,20 @@
       },
       {
         "id": "b",
-        "text": "converterá"
+        "text": "violência"
       },
       {
         "id": "c",
-        "text": "violência"
+        "text": "converterá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cada um se converterá de seu mau caminho",
     "feedbackCorrect": "Converter-se é virar do mau caminho e da violência das mãos.",
     "feedbackWrong": {
       "a": "Clamar é o grito a Deus; a virada de caminho vem depois.",
-      "c": "Violência é o que deve ser deixado, não a virada pedida."
+      "b": "Violência é o que deve ser deixado, não a virada pedida."
     },
     "hint": "Procure o verbo da mudança de direção.",
     "learningObjective": "Reconhecer a conversão pedida no decreto do rei.",
@@ -4156,7 +4439,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O rei desiste antes de Deus responder"
+        "text": "Deus vê a conversão e afasta o mal anunciado"
       },
       {
         "id": "b",
@@ -4164,21 +4447,21 @@
       },
       {
         "id": "c",
-        "text": "Deus ignora a mudança e destrói a cidade"
+        "text": "O rei desiste antes de Deus responder"
       },
       {
         "id": "d",
-        "text": "Deus vê a conversão e afasta o mal anunciado"
+        "text": "Deus ignora a mudança e destrói a cidade"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como se converteram de seu mau caminho",
     "feedbackCorrect": "O rei espera essa virada; Deus a vê e não faz o mal anunciado.",
     "feedbackWrong": {
-      "a": "O decreto é cumprido; Deus vê as obras da cidade.",
       "b": "O texto registra conversão do mau caminho, não retorno a ele.",
-      "c": "O texto diz o contrário, que Deus não fez o mal dito."
+      "c": "O decreto é cumprido; Deus vê as obras da cidade.",
+      "d": "O texto diz o contrário, que Deus não fez o mal dito."
     },
     "hint": "Compare a esperança do rei com o que Deus vê.",
     "learningObjective": "Relacionar o decreto do rei à resposta de Deus.",
@@ -4246,24 +4529,24 @@
     "options": [
       {
         "id": "a",
-        "text": "terceira"
+        "text": "primeira"
       },
       {
         "id": "b",
-        "text": "segunda"
+        "text": "terceira"
       },
       {
         "id": "c",
-        "text": "primeira"
+        "text": "segunda"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "veio a Jonas pela segunda vez",
     "feedbackCorrect": "É a segunda vez; Deus chama de novo o profeta que fugiu.",
     "feedbackWrong": {
-      "a": "O texto fala da segunda vez, não de uma terceira.",
-      "c": "A primeira chamada está em Jonas 1 e foi recusada."
+      "a": "A primeira chamada está em Jonas 1 e foi recusada.",
+      "b": "O texto fala da segunda vez, não de uma terceira."
     },
     "hint": "Compare com o chamado do capítulo um.",
     "learningObjective": "Compreender que Deus chama Jonas outra vez.",
@@ -4318,7 +4601,24 @@
     "evidence": [
       "Jonas 3:5",
       "Mateus 12:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "creram em Deus",
+        "habitantes",
+        "Nínive"
+      ],
+      "b": [
+        "se arrependeram",
+        "condenarão",
+        "aqui está"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Creram em Deus: é o arrependimento dos ninivitas que Mateus lembra."
+    }
   },
   {
     "id": "jonas-pro-jonas-ninive-01-a-cidade-se-arrepend-01",
@@ -4370,24 +4670,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus viu"
-      },
-      {
-        "id": "b",
         "text": "se converteram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "havia dito"
+      },
+      {
+        "id": "c",
+        "text": "Deus viu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como se converteram de seu mau caminho",
     "feedbackCorrect": "Eles se converteram do mau caminho; Deus vê essa virada.",
     "feedbackWrong": {
-      "a": "Isso mostra Deus observando, não a mudança deles.",
-      "c": "Isso lembra o anúncio anterior, não a virada da cidade."
+      "b": "Isso lembra o anúncio anterior, não a virada da cidade.",
+      "c": "Isso mostra Deus observando, não a mudança deles."
     },
     "hint": "Procure o verbo da virada da cidade.",
     "learningObjective": "Sustentar a conversão de Nínive com o texto.",
@@ -4410,7 +4710,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Houve obediência perfeita para sempre"
+        "text": "Houve só medo passageiro, sem obras"
       },
       {
         "id": "b",
@@ -4418,21 +4718,21 @@
       },
       {
         "id": "c",
-        "text": "Houve fé acompanhada de jejum e virada"
+        "text": "Houve obediência perfeita para sempre"
       },
       {
         "id": "d",
-        "text": "Houve só medo passageiro, sem obras"
+        "text": "Houve fé acompanhada de jejum e virada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Os habitantes de Nínive creram em Deus, proclamaram um jejum",
     "feedbackCorrect": "Fé, jejum, pano de saco e conversão do mau caminho aparecem juntos.",
     "feedbackWrong": {
-      "a": "O texto não promete perfeição futura da cidade.",
+      "a": "Deus vê obras de conversão, não só medo passageiro.",
       "b": "A reação é luto e jejum, não festa pela visita.",
-      "d": "Deus vê obras de conversão, não só medo passageiro."
+      "c": "O texto não promete perfeição futura da cidade."
     },
     "hint": "Junte fé, jejum e obras citadas no trecho.",
     "learningObjective": "Escolher a leitura sustentada da resposta de Nínive.",
@@ -4502,24 +4802,24 @@
     "options": [
       {
         "id": "a",
-        "text": "rei"
-      },
-      {
-        "id": "b",
         "text": "Jonas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus"
+      },
+      {
+        "id": "c",
+        "text": "rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Os habitantes de Nínive creram em Deus",
     "feedbackCorrect": "Eles creram em Deus, não no profeta que pregava a mensagem.",
     "feedbackWrong": {
-      "a": "O rei só entra na cena no versículo seguinte.",
-      "b": "Jonas prega, mas a fé da cidade se dirige a Deus."
+      "a": "Jonas prega, mas a fé da cidade se dirige a Deus.",
+      "c": "O rei só entra na cena no versículo seguinte."
     },
     "hint": "Veja o objeto da fé dos habitantes.",
     "learningObjective": "Lembrar que a fé de Nínive se volta para Deus.",
@@ -4550,31 +4850,49 @@
     "options": [
       {
         "id": "a",
-        "text": "A cidade foi destruída"
+        "text": "Jonas amou a cidade"
       },
       {
         "id": "b",
-        "text": "Arrependimento ao ouvir Jonas"
+        "text": "A cidade foi destruída"
       },
       {
         "id": "c",
-        "text": "Jonas amou a cidade"
+        "text": "Arrependimento ao ouvir Jonas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como se converteram de seu mau caminho",
     "feedbackCorrect": "Jesus diz que eles se arrependeram com a pregação de Jonas.",
     "feedbackWrong": {
-      "a": "Deus não fez o mal anunciado contra a cidade.",
-      "c": "Jonas se ira depois; Jesus destaca a resposta deles."
+      "a": "Jonas se ira depois; Jesus destaca a resposta deles.",
+      "b": "Deus não fez o mal anunciado contra a cidade."
     },
     "hint": "Veja o verbo que Jesus usa para Nínive.",
     "learningObjective": "Ligar a conversão de Nínive à citação de Jesus em Lucas.",
     "evidence": [
       "Jonas 3:10",
       "Lucas 11:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se converteram",
+        "não o fez",
+        "obras deles"
+      ],
+      "b": [
+        "pregação de Jonas",
+        "aqui está",
+        "esta geração"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A cidade se converte ao ouvir Jonas: a palavra vem antes da mudança de vida.",
+      "ask": true
+    }
   },
   {
     "id": "jonas-sem-jonas-ninive-02-desafio-jonas-01",
@@ -4626,24 +4944,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jonas orou"
-      },
-      {
-        "id": "b",
         "text": "seu Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ventre do peixe"
+      },
+      {
+        "id": "c",
+        "text": "Jonas orou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Jonas orou ao SENHOR, seu Deus, do ventre do peixe",
     "feedbackCorrect": "Ele orou do ventre do peixe, antes de qualquer saída dali.",
     "feedbackWrong": {
-      "a": "Isso é a ação dele, não o lugar de onde ora.",
-      "b": "Isso diz a quem ele ora, não de onde ele ora agora."
+      "a": "Isso diz a quem ele ora, não de onde ele ora agora.",
+      "c": "Isso é a ação dele, não o lugar de onde ora."
     },
     "hint": "Procure o lugar no fim do versículo.",
     "learningObjective": "Revisar o lugar da oração de Jonas.",
@@ -4670,7 +4988,7 @@
       },
       {
         "id": "b",
-        "text": "Um forte vento sobre o mar"
+        "text": "Um navio vindo de Társis"
       },
       {
         "id": "c",
@@ -4678,7 +4996,7 @@
       },
       {
         "id": "d",
-        "text": "Um navio vindo de Társis"
+        "text": "Um forte vento sobre o mar"
       }
     ],
     "correctOptionId": "a",
@@ -4686,9 +5004,9 @@
     "evidenceSpan": "enviou um verme, que feriu a planta, fazendo-a secar",
     "feedbackCorrect": "Deus enviou um verme, a planta foi ferida e secou.",
     "feedbackWrong": {
-      "b": "O vento sobre o mar pertence à tempestade do capítulo um.",
+      "b": "Navio é da fuga em Jope, não desta cena final.",
       "c": "O peixe pertence ao fundo do mar, não à planta seca.",
-      "d": "Navio é da fuga em Jope, não desta cena final."
+      "d": "O vento sobre o mar pertence à tempestade do capítulo um."
     },
     "hint": "Veja o enviado de Deus neste versículo.",
     "learningObjective": "Revisar o verme que fez a planta secar.",
@@ -4808,11 +5126,11 @@
       },
       {
         "id": "b",
-        "text": "Ele temia o tamanho"
+        "text": "Ele desconhecia o caráter de Deus"
       },
       {
         "id": "c",
-        "text": "Ele desconhecia o caráter de Deus"
+        "text": "Ele temia o tamanho"
       }
     ],
     "correctOptionId": "a",
@@ -4820,13 +5138,30 @@
     "evidenceSpan": "pois sabia que Tu és Deus clemente",
     "feedbackCorrect": "Ele sabia que Deus é clemente; por isso fugiu no começo.",
     "feedbackWrong": {
-      "b": "O motivo confessado é a clemência, não o tamanho.",
-      "c": "Ele conhecia bem Deus e cita o caráter dele aqui."
+      "b": "Ele conhecia bem Deus e cita o caráter dele aqui.",
+      "c": "O motivo confessado é a clemência, não o tamanho."
     },
     "hint": "Veja o que ele diz que já sabia.",
     "learningObjective": "Ligar a explicação final à fuga do começo.",
     "evidence": [
       "Jonas 4:2"
+    ],
+    "pairs": [
+      {
+        "left": "Jonas",
+        "right": "Pagou a passagem e embarcou",
+        "ref": "Jonas 1:3"
+      },
+      {
+        "left": "Nínive",
+        "right": "Proclamaram um jejum",
+        "ref": "Jonas 3:5"
+      },
+      {
+        "left": "Grande peixe",
+        "right": "Designado pelo Senhor",
+        "ref": "Jonas 1:17"
+      }
     ]
   },
   {
@@ -4844,24 +5179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para Társis"
-      },
-      {
-        "id": "b",
         "text": "minha terra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus clemente"
+      },
+      {
+        "id": "c",
+        "text": "para Társis"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Tu és Deus clemente, e misericordioso",
     "feedbackCorrect": "Deus clemente é como Jonas descreve quem ele já conhecia.",
     "feedbackWrong": {
-      "a": "Isso é o destino da fuga, não a descrição de Deus.",
-      "b": "Isso é o lugar onde ele estava, não o caráter de Deus."
+      "a": "Isso é o lugar onde ele estava, não o caráter de Deus.",
+      "c": "Isso é o destino da fuga, não a descrição de Deus."
     },
     "hint": "Procure o adjetivo ligado a Deus.",
     "learningObjective": "Revisar o caráter clemente de Deus em Jonas.",
@@ -4963,24 +5298,24 @@
     "options": [
       {
         "id": "a",
-        "text": "presença"
-      },
-      {
-        "id": "b",
         "text": "contudo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "lançado"
+      },
+      {
+        "id": "c",
+        "text": "presença"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "contudo, ainda verei o teu santo templo",
     "feedbackCorrect": "Contudo vira a frase da queda para a esperança do templo.",
     "feedbackWrong": {
-      "a": "Presença é de onde ele se sente lançado no fundo.",
-      "c": "Lançado descreve a queda, não a virada de esperança."
+      "b": "Lançado descreve a queda, não a virada de esperança.",
+      "c": "Presença é de onde ele se sente lançado no fundo."
     },
     "hint": "Procure a palavra curta após o ponto e vírgula.",
     "learningObjective": "Reconhecer a virada de esperança na oração.",
@@ -5003,29 +5338,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus troca a cidade pela planta de Jonas"
+        "text": "Da planta pequena Deus leva à cidade grande"
       },
       {
         "id": "b",
-        "text": "Jonas passa a cuidar da cidade como da planta"
+        "text": "Deus troca a cidade pela planta de Jonas"
       },
       {
         "id": "c",
-        "text": "Deus encerra o assunto sem comparar nada"
+        "text": "Jonas passa a cuidar da cidade como da planta"
       },
       {
         "id": "d",
-        "text": "Da planta pequena Deus leva à cidade grande"
+        "text": "Deus encerra o assunto sem comparar nada"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Você teve compaixão da planta",
     "feedbackCorrect": "Da compaixão pela planta, Deus leva Jonas à cidade inteira.",
     "feedbackWrong": {
-      "a": "A planta é comparação, não troca pela cidade grande.",
-      "b": "Jonas não muda de atitude no texto do livro aqui.",
-      "c": "Toda a fala final é uma comparação entre os dois."
+      "b": "A planta é comparação, não troca pela cidade grande.",
+      "c": "Jonas não muda de atitude no texto do livro aqui.",
+      "d": "Toda a fala final é uma comparação entre os dois."
     },
     "hint": "Compare os tamanhos nos dois versículos.",
     "learningObjective": "Relacionar planta e cidade no confronto final.",
@@ -5093,23 +5428,23 @@
     "options": [
       {
         "id": "a",
-        "text": "furor"
+        "text": "benignidade"
       },
       {
         "id": "b",
-        "text": "benignidade"
+        "text": "furor"
       },
       {
         "id": "c",
         "text": "ira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "grande em benignidade",
     "feedbackCorrect": "Grande em benignidade é a confissão que incomoda Jonas.",
     "feedbackWrong": {
-      "a": "Furor é o que Deus afasta da cidade arrependida.",
+      "b": "Furor é o que Deus afasta da cidade arrependida.",
       "c": "Da ira ele é tardio, não grande, nesta confissão."
     },
     "hint": "Leia a qualidade ligada à bondade.",
@@ -5145,26 +5480,43 @@
       },
       {
         "id": "b",
-        "text": "Uma enramada ao sol"
+        "text": "Três dias no ventre"
       },
       {
         "id": "c",
-        "text": "Três dias no ventre"
+        "text": "Uma enramada ao sol"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "do ventre do peixe",
     "feedbackCorrect": "Jesus liga o tempo de Jonas no peixe aos seus três dias.",
     "feedbackWrong": {
       "a": "O jejum é de Nínive, não do tempo de Jonas no peixe.",
-      "b": "A enramada é do fim do livro, não do sinal citado."
+      "c": "A enramada é do fim do livro, não do sinal citado."
     },
     "hint": "Compare o tempo citado por Jesus aqui.",
     "learningObjective": "Relacionar o ventre do peixe ao sinal de Jesus.",
     "evidence": [
       "Jonas 2:1",
       "Mateus 12:40"
+    ],
+    "pairs": [
+      {
+        "left": "Deus",
+        "right": "Clemente e misericordioso",
+        "ref": "Jonas 4:2"
+      },
+      {
+        "left": "Nínive",
+        "right": "Vestiram-se de panos de saco",
+        "ref": "Jonas 3:5"
+      },
+      {
+        "left": "Planta",
+        "right": "Ferida por um verme",
+        "ref": "Jonas 4:7"
+      }
     ]
   },
   {
@@ -5305,20 +5657,20 @@
       },
       {
         "id": "b",
-        "text": "minha angústia"
+        "text": "ele me respondeu"
       },
       {
         "id": "c",
-        "text": "ele me respondeu"
+        "text": "minha angústia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "clamei ao Senhor, e ele me respondeu",
     "feedbackCorrect": "Ele me respondeu sustenta a escuta de Deus ao clamor do fundo.",
     "feedbackWrong": {
       "a": "A voz é o que ele levanta, não a resposta recebida.",
-      "b": "Isso é o sentimento dele, não a resposta de Deus dada."
+      "c": "Isso é o sentimento dele, não a resposta de Deus dada."
     },
     "hint": "Procure a ação de Deus pelo clamor.",
     "learningObjective": "Sustentar a escuta de Deus com o texto.",
@@ -5341,29 +5693,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela alcança Jonas, mas para em Israel"
-      },
-      {
-        "id": "b",
-        "text": "Ela aparece só quando não há arrependimento"
-      },
-      {
-        "id": "c",
         "text": "Ela alcança até a cidade estrangeira odiada"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela depende de Jonas aprovar quem a recebe"
+      },
+      {
+        "id": "c",
+        "text": "Ela aparece só quando não há arrependimento"
+      },
+      {
+        "id": "d",
+        "text": "Ela alcança Jonas, mas para em Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
     "feedbackCorrect": "Deus defende compaixão pela cidade estrangeira que Jonas rejeita.",
     "feedbackWrong": {
-      "a": "Nínive está fora de Israel e é o foco da compaixão final.",
-      "b": "A cidade poupada é justamente a que se converteu antes.",
-      "d": "Jonas resiste, e Deus mesmo defende a sua compaixão."
+      "b": "Jonas resiste, e Deus mesmo defende a sua compaixão.",
+      "c": "A cidade poupada é justamente a que se converteu antes.",
+      "d": "Nínive está fora de Israel e é o foco da compaixão final."
     },
     "hint": "Veja quem Deus defende na pergunta final.",
     "learningObjective": "Escolher a leitura do conjunto sobre a compaixão.",
@@ -5437,11 +5789,11 @@
       },
       {
         "id": "b",
-        "text": "cidade"
+        "text": "sombra"
       },
       {
         "id": "c",
-        "text": "sombra"
+        "text": "cidade"
       }
     ],
     "correctOptionId": "a",
@@ -5449,8 +5801,8 @@
     "evidenceSpan": "Você teve compaixão da planta",
     "feedbackCorrect": "Da planta de uma noite ele teve compaixão sem cultivá-la.",
     "feedbackWrong": {
-      "b": "Cidade é o lado maior da comparação feita por Deus.",
-      "c": "Sombra é o benefício daquilo de que ele teve pena."
+      "b": "Sombra é o benefício daquilo de que ele teve pena.",
+      "c": "Cidade é o lado maior da comparação feita por Deus."
     },
     "hint": "É o pequeno lado da comparação final.",
     "learningObjective": "Lembrar a planta como chave do confronto final.",
@@ -5481,7 +5833,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus apressado em irar-se"
+        "text": "Deus alheio às cidades"
       },
       {
         "id": "b",
@@ -5489,7 +5841,7 @@
       },
       {
         "id": "c",
-        "text": "Deus alheio às cidades"
+        "text": "Deus apressado em irar-se"
       }
     ],
     "correctOptionId": "b",
@@ -5497,14 +5849,36 @@
     "evidenceSpan": "Tu és Deus clemente, e misericordioso",
     "feedbackCorrect": "Jonas ecoa a antiga confissão do Deus clemente e misericordioso.",
     "feedbackWrong": {
-      "a": "Os dois textos dizem tardio em irar-se, não apressado.",
-      "c": "Nos dois Deus se mostra perto, bondoso e compassivo."
+      "a": "Nos dois Deus se mostra perto, bondoso e compassivo.",
+      "c": "Os dois textos dizem tardio em irar-se, não apressado."
     },
     "hint": "Compare os adjetivos dados a Deus aqui.",
     "learningObjective": "Ligar a confissão de Jonas à antiga confissão de Êxodo.",
     "evidence": [
       "Jonas 4:2",
       "Êxodo 34:6"
+    ],
+    "pairs": [
+      {
+        "left": "Jonas",
+        "right": "Quis fugir da presença do Senhor",
+        "ref": "Jonas 1:3"
+      },
+      {
+        "left": "Grande peixe",
+        "right": "Designado pelo Senhor",
+        "ref": "Jonas 1:17"
+      },
+      {
+        "left": "Planta",
+        "right": "Ferida por um verme",
+        "ref": "Jonas 4:7"
+      },
+      {
+        "left": "Nínive",
+        "right": "Converteram-se de seu mau caminho",
+        "ref": "Jonas 3:10"
+      }
     ]
   },
   {
@@ -5522,23 +5896,23 @@
     "options": [
       {
         "id": "a",
-        "text": "um verme"
+        "text": "dia seguinte"
       },
       {
         "id": "b",
-        "text": "dia seguinte"
+        "text": "um verme"
       },
       {
         "id": "c",
         "text": "a planta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enviou um verme, que feriu a planta",
     "feedbackCorrect": "Um verme enviado por Deus fere a planta e ela seca logo.",
     "feedbackWrong": {
-      "b": "Isso marca o tempo da cena, não o enviado de Deus.",
+      "a": "Isso marca o tempo da cena, não o enviado de Deus.",
       "c": "A planta é o que foi ferido, não quem a feriu aqui."
     },
     "hint": "Procure o enviado no começo do versículo.",

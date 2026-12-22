@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito Santo"
+          "text": "discípulos"
         },
         {
           "id": "b",
-          "text": "todas as nações"
+          "text": "Espírito Santo"
         },
         {
           "id": "c",
-          "text": "discípulos"
+          "text": "todas as nações"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Jesus manda fazer discípulos: pessoas que o seguem e aprendem dele.",
       "feedbackWrong": {
-        "a": "O Espírito Santo aparece no batismo, no fim do versículo.",
-        "b": "As nações dizem de onde eles vêm, não o que se tornarão."
+        "b": "O Espírito Santo aparece no batismo, no fim do versículo.",
+        "c": "As nações dizem de onde eles vêm, não o que se tornarão."
       },
       "hint": "Procure o que Jesus manda fazer.",
       "learningObjective": "Relembrar o alvo do envio de Jesus.",
@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Apenas na Judéia e em Samaria"
+          "text": "Somente dentro de Jerusalém"
         },
         {
           "id": "b",
-          "text": "Somente dentro de Jerusalém"
+          "text": "De Jerusalém até os confins da terra"
         },
         {
           "id": "c",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "De Jerusalém até os confins da terra"
+          "text": "Apenas na Judéia e em Samaria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e sereis minhas testemunhas tanto em Jerusalém",
       "feedbackCorrect": "O testemunho começa em Jerusalém e chega aos confins da terra.",
       "feedbackWrong": {
-        "a": "Judéia e Samaria são etapas; o texto vai além delas.",
-        "b": "Jerusalém é o ponto de partida, não o limite final.",
-        "c": "O alcance final é os confins da terra, sem esse limite."
+        "a": "Jerusalém é o ponto de partida, não o limite final.",
+        "c": "O alcance final é os confins da terra, sem esse limite.",
+        "d": "Judéia e Samaria são etapas; o texto vai além delas."
       },
       "hint": "Siga os lugares citados até o fim.",
       "learningObjective": "Relembrar o alcance do testemunho em Atos 1:8.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Discípulos de um povo só"
-        },
-        {
-          "id": "b",
           "text": "Discípulos em todas as nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ninguém precisa sair do lugar"
+        },
+        {
+          "id": "c",
+          "text": "Discípulos de um povo só"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "O envio de Jesus alcança todas as nações, sem exceção de povo.",
       "feedbackWrong": {
-        "a": "O texto diz todas as nações, não um povo só.",
-        "c": "A ordem é ir e fazer discípulos, não ficar parado."
+        "b": "A ordem é ir e fazer discípulos, não ficar parado.",
+        "c": "O texto diz todas as nações, não um povo só."
       },
       "hint": "Veja o alcance do envio.",
       "learningObjective": "Ligar Mateus 28:19 ao alcance universal do envio.",
@@ -448,20 +448,20 @@
         },
         {
           "id": "b",
-          "text": "Espírito Santo"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "Jerusalém"
+          "text": "Espírito Santo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao descer sobre vós o Espírito Santo",
       "feedbackCorrect": "É o Espírito Santo quem desce e capacita os discípulos.",
       "feedbackWrong": {
         "a": "Isso é o que eles recebem quando ele desce sobre eles.",
-        "c": "Jerusalém é o lugar onde o testemunho começa."
+        "b": "Jerusalém é o lugar onde o testemunho começa."
       },
       "hint": "Procure quem vem sobre os discípulos.",
       "learningObjective": "Relembrar quem capacita os discípulos em Atos 1:8.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O ensino passa direto, sem pessoas no meio"
+          "text": "Só Paulo ensina e ninguém mais transmite"
         },
         {
           "id": "b",
-          "text": "Quem recebe confia a fiéis que ensinam outros"
-        },
-        {
-          "id": "c",
           "text": "Cada geração guarda o ensino só para si"
         },
         {
+          "id": "c",
+          "text": "O ensino passa direto, sem pessoas no meio"
+        },
+        {
           "id": "d",
-          "text": "Só Paulo ensina e ninguém mais transmite"
+          "text": "Quem recebe confia a fiéis que ensinam outros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "isso confia a homens fiéis",
       "feedbackCorrect": "Paulo, Timóteo, homens fiéis e outros: uma corrente de ensino.",
       "feedbackWrong": {
-        "a": "O texto nomeia pessoas em cada passo da transmissão.",
-        "c": "Guardar só para si quebra a corrente que Paulo descreve.",
-        "d": "Paulo ensina Timóteo justamente para que outros ensinem."
+        "a": "Paulo ensina Timóteo justamente para que outros ensinem.",
+        "b": "Guardar só para si quebra a corrente que Paulo descreve.",
+        "c": "O texto nomeia pessoas em cada passo da transmissão."
       },
       "hint": "Siga a corrente de pessoas no versículo.",
       "learningObjective": "Compreender a transmissão do ensino entre gerações.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunhas"
+          "text": "autoridades"
         },
         {
           "id": "b",
-          "text": "profetas"
+          "text": "testemunhas"
         },
         {
           "id": "c",
-          "text": "autoridades"
+          "text": "profetas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e sereis minhas testemunhas tanto em Jerusalém",
       "feedbackCorrect": "Eles serão testemunhas de Jesus, de Jerusalém aos confins da terra.",
       "feedbackWrong": {
-        "b": "O papel dado por Jesus aqui é contar e mostrar quem ele é.",
-        "c": "A autoridade dos tempos é do Pai; a eles cabe testemunhar."
+        "a": "A autoridade dos tempos é do Pai; a eles cabe testemunhar.",
+        "c": "O papel dado por Jesus aqui é contar e mostrar quem ele é."
       },
       "hint": "Leia o papel que Jesus lhes dá.",
       "learningObjective": "Compreender o papel dos discípulos capacitados pelo Espírito.",
@@ -741,24 +741,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficar só entre os seus"
+          "text": "Fazer discípulos em toda parte"
         },
         {
           "id": "b",
-          "text": "Guardar a fé em silêncio"
+          "text": "Ficar só entre os seus"
         },
         {
           "id": "c",
-          "text": "Fazer discípulos em toda parte"
+          "text": "Guardar a fé em silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "até os confins da terra",
       "feedbackCorrect": "Todas as nações e os confins da terra falam do mesmo alcance.",
       "feedbackWrong": {
-        "a": "Os dois textos empurram para fora, até os confins.",
-        "b": "Testemunhar e fazer discípulos são falados, não escondidos."
+        "b": "Os dois textos empurram para fora, até os confins.",
+        "c": "Testemunhar e fazer discípulos são falados, não escondidos."
       },
       "hint": "Compare o alcance dado nos dois textos.",
       "learningObjective": "Relacionar o testemunho de Atos com a comissão de Mateus.",
@@ -799,24 +799,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "até"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tanto"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas recebereis poder",
       "feedbackCorrect": "Depois de fechar o assunto dos tempos, Jesus abre o da missão.",
       "feedbackWrong": {
-        "b": "Essa palavra mostra até onde vai o testemunho.",
-        "c": "Essa palavra liga os lugares do testemunho, não vira a conversa."
+        "a": "Essa palavra mostra até onde vai o testemunho.",
+        "b": "Essa palavra liga os lugares do testemunho, não vira a conversa."
       },
       "hint": "Veja a primeira palavra do versículo.",
       "learningObjective": "Reconhecer a virada entre Atos 1:7 e 1:8.",
@@ -919,7 +919,7 @@
       "options": [
         {
           "id": "a",
-          "text": "instruir a outros"
+          "text": "muitas testemunhas"
         },
         {
           "id": "b",
@@ -927,7 +927,7 @@
         },
         {
           "id": "c",
-          "text": "muitas testemunhas"
+          "text": "instruir a outros"
         }
       ],
       "correctOptionId": "b",
@@ -935,8 +935,8 @@
       "evidenceSpan": "isso confia a homens fiéis",
       "feedbackCorrect": "O ensino é confiado a homens fiéis, capazes de instruir outros.",
       "feedbackWrong": {
-        "a": "Instruir é o que os fiéis farão depois de receber o ensino.",
-        "c": "As testemunhas cercam o ouvir de Timóteo, não quem recebe dele."
+        "a": "As testemunhas cercam o ouvir de Timóteo, não quem recebe dele.",
+        "c": "Instruir é o que os fiéis farão depois de receber o ensino."
       },
       "hint": "Procure a quem o ensino é confiado.",
       "learningObjective": "Sustentar com o texto o perfil de quem transmite o ensino.",
@@ -959,11 +959,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus envia, o Espírito capacita e fiéis ensinam"
+          "text": "Missão é técnica para crescer em número"
         },
         {
           "id": "b",
-          "text": "O resultado depende só do esforço humano"
+          "text": "Jesus envia, o Espírito capacita e fiéis ensinam"
         },
         {
           "id": "c",
@@ -971,17 +971,17 @@
         },
         {
           "id": "d",
-          "text": "Missão é técnica para crescer em número"
+          "text": "O resultado depende só do esforço humano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "recebereis poder, ao descer sobre vós o Espírito Santo",
       "feedbackCorrect": "Envio de Jesus, poder do Espírito e transmissão fiel: é o fio da trilha.",
       "feedbackWrong": {
-        "b": "Quem capacita é o Espírito; o crescimento pertence a Deus.",
+        "a": "O alvo é fazer discípulos de Jesus, não aplicar técnicas.",
         "c": "O testemunho começa em Jerusalém, onde os discípulos estão.",
-        "d": "O alvo é fazer discípulos de Jesus, não aplicar técnicas."
+        "d": "Quem capacita é o Espírito; o crescimento pertence a Deus."
       },
       "hint": "Junte envio, capacitação e transmissão.",
       "learningObjective": "Escolher a interpretação que os três textos sustentam juntos.",
@@ -1101,24 +1101,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bênção só para um povo"
-        },
-        {
-          "id": "b",
           "text": "Nações fora do plano"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bênção para todas as famílias"
+        },
+        {
+          "id": "c",
+          "text": "Bênção só para um povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Desde Abraão, o plano de Deus alcança todas as famílias da terra.",
       "feedbackWrong": {
-        "a": "Gênesis fala de todas as famílias, não de um povo só.",
-        "b": "As nações estão no plano desde a promessa a Abraão."
+        "a": "As nações estão no plano desde a promessa a Abraão.",
+        "c": "Gênesis fala de todas as famílias, não de um povo só."
       },
       "hint": "Veja quem a promessa a Abraão alcança.",
       "learningObjective": "Ligar a comissão à promessa feita a Abraão.",

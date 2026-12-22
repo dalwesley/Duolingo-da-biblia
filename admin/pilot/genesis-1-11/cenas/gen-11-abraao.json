@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um rei poderoso"
+          "text": "Um sacerdote do templo"
         },
         {
           "id": "b",
@@ -249,27 +249,27 @@
         },
         {
           "id": "c",
-          "text": "Um sacerdote do templo"
+          "text": "Uma grande nação"
         },
         {
           "id": "d",
-          "text": "Uma grande nação"
+          "text": "Um rei poderoso"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "c",
       "evidenceSpan": "Farei de você uma grande nação",
       "feedbackCorrect": "A primeira promessa é \"Farei de você uma grande nação\", dita a um homem sem filhos.",
       "feedbackWrong": {
-        "a": "O texto não fala de rei aqui; fala de uma grande nação.",
+        "a": "Não há templo nem sacerdócio em 12:2; a promessa é uma grande nação.",
         "b": "Construir cidade foi o plano de Babel; aqui Deus promete fazer uma nação.",
-        "c": "Não há templo nem sacerdócio em 12:2; a promessa é uma grande nação."
+        "d": "O texto não fala de rei aqui; fala de uma grande nação."
       },
       "hint": "Leia o começo do versículo.",
       "learningObjective": "Observar a primeira promessa feita a Abrão.",
       "evidence": [
         "Gênesis 12:2"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-sem-gen-11-abraao-04",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrão volta para Ur"
+          "text": "Abrão fica em Harã"
         },
         {
           "id": "b",
@@ -387,15 +387,15 @@
         },
         {
           "id": "c",
-          "text": "Abrão fica em Harã"
+          "text": "Abrão volta para Ur"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Partiram em direção à terra de Canaã",
       "feedbackCorrect": "\"Canaã\" está nos dois: Abrão chega à terra que Deus promete dar a ele.",
       "feedbackWrong": {
-        "a": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur.",
-        "c": "Eles partiram de Harã e chegaram a Canaã."
+        "a": "Eles partiram de Harã e chegaram a Canaã.",
+        "c": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur."
       },
       "hint": "Veja o nome da terra nos dois textos.",
       "learningObjective": "Ligar a chegada de Abrão a Canaã à promessa da terra.",
@@ -472,30 +472,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Saia"
+          "text": "mostrarei"
         },
         {
           "id": "b",
-          "text": "vá"
+          "text": "Saia"
         },
         {
           "id": "c",
-          "text": "mostrarei"
+          "text": "vá"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "Saia da sua terra",
       "feedbackCorrect": "\"Saia\" abre o chamado: antes de qualquer promessa, Deus pede que Abrão deixe algo.",
       "feedbackWrong": {
-        "b": "\"Vá\" vem depois: primeiro Abrão precisa sair.",
-        "c": "\"Mostrarei\" é o que Deus fará, não uma ordem a Abrão."
+        "a": "\"Mostrarei\" é o que Deus fará, não uma ordem a Abrão.",
+        "c": "\"Vá\" vem depois: primeiro Abrão precisa sair."
       },
       "hint": "Procure o primeiro verbo dirigido a Abrão.",
       "learningObjective": "Reconhecer a ação que muda a cena.",
       "evidence": [
         "Gênesis 12:1"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-11-abraao-03",
@@ -512,7 +512,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrão faz o que o Senhor tinha mandado"
+          "text": "Abrão sai sozinho, sem ninguém da família"
         },
         {
           "id": "b",
@@ -520,19 +520,19 @@
         },
         {
           "id": "c",
-          "text": "Abrão sai sozinho, sem ninguém da família"
+          "text": "Abrão faz o que o Senhor tinha mandado"
         },
         {
           "id": "d",
           "text": "Abrão parte só depois de ver a terra"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara",
       "feedbackCorrect": "\"Partiu, portanto\": a partida é a resposta direta à ordem de 12:1.",
       "feedbackWrong": {
+        "a": "Ló o acompanhou, e logo o texto cita Sarai (12:5).",
         "b": "Não há negociação: ele parte \"conforme o que o SENHOR lhe ordenara\".",
-        "c": "Ló o acompanhou, e logo o texto cita Sarai (12:5).",
         "d": "A terra ainda seria mostrada; Abrão parte antes, confiando."
       },
       "hint": "Compare o que Deus manda em 12:1 com o que Abrão faz em 12:4.",
@@ -540,7 +540,7 @@
       "evidence": [
         "Gênesis 12:4"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-11-abraao-04",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "apagando"
+          "text": "engrandecendo"
         },
         {
           "id": "b",
@@ -610,22 +610,22 @@
         },
         {
           "id": "c",
-          "text": "engrandecendo"
+          "text": "apagando"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "engrandecendo o seu nome",
       "feedbackCorrect": "Deus mesmo engrandece o nome de Abrão, aquilo que Babel quis conquistar sozinha.",
       "feedbackWrong": {
-        "a": "Deus não apaga o nome de Abrão; ele o torna grande.",
-        "b": "O texto não fala em guardar: Deus faz o nome crescer."
+        "b": "O texto não fala em guardar: Deus faz o nome crescer.",
+        "c": "Deus não apaga o nome de Abrão; ele o torna grande."
       },
       "hint": "Compare com o que o povo de Babel tentou fazer sozinho.",
       "learningObjective": "Compreender a ação de Deus sobre o nome de Abrão.",
       "evidence": [
         "Gênesis 12:2"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-11-abraao-06",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Partir por ambição"
+          "text": "Obedecer pela fé"
         },
         {
           "id": "b",
@@ -658,15 +658,15 @@
         },
         {
           "id": "c",
-          "text": "Obedecer pela fé"
+          "text": "Partir por ambição"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara",
       "feedbackCorrect": "Hebreus explica a partida: Abraão obedeceu pela fé e saiu sem saber aonde ia.",
       "feedbackWrong": {
-        "a": "Hebreus fala de fé e obediência, não de ambição.",
-        "b": "Hebreus diz o contrário: ele \"saiu sem saber aonde ia\"."
+        "b": "Hebreus diz o contrário: ele \"saiu sem saber aonde ia\".",
+        "c": "Hebreus fala de fé e obediência, não de ambição."
       },
       "hint": "Veja como Hebreus descreve a partida de Abraão.",
       "learningObjective": "Relacionar a partida de Abrão com a fé descrita em Hebreus.",
@@ -674,7 +674,7 @@
         "Gênesis 12:4",
         "Hebreus 11:8"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "link": {
         "a": [
           "ordenara",
@@ -787,31 +787,31 @@
         },
         {
           "id": "b",
-          "text": "O que Deus promete se resume a riqueza e fama"
+          "text": "Deus recompensa Abrão pela sua bondade"
         },
         {
           "id": "c",
-          "text": "Abrão é abençoado para que outros povos também sejam"
+          "text": "O que Deus promete se resume a riqueza e fama"
         },
         {
           "id": "d",
-          "text": "Deus recompensa Abrão pela sua bondade"
+          "text": "Abrão é abençoado para que outros povos também sejam"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "d",
       "evidenceSpan": "em você todas as famílias da terra serão benditas",
       "feedbackCorrect": "Abrão recebe para passar adiante: por meio dele, todas as famílias da terra serão benditas.",
       "feedbackWrong": {
         "a": "O texto abre o favor a todas as famílias da terra, não só à de Abrão.",
-        "b": "O nome grande existe, mas o alvo é abençoar todas as famílias da terra.",
-        "d": "O texto não fala de recompensa; tudo parte da palavra de Deus."
+        "b": "O texto não fala de recompensa; tudo parte da palavra de Deus.",
+        "c": "O nome grande existe, mas o alvo é abençoar todas as famílias da terra."
       },
       "hint": "Leia o fim de 12:3 antes de escolher.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o propósito da bênção.",
       "evidence": [
         "Gênesis 12:2–3"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-11-abraao-04",
@@ -875,22 +875,22 @@
       "options": [
         {
           "id": "a",
-          "text": "bênção"
+          "text": "lição"
         },
         {
           "id": "b",
-          "text": "lição"
+          "text": "bênção"
         },
         {
           "id": "c",
           "text": "glória"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "você será uma bênção",
       "feedbackCorrect": "Abrão não só recebe o favor de Deus: ele se torna canal desse favor para outros.",
       "feedbackWrong": {
-        "b": "Abrão não é só um exemplo a observar; ele leva o favor de Deus a outros.",
+        "a": "Abrão não é só um exemplo a observar; ele leva o favor de Deus a outros.",
         "c": "A glória não é o foco: Abrão recebe para passar adiante o que Deus dá."
       },
       "hint": "Olhe o que Deus acabou de prometer fazer a Abrão no mesmo versículo.",
@@ -898,7 +898,7 @@
       "evidence": [
         "Gênesis 12:2"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-pro-gen-11-abraao-06",
@@ -923,7 +923,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma bênção só para Israel"
+          "text": "Uma promessa já esquecida"
         },
         {
           "id": "b",
@@ -931,15 +931,15 @@
         },
         {
           "id": "c",
-          "text": "Uma promessa já esquecida"
+          "text": "Uma bênção só para Israel"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "em você todas as famílias da terra serão benditas",
       "feedbackCorrect": "Paulo diz que a Escritura anunciou o evangelho a Abraão com esta promessa.",
       "feedbackWrong": {
-        "a": "Paulo lê a promessa como boa notícia para os gentios, não só para Israel.",
-        "c": "Paulo mostra a promessa viva, cumprida em quem crê."
+        "a": "Paulo mostra a promessa viva, cumprida em quem crê.",
+        "c": "Paulo lê a promessa como boa notícia para os gentios, não só para Israel."
       },
       "hint": "Veja o que Paulo diz que a Escritura anunciou primeiro.",
       "learningObjective": "Ligar a promessa a Abrão ao evangelho, como o próprio Paulo faz.",

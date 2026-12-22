@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estrangeiro"
+          "text": "viúva"
         },
         {
           "id": "b",
-          "text": "órfão"
+          "text": "estrangeiro"
         },
         {
           "id": "c",
-          "text": "viúva"
+          "text": "órfão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "faz justiça ao órfão e à viúva",
       "feedbackCorrect": "Deus defende primeiro quem perdeu o pai e não tem quem o sustente.",
       "feedbackWrong": {
-        "a": "O estrangeiro é amado por Deus; a justiça é citada antes para outros.",
-        "c": "A viúva vem logo depois; o primeiro citado é outro."
+        "a": "A viúva vem logo depois; o primeiro citado é outro.",
+        "b": "O estrangeiro é amado por Deus; a justiça é citada antes para outros."
       },
       "hint": "Pense em quem perdeu o pai.",
       "learningObjective": "Identificar quem Deus defende.",
@@ -257,11 +257,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Céus, terra e tudo o que nela existe"
+          "text": "Somente o povo escolhido"
         },
         {
           "id": "b",
-          "text": "Só os céus acima das nuvens"
+          "text": "Céus, terra e tudo o que nela existe"
         },
         {
           "id": "c",
@@ -269,17 +269,17 @@
         },
         {
           "id": "d",
-          "text": "Somente o povo escolhido"
+          "text": "Só os céus acima das nuvens"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra e tudo o que nela existe",
       "feedbackCorrect": "Nada escapa ao Senhor: céus, terra e tudo o que nela existe são dele.",
       "feedbackWrong": {
-        "b": "O texto inclui também a terra e tudo o que nela existe.",
+        "a": "O povo é escolhido, mas tudo pertence a Deus.",
         "c": "O alcance é bem maior que uma só terra.",
-        "d": "O povo é escolhido, mas tudo pertence a Deus."
+        "d": "O texto inclui também a terra e tudo o que nela existe."
       },
       "hint": "Veja até onde vai o que é de Deus.",
       "learningObjective": "Observar que tudo pertence ao Senhor.",
@@ -347,23 +347,23 @@
       "options": [
         {
           "id": "a",
-          "text": "deserto"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "deserto"
         },
         {
           "id": "c",
           "text": "Moabe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vocês também foram estrangeiros na terra do Egito",
       "feedbackCorrect": "Quem já foi estrangeiro no Egito sabe como tratar quem é de fora.",
       "feedbackWrong": {
-        "a": "O deserto foi caminho; a terra citada é a da antiga morada.",
+        "b": "O deserto foi caminho; a terra citada é a da antiga morada.",
         "c": "Moabe é a terra da despedida, não a da escravidão lembrada aqui."
       },
       "hint": "Lembre de onde Deus tirou Israel.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Órfão: Deus é pai e protetor dos órfãos"
-        },
-        {
-          "id": "b",
           "text": "Estrangeiro: Deus ama o estrangeiro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Santo: Deus habita em sua santa morada"
+        },
+        {
+          "id": "c",
+          "text": "Órfão: Deus é pai e protetor dos órfãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "faz justiça ao órfão",
       "feedbackCorrect": "Órfão aparece nos dois versos: Deus cuida de quem não tem quem o defenda.",
       "feedbackWrong": {
-        "b": "Estrangeiro está só em Deuteronômio 10:18. Procure a palavra que está nos dois versos.",
-        "c": "Santo está só em Salmos 68:5. Procure a palavra que está nos dois versos."
+        "a": "Estrangeiro está só em Deuteronômio 10:18. Procure a palavra que está nos dois versos.",
+        "b": "Santo está só em Salmos 68:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem Deus protege.",
       "learningObjective": "Ligar o cuidado de Deus pelo órfão ao salmo.",
@@ -532,11 +532,11 @@
         },
         {
           "id": "b",
-          "text": "Deus desiste de tocar o coração do povo"
+          "text": "O coração humano já basta sozinho"
         },
         {
           "id": "c",
-          "text": "O coração humano já basta sozinho"
+          "text": "Deus desiste de tocar o coração do povo"
         },
         {
           "id": "d",
@@ -548,8 +548,8 @@
       "evidenceSpan": "circuncidará o teu coração",
       "feedbackCorrect": "O chamado ao povo e a promessa de Deus se encontram no mesmo coração.",
       "feedbackWrong": {
-        "b": "Deus promete agir para que o povo o ame e viva.",
-        "c": "O texto mostra o coração precisando da ação de Deus.",
+        "b": "O texto mostra o coração precisando da ação de Deus.",
+        "c": "Deus promete agir para que o povo o ame e viva.",
         "d": "Em 30:6 é o próprio Deus quem age no coração."
       },
       "hint": "Compare quem age em cada texto.",
@@ -618,7 +618,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
+          "text": "descendência"
         },
         {
           "id": "b",
@@ -626,16 +626,16 @@
         },
         {
           "id": "c",
-          "text": "descendência"
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e o coração da tua descendência",
       "feedbackCorrect": "A promessa alcança os filhos: Deus quer corações abertos nas próximas gerações.",
       "feedbackWrong": {
-        "a": "Cidade não aparece; a promessa é para a família de quem ouve.",
-        "b": "A promessa é para a família que descende do ouvinte."
+        "b": "A promessa é para a família que descende do ouvinte.",
+        "c": "Cidade não aparece; a promessa é para a família de quem ouve."
       },
       "hint": "Pense em quem vem depois de você.",
       "learningObjective": "Compreender que a promessa alcança a descendência.",
@@ -666,23 +666,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça depende de suborno"
+          "text": "Deus não favorece por aparência"
         },
         {
           "id": "b",
-          "text": "Deus não favorece por aparência"
+          "text": "Justiça depende de suborno"
         },
         {
           "id": "c",
           "text": "Deus escolhe os mais influentes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não faz acepção de pessoas",
       "feedbackCorrect": "Paulo ecoa Moisés: Deus não faz acepção de pessoas nem aceita a aparência.",
       "feedbackWrong": {
-        "a": "Deuteronômio diz que Deus não aceita suborno.",
+        "b": "Deuteronômio diz que Deus não aceita suborno.",
         "c": "Os dois textos negam favoritismo por posição ou influência."
       },
       "hint": "Compare o que os dois dizem de Deus.",
@@ -759,24 +759,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vivas"
-        },
-        {
-          "id": "b",
           "text": "circuncidará"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ames"
+        },
+        {
+          "id": "c",
+          "text": "vivas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "circuncidará o teu coração",
       "feedbackCorrect": "É Deus quem age no coração para que o povo o ame e viva.",
       "feedbackWrong": {
-        "a": "Viver é o alvo; a ação de Deus vem antes.",
-        "c": "Amar é o fruto da ação de Deus, não a ação citada."
+        "b": "Amar é o fruto da ação de Deus, não a ação citada.",
+        "c": "Viver é o alvo; a ação de Deus vem antes."
       },
       "hint": "Procure o verbo que tem Deus como sujeito.",
       "learningObjective": "Sustentar com o texto a ação de Deus no coração.",
@@ -803,7 +803,7 @@
         },
         {
           "id": "b",
-          "text": "Deus justo aceita presentes dos ricos"
+          "text": "Deus poderoso favorece os fortes"
         },
         {
           "id": "c",
@@ -811,7 +811,7 @@
         },
         {
           "id": "d",
-          "text": "Deus poderoso favorece os fortes"
+          "text": "Deus justo aceita presentes dos ricos"
         }
       ],
       "correctOptionId": "c",
@@ -820,8 +820,8 @@
       "feedbackCorrect": "A grandeza de Deus aparece defendendo órfão, viúva e estrangeiro.",
       "feedbackWrong": {
         "a": "O texto diz que ele ama o estrangeiro e lhe provê pão e vestes.",
-        "b": "O texto nega suborno: riqueza não compra o favor de Deus.",
-        "d": "Ele não faz acepção; sua força defende quem não tem defesa."
+        "b": "Ele não faz acepção; sua força defende quem não tem defesa.",
+        "d": "O texto nega suborno: riqueza não compra o favor de Deus."
       },
       "hint": "Junte a grandeza de Deus com quem ele defende.",
       "learningObjective": "Escolher a interpretação sustentada sobre Deus.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juízes"
+          "text": "sinais"
         },
         {
           "id": "b",
-          "text": "testemunhas"
+          "text": "juízes"
         },
         {
           "id": "c",
-          "text": "sinais"
+          "text": "testemunhas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os céus e a terra hoje tomo como testemunhas",
       "feedbackCorrect": "A escolha é pública e séria: céus e terra testemunham o chamado.",
       "feedbackWrong": {
-        "a": "Quem julga é Deus; céus e terra têm outro papel aqui.",
-        "c": "O papel citado é de quem vê e pode lembrar a escolha."
+        "a": "O papel citado é de quem vê e pode lembrar a escolha.",
+        "b": "Quem julga é Deus; céus e terra têm outro papel aqui."
       },
       "hint": "Quem presencia um compromisso solene.",
       "learningObjective": "Lembrar o termo que marca a seriedade da escolha.",
@@ -938,24 +938,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei longe do coração"
-        },
-        {
-          "id": "b",
           "text": "Coração transformado por Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Rito externo sem coração"
+        },
+        {
+          "id": "c",
+          "text": "Lei longe do coração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "circuncidará o teu coração",
       "feedbackCorrect": "Paulo ecoa Moisés: o que vale é o coração transformado por Deus.",
       "feedbackWrong": {
-        "a": "Nos dois, a palavra de Deus chega ao coração.",
-        "c": "Os dois textos olham para dentro, não só para o rito."
+        "b": "Os dois textos olham para dentro, não só para o rito.",
+        "c": "Nos dois, a palavra de Deus chega ao coração."
       },
       "hint": "Compare onde a ação acontece.",
       "learningObjective": "Ligar a promessa do coração a Paulo.",

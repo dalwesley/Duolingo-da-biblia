@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "teu nome"
-        },
-        {
-          "id": "b",
           "text": "nos céus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "desta forma"
+        },
+        {
+          "id": "c",
+          "text": "teu nome"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que estás nos céus",
       "feedbackCorrect": "O Pai é \"nosso\", próximo, e está acima de tudo ao mesmo tempo.",
       "feedbackWrong": {
-        "a": "\"Teu nome\" é o que se pede que seja santificado, não onde o Pai está.",
-        "c": "\"Desta forma\" introduz a oração, não diz onde está o Pai."
+        "b": "\"Desta forma\" introduz a oração, não diz onde está o Pai.",
+        "c": "\"Teu nome\" é o que se pede que seja santificado, não onde o Pai está."
       },
       "hint": "Procure um lugar logo depois de \"que estás\".",
       "learningObjective": "Identificar a quem e onde a oração se dirige.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que deviam orar em segredo"
-        },
-        {
-          "id": "b",
-          "text": "Que o perdão vinha antes do pão"
-        },
-        {
-          "id": "c",
           "text": "Que Deus já sabia de tudo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Que seriam ouvidos por falar muito"
+        },
+        {
+          "id": "c",
+          "text": "Que o perdão vinha antes do pão"
+        },
+        {
+          "id": "d",
+          "text": "Que deviam orar em segredo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelo seu muito falar, serão ouvidos",
       "feedbackCorrect": "Eles achavam que a quantidade de palavras garantia a resposta.",
       "feedbackWrong": {
-        "a": "Orar em segredo é ensino de Jesus (6:6), não ideia dos gentios.",
-        "b": "O versículo não fala de perdão; fala de muito falar.",
-        "c": "Isso é o que Jesus diz do Pai em 6:8, não o que os gentios pensavam."
+        "a": "Isso é o que Jesus diz do Pai em 6:8, não o que os gentios pensavam.",
+        "c": "O versículo não fala de perdão; fala de muito falar.",
+        "d": "Orar em segredo é ensino de Jesus (6:6), não ideia dos gentios."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar o erro que Jesus corrige na oração.",
@@ -382,20 +382,20 @@
         },
         {
           "id": "b",
-          "text": "Pão: a mesma palavra nos dois versos"
+          "text": "Sede: a sede que Jesus promete, só em João"
         },
         {
           "id": "c",
-          "text": "Sede: a sede que Jesus promete, só em João"
+          "text": "Pão: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o nosso pão de cada dia",
       "feedbackCorrect": "Pão aparece nos dois versos: Deus sustenta o povo, e Jesus é o pão da vida.",
       "feedbackWrong": {
         "a": "Dia está só em Mateus 6:11. Procure a palavra que está nos dois versos.",
-        "c": "Sede está só em João 6:35. Procure a palavra que está nos dois versos."
+        "b": "Sede está só em João 6:35. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Jesus diz que dá vida.",
       "learningObjective": "Ligar o pão de cada dia ao pão da vida em João.",
@@ -471,7 +471,7 @@
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "pois"
         },
         {
           "id": "b",
@@ -479,16 +479,16 @@
         },
         {
           "id": "c",
-          "text": "pois"
+          "text": "antes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois o vosso Pai sabe",
       "feedbackCorrect": "Ela traz a razão: não imitem os gentios, porque o Pai já sabe.",
       "feedbackWrong": {
-        "a": "\"Antes\" diz quando o Pai sabe; o motivo começa antes disso.",
-        "b": "\"Não\" abre a proibição; o motivo vem depois."
+        "b": "\"Não\" abre a proibição; o motivo vem depois.",
+        "c": "\"Antes\" diz quando o Pai sabe; o motivo começa antes disso."
       },
       "hint": "Olhe logo após a primeira vírgula.",
       "learningObjective": "Reconhecer o marcador de causa em Mateus 6:8.",
@@ -605,11 +605,11 @@
         },
         {
           "id": "b",
-          "text": "Todavia"
+          "text": "Contudo"
         },
         {
           "id": "c",
-          "text": "Contudo"
+          "text": "Todavia"
         }
       ],
       "correctOptionId": "a",
@@ -617,8 +617,8 @@
       "evidenceSpan": "Portanto, vocês devem orar desta forma",
       "feedbackCorrect": "A oração é consequência: o Pai sabe, então orem assim, com confiança.",
       "feedbackWrong": {
-        "b": "\"Todavia\" indica oposição; o texto tira uma conclusão.",
-        "c": "\"Contudo\" faria oposição; a oração é consequência de 6:8, não contraste."
+        "b": "\"Contudo\" faria oposição; a oração é consequência de 6:8, não contraste.",
+        "c": "\"Todavia\" indica oposição; o texto tira uma conclusão."
       },
       "hint": "É uma palavra de conclusão.",
       "learningObjective": "Compreender a oração como consequência do cuidado do Pai.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pão ganho por mérito"
+          "text": "Provisão dada dia a dia"
         },
         {
           "id": "b",
-          "text": "Pão guardado para o ano"
+          "text": "Pão ganho por mérito"
         },
         {
           "id": "c",
-          "text": "Provisão dada dia a dia"
+          "text": "Pão guardado para o ano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o nosso pão de cada dia",
       "feedbackCorrect": "No deserto, o maná vinha na porção de cada dia; Jesus ensina a pedir assim.",
       "feedbackWrong": {
-        "a": "Nos dois textos, o pão é dado por Deus, não merecido.",
-        "b": "O maná não era para estocar; vinha a porção de cada dia."
+        "b": "Nos dois textos, o pão é dado por Deus, não merecido.",
+        "c": "O maná não era para estocar; vinha a porção de cada dia."
       },
       "hint": "Compare de quanto em quanto tempo o pão chega.",
       "learningObjective": "Relacionar o pão de cada dia com o maná do deserto.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "de cada dia"
-        },
-        {
-          "id": "b",
           "text": "Dá-nos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nosso pão"
+        },
+        {
+          "id": "c",
+          "text": "de cada dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de cada dia",
       "feedbackCorrect": "A provisão se renova no ritmo do dia, como o maná no deserto.",
       "feedbackWrong": {
-        "b": "\"Dá-nos\" mostra que é dom, mas não o ritmo diário.",
-        "c": "\"Nosso pão\" diz o que se pede, não o ritmo do pedido."
+        "a": "\"Dá-nos\" mostra que é dom, mas não o ritmo diário.",
+        "b": "\"Nosso pão\" diz o que se pede, não o ritmo do pedido."
       },
       "hint": "Procure a expressão de tempo no fim do versículo.",
       "learningObjective": "Sustentar com o texto que a dependência é diária.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Posso orar com poucas palavras, pois o Pai já sabe"
+          "text": "Quanto mais eu repetir, mais serei ouvido"
         },
         {
           "id": "b",
-          "text": "Se o Pai já sabe, não preciso orar"
-        },
-        {
-          "id": "c",
           "text": "Deus só ouve pedidos bem formulados"
         },
         {
+          "id": "c",
+          "text": "Se o Pai já sabe, não preciso orar"
+        },
+        {
           "id": "d",
-          "text": "Quanto mais eu repetir, mais serei ouvido"
+          "text": "Posso orar com poucas palavras, pois o Pai já sabe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o vosso Pai sabe do que tendes necessidade",
       "feedbackCorrect": "Quem ora não precisa convencer: o Pai já conhece a necessidade antes do pedido.",
       "feedbackWrong": {
-        "b": "Jesus conclui o oposto: \"Portanto\", orem assim (6:9).",
-        "c": "O texto põe a segurança no Pai que sabe, não na forma do pedido.",
-        "d": "Jesus rejeita a ideia de ser ouvido pelo muito falar (6:7)."
+        "a": "Jesus rejeita a ideia de ser ouvido pelo muito falar (6:7).",
+        "b": "O texto põe a segurança no Pai que sabe, não na forma do pedido.",
+        "c": "Jesus conclui o oposto: \"Portanto\", orem assim (6:9)."
       },
       "hint": "Leia 6:8 junto com 6:7 e 6:9.",
       "learningObjective": "Escolher a leitura de Mateus 6:8 que o contexto sustenta.",
@@ -874,23 +874,23 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "vontade"
         },
         {
           "id": "b",
-          "text": "vontade"
+          "text": "palavra"
         },
         {
           "id": "c",
           "text": "obra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que a tua vontade seja feita",
       "feedbackCorrect": "Pedir que Deus reine também sobre o que não controlamos tira do medo o comando.",
       "feedbackWrong": {
-        "a": "O texto não fala de palavra; fala do querer de Deus.",
+        "b": "O texto não fala de palavra; fala do querer de Deus.",
         "c": "O que se pede que seja feito é o querer de Deus, não uma obra."
       },
       "hint": "É o querer de Deus.",
@@ -922,23 +922,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus ouve quem fala mais"
+          "text": "Deus ouve antes do pedido"
         },
         {
           "id": "b",
-          "text": "Deus ouve antes do pedido"
+          "text": "Deus ouve quem fala mais"
         },
         {
           "id": "c",
           "text": "Deus demora para responder"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "antes mesmo de lho pedirdes",
       "feedbackCorrect": "Isaías e Jesus dizem o mesmo: Deus conhece e responde antes de terminarmos de pedir.",
       "feedbackWrong": {
-        "a": "Jesus rejeita o muito falar; Isaías diz que Deus ouve enquanto ainda falam.",
+        "b": "Jesus rejeita o muito falar; Isaías diz que Deus ouve enquanto ainda falam.",
         "c": "Os dois textos dizem o contrário: Deus responde antes."
       },
       "hint": "Compare quando Deus ouve nos dois textos.",

@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "uma voz"
-        },
-        {
-          "id": "b",
           "text": "meu Filho amado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dos céus"
+        },
+        {
+          "id": "c",
+          "text": "uma voz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este é o meu Filho amado",
       "feedbackCorrect": "A voz apresenta Jesus com uma relação única com o Pai.",
       "feedbackWrong": {
-        "a": "A voz é quem fala, não quem é chamado assim.",
-        "c": "Os céus são o lugar de onde vem a voz."
+        "b": "Os céus são o lugar de onde vem a voz.",
+        "c": "A voz é quem fala, não quem é chamado assim."
       },
       "hint": "Procure a apresentação feita pela voz.",
       "learningObjective": "Identificar Jesus como Filho amado.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Da Galileia até João no Jordão"
+          "text": "De Belém com sua família"
         },
         {
           "id": "b",
@@ -244,20 +244,20 @@
         },
         {
           "id": "c",
-          "text": "De Belém com sua família"
+          "text": "Da Galileia até João no Jordão"
         },
         {
           "id": "d",
           "text": "De Nazaré direto ao templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus dirigiu-se da Galileia até João",
       "feedbackCorrect": "Jesus sai da Galileia e procura João próximo ao Jordão.",
       "feedbackWrong": {
+        "a": "Belém não é citada neste trecho.",
         "b": "O deserto vem depois, em Mateus 4.",
-        "c": "Belém não é citada neste trecho.",
         "d": "O destino é João no Jordão, não o templo."
       },
       "hint": "Veja o ponto de partida e o destino.",
@@ -332,11 +332,11 @@
         },
         {
           "id": "b",
-          "text": "nuvem"
+          "text": "vento"
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "nuvem"
         }
       ],
       "correctOptionId": "a",
@@ -344,8 +344,8 @@
       "evidenceSpan": "descendo como uma pomba",
       "feedbackCorrect": "O Espírito desce de forma visível, comparada a uma pomba.",
       "feedbackWrong": {
-        "b": "Nuvem não é a comparação usada neste versículo.",
-        "c": "Vento não é a imagem deste texto."
+        "b": "Vento não é a imagem deste texto.",
+        "c": "Nuvem não é a comparação usada neste versículo."
       },
       "hint": "Procure a comparação usada para a descida.",
       "learningObjective": "Lembrar a imagem da descida do Espírito.",
@@ -469,24 +469,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
           "text": "sobre ele"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "logo"
+        },
+        {
+          "id": "c",
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, os céus se lhe abriram",
       "feedbackCorrect": "Essa palavra liga a saída da água à abertura dos céus.",
       "feedbackWrong": {
-        "b": "Isso indica sobre quem o Espírito vem.",
-        "c": "Isso marca rapidez da saída, não a sequência seguinte."
+        "a": "Isso indica sobre quem o Espírito vem.",
+        "b": "Isso marca rapidez da saída, não a sequência seguinte."
       },
       "hint": "Procure a ligação entre sair da água e o céu abrir.",
       "learningObjective": "Reconhecer o marcador de sequência.",
@@ -509,29 +509,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o Jordão estava impróprio"
-        },
-        {
-          "id": "b",
           "text": "Porque não conhecia Jesus ainda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque queria batizar no templo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Porque acha Jesus maior que ele"
+        },
+        {
+          "id": "d",
+          "text": "Porque o Jordão estava impróprio"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu é que preciso ser batizado por você",
       "feedbackCorrect": "João reconhece que, na ordem das coisas, ele é quem precisaria de Jesus.",
       "feedbackWrong": {
-        "a": "O rio não é problema citado no texto.",
-        "b": "A fala mostra reconhecimento, não desconhecimento.",
-        "c": "O templo não entra na conversa dos dois."
+        "a": "A fala mostra reconhecimento, não desconhecimento.",
+        "b": "O templo não entra na conversa dos dois.",
+        "d": "O rio não é problema citado no texto."
       },
       "hint": "Ouça a justificativa do próprio João.",
       "learningObjective": "Compreender a hesitação de João.",
@@ -603,7 +603,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "lei"
         },
         {
           "id": "b",
@@ -611,16 +611,16 @@
         },
         {
           "id": "c",
-          "text": "lei"
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cumprir toda a justiça",
       "feedbackCorrect": "O batismo é apresentado como parte do caminho justo diante de Deus.",
       "feedbackWrong": {
-        "b": "Tradição humana não é a palavra de Jesus aqui.",
-        "c": "Lei é tema próximo, mas a palavra do texto é outra."
+        "a": "Lei é tema próximo, mas a palavra do texto é outra.",
+        "b": "Tradição humana não é a palavra de Jesus aqui."
       },
       "hint": "Veja o substantivo no fim da resposta de Jesus.",
       "learningObjective": "Compreender o propósito do batismo.",
@@ -744,24 +744,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dos céus"
+          "text": "me agrado"
         },
         {
           "id": "b",
-          "text": "uma voz"
+          "text": "dos céus"
         },
         {
           "id": "c",
-          "text": "me agrado"
+          "text": "uma voz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em quem me agrado",
       "feedbackCorrect": "O Pai não só nomeia o Filho, mas declara seu agrado nele.",
       "feedbackWrong": {
-        "a": "Isso indica a origem da voz, não o agrado.",
-        "b": "A voz é o meio da fala, não o conteúdo do agrado."
+        "b": "Isso indica a origem da voz, não o agrado.",
+        "c": "A voz é o meio da fala, não o conteúdo do agrado."
       },
       "hint": "Procure o sentimento do Pai no fim do versículo.",
       "learningObjective": "Sustentar o agrado do Pai com o texto.",
@@ -784,29 +784,29 @@
       "options": [
         {
           "id": "a",
-          "text": "João confere identidade a Jesus"
-        },
-        {
-          "id": "b",
           "text": "Missão cria a identidade de Jesus"
         },
         {
+          "id": "b",
+          "text": "Identidade vem antes da missão"
+        },
+        {
           "id": "c",
-          "text": "O Espírito chega após o sucesso"
+          "text": "João confere identidade a Jesus"
         },
         {
           "id": "d",
-          "text": "Identidade vem antes da missão"
+          "text": "O Espírito chega após o sucesso"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o meu Filho amado",
       "feedbackCorrect": "Pai e Espírito confirmam quem Jesus é antes de ele ensinar e curar em público.",
       "feedbackWrong": {
-        "a": "Quem declara é a voz do Pai, não João.",
-        "b": "Ele já é declarado Filho antes de agir em público.",
-        "c": "O Espírito desce no batismo, no início, não após sucesso."
+        "a": "Ele já é declarado Filho antes de agir em público.",
+        "c": "Quem declara é a voz do Pai, não João.",
+        "d": "O Espírito desce no batismo, no início, não após sucesso."
       },
       "hint": "Veja em que momento a declaração acontece.",
       "learningObjective": "Escolher a leitura sobre identidade e missão.",
@@ -878,24 +878,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Profeta"
+          "text": "Servo"
         },
         {
           "id": "b",
-          "text": "Filho"
+          "text": "Profeta"
         },
         {
           "id": "c",
-          "text": "Servo"
+          "text": "Filho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Este é o meu Filho amado",
       "feedbackCorrect": "A relação declarada é de filiação amada, base do ministério.",
       "feedbackWrong": {
-        "a": "Profeta é título de outros, não desta declaração.",
-        "c": "Servo pode descrever missão, mas não é a palavra da voz."
+        "a": "Servo pode descrever missão, mas não é a palavra da voz.",
+        "b": "Profeta é título de outros, não desta declaração."
       },
       "hint": "Ouça o primeiro título dado pela voz.",
       "learningObjective": "Lembrar o termo da identidade de Jesus.",

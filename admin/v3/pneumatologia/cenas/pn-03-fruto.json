@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amor"
+          "text": "alegria"
         },
         {
           "id": "b",
@@ -208,16 +208,16 @@
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o fruto do Espírito é amor",
       "feedbackCorrect": "A lista abre com essa qualidade, antes de alegria e paz.",
       "feedbackWrong": {
-        "b": "Paz é a terceira qualidade da lista.",
-        "c": "Alegria vem logo depois da primeira qualidade citada."
+        "a": "Alegria vem logo depois da primeira qualidade citada.",
+        "b": "Paz é a terceira qualidade da lista."
       },
       "hint": "É a palavra logo depois do verbo ser.",
       "learningObjective": "Identificar a primeira qualidade do fruto.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Elas são proibidas pela lei"
+          "text": "Elas valem só em dias santos"
         },
         {
           "id": "b",
-          "text": "Só algumas delas são aprovadas"
-        },
-        {
-          "id": "c",
           "text": "Contra elas não existe lei"
         },
         {
+          "id": "c",
+          "text": "Elas são proibidas pela lei"
+        },
+        {
           "id": "d",
-          "text": "Elas valem só em dias santos"
+          "text": "Só algumas delas são aprovadas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Contra essas coisas não existe lei",
       "feedbackCorrect": "Paulo fecha a lista dizendo que nenhuma lei condena esse caráter.",
       "feedbackWrong": {
-        "a": "Ele diz o contrário, que contra elas não há lei.",
-        "b": "A frase vale para todas as qualidades citadas.",
-        "d": "Paulo não liga o fruto a dias especiais."
+        "a": "Paulo não liga o fruto a dias especiais.",
+        "c": "Ele diz o contrário, que contra elas não há lei.",
+        "d": "A frase vale para todas as qualidades citadas."
       },
       "hint": "Leia a frase curta depois da lista.",
       "learningObjective": "Observar o que Paulo afirma sobre o fruto.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "mansidão"
         },
         {
           "id": "b",
-          "text": "inveja"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "mansidão"
+          "text": "inveja"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fidelidade, mansidão e autocontrole",
       "feedbackCorrect": "A lista fecha com fidelidade, essa qualidade e autocontrole.",
       "feedbackWrong": {
-        "a": "Ira pertence às obras da carne, não ao fruto.",
-        "b": "Inveja aparece nas obras da carne em 5:21."
+        "b": "Ira pertence às obras da carne, não ao fruto.",
+        "c": "Inveja aparece nas obras da carne em 5:21."
       },
       "hint": "Leia as duas últimas palavras da lista.",
       "learningObjective": "Lembrar o fim da lista do fruto do Espírito.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "fruto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espírito"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas o fruto do Espírito é amor",
       "feedbackCorrect": "A palavra abre o contraste com tudo que veio antes na lista da carne.",
       "feedbackWrong": {
-        "b": "Fruto nomeia o que o Espírito produz, não a virada da frase.",
-        "c": "Espírito nomeia a fonte, não a palavra de virada."
+        "a": "Fruto nomeia o que o Espírito produz, não a virada da frase.",
+        "b": "Espírito nomeia a fonte, não a palavra de virada."
       },
       "hint": "É a primeira palavra do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em Gálatas 5:22.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Continua a mesma lista sem nenhuma virada"
-        },
-        {
-          "id": "b",
-          "text": "Troca o tema para regras de comida"
-        },
-        {
-          "id": "c",
           "text": "Contrasta outra fonte, o agir do Espírito"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Continua a mesma lista sem nenhuma virada"
+        },
+        {
+          "id": "c",
           "text": "Cancela o que foi dito sobre a carne"
+        },
+        {
+          "id": "d",
+          "text": "Troca o tema para regras de comida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas o fruto do Espírito é amor",
       "feedbackCorrect": "Depois da carne, Paulo apresenta outra fonte de vida, o Espírito.",
       "feedbackWrong": {
-        "a": "A primeira palavra do versículo marca virada clara.",
-        "b": "O tema segue sendo a vida guiada por Deus.",
-        "d": "O alerta sobre a carne continua valendo no trecho."
+        "b": "A primeira palavra do versículo marca virada clara.",
+        "c": "O alerta sobre a carne continua valendo no trecho.",
+        "d": "O tema segue sendo a vida guiada por Deus."
       },
       "hint": "Repare na primeira palavra e na fonte citada.",
       "learningObjective": "Relacionar o fruto do Espírito às obras da carne.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "andemos"
+          "text": "durmamos"
         },
         {
           "id": "b",
-          "text": "corramos"
+          "text": "andemos"
         },
         {
           "id": "c",
-          "text": "durmamos"
+          "text": "corramos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "andemos também pelo Espírito",
       "feedbackCorrect": "Viver no Espírito pede um andar diário guiado por ele.",
       "feedbackWrong": {
-        "b": "Correr não é a palavra que Paulo usa para a vida guiada.",
-        "c": "Dormir não é o chamado de Paulo neste versículo."
+        "a": "Dormir não é o chamado de Paulo neste versículo.",
+        "c": "Correr não é a palavra que Paulo usa para a vida guiada."
       },
       "hint": "É um verbo de caminhada diária.",
       "learningObjective": "Compreender o chamado de andar pelo Espírito.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida conduzida pelo Espírito"
-        },
-        {
-          "id": "b",
           "text": "Vida sem direção de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Carne guiando os filhos"
+        },
+        {
+          "id": "c",
+          "text": "Vida conduzida pelo Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andemos também pelo Espírito",
       "feedbackCorrect": "Andar pelo Espírito e ser conduzido por ele descrevem a mesma vida.",
       "feedbackWrong": {
-        "b": "Nos dois textos há direção clara de Deus pelo Espírito.",
-        "c": "A carne conduz à morte, não à vida dos filhos (Rm 8:6)."
+        "a": "Nos dois textos há direção clara de Deus pelo Espírito.",
+        "b": "A carne conduz à morte, não à vida dos filhos (Rm 8:6)."
       },
       "hint": "Compare o verbo dos dois trechos sobre o Espírito.",
       "learningObjective": "Relacionar andar e ser conduzido pelo Espírito.",
@@ -746,20 +746,20 @@
         },
         {
           "id": "b",
-          "text": "crucificaram"
+          "text": "concupiscências"
         },
         {
           "id": "c",
-          "text": "concupiscências"
+          "text": "crucificaram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "crucificaram a carne",
       "feedbackCorrect": "O verbo mostra ruptura decisiva com a vida guiada pela carne.",
       "feedbackWrong": {
         "a": "Paixões descrevem o que vem com a carne, não a ação feita.",
-        "c": "Concupiscências também descrevem a carne, não a ação dos crentes."
+        "b": "Concupiscências também descrevem a carne, não a ação dos crentes."
       },
       "hint": "Procure o verbo que os de Cristo praticam.",
       "learningObjective": "Sustentar com o texto a ruptura com a carne.",
@@ -786,11 +786,11 @@
         },
         {
           "id": "b",
-          "text": "Serve para provar superioridade aos outros"
+          "text": "Cada pessoa escolhe só um item da lista"
         },
         {
           "id": "c",
-          "text": "Cada pessoa escolhe só um item da lista"
+          "text": "Serve para provar superioridade aos outros"
         },
         {
           "id": "d",
@@ -802,8 +802,8 @@
       "evidenceSpan": "o fruto do Espírito é amor",
       "feedbackCorrect": "Paulo atribui o caráter ao Espírito que produz, como árvore dá fruto.",
       "feedbackWrong": {
-        "b": "Paulo fecha o trecho contra vaidade e provocação (5:26).",
-        "c": "A lista vem junta, como um só fruto com várias qualidades.",
+        "b": "A lista vem junta, como um só fruto com várias qualidades.",
+        "c": "Paulo fecha o trecho contra vaidade e provocação (5:26).",
         "d": "A fonte citada é o Espírito, não a fuga de regras."
       },
       "hint": "Veja a quem Paulo atribui a lista inteira.",
@@ -873,23 +873,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo"
+          "text": "Cristo"
         },
         {
           "id": "b",
-          "text": "Cristo"
+          "text": "Paulo"
         },
         {
           "id": "c",
           "text": "Pedro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os que pertencem a Cristo Jesus crucificaram a carne",
       "feedbackCorrect": "A ruptura com a carne marca quem pertence a ele.",
       "feedbackWrong": {
-        "a": "Paulo escreve a carta, mas a pertença é ao Senhor citado.",
+        "b": "Paulo escreve a carta, mas a pertença é ao Senhor citado.",
         "c": "Pedro não é citado neste versículo de Gálatas."
       },
       "hint": "Veja o nome ligado ao verbo pertencer.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fruto nasce longe de Cristo"
+          "text": "Fruto nasce de permanecer em Cristo"
         },
         {
           "id": "b",
-          "text": "Ramos produzem sem a videira"
+          "text": "Fruto nasce longe de Cristo"
         },
         {
           "id": "c",
-          "text": "Fruto nasce de permanecer em Cristo"
+          "text": "Ramos produzem sem a videira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o fruto do Espírito é amor",
       "feedbackCorrect": "Jesus liga fruto a permanecer nele, e Paulo o chama de fruto do Espírito.",
       "feedbackWrong": {
-        "a": "Jesus diz que sem ele nada pode ser feito (Jo 15:5).",
-        "b": "O ramo só frutifica ligado à videira, diz Jesus."
+        "b": "Jesus diz que sem ele nada pode ser feito (Jo 15:5).",
+        "c": "O ramo só frutifica ligado à videira, diz Jesus."
       },
       "hint": "Veja a condição que Jesus põe para haver fruto.",
       "learningObjective": "Ligar o fruto do Espírito a permanecer em Cristo.",

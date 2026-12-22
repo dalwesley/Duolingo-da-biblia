@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Gênesis 17:3 mostra?",
-    "prompt": "Diante disso, o que Gênesis 17:3 mostra?",
-    "cue": "Diante disso, o que Gênesis 17:3 mostra?",
+    "question": "Que palavra liga Gênesis 17:3 a Salmos 95:6?",
+    "prompt": "Que palavra liga Gênesis 17:3 a Salmos 95:6?",
+    "cue": "Que palavra liga Gênesis 17:3 a Salmos 95:6?",
     "verseRef": "Gênesis 17:3",
     "passageText": "Abrão se prostrou com o rosto em terra, e Deus lhe falou, dizendo:",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Abrão se prostrou com o rosto em terra, e Deus lhe falou, dizendo:"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Abrão acabara de ouvir Deus dizer: Eu sou o Deus Todo-Poderoso."
+      "ref": "Salmos 95:6",
+      "text": "Vinde, adoremos e prostremo-nos; ajoelhemos diante do Senhor, que nos criou."
     },
     "options": [
       {
         "id": "a",
-        "text": "Abrão responde ao nome de Deus com reverência"
+        "text": "Prostrar-se: o gesto de adoração nos dois versos"
       },
       {
         "id": "b",
-        "text": "Abrão se esconde de Deus com medo"
+        "text": "Falou: Deus fala com Abrão e com o povo"
       },
       {
         "id": "c",
-        "text": "Abrão cai porque estava doente e fraco"
+        "text": "Rosto: Abrão cai com o rosto no chão"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Abrão se prostrou com o rosto em terra",
-    "feedbackCorrect": "Diante do Todo-Poderoso, Abrão se prostra: o nome pede adoração.",
+    "evidenceSpan": "se prostrou com o rosto em terra",
+    "feedbackCorrect": "Prostrar-se aparece nos dois versos: é o gesto de quem adora a Deus.",
     "feedbackWrong": {
-      "b": "Abrão não se esconde: fica com o rosto em terra e Deus continua a falar.",
-      "c": "O verso não fala de doença; Abrão se prostra diante de Deus."
+      "b": "Falou está só em Gênesis 17:3. Procure a palavra que está nos dois versos.",
+      "c": "Rosto está só em Gênesis 17:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Abrão faz com o rosto.",
-    "learningObjective": "Ligar a reação de Abrão ao nome de Deus.",
+    "hint": "Veja como Abrão está diante de Deus.",
+    "learningObjective": "Ligar a reverência de Abrão ao chamado de adoração do salmo.",
     "evidence": [
-      "Gênesis 17:3"
-    ]
+      "Gênesis 17:3",
+      "Salmos 95:6"
+    ],
+    "link": {
+      "a": [
+        "prostrou",
+        "Deus lhe falou",
+        "rosto"
+      ],
+      "b": [
+        "prostremo-nos",
+        "criou",
+        "Vinde"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Abrão se prostra diante de Deus, e o salmo convida o povo a fazer o mesmo."
+    }
   },
   {
     "id": "os-nomes-de-deus-cam-nomes-01-01",
@@ -503,7 +521,24 @@
     "learningObjective": "Ligar o nome Todo-Poderoso à história da família.",
     "evidence": [
       "Gênesis 17:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "lhe apareceu",
+        "anda",
+        "sê perfeito"
+      ],
+      "b": [
+        "Disse-lhe Deus",
+        "seja fértil",
+        "reis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus aparece e fala a Abrão; no outro verso fala do mesmo modo a Jacó."
+    }
   },
   {
     "id": "os-nomes-de-deus-pro-nomes-01-01",
@@ -761,7 +796,25 @@
     "learningObjective": "Ligar o nome de Deus à fé de Abraão.",
     "evidence": [
       "Gênesis 17:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Todo-Poderoso",
+        "anda",
+        "sê perfeito"
+      ],
+      "b": [
+        "cumprir",
+        "convencido",
+        "prometera"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Todo-Poderoso de Gênesis é o poderoso que cumpre o que promete, diz Paulo.",
+      "ask": true
+    }
   },
   {
     "id": "os-nomes-de-deus-sem-nomes-06-01",
@@ -975,9 +1028,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Mateus 1:23 mostra?",
-    "prompt": "Diante disso, o que Mateus 1:23 mostra?",
-    "cue": "Diante disso, o que Mateus 1:23 mostra?",
+    "question": "Que palavra liga Mateus 1:23 a Isaías 7:14?",
+    "prompt": "Que palavra liga Mateus 1:23 a Isaías 7:14?",
+    "cue": "Que palavra liga Mateus 1:23 a Isaías 7:14?",
     "verseRef": "Mateus 1:23",
     "passageText": "A virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel (que quer dizer: Deus conosco).",
     "passageA": {
@@ -985,36 +1038,54 @@
       "text": "A virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel (que quer dizer: Deus conosco)."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Uns setecentos anos antes, o profeta Isaías anunciou um sinal à casa de Davi."
+      "ref": "Isaías 7:14",
+      "text": "Portanto, o próprio Senhor vos dará um sinal: Eis que a virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel."
     },
     "options": [
       {
         "id": "a",
-        "text": "O nascimento de Jesus cumpre o que Isaías anunciou"
+        "text": "Senhor: o próprio Senhor dá o sinal"
       },
       {
         "id": "b",
-        "text": "Mateus inventa uma profecia nova para Jesus"
+        "text": "Emanuel: o mesmo nome nos dois versos"
       },
       {
         "id": "c",
-        "text": "Isaías fala de um menino do tempo de José"
+        "text": "Sinal: Isaías fala de um sinal que Deus dá"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "A virgem conceberá e dará à luz um filho",
-    "feedbackCorrect": "Mateus cita Isaías: o sinal antigo se cumpre em Jesus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "será chamado pelo nome de Emanuel",
+    "feedbackCorrect": "O nome Emanuel aparece nos dois versos: Deus conosco, anunciado por Isaías.",
     "feedbackWrong": {
-      "b": "Mateus cita o que já tinha sido dito pelo profeta.",
-      "c": "Isaías falou séculos antes; Mateus mostra o cumprimento."
+      "a": "Senhor está só em Isaías 7:14. Procure o nome que está nos dois versos.",
+      "c": "Sinal está só em Isaías 7:14. Procure o nome que está nos dois versos."
     },
-    "hint": "Veja o que Mateus diz no verso anterior sobre o profeta.",
-    "learningObjective": "Ligar o nome Emanuel à profecia.",
+    "hint": "Veja o nome que o menino recebe.",
+    "learningObjective": "Ligar o nome Emanuel ao sinal anunciado por Isaías.",
     "evidence": [
-      "Mateus 1:23"
-    ]
+      "Mateus 1:23",
+      "Isaías 7:14"
+    ],
+    "link": {
+      "a": [
+        "Emanuel",
+        "será chamado",
+        "Deus conosco"
+      ],
+      "b": [
+        "Emanuel",
+        "Eis que",
+        "vos dará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Mateus repete o nome Emanuel que Isaías anunciou séculos antes."
+    }
   },
   {
     "id": "os-nomes-de-deus-cam-nomes-06-01",
@@ -1267,7 +1338,24 @@
     "learningObjective": "Ligar o nome Emanuel ao fim do evangelho.",
     "evidence": [
       "Mateus 1:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Deus conosco",
+        "será chamado",
+        "virgem"
+      ],
+      "b": [
+        "estou convosco",
+        "ensinando",
+        "todos os dias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Deus conosco do nascimento é o Jesus que promete estar convosco sempre."
+    }
   },
   {
     "id": "os-nomes-de-deus-pro-nomes-06-01",
@@ -1525,7 +1613,25 @@
     "learningObjective": "Ligar Emanuel à encarnação.",
     "evidence": [
       "Mateus 1:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Emanuel",
+        "virgem",
+        "será chamado"
+      ],
+      "b": [
+        "habitou entre nós",
+        "cheio de graça",
+        "glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Emanuel anunciado em Isaías passa a morar entre nós em Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "os-nomes-de-deus-sem-nomes-07-01",
@@ -1739,9 +1845,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Romanos 8:15 mostra?",
-    "prompt": "Diante disso, o que Romanos 8:15 mostra?",
-    "cue": "Diante disso, o que Romanos 8:15 mostra?",
+    "question": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
+    "prompt": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
+    "cue": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
     "verseRef": "Romanos 8:15",
     "passageText": "Pois vocês não receberam um espírito de escravidão, para voltarem a viver com medo, mas receberam o espírito de adoção, pelo qual clamamos: Aba, Pai.",
     "passageA": {
@@ -1749,36 +1855,54 @@
       "text": "Pois vocês não receberam um espírito de escravidão, para voltarem a viver com medo, mas receberam o espírito de adoção, pelo qual clamamos: Aba, Pai."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na casa romana, o escravo servia com medo do senhor; o filho falava com o pai com confiança."
+      "ref": "Gálatas 5:1",
+      "text": "Permanecei, portanto, firmes na liberdade com que Cristo nos libertou e não vos sujeiteis novamente ao jugo da escravidão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus quer servos que obedeçam com medo"
+        "text": "Escravidão: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Só Jesus pode chamar Deus de Pai"
+        "text": "Clamamos: o povo grita por libertação"
       },
       {
         "id": "c",
-        "text": "Deus nos recebe como filhos, não como escravos"
+        "text": "Medo: viver com medo como escravos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "receberam o espírito de adoção",
-    "feedbackCorrect": "Não espírito de escravidão, mas de adoção: falamos com Deus como filhos.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "um espírito de escravidão",
+    "feedbackCorrect": "A escravidão aparece nos dois versos: quem vive nela tem medo, e Cristo liberta.",
     "feedbackWrong": {
-      "a": "Paulo diz que não voltamos a viver com medo.",
-      "b": "Paulo diz \"clamamos\": nós também chamamos Aba, Pai."
+      "b": "Clamamos está só em Romanos 8:15. Procure a palavra que está nos dois versos.",
+      "c": "Medo está só em Romanos 8:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare escravidão e adoção no verso.",
-    "learningObjective": "Ligar o espírito de adoção à vida de filho.",
+    "hint": "Veja do que os cristãos foram libertados.",
+    "learningObjective": "Ligar a escravidão do medo à liberdade que Cristo dá.",
     "evidence": [
-      "Romanos 8:15"
-    ]
+      "Romanos 8:15",
+      "Gálatas 5:1"
+    ],
+    "link": {
+      "a": [
+        "escravidão",
+        "com medo",
+        "clamamos"
+      ],
+      "b": [
+        "escravidão",
+        "Permanecei",
+        "Cristo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam da escravidão, que já não é o lugar dos filhos."
+    }
   },
   {
     "id": "os-nomes-de-deus-cam-nomes-07-01",
@@ -2031,7 +2155,24 @@
     "learningObjective": "Ligar a nossa oração à oração de Jesus.",
     "evidence": [
       "Romanos 8:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "espírito de adoção",
+        "escravidão",
+        "receberam"
+      ],
+      "b": [
+        "Abba",
+        "tudo é possível",
+        "este cálice"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem recebe o espírito de adoção pode clamar a Deus como Pai, como Jesus ora."
+    }
   },
   {
     "id": "os-nomes-de-deus-pro-nomes-07-01",
@@ -2289,7 +2430,25 @@
     "learningObjective": "Ligar o clamor de filho ao Espírito de Jesus.",
     "evidence": [
       "Romanos 8:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "escravidão",
+        "clamamos",
+        "voltarem a viver"
+      ],
+      "b": [
+        "por serem filhos",
+        "enviou",
+        "ao nosso coração"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo contrasta a escravidão do medo com a filiação que Deus dá.",
+      "ask": true
+    }
   },
   {
     "id": "os-nomes-de-deus-sem-nomes-boss-01",
@@ -2542,6 +2701,23 @@
     "learningObjective": "Ligar o nome Todo-Poderoso à necessidade de Abrão.",
     "evidence": [
       "Gênesis 17:1"
+    ],
+    "pairs": [
+      {
+        "left": "Abrão",
+        "right": "Cai com o rosto em terra",
+        "ref": "Gênesis 17:3"
+      },
+      {
+        "left": "Emanuel",
+        "right": "Deus conosco, anunciado por Isaías",
+        "ref": "Mateus 1:23"
+      },
+      {
+        "left": "Aba, Pai",
+        "right": "Clama no coração dos filhos",
+        "ref": "Gálatas 4:6"
+      }
     ]
   },
   {
@@ -2879,6 +3055,23 @@
     "learningObjective": "Ver como a Bíblia repete o nome revelado no Sinai.",
     "evidence": [
       "Êxodo 34:6"
+    ],
+    "pairs": [
+      {
+        "left": "Abrão",
+        "right": "Pai de numerosas nações",
+        "ref": "Gênesis 17:4"
+      },
+      {
+        "left": "Escravidão",
+        "right": "Jugo do qual fomos libertos",
+        "ref": "Gálatas 5:1"
+      },
+      {
+        "left": "Jesus",
+        "right": "Caminho, verdade e vida",
+        "ref": "João 14:6"
+      }
     ]
   },
   {
@@ -3221,6 +3414,28 @@
     "learningObjective": "Ligar Javé Jiré a Jesus.",
     "evidence": [
       "Gênesis 22:8"
+    ],
+    "pairs": [
+      {
+        "left": "Abrão",
+        "right": "Pai de numerosas nações",
+        "ref": "Gênesis 17:5"
+      },
+      {
+        "left": "Emanuel",
+        "right": "Deus conosco, anunciado por Isaías",
+        "ref": "Isaías 7:14"
+      },
+      {
+        "left": "Escravidão",
+        "right": "Viver com medo, como servo",
+        "ref": "Romanos 8:15"
+      },
+      {
+        "left": "Espírito de adoção",
+        "right": "Clama no coração dos filhos",
+        "ref": "Gálatas 4:6"
+      }
     ]
   },
   {

@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito"
+          "text": "deserto"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "Espírito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi conduzido pelo Espírito ao deserto",
       "feedbackCorrect": "O Espírito conduz Jesus ao deserto, onde ele será tentado.",
       "feedbackWrong": {
-        "a": "O Espírito é quem conduz, não o lugar para onde Jesus vai.",
-        "b": "O diabo é quem tenta Jesus, não o lugar da cena."
+        "b": "O diabo é quem tenta Jesus, não o lugar da cena.",
+        "c": "O Espírito é quem conduz, não o lugar para onde Jesus vai."
       },
       "hint": "Procure o lugar citado no versículo.",
       "learningObjective": "Identificar o deserto como lugar da tentação.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Que se transformem em pães"
+          "text": "Que sejam lançadas ao mar"
         },
         {
           "id": "b",
-          "text": "Que sejam dadas aos discípulos"
+          "text": "Que se transformem em pães"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Que sejam lançadas ao mar"
+          "text": "Que sejam dadas aos discípulos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mande que estas pedras se transformem em pães",
       "feedbackCorrect": "O tentador pede que as pedras se transformem em pães.",
       "feedbackWrong": {
-        "b": "Não há discípulos nesta cena do deserto.",
+        "a": "O pedido não envolve o mar; envolve pães para a fome.",
         "c": "O tentador não quer esconder as pedras, e sim mudá-las.",
-        "d": "O pedido não envolve o mar; envolve pães para a fome."
+        "d": "Não há discípulos nesta cena do deserto."
       },
       "hint": "Leia o pedido feito a Jesus no versículo.",
       "learningObjective": "Observar a proposta do tentador a Jesus.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mel"
+          "text": "vinho"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "mel"
         }
       ],
       "correctOptionId": "b",
@@ -342,8 +342,8 @@
       "evidenceSpan": "Não só de pão viverá o homem",
       "feedbackCorrect": "Jesus diz que o homem não viverá só de pão, mas da palavra de Deus.",
       "feedbackWrong": {
-        "a": "O alimento citado na resposta de Jesus não é esse.",
-        "c": "Jesus fala do alimento básico do deserto, ligado à fome dele."
+        "a": "Jesus fala do alimento básico do deserto, ligado à fome dele.",
+        "c": "O alimento citado na resposta de Jesus não é esse."
       },
       "hint": "Pense no alimento ligado à fome de Jesus.",
       "learningObjective": "Lembrar a palavra central da resposta de Jesus.",
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Palavra: a mesma palavra nos dois versos"
+          "text": "Espada: aparece só em Hebreus 4:12"
         },
         {
           "id": "c",
-          "text": "Espada: aparece só em Hebreus 4:12"
+          "text": "Palavra: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de toda palavra que procede da boca de Deus",
       "feedbackCorrect": "Palavra aparece nos dois versos: a palavra de Deus sustenta e age sobre quem a ouve.",
       "feedbackWrong": {
         "a": "Pão está só em Mateus 4:4. Procure a palavra que está nos dois versos.",
-        "c": "Espada está só em Hebreus 4:12. Procure a palavra que está nos dois versos."
+        "b": "Espada está só em Hebreus 4:12. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a palavra de Deus faz com quem a ouve.",
       "learningObjective": "Ligar a vida que vem da palavra de Deus ao poder dessa palavra em Hebreus.",
@@ -471,20 +471,20 @@
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "homem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele, porém, respondeu",
       "feedbackCorrect": "A palavrinha marca a virada: Jesus não aceita a proposta e responde.",
       "feedbackWrong": {
         "a": "Essa palavra diz a ação de Jesus; a virada vem logo antes dela.",
-        "b": "Essa palavra aparece no fim da frase citada, não na virada."
+        "c": "Essa palavra aparece no fim da frase citada, não na virada."
       },
       "hint": "Procure a palavra curta depois de Ele.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus pede ao tentador outro sinal mais claro"
+          "text": "Jesus adia a resposta até a fome passar"
         },
         {
           "id": "b",
-          "text": "Jesus aceita o pedido para provar quem ele é"
-        },
-        {
-          "id": "c",
           "text": "Jesus recusa usar o poder para si e confia na Escritura"
         },
         {
+          "id": "c",
+          "text": "Jesus aceita o pedido para provar quem ele é"
+        },
+        {
           "id": "d",
-          "text": "Jesus adia a resposta até a fome passar"
+          "text": "Jesus pede ao tentador outro sinal mais claro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "respondeu: Está escrito",
       "feedbackCorrect": "Jesus não usa o poder para si; ele se firma no que está escrito.",
       "feedbackWrong": {
-        "a": "Jesus não negocia outro sinal com o tentador.",
-        "b": "Ele não transforma as pedras nem aceita a condição do tentador.",
-        "d": "A resposta é imediata e vem da Escritura."
+        "a": "A resposta é imediata e vem da Escritura.",
+        "c": "Ele não transforma as pedras nem aceita a condição do tentador.",
+        "d": "Jesus não negocia outro sinal com o tentador."
       },
       "hint": "Compare o pedido do tentador com a resposta de Jesus.",
       "learningObjective": "Relacionar a proposta do tentador e a resposta de Jesus.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sede"
-        },
-        {
-          "id": "b",
           "text": "sono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fome"
+        },
+        {
+          "id": "c",
+          "text": "sede"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "teve fome",
       "feedbackCorrect": "Depois de quarenta dias e noites, o texto diz que Jesus teve isso.",
       "feedbackWrong": {
-        "a": "O texto fala da falta de comida, não de bebida.",
-        "b": "O versículo não fala de cansaço para dormir."
+        "a": "O versículo não fala de cansaço para dormir.",
+        "c": "O texto fala da falta de comida, não de bebida."
       },
       "hint": "Olhe a última palavra do versículo.",
       "learningObjective": "Compreender o efeito do jejum no corpo de Jesus.",
@@ -649,20 +649,20 @@
         },
         {
           "id": "b",
-          "text": "O deserto produz alimento sozinho"
+          "text": "A palavra sustenta a vida"
         },
         {
           "id": "c",
-          "text": "A palavra sustenta a vida"
+          "text": "O deserto produz alimento sozinho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não só de pão viverá o homem",
       "feedbackCorrect": "Jesus cita a lição do deserto de Israel: a vida vem da palavra de Deus.",
       "feedbackWrong": {
         "a": "A fome é justamente o momento de ouvir e obedecer.",
-        "b": "Nos dois textos, quem sustenta é Deus, não o deserto."
+        "c": "Nos dois textos, quem sustenta é Deus, não o deserto."
       },
       "hint": "Compare a frase citada por Jesus.",
       "learningObjective": "Relacionar a citação de Jesus à lição de Deuteronômio.",
@@ -742,20 +742,20 @@
         },
         {
           "id": "b",
-          "text": "o homem"
+          "text": "toda palavra"
         },
         {
           "id": "c",
-          "text": "toda palavra"
+          "text": "o homem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas de toda palavra que procede da boca de Deus",
       "feedbackCorrect": "Além do alimento, o homem vive de cada palavra que vem de Deus.",
       "feedbackWrong": {
         "a": "Esse trecho diz de onde a palavra procede, não o que ela é.",
-        "b": "Esse trecho nomeia quem vive, não aquilo de que ele vive."
+        "c": "Esse trecho nomeia quem vive, não aquilo de que ele vive."
       },
       "hint": "Procure o que procede da boca de Deus.",
       "learningObjective": "Sustentar com o texto a fonte de vida do homem.",
@@ -782,15 +782,15 @@
         },
         {
           "id": "b",
-          "text": "A fome torna Jesus menos Filho de Deus"
+          "text": "Provar a identidade vale mais que obedecer"
         },
         {
           "id": "c",
-          "text": "O jejum serve para forçar uma resposta de Deus"
+          "text": "A fome torna Jesus menos Filho de Deus"
         },
         {
           "id": "d",
-          "text": "Provar a identidade vale mais que obedecer"
+          "text": "O jejum serve para forçar uma resposta de Deus"
         }
       ],
       "correctOptionId": "a",
@@ -798,9 +798,9 @@
       "evidenceSpan": "Não só de pão viverá o homem",
       "feedbackCorrect": "Mesmo com fome, Jesus se firma na palavra em vez de usar o poder para si.",
       "feedbackWrong": {
-        "b": "A fome não diminui quem Jesus é; o tentador é quem levanta a dúvida.",
-        "c": "Jesus não trata o jejum como meio de obrigar Deus a agir.",
-        "d": "Ele recusa a prova pedida e escolhe confiar e obedecer."
+        "b": "Ele recusa a prova pedida e escolhe confiar e obedecer.",
+        "c": "A fome não diminui quem Jesus é; o tentador é quem levanta a dúvida.",
+        "d": "Jesus não trata o jejum como meio de obrigar Deus a agir."
       },
       "hint": "Veja o que Jesus faz com a fome que sente.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -873,20 +873,20 @@
         },
         {
           "id": "b",
-          "text": "Espírito"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Espírito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi conduzido pelo Espírito ao deserto",
       "feedbackCorrect": "É o Espírito quem conduz Jesus ao deserto da tentação.",
       "feedbackWrong": {
         "a": "O tentador aparece depois, já no deserto.",
-        "c": "Nenhum grupo humano leva Jesus a esse lugar."
+        "b": "Nenhum grupo humano leva Jesus a esse lugar."
       },
       "hint": "Volte ao começo da cena.",
       "learningObjective": "Lembrar quem conduz Jesus ao deserto.",
@@ -917,24 +917,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fome como fonte da vida"
+          "text": "Jesus é o pão da vida"
         },
         {
           "id": "b",
-          "text": "A palavra dispensa Jesus"
+          "text": "Fome como fonte da vida"
         },
         {
           "id": "c",
-          "text": "Jesus é o pão da vida"
+          "text": "A palavra dispensa Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não só de pão viverá o homem",
       "feedbackCorrect": "Quem falou no deserto depois se apresenta como o pão que dá vida.",
       "feedbackWrong": {
-        "a": "A fome é a necessidade; a vida vem de Deus e de sua palavra.",
-        "b": "A palavra de Deus aponta para Jesus, não o dispensa."
+        "b": "A fome é a necessidade; a vida vem de Deus e de sua palavra.",
+        "c": "A palavra de Deus aponta para Jesus, não o dispensa."
       },
       "hint": "Veja quem Jesus diz ser em João.",
       "learningObjective": "Ligar a palavra do deserto à pessoa de Jesus.",

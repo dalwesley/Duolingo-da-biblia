@@ -231,15 +231,15 @@
         },
         {
           "id": "b",
-          "text": "Simeão e Lúcio"
-        },
-        {
-          "id": "c",
           "text": "Manaém e João"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Paulo e Pedro"
+        },
+        {
+          "id": "d",
+          "text": "Simeão e Lúcio"
         }
       ],
       "correctOptionId": "a",
@@ -247,9 +247,9 @@
       "evidenceSpan": "Separem-me, agora, Barnabé e Saulo",
       "feedbackCorrect": "O Espírito manda separar Barnabé e Saulo para a obra.",
       "feedbackWrong": {
-        "b": "Simeão e Lúcio são citados na igreja, mas não são os separados.",
-        "c": "Manaém é citado na lista; João não é chamado nesta cena.",
-        "d": "Pedro não aparece nesta cena de Antioquia."
+        "b": "Manaém é citado na lista; João não é chamado nesta cena.",
+        "c": "Pedro não aparece nesta cena de Antioquia.",
+        "d": "Simeão e Lúcio são citados na igreja, mas não são os separados."
       },
       "hint": "Leia a ordem dada pelo Espírito.",
       "learningObjective": "Observar quem é separado para a obra.",
@@ -365,7 +365,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejuavam: o verbo aparece só em Atos 13:2"
+          "text": "Separem: o verbo aparece só em Atos 13:2"
         },
         {
           "id": "b",
@@ -373,7 +373,7 @@
         },
         {
           "id": "c",
-          "text": "Separem: o verbo aparece só em Atos 13:2"
+          "text": "Jejuavam: o verbo aparece só em Atos 13:2"
         }
       ],
       "correctOptionId": "b",
@@ -381,8 +381,8 @@
       "evidenceSpan": "Enquanto serviam ao Senhor",
       "feedbackCorrect": "Servir aparece nos dois versos: a igreja serve ao Senhor com fervor e jejum.",
       "feedbackWrong": {
-        "a": "Jejuavam está só em Atos 13:2. Procure a palavra que está nos dois versos.",
-        "c": "Separem está só em Atos 13:2. Procure a palavra que está nos dois versos."
+        "a": "Separem está só em Atos 13:2. Procure a palavra que está nos dois versos.",
+        "c": "Jejuavam está só em Atos 13:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a igreja fazia enquanto jejuava.",
       "learningObjective": "Ligar o serviço ao Senhor, no jejum de Antioquia, ao chamado a servir com fervor.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
           "text": "impuseram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "jejuando"
+        },
+        {
+          "id": "c",
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, jejuando e orando",
       "feedbackCorrect": "A palavrinha abre a resposta da igreja ao que o Espírito falou.",
       "feedbackWrong": {
-        "b": "Essa palavra diz a ação com as mãos, que vem depois.",
-        "c": "Essa palavra diz uma prática da igreja, não o passo seguinte."
+        "a": "Essa palavra diz a ação com as mãos, que vem depois.",
+        "b": "Essa palavra diz uma prática da igreja, não o passo seguinte."
       },
       "hint": "Procure a primeira palavra do versículo.",
       "learningObjective": "Reconhecer o marcador de sequência no envio.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Barnabé e Saulo partem sem a igreja participar"
+          "text": "A igreja ignora a palavra e escolhe outros nomes"
         },
         {
           "id": "b",
-          "text": "A igreja responde à palavra do Espírito com oração e envio"
+          "text": "Barnabé e Saulo partem sem a igreja participar"
         },
         {
           "id": "c",
-          "text": "O jejum termina antes de qualquer resposta da igreja"
+          "text": "A igreja responde à palavra do Espírito com oração e envio"
         },
         {
           "id": "d",
-          "text": "A igreja ignora a palavra e escolhe outros nomes"
+          "text": "O jejum termina antes de qualquer resposta da igreja"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles e os despediram",
       "feedbackCorrect": "A igreja ouve, jejua, ora, impõe as mãos e despede os separados.",
       "feedbackWrong": {
-        "a": "A igreja impõe as mãos e despede; ela participa do envio.",
-        "c": "O jejum continua em 13:3, junto com a oração.",
-        "d": "Os nomes enviados são os mesmos que o Espírito indicou."
+        "a": "Os nomes enviados são os mesmos que o Espírito indicou.",
+        "b": "A igreja impõe as mãos e despede; ela participa do envio.",
+        "d": "O jejum continua em 13:3, junto com a oração."
       },
       "hint": "Veja o que a igreja faz depois de ouvir.",
       "learningObjective": "Relacionar a palavra do Espírito e a resposta da igreja.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cantando"
+          "text": "orando"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "orando"
+          "text": "cantando"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
       "feedbackCorrect": "Jejum e essa prática juntos preparam o envio dos dois.",
       "feedbackWrong": {
-        "a": "O texto não cita canto antes da imposição de mãos.",
-        "b": "A partida vem depois da despedida feita pela igreja."
+        "b": "A partida vem depois da despedida feita pela igreja.",
+        "c": "O texto não cita canto antes da imposição de mãos."
       },
       "hint": "Veja a ação que vem junto no versículo.",
       "learningObjective": "Compreender a ligação entre jejum e oração.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração e jejum no envio"
+          "text": "Enviar sem ouvir a Deus"
         },
         {
           "id": "b",
-          "text": "Jejum sem orar pela obra"
+          "text": "Oração e jejum no envio"
         },
         {
           "id": "c",
-          "text": "Enviar sem ouvir a Deus"
+          "text": "Jejum sem orar pela obra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
       "feedbackCorrect": "Nos dois momentos, pessoas são confiadas a Deus com oração e jejum.",
       "feedbackWrong": {
-        "b": "Em Atos, o jejum do envio vem acompanhado de oração.",
-        "c": "O envio de 13:3 nasce de ouvir o Espírito em 13:2."
+        "a": "O envio de 13:3 nasce de ouvir o Espírito em 13:2.",
+        "c": "Em Atos, o jejum do envio vem acompanhado de oração."
       },
       "hint": "Compare as práticas que acompanham o envio.",
       "learningObjective": "Relacionar o envio em Antioquia e nas igrejas.",
@@ -729,24 +729,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Barnabé e Saulo"
+          "text": "serviam ao Senhor"
         },
         {
           "id": "b",
-          "text": "tenho chamado"
+          "text": "Barnabé e Saulo"
         },
         {
           "id": "c",
-          "text": "serviam ao Senhor"
+          "text": "tenho chamado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a obra a que os tenho chamado",
       "feedbackCorrect": "Quem fala diz que ele mesmo chamou os dois para a obra.",
       "feedbackWrong": {
-        "a": "Esse trecho nomeia os chamados, não quem os chama.",
-        "c": "Esse trecho diz o que a igreja fazia, não quem chama."
+        "a": "Esse trecho diz o que a igreja fazia, não quem chama.",
+        "b": "Esse trecho nomeia os chamados, não quem os chama."
       },
       "hint": "Procure o destino da separação pedida.",
       "learningObjective": "Sustentar com o texto a iniciativa do Espírito.",
@@ -769,28 +769,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O jejum substitui a oração na hora de enviar"
+          "text": "O jejum acompanha a escuta e a obediência ao Espírito"
         },
         {
           "id": "b",
-          "text": "O jejum é competição entre igrejas dedicadas"
+          "text": "O jejum substitui a oração na hora de enviar"
         },
         {
           "id": "c",
-          "text": "O jejum acompanha a escuta e a obediência ao Espírito"
+          "text": "O jejum é competição entre igrejas dedicadas"
         },
         {
           "id": "d",
           "text": "O jejum obriga o Espírito a aprovar planos humanos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou",
       "feedbackCorrect": "A igreja jejua enquanto serve, ouve o Espírito e obedece enviando.",
       "feedbackWrong": {
-        "a": "Em 13:3, jejum e oração caminham juntos, um não substitui o outro.",
-        "b": "O texto não compara igrejas nem mede dedicação de ninguém.",
+        "b": "Em 13:3, jejum e oração caminham juntos, um não substitui o outro.",
+        "c": "O texto não compara igrejas nem mede dedicação de ninguém.",
         "d": "Quem chama e manda é o Espírito; o jejum não o obriga a nada."
       },
       "hint": "Veja quem toma a iniciativa em toda a cena.",
@@ -860,11 +860,11 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
+          "text": "igreja"
         },
         {
           "id": "b",
-          "text": "igreja"
+          "text": "cidade"
         },
         {
           "id": "c",
@@ -876,8 +876,8 @@
       "evidenceSpan": "para a obra a que os tenho chamado",
       "feedbackCorrect": "Os dois são separados para essa tarefa do chamado do Espírito.",
       "feedbackWrong": {
-        "a": "O destino citado não é um lugar, e sim uma tarefa.",
-        "b": "Eles já estão na igreja; são separados para algo novo."
+        "a": "Eles já estão na igreja; são separados para algo novo.",
+        "b": "O destino citado não é um lugar, e sim uma tarefa."
       },
       "hint": "Leia a finalidade da separação pedida.",
       "learningObjective": "Lembrar o termo que nomeia a tarefa do envio.",
@@ -912,11 +912,11 @@
         },
         {
           "id": "b",
-          "text": "Jejum sem ouvir Deus"
+          "text": "Jejum para impressionar homens"
         },
         {
           "id": "c",
-          "text": "Jejum para impressionar homens"
+          "text": "Jejum sem ouvir Deus"
         }
       ],
       "correctOptionId": "a",
@@ -924,8 +924,8 @@
       "evidenceSpan": "serviam ao Senhor e jejuavam",
       "feedbackCorrect": "Em Antioquia e no ensino de Jesus, jejuar é buscar a Deus.",
       "feedbackWrong": {
-        "b": "Em Atos 13, o jejum acompanha justamente ouvir o Espírito.",
-        "c": "Mateus 6:18 rejeita jejuar para impressionar os homens."
+        "b": "Mateus 6:18 rejeita jejuar para impressionar os homens.",
+        "c": "Em Atos 13, o jejum acompanha justamente ouvir o Espírito."
       },
       "hint": "Veja a quem o jejum se dirige nos dois textos.",
       "learningObjective": "Ligar o jejum da igreja ao jejum diante de Deus.",

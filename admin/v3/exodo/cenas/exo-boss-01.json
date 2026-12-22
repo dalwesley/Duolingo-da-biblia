@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "águas"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -217,7 +217,7 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "águas"
         }
       ],
       "correctOptionId": "b",
@@ -225,8 +225,8 @@
       "evidenceSpan": "subiram rãs que cobriram a terra do Egito",
       "feedbackCorrect": "Rãs sobem das águas e tomam casas, quartos e fornos do Egito.",
       "feedbackWrong": {
-        "a": "As águas são o lugar de onde o sinal surge sobre a terra.",
-        "c": "Isso é o que fica coberto pelo sinal, não o que sobe."
+        "a": "Isso é o que fica coberto pelo sinal, não o que sobe.",
+        "c": "As águas são o lugar de onde o sinal surge sobre a terra."
       },
       "hint": "Procure quem se move sobre a terra.",
       "learningObjective": "Identificar o sinal que cobre a terra do Egito.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quarenta anos"
-        },
-        {
-          "id": "b",
-          "text": "Cento e vinte anos"
-        },
-        {
-          "id": "c",
           "text": "Trinta anos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Quarenta anos"
+        },
+        {
+          "id": "c",
           "text": "Oitenta anos"
+        },
+        {
+          "id": "d",
+          "text": "Cento e vinte anos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Moisés estava com oitenta anos, e Arão, com oitenta e três",
       "feedbackCorrect": "Moisés tinha oitenta anos, e Arão oitenta e três, diante do faraó.",
       "feedbackWrong": {
-        "a": "Quarenta lembra outra fase da vida dele, não a idade dita aqui.",
-        "b": "Essa idade aparece no fim da vida de Moisés, não neste encontro.",
-        "c": "O texto é claro ao dar oitenta para Moisés neste momento."
+        "a": "O texto é claro ao dar oitenta para Moisés neste momento.",
+        "b": "Quarenta lembra outra fase da vida dele, não a idade dita aqui.",
+        "d": "Essa idade aparece no fim da vida de Moisés, não neste encontro."
       },
       "hint": "Leia as duas idades citadas no versículo.",
       "learningObjective": "Observar a idade de Moisés no confronto com o faraó.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "beber"
+          "text": "tocar"
         },
         {
           "id": "c",
-          "text": "tocar"
+          "text": "beber"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os egípcios não podiam beber a água dele",
       "feedbackCorrect": "O rio que dava vida ao Egito vira água impossível de beber.",
       "feedbackWrong": {
         "a": "Eles veem o sinal; o problema é usar aquela água para viver.",
-        "c": "O texto fala de beber a água, não de tocar no rio ferido."
+        "b": "O texto fala de beber a água, não de tocar no rio ferido."
       },
       "hint": "Leia o uso diário da água citado no versículo.",
       "learningObjective": "Lembrar o efeito do sangue nas águas para o Egito.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus age e se revela"
-        },
-        {
-          "id": "b",
           "text": "O faraó liberta por bondade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Israel sai sem Deus agir"
+        },
+        {
+          "id": "c",
+          "text": "Deus age e se revela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
       "feedbackCorrect": "Deus ouve, age no Egito e se faz conhecer como Senhor ao libertar.",
       "feedbackWrong": {
-        "b": "O faraó resiste aos sinais, não liberta o povo por bondade.",
-        "c": "Tirar Israel do meio dos egípcios é ação declarada de Deus."
+        "a": "O faraó resiste aos sinais, não liberta o povo por bondade.",
+        "b": "Tirar Israel do meio dos egípcios é ação declarada de Deus."
       },
       "hint": "Veja quem age e se faz conhecer no versículo.",
       "learningObjective": "Ligar os sinais à ação libertadora de Deus.",
@@ -444,24 +444,24 @@
       "options": [
         {
           "id": "a",
-          "text": "oficiais"
+          "text": "serpente"
         },
         {
           "id": "b",
-          "text": "bordão"
+          "text": "oficiais"
         },
         {
           "id": "c",
-          "text": "serpente"
+          "text": "bordão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele se transformou em serpente",
       "feedbackCorrect": "Lançado diante do faraó, o bordão de Arão vira serpente viva.",
       "feedbackWrong": {
-        "a": "Essas pessoas assistem ao sinal, não são o resultado dele.",
-        "b": "Isso é o objeto antes de ser lançado diante do faraó."
+        "b": "Essas pessoas assistem ao sinal, não são o resultado dele.",
+        "c": "Isso é o objeto antes de ser lançado diante do faraó."
       },
       "hint": "Leia o resultado do bordão lançado ao chão.",
       "learningObjective": "Observar o sinal do bordão diante do faraó.",
@@ -563,24 +563,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouviu"
+          "text": "Porém"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "ouviu"
         },
         {
           "id": "c",
-          "text": "Porém"
+          "text": "coração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porém, o coração de Faraó se endureceu",
       "feedbackCorrect": "Apesar do sinal, o faraó se endurece e não ouve Moisés e Arão.",
       "feedbackWrong": {
-        "a": "Isso é o que o faraó não fez, não a virada da frase no início.",
-        "b": "Isso é o que se endurece, não a virada da frase no início."
+        "b": "Isso é o que o faraó não fez, não a virada da frase no início.",
+        "c": "Isso é o que se endurece, não a virada da frase no início."
       },
       "hint": "Procure a palavra que marca a virada depois do sinal.",
       "learningObjective": "Reconhecer o marcador de contraste na reação do faraó.",
@@ -607,15 +607,15 @@
         },
         {
           "id": "b",
-          "text": "Ele reconhece o Senhor e oferece sacrifícios"
-        },
-        {
-          "id": "c",
           "text": "Ele se arrepende e manda Israel embora na hora"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ele pede a Moisés que reverta o sinal no rio"
+        },
+        {
+          "id": "d",
+          "text": "Ele reconhece o Senhor e oferece sacrifícios"
         }
       ],
       "correctOptionId": "a",
@@ -623,9 +623,9 @@
       "evidenceSpan": "nem mesmo isso considerou em seu coração",
       "feedbackCorrect": "Ele vira as costas ao sinal e nem o considera no coração.",
       "feedbackWrong": {
-        "b": "Reconhecimento e culto não são a reação narrada neste ponto.",
-        "c": "A saída de Israel não acontece depois desse sinal no rio.",
-        "d": "Pedido de reversão aparece com as rãs, não aqui no rio."
+        "b": "A saída de Israel não acontece depois desse sinal no rio.",
+        "c": "Pedido de reversão aparece com as rãs, não aqui no rio.",
+        "d": "Reconhecimento e culto não são a reação narrada neste ponto."
       },
       "hint": "Veja o que ele faz ao sair da presença deles.",
       "learningObjective": "Relacionar o sinal no rio com a indiferença do faraó.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "morreram"
-        },
-        {
-          "id": "b",
           "text": "voltaram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fugiram"
+        },
+        {
+          "id": "c",
+          "text": "morreram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as rãs morreram nas casas, nos pátios e nos campos",
       "feedbackCorrect": "Deus faz segundo a palavra de Moisés, e as rãs morrem no Egito.",
       "feedbackWrong": {
-        "b": "Elas não voltam vivas ao rio neste relato da retirada do sinal.",
-        "c": "O texto diz que morreram nas casas, pátios e campos do Egito."
+        "a": "Elas não voltam vivas ao rio neste relato da retirada do sinal.",
+        "b": "O texto diz que morreram nas casas, pátios e campos do Egito."
       },
       "hint": "Leia o resultado do clamor de Moisés no versículo.",
       "learningObjective": "Compreender que Deus também retira o sinal enviado.",
@@ -741,23 +741,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Egito saberá quem é Deus"
+          "text": "Sinais escondem Deus do Egito"
         },
         {
           "id": "b",
-          "text": "Sinais escondem Deus do Egito"
+          "text": "Egito saberá quem é Deus"
         },
         {
           "id": "c",
           "text": "Faraó vencerá no fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
       "feedbackCorrect": "Do primeiro anúncio ao mar, Deus se faz conhecer diante do Egito.",
       "feedbackWrong": {
-        "b": "Os sinais têm justamente o alvo de revelar quem Deus é.",
+        "a": "Os sinais têm justamente o alvo de revelar quem Deus é.",
         "c": "No mar, o exército do faraó é vencido pelo Senhor glorificado."
       },
       "hint": "Compare o que o Egito virá a saber nos trechos.",
@@ -803,20 +803,20 @@
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Amanhã"
         },
         {
           "id": "c",
-          "text": "Amanhã"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele respondeu: Amanhã",
       "feedbackCorrect": "Mesmo afligido pelas rãs, o faraó empurra a oração para amanhã.",
       "feedbackWrong": {
         "a": "Isso aparece na resposta de Moisés sobre o combinado, não na dele.",
-        "b": "Esse nome aparece na fala de Moisés sobre quem é incomparável."
+        "c": "Esse nome aparece na fala de Moisés sobre quem é incomparável."
       },
       "hint": "Procure o tempo que o faraó escolhe.",
       "learningObjective": "Observar a demora do faraó mesmo sob o sinal.",
@@ -922,11 +922,11 @@
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "Egito"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "Israel"
         }
       ],
       "correctOptionId": "a",
@@ -934,8 +934,8 @@
       "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
       "feedbackCorrect": "Os sinais revelam ao Egito que o Deus de Israel é o Senhor.",
       "feedbackWrong": {
-        "b": "Israel é o povo tirado do meio dos egípcios por Deus.",
-        "c": "Egito é quem deve vir a conhecer quem Deus é de verdade."
+        "b": "Egito é quem deve vir a conhecer quem Deus é de verdade.",
+        "c": "Israel é o povo tirado do meio dos egípcios por Deus."
       },
       "hint": "Procure o nome pelo qual Deus se revela.",
       "learningObjective": "Sustentar com o texto o alvo revelador dos sinais.",
@@ -1053,20 +1053,20 @@
         },
         {
           "id": "b",
-          "text": "exércitos"
+          "text": "sinais"
         },
         {
           "id": "c",
-          "text": "sinais"
+          "text": "exércitos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "multiplicarei na terra do Egito os meus sinais e maravilhas",
       "feedbackCorrect": "Muitos atos de Deus mostrarão ao Egito quem é o Senhor.",
       "feedbackWrong": {
         "a": "Templos não fazem parte do anúncio de Deus sobre o Egito.",
-        "b": "Exércitos de Israel só saem depois, não são multiplicados aqui."
+        "c": "Exércitos de Israel só saem depois, não são multiplicados aqui."
       },
       "hint": "Leia o que acompanha maravilhas na fala de Deus.",
       "learningObjective": "Lembrar o termo que nomeia os atos de Deus no Egito.",
@@ -1097,24 +1097,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinais revelam o único Deus"
+          "text": "Faraó conduz a saída de Israel"
         },
         {
           "id": "b",
-          "text": "Moisés age sem Deus no Egito"
+          "text": "Sinais revelam o único Deus"
         },
         {
           "id": "c",
-          "text": "Faraó conduz a saída de Israel"
+          "text": "Moisés age sem Deus no Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
       "feedbackCorrect": "Estêvão resume Moisés fazendo prodígios e sinais de Deus no Egito.",
       "feedbackWrong": {
-        "b": "Atos liga os sinais à ação de Deus por meio de Moisés.",
-        "c": "Quem conduz a saída é Deus, contra a resistência do faraó."
+        "a": "Quem conduz a saída é Deus, contra a resistência do faraó.",
+        "c": "Atos liga os sinais à ação de Deus por meio de Moisés."
       },
       "hint": "Veja como Estêvão resume os sinais do Egito.",
       "learningObjective": "Ligar os sinais do Egito à memória de Estêvão.",

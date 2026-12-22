@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "propriedade"
+          "text": "Safira"
         },
         {
           "id": "b",
-          "text": "Safira"
+          "text": "propriedade"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "chamado Ananias",
       "feedbackCorrect": "Ananias, com Safira, vendeu a propriedade no começo do relato.",
       "feedbackWrong": {
-        "a": "A propriedade é o bem vendido, não uma pessoa.",
-        "b": "Safira é a mulher de Ananias, não o homem."
+        "a": "Safira é a mulher de Ananias, não o homem.",
+        "b": "A propriedade é o bem vendido, não uma pessoa."
       },
       "hint": "Procure o nome masculino no começo do versículo.",
       "learningObjective": "Identificar quem vende a propriedade em Atos 5:1.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Devolveu tudo ao comprador"
-        },
-        {
-          "id": "b",
           "text": "Repartiu o valor entre os jovens"
         },
         {
+          "id": "b",
+          "text": "Entregou tudo aos apóstolos"
+        },
+        {
           "id": "c",
-          "text": "Reteve uma parte do preço"
+          "text": "Devolveu tudo ao comprador"
         },
         {
           "id": "d",
-          "text": "Entregou tudo aos apóstolos"
+          "text": "Reteve uma parte do preço"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "reteve parte do preço",
       "feedbackCorrect": "Ele reteve parte do preço e depositou só o restante aos pés dos apóstolos.",
       "feedbackWrong": {
-        "a": "O texto não fala de devolução ao comprador.",
-        "b": "Os jovens aparecem só depois, para sepultar (5:6).",
-        "d": "Ele depositou só o restante, não o valor inteiro."
+        "a": "Os jovens aparecem só depois, para sepultar (5:6).",
+        "b": "Ele depositou só o restante, não o valor inteiro.",
+        "c": "O texto não fala de devolução ao comprador."
       },
       "hint": "Leia o que ele faz antes de depositar o restante.",
       "learningObjective": "Observar o que Ananias faz com parte do preço.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Poder: aparece só em Atos 5:4"
+          "text": "Mentira: aparece só em Atos 5:4"
         },
         {
           "id": "c",
-          "text": "Mentira: aparece só em Atos 5:4"
+          "text": "Poder: aparece só em Atos 5:4"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "em seu coração",
       "feedbackCorrect": "Coração aparece nos dois versos: Deus vê o que está dentro da pessoa.",
       "feedbackWrong": {
-        "b": "Poder está só em Atos 5:4. Procure a palavra que está nos dois versos.",
-        "c": "Mentira está só em Atos 5:4. Procure a palavra que está nos dois versos."
+        "b": "Mentira está só em Atos 5:4. Procure a palavra que está nos dois versos.",
+        "c": "Poder está só em Atos 5:4. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja onde Ananias concebeu o plano.",
       "learningObjective": "Ligar o plano escondido no coração à busca de Deus.",
@@ -467,23 +467,23 @@
       "options": [
         {
           "id": "a",
-          "text": "então"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "então"
         },
         {
           "id": "c",
           "text": "propriedade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Disse então Pedro",
       "feedbackCorrect": "A palavra marca a passagem da oferta para o confronto de Pedro.",
       "feedbackWrong": {
-        "b": "Coração é onde o desígnio nasce, não a ligação entre cenas.",
+        "a": "Coração é onde o desígnio nasce, não a ligação entre cenas.",
         "c": "A propriedade é o bem vendido, não a ligação entre cenas."
       },
       "hint": "Procure a palavra logo antes do nome de Pedro.",
@@ -507,7 +507,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra uma doação completa e sincera"
+          "text": "Mostra o engano que Pedro depois expõe"
         },
         {
           "id": "b",
@@ -519,17 +519,17 @@
         },
         {
           "id": "d",
-          "text": "Mostra o engano que Pedro depois expõe"
+          "text": "Mostra uma doação completa e sincera"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "reteve parte do preço",
       "feedbackCorrect": "O versículo 2 narra a retenção escondida que Pedro expõe no versículo 3.",
       "feedbackWrong": {
-        "a": "Parte do preço ficou retida, sem ser declarada.",
         "b": "Safira sabia da retenção, conforme o versículo 2.",
-        "c": "Pedro não pede dinheiro; ele confronta a mentira."
+        "c": "Pedro não pede dinheiro; ele confronta a mentira.",
+        "d": "Parte do preço ficou retida, sem ser declarada."
       },
       "hint": "Compare o que é feito em segredo e o que Pedro revela.",
       "learningObjective": "Relacionar a ação escondida de Atos 5:2 ao confronto de 5:3.",
@@ -597,23 +597,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Safira"
+          "text": "Satanás"
         },
         {
           "id": "b",
-          "text": "Satanás"
+          "text": "Safira"
         },
         {
           "id": "c",
           "text": "Pedro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por que Satanás encheu seu coração",
       "feedbackCorrect": "Pedro aponta a influência por trás do desígnio de mentir ao Espírito.",
       "feedbackWrong": {
-        "a": "Safira sabia da retenção, mas não é apontada assim por Pedro.",
+        "b": "Safira sabia da retenção, mas não é apontada assim por Pedro.",
         "c": "Pedro é quem confronta a mentira, não quem a inspira."
       },
       "hint": "Veja quem Pedro aponta como influência sobre Ananias.",
@@ -645,23 +645,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito é pessoa atuante"
+          "text": "Uma força sem vontade própria"
         },
         {
           "id": "b",
-          "text": "Uma força sem vontade própria"
+          "text": "O Espírito é pessoa atuante"
         },
         {
           "id": "c",
           "text": "Um símbolo apenas literário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mentir ao Espírito Santo",
       "feedbackCorrect": "Mentir ao Espírito e ser ensinado por ele mostram alguém que age, não uma força vaga.",
       "feedbackWrong": {
-        "b": "Quem ensina e pode ser alvo de mentira não é força sem vontade.",
+        "a": "Quem ensina e pode ser alvo de mentira não é força sem vontade.",
         "c": "Nos dois textos o Espírito age de modo real e pessoal."
       },
       "hint": "Veja o que o Espírito faz nos dois trechos.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "aos homens"
+          "text": "a Deus"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "a Deus"
+          "text": "aos homens"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas a Deus",
       "feedbackCorrect": "Pedro conclui que a mentira foi feita a Deus, não só às pessoas.",
       "feedbackWrong": {
-        "a": "Pedro nega que a mentira tenha ficado só entre homens.",
-        "b": "O coração é onde o desígnio nasceu, não o alvo da mentira."
+        "b": "O coração é onde o desígnio nasceu, não o alvo da mentira.",
+        "c": "Pedro nega que a mentira tenha ficado só entre homens."
       },
       "hint": "Leia a conclusão de Pedro no fim do versículo.",
       "learningObjective": "Sustentar com o texto que a mentira foi feita a Deus.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é Deus e age pessoalmente"
+          "text": "Ele é inferior aos apóstolos reunidos"
         },
         {
           "id": "b",
-          "text": "Ele é uma criação posterior de Deus"
-        },
-        {
-          "id": "c",
           "text": "Ele é uma força sem mente própria"
         },
         {
+          "id": "c",
+          "text": "Ele é Deus e age pessoalmente"
+        },
+        {
           "id": "d",
-          "text": "Ele é inferior aos apóstolos reunidos"
+          "text": "Ele é uma criação posterior de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
       "feedbackCorrect": "Mentir a ele é mentir a Deus, e ele é alvo pessoal do engano.",
       "feedbackWrong": {
-        "b": "O texto não apresenta o Espírito como criatura, mas como Deus.",
-        "c": "Uma força sem mente não seria alvo de mentira como Deus é.",
-        "d": "Pedro não coloca o Espírito abaixo dos apóstolos; ele o iguala a Deus no ato."
+        "a": "Pedro não coloca o Espírito abaixo dos apóstolos; ele o iguala a Deus no ato.",
+        "b": "Uma força sem mente não seria alvo de mentira como Deus é.",
+        "d": "O texto não apresenta o Espírito como criatura, mas como Deus."
       },
       "hint": "Veja como Pedro nomeia o alvo da mentira nos dois versículos.",
       "learningObjective": "Escolher a interpretação que Atos 5:3–4 sustenta sobre o Espírito.",
@@ -869,24 +869,24 @@
       "options": [
         {
           "id": "a",
-          "text": "profetas"
+          "text": "anjos"
         },
         {
           "id": "b",
-          "text": "homens"
+          "text": "profetas"
         },
         {
           "id": "c",
-          "text": "anjos"
+          "text": "homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
       "feedbackCorrect": "Pedro contrasta o alvo aparente com o alvo real da mentira.",
       "feedbackWrong": {
-        "a": "Profetas não são citados por Pedro neste confronto.",
-        "c": "Anjos não são citados por Pedro neste confronto."
+        "a": "Anjos não são citados por Pedro neste confronto.",
+        "b": "Profetas não são citados por Pedro neste confronto."
       },
       "hint": "Veja o contraste que Pedro faz no fim do versículo.",
       "learningObjective": "Lembrar o contraste entre o alvo aparente e o real.",

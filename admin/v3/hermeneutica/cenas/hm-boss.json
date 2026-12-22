@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "livro"
+          "text": "Esdras"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "Esdras"
+          "text": "livro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Esdras abriu o livro",
       "feedbackCorrect": "Foi Esdras quem abriu o livro à vista de todo o povo.",
       "feedbackWrong": {
-        "a": "O livro é o que foi aberto, não quem abriu.",
-        "b": "O povo ouvia; quem abriu o livro vem no começo."
+        "b": "O povo ouvia; quem abriu o livro vem no começo.",
+        "c": "O livro é o que foi aberto, não quem abriu."
       },
       "hint": "Procure quem faz a ação no começo do versículo.",
       "learningObjective": "Revisar quem conduz a leitura em Neemias 8.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A partilha do pão à mesa"
+          "text": "A chegada de Jesus à aldeia"
         },
         {
           "id": "b",
-          "text": "O relato das mulheres sobre o sepulcro"
-        },
-        {
-          "id": "c",
           "text": "O pedido para ficar com eles"
         },
         {
+          "id": "c",
+          "text": "O relato das mulheres sobre o sepulcro"
+        },
+        {
           "id": "d",
-          "text": "A chegada de Jesus à aldeia"
+          "text": "A partilha do pão à mesa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "verificaram a exatidão do que as mulheres disseram",
       "feedbackCorrect": "Eles conferiram o que as mulheres tinham dito sobre o sepulcro.",
       "feedbackWrong": {
-        "a": "O pão partido aparece no fim do caminho, em Lucas 24:30.",
-        "c": "Esse pedido vem depois da explicação das Escrituras.",
-        "d": "A aldeia aparece depois, quando já se aproximavam dela."
+        "a": "A aldeia aparece depois, quando já se aproximavam dela.",
+        "b": "Esse pedido vem depois da explicação das Escrituras.",
+        "d": "O pão partido aparece no fim do caminho, em Lucas 24:30."
       },
       "hint": "Leia o que eles conferiram logo após irem ao sepulcro.",
       "learningObjective": "Revisar o fato observado em Lucas 24:24.",
@@ -339,11 +339,11 @@
       "options": [
         {
           "id": "a",
-          "text": "tristeza"
+          "text": "fraqueza"
         },
         {
           "id": "b",
-          "text": "fraqueza"
+          "text": "tristeza"
         },
         {
           "id": "c",
@@ -355,8 +355,8 @@
       "evidenceSpan": "a alegria do Senhor é a sua força",
       "feedbackCorrect": "Depois de compreender a Lei, o povo é chamado à alegria que fortalece.",
       "feedbackWrong": {
-        "a": "O povo é chamado a não se entristecer naquele dia.",
-        "b": "O texto diz o contrário: essa alegria sustenta o povo."
+        "a": "O texto diz o contrário: essa alegria sustenta o povo.",
+        "b": "O povo é chamado a não se entristecer naquele dia."
       },
       "hint": "Leia o fim da fala em Neemias 8:10.",
       "learningObjective": "Revisar a resposta do povo após a leitura.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Explicar até compreender"
+          "text": "Ler sem qualquer explicação"
         },
         {
           "id": "b",
-          "text": "Ler sem qualquer explicação"
+          "text": "Explicar até compreender"
         },
         {
           "id": "c",
           "text": "Ouvir sem prestar atenção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
       "feedbackCorrect": "A leitura era explicada até que todos compreendessem o que ouviam.",
       "feedbackWrong": {
-        "b": "O texto mostra explicação junto da leitura.",
+        "a": "O texto mostra explicação junto da leitura.",
         "c": "O alvo era compreender, não ouvir distraído."
       },
       "hint": "Veja o resultado da explicação no fim do versículo.",
@@ -448,11 +448,11 @@
         },
         {
           "id": "b",
-          "text": "Livro"
+          "text": "Lei"
         },
         {
           "id": "c",
-          "text": "Lei"
+          "text": "Livro"
         }
       ],
       "correctOptionId": "a",
@@ -460,8 +460,8 @@
       "evidenceSpan": "dando explicações e declarações",
       "feedbackCorrect": "Junto da leitura, davam o que ajudava o povo a entender o texto.",
       "feedbackWrong": {
-        "b": "O Livro é o que era lido; o acompanhamento vem depois.",
-        "c": "A Lei é o conteúdo lido; o acompanhamento vem depois."
+        "b": "A Lei é o conteúdo lido; o acompanhamento vem depois.",
+        "c": "O Livro é o que era lido; o acompanhamento vem depois."
       },
       "hint": "Procure o que era dado junto com a leitura.",
       "learningObjective": "Revisar o papel da explicação em Neemias 8:8.",
@@ -563,23 +563,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vontade humana"
+          "text": "ao contrário"
         },
         {
           "id": "b",
-          "text": "ao contrário"
+          "text": "vontade humana"
         },
         {
           "id": "c",
           "text": "Porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ao contrário, homens santos de Deus falaram",
       "feedbackCorrect": "Esse trecho vira a frase: não vontade humana, mas homens movidos por Deus.",
       "feedbackWrong": {
-        "a": "Isso é o que Pedro nega; a virada aponta o outro lado.",
+        "b": "Isso é o que Pedro nega; a virada aponta o outro lado.",
         "c": "Essa palavra abre a explicação; a virada vem depois."
       },
       "hint": "Procure o trecho logo após o ponto e vírgula.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nos dois, a leitura dispensa explicação"
-        },
-        {
-          "id": "b",
-          "text": "Nos dois, o texto é explicado a quem ouve"
-        },
-        {
-          "id": "c",
           "text": "Nos dois, o texto antigo fica de lado"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Nos dois, a leitura dispensa explicação"
+        },
+        {
+          "id": "c",
           "text": "Nos dois, cada ouvinte fecha seu sentido"
+        },
+        {
+          "id": "d",
+          "text": "Nos dois, o texto é explicado a quem ouve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "dando explicações e declarações",
       "feedbackCorrect": "Em Neemias e no caminho de Emaús, o texto é aberto a quem ouve.",
       "feedbackWrong": {
-        "a": "Nos dois casos há explicação cuidadosa do texto.",
-        "c": "Jesus percorre justamente o texto antigo com os discípulos.",
-        "d": "O sentido vem do texto explicado, não do ouvinte sozinho."
+        "a": "Jesus percorre justamente o texto antigo com os discípulos.",
+        "b": "Nos dois casos há explicação cuidadosa do texto.",
+        "c": "O sentido vem do texto explicado, não do ouvinte sozinho."
       },
       "hint": "Compare o que acontece com quem ouve nos dois textos.",
       "learningObjective": "Relacionar a leitura explicada nas duas cenas.",
@@ -694,11 +694,11 @@
       "options": [
         {
           "id": "a",
-          "text": "prontos"
+          "text": "firmes"
         },
         {
           "id": "b",
-          "text": "firmes"
+          "text": "prontos"
         },
         {
           "id": "c",
@@ -710,8 +710,8 @@
       "evidenceSpan": "insensatos e lentos de coração para crer",
       "feedbackCorrect": "A demora em crer é o que Jesus corrige abrindo as Escrituras.",
       "feedbackWrong": {
-        "a": "Jesus diz o contrário sobre a prontidão deles para crer.",
-        "b": "A firmeza viria depois da explicação; aqui há demora."
+        "a": "A firmeza viria depois da explicação; aqui há demora.",
+        "b": "Jesus diz o contrário sobre a prontidão deles para crer."
       },
       "hint": "Veja o adjetivo ligado a coração no versículo.",
       "learningObjective": "Revisar a demora dos discípulos em crer.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés nada diz de Cristo"
+          "text": "Examinar dispensa ouvir Jesus"
         },
         {
           "id": "b",
-          "text": "As Escrituras falam de Cristo"
+          "text": "Moisés nada diz de Cristo"
         },
         {
           "id": "c",
-          "text": "Examinar dispensa ouvir Jesus"
+          "text": "As Escrituras falam de Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
       "feedbackCorrect": "Nos dois textos, as Escrituras antigas apontam para Cristo.",
       "feedbackWrong": {
-        "a": "Jesus começa justamente por Moisés ao explicar as Escrituras.",
-        "c": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto."
+        "a": "Em Lucas, é ouvindo Jesus que os discípulos entendem o texto.",
+        "b": "Jesus começa justamente por Moisés ao explicar as Escrituras."
       },
       "hint": "Veja de quem as Escrituras falam nos dois trechos.",
       "learningObjective": "Revisar a ligação entre Lucas 24 e João 5.",
@@ -800,7 +800,7 @@
       "options": [
         {
           "id": "a",
-          "text": "profetas"
+          "text": "Moisés"
         },
         {
           "id": "b",
@@ -808,7 +808,7 @@
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "profetas"
         }
       ],
       "correctOptionId": "b",
@@ -816,8 +816,8 @@
       "evidenceSpan": "começando por Moisés e por todos os profetas",
       "feedbackCorrect": "Essa palavra marca onde a explicação de Jesus tem início.",
       "feedbackWrong": {
-        "a": "Os profetas vêm depois no percurso explicado por Jesus.",
-        "c": "Moisés é o primeiro nome do percurso, não a marca de início."
+        "a": "Moisés é o primeiro nome do percurso, não a marca de início.",
+        "c": "Os profetas vêm depois no percurso explicado por Jesus."
       },
       "hint": "Procure a primeira palavra da ação de Jesus.",
       "learningObjective": "Revisar o início da explicação de Jesus.",
@@ -963,15 +963,15 @@
         },
         {
           "id": "b",
-          "text": "Isolar um verso e dispensar o conjunto"
-        },
-        {
-          "id": "c",
           "text": "Trocar o texto pelo que o leitor prefere"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ouvir depressa e fechar o sentido sozinho"
+        },
+        {
+          "id": "d",
+          "text": "Isolar um verso e dispensar o conjunto"
         }
       ],
       "correctOptionId": "a",
@@ -979,9 +979,9 @@
       "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
       "feedbackCorrect": "As três cenas ensinam atenção ao texto, respeito à origem e Cristo no centro.",
       "feedbackWrong": {
-        "b": "Jesus percorre Moisés e os profetas, não um verso isolado.",
-        "c": "Os três textos mandam ouvir o que Deus diz, não preferências.",
-        "d": "Pedro nega o sentido fechado sozinho; Neemias pede atenção."
+        "b": "Os três textos mandam ouvir o que Deus diz, não preferências.",
+        "c": "Pedro nega o sentido fechado sozinho; Neemias pede atenção.",
+        "d": "Jesus percorre Moisés e os profetas, não um verso isolado."
       },
       "hint": "Junte o cuidado de cada uma das três cenas.",
       "learningObjective": "Reunir a interpretação das três cenas da trilha.",
@@ -1099,24 +1099,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Anunciar Jesus a partir do texto"
+          "text": "Explicar sem falar de Jesus"
         },
         {
           "id": "b",
-          "text": "Isolar um verso do conjunto"
+          "text": "Anunciar Jesus a partir do texto"
         },
         {
           "id": "c",
-          "text": "Explicar sem falar de Jesus"
+          "text": "Isolar um verso do conjunto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
       "feedbackCorrect": "Como Jesus no caminho, Filipe parte do texto para anunciar Jesus.",
       "feedbackWrong": {
-        "b": "Jesus e Filipe partem do texto dentro do seu sentido.",
-        "c": "Nos dois textos, a explicação do texto anuncia Jesus."
+        "a": "Nos dois textos, a explicação do texto anuncia Jesus.",
+        "c": "Jesus e Filipe partem do texto dentro do seu sentido."
       },
       "hint": "Veja quem Filipe anuncia a partir da Escritura lida.",
       "learningObjective": "Revisar Jesus anunciado a partir do texto.",
@@ -1162,24 +1162,24 @@
       "options": [
         {
           "id": "a",
-          "text": "interpretação privada"
-        },
-        {
-          "id": "b",
           "text": "profecia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Escrituras"
+        },
+        {
+          "id": "c",
+          "text": "interpretação privada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nenhuma profecia das Escrituras provém de interpretação privada",
       "feedbackCorrect": "Pedro nega que a profecia provenha de um sentido fechado pelo leitor.",
       "feedbackWrong": {
-        "b": "Esse é o assunto do versículo, não a origem negada.",
-        "c": "As Escrituras contêm a profecia; a origem negada vem no fim."
+        "a": "Esse é o assunto do versículo, não a origem negada.",
+        "b": "As Escrituras contêm a profecia; a origem negada vem no fim."
       },
       "hint": "Procure o fim do versículo, depois de provém de.",
       "learningObjective": "Revisar a negação da leitura isolada.",

@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Efésios 2:8 mostra?",
-    "prompt": "Diante disso, o que Efésios 2:8 mostra?",
-    "cue": "Diante disso, o que Efésios 2:8 mostra?",
+    "question": "Que palavra liga Efésios 2:8 a Romanos 3:24?",
+    "prompt": "Que palavra liga Efésios 2:8 a Romanos 3:24?",
+    "cue": "Que palavra liga Efésios 2:8 a Romanos 3:24?",
     "verseRef": "Efésios 2:8",
     "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Logo antes, Paulo lembrou que os leitores viviam longe de Deus, mortos nas transgressões."
+      "ref": "Romanos 3:24",
+      "text": "sendo justificados gratuitamente, por sua graça, através da redenção que há em Cristo Jesus"
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus salva quem já era bom antes"
+        "text": "Fé: o dom chega pela fé"
       },
       {
         "id": "b",
-        "text": "A salvação é presente, não pagamento"
+        "text": "Redenção: o que Cristo Jesus realiza em Romanos"
       },
       {
         "id": "c",
-        "text": "A fé é o preço que nós pagamos"
+        "text": "Graça: o favor de Deus nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "feedbackWrong": {
-      "a": "Os leitores estavam mortos, não bons.",
-      "c": "A fé recebe o dom; ela não paga nada."
+      "a": "Fé está só em Efésios 2:8. Procure a palavra que está nos dois.",
+      "b": "Redenção está só em Romanos 3:24. Procure a palavra que está nos dois."
     },
-    "evidenceSpan": "é um dom de Deus",
-    "feedbackCorrect": "Quem estava morto não paga nada: recebe.",
-    "hint": "Pense no que é um dom.",
-    "learningObjective": "Ligar a salvação à graça.",
+    "evidenceSpan": "pela graça vocês são salvos",
+    "feedbackCorrect": "Graça aparece nos dois versos: é o favor de Deus que salva.",
+    "hint": "Procure a palavra que mostra de onde vem a salvação.",
+    "learningObjective": "Ver a graça como fonte da salvação em dois textos.",
     "evidence": [
-      "Efésios 2:8"
-    ]
+      "Efésios 2:8",
+      "Romanos 3:24"
+    ],
+    "link": {
+      "a": [
+        "graça",
+        "dom de Deus",
+        "fé"
+      ],
+      "b": [
+        "graça",
+        "redenção",
+        "Cristo Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A graça que salva em Efésios é a mesma que justifica em Romanos."
+    }
   },
   {
     "id": "palavras-da-fe-cam-pf-01-01",
@@ -503,7 +521,24 @@
     "learningObjective": "Ligar graça ao contraste com salário.",
     "evidence": [
       "Efésios 2:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dom de Deus",
+        "fé",
+        "salvos"
+      ],
+      "b": [
+        "favor",
+        "salário",
+        "dívida"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Dom de Deus e favor dizem o mesmo: algo recebido de graça, não ganho com trabalho."
+    }
   },
   {
     "id": "palavras-da-fe-pro-pf-01-01",
@@ -756,7 +791,25 @@
     "learningObjective": "Interpretar o lugar das obras.",
     "evidence": [
       "Efésios 2:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "obras",
+        "resultado",
+        "glorie"
+      ],
+      "b": [
+        "preparou",
+        "andássemos",
+        "criados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus preparou as boas obras antes: elas vêm dele, não pagam a salvação.",
+      "ask": true
+    }
   },
   {
     "id": "palavras-da-fe-sem-pf-07-01",
@@ -970,9 +1023,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Romanos 5:1 mostra?",
-    "prompt": "Diante disso, o que Romanos 5:1 mostra?",
-    "cue": "Diante disso, o que Romanos 5:1 mostra?",
+    "question": "Que palavra liga Romanos 5:1 a Filipenses 4:7?",
+    "prompt": "Que palavra liga Romanos 5:1 a Filipenses 4:7?",
+    "cue": "Que palavra liga Romanos 5:1 a Filipenses 4:7?",
     "verseRef": "Romanos 5:1",
     "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
     "passageA": {
@@ -980,36 +1033,54 @@
       "text": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Nos capítulos anteriores, Paulo mostrou que todos pecaram e que Abraão foi aceito por crer em Deus."
+      "ref": "Filipenses 4:7",
+      "text": "E a paz de Deus, que ultrapassa toda compreensão, protegerá o seu coração e a sua mente em Cristo Jesus."
     },
     "options": [
       {
         "id": "a",
-        "text": "A paz vem depois de muito sofrimento"
+        "text": "Fé: é o meio pelo qual temos paz"
       },
       {
         "id": "b",
-        "text": "Só os judeus têm paz com Deus"
+        "text": "Compreensão: a paz vai além do entendimento"
       },
       {
         "id": "c",
-        "text": "A paz com Deus nasce da justificação"
+        "text": "Paz: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "feedbackWrong": {
-      "a": "A paz vem de ser justificado, não do sofrimento.",
-      "b": "Paulo fala de todos os que creem, como Abraão."
+      "a": "Fé está só em Romanos 5:1. Procure a palavra que está nos dois.",
+      "b": "Compreensão está só em Filipenses 4:7. Procure a palavra que está nos dois."
     },
     "evidenceSpan": "temos paz com Deus",
-    "feedbackCorrect": "Quem foi declarado justo pela fé não está mais em guerra com Deus.",
-    "hint": "Pense no que vem antes da paz no verso.",
-    "learningObjective": "Ligar paz e justificação.",
+    "feedbackCorrect": "A palavra paz aparece nos dois versos, com o mesmo sentido.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ver que a paz de Deus é tema de mais de um texto.",
     "evidence": [
-      "Romanos 5:1"
-    ]
+      "Romanos 5:1",
+      "Filipenses 4:7"
+    ],
+    "link": {
+      "a": [
+        "fé",
+        "paz",
+        "Justificados"
+      ],
+      "b": [
+        "paz",
+        "compreensão",
+        "protegerá"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Romanos fala da paz com Deus; Filipenses, da paz de Deus no coração."
+    }
   },
   {
     "id": "palavras-da-fe-cam-pf-07-01",
@@ -1262,7 +1333,24 @@
     "learningObjective": "Ligar a esperança à firmeza.",
     "evidence": [
       "Romanos 5:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não decepciona",
+        "amor de Deus",
+        "Espírito Santo"
+      ],
+      "b": [
+        "segura e firme",
+        "além do véu",
+        "penetra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Romanos diz que a esperança não decepciona; Hebreus, que é firme como âncora."
+    }
   },
   {
     "id": "palavras-da-fe-pro-pf-07-01",
@@ -1515,7 +1603,25 @@
     "learningObjective": "Ligar justiça e paz nos dois Testamentos.",
     "evidence": [
       "Romanos 5:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "paz com Deus",
+        "mediante a fé",
+        "Senhor Jesus Cristo"
+      ],
+      "b": [
+        "efeito da justiça",
+        "eternamente",
+        "fruto"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Isaías diz que a paz é efeito da justiça; Romanos, que a fé traz paz.",
+      "ask": true
+    }
   },
   {
     "id": "palavras-da-fe-sem-pf-boss-01",
@@ -1768,6 +1874,23 @@
     "learningObjective": "Ligar reconciliação à iniciativa de Deus.",
     "evidence": [
       "2 Coríntios 5:19"
+    ],
+    "pairs": [
+      {
+        "left": "Graça",
+        "right": "Favor que ninguém merece",
+        "ref": "Efésios 2:8"
+      },
+      {
+        "left": "Esperança",
+        "right": "Âncora firme da alma",
+        "ref": "Hebreus 6:19"
+      },
+      {
+        "left": "Paz",
+        "right": "Repouso e segurança para sempre",
+        "ref": "Isaías 32:17"
+      }
     ]
   },
   {
@@ -2105,6 +2228,23 @@
     "learningObjective": "Ligar salvação e esperança.",
     "evidence": [
       "Tito 3:7"
+    ],
+    "pairs": [
+      {
+        "left": "Misericórdia",
+        "right": "Salva sem as obras de justiça",
+        "ref": "Tito 3:5"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Derrama o amor de Deus",
+        "ref": "Romanos 5:5"
+      },
+      {
+        "left": "Esperança",
+        "right": "Não decepciona",
+        "ref": "Romanos 5:5"
+      }
     ]
   },
   {
@@ -2447,6 +2587,28 @@
     "learningObjective": "Ligar reconciliação e amor de Deus.",
     "evidence": [
       "2 Coríntios 5:19"
+    ],
+    "pairs": [
+      {
+        "left": "Graça",
+        "right": "Presente, não salário devido",
+        "ref": "Romanos 4:4"
+      },
+      {
+        "left": "Misericórdia",
+        "right": "Compaixão que nos salvou",
+        "ref": "Tito 3:5"
+      },
+      {
+        "left": "Paz",
+        "right": "Efeito da justiça",
+        "ref": "Isaías 32:17"
+      },
+      {
+        "left": "Esperança",
+        "right": "Âncora firme da alma",
+        "ref": "Hebreus 6:19"
+      }
     ]
   },
   {

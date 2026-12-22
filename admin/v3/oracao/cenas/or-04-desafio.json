@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Para ensinar a orar sempre e nunca desanimar"
+          "text": "Para mostrar que viúvas devem ficar caladas"
         },
         {
           "id": "b",
-          "text": "Para mostrar que viúvas devem ficar caladas"
+          "text": "Para ensinar a evitar juízes das cidades"
         },
         {
           "id": "c",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "Para ensinar a evitar juízes das cidades"
+          "text": "Para ensinar a orar sempre e nunca desanimar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a necessidade de orar sempre e nunca desanimar",
       "feedbackCorrect": "O alvo é declarado antes da história começar.",
       "feedbackWrong": {
-        "b": "A viúva fala e insiste: é o exemplo a seguir.",
-        "c": "A parábola abre a persistência, não a encerra.",
-        "d": "O juiz é personagem da lição, não um aviso prático."
+        "a": "A viúva fala e insiste: é o exemplo a seguir.",
+        "b": "O juiz é personagem da lição, não um aviso prático.",
+        "c": "A parábola abre a persistência, não a encerra."
       },
       "hint": "O objetivo está no primeiro versículo.",
       "learningObjective": "Revisar o propósito da parábola da viúva.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pão"
+          "text": "mal"
         },
         {
           "id": "b",
-          "text": "reino"
+          "text": "pão"
         },
         {
           "id": "c",
-          "text": "mal"
+          "text": "reino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Venha o teu reino",
       "feedbackCorrect": "Antes do pão de cada dia, o governo dele é pedido.",
       "feedbackWrong": {
-        "a": "Isso é pedido no versículo seguinte, depois dele.",
-        "c": "Do mal pedimos livramento, no fim da oração."
+        "a": "Do mal pedimos livramento, no fim da oração.",
+        "b": "Isso é pedido no versículo seguinte, depois dele."
       },
       "hint": "É o que deve vir à terra.",
       "learningObjective": "Revisar a prioridade do reino na oração.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Insistência que nunca desanima"
+          "text": "Desistência na primeira recusa"
         },
         {
           "id": "b",
-          "text": "Desistência na primeira recusa"
+          "text": "Insistência que nunca desanima"
         },
         {
           "id": "c",
           "text": "Oração feita uma única vez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma viúva que veio até ele",
       "feedbackCorrect": "Ela é a parte da persistência nesta vida de oração.",
       "feedbackWrong": {
-        "b": "Ela voltou de novo ao juiz, sem desistir.",
+        "a": "Ela voltou de novo ao juiz, sem desistir.",
         "c": "A lição dela é justamente voltar sempre."
       },
       "hint": "Veja o papel da viúva entre os três ensinos.",
@@ -444,24 +444,24 @@
       "options": [
         {
           "id": "a",
-          "text": "viúva"
+          "text": "adversário"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "viúva"
         },
         {
           "id": "c",
-          "text": "adversário"
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma viúva que veio até ele",
       "feedbackCorrect": "Sem defensor, ela mesma vai, volta e insiste.",
       "feedbackWrong": {
-        "b": "Isso é o cenário da história, não a pessoa.",
-        "c": "Ele é o outro lado da causa que ela leva."
+        "a": "Ele é o outro lado da causa que ela leva.",
+        "c": "Isso é o cenário da história, não a pessoa."
       },
       "hint": "Procure a mulher da mesma cidade.",
       "learningObjective": "Revisar a personagem da persistência.",
@@ -563,11 +563,11 @@
       "options": [
         {
           "id": "a",
-          "text": "reino"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "reino"
         },
         {
           "id": "c",
@@ -579,8 +579,8 @@
       "evidenceSpan": "assim na terra como no céu",
       "feedbackCorrect": "O céu é a medida do que se pede para a terra.",
       "feedbackWrong": {
-        "a": "Isso é o governo pedido, não a palavra de comparação.",
-        "b": "Isso é o lugar carente, não a comparação."
+        "a": "Isso é o lugar carente, não a comparação.",
+        "b": "Isso é o governo pedido, não a palavra de comparação."
       },
       "hint": "Procure a palavra curta entre os dois lugares.",
       "learningObjective": "Revisar a comparação de Mateus 6:10.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os dois dispensam qualquer forma de oração"
-        },
-        {
-          "id": "b",
           "text": "Um é para líderes, a outra só para viúvas"
         },
         {
+          "id": "b",
+          "text": "Um ensina como orar, a outra ensina a continuar"
+        },
+        {
           "id": "c",
-          "text": "Os dois tratam de assuntos sem nenhuma ligação"
+          "text": "Os dois dispensam qualquer forma de oração"
         },
         {
           "id": "d",
-          "text": "Um ensina como orar, a outra ensina a continuar"
+          "text": "Os dois tratam de assuntos sem nenhuma ligação"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a necessidade de orar sempre e nunca desanimar",
       "feedbackCorrect": "Forma de Jesus e perseverança andam juntas na vida de oração.",
       "feedbackWrong": {
-        "a": "Um dá a forma; a outra, a constância nela.",
-        "b": "Os ensinos são para discípulos em geral, sem restrição.",
-        "c": "A trilha inteira os junta num mesmo caminho."
+        "a": "Os ensinos são para discípulos em geral, sem restrição.",
+        "c": "Um dá a forma; a outra, a constância nela.",
+        "d": "A trilha inteira os junta num mesmo caminho."
       },
       "hint": "Pense em forma e constância juntas.",
       "learningObjective": "Relacionar os ensinos de Jesus sobre orar.",
@@ -693,23 +693,23 @@
       "options": [
         {
           "id": "a",
-          "text": "desanimar"
+          "text": "descansar"
         },
         {
           "id": "b",
-          "text": "descansar"
+          "text": "desanimar"
         },
         {
           "id": "c",
           "text": "silenciar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "orar sempre e nunca desanimar",
       "feedbackCorrect": "A perseverança da viúva é a prática desse nunca.",
       "feedbackWrong": {
-        "b": "Descansar em Deus é bom; o proibido é outro.",
+        "a": "Descansar em Deus é bom; o proibido é outro.",
         "c": "Silenciar pode ser oração; o contrário aqui é ânimo perdido."
       },
       "hint": "Pense no que a viúva nunca fez.",
@@ -741,24 +741,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos que clamam Pai"
-        },
-        {
-          "id": "b",
           "text": "Oração sem família de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Medo servil diante de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Filhos que clamam Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "O Espírito da adoção faz o clamor que Jesus ensinou.",
       "feedbackWrong": {
-        "b": "É Pai nosso: oração de filhos e de família.",
-        "c": "Romanos troca escravidão e medo por adoção."
+        "a": "É Pai nosso: oração de filhos e de família.",
+        "b": "Romanos troca escravidão e medo por adoção."
       },
       "hint": "Veja o clamor de quem foi adotado.",
       "learningObjective": "Relacionar Pai Nosso e adoção no Espírito.",
@@ -799,23 +799,23 @@
       "options": [
         {
           "id": "a",
-          "text": "orar"
+          "text": "gemidos"
         },
         {
           "id": "b",
-          "text": "gemidos"
+          "text": "orar"
         },
         {
           "id": "c",
           "text": "fraquezas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não sabemos orar como convém",
       "feedbackCorrect": "A vida de oração inclui admitir essa falta de saber.",
       "feedbackWrong": {
-        "b": "Isso é o modo dele interceder, não nossa tarefa.",
+        "a": "Isso é o modo dele interceder, não nossa tarefa.",
         "c": "Isso é o terreno da ajuda, não o ato confessado."
       },
       "hint": "Procure o verbo depois de não sabemos.",
@@ -918,24 +918,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dia e noite"
+          "text": "justiça"
         },
         {
           "id": "b",
-          "text": "seus escolhidos"
+          "text": "dia e noite"
         },
         {
           "id": "c",
-          "text": "justiça"
+          "text": "seus escolhidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fará justiça aos seus escolhidos",
       "feedbackCorrect": "A persistência se apoia em quem Deus é para os seus.",
       "feedbackWrong": {
-        "a": "Isso é a constância do clamor, não quem o recebe.",
-        "c": "Isso é o que Deus faz, não a quem ele faz."
+        "a": "Isso é o que Deus faz, não a quem ele faz.",
+        "b": "Isso é a constância do clamor, não quem o recebe."
       },
       "hint": "Procure o grupo depois de justiça aos.",
       "learningObjective": "Revisar a promessa de justiça aos escolhidos.",
@@ -962,25 +962,25 @@
         },
         {
           "id": "b",
-          "text": "Cada um ora sozinho, sem forma nem comunidade alguma"
-        },
-        {
-          "id": "c",
           "text": "Orar como filhos, persistir com fé e depender do Espírito"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Desistir cedo prova maturidade espiritual verdadeira"
+        },
+        {
+          "id": "d",
+          "text": "Cada um ora sozinho, sem forma nem comunidade alguma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Espírito nos auxilia em nossas fraquezas",
       "feedbackCorrect": "Forma de filhos, constância de fé e auxílio na fraqueza.",
       "feedbackWrong": {
         "a": "Os três textos falam de relação, não de técnica.",
-        "b": "É Pai nosso, no plural, com forma ensinada.",
-        "d": "A viúva é elogiada justamente por não desistir."
+        "c": "A viúva é elogiada justamente por não desistir.",
+        "d": "É Pai nosso, no plural, com forma ensinada."
       },
       "hint": "Junte os três ensinos da trilha.",
       "learningObjective": "Escolher a síntese que a trilha sustenta.",
@@ -1098,24 +1098,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar uma vez só"
-        },
-        {
-          "id": "b",
           "text": "Orar no Espírito em todo tempo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Persistência sem o Espírito Santo"
+        },
+        {
+          "id": "c",
+          "text": "Orar uma vez só"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a necessidade de orar sempre e nunca desanimar",
       "feedbackCorrect": "Sempre, em todo tempo e no Espírito: a mesma perseverança.",
       "feedbackWrong": {
-        "a": "Os dois textos mandam continuar, não parar.",
-        "c": "A perseverança cristã é justamente no Espírito."
+        "b": "A perseverança cristã é justamente no Espírito.",
+        "c": "Os dois textos mandam continuar, não parar."
       },
       "hint": "Compare o sempre dos dois textos.",
       "learningObjective": "Ligar persistência e oração no Espírito.",
@@ -1165,20 +1165,20 @@
         },
         {
           "id": "b",
-          "text": "mal"
+          "text": "tentação"
         },
         {
           "id": "c",
-          "text": "tentação"
+          "text": "mal"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não nos deixes cair em tentação",
       "feedbackCorrect": "A vida de oração também pede guarda na hora da prova.",
       "feedbackWrong": {
         "a": "Isso é a declaração final de confiança, não o perigo.",
-        "b": "Do mal pedimos livramento, um passo depois."
+        "c": "Do mal pedimos livramento, um passo depois."
       },
       "hint": "Procure a prova que pode nos derrubar.",
       "learningObjective": "Revisar o pedido de guarda no Pai Nosso.",

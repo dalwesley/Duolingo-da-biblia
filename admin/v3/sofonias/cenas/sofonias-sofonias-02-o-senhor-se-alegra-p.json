@@ -230,29 +230,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregou as sentenças ao inimigo"
+          "text": "Aumentou as sentenças contra o povo"
         },
         {
           "id": "b",
-          "text": "Afastou as sentenças que eram contra o povo"
-        },
-        {
-          "id": "c",
           "text": "Escondeu as sentenças sem resolvê-las"
         },
         {
+          "id": "c",
+          "text": "Entregou as sentenças ao inimigo"
+        },
+        {
           "id": "d",
-          "text": "Aumentou as sentenças contra o povo"
+          "text": "Afastou as sentenças que eram contra o povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
       "feedbackCorrect": "Antes do canto, o Senhor remove o que condenava o povo.",
       "feedbackWrong": {
-        "a": "O texto diz que ele lançou fora o inimigo, não as sentenças a ele.",
-        "c": "O texto diz que ele as afastou, e não que as escondeu.",
-        "d": "O texto usa o verbo oposto sobre as sentenças."
+        "a": "O texto usa o verbo oposto sobre as sentenças.",
+        "b": "O texto diz que ele as afastou, e não que as escondeu.",
+        "c": "O texto diz que ele lançou fora o inimigo, não as sentenças a ele."
       },
       "hint": "Leia o primeiro verbo do versículo.",
       "learningObjective": "Observar a ação do Senhor pelas sentenças.",
@@ -320,24 +320,24 @@
       "options": [
         {
           "id": "a",
-          "text": "duvida"
-        },
-        {
-          "id": "b",
           "text": "esconde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "exulta"
+        },
+        {
+          "id": "c",
+          "text": "duvida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Alegra-te e exulta de todo o coração",
       "feedbackCorrect": "O convite é para uma alegria inteira, de todo o coração.",
       "feedbackWrong": {
-        "a": "O texto chama para se alegrar, e não para duvidar.",
-        "b": "O texto chama para cantar abertamente, e não para se esconder."
+        "a": "O texto chama para cantar abertamente, e não para se esconder.",
+        "c": "O texto chama para se alegrar, e não para duvidar."
       },
       "hint": "Veja o verbo ligado a de todo o coração.",
       "learningObjective": "Lembrar o convite à alegria em Sofonias 3:14.",
@@ -368,24 +368,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lançou fora: Deus afasta o inimigo"
-        },
-        {
-          "id": "b",
           "text": "Rei de Israel: o mesmo título nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "No meio: Deus está entre o povo"
+        },
+        {
+          "id": "c",
+          "text": "Lançou fora: Deus afasta o inimigo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor, o Rei de Israel",
       "feedbackCorrect": "Rei de Israel aparece nos dois versos: o Senhor reina sobre o seu povo.",
       "feedbackWrong": {
-        "a": "Lançou fora está só em Sofonias 3:15. Procure o título que está nos dois versos.",
-        "c": "No meio está só em Sofonias 3:15. Procure o título que está nos dois versos."
+        "b": "No meio está só em Sofonias 3:15. Procure o título que está nos dois versos.",
+        "c": "Lançou fora está só em Sofonias 3:15. Procure o título que está nos dois versos."
       },
       "hint": "Veja quem o profeta chama de rei.",
       "learningObjective": "Ligar o Senhor, Rei de Israel, de Sofonias ao mesmo título em Isaías.",
@@ -461,24 +461,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contra você"
+          "text": "no meio"
         },
         {
           "id": "b",
-          "text": "seu inimigo"
+          "text": "contra você"
         },
         {
           "id": "c",
-          "text": "no meio"
+          "text": "seu inimigo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "está no meio de você",
       "feedbackCorrect": "O Rei não está longe, mas presente no meio do povo.",
       "feedbackWrong": {
-        "a": "Isso fala das sentenças afastadas, não do lugar do Rei.",
-        "b": "Isso fala de quem foi lançado fora, não do lugar do Rei."
+        "b": "Isso fala das sentenças afastadas, não do lugar do Rei.",
+        "c": "Isso fala de quem foi lançado fora, não do lugar do Rei."
       },
       "hint": "Procure onde o Rei está em relação ao povo.",
       "learningObjective": "Reconhecer a presença do Senhor no meio.",
@@ -501,28 +501,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra a resposta ao medo depois da ação de Deus"
+          "text": "Anula a promessa de Deus estar no meio"
         },
         {
           "id": "b",
-          "text": "Troca o Rei de Israel por outro rei"
+          "text": "Mostra a resposta ao medo depois da ação de Deus"
         },
         {
           "id": "c",
-          "text": "Anula a promessa de Deus estar no meio"
+          "text": "Troca o Rei de Israel por outro rei"
         },
         {
           "id": "d",
           "text": "Manda o povo temer mais do que antes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, ó Sião",
       "feedbackCorrect": "Depois que Deus age e está no meio, o povo ouve para não temer.",
       "feedbackWrong": {
-        "b": "O Rei continua sendo o Senhor, presente no meio.",
-        "c": "O não temas confirma a presença, e não a anula.",
+        "a": "O não temas confirma a presença, e não a anula.",
+        "c": "O Rei continua sendo o Senhor, presente no meio.",
         "d": "O texto manda não temer, com os braços firmes."
       },
       "hint": "Veja a ordem entre agir de Deus e não temer.",
@@ -639,7 +639,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus está longe do povo"
+          "text": "O povo canta sozinho"
         },
         {
           "id": "b",
@@ -647,7 +647,7 @@
         },
         {
           "id": "c",
-          "text": "O povo canta sozinho"
+          "text": "Deus está longe do povo"
         }
       ],
       "correctOptionId": "b",
@@ -655,8 +655,8 @@
       "evidenceSpan": "está no meio de ti",
       "feedbackCorrect": "Os dois textos celebram o Senhor presente no meio do seu povo.",
       "feedbackWrong": {
-        "a": "Os dois textos afirmam a presença de Deus, e não a distância.",
-        "c": "Nos dois, o canto nasce da presença de Deus."
+        "a": "Nos dois, o canto nasce da presença de Deus.",
+        "c": "Os dois textos afirmam a presença de Deus, e não a distância."
       },
       "hint": "Compare a expressão sobre o lugar de Deus.",
       "learningObjective": "Relacionar a presença de Deus em Sofonias e Isaías.",
@@ -732,7 +732,7 @@
       "options": [
         {
           "id": "a",
-          "text": "teu Deus"
+          "text": "para salvar-te"
         },
         {
           "id": "b",
@@ -740,7 +740,7 @@
         },
         {
           "id": "c",
-          "text": "para salvar-te"
+          "text": "teu Deus"
         }
       ],
       "correctOptionId": "b",
@@ -748,8 +748,8 @@
       "evidenceSpan": "Ele se deleitará em ti com alegria",
       "feedbackCorrect": "A alegria aqui não é só do povo, mas do próprio Deus por ele.",
       "feedbackWrong": {
-        "a": "Isso nomeia quem Deus é para o povo, não a sua alegria.",
-        "c": "Isso mostra o poder de Deus, não diretamente a sua alegria."
+        "a": "Isso mostra o poder de Deus, não diretamente a sua alegria.",
+        "c": "Isso nomeia quem Deus é para o povo, não a sua alegria."
       },
       "hint": "Procure a parte ligada ao deleite de Deus.",
       "learningObjective": "Sustentar com o texto a alegria de Deus.",
@@ -776,25 +776,25 @@
         },
         {
           "id": "b",
-          "text": "O juízo anterior torna impossível qualquer canto"
-        },
-        {
-          "id": "c",
           "text": "Deus está presente, salva e se alegra pelo povo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O povo se salva sozinho e depois convida Deus"
+        },
+        {
+          "id": "d",
+          "text": "O juízo anterior torna impossível qualquer canto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
       "feedbackCorrect": "Presença, salvação e alegria de Deus aparecem juntas no desfecho.",
       "feedbackWrong": {
         "a": "O texto o coloca no meio e se deleitando com alegria.",
-        "b": "O canto vem justamente depois que Deus afasta as sentenças.",
-        "d": "Quem afasta sentenças e salva é o Senhor."
+        "c": "Quem afasta sentenças e salva é o Senhor.",
+        "d": "O canto vem justamente depois que Deus afasta as sentenças."
       },
       "hint": "Junte presença, salvação e alegria.",
       "learningObjective": "Escolher a interpretação do desfecho de Sofonias.",
@@ -911,24 +911,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus se alegra pelo povo"
+          "text": "Deus se alegra sem salvar"
         },
         {
           "id": "b",
-          "text": "A alegria é só do povo"
+          "text": "Deus se alegra pelo povo"
         },
         {
           "id": "c",
-          "text": "Deus se alegra sem salvar"
+          "text": "A alegria é só do povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele se deleitará em ti com alegria",
       "feedbackCorrect": "Nos dois textos, Deus mesmo se alegra sobre o seu povo.",
       "feedbackWrong": {
-        "b": "Em Sofonias, Deus se regozija, e não apenas o povo.",
-        "c": "Em Sofonias, a alegria vem com o Deus poderoso para salvar."
+        "a": "Em Sofonias, a alegria vem com o Deus poderoso para salvar.",
+        "c": "Em Sofonias, Deus se regozija, e não apenas o povo."
       },
       "hint": "Veja quem se alegra nos dois textos.",
       "learningObjective": "Ligar a alegria de Deus em Sofonias e Isaías.",

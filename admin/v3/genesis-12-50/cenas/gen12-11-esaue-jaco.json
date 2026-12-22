@@ -213,11 +213,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vende-me"
+          "text": "primeiro"
         },
         {
           "id": "b",
-          "text": "primeiro"
+          "text": "Vende-me"
         },
         {
           "id": "c",
@@ -229,8 +229,8 @@
       "evidenceSpan": "Vende-me primeiro a tua primogenitura",
       "feedbackCorrect": "Jacó pede primeiro a primogenitura de Esaú em troca do alimento.",
       "feedbackWrong": {
-        "a": "Isso é o verbo da venda, não o direito que Jacó pede.",
-        "b": "Isso marca a ordem do pedido, não o que Jacó quer comprar."
+        "a": "Isso marca a ordem do pedido, não o que Jacó quer comprar.",
+        "b": "Isso é o verbo da venda, não o direito que Jacó pede."
       },
       "hint": "Procure o direito citado por Jacó.",
       "learningObjective": "Identificar o que Jacó busca na troca.",
@@ -253,28 +253,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Duas nações e dois povos"
-        },
-        {
-          "id": "b",
           "text": "Um rei e um sacerdote apenas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Um filho forte e um fraco"
+        },
+        {
+          "id": "c",
+          "text": "Duas nações e dois povos"
         },
         {
           "id": "d",
           "text": "Gêmeos que nunca se separarão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Há duas nações no seu ventre",
       "feedbackCorrect": "Deus anuncia duas nações e dois povos que se dividirão desde o ventre.",
       "feedbackWrong": {
-        "b": "A divisão é entre povos, não entre cargos citados assim.",
-        "c": "A fala fala de nações e povos, não de força dos bebês.",
+        "a": "A divisão é entre povos, não entre cargos citados assim.",
+        "b": "A fala fala de nações e povos, não de força dos bebês.",
         "d": "O texto diz que os dois povos justamente se dividirão."
       },
       "hint": "Leia a resposta de Deus a Rebeca.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dourado"
-        },
-        {
-          "id": "b",
           "text": "verde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vermelho"
+        },
+        {
+          "id": "c",
+          "text": "dourado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deixa-me provar desse guisado vermelho",
       "feedbackCorrect": "Esaú pede o guisado vermelho; daí vem o nome Edom.",
       "feedbackWrong": {
-        "a": "A cor citada liga-se ao nome Edom dado a Esaú.",
-        "b": "O prato de lentilhas é descrito por outra cor no pedido."
+        "a": "O prato de lentilhas é descrito por outra cor no pedido.",
+        "c": "A cor citada liga-se ao nome Edom dado a Esaú."
       },
       "hint": "Veja a cor citada no pedido faminto.",
       "learningObjective": "Lembrar o prato pedido por Esaú.",
@@ -484,24 +484,24 @@
       "options": [
         {
           "id": "a",
-          "text": "comeu"
+          "text": "desprezou"
         },
         {
           "id": "b",
-          "text": "levantou-se"
+          "text": "comeu"
         },
         {
           "id": "c",
-          "text": "desprezou"
+          "text": "levantou-se"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim, Esaú desprezou seu direito de primogenitura",
       "feedbackCorrect": "O texto conclui que Esaú desprezou seu direito ao trocá-lo por uma refeição.",
       "feedbackWrong": {
-        "a": "Comer é a ação imediata, não a avaliação final do texto.",
-        "b": "Levantar-se é a saída dele, não a avaliação do narrador."
+        "b": "Comer é a ação imediata, não a avaliação final do texto.",
+        "c": "Levantar-se é a saída dele, não a avaliação do narrador."
       },
       "hint": "Procure a conclusão do narrador no fim.",
       "learningObjective": "Reconhecer a avaliação do texto sobre Esaú.",
@@ -528,25 +528,25 @@
         },
         {
           "id": "b",
-          "text": "A fome o leva a aceitar trocar o direito"
+          "text": "Esaú nem percebe a proposta de Jacó"
         },
         {
           "id": "c",
-          "text": "Jacó esconde a comida até ele jurar por dias"
+          "text": "A fome o leva a aceitar trocar o direito"
         },
         {
           "id": "d",
-          "text": "Esaú nem percebe a proposta de Jacó"
+          "text": "Jacó esconde a comida até ele jurar por dias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois estou esgotado",
       "feedbackCorrect": "Exausto do campo, Esaú aceita vender a primogenitura pelo prato de Jacó.",
       "feedbackWrong": {
         "a": "Ele pede a comida com urgência, em vez de recusá-la.",
-        "c": "O juramento acontece na mesma conversa, sem dias de espera.",
-        "d": "Ele ouve, responde e jura vender o direito ao irmão."
+        "b": "Ele ouve, responde e jura vender o direito ao irmão.",
+        "d": "O juramento acontece na mesma conversa, sem dias de espera."
       },
       "hint": "Veja o estado de Esaú ao chegar do campo.",
       "learningObjective": "Compreender a ligação entre fome e troca.",
@@ -618,20 +618,20 @@
         },
         {
           "id": "b",
-          "text": "lavrador"
+          "text": "caçador"
         },
         {
           "id": "c",
-          "text": "caçador"
+          "text": "lavrador"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Esaú tornou-se um perito caçador e homem do campo",
       "feedbackCorrect": "Esaú cresce como perito caçador e homem do campo, diferente de Jacó.",
       "feedbackWrong": {
         "a": "Pastor descreve melhor o ambiente de Jacó nas tendas.",
-        "b": "Lavrador não é o termo que o texto usa para Esaú."
+        "c": "Lavrador não é o termo que o texto usa para Esaú."
       },
       "hint": "Veja o ofício ligado ao campo aberto.",
       "learningObjective": "Compreender o perfil de Esaú no relato.",
@@ -662,24 +662,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O menor será expulso da família"
-        },
-        {
-          "id": "b",
           "text": "O maior servirá ao menor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os gêmeos nunca se dividirão"
+        },
+        {
+          "id": "c",
+          "text": "O menor será expulso da família"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o mais velho servirá ao mais jovem",
       "feedbackCorrect": "Paulo cita a palavra a Rebeca de que o maior servirá ao mais jovem.",
       "feedbackWrong": {
-        "a": "A palavra fala de servir, não de expulsão da família.",
-        "c": "Deus anuncia justamente que os dois povos se dividirão."
+        "b": "Deus anuncia justamente que os dois povos se dividirão.",
+        "c": "A palavra fala de servir, não de expulsão da família."
       },
       "hint": "Compare a frase nos dois textos.",
       "learningObjective": "Relacionar o anúncio a Rebeca à citação de Paulo.",
@@ -755,7 +755,7 @@
       "options": [
         {
           "id": "a",
-          "text": "suas entranhas"
+          "text": "o mais velho"
         },
         {
           "id": "b",
@@ -763,16 +763,16 @@
         },
         {
           "id": "c",
-          "text": "o mais velho"
+          "text": "suas entranhas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o mais velho servirá ao mais jovem",
       "feedbackCorrect": "Deus anuncia a Rebeca que o mais velho servirá ao mais jovem dos gêmeos.",
       "feedbackWrong": {
-        "a": "Entranhas é de onde os povos se dividirão, não quem serve.",
-        "b": "Dois povos é o quadro geral, não quem servirá a quem."
+        "b": "Dois povos é o quadro geral, não quem servirá a quem.",
+        "c": "Entranhas é de onde os povos se dividirão, não quem serve."
       },
       "hint": "Procure a relação entre os dois irmãos.",
       "learningObjective": "Sustentar o anúncio sobre os gêmeos.",
@@ -795,29 +795,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele vende por causa de uma ordem de Isaque"
+          "text": "Ele protege a primogenitura a todo custo"
         },
         {
           "id": "b",
-          "text": "Ele troca o duradouro pelo alívio imediato"
+          "text": "Ele vende por causa de uma ordem de Isaque"
         },
         {
           "id": "c",
-          "text": "Ele nem sabia o valor do que vendia"
+          "text": "Ele troca o duradouro pelo alívio imediato"
         },
         {
           "id": "d",
-          "text": "Ele protege a primogenitura a todo custo"
+          "text": "Ele nem sabia o valor do que vendia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de que me adianta a primogenitura",
       "feedbackCorrect": "Esaú trata o direito de longo prazo como inútil diante da fome do momento.",
       "feedbackWrong": {
-        "a": "Nenhuma ordem de Isaque aparece na cena da troca.",
-        "c": "Ele nomeia a primogenitura e sabe o que está vendendo.",
-        "d": "Ele vende o direito justamente em vez de protegê-lo."
+        "a": "Ele vende o direito justamente em vez de protegê-lo.",
+        "b": "Nenhuma ordem de Isaque aparece na cena da troca.",
+        "d": "Ele nomeia a primogenitura e sabe o que está vendendo."
       },
       "hint": "Veja o que Esaú coloca na balança.",
       "learningObjective": "Escolher a interpretação sustentada sobre Esaú.",
@@ -934,23 +934,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A primogenitura nada significava"
+          "text": "Não desprezar o que Deus valoriza"
         },
         {
           "id": "b",
-          "text": "Não desprezar o que Deus valoriza"
+          "text": "A primogenitura nada significava"
         },
         {
           "id": "c",
           "text": "Trocar direitos por comida é sábio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Esaú desprezou seu direito de primogenitura",
       "feedbackCorrect": "Hebreus usa Esaú como alerta contra tratar como comum o que Deus valoriza.",
       "feedbackWrong": {
-        "a": "O alerta só faz sentido porque o direito tinha valor.",
+        "b": "O alerta só faz sentido porque o direito tinha valor.",
         "c": "Hebreus chama a atitude de profana, não de sábia."
       },
       "hint": "Veja como Hebreus avalia o ato de Esaú.",

@@ -225,7 +225,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os judeus que já crêem"
+          "text": "Todo aquele que crê"
         },
         {
           "id": "b",
@@ -233,20 +233,20 @@
         },
         {
           "id": "c",
-          "text": "Todo aquele que crê"
+          "text": "Só os judeus que já crêem"
         },
         {
           "id": "d",
           "text": "Só os gregos de Roma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para a salvação de todo aquele que crê",
       "feedbackCorrect": "O alcance é todo aquele que crê, judeu e também grego.",
       "feedbackWrong": {
-        "a": "O judeu vem primeiro, mas o grego também é incluído no texto.",
         "b": "O critério do texto é crer, não ser sábio ou mestre.",
+        "c": "O judeu vem primeiro, mas o grego também é incluído no texto.",
         "d": "O grego também é incluído, mas não é o único alcançado."
       },
       "hint": "Veja quem o versículo inclui no fim.",
@@ -315,24 +315,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "sábio"
         },
         {
           "id": "b",
-          "text": "forte"
+          "text": "justo"
         },
         {
           "id": "c",
-          "text": "sábio"
+          "text": "forte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "\"O justo viverá pela fé.\"",
       "feedbackCorrect": "A citação resume a cena, o justo viverá pela fé.",
       "feedbackWrong": {
-        "b": "A citação não mede força, mas aponta o modo de viver pela fé.",
-        "c": "A citação não fala do sábio, mas de quem é justo diante de Deus."
+        "a": "A citação não fala do sábio, mas de quem é justo diante de Deus.",
+        "c": "A citação não mede força, mas aponta o modo de viver pela fé."
       },
       "hint": "Veja a citação no fim do versículo.",
       "learningObjective": "Lembrar a citação que resume Romanos 1:17.",
@@ -363,24 +363,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé: a mesma palavra nos dois versos"
-        },
-        {
-          "id": "b",
           "text": "Justiça: aparece só em Romanos 1:17"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Revelada: aparece só em Romanos 1:17"
+        },
+        {
+          "id": "c",
+          "text": "Fé: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de fé em fé",
       "feedbackCorrect": "Fé aparece nos dois versos: sem fé não há vida diante de Deus.",
       "feedbackWrong": {
-        "b": "Justiça está só em Romanos 1:17. Procure a palavra que está nos dois versos.",
-        "c": "Revelada está só em Romanos 1:17. Procure a palavra que está nos dois versos."
+        "a": "Justiça está só em Romanos 1:17. Procure a palavra que está nos dois versos.",
+        "b": "Revelada está só em Romanos 1:17. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus espera de quem se aproxima dele.",
       "learningObjective": "Ligar a justiça que vem pela fé à fé que agrada a Deus.",
@@ -456,11 +456,11 @@
       "options": [
         {
           "id": "a",
-          "text": "revelada"
+          "text": "escrito"
         },
         {
           "id": "b",
-          "text": "escrito"
+          "text": "revelada"
         },
         {
           "id": "c",
@@ -472,8 +472,8 @@
       "evidenceSpan": "Porque nele é revelada a justiça de Deus",
       "feedbackCorrect": "O versículo 17 explica o 16, e a primeira palavra mostra essa ligação.",
       "feedbackWrong": {
-        "a": "Isso diz o que acontece no evangelho, não liga os versículos.",
-        "b": "Isso introduz a citação, no fim, não a ligação inicial."
+        "a": "Isso introduz a citação, no fim, não a ligação inicial.",
+        "b": "Isso diz o que acontece no evangelho, não liga os versículos."
       },
       "hint": "Procure a primeira palavra do versículo.",
       "learningObjective": "Reconhecer a ligação entre Romanos 1:16 e 1:17.",
@@ -496,28 +496,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Afirma que o evangelho envergonha quem o anuncia"
+          "text": "Troca a confiança em Deus por esforço religioso humano"
         },
         {
           "id": "b",
-          "text": "Mostra que Deus age com justiça ao salvar quem crê"
+          "text": "Afirma que o evangelho envergonha quem o anuncia"
         },
         {
           "id": "c",
-          "text": "Troca a confiança em Deus por esforço religioso humano"
+          "text": "Mostra que Deus age com justiça ao salvar quem crê"
         },
         {
           "id": "d",
           "text": "Limita a salvação a um povo por seu próprio merecimento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nele é revelada a justiça de Deus, de fé em fé",
       "feedbackCorrect": "O evangelho salva porque nele Deus revela a sua justiça a quem crê.",
       "feedbackWrong": {
-        "a": "Paulo afirma o contrário logo no começo do versículo 16.",
-        "c": "O caminho mostrado é de fé em fé, não esforço religioso.",
+        "a": "O caminho mostrado é de fé em fé, não esforço religioso.",
+        "b": "Paulo afirma o contrário logo no começo do versículo 16.",
         "d": "O alcance é todo o que crê, sem base em merecimento próprio."
       },
       "hint": "Veja o que é revelado no evangelho.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esqueço"
+          "text": "afasto"
         },
         {
           "id": "b",
@@ -594,7 +594,7 @@
         },
         {
           "id": "c",
-          "text": "afasto"
+          "text": "esqueço"
         }
       ],
       "correctOptionId": "b",
@@ -602,8 +602,8 @@
       "evidenceSpan": "não me envergonho do evangelho",
       "feedbackCorrect": "Paulo anuncia sem recuar, porque conhece o poder do evangelho.",
       "feedbackWrong": {
-        "a": "Paulo não esquece o evangelho; ele está pronto a anunciá-lo.",
-        "c": "Paulo se aproxima para anunciar, não se afasta do evangelho."
+        "a": "Paulo se aproxima para anunciar, não se afasta do evangelho.",
+        "c": "Paulo não esquece o evangelho; ele está pronto a anunciá-lo."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Compreender a postura de Paulo ao anunciar.",
@@ -638,7 +638,7 @@
         },
         {
           "id": "b",
-          "text": "O justo viverá pela fé"
+          "text": "Justiça recebida pela fé"
         },
         {
           "id": "c",
@@ -648,16 +648,16 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "\"O justo viverá pela fé.\"",
-      "feedbackCorrect": "Paulo cita Habacuque, a mesma palavra sobre o justo que vive pela fé.",
+      "feedbackCorrect": "Abrão creu e foi tido por justo: Paulo mostra a mesma justiça que vem pela fé.",
       "feedbackWrong": {
         "a": "A citação põe a fé no lugar do mérito como modo de viver.",
         "c": "Nos dois textos fé e justiça andam juntas, não separadas."
       },
-      "hint": "Compare a citação de Paulo com o texto antigo.",
+      "hint": "Compare como a justiça chega nos dois textos.",
       "learningObjective": "Relacionar a citação de Habacuque em Romanos.",
       "evidence": [
         "Romanos 1:17",
-        "Habacuque 2:4"
+        "Gênesis 15:6"
       ],
       "link": {
         "a": [
@@ -727,24 +727,24 @@
       "options": [
         {
           "id": "a",
-          "text": "está escrito"
+          "text": "pela fé"
         },
         {
           "id": "b",
-          "text": "justiça de Deus"
+          "text": "está escrito"
         },
         {
           "id": "c",
-          "text": "pela fé"
+          "text": "justiça de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "\"O justo viverá pela fé.\"",
       "feedbackCorrect": "A citação fecha o versículo mostrando o modo de viver do justo.",
       "feedbackWrong": {
-        "a": "Isso só introduz a citação; o modo de viver vem depois.",
-        "b": "Isso diz o que é revelado, não como o justo vive no dia a dia."
+        "b": "Isso só introduz a citação; o modo de viver vem depois.",
+        "c": "Isso diz o que é revelado, não como o justo vive no dia a dia."
       },
       "hint": "Veja a citação no fim do versículo.",
       "learningObjective": "Sustentar com o texto o viver pela fé.",
@@ -767,29 +767,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é salvo apenas por conhecer bem a lei"
+          "text": "Ele vive sem precisar confiar em Deus em nada"
         },
         {
           "id": "b",
-          "text": "Ele se torna justo pelo próprio merecimento humano"
+          "text": "Ele é salvo apenas por conhecer bem a lei"
         },
         {
           "id": "c",
-          "text": "Ele vive confiando em Deus, de fé em fé"
+          "text": "Ele se torna justo pelo próprio merecimento humano"
         },
         {
           "id": "d",
-          "text": "Ele vive sem precisar confiar em Deus em nada"
+          "text": "Ele vive confiando em Deus, de fé em fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nele é revelada a justiça de Deus, de fé em fé",
       "feedbackCorrect": "O justo vive de fé em fé, confiando em Deus do começo ao fim.",
       "feedbackWrong": {
-        "a": "O texto fala de crer e viver pela fé, não só de conhecer.",
-        "b": "A justiça é revelada de fé em fé, não por merecimento humano.",
-        "d": "Viver pela fé é justamente viver confiando em Deus."
+        "a": "Viver pela fé é justamente viver confiando em Deus.",
+        "b": "O texto fala de crer e viver pela fé, não só de conhecer.",
+        "c": "A justiça é revelada de fé em fé, não por merecimento humano."
       },
       "hint": "Veja a expressão repetida no meio do versículo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o justo.",
@@ -862,11 +862,11 @@
         },
         {
           "id": "b",
-          "text": "ira"
+          "text": "glória"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "ira"
         }
       ],
       "correctOptionId": "a",
@@ -874,8 +874,8 @@
       "evidenceSpan": "nele é revelada a justiça de Deus",
       "feedbackCorrect": "No evangelho Deus revela a sua justiça a todo o que crê.",
       "feedbackWrong": {
-        "b": "A ira aparece no versículo seguinte, contra a impiedade humana.",
-        "c": "O texto destaca aqui o agir justo de Deus que salva."
+        "b": "O texto destaca aqui o agir justo de Deus que salva.",
+        "c": "A ira aparece no versículo seguinte, contra a impiedade humana."
       },
       "hint": "Veja o que o versículo diz ser revelado.",
       "learningObjective": "Lembrar o termo central revelado no evangelho.",
@@ -906,7 +906,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé é só um começo"
+          "text": "O evangelho exclui quem crê"
         },
         {
           "id": "b",
@@ -914,7 +914,7 @@
         },
         {
           "id": "c",
-          "text": "O evangelho exclui quem crê"
+          "text": "A fé é só um começo"
         }
       ],
       "correctOptionId": "b",
@@ -922,8 +922,8 @@
       "evidenceSpan": "para a salvação de todo aquele que crê",
       "feedbackCorrect": "Paulo retoma em Gálatas a mesma palavra, o justo viverá pela fé.",
       "feedbackWrong": {
-        "a": "Nos dois textos a fé marca a vida inteira do justo.",
-        "c": "O evangelho é justamente para todo aquele que crê."
+        "a": "O evangelho é justamente para todo aquele que crê.",
+        "c": "Nos dois textos a fé marca a vida inteira do justo."
       },
       "hint": "Veja a citação que os dois textos compartilham.",
       "learningObjective": "Ligar Romanos e Gálatas na mesma palavra sobre a fé.",

@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Atenção"
+          "text": "homem poderoso"
         },
         {
           "id": "b",
@@ -217,7 +217,7 @@
         },
         {
           "id": "c",
-          "text": "homem poderoso"
+          "text": "Atenção"
         }
       ],
       "correctOptionId": "b",
@@ -225,8 +225,8 @@
       "evidenceSpan": "está próximo, muito próximo",
       "feedbackCorrect": "A repetição mostra que o dia não está longe, mas muito perto.",
       "feedbackWrong": {
-        "a": "Isso pede atenção, mas não mede a proximidade.",
-        "c": "Isso mostra quem clama, não a proximidade do dia."
+        "a": "Isso mostra quem clama, não a proximidade do dia.",
+        "c": "Isso pede atenção, mas não mede a proximidade."
       },
       "hint": "Procure a repetição sobre a distância.",
       "learningObjective": "Identificar a proximidade do Dia do Senhor.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Espalhará o povo para sempre"
-        },
-        {
-          "id": "b",
           "text": "Deixará os cativos sem mudança"
         },
         {
+          "id": "b",
+          "text": "Espalhará o povo para sempre"
+        },
+        {
           "id": "c",
-          "text": "Esconderá a sorte dos cativos"
+          "text": "Fará o povo voltar e o reunirá"
         },
         {
           "id": "d",
-          "text": "Fará o povo voltar e o reunirá"
+          "text": "Esconderá a sorte dos cativos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu vos farei voltar e vos reunirei",
       "feedbackCorrect": "O fim do livro é reunião e volta, diante dos olhos do povo.",
       "feedbackWrong": {
-        "a": "O texto fala de reunir, e não de espalhar para sempre.",
-        "b": "O texto promete mudar a sorte dos cativos.",
-        "c": "A mudança será diante dos olhos deles, e não escondida."
+        "a": "O texto promete mudar a sorte dos cativos.",
+        "b": "O texto fala de reunir, e não de espalhar para sempre.",
+        "d": "A mudança será diante dos olhos deles, e não escondida."
       },
       "hint": "Leia os primeiros verbos do versículo final.",
       "learningObjective": "Observar a promessa final de reunião.",
@@ -339,7 +339,7 @@
       "options": [
         {
           "id": "a",
-          "text": "doce"
+          "text": "distante"
         },
         {
           "id": "b",
@@ -347,7 +347,7 @@
         },
         {
           "id": "c",
-          "text": "distante"
+          "text": "doce"
         }
       ],
       "correctOptionId": "b",
@@ -355,8 +355,8 @@
       "evidenceSpan": "O Dia do Senhor é amargo",
       "feedbackCorrect": "A palavra mostra que aquele dia trará dor, e não alívio fácil.",
       "feedbackWrong": {
-        "a": "O texto usa a palavra oposta para esse dia.",
-        "c": "O texto diz que o dia está próximo, e não longe."
+        "a": "O texto diz que o dia está próximo, e não longe.",
+        "c": "O texto usa a palavra oposta para esse dia."
       },
       "hint": "Pense no gosto ruim daquele dia.",
       "learningObjective": "Lembrar a descrição do Dia do Senhor.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus reúne quem foi expulso"
+          "text": "Os expulsos ficarão longe"
         },
         {
           "id": "b",
-          "text": "Os expulsos ficarão longe"
+          "text": "Deus reúne quem foi expulso"
         },
         {
           "id": "c",
           "text": "Só os fortes serão reunidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "reunirei os que foram expulsos",
       "feedbackCorrect": "A restauração inclui salvar quem manca e reunir quem foi expulso.",
       "feedbackWrong": {
-        "b": "O texto promete reunir os expulsos, e não deixá-los longe.",
+        "a": "O texto promete reunir os expulsos, e não deixá-los longe.",
         "c": "O texto inclui os que estão mancando, e não só os fortes."
       },
       "hint": "Veja quem aparece depois de salvarei.",
@@ -424,8 +424,8 @@
         },
         {
           "left": "Sião",
-          "right": "Toca a trombeta",
-          "ref": "Joel 2:1"
+          "right": "Chamada a cantar e exultar",
+          "ref": "Sofonias 3:14"
         }
       ]
     },
@@ -444,23 +444,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejubila"
+          "text": "filha de Jerusalém"
         },
         {
           "id": "b",
-          "text": "filha de Jerusalém"
+          "text": "Rejubila"
         },
         {
           "id": "c",
           "text": "ó Israel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ó filha de Jerusalém",
       "feedbackCorrect": "O versículo fecha chamando a filha de Jerusalém a exultar.",
       "feedbackWrong": {
-        "a": "Isso diz como se alegrar, não quem é chamada no fim.",
+        "b": "Isso diz como se alegrar, não quem é chamada no fim.",
         "c": "Israel aparece no meio, chamado a rejubilar."
       },
       "hint": "Leia o fim do versículo.",
@@ -567,11 +567,11 @@
         },
         {
           "id": "b",
-          "text": "amargo"
+          "text": "Atenção"
         },
         {
           "id": "c",
-          "text": "Atenção"
+          "text": "amargo"
         }
       ],
       "correctOptionId": "a",
@@ -579,8 +579,8 @@
       "evidenceSpan": "e se apressa rapidamente",
       "feedbackCorrect": "Essa palavra mostra que o dia se apressa, e não anda devagar.",
       "feedbackWrong": {
-        "b": "Essa palavra descreve o dia, não a sua pressa.",
-        "c": "Essa palavra pede atenção, mas não indica velocidade."
+        "b": "Essa palavra pede atenção, mas não indica velocidade.",
+        "c": "Essa palavra descreve o dia, não a sua pressa."
       },
       "hint": "Procure como o dia se move.",
       "learningObjective": "Reconhecer a urgência no aviso.",
@@ -603,7 +603,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo canta porque o Rei saiu do seu meio"
+          "text": "O povo canta porque esqueceu o juízo sem Deus agir"
         },
         {
           "id": "b",
@@ -611,11 +611,11 @@
         },
         {
           "id": "c",
-          "text": "O povo canta porque esqueceu o juízo sem Deus agir"
+          "text": "O povo canta porque o inimigo ficou mais forte"
         },
         {
           "id": "d",
-          "text": "O povo canta porque o inimigo ficou mais forte"
+          "text": "O povo canta porque o Rei saiu do seu meio"
         }
       ],
       "correctOptionId": "b",
@@ -623,9 +623,9 @@
       "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
       "feedbackCorrect": "O motivo do canto é a ação de Deus que remove a condenação.",
       "feedbackWrong": {
-        "a": "O texto diz que o Rei está no meio do povo.",
-        "c": "O canto tem causa na ação de Deus, e não em esquecimento.",
-        "d": "O texto diz que Deus lançou fora o inimigo."
+        "a": "O canto tem causa na ação de Deus, e não em esquecimento.",
+        "c": "O texto diz que Deus lançou fora o inimigo.",
+        "d": "O texto diz que o Rei está no meio do povo."
       },
       "hint": "Procure a ação de Deus entre o canto e a presença.",
       "learningObjective": "Relacionar o canto à ação salvadora de Deus.",
@@ -743,23 +743,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O dia do Senhor se aproxima"
+          "text": "Festa sem nenhum juízo"
         },
         {
           "id": "b",
-          "text": "Festa sem nenhum juízo"
+          "text": "O dia do Senhor se aproxima"
         },
         {
           "id": "c",
           "text": "Um dia comum sem aviso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O grande Dia do Senhor está próximo",
       "feedbackCorrect": "Os dois profetas anunciam a chegada próxima do dia do Senhor.",
       "feedbackWrong": {
-        "b": "Os dois ligam esse dia a juízo, e não só a festa.",
+        "a": "Os dois ligam esse dia a juízo, e não só a festa.",
         "c": "Os dois textos soam um alerta solene ao povo."
       },
       "hint": "Compare a chegada anunciada nos dois.",
@@ -801,7 +801,7 @@
       "options": [
         {
           "id": "a",
-          "text": "contra você"
+          "text": "seu inimigo"
         },
         {
           "id": "b",
@@ -809,7 +809,7 @@
         },
         {
           "id": "c",
-          "text": "seu inimigo"
+          "text": "contra você"
         }
       ],
       "correctOptionId": "b",
@@ -817,8 +817,8 @@
       "evidenceSpan": "está no meio de você",
       "feedbackCorrect": "O Rei está presente no meio, e não distante do povo restaurado.",
       "feedbackWrong": {
-        "a": "Isso fala das sentenças afastadas, não do lugar do Rei.",
-        "c": "Isso fala de quem foi lançado fora, não do lugar do Rei."
+        "a": "Isso fala de quem foi lançado fora, não do lugar do Rei.",
+        "c": "Isso fala das sentenças afastadas, não do lugar do Rei."
       },
       "hint": "Procure a expressão de lugar do Rei.",
       "learningObjective": "Reconhecer a presença do Rei no meio.",
@@ -960,29 +960,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só há juízo, sem nenhuma restauração no fim"
-        },
-        {
-          "id": "b",
-          "text": "Há juízo anunciado e restauração com Deus presente"
-        },
-        {
-          "id": "c",
           "text": "Há restauração apenas para os fortes do povo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Só há juízo, sem nenhuma restauração no fim"
+        },
+        {
+          "id": "c",
           "text": "Só há alegria, sem aviso sério no começo"
+        },
+        {
+          "id": "d",
+          "text": "Há juízo anunciado e restauração com Deus presente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "poderoso para salvar-te",
       "feedbackCorrect": "Sofonias segura o aviso de 1 e a presença salvadora de 3 juntos.",
       "feedbackWrong": {
-        "a": "O livro termina com Deus reunindo e se alegrando pelo povo.",
-        "c": "Deus salva os que mancam e reúne os expulsos.",
-        "d": "O livro começa com o dia amargo, próximo e de trevas."
+        "a": "Deus salva os que mancam e reúne os expulsos.",
+        "b": "O livro termina com Deus reunindo e se alegrando pelo povo.",
+        "c": "O livro começa com o dia amargo, próximo e de trevas."
       },
       "hint": "Não apague nem o começo nem o fim.",
       "learningObjective": "Escolher a leitura que respeita o livro inteiro.",
@@ -1056,20 +1056,20 @@
         },
         {
           "id": "b",
-          "text": "deleitará"
+          "text": "afastará"
         },
         {
           "id": "c",
-          "text": "afastará"
+          "text": "deleitará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele se deleitará em ti com alegria",
       "feedbackCorrect": "Esse verbo mostra Deus salvando com prazer pelo povo restaurado.",
       "feedbackWrong": {
         "a": "Temer é o que o povo ouve para não fazer em 3:16.",
-        "c": "Afastar fala das sentenças em 3:15, não do prazer aqui."
+        "b": "Afastar fala das sentenças em 3:15, não do prazer aqui."
       },
       "hint": "Procure o verbo ligado à alegria dele.",
       "learningObjective": "Lembrar o termo da alegria de Deus.",
@@ -1100,23 +1100,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus se alegra sem salvar"
+          "text": "Deus se alegra pelo povo"
         },
         {
           "id": "b",
-          "text": "Deus se alegra pelo povo"
+          "text": "Deus se alegra sem salvar"
         },
         {
           "id": "c",
           "text": "A alegria é só do povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ele se deleitará em ti com alegria",
       "feedbackCorrect": "Nos dois textos, Deus mesmo se alegra sobre o seu povo.",
       "feedbackWrong": {
-        "a": "Em Sofonias, ele é poderoso para salvar enquanto se alegra.",
+        "b": "Em Sofonias, ele é poderoso para salvar enquanto se alegra.",
         "c": "Em Sofonias, Deus se regozija, e não apenas o povo."
       },
       "hint": "Veja quem se alegra nos dois textos.",

@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fé"
+          "text": "graça"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por meio da fé",
       "feedbackCorrect": "O texto diz que somos salvos pela graça, por meio da fé.",
       "feedbackWrong": {
-        "b": "O dom descreve de onde vem; o meio de receber é outro termo.",
-        "c": "A graça é o favor que salva; o meio de receber vem logo depois."
+        "a": "A graça é o favor que salva; o meio de receber vem logo depois.",
+        "b": "O dom descreve de onde vem; o meio de receber é outro termo."
       },
       "hint": "Procure como o presente é recebido.",
       "learningObjective": "Identificar a fé como meio de receber a salvação.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Do dom recebido"
-        },
-        {
-          "id": "b",
           "text": "Da bondade divina"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "De obras humanas"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Da graça de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Do dom recebido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não é resultado de obras",
       "feedbackCorrect": "Paulo exclui as obras como causa da salvação, para ninguém se gloriar.",
       "feedbackWrong": {
-        "a": "O dom é como a salvação chega, não o que é negado.",
-        "b": "A bondade de Deus move a salvação; o texto nega outro caminho.",
-        "d": "A graça é justamente a fonte da salvação, não o que é excluído."
+        "a": "A bondade de Deus move a salvação; o texto nega outro caminho.",
+        "c": "A graça é justamente a fonte da salvação, não o que é excluído.",
+        "d": "O dom é como a salvação chega, não o que é negado."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Observar que obras não causam a salvação.",
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "esforços"
+          "text": "obras"
         },
         {
           "id": "b",
-          "text": "obras"
+          "text": "esforços"
         },
         {
           "id": "c",
           "text": "presentes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não é resultado de obras",
       "feedbackCorrect": "Não é resultado de obras: ninguém tem do que se gloriar.",
       "feedbackWrong": {
-        "a": "A palavra de Paulo nomeia as ações humanas de modo direto.",
+        "b": "A palavra de Paulo nomeia as ações humanas de modo direto.",
         "c": "O texto nega um caminho de mérito, não os presentes de Deus."
       },
       "hint": "Pense no que geraria orgulho próprio.",
@@ -467,24 +467,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
+          "text": "obras"
         },
         {
           "id": "b",
-          "text": "ninguém"
+          "text": "para"
         },
         {
           "id": "c",
-          "text": "obras"
+          "text": "ninguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que ninguém se glorie",
       "feedbackCorrect": "A finalidade é clara: sem obras como causa, ninguém se gloria.",
       "feedbackWrong": {
-        "b": "Essa palavra diz quem não se gloria, não a finalidade.",
-        "c": "Esse termo é negado como causa; a finalidade vem antes."
+        "a": "Esse termo é negado como causa; a finalidade vem antes.",
+        "c": "Essa palavra diz quem não se gloria, não a finalidade."
       },
       "hint": "Procure a conjunção de finalidade.",
       "learningObjective": "Reconhecer o marcador de propósito em Efésios 2:9.",
@@ -649,11 +649,11 @@
         },
         {
           "id": "b",
-          "text": "Obras humanas conquistam Deus"
+          "text": "Graça dispensa a nova vida"
         },
         {
           "id": "c",
-          "text": "Graça dispensa a nova vida"
+          "text": "Obras humanas conquistam Deus"
         }
       ],
       "correctOptionId": "a",
@@ -661,8 +661,8 @@
       "evidenceSpan": "pela graça vocês são salvos",
       "feedbackCorrect": "Nos dois textos, Deus salva sem que obras humanas mereçam isso.",
       "feedbackWrong": {
-        "b": "Os dois textos negam obras como base da salvação.",
-        "c": "Tito fala de renovação; a graça não dispensa nova vida."
+        "b": "Tito fala de renovação; a graça não dispensa nova vida.",
+        "c": "Os dois textos negam obras como base da salvação."
       },
       "hint": "Compare a base da salvação nos dois textos.",
       "learningObjective": "Relacionar graça sem merecimento em Paulo e Tito.",
@@ -742,20 +742,20 @@
         },
         {
           "id": "b",
-          "text": "Cristo Jesus"
+          "text": "boas obras"
         },
         {
           "id": "c",
-          "text": "boas obras"
+          "text": "Cristo Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "criados em Cristo Jesus para boas obras",
       "feedbackCorrect": "Fomos criados em Cristo Jesus para boas obras preparadas por Deus.",
       "feedbackWrong": {
         "a": "Isso diz o que somos; o destino vem depois da palavra para.",
-        "b": "Isso diz em quem fomos criados, não para que fomos criados."
+        "c": "Isso diz em quem fomos criados, não para que fomos criados."
       },
       "hint": "Procure o que vem depois de criados.",
       "learningObjective": "Sustentar que a nova vida se volta às boas obras.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A graça torna inútil praticar o bem"
-        },
-        {
-          "id": "b",
           "text": "A graça salva e forma vida nova"
         },
         {
+          "id": "b",
+          "text": "A graça torna inútil praticar o bem"
+        },
+        {
           "id": "c",
-          "text": "A fé é uma obra que merece salário"
+          "text": "Boas obras pagam a entrada no céu"
         },
         {
           "id": "d",
-          "text": "Boas obras pagam a entrada no céu"
+          "text": "A fé é uma obra que merece salário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela graça vocês são salvos, por meio da fé",
       "feedbackCorrect": "A graça salva como presente e, em 2:10, forma uma vida de boas obras.",
       "feedbackWrong": {
-        "a": "Em 2:10, fomos criados para boas obras.",
-        "c": "Paulo diz que isto não vem de vocês; é dom.",
-        "d": "O texto nega resultado de obras e vanglória."
+        "b": "Em 2:10, fomos criados para boas obras.",
+        "c": "O texto nega resultado de obras e vanglória.",
+        "d": "Paulo diz que isto não vem de vocês; é dom."
       },
       "hint": "Junte o presente de 2:8 com o propósito de 2:10.",
       "learningObjective": "Escolher a interpretação sustentada por Efésios 2:8–10.",
@@ -868,7 +868,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esforço"
+          "text": "graça"
         },
         {
           "id": "b",
@@ -876,16 +876,16 @@
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "esforço"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela graça vocês são salvos",
       "feedbackCorrect": "Pela graça somos salvos: favor de Deus, não mérito humano.",
       "feedbackWrong": {
-        "a": "O texto diz que isto não vem de vocês.",
-        "b": "Mérito geraria vanglória, que 2:9 exclui."
+        "b": "Mérito geraria vanglória, que 2:9 exclui.",
+        "c": "O texto diz que isto não vem de vocês."
       },
       "hint": "Olhe o começo da frase de Paulo.",
       "learningObjective": "Lembrar o termo central da salvação em Efésios 2:8.",

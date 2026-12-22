@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coração de pedra"
-      },
-      {
-        "id": "b",
         "text": "coração novo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "coração de carne"
+      },
+      {
+        "id": "c",
+        "text": "coração de pedra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tirarei deles o coração de pedra",
     "feedbackCorrect": "Deus tira o coração duro antes de dar o coração vivo.",
     "feedbackWrong": {
-      "b": "Isso é dado por Deus, não tirado do povo.",
-      "c": "Isso é o presente que substitui o que foi tirado."
+      "a": "Isso é dado por Deus, não tirado do povo.",
+      "b": "Isso é o presente que substitui o que foi tirado."
     },
     "hint": "Procure depois do verbo tirar, no singular.",
     "learningObjective": "Identificar o que Deus remove do povo.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma espada nova"
-      },
-      {
-        "id": "b",
-        "text": "Uma lei de pedra"
-      },
-      {
-        "id": "c",
         "text": "Um rei estrangeiro"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Um espírito novo"
+      },
+      {
+        "id": "c",
+        "text": "Uma lei de pedra"
+      },
+      {
+        "id": "d",
+        "text": "Uma espada nova"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "colocarei dentro deles um espírito novo",
     "feedbackCorrect": "Junto com o coração novo, Deus coloca um espírito novo dentro do povo.",
     "feedbackWrong": {
-      "a": "Não há espada alguma nesta promessa de vida nova.",
-      "b": "Pedra é o que sai do coração, não o que Deus coloca dentro.",
-      "c": "O versículo não fala de rei; fala de renovação por dentro."
+      "a": "O versículo não fala de rei; fala de renovação por dentro.",
+      "c": "Pedra é o que sai do coração, não o que Deus coloca dentro.",
+      "d": "Não há espada alguma nesta promessa de vida nova."
     },
     "hint": "Leia o segundo verbo de Deus no versículo.",
     "learningObjective": "Observar o espírito novo prometido por Deus.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "carne"
+        "text": "pedra"
       },
       {
         "id": "b",
-        "text": "madeira"
+        "text": "carne"
       },
       {
         "id": "c",
-        "text": "pedra"
+        "text": "madeira"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lhes darei um coração de carne",
     "feedbackCorrect": "No lugar do coração duro, Deus dá um coração vivo, de carne.",
     "feedbackWrong": {
-      "b": "Madeira não aparece nesta promessa do coração.",
-      "c": "Pedra é justamente o que Deus tira, não o que ele dá."
+      "a": "Pedra é justamente o que Deus tira, não o que ele dá.",
+      "c": "Madeira não aparece nesta promessa do coração."
     },
     "hint": "É o contrário do material retirado.",
     "learningObjective": "Lembrar o coração que Deus dá ao povo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ezequiel 36:26 comunica que se liga a este contexto?",
-    "prompt": "O que Ezequiel 36:26 comunica que se liga a este contexto?",
-    "cue": "O que Ezequiel 36:26 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ezequiel 36:26 a Salmos 51:10?",
+    "prompt": "Que palavra liga Ezequiel 36:26 a Salmos 51:10?",
+    "cue": "Que palavra liga Ezequiel 36:26 a Salmos 51:10?",
     "verseRef": "Ezequiel 36:26",
     "passageText": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um povo de coração duro diz que sua esperança pereceu."
+      "ref": "Salmos 51:10",
+      "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo endurece mais ainda"
+        "text": "Coração: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus desiste do povo"
+        "text": "Pedra: só aparece em Ezequiel 36:26"
       },
       {
         "id": "c",
-        "text": "Deus troca o coração duro"
+        "text": "Carne: só aparece em Ezequiel 36:26"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "tirarei deles o coração de pedra e lhes darei um coração de carne",
-    "feedbackCorrect": "A resposta de Deus ao coração duro é trocá-lo por um vivo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "um coração novo",
+    "feedbackCorrect": "Coração aparece nos dois versos: Deus troca o coração de pedra e pede um coração puro.",
     "feedbackWrong": {
-      "a": "Deus age justamente para tirar o coração duro.",
-      "b": "Em vez de desistir, Deus promete renovar o povo por dentro."
+      "b": "Pedra está só em Ezequiel 36:26. Procure a palavra que está nos dois versos.",
+      "c": "Carne está só em Ezequiel 36:26. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a ação de Deus sobre o coração.",
-    "learningObjective": "Ligar a promessa à dureza do povo.",
+    "hint": "Veja a parte do corpo que Deus troca.",
+    "learningObjective": "Ligar o coração novo de Ezequiel ao pedido de um coração puro no salmo.",
     "evidence": [
-      "Ezequiel 36:26"
-    ]
+      "Ezequiel 36:26",
+      "Salmos 51:10"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "pedra",
+        "carne"
+      ],
+      "b": [
+        "coração",
+        "renova",
+        "puro"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus tira o coração de pedra e renova o homem por dentro, como pede o salmo."
+    }
   },
   {
     "id": "ezequiel-cam-ezequiel-restauraca-01-coracao-de-carne-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "espírito novo"
+        "text": "coração de carne"
       },
       {
         "id": "b",
-        "text": "coração de carne"
+        "text": "espírito novo"
       },
       {
         "id": "c",
         "text": "coração novo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "colocarei dentro deles um espírito novo",
     "feedbackCorrect": "Coração novo e espírito novo vêm juntos, como obra de Deus.",
     "feedbackWrong": {
-      "b": "Isso fecha o versículo, como troca do coração duro.",
+      "a": "Isso fecha o versículo, como troca do coração duro.",
       "c": "Isso já foi nomeado na pergunta; procure o outro dom."
     },
     "hint": "Procure o segundo dom, ainda na primeira metade.",
@@ -346,25 +364,25 @@
       },
       {
         "id": "b",
-        "text": "O povo precisa primeiro se renovar sozinho"
-      },
-      {
-        "id": "c",
         "text": "Deus renova por dentro quem se diz sem esperança"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Deus confirma que não há mais saída para o povo"
+      },
+      {
+        "id": "d",
+        "text": "O povo precisa primeiro se renovar sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E lhes darei um coração novo",
     "feedbackCorrect": "Quem se diz seco e sem esperança recebe de Deus coração e espírito novos.",
     "feedbackWrong": {
       "a": "Nada no versículo põe uma condição prévia no povo.",
-      "b": "Os verbos da renovação são todos de Deus, não do povo.",
-      "d": "A promessa responde ao desespero, e não o confirma."
+      "c": "A promessa responde ao desespero, e não o confirma.",
+      "d": "Os verbos da renovação são todos de Deus, não do povo."
     },
     "hint": "Compare quem age na promessa com quem fala no vale.",
     "learningObjective": "Relacionar a promessa do coração ao desespero do exílio.",
@@ -433,24 +451,24 @@
     "options": [
       {
         "id": "a",
-        "text": "riqueza"
-      },
-      {
-        "id": "b",
         "text": "esperança"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "colheita"
+      },
+      {
+        "id": "c",
+        "text": "riqueza"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pereceu a nossa esperança",
     "feedbackCorrect": "O povo se vê como ossos secos, com a esperança perdida no exílio.",
     "feedbackWrong": {
-      "a": "Não é perda material que o povo lamenta neste versículo.",
-      "c": "A queixa não é da colheita, mas da própria vida do povo."
+      "b": "A queixa não é da colheita, mas da própria vida do povo.",
+      "c": "Não é perda material que o povo lamenta neste versículo."
     },
     "hint": "É algo que se perde por dentro, no exílio.",
     "learningObjective": "Compreender o desespero ao qual a promessa responde.",
@@ -481,7 +499,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus age dentro do coração"
+        "text": "O povo dispensa mudança"
       },
       {
         "id": "b",
@@ -489,23 +507,40 @@
       },
       {
         "id": "c",
-        "text": "O povo dispensa mudança"
+        "text": "Deus age dentro do coração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "colocarei dentro deles um espírito novo",
     "feedbackCorrect": "Jeremias e Ezequiel falam de Deus escrevendo e renovando por dentro.",
     "feedbackWrong": {
-      "b": "Jeremias fala da lei posta no coração, não só na pedra.",
-      "c": "Nos dois textos Deus promete uma mudança interior profunda."
+      "a": "Nos dois textos Deus promete uma mudança interior profunda.",
+      "b": "Jeremias fala da lei posta no coração, não só na pedra."
     },
     "hint": "Compare onde Deus age nos dois textos.",
     "learningObjective": "Relacionar o coração novo à nova aliança de Jeremias.",
     "evidence": [
       "Ezequiel 36:26",
       "Jeremias 31:33"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dentro deles",
+        "tirarei",
+        "novo"
+      ],
+      "b": [
+        "no coração",
+        "diz o Senhor",
+        "casa de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus age por dentro, e Jeremias diz que a lei fica escrita no coração."
+    }
   },
   {
     "id": "ezequiel-pro-ezequiel-restauraca-01-coracao-de-carne-01",
@@ -557,24 +592,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vossa própria terra"
+        "text": "o Senhor"
       },
       {
         "id": "b",
-        "text": "meu Espírito"
+        "text": "vossa própria terra"
       },
       {
         "id": "c",
-        "text": "o Senhor"
+        "text": "meu Espírito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porei em vós o meu Espírito, e vivereis",
     "feedbackCorrect": "A vida vem do Espírito que o próprio Deus põe no povo.",
     "feedbackWrong": {
-      "a": "A terra é onde o povo viverá, não quem lhe dá vida.",
-      "c": "O nome fecha a promessa; a vida vem do Espírito dado."
+      "a": "O nome fecha a promessa; a vida vem do Espírito dado.",
+      "b": "A terra é onde o povo viverá, não quem lhe dá vida."
     },
     "hint": "Procure o que Deus põe dentro do povo.",
     "learningObjective": "Sustentar que a vida nova vem do Espírito de Deus.",
@@ -692,11 +727,11 @@
       },
       {
         "id": "b",
-        "text": "morrereis"
+        "text": "ficareis"
       },
       {
         "id": "c",
-        "text": "ficareis"
+        "text": "morrereis"
       }
     ],
     "correctOptionId": "a",
@@ -704,8 +739,8 @@
     "evidenceSpan": "Porei em vós o meu Espírito, e vivereis",
     "feedbackCorrect": "Com o Espírito de Deus, o povo vive como Deus prometeu.",
     "feedbackWrong": {
-      "b": "O Espírito traz justamente o contrário da morte.",
-      "c": "O verbo da promessa é viver, não apenas permanecer."
+      "b": "O verbo da promessa é viver, não apenas permanecer.",
+      "c": "O Espírito traz justamente o contrário da morte."
     },
     "hint": "É o verbo que responde aos ossos secos.",
     "learningObjective": "Lembrar o resultado do Espírito dado por Deus.",
@@ -760,7 +795,25 @@
     "evidence": [
       "Ezequiel 36:26",
       "2 Coríntios 3:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dentro deles",
+        "tirarei",
+        "espírito novo"
+      ],
+      "b": [
+        "nos corações",
+        "não com tinta",
+        "Carta de Cristo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus promete pôr seu Espírito dentro deles; Paulo vê isso escrito nos corações.",
+      "ask": true
+    }
   },
   {
     "id": "ezequiel-sem-ezequiel-restauraca-02-vale-de-ossos-secos-01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "toda a extensão"
-      },
-      {
-        "id": "b",
         "text": "completamente secos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "muitíssimos"
+      },
+      {
+        "id": "c",
+        "text": "toda a extensão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e estavam completamente secos",
     "feedbackCorrect": "Os ossos estavam completamente secos, sem sinal de vida.",
     "feedbackWrong": {
-      "a": "Isso é por onde Ezequiel percorreu, não o estado deles.",
-      "c": "Isso diz a quantidade, não como eles estavam."
+      "b": "Isso diz a quantidade, não como eles estavam.",
+      "c": "Isso é por onde Ezequiel percorreu, não o estado deles."
     },
     "hint": "Procure o estado final descrito no versículo.",
     "learningObjective": "Identificar o estado dos ossos no vale.",
@@ -852,28 +905,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Que escutem a palavra do Senhor"
+        "text": "Que voltem sozinhos para casa"
       },
       {
         "id": "b",
-        "text": "Que fiquem escondidos no vale"
+        "text": "Que escutem a palavra do Senhor"
       },
       {
         "id": "c",
-        "text": "Que voltem sozinhos para casa"
+        "text": "Que fiquem escondidos no vale"
       },
       {
         "id": "d",
         "text": "Que escolham um rei para Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ossos secos, escutem a palavra do Senhor",
     "feedbackCorrect": "A primeira ordem é que os ossos ouçam a palavra do Senhor.",
     "feedbackWrong": {
-      "b": "Eles são chamados a ouvir, não a se esconder.",
-      "c": "Quem age para vivificar é Deus, não os ossos sozinhos.",
+      "a": "Quem age para vivificar é Deus, não os ossos sozinhos.",
+      "c": "Eles são chamados a ouvir, não a se esconder.",
       "d": "Nenhum rei é mencionado nesta ordem aos ossos."
     },
     "hint": "Leia a fala que Deus manda Ezequiel anunciar.",
@@ -942,7 +995,7 @@
     "options": [
       {
         "id": "a",
-        "text": "morrereis"
+        "text": "vivereis"
       },
       {
         "id": "b",
@@ -950,16 +1003,16 @@
       },
       {
         "id": "c",
-        "text": "vivereis"
+        "text": "morrereis"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eis que farei entrar o espírito em vocês, e vivereis",
     "feedbackCorrect": "A promessa é direta, pois com o espírito eles viverão.",
     "feedbackWrong": {
-      "a": "O espírito vem justamente para trazer vida, não morte.",
-      "b": "Não é sono; é vida para quem estava morto."
+      "b": "Não é sono; é vida para quem estava morto.",
+      "c": "O espírito vem justamente para trazer vida, não morte."
     },
     "hint": "É o verbo ligado ao espírito que entra.",
     "learningObjective": "Lembrar a promessa de vida aos ossos.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
-    "prompt": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
-    "cue": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
+    "prompt": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
+    "cue": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
     "verseRef": "Ezequiel 37:11",
     "passageText": "Então, ele me disse: Filho do homem, estes ossos são toda a casa de Israel. Eles dizem: Nossos ossos se secaram, e pereceu a nossa esperança; estamos totalmente exterminados.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Então, ele me disse: Filho do homem, estes ossos são toda a casa de Israel. Eles dizem: Nossos ossos se secaram, e pereceu a nossa esperança; estamos totalmente exterminados."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo no exílio diz que sua esperança pereceu."
+      "ref": "Provérbios 13:12",
+      "text": "A esperança adiada faz adoecer o coração, mas o desejo realizado é árvore de vida."
     },
     "options": [
       {
         "id": "a",
-        "text": "O vale fica fora da promessa"
+        "text": "Esperança: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ossos são a casa de Israel"
+        "text": "Ossos: só aparece em Ezequiel 37:11"
       },
       {
         "id": "c",
-        "text": "Ossos são povos estrangeiros"
+        "text": "Exterminados: só aparece em Ezequiel 37:11"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "estes ossos são toda a casa de Israel",
-    "feedbackCorrect": "O próprio Deus explica que os ossos são toda a casa de Israel.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "pereceu a nossa esperança",
+    "feedbackCorrect": "Esperança aparece nos dois versos: o povo acha que ela morreu, e o provérbio diz que esperança adiada adoece.",
     "feedbackWrong": {
-      "a": "O vale é justamente onde a promessa de vida é anunciada.",
-      "c": "A explicação nomeia Israel, não povos estrangeiros."
+      "b": "Ossos está só em Ezequiel 37:11. Procure a palavra que está nos dois versos.",
+      "c": "Exterminados está só em Ezequiel 37:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Ouça a explicação que Deus mesmo dá da visão.",
-    "learningObjective": "Ligar os ossos à casa de Israel, como o texto faz.",
+    "hint": "Veja o que o povo diz que pereceu.",
+    "learningObjective": "Ligar a esperança perdida do exílio ao que a Escritura diz da esperança adiada.",
     "evidence": [
-      "Ezequiel 37:11"
-    ]
+      "Ezequiel 37:11",
+      "Provérbios 13:12"
+    ],
+    "link": {
+      "a": [
+        "esperança",
+        "ossos",
+        "exterminados"
+      ],
+      "b": [
+        "esperança",
+        "adoecer",
+        "árvore de vida"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esperança perdida em Ezequiel, esperança adiada em Provérbios: a mesma palavra."
+    }
   },
   {
     "id": "ezequiel-cam-ezequiel-restauraca-02-vale-de-ossos-secos-01",
@@ -1069,11 +1140,11 @@
       },
       {
         "id": "b",
-        "text": "surgiram"
+        "text": "estendeu"
       },
       {
         "id": "c",
-        "text": "estendeu"
+        "text": "surgiram"
       }
     ],
     "correctOptionId": "a",
@@ -1081,8 +1152,8 @@
     "evidenceSpan": "porém não havia neles o espírito",
     "feedbackCorrect": "O porém separa o corpo pronto da vida que ainda falta.",
     "feedbackWrong": {
-      "b": "Isso descreve o surgimento dos tendões, não o contraste.",
-      "c": "Isso descreve a pele se estendendo sobre os corpos."
+      "b": "Isso descreve a pele se estendendo sobre os corpos.",
+      "c": "Isso descreve o surgimento dos tendões, não o contraste."
     },
     "hint": "Procure uma palavra curta antes da falta.",
     "learningObjective": "Reconhecer o marcador de contraste em 37:8.",
@@ -1109,15 +1180,15 @@
       },
       {
         "id": "b",
-        "text": "A vida vem da carne e da pele formadas"
+        "text": "Antes já vivos, depois apenas mais fortes"
       },
       {
         "id": "c",
-        "text": "Nos dois, nada muda no estado dos ossos"
+        "text": "A vida vem da carne e da pele formadas"
       },
       {
         "id": "d",
-        "text": "Antes já vivos, depois apenas mais fortes"
+        "text": "Nos dois, nada muda no estado dos ossos"
       }
     ],
     "correctOptionId": "a",
@@ -1125,9 +1196,9 @@
     "evidenceSpan": "porém não havia neles o espírito",
     "feedbackCorrect": "Entre um versículo e outro, o Espírito entra e os mortos vivem.",
     "feedbackWrong": {
-      "b": "Carne e pele formam o corpo, mas a vida vem depois.",
-      "c": "Há uma mudança decisiva quando o Espírito entra.",
-      "d": "Em 37:8 eles ainda não vivem; falta o espírito."
+      "b": "Em 37:8 eles ainda não vivem; falta o espírito.",
+      "c": "Carne e pele formam o corpo, mas a vida vem depois.",
+      "d": "Há uma mudança decisiva quando o Espírito entra."
     },
     "hint": "Compare o que falta em um e o que entra no outro.",
     "learningObjective": "Relacionar corpo formado e vida pelo Espírito.",
@@ -1196,7 +1267,7 @@
     "options": [
       {
         "id": "a",
-        "text": "perderam"
+        "text": "ajuntaram"
       },
       {
         "id": "b",
@@ -1204,16 +1275,16 @@
       },
       {
         "id": "c",
-        "text": "ajuntaram"
+        "text": "perderam"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e se ajuntaram, cada osso ao seu osso",
     "feedbackCorrect": "Ao profetizar, Ezequiel ouve os ossos se ajuntando no vale.",
     "feedbackWrong": {
-      "a": "Nada se perde; cada osso acha o seu lugar.",
-      "b": "O movimento é de reunião, não de separação."
+      "b": "O movimento é de reunião, não de separação.",
+      "c": "Nada se perde; cada osso acha o seu lugar."
     },
     "hint": "É o movimento contrário de se espalhar.",
     "learningObjective": "Compreender a primeira resposta à palavra profetizada.",
@@ -1248,27 +1319,44 @@
       },
       {
         "id": "b",
-        "text": "A terra produz vida sozinha"
+        "text": "Sopro de Deus traz vida"
       },
       {
         "id": "c",
-        "text": "Sopro de Deus traz vida"
+        "text": "A terra produz vida sozinha"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eis que farei entrar o espírito em vocês, e vivereis",
     "feedbackCorrect": "Como no começo, a vida vem do sopro que Deus mesmo dá.",
     "feedbackWrong": {
       "a": "Nos dois textos a vida é dom recebido de Deus.",
-      "b": "A terra forma o corpo; quem vivifica é Deus."
+      "c": "A terra forma o corpo; quem vivifica é Deus."
     },
     "hint": "Compare de onde vem a vida nos dois textos.",
     "learningObjective": "Relacionar o espírito que vivifica em Ezequiel e Gênesis.",
     "evidence": [
       "Ezequiel 37:5",
       "Gênesis 2:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "espírito",
+        "estes ossos",
+        "Senhor Deus"
+      ],
+      "b": [
+        "fôlego de vida",
+        "narinas",
+        "pó da terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O espírito que entra nos ossos é o fôlego que Deus sopra no homem."
+    }
   },
   {
     "id": "ezequiel-pro-ezequiel-restauraca-02-vale-de-ossos-secos-01",
@@ -1324,11 +1412,11 @@
       },
       {
         "id": "b",
-        "text": "nossa esperança"
+        "text": "Nossos ossos"
       },
       {
         "id": "c",
-        "text": "Nossos ossos"
+        "text": "nossa esperança"
       }
     ],
     "correctOptionId": "a",
@@ -1336,8 +1424,8 @@
     "evidenceSpan": "estes ossos são toda a casa de Israel",
     "feedbackCorrect": "Deus mesmo nomeia o povo representado pelos ossos do vale.",
     "feedbackWrong": {
-      "b": "Isso é o que o povo diz ter perdido, não quem ele é.",
-      "c": "Isso é a fala de desespero do povo, não a identificação."
+      "b": "Isso é a fala de desespero do povo, não a identificação.",
+      "c": "Isso é o que o povo diz ter perdido, não quem ele é."
     },
     "hint": "Procure depois da afirmação são toda a.",
     "learningObjective": "Sustentar com o texto quem os ossos representam.",
@@ -1360,7 +1448,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus vivifica um povo que se dizia acabado"
+        "text": "Corpos formados já bastam sem o Espírito"
       },
       {
         "id": "b",
@@ -1368,20 +1456,20 @@
       },
       {
         "id": "c",
-        "text": "Corpos formados já bastam sem o Espírito"
+        "text": "Deus vivifica um povo que se dizia acabado"
       },
       {
         "id": "d",
         "text": "A visão apaga Israel e fala de outro povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estes ossos são toda a casa de Israel",
     "feedbackCorrect": "Israel se diz exterminado, e Deus promete vida pelo seu Espírito.",
     "feedbackWrong": {
+      "a": "Sem o espírito os corpos não vivem, como mostra 37:8.",
       "b": "Quem profetiza obedece, e quem vivifica é o Espírito de Deus.",
-      "c": "Sem o espírito os corpos não vivem, como mostra 37:8.",
       "d": "O texto nomeia expressamente a casa de Israel."
     },
     "hint": "Junte a explicação dos ossos com quem dá a vida.",
@@ -1452,24 +1540,24 @@
     "options": [
       {
         "id": "a",
-        "text": "levantaram"
-      },
-      {
-        "id": "b",
         "text": "caíram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "esconderam"
+      },
+      {
+        "id": "c",
+        "text": "levantaram"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e viveram e se levantaram um exército muitíssimo numeroso",
     "feedbackCorrect": "Eles vivem e se levantam, um exército muitíssimo numeroso.",
     "feedbackWrong": {
-      "b": "O movimento é de se erguer para viver, não de cair.",
-      "c": "Nada se esconde; um exército inteiro se levanta."
+      "a": "O movimento é de se erguer para viver, não de cair.",
+      "b": "Nada se esconde; um exército inteiro se levanta."
     },
     "hint": "É o que um exército faz ao entrar em prontidão.",
     "learningObjective": "Lembrar o resultado visível da vida dada pelo Espírito.",
@@ -1500,31 +1588,49 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito dá vida aos mortos"
+        "text": "O corpo nunca mais vive"
       },
       {
         "id": "b",
-        "text": "A lei dispensa o Espírito"
+        "text": "O Espírito dá vida aos mortos"
       },
       {
         "id": "c",
-        "text": "O corpo nunca mais vive"
+        "text": "A lei dispensa o Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Porei em vós o meu Espírito, e vivereis",
     "feedbackCorrect": "Paulo fala do mesmo Espírito que vivifica quem está morto.",
     "feedbackWrong": {
-      "b": "Nos dois textos a vida vem do Espírito, não sem ele.",
-      "c": "Paulo afirma justamente que Deus dará vida aos corpos."
+      "a": "Paulo afirma justamente que Deus dará vida aos corpos.",
+      "c": "Nos dois textos a vida vem do Espírito, não sem ele."
     },
     "hint": "Compare quem age e o que ele faz nos dois.",
     "learningObjective": "Ligar a vida pelo Espírito em Ezequiel e em Paulo.",
     "evidence": [
       "Ezequiel 37:14",
       "Romanos 8:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vivereis",
+        "sabereis",
+        "falei isso"
+      ],
+      "b": [
+        "vivificará",
+        "Cristo Jesus",
+        "habita em vocês"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de vida de Ezequiel se cumpre: o Espírito vivifica os corpos.",
+      "ask": true
+    }
   },
   {
     "id": "ezequiel-sem-ezequiel-restauraca-03-desafio-ezequiel-01",
@@ -1576,24 +1682,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ossos"
+        "text": "mão do Senhor"
       },
       {
         "id": "b",
-        "text": "vale"
+        "text": "ossos"
       },
       {
         "id": "c",
-        "text": "mão do Senhor"
+        "text": "vale"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "me deixou no meio de um vale que estava cheio de ossos",
     "feedbackCorrect": "Ezequiel é deixado no meio de um vale cheio de ossos.",
     "feedbackWrong": {
-      "a": "Isso enche o lugar; procure o nome do lugar.",
-      "c": "Isso é quem age sobre Ezequiel, não o lugar."
+      "a": "Isso é quem age sobre Ezequiel, não o lugar.",
+      "b": "Isso enche o lugar; procure o nome do lugar."
     },
     "hint": "Procure o lugar onde ele foi deixado.",
     "learningObjective": "Identificar o cenário da visão do vale.",
@@ -1616,28 +1722,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Das tendas do deserto de Sinai"
+        "text": "Do fundo do mar Vermelho"
       },
       {
         "id": "b",
-        "text": "De entre as nações para onde foram"
+        "text": "Das tendas do deserto de Sinai"
       },
       {
         "id": "c",
-        "text": "Do fundo do mar Vermelho"
+        "text": "De entre as nações para onde foram"
       },
       {
         "id": "d",
         "text": "Dos palácios dos reis vizinhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu tomarei os filhos de Israel de entre as nações para onde foram",
     "feedbackCorrect": "Deus reúne seu povo espalhado entre as nações e o traz de volta.",
     "feedbackWrong": {
-      "a": "Sinai pertence a outra época; aqui são as nações do exílio.",
-      "c": "O mar não é o lugar nomeado nesta promessa de reunião.",
+      "a": "O mar não é o lugar nomeado nesta promessa de reunião.",
+      "b": "Sinai pertence a outra época; aqui são as nações do exílio.",
       "d": "Não são palácios; é o povo espalhado entre as nações."
     },
     "hint": "Leia de onde Deus tira o povo espalhado.",
@@ -1706,24 +1812,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juntos"
+        "text": "secos"
       },
       {
         "id": "b",
-        "text": "vivos"
+        "text": "juntos"
       },
       {
         "id": "c",
-        "text": "secos"
+        "text": "vivos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e estavam completamente secos",
     "feedbackCorrect": "Os ossos estavam completamente secos sobre o vale.",
     "feedbackWrong": {
-      "a": "Eles só se juntam depois, quando Ezequiel profetiza.",
-      "b": "Vivos é justamente o que eles ainda não estão."
+      "b": "Eles só se juntam depois, quando Ezequiel profetiza.",
+      "c": "Vivos é justamente o que eles ainda não estão."
     },
     "hint": "É o estado de quem morreu há muito tempo.",
     "learningObjective": "Lembrar o estado inicial dos ossos.",
@@ -1754,11 +1860,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Um povo sem rei algum"
+        "text": "Dois reinos para sempre"
       },
       {
         "id": "b",
-        "text": "Dois reinos para sempre"
+        "text": "Um povo sem rei algum"
       },
       {
         "id": "c",
@@ -1770,13 +1876,30 @@
     "evidenceSpan": "Farei deles uma só nação na terra, nos montes de Israel",
     "feedbackCorrect": "A divisão acaba, pois Deus faz deles uma só nação.",
     "feedbackWrong": {
-      "a": "Há um só rei sobre todos, não ausência de rei.",
-      "b": "O texto diz nunca mais duas nações nem dois reinos."
+      "a": "O texto diz nunca mais duas nações nem dois reinos.",
+      "b": "Há um só rei sobre todos, não ausência de rei."
     },
     "hint": "Conte quantas nações Deus promete fazer.",
     "learningObjective": "Ligar a promessa à divisão anterior do povo.",
     "evidence": [
       "Ezequiel 37:22"
+    ],
+    "pairs": [
+      {
+        "left": "Atalaia",
+        "right": "Avisa o povo por Deus",
+        "ref": "Ezequiel 3:17"
+      },
+      {
+        "left": "Ossos secos",
+        "right": "Dá vida pelo espírito",
+        "ref": "Ezequiel 37:5"
+      },
+      {
+        "left": "Dois reinos",
+        "right": "Uma só nação",
+        "ref": "Ezequiel 37:22"
+      }
     ]
   },
   {
@@ -1794,23 +1917,23 @@
     "options": [
       {
         "id": "a",
-        "text": "estes ossos"
+        "text": "tu o sabes"
       },
       {
         "id": "b",
-        "text": "tu o sabes"
+        "text": "estes ossos"
       },
       {
         "id": "c",
         "text": "Filho do homem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E eu respondi: Senhor Deus, tu o sabes",
     "feedbackCorrect": "Ezequiel não decide sozinho; ele responde que Deus sabe.",
     "feedbackWrong": {
-      "a": "Isso é o assunto da pergunta, não a resposta dele.",
+      "b": "Isso é o assunto da pergunta, não a resposta dele.",
       "c": "Isso é como Deus chama Ezequiel na pergunta."
     },
     "hint": "Procure as palavras de quem confia em Deus.",
@@ -1913,24 +2036,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estes mortos"
+        "text": "Senhor Deus"
       },
       {
         "id": "b",
-        "text": "quatro ventos"
+        "text": "estes mortos"
       },
       {
         "id": "c",
-        "text": "Senhor Deus"
+        "text": "quatro ventos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vem dos quatro ventos, ó espírito, e assopra sobre estes mortos",
     "feedbackCorrect": "O espírito é chamado dos quatro ventos para dar vida aos mortos.",
     "feedbackWrong": {
-      "a": "Esses são os que recebem o sopro, não de onde ele vem.",
-      "c": "Esse é quem dá a ordem, não a origem nomeada do sopro."
+      "a": "Esse é quem dá a ordem, não a origem nomeada do sopro.",
+      "b": "Esses são os que recebem o sopro, não de onde ele vem."
     },
     "hint": "Procure a origem depois do verbo vem.",
     "learningObjective": "Reconhecer a ordem de profetizar ao espírito.",
@@ -1953,29 +2076,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A reunião mantém os ídolos de antes"
+        "text": "O povo reunido dispensa qualquer mudança"
       },
       {
         "id": "b",
-        "text": "O povo reunido também é purificado por Deus"
+        "text": "A reunião mantém os ídolos de antes"
       },
       {
         "id": "c",
-        "text": "Deus reúne mas não se aproxima do povo"
+        "text": "O povo reunido também é purificado por Deus"
       },
       {
         "id": "d",
-        "text": "O povo reunido dispensa qualquer mudança"
+        "text": "Deus reúne mas não se aproxima do povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e os purificarei. Assim, eles serão o meu povo, e eu serei o seu Deus",
     "feedbackCorrect": "Deus não só junta o povo; ele o limpa e o faz seu de novo.",
     "feedbackWrong": {
-      "a": "O texto diz nunca mais se contaminarão com ídolos.",
-      "c": "Ele será o Deus deles, presente no meio do povo.",
-      "d": "A purificação faz parte da restauração prometida."
+      "a": "A purificação faz parte da restauração prometida.",
+      "b": "O texto diz nunca mais se contaminarão com ídolos.",
+      "d": "Ele será o Deus deles, presente no meio do povo."
     },
     "hint": "Veja o que Deus faz além de juntar nações.",
     "learningObjective": "Relacionar reunião e purificação do povo.",
@@ -2043,11 +2166,11 @@
     "options": [
       {
         "id": "a",
-        "text": "rei"
+        "text": "povo"
       },
       {
         "id": "b",
-        "text": "povo"
+        "text": "rei"
       },
       {
         "id": "c",
@@ -2059,8 +2182,8 @@
     "evidenceSpan": "E vocês saberão que eu sou o SENHOR",
     "feedbackCorrect": "Ao restaurar, Deus se faz conhecer do seu povo restaurado.",
     "feedbackWrong": {
-      "a": "Rei descreve outro papel; aqui Deus revela o seu nome.",
-      "b": "Povo é quem saberá, não o nome que será conhecido."
+      "a": "Povo é quem saberá, não o nome que será conhecido.",
+      "b": "Rei descreve outro papel; aqui Deus revela o seu nome."
     },
     "hint": "Pense no nome com que Deus se apresenta.",
     "learningObjective": "Compreender que a restauração revela quem Deus é.",
@@ -2091,11 +2214,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Muitos pastores rivais"
+        "text": "Ovelhas sem pastor algum"
       },
       {
         "id": "b",
-        "text": "Ovelhas sem pastor algum"
+        "text": "Muitos pastores rivais"
       },
       {
         "id": "c",
@@ -2107,14 +2230,31 @@
     "evidenceSpan": "e todos terão um só pastor",
     "feedbackCorrect": "Jesus retoma a imagem de um só rebanho sob um só pastor.",
     "feedbackWrong": {
-      "a": "Nos dois textos há um só pastor, não rivais.",
-      "b": "O povo reunido tem pastor; não fica abandonado."
+      "a": "O povo reunido tem pastor; não fica abandonado.",
+      "b": "Nos dois textos há um só pastor, não rivais."
     },
     "hint": "Compare quantos pastores cada texto nomeia.",
     "learningObjective": "Relacionar o único pastor de Ezequiel ao de Jesus.",
     "evidence": [
       "Ezequiel 37:24",
       "João 10:16"
+    ],
+    "pairs": [
+      {
+        "left": "Seres viventes",
+        "right": "Tinham semelhança de homem",
+        "ref": "Ezequiel 1:5"
+      },
+      {
+        "left": "Tabernáculo",
+        "right": "Deus habita com seu povo",
+        "ref": "Ezequiel 37:27"
+      },
+      {
+        "left": "Davi",
+        "right": "Pastor único para todos",
+        "ref": "Ezequiel 37:24"
+      }
     ]
   },
   {
@@ -2132,7 +2272,7 @@
     "options": [
       {
         "id": "a",
-        "text": "coração de pedra"
+        "text": "coração novo"
       },
       {
         "id": "b",
@@ -2140,7 +2280,7 @@
       },
       {
         "id": "c",
-        "text": "coração novo"
+        "text": "coração de pedra"
       }
     ],
     "correctOptionId": "b",
@@ -2148,8 +2288,8 @@
     "evidenceSpan": "colocarei dentro deles um espírito novo",
     "feedbackCorrect": "Coração novo e espírito novo são dados juntos por Deus.",
     "feedbackWrong": {
-      "a": "Isso é retirado por Deus, não colocado dentro.",
-      "c": "Isso já foi nomeado; procure o dom que vem junto."
+      "a": "Isso já foi nomeado; procure o dom que vem junto.",
+      "c": "Isso é retirado por Deus, não colocado dentro."
     },
     "hint": "Procure o segundo dom na primeira metade.",
     "learningObjective": "Relacionar coração novo e espírito novo.",
@@ -2251,7 +2391,7 @@
     "options": [
       {
         "id": "a",
-        "text": "uma só nação"
+        "text": "dois reinos"
       },
       {
         "id": "b",
@@ -2259,16 +2399,16 @@
       },
       {
         "id": "c",
-        "text": "dois reinos"
+        "text": "uma só nação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Farei deles uma só nação na terra, nos montes de Israel",
     "feedbackCorrect": "A divisão termina quando Deus faz deles uma só nação.",
     "feedbackWrong": {
-      "b": "Isso é o lugar da nação reunida, não o fim da divisão.",
-      "c": "Isso é o que nunca mais acontecerá com o povo."
+      "a": "Isso é o que nunca mais acontecerá com o povo.",
+      "b": "Isso é o lugar da nação reunida, não o fim da divisão."
     },
     "hint": "Procure quantas nações Deus fará deles.",
     "learningObjective": "Sustentar com o texto o fim da divisão.",
@@ -2291,29 +2431,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada reino segue seu caminho separado"
-      },
-      {
-        "id": "b",
         "text": "A restauração mantém o coração de pedra"
       },
       {
+        "id": "b",
+        "text": "Cada reino segue seu caminho separado"
+      },
+      {
         "id": "c",
-        "text": "Deus reúne, renova e habita com seu povo"
+        "text": "O povo se reúne e Deus permanece longe"
       },
       {
         "id": "d",
-        "text": "O povo se reúne e Deus permanece longe"
+        "text": "Deus reúne, renova e habita com seu povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "porei o meu santuário no meio deles, para sempre",
     "feedbackCorrect": "Reunião, coração novo e presença de Deus formam uma só promessa.",
     "feedbackWrong": {
-      "a": "Nunca mais serão duas nações divididas em reinos.",
-      "b": "O coração de pedra é tirado na promessa de 36:26.",
-      "d": "Deus põe seu santuário no meio deles para sempre."
+      "a": "O coração de pedra é tirado na promessa de 36:26.",
+      "b": "Nunca mais serão duas nações divididas em reinos.",
+      "c": "Deus põe seu santuário no meio deles para sempre."
     },
     "hint": "Junte reunião, renovação e presença no meio.",
     "learningObjective": "Escolher a interpretação que os textos sustentam juntos.",
@@ -2383,7 +2523,7 @@
     "options": [
       {
         "id": "a",
-        "text": "paz"
+        "text": "comércio"
       },
       {
         "id": "b",
@@ -2391,16 +2531,16 @@
       },
       {
         "id": "c",
-        "text": "comércio"
+        "text": "paz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eu farei com eles uma aliança de paz",
     "feedbackCorrect": "A aliança com o povo reunido é de paz e perpétua.",
     "feedbackWrong": {
-      "b": "Guerra é o oposto do que Deus promete ao povo.",
-      "c": "Comércio não é o nome da aliança neste versículo."
+      "a": "Comércio não é o nome da aliança neste versículo.",
+      "b": "Guerra é o oposto do que Deus promete ao povo."
     },
     "hint": "É o contrário da divisão e do conflito.",
     "learningObjective": "Lembrar o caráter da aliança prometida.",
@@ -2431,30 +2571,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se afasta para sempre"
-      },
-      {
-        "id": "b",
         "text": "O povo dispensa a presença"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus habita com seu povo"
+      },
+      {
+        "id": "c",
+        "text": "Deus se afasta para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Meu tabernáculo estará com eles; serei o seu Deus, e eles serão o meu povo",
     "feedbackCorrect": "João retoma a promessa de Deus morando com o seu povo.",
     "feedbackWrong": {
-      "a": "Nos dois textos Deus se aproxima para habitar junto.",
-      "b": "A presença de Deus é o centro da promessa nos dois."
+      "a": "A presença de Deus é o centro da promessa nos dois.",
+      "c": "Nos dois textos Deus se aproxima para habitar junto."
     },
     "hint": "Compare onde Deus está nos dois textos.",
     "learningObjective": "Ligar a habitação de Deus em Ezequiel e Apocalipse.",
     "evidence": [
       "Ezequiel 37:27",
       "Apocalipse 21:3"
+    ],
+    "pairs": [
+      {
+        "left": "Coração de pedra",
+        "right": "Trocado por um de carne",
+        "ref": "Ezequiel 36:26"
+      },
+      {
+        "left": "Vale de ossos",
+        "right": "Viveram e se levantaram",
+        "ref": "Ezequiel 37:10"
+      },
+      {
+        "left": "Sepulturas",
+        "right": "Abrir e fazer sair o povo",
+        "ref": "Ezequiel 37:12"
+      },
+      {
+        "left": "Rio Quebar",
+        "right": "Lugar das visões de Deus",
+        "ref": "Ezequiel 1:1"
+      }
     ]
   },
   {
@@ -2597,20 +2759,20 @@
       },
       {
         "id": "b",
-        "text": "trono"
+        "text": "firmamento"
       },
       {
         "id": "c",
-        "text": "firmamento"
+        "text": "trono"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "havia algo semelhante a um trono, como uma safira",
     "feedbackCorrect": "Acima do firmamento aparece algo semelhante a um trono, como uma safira.",
     "feedbackWrong": {
       "a": "A safira descreve a aparência; procure o objeto comparado a ela.",
-      "c": "O firmamento está abaixo; procure o que está acima dele."
+      "b": "O firmamento está abaixo; procure o que está acima dele."
     },
     "hint": "Procure o que está acima das cabeças dos seres.",
     "learningObjective": "Identificar o trono no centro da visão.",
@@ -2637,25 +2799,25 @@
       },
       {
         "id": "b",
-        "text": "No palácio do rei da Babilônia"
-      },
-      {
-        "id": "c",
         "text": "Entre os exilados, junto ao rio Quebar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "No templo de Jerusalém"
+      },
+      {
+        "id": "d",
+        "text": "No palácio do rei da Babilônia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enquanto eu estava entre os exilados à margem do rio Quebar",
     "feedbackCorrect": "Ezequiel está entre os exilados, junto ao rio Quebar, quando vê a glória.",
     "feedbackWrong": {
       "a": "Ele não está sozinho nem em Judá; está com os exilados.",
-      "b": "O texto não o coloca em palácio algum; coloca-o entre os exilados.",
-      "d": "Ele está longe de Jerusalém, entre os exilados na Babilônia."
+      "c": "Ele está longe de Jerusalém, entre os exilados na Babilônia.",
+      "d": "O texto não o coloca em palácio algum; coloca-o entre os exilados."
     },
     "hint": "Leia quem cercava Ezequiel e junto de que rio ele estava.",
     "learningObjective": "Observar o lugar da visão, fora de Jerusalém.",
@@ -2723,7 +2885,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vento"
+        "text": "festa"
       },
       {
         "id": "b",
@@ -2731,7 +2893,7 @@
       },
       {
         "id": "c",
-        "text": "festa"
+        "text": "vento"
       }
     ],
     "correctOptionId": "b",
@@ -2739,8 +2901,8 @@
     "evidenceSpan": "Como o aspecto do arco que aparece na nuvem em dia de chuva",
     "feedbackCorrect": "O resplendor é comparado ao arco que aparece na nuvem em dia de chuva.",
     "feedbackWrong": {
-      "a": "O vento aparece em outra parte do capítulo; aqui a comparação é com a chuva.",
-      "c": "Não há festa na comparação; há nuvem e um dia específico."
+      "a": "Não há festa na comparação; há nuvem e um dia específico.",
+      "c": "O vento aparece em outra parte do capítulo; aqui a comparação é com a chuva."
     },
     "hint": "Pense no tempo que faz aparecer um arco no céu.",
     "learningObjective": "Lembrar a comparação usada para o resplendor.",
@@ -2755,9 +2917,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
-    "prompt": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
-    "cue": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
+    "prompt": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
+    "cue": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
     "verseRef": "Ezequiel 1:1",
     "passageText": "No quinto dia do quarto mês, no trigésimo ano, enquanto eu estava entre os exilados à margem do rio Quebar, os céus se abriram e eu tive visões de Deus.",
     "passageA": {
@@ -2765,36 +2927,54 @@
       "text": "No quinto dia do quarto mês, no trigésimo ano, enquanto eu estava entre os exilados à margem do rio Quebar, os céus se abriram e eu tive visões de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Ezequiel está longe de casa, entre os exilados na Babilônia."
+      "ref": "Atos 7:56",
+      "text": "E disse: Eis que vejo os céus abertos e o Filho do Homem em pé à destra de Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus se mostra no exílio"
+        "text": "Exilados: só aparece em Ezequiel 1:1"
       },
       {
         "id": "b",
-        "text": "O exílio esconde Deus"
+        "text": "Céus: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Deus só fala em Jerusalém"
+        "text": "Quebar: só aparece em Ezequiel 1:1"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "os céus se abriram e eu tive visões de Deus",
-    "feedbackCorrect": "Mesmo entre os exilados, os céus se abrem e Ezequiel vê Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "os céus se abriram",
+    "feedbackCorrect": "Céus aparece nos dois versos: nos dois relatos, Deus se mostra a quem vê os céus abertos.",
     "feedbackWrong": {
-      "b": "No exílio Deus se mostra; ele não fica escondido.",
-      "c": "Os céus se abrem junto ao Quebar, longe de Jerusalém."
+      "a": "Exilados está só em Ezequiel 1:1. Procure a palavra que está nos dois versos.",
+      "c": "Quebar está só em Ezequiel 1:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que acontece com os céus naquele lugar.",
-    "learningObjective": "Ligar a visão à presença de Deus no exílio.",
+    "hint": "Veja o que se abre sobre a cabeça de quem vê a visão.",
+    "learningObjective": "Ligar a visão de Ezequiel no exílio à visão de Estêvão, com os céus abertos.",
     "evidence": [
-      "Ezequiel 1:1"
-    ]
+      "Ezequiel 1:1",
+      "Atos 7:56"
+    ],
+    "link": {
+      "a": [
+        "céus",
+        "rio Quebar",
+        "exilados"
+      ],
+      "b": [
+        "céus",
+        "Filho do Homem",
+        "destra de Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os céus se abrem diante de quem vê a Deus, nos dois relatos."
+    }
   },
   {
     "id": "ezequiel-cam-ezequiel-visoes-01-a-gloria-de-deus-01",
@@ -2886,29 +3066,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra Deus reinando mesmo longe de Jerusalém"
-      },
-      {
-        "id": "b",
         "text": "Mostra Ezequiel voltando ao templo para ver Deus"
       },
       {
+        "id": "b",
+        "text": "Mostra Deus reinando mesmo longe de Jerusalém"
+      },
+      {
         "id": "c",
-        "text": "Mostra o trono vazio até Israel voltar do exílio"
+        "text": "Mostra um deus local da Babilônia recebendo Ezequiel"
       },
       {
         "id": "d",
-        "text": "Mostra um deus local da Babilônia recebendo Ezequiel"
+        "text": "Mostra o trono vazio até Israel voltar do exílio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "havia algo semelhante a um trono, como uma safira",
     "feedbackCorrect": "O trono aparece sobre o exílio: Deus reina também junto ao Quebar.",
     "feedbackWrong": {
-      "b": "Ezequiel não volta a lugar algum; a visão vem até ele.",
-      "c": "Há uma figura sobre o trono; ele não está vazio.",
-      "d": "Quem aparece é o Senhor de Israel, não um deus da Babilônia."
+      "a": "Ezequiel não volta a lugar algum; a visão vem até ele.",
+      "c": "Quem aparece é o Senhor de Israel, não um deus da Babilônia.",
+      "d": "Há uma figura sobre o trono; ele não está vazio."
     },
     "hint": "Junte o lugar do exílio com o que aparece no alto.",
     "learningObjective": "Relacionar o trono da visão ao exílio de Ezequiel.",
@@ -2977,24 +3157,24 @@
     "options": [
       {
         "id": "a",
-        "text": "abriram"
+        "text": "fecharam"
       },
       {
         "id": "b",
-        "text": "calaram"
+        "text": "abriram"
       },
       {
         "id": "c",
-        "text": "fecharam"
+        "text": "calaram"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os céus se abriram e eu tive visões de Deus",
     "feedbackCorrect": "Os céus se abriram no exílio, e Ezequiel teve visões de Deus.",
     "feedbackWrong": {
-      "b": "Os céus não se calam; eles se abrem para a visão.",
-      "c": "O texto afirma o contrário, e é isso que permite a visão."
+      "a": "O texto afirma o contrário, e é isso que permite a visão.",
+      "c": "Os céus não se calam; eles se abrem para a visão."
     },
     "hint": "É o verbo que permite Ezequiel ver.",
     "learningObjective": "Compreender a abertura dos céus como início da visão.",
@@ -3025,11 +3205,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Um profeta foge de Deus"
+        "text": "O templo fica vazio"
       },
       {
         "id": "b",
-        "text": "O templo fica vazio"
+        "text": "Um profeta foge de Deus"
       },
       {
         "id": "c",
@@ -3041,15 +3221,32 @@
     "evidenceSpan": "havia algo semelhante a um trono, como uma safira",
     "feedbackCorrect": "Isaías e Ezequiel veem o mesmo Senhor assentado sobre um trono.",
     "feedbackWrong": {
-      "a": "Nenhum dos dois foge; os dois veem o Senhor reinando.",
-      "b": "O centro das duas visões é o trono ocupado, não vazio."
+      "a": "O centro das duas visões é o trono ocupado, não vazio.",
+      "b": "Nenhum dos dois foge; os dois veem o Senhor reinando."
     },
     "hint": "Compare quem está assentado nos dois textos.",
     "learningObjective": "Relacionar o trono de Ezequiel ao trono visto por Isaías.",
     "evidence": [
       "Ezequiel 1:26",
       "Isaías 6:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "um homem",
+        "safira",
+        "firmamento"
+      ],
+      "b": [
+        "vi o Senhor",
+        "Uzias",
+        "templo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A figura no trono de Ezequiel é o Senhor que Isaías vê assentado."
+    }
   },
   {
     "id": "ezequiel-pro-ezequiel-visoes-01-a-gloria-de-deus-01",
@@ -3105,11 +3302,11 @@
       },
       {
         "id": "b",
-        "text": "rosto em terra"
+        "text": "dia de chuva"
       },
       {
         "id": "c",
-        "text": "dia de chuva"
+        "text": "rosto em terra"
       }
     ],
     "correctOptionId": "a",
@@ -3117,8 +3314,8 @@
     "evidenceSpan": "esse era o semblante da glória do Senhor",
     "feedbackCorrect": "O que Ezequiel vê é o semblante da glória do Senhor, e ele se prostra.",
     "feedbackWrong": {
-      "b": "Isso é a reação de Ezequiel, não o que ele viu.",
-      "c": "Isso é a comparação, não o nome do que foi visto."
+      "b": "Isso é a comparação, não o nome do que foi visto.",
+      "c": "Isso é a reação de Ezequiel, não o que ele viu."
     },
     "hint": "Procure o nome dado ao resplendor visto.",
     "learningObjective": "Sustentar com o texto o nome da visão de Ezequiel.",
@@ -3141,29 +3338,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus perdeu o governo para os reis da Babilônia"
-      },
-      {
-        "id": "b",
-        "text": "Deus só pode ser visto dentro do templo"
-      },
-      {
-        "id": "c",
         "text": "Deus abandonou os exilados até voltarem para casa"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Deus perdeu o governo para os reis da Babilônia"
+      },
+      {
+        "id": "c",
         "text": "Deus reina e se mostra também fora de Jerusalém"
+      },
+      {
+        "id": "d",
+        "text": "Deus só pode ser visto dentro do templo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "esse era o semblante da glória do Senhor",
     "feedbackCorrect": "No exílio, Ezequiel vê o Senhor sobre o trono e ouve a sua voz.",
     "feedbackWrong": {
-      "a": "O trono ocupado mostra que o governo continua com Deus.",
-      "b": "A visão acontece longe do templo, entre os exilados.",
-      "c": "Deus se mostra justamente aos exilados, junto ao Quebar."
+      "a": "Deus se mostra justamente aos exilados, junto ao Quebar.",
+      "b": "O trono ocupado mostra que o governo continua com Deus.",
+      "d": "A visão acontece longe do templo, entre os exilados."
     },
     "hint": "Junte o lugar da visão com o trono ocupado.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre Deus no exílio.",
@@ -3233,24 +3430,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sacerdote"
-      },
-      {
-        "id": "b",
         "text": "escriba"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pastor"
+      },
+      {
+        "id": "c",
+        "text": "sacerdote"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ezequiel, filho de Buzi, o sacerdote",
     "feedbackCorrect": "Um sacerdote longe do templo recebe a palavra e vê o trono de Deus.",
     "feedbackWrong": {
-      "b": "O texto o chama por sua função ligada ao templo, não de escriba.",
-      "c": "Pastor não é o título dado a ele neste versículo."
+      "a": "O texto o chama por sua função ligada ao templo, não de escriba.",
+      "b": "Pastor não é o título dado a ele neste versículo."
     },
     "hint": "É a função dele ligada ao templo de Jerusalém.",
     "learningObjective": "Lembrar quem recebe a visão, um sacerdote no exílio.",
@@ -3281,31 +3478,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Um rio seca no exílio"
+        "text": "Um trono cercado de resplendor"
       },
       {
         "id": "b",
-        "text": "Um profeta foge da presença"
+        "text": "Um rio seca no exílio"
       },
       {
         "id": "c",
-        "text": "Um trono cercado de resplendor"
+        "text": "Um profeta foge da presença"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "assim era o resplendor em redor",
     "feedbackCorrect": "João e Ezequiel veem resplendor ao redor de quem está no trono.",
     "feedbackWrong": {
-      "a": "O rio é o cenário do exílio, não a ponte entre os textos.",
-      "b": "Ezequiel se prostra e ouve; ele não foge da presença."
+      "b": "O rio é o cenário do exílio, não a ponte entre os textos.",
+      "c": "Ezequiel se prostra e ouve; ele não foge da presença."
     },
     "hint": "Compare o que cerca quem está assentado.",
     "learningObjective": "Ligar o resplendor do trono em Ezequiel e em Apocalipse.",
     "evidence": [
       "Ezequiel 1:28",
       "Apocalipse 4:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "resplendor",
+        "rosto em terra",
+        "nuvem"
+      ],
+      "b": [
+        "arco-íris",
+        "sentado",
+        "pedra de jaspe"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O arco de luz que cerca a glória em Ezequiel cerca o trono em Apocalipse.",
+      "ask": true
+    }
   },
   {
     "id": "ezequiel-sem-ezequiel-visoes-02-atalaia-de-israel-01",
@@ -3357,24 +3572,24 @@
     "options": [
       {
         "id": "a",
-        "text": "casa de Israel"
+        "text": "Filho do homem"
       },
       {
         "id": "b",
-        "text": "atalaia"
+        "text": "casa de Israel"
       },
       {
         "id": "c",
-        "text": "Filho do homem"
+        "text": "atalaia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
     "feedbackCorrect": "Deus constitui Ezequiel como atalaia, o vigia da casa de Israel.",
     "feedbackWrong": {
-      "a": "Esse é o povo sobre quem ele vigia, não a função.",
-      "c": "Isso é como Deus chama Ezequiel, não a função que lhe dá."
+      "a": "Isso é como Deus chama Ezequiel, não a função que lhe dá.",
+      "b": "Esse é o povo sobre quem ele vigia, não a função."
     },
     "hint": "Procure a função de quem vigia e avisa.",
     "learningObjective": "Identificar a função de atalaia.",
@@ -3397,29 +3612,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Aos sacerdotes do Egito"
-      },
-      {
-        "id": "b",
-        "text": "À casa de Israel"
-      },
-      {
-        "id": "c",
         "text": "Aos reis da Babilônia"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Aos soldados do exílio"
+      },
+      {
+        "id": "c",
+        "text": "Aos sacerdotes do Egito"
+      },
+      {
+        "id": "d",
+        "text": "À casa de Israel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
     "feedbackCorrect": "O aviso é para a casa de Israel, o povo de Deus no exílio.",
     "feedbackWrong": {
-      "a": "O texto não fala do Egito; fala da casa de Israel.",
-      "c": "O aviso não é para reis estrangeiros, mas para o povo de Deus.",
-      "d": "Não são soldados; é a casa de Israel inteira."
+      "a": "O aviso não é para reis estrangeiros, mas para o povo de Deus.",
+      "b": "Não são soldados; é a casa de Israel inteira.",
+      "c": "O texto não fala do Egito; fala da casa de Israel."
     },
     "hint": "Veja sobre quem o atalaia foi constituído.",
     "learningObjective": "Observar o destinatário do aviso.",
@@ -3487,24 +3702,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seguirás"
-      },
-      {
-        "id": "b",
         "text": "avisarás"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ouvirás"
+      },
+      {
+        "id": "c",
+        "text": "seguirás"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e os avisarás da minha parte",
     "feedbackCorrect": "Depois de ouvir, Ezequiel avisa o povo da parte de Deus.",
     "feedbackWrong": {
-      "a": "Seguir não é o verbo usado para o que ele faz ao povo.",
-      "c": "Ouvir vem antes, da boca de Deus; ao povo cabe o aviso."
+      "b": "Ouvir vem antes, da boca de Deus; ao povo cabe o aviso.",
+      "c": "Seguir não é o verbo usado para o que ele faz ao povo."
     },
     "hint": "É a ação final do versículo, dirigida ao povo.",
     "learningObjective": "Lembrar a ação do atalaia junto ao povo.",
@@ -3519,9 +3734,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
-    "prompt": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
-    "cue": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
+    "prompt": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
+    "cue": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
     "verseRef": "Ezequiel 3:17",
     "passageText": "Filho do homem, eu te constituí como atalaia sobre a casa de Israel; da minha boca ouvirás a palavra e os avisarás da minha parte.",
     "passageA": {
@@ -3529,36 +3744,54 @@
       "text": "Filho do homem, eu te constituí como atalaia sobre a casa de Israel; da minha boca ouvirás a palavra e os avisarás da minha parte."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Alguém é posto para vigiar e avisar o povo de Deus."
+      "ref": "Jeremias 6:17",
+      "text": "Também pus atalaias sobre vocês, dizendo: Estejam atentos ao som da trombeta; mas eles dizem: Não escutaremos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vigiar e avisar o povo"
+        "text": "Boca: só aparece em Ezequiel 3:17"
       },
       {
         "id": "b",
-        "text": "Guardar silêncio no perigo"
+        "text": "Casa de Israel: só aparece em Ezequiel 3:17"
       },
       {
         "id": "c",
-        "text": "Falar sem ouvir Deus"
+        "text": "Atalaia: a mesma raiz nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
-    "feedbackCorrect": "O atalaia vigia sobre o povo e o avisa com a palavra de Deus.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "eu te constituí como atalaia",
+    "feedbackCorrect": "Atalaia aparece nos dois versos: quem vigia avisa o povo de Deus.",
     "feedbackWrong": {
-      "b": "O atalaia existe justamente para não ficar calado.",
-      "c": "Ele só avisa depois de ouvir da boca de Deus."
+      "a": "Boca está só em Ezequiel 3:17. Procure a palavra que está nos dois versos.",
+      "b": "Casa de Israel está só em Ezequiel 3:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Junte a função com a ação final do versículo.",
-    "learningObjective": "Ligar o atalaia à tarefa de vigiar e avisar.",
+    "hint": "Veja quem é posto para vigiar.",
+    "learningObjective": "Ligar o chamado de Ezequiel como atalaia ao vigia de Jeremias.",
     "evidence": [
-      "Ezequiel 3:17"
-    ]
+      "Ezequiel 3:17",
+      "Jeremias 6:17"
+    ],
+    "link": {
+      "a": [
+        "atalaia",
+        "casa de Israel",
+        "minha boca"
+      ],
+      "b": [
+        "atalaias",
+        "estejam atentos",
+        "trombeta"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem é posto como atalaia ouve e avisa, como o vigia que toca a trombeta."
+    }
   },
   {
     "id": "ezequiel-cam-ezequiel-visoes-02-atalaia-de-israel-01",
@@ -3650,29 +3883,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Avisa sem precisar ouvir ninguém"
-      },
-      {
-        "id": "b",
-        "text": "Primeiro ouve de Deus, depois avisa o povo"
-      },
-      {
-        "id": "c",
         "text": "Ouve do povo e repete a Deus"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Primeiro avisa, depois confere com Deus"
+      },
+      {
+        "id": "c",
+        "text": "Avisa sem precisar ouvir ninguém"
+      },
+      {
+        "id": "d",
+        "text": "Primeiro ouve de Deus, depois avisa o povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "da minha boca ouvirás a palavra e os avisarás da minha parte",
     "feedbackCorrect": "A palavra nasce na boca de Deus, passa pelo atalaia e chega ao povo.",
     "feedbackWrong": {
-      "a": "Sem ouvir de Deus, o atalaia não tem o que avisar.",
-      "c": "A direção é de Deus ao povo, não do povo a Deus.",
-      "d": "O aviso nunca vem antes de ouvir a palavra de Deus."
+      "a": "A direção é de Deus ao povo, não do povo a Deus.",
+      "b": "O aviso nunca vem antes de ouvir a palavra de Deus.",
+      "c": "Sem ouvir de Deus, o atalaia não tem o que avisar."
     },
     "hint": "Siga a ordem das ações no versículo.",
     "learningObjective": "Relacionar ouvir de Deus e avisar o povo.",
@@ -3788,7 +4021,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vigia à espera da palavra"
+        "text": "Um povo dispensa o aviso"
       },
       {
         "id": "b",
@@ -3796,23 +4029,40 @@
       },
       {
         "id": "c",
-        "text": "Um povo dispensa o aviso"
+        "text": "Vigia à espera da palavra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "da minha boca ouvirás a palavra",
     "feedbackCorrect": "Habacuque também se põe na torre de vigia para esperar a palavra.",
     "feedbackWrong": {
-      "b": "Nenhum dos textos fala de fuga de rei; falam de vigiar.",
-      "c": "Nos dois, o vigia espera justamente para anunciar."
+      "a": "Nos dois, o vigia espera justamente para anunciar.",
+      "b": "Nenhum dos textos fala de fuga de rei; falam de vigiar."
     },
     "hint": "Compare a postura de quem vigia nos dois textos.",
     "learningObjective": "Relacionar o atalaia ao vigia que espera a palavra.",
     "evidence": [
       "Ezequiel 3:17",
       "Habacuque 2:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "atalaia",
+        "casa de Israel",
+        "Filho do homem"
+      ],
+      "b": [
+        "torre de vigia",
+        "fortaleza",
+        "minha queixa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O atalaia vigia do alto, como Habacuque na torre à espera de Deus."
+    }
   },
   {
     "id": "ezequiel-pro-ezequiel-visoes-02-atalaia-de-israel-01",
@@ -3864,7 +4114,7 @@
     "options": [
       {
         "id": "a",
-        "text": "da minha parte"
+        "text": "Filho do homem"
       },
       {
         "id": "b",
@@ -3872,16 +4122,16 @@
       },
       {
         "id": "c",
-        "text": "Filho do homem"
+        "text": "da minha parte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e os avisarás da minha parte",
     "feedbackCorrect": "O aviso não é ideia de Ezequiel; ele avisa da parte de Deus.",
     "feedbackWrong": {
-      "b": "Isso indica sobre quem ele vigia, não de quem vem o aviso.",
-      "c": "Isso é o chamado de Ezequiel, não a origem do aviso."
+      "a": "Isso é o chamado de Ezequiel, não a origem do aviso.",
+      "b": "Isso indica sobre quem ele vigia, não de quem vem o aviso."
     },
     "hint": "Procure a origem indicada no fim do versículo.",
     "learningObjective": "Sustentar que a mensagem do atalaia vem de Deus.",
@@ -3908,24 +4158,24 @@
       },
       {
         "id": "b",
-        "text": "Quem avisa garante a resposta do povo"
+        "text": "Fala-se depois de ouvir a palavra de Deus"
       },
       {
         "id": "c",
-        "text": "Fala-se depois de ouvir a palavra de Deus"
+        "text": "Quem avisa garante a resposta do povo"
       },
       {
         "id": "d",
         "text": "Basta ter boa intenção para falar por Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "da minha boca ouvirás a palavra e os avisarás da minha parte",
     "feedbackCorrect": "O atalaia só fala da parte de Deus porque antes ouviu dele.",
     "feedbackWrong": {
       "a": "A mensagem vem da boca de Deus, não da opinião do vigia.",
-      "b": "O versículo ordena avisar; não garante como o povo responderá.",
+      "c": "O versículo ordena avisar; não garante como o povo responderá.",
       "d": "O texto liga a fala a ouvir de Deus, não a intenções."
     },
     "hint": "Veja a condição que o versículo põe antes do aviso.",
@@ -3994,24 +4244,24 @@
     "options": [
       {
         "id": "a",
-        "text": "casa"
+        "text": "mão"
       },
       {
         "id": "b",
-        "text": "boca"
+        "text": "casa"
       },
       {
         "id": "c",
-        "text": "mão"
+        "text": "boca"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "da minha boca ouvirás a palavra",
     "feedbackCorrect": "A palavra vem da boca de Deus; o atalaia não a inventa.",
     "feedbackWrong": {
-      "a": "A casa é quem recebe o aviso, não a origem da palavra.",
-      "c": "A mão de Deus aparece em outras cenas; aqui a origem é a boca."
+      "a": "A mão de Deus aparece em outras cenas; aqui a origem é a boca.",
+      "b": "A casa é quem recebe o aviso, não a origem da palavra."
     },
     "hint": "É de onde sai a palavra ouvida.",
     "learningObjective": "Lembrar a origem da palavra do atalaia.",
@@ -4042,7 +4292,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Anunciar a palavra que avisa"
+        "text": "Falar apenas quando pedirem"
       },
       {
         "id": "b",
@@ -4050,22 +4300,40 @@
       },
       {
         "id": "c",
-        "text": "Falar apenas quando pedirem"
+        "text": "Anunciar a palavra que avisa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e os avisarás da minha parte",
     "feedbackCorrect": "Paulo também manda anunciar a palavra, corrigindo e encorajando.",
     "feedbackWrong": {
-      "b": "O texto de Paulo inclui corrigir e repreender com paciência.",
-      "c": "Os dois textos mandam anunciar, e não esperar convite."
+      "a": "Os dois textos mandam anunciar, e não esperar convite.",
+      "b": "O texto de Paulo inclui corrigir e repreender com paciência."
     },
     "hint": "Veja a urgência do anúncio nos dois textos.",
     "learningObjective": "Ligar o aviso do atalaia ao anúncio da palavra.",
     "evidence": [
       "Ezequiel 3:17",
       "2 Timóteo 4:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "avisarás",
+        "casa de Israel",
+        "constituí"
+      ],
+      "b": [
+        "prega a palavra",
+        "longanimidade",
+        "doutrina"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ezequiel é atalaia que avisa; Paulo manda pregar a palavra a tempo e fora de tempo.",
+      "ask": true
+    }
   }
 ]

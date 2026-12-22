@@ -232,28 +232,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Isolar-se até melhorar sozinho"
+          "text": "Esperar sem falar com ninguém"
         },
         {
           "id": "b",
-          "text": "Chamar os presbíteros da igreja"
+          "text": "Isolar-se até melhorar sozinho"
         },
         {
           "id": "c",
-          "text": "Esperar sem falar com ninguém"
+          "text": "Chamar os presbíteros da igreja"
         },
         {
           "id": "d",
           "text": "Pedir oração só aos familiares"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Chame os presbíteros da igreja, e que eles orem por ele",
       "feedbackCorrect": "O cuidado começa chamando quem lidera a igreja para orar por ele.",
       "feedbackWrong": {
-        "a": "O texto chama a comunidade para perto, não ao isolamento.",
-        "c": "Esperar calado é o oposto de chamar quem pode orar por ele.",
+        "a": "Esperar calado é o oposto de chamar quem pode orar por ele.",
+        "b": "O texto chama a comunidade para perto, não ao isolamento.",
         "d": "Tiago nomeia os presbíteros da igreja, não só familiares."
       },
       "hint": "Veja quem o enfermo deve chamar.",
@@ -322,7 +322,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vizinhos"
+          "text": "parentes"
         },
         {
           "id": "b",
@@ -330,7 +330,7 @@
         },
         {
           "id": "c",
-          "text": "parentes"
+          "text": "vizinhos"
         }
       ],
       "correctOptionId": "b",
@@ -338,8 +338,8 @@
       "evidenceSpan": "Chame os presbíteros da igreja",
       "feedbackCorrect": "São os responsáveis da igreja, chamados a orar pelo enfermo.",
       "feedbackWrong": {
-        "a": "Vizinhos podem ajudar, mas não são os nomeados no versículo.",
-        "c": "Parentes são próximos, mas o texto nomeia líderes da igreja."
+        "a": "Parentes são próximos, mas o texto nomeia líderes da igreja.",
+        "c": "Vizinhos podem ajudar, mas não são os nomeados no versículo."
       },
       "hint": "Procure os líderes da igreja citados.",
       "learningObjective": "Lembrar quem deve ser chamado pelo enfermo.",
@@ -370,24 +370,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Súplica: o justo ora por outros"
+          "text": "Eficácia: a oração que produz efeito"
         },
         {
           "id": "b",
-          "text": "Confessar: a falta confessada nos dois versos"
+          "text": "Súplica: o justo ora por outros"
         },
         {
           "id": "c",
-          "text": "Eficácia: a oração que produz efeito"
+          "text": "Confessar: a falta confessada nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Confessem as suas transgressões",
       "feedbackCorrect": "Confessar aparece nos dois versos: quem confessa a falta é perdoado.",
       "feedbackWrong": {
-        "a": "Súplica está só em Tiago 5:16. Procure a palavra que está nos dois versos.",
-        "c": "Eficácia está só em Tiago 5:16. Procure a palavra que está nos dois versos."
+        "a": "Eficácia está só em Tiago 5:16. Procure a palavra que está nos dois versos.",
+        "b": "Súplica está só em Tiago 5:16. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense no que se faz antes de pedir perdão.",
       "learningObjective": "Ligar a confissão de Tiago ao perdão de 1 João.",
@@ -463,11 +463,11 @@
       "options": [
         {
           "id": "a",
-          "text": "transgressões"
+          "text": "curados"
         },
         {
           "id": "b",
-          "text": "curados"
+          "text": "transgressões"
         },
         {
           "id": "c",
@@ -479,8 +479,8 @@
       "evidenceSpan": "orem uns pelos outros",
       "feedbackCorrect": "Essa expressão aparece duas vezes: confessar e orar são mútuos.",
       "feedbackWrong": {
-        "a": "As transgressões são o que se confessa; a mutualidade vem na expressão ao lado.",
-        "b": "Curados é o propósito; a mutualidade está na expressão repetida."
+        "a": "Curados é o propósito; a mutualidade está na expressão repetida.",
+        "b": "As transgressões são o que se confessa; a mutualidade vem na expressão ao lado."
       },
       "hint": "Procure a expressão que se repete.",
       "learningObjective": "Reconhecer o marcador de mutualidade em Tiago 5:16.",
@@ -503,29 +503,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Elias exemplifica a oração eficaz citada antes"
-        },
-        {
-          "id": "b",
           "text": "Elias prova que só profetas são ouvidos"
         },
         {
+          "id": "b",
+          "text": "Elias exemplifica a oração eficaz citada antes"
+        },
+        {
           "id": "c",
-          "text": "A história muda o assunto para o clima"
+          "text": "O exemplo cancela o convite a orar"
         },
         {
           "id": "d",
-          "text": "O exemplo cancela o convite a orar"
+          "text": "A história muda o assunto para o clima"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Elias era um homem com as mesmas emoções que nós",
       "feedbackCorrect": "Depois de falar da súplica poderosa, Tiago mostra Elias como exemplo dela.",
       "feedbackWrong": {
-        "b": "Elias é apresentado como homem como nós, não como exceção inalcançável.",
-        "c": "A chuva ilustra a oração; o assunto continua sendo orar.",
-        "d": "O exemplo reforça o convite; não o cancela de modo algum."
+        "a": "Elias é apresentado como homem como nós, não como exceção inalcançável.",
+        "c": "O exemplo reforça o convite; não o cancela de modo algum.",
+        "d": "A chuva ilustra a oração; o assunto continua sendo orar."
       },
       "hint": "Veja quem aparece logo depois da súplica poderosa.",
       "learningObjective": "Relacionar a súplica do justo ao exemplo de Elias.",
@@ -593,7 +593,7 @@
       "options": [
         {
           "id": "a",
-          "text": "neve"
+          "text": "chuva"
         },
         {
           "id": "b",
@@ -601,16 +601,16 @@
         },
         {
           "id": "c",
-          "text": "chuva"
+          "text": "neve"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o céu deu chuva",
       "feedbackCorrect": "A segunda oração marca o fim da seca sobre a terra.",
       "feedbackWrong": {
-        "a": "O texto fala do que faz a terra brotar frutos, não de neve.",
-        "b": "Vento não é o que encerra a seca neste versículo."
+        "b": "Vento não é o que encerra a seca neste versículo.",
+        "c": "O texto fala do que faz a terra brotar frutos, não de neve."
       },
       "hint": "Veja o que encerra o período de seca.",
       "learningObjective": "Compreender o resultado da segunda oração de Elias.",
@@ -734,7 +734,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mesmas emoções"
+          "text": "Elias"
         },
         {
           "id": "b",
@@ -742,16 +742,16 @@
         },
         {
           "id": "c",
-          "text": "Elias"
+          "text": "mesmas emoções"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "homem com as mesmas emoções que nós",
       "feedbackCorrect": "É essa semelhança que torna Elias um exemplo ao nosso alcance.",
       "feedbackWrong": {
-        "b": "Os três anos medem a seca, não a semelhança de Elias conosco.",
-        "c": "Elias é a pessoa citada; a semelhança conosco vem na descrição dele."
+        "a": "Elias é a pessoa citada; a semelhança conosco vem na descrição dele.",
+        "b": "Os três anos medem a seca, não a semelhança de Elias conosco."
       },
       "hint": "Procure como Elias é descrito.",
       "learningObjective": "Sustentar com o texto que Elias era como nós.",
@@ -774,29 +774,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o enfermo deve orar, sem a igreja"
-        },
-        {
-          "id": "b",
-          "text": "A comunidade ora com fé, e Deus age"
-        },
-        {
-          "id": "c",
           "text": "A oração garante cura em todo caso"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Só o enfermo deve orar, sem a igreja"
+        },
+        {
+          "id": "c",
           "text": "Orar dispensa qualquer cuidado com o enfermo"
+        },
+        {
+          "id": "d",
+          "text": "A comunidade ora com fé, e Deus age"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a oração da fé salvará o enfermo, e o Senhor o levantará",
       "feedbackCorrect": "Tiago chama a igreja a orar com fé e aponta para o Senhor que levanta.",
       "feedbackWrong": {
-        "a": "Os presbíteros são chamados justamente para orar por ele.",
-        "c": "O texto não vira promessa automática; quem levanta é o Senhor.",
-        "d": "Chamar, orar e ungir são cuidados concretos com o enfermo."
+        "a": "O texto não vira promessa automática; quem levanta é o Senhor.",
+        "b": "Os presbíteros são chamados justamente para orar por ele.",
+        "c": "Chamar, orar e ungir são cuidados concretos com o enfermo."
       },
       "hint": "Veja quem age e quem é chamado a orar.",
       "learningObjective": "Interpretar a oração pelo enfermo sem promessa automática.",
@@ -864,24 +864,24 @@
       "options": [
         {
           "id": "a",
-          "text": "silenciosa"
-        },
-        {
-          "id": "b",
           "text": "poderosa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "demorada"
+        },
+        {
+          "id": "c",
+          "text": "silenciosa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A súplica do justo é muito poderosa em sua eficácia",
       "feedbackCorrect": "É assim que Tiago anima a comunidade a orar uns pelos outros.",
       "feedbackWrong": {
-        "a": "Silêncio não é a marca citada; a súplica é feita a Deus.",
-        "c": "O texto não mede demora; descreve a força dessa súplica."
+        "b": "O texto não mede demora; descreve a força dessa súplica.",
+        "c": "Silêncio não é a marca citada; a súplica é feita a Deus."
       },
       "hint": "Procure o adjetivo ligado à súplica.",
       "learningObjective": "Lembrar como Tiago descreve a súplica do justo.",
@@ -912,24 +912,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar crendo no Deus que ouve"
-        },
-        {
-          "id": "b",
           "text": "Oração como fórmula mágica"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pedir sem crer em nada"
+        },
+        {
+          "id": "c",
+          "text": "Orar crendo no Deus que ouve"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A súplica do justo é muito poderosa em sua eficácia",
       "feedbackCorrect": "Jesus e Tiago unem oração e confiança em Deus, sem fórmula mágica.",
       "feedbackWrong": {
-        "b": "Confiar em Deus é o oposto de usar palavras como fórmula.",
-        "c": "Nos dois textos, quem pede crê no Deus a quem pede."
+        "a": "Confiar em Deus é o oposto de usar palavras como fórmula.",
+        "b": "Nos dois textos, quem pede crê no Deus a quem pede."
       },
       "hint": "Veja a atitude de quem pede nos dois textos.",
       "learningObjective": "Ligar súplica eficaz e oração com fé em Deus.",

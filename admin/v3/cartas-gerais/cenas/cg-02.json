@@ -198,11 +198,11 @@
         },
         {
           "id": "b",
-          "text": "somente ouvintes"
+          "text": "a si mesmos"
         },
         {
           "id": "c",
-          "text": "a si mesmos"
+          "text": "somente ouvintes"
         }
       ],
       "correctOptionId": "a",
@@ -210,8 +210,8 @@
       "evidenceSpan": "Sejam praticantes da palavra",
       "feedbackCorrect": "Tiago pede praticantes da palavra, não somente ouvintes.",
       "feedbackWrong": {
-        "b": "Isso é justamente o que Tiago manda não ser apenas.",
-        "c": "Enganar a si mesmo é o risco de só ouvir, não o pedido."
+        "b": "Enganar a si mesmo é o risco de só ouvir, não o pedido.",
+        "c": "Isso é justamente o que Tiago manda não ser apenas."
       },
       "hint": "Leia a ordem que abre o versículo.",
       "learningObjective": "Identificar o pedido central de Tiago 1:22.",
@@ -234,29 +234,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A quem nunca se viu no espelho"
+          "text": "A quem ouve e logo pratica tudo"
         },
         {
           "id": "b",
-          "text": "A quem persevera na lei perfeita"
-        },
-        {
-          "id": "c",
           "text": "Ao homem que se olha no espelho"
         },
         {
+          "id": "c",
+          "text": "A quem nunca se viu no espelho"
+        },
+        {
           "id": "d",
-          "text": "A quem ouve e logo pratica tudo"
+          "text": "A quem persevera na lei perfeita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assemelha-se ao homem que contempla num espelho",
       "feedbackCorrect": "O ouvinte sem prática é como quem se olha no espelho e sai.",
       "feedbackWrong": {
-        "a": "O homem do espelho se vê, sim; o problema vem depois.",
-        "b": "Perseverar na lei é a figura oposta, de 1:25.",
-        "d": "Quem pratica é o contrário da figura que Tiago descreve."
+        "a": "Quem pratica é o contrário da figura que Tiago descreve.",
+        "c": "O homem do espelho se vê, sim; o problema vem depois.",
+        "d": "Perseverar na lei é a figura oposta, de 1:25."
       },
       "hint": "Procure a comparação que Tiago faz no verso.",
       "learningObjective": "Observar a comparação do espelho em Tiago 1:23.",
@@ -324,11 +324,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "palavra"
         },
         {
           "id": "b",
-          "text": "palavra"
+          "text": "ira"
         },
         {
           "id": "c",
@@ -340,8 +340,8 @@
       "evidenceSpan": "não gera a justiça que vem de Deus",
       "feedbackCorrect": "A ira do homem não gera a justiça que vem de Deus.",
       "feedbackWrong": {
-        "a": "A ira é o ponto de partida do verso, não o seu fruto.",
-        "b": "A palavra aparece no verso seguinte, acolhida com mansidão."
+        "a": "A palavra aparece no verso seguinte, acolhida com mansidão.",
+        "b": "A ira é o ponto de partida do verso, não o seu fruto."
       },
       "hint": "Leia o que a ira não produz.",
       "learningObjective": "Lembrar o fruto que a ira não produz segundo 1:20.",
@@ -372,7 +372,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvintes: os que apenas escutam"
+          "text": "Palavra: a palavra ouvida e compreendida"
         },
         {
           "id": "b",
@@ -380,16 +380,16 @@
         },
         {
           "id": "c",
-          "text": "Palavra: a palavra ouvida e compreendida"
+          "text": "Ouvintes: os que apenas escutam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "praticantes da palavra",
       "feedbackCorrect": "Palavra aparece nos dois textos: é ouvida e compreendida, e dá fruto.",
       "feedbackWrong": {
-        "a": "Ouvintes está só em Tiago 1:22. Procure a palavra que está nos dois textos.",
-        "b": "Enganados está só em Tiago 1:22. Procure a palavra que está nos dois textos."
+        "b": "Enganados está só em Tiago 1:22. Procure a palavra que está nos dois textos.",
+        "c": "Ouvintes está só em Tiago 1:22. Procure a palavra que está nos dois textos."
       },
       "hint": "Procure o que se ouve.",
       "learningObjective": "Ligar a palavra que se ouve à palavra que se compreende.",
@@ -465,23 +465,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "palavra"
         },
         {
           "id": "b",
-          "text": "palavra"
+          "text": "Portanto"
         },
         {
           "id": "c",
           "text": "mansidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, despojados de toda impureza",
       "feedbackCorrect": "A palavra abre a conclusão: deixar a impureza e acolher a palavra.",
       "feedbackWrong": {
-        "b": "A palavra é o que deve ser acolhido, não a ligação inicial.",
+        "a": "A palavra é o que deve ser acolhido, não a ligação inicial.",
         "c": "Isso é a atitude de acolher, não a ligação com o verso anterior."
       },
       "hint": "Procure a conjunção que tira a conclusão.",
@@ -505,28 +505,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Troca o espelho pela lei perfeita"
-        },
-        {
-          "id": "b",
           "text": "Mostra o homem voltando ao espelho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mostra o ouvinte esquecendo o que viu"
+        },
+        {
+          "id": "c",
+          "text": "Troca o espelho pela lei perfeita"
         },
         {
           "id": "d",
           "text": "Mostra o praticante guardando a palavra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "logo se esquece de como era a sua aparência",
       "feedbackCorrect": "Depois de se ver, o homem se afasta e logo se esquece.",
       "feedbackWrong": {
-        "a": "A lei perfeita só entra no verso 25, com outra figura.",
-        "b": "O texto diz que ele se afasta, sem volta ao espelho.",
+        "a": "O texto diz que ele se afasta, sem volta ao espelho.",
+        "c": "A lei perfeita só entra no verso 25, com outra figura.",
         "d": "Guardar a palavra é o caminho oposto, de 1:25."
       },
       "hint": "Siga o que o homem faz depois de se ver.",
@@ -595,24 +595,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
-        },
-        {
-          "id": "b",
           "text": "mansidão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pressa"
+        },
+        {
+          "id": "c",
+          "text": "ira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "acolham, com mansidão, a palavra",
       "feedbackCorrect": "A palavra é acolhida com mansidão, não com ira nem pressa.",
       "feedbackWrong": {
-        "a": "A ira é o que deve ser deixado, segundo o verso 20.",
-        "c": "A pressa é para ouvir; a palavra se acolhe de outro modo."
+        "b": "A pressa é para ouvir; a palavra se acolhe de outro modo.",
+        "c": "A ira é o que deve ser deixado, segundo o verso 20."
       },
       "hint": "Veja como a palavra deve ser recebida.",
       "learningObjective": "Compreender a atitude de acolher a palavra.",
@@ -647,20 +647,20 @@
         },
         {
           "id": "b",
-          "text": "Ouvir e praticar a palavra"
+          "text": "Praticar sem ouvir Deus"
         },
         {
           "id": "c",
-          "text": "Praticar sem ouvir Deus"
+          "text": "Ouvir e praticar a palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sejam praticantes da palavra",
       "feedbackCorrect": "Jesus e Tiago unem o mesmo par: ouvir e colocar em prática.",
       "feedbackWrong": {
         "a": "Os dois textos condenam o ouvir sem prática.",
-        "c": "Nos dois, a prática nasce de ouvir a palavra primeiro."
+        "b": "Nos dois, a prática nasce de ouvir a palavra primeiro."
       },
       "hint": "Compare o pedido dos dois textos sobre a palavra.",
       "learningObjective": "Relacionar Tiago e Jesus sobre ouvir e praticar.",
@@ -740,20 +740,20 @@
         },
         {
           "id": "b",
-          "text": "ouvinte negligente"
+          "text": "observa atentamente"
         },
         {
           "id": "c",
-          "text": "observa atentamente"
+          "text": "ouvinte negligente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aquele que observa atentamente a lei perfeita",
       "feedbackCorrect": "Tudo começa por observar atentamente a lei perfeita.",
       "feedbackWrong": {
         "a": "Praticar vem depois de observar e perseverar na lei.",
-        "b": "Isso é o que essa pessoa não é, segundo o próprio verso."
+        "c": "Isso é o que essa pessoa não é, segundo o próprio verso."
       },
       "hint": "Olhe a primeira ação descrita no versículo.",
       "learningObjective": "Sustentar com o texto o ponto de partida do praticante.",
@@ -776,29 +776,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só quem fala muito pratica de verdade"
-        },
-        {
-          "id": "b",
           "text": "Praticar dispensa ouvir a palavra"
         },
         {
+          "id": "b",
+          "text": "Ouvir sem praticar engana a si mesmo"
+        },
+        {
           "id": "c",
-          "text": "Ouvir basta para estar bem com Deus"
+          "text": "Só quem fala muito pratica de verdade"
         },
         {
           "id": "d",
-          "text": "Ouvir sem praticar engana a si mesmo"
+          "text": "Ouvir basta para estar bem com Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enganando-se a si mesmos",
       "feedbackCorrect": "Só ouvir, sem praticar, é enganar a si mesmo, diz Tiago.",
       "feedbackWrong": {
-        "a": "Tiago pede justamente tardio para falar (1:19).",
-        "b": "A prática que Tiago pede nasce de ouvir a palavra.",
-        "c": "Tiago chama esse ouvir sozinho de engano, não de suficiência."
+        "a": "A prática que Tiago pede nasce de ouvir a palavra.",
+        "c": "Tiago pede justamente tardio para falar (1:19).",
+        "d": "Tiago chama esse ouvir sozinho de engano, não de suficiência."
       },
       "hint": "Veja o nome que Tiago dá ao só ouvir.",
       "learningObjective": "Escolher a leitura que Tiago 1:22 sustenta.",
@@ -914,24 +914,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Felizes os que só ouvem"
-        },
-        {
-          "id": "b",
           "text": "Felizes os que guardam a palavra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Felizes os que se esquecem"
+        },
+        {
+          "id": "c",
+          "text": "Felizes os que só ouvem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "este será bem-aventurado no que realizar",
       "feedbackCorrect": "Jesus e Tiago chamam de felizes os que guardam e praticam.",
       "feedbackWrong": {
-        "a": "Só ouvir é o que os dois textos deixam para trás.",
-        "c": "Esquecer é o erro do espelho; guardar é o caminho feliz."
+        "b": "Esquecer é o erro do espelho; guardar é o caminho feliz.",
+        "c": "Só ouvir é o que os dois textos deixam para trás."
       },
       "hint": "Compare quem os dois textos chamam de feliz.",
       "learningObjective": "Ligar a bem-aventurança de Tiago à palavra de Jesus.",

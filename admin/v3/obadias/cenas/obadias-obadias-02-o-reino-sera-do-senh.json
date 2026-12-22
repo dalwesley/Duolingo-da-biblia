@@ -201,11 +201,11 @@
       "options": [
         {
           "id": "a",
-          "text": "chama"
+          "text": "fogo"
         },
         {
           "id": "b",
-          "text": "fogo"
+          "text": "chama"
         },
         {
           "id": "c",
@@ -217,8 +217,8 @@
       "evidenceSpan": "a casa de Esaú será restolho",
       "feedbackCorrect": "A casa de Esaú é comparada a restolho, palha que o fogo consome.",
       "feedbackWrong": {
-        "a": "Chama é a casa de José; Esaú é o restolho.",
-        "b": "Fogo é o que a casa de Jacó será, não Esaú."
+        "a": "Fogo é o que a casa de Jacó será, não Esaú.",
+        "b": "Chama é a casa de José; Esaú é o restolho."
       },
       "hint": "Compare Jacó, José e Esaú no versículo.",
       "learningObjective": "Identificar a imagem do restolho.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião: a mesma palavra nos dois versos"
+          "text": "Esaú: só em Obadias 1:21"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Esaú: só em Obadias 1:21"
+          "text": "Sião: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "surgirão salvadores ao monte Sião",
       "feedbackCorrect": "Sião aparece nos dois versos: dali vem o juízo e o reino do Senhor.",
       "feedbackWrong": {
-        "b": "Salvadores está só em Obadias 1:21. Procure a palavra que está nos dois versos.",
-        "c": "Esaú está só em Obadias 1:21. Procure a palavra que está nos dois versos."
+        "a": "Esaú está só em Obadias 1:21. Procure a palavra que está nos dois versos.",
+        "b": "Salvadores está só em Obadias 1:21. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o monte de onde saem os salvadores.",
       "learningObjective": "Ligar o monte Sião ao rei que Deus estabelece.",
@@ -476,20 +476,20 @@
         },
         {
           "id": "b",
-          "text": "planícies"
+          "text": "posse"
         },
         {
           "id": "c",
-          "text": "posse"
+          "text": "planícies"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estarão em posse da montanha de Esaú",
       "feedbackCorrect": "Estar em posse mostra a retomada anunciada no desfecho.",
       "feedbackWrong": {
         "a": "Campos são de Efraim e Samaria, não a montanha de Esaú.",
-        "b": "Planícies é onde mora outro grupo citado."
+        "c": "Planícies é onde mora outro grupo citado."
       },
       "hint": "Procure o verbo de retomada.",
       "learningObjective": "Reconhecer a retomada das terras.",
@@ -520,21 +520,21 @@
         },
         {
           "id": "c",
-          "text": "Entregando o reino ao Senhor"
+          "text": "Tirando Sião do centro da cena"
         },
         {
           "id": "d",
-          "text": "Tirando Sião do centro da cena"
+          "text": "Entregando o reino ao Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "Depois do juízo e das posses, tudo termina no reino do Senhor.",
       "feedbackWrong": {
         "a": "Os cativos voltam a possuir cidades; não há nova fuga.",
         "b": "Edom é consumido como restolho; não vence no fim.",
-        "d": "Sião é justamente onde surgem os salvadores."
+        "c": "Sião é justamente onde surgem os salvadores."
       },
       "hint": "Veja a última frase do livro.",
       "learningObjective": "Relacionar o desfecho com a frase final.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "exilados"
+          "text": "filisteus"
         },
         {
           "id": "b",
@@ -610,7 +610,7 @@
         },
         {
           "id": "c",
-          "text": "filisteus"
+          "text": "exilados"
         }
       ],
       "correctOptionId": "b",
@@ -618,8 +618,8 @@
       "evidenceSpan": "surgirão salvadores ao monte Sião",
       "feedbackCorrect": "Salvadores surgem em Sião para julgar a montanha de Esaú.",
       "feedbackWrong": {
-        "a": "Exilados aparecem em 1:20 possuindo cidades.",
-        "c": "Filisteus são citados em 1:19, não em Sião."
+        "a": "Filisteus são citados em 1:19, não em Sião.",
+        "c": "Exilados aparecem em 1:20 possuindo cidades."
       },
       "hint": "Veja quem surge em Sião.",
       "learningObjective": "Compreender quem age em Sião no desfecho.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus julga as nações"
-        },
-        {
-          "id": "b",
           "text": "Edom julga as nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sião foge do juízo"
+        },
+        {
+          "id": "c",
+          "text": "Deus julga as nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para julgar a montanha de Esaú",
       "feedbackCorrect": "Nos dois textos, quem julga a terra e as nações é Deus.",
       "feedbackWrong": {
-        "b": "Edom é julgado; quem julga é Deus.",
-        "c": "Sião é lugar de livramento, não de fuga do juízo de Deus."
+        "a": "Edom é julgado; quem julga é Deus.",
+        "b": "Sião é lugar de livramento, não de fuga do juízo de Deus."
       },
       "hint": "Veja quem julga nos dois textos.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esaú"
-        },
-        {
-          "id": "b",
           "text": "Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sião"
+        },
+        {
+          "id": "c",
+          "text": "Esaú"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "surgirão salvadores ao monte Sião",
       "feedbackCorrect": "É no monte Sião que surgem os salvadores do desfecho.",
       "feedbackWrong": {
-        "a": "Esaú é a montanha julgada, não onde eles surgem.",
-        "b": "O Senhor tem o reino; o monte citado é outro."
+        "a": "O Senhor tem o reino; o monte citado é outro.",
+        "c": "Esaú é a montanha julgada, não onde eles surgem."
       },
       "hint": "Procure o lugar dos salvadores.",
       "learningObjective": "Sustentar o lugar do livramento no texto.",
@@ -783,15 +783,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O leitor deve se vingar de Edom hoje"
+          "text": "Sião nunca mais terá livramento"
         },
         {
           "id": "b",
-          "text": "Edom representa países atuais nomeados"
+          "text": "O leitor deve se vingar de Edom hoje"
         },
         {
           "id": "c",
-          "text": "Sião nunca mais terá livramento"
+          "text": "Edom representa países atuais nomeados"
         },
         {
           "id": "d",
@@ -803,9 +803,9 @@
       "evidenceSpan": "A casa de Jacó será fogo",
       "feedbackCorrect": "O desfecho é o juízo de Deus e o reino dele, não vingança humana.",
       "feedbackWrong": {
-        "a": "O juízo é de Deus; o livro não chama o leitor à vingança.",
-        "b": "Esaú é Edom no texto, não um código de países atuais.",
-        "c": "Sião é justamente o lugar dos salvadores em 1:21."
+        "a": "Sião é justamente o lugar dos salvadores em 1:21.",
+        "b": "O juízo é de Deus; o livro não chama o leitor à vingança.",
+        "c": "Esaú é Edom no texto, não um código de países atuais."
       },
       "hint": "Junte o juízo de 1:18 com a frase final.",
       "learningObjective": "Escolher a interpretação sustentada pelo desfecho.",
@@ -873,24 +873,24 @@
       "options": [
         {
           "id": "a",
-          "text": "monte"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "juízo"
+          "text": "monte"
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "juízo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "A palavra final do livro é que o reino pertence ao Senhor.",
       "feedbackWrong": {
-        "a": "O monte é Sião; o que é do Senhor vem depois.",
-        "b": "Juízo é a tarefa em Sião; a posse final é outra palavra."
+        "b": "O monte é Sião; o que é do Senhor vem depois.",
+        "c": "Juízo é a tarefa em Sião; a posse final é outra palavra."
       },
       "hint": "Leia a última frase do livro.",
       "learningObjective": "Lembrar a palavra que fecha Obadias.",
@@ -921,7 +921,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O reino é do Senhor"
+          "text": "Edom guarda o reino"
         },
         {
           "id": "b",
@@ -929,16 +929,16 @@
         },
         {
           "id": "c",
-          "text": "Edom guarda o reino"
+          "text": "O reino é do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "Os dois textos afirmam a mesma verdade final, o reino é do Senhor.",
       "feedbackWrong": {
-        "b": "Sião é onde o reino do Senhor se mostra no desfecho.",
-        "c": "Quem tem o reino é o Senhor, nos dois textos."
+        "a": "Quem tem o reino é o Senhor, nos dois textos.",
+        "b": "Sião é onde o reino do Senhor se mostra no desfecho."
       },
       "hint": "Compare a última frase dos dois trechos.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",

@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a terra"
+          "text": "No princípio"
         },
         {
           "id": "b",
@@ -217,7 +217,7 @@
         },
         {
           "id": "c",
-          "text": "No princípio"
+          "text": "a terra"
         }
       ],
       "correctOptionId": "b",
@@ -225,8 +225,8 @@
       "evidenceSpan": "Deus criou",
       "feedbackCorrect": "Ele é o sujeito da primeira frase da Bíblia: é ele quem cria.",
       "feedbackWrong": {
-        "a": "A terra é o que foi criado, não quem criou.",
-        "c": "\"No princípio\" diz quando, não quem."
+        "a": "\"No princípio\" diz quando, não quem.",
+        "c": "A terra é o que foi criado, não quem criou."
       },
       "hint": "Procure quem faz a ação de criar.",
       "learningObjective": "Identificar Deus como autor da criação.",
@@ -249,28 +249,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolher reis para cada povo"
+          "text": "Voltar logo para Jerusalém"
         },
         {
           "id": "b",
-          "text": "Fazer discípulos de todas as nações"
+          "text": "Escolher reis para cada povo"
         },
         {
           "id": "c",
-          "text": "Voltar logo para Jerusalém"
+          "text": "Fazer discípulos de todas as nações"
         },
         {
           "id": "d",
           "text": "Construir templos em cada cidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "O envio é para fazer discípulos em todas as nações, batizando e ensinando.",
       "feedbackWrong": {
-        "a": "Nenhum rei é escolhido; o alvo são discípulos em cada nação.",
-        "c": "A ordem é ir às nações, não voltar para Jerusalém.",
+        "a": "A ordem é ir às nações, não voltar para Jerusalém.",
+        "b": "Nenhum rei é escolhido; o alvo são discípulos em cada nação.",
         "d": "O texto fala de pessoas formadas, não de construções."
       },
       "hint": "Leia o começo da ordem de Jesus.",
@@ -339,11 +339,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Nazaré"
         },
         {
           "id": "b",
-          "text": "Nazaré"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
@@ -355,8 +355,8 @@
       "evidenceSpan": "Os onze discípulos seguiram para a Galileia",
       "feedbackCorrect": "Eles foram ao monte designado por Jesus, na região indicada por ele.",
       "feedbackWrong": {
-        "a": "A cidade santa não é o destino aqui; veja o rumo do monte designado.",
-        "b": "A cidade da infância de Jesus não é citada neste encontro final."
+        "a": "A cidade da infância de Jesus não é citada neste encontro final.",
+        "b": "A cidade santa não é o destino aqui; veja o rumo do monte designado."
       },
       "hint": "Veja o rumo que eles tomam para o monte.",
       "learningObjective": "Lembrar o lugar do encontro com Jesus ressuscitado.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A terra sempre existiu"
+          "text": "Deus existe antes de tudo"
         },
         {
           "id": "b",
-          "text": "Deus existe antes de tudo"
+          "text": "A terra sempre existiu"
         },
         {
           "id": "c",
           "text": "O mundo começa por acaso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "No princípio, Deus criou",
       "feedbackCorrect": "\"No princípio, Deus\": ele já está lá quando tudo começa.",
       "feedbackWrong": {
-        "a": "A terra tem começo; só Deus está antes dele.",
+        "b": "A terra tem começo; só Deus está antes dele.",
         "c": "O texto dá um autor ao começo: Deus criou."
       },
       "hint": "Veja quem já está presente no princípio.",
@@ -444,24 +444,24 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a terra"
+          "text": "Santo, santo, santo"
         },
         {
           "id": "b",
-          "text": "uns aos outros"
+          "text": "toda a terra"
         },
         {
           "id": "c",
-          "text": "Santo, santo, santo"
+          "text": "uns aos outros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Três vezes seguidas, os serafins declaram quem o Senhor é.",
       "feedbackWrong": {
-        "a": "Isso fala do alcance da glória, depois da proclamação.",
-        "b": "Isso diz a quem eles falam, não o que proclamam sobre o Senhor."
+        "b": "Isso fala do alcance da glória, depois da proclamação.",
+        "c": "Isso diz a quem eles falam, não o que proclamam sobre o Senhor."
       },
       "hint": "Ouça a proclamação repetida três vezes.",
       "learningObjective": "Identificar a proclamação dos serafins sobre Deus.",
@@ -563,7 +563,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "impuros"
         },
         {
           "id": "b",
@@ -571,16 +571,16 @@
         },
         {
           "id": "c",
-          "text": "impuros"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então eu disse",
       "feedbackCorrect": "Depois da visão e do clamor, Isaías reage confessando sua situação.",
       "feedbackWrong": {
-        "b": "\"Perdido\" é o que ele sente; a reação começa antes dessa palavra.",
-        "c": "\"Impuros\" descreve os lábios; a reação começa no início do verso."
+        "a": "\"Impuros\" descreve os lábios; a reação começa no início do verso.",
+        "b": "\"Perdido\" é o que ele sente; a reação começa antes dessa palavra."
       },
       "hint": "Procure a primeira palavra da fala de Isaías.",
       "learningObjective": "Reconhecer o marcador que liga a visão à reação de Isaías.",
@@ -603,28 +603,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A autoridade de Jesus dispensa o envio"
+          "text": "A autoridade de Jesus é a base do envio"
         },
         {
           "id": "b",
-          "text": "O envio dá autoridade a Jesus pela primeira vez"
+          "text": "A autoridade de Jesus dispensa o envio"
         },
         {
           "id": "c",
-          "text": "A autoridade de Jesus é a base do envio"
+          "text": "O envio dá autoridade a Jesus pela primeira vez"
         },
         {
           "id": "d",
           "text": "O envio vale só enquanto Jesus está longe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Toda a autoridade me foi dada no céu e na terra",
       "feedbackCorrect": "Jesus envia porque toda a autoridade no céu e na terra lhe foi dada.",
       "feedbackWrong": {
-        "a": "Logo depois de afirmar sua autoridade, ele envia: não dispensa.",
-        "b": "A autoridade já foi dada antes do envio; o envio nasce dela.",
+        "b": "Logo depois de afirmar sua autoridade, ele envia: não dispensa.",
+        "c": "A autoridade já foi dada antes do envio; o envio nasce dela.",
         "d": "Ele promete estar presente todos os dias, não longe dos enviados."
       },
       "hint": "Veja a palavra que abre o versículo do envio.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "faltou"
+          "text": "pediu"
         },
         {
           "id": "b",
-          "text": "houve"
+          "text": "faltou"
         },
         {
           "id": "c",
-          "text": "pediu"
+          "text": "houve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e houve luz",
       "feedbackCorrect": "A palavra de Deus se cumpre na hora, sem esforço nem demora.",
       "feedbackWrong": {
-        "a": "O texto afirma o contrário: a luz passa a existir.",
-        "c": "Quem fala é Deus, e o que ele diz acontece; não há pedido."
+        "a": "Quem fala é Deus, e o que ele diz acontece; não há pedido.",
+        "b": "O texto afirma o contrário: a luz passa a existir."
       },
       "hint": "A frase mostra o resultado da palavra de Deus.",
       "learningObjective": "Compreender que a palavra de Deus produz o que diz.",
@@ -741,11 +741,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Seres que escondem Deus"
+          "text": "Um silêncio total no céu"
         },
         {
           "id": "b",
-          "text": "Um silêncio total no céu"
+          "text": "Seres que escondem Deus"
         },
         {
           "id": "c",
@@ -757,8 +757,8 @@
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Nos dois textos, seres celestiais repetem sem parar que Deus é santo.",
       "feedbackWrong": {
-        "a": "Eles não escondem Deus; anunciam quem ele é.",
-        "b": "Nos dois textos há proclamação contínua, não silêncio."
+        "a": "Nos dois textos há proclamação contínua, não silêncio.",
+        "b": "Eles não escondem Deus; anunciam quem ele é."
       },
       "hint": "Compare o que os seres celestiais dizem nos dois textos.",
       "learningObjective": "Relacionar o clamor de Isaías com o louvor celestial do Apocalipse.",
@@ -799,24 +799,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
-        },
-        {
-          "id": "b",
           "text": "discípulos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nações"
+        },
+        {
+          "id": "c",
+          "text": "Portanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Portanto, vão e façam discípulos",
       "feedbackCorrect": "Essa palavra mostra que o envio nasce do que Jesus acabou de afirmar.",
       "feedbackWrong": {
-        "b": "Isso é o que eles devem fazer, não a ligação com a autoridade.",
-        "c": "Isso é até onde eles vão, não a ligação com a autoridade."
+        "a": "Isso é o que eles devem fazer, não a ligação com a autoridade.",
+        "b": "Isso é até onde eles vão, não a ligação com a autoridade."
       },
       "hint": "Procure a primeira palavra do versículo.",
       "learningObjective": "Reconhecer o marcador que liga autoridade e envio.",
@@ -960,29 +960,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é santo, mas não se aproxima de ninguém"
+          "text": "Ele cria, é santo e está presente com os seus"
         },
         {
           "id": "b",
-          "text": "Ele cria e depois se afasta para sempre"
-        },
-        {
-          "id": "c",
           "text": "Ele se divide em três deuses diferentes"
         },
         {
+          "id": "c",
+          "text": "Ele cria e depois se afasta para sempre"
+        },
+        {
           "id": "d",
-          "text": "Ele cria, é santo e está presente com os seus"
+          "text": "Ele é santo, mas não se aproxima de ninguém"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "No princípio, Deus criou os céus e a terra",
       "feedbackCorrect": "Criador, santo e presente: os três textos desenham o mesmo Deus.",
       "feedbackWrong": {
-        "a": "Um serafim voa até Isaías e Jesus fica com os discípulos: há aproximação.",
-        "b": "O Espírito paira presente e Jesus promete estar todos os dias com os seus.",
-        "c": "O batismo é em um só nome, não em nomes de três deuses."
+        "b": "O batismo é em um só nome, não em nomes de três deuses.",
+        "c": "O Espírito paira presente e Jesus promete estar todos os dias com os seus.",
+        "d": "Um serafim voa até Isaías e Jesus fica com os discípulos: há aproximação."
       },
       "hint": "Junte criação, templo e envio em um só retrato.",
       "learningObjective": "Escolher a interpretação conjunta que os três textos sustentam.",
@@ -1054,11 +1054,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fama"
+          "text": "honra"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "fama"
         },
         {
           "id": "c",
@@ -1070,8 +1070,8 @@
       "evidenceSpan": "toda a terra está repleta da sua glória",
       "feedbackCorrect": "Não é só o templo: toda a terra está repleta dessa presença gloriosa.",
       "feedbackWrong": {
-        "a": "Não é reputação entre pessoas; é a presença que enche a terra.",
-        "b": "A palavra do texto fala da grandeza que enche a terra inteira."
+        "a": "A palavra do texto fala da grandeza que enche a terra inteira.",
+        "b": "Não é reputação entre pessoas; é a presença que enche a terra."
       },
       "hint": "É a palavra final da proclamação dos serafins.",
       "learningObjective": "Lembrar o termo que carrega o alcance da presença de Deus.",
@@ -1102,23 +1102,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Discípulos agindo sozinhos"
+          "text": "Pai, Filho e Espírito juntos"
         },
         {
           "id": "b",
-          "text": "Pai, Filho e Espírito juntos"
+          "text": "Discípulos agindo sozinhos"
         },
         {
           "id": "c",
           "text": "Um batismo sem nome algum"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em nome do Pai, do Filho e do Espírito Santo",
       "feedbackCorrect": "No batismo de Jesus e no envio, Pai, Filho e Espírito aparecem juntos.",
       "feedbackWrong": {
-        "a": "Jesus promete estar com eles; não agem sozinhos nem por conta própria.",
+        "b": "Jesus promete estar com eles; não agem sozinhos nem por conta própria.",
         "c": "Nos dois textos há nomes e presença, não um rito vazio."
       },
       "hint": "Compare quem aparece junto nos dois batismos.",
@@ -1169,11 +1169,11 @@
         },
         {
           "id": "b",
-          "text": "face do abismo"
+          "text": "trevas"
         },
         {
           "id": "c",
-          "text": "trevas"
+          "text": "face do abismo"
         }
       ],
       "correctOptionId": "a",
@@ -1181,8 +1181,8 @@
       "evidenceSpan": "o Espírito de Deus pairava sobre as águas",
       "feedbackCorrect": "Ele já está ali, sobre as águas, antes da primeira palavra criadora.",
       "feedbackWrong": {
-        "b": "O abismo descreve o cenário, não a presença de Deus.",
-        "c": "As trevas descrevem a terra antes da luz; a presença vem no fim do verso."
+        "b": "As trevas descrevem a terra antes da luz; a presença vem no fim do verso.",
+        "c": "O abismo descreve o cenário, não a presença de Deus."
       },
       "hint": "Procure alguém presente, não um lugar.",
       "learningObjective": "Sustentar com o texto que Deus está presente desde o início.",

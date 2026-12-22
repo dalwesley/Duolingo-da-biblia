@@ -189,24 +189,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sobre a terra"
+          "text": "tesouros"
         },
         {
           "id": "b",
-          "text": "a ferrugem"
+          "text": "sobre a terra"
         },
         {
           "id": "c",
-          "text": "tesouros"
+          "text": "a ferrugem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não acumulem para vocês tesouros sobre a terra",
       "feedbackCorrect": "O problema não é ter pão de hoje, mas guardar o coração em tesouro passageiro.",
       "feedbackWrong": {
-        "b": "Isso corrói o tesouro, não é o lugar citado no começo.",
-        "c": "Isso é o que se acumula, não o lugar onde não acumular."
+        "a": "Isso é o que se acumula, não o lugar onde não acumular.",
+        "c": "Isso corrói o tesouro, não é o lugar citado no começo."
       },
       "hint": "Procure o lugar citado logo após o que se acumula.",
       "learningObjective": "Identificar o lugar do tesouro passageiro.",
@@ -229,15 +229,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Debaixo da casa onde ninguém procura"
-        },
-        {
-          "id": "b",
           "text": "Num cofre mais forte sobre a terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Em nome de outras pessoas da família"
+        },
+        {
+          "id": "c",
+          "text": "Debaixo da casa onde ninguém procura"
         },
         {
           "id": "d",
@@ -249,9 +249,9 @@
       "evidenceSpan": "ajuntem para vocês tesouros no céu",
       "feedbackCorrect": "O céu é o cofre que corrosão e roubo não alcançam, diz Jesus.",
       "feedbackWrong": {
-        "a": "Esconder na terra não resolve traça, ferrugem e ladrões.",
-        "b": "Qualquer cofre na terra continua ao alcance citado em 6:19.",
-        "c": "Trocar o nome não muda o lugar onde o tesouro fica."
+        "a": "Qualquer cofre na terra continua ao alcance citado em 6:19.",
+        "b": "Trocar o nome não muda o lugar onde o tesouro fica.",
+        "c": "Esconder na terra não resolve traça, ferrugem e ladrões."
       },
       "hint": "Veja o lugar oposto à terra em 6:20.",
       "learningObjective": "Observar o tesouro seguro em 6:20.",
@@ -371,20 +371,20 @@
         },
         {
           "id": "b",
-          "text": "Ali: só aparece em Mateus 6:21"
+          "text": "Tesouro: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Tesouro: a palavra aparece nos dois versos"
+          "text": "Ali: só aparece em Mateus 6:21"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o seu tesouro",
       "feedbackCorrect": "Tesouro aparece nos dois versos: onde está o tesouro, ali está o coração.",
       "feedbackWrong": {
         "a": "Coração está só em Mateus 6:21. Procure a palavra que está nos dois versos.",
-        "b": "Ali está só em Mateus 6:21. Procure a palavra que está nos dois versos."
+        "c": "Ali está só em Mateus 6:21. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense no que um homem vende tudo para ter.",
       "learningObjective": "Ligar o tesouro ao coração de quem o procura.",
@@ -464,20 +464,20 @@
         },
         {
           "id": "b",
-          "text": "aves do céu"
+          "text": "muito mais valor"
         },
         {
           "id": "c",
-          "text": "muito mais valor"
+          "text": "aves do céu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Observem as aves do céu",
       "feedbackCorrect": "Jesus educa o olhar ansioso mandando contemplar quem o Pai sustenta.",
       "feedbackWrong": {
         "a": "Isso é o que as aves não fazem, não quem observar.",
-        "c": "Isso é o valor dos discípulos, dito no fim do versículo."
+        "b": "Isso é o valor dos discípulos, dito no fim do versículo."
       },
       "hint": "Procure os seres vivos citados no começo.",
       "learningObjective": "Reconhecer o exemplo das aves em 6:26.",
@@ -500,28 +500,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Promete acúmulo para quem parar de trabalhar"
-        },
-        {
-          "id": "b",
           "text": "Aponta ao Pai que sustenta até as aves do céu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Manda ignorar comida e corpo para sempre viver"
+        },
+        {
+          "id": "c",
+          "text": "Promete acúmulo para quem parar de trabalhar"
         },
         {
           "id": "d",
           "text": "Garante riqueza igual à de todos os ricos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o seu Pai celestial as sustenta",
       "feedbackCorrect": "Se o Pai cuida das aves, quanto mais dos filhos que valem muito mais.",
       "feedbackWrong": {
-        "a": "Aves não acumulam, e nem por isso o Pai as abandona.",
-        "c": "Comida e corpo importam; o Pai sabe que precisamos deles (6:32).",
+        "b": "Comida e corpo importam; o Pai sabe que precisamos deles (6:32).",
+        "c": "Aves não acumulam, e nem por isso o Pai as abandona.",
         "d": "A promessa é cuidado do Pai, não fortuna garantida."
       },
       "hint": "Veja quem sustenta quem no versículo das aves.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descanso"
-        },
-        {
-          "id": "b",
           "text": "reino"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tesouro"
+        },
+        {
+          "id": "c",
+          "text": "descanso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em primeiro lugar, o reino de Deus e a sua justiça",
       "feedbackCorrect": "A ansiedade se ordena quando o Reino volta ao primeiro lugar do coração.",
       "feedbackWrong": {
-        "a": "Descanso é fruto, não a busca ordenada por Jesus.",
-        "c": "Tesouro na terra é o que puxa o coração para baixo."
+        "b": "Tesouro na terra é o que puxa o coração para baixo.",
+        "c": "Descanso é fruto, não a busca ordenada por Jesus."
       },
       "hint": "É o governo de Deus citado no versículo.",
       "learningObjective": "Lembrar a prioridade ensinada em 6:33.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Dinheiro é sempre pecado"
+          "text": "Dinheiro não pode reinar"
         },
         {
           "id": "c",
-          "text": "Dinheiro não pode reinar"
+          "text": "Dinheiro é sempre pecado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não podem servir a Deus e às riquezas",
       "feedbackCorrect": "Paulo chama o amor ao dinheiro de raiz de males; Jesus o chama de senhor rival.",
       "feedbackWrong": {
         "a": "Os dois textos alertam, não prometem enriquecimento.",
-        "b": "O problema é o senhorio do dinheiro, não cada moeda."
+        "c": "O problema é o senhorio do dinheiro, não cada moeda."
       },
       "hint": "Veja o que disputa o trono com Deus nos textos.",
       "learningObjective": "Relacionar senhorio das riquezas em Jesus e Paulo.",
@@ -731,7 +731,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pela vida"
+          "text": "o alimento"
         },
         {
           "id": "b",
@@ -739,16 +739,16 @@
         },
         {
           "id": "c",
-          "text": "o alimento"
+          "text": "pela vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não fiquem ansiosos pela vida",
       "feedbackCorrect": "Jesus começa pela vida inteira antes de falar de prato e de guarda-roupa.",
       "feedbackWrong": {
-        "b": "Isso é detalhe do corpo, no fim do versículo.",
-        "c": "Isso é detalhe do que comer, citado logo depois."
+        "a": "Isso é detalhe do que comer, citado logo depois.",
+        "b": "Isso é detalhe do corpo, no fim do versículo."
       },
       "hint": "Procure o alvo maior citado antes dos detalhes.",
       "learningObjective": "Sustentar no texto o alvo da ansiedade tratada.",
@@ -775,7 +775,7 @@
         },
         {
           "id": "b",
-          "text": "Preocupar-se acrescenta tempo real à nossa vida"
+          "text": "Buscar o Reino torna inútil comer e trabalhar"
         },
         {
           "id": "c",
@@ -783,7 +783,7 @@
         },
         {
           "id": "d",
-          "text": "Buscar o Reino torna inútil comer e trabalhar"
+          "text": "Preocupar-se acrescenta tempo real à nossa vida"
         }
       ],
       "correctOptionId": "a",
@@ -791,9 +791,9 @@
       "evidenceSpan": "o seu Pai celeste sabe que vocês necessitam",
       "feedbackCorrect": "Pai que sabe, Reino em primeiro lugar e coração livre da ansiedade que não acrescenta nada.",
       "feedbackWrong": {
-        "b": "Jesus pergunta quem acrescenta um côvado se preocupando (6:27).",
+        "b": "Pão de cada dia continua sendo pedido em 6:11.",
         "c": "Aves sem celeiro são sustentadas pelo Pai celestial.",
-        "d": "Pão de cada dia continua sendo pedido em 6:11."
+        "d": "Jesus pergunta quem acrescenta um côvado se preocupando (6:27)."
       },
       "hint": "Junte o Pai que sabe com o Reino em primeiro lugar.",
       "learningObjective": "Escolher a interpretação sustentada por 6:19–33.",
@@ -867,20 +867,20 @@
         },
         {
           "id": "b",
-          "text": "ontem"
+          "text": "amanhã"
         },
         {
           "id": "c",
-          "text": "amanhã"
+          "text": "ontem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não se preocupem com o amanhã",
       "feedbackCorrect": "Basta a cada dia o seu mal: o amanhã pertence ao cuidado do Pai fiel.",
       "feedbackWrong": {
         "a": "Hoje é o dia de buscar o Reino e receber o pão.",
-        "b": "Ontem não é o foco dessa última palavra de Jesus."
+        "c": "Ontem não é o foco dessa última palavra de Jesus."
       },
       "hint": "É o dia que ainda nem chegou para nós.",
       "learningObjective": "Lembrar o limite diário ensinado em 6:34.",
@@ -911,24 +911,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ansiedade guardada em silêncio"
-        },
-        {
-          "id": "b",
           "text": "Oração aumenta a preocupação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ansiedade entregue em oração"
+        },
+        {
+          "id": "c",
+          "text": "Ansiedade guardada em silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não fiquem ansiosos pela vida",
       "feedbackCorrect": "Paulo leva a ansiedade para a oração; Jesus a leva para os braços do Pai que sabe.",
       "feedbackWrong": {
-        "a": "Os dois textos tiram a ansiedade do esconderijo do coração.",
-        "b": "O efeito prometido é paz guardando o coração, não mais peso."
+        "a": "O efeito prometido é paz guardando o coração, não mais peso.",
+        "c": "Os dois textos tiram a ansiedade do esconderijo do coração."
       },
       "hint": "Veja o destino que Paulo dá à ansiedade sentida.",
       "learningObjective": "Ligar ansiedade, oração e Pai que cuida.",

@@ -198,24 +198,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o seu nome"
-        },
-        {
-          "id": "b",
           "text": "uma bênção"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "uma grande nação"
+        },
+        {
+          "id": "c",
+          "text": "o seu nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Farei de você uma grande nação",
       "feedbackCorrect": "Deus promete fazer de Abrão uma grande nação, mesmo antes de ele ter filhos.",
       "feedbackWrong": {
-        "a": "Engrandecer o nome é outra promessa; fazer de Abrão algo vem antes.",
-        "b": "Ser bênção é o resultado; Deus promete primeiro formar uma nação."
+        "a": "Ser bênção é o resultado; Deus promete primeiro formar uma nação.",
+        "c": "Engrandecer o nome é outra promessa; fazer de Abrão algo vem antes."
       },
       "hint": "Procure o começo da promessa de Deus.",
       "learningObjective": "Identificar a promessa de uma grande nação.",
@@ -238,7 +238,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Setenta e cinco anos"
+          "text": "Oitenta anos"
         },
         {
           "id": "b",
@@ -250,17 +250,17 @@
         },
         {
           "id": "d",
-          "text": "Oitenta anos"
+          "text": "Setenta e cinco anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "setenta e cinco anos",
       "feedbackCorrect": "Abrão tinha setenta e cinco anos quando partiu de Harã, obedecendo ao Senhor.",
       "feedbackWrong": {
+        "a": "O texto registra uma idade menor ao deixar Harã.",
         "b": "Faltam cinco anos para a idade que o texto registra.",
-        "c": "O texto registra uma idade maior ao deixar Harã.",
-        "d": "O texto registra uma idade menor ao deixar Harã."
+        "c": "O texto registra uma idade maior ao deixar Harã."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar a idade de Abrão ao partir.",
@@ -376,7 +376,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome: Deus engrandece o nome de Abrão"
+          "text": "Descendência: a promessa à sua descendência"
         },
         {
           "id": "b",
@@ -384,7 +384,7 @@
         },
         {
           "id": "c",
-          "text": "Descendência: a promessa à sua descendência"
+          "text": "Nome: Deus engrandece o nome de Abrão"
         }
       ],
       "correctOptionId": "b",
@@ -392,8 +392,8 @@
       "evidenceSpan": "o abençoarei",
       "feedbackCorrect": "Abençoar aparece nos dois versos, na raiz: Deus abençoa Abrão, e a bênção alcança as nações.",
       "feedbackWrong": {
-        "a": "Nome está só em Gênesis 12:2. Procure a palavra que está nos dois versos.",
-        "c": "Descendência está só em Atos 3:25. Procure a palavra que está nos dois versos."
+        "a": "Descendência está só em Atos 3:25. Procure a palavra que está nos dois versos.",
+        "c": "Nome está só em Gênesis 12:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem é abençoado nos dois versos.",
       "learningObjective": "Ligar a bênção prometida a Abrão à bênção que alcança os povos.",
@@ -469,7 +469,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Partiu"
+          "text": "portanto"
         },
         {
           "id": "b",
@@ -477,16 +477,16 @@
         },
         {
           "id": "c",
-          "text": "portanto"
+          "text": "Partiu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Partiu, portanto, Abrão",
       "feedbackCorrect": "Essa palavra mostra que a partida acontece por causa do que Deus dissera.",
       "feedbackWrong": {
-        "a": "Esse verbo diz o que Abrão fez, não a ligação com a ordem.",
-        "b": "Esse verbo fala de Ló, não da ligação com a ordem."
+        "b": "Esse verbo fala de Ló, não da ligação com a ordem.",
+        "c": "Esse verbo diz o que Abrão fez, não a ligação com a ordem."
       },
       "hint": "Pense em como o versículo se liga às promessas de 12:1–3.",
       "learningObjective": "Reconhecer a palavra que liga ordem e obediência.",
@@ -509,29 +509,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ló decide sozinho o rumo da viagem"
-        },
-        {
-          "id": "b",
           "text": "Abrão obedece e parte rumo à terra prometida"
         },
         {
+          "id": "b",
+          "text": "Abrão espera outro sinal antes de sair"
+        },
+        {
           "id": "c",
-          "text": "Abrão retorna para a casa do pai"
+          "text": "Ló decide sozinho o rumo da viagem"
         },
         {
           "id": "d",
-          "text": "Abrão espera outro sinal antes de sair"
+          "text": "Abrão retorna para a casa do pai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conforme o que o SENHOR lhe ordenara",
       "feedbackCorrect": "Depois de ouvir Deus, Abrão faz exatamente o que lhe foi ordenado e parte.",
       "feedbackWrong": {
-        "a": "Ló acompanha Abrão; quem decide partir é Abrão, ouvindo Deus.",
-        "c": "Abrão deixa a casa do pai, em vez de voltar para ela.",
-        "d": "O texto mostra partida imediata, não uma espera por outro sinal."
+        "b": "O texto mostra partida imediata, não uma espera por outro sinal.",
+        "c": "Ló acompanha Abrão; quem decide partir é Abrão, ouvindo Deus.",
+        "d": "Abrão deixa a casa do pai, em vez de voltar para ela."
       },
       "hint": "Compare a ação de Abrão com a ordem recebida.",
       "learningObjective": "Relacionar a ordem de Deus e a obediência de Abrão.",
@@ -599,24 +599,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pedira"
-        },
-        {
-          "id": "b",
           "text": "ordenara"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "falara"
+        },
+        {
+          "id": "c",
+          "text": "pedira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conforme o que o SENHOR lhe ordenara",
       "feedbackCorrect": "Abrão parte conforme o que o Senhor lhe ordenara nos versículos anteriores.",
       "feedbackWrong": {
-        "a": "Pedir é mais brando; o texto destaca a autoridade da ordem de Deus.",
-        "c": "Deus falou, mas o texto destaca o caráter de ordem da sua palavra."
+        "b": "Deus falou, mas o texto destaca o caráter de ordem da sua palavra.",
+        "c": "Pedir é mais brando; o texto destaca a autoridade da ordem de Deus."
       },
       "hint": "Veja a palavra que mostra a autoridade da fala de Deus.",
       "learningObjective": "Compreender que Abrão parte sob a ordem de Deus.",
@@ -647,24 +647,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espera por um mapa detalhado"
+          "text": "Retorno à terra dos pais"
         },
         {
           "id": "b",
-          "text": "Obediência sem conhecer o destino"
+          "text": "Espera por um mapa detalhado"
         },
         {
           "id": "c",
-          "text": "Retorno à terra dos pais"
+          "text": "Obediência sem conhecer o destino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vá para a terra que eu lhe mostrarei",
       "feedbackCorrect": "Hebreus resume assim a saída de Abrão, que partiu sem saber aonde ia.",
       "feedbackWrong": {
-        "a": "Ele parte justamente sem receber um mapa do caminho.",
-        "c": "Abrão sai da terra dos pais, não volta para ela."
+        "a": "Abrão sai da terra dos pais, não volta para ela.",
+        "b": "Ele parte justamente sem receber um mapa do caminho."
       },
       "hint": "Veja o que Hebreus destaca na saída de Abrão.",
       "learningObjective": "Relacionar o chamado de Abrão à sua obediência pela fé.",
@@ -740,23 +740,23 @@
       "options": [
         {
           "id": "a",
-          "text": "te amaldiçoarem"
+          "text": "todas as famílias"
         },
         {
           "id": "b",
-          "text": "todas as famílias"
+          "text": "te amaldiçoarem"
         },
         {
           "id": "c",
           "text": "te abençoarem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todas as famílias da terra serão benditas",
       "feedbackCorrect": "A bênção por meio de Abrão alcança todas as famílias da terra.",
       "feedbackWrong": {
-        "a": "Isso fala de quem amaldiçoa Abrão, não do alcance da bênção.",
+        "b": "Isso fala de quem amaldiçoa Abrão, não do alcance da bênção.",
         "c": "Isso fala de quem abençoa Abrão, não do alcance final da promessa."
       },
       "hint": "Procure o grupo mais amplo citado no versículo.",
@@ -780,29 +780,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A promessa exclui as outras famílias da terra"
-        },
-        {
-          "id": "b",
-          "text": "Deus abençoa Abrão para alcançar muitas famílias"
-        },
-        {
-          "id": "c",
           "text": "A bênção depende primeiro do esforço de Abrão"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus promete fama sem nenhuma missão"
+        },
+        {
+          "id": "c",
+          "text": "Deus abençoa Abrão para alcançar muitas famílias"
+        },
+        {
+          "id": "d",
+          "text": "A promessa exclui as outras famílias da terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e em você todas as famílias da terra serão benditas",
       "feedbackCorrect": "Deus abençoa Abrão com um propósito que alcança todas as famílias da terra.",
       "feedbackWrong": {
-        "a": "O texto inclui expressamente todas as famílias da terra.",
-        "c": "Quem promete agir é Deus; Abrão responde obedecendo e partindo.",
-        "d": "O nome engrandecido está ligado a ser bênção para outros."
+        "a": "Quem promete agir é Deus; Abrão responde obedecendo e partindo.",
+        "b": "O nome engrandecido está ligado a ser bênção para outros.",
+        "d": "O texto inclui expressamente todas as famílias da terra."
       },
       "hint": "Veja quem mais aparece no fim da promessa.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a promessa.",
@@ -871,24 +871,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nação"
-        },
-        {
-          "id": "b",
           "text": "bênção"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nome"
+        },
+        {
+          "id": "c",
+          "text": "nação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "você será uma bênção",
       "feedbackCorrect": "Abrão não só recebe o bem de Deus; ele mesmo se torna bênção para outros.",
       "feedbackWrong": {
-        "a": "A nação é o que Deus formará dele, não o que ele será para outros.",
-        "c": "O nome engrandecido acompanha a promessa, mas não resume esse papel."
+        "b": "O nome engrandecido acompanha a promessa, mas não resume esse papel.",
+        "c": "A nação é o que Deus formará dele, não o que ele será para outros."
       },
       "hint": "Veja a última frase da promessa desse versículo.",
       "learningObjective": "Lembrar o termo que resume o papel de Abrão para outros.",

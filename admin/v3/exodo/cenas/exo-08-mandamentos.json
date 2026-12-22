@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "Senhor"
         },
         {
           "id": "c",
           "text": "servidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu sou o Senhor, teu Deus",
       "feedbackCorrect": "Deus se nomeia diante do povo que ele tirou da casa da servidão.",
       "feedbackWrong": {
-        "b": "Isso é o lugar de onde Deus tirou o povo liberto.",
+        "a": "Isso é o lugar de onde Deus tirou o povo liberto.",
         "c": "Isso é a condição da qual Deus tirou Israel no Egito."
       },
       "hint": "Procure como Deus se nomeia antes de falar da saída.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Nenhum líder sobre o povo"
+          "text": "Outros deuses diante dele"
         },
         {
           "id": "b",
-          "text": "Outros deuses diante dele"
+          "text": "Outras tendas junto ao monte"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Outras tendas junto ao monte"
+          "text": "Nenhum líder sobre o povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não terás outros deuses diante de minha presença",
       "feedbackCorrect": "O primeiro mandamento guarda o lugar único de Deus no povo.",
       "feedbackWrong": {
-        "a": "Líderes como Moisés servem ao povo sob a palavra de Deus.",
+        "b": "O acampamento junto ao monte não é proibido neste mandamento.",
         "c": "Festas do povo não são o alvo desta primeira proibição.",
-        "d": "O acampamento junto ao monte não é proibido neste mandamento."
+        "d": "Líderes como Moisés servem ao povo sob a palavra de Deus."
       },
       "hint": "Leia a primeira proibição depois da apresentação.",
       "learningObjective": "Observar a exclusividade pedida por Deus.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "muitos"
-        },
-        {
-          "id": "b",
           "text": "outros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "bons"
+        },
+        {
+          "id": "c",
+          "text": "muitos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não terás outros deuses diante de minha presença",
       "feedbackCorrect": "Nenhum rival pode ocupar o lugar do Deus que libertou Israel.",
       "feedbackWrong": {
-        "a": "A questão não é a quantidade, e sim ter qualquer rival dele.",
-        "c": "O texto não abre exceção para rivais considerados bons."
+        "b": "O texto não abre exceção para rivais considerados bons.",
+        "c": "A questão não é a quantidade, e sim ter qualquer rival dele."
       },
       "hint": "Leia a palavra antes de deuses no mandamento.",
       "learningObjective": "Lembrar a exclusividade do primeiro mandamento.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor: Deus fala sozinho no Sinai"
+          "text": "Moisés: Deus envia Moisés à frente"
         },
         {
           "id": "b",
-          "text": "Servidão: a casa da servidão, nos dois versos"
+          "text": "Senhor: Deus fala sozinho no Sinai"
         },
         {
           "id": "c",
-          "text": "Moisés: Deus envia Moisés à frente"
+          "text": "Servidão: a casa da servidão, nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "da casa da servidão",
       "feedbackCorrect": "Servidão aparece nos dois versos: Deus liberta da casa da servidão.",
       "feedbackWrong": {
-        "a": "Senhor está só em Êxodo 20:2. Procure a palavra que está nos dois versos.",
-        "c": "Moisés está só em Miqueias 6:4. Procure a palavra que está nos dois versos."
+        "a": "Moisés está só em Miqueias 6:4. Procure a palavra que está nos dois versos.",
+        "b": "Senhor está só em Êxodo 20:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de onde Deus tira o povo.",
       "learningObjective": "Ligar a libertação da casa da servidão em Êxodo e Miqueias.",
@@ -467,23 +467,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "tirei"
         },
         {
           "id": "b",
-          "text": "tirei"
+          "text": "Deus"
         },
         {
           "id": "c",
           "text": "Egito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que te tirei da terra do Egito",
       "feedbackCorrect": "Antes de qualquer ordem, Deus já tirou o povo da casa da servidão.",
       "feedbackWrong": {
-        "a": "Isso nomeia quem age, não a ação já feita por ele.",
+        "b": "Isso nomeia quem age, não a ação já feita por ele.",
         "c": "Isso é o lugar de onde o povo foi tirado por Deus."
       },
       "hint": "Procure a ação passada de Deus pelo povo.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo merece ordens por ter saído sozinho"
+          "text": "Deus liberta o povo antes de lhe dar ordens"
         },
         {
           "id": "b",
-          "text": "As ordens permitem que Deus comece a agir"
-        },
-        {
-          "id": "c",
           "text": "Moisés inventa ordens para organizar o acampamento"
         },
         {
+          "id": "c",
+          "text": "O povo merece ordens por ter saído sozinho"
+        },
+        {
           "id": "d",
-          "text": "Deus liberta o povo antes de lhe dar ordens"
+          "text": "As ordens permitem que Deus comece a agir"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
       "feedbackCorrect": "O Deus que fala é primeiro o Deus que tirou Israel da servidão.",
       "feedbackWrong": {
-        "a": "A saída é obra de Deus, não conquista que o povo fez sozinho.",
-        "b": "Deus já agiu libertando antes de pronunciar os mandamentos.",
-        "c": "Quem pronuncia todas essas palavras é o próprio Deus."
+        "b": "Quem pronuncia todas essas palavras é o próprio Deus.",
+        "c": "A saída é obra de Deus, não conquista que o povo fez sozinho.",
+        "d": "Deus já agiu libertando antes de pronunciar os mandamentos."
       },
       "hint": "Veja o que Deus diz de si antes de mandar.",
       "learningObjective": "Relacionar libertação e mandamentos no Sinai.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amam"
+          "text": "temem"
         },
         {
           "id": "b",
-          "text": "seguem"
+          "text": "amam"
         },
         {
           "id": "c",
-          "text": "temem"
+          "text": "seguem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "daqueles que me amam e guardam os meus mandamentos",
       "feedbackCorrect": "Amor a Deus e guarda dos mandamentos caminham juntos no Sinai.",
       "feedbackWrong": {
-        "b": "Seguir se aproxima, mas o texto escolhe um verbo de afeto.",
-        "c": "Temor aparece em outras cenas; aqui o verbo é de amor a Deus."
+        "a": "Temor aparece em outras cenas; aqui o verbo é de amor a Deus.",
+        "c": "Seguir se aproxima, mas o texto escolhe um verbo de afeto."
       },
       "hint": "Leia o verbo ligado ao coração do povo.",
       "learningObjective": "Compreender a ligação entre amor e obediência.",
@@ -645,23 +645,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Outro deus dá novas ordens"
+          "text": "Deus liberta do domínio que escraviza"
         },
         {
           "id": "b",
-          "text": "Deus liberta do domínio que escraviza"
+          "text": "Outro deus dá novas ordens"
         },
         {
           "id": "c",
           "text": "O povo se liberta sozinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
       "feedbackCorrect": "Nos dois textos Deus tira o seu povo de um domínio que escraviza e o liberta.",
       "feedbackWrong": {
-        "a": "É o mesmo Deus que age nos dois textos, não outro deus.",
+        "b": "É o mesmo Deus que age nos dois textos, não outro deus.",
         "c": "Nos dois textos quem liberta é Deus, não o povo por si mesmo."
       },
       "hint": "Veja quem tira o povo e de onde ele o tira.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "céus"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -746,7 +746,7 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "céus"
         }
       ],
       "correctOptionId": "b",
@@ -754,8 +754,8 @@
       "evidenceSpan": "Não farás para ti imagem esculpida",
       "feedbackCorrect": "Nenhuma imagem feita pelo povo pode representar o Deus libertador.",
       "feedbackWrong": {
-        "a": "Os céus são o lugar das semelhanças proibidas, não o objeto feito.",
-        "c": "A terra também é lugar citado, não o objeto fabricado pelo povo."
+        "a": "A terra também é lugar citado, não o objeto fabricado pelo povo.",
+        "c": "Os céus são o lugar das semelhanças proibidas, não o objeto feito."
       },
       "hint": "Procure o objeto feito pelas mãos do povo.",
       "learningObjective": "Sustentar com o texto a proibição de imagens.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Seu juízo é maior e mais longo que sua fidelidade"
+          "text": "Sua fidelidade depende do humor com cada geração"
         },
         {
           "id": "b",
-          "text": "Ele ameaça sempre e ama só de vez em quando"
+          "text": "Seu juízo é maior e mais longo que sua fidelidade"
         },
         {
           "id": "c",
-          "text": "Seu amor alcança muito mais gerações que o juízo"
+          "text": "Ele ameaça sempre e ama só de vez em quando"
         },
         {
           "id": "d",
-          "text": "Sua fidelidade depende do humor com cada geração"
+          "text": "Seu amor alcança muito mais gerações que o juízo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "demonstrando amor e fidelidade a milhares de gerações",
       "feedbackCorrect": "Três ou quatro gerações de juízo, milhares de amor e fidelidade.",
       "feedbackWrong": {
-        "a": "Os números do texto mostram o amor com alcance muito maior.",
-        "b": "Amor a milhares de gerações não é gesto raro desse Deus.",
-        "d": "O texto apresenta fidelidade firme, não variação de humor."
+        "a": "O texto apresenta fidelidade firme, não variação de humor.",
+        "b": "Os números do texto mostram o amor com alcance muito maior.",
+        "c": "Amor a milhares de gerações não é gesto raro desse Deus."
       },
       "hint": "Compare os números dos dois versículos citados.",
       "learningObjective": "Escolher a interpretação sustentada sobre o caráter de Deus.",
@@ -870,7 +870,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cansado"
+          "text": "zeloso"
         },
         {
           "id": "b",
@@ -878,16 +878,16 @@
         },
         {
           "id": "c",
-          "text": "zeloso"
+          "text": "cansado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sou um Deus zeloso",
       "feedbackCorrect": "Deus guarda com zelo o amor do povo que ele mesmo libertou do Egito.",
       "feedbackWrong": {
-        "a": "Cansaço não descreve o Deus que fala e age por seu povo.",
-        "b": "Deus está falando de perto ao povo, não distante dele no Sinai."
+        "b": "Deus está falando de perto ao povo, não distante dele no Sinai.",
+        "c": "Cansaço não descreve o Deus que fala e age por seu povo."
       },
       "hint": "Leia como Deus descreve a si mesmo.",
       "learningObjective": "Lembrar o termo que mostra o zelo de Deus.",
@@ -922,11 +922,11 @@
         },
         {
           "id": "b",
-          "text": "Dividir o coração com deuses"
+          "text": "Amar ídolos com moderação"
         },
         {
           "id": "c",
-          "text": "Amar ídolos com moderação"
+          "text": "Dividir o coração com deuses"
         }
       ],
       "correctOptionId": "a",
@@ -934,8 +934,8 @@
       "evidenceSpan": "Não terás outros deuses diante de minha presença",
       "feedbackCorrect": "Jesus resume a lei em amar o Senhor com todo o coração e alma.",
       "feedbackWrong": {
-        "b": "O primeiro mandamento fecha justamente essa divisão do coração.",
-        "c": "Jesus pede amor total a Deus, sem espaço para ídolos moderados."
+        "b": "Jesus pede amor total a Deus, sem espaço para ídolos moderados.",
+        "c": "O primeiro mandamento fecha justamente essa divisão do coração."
       },
       "hint": "Veja o tamanho do amor que Jesus pede a Deus.",
       "learningObjective": "Ligar o primeiro mandamento ao resumo de Jesus.",

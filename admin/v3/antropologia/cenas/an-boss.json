@@ -209,11 +209,11 @@
       "options": [
         {
           "id": "a",
-          "text": "o homem"
+          "text": "sua imagem"
         },
         {
           "id": "b",
-          "text": "sua imagem"
+          "text": "o homem"
         },
         {
           "id": "c",
@@ -225,8 +225,8 @@
       "evidenceSpan": "homem e mulher os criou",
       "feedbackCorrect": "Deus criou homem e mulher, e os dois estão no relato da sua imagem.",
       "feedbackWrong": {
-        "a": "Isso aparece antes; o fim do versículo amplia quem Deus criou.",
-        "b": "Isso mostra à semelhança de quem, não quem foi criado no fim."
+        "a": "Isso mostra à semelhança de quem, não quem foi criado no fim.",
+        "b": "Isso aparece antes; o fim do versículo amplia quem Deus criou."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Revisar homem e mulher como criados por Deus.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém pecou de verdade diante de Deus"
-        },
-        {
-          "id": "b",
           "text": "Só alguns poucos carecem da glória de Deus"
         },
         {
+          "id": "b",
+          "text": "Ninguém pecou de verdade diante de Deus"
+        },
+        {
           "id": "c",
-          "text": "Todos pecaram e carecem da glória de Deus"
+          "text": "Todos foram aprovados pelas próprias obras"
         },
         {
           "id": "d",
-          "text": "Todos foram aprovados pelas próprias obras"
+          "text": "Todos pecaram e carecem da glória de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "todos pecaram e carecem da glória de Deus",
       "feedbackCorrect": "Paulo inclui todas as pessoas na mesma falta diante de Deus.",
       "feedbackWrong": {
-        "a": "O texto afirma justamente que todos pecaram.",
-        "b": "O texto abrange todos, sem deixar alguns de fora.",
-        "d": "As obras não aprovam ninguém; a justificação é pela graça."
+        "a": "O texto abrange todos, sem deixar alguns de fora.",
+        "b": "O texto afirma justamente que todos pecaram.",
+        "c": "As obras não aprovam ninguém; a justificação é pela graça."
       },
       "hint": "Leia a afirmação inteira do versículo.",
       "learningObjective": "Revisar que todos pecaram diante de Deus.",
@@ -339,7 +339,7 @@
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "graça"
         },
         {
           "id": "b",
@@ -347,16 +347,16 @@
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela graça vocês são salvos",
       "feedbackCorrect": "A base citada é favor de Deus, não força nem acaso humano.",
       "feedbackWrong": {
-        "a": "Não é a força de quem crê; o texto aponta para Deus.",
-        "b": "Não é acaso; o texto nomeia a fonte da salvação."
+        "b": "Não é acaso; o texto nomeia a fonte da salvação.",
+        "c": "Não é a força de quem crê; o texto aponta para Deus."
       },
       "hint": "Olhe o começo do versículo.",
       "learningObjective": "Revisar a base da salvação em Efésios 2:8.",
@@ -391,20 +391,20 @@
         },
         {
           "id": "b",
-          "text": "A dignidade vem de Deus"
+          "text": "O valor depende da força"
         },
         {
           "id": "c",
-          "text": "O valor depende da força"
+          "text": "A dignidade vem de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à imagem de Deus o criou",
       "feedbackCorrect": "Criado à imagem de Deus, cada ser humano recebe dele sua dignidade.",
       "feedbackWrong": {
         "a": "O texto abrange homem e mulher criados por Deus.",
-        "c": "O valor vem de Deus criar, não da força da pessoa."
+        "b": "O valor vem de Deus criar, não da força da pessoa."
       },
       "hint": "Veja à semelhança de quem Deus criou.",
       "learningObjective": "Revisar a dignidade de quem foi criado por Deus.",
@@ -444,7 +444,7 @@
       "options": [
         {
           "id": "a",
-          "text": "todos"
+          "text": "Deus"
         },
         {
           "id": "b",
@@ -452,16 +452,16 @@
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "todos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todos pecaram",
       "feedbackCorrect": "Ninguém fica de fora da afirmação de Paulo sobre o pecado.",
       "feedbackWrong": {
-        "b": "Isso é aquilo de que carecem, não quem pecou.",
-        "c": "Deus é aquele diante de quem carecem da glória."
+        "a": "Deus é aquele diante de quem carecem da glória.",
+        "b": "Isso é aquilo de que carecem, não quem pecou."
       },
       "hint": "Procure quem está incluído na afirmação.",
       "learningObjective": "Revisar o alcance do pecado sobre as pessoas.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "As boas obras compram o direito de ser salvo por Deus"
-        },
-        {
-          "id": "b",
           "text": "As boas obras são caminho preparado, não preço pago a Deus"
         },
         {
+          "id": "b",
+          "text": "As boas obras compram o direito de ser salvo por Deus"
+        },
+        {
           "id": "c",
-          "text": "Quem crê deve abandonar toda boa prática na vida"
+          "text": "A salvação serve para exaltar quem a recebe de Deus"
         },
         {
           "id": "d",
-          "text": "A salvação serve para exaltar quem a recebe de Deus"
+          "text": "Quem crê deve abandonar toda boa prática na vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "criados em Cristo Jesus para boas obras",
       "feedbackCorrect": "As obras não compram a salvação; são o caminho que Deus preparou.",
       "feedbackWrong": {
-        "a": "O versículo anterior diz que a salvação não é resultado de obras.",
-        "c": "O propósito de Deus inclui boas obras preparadas para andar nelas.",
-        "d": "O texto exclui justamente qualquer motivo para se gloriar."
+        "b": "O versículo anterior diz que a salvação não é resultado de obras.",
+        "c": "O texto exclui justamente qualquer motivo para se gloriar.",
+        "d": "O propósito de Deus inclui boas obras preparadas para andar nelas."
       },
       "hint": "Compare preço pago com caminho preparado para andar.",
       "learningObjective": "Relacionar salvação gratuita e boas obras preparadas.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A morte ficou longe das pessoas"
+          "text": "O pecado alcançou toda a humanidade"
         },
         {
           "id": "b",
-          "text": "Só Adão sofreu pelo pecado"
+          "text": "A morte ficou longe das pessoas"
         },
         {
           "id": "c",
-          "text": "O pecado alcançou toda a humanidade"
+          "text": "Só Adão sofreu pelo pecado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos pecaram",
       "feedbackCorrect": "Nos dois textos, o pecado não é caso isolado; alcança todas as pessoas.",
       "feedbackWrong": {
-        "a": "Romanos 5 diz que a morte passou a todos os homens.",
-        "b": "O pecado de um alcançou todos; não ficou só com Adão."
+        "b": "Romanos 5 diz que a morte passou a todos os homens.",
+        "c": "O pecado de um alcançou todos; não ficou só com Adão."
       },
       "hint": "Veja quem o pecado alcança nos dois textos.",
       "learningObjective": "Relacionar o pecado de todos em Romanos 3 e 5.",
@@ -804,20 +804,20 @@
         },
         {
           "id": "b",
-          "text": "distantes"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "distantes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas agora, em Cristo Jesus",
       "feedbackCorrect": "Essa palavra abre a virada de distantes para aproximados.",
       "feedbackWrong": {
         "a": "Essa palavra não marca a virada do texto.",
-        "b": "Isso descreve como estavam antes, não a virada."
+        "c": "Isso descreve como estavam antes, não a virada."
       },
       "hint": "É a palavra inicial do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em Efésios 2:13.",
@@ -1100,24 +1100,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Volta à vida antiga"
-        },
-        {
-          "id": "b",
           "text": "Criação sem mudança prática"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nova criação em Cristo"
+        },
+        {
+          "id": "c",
+          "text": "Volta à vida antiga"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "criados em Cristo Jesus",
       "feedbackCorrect": "Nos dois textos, estar em Cristo é ser feito novo por Deus.",
       "feedbackWrong": {
-        "a": "Paulo diz que as coisas antigas já passaram em Cristo.",
-        "b": "A nova criação inclui andar nas obras que Deus preparou."
+        "a": "A nova criação inclui andar nas obras que Deus preparou.",
+        "c": "Paulo diz que as coisas antigas já passaram em Cristo."
       },
       "hint": "Veja o que acontece com quem está em Cristo.",
       "learningObjective": "Ligar a obra de Deus em Cristo à nova criação.",
@@ -1163,24 +1163,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vocês são salvos"
+          "text": "meio da fé"
         },
         {
           "id": "b",
-          "text": "dom de Deus"
+          "text": "vocês são salvos"
         },
         {
           "id": "c",
-          "text": "meio da fé"
+          "text": "dom de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é um dom de Deus",
       "feedbackCorrect": "A salvação é presente de Deus, não conquista de quem crê.",
       "feedbackWrong": {
-        "a": "Isso afirma o fato de serem salvos, não que é presente.",
-        "c": "Isso mostra o meio, não o caráter de presente dado por Deus."
+        "a": "Isso mostra o meio, não o caráter de presente dado por Deus.",
+        "b": "Isso afirma o fato de serem salvos, não que é presente."
       },
       "hint": "Procure como o versículo chama isso no fim.",
       "learningObjective": "Sustentar que a salvação é presente dado por Deus.",

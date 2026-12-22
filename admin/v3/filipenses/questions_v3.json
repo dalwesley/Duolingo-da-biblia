@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
-      },
-      {
-        "id": "b",
         "text": "viver"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "lucro"
+      },
+      {
+        "id": "c",
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "viver é Cristo",
     "feedbackCorrect": "Para ele, viver não é um projeto: é uma pessoa.",
     "feedbackWrong": {
-      "b": "Esse é o verbo; quem preenche o viver vem depois.",
-      "c": "Isso é o que morrer é para ele, não o viver."
+      "a": "Esse é o verbo; quem preenche o viver vem depois.",
+      "b": "Isso é o que morrer é para ele, não o viver."
     },
     "hint": "Procure o nome depois do verbo é.",
     "learningObjective": "Identificar o centro da vida de Paulo.",
@@ -89,28 +89,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Viver é incerto, e morrer é esquecer"
+        "text": "Viver é Cristo, e morrer é lucro"
       },
       {
         "id": "b",
-        "text": "Viver é sofrer, e morrer é fracassar"
+        "text": "Viver é incerto, e morrer é esquecer"
       },
       {
         "id": "c",
-        "text": "Viver é Cristo, e morrer é lucro"
+        "text": "Viver é sofrer, e morrer é fracassar"
       },
       {
         "id": "d",
         "text": "Viver é fugir, e morrer é perder tudo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "viver é Cristo, e morrer é lucro",
     "feedbackCorrect": "As duas metades giram em torno de Cristo, não do medo.",
     "feedbackWrong": {
-      "a": "Ele tem certeza sobre os dois lados da frase.",
-      "b": "Morrer, para ele, é lucro, não fracasso algum.",
+      "b": "Ele tem certeza sobre os dois lados da frase.",
+      "c": "Morrer, para ele, é lucro, não fracasso algum.",
       "d": "Ele não foge: ele julga ficar mais necessário."
     },
     "hint": "Compare as duas metades do versículo.",
@@ -183,20 +183,20 @@
       },
       {
         "id": "b",
-        "text": "choro"
+        "text": "alegro"
       },
       {
         "id": "c",
-        "text": "alegro"
+        "text": "choro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nisso me alegro",
     "feedbackCorrect": "A proclamação de Cristo alegra Paulo, venha como vier.",
     "feedbackWrong": {
       "a": "Ele não briga pelo motivo: ele celebra o anúncio.",
-      "b": "Choro não aparece: ele diz que continuará a se alegrar."
+      "c": "Choro não aparece: ele diz que continuará a se alegrar."
     },
     "hint": "É a reação dele ao evangelho anunciado.",
     "learningObjective": "Lembrar a reação de Paulo à proclamação.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Filipenses 1:18 comunica que se liga a este contexto?",
-    "prompt": "O que Filipenses 1:18 comunica que se liga a este contexto?",
-    "cue": "O que Filipenses 1:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Filipenses 1:18 a João 1:14?",
+    "prompt": "Que palavra liga Filipenses 1:18 a João 1:14?",
+    "cue": "Que palavra liga Filipenses 1:18 a João 1:14?",
     "verseRef": "Filipenses 1:18",
     "passageText": "Mas o que isso importa? Desde que Cristo seja proclamado de qualquer modo, seja por pretexto ou por verdade, nisso me alegro, e sempre continuarei a me alegrar.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Mas o que isso importa? Desde que Cristo seja proclamado de qualquer modo, seja por pretexto ou por verdade, nisso me alegro, e sempre continuarei a me alegrar."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo está preso, sem saber se viverá, enquanto outros pregam Cristo até por motivos tortos."
+      "ref": "João 1:14",
+      "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
     },
     "options": [
       {
         "id": "a",
-        "text": "Alegria enquanto Cristo é proclamado"
+        "text": "Glória: a palavra só está em João"
       },
       {
         "id": "b",
-        "text": "Raiva de quem prega diferente"
+        "text": "Verdade: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Tristeza pelo fim do evangelho"
+        "text": "Pretexto: a palavra só está em Filipenses"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "nisso me alegro",
-    "feedbackCorrect": "Mesmo preso, ele se alegra: o anúncio continua andando.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "seja por pretexto ou por verdade",
+    "feedbackCorrect": "Verdade aparece nos dois versos: Cristo anunciado de verdade, cheio de graça e de verdade.",
     "feedbackWrong": {
-      "b": "Ele não se ira: ele diz que continuará a se alegrar.",
-      "c": "O evangelho avança; não há fim anunciado aqui."
+      "a": "Glória está só em João 1:14. Procure a palavra que está nos dois versos.",
+      "c": "Pretexto está só em Filipenses 1:18. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a reação dele ao anúncio de Cristo.",
-    "learningObjective": "Ligar a alegria de Paulo à proclamação de Cristo.",
+    "hint": "Veja o que Paulo diz sobre os motivos de quem prega Cristo.",
+    "learningObjective": "Ligar a verdade de Cristo proclamado à verdade que veio com o Verbo.",
     "evidence": [
-      "Filipenses 1:18"
-    ]
+      "Filipenses 1:18",
+      "João 1:14"
+    ],
+    "link": {
+      "a": [
+        "verdade",
+        "pretexto",
+        "proclamado"
+      ],
+      "b": [
+        "verdade",
+        "graça",
+        "glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos falam de verdade: Cristo é anunciado, e veio cheio de verdade."
+    }
   },
   {
     "id": "filipenses-cam-fp-01-alegria-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
-      },
-      {
-        "id": "b",
         "text": "desejo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "conflito"
+      },
+      {
+        "id": "c",
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "sinto o desejo de partir",
     "feedbackCorrect": "Ele sente desejo de partir e estar com Cristo.",
     "feedbackWrong": {
-      "a": "Ele é o destino do desejo, não a palavra do sentir.",
-      "c": "Isso nomeia a tensão dele, não o desejo em si."
+      "b": "Isso nomeia a tensão dele, não o desejo em si.",
+      "c": "Ele é o destino do desejo, não a palavra do sentir."
     },
     "hint": "Procure o verbo sentir e o que vem depois.",
     "learningObjective": "Reconhecer o desejo declarado por Paulo.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele deixa o futuro nas mãos dos seus rivais"
+        "text": "Ele só se alegrará depois de sair da prisão"
       },
       {
         "id": "b",
-        "text": "Ele só se alegrará depois de sair da prisão"
+        "text": "Ele se alegra agora e confia na oração da igreja"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "Ele se alegra agora e confia na oração da igreja"
+        "text": "Ele deixa o futuro nas mãos dos seus rivais"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "graças à vossa súplica e pela provisão do Espírito de Jesus Cristo",
     "feedbackCorrect": "Alegria presente e confiança na súplica e no Espírito.",
     "feedbackWrong": {
-      "a": "Ele confia na oração e no Espírito, não em rivais.",
-      "b": "Ele já se alegra, preso, antes de qualquer saída.",
-      "c": "Medo não domina: há expectativa e esperança nele."
+      "a": "Ele já se alegra, preso, antes de qualquer saída.",
+      "c": "Medo não domina: há expectativa e esperança nele.",
+      "d": "Ele confia na oração e no Espírito, não em rivais."
     },
     "hint": "Junte a alegria de hoje com a esperança dele.",
     "learningObjective": "Relacionar alegria presente e esperança futura.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Medo de deixar o corpo"
-      },
-      {
-        "id": "b",
         "text": "Fim da missão na terra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Desejo de estar com o Senhor"
+      },
+      {
+        "id": "c",
+        "text": "Medo de deixar o corpo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desejo de partir e estar com Cristo",
     "feedbackCorrect": "Nos dois textos, partir é estar presente com o Senhor.",
     "feedbackWrong": {
-      "a": "Não há medo: há desejo e confiança nos dois.",
-      "b": "A missão continua; o ponto comum é estar com ele."
+      "a": "A missão continua; o ponto comum é estar com ele.",
+      "c": "Não há medo: há desejo e confiança nos dois."
     },
     "hint": "Compare o destino do partir nos dois textos.",
     "learningObjective": "Relacionar o desejo de Paulo em duas cartas.",
     "evidence": [
       "Filipenses 1:23",
       "2 Coríntios 5:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "estar com Cristo",
+        "incomparavelmente melhor",
+        "partir"
+      ],
+      "b": [
+        "com o Senhor",
+        "plena confiança",
+        "temos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estar com Cristo e habitar com o Senhor é o mesmo desejo, dito de outro jeito."
+    }
   },
   {
     "id": "filipenses-pro-fp-01-alegria-01",
@@ -556,11 +591,11 @@
     "options": [
       {
         "id": "a",
-        "text": "toda a ousadia"
+        "text": "minha ardente expectativa"
       },
       {
         "id": "b",
-        "text": "minha ardente expectativa"
+        "text": "toda a ousadia"
       },
       {
         "id": "c",
@@ -572,8 +607,8 @@
     "evidenceSpan": "será Cristo engrandecido no meu corpo",
     "feedbackCorrect": "Vivo ou morto, o corpo dele é o palco de Cristo.",
     "feedbackWrong": {
-      "a": "Isso é o modo da proclamação, não o lugar dela.",
-      "b": "Isso é o sentimento dele, não onde Cristo aparece."
+      "a": "Isso é o sentimento dele, não onde Cristo aparece.",
+      "b": "Isso é o modo da proclamação, não o lugar dela."
     },
     "hint": "Procure o lugar depois de engrandecido no.",
     "learningObjective": "Sustentar no texto onde Cristo é engrandecido.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo é o centro na vida e também na morte"
+        "text": "Morrer seria o fracasso total do evangelho"
       },
       {
         "id": "b",
-        "text": "Sucesso é sair da prisão a qualquer custo"
-      },
-      {
-        "id": "c",
         "text": "Ficar vivo prova que lhe faltou fé para partir"
       },
       {
+        "id": "c",
+        "text": "Sucesso é sair da prisão a qualquer custo"
+      },
+      {
         "id": "d",
-        "text": "Morrer seria o fracasso total do evangelho"
+        "text": "Cristo é o centro na vida e também na morte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quer pela vida, quer pela morte",
     "feedbackCorrect": "Nos dois desfechos, o que importa é Cristo engrandecido.",
     "feedbackWrong": {
-      "b": "Ele não mede sucesso pela saída: Cristo é a medida.",
-      "c": "Ficar é juízo de amor pela igreja, não falta de fé.",
-      "d": "Ele chama morrer de lucro, não de fracasso."
+      "a": "Ele chama morrer de lucro, não de fracasso.",
+      "b": "Ficar é juízo de amor pela igreja, não falta de fé.",
+      "c": "Ele não mede sucesso pela saída: Cristo é a medida."
     },
     "hint": "Veja o que é igual na vida e na morte dele.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lucro"
+        "text": "castigo"
       },
       {
         "id": "b",
@@ -694,16 +729,16 @@
       },
       {
         "id": "c",
-        "text": "castigo"
+        "text": "lucro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "morrer é lucro",
     "feedbackCorrect": "Estar com Cristo faz da morte ganho, não perda.",
     "feedbackWrong": {
-      "b": "Perda é o contrário do que ele declara aqui.",
-      "c": "Castigo não aparece: ele fala de estar com Cristo."
+      "a": "Castigo não aparece: ele fala de estar com Cristo.",
+      "b": "Perda é o contrário do que ele declara aqui."
     },
     "hint": "É uma palavra do mundo dos ganhos.",
     "learningObjective": "Lembrar o termo que carrega a esperança de Paulo.",
@@ -734,23 +769,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Vida sem Cristo no centro"
+        "text": "Cristo vive em mim"
       },
       {
         "id": "b",
-        "text": "Cristo vive em mim"
+        "text": "Vida sem Cristo no centro"
       },
       {
         "id": "c",
         "text": "Lei como centro da vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "será Cristo engrandecido no meu corpo",
     "feedbackCorrect": "Em Gálatas, Paulo diz o mesmo: já não vivo eu, vive Cristo.",
     "feedbackWrong": {
-      "a": "Os dois textos põem Cristo bem no centro da vida.",
+      "b": "Os dois textos põem Cristo bem no centro da vida.",
       "c": "A lei não é o centro declarado nesses versículos."
     },
     "hint": "Veja quem vive, segundo os dois textos.",
@@ -758,7 +793,25 @@
     "evidence": [
       "Filipenses 1:20",
       "Gálatas 2:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Cristo engrandecido",
+        "ousadia",
+        "envergonhado"
+      ],
+      "b": [
+        "vive em mim",
+        "crucificado",
+        "não sou eu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Cristo engrandecido no corpo de Paulo é Cristo vivendo nele.",
+      "ask": true
+    }
   },
   {
     "id": "filipenses-sem-fp-02-humildade-01",
@@ -810,23 +863,23 @@
     "options": [
       {
         "id": "a",
-        "text": "homem"
+        "text": "morte"
       },
       {
         "id": "b",
-        "text": "morte"
+        "text": "homem"
       },
       {
         "id": "c",
         "text": "cruz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "obediente até à morte",
     "feedbackCorrect": "A obediência dele não parou antes do fim mais duro.",
     "feedbackWrong": {
-      "a": "Homem é a forma que ele assumiu, não o limite da obediência.",
+      "b": "Homem é a forma que ele assumiu, não o limite da obediência.",
       "c": "Isso especifica o tipo de morte, depois do limite dito."
     },
     "hint": "Procure a palavra logo depois de até à.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Recusando qualquer tipo de sofrimento"
-      },
-      {
-        "id": "b",
         "text": "Fugindo das pessoas que o rejeitaram"
       },
       {
+        "id": "b",
+        "text": "Recusando qualquer tipo de sofrimento"
+      },
+      {
         "id": "c",
-        "text": "Escondendo quem ele era até à velhice"
+        "text": "Tornando-se obediente até à morte de cruz"
       },
       {
         "id": "d",
-        "text": "Tornando-se obediente até à morte de cruz"
+        "text": "Escondendo quem ele era até à velhice"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "humilhou-se a si mesmo, tornando-se obediente até à morte",
     "feedbackCorrect": "A descida dele vai até a obediência na cruz.",
     "feedbackWrong": {
-      "a": "Ele assumiu o sofrimento, não o recusou.",
-      "b": "Ele não fugiu: ele se entregou em obediência.",
-      "c": "A cruz expôs, não escondeu, a missão dele."
+      "a": "Ele não fugiu: ele se entregou em obediência.",
+      "b": "Ele assumiu o sofrimento, não o recusou.",
+      "d": "A cruz expôs, não escondeu, a missão dele."
     },
     "hint": "Veja o fim da trajetória de descida.",
     "learningObjective": "Observar a humilhação de Cristo em 2:8.",
@@ -940,7 +993,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juiz"
+        "text": "servo"
       },
       {
         "id": "b",
@@ -948,16 +1001,16 @@
       },
       {
         "id": "c",
-        "text": "servo"
+        "text": "juiz"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "assumindo a forma de servo",
     "feedbackCorrect": "Quem era Deus assume o lugar de quem serve.",
     "feedbackWrong": {
-      "a": "O juízo não é a forma que ele assume ao descer.",
-      "b": "Ele será reconhecido Rei, mas aqui assume outro lugar."
+      "b": "Ele será reconhecido Rei, mas aqui assume outro lugar.",
+      "c": "O juízo não é a forma que ele assume ao descer."
     },
     "hint": "É o lugar de quem serve aos outros.",
     "learningObjective": "Lembrar a forma assumida por Cristo.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Filipenses 2:5 comunica que se liga a este contexto?",
-    "prompt": "O que Filipenses 2:5 comunica que se liga a este contexto?",
-    "cue": "O que Filipenses 2:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
+    "prompt": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
+    "cue": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
     "verseRef": "Filipenses 2:5",
     "passageText": "Tenham em vocês o mesmo sentimento que existia em Cristo Jesus.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Tenham em vocês o mesmo sentimento que existia em Cristo Jesus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo pede que a igreja abandone rivalidade e vaidade e cuide uns dos outros."
+      "ref": "Romanos 15:5",
+      "text": "Que o Deus da paciência e da consolação vos conceda o mesmo sentir uns para com os outros, segundo Cristo Jesus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Distância segura dos outros"
+        "text": "Sentimento: a mesma raiz nos dois versos"
       },
       {
         "id": "b",
-        "text": "Mesma mente de Cristo"
+        "text": "Paciência: a palavra só está em Romanos"
       },
       {
         "id": "c",
-        "text": "Orgulho que vence debates"
+        "text": "Existia: a palavra só está em Filipenses"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "o mesmo sentimento que existia em Cristo Jesus",
-    "feedbackCorrect": "O remédio da rivalidade é ter o sentimento de Cristo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "o mesmo sentimento que existia",
+    "feedbackCorrect": "Sentimento e sentir têm a mesma raiz: a mesma mente que estava em Cristo Jesus.",
     "feedbackWrong": {
-      "a": "Cristo se aproximou e serviu; não se distanciou.",
-      "c": "Rivalidade e vaidade são o problema, não o remédio."
+      "b": "Paciência está só em Romanos 15:5. Procure a palavra que está nos dois versos.",
+      "c": "Existia está só em Filipenses 2:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de quem é o sentimento pedido.",
-    "learningObjective": "Ligar a vida da igreja ao sentimento de Cristo.",
+    "hint": "Veja o que a igreja deve ter em comum, segundo Cristo Jesus.",
+    "learningObjective": "Ligar a mesma mente de Cristo ao sentir que Deus dá à igreja.",
     "evidence": [
-      "Filipenses 2:5"
-    ]
+      "Filipenses 2:5",
+      "Romanos 15:5"
+    ],
+    "link": {
+      "a": [
+        "sentimento",
+        "existia",
+        "Cristo Jesus"
+      ],
+      "b": [
+        "sentir",
+        "paciência",
+        "consolação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos pedem o mesmo sentir uns para com os outros, como Cristo."
+    }
   },
   {
     "id": "filipenses-cam-fp-02-humildade-01",
@@ -1063,24 +1134,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "vaidade"
       },
       {
         "id": "b",
-        "text": "Nada"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "vaidade"
+        "text": "Nada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas, com humildade",
     "feedbackCorrect": "Nada por rivalidade; com humildade, diz a virada.",
     "feedbackWrong": {
-      "b": "Isso abre a proibição, não faz a virada dela.",
-      "c": "Isso é um dos males proibidos, não a virada."
+      "a": "Isso é um dos males proibidos, não a virada.",
+      "c": "Isso abre a proibição, não faz a virada dela."
     },
     "hint": "Procure a conjunção curta antes de humildade.",
     "learningObjective": "Reconhecer o marcador de contraste em 2:3.",
@@ -1103,11 +1174,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Em vez de se apegar ao seu direito, ele se fez servo"
+        "text": "Ele venceu os rivais mostrando ser superior a todos"
       },
       {
         "id": "b",
-        "text": "Ele venceu os rivais mostrando ser superior a todos"
+        "text": "Ele abandonou as pessoas para viver sozinho no céu"
       },
       {
         "id": "c",
@@ -1115,17 +1186,17 @@
       },
       {
         "id": "d",
-        "text": "Ele abandonou as pessoas para viver sozinho no céu"
+        "text": "Em vez de se apegar ao seu direito, ele se fez servo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a si mesmo se esvaziou assumindo a forma de servo",
     "feedbackCorrect": "O oposto da rivalidade: abrir mão e servir até à cruz.",
     "feedbackWrong": {
-      "b": "Ele não disputa superioridade: ele desce a servo.",
-      "c": "Quem serve aqui é ele, não quem o cerca.",
-      "d": "Ele se fez como os homens, não se afastou deles."
+      "a": "Ele não disputa superioridade: ele desce a servo.",
+      "b": "Ele se fez como os homens, não se afastou deles.",
+      "c": "Quem serve aqui é ele, não quem o cerca."
     },
     "hint": "Compare apegar-se a direitos com esvaziar-se.",
     "learningObjective": "Relacionar o exemplo de Cristo à vida da igreja.",
@@ -1193,7 +1264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "debate"
+        "text": "sentimento"
       },
       {
         "id": "b",
@@ -1201,16 +1272,16 @@
       },
       {
         "id": "c",
-        "text": "sentimento"
+        "text": "debate"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tenham em vocês o mesmo sentimento",
     "feedbackCorrect": "Não é só admirar: é ter o mesmo modo de sentir.",
     "feedbackWrong": {
-      "a": "Debate por rivalidade é justamente o problema.",
-      "b": "Medo não é o que Paulo manda copiar de Cristo."
+      "b": "Medo não é o que Paulo manda copiar de Cristo.",
+      "c": "Debate por rivalidade é justamente o problema."
     },
     "hint": "É o modo interior de Cristo diante dos outros.",
     "learningObjective": "Compreender o que a igreja deve imitar em Cristo.",
@@ -1241,11 +1312,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Servo que foge do sofrimento"
+        "text": "Grandeza por dominar os outros"
       },
       {
         "id": "b",
-        "text": "Grandeza por dominar os outros"
+        "text": "Servo que foge do sofrimento"
       },
       {
         "id": "c",
@@ -1257,15 +1328,32 @@
     "evidenceSpan": "assumindo a forma de servo",
     "feedbackCorrect": "Jesus mesmo disse: ele veio não para ser servido, mas servir.",
     "feedbackWrong": {
-      "a": "Ele serve até dar a vida; não foge de nada.",
-      "b": "Os dois textos invertem a grandeza pelo domínio."
+      "a": "Os dois textos invertem a grandeza pelo domínio.",
+      "b": "Ele serve até dar a vida; não foge de nada."
     },
     "hint": "Veja para que o Filho do Homem veio.",
     "learningObjective": "Relacionar a forma de servo às palavras de Jesus.",
     "evidence": [
       "Filipenses 2:7",
       "Marcos 10:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se esvaziou",
+        "semelhança",
+        "assumindo"
+      ],
+      "b": [
+        "para servir",
+        "muitos",
+        "não veio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esvaziar-se assumindo forma de servo é o mesmo que vir para servir."
+    }
   },
   {
     "id": "filipenses-pro-fp-02-humildade-01",
@@ -1317,24 +1405,24 @@
     "options": [
       {
         "id": "a",
-        "text": "forma de Deus"
-      },
-      {
-        "id": "b",
         "text": "igual a Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "se apropriar"
+      },
+      {
+        "id": "c",
+        "text": "forma de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "existia na forma de Deus",
     "feedbackCorrect": "A descida parte do alto: ele já existia como Deus.",
     "feedbackWrong": {
-      "b": "Isso fala da igualdade que ele não usou para si.",
-      "c": "Isso é o que ele não considerou fazer, não o que era."
+      "a": "Isso fala da igualdade que ele não usou para si.",
+      "b": "Isso é o que ele não considerou fazer, não o que era."
     },
     "hint": "Procure a primeira descrição dele no versículo.",
     "learningObjective": "Sustentar no texto quem Cristo era antes da descida.",
@@ -1361,7 +1449,7 @@
       },
       {
         "id": "b",
-        "text": "Cristo é só um exemplo moral, sem ser Deus"
+        "text": "Humildade é pensar que você não vale nada"
       },
       {
         "id": "c",
@@ -1369,7 +1457,7 @@
       },
       {
         "id": "d",
-        "text": "Humildade é pensar que você não vale nada"
+        "text": "Cristo é só um exemplo moral, sem ser Deus"
       }
     ],
     "correctOptionId": "a",
@@ -1377,9 +1465,9 @@
     "evidenceSpan": "Por isso, Deus o exaltou sobremaneira",
     "feedbackCorrect": "A descida a servo termina em exaltação dada pelo Pai.",
     "feedbackWrong": {
-      "b": "O hino começa afirmando que ele existia como Deus.",
+      "b": "Humildade aqui é servir o outro, não se odiar.",
       "c": "A exaltação responde à obediência, não à sorte.",
-      "d": "Humildade aqui é servir o outro, não se odiar."
+      "d": "O hino começa afirmando que ele existia como Deus."
     },
     "hint": "Ligue o por isso à descida anterior.",
     "learningObjective": "Escolher a interpretação que o hino sustenta.",
@@ -1447,7 +1535,7 @@
     "options": [
       {
         "id": "a",
-        "text": "trono"
+        "text": "nome"
       },
       {
         "id": "b",
@@ -1455,16 +1543,16 @@
       },
       {
         "id": "c",
-        "text": "nome"
+        "text": "trono"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lhe concedeu o nome que está acima de todo nome",
     "feedbackCorrect": "Ao nome dele todo joelho se dobrará, diz o hino.",
     "feedbackWrong": {
-      "a": "Trono não é a palavra do hino nesta frase.",
-      "b": "Nenhum templo é concedido nesta exaltação."
+      "b": "Nenhum templo é concedido nesta exaltação.",
+      "c": "Trono não é a palavra do hino nesta frase."
     },
     "hint": "É diante dele que todo joelho se dobra.",
     "learningObjective": "Lembrar o centro da exaltação de Cristo.",
@@ -1495,31 +1583,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Carne como prisão do espírito"
-      },
-      {
-        "id": "b",
         "text": "Deus desiste de ser Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O Verbo se fez carne"
+      },
+      {
+        "id": "c",
+        "text": "Carne como prisão do espírito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tornando-se em semelhança de homens",
     "feedbackCorrect": "João diz o mesmo mistério: o Verbo divino se fez carne.",
     "feedbackWrong": {
-      "a": "A carne é assumida por amor, não uma prisão.",
-      "b": "Ele continua Deus ao se fazer carne, nos dois textos."
+      "a": "Ele continua Deus ao se fazer carne, nos dois textos.",
+      "c": "A carne é assumida por amor, não uma prisão."
     },
     "hint": "Veja o que o Verbo se tornou em João.",
     "learningObjective": "Ligar a descida de Cristo à encarnação em João.",
     "evidence": [
       "Filipenses 2:7",
       "João 1:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "semelhança",
+        "forma de servo",
+        "a si mesmo"
+      ],
+      "b": [
+        "se fez carne",
+        "habitou entre nós",
+        "cheio de graça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A semelhança de homens que Paulo descreve é o Verbo feito carne em João.",
+      "ask": true
+    }
   },
   {
     "id": "filipenses-sem-fp-03-contentamento-01",
@@ -1571,7 +1677,7 @@
     "options": [
       {
         "id": "a",
-        "text": "honrado"
+        "text": "humilhado"
       },
       {
         "id": "b",
@@ -1579,16 +1685,16 @@
       },
       {
         "id": "c",
-        "text": "humilhado"
+        "text": "honrado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Sei o que é estar humilhado",
     "feedbackCorrect": "Ele conhece os dois extremos: rebaixado e honrado.",
     "feedbackWrong": {
-      "a": "Isso é o extremo oposto ao que a pergunta pede.",
-      "b": "Isso é abundância de comida, não rebaixamento."
+      "b": "Isso é abundância de comida, não rebaixamento.",
+      "c": "Isso é o extremo oposto ao que a pergunta pede."
     },
     "hint": "Procure o primeiro extremo citado no versículo.",
     "learningObjective": "Identificar os extremos que Paulo viveu.",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza herdada desde o nascimento dele"
+        "text": "Fartura e fome, abundância e escassez"
       },
       {
         "id": "b",
@@ -1619,21 +1725,21 @@
       },
       {
         "id": "c",
-        "text": "Fartura e fome, abundância e escassez"
+        "text": "Só fartura, sem nunca passar necessidade"
       },
       {
         "id": "d",
-        "text": "Só fartura, sem nunca passar necessidade"
+        "text": "Riqueza herdada desde o nascimento dele"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tanto de fartura quanto de fome, assim como de abundância e de escassez",
     "feedbackCorrect": "Os dois lados da vida entraram na experiência dele.",
     "feedbackWrong": {
-      "a": "Herança não é citada: ele fala de experiência.",
       "b": "Ele cita ser honrado e abundância também.",
-      "d": "Ele cita também fome e escassez, não só fartura."
+      "c": "Ele cita também fome e escassez, não só fartura.",
+      "d": "Herança não é citada: ele fala de experiência."
     },
     "hint": "Preste atenção nos pares de opostos.",
     "learningObjective": "Observar os opostos vividos por Paulo.",
@@ -1701,24 +1807,24 @@
     "options": [
       {
         "id": "a",
-        "text": "calado"
+        "text": "ansioso"
       },
       {
         "id": "b",
-        "text": "contente"
+        "text": "calado"
       },
       {
         "id": "c",
-        "text": "ansioso"
+        "text": "contente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "aprendi a viver contente",
     "feedbackCorrect": "Nem fartura nem falta tiram esse estado dele.",
     "feedbackWrong": {
-      "a": "Ele fala e escreve sobre isso; não se calou.",
-      "c": "Ansiedade é o contrário do aprendizado dele."
+      "a": "Ansiedade é o contrário do aprendizado dele.",
+      "b": "Ele fala e escreve sobre isso; não se calou."
     },
     "hint": "É o estado de quem não depende das circunstâncias.",
     "learningObjective": "Lembrar a palavra central do contentamento.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Filipenses 4:11 comunica que se liga a este contexto?",
-    "prompt": "O que Filipenses 4:11 comunica que se liga a este contexto?",
-    "cue": "O que Filipenses 4:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
+    "prompt": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
+    "cue": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
     "verseRef": "Filipenses 4:11",
     "passageText": "Não digo isso por necessidade, pois aprendi a viver contente em toda e qualquer situação.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Não digo isso por necessidade, pois aprendi a viver contente em toda e qualquer situação."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Preso e dependente, Paulo recebe de novo a ajuda dos filipenses para suas necessidades."
+      "ref": "Hebreus 13:5",
+      "text": "Seja a sua vida sem avareza, contentando-se com o que têm; porque ele tem dito: De maneira alguma te deixarei, nunca jamais te abandonarei."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vergonha de precisar de outros"
+        "text": "Avareza: a palavra só está em Hebreus"
       },
       {
         "id": "b",
-        "text": "Desespero por causa da ajuda"
+        "text": "Contente: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Contentamento em toda situação"
+        "text": "Necessidade: a palavra só está em Filipenses"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
-    "feedbackCorrect": "A ajuda alegra, mas o contentamento dele não depende dela.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "aprendi a viver contente",
+    "feedbackCorrect": "Contente e contentando-se têm a mesma raiz: viver satisfeito com o que se tem.",
     "feedbackWrong": {
-      "a": "Ele agradece abertamente, sem vergonha de receber.",
-      "b": "Ele se alegra com a ajuda, sem desespero algum."
+      "a": "Avareza está só em Hebreus 13:5. Procure a palavra que está nos dois versos.",
+      "c": "Necessidade está só em Filipenses 4:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que ele diz que aprendeu.",
-    "learningObjective": "Ligar Filipenses 4:11 ao contentamento aprendido.",
+    "hint": "Veja o que faz alguém viver contente, com pouco ou com muito.",
+    "learningObjective": "Ligar o contentamento de Paulo ao contentamento sem avareza de Hebreus.",
     "evidence": [
-      "Filipenses 4:11"
-    ]
+      "Filipenses 4:11",
+      "Hebreus 13:5"
+    ],
+    "link": {
+      "a": [
+        "contente",
+        "necessidade",
+        "situação"
+      ],
+      "b": [
+        "contentando-se",
+        "avareza",
+        "têm"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos ensinam a viver contente com o que se tem, sem cobiça."
+    }
   },
   {
     "id": "filipenses-cam-fp-03-contentamento-01",
@@ -1824,24 +1948,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tanto"
+        "text": "fome"
       },
       {
         "id": "b",
-        "text": "tudo"
+        "text": "tanto"
       },
       {
         "id": "c",
-        "text": "fome"
+        "text": "tudo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tanto de fartura quanto de fome",
     "feedbackCorrect": "A mesma vida comportou os dois extremos citados.",
     "feedbackWrong": {
-      "b": "Isso resume as circunstâncias, sem ligar os extremos.",
-      "c": "Isso é um dos extremos, não a palavra que os liga."
+      "a": "Isso é um dos extremos, não a palavra que os liga.",
+      "c": "Isso resume as circunstâncias, sem ligar os extremos."
     },
     "hint": "Procure a palavra que trabalha em par com quanto.",
     "learningObjective": "Reconhecer a ligação entre os extremos vividos.",
@@ -1864,29 +1988,29 @@
     "options": [
       {
         "id": "a",
-        "text": "É promessa de nunca mais passar necessidade"
-      },
-      {
-        "id": "b",
-        "text": "É poder para conseguir qualquer objeto desejado"
-      },
-      {
-        "id": "c",
         "text": "É força para viver contente na fartura e na falta"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "É capacidade de viver sem ajuda de ninguém"
+      },
+      {
+        "id": "c",
+        "text": "É promessa de nunca mais passar necessidade"
+      },
+      {
+        "id": "d",
+        "text": "É poder para conseguir qualquer objeto desejado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
     "feedbackCorrect": "O contexto manda: todas as coisas são fartura e escassez.",
     "feedbackWrong": {
-      "a": "Ele acabou de citar fome e escassez vividas.",
-      "b": "Desejos de consumo não aparecem no trecho.",
-      "d": "Ele recebe ajuda com gratidão, não com orgulho."
+      "b": "Ele recebe ajuda com gratidão, não com orgulho.",
+      "c": "Ele acabou de citar fome e escassez vividas.",
+      "d": "Desejos de consumo não aparecem no trecho."
     },
     "hint": "Olhe os versículos que cercam a frase famosa.",
     "learningObjective": "Relacionar Filipenses 4:13 ao seu contexto imediato.",
@@ -1954,7 +2078,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esqueceram"
+        "text": "julgaram"
       },
       {
         "id": "b",
@@ -1962,7 +2086,7 @@
       },
       {
         "id": "c",
-        "text": "julgaram"
+        "text": "esqueceram"
       }
     ],
     "correctOptionId": "b",
@@ -1970,8 +2094,8 @@
     "evidenceSpan": "vocês se lembraram de mim",
     "feedbackCorrect": "A ajuda voltou porque eles se lembraram dele de novo.",
     "feedbackWrong": {
-      "a": "Eles já lembravam antes; faltava oportunidade.",
-      "c": "Nenhum julgamento aparece nesta carta de gratidão."
+      "a": "Nenhum julgamento aparece nesta carta de gratidão.",
+      "c": "Eles já lembravam antes; faltava oportunidade."
     },
     "hint": "É o motivo da alegria dele no versículo.",
     "learningObjective": "Compreender a retomada da ajuda dos filipenses.",
@@ -2026,7 +2150,24 @@
     "evidence": [
       "Filipenses 4:11",
       "1 Timóteo 6:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "contente",
+        "qualquer situação",
+        "aprendi"
+      ],
+      "b": [
+        "estar satisfeitos",
+        "vestuário",
+        "sustento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estar contente é estar satisfeito com o que se tem, como ensina Timóteo."
+    }
   },
   {
     "id": "filipenses-pro-fp-03-contentamento-01",
@@ -2078,23 +2219,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Posso todas"
+        "text": "me dá força"
       },
       {
         "id": "b",
-        "text": "me dá força"
+        "text": "Posso todas"
       },
       {
         "id": "c",
         "text": "todas as coisas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por meio daquele que me dá força",
     "feedbackCorrect": "A força é recebida de outro: daquele que o fortalece.",
     "feedbackWrong": {
-      "a": "Isso é a capacidade, não a fonte dela.",
+      "b": "Isso é a capacidade, não a fonte dela.",
       "c": "Isso é o alcance, não de onde vem a força."
     },
     "hint": "Procure quem dá, no fim do versículo.",
@@ -2118,29 +2259,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Contentamento torna qualquer ajuda desnecessária"
-      },
-      {
-        "id": "b",
-        "text": "Quem tem fé nunca passa por escassez real"
-      },
-      {
-        "id": "c",
         "text": "É possível estar inteiro na fartura e na falta, nele"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Contentamento é não sentir nada diante da perda"
+      },
+      {
+        "id": "c",
+        "text": "Quem tem fé nunca passa por escassez real"
+      },
+      {
+        "id": "d",
+        "text": "Contentamento torna qualquer ajuda desnecessária"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
     "feedbackCorrect": "Aprendido em Cristo, ele atravessa os dois extremos.",
     "feedbackWrong": {
-      "a": "Ele recebe ajuda agradecido: as coisas convivem.",
-      "b": "Ele cita fome e escassez como experiência real dele.",
-      "d": "Ele sente e aprende; não é ausência de sentimento."
+      "b": "Ele sente e aprende; não é ausência de sentimento.",
+      "c": "Ele cita fome e escassez como experiência real dele.",
+      "d": "Ele recebe ajuda agradecido: as coisas convivem."
     },
     "hint": "Junte aprendizado, extremos e fonte da força.",
     "learningObjective": "Escolher a interpretação que o trecho sustenta.",
@@ -2208,23 +2349,23 @@
     "options": [
       {
         "id": "a",
-        "text": "escassez"
+        "text": "honra"
       },
       {
         "id": "b",
-        "text": "honra"
+        "text": "escassez"
       },
       {
         "id": "c",
         "text": "abundância"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assim como de abundância e de escassez",
     "feedbackCorrect": "O contentamento dele foi provado justamente na falta.",
     "feedbackWrong": {
-      "b": "Isso é reconhecimento, não falta material.",
+      "a": "Isso é reconhecimento, não falta material.",
       "c": "Isso é o extremo de sobra, não o de falta."
     },
     "hint": "É o oposto de abundância no fim da lista.",
@@ -2256,23 +2397,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Força de Deus na fraqueza"
+        "text": "Força própria sem depender"
       },
       {
         "id": "b",
-        "text": "Força própria sem depender"
+        "text": "Força de Deus na fraqueza"
       },
       {
         "id": "c",
         "text": "Fraqueza como castigo final"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "por meio daquele que me dá força",
     "feedbackCorrect": "Nos dois, o poder de Deus se mostra justamente na fraqueza.",
     "feedbackWrong": {
-      "b": "A força é dele em nós, não autossuficiência.",
+      "a": "A força é dele em nós, não autossuficiência.",
       "c": "A fraqueza vira lugar de graça, não de castigo."
     },
     "hint": "Veja onde o poder de Deus se aperfeiçoa.",
@@ -2280,7 +2421,25 @@
     "evidence": [
       "Filipenses 4:13",
       "2 Coríntios 12:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dá força",
+        "todas as coisas",
+        "Posso"
+      ],
+      "b": [
+        "fraquezas",
+        "bom grado",
+        "me gloriarei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A força que Deus dá aparece na fraqueza: Paulo se gloria nas suas fraquezas.",
+      "ask": true
+    }
   },
   {
     "id": "filipenses-sem-fp-04-desafio-01",
@@ -2376,25 +2535,25 @@
       },
       {
         "id": "b",
-        "text": "Viver é dúvida, e morrer é nada"
+        "text": "Viver é medo, e morrer é derrota"
       },
       {
         "id": "c",
-        "text": "Viver é Cristo, e morrer é lucro"
+        "text": "Viver é dúvida, e morrer é nada"
       },
       {
         "id": "d",
-        "text": "Viver é medo, e morrer é derrota"
+        "text": "Viver é Cristo, e morrer é lucro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "viver é Cristo, e morrer é lucro",
     "feedbackCorrect": "É a frase que resume a alegria dele na prisão.",
     "feedbackWrong": {
       "a": "Ficar ou partir, o centro dele não é a prisão.",
-      "b": "Ele tem certeza declarada sobre os dois lados.",
-      "d": "Ele chama morrer de lucro, não de derrota."
+      "b": "Ele chama morrer de lucro, não de derrota.",
+      "c": "Ele tem certeza declarada sobre os dois lados."
     },
     "hint": "Recupere a frase mais famosa da carta.",
     "learningObjective": "Revisar a declaração central de Filipenses 1.",
@@ -2462,7 +2621,7 @@
     "options": [
       {
         "id": "a",
-        "text": "servo"
+        "text": "senhor"
       },
       {
         "id": "b",
@@ -2470,16 +2629,16 @@
       },
       {
         "id": "c",
-        "text": "senhor"
+        "text": "servo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assumindo a forma de servo",
     "feedbackCorrect": "É a forma que resume a mente de Cristo na carta.",
     "feedbackWrong": {
-      "b": "O juízo não é a forma que ele assume aqui.",
-      "c": "Senhor ele será confessado depois, na exaltação."
+      "a": "Senhor ele será confessado depois, na exaltação.",
+      "b": "O juízo não é a forma que ele assume aqui."
     },
     "hint": "É a posição de quem serve os outros.",
     "learningObjective": "Revisar a forma assumida por Cristo.",
@@ -2510,29 +2669,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Força de Cristo em toda situação"
-      },
-      {
-        "id": "b",
         "text": "Força própria sem ninguém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sorte que muda com o tempo"
+      },
+      {
+        "id": "c",
+        "text": "Força de Cristo em toda situação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por meio daquele que me dá força",
     "feedbackCorrect": "A força não é dele: vem daquele que o fortalece.",
     "feedbackWrong": {
-      "b": "Ele recebe força e ajuda; não é autossuficiente.",
-      "c": "Nada de sorte: há uma fonte pessoal declarada."
+      "a": "Ele recebe força e ajuda; não é autossuficiente.",
+      "b": "Nada de sorte: há uma fonte pessoal declarada."
     },
     "hint": "Veja de quem vem aquilo que ele pode.",
     "learningObjective": "Revisar a fonte da força de Paulo.",
     "evidence": [
       "Filipenses 4:13"
+    ],
+    "pairs": [
+      {
+        "left": "Cristo",
+        "right": "Proclamado de qualquer modo",
+        "ref": "Filipenses 1:18"
+      },
+      {
+        "left": "Sentimento",
+        "right": "O mesmo que havia em Jesus",
+        "ref": "Filipenses 2:5"
+      },
+      {
+        "left": "Situação",
+        "right": "Aprendi a viver contente",
+        "ref": "Filipenses 4:11"
+      }
     ]
   },
   {
@@ -2554,20 +2730,20 @@
       },
       {
         "id": "b",
-        "text": "sobremaneira"
+        "text": "nome"
       },
       {
         "id": "c",
-        "text": "nome"
+        "text": "sobremaneira"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lhe concedeu o nome que está acima de todo nome",
     "feedbackCorrect": "Diante desse nome, todo joelho se dobrará.",
     "feedbackWrong": {
       "a": "Ele é quem concede, não o que é concedido.",
-      "b": "Isso diz o quanto ele foi exaltado, não o que recebeu."
+      "c": "Isso diz o quanto ele foi exaltado, não o que recebeu."
     },
     "hint": "Procure o presente dado na exaltação.",
     "learningObjective": "Revisar o centro da exaltação de Cristo.",
@@ -2669,24 +2845,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Nada"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vaidade"
+      },
+      {
+        "id": "c",
+        "text": "Nada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas, com humildade",
     "feedbackCorrect": "A virada da frase é a virada da vida em comunidade.",
     "feedbackWrong": {
-      "a": "Isso abre a proibição, sem fazer a virada.",
-      "c": "Isso é um dos males a abandonar."
+      "b": "Isso é um dos males a abandonar.",
+      "c": "Isso abre a proibição, sem fazer a virada."
     },
     "hint": "Procure a palavrinha antes de humildade.",
     "learningObjective": "Revisar o contraste de Filipenses 2:3.",
@@ -2709,28 +2885,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Provando que servir é para os mais fracos"
-      },
-      {
-        "id": "b",
         "text": "Mandando cada um cuidar só da própria vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Mostrando que grandeza é descer para servir"
+      },
+      {
+        "id": "c",
+        "text": "Provando que servir é para os mais fracos"
       },
       {
         "id": "d",
         "text": "Ensinando a vencer debates com mais força"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a si mesmo se esvaziou assumindo a forma de servo",
     "feedbackCorrect": "Contra a disputa por cima, Cristo desce a servo.",
     "feedbackWrong": {
-      "a": "Quem serve é o maior de todos, o próprio Cristo.",
-      "b": "O texto manda cuidar também do que é dos outros.",
+      "a": "O texto manda cuidar também do que é dos outros.",
+      "c": "Quem serve é o maior de todos, o próprio Cristo.",
       "d": "Ele não vence rivalidade rivalizando melhor."
     },
     "hint": "Compare disputar o topo com descer a servo.",
@@ -2799,24 +2975,24 @@
     "options": [
       {
         "id": "a",
-        "text": "distante"
-      },
-      {
-        "id": "b",
         "text": "contente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "apressado"
+      },
+      {
+        "id": "c",
+        "text": "distante"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aprendi a viver contente",
     "feedbackCorrect": "É o aprendizado que sustenta o fim da carta.",
     "feedbackWrong": {
-      "a": "Ele se aproxima da igreja com gratidão, não distância.",
-      "c": "Pressa não é citada neste aprendizado dele."
+      "b": "Pressa não é citada neste aprendizado dele.",
+      "c": "Ele se aproxima da igreja com gratidão, não distância."
     },
     "hint": "É o título do aprendizado dele.",
     "learningObjective": "Revisar o contentamento aprendido de Paulo.",
@@ -2847,11 +3023,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Homens viram deuses por esforço"
+        "text": "Deus abandona o céu vazio"
       },
       {
         "id": "b",
-        "text": "Deus abandona o céu vazio"
+        "text": "Homens viram deuses por esforço"
       },
       {
         "id": "c",
@@ -2863,14 +3039,31 @@
     "evidenceSpan": "tornando-se em semelhança de homens",
     "feedbackCorrect": "O mesmo mistério: o divino se faz gente de verdade.",
     "feedbackWrong": {
-      "a": "A direção é inversa: Deus desce, não homens sobem.",
-      "b": "Ele não abandona quem é ao se fazer carne."
+      "a": "Ele não abandona quem é ao se fazer carne.",
+      "b": "A direção é inversa: Deus desce, não homens sobem."
     },
     "hint": "Veja o que o Verbo se tornou em João.",
     "learningObjective": "Revisar a ligação entre o hino e a encarnação.",
     "evidence": [
       "Filipenses 2:7",
       "João 1:14"
+    ],
+    "pairs": [
+      {
+        "left": "Corpo",
+        "right": "Deixado para estar com o Senhor",
+        "ref": "2 Coríntios 5:8"
+      },
+      {
+        "left": "Filho do Homem",
+        "right": "Veio servir, não ser servido",
+        "ref": "Marcos 10:45"
+      },
+      {
+        "left": "Sustento e vestuário",
+        "right": "Bastam para ficar satisfeitos",
+        "ref": "1 Timóteo 6:8"
+      }
     ]
   },
   {
@@ -3007,23 +3200,23 @@
     "options": [
       {
         "id": "a",
-        "text": "meu corpo"
+        "text": "minha ardente expectativa"
       },
       {
         "id": "b",
-        "text": "minha ardente expectativa"
+        "text": "meu corpo"
       },
       {
         "id": "c",
         "text": "toda a ousadia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "será Cristo engrandecido no meu corpo",
     "feedbackCorrect": "Vivo ou morto, o corpo dele mostra Cristo grande.",
     "feedbackWrong": {
-      "b": "Isso é o sentimento dele, não o lugar.",
+      "a": "Isso é o sentimento dele, não o lugar.",
       "c": "Isso descreve o jeito, não o lugar do engrandecer."
     },
     "hint": "Procure o lugar depois de engrandecido no.",
@@ -3047,28 +3240,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem boas circunstâncias, ninguém consegue viver a fé"
-      },
-      {
-        "id": "b",
         "text": "Com Cristo no centro, há alegria, serviço e contentamento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Humildade e alegria são temas que se contradizem"
+      },
+      {
+        "id": "c",
+        "text": "Sem boas circunstâncias, ninguém consegue viver a fé"
       },
       {
         "id": "d",
         "text": "A prisão de Paulo prova que Deus o abandonou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "viver é Cristo, e morrer é lucro",
     "feedbackCorrect": "Um centro só sustenta os três temas da carta.",
     "feedbackWrong": {
-      "a": "Paulo vive tudo isso justamente preso e na falta.",
-      "c": "A alegria dele nasce do Cristo que se humilhou.",
+      "b": "A alegria dele nasce do Cristo que se humilhou.",
+      "c": "Paulo vive tudo isso justamente preso e na falta.",
       "d": "Ele lê a prisão como palco de Cristo, não abandono."
     },
     "hint": "Junte os três temas num centro comum.",
@@ -3141,20 +3334,20 @@
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "folga"
       },
       {
         "id": "c",
-        "text": "folga"
+        "text": "força"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por meio daquele que me dá força",
     "feedbackCorrect": "É o recurso dele na fartura e também na escassez.",
     "feedbackWrong": {
       "a": "Fama não é o que ele busca nem recebe aqui.",
-      "c": "Ele continua trabalhando; não recebe folga."
+      "b": "Ele continua trabalhando; não recebe folga."
     },
     "hint": "É o que o outro lhe dá, no fim da frase.",
     "learningObjective": "Revisar o recurso de Paulo em toda situação.",
@@ -3209,6 +3402,28 @@
     "evidence": [
       "Filipenses 1:21",
       "Romanos 14:8"
+    ],
+    "pairs": [
+      {
+        "left": "Corpo",
+        "right": "Onde Cristo será engrandecido",
+        "ref": "Filipenses 1:20"
+      },
+      {
+        "left": "Verbo",
+        "right": "Se fez carne entre nós",
+        "ref": "João 1:14"
+      },
+      {
+        "left": "Poder",
+        "right": "Se aperfeiçoa na fraqueza",
+        "ref": "2 Coríntios 12:9"
+      },
+      {
+        "left": "Todas as coisas",
+        "right": "Possíveis por aquele que dá força",
+        "ref": "Filipenses 4:13"
+      }
     ]
   },
   {

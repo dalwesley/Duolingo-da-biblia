@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "os humildes"
+          "text": "dos céus"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "dos céus"
+          "text": "os humildes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Bem-aventurados os humildes de espírito",
       "feedbackCorrect": "A primeira bem-aventurança começa por quem reconhece sua pobreza diante de Deus.",
       "feedbackWrong": {
-        "b": "Isso é a promessa, não quem é chamado feliz.",
-        "c": "Isso completa o lugar da promessa."
+        "a": "Isso completa o lugar da promessa.",
+        "b": "Isso é a promessa, não quem é chamado feliz."
       },
       "hint": "Procure as pessoas nomeadas após o anúncio de felicidade.",
       "learningObjective": "Identificar os primeiros bem-aventurados.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Será esquecido por Deus"
-        },
-        {
-          "id": "b",
           "text": "Será farto"
         },
         {
+          "id": "b",
+          "text": "Será esquecido por Deus"
+        },
+        {
           "id": "c",
-          "text": "Será chamado de manso"
+          "text": "Será perseguido sem consolo"
         },
         {
           "id": "d",
-          "text": "Será perseguido sem consolo"
+          "text": "Será chamado de manso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois serão fartos",
       "feedbackCorrect": "A fome pela justiça de Deus não fica sem resposta, pois eles serão fartos.",
       "feedbackWrong": {
-        "a": "A promessa é de fartura, não de esquecimento.",
-        "c": "Mansos são o grupo do versículo anterior.",
-        "d": "Perseguição aparece em outro versículo, sem esta promessa."
+        "b": "A promessa é de fartura, não de esquecimento.",
+        "c": "Perseguição aparece em outro versículo, sem esta promessa.",
+        "d": "Mansos são o grupo do versículo anterior."
       },
       "hint": "Leia a promessa no fim do versículo.",
       "learningObjective": "Observar a promessa aos famintos de justiça.",
@@ -328,24 +328,24 @@
       "options": [
         {
           "id": "a",
-          "text": "puros"
-        },
-        {
-          "id": "b",
           "text": "mansos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "filhos"
+        },
+        {
+          "id": "c",
+          "text": "puros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão chamados filhos de Deus",
       "feedbackCorrect": "Quem promove a paz é chamado filho de Deus.",
       "feedbackWrong": {
-        "a": "Puros de coração são o grupo do versículo 8.",
-        "b": "Mansos são outro grupo, do versículo 5."
+        "a": "Mansos são outro grupo, do versículo 5.",
+        "c": "Puros de coração são o grupo do versículo 8."
       },
       "hint": "Veja o nome dado no fim do versículo.",
       "learningObjective": "Lembrar o nome dos pacificadores.",
@@ -470,7 +470,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bem-aventurados"
+          "text": "reino"
         },
         {
           "id": "b",
@@ -478,7 +478,7 @@
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "Bem-aventurados"
         }
       ],
       "correctOptionId": "b",
@@ -486,8 +486,8 @@
       "evidenceSpan": "porque deles é o reino dos céus",
       "feedbackCorrect": "Essa palavrinha explica por que os humildes são felizes.",
       "feedbackWrong": {
-        "a": "Isso anuncia felicidade, não explica o motivo.",
-        "c": "Isso é parte da promessa, não a ligação."
+        "a": "Isso é parte da promessa, não a ligação.",
+        "c": "Isso anuncia felicidade, não explica o motivo."
       },
       "hint": "Procure a explicação após a vírgula.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -514,25 +514,25 @@
         },
         {
           "id": "b",
-          "text": "Boas obras levam homens a glorificar o Pai"
-        },
-        {
-          "id": "c",
           "text": "A cidade no monte deve ser escondida"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Esconder a luz glorifica mais o Pai"
+        },
+        {
+          "id": "d",
+          "text": "Boas obras levam homens a glorificar o Pai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que vejam as suas boas obras e glorifiquem a seu Pai",
       "feedbackCorrect": "O brilho do discípulo aponta para Deus, não para si mesmo.",
       "feedbackWrong": {
         "a": "Quem é glorificado é o Pai que está nos céus.",
-        "c": "A cidade sobre o monte não pode ser ocultada.",
-        "d": "Esconder é o contrário do velador citado."
+        "b": "A cidade sobre o monte não pode ser ocultada.",
+        "c": "Esconder é o contrário do velador citado."
       },
       "hint": "Veja o destino da glória no capítulo.",
       "learningObjective": "Compreender a finalidade da luz.",
@@ -651,7 +651,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fortes tomarão a terra"
+          "text": "Mansos perderão a terra"
         },
         {
           "id": "b",
@@ -659,7 +659,7 @@
         },
         {
           "id": "c",
-          "text": "Mansos perderão a terra"
+          "text": "Fortes tomarão a terra"
         }
       ],
       "correctOptionId": "b",
@@ -667,8 +667,8 @@
       "evidenceSpan": "os mansos, porque herdarão a terra",
       "feedbackCorrect": "Jesus ecoa o salmo que promete a terra aos mansos.",
       "feedbackWrong": {
-        "a": "A promessa é aos mansos, não aos que tomam à força.",
-        "c": "Os dois textos prometem herança aos mansos."
+        "a": "Os dois textos prometem herança aos mansos.",
+        "c": "A promessa é aos mansos, não aos que tomam à força."
       },
       "hint": "Compare quem recebe a terra nos dois.",
       "learningObjective": "Relacionar Jesus ao salmo dos mansos.",
@@ -745,23 +745,23 @@
       "options": [
         {
           "id": "a",
-          "text": "boas obras"
+          "text": "seu Pai"
         },
         {
           "id": "b",
-          "text": "seu Pai"
+          "text": "boas obras"
         },
         {
           "id": "c",
           "text": "diante dos homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "glorifiquem a seu Pai que está nos céus",
       "feedbackCorrect": "A luz existe para que o Pai seja glorificado.",
       "feedbackWrong": {
-        "a": "Isso é o que os homens veem, não quem é glorificado.",
+        "b": "Isso é o que os homens veem, não quem é glorificado.",
         "c": "Isso indica diante de quem, não o alvo final."
       },
       "hint": "Procure quem é glorificado no fim.",
@@ -785,29 +785,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Feliz é quem evita toda perseguição"
-        },
-        {
-          "id": "b",
           "text": "Feliz é quem Deus acolhe na fraqueza"
         },
         {
+          "id": "b",
+          "text": "Feliz é quem domina os outros"
+        },
+        {
           "id": "c",
-          "text": "Feliz é quem nunca chora nem sofre"
+          "text": "Feliz é quem evita toda perseguição"
         },
         {
           "id": "d",
-          "text": "Feliz é quem domina os outros"
+          "text": "Feliz é quem nunca chora nem sofre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Bem-aventurados os humildes de espírito",
       "feedbackCorrect": "Choro, mansidão e até perseguição aparecem dentro da felicidade anunciada.",
       "feedbackWrong": {
-        "a": "Perseguidos por causa da justiça também são felizes.",
-        "c": "Quem chora é chamado bem-aventurado no texto.",
-        "d": "Aos mansos, não aos dominadores, é prometida a terra."
+        "b": "Aos mansos, não aos dominadores, é prometida a terra.",
+        "c": "Perseguidos por causa da justiça também são felizes.",
+        "d": "Quem chora é chamado bem-aventurado no texto."
       },
       "hint": "Junte os grupos chamados felizes no trecho.",
       "learningObjective": "Escolher a leitura sobre felicidade no reino.",
@@ -879,23 +879,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "Deus"
         },
         {
           "id": "c",
           "text": "reino"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois verão a Deus",
       "feedbackCorrect": "A pureza de coração é ligada à promessa de ver a Deus.",
       "feedbackWrong": {
-        "b": "Terra é a herança prometida aos mansos.",
+        "a": "Terra é a herança prometida aos mansos.",
         "c": "Reino é a promessa aos humildes e perseguidos."
       },
       "hint": "Veja a promessa própria deste grupo.",

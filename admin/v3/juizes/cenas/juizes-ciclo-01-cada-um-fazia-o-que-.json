@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "cada um"
         },
         {
           "id": "b",
@@ -208,7 +208,7 @@
         },
         {
           "id": "c",
-          "text": "cada um"
+          "text": "Israel"
         }
       ],
       "correctOptionId": "b",
@@ -216,8 +216,8 @@
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "A frase diz que não havia rei; cada um seguia o próprio critério.",
       "feedbackWrong": {
-        "a": "Israel é o povo, não o que faltava nele.",
-        "c": "Cada um é quem agia sem direção, não o que faltava."
+        "a": "Cada um é quem agia sem direção, não o que faltava.",
+        "c": "Israel é o povo, não o que faltava nele."
       },
       "hint": "Olhe a primeira parte do versículo.",
       "learningObjective": "Identificar o que faltava em Israel.",
@@ -244,15 +244,15 @@
         },
         {
           "id": "b",
-          "text": "Uma casa de deuses"
-        },
-        {
-          "id": "c",
           "text": "Ídolos para o lar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Uma estola sacerdotal"
+        },
+        {
+          "id": "d",
+          "text": "Uma casa de deuses"
         }
       ],
       "correctOptionId": "a",
@@ -260,9 +260,9 @@
       "evidenceSpan": "fez delas uma imagem esculpida e fundida",
       "feedbackCorrect": "Com a prata, o ourives fez uma imagem que ficou na casa de Mica.",
       "feedbackWrong": {
-        "b": "A casa de deuses é de Mica em 17:5, não obra do ourives.",
-        "c": "Os ídolos do lar também aparecem em 17:5, nas mãos de Mica.",
-        "d": "A estola aparece em 17:5, feita por Mica, não pelo ourives."
+        "b": "Os ídolos do lar também aparecem em 17:5, nas mãos de Mica.",
+        "c": "A estola aparece em 17:5, feita por Mica, não pelo ourives.",
+        "d": "A casa de deuses é de Mica em 17:5, não obra do ourives."
       },
       "hint": "Veja o que foi feito com as duzentas moedas.",
       "learningObjective": "Observar o destino da prata entregue ao ourives.",
@@ -334,11 +334,11 @@
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "levita"
         },
         {
           "id": "c",
-          "text": "levita"
+          "text": "sacerdote"
         }
       ],
       "correctOptionId": "a",
@@ -346,8 +346,8 @@
       "evidenceSpan": "as deu ao ourives",
       "feedbackCorrect": "As moedas foram ao profissional que fez a imagem com a prata.",
       "feedbackWrong": {
-        "b": "A função sacerdotal aparece em 17:5, ligada ao filho de Mica.",
-        "c": "O levita só aparece depois, a partir de 17:7."
+        "b": "O levita só aparece depois, a partir de 17:7.",
+        "c": "A função sacerdotal aparece em 17:5, ligada ao filho de Mica."
       },
       "hint": "Veja quem trabalhou a prata depois.",
       "learningObjective": "Lembrar quem recebeu a prata da mãe de Mica.",
@@ -378,23 +378,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Julgava: só aparece em Juízes 17:6"
+          "text": "Rei: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Rei: a mesma palavra nos dois versos"
+          "text": "Julgava: só aparece em Juízes 17:6"
         },
         {
           "id": "c",
           "text": "Ser certo: só aparece em Juízes 17:6"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "Rei aparece nos dois versos: naqueles dias não havia rei em Israel.",
       "feedbackWrong": {
-        "a": "Julgava está só em Juízes 17:6. Procure a palavra que está nos dois versos.",
+        "b": "Julgava está só em Juízes 17:6. Procure a palavra que está nos dois versos.",
         "c": "Certo está só em Juízes 17:6. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem governava Israel naqueles dias.",
@@ -471,7 +471,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "duzentas"
         },
         {
           "id": "b",
@@ -479,16 +479,16 @@
         },
         {
           "id": "c",
-          "text": "duzentas"
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém ele restituiu",
       "feedbackCorrect": "A palavra inicial vira a cena: o dinheiro volta e segue para a imagem.",
       "feedbackWrong": {
-        "b": "Esse verbo diz a ação, não a palavra que abre a virada.",
-        "c": "Esse número diz a quantia, não a virada da cena."
+        "a": "Esse número diz a quantia, não a virada da cena.",
+        "b": "Esse verbo diz a ação, não a palavra que abre a virada."
       },
       "hint": "Procure a palavra que vira a cena.",
       "learningObjective": "Reconhecer a palavra que marca a virada em 17:4.",
@@ -511,11 +511,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mica transforma a imagem em culto doméstico próprio"
+          "text": "O filho de Mica recusa participar do culto da casa"
         },
         {
           "id": "b",
-          "text": "O filho de Mica recusa participar do culto da casa"
+          "text": "Mica transforma a imagem em culto doméstico próprio"
         },
         {
           "id": "c",
@@ -526,12 +526,12 @@
           "text": "A mãe de Mica destrói a imagem recebida de volta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tinha uma casa de deuses",
       "feedbackCorrect": "A imagem ganha casa, objetos e um filho consagrado: um culto montado por Mica.",
       "feedbackWrong": {
-        "b": "O filho é consagrado por Mica; o texto não fala de recusa.",
+        "a": "O filho é consagrado por Mica; o texto não fala de recusa.",
         "c": "Nenhum levita aprova a imagem; o levita só chega depois.",
         "d": "A mãe entrega a prata para a imagem ser feita, não a destrói."
       },
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "levita"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "levita"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "consagrou um de seus filhos para que lhe fosse por sacerdote",
       "feedbackCorrect": "Mica consagrou o próprio filho para atuar no culto de sua casa.",
       "feedbackWrong": {
-        "a": "O levita aparece em 17:7; aqui o filho recebe outra função.",
-        "b": "Rei é o que faltava em Israel, não a função dada ao filho."
+        "b": "O levita aparece em 17:7; aqui o filho recebe outra função.",
+        "c": "Rei é o que faltava em Israel, não a função dada ao filho."
       },
       "hint": "Olhe o fim do versículo, depois de consagrou.",
       "learningObjective": "Compreender a função criada por Mica em casa.",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Seguir um rei nomeado"
+          "text": "Agir pelo próprio critério"
         },
         {
           "id": "b",
@@ -658,16 +658,16 @@
         },
         {
           "id": "c",
-          "text": "Agir pelo próprio critério"
+          "text": "Seguir um rei nomeado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um fazia o que julgava ser certo",
       "feedbackCorrect": "Os dois textos falam de cada um fazendo o que bem lhe parece.",
       "feedbackWrong": {
-        "a": "Em Juízes não havia rei; Deuteronômio trata do critério de cada um.",
-        "b": "Nos dois trechos, o problema é agir pelo próprio parecer, não obedecer."
+        "b": "Nos dois trechos, o problema é agir pelo próprio parecer, não obedecer.",
+        "c": "Em Juízes não havia rei; Deuteronômio trata do critério de cada um."
       },
       "hint": "Compare o critério das ações nos dois trechos.",
       "learningObjective": "Relacionar o critério próprio em Juízes e Deuteronômio.",
@@ -744,24 +744,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Naqueles dias"
+          "text": "cada um"
         },
         {
           "id": "b",
-          "text": "não havia rei"
+          "text": "Naqueles dias"
         },
         {
           "id": "c",
-          "text": "cada um"
+          "text": "não havia rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um fazia o que lhe parecia mais reto",
       "feedbackCorrect": "No fim do livro, cada um fazia o que lhe parecia mais reto.",
       "feedbackWrong": {
-        "a": "Isso marca o tempo da cena, não quem seguia o critério.",
-        "b": "Isso diz o que faltava, não quem agia por conta própria."
+        "b": "Isso marca o tempo da cena, não quem seguia o critério.",
+        "c": "Isso diz o que faltava, não quem agia por conta própria."
       },
       "hint": "Procure quem fazia o que parecia reto.",
       "learningObjective": "Sustentar com o texto o critério de cada um.",
@@ -788,11 +788,11 @@
         },
         {
           "id": "b",
-          "text": "Consagrar o filho prova aprovação do Senhor"
+          "text": "A falta de rei torna qualquer culto aceitável"
         },
         {
           "id": "c",
-          "text": "A falta de rei torna qualquer culto aceitável"
+          "text": "Consagrar o filho prova aprovação do Senhor"
         },
         {
           "id": "d",
@@ -804,8 +804,8 @@
       "evidenceSpan": "tinha uma casa de deuses",
       "feedbackCorrect": "Casa, objetos e sacerdote são arranjos de Mica, num tempo sem direção comum.",
       "feedbackWrong": {
-        "b": "O texto descreve o ato de Mica, sem declarar aprovação do Senhor.",
-        "c": "A falta de rei é o problema apontado, não uma permissão.",
+        "b": "A falta de rei é o problema apontado, não uma permissão.",
+        "c": "O texto descreve o ato de Mica, sem declarar aprovação do Senhor.",
         "d": "O texto não mostra ordem do Senhor; mostra invenções de Mica."
       },
       "hint": "Compare quem decide cada parte desse culto.",
@@ -923,23 +923,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus sonda o coração"
+          "text": "Cada caminho é aprovado"
         },
         {
           "id": "b",
-          "text": "Cada caminho é aprovado"
+          "text": "Deus sonda o coração"
         },
         {
           "id": "c",
           "text": "O homem é sempre justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cada um fazia o que lhe parecia mais reto",
       "feedbackCorrect": "O que parece reto ao homem ainda passa pelo Senhor, que sonda corações.",
       "feedbackWrong": {
-        "b": "Parecer reto aos próprios olhos não é o mesmo que ser aprovado.",
+        "a": "Parecer reto aos próprios olhos não é o mesmo que ser aprovado.",
         "c": "Provérbios não declara o homem justo; quem julga é o Senhor."
       },
       "hint": "Veja quem avalia o caminho no segundo trecho.",

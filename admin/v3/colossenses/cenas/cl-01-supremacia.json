@@ -234,29 +234,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O corpo do qual ele é a cabeça"
-        },
-        {
-          "id": "b",
           "text": "Uma obra feita só pelos homens"
         },
         {
+          "id": "b",
+          "text": "O corpo do qual ele é a cabeça"
+        },
+        {
           "id": "c",
-          "text": "Um grupo sem ligação com ele"
+          "text": "A cabeça acima de Cristo"
         },
         {
           "id": "d",
-          "text": "A cabeça acima de Cristo"
+          "text": "Um grupo sem ligação com ele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele é a cabeça do corpo, que é a igreja",
       "feedbackCorrect": "A igreja é o corpo, e Cristo é a cabeça desse corpo.",
       "feedbackWrong": {
-        "b": "O corpo é definido pela ligação com Cristo, a cabeça.",
-        "c": "O texto liga a igreja a Cristo como corpo à cabeça.",
-        "d": "A relação é inversa: ele é a cabeça do corpo."
+        "a": "O corpo é definido pela ligação com Cristo, a cabeça.",
+        "c": "A relação é inversa: ele é a cabeça do corpo.",
+        "d": "O texto liga a igreja a Cristo como corpo à cabeça."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Observar a relação entre Cristo e a igreja.",
@@ -324,24 +324,24 @@
       "options": [
         {
           "id": "a",
-          "text": "subsistem"
+          "text": "mudam"
         },
         {
           "id": "b",
-          "text": "acabam"
+          "text": "subsistem"
         },
         {
           "id": "c",
-          "text": "mudam"
+          "text": "acabam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio dele todas as coisas subsistem",
       "feedbackCorrect": "Por meio de Cristo, todas as coisas subsistem: ele sustenta o que criou.",
       "feedbackWrong": {
-        "b": "É o contrário: nele, todas as coisas subsistem.",
-        "c": "O texto não fala de mudança, mas de tudo subsistir nele."
+        "a": "O texto não fala de mudança, mas de tudo subsistir nele.",
+        "c": "É o contrário: nele, todas as coisas subsistem."
       },
       "hint": "Leia o verbo no fim do versículo.",
       "learningObjective": "Lembrar que Cristo sustenta todas as coisas.",
@@ -372,23 +372,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Representação: aparece só em Colossenses 1:15"
+          "text": "Invisível: a palavra que está nos dois versos"
         },
         {
           "id": "b",
-          "text": "Invisível: a palavra que está nos dois versos"
+          "text": "Representação: aparece só em Colossenses 1:15"
         },
         {
           "id": "c",
           "text": "Glória: aparece só em 1 Timóteo 1:17"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "representação do Deus invisível",
       "feedbackCorrect": "Invisível aparece nos dois versos: o Deus que ninguém vê se mostra em Cristo.",
       "feedbackWrong": {
-        "a": "Representação está só em Colossenses 1:15. Procure a palavra que está nos dois versos.",
+        "b": "Representação está só em Colossenses 1:15. Procure a palavra que está nos dois versos.",
         "c": "Glória está só em 1 Timóteo 1:17. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure como Deus se apresenta nos dois versos.",
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "sobre"
         },
         {
           "id": "b",
@@ -473,16 +473,16 @@
         },
         {
           "id": "c",
-          "text": "sobre"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque nele foram criadas todas as coisas",
       "feedbackCorrect": "A palavra inicial dá a razão: tudo foi criado nele e para ele.",
       "feedbackWrong": {
-        "b": "Isso introduz exemplos de poderes, não a razão inicial.",
-        "c": "Isso indica lugar, não a razão da afirmação."
+        "a": "Isso indica lugar, não a razão da afirmação.",
+        "b": "Isso introduz exemplos de poderes, não a razão inicial."
       },
       "hint": "Procure a conjunção que introduz a razão.",
       "learningObjective": "Reconhecer a palavra que liga Cristo à criação.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles foram criados nele e para ele"
-        },
-        {
-          "id": "b",
-          "text": "Eles ajudam Cristo a criar tudo"
-        },
-        {
-          "id": "c",
           "text": "Eles existiam antes dele no céu"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Eles foram criados nele e para ele"
+        },
+        {
+          "id": "c",
           "text": "Eles governam Cristo de longe"
+        },
+        {
+          "id": "d",
+          "text": "Eles ajudam Cristo a criar tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sejam tronos, sejam soberanias, sejam principados, sejam potestades",
       "feedbackCorrect": "Tronos e potestades estão entre tudo o que foi criado nele e para ele.",
       "feedbackWrong": {
-        "b": "A criação é nele e para ele; poderes são criaturas, não ajudantes.",
-        "c": "O texto os coloca entre as coisas criadas, não antes de Cristo.",
-        "d": "Quem tem o lugar acima é Cristo, pois tudo foi criado para ele."
+        "a": "O texto os coloca entre as coisas criadas, não antes de Cristo.",
+        "c": "Quem tem o lugar acima é Cristo, pois tudo foi criado para ele.",
+        "d": "A criação é nele e para ele; poderes são criaturas, não ajudantes."
       },
       "hint": "Veja em que lista tronos e potestades aparecem.",
       "learningObjective": "Relacionar os poderes invisíveis à criação em Cristo.",
@@ -595,7 +595,7 @@
       "options": [
         {
           "id": "a",
-          "text": "metade"
+          "text": "ausência"
         },
         {
           "id": "b",
@@ -603,7 +603,7 @@
         },
         {
           "id": "c",
-          "text": "ausência"
+          "text": "metade"
         }
       ],
       "correctOptionId": "b",
@@ -611,8 +611,8 @@
       "evidenceSpan": "toda a plenitude residisse nele",
       "feedbackCorrect": "Toda a plenitude residiu nele: nada de Deus ficou de fora de Cristo.",
       "feedbackWrong": {
-        "a": "Não é uma parte: é toda a plenitude.",
-        "c": "O texto afirma presença plena, não ausência."
+        "a": "O texto afirma presença plena, não ausência.",
+        "c": "Não é uma parte: é toda a plenitude."
       },
       "hint": "Leia o que o Pai quis que residisse nele.",
       "learningObjective": "Compreender a plenitude que reside em Cristo.",
@@ -647,11 +647,11 @@
         },
         {
           "id": "b",
-          "text": "Cristo criado com o mundo"
+          "text": "Mundo criado sem Cristo"
         },
         {
           "id": "c",
-          "text": "Mundo criado sem Cristo"
+          "text": "Cristo criado com o mundo"
         }
       ],
       "correctOptionId": "a",
@@ -659,8 +659,8 @@
       "evidenceSpan": "Todas as coisas foram criadas por meio dele e para ele",
       "feedbackCorrect": "João e Paulo dizem o mesmo: tudo foi feito por meio dele.",
       "feedbackWrong": {
-        "b": "Cristo é o meio da criação, não uma criatura dela.",
-        "c": "João afirma que nada foi feito sem ele."
+        "b": "João afirma que nada foi feito sem ele.",
+        "c": "Cristo é o meio da criação, não uma criatura dela."
       },
       "hint": "Compare por meio de quem tudo foi feito.",
       "learningObjective": "Relacionar a criação em Cristo em Paulo e em João.",
@@ -736,23 +736,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cabeça do corpo"
+          "text": "o princípio"
         },
         {
           "id": "b",
-          "text": "o princípio"
+          "text": "cabeça do corpo"
         },
         {
           "id": "c",
           "text": "dentre os mortos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele é a cabeça do corpo, que é a igreja",
       "feedbackCorrect": "Cristo é a cabeça do corpo: é assim que ele está à frente da igreja.",
       "feedbackWrong": {
-        "b": "Isso aponta o começo, mas a frente da igreja é outro trecho.",
+        "a": "Isso aponta o começo, mas a frente da igreja é outro trecho.",
         "c": "Isso fala da ressurreição dele, não da frente da igreja."
       },
       "hint": "Procure a imagem do corpo no começo.",
@@ -776,29 +776,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é só o mais velho entre iguais"
-        },
-        {
-          "id": "b",
-          "text": "Ele começou a existir na criação"
-        },
-        {
-          "id": "c",
           "text": "Ele foi o primeiro ser criado"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ele tem o primeiro lugar sobre a criação"
+        },
+        {
+          "id": "c",
+          "text": "Ele é só o mais velho entre iguais"
+        },
+        {
+          "id": "d",
+          "text": "Ele começou a existir na criação"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele é antes de todas as coisas",
       "feedbackCorrect": "Ele é antes de todas as coisas e tudo foi criado nele: primeiro lugar, não criatura.",
       "feedbackWrong": {
-        "a": "A primazia dele é sobre todas as coisas, não só idade entre iguais.",
-        "b": "O texto o coloca antes de todas as coisas, não a partir delas.",
-        "c": "Se tudo foi criado nele, ele não é um dos criados."
+        "a": "Se tudo foi criado nele, ele não é um dos criados.",
+        "c": "A primazia dele é sobre todas as coisas, não só idade entre iguais.",
+        "d": "O texto o coloca antes de todas as coisas, não a partir delas."
       },
       "hint": "Junte o título de 1:15 com 1:16–17.",
       "learningObjective": "Escolher a leitura de primogênito sustentada pelo texto.",
@@ -868,24 +868,24 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
-        },
-        {
-          "id": "b",
           "text": "distância"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "guerra"
+        },
+        {
+          "id": "c",
+          "text": "paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fez a paz pelo sangue da sua cruz",
       "feedbackCorrect": "Pelo sangue da cruz, Deus fez a paz e reconciliou consigo todas as coisas.",
       "feedbackWrong": {
-        "b": "A cruz aproxima e reconcilia, não distancia.",
-        "c": "O texto fala do contrário: Deus fez a paz pela cruz."
+        "a": "A cruz aproxima e reconcilia, não distancia.",
+        "b": "O texto fala do contrário: Deus fez a paz pela cruz."
       },
       "hint": "Leia o fruto do sangue da cruz.",
       "learningObjective": "Lembrar a paz feita pela cruz de Cristo.",

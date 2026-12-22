@@ -239,29 +239,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma trombeta de guerra santa"
+          "text": "Um cajado de pastor ferido"
         },
         {
           "id": "b",
-          "text": "Um pergaminho com a bênção"
-        },
-        {
-          "id": "c",
           "text": "A espada desembainhada"
         },
         {
+          "id": "c",
+          "text": "Um pergaminho com a bênção"
+        },
+        {
           "id": "d",
-          "text": "Um cajado de pastor ferido"
+          "text": "Uma trombeta de guerra santa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com a espada desembainhada na mão",
       "feedbackCorrect": "O anjo está no caminho com a espada desembainhada na mão.",
       "feedbackWrong": {
-        "a": "Nenhuma trombeta aparece nesta cena do caminho.",
-        "b": "O anjo não traz texto; traz juízo contra o caminho.",
-        "d": "Não há cajado; o objeto mostra perigo e juízo."
+        "a": "Não há cajado; o objeto mostra perigo e juízo.",
+        "c": "O anjo não traz texto; traz juízo contra o caminho.",
+        "d": "Nenhuma trombeta aparece nesta cena do caminho."
       },
       "hint": "Leia o que Balaão vê na mão do anjo.",
       "learningObjective": "Observar o anjo armado no caminho.",
@@ -333,20 +333,20 @@
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "lança"
         },
         {
           "id": "c",
-          "text": "lança"
+          "text": "espada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com a espada desembainhada na mão",
       "feedbackCorrect": "O anjo está com a espada desembainhada, pronto contra Balaão.",
       "feedbackWrong": {
         "a": "Não há arco nesta cena; veja a mão do anjo.",
-        "c": "O texto nomeia outra arma, sinal de juízo no caminho."
+        "b": "O texto nomeia outra arma, sinal de juízo no caminho."
       },
       "hint": "É o objeto que mostra o perigo.",
       "learningObjective": "Lembrar a arma do anjo no caminho.",
@@ -377,23 +377,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Jumenta: só aparece em Números 22:28"
+          "text": "Balaão: a mesma palavra nos dois versículos"
         },
         {
           "id": "b",
-          "text": "Balaão: a mesma palavra nos dois versículos"
+          "text": "Jumenta: só aparece em Números 22:28"
         },
         {
           "id": "c",
           "text": "Caminho: só aparece em 2 Pedro 2:15"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que me espancaste já três vezes",
       "feedbackCorrect": "Balaão aparece nos dois versos: o profeta que quis o prêmio da injustiça.",
       "feedbackWrong": {
-        "a": "Jumenta está só em Números 22:28. Procure a palavra que está nos dois versos.",
+        "b": "Jumenta está só em Números 22:28. Procure a palavra que está nos dois versos.",
         "c": "Caminho está só em 2 Pedro 2:15. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem é o profeta nos dois versos.",
@@ -474,20 +474,20 @@
         },
         {
           "id": "b",
-          "text": "três vezes"
+          "text": "teu caminho"
         },
         {
           "id": "c",
-          "text": "teu caminho"
+          "text": "três vezes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por que você espancou sua jumenta três vezes?",
       "feedbackCorrect": "O anjo repete o número: Balaão espancou a jumenta três vezes.",
       "feedbackWrong": {
         "a": "Isso diz como o anjo veio, não quantas vezes houve espancada.",
-        "c": "Isso é o problema de Balaão, não a contagem dos golpes."
+        "b": "Isso é o problema de Balaão, não a contagem dos golpes."
       },
       "hint": "Procure um número na pergunta do anjo.",
       "learningObjective": "Reconhecer a repetição dos três desvios.",
@@ -514,25 +514,25 @@
         },
         {
           "id": "b",
-          "text": "Mostra que a jumenta fugia sem nenhum motivo"
-        },
-        {
-          "id": "c",
           "text": "Revela quem a jumenta via e Balaão não via"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Prova que Balaão conhecia o anjo desde o início"
+        },
+        {
+          "id": "d",
+          "text": "Mostra que a jumenta fugia sem nenhum motivo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele viu o anjo do Senhor que estava no caminho",
       "feedbackCorrect": "Com os olhos abertos, Balaão vê o anjo que a jumenta já via.",
       "feedbackWrong": {
         "a": "O perigo estava justamente no caminho dele.",
-        "b": "Havia motivo: o anjo de espada estava no caminho.",
-        "d": "Ele só vê quando o Senhor lhe abre os olhos."
+        "c": "Ele só vê quando o Senhor lhe abre os olhos.",
+        "d": "Havia motivo: o anjo de espada estava no caminho."
       },
       "hint": "Veja o que muda nos olhos de Balaão.",
       "learningObjective": "Relacionar desvios e olhos abertos.",
@@ -600,7 +600,7 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
+          "text": "ouvidos"
         },
         {
           "id": "b",
@@ -608,16 +608,16 @@
         },
         {
           "id": "c",
-          "text": "ouvidos"
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor abriu os olhos de Balaão",
       "feedbackCorrect": "O Senhor abriu os olhos de Balaão, e ele viu o anjo.",
       "feedbackWrong": {
-        "b": "O caminho já existia; faltava enxergar quem estava nele.",
-        "c": "Ouvir a jumenta ele já ouvia; o que faltava era ver."
+        "a": "Ouvir a jumenta ele já ouvia; o que faltava era ver.",
+        "b": "O caminho já existia; faltava enxergar quem estava nele."
       },
       "hint": "É o sentido que a cena destaca em Balaão.",
       "learningObjective": "Compreender os olhos abertos de Balaão.",
@@ -648,7 +648,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Animais sempre falam com profetas"
+          "text": "Balaão foi elogiado sem reserva"
         },
         {
           "id": "b",
@@ -656,7 +656,7 @@
         },
         {
           "id": "c",
-          "text": "Balaão foi elogiado sem reserva"
+          "text": "Animais sempre falam com profetas"
         }
       ],
       "correctOptionId": "b",
@@ -664,8 +664,8 @@
       "evidenceSpan": "o Senhor fez a jumenta falar",
       "feedbackCorrect": "Pedro lembra a jumenta que falou e refreou a insensatez do profeta.",
       "feedbackWrong": {
-        "a": "Pedro trata este caso, não uma regra sobre animais.",
-        "c": "Pedro lembra o episódio como repreensão, não elogio."
+        "a": "Pedro lembra o episódio como repreensão, não elogio.",
+        "c": "Pedro trata este caso, não uma regra sobre animais."
       },
       "hint": "Veja o que Pedro diz que a jumenta fez.",
       "learningObjective": "Relacionar a jumenta à leitura de Pedro.",
@@ -741,24 +741,24 @@
       "options": [
         {
           "id": "a",
-          "text": "adversário"
-        },
-        {
-          "id": "b",
           "text": "perverso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caminho"
+        },
+        {
+          "id": "c",
+          "text": "adversário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que venho como teu adversário",
       "feedbackCorrect": "O anjo veio como adversário porque o caminho era perverso.",
       "feedbackWrong": {
-        "b": "Perverso descreve o caminho, não como o anjo veio.",
-        "c": "Caminho é o problema apontado, não como o anjo veio."
+        "a": "Perverso descreve o caminho, não como o anjo veio.",
+        "b": "Caminho é o problema apontado, não como o anjo veio."
       },
       "hint": "Procure como o anjo se apresenta a Balaão.",
       "learningObjective": "Sustentar a oposição do anjo com o texto.",
@@ -781,29 +781,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus freia um caminho perverso antes do fim"
-        },
-        {
-          "id": "b",
           "text": "Deus aprova o caminho e remove qualquer aviso"
         },
         {
+          "id": "b",
+          "text": "Deus freia um caminho perverso antes do fim"
+        },
+        {
           "id": "c",
-          "text": "Balaão enxerga o anjo por mérito próprio"
+          "text": "A jumenta atrapalha um profeta sempre lúcido"
         },
         {
           "id": "d",
-          "text": "A jumenta atrapalha um profeta sempre lúcido"
+          "text": "Balaão enxerga o anjo por mérito próprio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque o teu caminho é perverso diante de mim",
       "feedbackCorrect": "Anjo adversário e olhos abertos mostram Deus freando o caminho.",
       "feedbackWrong": {
-        "b": "O anjo vem contra o caminho, não para aprová-lo.",
-        "c": "É o Senhor quem abre os olhos de Balaão (22:31).",
-        "d": "Ela vê o perigo que o profeta não enxergava."
+        "a": "O anjo vem contra o caminho, não para aprová-lo.",
+        "c": "Ela vê o perigo que o profeta não enxergava.",
+        "d": "É o Senhor quem abre os olhos de Balaão (22:31)."
       },
       "hint": "Junte adversário, caminho perverso e desvios.",
       "learningObjective": "Escolher a leitura sobre o caminho de Balaão.",
@@ -871,7 +871,7 @@
       "options": [
         {
           "id": "a",
-          "text": "matado"
+          "text": "escutado"
         },
         {
           "id": "b",
@@ -879,16 +879,16 @@
         },
         {
           "id": "c",
-          "text": "escutado"
+          "text": "matado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com certeza eu já teria te matado",
       "feedbackCorrect": "Sem os desvios, o anjo já teria matado Balaão no caminho.",
       "feedbackWrong": {
-        "b": "O anjo veio como adversário, não para abençoar esse caminho.",
-        "c": "Escutar não é a ação de juízo que o anjo anuncia."
+        "a": "Escutar não é a ação de juízo que o anjo anuncia.",
+        "b": "O anjo veio como adversário, não para abençoar esse caminho."
       },
       "hint": "Veja o destino que os desvios evitaram.",
       "learningObjective": "Lembrar o juízo evitado pelos desvios.",
@@ -919,24 +919,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Maldição desejada, bênção dada por Deus"
-        },
-        {
-          "id": "b",
           "text": "Balaão como modelo de caminho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A jumenta sem nenhuma função"
+        },
+        {
+          "id": "c",
+          "text": "Maldição desejada, bênção dada por Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque o teu caminho é perverso diante de mim",
       "feedbackCorrect": "Neemias lembra que Deus converteu em bênção a maldição que Balaão foi pago para lançar.",
       "feedbackWrong": {
-        "b": "Neemias não faz de Balaão um modelo: Deus desfez a maldição dele.",
-        "c": "Neemias foca a maldição virada em bênção; a jumenta teve papel central em Números."
+        "a": "Neemias não faz de Balaão um modelo: Deus desfez a maldição dele.",
+        "b": "Neemias foca a maldição virada em bênção; a jumenta teve papel central em Números."
       },
       "hint": "Compare o caminho perverso de Balaão com o que Deus fez da maldição.",
       "learningObjective": "Contrastar o caminho perverso de Balaão com a bênção dada por Deus.",

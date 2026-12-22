@@ -49,11 +49,11 @@
     "options": [
       {
         "id": "a",
-        "text": "grande alegria"
+        "text": "todo o povo"
       },
       {
         "id": "b",
-        "text": "todo o povo"
+        "text": "grande alegria"
       },
       {
         "id": "c",
@@ -65,8 +65,8 @@
     "evidenceSpan": "aqui trago boas novas de grande alegria",
     "feedbackCorrect": "O anjo não traz ameaça, mas boas novas de grande alegria.",
     "feedbackWrong": {
-      "a": "Isso descreve o tamanho da alegria, não o que ele traz.",
-      "b": "Isso diz para quem é a notícia, não o que ele traz."
+      "a": "Isso diz para quem é a notícia, não o que ele traz.",
+      "b": "Isso descreve o tamanho da alegria, não o que ele traz."
     },
     "hint": "Veja o que o anjo diz que traz.",
     "learningObjective": "Observar o conteúdo do anúncio aos pastores.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Em uma manjedoura"
+        "text": "Em uma casa na cidade de Davi"
       },
       {
         "id": "b",
-        "text": "Nos campos com os pastores"
+        "text": "Em uma manjedoura"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Em uma casa na cidade de Davi"
+        "text": "Nos campos com os pastores"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o deitou em uma manjedoura",
     "feedbackCorrect": "Sem lugar na hospedaria, o menino é deitado em uma manjedoura.",
     "feedbackWrong": {
-      "b": "Os pastores estavam nos campos, mas o menino não foi levado para lá.",
+      "a": "O texto fala da manjedoura, não de uma casa.",
       "c": "Não havia lugar para eles na hospedaria.",
-      "d": "O texto fala da manjedoura, não de uma casa."
+      "d": "Os pastores estavam nos campos, mas o menino não foi levado para lá."
     },
     "hint": "Leia o motivo dado no fim do versículo.",
     "learningObjective": "Observar o lugar simples do nascimento.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pastores"
+        "text": "soldados"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "soldados"
+        "text": "pastores"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "havia pastores que estavam nos campos",
     "feedbackCorrect": "Eram trabalhadores do campo, em vigília durante a noite.",
     "feedbackWrong": {
-      "b": "O texto nomeia quem cuidava dos rebanhos naquela região.",
-      "c": "Não são guardas, mas quem cuidava dos rebanhos."
+      "a": "Não são guardas, mas quem cuidava dos rebanhos.",
+      "b": "O texto nomeia quem cuidava dos rebanhos naquela região."
     },
     "hint": "Quem trabalhava à noite naquela região?",
     "learningObjective": "Lembrar quem recebeu primeiro a notícia.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 2:11 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 2:11 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 2:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 2:11 a Atos 13:23?",
+    "prompt": "Que palavra liga Lucas 2:11 a Atos 13:23?",
+    "cue": "Que palavra liga Lucas 2:11 a Atos 13:23?",
     "verseRef": "Lucas 2:11",
     "passageText": "Hoje, na cidade de Davi, nasceu para vocês o Salvador, que é Cristo, o Senhor.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Hoje, na cidade de Davi, nasceu para vocês o Salvador, que é Cristo, o Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus manda a maior notícia primeiro a trabalhadores simples do campo."
+      "ref": "Atos 13:23",
+      "text": "Da descendência dele, conforme a promessa, Deus trouxe Jesus como Salvador para Israel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Notícia guardada em segredo"
+        "text": "Israel: o Salvador vem para Israel"
       },
       {
         "id": "b",
-        "text": "Boas novas para todo povo"
+        "text": "Salvador: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Salvação só para importantes"
+        "text": "Cidade: Jesus nasce na cidade de Davi"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "nasceu para vocês o Salvador",
-    "feedbackCorrect": "A alegria anunciada não é de poucos, mas para todo o povo.",
+    "evidenceSpan": "o Salvador, que é Cristo",
+    "feedbackCorrect": "Salvador aparece nos dois versos: Jesus é anunciado como o Salvador.",
     "feedbackWrong": {
-      "a": "Os pastores ouvem abertamente e o sinal é dado a eles.",
-      "c": "O anjo fala de alegria para todo o povo."
+      "a": "Israel está só em Atos 13:23. Procure a palavra que está nos dois versos.",
+      "c": "Cidade está só em Lucas 2:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja para quem o anjo diz que a alegria será.",
-    "learningObjective": "Ligar o nascimento à alegria para todo o povo.",
+    "hint": "Procure o título dado a Jesus nos dois versos.",
+    "learningObjective": "Ligar o anúncio do Salvador no nascimento ao anúncio em Atos.",
     "evidence": [
-      "Lucas 2:11"
-    ]
+      "Lucas 2:11",
+      "Atos 13:23"
+    ],
+    "link": {
+      "a": [
+        "Salvador",
+        "cidade de Davi",
+        "Hoje"
+      ],
+      "b": [
+        "Salvador",
+        "Israel",
+        "Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Salvador anunciado em Lucas é o que Deus trouxe conforme a promessa."
+    }
   },
   {
     "id": "lucas-cam-lc-01-salvador-humilde-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "hospedaria"
       },
       {
         "id": "c",
-        "text": "hospedaria"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque não havia lugar para eles na hospedaria",
     "feedbackCorrect": "Essa palavra abre o motivo de não haver lugar na hospedaria.",
     "feedbackWrong": {
       "a": "Isso é o lugar onde ele foi deitado, não o motivo.",
-      "c": "Isso é o lugar que estava sem vaga, não a palavra do motivo."
+      "b": "Isso é o lugar que estava sem vaga, não a palavra do motivo."
     },
     "hint": "Procure a palavra que dá o motivo no fim.",
     "learningObjective": "Reconhecer a palavra que marca a causa no texto.",
@@ -342,15 +360,15 @@
     "options": [
       {
         "id": "a",
-        "text": "O temor prova que a notícia era só para eles"
+        "text": "A alegria apaga a glória que eles viram"
       },
       {
         "id": "b",
-        "text": "A luz afasta os pastores antes da mensagem"
+        "text": "O temor prova que a notícia era só para eles"
       },
       {
         "id": "c",
-        "text": "A alegria apaga a glória que eles viram"
+        "text": "A luz afasta os pastores antes da mensagem"
       },
       {
         "id": "d",
@@ -362,9 +380,9 @@
     "evidenceSpan": "ficaram tomados de grande temor",
     "feedbackCorrect": "O anjo responde ao medo com o convite a não temer e com alegria.",
     "feedbackWrong": {
-      "a": "A notícia é para todo o povo, não só para eles.",
-      "b": "Os pastores permanecem e ouvem o anúncio até o fim.",
-      "c": "A glória continua e leva ao louvor dos céus."
+      "a": "A glória continua e leva ao louvor dos céus.",
+      "b": "A notícia é para todo o povo, não só para eles.",
+      "c": "Os pastores permanecem e ouvem o anúncio até o fim."
     },
     "hint": "Compare o sentimento de 2:9 com a primeira fala de 2:10.",
     "learningObjective": "Relacionar o temor dos pastores à resposta do anjo.",
@@ -436,20 +454,20 @@
       },
       {
         "id": "b",
-        "text": "apareceu"
+        "text": "louvando"
       },
       {
         "id": "c",
-        "text": "louvando"
+        "text": "apareceu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "apareceu com o anjo uma multidão da milícia celestial",
     "feedbackCorrect": "De repente, uma multidão aparece com o anjo louvando a Deus.",
     "feedbackWrong": {
       "a": "Isso introduz as palavras do louvor, não a chegada dela.",
-      "c": "Isso descreve o que a multidão faz depois de aparecer."
+      "b": "Isso descreve o que a multidão faz depois de aparecer."
     },
     "hint": "Veja o verbo que abre a cena do louvor.",
     "learningObjective": "Compreender a entrada da multidão celestial.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus vem para salvar"
+        "text": "Pastores viram um sinal"
       },
       {
         "id": "b",
-        "text": "Um menino comum em Belém"
+        "text": "Jesus vem para salvar"
       },
       {
         "id": "c",
-        "text": "Pastores viram um sinal"
+        "text": "Um menino comum em Belém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nasceu para vocês o Salvador",
     "feedbackCorrect": "Nos dois textos, o menino que nasce vem para salvar o povo.",
     "feedbackWrong": {
-      "b": "Mateus dá ao nome Jesus o sentido de salvar dos pecados.",
-      "c": "O sinal aos pastores confirma, mas a ponte é a salvação."
+      "a": "O sinal aos pastores confirma, mas a ponte é a salvação.",
+      "c": "Mateus dá ao nome Jesus o sentido de salvar dos pecados."
     },
     "hint": "Veja o sentido do nome dado em Mateus.",
     "learningObjective": "Relacionar o Salvador de Lucas à missão de Jesus.",
     "evidence": [
       "Lucas 2:11",
       "Mateus 1:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "nasceu para vocês",
+        "cidade de Davi",
+        "Hoje"
+      ],
+      "b": [
+        "salvará",
+        "dos seus pecados",
+        "nome de Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nascer para vocês é nascer para salvar: o anjo diz que Jesus salvará o povo."
+    }
   },
   {
     "id": "lucas-pro-lc-01-salvador-humilde-01",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus traz salvação alcançando gente simples"
-      },
-      {
-        "id": "b",
-        "text": "O anúncio aos pastores foi mero acaso"
-      },
-      {
-        "id": "c",
         "text": "A humildade indica ausência de Deus"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Salvação é só para quem tem prestígio"
+      },
+      {
+        "id": "c",
+        "text": "O anúncio aos pastores foi mero acaso"
+      },
+      {
+        "id": "d",
+        "text": "Deus traz salvação alcançando gente simples"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nasceu para vocês o Salvador",
     "feedbackCorrect": "Anunciado a pastores e para todo o povo, o Salvador alcança gente simples.",
     "feedbackWrong": {
-      "b": "O texto dá propósito ao anúncio e ao sinal aos pastores.",
-      "c": "Os céus louvam nesse nascimento, sinal da presença de Deus.",
-      "d": "O anúncio a pastores mostra o contrário do prestígio como porta."
+      "a": "Os céus louvam nesse nascimento, sinal da presença de Deus.",
+      "b": "O anúncio a pastores mostra o contrário do prestígio como porta.",
+      "c": "O texto dá propósito ao anúncio e ao sinal aos pastores."
     },
     "hint": "Compare quem ouve com o alcance dito pelo anjo.",
     "learningObjective": "Escolher a interpretação sustentada pelo anúncio.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
+        "text": "Salvador"
       },
       {
         "id": "b",
@@ -694,16 +729,16 @@
       },
       {
         "id": "c",
-        "text": "Salvador"
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nasceu para vocês o Salvador",
     "feedbackCorrect": "O nome Salvador resume a missão do menino que nasceu.",
     "feedbackWrong": {
-      "a": "Cristo é título do enviado, mas a ação de salvar está no outro nome.",
-      "b": "Senhor mostra autoridade, mas o nome da missão vem antes."
+      "b": "Senhor mostra autoridade, mas o nome da missão vem antes.",
+      "c": "Cristo é título do enviado, mas a ação de salvar está no outro nome."
     },
     "hint": "É o nome ligado ao que ele veio fazer pelo povo.",
     "learningObjective": "Lembrar o termo central do anúncio.",
@@ -734,31 +769,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Paz sem um governante"
+        "text": "Glória só dos anjos"
       },
       {
         "id": "b",
-        "text": "Paz trazida pelo menino"
+        "text": "Paz sem um governante"
       },
       {
         "id": "c",
-        "text": "Glória só dos anjos"
+        "text": "Paz trazida pelo menino"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "paz na terra",
     "feedbackCorrect": "Isaías anuncia um menino governante, e Lucas fala de paz na terra.",
     "feedbackWrong": {
-      "a": "Isaías liga a paz ao governo do menino que nasce.",
-      "c": "O louvor é a Deus, e a paz chega à terra pelo menino."
+      "a": "O louvor é a Deus, e a paz chega à terra pelo menino.",
+      "b": "Isaías liga a paz ao governo do menino que nasce."
     },
     "hint": "Veja quem Isaías diz que nasce e governa.",
     "learningObjective": "Ligar a paz de Lucas à promessa de Isaías.",
     "evidence": [
       "Lucas 2:14",
       "Isaías 9:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "quer bem",
+        "maiores alturas",
+        "glória"
+      ],
+      "b": [
+        "se nos deu",
+        "governo",
+        "Maravilhoso Conselheiro"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus quer bem aos homens e dá um filho: o favor anunciado se cumpre no menino.",
+      "ask": true
+    }
   },
   {
     "id": "lucas-sem-lc-02-misericordia-01",
@@ -810,23 +863,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sobre os ombros"
+        "text": "ao encontrá-la"
       },
       {
         "id": "b",
-        "text": "ao encontrá-la"
+        "text": "sobre os ombros"
       },
       {
         "id": "c",
         "text": "transbordando de júbilo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a coloca sobre os ombros",
     "feedbackCorrect": "Achada, a ovelha é carregada sobre os ombros com júbilo.",
     "feedbackWrong": {
-      "b": "Isso marca o momento do achado, não onde ela é colocada.",
+      "a": "Isso marca o momento do achado, não onde ela é colocada.",
       "c": "Isso descreve a alegria dele, não o lugar da ovelha."
     },
     "hint": "Veja o que ele faz logo ao achá-la.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Acende a candeia e procura com empenho"
-      },
-      {
-        "id": "b",
         "text": "Pede que as vizinhas varram a casa"
       },
       {
+        "id": "b",
+        "text": "Espera alguém devolver a moeda"
+      },
+      {
         "id": "c",
-        "text": "Compra outra dracma no mercado"
+        "text": "Acende a candeia e procura com empenho"
       },
       {
         "id": "d",
-        "text": "Espera alguém devolver a moeda"
+        "text": "Compra outra dracma no mercado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "acende a candeia, varre a casa",
     "feedbackCorrect": "Ela ilumina, varre e procura com empenho até encontrar.",
     "feedbackWrong": {
-      "b": "As vizinhas são chamadas só depois, para celebrar.",
-      "c": "O texto não fala de compra, mas de busca em casa.",
-      "d": "Ela mesma procura até encontrar, sem esperar devolução."
+      "a": "As vizinhas são chamadas só depois, para celebrar.",
+      "b": "Ela mesma procura até encontrar, sem esperar devolução.",
+      "d": "O texto não fala de compra, mas de busca em casa."
     },
     "hint": "Leia as três ações dela no versículo.",
     "learningObjective": "Observar o empenho da busca pela dracma.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 15:6 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 15:6 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 15:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 15:6 a Filipenses 4:4?",
+    "prompt": "Que palavra liga Lucas 15:6 a Filipenses 4:4?",
+    "cue": "Que palavra liga Lucas 15:6 a Filipenses 4:4?",
     "verseRef": "Lucas 15:6",
     "passageText": "E, ao chegar em casa, reúne os amigos e vizinhos, dizendo: Alegrem-se comigo, porque já achei a minha ovelha perdida.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "E, ao chegar em casa, reúne os amigos e vizinhos, dizendo: Alegrem-se comigo, porque já achei a minha ovelha perdida."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quem perde algo de valor procura até achar e chama outros para celebrar."
+      "ref": "Filipenses 4:4",
+      "text": "Alegrem-se sempre no Senhor; novamente digo: alegrem-se."
     },
     "options": [
       {
         "id": "a",
-        "text": "Busca feita em segredo"
+        "text": "Perdida: a ovelha perdida de Lucas 15"
       },
       {
         "id": "b",
-        "text": "Perda sem qualquer valor"
+        "text": "Alegrem-se: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Alegria compartilhada ao encontrar"
+        "text": "Senhor: a alegria vem do Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Alegrem-se comigo, porque já achei a minha ovelha perdida",
-    "feedbackCorrect": "O achado vira festa partilhada com amigos e vizinhos.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Alegrem-se comigo",
+    "feedbackCorrect": "Alegrem-se aparece nos dois versos: achar o perdido é motivo de alegria partilhada.",
     "feedbackWrong": {
-      "a": "Ele reúne amigos e vizinhos para contar o achado.",
-      "b": "Ele procura justamente porque a ovelha tem valor para ele."
+      "a": "Perdida está só em Lucas 15:6. Procure a palavra que está nos dois versos.",
+      "c": "Senhor está só em Filipenses 4:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem ele reúne ao chegar em casa.",
-    "learningObjective": "Ligar o achado à celebração partilhada.",
+    "hint": "Procure o convite à alegria nos dois versos.",
+    "learningObjective": "Ligar a alegria de achar o perdido ao convite a alegrar-se no Senhor.",
     "evidence": [
-      "Lucas 15:6"
-    ]
+      "Lucas 15:6",
+      "Filipenses 4:4"
+    ],
+    "link": {
+      "a": [
+        "Alegrem-se",
+        "amigos e vizinhos",
+        "ovelha perdida"
+      ],
+      "b": [
+        "Alegrem-se",
+        "no Senhor",
+        "novamente digo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A alegria de achar o perdido é a mesma que Paulo pede: alegrem-se no Senhor."
+    }
   },
   {
     "id": "lucas-cam-lc-02-misericordia-01",
@@ -1067,20 +1138,20 @@
       },
       {
         "id": "b",
-        "text": "diligentemente"
+        "text": "candeia"
       },
       {
         "id": "c",
-        "text": "candeia"
+        "text": "diligentemente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a procura diligentemente até encontrá-la",
     "feedbackCorrect": "Ela procura diligentemente, sem desistir até encontrar.",
     "feedbackWrong": {
       "a": "Isso diz quanto ela tinha, não como ela procura.",
-      "c": "A candeia é o instrumento da busca, não o modo de buscar."
+      "b": "A candeia é o instrumento da busca, não o modo de buscar."
     },
     "hint": "Procure o advérbio que descreve como ela procura.",
     "learningObjective": "Reconhecer o empenho marcado no texto.",
@@ -1103,11 +1174,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A ovelha volta sozinha para o rebanho"
+        "text": "Quem buscou carrega com alegria o que achou"
       },
       {
         "id": "b",
-        "text": "A busca termina sem encontrar a ovelha"
+        "text": "A ovelha volta sozinha para o rebanho"
       },
       {
         "id": "c",
@@ -1115,17 +1186,17 @@
       },
       {
         "id": "d",
-        "text": "Quem buscou carrega com alegria o que achou"
+        "text": "A busca termina sem encontrar a ovelha"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a coloca sobre os ombros, transbordando de júbilo",
     "feedbackCorrect": "A busca de 15:4 termina em encontro e cuidado em 15:5.",
     "feedbackWrong": {
-      "a": "É ele quem vai buscar e carregar, não ela quem volta só.",
-      "b": "O texto diz que ele a encontra e a coloca nos ombros.",
-      "c": "Ele procura até encontrá-la, sem desistir."
+      "b": "É ele quem vai buscar e carregar, não ela quem volta só.",
+      "c": "Ele procura até encontrá-la, sem desistir.",
+      "d": "O texto diz que ele a encontra e a coloca nos ombros."
     },
     "hint": "Veja o desfecho da busca iniciada no verso anterior.",
     "learningObjective": "Relacionar busca e encontro na parábola.",
@@ -1193,7 +1264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "afasta"
+        "text": "esconde"
       },
       {
         "id": "b",
@@ -1201,7 +1272,7 @@
       },
       {
         "id": "c",
-        "text": "esconde"
+        "text": "afasta"
       }
     ],
     "correctOptionId": "b",
@@ -1209,8 +1280,8 @@
     "evidenceSpan": "por causa de um pecador que se arrepende",
     "feedbackCorrect": "O céu se alegra por um pecador que se arrepende.",
     "feedbackWrong": {
-      "a": "Quem se afasta é o perdido antes do encontro, não o motivo da festa.",
-      "c": "O achado é celebrado abertamente, não escondido."
+      "a": "O achado é celebrado abertamente, não escondido.",
+      "c": "Quem se afasta é o perdido antes do encontro, não o motivo da festa."
     },
     "hint": "Veja a condição ligada ao júbilo no céu.",
     "learningObjective": "Compreender o arrependimento como motivo da alegria.",
@@ -1245,11 +1316,11 @@
       },
       {
         "id": "b",
-        "text": "Perder-se não tem importância"
+        "text": "Ovelhas cuidam de si mesmas"
       },
       {
         "id": "c",
-        "text": "Ovelhas cuidam de si mesmas"
+        "text": "Perder-se não tem importância"
       }
     ],
     "correctOptionId": "a",
@@ -1257,15 +1328,32 @@
     "evidenceSpan": "vai em busca daquela que se perdeu",
     "feedbackCorrect": "Em Ezequiel, o próprio Senhor diz que buscará suas ovelhas.",
     "feedbackWrong": {
-      "b": "A busca empenhada mostra o valor de quem se perdeu.",
-      "c": "Nos dois textos, as ovelhas precisam ser buscadas."
+      "b": "Nos dois textos, as ovelhas precisam ser buscadas.",
+      "c": "A busca empenhada mostra o valor de quem se perdeu."
     },
     "hint": "Veja quem se põe a buscar nos dois textos.",
     "learningObjective": "Relacionar a busca de Jesus à promessa de Ezequiel.",
     "evidence": [
       "Lucas 15:4",
       "Ezequiel 34:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vai em busca",
+        "noventa e nove",
+        "não deixa"
+      ],
+      "b": [
+        "procurarei",
+        "eu mesmo",
+        "Senhor Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus mesmo faz o que o pastor faz: ele vai em busca da ovelha perdida."
+    }
   },
   {
     "id": "lucas-pro-lc-02-misericordia-01",
@@ -1317,24 +1405,24 @@
     "options": [
       {
         "id": "a",
-        "text": "um pecador"
+        "text": "da mesma maneira"
       },
       {
         "id": "b",
-        "text": "diante dos anjos"
+        "text": "um pecador"
       },
       {
         "id": "c",
-        "text": "da mesma maneira"
+        "text": "diante dos anjos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "há júbilo diante dos anjos de Deus",
     "feedbackCorrect": "Jesus situa o júbilo diante dos anjos de Deus.",
     "feedbackWrong": {
-      "a": "Isso é quem se arrepende, não o lugar da alegria.",
-      "c": "Isso liga as histórias, não diz onde há júbilo."
+      "a": "Isso liga as histórias, não diz onde há júbilo.",
+      "b": "Isso é quem se arrepende, não o lugar da alegria."
     },
     "hint": "Procure o lugar dessa alegria no fim da cena.",
     "learningObjective": "Sustentar com o texto a alegria no céu.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus despreza os noventa e nove justos"
-      },
-      {
-        "id": "b",
-        "text": "Deus se alegra sem chamar ao arrependimento"
-      },
-      {
-        "id": "c",
         "text": "Deus celebra a volta de quem se perdeu"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Deus espera o perdido voltar sozinho"
+      },
+      {
+        "id": "c",
+        "text": "Deus se alegra sem chamar ao arrependimento"
+      },
+      {
+        "id": "d",
+        "text": "Deus despreza os noventa e nove justos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "haverá maior júbilo no céu",
     "feedbackCorrect": "A alegria de Deus responde ao pecador que se arrepende e volta.",
     "feedbackWrong": {
-      "a": "O texto celebra um sem desprezar os outros do rebanho.",
-      "b": "O júbilo é justamente por um pecador que se arrepende.",
-      "d": "As histórias mostram Deus buscando, não apenas esperando."
+      "b": "As histórias mostram Deus buscando, não apenas esperando.",
+      "c": "O júbilo é justamente por um pecador que se arrepende.",
+      "d": "O texto celebra um sem desprezar os outros do rebanho."
     },
     "hint": "Veja o motivo do júbilo afirmado por Jesus.",
     "learningObjective": "Escolher a interpretação sustentada pelas parábolas.",
@@ -1449,7 +1537,7 @@
     "options": [
       {
         "id": "a",
-        "text": "silêncio"
+        "text": "temor"
       },
       {
         "id": "b",
@@ -1457,7 +1545,7 @@
       },
       {
         "id": "c",
-        "text": "temor"
+        "text": "silêncio"
       }
     ],
     "correctOptionId": "b",
@@ -1465,8 +1553,8 @@
     "evidenceSpan": "há júbilo diante dos anjos de Deus",
     "feedbackCorrect": "Diante dos anjos de Deus há júbilo pelo arrependido.",
     "feedbackWrong": {
-      "a": "O texto fala de festa no céu, não de silêncio.",
-      "c": "O temor não é a reação descrita para esse momento."
+      "a": "O temor não é a reação descrita para esse momento.",
+      "c": "O texto fala de festa no céu, não de silêncio."
     },
     "hint": "Veja a reação do céu nas duas histórias.",
     "learningObjective": "Lembrar o termo da alegria celestial.",
@@ -1497,7 +1585,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Alegria sem arrependimento algum"
+        "text": "Justos não precisam voltar"
       },
       {
         "id": "b",
@@ -1505,7 +1593,7 @@
       },
       {
         "id": "c",
-        "text": "Justos não precisam voltar"
+        "text": "Alegria sem arrependimento algum"
       }
     ],
     "correctOptionId": "b",
@@ -1513,15 +1601,33 @@
     "evidenceSpan": "por um pecador que se arrepende",
     "feedbackCorrect": "Paulo resume a missão: Cristo veio ao mundo salvar pecadores.",
     "feedbackWrong": {
-      "a": "Nos dois textos, pecadores são o alvo da salvação.",
-      "c": "O júbilo é por pecadores que se arrependem e voltam."
+      "a": "O júbilo é por pecadores que se arrependem e voltam.",
+      "c": "Nos dois textos, pecadores são o alvo da salvação."
     },
     "hint": "Veja quem Paulo diz que Cristo veio salvar.",
     "learningObjective": "Ligar a alegria de Lucas à missão de Cristo.",
     "evidence": [
       "Lucas 15:10",
       "1 Timóteo 1:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "um pecador",
+        "há júbilo",
+        "anjos de Deus"
+      ],
+      "b": [
+        "principal",
+        "palavra fiel",
+        "veio ao mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo se chama o principal dos pecadores que Cristo veio salvar.",
+      "ask": true
+    }
   },
   {
     "id": "lucas-sem-lc-03-caminho-jerusalem-01",
@@ -1573,24 +1679,24 @@
     "options": [
       {
         "id": "a",
-        "text": "meu nome"
+        "text": "esta criança"
       },
       {
         "id": "b",
-        "text": "o menor"
+        "text": "meu nome"
       },
       {
         "id": "c",
-        "text": "esta criança"
+        "text": "o menor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o menor entre vocês é quem realmente é grande",
     "feedbackCorrect": "Jesus inverte a medida: o menor é quem realmente é grande.",
     "feedbackWrong": {
-      "a": "Isso indica em nome de quem receber, não quem é grande.",
-      "c": "A criança é o exemplo acolhido, não a resposta sobre grandeza."
+      "a": "A criança é o exemplo acolhido, não a resposta sobre grandeza.",
+      "b": "Isso indica em nome de quem receber, não quem é grande."
     },
     "hint": "Procure o contraste no fim do versículo.",
     "learningObjective": "Observar a medida de grandeza de Jesus.",
@@ -1613,11 +1719,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque Jesus tinha mandado proibir"
+        "text": "Porque ele pedia dinheiro ao povo"
       },
       {
         "id": "b",
-        "text": "Porque ele pedia dinheiro ao povo"
+        "text": "Porque ele usava outro nome"
       },
       {
         "id": "c",
@@ -1625,7 +1731,7 @@
       },
       {
         "id": "d",
-        "text": "Porque ele usava outro nome"
+        "text": "Porque Jesus tinha mandado proibir"
       }
     ],
     "correctOptionId": "c",
@@ -1633,9 +1739,9 @@
     "evidenceSpan": "o proibimos, porque não anda conosco",
     "feedbackCorrect": "O motivo dado por João é o homem não andar com eles.",
     "feedbackWrong": {
-      "a": "Jesus corrige a proibição no versículo seguinte.",
-      "b": "O texto não traz cobrança de dinheiro nessa cena.",
-      "d": "Ele agia em nome de Jesus, segundo o relato de João."
+      "a": "O texto não traz cobrança de dinheiro nessa cena.",
+      "b": "Ele agia em nome de Jesus, segundo o relato de João.",
+      "d": "Jesus corrige a proibição no versículo seguinte."
     },
     "hint": "Leia o motivo que o próprio João apresenta.",
     "learningObjective": "Observar o motivo da proibição relatada.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 9:48 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 9:48 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 9:48 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 9:48 a Marcos 10:14?",
+    "prompt": "Que palavra liga Lucas 9:48 a Marcos 10:14?",
+    "cue": "Que palavra liga Lucas 9:48 a Marcos 10:14?",
     "verseRef": "Lucas 9:48",
     "passageText": "E lhes disse: Aquele que receber esta criança em meu nome, a mim me recebe; e quem me recebe, recebe aquele que me enviou; pois o menor entre vocês é quem realmente é grande.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "E lhes disse: Aquele que receber esta criança em meu nome, a mim me recebe; e quem me recebe, recebe aquele que me enviou; pois o menor entre vocês é quem realmente é grande."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus ensina seus discípulos a valorizar quem parece pequeno."
+      "ref": "Marcos 10:14",
+      "text": "Jesus, porém, ao ver isso, indignou-se e lhes disse: Deixem que as crianças venham a mim e não as impeçam, pois é de tais que é o Reino de Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Criança não tem valor"
+        "text": "Criança: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Grandeza busca ser servida"
+        "text": "Grande: Jesus diz que o menor é grande"
       },
       {
         "id": "c",
-        "text": "O menor é grande"
+        "text": "Reino: o Reino de Deus é dos pequenos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "o menor entre vocês é quem realmente é grande",
-    "feedbackCorrect": "Jesus valoriza o menor e a criança recebida em seu nome.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "receber esta criança em meu nome",
+    "feedbackCorrect": "Criança aparece nos dois versos: Jesus põe a criança como exemplo do Reino.",
     "feedbackWrong": {
-      "a": "Receber a criança em seu nome é receber o próprio Jesus.",
-      "b": "Jesus coloca grandeza no menor, não em ser servido."
+      "b": "Grande está só em Lucas 9:48. Procure a palavra que está nos dois versos.",
+      "c": "Reino está só em Marcos 10:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem Jesus chama de grande no fim.",
-    "learningObjective": "Ligar o ensino à valorização dos pequenos.",
+    "hint": "Procure a pessoa que Jesus coloca no centro.",
+    "learningObjective": "Ligar a grandeza de quem parece pequeno ao acolhimento das crianças.",
     "evidence": [
-      "Lucas 9:48"
-    ]
+      "Lucas 9:48",
+      "Marcos 10:14"
+    ],
+    "link": {
+      "a": [
+        "criança",
+        "é grande",
+        "em meu nome"
+      ],
+      "b": [
+        "crianças",
+        "indignou-se",
+        "venham a mim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus chama a criança como exemplo; Marcos diz que o Reino é de quem é como ela."
+    }
   },
   {
     "id": "lucas-cam-lc-03-caminho-jerusalem-01",
@@ -1826,7 +1950,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "dele"
       },
       {
         "id": "b",
@@ -1834,16 +1958,16 @@
       },
       {
         "id": "c",
-        "text": "dele"
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas não o receberam",
     "feedbackCorrect": "A pequena palavra inicial vira a cena para a rejeição.",
     "feedbackWrong": {
-      "b": "Isso explica o motivo, não abre o contraste.",
-      "c": "Isso indica de quem era o aspecto, não o contraste."
+      "a": "Isso indica de quem era o aspecto, não o contraste.",
+      "b": "Isso explica o motivo, não abre o contraste."
     },
     "hint": "Procure a palavra que vira a cena.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -1866,28 +1990,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele troca o nome usado pelo homem"
+        "text": "Ele não aceita a proibição do grupo"
       },
       {
         "id": "b",
-        "text": "Ele manda expulsar o homem do povoado"
+        "text": "Ele troca o nome usado pelo homem"
       },
       {
         "id": "c",
-        "text": "Ele não aceita a proibição do grupo"
+        "text": "Ele manda expulsar o homem do povoado"
       },
       {
         "id": "d",
         "text": "Ele diz que só o grupo pode agir"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não proibam",
     "feedbackCorrect": "Jesus amplia o olhar e manda não proibir.",
     "feedbackWrong": {
-      "a": "O homem já agia em nome de Jesus, sem troca pedida.",
-      "b": "Ele não expulsa o homem, mas corrige os discípulos.",
+      "b": "O homem já agia em nome de Jesus, sem troca pedida.",
+      "c": "Ele não expulsa o homem, mas corrige os discípulos.",
       "d": "A frase dele vai contra fechar a ação só no grupo."
     },
     "hint": "Leia a resposta curta de Jesus a João.",
@@ -1960,20 +2084,20 @@
       },
       {
         "id": "b",
-        "text": "receberam"
+        "text": "seguiram"
       },
       {
         "id": "c",
-        "text": "seguiram"
+        "text": "receberam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas não o receberam",
     "feedbackCorrect": "Eles não o receberam ao ver que ele ia para Jerusalém.",
     "feedbackWrong": {
       "a": "O problema não é ouvir, mas acolher para pousada.",
-      "c": "Seguir não é o verbo usado para a pousada recusada."
+      "b": "Seguir não é o verbo usado para a pousada recusada."
     },
     "hint": "Veja o verbo negado logo no começo.",
     "learningObjective": "Compreender a rejeição no caminho.",
@@ -2028,7 +2152,24 @@
     "evidence": [
       "Lucas 9:48",
       "Marcos 10:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "menor entre vocês",
+        "esta criança",
+        "me enviou"
+      ],
+      "b": [
+        "para servir",
+        "muitos",
+        "resgate"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O menor é grande quando serve: o Filho do Homem veio para servir, não para ser servido."
+    }
   },
   {
     "id": "lucas-pro-lc-03-caminho-jerusalem-01",
@@ -2080,7 +2221,7 @@
     "options": [
       {
         "id": "a",
-        "text": "decidiu firmemente"
+        "text": "sua ascensão"
       },
       {
         "id": "b",
@@ -2088,16 +2229,16 @@
       },
       {
         "id": "c",
-        "text": "sua ascensão"
+        "text": "decidiu firmemente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus decidiu firmemente que era necessário ir para Jerusalém",
     "feedbackCorrect": "A decisão é firme e visível no semblante de Jesus.",
     "feedbackWrong": {
-      "b": "Isso nomeia o rumo, não o ato de decidir com firmeza.",
-      "c": "Isso fala do tempo que se aproxima, não da decisão."
+      "a": "Isso fala do tempo que se aproxima, não da decisão.",
+      "b": "Isso nomeia o rumo, não o ato de decidir com firmeza."
     },
     "hint": "Procure o verbo da decisão no meio do versículo.",
     "learningObjective": "Sustentar com o texto a firmeza de Jesus.",
@@ -2120,28 +2261,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus pediu que chamassem fogo do céu"
-      },
-      {
-        "id": "b",
         "text": "Rejeição despertou neles desejo de vingança"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Eles entenderam o ensino sobre o menor"
+      },
+      {
+        "id": "c",
+        "text": "Jesus pediu que chamassem fogo do céu"
       },
       {
         "id": "d",
         "text": "Samaritanos pediram fogo contra Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "queres que mandemos descer fogo do céu para consumi-los",
     "feedbackCorrect": "Diante da recusa, eles propõem fogo contra os samaritanos.",
     "feedbackWrong": {
-      "a": "A pergunta parte dos discípulos, não de uma ordem de Jesus.",
-      "c": "A proposta de fogo vai contra o espírito do ensino anterior.",
+      "b": "A proposta de fogo vai contra o espírito do ensino anterior.",
+      "c": "A pergunta parte dos discípulos, não de uma ordem de Jesus.",
       "d": "Quem sugere o fogo são Tiago e João, não os samaritanos."
     },
     "hint": "Veja quem fala e o que propõe no versículo.",
@@ -2260,31 +2401,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga diante da rejeição"
-      },
-      {
-        "id": "b",
         "text": "Rosto firme na obediência"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Vingança contra quem rejeita"
+      },
+      {
+        "id": "c",
+        "text": "Fuga diante da rejeição"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "demonstrando em seu semblante a intrépida determinação",
     "feedbackCorrect": "Isaías fala de rosto firme, e Lucas mostra Jesus decidido no caminho.",
     "feedbackWrong": {
-      "a": "Jesus decide ir, não foge do destino em Jerusalém.",
-      "c": "A firmeza de Jesus não se torna vingança contra aldeias."
+      "b": "A firmeza de Jesus não se torna vingança contra aldeias.",
+      "c": "Jesus decide ir, não foge do destino em Jerusalém."
     },
     "hint": "Veja a imagem do rosto firme nos dois textos.",
     "learningObjective": "Ligar a decisão de Jesus à firmeza de Isaías.",
     "evidence": [
       "Lucas 9:51",
       "Isaías 50:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "semblante",
+        "ascensão",
+        "Jerusalém"
+      ],
+      "b": [
+        "rosto",
+        "uma pedra",
+        "não serei humilhado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus firma o rosto para Jerusalém, como o servo que firma o rosto na obediência.",
+      "ask": true
+    }
   },
   {
     "id": "lucas-sem-lc-04-vitoria-ressurreicao-01",
@@ -2336,24 +2495,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o entendimento"
+        "text": "as Escrituras"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "o entendimento"
       },
       {
         "id": "c",
-        "text": "as Escrituras"
+        "text": "Então"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lhes abriu o entendimento",
     "feedbackCorrect": "Jesus abre o entendimento para compreenderem as Escrituras.",
     "feedbackWrong": {
-      "b": "Isso marca o passo da cena, não o que Jesus abre nos discípulos.",
-      "c": "As Escrituras são o que eles passam a compreender, não o que é aberto neles."
+      "a": "As Escrituras são o que eles passam a compreender, não o que é aberto neles.",
+      "c": "Isso marca o passo da cena, não o que Jesus abre nos discípulos."
     },
     "hint": "Procure o que muda dentro dos discípulos.",
     "learningObjective": "Observar a ação de Jesus sobre os discípulos.",
@@ -2376,7 +2535,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente nos Salmos de Davi"
+        "text": "Apenas nas cartas dos apóstolos"
       },
       {
         "id": "b",
@@ -2384,11 +2543,11 @@
       },
       {
         "id": "c",
-        "text": "Num livro guardado em Betânia"
+        "text": "Somente nos Salmos de Davi"
       },
       {
         "id": "d",
-        "text": "Apenas nas cartas dos apóstolos"
+        "text": "Num livro guardado em Betânia"
       }
     ],
     "correctOptionId": "b",
@@ -2396,9 +2555,9 @@
     "evidenceSpan": "está escrito na Lei de Moisés, nos Profetas e nos Salmos",
     "feedbackCorrect": "Jesus reúne Lei de Moisés, Profetas e Salmos sobre si.",
     "feedbackWrong": {
-      "a": "Os Salmos são só uma das três partes citadas por Jesus.",
-      "c": "Betânia aparece na partida, não como fonte do escrito.",
-      "d": "As cartas ainda não existiam nessa conversa de Jesus."
+      "a": "As cartas ainda não existiam nessa conversa de Jesus.",
+      "c": "Os Salmos são só uma das três partes citadas por Jesus.",
+      "d": "Betânia aparece na partida, não como fonte do escrito."
     },
     "hint": "Leia as três partes citadas no versículo.",
     "learningObjective": "Observar as Escrituras citadas por Jesus.",
@@ -2498,9 +2657,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 24:47 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 24:47 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 24:47 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 24:47 a Atos 17:30?",
+    "prompt": "Que palavra liga Lucas 24:47 a Atos 17:30?",
+    "cue": "Que palavra liga Lucas 24:47 a Atos 17:30?",
     "verseRef": "Lucas 24:47",
     "passageText": "E em seu nome se proclamará arrependimento para a remissão dos pecados a todas as nações, começando por Jerusalém.",
     "passageA": {
@@ -2508,36 +2667,54 @@
       "text": "E em seu nome se proclamará arrependimento para a remissão dos pecados a todas as nações, começando por Jerusalém."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A mensagem do Cristo ressuscitado não fica fechada num só lugar."
+      "ref": "Atos 17:30",
+      "text": "Portanto, Deus, não levando em conta os tempos da ignorância, agora notifica a todos os homens, em toda parte, que se arrependam;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Arrependimento para todas nações"
+        "text": "Jerusalém: a mensagem começa em Jerusalém"
       },
       {
         "id": "b",
-        "text": "Perdão sem arrependimento algum"
+        "text": "Nações: a mensagem vai a todas as nações"
       },
       {
         "id": "c",
-        "text": "Mensagem só para Jerusalém"
+        "text": "Arrependimento: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "se proclamará arrependimento para a remissão dos pecados a todas as nações",
-    "feedbackCorrect": "Começando por Jerusalém, a proclamação alcança todas as nações.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "arrependimento para a remissão dos pecados",
+    "feedbackCorrect": "Arrependimento aparece nos dois versos: o chamado é o mesmo, para todos.",
     "feedbackWrong": {
-      "b": "O texto liga a proclamação justamente ao arrependimento.",
-      "c": "Jerusalém é o começo, não o limite da proclamação."
+      "a": "Jerusalém está só em Lucas 24:47. Procure a palavra que está nos dois versos.",
+      "b": "Nações está só em Lucas 24:47. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja até onde a proclamação deve chegar.",
-    "learningObjective": "Ligar a ressurreição à missão universal.",
+    "hint": "Procure o chamado que os dois versos fazem a todos.",
+    "learningObjective": "Ligar a mensagem de arrependimento para todos ao chamado de Atos.",
     "evidence": [
-      "Lucas 24:47"
-    ]
+      "Lucas 24:47",
+      "Atos 17:30"
+    ],
+    "link": {
+      "a": [
+        "arrependimento",
+        "Jerusalém",
+        "todas as nações"
+      ],
+      "b": [
+        "arrependam",
+        "notifica",
+        "tempos da ignorância"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Lucas diz que o arrependimento é proclamado; Atos diz que Deus manda todos se arrependerem."
+    }
   },
   {
     "id": "lucas-cam-lc-04-vitoria-ressurreicao-01",
@@ -2589,24 +2766,24 @@
     "options": [
       {
         "id": "a",
-        "text": "entendimento"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Escrituras"
+        "text": "entendimento"
       },
       {
         "id": "c",
-        "text": "Então"
+        "text": "Escrituras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, lhes abriu o entendimento",
     "feedbackCorrect": "Essa palavra abre a ação seguinte de Jesus com os discípulos.",
     "feedbackWrong": {
-      "a": "Isso é o que Jesus abre, não a ligação com a fala anterior.",
-      "b": "Isso é o que eles compreendem, não o marcador do passo."
+      "b": "Isso é o que Jesus abre, não a ligação com a fala anterior.",
+      "c": "Isso é o que eles compreendem, não o marcador do passo."
     },
     "hint": "Procure a palavra que marca o passo seguinte.",
     "learningObjective": "Reconhecer o marcador de sequência no texto.",
@@ -2629,7 +2806,7 @@
     "options": [
       {
         "id": "a",
-        "text": "As Escrituras são deixadas de lado por Jesus"
+        "text": "Jesus abre a mente para entender o escrito"
       },
       {
         "id": "b",
@@ -2637,21 +2814,21 @@
       },
       {
         "id": "c",
-        "text": "A fala anterior é cancelada pela ressurreição"
+        "text": "As Escrituras são deixadas de lado por Jesus"
       },
       {
         "id": "d",
-        "text": "Jesus abre a mente para entender o escrito"
+        "text": "A fala anterior é cancelada pela ressurreição"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lhes abriu o entendimento para que pudessem compreender as Escrituras",
     "feedbackCorrect": "Depois de citar o escrito, Jesus abre o entendimento deles.",
     "feedbackWrong": {
-      "a": "Ele volta às Escrituras e as explica pelo entendimento aberto.",
       "b": "O texto diz que ele precisou abrir o entendimento deles.",
-      "c": "A ressurreição confirma suas palavras anteriores, sem cancelar."
+      "c": "Ele volta às Escrituras e as explica pelo entendimento aberto.",
+      "d": "A ressurreição confirma suas palavras anteriores, sem cancelar."
     },
     "hint": "Veja a ação de Jesus logo depois de citar o escrito.",
     "learningObjective": "Relacionar a fala de Jesus à compreensão das Escrituras.",
@@ -2719,24 +2896,24 @@
     "options": [
       {
         "id": "a",
-        "text": "poder"
-      },
-      {
-        "id": "b",
         "text": "sinais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "roupas"
+      },
+      {
+        "id": "c",
+        "text": "poder"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "até que do alto sejam revestidos de poder",
     "feedbackCorrect": "Eles devem esperar em Jerusalém até serem revestidos de poder.",
     "feedbackWrong": {
-      "b": "Sinais acompanham a missão, mas o dom citado é outro.",
-      "c": "O revestimento aqui não é de vestes comuns."
+      "a": "Sinais acompanham a missão, mas o dom citado é outro.",
+      "b": "O revestimento aqui não é de vestes comuns."
     },
     "hint": "Veja o dom que vem do alto enquanto esperam.",
     "learningObjective": "Compreender a promessa para a missão.",
@@ -2767,7 +2944,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Testemunhas até os confins"
+        "text": "Missão sem o Espírito"
       },
       {
         "id": "b",
@@ -2775,23 +2952,40 @@
       },
       {
         "id": "c",
-        "text": "Missão sem o Espírito"
+        "text": "Testemunhas até os confins"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vocês são testemunhas dessas coisas",
     "feedbackCorrect": "Em Atos, as testemunhas vão de Jerusalém até os confins da terra.",
     "feedbackWrong": {
-      "b": "Lucas já chama os discípulos de testemunhas para anunciar.",
-      "c": "Atos liga a testemunha ao poder do Espírito Santo."
+      "a": "Atos liga a testemunha ao poder do Espírito Santo.",
+      "b": "Lucas já chama os discípulos de testemunhas para anunciar."
     },
     "hint": "Veja até onde vão as testemunhas em Atos.",
     "learningObjective": "Relacionar testemunhas de Lucas à missão em Atos.",
     "evidence": [
       "Lucas 24:48",
       "Atos 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vocês são",
+        "coisas",
+        "dessas"
+      ],
+      "b": [
+        "sereis minhas",
+        "confins da terra",
+        "Espírito Santo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Vocês são testemunhas agora; Atos mostra até onde a testemunha alcança."
+    }
   },
   {
     "id": "lucas-pro-lc-04-vitoria-ressurreicao-01",
@@ -2883,29 +3077,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cruz foi derrota fora do plano"
-      },
-      {
-        "id": "b",
         "text": "Sofrimento estava no plano anunciado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ressurreição dispensa arrependimento"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Missão dispensa as Escrituras"
+      },
+      {
+        "id": "d",
+        "text": "Cruz foi derrota fora do plano"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "era necessário que o Cristo sofresse",
     "feedbackCorrect": "Estava escrito que o Cristo sofresse e ressuscitasse.",
     "feedbackWrong": {
-      "a": "Jesus liga a cruz ao que estava escrito, não a um desvio.",
-      "c": "A proclamação que nasce daí é de arrependimento.",
-      "d": "Tudo começa pelo que está escrito nas Escrituras."
+      "b": "A proclamação que nasce daí é de arrependimento.",
+      "c": "Tudo começa pelo que está escrito nas Escrituras.",
+      "d": "Jesus liga a cruz ao que estava escrito, não a um desvio."
     },
     "hint": "Veja o que Jesus diz que estava escrito.",
     "learningObjective": "Escolher a interpretação sustentada por Jesus.",
@@ -2979,11 +3173,11 @@
       },
       {
         "id": "b",
-        "text": "memória"
+        "text": "cobrança"
       },
       {
         "id": "c",
-        "text": "cobrança"
+        "text": "memória"
       }
     ],
     "correctOptionId": "a",
@@ -2991,8 +3185,8 @@
     "evidenceSpan": "arrependimento para a remissão dos pecados",
     "feedbackCorrect": "Arrependimento é proclamado para remissão dos pecados.",
     "feedbackWrong": {
-      "b": "O texto não fala de lembrar pecados, mas de sua remissão.",
-      "c": "A proclamação anuncia perdão, não cobrança dos pecados."
+      "b": "A proclamação anuncia perdão, não cobrança dos pecados.",
+      "c": "O texto não fala de lembrar pecados, mas de sua remissão."
     },
     "hint": "Está ligada ao que acontece com os pecados.",
     "learningObjective": "Lembrar o termo do perdão proclamado.",
@@ -3023,31 +3217,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Sofrimento sem qualquer propósito"
-      },
-      {
-        "id": "b",
         "text": "Glória sem passar sofrimento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sofrimento pelos nossos pecados"
+      },
+      {
+        "id": "c",
+        "text": "Sofrimento sem qualquer propósito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "era necessário que o Cristo sofresse",
     "feedbackCorrect": "Isaías descreve o servo ferido por nossas transgressões.",
     "feedbackWrong": {
-      "a": "Nos dois textos, o sofrer tem propósito pelos pecados de outros.",
-      "b": "Lucas coloca o sofrimento antes da ressurreição gloriosa."
+      "a": "Lucas coloca o sofrimento antes da ressurreição gloriosa.",
+      "c": "Nos dois textos, o sofrer tem propósito pelos pecados de outros."
     },
     "hint": "Veja por quem o servo sofre em Isaías.",
     "learningObjective": "Ligar o sofrimento de Cristo à promessa de Isaías.",
     "evidence": [
       "Lucas 24:46",
       "Isaías 53:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sofresse",
+        "ressuscitasse",
+        "terceiro dia"
+      ],
+      "b": [
+        "pelas suas feridas",
+        "nossas transgressões",
+        "trouxe paz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Era necessário que Cristo sofresse; Isaías diz que pelas suas feridas fomos curados.",
+      "ask": true
+    }
   },
   {
     "id": "lucas-sem-lc-boss-revisao-01",
@@ -3099,7 +3311,7 @@
     "options": [
       {
         "id": "a",
-        "text": "o Senhor"
+        "text": "o Salvador"
       },
       {
         "id": "b",
@@ -3107,16 +3319,16 @@
       },
       {
         "id": "c",
-        "text": "o Salvador"
+        "text": "o Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nasceu para vocês o Salvador",
     "feedbackCorrect": "Quem nasce é o Salvador, que é Cristo, o Senhor.",
     "feedbackWrong": {
-      "a": "Isso é o título final, mas o nome da missão vem antes na frase.",
-      "b": "Isso diz onde ele nasceu, não quem nasceu."
+      "b": "Isso diz onde ele nasceu, não quem nasceu.",
+      "c": "Isso é o título final, mas o nome da missão vem antes na frase."
     },
     "hint": "Veja o nome central do anúncio do anjo.",
     "learningObjective": "Revisar quem é o menino anunciado.",
@@ -3139,29 +3351,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardiões de Betânia"
+        "text": "Testemunhas dessas coisas"
       },
       {
         "id": "b",
-        "text": "Juízes das nações"
-      },
-      {
-        "id": "c",
         "text": "Donos das Escrituras"
       },
       {
+        "id": "c",
+        "text": "Guardiões de Betânia"
+      },
+      {
         "id": "d",
-        "text": "Testemunhas dessas coisas"
+        "text": "Juízes das nações"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vocês são testemunhas dessas coisas",
     "feedbackCorrect": "Jesus os chama de testemunhas do que viram nele.",
     "feedbackWrong": {
-      "a": "Betânia é lugar da partida, não função dos discípulos.",
-      "b": "A missão é anunciar, não julgar as nações.",
-      "c": "As Escrituras são abertas por Jesus, não possuídas por eles."
+      "b": "As Escrituras são abertas por Jesus, não possuídas por eles.",
+      "c": "Betânia é lugar da partida, não função dos discípulos.",
+      "d": "A missão é anunciar, não julgar as nações."
     },
     "hint": "Leia a frase curta de Jesus aos discípulos.",
     "learningObjective": "Revisar o papel dos discípulos ressuscitados.",
@@ -3229,7 +3441,7 @@
     "options": [
       {
         "id": "a",
-        "text": "grande"
+        "text": "último"
       },
       {
         "id": "b",
@@ -3237,16 +3449,16 @@
       },
       {
         "id": "c",
-        "text": "último"
+        "text": "grande"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o menor entre vocês é quem realmente é grande",
     "feedbackCorrect": "Para Jesus, o menor é quem realmente é grande.",
     "feedbackWrong": {
-      "b": "Pequeno descreve aparência, não o veredito de Jesus.",
-      "c": "Último remete à disputa de posições que Jesus corrige."
+      "a": "Último remete à disputa de posições que Jesus corrige.",
+      "b": "Pequeno descreve aparência, não o veredito de Jesus."
     },
     "hint": "Veja o veredito no fim do ensino sobre a criança.",
     "learningObjective": "Revisar a medida de grandeza de Jesus.",
@@ -3300,6 +3512,23 @@
     "learningObjective": "Ligar o achado à festa partilhada.",
     "evidence": [
       "Lucas 15:6"
+    ],
+    "pairs": [
+      {
+        "left": "Ovelha",
+        "right": "Achada, com festa entre os amigos",
+        "ref": "Lucas 15:6"
+      },
+      {
+        "left": "Salvador",
+        "right": "Nasceu na cidade de Davi",
+        "ref": "Lucas 2:11"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Decidiu firmemente ir",
+        "ref": "Lucas 9:51"
+      }
     ]
   },
   {
@@ -3317,24 +3546,24 @@
     "options": [
       {
         "id": "a",
-        "text": "de poder"
-      },
-      {
-        "id": "b",
         "text": "meu Pai"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "na cidade"
+      },
+      {
+        "id": "c",
+        "text": "de poder"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "até que do alto sejam revestidos de poder",
     "feedbackCorrect": "A promessa do Pai reveste os discípulos de poder do alto.",
     "feedbackWrong": {
-      "b": "Isso diz quem envia a promessa, não aquilo que reveste.",
-      "c": "Isso diz onde esperar, não aquilo que reveste."
+      "a": "Isso diz quem envia a promessa, não aquilo que reveste.",
+      "b": "Isso diz onde esperar, não aquilo que reveste."
     },
     "hint": "Veja o dom que vem do alto na promessa.",
     "learningObjective": "Revisar a promessa antes da missão.",
@@ -3566,23 +3795,23 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
+        "text": "entendimento"
       },
       {
         "id": "b",
-        "text": "entendimento"
+        "text": "caminho"
       },
       {
         "id": "c",
         "text": "coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lhes abriu o entendimento",
     "feedbackCorrect": "Jesus abre o entendimento e eles compreendem as Escrituras.",
     "feedbackWrong": {
-      "a": "Caminho descreve a jornada, não o que é aberto neles aqui.",
+      "b": "Caminho descreve a jornada, não o que é aberto neles aqui.",
       "c": "A palavra usada por Lucas nomeia a capacidade de entender."
     },
     "hint": "Veja o que Jesus abre neles, segundo Lucas.",
@@ -3638,6 +3867,23 @@
     "evidence": [
       "Lucas 9:48",
       "Marcos 10:45"
+    ],
+    "pairs": [
+      {
+        "left": "Criança",
+        "right": "Quem a recebe, recebe a mim",
+        "ref": "Lucas 9:48"
+      },
+      {
+        "left": "Noventa e nove",
+        "right": "Deixadas para buscar a perdida",
+        "ref": "Lucas 15:4"
+      },
+      {
+        "left": "Cristo",
+        "right": "Sofreu e ressuscitou no terceiro dia",
+        "ref": "Lucas 24:46"
+      }
     ]
   },
   {
@@ -3774,11 +4020,11 @@
     "options": [
       {
         "id": "a",
-        "text": "da mesma maneira"
+        "text": "um pecador"
       },
       {
         "id": "b",
-        "text": "um pecador"
+        "text": "da mesma maneira"
       },
       {
         "id": "c",
@@ -3790,8 +4036,8 @@
     "evidenceSpan": "há júbilo diante dos anjos de Deus",
     "feedbackCorrect": "O júbilo acontece diante dos anjos de Deus.",
     "feedbackWrong": {
-      "a": "Isso liga as histórias, não indica o lugar do júbilo.",
-      "b": "Isso é quem se arrepende, não o lugar da alegria."
+      "a": "Isso é quem se arrepende, não o lugar da alegria.",
+      "b": "Isso liga as histórias, não indica o lugar do júbilo."
     },
     "hint": "Procure o lugar dessa alegria no fim de Lucas 15.",
     "learningObjective": "Sustentar a alegria celestial pelo arrependido.",
@@ -3818,25 +4064,25 @@
       },
       {
         "id": "b",
-        "text": "Ele desiste do caminho diante da recusa"
+        "text": "Ele segue com decisão firme e obediente"
       },
       {
         "id": "c",
-        "text": "Ele foge de Jerusalém ao ser rejeitado"
+        "text": "Ele desiste do caminho diante da recusa"
       },
       {
         "id": "d",
-        "text": "Ele segue com decisão firme e obediente"
+        "text": "Ele foge de Jerusalém ao ser rejeitado"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Jesus decidiu firmemente que era necessário ir para Jerusalém",
     "feedbackCorrect": "A decisão é firme e visível antes da rejeição samaritana.",
     "feedbackWrong": {
       "a": "O texto mostra decisão consciente, não alguém arrastado.",
-      "b": "Ele envia mensageiros e mantém o rumo decidido.",
-      "c": "A rejeição vem depois, e ele já decidira ir a Jerusalém."
+      "c": "Ele envia mensageiros e mantém o rumo decidido.",
+      "d": "A rejeição vem depois, e ele já decidira ir a Jerusalém."
     },
     "hint": "Veja a força da decisão antes da rejeição.",
     "learningObjective": "Escolher a interpretação da firmeza de Jesus.",
@@ -3906,11 +4152,11 @@
     "options": [
       {
         "id": "a",
-        "text": "esconde"
+        "text": "afasta"
       },
       {
         "id": "b",
-        "text": "afasta"
+        "text": "esconde"
       },
       {
         "id": "c",
@@ -3922,8 +4168,8 @@
     "evidenceSpan": "por causa de um pecador que se arrepende",
     "feedbackCorrect": "Um pecador que se arrepende é o motivo do júbilo no céu.",
     "feedbackWrong": {
-      "a": "O achado é celebrado com outros, não escondido.",
-      "b": "Quem se afasta está perdido antes da festa do encontro."
+      "a": "Quem se afasta está perdido antes da festa do encontro.",
+      "b": "O achado é celebrado com outros, não escondido."
     },
     "hint": "Veja a condição ligada ao júbilo no céu.",
     "learningObjective": "Lembrar o coração da busca pelos perdidos.",
@@ -3958,11 +4204,11 @@
       },
       {
         "id": "b",
-        "text": "Missão sem o Espírito"
+        "text": "Testemunho guardado em Jerusalém"
       },
       {
         "id": "c",
-        "text": "Testemunho guardado em Jerusalém"
+        "text": "Missão sem o Espírito"
       }
     ],
     "correctOptionId": "a",
@@ -3970,14 +4216,36 @@
     "evidenceSpan": "vocês são testemunhas dessas coisas",
     "feedbackCorrect": "As testemunhas de Lucas vão até os confins em Atos.",
     "feedbackWrong": {
-      "b": "Atos une testemunho e poder do Espírito Santo.",
-      "c": "O chamado já nasce para ser anunciado, não guardado."
+      "b": "O chamado já nasce para ser anunciado, não guardado.",
+      "c": "Atos une testemunho e poder do Espírito Santo."
     },
     "hint": "Veja até onde as testemunhas vão em Atos.",
     "learningObjective": "Ligar as testemunhas à missão universal.",
     "evidence": [
       "Lucas 24:48",
       "Atos 1:8"
+    ],
+    "pairs": [
+      {
+        "left": "Terra",
+        "right": "Paz para quem ele quer bem",
+        "ref": "Lucas 2:14"
+      },
+      {
+        "left": "Pecador",
+        "right": "Júbilo por quem se arrepende",
+        "ref": "Lucas 15:10"
+      },
+      {
+        "left": "Nações",
+        "right": "Ouvem a mensagem em seu nome",
+        "ref": "Lucas 24:47"
+      },
+      {
+        "left": "Castigo",
+        "right": "Pelas suas feridas fomos curados",
+        "ref": "Isaías 53:5"
+      }
     ]
   },
   {
@@ -3995,23 +4263,23 @@
     "options": [
       {
         "id": "a",
-        "text": "era necessário"
+        "text": "terceiro dia"
       },
       {
         "id": "b",
-        "text": "terceiro dia"
+        "text": "era necessário"
       },
       {
         "id": "c",
         "text": "dos mortos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "era necessário que o Cristo sofresse",
     "feedbackCorrect": "Sofrer e ressuscitar eram necessários no plano escrito.",
     "feedbackWrong": {
-      "b": "Isso marca o tempo da ressurreição, não a necessidade.",
+      "a": "Isso marca o tempo da ressurreição, não a necessidade.",
       "c": "Isso diz de onde ele ressuscita, não a necessidade."
     },
     "hint": "Procure as palavras de necessidade no plano escrito.",

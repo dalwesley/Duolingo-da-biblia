@@ -198,24 +198,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nos Profetas"
-        },
-        {
-          "id": "b",
           "text": "Lei de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nos Salmos"
+        },
+        {
+          "id": "c",
+          "text": "nos Profetas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nos Profetas e nos Salmos",
       "feedbackCorrect": "A lista de Jesus termina com os Salmos.",
       "feedbackWrong": {
-        "a": "Os Profetas estão no meio da lista.",
-        "b": "A Lei de Moisés abre a lista de Jesus."
+        "a": "A Lei de Moisés abre a lista de Jesus.",
+        "c": "Os Profetas estão no meio da lista."
       },
       "hint": "Leia a lista até o fim.",
       "learningObjective": "Revisar as partes das Escrituras nomeadas.",
@@ -238,7 +238,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente o povo da Galileia"
+          "text": "Apenas os mestres da lei"
         },
         {
           "id": "b",
@@ -246,21 +246,21 @@
         },
         {
           "id": "c",
-          "text": "Apenas os mestres da lei"
+          "text": "Cristo, o descendente prometido"
         },
         {
           "id": "d",
-          "text": "Cristo, o descendente prometido"
+          "text": "Somente o povo da Galileia"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E à tua descendência, que é Cristo",
       "feedbackCorrect": "Paulo nomeia Cristo como a descendência da promessa.",
       "feedbackWrong": {
-        "a": "A Galileia nem aparece neste texto de Paulo.",
+        "a": "Mestres da lei não são nomeados neste versículo.",
         "b": "Paulo destaca uma só descendência neste argumento.",
-        "c": "Mestres da lei não são nomeados neste versículo."
+        "d": "A Galileia nem aparece neste texto de Paulo."
       },
       "hint": "Veja o nome no fim do versículo.",
       "learningObjective": "Revisar a promessa feita a Abraão.",
@@ -328,23 +328,23 @@
       "options": [
         {
           "id": "a",
-          "text": "discípulos"
+          "text": "pescadores"
         },
         {
           "id": "b",
-          "text": "pescadores"
+          "text": "discípulos"
         },
         {
           "id": "c",
           "text": "pregadores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu os tornarei pescadores de homens",
       "feedbackCorrect": "A imagem do novo chamado vem do ofício deles no mar.",
       "feedbackWrong": {
-        "a": "Seguidores eles são, mas a imagem é a do ofício.",
+        "b": "Seguidores eles são, mas a imagem é a do ofício.",
         "c": "A imagem de Jesus vem do trabalho deles com redes."
       },
       "hint": "Pense no trabalho deles no mar.",
@@ -376,7 +376,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Textos antigos já esquecidos"
+          "text": "Histórias soltas sem centro"
         },
         {
           "id": "b",
@@ -384,7 +384,7 @@
         },
         {
           "id": "c",
-          "text": "Histórias soltas sem centro"
+          "text": "Textos antigos já esquecidos"
         }
       ],
       "correctOptionId": "b",
@@ -392,8 +392,8 @@
       "evidenceSpan": "tudo o que a meu respeito está escrito",
       "feedbackCorrect": "Os escritos antigos ganham centro na pessoa de Jesus.",
       "feedbackWrong": {
-        "a": "Jesus trata os textos como vivos e a se cumprir.",
-        "c": "Jesus liga os textos a si, não os deixa soltos."
+        "a": "Jesus liga os textos a si, não os deixa soltos.",
+        "c": "Jesus trata os textos como vivos e a se cumprir."
       },
       "hint": "Veja a respeito de quem tudo foi escrito.",
       "learningObjective": "Revisar a unidade da história bíblica.",
@@ -433,11 +433,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão"
+          "text": "fé"
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "Abraão"
         },
         {
           "id": "c",
@@ -449,8 +449,8 @@
       "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
       "feedbackCorrect": "A bênção antiga alcança povos além do círculo de Abraão.",
       "feedbackWrong": {
-        "a": "Abraão é a origem da bênção, não seu destino aqui.",
-        "b": "A fé é o meio de receber, não quem recebe aqui."
+        "a": "A fé é o meio de receber, não quem recebe aqui.",
+        "b": "Abraão é a origem da bênção, não seu destino aqui."
       },
       "hint": "Procure o povo nomeado como destino.",
       "learningObjective": "Revisar o alcance da bênção de Abraão.",
@@ -552,24 +552,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "depois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "quatrocentos"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Isso, porém, afirmo",
       "feedbackCorrect": "Essa palavra vira o argumento antes de citar a lei.",
       "feedbackWrong": {
-        "b": "Essa palavra marca tempo, não a ressalva feita.",
-        "c": "Isso faz parte do tempo citado por Paulo."
+        "a": "Essa palavra marca tempo, não a ressalva feita.",
+        "b": "Isso faz parte do tempo citado por Paulo."
       },
       "hint": "Procure palavra curta entre vírgulas.",
       "learningObjective": "Reconhecer a ressalva no argumento de Paulo.",
@@ -592,11 +592,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles compreenderam sozinhos com o tempo"
+          "text": "Jesus abriu o entendimento deles para isso"
         },
         {
           "id": "b",
-          "text": "Outros mestres explicaram tudo depois"
+          "text": "Eles compreenderam sozinhos com o tempo"
         },
         {
           "id": "c",
@@ -604,17 +604,17 @@
         },
         {
           "id": "d",
-          "text": "Jesus abriu o entendimento deles para isso"
+          "text": "Outros mestres explicaram tudo depois"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lhes abriu o entendimento para que pudessem compreender as Escrituras",
       "feedbackCorrect": "A compreensão nasce da ação de Jesus sobre eles.",
       "feedbackWrong": {
-        "a": "O texto credita a abertura a Jesus, não ao tempo.",
-        "b": "Nenhum outro mestre é citado neste versículo.",
-        "c": "Admiração havia antes; entender vem da ação dele."
+        "b": "O texto credita a abertura a Jesus, não ao tempo.",
+        "c": "Admiração havia antes; entender vem da ação dele.",
+        "d": "Nenhum outro mestre é citado neste versículo."
       },
       "hint": "Veja quem age para que eles compreendam.",
       "learningObjective": "Relacionar compreensão das Escrituras à ação de Jesus.",
@@ -682,24 +682,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dificilmente"
+          "text": "parcialmente"
         },
         {
           "id": "b",
-          "text": "gratuitamente"
+          "text": "dificilmente"
         },
         {
           "id": "c",
-          "text": "parcialmente"
+          "text": "gratuitamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi gratuitamente que Deus a concedeu a Abraão",
       "feedbackCorrect": "A herança é presente gratuito, não salário por esforço.",
       "feedbackWrong": {
-        "a": "O texto fala de presente, não de custo alto.",
-        "c": "O presente de Deus é inteiro, não pela metade."
+        "a": "O presente de Deus é inteiro, não pela metade.",
+        "b": "O texto fala de presente, não de custo alto."
       },
       "hint": "Veja o modo como o presente foi dado.",
       "learningObjective": "Compreender a herança como presente de Deus.",
@@ -730,7 +730,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Famílias fora do plano de Deus"
+          "text": "Bênção de Abraão às nações"
         },
         {
           "id": "b",
@@ -738,16 +738,16 @@
         },
         {
           "id": "c",
-          "text": "Bênção de Abraão às nações"
+          "text": "Famílias fora do plano de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
       "feedbackCorrect": "A bênção das famílias chega aos gentios em Cristo.",
       "feedbackWrong": {
-        "a": "Os dois textos incluem as famílias no plano.",
-        "b": "Gênesis abre a bênção para todas as famílias."
+        "b": "Gênesis abre a bênção para todas as famílias.",
+        "c": "Os dois textos incluem as famílias no plano."
       },
       "hint": "Compare quem recebe a bênção nos textos.",
       "learningObjective": "Relacionar promessa antiga e alcance aos gentios.",
@@ -792,20 +792,20 @@
         },
         {
           "id": "b",
-          "text": "Depois"
+          "text": "Galileia"
         },
         {
           "id": "c",
-          "text": "Galileia"
+          "text": "Depois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Depois que João foi preso",
       "feedbackCorrect": "Essa palavra liga a prisão de João à pregação de Jesus.",
       "feedbackWrong": {
         "a": "Isso aconteceu com João, não marca a ligação.",
-        "c": "Isso nomeia o lugar, não o passo da história."
+        "b": "Isso nomeia o lugar, não o passo da história."
       },
       "hint": "É a primeira palavra do versículo.",
       "learningObjective": "Reconhecer a ligação entre João e Jesus.",
@@ -947,11 +947,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma só história que conduz a Jesus"
+          "text": "Textos antigos sem valor para hoje"
         },
         {
           "id": "b",
-          "text": "Textos antigos sem valor para hoje"
+          "text": "Cada livro inventa um deus diferente"
         },
         {
           "id": "c",
@@ -959,17 +959,17 @@
         },
         {
           "id": "d",
-          "text": "Cada livro inventa um deus diferente"
+          "text": "Uma só história que conduz a Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "tudo o que a meu respeito está escrito",
       "feedbackCorrect": "Escrituras, promessa e reino se encontram em Jesus.",
       "feedbackWrong": {
-        "b": "Jesus os trata como vivos e a se cumprir nele.",
-        "c": "Jesus liga os textos antigos à sua própria história.",
-        "d": "Do começo ao fim é o mesmo Deus agindo."
+        "a": "Jesus os trata como vivos e a se cumprir nele.",
+        "b": "Do começo ao fim é o mesmo Deus agindo.",
+        "c": "Jesus liga os textos antigos à sua própria história."
       },
       "hint": "Junte Escrituras, promessa e reino em Jesus.",
       "learningObjective": "Escolher a leitura de unidade da história bíblica.",
@@ -1086,24 +1086,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus explica tudo sobre si"
-        },
-        {
-          "id": "b",
           "text": "Discípulos entendem sozinhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Moisés sem ligação com Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Jesus explica tudo sobre si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "na Lei de Moisés, nos Profetas e nos Salmos",
       "feedbackCorrect": "No caminho e à mesa, Jesus se mostra nas Escrituras.",
       "feedbackWrong": {
-        "b": "Nos dois textos quem explica é o próprio Jesus.",
-        "c": "Jesus começa por Moisés falando de si mesmo."
+        "a": "Nos dois textos quem explica é o próprio Jesus.",
+        "b": "Jesus começa por Moisés falando de si mesmo."
       },
       "hint": "Veja quem explica e sobre quem fala.",
       "learningObjective": "Ligar as explicações de Jesus sobre si mesmo.",

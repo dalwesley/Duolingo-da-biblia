@@ -208,7 +208,7 @@
       "options": [
         {
           "id": "a",
-          "text": "arma"
+          "text": "cargas"
         },
         {
           "id": "b",
@@ -216,16 +216,16 @@
         },
         {
           "id": "c",
-          "text": "cargas"
+          "text": "arma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com a outra segurava a arma",
       "feedbackCorrect": "Uma mão trabalhava e a outra segurava a arma, sem parar a obra.",
       "feedbackWrong": {
-        "b": "O muro era o que estava sendo edificado.",
-        "c": "As cargas eram transportadas, não seguradas como defesa."
+        "a": "As cargas eram transportadas, não seguradas como defesa.",
+        "b": "O muro era o que estava sendo edificado."
       },
       "hint": "Procure o objeto de defesa.",
       "learningObjective": "Identificar o que o trabalhador segurava.",
@@ -248,29 +248,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Escondam-se dentro das casas"
-        },
-        {
-          "id": "b",
           "text": "Peçam ajuda aos inimigos"
         },
         {
+          "id": "b",
+          "text": "Escondam-se dentro das casas"
+        },
+        {
           "id": "c",
-          "text": "Abandonem o muro e fujam"
+          "text": "Não temam e lembrem-se do Senhor"
         },
         {
           "id": "d",
-          "text": "Não temam e lembrem-se do Senhor"
+          "text": "Abandonem o muro e fujam"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Lembrai-vos do Senhor, grande e temível",
       "feedbackCorrect": "Neemias encoraja o povo a não temer e a lembrar-se do Senhor.",
       "feedbackWrong": {
-        "a": "O povo é posicionado atrás do muro, pronto, não escondido.",
-        "b": "Os inimigos queriam parar a obra, não ajudar.",
-        "c": "Ele chama o povo a lutar por suas famílias, não a fugir."
+        "a": "Os inimigos queriam parar a obra, não ajudar.",
+        "b": "O povo é posicionado atrás do muro, pronto, não escondido.",
+        "d": "Ele chama o povo a lutar por suas famílias, não a fugir."
       },
       "hint": "Veja a ordem dupla que ele dá.",
       "learningObjective": "Observar o encorajamento de Neemias ao povo.",
@@ -338,24 +338,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lança"
-        },
-        {
-          "id": "b",
           "text": "trombeta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "espada"
+        },
+        {
+          "id": "c",
+          "text": "lança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trabalhavam com a espada cingida à cintura",
       "feedbackCorrect": "Eles edificavam com a espada na cintura, prontos sem largar o trabalho.",
       "feedbackWrong": {
-        "a": "Esse item aparece com os guardas, não na cintura de quem constrói.",
-        "b": "Quem toca esse instrumento fica junto de Neemias."
+        "a": "Quem toca esse instrumento fica junto de Neemias.",
+        "c": "Esse item aparece com os guardas, não na cintura de quem constrói."
       },
       "hint": "Fica preso ao corpo de quem constrói.",
       "learningObjective": "Lembrar como os construtores se mantinham prontos.",
@@ -386,24 +386,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Carne: a fraqueza humana, só em Mateus"
-        },
-        {
-          "id": "b",
           "text": "Vigilância: a mesma raiz de Vigiem nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dia e noite: só em Neemias 4:9"
+        },
+        {
+          "id": "c",
+          "text": "Carne: a fraqueza humana, só em Mateus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estabelecemos uma vigilância contra eles",
       "feedbackCorrect": "Vigilância e Vigiem têm a mesma raiz: orar e vigiar andam juntos.",
       "feedbackWrong": {
-        "a": "Carne está só em Mateus 26:41. Procure a palavra que aparece nos dois versos.",
-        "c": "Dia e noite está só em Neemias 4:9. Procure a palavra que aparece nos dois versos."
+        "b": "Dia e noite está só em Neemias 4:9. Procure a palavra que aparece nos dois versos.",
+        "c": "Carne está só em Mateus 26:41. Procure a palavra que aparece nos dois versos."
       },
       "hint": "Veja o que Jesus manda fazer junto com a oração.",
       "learningObjective": "Ligar a vigilância do povo de Neemias ao vigiar e orar de Jesus.",
@@ -519,29 +519,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Convida os inimigos para ajudar na obra"
-        },
-        {
-          "id": "b",
           "text": "Troca a oração por apenas armas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ora a Deus e monta guarda sem parar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Abandona o muro e foge para o campo"
+        },
+        {
+          "id": "d",
+          "text": "Convida os inimigos para ajudar na obra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nós oramos ao nosso Deus",
       "feedbackCorrect": "A ameaça é respondida com oração, guarda e obra que continua.",
       "feedbackWrong": {
-        "a": "Os inimigos querem confusão, não participar da obra.",
-        "b": "As armas acompanham a oração, não a substituem.",
-        "d": "Ninguém foge; o povo se posiciona e continua."
+        "a": "As armas acompanham a oração, não a substituem.",
+        "c": "Ninguém foge; o povo se posiciona e continua.",
+        "d": "Os inimigos querem confusão, não participar da obra."
       },
       "hint": "Junte o fim do trecho com o começo.",
       "learningObjective": "Relacionar ameaça, oração e vigilância.",
@@ -610,23 +610,23 @@
       "options": [
         {
           "id": "a",
-          "text": "voz"
+          "text": "trombeta"
         },
         {
           "id": "b",
-          "text": "trombeta"
+          "text": "voz"
         },
         {
           "id": "c",
           "text": "espada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "onde ouvirdes o som da trombeta",
       "feedbackCorrect": "O som reúne o povo no ponto de perigo, confiando que Deus luta por eles.",
       "feedbackWrong": {
-        "a": "O texto nomeia um instrumento específico de sinal.",
+        "b": "O texto nomeia um instrumento específico de sinal.",
         "c": "Esse objeto não faz som de reunião."
       },
       "hint": "É um sinal sonoro de reunião.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nossos inimigos"
+          "text": "gentios"
         },
         {
           "id": "b",
@@ -759,7 +759,7 @@
         },
         {
           "id": "c",
-          "text": "gentios"
+          "text": "nossos inimigos"
         }
       ],
       "correctOptionId": "b",
@@ -767,8 +767,8 @@
       "evidenceSpan": "foi por intervenção de nosso Deus",
       "feedbackCorrect": "Até os inimigos reconhecem que a obra foi feita com Deus agindo.",
       "feedbackWrong": {
-        "a": "Eles são quem reconhece, não quem fez a obra.",
-        "c": "Eles observam a obra; o reconhecimento aponta mais alto."
+        "a": "Eles observam a obra; o reconhecimento aponta mais alto.",
+        "c": "Eles são quem reconhece, não quem fez a obra."
       },
       "hint": "Procure quem realizou a obra, segundo eles.",
       "learningObjective": "Sustentar com o texto a ação de Deus na conclusão.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimigos reconhecem a mão de Deus na obra"
-        },
-        {
-          "id": "b",
           "text": "Deus age apenas sem trabalho humano"
         },
         {
+          "id": "b",
+          "text": "Inimigos reconhecem a mão de Deus na obra"
+        },
+        {
           "id": "c",
-          "text": "A rapidez prova só esforço humano"
+          "text": "Muro pronto torna a oração desnecessária"
         },
         {
           "id": "d",
-          "text": "Muro pronto torna a oração desnecessária"
+          "text": "A rapidez prova só esforço humano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "reconheceram que foi por intervenção de nosso Deus",
       "feedbackCorrect": "A obra termina e até os adversários enxergam Deus nela.",
       "feedbackWrong": {
-        "b": "Deus age enquanto o povo trabalha e vigia.",
-        "c": "O próprio texto credita a conclusão à intervenção de Deus.",
-        "d": "A oração sustentou a obra do começo ao fim."
+        "a": "Deus age enquanto o povo trabalha e vigia.",
+        "c": "A oração sustentou a obra do começo ao fim.",
+        "d": "O próprio texto credita a conclusão à intervenção de Deus."
       },
       "hint": "Veja a conclusão que os próprios inimigos tiram.",
       "learningObjective": "Escolher a interpretação sustentada pela conclusão do muro.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "obras"
-        },
-        {
-          "id": "b",
           "text": "vozes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mãos"
+        },
+        {
+          "id": "c",
+          "text": "obras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fortalece as minhas mãos",
       "feedbackCorrect": "Ameaçado, Neemias pede forças para continuar, em vez de desistir.",
       "feedbackWrong": {
-        "a": "Ele pede força pessoal para não largar a tarefa.",
-        "b": "Releia o pedido breve de Neemias 6:9."
+        "a": "Releia o pedido breve de Neemias 6:9.",
+        "c": "Ele pede força pessoal para não largar a tarefa."
       },
       "hint": "É o que os inimigos queriam fazer desistir.",
       "learningObjective": "Lembrar o pedido de força para perseverar na obra.",
@@ -930,11 +930,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vigiar torna Deus desnecessário"
+          "text": "Edificar dispensa confiar"
         },
         {
           "id": "b",
-          "text": "Edificar dispensa confiar"
+          "text": "Vigiar torna Deus desnecessário"
         },
         {
           "id": "c",
@@ -946,8 +946,8 @@
       "evidenceSpan": "nós oramos ao nosso Deus",
       "feedbackCorrect": "Vigiar só faz sentido porque é o Senhor quem guarda e sustenta.",
       "feedbackWrong": {
-        "a": "O salmo diz o contrário sobre vigiar sem o Senhor.",
-        "b": "Nos dois textos, trabalho e confiança andam juntos."
+        "a": "Nos dois textos, trabalho e confiança andam juntos.",
+        "b": "O salmo diz o contrário sobre vigiar sem o Senhor."
       },
       "hint": "Veja quem guarda, segundo o salmo.",
       "learningObjective": "Ligar vigilância humana e sustento de Deus.",

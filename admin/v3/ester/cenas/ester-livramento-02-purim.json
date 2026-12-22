@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "carta"
+          "text": "Purim"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "Purim"
+          "text": "carta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "àqueles dias chamam Purim",
       "feedbackCorrect": "Os dias do livramento recebem o nome de Purim.",
       "feedbackWrong": {
-        "a": "A carta registra os fatos, mas não é o nome da festa.",
-        "b": "Dias é palavra comum; o nome próprio vem em seguida."
+        "b": "Dias é palavra comum; o nome próprio vem em seguida.",
+        "c": "A carta registra os fatos, mas não é o nome da festa."
       },
       "hint": "Procure o nome que a festa recebeu.",
       "learningObjective": "Identificar o nome da festa do livramento.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejum e pano de luto"
+          "text": "Viagens até Jerusalém"
         },
         {
           "id": "b",
-          "text": "Silêncio em todas as cidades"
-        },
-        {
-          "id": "c",
           "text": "Dádivas aos pobres"
         },
         {
+          "id": "c",
+          "text": "Silêncio em todas as cidades"
+        },
+        {
           "id": "d",
-          "text": "Viagens até Jerusalém"
+          "text": "Jejum e pano de luto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e dádivas aos pobres",
       "feedbackCorrect": "Purim une festa, partilha entre pessoas e cuidado com os pobres.",
       "feedbackWrong": {
-        "a": "Jejum e luto pertencem ao antes; agora há festa.",
-        "b": "O texto fala de banquetes e alegria, não de silêncio.",
-        "d": "Nenhuma viagem a Jerusalém é ordenada neste versículo."
+        "a": "Nenhuma viagem a Jerusalém é ordenada neste versículo.",
+        "c": "O texto fala de banquetes e alegria, não de silêncio.",
+        "d": "Jejum e luto pertencem ao antes; agora há festa."
       },
       "hint": "Leia o fim da descrição dos dias de festa.",
       "learningObjective": "Observar as práticas que marcam Purim.",
@@ -339,7 +339,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inimigos"
+          "text": "pobres"
         },
         {
           "id": "b",
@@ -347,16 +347,16 @@
         },
         {
           "id": "c",
-          "text": "pobres"
+          "text": "inimigos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e dádivas aos pobres",
       "feedbackCorrect": "A alegria de Purim inclui cuidado concreto com quem precisa.",
       "feedbackWrong": {
-        "a": "As dádivas citadas são para os pobres, não para inimigos.",
-        "b": "O texto não manda dádivas a reis nesta festa."
+        "b": "O texto não manda dádivas a reis nesta festa.",
+        "c": "As dádivas citadas são para os pobres, não para inimigos."
       },
       "hint": "É quem mais precisa receber na festa.",
       "learningObjective": "Lembrar o cuidado com os pobres em Purim.",
@@ -391,11 +391,11 @@
         },
         {
           "id": "b",
-          "text": "Sossego: aparece nos dois versos"
+          "text": "Banquetes: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Banquetes: aparece nos dois versos"
+          "text": "Sossego: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
@@ -403,8 +403,8 @@
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "Alegria aparece nos dois versos: a tristeza vira alegria, como o óleo que Isaías anuncia.",
       "feedbackWrong": {
-        "b": "Sossego está só em Ester 9:22. Procure a palavra que está nos dois versos.",
-        "c": "Banquetes está só em Ester 9:22. Procure a palavra que está nos dois versos."
+        "b": "Banquetes está só em Ester 9:22. Procure a palavra que está nos dois versos.",
+        "c": "Sossego está só em Ester 9:22. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que muda a tristeza dos judeus.",
       "learningObjective": "Ligar a tristeza que vira alegria em Ester à alegria anunciada por Isaías.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Vem do nome das sortes lançadas contra eles"
-        },
-        {
-          "id": "b",
-          "text": "Vem do livro das crônicas reais"
-        },
-        {
-          "id": "c",
           "text": "Vem do banquete dado pelo rei"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Vem do nome da cidade de Susã"
+        },
+        {
+          "id": "c",
+          "text": "Vem do nome das sortes lançadas contra eles"
+        },
+        {
+          "id": "d",
+          "text": "Vem do livro das crônicas reais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em referência ao nome Pur",
       "feedbackCorrect": "Purim lembra o Pur, as sortes do plano contra os judeus.",
       "feedbackWrong": {
-        "b": "O registro em livro não explica o nome da festa.",
-        "c": "Há banquetes na festa, mas o nome vem de Pur.",
-        "d": "Susã é a cidade dos fatos, não a origem do nome."
+        "a": "Há banquetes na festa, mas o nome vem de Pur.",
+        "b": "Susã é a cidade dos fatos, não a origem do nome.",
+        "d": "O registro em livro não explica o nome da festa."
       },
       "hint": "Leia a palavra curta a que o nome faz referência.",
       "learningObjective": "Compreender a origem do nome Purim.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "anos"
         },
         {
           "id": "b",
-          "text": "meses"
+          "text": "dias"
         },
         {
           "id": "c",
-          "text": "anos"
+          "text": "meses"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos os anos",
       "feedbackCorrect": "A celebração se repete anualmente, no tempo estabelecido.",
       "feedbackWrong": {
-        "a": "São dois dias celebrados, repetidos a cada ano.",
-        "b": "A festa é anual, não uma celebração de todos os meses."
+        "b": "São dois dias celebrados, repetidos a cada ano.",
+        "c": "A festa é anual, não uma celebração de todos os meses."
       },
       "hint": "Pense no ciclo maior citado no fim do versículo.",
       "learningObjective": "Compreender a repetição anual de Purim.",
@@ -662,20 +662,20 @@
         },
         {
           "id": "b",
-          "text": "Lembrar livramento por gerações"
+          "text": "Celebrar apenas uma vez"
         },
         {
           "id": "c",
-          "text": "Celebrar apenas uma vez"
+          "text": "Lembrar livramento por gerações"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a não deixar de celebrar esses dois dias",
       "feedbackCorrect": "Como na Páscoa, um livramento passa a ser lembrado por gerações.",
       "feedbackWrong": {
         "a": "A celebração existe justamente para não esquecer o livramento.",
-        "c": "Os dois textos falam de celebração repetida nas gerações."
+        "b": "Os dois textos falam de celebração repetida nas gerações."
       },
       "hint": "Veja quem continua celebrando nos dois textos.",
       "learningObjective": "Relacionar Purim à memória de livramentos por gerações.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "geração"
+          "text": "memória"
         },
         {
           "id": "b",
@@ -759,16 +759,16 @@
         },
         {
           "id": "c",
-          "text": "memória"
+          "text": "geração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a memória deles nunca se extinguiria",
       "feedbackCorrect": "O que permanece entre os descendentes é a lembrança daqueles dias.",
       "feedbackWrong": {
-        "a": "Geração indica quem lembra, não o que permanece.",
-        "b": "Cidades indicam onde se celebra, não o que permanece."
+        "b": "Cidades indicam onde se celebra, não o que permanece.",
+        "c": "Geração indica quem lembra, não o que permanece."
       },
       "hint": "Procure o substantivo ligado a nunca se extinguir.",
       "learningObjective": "Sustentar no texto a memória permanente de Purim.",
@@ -791,7 +791,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um costume sem ligação com o livramento"
+          "text": "Um luto anual pela antiga ameaça"
         },
         {
           "id": "b",
@@ -799,11 +799,11 @@
         },
         {
           "id": "c",
-          "text": "Um luto anual pela antiga ameaça"
+          "text": "Uma festa privada só para Susã"
         },
         {
           "id": "d",
-          "text": "Uma festa privada só para Susã"
+          "text": "Um costume sem ligação com o livramento"
         }
       ],
       "correctOptionId": "b",
@@ -811,9 +811,9 @@
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "Purim transmite às gerações a alegria de um livramento real.",
       "feedbackWrong": {
-        "a": "A festa nasce justamente dos dias de sossego dos inimigos.",
-        "c": "A tristeza se mudou em alegria; não é luto anual.",
-        "d": "O texto alcança famílias, províncias e cidades, não só Susã."
+        "a": "A tristeza se mudou em alegria; não é luto anual.",
+        "c": "O texto alcança famílias, províncias e cidades, não só Susã.",
+        "d": "A festa nasce justamente dos dias de sossego dos inimigos."
       },
       "hint": "Junte a alegria de 9:22 com as gerações de 9:28.",
       "learningObjective": "Escolher a interpretação sustentada sobre Purim.",
@@ -886,20 +886,20 @@
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "festa"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e o luto em dia de festa",
       "feedbackCorrect": "O luto daquele mês se transforma em celebração para o povo.",
       "feedbackWrong": {
         "a": "O texto fala de descanso e alegria, não de um dia comum.",
-        "b": "A celebração é marcada por banquetes, não por silêncio."
+        "c": "A celebração é marcada por banquetes, não por silêncio."
       },
       "hint": "Veja em que o luto se transformou.",
       "learningObjective": "Lembrar a palavra que marca a virada do luto.",
@@ -930,7 +930,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Festas substituem a memória"
+          "text": "Cada geração esquece a anterior"
         },
         {
           "id": "b",
@@ -938,7 +938,7 @@
         },
         {
           "id": "c",
-          "text": "Cada geração esquece a anterior"
+          "text": "Festas substituem a memória"
         }
       ],
       "correctOptionId": "b",
@@ -946,8 +946,8 @@
       "evidenceSpan": "seriam lembrados e comemorados por cada geração",
       "feedbackCorrect": "Purim e o Salmo mostram gerações passando adiante os feitos de Deus.",
       "feedbackWrong": {
-        "a": "A festa é justamente o meio de guardar a memória.",
-        "c": "Os dois textos insistem em lembrar, não em esquecer."
+        "a": "Os dois textos insistem em lembrar, não em esquecer.",
+        "c": "A festa é justamente o meio de guardar a memória."
       },
       "hint": "Veja o papel de uma geração diante da seguinte.",
       "learningObjective": "Ligar Purim ao anúncio dos feitos de Deus entre gerações.",

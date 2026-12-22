@@ -185,24 +185,24 @@
       "options": [
         {
           "id": "a",
-          "text": "muitos são"
-        },
-        {
-          "id": "b",
           "text": "porta estreita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "à perdição"
+        },
+        {
+          "id": "c",
+          "text": "muitos são"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Entrem pela porta estreita",
       "feedbackCorrect": "A entrada do Reino não é a mais larga da praça: é estreita e decisiva.",
       "feedbackWrong": {
-        "a": "Isso descreve quem entra pela porta errada aqui.",
-        "c": "Isso é o destino da outra porta, a ampla e popular."
+        "b": "Isso é o destino da outra porta, a ampla e popular.",
+        "c": "Isso descreve quem entra pela porta errada aqui."
       },
       "hint": "Procure a ordem logo no começo do versículo.",
       "learningObjective": "Identificar a porta certa em 7:13.",
@@ -315,24 +315,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apertado"
+          "text": "espaçoso"
         },
         {
           "id": "b",
-          "text": "fácil"
+          "text": "apertado"
         },
         {
           "id": "c",
-          "text": "espaçoso"
+          "text": "fácil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "apertado é o caminho que conduz à vida",
       "feedbackCorrect": "Apertado não quer dizer sem alegria: quer dizer focado em Jesus, sem atalhos largos.",
       "feedbackWrong": {
-        "b": "Jesus nunca chama esse caminho de fácil ou popular.",
-        "c": "Espaçoso é justamente o caminho que leva à perdição."
+        "a": "Espaçoso é justamente o caminho que leva à perdição.",
+        "c": "Jesus nunca chama esse caminho de fácil ou popular."
       },
       "hint": "É o adjetivo oposto a espaçoso no texto.",
       "learningObjective": "Lembrar como é o caminho da vida.",
@@ -363,24 +363,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porta: só aparece em Mateus 7:13"
+          "text": "Caminho: a palavra aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Perdição: só aparece em Mateus 7:13"
+          "text": "Porta: só aparece em Mateus 7:13"
         },
         {
           "id": "c",
-          "text": "Caminho: a palavra aparece nos dois versos"
+          "text": "Perdição: só aparece em Mateus 7:13"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela porta estreita",
       "feedbackCorrect": "Caminho aparece nos dois versos: há dois caminhos, o dos justos e o que leva à perdição.",
       "feedbackWrong": {
-        "a": "Porta está só em Mateus 7:13. Procure a palavra que está nos dois versos.",
-        "b": "Perdição está só em Mateus 7:13. Procure a palavra que está nos dois versos."
+        "b": "Porta está só em Mateus 7:13. Procure a palavra que está nos dois versos.",
+        "c": "Perdição está só em Mateus 7:13. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense nas duas estradas que o texto põe lado a lado.",
       "learningObjective": "Ligar os dois caminhos ao destino de cada um.",
@@ -500,7 +500,7 @@
         },
         {
           "id": "b",
-          "text": "Troca perdição certa por vida para poucos que acertam"
+          "text": "Iguala os destinos dos dois caminhos citados"
         },
         {
           "id": "c",
@@ -508,17 +508,17 @@
         },
         {
           "id": "d",
-          "text": "Iguala os destinos dos dois caminhos citados"
+          "text": "Troca perdição certa por vida para poucos que acertam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "caminho que conduz à vida",
       "feedbackCorrect": "Dois caminhos, dois destinos: Jesus deixa a escolha clara e urgente.",
       "feedbackWrong": {
         "a": "Vida está no caminho apertado, não no da multidão fácil.",
-        "c": "Entrem é uma ordem: a escolha não pode ser adiada para sempre.",
-        "d": "Perdição e vida são destinos opostos nos dois versículos."
+        "b": "Perdição e vida são destinos opostos nos dois versículos.",
+        "c": "Entrem é uma ordem: a escolha não pode ser adiada para sempre."
       },
       "hint": "Compare destino e público dos dois versículos.",
       "learningObjective": "Compreender o contraste dos dois caminhos.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "poucos"
+          "text": "muitos"
         },
         {
           "id": "b",
@@ -594,16 +594,16 @@
         },
         {
           "id": "c",
-          "text": "muitos"
+          "text": "poucos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "poucos são os que o acertam",
       "feedbackCorrect": "Acertar esse caminho é decisão de poucos, e Jesus quer que sejamos deles.",
       "feedbackWrong": {
-        "b": "Todos não é a contagem que Jesus faz aqui.",
-        "c": "Muitos são os da porta ampla, no versículo anterior."
+        "a": "Muitos são os da porta ampla, no versículo anterior.",
+        "b": "Todos não é a contagem que Jesus faz aqui."
       },
       "hint": "É o oposto de muitos no contraste do texto.",
       "learningObjective": "Lembrar quantos acertam o caminho.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus é a porta verdadeira"
+          "text": "Qualquer porta salva igual"
         },
         {
           "id": "b",
-          "text": "Porta é só uma metáfora vazia"
+          "text": "Jesus é a porta verdadeira"
         },
         {
           "id": "c",
-          "text": "Qualquer porta salva igual"
+          "text": "Porta é só uma metáfora vazia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Entrem pela porta estreita",
       "feedbackCorrect": "Em João, o próprio Jesus se apresenta como a porta por onde se entra e se é salvo.",
       "feedbackWrong": {
-        "b": "A metáfora aponta uma pessoa real: o próprio Cristo.",
-        "c": "Os dois textos concentram a entrada em Jesus, não em atalhos."
+        "a": "Os dois textos concentram a entrada em Jesus, não em atalhos.",
+        "c": "A metáfora aponta uma pessoa real: o próprio Cristo."
       },
       "hint": "Veja quem se declara porta no Evangelho de João.",
       "learningObjective": "Relacionar a porta estreita à pessoa de Jesus.",
@@ -727,24 +727,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o acertam"
-        },
-        {
-          "id": "b",
           "text": "porta e apertado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "conduz à vida"
+        },
+        {
+          "id": "c",
+          "text": "o acertam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "apertado é o caminho que conduz à vida",
       "feedbackCorrect": "Apertado por fora, vivo por dentro: é esse o destino que Jesus promete.",
       "feedbackWrong": {
-        "a": "Isso fala de quem acerta, não de onde o caminho leva.",
-        "b": "Isso descreve a entrada e o caminho, não o destino final."
+        "a": "Isso descreve a entrada e o caminho, não o destino final.",
+        "c": "Isso fala de quem acerta, não de onde o caminho leva."
       },
       "hint": "Procure o destino depois do verbo conduz.",
       "learningObjective": "Sustentar no texto o destino de vida.",
@@ -767,29 +767,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele depende só de nascer numa família religiosa"
+          "text": "Ele é o mais popular e dispensa decisão séria"
         },
         {
           "id": "b",
-          "text": "Ele é estreito, pouco procurado e conduz à vida"
-        },
-        {
-          "id": "c",
           "text": "Ele termina igual ao caminho espaçoso da maioria"
         },
         {
+          "id": "c",
+          "text": "Ele é estreito, pouco procurado e conduz à vida"
+        },
+        {
           "id": "d",
-          "text": "Ele é o mais popular e dispensa decisão séria"
+          "text": "Ele depende só de nascer numa família religiosa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estreita é a porta e apertado é o caminho",
       "feedbackCorrect": "Jesus é honesto sobre custo e destino: caminho apertado, vida verdadeira no fim.",
       "feedbackWrong": {
-        "a": "Entrar é decisão pessoal que Jesus ordena a cada ouvinte.",
-        "c": "Os destinos são opostos: perdição e vida com Deus.",
-        "d": "Poucos o acertam; decisão séria é justamente o ponto."
+        "a": "Poucos o acertam; decisão séria é justamente o ponto.",
+        "b": "Os destinos são opostos: perdição e vida com Deus.",
+        "d": "Entrar é decisão pessoal que Jesus ordena a cada ouvinte."
       },
       "hint": "Junte largura, público e destino dos caminhos.",
       "learningObjective": "Escolher a interpretação sustentada por 7:13–14.",
@@ -858,24 +858,24 @@
       "options": [
         {
           "id": "a",
-          "text": "roupas"
-        },
-        {
-          "id": "b",
           "text": "frutos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "discursos"
+        },
+        {
+          "id": "c",
+          "text": "roupas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pelos seus frutos vocês os conhecerão",
       "feedbackCorrect": "Logo depois da porta, Jesus ensina a testar quem fala em nome de Deus.",
       "feedbackWrong": {
-        "a": "Disfarce de ovelha engana; o fruto revela o interior.",
-        "c": "Discurso bonito sem fruto é justamente o perigo alertado."
+        "b": "Discurso bonito sem fruto é justamente o perigo alertado.",
+        "c": "Disfarce de ovelha engana; o fruto revela o interior."
       },
       "hint": "Pense no que uma árvore mostra com o tempo.",
       "learningObjective": "Lembrar o teste dos frutos em 7:16.",
@@ -910,11 +910,11 @@
         },
         {
           "id": "b",
-          "text": "Caminhos levam ao mesmo fim"
+          "text": "Vida dispensa qualquer caminho"
         },
         {
           "id": "c",
-          "text": "Vida dispensa qualquer caminho"
+          "text": "Caminhos levam ao mesmo fim"
         }
       ],
       "correctOptionId": "a",
@@ -922,8 +922,8 @@
       "evidenceSpan": "caminho que conduz à vida",
       "feedbackCorrect": "O caminho apertado tem nome: Jesus, que se declara caminho, verdade e vida.",
       "feedbackWrong": {
-        "b": "Jesus separa os destinos em vez de igualar os caminhos.",
-        "c": "A vida é encontrada nele, não fora de caminho algum."
+        "b": "A vida é encontrada nele, não fora de caminho algum.",
+        "c": "Jesus separa os destinos em vez de igualar os caminhos."
       },
       "hint": "Veja o que Jesus declara ser em João 14.",
       "learningObjective": "Ligar o caminho da vida à pessoa de Jesus.",

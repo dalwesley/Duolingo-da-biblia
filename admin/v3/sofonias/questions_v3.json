@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um dia calmo e silencioso"
+        "text": "Um dia de festa e colheita"
       },
       {
         "id": "b",
@@ -97,11 +97,11 @@
       },
       {
         "id": "c",
-        "text": "Um dia de festa e colheita"
+        "text": "Um dia comum como os outros"
       },
       {
         "id": "d",
-        "text": "Um dia comum como os outros"
+        "text": "Um dia calmo e silencioso"
       }
     ],
     "correctOptionId": "b",
@@ -109,9 +109,9 @@
     "evidenceSpan": "um dia de indignação",
     "feedbackCorrect": "O versículo acumula palavras solenes para mostrar a gravidade daquele dia.",
     "feedbackWrong": {
-      "a": "O texto fala de alvoroço e desolação, e não de calma.",
-      "c": "O texto fala de angústia e trevas, e não de festa.",
-      "d": "O texto o separa dos outros dias pela sua gravidade."
+      "a": "O texto fala de angústia e trevas, e não de festa.",
+      "c": "O texto o separa dos outros dias pela sua gravidade.",
+      "d": "O texto fala de alvoroço e desolação, e não de calma."
     },
     "hint": "Leia as primeiras descrições do versículo.",
     "learningObjective": "Observar as descrições do dia em Sofonias 1:15.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "amargo"
+        "text": "distante"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "distante"
+        "text": "amargo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Dia do Senhor é amargo",
     "feedbackCorrect": "O dia é chamado assim para mostrar que trará dor, e não alívio fácil.",
     "feedbackWrong": {
-      "b": "O texto usa a palavra oposta para descrever esse dia.",
-      "c": "O texto diz que o dia está próximo, e não longe."
+      "a": "O texto diz que o dia está próximo, e não longe.",
+      "b": "O texto usa a palavra oposta para descrever esse dia."
     },
     "hint": "Pense no gosto ruim daquele dia.",
     "learningObjective": "Lembrar a descrição do Dia do Senhor.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Sofonias 1:14 comunica que se liga a este contexto?",
-    "prompt": "O que Sofonias 1:14 comunica que se liga a este contexto?",
-    "cue": "O que Sofonias 1:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
+    "prompt": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
+    "cue": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
     "verseRef": "Sofonias 1:14",
     "passageText": "O grande Dia do Senhor está próximo, muito próximo, e se apressa rapidamente. Atenção! O Dia do Senhor é amargo, e nele clama até o homem poderoso.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "O grande Dia do Senhor está próximo, muito próximo, e se apressa rapidamente. Atenção! O Dia do Senhor é amargo, e nele clama até o homem poderoso."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Dia do Senhor não está longe e exige atenção agora."
+      "ref": "Joel 2:11",
+      "text": "E o Senhor levanta a sua voz diante do seu exército, pois muitíssimo grande é o seu arraial; porque é poderoso quem executa a sua palavra. Grande é o Dia do Senhor e mui terrível! Quem o poderá suportar?"
     },
     "options": [
       {
         "id": "a",
-        "text": "O dia está muito próximo"
+        "text": "Rapidamente: o dia chega depressa nos dois versos"
       },
       {
         "id": "b",
-        "text": "O dia nunca chegará"
+        "text": "Dia do Senhor: a mesma expressão nos dois versos"
       },
       {
         "id": "c",
-        "text": "Só os fracos temem"
+        "text": "Amargo: o dia é só sofrimento nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "está próximo, muito próximo",
-    "feedbackCorrect": "A repetição da proximidade torna o aviso urgente para quem ouve.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "O Dia do Senhor é amargo",
+    "feedbackCorrect": "Dia do Senhor aparece nos dois versos: é o mesmo dia de juízo.",
     "feedbackWrong": {
-      "b": "O texto afirma o contrário, pois o dia se apressa.",
-      "c": "O texto diz que até o homem poderoso clama naquele dia."
+      "a": "Rapidamente está só em Sofonias 1:14. Procure a expressão que está nos dois versos.",
+      "c": "Amargo está só em Sofonias 1:14. Procure a expressão que está nos dois versos."
     },
-    "hint": "Repare na repetição sobre a distância do dia.",
-    "learningObjective": "Ligar Sofonias 1:14 à urgência do aviso.",
+    "hint": "Veja como Sofonias chama o dia que se aproxima.",
+    "learningObjective": "Ligar o Dia do Senhor de Sofonias ao dia terrível de Joel.",
     "evidence": [
-      "Sofonias 1:14"
-    ]
+      "Sofonias 1:14",
+      "Joel 2:11"
+    ],
+    "link": {
+      "a": [
+        "Dia do Senhor",
+        "amargo",
+        "clama"
+      ],
+      "b": [
+        "Dia do Senhor",
+        "suportar",
+        "quem o poderá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Dia do Senhor é o mesmo dia em Sofonias 1 e em Joel 2."
+    }
   },
   {
     "id": "sofonias-cam-sofonias-sofonias-01-dia-de-juizo-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "amargo"
-      },
-      {
-        "id": "b",
         "text": "rapidamente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Atenção"
+      },
+      {
+        "id": "c",
+        "text": "amargo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e se apressa rapidamente",
     "feedbackCorrect": "Essa palavra mostra que o dia não anda devagar, mas se apressa.",
     "feedbackWrong": {
-      "a": "Essa palavra descreve o sabor do dia, não a sua pressa.",
-      "c": "Essa palavra pede atenção, mas não indica a velocidade do dia."
+      "b": "Essa palavra pede atenção, mas não indica a velocidade do dia.",
+      "c": "Essa palavra descreve o sabor do dia, não a sua pressa."
     },
     "hint": "Procure como o dia se move.",
     "learningObjective": "Reconhecer a palavra que marca a urgência.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Torna urgente ouvir antes que o dia chegue"
+        "text": "Adia o aviso para um futuro sem importância"
       },
       {
         "id": "b",
-        "text": "Adia o aviso para um futuro sem importância"
+        "text": "Transforma o dia em motivo de festa imediata"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "Transforma o dia em motivo de festa imediata"
+        "text": "Torna urgente ouvir antes que o dia chegue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "está próximo, muito próximo",
     "feedbackCorrect": "Repetir a proximidade aperta o aviso sobre quem ouve agora.",
     "feedbackWrong": {
-      "b": "A repetição aproxima o dia, e não o empurra para longe.",
-      "c": "Até o homem poderoso clama, sem exceção pela força.",
-      "d": "O dia é chamado de amargo, e não de festa."
+      "a": "A repetição aproxima o dia, e não o empurra para longe.",
+      "b": "O dia é chamado de amargo, e não de festa.",
+      "c": "Até o homem poderoso clama, sem exceção pela força."
     },
     "hint": "Pense no efeito de repetir a mesma ideia.",
     "learningObjective": "Compreender o efeito da repetição em Sofonias 1:14.",
@@ -436,20 +454,20 @@
       },
       {
         "id": "b",
-        "text": "indignação"
+        "text": "demora"
       },
       {
         "id": "c",
-        "text": "demora"
+        "text": "indignação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "um dia de indignação",
     "feedbackCorrect": "Essa palavra abre a lista e mostra a seriedade do juízo naquele dia.",
     "feedbackWrong": {
       "a": "O texto mostra Deus agindo com seriedade, e não sem se importar.",
-      "c": "O texto fala de pressa do dia, e não de demora de Deus."
+      "b": "O texto fala de pressa do dia, e não de demora de Deus."
     },
     "hint": "Pense na reação de quem foi ofendido.",
     "learningObjective": "Compreender o peso da primeira descrição do dia.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O dia do Senhor se aproxima"
-      },
-      {
-        "id": "b",
         "text": "Festa sem nenhum aviso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Um dia comum sem juízo"
+      },
+      {
+        "id": "c",
+        "text": "O dia do Senhor se aproxima"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O grande Dia do Senhor está próximo",
     "feedbackCorrect": "Os dois profetas anunciam a chegada próxima do dia do Senhor.",
     "feedbackWrong": {
-      "b": "Os dois textos soam um alerta, e não anunciam só festa.",
-      "c": "Os dois textos tratam esse dia com solenidade e aviso."
+      "a": "Os dois textos soam um alerta, e não anunciam só festa.",
+      "b": "Os dois textos tratam esse dia com solenidade e aviso."
     },
     "hint": "Compare o que os dois dizem sobre a chegada.",
     "learningObjective": "Relacionar o aviso de Sofonias ao de Joel.",
     "evidence": [
       "Sofonias 1:14",
       "Joel 2:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se apressa rapidamente",
+        "homem poderoso",
+        "amargo"
+      ],
+      "b": [
+        "já está próximo",
+        "monte santo",
+        "habitantes da terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sofonias diz que o dia se apressa, e Joel diz que ele já está perto."
+    }
   },
   {
     "id": "sofonias-pro-sofonias-sofonias-01-dia-de-juizo-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "densas trevas"
+        "text": "alvoroço e desolação"
       },
       {
         "id": "b",
-        "text": "angústia e aflição"
+        "text": "densas trevas"
       },
       {
         "id": "c",
-        "text": "alvoroço e desolação"
+        "text": "angústia e aflição"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um dia de nuvens e densas trevas",
     "feedbackCorrect": "As palavras de escuridão fecham o retrato solene daquele dia.",
     "feedbackWrong": {
-      "b": "Isso nomeia a dor do dia, não a sua escuridão.",
-      "c": "Isso nomeia a confusão do dia, não a sua escuridão."
+      "a": "Isso nomeia a confusão do dia, não a sua escuridão.",
+      "c": "Isso nomeia a dor do dia, não a sua escuridão."
     },
     "hint": "Procure o fim da lista de descrições.",
     "learningObjective": "Sustentar com o texto a escuridão do dia.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "É um dia próximo e sério que pede atenção agora"
-      },
-      {
-        "id": "b",
-        "text": "É um dia que a força humana consegue evitar"
-      },
-      {
-        "id": "c",
         "text": "É um dia distante que permite adiar a resposta"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "É um dia próximo e sério que pede atenção agora"
+      },
+      {
+        "id": "c",
         "text": "É um dia leve que só assusta quem é fraco"
+      },
+      {
+        "id": "d",
+        "text": "É um dia que a força humana consegue evitar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O grande Dia do Senhor está próximo",
     "feedbackCorrect": "Proximidade, amargura e trevas pedem uma resposta de atenção agora.",
     "feedbackWrong": {
-      "b": "Nenhuma força é apresentada como escape naquele dia.",
-      "c": "O texto repete que o dia está muito próximo.",
-      "d": "Até o homem poderoso clama, sem exceção pela força."
+      "a": "O texto repete que o dia está muito próximo.",
+      "c": "Até o homem poderoso clama, sem exceção pela força.",
+      "d": "Nenhuma força é apresentada como escape naquele dia."
     },
     "hint": "Junte proximidade, amargura e trevas.",
     "learningObjective": "Escolher a interpretação sustentada por Sofonias 1.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Poder garante escapar do dia"
+        "text": "O dia pode trazer trevas"
       },
       {
         "id": "b",
-        "text": "O dia é só alegria"
+        "text": "Poder garante escapar do dia"
       },
       {
         "id": "c",
-        "text": "O dia pode trazer trevas"
+        "text": "O dia é só alegria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Dia do Senhor é amargo",
     "feedbackCorrect": "Amós corrige quem espera só luz, e Sofonias chama o dia de amargo.",
     "feedbackWrong": {
-      "a": "Sofonias diz que até o homem poderoso clama naquele dia.",
-      "b": "Os dois textos ligam esse dia a trevas, e não só a alegria."
+      "b": "Sofonias diz que até o homem poderoso clama naquele dia.",
+      "c": "Os dois textos ligam esse dia a trevas, e não só a alegria."
     },
     "hint": "Veja o que Amós diz a quem deseja esse dia.",
     "learningObjective": "Ligar Sofonias e Amós no aviso sobre o dia.",
     "evidence": [
       "Sofonias 1:14",
       "Amós 5:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "amargo",
+        "homem poderoso",
+        "muito próximo"
+      ],
+      "b": [
+        "dia de trevas",
+        "Para que serve",
+        "desejam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sofonias diz que o dia é amargo; Amós diz que ele pode ser de trevas.",
+      "ask": true
+    }
   },
   {
     "id": "sofonias-sem-sofonias-sofonias-02-o-senhor-se-alegra-p-01",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Entregou as sentenças ao inimigo"
+        "text": "Aumentou as sentenças contra o povo"
       },
       {
         "id": "b",
-        "text": "Afastou as sentenças que eram contra o povo"
-      },
-      {
-        "id": "c",
         "text": "Escondeu as sentenças sem resolvê-las"
       },
       {
+        "id": "c",
+        "text": "Entregou as sentenças ao inimigo"
+      },
+      {
         "id": "d",
-        "text": "Aumentou as sentenças contra o povo"
+        "text": "Afastou as sentenças que eram contra o povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
     "feedbackCorrect": "Antes do canto, o Senhor remove o que condenava o povo.",
     "feedbackWrong": {
-      "a": "O texto diz que ele lançou fora o inimigo, não as sentenças a ele.",
-      "c": "O texto diz que ele as afastou, e não que as escondeu.",
-      "d": "O texto usa o verbo oposto sobre as sentenças."
+      "a": "O texto usa o verbo oposto sobre as sentenças.",
+      "b": "O texto diz que ele as afastou, e não que as escondeu.",
+      "c": "O texto diz que ele lançou fora o inimigo, não as sentenças a ele."
     },
     "hint": "Leia o primeiro verbo do versículo.",
     "learningObjective": "Observar a ação do Senhor pelas sentenças.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "duvida"
-      },
-      {
-        "id": "b",
         "text": "esconde"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "exulta"
+      },
+      {
+        "id": "c",
+        "text": "duvida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Alegra-te e exulta de todo o coração",
     "feedbackCorrect": "O convite é para uma alegria inteira, de todo o coração.",
     "feedbackWrong": {
-      "a": "O texto chama para se alegrar, e não para duvidar.",
-      "b": "O texto chama para cantar abertamente, e não para se esconder."
+      "a": "O texto chama para cantar abertamente, e não para se esconder.",
+      "c": "O texto chama para se alegrar, e não para duvidar."
     },
     "hint": "Veja o verbo ligado a de todo o coração.",
     "learningObjective": "Lembrar o convite à alegria em Sofonias 3:14.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Sofonias 3:15 comunica que se liga a este contexto?",
-    "prompt": "O que Sofonias 3:15 comunica que se liga a este contexto?",
-    "cue": "O que Sofonias 3:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
+    "prompt": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
+    "cue": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
     "verseRef": "Sofonias 3:15",
     "passageText": "O Senhor afastou as sentenças que eram contra você e lançou fora o seu inimigo. O Senhor, o Rei de Israel, está no meio de você; você não verá mais mal algum.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "O Senhor afastou as sentenças que eram contra você e lançou fora o seu inimigo. O Senhor, o Rei de Israel, está no meio de você; você não verá mais mal algum."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo pode cantar porque Deus removeu o que o condenava."
+      "ref": "Isaías 44:6",
+      "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "O medo deve continuar"
+        "text": "Rei de Israel: o mesmo título nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus lançou fora o inimigo"
+        "text": "No meio: Deus está entre o povo"
       },
       {
         "id": "c",
-        "text": "O povo continua condenado"
+        "text": "Lançou fora: Deus afasta o inimigo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "lançou fora o seu inimigo",
-    "feedbackCorrect": "Sem sentenças e sem inimigo, o povo tem motivo para cantar.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "O Senhor, o Rei de Israel",
+    "feedbackCorrect": "Rei de Israel aparece nos dois versos: o Senhor reina sobre o seu povo.",
     "feedbackWrong": {
-      "a": "No versículo seguinte, o povo ouve para não temer.",
-      "c": "O texto diz que o Senhor afastou as sentenças contra o povo."
+      "b": "No meio está só em Sofonias 3:15. Procure o título que está nos dois versos.",
+      "c": "Lançou fora está só em Sofonias 3:15. Procure o título que está nos dois versos."
     },
-    "hint": "Veja o que Deus fez com quem acusava.",
-    "learningObjective": "Ligar Sofonias 3:15 ao motivo do canto.",
+    "hint": "Veja quem o profeta chama de rei.",
+    "learningObjective": "Ligar o Senhor, Rei de Israel, de Sofonias ao mesmo título em Isaías.",
     "evidence": [
-      "Sofonias 3:15"
-    ]
+      "Sofonias 3:15",
+      "Isaías 44:6"
+    ],
+    "link": {
+      "a": [
+        "Rei de Israel",
+        "afastou as sentenças",
+        "lançou fora"
+      ],
+      "b": [
+        "Rei de Israel",
+        "não há Deus",
+        "o Primeiro"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Rei de Israel de Sofonias é o mesmo Senhor que diz não haver outro Deus."
+    }
   },
   {
     "id": "sofonias-cam-sofonias-sofonias-02-o-senhor-se-alegra-p-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "contra você"
+        "text": "no meio"
       },
       {
         "id": "b",
-        "text": "seu inimigo"
+        "text": "contra você"
       },
       {
         "id": "c",
-        "text": "no meio"
+        "text": "seu inimigo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "está no meio de você",
     "feedbackCorrect": "O Rei não está longe, mas presente no meio do povo.",
     "feedbackWrong": {
-      "a": "Isso fala das sentenças afastadas, não do lugar do Rei.",
-      "b": "Isso fala de quem foi lançado fora, não do lugar do Rei."
+      "b": "Isso fala das sentenças afastadas, não do lugar do Rei.",
+      "c": "Isso fala de quem foi lançado fora, não do lugar do Rei."
     },
     "hint": "Procure onde o Rei está em relação ao povo.",
     "learningObjective": "Reconhecer a presença do Senhor no meio.",
@@ -1105,28 +1176,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra a resposta ao medo depois da ação de Deus"
+        "text": "Anula a promessa de Deus estar no meio"
       },
       {
         "id": "b",
-        "text": "Troca o Rei de Israel por outro rei"
+        "text": "Mostra a resposta ao medo depois da ação de Deus"
       },
       {
         "id": "c",
-        "text": "Anula a promessa de Deus estar no meio"
+        "text": "Troca o Rei de Israel por outro rei"
       },
       {
         "id": "d",
         "text": "Manda o povo temer mais do que antes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não temas, ó Sião",
     "feedbackCorrect": "Depois que Deus age e está no meio, o povo ouve para não temer.",
     "feedbackWrong": {
-      "b": "O Rei continua sendo o Senhor, presente no meio.",
-      "c": "O não temas confirma a presença, e não a anula.",
+      "a": "O não temas confirma a presença, e não a anula.",
+      "c": "O Rei continua sendo o Senhor, presente no meio.",
       "d": "O texto manda não temer, com os braços firmes."
     },
     "hint": "Veja a ordem entre agir de Deus e não temer.",
@@ -1243,7 +1314,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus está longe do povo"
+        "text": "O povo canta sozinho"
       },
       {
         "id": "b",
@@ -1251,7 +1322,7 @@
       },
       {
         "id": "c",
-        "text": "O povo canta sozinho"
+        "text": "Deus está longe do povo"
       }
     ],
     "correctOptionId": "b",
@@ -1259,15 +1330,32 @@
     "evidenceSpan": "está no meio de ti",
     "feedbackCorrect": "Os dois textos celebram o Senhor presente no meio do seu povo.",
     "feedbackWrong": {
-      "a": "Os dois textos afirmam a presença de Deus, e não a distância.",
-      "c": "Nos dois, o canto nasce da presença de Deus."
+      "a": "Nos dois, o canto nasce da presença de Deus.",
+      "c": "Os dois textos afirmam a presença de Deus, e não a distância."
     },
     "hint": "Compare a expressão sobre o lugar de Deus.",
     "learningObjective": "Relacionar a presença de Deus em Sofonias e Isaías.",
     "evidence": [
       "Sofonias 3:17",
       "Isaías 12:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "regozijando-se em ti",
+        "poderoso para salvar",
+        "seu amor"
+      ],
+      "b": [
+        "exulta e canta",
+        "Santo de Israel",
+        "habitante de Sião"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus se regozija com júbilo, e o povo responde exultando e cantando."
+    }
   },
   {
     "id": "sofonias-pro-sofonias-sofonias-02-o-senhor-se-alegra-p-01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "teu Deus"
+        "text": "para salvar-te"
       },
       {
         "id": "b",
@@ -1327,7 +1415,7 @@
       },
       {
         "id": "c",
-        "text": "para salvar-te"
+        "text": "teu Deus"
       }
     ],
     "correctOptionId": "b",
@@ -1335,8 +1423,8 @@
     "evidenceSpan": "Ele se deleitará em ti com alegria",
     "feedbackCorrect": "A alegria aqui não é só do povo, mas do próprio Deus por ele.",
     "feedbackWrong": {
-      "a": "Isso nomeia quem Deus é para o povo, não a sua alegria.",
-      "c": "Isso mostra o poder de Deus, não diretamente a sua alegria."
+      "a": "Isso mostra o poder de Deus, não diretamente a sua alegria.",
+      "c": "Isso nomeia quem Deus é para o povo, não a sua alegria."
     },
     "hint": "Procure a parte ligada ao deleite de Deus.",
     "learningObjective": "Sustentar com o texto a alegria de Deus.",
@@ -1363,25 +1451,25 @@
       },
       {
         "id": "b",
-        "text": "O juízo anterior torna impossível qualquer canto"
-      },
-      {
-        "id": "c",
         "text": "Deus está presente, salva e se alegra pelo povo"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O povo se salva sozinho e depois convida Deus"
+      },
+      {
+        "id": "d",
+        "text": "O juízo anterior torna impossível qualquer canto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
     "feedbackCorrect": "Presença, salvação e alegria de Deus aparecem juntas no desfecho.",
     "feedbackWrong": {
       "a": "O texto o coloca no meio e se deleitando com alegria.",
-      "b": "O canto vem justamente depois que Deus afasta as sentenças.",
-      "d": "Quem afasta sentenças e salva é o Senhor."
+      "c": "Quem afasta sentenças e salva é o Senhor.",
+      "d": "O canto vem justamente depois que Deus afasta as sentenças."
     },
     "hint": "Junte presença, salvação e alegria.",
     "learningObjective": "Escolher a interpretação do desfecho de Sofonias.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se alegra pelo povo"
+        "text": "Deus se alegra sem salvar"
       },
       {
         "id": "b",
-        "text": "A alegria é só do povo"
+        "text": "Deus se alegra pelo povo"
       },
       {
         "id": "c",
-        "text": "Deus se alegra sem salvar"
+        "text": "A alegria é só do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele se deleitará em ti com alegria",
     "feedbackCorrect": "Nos dois textos, Deus mesmo se alegra sobre o seu povo.",
     "feedbackWrong": {
-      "b": "Em Sofonias, Deus se regozija, e não apenas o povo.",
-      "c": "Em Sofonias, a alegria vem com o Deus poderoso para salvar."
+      "a": "Em Sofonias, a alegria vem com o Deus poderoso para salvar.",
+      "c": "Em Sofonias, Deus se regozija, e não apenas o povo."
     },
     "hint": "Veja quem se alegra nos dois textos.",
     "learningObjective": "Ligar a alegria de Deus em Sofonias e Isaías.",
     "evidence": [
       "Sofonias 3:17",
       "Isaías 62:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "seu amor",
+        "poderoso para salvar",
+        "no meio"
+      ],
+      "b": [
+        "noivo",
+        "teus filhos",
+        "se unirão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O amor de Deus pelo povo é como a alegria de um noivo pela noiva.",
+      "ask": true
+    }
   },
   {
     "id": "sofonias-sem-sofonias-sofonias-03-desafio-sofonias-01",
@@ -1574,7 +1680,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Atenção"
+        "text": "homem poderoso"
       },
       {
         "id": "b",
@@ -1582,7 +1688,7 @@
       },
       {
         "id": "c",
-        "text": "homem poderoso"
+        "text": "Atenção"
       }
     ],
     "correctOptionId": "b",
@@ -1590,8 +1696,8 @@
     "evidenceSpan": "está próximo, muito próximo",
     "feedbackCorrect": "A repetição mostra que o dia não está longe, mas muito perto.",
     "feedbackWrong": {
-      "a": "Isso pede atenção, mas não mede a proximidade.",
-      "c": "Isso mostra quem clama, não a proximidade do dia."
+      "a": "Isso mostra quem clama, não a proximidade do dia.",
+      "c": "Isso pede atenção, mas não mede a proximidade."
     },
     "hint": "Procure a repetição sobre a distância.",
     "learningObjective": "Identificar a proximidade do Dia do Senhor.",
@@ -1614,29 +1720,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Espalhará o povo para sempre"
-      },
-      {
-        "id": "b",
         "text": "Deixará os cativos sem mudança"
       },
       {
+        "id": "b",
+        "text": "Espalhará o povo para sempre"
+      },
+      {
         "id": "c",
-        "text": "Esconderá a sorte dos cativos"
+        "text": "Fará o povo voltar e o reunirá"
       },
       {
         "id": "d",
-        "text": "Fará o povo voltar e o reunirá"
+        "text": "Esconderá a sorte dos cativos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu vos farei voltar e vos reunirei",
     "feedbackCorrect": "O fim do livro é reunião e volta, diante dos olhos do povo.",
     "feedbackWrong": {
-      "a": "O texto fala de reunir, e não de espalhar para sempre.",
-      "b": "O texto promete mudar a sorte dos cativos.",
-      "c": "A mudança será diante dos olhos deles, e não escondida."
+      "a": "O texto promete mudar a sorte dos cativos.",
+      "b": "O texto fala de reunir, e não de espalhar para sempre.",
+      "d": "A mudança será diante dos olhos deles, e não escondida."
     },
     "hint": "Leia os primeiros verbos do versículo final.",
     "learningObjective": "Observar a promessa final de reunião.",
@@ -1704,7 +1810,7 @@
     "options": [
       {
         "id": "a",
-        "text": "doce"
+        "text": "distante"
       },
       {
         "id": "b",
@@ -1712,7 +1818,7 @@
       },
       {
         "id": "c",
-        "text": "distante"
+        "text": "doce"
       }
     ],
     "correctOptionId": "b",
@@ -1720,8 +1826,8 @@
     "evidenceSpan": "O Dia do Senhor é amargo",
     "feedbackCorrect": "A palavra mostra que aquele dia trará dor, e não alívio fácil.",
     "feedbackWrong": {
-      "a": "O texto usa a palavra oposta para esse dia.",
-      "c": "O texto diz que o dia está próximo, e não longe."
+      "a": "O texto diz que o dia está próximo, e não longe.",
+      "c": "O texto usa a palavra oposta para esse dia."
     },
     "hint": "Pense no gosto ruim daquele dia.",
     "learningObjective": "Lembrar a descrição do Dia do Senhor.",
@@ -1752,29 +1858,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus reúne quem foi expulso"
+        "text": "Os expulsos ficarão longe"
       },
       {
         "id": "b",
-        "text": "Os expulsos ficarão longe"
+        "text": "Deus reúne quem foi expulso"
       },
       {
         "id": "c",
         "text": "Só os fortes serão reunidos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "reunirei os que foram expulsos",
     "feedbackCorrect": "A restauração inclui salvar quem manca e reunir quem foi expulso.",
     "feedbackWrong": {
-      "b": "O texto promete reunir os expulsos, e não deixá-los longe.",
+      "a": "O texto promete reunir os expulsos, e não deixá-los longe.",
       "c": "O texto inclui os que estão mancando, e não só os fortes."
     },
     "hint": "Veja quem aparece depois de salvarei.",
     "learningObjective": "Ligar Sofonias 3:19 à restauração dos fracos.",
     "evidence": [
       "Sofonias 3:19"
+    ],
+    "pairs": [
+      {
+        "left": "Dia do Senhor",
+        "right": "Está muito próximo",
+        "ref": "Sofonias 1:14"
+      },
+      {
+        "left": "Rei de Israel",
+        "right": "Está no meio de você",
+        "ref": "Sofonias 3:15"
+      },
+      {
+        "left": "Sião",
+        "right": "Chamada a cantar e exultar",
+        "ref": "Sofonias 3:14"
+      }
     ]
   },
   {
@@ -1792,23 +1915,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Rejubila"
+        "text": "filha de Jerusalém"
       },
       {
         "id": "b",
-        "text": "filha de Jerusalém"
+        "text": "Rejubila"
       },
       {
         "id": "c",
         "text": "ó Israel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ó filha de Jerusalém",
     "feedbackCorrect": "O versículo fecha chamando a filha de Jerusalém a exultar.",
     "feedbackWrong": {
-      "a": "Isso diz como se alegrar, não quem é chamada no fim.",
+      "b": "Isso diz como se alegrar, não quem é chamada no fim.",
       "c": "Israel aparece no meio, chamado a rejubilar."
     },
     "hint": "Leia o fim do versículo.",
@@ -1915,11 +2038,11 @@
       },
       {
         "id": "b",
-        "text": "amargo"
+        "text": "Atenção"
       },
       {
         "id": "c",
-        "text": "Atenção"
+        "text": "amargo"
       }
     ],
     "correctOptionId": "a",
@@ -1927,8 +2050,8 @@
     "evidenceSpan": "e se apressa rapidamente",
     "feedbackCorrect": "Essa palavra mostra que o dia se apressa, e não anda devagar.",
     "feedbackWrong": {
-      "b": "Essa palavra descreve o dia, não a sua pressa.",
-      "c": "Essa palavra pede atenção, mas não indica velocidade."
+      "b": "Essa palavra pede atenção, mas não indica velocidade.",
+      "c": "Essa palavra descreve o dia, não a sua pressa."
     },
     "hint": "Procure como o dia se move.",
     "learningObjective": "Reconhecer a urgência no aviso.",
@@ -1951,7 +2074,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo canta porque o Rei saiu do seu meio"
+        "text": "O povo canta porque esqueceu o juízo sem Deus agir"
       },
       {
         "id": "b",
@@ -1959,11 +2082,11 @@
       },
       {
         "id": "c",
-        "text": "O povo canta porque esqueceu o juízo sem Deus agir"
+        "text": "O povo canta porque o inimigo ficou mais forte"
       },
       {
         "id": "d",
-        "text": "O povo canta porque o inimigo ficou mais forte"
+        "text": "O povo canta porque o Rei saiu do seu meio"
       }
     ],
     "correctOptionId": "b",
@@ -1971,9 +2094,9 @@
     "evidenceSpan": "O Senhor afastou as sentenças que eram contra você",
     "feedbackCorrect": "O motivo do canto é a ação de Deus que remove a condenação.",
     "feedbackWrong": {
-      "a": "O texto diz que o Rei está no meio do povo.",
-      "c": "O canto tem causa na ação de Deus, e não em esquecimento.",
-      "d": "O texto diz que Deus lançou fora o inimigo."
+      "a": "O canto tem causa na ação de Deus, e não em esquecimento.",
+      "c": "O texto diz que Deus lançou fora o inimigo.",
+      "d": "O texto diz que o Rei está no meio do povo."
     },
     "hint": "Procure a ação de Deus entre o canto e a presença.",
     "learningObjective": "Relacionar o canto à ação salvadora de Deus.",
@@ -2091,23 +2214,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O dia do Senhor se aproxima"
+        "text": "Festa sem nenhum juízo"
       },
       {
         "id": "b",
-        "text": "Festa sem nenhum juízo"
+        "text": "O dia do Senhor se aproxima"
       },
       {
         "id": "c",
         "text": "Um dia comum sem aviso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O grande Dia do Senhor está próximo",
     "feedbackCorrect": "Os dois profetas anunciam a chegada próxima do dia do Senhor.",
     "feedbackWrong": {
-      "b": "Os dois ligam esse dia a juízo, e não só a festa.",
+      "a": "Os dois ligam esse dia a juízo, e não só a festa.",
       "c": "Os dois textos soam um alerta solene ao povo."
     },
     "hint": "Compare a chegada anunciada nos dois.",
@@ -2115,6 +2238,23 @@
     "evidence": [
       "Sofonias 1:14",
       "Joel 2:1"
+    ],
+    "pairs": [
+      {
+        "left": "Homem poderoso",
+        "right": "Clama no dia amargo",
+        "ref": "Sofonias 1:14"
+      },
+      {
+        "left": "Santo de Israel",
+        "right": "Grande no meio de ti",
+        "ref": "Isaías 12:6"
+      },
+      {
+        "left": "Jovem",
+        "right": "Desposa a donzela",
+        "ref": "Isaías 62:5"
+      }
     ]
   },
   {
@@ -2132,7 +2272,7 @@
     "options": [
       {
         "id": "a",
-        "text": "contra você"
+        "text": "seu inimigo"
       },
       {
         "id": "b",
@@ -2140,7 +2280,7 @@
       },
       {
         "id": "c",
-        "text": "seu inimigo"
+        "text": "contra você"
       }
     ],
     "correctOptionId": "b",
@@ -2148,8 +2288,8 @@
     "evidenceSpan": "está no meio de você",
     "feedbackCorrect": "O Rei está presente no meio, e não distante do povo restaurado.",
     "feedbackWrong": {
-      "a": "Isso fala das sentenças afastadas, não do lugar do Rei.",
-      "c": "Isso fala de quem foi lançado fora, não do lugar do Rei."
+      "a": "Isso fala de quem foi lançado fora, não do lugar do Rei.",
+      "c": "Isso fala das sentenças afastadas, não do lugar do Rei."
     },
     "hint": "Procure a expressão de lugar do Rei.",
     "learningObjective": "Reconhecer a presença do Rei no meio.",
@@ -2291,29 +2431,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só há juízo, sem nenhuma restauração no fim"
-      },
-      {
-        "id": "b",
-        "text": "Há juízo anunciado e restauração com Deus presente"
-      },
-      {
-        "id": "c",
         "text": "Há restauração apenas para os fortes do povo"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Só há juízo, sem nenhuma restauração no fim"
+      },
+      {
+        "id": "c",
         "text": "Só há alegria, sem aviso sério no começo"
+      },
+      {
+        "id": "d",
+        "text": "Há juízo anunciado e restauração com Deus presente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "poderoso para salvar-te",
     "feedbackCorrect": "Sofonias segura o aviso de 1 e a presença salvadora de 3 juntos.",
     "feedbackWrong": {
-      "a": "O livro termina com Deus reunindo e se alegrando pelo povo.",
-      "c": "Deus salva os que mancam e reúne os expulsos.",
-      "d": "O livro começa com o dia amargo, próximo e de trevas."
+      "a": "Deus salva os que mancam e reúne os expulsos.",
+      "b": "O livro termina com Deus reunindo e se alegrando pelo povo.",
+      "c": "O livro começa com o dia amargo, próximo e de trevas."
     },
     "hint": "Não apague nem o começo nem o fim.",
     "learningObjective": "Escolher a leitura que respeita o livro inteiro.",
@@ -2387,20 +2527,20 @@
       },
       {
         "id": "b",
-        "text": "deleitará"
+        "text": "afastará"
       },
       {
         "id": "c",
-        "text": "afastará"
+        "text": "deleitará"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele se deleitará em ti com alegria",
     "feedbackCorrect": "Esse verbo mostra Deus salvando com prazer pelo povo restaurado.",
     "feedbackWrong": {
       "a": "Temer é o que o povo ouve para não fazer em 3:16.",
-      "c": "Afastar fala das sentenças em 3:15, não do prazer aqui."
+      "b": "Afastar fala das sentenças em 3:15, não do prazer aqui."
     },
     "hint": "Procure o verbo ligado à alegria dele.",
     "learningObjective": "Lembrar o termo da alegria de Deus.",
@@ -2431,23 +2571,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se alegra sem salvar"
+        "text": "Deus se alegra pelo povo"
       },
       {
         "id": "b",
-        "text": "Deus se alegra pelo povo"
+        "text": "Deus se alegra sem salvar"
       },
       {
         "id": "c",
         "text": "A alegria é só do povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele se deleitará em ti com alegria",
     "feedbackCorrect": "Nos dois textos, Deus mesmo se alegra sobre o seu povo.",
     "feedbackWrong": {
-      "a": "Em Sofonias, ele é poderoso para salvar enquanto se alegra.",
+      "b": "Em Sofonias, ele é poderoso para salvar enquanto se alegra.",
       "c": "Em Sofonias, Deus se regozija, e não apenas o povo."
     },
     "hint": "Veja quem se alegra nos dois textos.",
@@ -2455,6 +2595,28 @@
     "evidence": [
       "Sofonias 3:17",
       "Isaías 62:5"
+    ],
+    "pairs": [
+      {
+        "left": "Dia do Senhor",
+        "right": "Trevas e não de luz",
+        "ref": "Amós 5:18"
+      },
+      {
+        "left": "Os que mancam",
+        "right": "Deus os salvará",
+        "ref": "Sofonias 3:19"
+      },
+      {
+        "left": "Inimigo",
+        "right": "Foi lançado fora",
+        "ref": "Sofonias 3:15"
+      },
+      {
+        "left": "Jovem",
+        "right": "Desposa a donzela",
+        "ref": "Isaías 62:5"
+      }
     ]
   },
   {

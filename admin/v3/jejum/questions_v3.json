@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito"
+        "text": "deserto"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "deserto"
+        "text": "Espírito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "foi conduzido pelo Espírito ao deserto",
     "feedbackCorrect": "O Espírito conduz Jesus ao deserto, onde ele será tentado.",
     "feedbackWrong": {
-      "a": "O Espírito é quem conduz, não o lugar para onde Jesus vai.",
-      "b": "O diabo é quem tenta Jesus, não o lugar da cena."
+      "b": "O diabo é quem tenta Jesus, não o lugar da cena.",
+      "c": "O Espírito é quem conduz, não o lugar para onde Jesus vai."
     },
     "hint": "Procure o lugar citado no versículo.",
     "learningObjective": "Identificar o deserto como lugar da tentação.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Que se transformem em pães"
+        "text": "Que sejam lançadas ao mar"
       },
       {
         "id": "b",
-        "text": "Que sejam dadas aos discípulos"
+        "text": "Que se transformem em pães"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Que sejam lançadas ao mar"
+        "text": "Que sejam dadas aos discípulos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mande que estas pedras se transformem em pães",
     "feedbackCorrect": "O tentador pede que as pedras se transformem em pães.",
     "feedbackWrong": {
-      "b": "Não há discípulos nesta cena do deserto.",
+      "a": "O pedido não envolve o mar; envolve pães para a fome.",
       "c": "O tentador não quer esconder as pedras, e sim mudá-las.",
-      "d": "O pedido não envolve o mar; envolve pães para a fome."
+      "d": "Não há discípulos nesta cena do deserto."
     },
     "hint": "Leia o pedido feito a Jesus no versículo.",
     "learningObjective": "Observar a proposta do tentador a Jesus.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mel"
+        "text": "vinho"
       },
       {
         "id": "b",
@@ -187,7 +187,7 @@
       },
       {
         "id": "c",
-        "text": "vinho"
+        "text": "mel"
       }
     ],
     "correctOptionId": "b",
@@ -195,8 +195,8 @@
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Jesus diz que o homem não viverá só de pão, mas da palavra de Deus.",
     "feedbackWrong": {
-      "a": "O alimento citado na resposta de Jesus não é esse.",
-      "c": "Jesus fala do alimento básico do deserto, ligado à fome dele."
+      "a": "Jesus fala do alimento básico do deserto, ligado à fome dele.",
+      "c": "O alimento citado na resposta de Jesus não é esse."
     },
     "hint": "Pense no alimento ligado à fome de Jesus.",
     "learningObjective": "Lembrar a palavra central da resposta de Jesus.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 4:4 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 4:4 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 4:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
+    "prompt": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
+    "cue": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
     "verseRef": "Mateus 4:4",
     "passageText": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus responde ao tentador confiando no que está escrito."
+      "ref": "Hebreus 4:12",
+      "text": "Porque a palavra de Deus é viva e eficaz, e mais cortante do que qualquer espada de dois gumes, e penetra até ao ponto de dividir alma e espírito, juntas e medulas, e é apta para discernir os pensamentos e propósitos do coração."
     },
     "options": [
       {
         "id": "a",
-        "text": "Buscar alimento a qualquer custo"
+        "text": "Pão: aparece só em Mateus 4:4"
       },
       {
         "id": "b",
-        "text": "Viver da palavra de Deus"
+        "text": "Espada: aparece só em Hebreus 4:12"
       },
       {
         "id": "c",
-        "text": "Provar poder diante do tentador"
+        "text": "Palavra: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Não só de pão viverá o homem",
-    "feedbackCorrect": "Jesus aponta a palavra de Deus como fonte de vida, acima do alimento.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "de toda palavra que procede da boca de Deus",
+    "feedbackCorrect": "Palavra aparece nos dois versos: a palavra de Deus sustenta e age sobre quem a ouve.",
     "feedbackWrong": {
-      "a": "Jesus recusa transformar pedras só para matar a fome.",
-      "c": "Ele não faz a prova de poder que o tentador pede."
+      "a": "Pão está só em Mateus 4:4. Procure a palavra que está nos dois versos.",
+      "b": "Espada está só em Hebreus 4:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a fonte de vida citada por Jesus.",
-    "learningObjective": "Ligar Mateus 4:4 à confiança na palavra de Deus.",
+    "hint": "Veja o que a palavra de Deus faz com quem a ouve.",
+    "learningObjective": "Ligar a vida que vem da palavra de Deus ao poder dessa palavra em Hebreus.",
     "evidence": [
-      "Mateus 4:4"
-    ]
+      "Mateus 4:4",
+      "Hebreus 4:12"
+    ],
+    "link": {
+      "a": [
+        "palavra",
+        "pão",
+        "boca"
+      ],
+      "b": [
+        "palavra",
+        "viva",
+        "eficaz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra de Deus sustenta a vida, e Hebreus diz que ela é viva e eficaz."
+    }
   },
   {
     "id": "jejum-cam-jj-01-desejo-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "homem"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "homem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele, porém, respondeu",
     "feedbackCorrect": "A palavrinha marca a virada: Jesus não aceita a proposta e responde.",
     "feedbackWrong": {
       "a": "Essa palavra diz a ação de Jesus; a virada vem logo antes dela.",
-      "b": "Essa palavra aparece no fim da frase citada, não na virada."
+      "c": "Essa palavra aparece no fim da frase citada, não na virada."
     },
     "hint": "Procure a palavra curta depois de Ele.",
     "learningObjective": "Reconhecer o marcador de contraste na resposta.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus pede ao tentador outro sinal mais claro"
+        "text": "Jesus adia a resposta até a fome passar"
       },
       {
         "id": "b",
-        "text": "Jesus aceita o pedido para provar quem ele é"
-      },
-      {
-        "id": "c",
         "text": "Jesus recusa usar o poder para si e confia na Escritura"
       },
       {
+        "id": "c",
+        "text": "Jesus aceita o pedido para provar quem ele é"
+      },
+      {
         "id": "d",
-        "text": "Jesus adia a resposta até a fome passar"
+        "text": "Jesus pede ao tentador outro sinal mais claro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "respondeu: Está escrito",
     "feedbackCorrect": "Jesus não usa o poder para si; ele se firma no que está escrito.",
     "feedbackWrong": {
-      "a": "Jesus não negocia outro sinal com o tentador.",
-      "b": "Ele não transforma as pedras nem aceita a condição do tentador.",
-      "d": "A resposta é imediata e vem da Escritura."
+      "a": "A resposta é imediata e vem da Escritura.",
+      "c": "Ele não transforma as pedras nem aceita a condição do tentador.",
+      "d": "Jesus não negocia outro sinal com o tentador."
     },
     "hint": "Compare o pedido do tentador com a resposta de Jesus.",
     "learningObjective": "Relacionar a proposta do tentador e a resposta de Jesus.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sede"
-      },
-      {
-        "id": "b",
         "text": "sono"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fome"
+      },
+      {
+        "id": "c",
+        "text": "sede"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "teve fome",
     "feedbackCorrect": "Depois de quarenta dias e noites, o texto diz que Jesus teve isso.",
     "feedbackWrong": {
-      "a": "O texto fala da falta de comida, não de bebida.",
-      "b": "O versículo não fala de cansaço para dormir."
+      "a": "O versículo não fala de cansaço para dormir.",
+      "c": "O texto fala da falta de comida, não de bebida."
     },
     "hint": "Olhe a última palavra do versículo.",
     "learningObjective": "Compreender o efeito do jejum no corpo de Jesus.",
@@ -484,27 +502,44 @@
       },
       {
         "id": "b",
-        "text": "O deserto produz alimento sozinho"
+        "text": "A palavra sustenta a vida"
       },
       {
         "id": "c",
-        "text": "A palavra sustenta a vida"
+        "text": "O deserto produz alimento sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Jesus cita a lição do deserto de Israel: a vida vem da palavra de Deus.",
     "feedbackWrong": {
       "a": "A fome é justamente o momento de ouvir e obedecer.",
-      "b": "Nos dois textos, quem sustenta é Deus, não o deserto."
+      "c": "Nos dois textos, quem sustenta é Deus, não o deserto."
     },
     "hint": "Compare a frase citada por Jesus.",
     "learningObjective": "Relacionar a citação de Jesus à lição de Deuteronômio.",
     "evidence": [
       "Mateus 4:4",
       "Deuteronômio 8:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Está escrito",
+        "respondeu",
+        "toda palavra"
+      ],
+      "b": [
+        "humilhou",
+        "maná",
+        "tudo"
+      ],
+      "answer": [
+        2,
+        2
+      ],
+      "why": "Jesus cita Deuteronômio: o homem vive de tudo o que procede da boca de Deus."
+    }
   },
   {
     "id": "jejum-pro-jj-01-desejo-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "o homem"
+        "text": "toda palavra"
       },
       {
         "id": "c",
-        "text": "toda palavra"
+        "text": "o homem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas de toda palavra que procede da boca de Deus",
     "feedbackCorrect": "Além do alimento, o homem vive de cada palavra que vem de Deus.",
     "feedbackWrong": {
       "a": "Esse trecho diz de onde a palavra procede, não o que ela é.",
-      "b": "Esse trecho nomeia quem vive, não aquilo de que ele vive."
+      "c": "Esse trecho nomeia quem vive, não aquilo de que ele vive."
     },
     "hint": "Procure o que procede da boca de Deus.",
     "learningObjective": "Sustentar com o texto a fonte de vida do homem.",
@@ -600,15 +635,15 @@
       },
       {
         "id": "b",
-        "text": "A fome torna Jesus menos Filho de Deus"
+        "text": "Provar a identidade vale mais que obedecer"
       },
       {
         "id": "c",
-        "text": "O jejum serve para forçar uma resposta de Deus"
+        "text": "A fome torna Jesus menos Filho de Deus"
       },
       {
         "id": "d",
-        "text": "Provar a identidade vale mais que obedecer"
+        "text": "O jejum serve para forçar uma resposta de Deus"
       }
     ],
     "correctOptionId": "a",
@@ -616,9 +651,9 @@
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Mesmo com fome, Jesus se firma na palavra em vez de usar o poder para si.",
     "feedbackWrong": {
-      "b": "A fome não diminui quem Jesus é; o tentador é quem levanta a dúvida.",
-      "c": "Jesus não trata o jejum como meio de obrigar Deus a agir.",
-      "d": "Ele recusa a prova pedida e escolhe confiar e obedecer."
+      "b": "Ele recusa a prova pedida e escolhe confiar e obedecer.",
+      "c": "A fome não diminui quem Jesus é; o tentador é quem levanta a dúvida.",
+      "d": "Jesus não trata o jejum como meio de obrigar Deus a agir."
     },
     "hint": "Veja o que Jesus faz com a fome que sente.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -691,20 +726,20 @@
       },
       {
         "id": "b",
-        "text": "Espírito"
+        "text": "povo"
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "Espírito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "foi conduzido pelo Espírito ao deserto",
     "feedbackCorrect": "É o Espírito quem conduz Jesus ao deserto da tentação.",
     "feedbackWrong": {
       "a": "O tentador aparece depois, já no deserto.",
-      "c": "Nenhum grupo humano leva Jesus a esse lugar."
+      "b": "Nenhum grupo humano leva Jesus a esse lugar."
     },
     "hint": "Volte ao começo da cena.",
     "learningObjective": "Lembrar quem conduz Jesus ao deserto.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Fome como fonte da vida"
+        "text": "Jesus é o pão da vida"
       },
       {
         "id": "b",
-        "text": "A palavra dispensa Jesus"
+        "text": "Fome como fonte da vida"
       },
       {
         "id": "c",
-        "text": "Jesus é o pão da vida"
+        "text": "A palavra dispensa Jesus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Quem falou no deserto depois se apresenta como o pão que dá vida.",
     "feedbackWrong": {
-      "a": "A fome é a necessidade; a vida vem de Deus e de sua palavra.",
-      "b": "A palavra de Deus aponta para Jesus, não o dispensa."
+      "b": "A fome é a necessidade; a vida vem de Deus e de sua palavra.",
+      "c": "A palavra de Deus aponta para Jesus, não o dispensa."
     },
     "hint": "Veja quem Jesus diz ser em João.",
     "learningObjective": "Ligar a palavra do deserto à pessoa de Jesus.",
     "evidence": [
       "Mateus 4:4",
       "João 6:35"
-    ]
+    ],
+    "link": {
+      "a": [
+        "toda palavra",
+        "respondeu",
+        "boca de Deus"
+      ],
+      "b": [
+        "pão da vida",
+        "jamais terá sede",
+        "se aproxima"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra que sustenta o homem se cumpre em Jesus: Eu sou o pão da vida.",
+      "ask": true
+    }
   },
   {
     "id": "jejum-sem-jj-02-secreto-01",
@@ -815,11 +868,11 @@
       },
       {
         "id": "b",
-        "text": "em secreto"
+        "text": "você"
       },
       {
         "id": "c",
-        "text": "você"
+        "text": "em secreto"
       }
     ],
     "correctOptionId": "a",
@@ -827,8 +880,8 @@
     "evidenceSpan": "seu Pai, que vê em secreto, o recompensará",
     "feedbackCorrect": "É o Pai quem vê em secreto e recompensa.",
     "feedbackWrong": {
-      "b": "Esse trecho diz onde o Pai vê, não quem vê.",
-      "c": "Essa palavra fala de quem jejua, não de quem vê."
+      "b": "Essa palavra fala de quem jejua, não de quem vê.",
+      "c": "Esse trecho diz onde o Pai vê, não quem vê."
     },
     "hint": "Procure quem recompensa no fim do versículo.",
     "learningObjective": "Identificar o Pai como quem vê em secreto.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cabeça"
+        "text": "testa"
       },
       {
         "id": "b",
-        "text": "barba"
+        "text": "cabeça"
       },
       {
         "id": "c",
-        "text": "testa"
+        "text": "barba"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "unja a cabeça e lave o rosto",
     "feedbackCorrect": "Jesus manda ungir isso e lavar o rosto ao jejuar.",
     "feedbackWrong": {
-      "b": "A ordem de Jesus não cita essa parte do corpo.",
-      "c": "O texto nomeia outra parte do corpo nessa ordem."
+      "a": "O texto nomeia outra parte do corpo nessa ordem.",
+      "c": "A ordem de Jesus não cita essa parte do corpo."
     },
     "hint": "Leia a orientação de Jesus no versículo.",
     "learningObjective": "Lembrar a orientação prática de Jesus.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 6:18 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 6:18 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 6:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 6:18 a Mateus 6:4?",
+    "prompt": "Que palavra liga Mateus 6:18 a Mateus 6:4?",
+    "cue": "Que palavra liga Mateus 6:18 a Mateus 6:4?",
     "verseRef": "Mateus 6:18",
     "passageText": "Para não dar a impressão de que você está jejuando aos homens, mas ao seu Pai, que está em secreto; e seu Pai, que vê em secreto, o recompensará.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Para não dar a impressão de que você está jejuando aos homens, mas ao seu Pai, que está em secreto; e seu Pai, que vê em secreto, o recompensará."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O jejum do discípulo é dirigido ao Pai, não à plateia."
+      "ref": "Mateus 6:4",
+      "text": "Para que a sua esmola permaneça em segredo; e o seu Pai, que vê em secreto, o recompensará."
     },
     "options": [
       {
         "id": "a",
-        "text": "Esconder Deus das pessoas"
+        "text": "Jejuando: aparece só em Mateus 6:18"
       },
       {
         "id": "b",
-        "text": "Buscar aplauso dos homens"
+        "text": "Secreto: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Buscar o Pai em secreto"
+        "text": "Esmola: aparece só em Mateus 6:4"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "mas ao seu Pai, que está em secreto",
-    "feedbackCorrect": "O jejum é dirigido ao Pai que está em secreto, não aos homens.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "que está em secreto",
+    "feedbackCorrect": "Secreto aparece nos dois versos: o Pai vê o que é feito em secreto.",
     "feedbackWrong": {
-      "a": "O texto não manda esconder Deus, e sim não exibir o jejum.",
-      "b": "Buscar aplauso é justamente o que Jesus critica nos hipócritas."
+      "a": "Jejuando está só em Mateus 6:18. Procure a palavra que está nos dois versos.",
+      "c": "Esmola está só em Mateus 6:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja diante de quem o jejum acontece.",
-    "learningObjective": "Ligar Mateus 6:18 ao jejum diante do Pai.",
+    "hint": "Veja quem vê o que é feito em oculto.",
+    "learningObjective": "Ligar o jejum feito em secreto ao Pai que vê em secreto.",
     "evidence": [
-      "Mateus 6:18"
-    ]
+      "Mateus 6:18",
+      "Mateus 6:4"
+    ],
+    "link": {
+      "a": [
+        "secreto",
+        "aos homens",
+        "jejuando"
+      ],
+      "b": [
+        "secreto",
+        "esmola",
+        "recompensará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mesmo Pai que vê em secreto recompensa o jejum e a esmola."
+    }
   },
   {
     "id": "jejum-cam-jj-02-secreto-01",
@@ -1064,23 +1135,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "secreto"
       },
       {
         "id": "b",
-        "text": "secreto"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "Para"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas ao seu Pai, que está em secreto",
     "feedbackCorrect": "A palavrinha troca o alvo: não aos homens, e sim ao Pai.",
     "feedbackWrong": {
-      "b": "Essa palavra diz onde o Pai está, não o contraste.",
+      "a": "Essa palavra diz onde o Pai está, não o contraste.",
       "c": "Essa palavra abre o versículo e indica finalidade, não contraste."
     },
     "hint": "Procure a palavra que troca o alvo.",
@@ -1108,11 +1179,11 @@
       },
       {
         "id": "b",
-        "text": "Jesus pede tristeza discreta só diante de amigos"
+        "text": "Jesus manda fingir que nunca sente fome"
       },
       {
         "id": "c",
-        "text": "Jesus manda fingir que nunca sente fome"
+        "text": "Jesus pede tristeza discreta só diante de amigos"
       },
       {
         "id": "d",
@@ -1124,8 +1195,8 @@
     "evidenceSpan": "unja a cabeça e lave o rosto",
     "feedbackCorrect": "Depois de criticar a exibição, Jesus orienta uma aparência comum.",
     "feedbackWrong": {
-      "b": "Tristeza exibida, mesmo discreta, continua buscando plateia.",
-      "c": "O ponto não é fingir, e sim não usar a aparência como anúncio.",
+      "b": "O ponto não é fingir, e sim não usar a aparência como anúncio.",
+      "c": "Tristeza exibida, mesmo discreta, continua buscando plateia.",
       "d": "Jesus manda lavar o rosto ao jejuar, não proíbe o cuidado."
     },
     "hint": "Pense no contraste entre exibir e cuidar do rosto.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fama"
+        "text": "recompensa"
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "fama"
       },
       {
         "id": "c",
-        "text": "recompensa"
+        "text": "glória"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "já receberam sua recompensa",
     "feedbackCorrect": "Quem busca ser visto já tem só isso: foi visto pelos homens.",
     "feedbackWrong": {
-      "a": "Jesus usa uma palavra ligada ao que o Pai também dá em secreto.",
-      "b": "O texto não diz que eles receberam isso de Deus."
+      "b": "Jesus usa uma palavra ligada ao que o Pai também dá em secreto.",
+      "c": "O texto não diz que eles receberam isso de Deus."
     },
     "hint": "Olhe o fim da fala sobre os hipócritas.",
     "learningObjective": "Compreender a recompensa de quem busca plateia.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O Pai vê em secreto"
+        "text": "Fugir de toda vida comum"
       },
       {
         "id": "b",
-        "text": "Rezar só para ser ouvido"
+        "text": "O Pai vê em secreto"
       },
       {
         "id": "c",
-        "text": "Fugir de toda vida comum"
+        "text": "Rezar só para ser ouvido"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "seu Pai, que vê em secreto, o recompensará",
     "feedbackCorrect": "Na oração e no jejum, o mesmo Pai vê o que é feito em secreto.",
     "feedbackWrong": {
-      "b": "Nos dois ensinos, Jesus rejeita buscar ser visto ou ouvido.",
-      "c": "O secreto não é fuga da vida, e sim busca sincera do Pai."
+      "a": "O secreto não é fuga da vida, e sim busca sincera do Pai.",
+      "c": "Nos dois ensinos, Jesus rejeita buscar ser visto ou ouvido."
     },
     "hint": "Compare o que o Pai faz nos dois trechos.",
     "learningObjective": "Relacionar oração e jejum diante do Pai.",
     "evidence": [
       "Mateus 6:18",
       "Mateus 6:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "está em secreto",
+        "recompensará",
+        "impressão"
+      ],
+      "b": [
+        "no seu quarto",
+        "ore",
+        "quando orar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Entrar no quarto é buscar o Pai em secreto, longe dos olhares dos homens."
+    }
   },
   {
     "id": "jejum-pro-jj-02-secreto-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "os homens"
+        "text": "os rostos"
       },
       {
         "id": "b",
-        "text": "os hipócritas"
+        "text": "os homens"
       },
       {
         "id": "c",
-        "text": "os rostos"
+        "text": "os hipócritas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como os hipócritas",
     "feedbackCorrect": "Jesus dá esse nome a quem usa o jejum para parecer dedicado.",
     "feedbackWrong": {
-      "a": "Esse trecho nomeia a plateia, não quem busca ser visto.",
-      "c": "Esse trecho é o que eles desfiguram, não quem eles são."
+      "a": "Esse trecho é o que eles desfiguram, não quem eles são.",
+      "b": "Esse trecho nomeia a plateia, não quem busca ser visto."
     },
     "hint": "Procure o nome dado aos que exibem o jejum.",
     "learningObjective": "Sustentar com o texto a crítica de Jesus.",
@@ -1358,29 +1446,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Jejuar serve para negociar recompensa com Deus"
+        "text": "Jejuar prova quem é mais dedicado que os outros"
       },
       {
         "id": "b",
-        "text": "Jejuar em secreto é buscar o Pai e não aplauso"
-      },
-      {
-        "id": "c",
         "text": "Jejuar exige esconder qualquer prática de fé"
       },
       {
+        "id": "c",
+        "text": "Jejuar em secreto é buscar o Pai e não aplauso"
+      },
+      {
         "id": "d",
-        "text": "Jejuar prova quem é mais dedicado que os outros"
+        "text": "Jejuar serve para negociar recompensa com Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seu Pai, que vê em secreto, o recompensará",
     "feedbackCorrect": "O secreto tira o jejum da plateia e o coloca diante do Pai.",
     "feedbackWrong": {
-      "a": "A recompensa vem do Pai que vê, não de uma negociação humana.",
-      "c": "Jesus fala deste jejum, não de esconder toda a vida de fé.",
-      "d": "Comparar dedicação é justamente buscar ser visto pelos homens."
+      "a": "Comparar dedicação é justamente buscar ser visto pelos homens.",
+      "b": "Jesus fala deste jejum, não de esconder toda a vida de fé.",
+      "d": "A recompensa vem do Pai que vê, não de uma negociação humana."
     },
     "hint": "Compare o Pai em secreto com os homens como alvo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1448,24 +1536,24 @@
     "options": [
       {
         "id": "a",
-        "text": "público"
+        "text": "silêncio"
       },
       {
         "id": "b",
-        "text": "secreto"
+        "text": "público"
       },
       {
         "id": "c",
-        "text": "silêncio"
+        "text": "secreto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas ao seu Pai, que está em secreto",
     "feedbackCorrect": "O Pai está nesse lugar escondido, onde a plateia não alcança.",
     "feedbackWrong": {
-      "a": "O texto coloca o Pai longe do olhar público dos homens.",
-      "c": "Essa palavra descreve um modo, não o lugar citado por Jesus."
+      "a": "Essa palavra descreve um modo, não o lugar citado por Jesus.",
+      "b": "O texto coloca o Pai longe do olhar público dos homens."
     },
     "hint": "Releia o fim do versículo 18.",
     "learningObjective": "Lembrar o termo central do jejum em secreto.",
@@ -1496,23 +1584,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Jejum serve para aparecer bem"
+        "text": "Deus vê o coração no jejum"
       },
       {
         "id": "b",
-        "text": "Deus vê o coração no jejum"
+        "text": "Jejum serve para aparecer bem"
       },
       {
         "id": "c",
         "text": "Deus só aceita jejum público"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não apresentem uma aparência triste como os hipócritas",
     "feedbackCorrect": "Nos dois textos, Deus não se impressiona com a aparência do jejum.",
     "feedbackWrong": {
-      "a": "Aparecer bem é o que Jesus critica e Isaías também confronta.",
+      "b": "Aparecer bem é o que Jesus critica e Isaías também confronta.",
       "c": "Nenhum dos textos exige plateia para o jejum valer."
     },
     "hint": "Veja o que Deus observa além da aparência.",
@@ -1520,7 +1608,25 @@
     "evidence": [
       "Mateus 6:16",
       "Isaías 58:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "aparência triste",
+        "os homens",
+        "recompensa"
+      ],
+      "b": [
+        "jejum que escolhi",
+        "as ligaduras",
+        "rompa todo jugo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Aparência triste busca aplauso; o jejum que Deus escolhe é justiça, como Isaías diz.",
+      "ask": true
+    }
   },
   {
     "id": "jejum-sem-jj-03-oracao-01",
@@ -1616,15 +1722,15 @@
       },
       {
         "id": "b",
-        "text": "Simeão e Lúcio"
-      },
-      {
-        "id": "c",
         "text": "Manaém e João"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Paulo e Pedro"
+      },
+      {
+        "id": "d",
+        "text": "Simeão e Lúcio"
       }
     ],
     "correctOptionId": "a",
@@ -1632,9 +1738,9 @@
     "evidenceSpan": "Separem-me, agora, Barnabé e Saulo",
     "feedbackCorrect": "O Espírito manda separar Barnabé e Saulo para a obra.",
     "feedbackWrong": {
-      "b": "Simeão e Lúcio são citados na igreja, mas não são os separados.",
-      "c": "Manaém é citado na lista; João não é chamado nesta cena.",
-      "d": "Pedro não aparece nesta cena de Antioquia."
+      "b": "Manaém é citado na lista; João não é chamado nesta cena.",
+      "c": "Pedro não aparece nesta cena de Antioquia.",
+      "d": "Simeão e Lúcio são citados na igreja, mas não são os separados."
     },
     "hint": "Leia a ordem dada pelo Espírito.",
     "learningObjective": "Observar quem é separado para a obra.",
@@ -1734,9 +1840,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 13:2 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 13:2 comunica que se liga a este contexto?",
-    "cue": "O que Atos 13:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 13:2 a Romanos 12:11?",
+    "prompt": "Que palavra liga Atos 13:2 a Romanos 12:11?",
+    "cue": "Que palavra liga Atos 13:2 a Romanos 12:11?",
     "verseRef": "Atos 13:2–3",
     "passageText": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\" Então, jejuando e orando, impuseram as mãos sobre eles e os despediram.",
     "passageA": {
@@ -1744,36 +1850,54 @@
       "text": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A igreja de Antioquia servia ao Senhor reunida."
+      "ref": "Romanos 12:11",
+      "text": "Não sejam negligentes no zelo; sejam fervorosos de espírito, servindo ao Senhor;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Serviço e jejum juntos"
+        "text": "Separem: o verbo aparece só em Atos 13:2"
       },
       {
         "id": "b",
-        "text": "Jejum longe da igreja"
+        "text": "Servir: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Envio sem ouvir Deus"
+        "text": "Jejuavam: o verbo aparece só em Atos 13:2"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam",
-    "feedbackCorrect": "Na cena, servir ao Senhor e jejuar acontecem juntos na igreja.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Enquanto serviam ao Senhor",
+    "feedbackCorrect": "Servir aparece nos dois versos: a igreja serve ao Senhor com fervor e jejum.",
     "feedbackWrong": {
-      "b": "O jejum aqui é da igreja reunida, não isolado dela.",
-      "c": "O envio nasce justamente de ouvir o Espírito falando."
+      "a": "Separem está só em Atos 13:2. Procure a palavra que está nos dois versos.",
+      "c": "Jejuavam está só em Atos 13:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja as duas ações da igreja no versículo.",
-    "learningObjective": "Ligar Atos 13:2 ao serviço e jejum da igreja.",
+    "hint": "Veja o que a igreja fazia enquanto jejuava.",
+    "learningObjective": "Ligar o serviço ao Senhor, no jejum de Antioquia, ao chamado a servir com fervor.",
     "evidence": [
-      "Atos 13:2–3"
-    ]
+      "Atos 13:2",
+      "Romanos 12:11"
+    ],
+    "link": {
+      "a": [
+        "serviam",
+        "jejuavam",
+        "Barnabé"
+      ],
+      "b": [
+        "servindo",
+        "fervorosos",
+        "negligentes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A igreja servia ao Senhor, e Romanos manda servir ao Senhor com fervor."
+    }
   },
   {
     "id": "jejum-cam-jj-03-oracao-01",
@@ -1825,24 +1949,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
-      },
-      {
-        "id": "b",
         "text": "impuseram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "jejuando"
+      },
+      {
+        "id": "c",
+        "text": "Então"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Então, jejuando e orando",
     "feedbackCorrect": "A palavrinha abre a resposta da igreja ao que o Espírito falou.",
     "feedbackWrong": {
-      "b": "Essa palavra diz a ação com as mãos, que vem depois.",
-      "c": "Essa palavra diz uma prática da igreja, não o passo seguinte."
+      "a": "Essa palavra diz a ação com as mãos, que vem depois.",
+      "b": "Essa palavra diz uma prática da igreja, não o passo seguinte."
     },
     "hint": "Procure a primeira palavra do versículo.",
     "learningObjective": "Reconhecer o marcador de sequência no envio.",
@@ -1865,29 +1989,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Barnabé e Saulo partem sem a igreja participar"
+        "text": "A igreja ignora a palavra e escolhe outros nomes"
       },
       {
         "id": "b",
-        "text": "A igreja responde à palavra do Espírito com oração e envio"
+        "text": "Barnabé e Saulo partem sem a igreja participar"
       },
       {
         "id": "c",
-        "text": "O jejum termina antes de qualquer resposta da igreja"
+        "text": "A igreja responde à palavra do Espírito com oração e envio"
       },
       {
         "id": "d",
-        "text": "A igreja ignora a palavra e escolhe outros nomes"
+        "text": "O jejum termina antes de qualquer resposta da igreja"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles e os despediram",
     "feedbackCorrect": "A igreja ouve, jejua, ora, impõe as mãos e despede os separados.",
     "feedbackWrong": {
-      "a": "A igreja impõe as mãos e despede; ela participa do envio.",
-      "c": "O jejum continua em 13:3, junto com a oração.",
-      "d": "Os nomes enviados são os mesmos que o Espírito indicou."
+      "a": "Os nomes enviados são os mesmos que o Espírito indicou.",
+      "b": "A igreja impõe as mãos e despede; ela participa do envio.",
+      "d": "O jejum continua em 13:3, junto com a oração."
     },
     "hint": "Veja o que a igreja faz depois de ouvir.",
     "learningObjective": "Relacionar a palavra do Espírito e a resposta da igreja.",
@@ -1955,7 +2079,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cantando"
+        "text": "orando"
       },
       {
         "id": "b",
@@ -1963,16 +2087,16 @@
       },
       {
         "id": "c",
-        "text": "orando"
+        "text": "cantando"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
     "feedbackCorrect": "Jejum e essa prática juntos preparam o envio dos dois.",
     "feedbackWrong": {
-      "a": "O texto não cita canto antes da imposição de mãos.",
-      "b": "A partida vem depois da despedida feita pela igreja."
+      "b": "A partida vem depois da despedida feita pela igreja.",
+      "c": "O texto não cita canto antes da imposição de mãos."
     },
     "hint": "Veja a ação que vem junto no versículo.",
     "learningObjective": "Compreender a ligação entre jejum e oração.",
@@ -2003,31 +2127,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Oração e jejum no envio"
+        "text": "Enviar sem ouvir a Deus"
       },
       {
         "id": "b",
-        "text": "Jejum sem orar pela obra"
+        "text": "Oração e jejum no envio"
       },
       {
         "id": "c",
-        "text": "Enviar sem ouvir a Deus"
+        "text": "Jejum sem orar pela obra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
     "feedbackCorrect": "Nos dois momentos, pessoas são confiadas a Deus com oração e jejum.",
     "feedbackWrong": {
-      "b": "Em Atos, o jejum do envio vem acompanhado de oração.",
-      "c": "O envio de 13:3 nasce de ouvir o Espírito em 13:2."
+      "a": "O envio de 13:3 nasce de ouvir o Espírito em 13:2.",
+      "c": "Em Atos, o jejum do envio vem acompanhado de oração."
     },
     "hint": "Compare as práticas que acompanham o envio.",
     "learningObjective": "Relacionar o envio em Antioquia e nas igrejas.",
     "evidence": [
       "Atos 13:3",
       "Atos 14:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "despediram",
+        "jejuando",
+        "mãos"
+      ],
+      "b": [
+        "encomendaram",
+        "igreja",
+        "crido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Despedir com oração e jejum é entregar a obra ao Senhor em quem se crê."
+    }
   },
   {
     "id": "jejum-pro-jj-03-oracao-01",
@@ -2079,24 +2220,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Barnabé e Saulo"
+        "text": "serviam ao Senhor"
       },
       {
         "id": "b",
-        "text": "tenho chamado"
+        "text": "Barnabé e Saulo"
       },
       {
         "id": "c",
-        "text": "serviam ao Senhor"
+        "text": "tenho chamado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para a obra a que os tenho chamado",
     "feedbackCorrect": "Quem fala diz que ele mesmo chamou os dois para a obra.",
     "feedbackWrong": {
-      "a": "Esse trecho nomeia os chamados, não quem os chama.",
-      "c": "Esse trecho diz o que a igreja fazia, não quem chama."
+      "a": "Esse trecho diz o que a igreja fazia, não quem chama.",
+      "b": "Esse trecho nomeia os chamados, não quem os chama."
     },
     "hint": "Procure o destino da separação pedida.",
     "learningObjective": "Sustentar com o texto a iniciativa do Espírito.",
@@ -2119,28 +2260,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O jejum substitui a oração na hora de enviar"
+        "text": "O jejum acompanha a escuta e a obediência ao Espírito"
       },
       {
         "id": "b",
-        "text": "O jejum é competição entre igrejas dedicadas"
+        "text": "O jejum substitui a oração na hora de enviar"
       },
       {
         "id": "c",
-        "text": "O jejum acompanha a escuta e a obediência ao Espírito"
+        "text": "O jejum é competição entre igrejas dedicadas"
       },
       {
         "id": "d",
         "text": "O jejum obriga o Espírito a aprovar planos humanos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou",
     "feedbackCorrect": "A igreja jejua enquanto serve, ouve o Espírito e obedece enviando.",
     "feedbackWrong": {
-      "a": "Em 13:3, jejum e oração caminham juntos, um não substitui o outro.",
-      "b": "O texto não compara igrejas nem mede dedicação de ninguém.",
+      "b": "Em 13:3, jejum e oração caminham juntos, um não substitui o outro.",
+      "c": "O texto não compara igrejas nem mede dedicação de ninguém.",
       "d": "Quem chama e manda é o Espírito; o jejum não o obriga a nada."
     },
     "hint": "Veja quem toma a iniciativa em toda a cena.",
@@ -2210,11 +2351,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cidade"
+        "text": "igreja"
       },
       {
         "id": "b",
-        "text": "igreja"
+        "text": "cidade"
       },
       {
         "id": "c",
@@ -2226,8 +2367,8 @@
     "evidenceSpan": "para a obra a que os tenho chamado",
     "feedbackCorrect": "Os dois são separados para essa tarefa do chamado do Espírito.",
     "feedbackWrong": {
-      "a": "O destino citado não é um lugar, e sim uma tarefa.",
-      "b": "Eles já estão na igreja; são separados para algo novo."
+      "a": "Eles já estão na igreja; são separados para algo novo.",
+      "b": "O destino citado não é um lugar, e sim uma tarefa."
     },
     "hint": "Leia a finalidade da separação pedida.",
     "learningObjective": "Lembrar o termo que nomeia a tarefa do envio.",
@@ -2262,11 +2403,11 @@
       },
       {
         "id": "b",
-        "text": "Jejum sem ouvir Deus"
+        "text": "Jejum para impressionar homens"
       },
       {
         "id": "c",
-        "text": "Jejum para impressionar homens"
+        "text": "Jejum sem ouvir Deus"
       }
     ],
     "correctOptionId": "a",
@@ -2274,15 +2415,33 @@
     "evidenceSpan": "serviam ao Senhor e jejuavam",
     "feedbackCorrect": "Em Antioquia e no ensino de Jesus, jejuar é buscar a Deus.",
     "feedbackWrong": {
-      "b": "Em Atos 13, o jejum acompanha justamente ouvir o Espírito.",
-      "c": "Mateus 6:18 rejeita jejuar para impressionar os homens."
+      "b": "Mateus 6:18 rejeita jejuar para impressionar os homens.",
+      "c": "Em Atos 13, o jejum acompanha justamente ouvir o Espírito."
     },
     "hint": "Veja a quem o jejum se dirige nos dois textos.",
     "learningObjective": "Ligar o jejum da igreja ao jejum diante de Deus.",
     "evidence": [
       "Atos 13:2",
       "Mateus 6:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "serviam ao Senhor",
+        "Separem-me",
+        "Espírito Santo"
+      ],
+      "b": [
+        "ao seu Pai",
+        "em secreto",
+        "recompensará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Servir ao Senhor é jejum dirigido ao Pai, que vê em secreto e recompensa.",
+      "ask": true
+    }
   },
   {
     "id": "jejum-sem-jj-04-desafio-01",
@@ -2334,11 +2493,11 @@
     "options": [
       {
         "id": "a",
-        "text": "quarenta noites"
+        "text": "teve fome"
       },
       {
         "id": "b",
-        "text": "teve fome"
+        "text": "quarenta noites"
       },
       {
         "id": "c",
@@ -2350,8 +2509,8 @@
     "evidenceSpan": "depois de jejuar por quarenta dias e quarenta noites",
     "feedbackCorrect": "O texto conta primeiro esse período de dias do jejum de Jesus.",
     "feedbackWrong": {
-      "a": "Essa é a segunda medida citada no mesmo versículo.",
-      "b": "Esse trecho diz o que Jesus sente depois, não o tempo."
+      "a": "Esse trecho diz o que Jesus sente depois, não o tempo.",
+      "b": "Essa é a segunda medida citada no mesmo versículo."
     },
     "hint": "Leia a ordem das palavras no versículo.",
     "learningObjective": "Revisar a duração do jejum de Jesus.",
@@ -2374,29 +2533,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Barnabé e Saulo"
+        "text": "Manaém e Herodes"
       },
       {
         "id": "b",
-        "text": "Simeão e Lúcio"
-      },
-      {
-        "id": "c",
         "text": "Jesus e Pedro"
       },
       {
+        "id": "c",
+        "text": "Simeão e Lúcio"
+      },
+      {
         "id": "d",
-        "text": "Manaém e Herodes"
+        "text": "Barnabé e Saulo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Separem-me, agora, Barnabé e Saulo",
     "feedbackCorrect": "O Espírito manda separar Barnabé e Saulo para a obra.",
     "feedbackWrong": {
-      "b": "Eles aparecem na igreja, mas não são os separados aqui.",
-      "c": "Nenhum dos dois é chamado nesta fala do Espírito.",
-      "d": "Manaém é citado na lista; Herodes não é enviado."
+      "a": "Manaém é citado na lista; Herodes não é enviado.",
+      "b": "Nenhum dos dois é chamado nesta fala do Espírito.",
+      "c": "Eles aparecem na igreja, mas não são os separados aqui."
     },
     "hint": "Leia a ordem dada pelo Espírito.",
     "learningObjective": "Revisar quem é separado em Antioquia.",
@@ -2468,20 +2627,20 @@
       },
       {
         "id": "b",
-        "text": "rosto"
+        "text": "coração"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "rosto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "unja a cabeça e lave o rosto",
     "feedbackCorrect": "Jesus manda ungir a cabeça e lavar isso ao jejuar.",
     "feedbackWrong": {
       "a": "O texto cita a cabeça para ungir, não isso para lavar.",
-      "c": "A ordem trata da aparência comum, não usa essa palavra."
+      "b": "A ordem trata da aparência comum, não usa essa palavra."
     },
     "hint": "Leia a segunda ordem de Jesus no versículo.",
     "learningObjective": "Revisar a orientação de Jesus ao jejuar.",
@@ -2512,7 +2671,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugir de toda fome"
+        "text": "Transformar pedras em pães"
       },
       {
         "id": "b",
@@ -2520,7 +2679,7 @@
       },
       {
         "id": "c",
-        "text": "Transformar pedras em pães"
+        "text": "Fugir de toda fome"
       }
     ],
     "correctOptionId": "b",
@@ -2528,13 +2687,30 @@
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Jesus aponta a palavra de Deus como fonte de vida no deserto.",
     "feedbackWrong": {
-      "a": "Jesus enfrenta a fome confiando, não fugindo dela.",
-      "c": "Isso é o pedido do tentador, recusado por Jesus."
+      "a": "Isso é o pedido do tentador, recusado por Jesus.",
+      "c": "Jesus enfrenta a fome confiando, não fugindo dela."
     },
     "hint": "Veja a fonte de vida citada por Jesus.",
     "learningObjective": "Ligar Mateus 4:4 à confiança na palavra.",
     "evidence": [
       "Mateus 4:4"
+    ],
+    "pairs": [
+      {
+        "left": "Maná",
+        "right": "Sustentou o povo faminto",
+        "ref": "Deuteronômio 8:3"
+      },
+      {
+        "left": "Palavra",
+        "right": "Vida do homem além do pão",
+        "ref": "Mateus 4:4"
+      },
+      {
+        "left": "Barnabé",
+        "right": "Separado para a obra de Deus",
+        "ref": "Atos 13:2"
+      }
     ]
   },
   {
@@ -2671,24 +2847,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "respondeu"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "homem"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele, porém, respondeu",
     "feedbackCorrect": "A palavrinha marca a virada: Jesus não aceita a proposta.",
     "feedbackWrong": {
-      "b": "Essa palavra diz a ação; a virada vem logo antes dela.",
-      "c": "Essa palavra aparece na frase citada, não na virada."
+      "a": "Essa palavra diz a ação; a virada vem logo antes dela.",
+      "b": "Essa palavra aparece na frase citada, não na virada."
     },
     "hint": "Procure a palavra curta depois de Ele.",
     "learningObjective": "Reconhecer o marcador de contraste revisado.",
@@ -2715,7 +2891,7 @@
       },
       {
         "id": "b",
-        "text": "A igreja ora, impõe as mãos e despede os dois"
+        "text": "A igreja troca os nomes escolhidos pelo Espírito"
       },
       {
         "id": "c",
@@ -2723,17 +2899,17 @@
       },
       {
         "id": "d",
-        "text": "A igreja troca os nomes escolhidos pelo Espírito"
+        "text": "A igreja ora, impõe as mãos e despede os dois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles e os despediram",
     "feedbackCorrect": "A resposta da igreja junta oração, imposição de mãos e despedida.",
     "feedbackWrong": {
       "a": "O jejum continua em 13:3, junto com a oração.",
-      "c": "A igreja ora e despede os dois antes da partida.",
-      "d": "Os enviados são os mesmos indicados pelo Espírito."
+      "b": "Os enviados são os mesmos indicados pelo Espírito.",
+      "c": "A igreja ora e despede os dois antes da partida."
     },
     "hint": "Veja a ação da igreja no versículo seguinte.",
     "learningObjective": "Relacionar a palavra do Espírito e a resposta da igreja.",
@@ -2801,11 +2977,11 @@
     "options": [
       {
         "id": "a",
-        "text": "chegou"
+        "text": "partiu"
       },
       {
         "id": "b",
-        "text": "partiu"
+        "text": "chegou"
       },
       {
         "id": "c",
@@ -2817,8 +2993,8 @@
     "evidenceSpan": "o Espírito Santo falou",
     "feedbackCorrect": "Enquanto a igreja servia e jejuava, ele se fez ouvir.",
     "feedbackWrong": {
-      "a": "O texto não fala de uma chegada nesse momento.",
-      "b": "Quem parte depois são os enviados, não ele."
+      "a": "Quem parte depois são os enviados, não ele.",
+      "b": "O texto não fala de uma chegada nesse momento."
     },
     "hint": "Leia o verbo ligado a ele no versículo.",
     "learningObjective": "Compreender a ação do Espírito na cena.",
@@ -2849,30 +3025,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Jejum feito só para aparecer"
-      },
-      {
-        "id": "b",
         "text": "Oração e jejum no envio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Envio sem orar por ninguém"
+      },
+      {
+        "id": "c",
+        "text": "Jejum feito só para aparecer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
     "feedbackCorrect": "Nos dois momentos, pessoas são confiadas a Deus com oração e jejum.",
     "feedbackWrong": {
-      "a": "Aparecer para outros é o contrário do que as cenas mostram.",
-      "c": "Nos dois trechos, o envio vem acompanhado de oração."
+      "b": "Nos dois trechos, o envio vem acompanhado de oração.",
+      "c": "Aparecer para outros é o contrário do que as cenas mostram."
     },
     "hint": "Compare as práticas que acompanham o envio.",
     "learningObjective": "Relacionar os envios acompanhados de oração e jejum.",
     "evidence": [
       "Atos 13:3",
       "Atos 14:23"
+    ],
+    "pairs": [
+      {
+        "left": "Pai",
+        "right": "Vê em secreto e recompensa",
+        "ref": "Mateus 6:18"
+      },
+      {
+        "left": "Presbíteros",
+        "right": "Constituídos em cada igreja",
+        "ref": "Atos 14:23"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Fala e chama para o trabalho",
+        "ref": "Atos 13:2"
+      }
     ]
   },
   {
@@ -2890,24 +3083,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "Para"
       },
       {
         "id": "b",
-        "text": "secreto"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "Para"
+        "text": "secreto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas ao seu Pai, que está em secreto",
     "feedbackCorrect": "A palavrinha troca o alvo: não aos homens, e sim ao Pai.",
     "feedbackWrong": {
-      "b": "Essa palavra diz onde o Pai está, não o contraste.",
-      "c": "Essa palavra abre o versículo e indica finalidade."
+      "a": "Essa palavra abre o versículo e indica finalidade.",
+      "c": "Essa palavra diz onde o Pai está, não o contraste."
     },
     "hint": "Procure a palavra que troca o alvo.",
     "learningObjective": "Reconhecer o contraste entre homens e Pai.",
@@ -3009,11 +3202,11 @@
     "options": [
       {
         "id": "a",
-        "text": "aos homens"
+        "text": "em secreto"
       },
       {
         "id": "b",
-        "text": "em secreto"
+        "text": "aos homens"
       },
       {
         "id": "c",
@@ -3025,8 +3218,8 @@
     "evidenceSpan": "mas ao seu Pai, que está em secreto",
     "feedbackCorrect": "O alvo do jejum é ele, que está em secreto.",
     "feedbackWrong": {
-      "a": "Esse trecho nomeia a plateia que Jesus manda evitar.",
-      "b": "Esse trecho diz onde o Pai está, não quem é o alvo."
+      "a": "Esse trecho diz onde o Pai está, não quem é o alvo.",
+      "b": "Esse trecho nomeia a plateia que Jesus manda evitar."
     },
     "hint": "Procure a quem o jejum é dirigido.",
     "learningObjective": "Sustentar com o texto o alvo do jejum.",
@@ -3049,7 +3242,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O jejum busca o Pai e não aplauso humano"
+        "text": "O jejum compra a atenção de Deus"
       },
       {
         "id": "b",
@@ -3057,21 +3250,21 @@
       },
       {
         "id": "c",
-        "text": "O jejum prova superioridade sobre outros"
+        "text": "O jejum busca o Pai e não aplauso humano"
       },
       {
         "id": "d",
-        "text": "O jejum compra a atenção de Deus"
+        "text": "O jejum prova superioridade sobre outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seu Pai, que vê em secreto, o recompensará",
     "feedbackCorrect": "O coração do jejum busca o Pai, não a aprovação dos homens.",
     "feedbackWrong": {
+      "a": "A recompensa vem do Pai que vê, não de uma compra humana.",
       "b": "A palavra de Jesus é justamente o que orienta esse jejum.",
-      "c": "Comparar-se com outros é buscar plateia, o que Jesus rejeita.",
-      "d": "A recompensa vem do Pai que vê, não de uma compra humana."
+      "d": "Comparar-se com outros é buscar plateia, o que Jesus rejeita."
     },
     "hint": "Compare o Pai em secreto com aplauso humano.",
     "learningObjective": "Escolher a interpretação que reúne as cenas.",
@@ -3212,6 +3405,28 @@
     "evidence": [
       "Mateus 4:4",
       "Deuteronômio 8:3"
+    ],
+    "pairs": [
+      {
+        "left": "Jesus",
+        "right": "Satisfaz a fome de quem vem",
+        "ref": "João 6:35"
+      },
+      {
+        "left": "Hipócritas",
+        "right": "Desfiguram o rosto para serem notados",
+        "ref": "Mateus 6:16"
+      },
+      {
+        "left": "Jejum",
+        "right": "Escolhido para soltar ligaduras",
+        "ref": "Isaías 58:6"
+      },
+      {
+        "left": "Barnabé",
+        "right": "Separado para a obra",
+        "ref": "Atos 13:2"
+      }
     ]
   },
   {
@@ -3229,24 +3444,24 @@
     "options": [
       {
         "id": "a",
-        "text": "a obra"
+        "text": "tenho chamado"
       },
       {
         "id": "b",
-        "text": "serviam ao Senhor"
+        "text": "a obra"
       },
       {
         "id": "c",
-        "text": "tenho chamado"
+        "text": "serviam ao Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para a obra a que os tenho chamado",
     "feedbackCorrect": "Quem fala afirma que ele mesmo chamou os dois para a obra.",
     "feedbackWrong": {
-      "a": "Esse trecho nomeia a tarefa, não quem chama para ela.",
-      "b": "Esse trecho diz o que a igreja fazia, não quem chama."
+      "b": "Esse trecho nomeia a tarefa, não quem chama para ela.",
+      "c": "Esse trecho diz o que a igreja fazia, não quem chama."
     },
     "hint": "Procure a fala de quem separa os dois.",
     "learningObjective": "Sustentar a iniciativa do Espírito no envio.",

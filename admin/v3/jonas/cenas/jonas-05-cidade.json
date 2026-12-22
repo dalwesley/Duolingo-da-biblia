@@ -192,24 +192,24 @@
       "options": [
         {
           "id": "a",
-          "text": "um verme"
-        },
-        {
-          "id": "b",
           "text": "a planta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dia seguinte"
+        },
+        {
+          "id": "c",
+          "text": "um verme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "enviou um verme, que feriu a planta",
       "feedbackCorrect": "Deus enviou um verme, que feriu a planta e ela secou.",
       "feedbackWrong": {
-        "b": "A planta é o que foi ferido, não quem a feriu.",
-        "c": "Isso marca o tempo, não o que feriu a planta seca."
+        "a": "A planta é o que foi ferido, não quem a feriu.",
+        "b": "Isso marca o tempo, não o que feriu a planta seca."
       },
       "hint": "Procure o enviado de Deus no versículo.",
       "learningObjective": "Identificar o verme que feriu a planta.",
@@ -232,29 +232,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nasceu e pereceu em uma noite"
-        },
-        {
-          "id": "b",
-          "text": "Um ano inteiro de sombra"
-        },
-        {
-          "id": "c",
           "text": "Quarenta dias inteiros"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Três dias e três noites"
+        },
+        {
+          "id": "c",
+          "text": "Um ano inteiro de sombra"
+        },
+        {
+          "id": "d",
+          "text": "Nasceu e pereceu em uma noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "que em uma noite nasceu e em uma noite pereceu",
       "feedbackCorrect": "A planta nasceu em uma noite e em uma noite pereceu.",
       "feedbackWrong": {
-        "b": "O texto resume a vida dela a uma única noite.",
-        "c": "Quarenta dias era o prazo anunciado contra Nínive.",
-        "d": "Três dias foi o tempo de Jonas no ventre do peixe."
+        "a": "Quarenta dias era o prazo anunciado contra Nínive.",
+        "b": "Três dias foi o tempo de Jonas no ventre do peixe.",
+        "c": "O texto resume a vida dela a uma única noite."
       },
       "hint": "Leia o fim da fala sobre a planta.",
       "learningObjective": "Observar a brevidade da planta de Jonas.",
@@ -322,7 +322,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sol"
+          "text": "vento"
         },
         {
           "id": "b",
@@ -330,16 +330,16 @@
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "sol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sol bateu na cabeça de Jonas",
       "feedbackCorrect": "O sol bateu na cabeça dele, e Jonas desfalecia de calor.",
       "feedbackWrong": {
-        "b": "O verme feriu a planta no dia anterior à cena.",
-        "c": "O vento quente sopra, mas quem bate na cabeça é outro."
+        "a": "O vento quente sopra, mas quem bate na cabeça é outro.",
+        "b": "O verme feriu a planta no dia anterior à cena."
       },
       "hint": "Leia o que age sobre a cabeça dele.",
       "learningObjective": "Lembrar o que fez Jonas desfalecer.",
@@ -370,7 +370,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pessoas: cento e vinte mil em Nínive"
+          "text": "Animais: Nínive tem muitos animais"
         },
         {
           "id": "b",
@@ -378,7 +378,7 @@
         },
         {
           "id": "c",
-          "text": "Animais: Nínive tem muitos animais"
+          "text": "Pessoas: cento e vinte mil em Nínive"
         }
       ],
       "correctOptionId": "b",
@@ -386,8 +386,8 @@
       "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
       "feedbackCorrect": "Compaixão e compadece têm a mesma raiz: Deus se compadece da cidade e dos que o temem.",
       "feedbackWrong": {
-        "a": "Pessoas está só em Jonas 4:11. Procure a palavra que está nos dois versos.",
-        "c": "Animais está só em Jonas 4:11. Procure a palavra que está nos dois versos."
+        "a": "Animais está só em Jonas 4:11. Procure a palavra que está nos dois versos.",
+        "c": "Pessoas está só em Jonas 4:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de quem Deus tem pena nesse versículo.",
       "learningObjective": "Ligar a compaixão de Deus pela cidade ao cuidado de pai no salmo.",
@@ -463,23 +463,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pessoas"
+          "text": "compaixão"
         },
         {
           "id": "b",
-          "text": "compaixão"
+          "text": "pessoas"
         },
         {
           "id": "c",
           "text": "animais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
       "feedbackCorrect": "Compaixão é a palavra que Deus usa para o seu olhar a Nínive.",
       "feedbackWrong": {
-        "a": "Pessoas são quem está na cidade, não o sentimento dele.",
+        "b": "Pessoas são quem está na cidade, não o sentimento dele.",
         "c": "Animais ampliam o cuidado, não nomeiam o sentimento."
       },
       "hint": "Procure o sentimento na pergunta de Deus.",
@@ -503,29 +503,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus manda Jonas plantar outra planta"
-        },
-        {
-          "id": "b",
-          "text": "Deus aprova Jonas amar só a planta"
-        },
-        {
-          "id": "c",
           "text": "Deus compara a planta à cidade inteira"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus desiste de falar com Jonas aqui"
+        },
+        {
+          "id": "c",
+          "text": "Deus aprova Jonas amar só a planta"
+        },
+        {
+          "id": "d",
+          "text": "Deus manda Jonas plantar outra planta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Você teve compaixão da planta",
       "feedbackCorrect": "Da planta de uma noite, Deus leva Jonas à cidade de milhares.",
       "feedbackWrong": {
-        "a": "Nenhum novo plantio é ordenado nesta fala de Deus.",
-        "b": "A comparação confronta o coração dele, não o aprova.",
-        "d": "Deus continua falando e faz a pergunta final do livro."
+        "b": "Deus continua falando e faz a pergunta final do livro.",
+        "c": "A comparação confronta o coração dele, não o aprova.",
+        "d": "Nenhum novo plantio é ordenado nesta fala de Deus."
       },
       "hint": "Compare os tamanhos nos dois versículos.",
       "learningObjective": "Relacionar a planta de Jonas à cidade de Deus.",
@@ -593,24 +593,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
+          "text": "sombra"
         },
         {
           "id": "b",
-          "text": "morte"
+          "text": "cidade"
         },
         {
           "id": "c",
-          "text": "sombra"
+          "text": "morte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "É justa a minha ira até à morte",
       "feedbackCorrect": "Ele defende a ira até à morte, sem voltar atrás dela.",
       "feedbackWrong": {
-        "a": "Cidade é o outro lado da comparação feita por Deus.",
-        "c": "Sombra era o bem perdido, não o limite da ira dele."
+        "a": "Sombra era o bem perdido, não o limite da ira dele.",
+        "b": "Cidade é o outro lado da comparação feita por Deus."
       },
       "hint": "Leia a resposta final de Jonas a Deus.",
       "learningObjective": "Compreender a dureza da ira de Jonas.",
@@ -641,24 +641,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus fala da gente de Nínive"
+          "text": "Jonas amou Nínive de coração"
         },
         {
           "id": "b",
-          "text": "Nínive nunca ouviu Jonas"
+          "text": "Jesus fala da gente de Nínive"
         },
         {
           "id": "c",
-          "text": "Jonas amou Nínive de coração"
+          "text": "Nínive nunca ouviu Jonas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "compaixão da grande cidade de Nínive",
       "feedbackCorrect": "As pessoas da grande cidade de Jonas 4:11 são os ninivitas que Jesus cita.",
       "feedbackWrong": {
-        "b": "Jesus afirma que eles se arrependeram com a pregação.",
-        "c": "Jonas se ira pela cidade poupada; não a ama aqui."
+        "a": "Jonas se ira pela cidade poupada; não a ama aqui.",
+        "c": "Jesus afirma que eles se arrependeram com a pregação."
       },
       "hint": "Veja de quem Jesus fala em Mateus.",
       "learningObjective": "Relacionar a compaixão por Nínive ao ensino de Jesus.",
@@ -738,20 +738,20 @@
         },
         {
           "id": "b",
-          "text": "mão direita"
+          "text": "grande cidade"
         },
         {
           "id": "c",
-          "text": "grande cidade"
+          "text": "mão direita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "compaixão da grande cidade de Nínive",
       "feedbackCorrect": "É a grande cidade inteira, com milhares de pessoas e animais.",
       "feedbackWrong": {
         "a": "Isso completa a mesma descrição, não nomeia a cidade.",
-        "b": "Isso descreve quem não sabe discernir, não o tamanho total."
+        "c": "Isso descreve quem não sabe discernir, não o tamanho total."
       },
       "hint": "Procure como Deus chama Nínive aqui.",
       "learningObjective": "Sustentar a compaixão ampla de Deus com o texto.",
@@ -774,7 +774,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele prefere plantas a pessoas perdidas"
+          "text": "Ele se importa só com o povo dele"
         },
         {
           "id": "b",
@@ -782,7 +782,7 @@
         },
         {
           "id": "c",
-          "text": "Ele se importa só com o povo dele"
+          "text": "Ele prefere plantas a pessoas perdidas"
         },
         {
           "id": "d",
@@ -794,8 +794,8 @@
       "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
       "feedbackCorrect": "A pergunta final revela compaixão pela cidade estrangeira inteira.",
       "feedbackWrong": {
-        "a": "A planta serve de comparação; o foco são as pessoas.",
-        "c": "Nínive é estrangeira, e Deus defende sua compaixão dela.",
+        "a": "Nínive é estrangeira, e Deus defende sua compaixão dela.",
+        "c": "A planta serve de comparação; o foco são as pessoas.",
         "d": "A ira de Jonas não muda a compaixão afirmada por Deus."
       },
       "hint": "Junte a planta pequena e a cidade grande.",
@@ -870,11 +870,11 @@
         },
         {
           "id": "b",
-          "text": "navios"
+          "text": "plantas"
         },
         {
           "id": "c",
-          "text": "plantas"
+          "text": "navios"
         }
       ],
       "correctOptionId": "a",
@@ -882,8 +882,8 @@
       "evidenceSpan": "e também muitos animais",
       "feedbackCorrect": "O cuidado de Deus alcança pessoas e também muitos animais.",
       "feedbackWrong": {
-        "b": "Navios pertencem à fuga do capítulo um, não a Nínive.",
-        "c": "Planta é a comparação anterior, não o fim deste verso."
+        "b": "Planta é a comparação anterior, não o fim deste verso.",
+        "c": "Navios pertencem à fuga do capítulo um, não a Nínive."
       },
       "hint": "Leia o acréscimo no fim do livro.",
       "learningObjective": "Lembrar o alcance da compaixão na pergunta final.",
@@ -914,24 +914,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria por quem se arrepende"
+          "text": "Ira justa até à morte"
         },
         {
           "id": "b",
-          "text": "Pena só de coisas pequenas"
+          "text": "Alegria por quem se arrepende"
         },
         {
           "id": "c",
-          "text": "Ira justa até à morte"
+          "text": "Pena só de coisas pequenas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Você teve compaixão da planta",
       "feedbackCorrect": "Jesus fala da alegria por quem se arrepende, coração oposto ao de Jonas.",
       "feedbackWrong": {
-        "b": "Deus amplia o olhar da planta para pessoas arrependidas.",
-        "c": "Essa é a fala de Jonas, confrontada pela compaixão de Deus."
+        "a": "Essa é a fala de Jonas, confrontada pela compaixão de Deus.",
+        "c": "Deus amplia o olhar da planta para pessoas arrependidas."
       },
       "hint": "Compare o coração de Deus nos dois textos.",
       "learningObjective": "Ligar a compaixão de Deus ao arrependimento em Jesus.",

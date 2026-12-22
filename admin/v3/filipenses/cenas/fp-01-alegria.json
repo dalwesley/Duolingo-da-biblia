@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
-        },
-        {
-          "id": "b",
           "text": "viver"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lucro"
+        },
+        {
+          "id": "c",
+          "text": "Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "viver é Cristo",
       "feedbackCorrect": "Para ele, viver não é um projeto: é uma pessoa.",
       "feedbackWrong": {
-        "b": "Esse é o verbo; quem preenche o viver vem depois.",
-        "c": "Isso é o que morrer é para ele, não o viver."
+        "a": "Esse é o verbo; quem preenche o viver vem depois.",
+        "b": "Isso é o que morrer é para ele, não o viver."
       },
       "hint": "Procure o nome depois do verbo é.",
       "learningObjective": "Identificar o centro da vida de Paulo.",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Viver é incerto, e morrer é esquecer"
+          "text": "Viver é Cristo, e morrer é lucro"
         },
         {
           "id": "b",
-          "text": "Viver é sofrer, e morrer é fracassar"
+          "text": "Viver é incerto, e morrer é esquecer"
         },
         {
           "id": "c",
-          "text": "Viver é Cristo, e morrer é lucro"
+          "text": "Viver é sofrer, e morrer é fracassar"
         },
         {
           "id": "d",
           "text": "Viver é fugir, e morrer é perder tudo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "viver é Cristo, e morrer é lucro",
       "feedbackCorrect": "As duas metades giram em torno de Cristo, não do medo.",
       "feedbackWrong": {
-        "a": "Ele tem certeza sobre os dois lados da frase.",
-        "b": "Morrer, para ele, é lucro, não fracasso algum.",
+        "b": "Ele tem certeza sobre os dois lados da frase.",
+        "c": "Morrer, para ele, é lucro, não fracasso algum.",
         "d": "Ele não foge: ele julga ficar mais necessário."
       },
       "hint": "Compare as duas metades do versículo.",
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "choro"
+          "text": "alegro"
         },
         {
           "id": "c",
-          "text": "alegro"
+          "text": "choro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nisso me alegro",
       "feedbackCorrect": "A proclamação de Cristo alegra Paulo, venha como vier.",
       "feedbackWrong": {
         "a": "Ele não briga pelo motivo: ele celebra o anúncio.",
-        "b": "Choro não aparece: ele diz que continuará a se alegrar."
+        "c": "Choro não aparece: ele diz que continuará a se alegrar."
       },
       "hint": "É a reação dele ao evangelho anunciado.",
       "learningObjective": "Lembrar a reação de Paulo à proclamação.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pretexto: a palavra só está em Filipenses"
+          "text": "Glória: a palavra só está em João"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Glória: a palavra só está em João"
+          "text": "Pretexto: a palavra só está em Filipenses"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "seja por pretexto ou por verdade",
       "feedbackCorrect": "Verdade aparece nos dois versos: Cristo anunciado de verdade, cheio de graça e de verdade.",
       "feedbackWrong": {
-        "a": "Pretexto está só em Filipenses 1:18. Procure a palavra que está nos dois versos.",
-        "c": "Glória está só em João 1:14. Procure a palavra que está nos dois versos."
+        "a": "Glória está só em João 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Pretexto está só em Filipenses 1:18. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Paulo diz sobre os motivos de quem prega Cristo.",
       "learningObjective": "Ligar a verdade de Cristo proclamado à verdade que veio com o Verbo.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
-        },
-        {
-          "id": "b",
           "text": "desejo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "conflito"
+        },
+        {
+          "id": "c",
+          "text": "Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sinto o desejo de partir",
       "feedbackCorrect": "Ele sente desejo de partir e estar com Cristo.",
       "feedbackWrong": {
-        "a": "Ele é o destino do desejo, não a palavra do sentir.",
-        "c": "Isso nomeia a tensão dele, não o desejo em si."
+        "b": "Isso nomeia a tensão dele, não o desejo em si.",
+        "c": "Ele é o destino do desejo, não a palavra do sentir."
       },
       "hint": "Procure o verbo sentir e o que vem depois.",
       "learningObjective": "Reconhecer o desejo declarado por Paulo.",
@@ -512,11 +512,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele deixa o futuro nas mãos dos seus rivais"
+          "text": "Ele só se alegrará depois de sair da prisão"
         },
         {
           "id": "b",
-          "text": "Ele só se alegrará depois de sair da prisão"
+          "text": "Ele se alegra agora e confia na oração da igreja"
         },
         {
           "id": "c",
@@ -524,17 +524,17 @@
         },
         {
           "id": "d",
-          "text": "Ele se alegra agora e confia na oração da igreja"
+          "text": "Ele deixa o futuro nas mãos dos seus rivais"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "graças à vossa súplica e pela provisão do Espírito de Jesus Cristo",
       "feedbackCorrect": "Alegria presente e confiança na súplica e no Espírito.",
       "feedbackWrong": {
-        "a": "Ele confia na oração e no Espírito, não em rivais.",
-        "b": "Ele já se alegra, preso, antes de qualquer saída.",
-        "c": "Medo não domina: há expectativa e esperança nele."
+        "a": "Ele já se alegra, preso, antes de qualquer saída.",
+        "c": "Medo não domina: há expectativa e esperança nele.",
+        "d": "Ele confia na oração e no Espírito, não em rivais."
       },
       "hint": "Junte a alegria de hoje com a esperança dele.",
       "learningObjective": "Relacionar alegria presente e esperança futura.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Medo de deixar o corpo"
-        },
-        {
-          "id": "b",
           "text": "Fim da missão na terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Desejo de estar com o Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Medo de deixar o corpo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desejo de partir e estar com Cristo",
       "feedbackCorrect": "Nos dois textos, partir é estar presente com o Senhor.",
       "feedbackWrong": {
-        "a": "Não há medo: há desejo e confiança nos dois.",
-        "b": "A missão continua; o ponto comum é estar com ele."
+        "a": "A missão continua; o ponto comum é estar com ele.",
+        "c": "Não há medo: há desejo e confiança nos dois."
       },
       "hint": "Compare o destino do partir nos dois textos.",
       "learningObjective": "Relacionar o desejo de Paulo em duas cartas.",
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a ousadia"
+          "text": "minha ardente expectativa"
         },
         {
           "id": "b",
-          "text": "minha ardente expectativa"
+          "text": "toda a ousadia"
         },
         {
           "id": "c",
@@ -759,8 +759,8 @@
       "evidenceSpan": "será Cristo engrandecido no meu corpo",
       "feedbackCorrect": "Vivo ou morto, o corpo dele é o palco de Cristo.",
       "feedbackWrong": {
-        "a": "Isso é o modo da proclamação, não o lugar dela.",
-        "b": "Isso é o sentimento dele, não onde Cristo aparece."
+        "a": "Isso é o sentimento dele, não onde Cristo aparece.",
+        "b": "Isso é o modo da proclamação, não o lugar dela."
       },
       "hint": "Procure o lugar depois de engrandecido no.",
       "learningObjective": "Sustentar no texto onde Cristo é engrandecido.",
@@ -783,29 +783,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo é o centro na vida e também na morte"
+          "text": "Morrer seria o fracasso total do evangelho"
         },
         {
           "id": "b",
-          "text": "Sucesso é sair da prisão a qualquer custo"
-        },
-        {
-          "id": "c",
           "text": "Ficar vivo prova que lhe faltou fé para partir"
         },
         {
+          "id": "c",
+          "text": "Sucesso é sair da prisão a qualquer custo"
+        },
+        {
           "id": "d",
-          "text": "Morrer seria o fracasso total do evangelho"
+          "text": "Cristo é o centro na vida e também na morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quer pela vida, quer pela morte",
       "feedbackCorrect": "Nos dois desfechos, o que importa é Cristo engrandecido.",
       "feedbackWrong": {
-        "b": "Ele não mede sucesso pela saída: Cristo é a medida.",
-        "c": "Ficar é juízo de amor pela igreja, não falta de fé.",
-        "d": "Ele chama morrer de lucro, não de fracasso."
+        "a": "Ele chama morrer de lucro, não de fracasso.",
+        "b": "Ficar é juízo de amor pela igreja, não falta de fé.",
+        "c": "Ele não mede sucesso pela saída: Cristo é a medida."
       },
       "hint": "Veja o que é igual na vida e na morte dele.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -873,7 +873,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lucro"
+          "text": "castigo"
         },
         {
           "id": "b",
@@ -881,16 +881,16 @@
         },
         {
           "id": "c",
-          "text": "castigo"
+          "text": "lucro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "morrer é lucro",
       "feedbackCorrect": "Estar com Cristo faz da morte ganho, não perda.",
       "feedbackWrong": {
-        "b": "Perda é o contrário do que ele declara aqui.",
-        "c": "Castigo não aparece: ele fala de estar com Cristo."
+        "a": "Castigo não aparece: ele fala de estar com Cristo.",
+        "b": "Perda é o contrário do que ele declara aqui."
       },
       "hint": "É uma palavra do mundo dos ganhos.",
       "learningObjective": "Lembrar o termo que carrega a esperança de Paulo.",
@@ -921,23 +921,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida sem Cristo no centro"
+          "text": "Cristo vive em mim"
         },
         {
           "id": "b",
-          "text": "Cristo vive em mim"
+          "text": "Vida sem Cristo no centro"
         },
         {
           "id": "c",
           "text": "Lei como centro da vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será Cristo engrandecido no meu corpo",
       "feedbackCorrect": "Em Gálatas, Paulo diz o mesmo: já não vivo eu, vive Cristo.",
       "feedbackWrong": {
-        "a": "Os dois textos põem Cristo bem no centro da vida.",
+        "b": "Os dois textos põem Cristo bem no centro da vida.",
         "c": "A lei não é o centro declarado nesses versículos."
       },
       "hint": "Veja quem vive, segundo os dois textos.",

@@ -213,11 +213,11 @@
       "options": [
         {
           "id": "a",
-          "text": "inimigos"
+          "text": "judeus"
         },
         {
           "id": "b",
-          "text": "judeus"
+          "text": "inimigos"
         },
         {
           "id": "c",
@@ -229,8 +229,8 @@
       "evidenceSpan": "ocorreu o contrário",
       "feedbackCorrect": "Aconteceu o inverso do que os inimigos esperavam naquele dia.",
       "feedbackWrong": {
-        "a": "Inimigos são quem esperava dominar, não a palavra da virada.",
-        "b": "Judeus são o povo livrado, não o resumo da virada."
+        "a": "Judeus são o povo livrado, não o resumo da virada.",
+        "b": "Inimigos são quem esperava dominar, não a palavra da virada."
       },
       "hint": "Procure o que ocorreu, perto do fim do versículo.",
       "learningObjective": "Identificar a palavra central da virada.",
@@ -253,11 +253,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Não avisaram ao rei"
+          "text": "Não contaram os mortos"
         },
         {
           "id": "b",
-          "text": "Não contaram os mortos"
+          "text": "Não avisaram ao rei"
         },
         {
           "id": "c",
@@ -273,8 +273,8 @@
       "evidenceSpan": "mas não tocaram no despojo",
       "feedbackCorrect": "Mesmo vencedores, os judeus não tocaram nos bens dos vencidos.",
       "feedbackWrong": {
-        "a": "O rei é informado dos fatos no versículo seguinte.",
-        "b": "O número de mortos em Susã é levado ao rei em 9:11.",
+        "a": "O número de mortos em Susã é levado ao rei em 9:11.",
+        "b": "O rei é informado dos fatos no versículo seguinte.",
         "d": "O texto não fala de retorno para casa neste versículo."
       },
       "hint": "Leia a parte final do versículo.",
@@ -391,24 +391,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sossego sem celebração"
+          "text": "Ameaça dura para sempre"
         },
         {
           "id": "b",
-          "text": "Livramento vira festa"
+          "text": "Sossego sem celebração"
         },
         {
           "id": "c",
-          "text": "Ameaça dura para sempre"
+          "text": "Livramento vira festa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "O sossego após a ameaça se torna banquete e alegria.",
       "feedbackWrong": {
-        "a": "Há banquetes e alegria justamente para celebrar o sossego.",
-        "c": "O texto mostra a tristeza mudada, não ameaça permanente."
+        "a": "O texto mostra a tristeza mudada, não ameaça permanente.",
+        "b": "Há banquetes e alegria justamente para celebrar o sossego."
       },
       "hint": "Veja o destino da tristeza do povo.",
       "learningObjective": "Ligar o livramento à celebração de Purim.",
@@ -448,23 +448,23 @@
       "options": [
         {
           "id": "a",
-          "text": "despojo"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "despojo"
         },
         {
           "id": "c",
           "text": "inimigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não tocaram no despojo",
       "feedbackCorrect": "A vitória não se torna saque dos bens alheios.",
       "feedbackWrong": {
-        "b": "Os filhos de Hamã são os vencidos citados no versículo.",
+        "a": "Os filhos de Hamã são os vencidos citados no versículo.",
         "c": "Inimigo descreve Hamã, não aquilo que ficou intocado."
       },
       "hint": "Leia a última parte do versículo.",
@@ -567,23 +567,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mudou"
+          "text": "banquetes"
         },
         {
           "id": "b",
-          "text": "banquetes"
+          "text": "mudou"
         },
         {
           "id": "c",
           "text": "pobres"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "Esse verbo liga o antes de luto ao depois de festa.",
       "feedbackWrong": {
-        "b": "Banquetes são a prática da festa, não o verbo da virada.",
+        "a": "Banquetes são a prática da festa, não o verbo da virada.",
         "c": "Pobres são destinatários de dádivas, não a marca da mudança."
       },
       "hint": "Procure o verbo entre tristeza e alegria.",
@@ -607,29 +607,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A festa acontece antes de qualquer livramento"
+          "text": "A alegria apaga a necessidade de lembrar"
         },
         {
           "id": "b",
-          "text": "A festa guarda a memória da virada vivida"
-        },
-        {
-          "id": "c",
           "text": "O sossego torna a celebração desnecessária"
         },
         {
+          "id": "c",
+          "text": "A festa guarda a memória da virada vivida"
+        },
+        {
           "id": "d",
-          "text": "A alegria apaga a necessidade de lembrar"
+          "text": "A festa acontece antes de qualquer livramento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Como os dias em que os judeus tiveram sossego de seus inimigos",
       "feedbackCorrect": "Purim celebra anualmente os dias em que houve sossego e virada.",
       "feedbackWrong": {
-        "a": "A celebração vem depois dos dias de livramento.",
-        "c": "O sossego é o motivo lembrado pela celebração.",
-        "d": "A festa existe justamente para guardar a memória."
+        "a": "A festa existe justamente para guardar a memória.",
+        "b": "O sossego é o motivo lembrado pela celebração.",
+        "d": "A celebração vem depois dos dias de livramento."
       },
       "hint": "Junte o dia da virada com os dias de festa.",
       "learningObjective": "Relacionar livramento e memória em Purim.",
@@ -697,24 +697,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Páscoa"
-        },
-        {
-          "id": "b",
           "text": "Purim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Adar"
+        },
+        {
+          "id": "c",
+          "text": "Páscoa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "àqueles dias chamam Purim",
       "feedbackCorrect": "O nome da festa guarda a lembrança das sortes de Hamã.",
       "feedbackWrong": {
-        "a": "Páscoa é outra festa, ligada à saída do Egito.",
-        "c": "Adar é o nome do mês, não o nome da festa."
+        "b": "Adar é o nome do mês, não o nome da festa.",
+        "c": "Páscoa é outra festa, ligada à saída do Egito."
       },
       "hint": "É o nome ligado a Pur no mesmo versículo.",
       "learningObjective": "Compreender o nome dado aos dias do livramento.",
@@ -803,24 +803,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descendência"
-        },
-        {
-          "id": "b",
           "text": "dias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "anos"
+        },
+        {
+          "id": "c",
+          "text": "descendência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como a sua descendência",
       "feedbackCorrect": "O compromisso alcança quem viria depois daquela geração.",
       "feedbackWrong": {
-        "b": "Dias indicam o que se celebra, não os celebrantes futuros.",
-        "c": "Anos indicam a repetição, não quem deve celebrar."
+        "a": "Dias indicam o que se celebra, não os celebrantes futuros.",
+        "b": "Anos indicam a repetição, não quem deve celebrar."
       },
       "hint": "Procure a palavra ligada às gerações futuras.",
       "learningObjective": "Reconhecer o alcance geracional de Purim.",
@@ -922,24 +922,24 @@
       "options": [
         {
           "id": "a",
-          "text": "se perecer"
+          "text": "três dias"
         },
         {
           "id": "b",
-          "text": "minhas servas"
+          "text": "se perecer"
         },
         {
           "id": "c",
-          "text": "três dias"
+          "text": "minhas servas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se perecer, que assim aconteça",
       "feedbackCorrect": "Ester age pelo seu povo sem exigir garantia de vida.",
       "feedbackWrong": {
-        "b": "As servas acompanham o jejum; o risco está na frase final.",
-        "c": "Isso é a duração do jejum, não o risco aceito."
+        "a": "Isso é a duração do jejum, não o risco aceito.",
+        "c": "As servas acompanham o jejum; o risco está na frase final."
       },
       "hint": "Procure a condição no fim da fala de Ester.",
       "learningObjective": "Sustentar no texto a coragem arriscada de Ester.",
@@ -962,7 +962,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O livramento dispensa qualquer risco humano"
+          "text": "A festa existe sem relação com a ameaça"
         },
         {
           "id": "b",
@@ -970,11 +970,11 @@
         },
         {
           "id": "c",
-          "text": "Ester age sozinha e a festa apaga a memória"
+          "text": "O livramento dispensa qualquer risco humano"
         },
         {
           "id": "d",
-          "text": "A festa existe sem relação com a ameaça"
+          "text": "Ester age sozinha e a festa apaga a memória"
         }
       ],
       "correctOptionId": "b",
@@ -982,9 +982,9 @@
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "Jejum coletivo e risco de Ester desembocam em alegria compartilhada.",
       "feedbackWrong": {
-        "a": "Ester assume risco real antes de qualquer livramento.",
-        "c": "Ester convoca todos ao jejum e Purim guarda a memória.",
-        "d": "Purim nasce dos dias em que houve sossego dos inimigos."
+        "a": "Purim nasce dos dias em que houve sossego dos inimigos.",
+        "c": "Ester assume risco real antes de qualquer livramento.",
+        "d": "Ester convoca todos ao jejum e Purim guarda a memória."
       },
       "hint": "Junte o começo arriscado com o desfecho festivo.",
       "learningObjective": "Escolher a interpretação sustentada pelo arco do livramento.",
@@ -1052,11 +1052,11 @@
       "options": [
         {
           "id": "a",
-          "text": "tristeza"
+          "text": "ameaça"
         },
         {
           "id": "b",
-          "text": "ameaça"
+          "text": "tristeza"
         },
         {
           "id": "c",
@@ -1068,8 +1068,8 @@
       "evidenceSpan": "a memória deles nunca se extinguiria",
       "feedbackCorrect": "O que permanece é a lembrança do livramento, não a ameaça.",
       "feedbackWrong": {
-        "a": "A tristeza se mudou em alegria, conforme Ester 9:22.",
-        "b": "A ameaça foi vencida; o que continua é a lembrança dela vencida."
+        "a": "A ameaça foi vencida; o que continua é a lembrança dela vencida.",
+        "b": "A tristeza se mudou em alegria, conforme Ester 9:22."
       },
       "hint": "É o que a celebração anual guarda.",
       "learningObjective": "Lembrar o termo central da permanência de Purim.",
@@ -1100,24 +1100,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Luto guardado para sempre"
+          "text": "Pranto transformado em alegria"
         },
         {
           "id": "b",
-          "text": "Alegria sem livramento anterior"
+          "text": "Luto guardado para sempre"
         },
         {
           "id": "c",
-          "text": "Pranto transformado em alegria"
+          "text": "Alegria sem livramento anterior"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o luto em dia de festa",
       "feedbackCorrect": "Nos dois textos, o sofrimento do povo de Deus vira festa.",
       "feedbackWrong": {
-        "a": "Ambos falam de mudança do luto, não de permanência dele.",
-        "b": "A alegria de Ester nasce de um livramento lembrado."
+        "b": "Ambos falam de mudança do luto, não de permanência dele.",
+        "c": "A alegria de Ester nasce de um livramento lembrado."
       },
       "hint": "Compare o sentimento inicial e o final dos textos.",
       "learningObjective": "Ligar a virada de Purim ao louvor pela tristeza transformada.",
@@ -1167,11 +1167,11 @@
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "cartas"
         },
         {
           "id": "c",
-          "text": "cartas"
+          "text": "filhos"
         }
       ],
       "correctOptionId": "a",
@@ -1179,8 +1179,8 @@
       "evidenceSpan": "recaísse sobre a própria cabeça dele",
       "feedbackCorrect": "O plano de Hamã volta contra o próprio autor do plano.",
       "feedbackWrong": {
-        "b": "Os filhos sofrem com Hamã, mas a expressão aponta para ele.",
-        "c": "Cartas são o meio da ordem real, não o alvo da reversão."
+        "b": "Cartas são o meio da ordem real, não o alvo da reversão.",
+        "c": "Os filhos sofrem com Hamã, mas a expressão aponta para ele."
       },
       "hint": "Procure a expressão ligada à própria pessoa de Hamã.",
       "learningObjective": "Sustentar no texto a reversão sobre Hamã.",

@@ -209,23 +209,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Salém"
+          "text": "pão e vinho"
         },
         {
           "id": "b",
-          "text": "pão e vinho"
+          "text": "Salém"
         },
         {
           "id": "c",
           "text": "Deus Altíssimo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trouxe pão e vinho",
       "feedbackCorrect": "Melquisedeque sai ao encontro de Abrão trazendo pão e vinho.",
       "feedbackWrong": {
-        "a": "Salém é a cidade de onde ele é rei, não o que ele traz.",
+        "b": "Salém é a cidade de onde ele é rei, não o que ele traz.",
         "c": "Isso nomeia o Deus de quem ele é sacerdote, não o que ele traz."
       },
       "hint": "Procure o que ele traz nas mãos.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Duzentos e dezoito homens"
-        },
-        {
-          "id": "b",
           "text": "Cento e dezoito homens"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Quatrocentos homens"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Trezentos e dezoito homens"
+        },
+        {
+          "id": "d",
+          "text": "Duzentos e dezoito homens"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trezentos e dezoito homens",
       "feedbackCorrect": "Abrão arma trezentos e dezoito homens nascidos em sua casa e persegue os reis.",
       "feedbackWrong": {
-        "a": "Faltam cem homens para o número que o texto registra.",
-        "b": "O texto registra um número maior de homens de Abrão.",
-        "c": "O texto registra um número menor de homens de Abrão."
+        "a": "O texto registra um número maior de homens de Abrão.",
+        "b": "O texto registra um número menor de homens de Abrão.",
+        "d": "Faltam cem homens para o número que o texto registra."
       },
       "hint": "Leia o número citado no versículo.",
       "learningObjective": "Observar a força com que Abrão resgata Ló.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "dízimo"
+          "text": "presente"
         },
         {
           "id": "c",
-          "text": "presente"
+          "text": "dízimo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de tudo, Abrão lhe deu o dízimo",
       "feedbackCorrect": "Abrão entrega a Melquisedeque o dízimo de tudo, reconhecendo a Deus.",
       "feedbackWrong": {
         "a": "Espólio é o que foi recuperado; o que ele entrega tem outro nome.",
-        "c": "O texto usa um termo ligado à décima parte, não um presente qualquer."
+        "b": "O texto usa um termo ligado à décima parte, não um presente qualquer."
       },
       "hint": "Veja a resposta de Abrão à bênção recebida.",
       "learningObjective": "Lembrar a resposta concreta de Abrão à bênção.",
@@ -387,7 +387,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Criador: Deus criou os céus e a terra"
+          "text": "Céus: Deus é o Criador dos céus"
         },
         {
           "id": "b",
@@ -395,7 +395,7 @@
         },
         {
           "id": "c",
-          "text": "Céus: Deus é o Criador dos céus"
+          "text": "Criador: Deus criou os céus e a terra"
         }
       ],
       "correctOptionId": "b",
@@ -403,8 +403,8 @@
       "evidenceSpan": "Deus Altíssimo",
       "feedbackCorrect": "Altíssimo aparece nos dois versos: o Deus Altíssimo abençoa e protege quem habita nele.",
       "feedbackWrong": {
-        "a": "Criador está só em Gênesis 14:19. Procure a palavra que está nos dois versos.",
-        "c": "Céus está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
+        "a": "Céus está só em Gênesis 14:19. Procure a palavra que está nos dois versos.",
+        "c": "Criador está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o nome de Deus usado nos dois versos.",
       "learningObjective": "Ligar a bênção de Melquisedeque ao Deus Altíssimo que protege quem habita nele.",
@@ -484,20 +484,20 @@
         },
         {
           "id": "b",
-          "text": "fio"
+          "text": "para"
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "fio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que não digas",
       "feedbackCorrect": "Essa expressão mostra o propósito de Abrão ao recusar qualquer bem de Sodoma.",
       "feedbackWrong": {
         "a": "Sandália é um dos itens recusados, não o marcador de finalidade.",
-        "b": "Fio é um dos itens recusados, não o marcador de finalidade."
+        "c": "Fio é um dos itens recusados, não o marcador de finalidade."
       },
       "hint": "Procure a expressão que introduz o motivo.",
       "learningObjective": "Reconhecer o marcador de propósito na recusa.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele pede as pessoas e deixa os bens"
+          "text": "Ele jura ao Senhor que nada tomará"
         },
         {
           "id": "b",
-          "text": "Ele aceita metade dos bens recuperados"
-        },
-        {
-          "id": "c",
           "text": "Ele entrega Ló de volta ao rei"
         },
         {
+          "id": "c",
+          "text": "Ele pede as pessoas e deixa os bens"
+        },
+        {
           "id": "d",
-          "text": "Ele jura ao Senhor que nada tomará"
+          "text": "Ele aceita metade dos bens recuperados"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Levanto minha mão ao Senhor",
       "feedbackCorrect": "Abrão responde com um juramento ao Senhor e recusa ficar com os bens de Sodoma.",
       "feedbackWrong": {
-        "a": "Quem propõe ficar com os bens é o rei; Abrão não aceita.",
-        "b": "Ele não negocia uma parte; recusa até um fio ou correia.",
-        "c": "Ló já foi resgatado e não volta ao poder do rei."
+        "b": "Ló já foi resgatado e não volta ao poder do rei.",
+        "c": "Quem propõe ficar com os bens é o rei; Abrão não aceita.",
+        "d": "Ele não negocia uma parte; recusa até um fio ou correia."
       },
       "hint": "Veja o gesto e as palavras de Abrão.",
       "learningObjective": "Compreender a resposta de Abrão à proposta.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Salém"
+          "text": "Sodoma"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Salém"
         },
         {
           "id": "c",
-          "text": "Sodoma"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levanto minha mão ao Senhor",
       "feedbackCorrect": "Abrão faz seu juramento ao Senhor, o Deus Altíssimo, dono dos céus e da terra.",
       "feedbackWrong": {
-        "a": "Salém é a cidade de Melquisedeque, não quem recebe o juramento.",
-        "c": "Sodoma é o reino de quem propõe o acordo, não quem recebe o juramento."
+        "a": "Sodoma é o reino de quem propõe o acordo, não quem recebe o juramento.",
+        "b": "Salém é a cidade de Melquisedeque, não quem recebe o juramento."
       },
       "hint": "Veja diante de quem Abrão faz o juramento.",
       "learningObjective": "Compreender a quem Abrão presta contas.",
@@ -662,20 +662,20 @@
         },
         {
           "id": "b",
-          "text": "Sacerdote segundo a ordem de Melquisedeque"
+          "text": "Vitória sobre os reis do norte"
         },
         {
           "id": "c",
-          "text": "Vitória sobre os reis do norte"
+          "text": "Sacerdote segundo a ordem de Melquisedeque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "era sacerdote do Deus Altíssimo",
       "feedbackCorrect": "O Salmo fala de um sacerdote para sempre segundo a ordem de Melquisedeque.",
       "feedbackWrong": {
         "a": "O tema comum é o sacerdócio, não cobrança ou tributo.",
-        "c": "A guerra é o pano de fundo de Gênesis, não o tema do Salmo."
+        "b": "A guerra é o pano de fundo de Gênesis, não o tema do Salmo."
       },
       "hint": "Compare o papel citado nos dois textos.",
       "learningObjective": "Relacionar Melquisedeque ao sacerdote anunciado no Salmo.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrão"
+          "text": "Bendito"
         },
         {
           "id": "b",
@@ -759,7 +759,7 @@
         },
         {
           "id": "c",
-          "text": "Bendito"
+          "text": "Abrão"
         }
       ],
       "correctOptionId": "b",
@@ -767,8 +767,8 @@
       "evidenceSpan": "pelo Deus Altíssimo",
       "feedbackCorrect": "Deus é chamado de Altíssimo, o soberano sobre céus e terra, na bênção.",
       "feedbackWrong": {
-        "a": "Abrão é quem recebe a bênção, não o título de Deus.",
-        "c": "Isso abre a bênção a Abrão, mas não é o nome dado a Deus aqui."
+        "a": "Isso abre a bênção a Abrão, mas não é o nome dado a Deus aqui.",
+        "c": "Abrão é quem recebe a bênção, não o título de Deus."
       },
       "hint": "Procure como Deus é chamado na bênção.",
       "learningObjective": "Sustentar o senhorio de Deus na bênção.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrão não quer dever sua riqueza a Sodoma"
-        },
-        {
-          "id": "b",
           "text": "Abrão já não precisa de bem algum"
         },
         {
+          "id": "b",
+          "text": "Abrão quer os bens para Melquisedeque"
+        },
+        {
           "id": "c",
-          "text": "Abrão despreza Ló após o resgate"
+          "text": "Abrão não quer dever sua riqueza a Sodoma"
         },
         {
           "id": "d",
-          "text": "Abrão quer os bens para Melquisedeque"
+          "text": "Abrão despreza Ló após o resgate"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que não digas: Eu enriqueci a Abrão",
       "feedbackCorrect": "Abrão recusa para que ninguém diga que Sodoma, e não Deus, o enriqueceu.",
       "feedbackWrong": {
-        "b": "Ele aceita a parte dos aliados e o que os jovens comeram.",
-        "c": "Ele arrisca a vida justamente para resgatar Ló e os bens dele.",
-        "d": "O dízimo já foi dado antes; a recusa mira o testemunho de Abrão."
+        "a": "Ele aceita a parte dos aliados e o que os jovens comeram.",
+        "b": "O dízimo já foi dado antes; a recusa mira o testemunho de Abrão.",
+        "d": "Ele arrisca a vida justamente para resgatar Ló e os bens dele."
       },
       "hint": "Veja a razão que Abrão declara ao rei.",
       "learningObjective": "Escolher a interpretação sustentada sobre a recusa.",
@@ -882,11 +882,11 @@
       "options": [
         {
           "id": "a",
-          "text": "anel"
+          "text": "manto"
         },
         {
           "id": "b",
-          "text": "manto"
+          "text": "anel"
         },
         {
           "id": "c",
@@ -898,8 +898,8 @@
       "evidenceSpan": "nem mesmo um fio",
       "feedbackCorrect": "Abrão recusa até um fio, para não dever nada ao rei de Sodoma.",
       "feedbackWrong": {
-        "a": "O texto desce a um item ainda menor que um anel para mostrar a recusa total.",
-        "b": "O item citado é mínimo e ligado à sandália, não a uma roupa."
+        "a": "O item citado é mínimo e ligado à sandália, não a uma roupa.",
+        "b": "O texto desce a um item ainda menor que um anel para mostrar a recusa total."
       },
       "hint": "Veja o item menor citado na recusa.",
       "learningObjective": "Lembrar o termo que mostra a recusa total.",

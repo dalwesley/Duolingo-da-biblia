@@ -194,7 +194,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sua direita"
+          "text": "minha cabeça"
         },
         {
           "id": "b",
@@ -202,16 +202,16 @@
         },
         {
           "id": "c",
-          "text": "minha cabeça"
+          "text": "sua direita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a sua direita me abrace",
       "feedbackCorrect": "A mão direita do amado é a que envolve a amada no abraço.",
       "feedbackWrong": {
-        "b": "A esquerda fica debaixo da cabeça; quem abraça é a outra.",
-        "c": "A cabeça é acolhida; não é ela quem abraça."
+        "a": "A cabeça é acolhida; não é ela quem abraça.",
+        "b": "A esquerda fica debaixo da cabeça; quem abraça é a outra."
       },
       "hint": "Leia a segunda metade do versículo.",
       "learningObjective": "Identificar quem abraça a amada no versículo.",
@@ -238,25 +238,25 @@
         },
         {
           "id": "b",
-          "text": "Às filhas de Jerusalém"
-        },
-        {
-          "id": "c",
           "text": "Ao próprio amado"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Aos seus irmãos"
+        },
+        {
+          "id": "d",
+          "text": "Às filhas de Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Conjuro-vos, ó filhas de Jerusalém",
       "feedbackCorrect": "O pedido é dirigido às filhas de Jerusalém, que ouvem o cântico.",
       "feedbackWrong": {
         "a": "Os guardas aparecem em outra cena, na busca pela cidade.",
-        "c": "Ela não pede isso ao amado, e sim às filhas de Jerusalém.",
-        "d": "Os irmãos só aparecem no fim do capítulo, cuidando da irmã."
+        "b": "Ela não pede isso ao amado, e sim às filhas de Jerusalém.",
+        "c": "Os irmãos só aparecem no fim do capítulo, cuidando da irmã."
       },
       "hint": "Veja quem é chamado no começo do versículo.",
       "learningObjective": "Observar a quem o pedido é dirigido.",
@@ -324,24 +324,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "deserto"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ó filhas de Jerusalém",
       "feedbackCorrect": "As filhas chamadas pelo nome são as da cidade santa do poema.",
       "feedbackWrong": {
-        "b": "O texto nomeia a cidade; não fica só na palavra genérica.",
-        "c": "O deserto aparece na cena seguinte, da subida apoiada."
+        "a": "O deserto aparece na cena seguinte, da subida apoiada.",
+        "c": "O texto nomeia a cidade; não fica só na palavra genérica."
       },
       "hint": "Veja quem ela chama pelo nome da cidade.",
       "learningObjective": "Lembrar a quem o pedido de Cantares 8:4 se dirige.",
@@ -372,24 +372,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Macieira: árvore que aparece só em Cantares"
+          "text": "Amado: aparece só em Cantares 8:5"
         },
         {
           "id": "b",
-          "text": "Deserto: a mesma palavra nos dois versos"
+          "text": "Macieira: árvore que aparece só em Cantares"
         },
         {
           "id": "c",
-          "text": "Amado: aparece só em Cantares 8:5"
+          "text": "Deserto: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem é esta que sobe do deserto",
       "feedbackCorrect": "Deserto aparece nos dois versos: a amada sobe do deserto, e Deus a leva ao deserto.",
       "feedbackWrong": {
-        "a": "Macieira está só em Cantares 8:5. Procure a palavra que está nos dois versos.",
-        "c": "Amado está só em Cantares 8:5. Procure a palavra que está nos dois versos."
+        "a": "Amado está só em Cantares 8:5. Procure a palavra que está nos dois versos.",
+        "b": "Macieira está só em Cantares 8:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de onde a amada sobe.",
       "learningObjective": "Ligar a subida do deserto em Cantares ao deserto de Oseias.",
@@ -465,11 +465,11 @@
       "options": [
         {
           "id": "a",
-          "text": "filhas"
+          "text": "amor"
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "filhas"
         },
         {
           "id": "c",
@@ -481,8 +481,8 @@
       "evidenceSpan": "até que ele o queira",
       "feedbackCorrect": "Essa palavra marca até quando o amor não deve ser despertado.",
       "feedbackWrong": {
-        "a": "As filhas são quem ouve o pedido, não o limite de tempo.",
-        "b": "O amor é o que não deve ser despertado; o limite vem depois."
+        "a": "O amor é o que não deve ser despertado; o limite vem depois.",
+        "b": "As filhas são quem ouve o pedido, não o limite de tempo."
       },
       "hint": "Veja o que põe prazo ao despertar do amor.",
       "learningObjective": "Reconhecer o marcador de tempo no versículo.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O pedido anula o desejo de estar junto"
+          "text": "O abraço prova que o amor deve ser forçado"
         },
         {
           "id": "b",
-          "text": "Mesmo acolhida, ela pede respeito ao tempo do amor"
-        },
-        {
-          "id": "c",
           "text": "Depois do abraço, o amor já não importa"
         },
         {
+          "id": "c",
+          "text": "O pedido anula o desejo de estar junto"
+        },
+        {
           "id": "d",
-          "text": "O abraço prova que o amor deve ser forçado"
+          "text": "Mesmo acolhida, ela pede respeito ao tempo do amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não acordeis nem desperteis o amor, até que ele o queira",
       "feedbackCorrect": "Proximidade e espera andam juntas: há abraço, mas também hora certa.",
       "feedbackWrong": {
-        "a": "Ela está nos braços dele; o pedido protege, não anula o desejo.",
-        "c": "O amor importa tanto que ela pede cuidado com o tempo dele.",
-        "d": "Forçar é o contrário de não despertar antes da hora."
+        "a": "Forçar é o contrário de não despertar antes da hora.",
+        "b": "O amor importa tanto que ela pede cuidado com o tempo dele.",
+        "c": "Ela está nos braços dele; o pedido protege, não anula o desejo."
       },
       "hint": "Junte o abraço de um versículo com o pedido do outro.",
       "learningObjective": "Relacionar proximidade e espera nos dois versículos.",
@@ -643,23 +643,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Casamento como aliança fiel"
+          "text": "Amor sem compromisso público"
         },
         {
           "id": "b",
-          "text": "Amor sem compromisso público"
+          "text": "Casamento como aliança fiel"
         },
         {
           "id": "c",
           "text": "Vínculo que se compra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Coloca-me como um selo sobre o teu coração",
       "feedbackCorrect": "Malaquias chama a esposa de companheira da aliança; Cantares pede guarda no coração.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de vínculo sério, não de relação solta.",
+        "a": "Os dois textos falam de vínculo sério, não de relação solta.",
         "c": "Nenhum dos textos trata o casamento como compra."
       },
       "hint": "Veja como Malaquias chama a esposa.",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seios"
+          "text": "no dia"
         },
         {
           "id": "b",
@@ -744,7 +744,7 @@
         },
         {
           "id": "c",
-          "text": "no dia"
+          "text": "seios"
         }
       ],
       "correctOptionId": "b",
@@ -752,8 +752,8 @@
       "evidenceSpan": "Temos uma irmã mais nova",
       "feedbackCorrect": "É a irmã mais nova, ainda não pronta, quem recebe o cuidado deles.",
       "feedbackWrong": {
-        "a": "Isso descreve que ela ainda é nova; não é quem eles protegem.",
-        "c": "O dia é quando ela for pedida; quem é cuidada vem antes."
+        "a": "O dia é quando ela for pedida; quem é cuidada vem antes.",
+        "c": "Isso descreve que ela ainda é nova; não é quem eles protegem."
       },
       "hint": "Procure uma pessoa, logo no começo.",
       "learningObjective": "Sustentar com o texto quem recebe proteção.",
@@ -776,29 +776,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Proteger e preparar com firmeza e valor"
-        },
-        {
-          "id": "b",
           "text": "Tratar a jovem como mercadoria à venda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Impedir para sempre qualquer casamento"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Entregar a qualquer pedido sem critério"
+        },
+        {
+          "id": "d",
+          "text": "Proteger e preparar com firmeza e valor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Se ela for um muro, construiremos sobre ele uma torre de prata",
       "feedbackCorrect": "Muro com torre e porta cercada são imagens de proteção com firmeza.",
       "feedbackWrong": {
-        "b": "Prata e cedro mostram valor dado a ela, não preço de venda.",
-        "c": "Eles pensam no dia em que ela for pedida, não em impedir para sempre.",
-        "d": "As imagens são de guarda e preparo, não de entrega sem critério."
+        "a": "Prata e cedro mostram valor dado a ela, não preço de venda.",
+        "b": "Eles pensam no dia em que ela for pedida, não em impedir para sempre.",
+        "c": "As imagens são de guarda e preparo, não de entrega sem critério."
       },
       "hint": "Pense no que muro, torre e porta cercada protegem.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -868,24 +868,24 @@
       "options": [
         {
           "id": "a",
-          "text": "braço"
-        },
-        {
-          "id": "b",
           "text": "rosto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "coração"
+        },
+        {
+          "id": "c",
+          "text": "braço"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Coloca-me como um selo sobre o teu coração",
       "feedbackCorrect": "O lugar da guarda é o centro da pessoa, onde o amor fica selado.",
       "feedbackWrong": {
-        "a": "O braço vem em seguida, como segundo lugar do selo.",
-        "b": "O rosto não aparece neste versículo; o pedido mira o peito."
+        "a": "O rosto não aparece neste versículo; o pedido mira o peito.",
+        "c": "O braço vem em seguida, como segundo lugar do selo."
       },
       "hint": "É o lugar mais central da pessoa.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -920,20 +920,20 @@
         },
         {
           "id": "b",
-          "text": "Desejo sem respeito ao tempo"
+          "text": "Amor paciente que espera"
         },
         {
           "id": "c",
-          "text": "Amor paciente que espera"
+          "text": "Desejo sem respeito ao tempo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até que ele o queira",
       "feedbackCorrect": "Paulo diz que o amor é paciente; Cantares pede que ele não seja apressado.",
       "feedbackWrong": {
         "a": "Os dois textos vão na direção contrária da pressa.",
-        "b": "Cantares justamente respeita o tempo do amor."
+        "c": "Cantares justamente respeita o tempo do amor."
       },
       "hint": "Veja a primeira qualidade que Paulo dá ao amor.",
       "learningObjective": "Ligar a espera de Cantares à paciência do amor.",

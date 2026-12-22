@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o coração"
-      },
-      {
-        "id": "b",
         "text": "em Israel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "seus estatutos"
+      },
+      {
+        "id": "c",
+        "text": "o coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para ensinar em Israel seus estatutos e juízos",
     "feedbackCorrect": "O ensino de Esdras tem endereço certo; todo o povo de Israel.",
     "feedbackWrong": {
-      "a": "O coração é onde nasce a disposição, não o lugar do ensino.",
-      "c": "Estatutos é o conteúdo ensinado, não onde ele ensina."
+      "b": "Estatutos é o conteúdo ensinado, não onde ele ensina.",
+      "c": "O coração é onde nasce a disposição, não o lugar do ensino."
     },
     "hint": "Procure o povo que recebe o ensino.",
     "learningObjective": "Identificar o destinatário do ensino de Esdras.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um principiante sem estudo"
-      },
-      {
-        "id": "b",
-        "text": "Um tradutor para os persas"
-      },
-      {
-        "id": "c",
         "text": "Um escriba versado nela"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Um opositor declarado dela"
+      },
+      {
+        "id": "c",
+        "text": "Um tradutor para os persas"
+      },
+      {
+        "id": "d",
+        "text": "Um principiante sem estudo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "era um escriba versado na Lei de Moisés",
     "feedbackCorrect": "Esdras conhecia profundamente a Lei que depois ensinaria.",
     "feedbackWrong": {
-      "a": "O texto o apresenta como alguém experiente na Lei.",
-      "b": "Sua tarefa é ensinar Israel, e não traduzir para a Pérsia.",
-      "d": "Ele é justamente o mestre da Lei enviado a Jerusalém."
+      "b": "Ele é justamente o mestre da Lei enviado a Jerusalém.",
+      "c": "Sua tarefa é ensinar Israel, e não traduzir para a Pérsia.",
+      "d": "O texto o apresenta como alguém experiente na Lei."
     },
     "hint": "Leia como o narrador apresenta Esdras.",
     "learningObjective": "Observar a qualificação de Esdras na Lei.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Esdras 7:25 comunica que se liga a este contexto?",
-    "prompt": "O que Esdras 7:25 comunica que se liga a este contexto?",
-    "cue": "O que Esdras 7:25 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
+    "prompt": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
+    "cue": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
     "verseRef": "Esdras 7:25",
     "passageText": "E tu, Esdras, de acordo com a sabedoria do teu Deus que possuis, nomeia magistrados e juízes que julguem todo o povo que está dalém do rio, a todos os que sabem as leis do teu Deus; e aos que não as sabem, que lhes sejam ensinadas.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E tu, Esdras, de acordo com a sabedoria do teu Deus que possuis, nomeia magistrados e juízes que julguem todo o povo que está dalém do rio, a todos os que sabem as leis do teu Deus; e aos que não as sabem, que lhes sejam ensinadas."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Depois do retorno, Israel precisa reaprender a viver pela Lei de Deus."
+      "ref": "Deuteronômio 4:1",
+      "text": "Agora, pois, ó Israel, ouve os estatutos e os juízos que eu vos ensino, para que os cumpram e vivam e entrem e possuam a terra que o Senhor, Deus de vossos pais, vos dá."
     },
     "options": [
       {
         "id": "a",
-        "text": "Esquecer a Lei antiga"
+        "text": "Ensinar: a mesma raiz nos dois versos"
       },
       {
         "id": "b",
-        "text": "Lei ensinada a quem não sabe"
+        "text": "Estatutos: a palavra só está em Deuteronômio"
       },
       {
         "id": "c",
-        "text": "Ensinar sem conhecer nada"
+        "text": "Magistrados: a palavra só está em Esdras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "e aos que não as sabem, que lhes sejam ensinadas",
-    "feedbackCorrect": "O rei manda ensinar a Lei a quem não a conhece: o povo vai reaprender.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "que lhes sejam ensinadas",
+    "feedbackCorrect": "Ensinar aparece nos dois versos: a Lei precisa ser ensinada, e Deus manda ensinar.",
     "feedbackWrong": {
-      "a": "A Lei antiga volta ao centro da vida do povo.",
-      "c": "O texto pede que a Lei seja ensinada, não um ensino vazio."
+      "b": "Estatutos está só em Deuteronômio 4:1. Procure a palavra que está nos dois versos.",
+      "c": "Magistrados está só em Esdras 7:25. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que deve acontecer com quem não sabe as leis.",
-    "learningObjective": "Ligar Esdras 7:10 ao reaprendizado do povo.",
+    "hint": "Veja quem ainda não sabe a Lei.",
+    "learningObjective": "Ligar o ensino da Lei a quem não a conhece, nos dois textos.",
     "evidence": [
-      "Esdras 7:25"
-    ]
+      "Esdras 7:25",
+      "Deuteronômio 4:1"
+    ],
+    "link": {
+      "a": [
+        "ensinadas",
+        "nomeia magistrados",
+        "sabedoria"
+      ],
+      "b": [
+        "ensino",
+        "estatutos",
+        "cumpram"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos mandam ensinar a Lei de Deus ao povo que a desconhece."
+    }
   },
   {
     "id": "esdras-cam-esdras-reforma-es-01-esdras-e-a-lei-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "segundo"
+        "text": "sobre"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "segundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "chegou a Jerusalém, segundo a boa mão do seu Deus sobre ele",
     "feedbackCorrect": "A chegada aconteceu em conformidade com o favor de Deus.",
     "feedbackWrong": {
-      "b": "Essa palavra abre a explicação, sem ligar chegada e favor.",
-      "c": "Essa palavra indica sobre quem a mão está, não a ligação."
+      "a": "Essa palavra indica sobre quem a mão está, não a ligação.",
+      "b": "Essa palavra abre a explicação, sem ligar chegada e favor."
     },
     "hint": "Procure a palavra que liga a chegada ao favor de Deus.",
     "learningObjective": "Reconhecer o marcador que liga jornada e favor de Deus.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele chegou perdido, sem saber o caminho"
-      },
-      {
-        "id": "b",
         "text": "Ele chegou apenas pela própria experiência de viagem"
       },
       {
+        "id": "b",
+        "text": "Ele chegou perdido, sem saber o caminho"
+      },
+      {
         "id": "c",
-        "text": "Ele chegou favorecido pela ajuda do seu Deus"
+        "text": "Ele chegou contra a vontade do seu Deus"
       },
       {
         "id": "d",
-        "text": "Ele chegou contra a vontade do seu Deus"
+        "text": "Ele chegou favorecido pela ajuda do seu Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "segundo a boa mão do seu Deus sobre ele",
     "feedbackCorrect": "A jornada de quatro meses é atribuída ao favor de Deus.",
     "feedbackWrong": {
-      "a": "Datas precisas mostram uma jornada acompanhada e concluída.",
-      "b": "O texto credita a chegada a Deus, e não só a Esdras.",
-      "d": "A mão de Deus está sobre ele a favor, e não contra."
+      "a": "O texto credita a chegada a Deus, e não só a Esdras.",
+      "b": "Datas precisas mostram uma jornada acompanhada e concluída.",
+      "c": "A mão de Deus está sobre ele a favor, e não contra."
     },
     "hint": "Veja a quem o texto atribui a boa chegada.",
     "learningObjective": "Relacionar a jornada de Esdras ao cuidado de Deus.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vendê-la"
-      },
-      {
-        "id": "b",
         "text": "cumpri-la"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "resumi-la"
+      },
+      {
+        "id": "c",
+        "text": "vendê-la"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para cumpri-la e para ensinar em Israel seus estatutos e juízos",
     "feedbackCorrect": "Entre conhecer e ensinar está a obediência pessoal de Esdras.",
     "feedbackWrong": {
-      "a": "A Lei não é mercadoria; é caminho de vida para Esdras.",
-      "c": "O passo do meio é viver a Lei, e não abreviá-la."
+      "b": "O passo do meio é viver a Lei, e não abreviá-la.",
+      "c": "A Lei não é mercadoria; é caminho de vida para Esdras."
     },
     "hint": "É o passo entre conhecer e ensinar.",
     "learningObjective": "Compreender a obediência entre estudo e ensino.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A Lei ficou no passado distante"
+        "text": "Meditar para viver a Lei"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "Meditar para viver a Lei"
+        "text": "A Lei ficou no passado distante"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para buscar a Lei do Senhor, para cumpri-la",
     "feedbackCorrect": "Josué medita para fazer; Esdras busca para cumprir e ensinar.",
     "feedbackWrong": {
-      "a": "Séculos depois, Esdras retoma a mesma Lei de Josué.",
-      "b": "Nos dois textos, conhecer a Lei mira a prática."
+      "b": "Nos dois textos, conhecer a Lei mira a prática.",
+      "c": "Séculos depois, Esdras retoma a mesma Lei de Josué."
     },
-    "hint": "Compare a finalidade do estudo nos dois textos.",
+    "hint": "Compare a finalidade da Lei nos dois textos.",
     "learningObjective": "Relacionar Esdras e Josué no estudo que leva à prática.",
     "evidence": [
       "Esdras 7:10",
       "Josué 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "cumpri-la",
+        "disposto o coração",
+        "ensinar em Israel"
+      ],
+      "b": [
+        "fazer segundo tudo",
+        "medita nele",
+        "bem-sucedido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Cumprir a Lei é o que Josué manda: meditar nela para fazer o que está escrito."
+    }
   },
   {
     "id": "esdras-pro-esdras-reforma-es-01-esdras-e-a-lei-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "disposto o coração"
+        "text": "seus estatutos"
       },
       {
         "id": "b",
-        "text": "seus estatutos"
+        "text": "disposto o coração"
       },
       {
         "id": "c",
         "text": "em Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Esdras havia disposto o coração para buscar a Lei do Senhor",
     "feedbackCorrect": "O ensino nasce de um coração preparado, e não de improviso.",
     "feedbackWrong": {
-      "b": "Estatutos são o conteúdo do ensino, não a preparação.",
+      "a": "Estatutos são o conteúdo do ensino, não a preparação.",
       "c": "Israel é o destino do ensino, não a preparação interior."
     },
     "hint": "Procure o que aconteceu dentro de Esdras.",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A Lei deve chegar a quem não a conhece"
+        "text": "Basta eloquência para ensinar a Lei"
       },
       {
         "id": "b",
@@ -604,20 +639,20 @@
       },
       {
         "id": "c",
-        "text": "Basta eloquência para ensinar a Lei"
+        "text": "A Lei deve chegar a quem não a conhece"
       },
       {
         "id": "d",
         "text": "Ensinar dispensa qualquer vida pessoal"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e aos que não as sabem, que lhes sejam ensinadas",
     "feedbackCorrect": "O decreto põe o ensino da Lei ao alcance de quem ainda não a sabe.",
     "feedbackWrong": {
+      "a": "O texto fala da sabedoria de Deus, não de discurso bonito.",
       "b": "A missão inclui ensinar justamente a quem não sabe.",
-      "c": "O texto fala da sabedoria de Deus, não de discurso bonito.",
       "d": "O versículo manda ensinar a Lei, não deixar o povo sem ela."
     },
     "hint": "Veja o que o fim do versículo pede para quem não sabe.",
@@ -688,7 +723,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ensinar"
+        "text": "viajar"
       },
       {
         "id": "b",
@@ -696,16 +731,16 @@
       },
       {
         "id": "c",
-        "text": "viajar"
+        "text": "ensinar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e para ensinar em Israel seus estatutos e juízos",
     "feedbackCorrect": "Quem buscou e viveu a Lei agora a entrega ao povo de Israel.",
     "feedbackWrong": {
-      "b": "O coração disposto não para em si; ele transborda em ensino.",
-      "c": "A viagem já aconteceu; o passo final aqui é outro."
+      "a": "A viagem já aconteceu; o passo final aqui é outro.",
+      "b": "O coração disposto não para em si; ele transborda em ensino."
     },
     "hint": "É o terceiro e último verbo do versículo.",
     "learningObjective": "Lembrar o ensino como fruto de buscar e cumprir.",
@@ -740,27 +775,45 @@
       },
       {
         "id": "b",
-        "text": "O povo dispensa ouvir a Lei"
+        "text": "Esdras lê a Lei ao povo"
       },
       {
         "id": "c",
-        "text": "Esdras lê a Lei ao povo"
+        "text": "O povo dispensa ouvir a Lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para ensinar em Israel seus estatutos e juízos",
     "feedbackCorrect": "Em Neemias, o Esdras que buscou e viveu lê a Lei ao povo atento.",
     "feedbackWrong": {
       "a": "A leitura acontece em praça pública, diante de todos.",
-      "b": "Os ouvidos de todo o povo estão atentos ao Livro."
+      "c": "Os ouvidos de todo o povo estão atentos ao Livro."
     },
     "hint": "Veja o que Esdras faz diante da praça em Neemias.",
     "learningObjective": "Ligar a disposição de Esdras à leitura pública da Lei.",
     "evidence": [
       "Esdras 7:10",
       "Neemias 8:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ensinar em Israel",
+        "disposto o coração",
+        "do Senhor"
+      ],
+      "b": [
+        "leu no livro",
+        "ouvidos de todo",
+        "Porta das Águas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esdras queria ensinar Israel, e Neemias mostra o livro lido ao povo.",
+      "ask": true
+    }
   },
   {
     "id": "esdras-sem-esdras-reforma-es-02-desafio-restauracao-01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "em Israel"
+        "text": "o coração"
       },
       {
         "id": "b",
-        "text": "seus estatutos"
+        "text": "em Israel"
       },
       {
         "id": "c",
-        "text": "o coração"
+        "text": "seus estatutos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para ensinar em Israel seus estatutos e juízos",
     "feedbackCorrect": "Todo Israel é o campo do ensino de Esdras.",
     "feedbackWrong": {
-      "b": "Estatutos é o conteúdo, não o povo ensinado.",
-      "c": "O coração é a sede da disposição, não o lugar do ensino."
+      "a": "O coração é a sede da disposição, não o lugar do ensino.",
+      "c": "Estatutos é o conteúdo, não o povo ensinado."
     },
     "hint": "Procure o povo destinatário do ensino.",
     "learningObjective": "Revisar o destino do ensino de Esdras.",
@@ -852,7 +905,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente os sete conselheiros reais"
+        "text": "Quem do povo desejar ir com ele"
       },
       {
         "id": "b",
@@ -860,20 +913,20 @@
       },
       {
         "id": "c",
-        "text": "Quem do povo desejar ir com ele"
+        "text": "Somente os sete conselheiros reais"
       },
       {
         "id": "d",
         "text": "Apenas soldados do rei persa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todo aquele do povo de Israel, bem como seus sacerdotes e levitas, que desejar ir com você a Jerusalém, vá",
     "feedbackCorrect": "O decreto abre a viagem a todo israelita que quiser acompanhar Esdras.",
     "feedbackWrong": {
-      "a": "Os conselheiros enviam Esdras; quem viaja é o povo disposto.",
       "b": "Esdras reúne justamente outras pessoas para subir com ele.",
+      "c": "Os conselheiros enviam Esdras; quem viaja é o povo disposto.",
       "d": "Não há escolta persa citada como viajante nesse decreto."
     },
     "hint": "Leia a condição posta para quem quiser ir.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ignorar"
+        "text": "buscar"
       },
       {
         "id": "b",
-        "text": "esconder"
+        "text": "ignorar"
       },
       {
         "id": "c",
-        "text": "buscar"
+        "text": "esconder"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para buscar a Lei do Senhor",
     "feedbackCorrect": "Tudo começa por buscar conhecer a Lei do Senhor.",
     "feedbackWrong": {
-      "a": "O coração disposto se volta para a Lei, e não a ignora.",
-      "b": "Esdras busca a Lei para ensiná-la, e não para ocultá-la."
+      "b": "O coração disposto se volta para a Lei, e não a ignora.",
+      "c": "Esdras busca a Lei para ensiná-la, e não para ocultá-la."
     },
     "hint": "Pense no que vem antes de cumprir e ensinar.",
     "learningObjective": "Revisar o primeiro passo de Esdras diante da Lei.",
@@ -990,29 +1043,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Voltar e reaprender com Deus"
-      },
-      {
-        "id": "b",
         "text": "Voltar sem mudar nada dentro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Depender apenas da própria força"
+      },
+      {
+        "id": "c",
+        "text": "Voltar e reaprender com Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e reuni de Israel alguns chefes para subirem comigo",
     "feedbackCorrect": "Esdras se anima em Deus e reúne outros para a subida restauradora.",
     "feedbackWrong": {
-      "b": "O retorno vem com coração formado pela Lei de Deus.",
-      "c": "Esdras se anima segundo a boa mão do Senhor sobre ele."
+      "a": "O retorno vem com coração formado pela Lei de Deus.",
+      "b": "Esdras se anima segundo a boa mão do Senhor sobre ele."
     },
     "hint": "Veja o que Esdras faz depois de se animar.",
     "learningObjective": "Ligar Esdras 7:28 à restauração completa do povo.",
     "evidence": [
       "Esdras 7:28"
+    ],
+    "pairs": [
+      {
+        "left": "Esdras",
+        "right": "Coração disposto a buscar a Lei",
+        "ref": "Esdras 7:10"
+      },
+      {
+        "left": "Ciro",
+        "right": "Encarregado de construir uma casa",
+        "ref": "Esdras 1:2"
+      },
+      {
+        "left": "Povo",
+        "right": "Louvou com gritos de júbilo",
+        "ref": "Esdras 3:11"
+      }
     ]
   },
   {
@@ -1030,23 +1100,23 @@
     "options": [
       {
         "id": "a",
-        "text": "em Jerusalém"
+        "text": "coração do rei"
       },
       {
         "id": "b",
-        "text": "coração do rei"
+        "text": "em Jerusalém"
       },
       {
         "id": "c",
         "text": "nossos pais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que assim moveu o coração do rei para embelezar a Casa do SENHOR",
     "feedbackCorrect": "Deus inclina o interior do rei para favorecer sua casa.",
     "feedbackWrong": {
-      "a": "Jerusalém é o lugar da casa, não o que Deus moveu.",
+      "b": "Jerusalém é o lugar da casa, não o que Deus moveu.",
       "c": "Os pais identificam o Deus bendito, não o que foi movido."
     },
     "hint": "Procure o interior da pessoa favorecedora.",
@@ -1149,24 +1219,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque"
+        "text": "segundo"
       },
       {
         "id": "b",
-        "text": "sobre"
+        "text": "Porque"
       },
       {
         "id": "c",
-        "text": "segundo"
+        "text": "sobre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "chegou a Jerusalém, segundo a boa mão do seu Deus sobre ele",
     "feedbackCorrect": "A chegada se deu em conformidade com o favor divino.",
     "feedbackWrong": {
-      "a": "Essa palavra abre a frase, sem fazer essa ligação.",
-      "b": "Essa palavra diz sobre quem a mão repousa."
+      "b": "Essa palavra abre a frase, sem fazer essa ligação.",
+      "c": "Essa palavra diz sobre quem a mão repousa."
     },
     "hint": "Procure a palavrinha imediatamente antes do favor.",
     "learningObjective": "Reconhecer a ligação entre jornada e favor de Deus.",
@@ -1189,29 +1259,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Juízes substituem o ensino da Lei"
-      },
-      {
-        "id": "b",
         "text": "Só quem já sabe recebe atenção"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O ensino fica restrito aos magistrados"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Juízes julgam, e quem não sabe é ensinado"
+      },
+      {
+        "id": "d",
+        "text": "Juízes substituem o ensino da Lei"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nomeia magistrados e juízes que julguem todo o povo",
     "feedbackCorrect": "Julgar quem sabe e ensinar quem não sabe andam juntos.",
     "feedbackWrong": {
-      "a": "O ensino acompanha o juízo, e não é substituído por ele.",
-      "b": "Quem não sabe é alvo explícito do ensino ordenado.",
-      "c": "Os magistrados julgam; o ensino mira todo o povo."
+      "a": "Quem não sabe é alvo explícito do ensino ordenado.",
+      "b": "Os magistrados julgam; o ensino mira todo o povo.",
+      "d": "O ensino acompanha o juízo, e não é substituído por ele."
     },
     "hint": "Veja os dois destinos dados ao povo no versículo.",
     "learningObjective": "Relacionar juízo e ensino na missão de Esdras.",
@@ -1331,26 +1401,43 @@
       },
       {
         "id": "b",
-        "text": "Palavra no coração e ensino"
+        "text": "Palavra guardada só para si"
       },
       {
         "id": "c",
-        "text": "Palavra guardada só para si"
+        "text": "Palavra no coração e ensino"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Esdras havia disposto o coração para buscar a Lei do Senhor",
     "feedbackCorrect": "Moisés põe a Palavra no coração que ensina; Esdras vive isso.",
     "feedbackWrong": {
       "a": "Nos dois textos, coração e ensino andam juntos.",
-      "c": "Deuteronômio manda inculcar a Palavra aos filhos."
+      "b": "Deuteronômio manda inculcar a Palavra aos filhos."
     },
     "hint": "Compare onde a Palavra fica e o que ela gera.",
     "learningObjective": "Relacionar o coração de Esdras ao ensino em Deuteronômio.",
     "evidence": [
       "Esdras 7:10",
       "Deuteronômio 6:6–7"
+    ],
+    "pairs": [
+      {
+        "left": "Livro da Lei",
+        "right": "Meditado dia e noite",
+        "ref": "Josué 1:8"
+      },
+      {
+        "left": "Babilônia",
+        "right": "Exílio de setenta anos",
+        "ref": "Jeremias 29:10"
+      },
+      {
+        "left": "Misericórdia",
+        "right": "Dura para sempre",
+        "ref": "Salmos 136:1"
+      }
     ]
   },
   {
@@ -1487,23 +1574,23 @@
     "options": [
       {
         "id": "a",
-        "text": "disposto o coração"
+        "text": "em Israel"
       },
       {
         "id": "b",
-        "text": "em Israel"
+        "text": "disposto o coração"
       },
       {
         "id": "c",
         "text": "seus estatutos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Esdras havia disposto o coração para buscar a Lei do Senhor",
     "feedbackCorrect": "A restauração do povo passa pelo coração preparado do mestre.",
     "feedbackWrong": {
-      "b": "Israel é onde o ensino chega, não a preparação.",
+      "a": "Israel é onde o ensino chega, não a preparação.",
       "c": "Estatutos são o conteúdo, não o interior de Esdras."
     },
     "hint": "Procure o que se passa dentro de Esdras.",
@@ -1527,11 +1614,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O favor real torna a Lei desnecessária"
+        "text": "Reis agem e Deus apenas observa distante"
       },
       {
         "id": "b",
-        "text": "Reis agem e Deus apenas observa distante"
+        "text": "O favor real torna a Lei desnecessária"
       },
       {
         "id": "c",
@@ -1547,8 +1634,8 @@
     "evidenceSpan": "que assim moveu o coração do rei para embelezar a Casa do SENHOR",
     "feedbackCorrect": "Deus move o rei por fora e anima Esdras por dentro.",
     "feedbackWrong": {
-      "a": "O favor do rei serve à casa e à Lei, e não as substitui.",
-      "b": "Esdras bendiz a Deus justamente por agir no rei.",
+      "a": "Esdras bendiz a Deus justamente por agir no rei.",
+      "b": "O favor do rei serve à casa e à Lei, e não as substitui.",
       "d": "A primeira reação de Esdras é bendizer ao Senhor."
     },
     "hint": "Veja a quem Esdras atribui rei favorável e ânimo.",
@@ -1667,30 +1754,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei lembrada só em festas"
+        "text": "Conhecer sem meditar nunca"
       },
       {
         "id": "b",
-        "text": "Prazer na Lei dia e noite"
+        "text": "Lei lembrada só em festas"
       },
       {
         "id": "c",
-        "text": "Conhecer sem meditar nunca"
+        "text": "Prazer na Lei dia e noite"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para buscar a Lei do Senhor, para cumpri-la",
     "feedbackCorrect": "O salmo chama de feliz quem medita na Lei; Esdras a busca de coração.",
     "feedbackWrong": {
-      "a": "O salmo fala de meditação diária, e não ocasional.",
-      "c": "Buscar a Lei, em Esdras, é dedicação contínua do coração."
+      "a": "Buscar a Lei, em Esdras, é dedicação contínua do coração.",
+      "b": "O salmo fala de meditação diária, e não ocasional."
     },
     "hint": "Compare a dedicação diária descrita no salmo.",
     "learningObjective": "Ligar a busca de Esdras ao prazer na Lei do Salmos 1.",
     "evidence": [
       "Esdras 7:10",
       "Salmos 1:2"
+    ],
+    "pairs": [
+      {
+        "left": "Livro da Lei",
+        "right": "Lido da alva ao meio-dia",
+        "ref": "Neemias 8:3"
+      },
+      {
+        "left": "Ciro",
+        "right": "Recebeu todos os reinos da terra",
+        "ref": "Esdras 1:2"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Será edificada",
+        "ref": "Isaías 44:28"
+      },
+      {
+        "left": "Fundamento",
+        "right": "Só Jesus Cristo",
+        "ref": "1 Coríntios 3:11"
+      }
     ]
   },
   {
@@ -1708,24 +1817,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alguns chefes"
-      },
-      {
-        "id": "b",
         "text": "subirem comigo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "me animei"
+      },
+      {
+        "id": "c",
+        "text": "alguns chefes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assim me animei, segundo a boa mão do SENHOR meu Deus sobre mim",
     "feedbackCorrect": "O favor de Deus não gera orgulho; gera ânimo para reunir e subir.",
     "feedbackWrong": {
-      "a": "Os chefes são reunidos depois do ânimo de Esdras.",
-      "b": "Subir é o destino do grupo, não a reação interior."
+      "a": "Subir é o destino do grupo, não a reação interior.",
+      "c": "Os chefes são reunidos depois do ânimo de Esdras."
     },
     "hint": "Procure o verbo na primeira pessoa após o favor.",
     "learningObjective": "Sustentar com o texto a resposta interior de Esdras.",
@@ -1867,11 +1976,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Com prata, ouro, bens e gado"
+        "text": "Enviando soldados para a viagem"
       },
       {
         "id": "b",
-        "text": "Apenas com orações à distância"
+        "text": "Com prata, ouro, bens e gado"
       },
       {
         "id": "c",
@@ -1879,17 +1988,17 @@
       },
       {
         "id": "d",
-        "text": "Enviando soldados para a viagem"
+        "text": "Apenas com orações à distância"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o apoiarão com prata, ouro, bens e gado",
     "feedbackCorrect": "Quem fica apoia quem sobe com recursos concretos para a casa de Deus.",
     "feedbackWrong": {
-      "b": "O apoio pedido é material, com recursos para a obra.",
+      "a": "O texto fala de bens e dádivas, não de escolta militar.",
       "c": "O destino de quem sobe é Jerusalém, e não novas casas no exílio.",
-      "d": "O texto fala de bens e dádivas, não de escolta militar."
+      "d": "O apoio pedido é material, com recursos para a obra."
     },
     "hint": "Leia o que os homens do lugar devem dar.",
     "learningObjective": "Observar o apoio concreto dado a quem retorna.",
@@ -1957,24 +2066,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fuja"
+        "text": "desça"
       },
       {
         "id": "b",
-        "text": "suba"
+        "text": "fuja"
       },
       {
         "id": "c",
-        "text": "desça"
+        "text": "suba"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "suba a Jerusalém, que está em Judá",
     "feedbackCorrect": "O convite é subir a Jerusalém e edificar a casa do Senhor.",
     "feedbackWrong": {
-      "a": "Não é fuga, mas retorno convocado pelo decreto.",
-      "c": "O movimento é de retorno para cima, rumo a Jerusalém."
+      "a": "O movimento é de retorno para cima, rumo a Jerusalém.",
+      "b": "Não é fuga, mas retorno convocado pelo decreto."
     },
     "hint": "Pense no movimento de quem volta do exílio.",
     "learningObjective": "Lembrar o convite para subir a Jerusalém.",
@@ -1989,9 +2098,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Esdras 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Esdras 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Esdras 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Esdras 1:3 a Isaías 2:3?",
+    "prompt": "Que palavra liga Esdras 1:3 a Isaías 2:3?",
+    "cue": "Que palavra liga Esdras 1:3 a Isaías 2:3?",
     "verseRef": "Esdras 1:3",
     "passageText": "Quem entre vocês, de todo o seu povo, que seu Deus esteja com ele, suba a Jerusalém, que está em Judá, e edifique a Casa do SENHOR, Deus de Israel; Ele é o Deus que habita em Jerusalém.",
     "passageA": {
@@ -1999,36 +2108,54 @@
       "text": "Quem entre vocês, de todo o seu povo, que seu Deus esteja com ele, suba a Jerusalém, que está em Judá, e edifique a Casa do SENHOR, Deus de Israel; Ele é o Deus que habita em Jerusalém."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Depois do exílio, o povo pode voltar para reconstruir a casa de Deus em Jerusalém."
+      "ref": "Isaías 2:3",
+      "text": "Muitos povos virão e dirão: Venham, subamos ao monte do Senhor, à casa do Deus de Jacó, para que ele nos ensine os seus caminhos, e andemos em suas veredas; pois de Sião sairá a lei, e a palavra do Senhor, de Jerusalém."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus abre caminho de volta"
+        "text": "Subir: a mesma raiz nos dois versos"
       },
       {
         "id": "b",
-        "text": "Jerusalém foi abandonada para sempre"
+        "text": "Caminhos: a palavra só está em Isaías"
       },
       {
         "id": "c",
-        "text": "O exílio nunca vai acabar"
+        "text": "Edifique: a palavra só está em Esdras"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "suba a Jerusalém, que está em Judá",
-    "feedbackCorrect": "O decreto abre a porta do retorno para reconstruir a casa de Deus.",
+    "evidenceSpan": "suba a Jerusalém",
+    "feedbackCorrect": "Subir aparece nos dois versos: o povo sobe à casa de Deus em Jerusalém.",
     "feedbackWrong": {
-      "b": "Jerusalém volta a ser destino do povo, e não lugar esquecido.",
-      "c": "O convite para subir mostra que o exílio está terminando."
+      "b": "Caminhos está só em Isaías 2:3. Procure a palavra que está nos dois versos.",
+      "c": "Edifique está só em Esdras 1:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o destino de quem atende ao convite.",
-    "learningObjective": "Ligar o convite de Esdras 1:3 ao fim do exílio.",
+    "hint": "Veja o que o povo faz para chegar à casa de Deus.",
+    "learningObjective": "Ligar a subida do povo à casa de Deus nos dois textos.",
     "evidence": [
-      "Esdras 1:3"
-    ]
+      "Esdras 1:3",
+      "Isaías 2:3"
+    ],
+    "link": {
+      "a": [
+        "suba",
+        "edifique",
+        "habita"
+      ],
+      "b": [
+        "subamos",
+        "ensine",
+        "caminhos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos chamam o povo a subir à casa de Deus, em Jerusalém."
+    }
   },
   {
     "id": "esdras-cam-esdras-retorno-01-decreto-de-ciro-01",
@@ -2080,7 +2207,7 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro"
+        "text": "para"
       },
       {
         "id": "b",
@@ -2088,16 +2215,16 @@
       },
       {
         "id": "c",
-        "text": "para"
+        "text": "primeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que se cumprisse a palavra do SENHOR",
     "feedbackCorrect": "A pequena palavra de propósito liga o decreto à promessa cumprida.",
     "feedbackWrong": {
-      "a": "Essa palavra marca o tempo do reinado, não o propósito.",
-      "b": "Essa palavra acrescenta a forma escrita, não o propósito."
+      "b": "Essa palavra acrescenta a forma escrita, não o propósito.",
+      "c": "Essa palavra marca o tempo do reinado, não o propósito."
     },
     "hint": "Procure a palavra que indica finalidade.",
     "learningObjective": "Reconhecer o marcador de propósito em Esdras 1:1.",
@@ -2120,29 +2247,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo responde porque Deus também o desperta"
-      },
-      {
-        "id": "b",
-        "text": "Apenas Ciro age, sem resposta do povo"
-      },
-      {
-        "id": "c",
         "text": "O povo volta apenas por medo do rei persa"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "O povo responde porque Deus também o desperta"
+      },
+      {
+        "id": "c",
         "text": "O decreto falha e ninguém decide retornar"
+      },
+      {
+        "id": "d",
+        "text": "Apenas Ciro age, sem resposta do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todos aqueles cujo espírito Deus despertou",
     "feedbackCorrect": "O mesmo Deus que desperta Ciro desperta o povo que sobe.",
     "feedbackWrong": {
-      "b": "A resposta do povo é parte central do capítulo.",
-      "c": "O texto destaca corações movidos por Deus, e não medo.",
-      "d": "Chefias e sacerdotes de fato se levantam para subir."
+      "a": "O texto destaca corações movidos por Deus, e não medo.",
+      "c": "Chefias e sacerdotes de fato se levantam para subir.",
+      "d": "A resposta do povo é parte central do capítulo."
     },
     "hint": "Compare quem desperta Ciro com quem move o povo.",
     "learningObjective": "Relacionar o decreto de Ciro à resposta do povo.",
@@ -2258,23 +2385,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O exílio duraria para sempre"
+        "text": "Deus cumpre a promessa de retorno"
       },
       {
         "id": "b",
-        "text": "Deus cumpre a promessa de retorno"
+        "text": "O exílio duraria para sempre"
       },
       {
         "id": "c",
         "text": "Jeremias anula o decreto real"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que se cumprisse a palavra do SENHOR, por boca de Jeremias",
     "feedbackCorrect": "Jeremias prometeu a volta após setenta anos; Esdras mostra o cumprimento.",
     "feedbackWrong": {
-      "a": "Jeremias anuncia fim do exílio e retorno, não permanência.",
+      "b": "Jeremias anuncia fim do exílio e retorno, não permanência.",
       "c": "A palavra de Jeremias se cumpre por meio do decreto."
     },
     "hint": "Compare o prazo do exílio com o decreto.",
@@ -2282,7 +2409,24 @@
     "evidence": [
       "Esdras 1:1",
       "Jeremias 29:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "despertou o espírito",
+        "rei da Pérsia",
+        "boca de Jeremias"
+      ],
+      "b": [
+        "trazendo-os de volta",
+        "setenta anos",
+        "Babilônia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus move Ciro e traz o povo de volta, como Jeremias tinha prometido."
+    }
   },
   {
     "id": "esdras-pro-esdras-retorno-01-decreto-de-ciro-01",
@@ -2334,24 +2478,24 @@
     "options": [
       {
         "id": "a",
-        "text": "de Jerusalém"
-      },
-      {
-        "id": "b",
         "text": "o rei Ciro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "seus deuses"
+      },
+      {
+        "id": "c",
+        "text": "de Jerusalém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que Nabucodonosor havia trazido de Jerusalém",
     "feedbackCorrect": "Os utensílios voltam ao lugar de onde o exílio os havia tirado.",
     "feedbackWrong": {
-      "b": "Ciro é quem devolve os utensílios, não a origem deles.",
-      "c": "Os deuses indicam onde foram guardados, não de onde vieram."
+      "a": "Ciro é quem devolve os utensílios, não a origem deles.",
+      "b": "Os deuses indicam onde foram guardados, não de onde vieram."
     },
     "hint": "Procure a cidade de origem citada no versículo.",
     "learningObjective": "Sustentar com o texto a origem dos utensílios devolvidos.",
@@ -2374,29 +2518,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus governa até por meio de reis estrangeiros"
+        "text": "Os impérios decidem a história sem Deus"
       },
       {
         "id": "b",
-        "text": "Deus só age quando Israel tem o próprio rei"
+        "text": "Deus governa até por meio de reis estrangeiros"
       },
       {
         "id": "c",
-        "text": "A promessa antiga perdeu a validade no exílio"
+        "text": "Deus só age quando Israel tem o próprio rei"
       },
       {
         "id": "d",
-        "text": "Os impérios decidem a história sem Deus"
+        "text": "A promessa antiga perdeu a validade no exílio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o SENHOR despertou o espírito de Ciro, rei da Pérsia",
     "feedbackCorrect": "Sem ser rei de Israel, Ciro é movido por Deus para cumprir a promessa.",
     "feedbackWrong": {
-      "b": "Justamente sem rei em Israel, Deus age por meio de Ciro.",
-      "c": "O decreto é apresentado como promessa antiga se cumprindo.",
-      "d": "O narrador põe o Senhor por trás da decisão do império."
+      "a": "O narrador põe o Senhor por trás da decisão do império.",
+      "c": "Justamente sem rei em Israel, Deus age por meio de Ciro.",
+      "d": "O decreto é apresentado como promessa antiga se cumprindo."
     },
     "hint": "Veja quem está por trás da decisão do império.",
     "learningObjective": "Escolher a interpretação sustentada sobre Deus e a história.",
@@ -2465,24 +2609,24 @@
     "options": [
       {
         "id": "a",
-        "text": "esqueceu"
-      },
-      {
-        "id": "b",
         "text": "despertou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "adormeceu"
+      },
+      {
+        "id": "c",
+        "text": "esqueceu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todos aqueles cujo espírito Deus despertou",
     "feedbackCorrect": "O mesmo verbo usado para Ciro mostra Deus movendo também o povo.",
     "feedbackWrong": {
-      "a": "Deus não abandona o povo; ele o move a voltar.",
-      "c": "O movimento é o contrário; corações são acordados."
+      "b": "O movimento é o contrário; corações são acordados.",
+      "c": "Deus não abandona o povo; ele o move a voltar."
     },
     "hint": "É o mesmo verbo usado para Ciro no início.",
     "learningObjective": "Lembrar o termo que liga a ação de Deus em Ciro e no povo.",
@@ -2513,31 +2657,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém nunca será reedificada"
+        "text": "Ciro cumpre o plano de Deus"
       },
       {
         "id": "b",
-        "text": "Ciro age longe de Deus"
+        "text": "Jerusalém nunca será reedificada"
       },
       {
         "id": "c",
-        "text": "Ciro cumpre o plano de Deus"
+        "text": "Ciro age longe de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "me encarregou de construir uma casa em Jerusalém",
     "feedbackCorrect": "Isaías já chamava Ciro de pastor usado por Deus para reedificar Jerusalém.",
     "feedbackWrong": {
-      "a": "Isaías anuncia justamente a reedificação de Jerusalém e do templo.",
-      "b": "Isaías apresenta Ciro como instrumento do agrado de Deus."
+      "b": "Isaías anuncia justamente a reedificação de Jerusalém e do templo.",
+      "c": "Isaías apresenta Ciro como instrumento do agrado de Deus."
     },
     "hint": "Veja como Isaías descreve a missão de Ciro.",
     "learningObjective": "Ligar o decreto de Ciro à profecia de Isaías.",
     "evidence": [
       "Esdras 1:2",
       "Isaías 44:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "casa em Jerusalém",
+        "todos os reinos",
+        "dos céus"
+      ],
+      "b": [
+        "Será edificada",
+        "meu pastor",
+        "cumprirá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O decreto de Ciro cumpre o que Isaías anunciou: a casa de Deus será edificada.",
+      "ask": true
+    }
   },
   {
     "id": "esdras-sem-esdras-retorno-02-altar-e-fundamentos-01",
@@ -2589,11 +2751,11 @@
     "options": [
       {
         "id": "a",
-        "text": "címbalos"
+        "text": "trombetas"
       },
       {
         "id": "b",
-        "text": "trombetas"
+        "text": "címbalos"
       },
       {
         "id": "c",
@@ -2605,8 +2767,8 @@
     "evidenceSpan": "Quando os construtores lançaram os alicerces do templo do Senhor",
     "feedbackCorrect": "A obra recomeça pela base; só depois virão as demais partes.",
     "feedbackWrong": {
-      "a": "Címbalos são instrumentos dos levitas, não a obra lançada.",
-      "b": "Trombetas são tocadas pelos sacerdotes durante o louvor."
+      "a": "Trombetas são tocadas pelos sacerdotes durante o louvor.",
+      "b": "Címbalos são instrumentos dos levitas, não a obra lançada."
     },
     "hint": "Procure a obra feita no início do versículo.",
     "learningObjective": "Identificar o que foi lançado na retomada do templo.",
@@ -2629,29 +2791,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os reis da Pérsia"
-      },
-      {
-        "id": "b",
         "text": "Todo o povo ao mesmo tempo"
       },
       {
+        "id": "b",
+        "text": "Os reis da Pérsia"
+      },
+      {
         "id": "c",
-        "text": "Os construtores da obra"
+        "text": "Os levitas, filhos de Asafe"
       },
       {
         "id": "d",
-        "text": "Os levitas, filhos de Asafe"
+        "text": "Os construtores da obra"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e os levitas, filhos de Asafe, com címbalos",
     "feedbackCorrect": "Os levitas filhos de Asafe conduzem a música com címbalos.",
     "feedbackWrong": {
-      "a": "Nenhum rei persa participa dessa cena de louvor.",
-      "b": "O povo canta e grita; os címbalos são dos levitas.",
-      "c": "Os construtores lançam os alicerces; a música é dos levitas."
+      "a": "O povo canta e grita; os címbalos são dos levitas.",
+      "b": "Nenhum rei persa participa dessa cena de louvor.",
+      "d": "Os construtores lançam os alicerces; a música é dos levitas."
     },
     "hint": "Leia quem está com os instrumentos de percussão.",
     "learningObjective": "Observar quem conduz a música na fundação.",
@@ -2723,20 +2885,20 @@
       },
       {
         "id": "b",
-        "text": "fundação"
+        "text": "demolição"
       },
       {
         "id": "c",
-        "text": "demolição"
+        "text": "fundação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ao louvarem ao Senhor pela fundação do seu templo",
     "feedbackCorrect": "A alegria é pela base do templo finalmente lançada.",
     "feedbackWrong": {
       "a": "O momento celebra começo de obra, e não ruína.",
-      "c": "Nada é demolido aqui; uma base nova é lançada."
+      "b": "Nada é demolido aqui; uma base nova é lançada."
     },
     "hint": "Pense no que acabou de ser lançado.",
     "learningObjective": "Lembrar o motivo do júbilo na fundação.",
@@ -2751,9 +2913,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Esdras 3:11 comunica que se liga a este contexto?",
-    "prompt": "O que Esdras 3:11 comunica que se liga a este contexto?",
-    "cue": "O que Esdras 3:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
+    "prompt": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
+    "cue": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
     "verseRef": "Esdras 3:11",
     "passageText": "E cantavam alternadamente, louvando e rendendo graças ao Senhor, reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel. E todo o povo se alegrava com grandes gritos de júbilo ao louvarem ao Senhor pela fundação do seu templo.",
     "passageA": {
@@ -2761,36 +2923,54 @@
       "text": "E cantavam alternadamente, louvando e rendendo graças ao Senhor, reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel. E todo o povo se alegrava com grandes gritos de júbilo ao louvarem ao Senhor pela fundação do seu templo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quem volta do exílio recomeça a reconstrução adorando a Deus sobre os alicerces."
+      "ref": "Zacarias 4:9",
+      "text": "As mãos de Zorobabel lançaram os fundamentos desta casa, elas a completarão para que saibam que o Senhor dos Exércitos é quem me enviou a vocês."
     },
     "options": [
       {
         "id": "a",
-        "text": "Adiar a adoração para depois"
+        "text": "Zorobabel: a palavra só está em Zacarias"
       },
       {
         "id": "b",
-        "text": "Começar adorando ao reconstruir"
+        "text": "Fundação: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Reconstruir sem celebrar nada"
+        "text": "Louvando: a palavra só está em Esdras"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "E cantavam alternadamente, louvando e rendendo graças ao Senhor",
-    "feedbackCorrect": "A reconstrução começa com louvor sobre a base recém-lançada.",
+    "evidenceSpan": "pela fundação do seu templo",
+    "feedbackCorrect": "Fundação aparece nos dois versos: a casa de Deus começa pelos alicerces.",
     "feedbackWrong": {
-      "a": "O louvor acontece já na fundação, e não no fim da obra.",
-      "c": "A cena é marcada por canto e gritos de alegria."
+      "a": "Zorobabel está só em Zacarias 4:9. Procure a palavra que está nos dois versos.",
+      "c": "Louvando está só em Esdras 3:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o povo faz sobre a base nova.",
-    "learningObjective": "Ligar Esdras 3:11 ao recomeço pela adoração.",
+    "hint": "Veja o que se lança antes de levantar a casa.",
+    "learningObjective": "Ligar os alicerces do templo que voltam a ser lançados.",
     "evidence": [
-      "Esdras 3:11"
-    ]
+      "Esdras 3:11",
+      "Zacarias 4:9"
+    ],
+    "link": {
+      "a": [
+        "fundação",
+        "louvando",
+        "misericórdia"
+      ],
+      "b": [
+        "fundamentos",
+        "Zorobabel",
+        "completarão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos falam dos alicerces da casa de Deus, lançados e completados."
+    }
   },
   {
     "id": "esdras-cam-esdras-retorno-02-altar-e-fundamentos-01",
@@ -2882,29 +3062,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo reclama do tamanho pequeno da obra"
-      },
-      {
-        "id": "b",
         "text": "O canto lamenta o fim definitivo do templo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cada família canta sozinha, sem unidade"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O povo celebra em resposta, grato pela bondade divina"
+      },
+      {
+        "id": "d",
+        "text": "O povo reclama do tamanho pequeno da obra"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E cantavam alternadamente, louvando e rendendo graças ao Senhor",
     "feedbackCorrect": "Grupos se respondem cantando, agradecendo a bondade do Senhor.",
     "feedbackWrong": {
-      "a": "A reação registrada é júbilo, e não reclamação.",
-      "b": "A fundação é celebrada como recomeço, não como fim.",
-      "c": "O canto é conjunto e responsivo, com todo o povo."
+      "a": "A fundação é celebrada como recomeço, não como fim.",
+      "b": "O canto é conjunto e responsivo, com todo o povo.",
+      "d": "A reação registrada é júbilo, e não reclamação."
     },
     "hint": "Observe o clima e a forma do canto do povo.",
     "learningObjective": "Compreender o canto responsivo como gratidão pela fundação.",
@@ -2972,24 +3152,24 @@
     "options": [
       {
         "id": "a",
-        "text": "medir"
+        "text": "louvar"
       },
       {
         "id": "b",
-        "text": "julgar"
+        "text": "medir"
       },
       {
         "id": "c",
-        "text": "louvar"
+        "text": "julgar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "com címbalos, para louvar ao Senhor",
     "feedbackCorrect": "Os instrumentos existem para o louvor, segundo a ordem de Davi.",
     "feedbackWrong": {
-      "a": "Medir seria tarefa da obra, não dos músicos com címbalos.",
-      "b": "Não há julgamento aqui; a cena é de celebração."
+      "b": "Medir seria tarefa da obra, não dos músicos com címbalos.",
+      "c": "Não há julgamento aqui; a cena é de celebração."
     },
     "hint": "Veja a finalidade dos instrumentos no versículo.",
     "learningObjective": "Compreender a finalidade do louvor na fundação.",
@@ -3020,7 +3200,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele é bom para sempre"
+        "text": "A bondade depende das circunstâncias"
       },
       {
         "id": "b",
@@ -3028,23 +3208,40 @@
       },
       {
         "id": "c",
-        "text": "A bondade depende das circunstâncias"
+        "text": "Ele é bom para sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel",
     "feedbackCorrect": "Os dois textos celebram o Senhor bom cuja misericórdia não acaba.",
     "feedbackWrong": {
-      "b": "O povo do retorno canta no presente a mesma verdade antiga.",
-      "c": "Ambos afirmam bondade e misericórdia que permanecem."
+      "a": "Ambos afirmam bondade e misericórdia que permanecem.",
+      "b": "O povo do retorno canta no presente a mesma verdade antiga."
     },
     "hint": "Compare o refrão cantado nos dois textos.",
     "learningObjective": "Relacionar o canto da fundação ao louvor dos Salmos.",
     "evidence": [
       "Esdras 3:11",
       "Salmos 136:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "eterna",
+        "gritos de júbilo",
+        "se alegrava"
+      ],
+      "b": [
+        "para sempre",
+        "ele é bom",
+        "ao Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A misericórdia eterna de Esdras é a mesma que dura para sempre no Salmo."
+    }
   },
   {
     "id": "esdras-pro-esdras-retorno-02-altar-e-fundamentos-01",
@@ -3096,7 +3293,7 @@
     "options": [
       {
         "id": "a",
-        "text": "grandes"
+        "text": "eterna"
       },
       {
         "id": "b",
@@ -3104,16 +3301,16 @@
       },
       {
         "id": "c",
-        "text": "eterna"
+        "text": "grandes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois a sua misericórdia é eterna sobre Israel",
     "feedbackCorrect": "A misericórdia cantada não tem prazo; ela é eterna sobre Israel.",
     "feedbackWrong": {
-      "a": "Essa palavra descreve os gritos, não a misericórdia.",
-      "b": "Essa palavra descreve a forma do canto, não sua duração."
+      "b": "Essa palavra descreve a forma do canto, não sua duração.",
+      "c": "Essa palavra descreve os gritos, não a misericórdia."
     },
     "hint": "Procure quanto dura aquilo que Deus é para Israel.",
     "learningObjective": "Sustentar com o texto a duração da misericórdia de Deus.",
@@ -3136,7 +3333,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só se deve louvar quando tudo estiver pronto"
+        "text": "A adoração vem junto com os primeiros passos"
       },
       {
         "id": "b",
@@ -3148,17 +3345,17 @@
       },
       {
         "id": "d",
-        "text": "A adoração vem junto com os primeiros passos"
+        "text": "Só se deve louvar quando tudo estiver pronto"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para louvar ao Senhor, conforme as determinações de Davi, rei de Israel",
     "feedbackCorrect": "Já nos alicerces, o povo louva seguindo a herança recebida de Davi.",
     "feedbackWrong": {
-      "a": "O louvor explode na fundação, muito antes do fim.",
       "b": "O louvor segue determinações de Davi, ligando passado e recomeço.",
-      "c": "A base é justamente o motivo do canto agradecido."
+      "c": "A base é justamente o motivo do canto agradecido.",
+      "d": "O louvor explode na fundação, muito antes do fim."
     },
     "hint": "Veja quando o louvor acontece na linha da obra.",
     "learningObjective": "Escolher a interpretação sustentada sobre louvor e recomeço.",
@@ -3227,23 +3424,23 @@
     "options": [
       {
         "id": "a",
-        "text": "bom"
+        "text": "distante"
       },
       {
         "id": "b",
-        "text": "distante"
+        "text": "bom"
       },
       {
         "id": "c",
         "text": "severo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "reconhecendo que Ele é bom",
     "feedbackCorrect": "O povo recomeça declarando quem Deus é; sua bondade sustenta a obra.",
     "feedbackWrong": {
-      "b": "O canto aproxima; Deus é celebrado como presente e bom.",
+      "a": "O canto aproxima; Deus é celebrado como presente e bom.",
       "c": "A ênfase do canto é a misericórdia eterna, não severidade."
     },
     "hint": "É a primeira declaração do canto do povo.",
@@ -3299,6 +3496,24 @@
     "evidence": [
       "Esdras 3:11",
       "1 Coríntios 3:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "do seu templo",
+        "louvando",
+        "gritos de júbilo"
+      ],
+      "b": [
+        "Jesus Cristo",
+        "ninguém pode",
+        "já foi estabelecido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O templo de Esdras é sombra: o fundamento verdadeiro é Cristo, que permanece.",
+      "ask": true
+    }
   }
 ]

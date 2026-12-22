@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rei"
+          "text": "Hamã"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "Hamã"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E Hamã disse ao rei Assuero",
       "feedbackCorrect": "É Hamã quem leva essa acusação ao rei Assuero.",
       "feedbackWrong": {
-        "a": "O rei é quem ouve a fala, não quem a apresenta.",
-        "b": "O povo é o assunto da fala, não quem fala ao rei."
+        "b": "O povo é o assunto da fala, não quem fala ao rei.",
+        "c": "O rei é quem ouve a fala, não quem a apresenta."
       },
       "hint": "Procure quem leva a acusação ao rei.",
       "learningObjective": "Identificar Hamã como autor da acusação.",
@@ -244,11 +244,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Um guarda da porta"
+          "text": "Um eunuco do rei"
         },
         {
           "id": "b",
-          "text": "Um eunuco do rei"
+          "text": "Um homem judeu"
         },
         {
           "id": "c",
@@ -256,17 +256,17 @@
         },
         {
           "id": "d",
-          "text": "Um homem judeu"
+          "text": "Um guarda da porta"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Havia um homem judeu na cidadela de Susã",
       "feedbackCorrect": "Mardoqueu é apresentado como homem judeu vivendo em Susã.",
       "feedbackWrong": {
-        "a": "Guardas da porta são citados depois, não na apresentação dele.",
-        "b": "Eunucos aparecem na casa do rei, mas Mardoqueu é judeu em Susã.",
-        "c": "Comissários são nomeados para reunir moças, não são Mardoqueu."
+        "a": "Eunucos aparecem na casa do rei, mas Mardoqueu é judeu em Susã.",
+        "c": "Comissários são nomeados para reunir moças, não são Mardoqueu.",
+        "d": "Guardas da porta são citados depois, não na apresentação dele."
       },
       "hint": "Leia a primeira frase que apresenta Mardoqueu.",
       "learningObjective": "Observar a presença judia em Susã antes da acusação.",
@@ -386,11 +386,11 @@
         },
         {
           "id": "b",
-          "text": "Susã: aparece nos dois versos"
+          "text": "Mardoqueu: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Mardoqueu: aparece nos dois versos"
+          "text": "Susã: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
@@ -398,8 +398,8 @@
       "evidenceSpan": "da tribo de Benjamim",
       "feedbackCorrect": "Benjamim aparece nos dois versos: Mardoqueu é da tribo de Benjamim, e Paulo também.",
       "feedbackWrong": {
-        "b": "Susã está só em Ester 2:5. Procure a palavra que está nos dois versos.",
-        "c": "Mardoqueu está só em Ester 2:5. Procure a palavra que está nos dois versos."
+        "b": "Mardoqueu está só em Ester 2:5. Procure a palavra que está nos dois versos.",
+        "c": "Susã está só em Ester 2:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de qual tribo é o judeu de Susã.",
       "learningObjective": "Ligar Mardoqueu, judeu de Susã, à tribo de Benjamim.",
@@ -475,24 +475,24 @@
       "options": [
         {
           "id": "a",
-          "text": "disperso"
+          "text": "espalhado"
         },
         {
           "id": "b",
-          "text": "povos"
+          "text": "disperso"
         },
         {
           "id": "c",
-          "text": "espalhado"
+          "text": "povos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "espalhado e disperso entre os povos",
       "feedbackCorrect": "As duas palavras juntas mostram presença por todo o reino.",
       "feedbackWrong": {
-        "b": "Povos aparece depois e indica entre quem eles vivem.",
-        "c": "Essa é a palavra anterior, não a que vem depois dela."
+        "a": "Essa é a palavra anterior, não a que vem depois dela.",
+        "c": "Povos aparece depois e indica entre quem eles vivem."
       },
       "hint": "Leia a dupla de palavras no começo da fala.",
       "learningObjective": "Reconhecer como o texto descreve a dispersão do povo.",
@@ -515,29 +515,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele reconhece fidelidade e pede recompensa"
+          "text": "Ele pede proteção para um povo perseguido"
         },
         {
           "id": "b",
-          "text": "Ele liga diferença de costumes a desobediência"
-        },
-        {
-          "id": "c",
           "text": "Ele prova um ataque armado contra o rei"
         },
         {
+          "id": "c",
+          "text": "Ele liga diferença de costumes a desobediência"
+        },
+        {
           "id": "d",
-          "text": "Ele pede proteção para um povo perseguido"
+          "text": "Ele reconhece fidelidade e pede recompensa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cujas leis são diferentes das leis de todos os povos",
       "feedbackCorrect": "Hamã transforma diferença de normas em acusação de desobediência.",
       "feedbackWrong": {
-        "a": "Ele acusa desobediência, não fidelidade digna de prêmio.",
-        "c": "Nenhum ataque é provado ou citado na fala ao rei.",
-        "d": "Hamã pede o contrário de proteção para aquele povo."
+        "a": "Hamã pede o contrário de proteção para aquele povo.",
+        "b": "Nenhum ataque é provado ou citado na fala ao rei.",
+        "d": "Ele acusa desobediência, não fidelidade digna de prêmio."
       },
       "hint": "Junte a diferença citada com a conclusão de Hamã.",
       "learningObjective": "Compreender a lógica da acusação de Hamã.",
@@ -605,23 +605,23 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "povo"
         },
         {
           "id": "c",
           "text": "nome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não revelou o seu povo nem sua linhagem",
       "feedbackCorrect": "Ester guarda tanto sua origem familiar quanto seu pertencimento.",
       "feedbackWrong": {
-        "b": "A cidade de Susã é onde ela vive, não o que ela esconde.",
+        "a": "A cidade de Susã é onde ela vive, não o que ela esconde.",
         "c": "O nome de Ester é conhecido no palácio; sua origem é guardada."
       },
       "hint": "É a palavra ligada à sua gente de origem.",
@@ -653,7 +653,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor frustra planos contrários"
+          "text": "Reis nunca são enganados"
         },
         {
           "id": "b",
@@ -661,16 +661,16 @@
         },
         {
           "id": "c",
-          "text": "Reis nunca são enganados"
+          "text": "Senhor frustra planos contrários"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não convém ao rei tolerá-los",
       "feedbackCorrect": "O Salmo lembra que o Senhor pode frustrar intenções contra seu povo.",
       "feedbackWrong": {
-        "b": "O Salmo afirma justamente que o Senhor frustra planos.",
-        "c": "Assuero ouve Hamã; nenhum texto garante reis infalíveis."
+        "a": "Assuero ouve Hamã; nenhum texto garante reis infalíveis.",
+        "b": "O Salmo afirma justamente que o Senhor frustra planos."
       },
       "hint": "Veja o que o Senhor faz com intenções dos povos.",
       "learningObjective": "Relacionar o plano de Hamã ao governo do Senhor sobre planos.",
@@ -746,7 +746,7 @@
       "options": [
         {
           "id": "a",
-          "text": "são diferentes"
+          "text": "teu reino"
         },
         {
           "id": "b",
@@ -754,7 +754,7 @@
         },
         {
           "id": "c",
-          "text": "teu reino"
+          "text": "são diferentes"
         }
       ],
       "correctOptionId": "b",
@@ -762,8 +762,8 @@
       "evidenceSpan": "que não cumpre as do rei",
       "feedbackCorrect": "Essa expressão transforma diferença em acusação de desobediência.",
       "feedbackWrong": {
-        "a": "Isso fala de diferença, mas a desobediência vem depois.",
-        "c": "Esse trecho indica o território de Assuero, não uma acusação."
+        "a": "Esse trecho indica o território de Assuero, não uma acusação.",
+        "c": "Isso fala de diferença, mas a desobediência vem depois."
       },
       "hint": "Procure a negação ligada às normas do rei.",
       "learningObjective": "Sustentar no texto a acusação central de Hamã.",
@@ -786,11 +786,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A diferença vira pretexto para excluir um povo"
+          "text": "Um relato neutro sem intenção contra ninguém"
         },
         {
           "id": "b",
-          "text": "Um pedido de proteção para os judeus de Susã"
+          "text": "A diferença vira pretexto para excluir um povo"
         },
         {
           "id": "c",
@@ -798,17 +798,17 @@
         },
         {
           "id": "d",
-          "text": "Um relato neutro sem intenção contra ninguém"
+          "text": "Um pedido de proteção para os judeus de Susã"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelo que não convém ao rei tolerá-los",
       "feedbackCorrect": "A conclusão de não tolerar mostra a diferença usada como pretexto.",
       "feedbackWrong": {
-        "b": "Hamã sugere não tolerar, o contrário de proteger.",
+        "a": "A fala termina com proposta contra aquele povo, não neutra.",
         "c": "Nenhum ataque acontecido é apresentado como prova no versículo.",
-        "d": "A fala termina com proposta contra aquele povo, não neutra."
+        "d": "Hamã sugere não tolerar, o contrário de proteger."
       },
       "hint": "Dê peso especial à conclusão da fala de Hamã.",
       "learningObjective": "Escolher a interpretação sustentada pela fala de Hamã.",
@@ -876,23 +876,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tolerá-los"
+          "text": "ouvi-los"
         },
         {
           "id": "b",
-          "text": "ouvi-los"
+          "text": "tolerá-los"
         },
         {
           "id": "c",
           "text": "protegê-los"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não convém ao rei tolerá-los",
       "feedbackCorrect": "A palavra final revela a intenção de excluir aquele povo.",
       "feedbackWrong": {
-        "b": "Hamã não pede audiência para o povo acusado por ele.",
+        "a": "Hamã não pede audiência para o povo acusado por ele.",
         "c": "A conclusão de Hamã vai na direção contrária à proteção."
       },
       "hint": "É o verbo que fecha a fala de Hamã.",
@@ -924,24 +924,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Hamã recebe a última palavra"
-        },
-        {
-          "id": "b",
           "text": "Desígnio do Senhor permanece firme"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Todo plano humano permanece"
+        },
+        {
+          "id": "c",
+          "text": "Hamã recebe a última palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E Hamã disse ao rei Assuero",
       "feedbackCorrect": "Provérbios lembra que, acima de muitos planos, permanece o do Senhor.",
       "feedbackWrong": {
-        "a": "A história não termina na fala de Hamã ao rei.",
-        "c": "Provérbios contrasta planos humanos com o desígnio permanente."
+        "b": "Provérbios contrasta planos humanos com o desígnio permanente.",
+        "c": "A história não termina na fala de Hamã ao rei."
       },
       "hint": "Compare planos de homens com o que permanece.",
       "learningObjective": "Ligar o plano de Hamã à permanência do desígnio do Senhor.",

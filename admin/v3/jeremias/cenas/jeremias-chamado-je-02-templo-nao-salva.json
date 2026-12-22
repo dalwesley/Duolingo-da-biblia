@@ -195,7 +195,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não confiem"
+          "text": "Templo do Senhor"
         },
         {
           "id": "b",
@@ -203,7 +203,7 @@
         },
         {
           "id": "c",
-          "text": "Templo do Senhor"
+          "text": "Não confiem"
         }
       ],
       "correctOptionId": "b",
@@ -211,8 +211,8 @@
       "evidenceSpan": "Não confiem em palavras enganosas dizendo",
       "feedbackCorrect": "A repetição piedosa recebe um nome duro, porque esconde confiança falsa.",
       "feedbackWrong": {
-        "a": "Isso é a ordem dada ao povo, não o nome das palavras.",
-        "c": "Isso é a frase repetida, não como Deus a avalia."
+        "a": "Isso é a frase repetida, não como Deus a avalia.",
+        "c": "Isso é a ordem dada ao povo, não o nome das palavras."
       },
       "hint": "Procure a avaliação antes da frase citada.",
       "learningObjective": "Identificar como o texto avalia a frase repetida.",
@@ -235,29 +235,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque ninguém o ouvirá"
-        },
-        {
-          "id": "b",
-          "text": "Porque o Senhor está com ele"
-        },
-        {
-          "id": "c",
           "text": "Porque ele já é experiente"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Porque o templo o protegerá sozinho"
+        },
+        {
+          "id": "c",
+          "text": "Porque o Senhor está com ele"
+        },
+        {
+          "id": "d",
+          "text": "Porque ninguém o ouvirá"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não temas diante deles, pois estou contigo para te livrar",
       "feedbackCorrect": "A segurança de Jeremias está na presença do Senhor, não numa frase repetida.",
       "feedbackWrong": {
-        "a": "Ele será ouvido; o medo é tratado pela presença de Deus.",
-        "c": "Ele se diz criança; sua segurança não vem de experiência.",
-        "d": "É justamente a confiança automática que Jeremias denuncia."
+        "a": "Ele se diz criança; sua segurança não vem de experiência.",
+        "b": "É justamente a confiança automática que Jeremias denuncia.",
+        "d": "Ele será ouvido; o medo é tratado pela presença de Deus."
       },
       "hint": "Leia o motivo depois de pois no versículo.",
       "learningObjective": "Observar onde está a segurança de Jeremias.",
@@ -373,24 +373,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Livrar: Deus livra quem teme, só em Jeremias"
-        },
-        {
-          "id": "b",
           "text": "Temas: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fortaleço: Deus fortalece só em Isaías"
+        },
+        {
+          "id": "c",
+          "text": "Livrar: Deus livra quem teme, só em Jeremias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois estou contigo para te livrar",
       "feedbackCorrect": "Temas aparece nos dois versos: a segurança vem da presença de Deus, não de uma frase repetida.",
       "feedbackWrong": {
-        "a": "Livrar está só em Jeremias 1:8. Procure a palavra que aparece nos dois versos.",
-        "c": "Fortaleço está só em Isaías 41:10. Procure a palavra que aparece nos dois versos."
+        "b": "Fortaleço está só em Isaías 41:10. Procure a palavra que aparece nos dois versos.",
+        "c": "Livrar está só em Jeremias 1:8. Procure a palavra que aparece nos dois versos."
       },
       "hint": "Veja quem está com quem o texto fala.",
       "learningObjective": "Ligar a presença de Deus, e não uma frase repetida, à segurança do povo.",
@@ -470,20 +470,20 @@
         },
         {
           "id": "b",
-          "text": "enganosas"
+          "text": "Não confiem"
         },
         {
           "id": "c",
-          "text": "Não confiem"
+          "text": "enganosas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não confiem em palavras enganosas dizendo",
       "feedbackCorrect": "O aviso começa atingindo a confiança, antes de citar a frase repetida.",
       "feedbackWrong": {
         "a": "Essa palavra só introduz a citação da frase do povo.",
-        "b": "Esse adjetivo avalia as palavras, não é a ordem inicial."
+        "c": "Esse adjetivo avalia as palavras, não é a ordem inicial."
       },
       "hint": "Procure o início do versículo.",
       "learningObjective": "Reconhecer onde o aviso concentra sua força.",
@@ -506,29 +506,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Afirma que palavras nunca têm importância"
-        },
-        {
-          "id": "b",
           "text": "Troca o templo por outro lugar de culto"
         },
         {
+          "id": "b",
+          "text": "Afirma que palavras nunca têm importância"
+        },
+        {
           "id": "c",
-          "text": "Proíbe qualquer menção ao nome de Deus"
+          "text": "Mostra que repetir o sagrado pode esconder engano"
         },
         {
           "id": "d",
-          "text": "Mostra que repetir o sagrado pode esconder engano"
+          "text": "Proíbe qualquer menção ao nome de Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não confiem em palavras enganosas dizendo",
       "feedbackCorrect": "O alvo é a confiança depositada na repetição, tratada pelo texto como engano.",
       "feedbackWrong": {
-        "a": "Palavras importam tanto que Deus manda Jeremias falar as dele.",
-        "b": "O texto não indica outro lugar; critica a falsa garantia.",
-        "c": "O nome de Deus não é proibido; proibida é a confiança enganosa."
+        "a": "O texto não indica outro lugar; critica a falsa garantia.",
+        "b": "Palavras importam tanto que Deus manda Jeremias falar as dele.",
+        "d": "O nome de Deus não é proibido; proibida é a confiança enganosa."
       },
       "hint": "Pense no que a repetição estava escondendo.",
       "learningObjective": "Compreender o engano por trás da frase religiosa.",
@@ -600,11 +600,11 @@
         },
         {
           "id": "b",
-          "text": "ouvir"
+          "text": "temer"
         },
         {
           "id": "c",
-          "text": "temer"
+          "text": "ouvir"
         }
       ],
       "correctOptionId": "a",
@@ -612,8 +612,8 @@
       "evidenceSpan": "tudo o que eu te mandar, falarás",
       "feedbackCorrect": "Contra a palavra enganosa, Jeremias só deve falar a palavra que Deus manda.",
       "feedbackWrong": {
-        "b": "Ouvir é necessário, mas o verbo ligado ao que ele falará é outro.",
-        "c": "Temer é justamente o que Deus manda não fazer."
+        "b": "Temer é justamente o que Deus manda não fazer.",
+        "c": "Ouvir é necessário, mas o verbo ligado ao que ele falará é outro."
       },
       "hint": "Veja o verbo ligado à fala futura de Jeremias.",
       "learningObjective": "Compreender que a fala de Jeremias vem do mandato de Deus.",
@@ -644,7 +644,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem palavra profética"
+          "text": "Confiança falsa na presença"
         },
         {
           "id": "b",
@@ -652,16 +652,16 @@
         },
         {
           "id": "c",
-          "text": "Confiança falsa na presença"
+          "text": "Culto sem palavra profética"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não confiem em palavras enganosas dizendo",
       "feedbackCorrect": "Nos dois textos, falar de Deus presente vira desculpa sem ouvir a Deus.",
       "feedbackWrong": {
-        "a": "Nos dois casos há palavra profética denunciando essa confiança.",
-        "b": "O problema não é ausência de Deus, mas confiança falsa sobre ele."
+        "b": "O problema não é ausência de Deus, mas confiança falsa sobre ele.",
+        "c": "Nos dois casos há palavra profética denunciando essa confiança."
       },
       "hint": "Compare a desculpa religiosa nos dois trechos.",
       "learningObjective": "Relacionar a falsa confiança em Jeremias e Miquéias.",
@@ -737,23 +737,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo do Senhor"
+          "text": "Não confiem"
         },
         {
           "id": "b",
-          "text": "Não confiem"
+          "text": "Templo do Senhor"
         },
         {
           "id": "c",
           "text": "palavras enganosas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o Templo do Senhor! O Templo do Senhor! O Templo do Senhor!",
       "feedbackCorrect": "A frase sobre o templo era o escudo verbal do povo, denunciado como engano.",
       "feedbackWrong": {
-        "b": "Isso é a ordem de Deus, não a garantia repetida pelo povo.",
+        "a": "Isso é a ordem de Deus, não a garantia repetida pelo povo.",
         "c": "Isso é a avaliação de Deus sobre a frase, não a frase do povo."
       },
       "hint": "Procure o conteúdo dentro das aspas.",
@@ -785,21 +785,21 @@
         },
         {
           "id": "c",
-          "text": "Na aprovação de quem ouve"
+          "text": "Na presença de Deus que livra"
         },
         {
           "id": "d",
-          "text": "Na presença de Deus que livra"
+          "text": "Na aprovação de quem ouve"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois estou contigo para te livrar",
       "feedbackCorrect": "Deus corrige a desculpa e ancora Jeremias na sua presença, não numa fórmula.",
       "feedbackWrong": {
         "a": "Frases repetidas como garantia são o engano denunciado em 7:4.",
         "b": "Jeremias se diz criança; experiência não é o fundamento citado.",
-        "c": "Ele falará diante de outros, mas a promessa é a presença de Deus."
+        "d": "Ele falará diante de outros, mas a promessa é a presença de Deus."
       },
       "hint": "Veja a promessa do versículo 8.",
       "learningObjective": "Escolher a interpretação sustentada sobre a segurança do enviado.",

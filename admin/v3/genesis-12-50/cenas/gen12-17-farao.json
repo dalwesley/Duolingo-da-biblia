@@ -213,11 +213,11 @@
         },
         {
           "id": "b",
-          "text": "ramos"
+          "text": "interpretação"
         },
         {
           "id": "c",
-          "text": "interpretação"
+          "text": "ramos"
         }
       ],
       "correctOptionId": "a",
@@ -225,8 +225,8 @@
       "evidenceSpan": "os três ramos representam três dias",
       "feedbackCorrect": "José interpreta os três ramos como três dias até o copeiro ser restaurado.",
       "feedbackWrong": {
-        "b": "Ramos é o elemento do sonho, não o seu significado.",
-        "c": "Interpretação é o que José anuncia, não o significado dos ramos."
+        "b": "Interpretação é o que José anuncia, não o significado dos ramos.",
+        "c": "Ramos é o elemento do sonho, não o seu significado."
       },
       "hint": "Procure o significado dado aos ramos.",
       "learningObjective": "Identificar a interpretação do primeiro sonho.",
@@ -249,7 +249,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele pede sua libertação ao carcereiro"
+          "text": "Ele o recomenda a Faraó no mesmo dia"
         },
         {
           "id": "b",
@@ -257,21 +257,21 @@
         },
         {
           "id": "c",
-          "text": "Ele o recomenda a Faraó no mesmo dia"
+          "text": "Ele não se lembrou dele e o esqueceu"
         },
         {
           "id": "d",
-          "text": "Ele não se lembrou dele e o esqueceu"
+          "text": "Ele pede sua libertação ao carcereiro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O copeiro-chefe, porém, não se lembrou de José; na verdade, esqueceu-se dele",
       "feedbackCorrect": "Restaurado ao cargo, o copeiro-chefe se esquece de José, que segue na prisão.",
       "feedbackWrong": {
-        "a": "Ele não pede nada por José ao sair da prisão.",
+        "a": "A recomendação só vem dois anos depois, com os sonhos de Faraó.",
         "b": "Nenhuma visita com presentes é citada após a restauração.",
-        "c": "A recomendação só vem dois anos depois, com os sonhos de Faraó."
+        "d": "Ele não pede nada por José ao sair da prisão."
       },
       "hint": "Leia o fim do capítulo da prisão.",
       "learningObjective": "Observar o esquecimento do copeiro.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábios"
+          "text": "guardas"
         },
         {
           "id": "b",
-          "text": "copeiros"
+          "text": "sábios"
         },
         {
           "id": "c",
-          "text": "guardas"
+          "text": "copeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele enviou chamar todos os adivinhos do Egito e todos os seus sábios",
       "feedbackCorrect": "Faraó chama adivinhos e sábios do Egito, mas ninguém pode interpretar seus sonhos.",
       "feedbackWrong": {
-        "b": "O copeiro já voltou ao palácio e não é chamado como intérprete.",
-        "c": "Guardas servem na prisão, não como intérpretes do sonho."
+        "a": "Guardas servem na prisão, não como intérpretes do sonho.",
+        "c": "O copeiro já voltou ao palácio e não é chamado como intérprete."
       },
       "hint": "Veja quem é chamado pela manhã.",
       "learningObjective": "Lembrar quem falha diante do sonho.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Resposta: a palavra certa vem de Deus"
+          "text": "Faraó: o rei que chama José"
         },
         {
           "id": "b",
-          "text": "Faraó: o rei que chama José"
+          "text": "Resposta: a palavra certa vem de Deus"
         },
         {
           "id": "c",
           "text": "José: homem que interpreta sonhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus dará uma resposta favorável a você",
       "feedbackCorrect": "Resposta aparece nos dois textos: a palavra favorável vem do Senhor.",
       "feedbackWrong": {
-        "b": "Faraó está só em Gênesis 41:16. Procure a palavra que está nos dois textos.",
+        "a": "Faraó está só em Gênesis 41:16. Procure a palavra que está nos dois textos.",
         "c": "José está só em Gênesis 41:16. Procure a palavra que está nos dois textos."
       },
       "hint": "Procure a palavra que vem de Deus nos dois textos.",
@@ -480,7 +480,7 @@
       "options": [
         {
           "id": "a",
-          "text": "junto ao Nilo"
+          "text": "dois anos completos"
         },
         {
           "id": "b",
@@ -488,16 +488,16 @@
         },
         {
           "id": "c",
-          "text": "dois anos completos"
+          "text": "junto ao Nilo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "após dois anos completos, Faraó teve um sonho",
       "feedbackCorrect": "Dois anos completos separam o esquecimento do copeiro do sonho de Faraó.",
       "feedbackWrong": {
-        "a": "Nilo é onde Faraó está no sonho, não o marcador de tempo.",
-        "b": "Sonho é o que ele tem, não quanto tempo passou."
+        "b": "Sonho é o que ele tem, não quanto tempo passou.",
+        "c": "Nilo é onde Faraó está no sonho, não o marcador de tempo."
       },
       "hint": "Procure quanto tempo se passou.",
       "learningObjective": "Reconhecer o tempo da espera de José.",
@@ -520,11 +520,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele pede ao padeiro que o defenda"
+          "text": "Ele paga a fiança de José ao carcereiro"
         },
         {
           "id": "b",
-          "text": "Ele esconde José entre os servos"
+          "text": "Ele pede ao padeiro que o defenda"
         },
         {
           "id": "c",
@@ -532,7 +532,7 @@
         },
         {
           "id": "d",
-          "text": "Ele paga a fiança de José ao carcereiro"
+          "text": "Ele esconde José entre os servos"
         }
       ],
       "correctOptionId": "c",
@@ -540,9 +540,9 @@
       "evidenceSpan": "contamos a ele os nossos sonhos e ele os interpretou",
       "feedbackCorrect": "O copeiro lembra de José e conta a Faraó como ele interpretou os sonhos na prisão.",
       "feedbackWrong": {
-        "a": "O padeiro já foi enforcado conforme a interpretação.",
-        "b": "José é chamado abertamente ao palácio, sem se esconder.",
-        "d": "Nenhuma fiança é paga; Faraó manda chamar José."
+        "a": "Nenhuma fiança é paga; Faraó manda chamar José.",
+        "b": "O padeiro já foi enforcado conforme a interpretação.",
+        "d": "José é chamado abertamente ao palácio, sem se esconder."
       },
       "hint": "Veja a lembrança que o copeiro traz a Faraó.",
       "learningObjective": "Compreender como José é lembrado.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sábio e ajuizado"
+          "text": "José"
         },
         {
           "id": "b",
@@ -759,16 +759,16 @@
         },
         {
           "id": "c",
-          "text": "José"
+          "text": "sábio e ajuizado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ninguém é tão sábio e ajuizado como você",
       "feedbackCorrect": "Faraó reconhece que ninguém é tão sábio e ajuizado como José, por Deus lhe revelar.",
       "feedbackWrong": {
-        "b": "Isso é o que Deus fez José saber, não como ele é descrito.",
-        "c": "José é quem é descrito, não a descrição dele."
+        "a": "José é quem é descrito, não a descrição dele.",
+        "b": "Isso é o que Deus fez José saber, não como ele é descrito."
       },
       "hint": "Procure o elogio que descreve José.",
       "learningObjective": "Sustentar o reconhecimento da sabedoria de José.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "palácio"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "palácio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somente no trono eu serei maior do que você",
       "feedbackCorrect": "Faraó coloca José sobre sua casa e povo, ficando maior que ele somente no trono.",
       "feedbackWrong": {
-        "b": "Palácio é o lugar do governo, não o limite que Faraó cita.",
-        "c": "Egito inteiro fica sob a palavra de José, não acima dele."
+        "a": "Egito inteiro fica sob a palavra de José, não acima dele.",
+        "c": "Palácio é o lugar do governo, não o limite que Faraó cita."
       },
       "hint": "Veja o único ponto de superioridade citado.",
       "learningObjective": "Lembrar o alcance do governo de José.",
@@ -930,7 +930,7 @@
       "options": [
         {
           "id": "a",
-          "text": "José fica preso até morrer"
+          "text": "Deus tira José para governar"
         },
         {
           "id": "b",
@@ -938,16 +938,16 @@
         },
         {
           "id": "c",
-          "text": "Deus tira José para governar"
+          "text": "José fica preso até morrer"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deus dará uma resposta favorável a você",
       "feedbackCorrect": "Chamado da prisão (41:14), José aponta para Deus; o Salmo lembra o rei mandando soltá-lo.",
       "feedbackWrong": {
-        "a": "A prisão não é o fim; Faraó o chama ao palácio.",
-        "b": "A chamada de Faraó é justamente o caminho da saída."
+        "b": "A chamada de Faraó é justamente o caminho da saída.",
+        "c": "A prisão não é o fim; Faraó o chama ao palácio."
       },
       "hint": "Veja o destino de José após a prisão.",
       "learningObjective": "Ligar a saída da prisão ao governo de José.",

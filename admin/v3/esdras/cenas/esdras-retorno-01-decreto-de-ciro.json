@@ -234,11 +234,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Com prata, ouro, bens e gado"
+          "text": "Enviando soldados para a viagem"
         },
         {
           "id": "b",
-          "text": "Apenas com orações à distância"
+          "text": "Com prata, ouro, bens e gado"
         },
         {
           "id": "c",
@@ -246,17 +246,17 @@
         },
         {
           "id": "d",
-          "text": "Enviando soldados para a viagem"
+          "text": "Apenas com orações à distância"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o apoiarão com prata, ouro, bens e gado",
       "feedbackCorrect": "Quem fica apoia quem sobe com recursos concretos para a casa de Deus.",
       "feedbackWrong": {
-        "b": "O apoio pedido é material, com recursos para a obra.",
+        "a": "O texto fala de bens e dádivas, não de escolta militar.",
         "c": "O destino de quem sobe é Jerusalém, e não novas casas no exílio.",
-        "d": "O texto fala de bens e dádivas, não de escolta militar."
+        "d": "O apoio pedido é material, com recursos para a obra."
       },
       "hint": "Leia o que os homens do lugar devem dar.",
       "learningObjective": "Observar o apoio concreto dado a quem retorna.",
@@ -324,24 +324,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fuja"
+          "text": "desça"
         },
         {
           "id": "b",
-          "text": "suba"
+          "text": "fuja"
         },
         {
           "id": "c",
-          "text": "desça"
+          "text": "suba"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suba a Jerusalém, que está em Judá",
       "feedbackCorrect": "O convite é subir a Jerusalém e edificar a casa do Senhor.",
       "feedbackWrong": {
-        "a": "Não é fuga, mas retorno convocado pelo decreto.",
-        "c": "O movimento é de retorno para cima, rumo a Jerusalém."
+        "a": "O movimento é de retorno para cima, rumo a Jerusalém.",
+        "b": "Não é fuga, mas retorno convocado pelo decreto."
       },
       "hint": "Pense no movimento de quem volta do exílio.",
       "learningObjective": "Lembrar o convite para subir a Jerusalém.",
@@ -372,24 +372,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Edifique: a palavra só está em Esdras"
-        },
-        {
-          "id": "b",
           "text": "Subir: a mesma raiz nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Caminhos: a palavra só está em Isaías"
+        },
+        {
+          "id": "c",
+          "text": "Edifique: a palavra só está em Esdras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "suba a Jerusalém",
       "feedbackCorrect": "Subir aparece nos dois versos: o povo sobe à casa de Deus em Jerusalém.",
       "feedbackWrong": {
-        "a": "Edifique está só em Esdras 1:3. Procure a palavra que está nos dois versos.",
-        "c": "Caminhos está só em Isaías 2:3. Procure a palavra que está nos dois versos."
+        "b": "Caminhos está só em Isaías 2:3. Procure a palavra que está nos dois versos.",
+        "c": "Edifique está só em Esdras 1:3. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o povo faz para chegar à casa de Deus.",
       "learningObjective": "Ligar a subida do povo à casa de Deus nos dois textos.",
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "primeiro"
+          "text": "para"
         },
         {
           "id": "b",
@@ -473,16 +473,16 @@
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "primeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que se cumprisse a palavra do SENHOR",
       "feedbackCorrect": "A pequena palavra de propósito liga o decreto à promessa cumprida.",
       "feedbackWrong": {
-        "a": "Essa palavra marca o tempo do reinado, não o propósito.",
-        "b": "Essa palavra acrescenta a forma escrita, não o propósito."
+        "b": "Essa palavra acrescenta a forma escrita, não o propósito.",
+        "c": "Essa palavra marca o tempo do reinado, não o propósito."
       },
       "hint": "Procure a palavra que indica finalidade.",
       "learningObjective": "Reconhecer o marcador de propósito em Esdras 1:1.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo responde porque Deus também o desperta"
-        },
-        {
-          "id": "b",
-          "text": "Apenas Ciro age, sem resposta do povo"
-        },
-        {
-          "id": "c",
           "text": "O povo volta apenas por medo do rei persa"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O povo responde porque Deus também o desperta"
+        },
+        {
+          "id": "c",
           "text": "O decreto falha e ninguém decide retornar"
+        },
+        {
+          "id": "d",
+          "text": "Apenas Ciro age, sem resposta do povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos aqueles cujo espírito Deus despertou",
       "feedbackCorrect": "O mesmo Deus que desperta Ciro desperta o povo que sobe.",
       "feedbackWrong": {
-        "b": "A resposta do povo é parte central do capítulo.",
-        "c": "O texto destaca corações movidos por Deus, e não medo.",
-        "d": "Chefias e sacerdotes de fato se levantam para subir."
+        "a": "O texto destaca corações movidos por Deus, e não medo.",
+        "c": "Chefias e sacerdotes de fato se levantam para subir.",
+        "d": "A resposta do povo é parte central do capítulo."
       },
       "hint": "Compare quem desperta Ciro com quem move o povo.",
       "learningObjective": "Relacionar o decreto de Ciro à resposta do povo.",
@@ -643,23 +643,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O exílio duraria para sempre"
+          "text": "Deus cumpre a promessa de retorno"
         },
         {
           "id": "b",
-          "text": "Deus cumpre a promessa de retorno"
+          "text": "O exílio duraria para sempre"
         },
         {
           "id": "c",
           "text": "Jeremias anula o decreto real"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que se cumprisse a palavra do SENHOR, por boca de Jeremias",
       "feedbackCorrect": "Jeremias prometeu a volta após setenta anos; Esdras mostra o cumprimento.",
       "feedbackWrong": {
-        "a": "Jeremias anuncia fim do exílio e retorno, não permanência.",
+        "b": "Jeremias anuncia fim do exílio e retorno, não permanência.",
         "c": "A palavra de Jeremias se cumpre por meio do decreto."
       },
       "hint": "Compare o prazo do exílio com o decreto.",
@@ -736,24 +736,24 @@
       "options": [
         {
           "id": "a",
-          "text": "de Jerusalém"
-        },
-        {
-          "id": "b",
           "text": "o rei Ciro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seus deuses"
+        },
+        {
+          "id": "c",
+          "text": "de Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que Nabucodonosor havia trazido de Jerusalém",
       "feedbackCorrect": "Os utensílios voltam ao lugar de onde o exílio os havia tirado.",
       "feedbackWrong": {
-        "b": "Ciro é quem devolve os utensílios, não a origem deles.",
-        "c": "Os deuses indicam onde foram guardados, não de onde vieram."
+        "a": "Ciro é quem devolve os utensílios, não a origem deles.",
+        "b": "Os deuses indicam onde foram guardados, não de onde vieram."
       },
       "hint": "Procure a cidade de origem citada no versículo.",
       "learningObjective": "Sustentar com o texto a origem dos utensílios devolvidos.",
@@ -776,29 +776,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus governa até por meio de reis estrangeiros"
+          "text": "Os impérios decidem a história sem Deus"
         },
         {
           "id": "b",
-          "text": "Deus só age quando Israel tem o próprio rei"
+          "text": "Deus governa até por meio de reis estrangeiros"
         },
         {
           "id": "c",
-          "text": "A promessa antiga perdeu a validade no exílio"
+          "text": "Deus só age quando Israel tem o próprio rei"
         },
         {
           "id": "d",
-          "text": "Os impérios decidem a história sem Deus"
+          "text": "A promessa antiga perdeu a validade no exílio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR despertou o espírito de Ciro, rei da Pérsia",
       "feedbackCorrect": "Sem ser rei de Israel, Ciro é movido por Deus para cumprir a promessa.",
       "feedbackWrong": {
-        "b": "Justamente sem rei em Israel, Deus age por meio de Ciro.",
-        "c": "O decreto é apresentado como promessa antiga se cumprindo.",
-        "d": "O narrador põe o Senhor por trás da decisão do império."
+        "a": "O narrador põe o Senhor por trás da decisão do império.",
+        "c": "Justamente sem rei em Israel, Deus age por meio de Ciro.",
+        "d": "O decreto é apresentado como promessa antiga se cumprindo."
       },
       "hint": "Veja quem está por trás da decisão do império.",
       "learningObjective": "Escolher a interpretação sustentada sobre Deus e a história.",
@@ -867,24 +867,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esqueceu"
-        },
-        {
-          "id": "b",
           "text": "despertou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "adormeceu"
+        },
+        {
+          "id": "c",
+          "text": "esqueceu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos aqueles cujo espírito Deus despertou",
       "feedbackCorrect": "O mesmo verbo usado para Ciro mostra Deus movendo também o povo.",
       "feedbackWrong": {
-        "a": "Deus não abandona o povo; ele o move a voltar.",
-        "c": "O movimento é o contrário; corações são acordados."
+        "b": "O movimento é o contrário; corações são acordados.",
+        "c": "Deus não abandona o povo; ele o move a voltar."
       },
       "hint": "É o mesmo verbo usado para Ciro no início.",
       "learningObjective": "Lembrar o termo que liga a ação de Deus em Ciro e no povo.",
@@ -915,24 +915,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém nunca será reedificada"
+          "text": "Ciro cumpre o plano de Deus"
         },
         {
           "id": "b",
-          "text": "Ciro age longe de Deus"
+          "text": "Jerusalém nunca será reedificada"
         },
         {
           "id": "c",
-          "text": "Ciro cumpre o plano de Deus"
+          "text": "Ciro age longe de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "me encarregou de construir uma casa em Jerusalém",
       "feedbackCorrect": "Isaías já chamava Ciro de pastor usado por Deus para reedificar Jerusalém.",
       "feedbackWrong": {
-        "a": "Isaías anuncia justamente a reedificação de Jerusalém e do templo.",
-        "b": "Isaías apresenta Ciro como instrumento do agrado de Deus."
+        "b": "Isaías anuncia justamente a reedificação de Jerusalém e do templo.",
+        "c": "Isaías apresenta Ciro como instrumento do agrado de Deus."
       },
       "hint": "Veja como Isaías descreve a missão de Ciro.",
       "learningObjective": "Ligar o decreto de Ciro à profecia de Isaías.",

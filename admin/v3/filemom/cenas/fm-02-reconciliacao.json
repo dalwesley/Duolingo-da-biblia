@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "irmão"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "irmão"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "não mais como um escravo",
       "feedbackCorrect": "A condição que deve ficar para trás é a de escravo diante de Filemom.",
       "feedbackWrong": {
-        "b": "Irmão é a nova relação pedida, não a condição antiga.",
-        "c": "Senhor aparece no fim do versículo, ligado à nova relação."
+        "b": "Senhor aparece no fim do versículo, ligado à nova relação.",
+        "c": "Irmão é a nova relação pedida, não a condição antiga."
       },
       "hint": "Procure a condição que Paulo diz não valer mais.",
       "learningObjective": "Identificar a condição antiga de Onésimo no texto.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedir a outra igreja que pague tudo"
+          "text": "Ignorar o dano como se nada houvesse"
         },
         {
           "id": "b",
-          "text": "Exigir pagamento imediato de Onésimo"
-        },
-        {
-          "id": "c",
           "text": "Colocar tudo na conta de Paulo"
         },
         {
+          "id": "c",
+          "text": "Exigir pagamento imediato de Onésimo"
+        },
+        {
           "id": "d",
-          "text": "Ignorar o dano como se nada houvesse"
+          "text": "Pedir a outra igreja que pague tudo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "coloca tudo em minha conta",
       "feedbackCorrect": "Paulo assume a conta para que o dano não feche a porta da recepção.",
       "feedbackWrong": {
-        "a": "Nenhuma outra igreja é citada; a conta vai para o próprio Paulo.",
-        "b": "Paulo não manda cobrar Onésimo; ele assume a conta em seu lugar.",
-        "d": "Ele não ignora o dano; nomeia o dano e se oferece para pagar."
+        "a": "Ele não ignora o dano; nomeia o dano e se oferece para pagar.",
+        "c": "Paulo não manda cobrar Onésimo; ele assume a conta em seu lugar.",
+        "d": "Nenhuma outra igreja é citada; a conta vai para o próprio Paulo."
       },
       "hint": "Veja em nome de quem fica a dívida.",
       "learningObjective": "Observar o gesto concreto de Paulo diante de uma possível dívida.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "credor"
+          "text": "companheiro"
         },
         {
           "id": "b",
-          "text": "companheiro"
+          "text": "credor"
         },
         {
           "id": "c",
           "text": "estranho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tu me consideras um companheiro",
       "feedbackCorrect": "Se Paulo é companheiro de Filemom, Onésimo deve ser recebido como Paulo.",
       "feedbackWrong": {
-        "a": "Paulo não se apresenta cobrando; ele apela ao vínculo entre eles.",
+        "b": "Paulo não se apresenta cobrando; ele apela ao vínculo entre eles.",
         "c": "Um estranho não sustenta o pedido; o vínculo citado é próximo."
       },
       "hint": "Veja o vínculo entre Paulo e Filemom.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Verdade: é verdade que Paulo o ama"
+          "text": "Recebe: receba Onésimo como se recebe Paulo"
         },
         {
           "id": "c",
-          "text": "Recebe: receba Onésimo como se recebe Paulo"
+          "text": "Verdade: é verdade que Paulo o ama"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "recebe-o, como se fosse eu",
       "feedbackCorrect": "Recebe aparece nos dois textos: quem recebe o enviado recebe quem o enviou.",
       "feedbackWrong": {
         "a": "Companheiro está só em Filemom 1:17. Procure a palavra que está nos dois textos.",
-        "b": "Verdade está só em João 13:20. Procure a palavra que está nos dois textos."
+        "c": "Verdade está só em João 13:20. Procure a palavra que está nos dois textos."
       },
       "hint": "Quem é recebido?",
       "learningObjective": "Ligar o acolhimento de Onésimo ao acolhimento de Paulo.",
@@ -476,24 +476,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "para sempre"
         },
         {
           "id": "b",
-          "text": "temporariamente"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "para sempre"
+          "text": "temporariamente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que o recebas para sempre",
       "feedbackCorrect": "A expressão abre a finalidade; a distância pode servir a um reencontro duradouro.",
       "feedbackWrong": {
-        "b": "Essa palavra mede o tempo da distância, não introduz a finalidade.",
-        "c": "Isso diz a duração do reencontro; a ligação vem logo antes."
+        "a": "Isso diz a duração do reencontro; a ligação vem logo antes.",
+        "c": "Essa palavra mede o tempo da distância, não introduz a finalidade."
       },
       "hint": "Procure a expressão que abre a finalidade.",
       "learningObjective": "Reconhecer o marcador de propósito em Filemom 1:15.",
@@ -516,7 +516,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A recepção dura porque a relação mudou para irmão amado"
+          "text": "Onésimo voltará ao mesmo lugar de antes, sem mudança"
         },
         {
           "id": "b",
@@ -524,21 +524,21 @@
         },
         {
           "id": "c",
-          "text": "A recepção dura porque Onésimo provará ser mais obediente"
+          "text": "A recepção dura porque a relação mudou para irmão amado"
         },
         {
           "id": "d",
-          "text": "Onésimo voltará ao mesmo lugar de antes, sem mudança"
+          "text": "A recepção dura porque Onésimo provará ser mais obediente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como um irmão muito amado",
       "feedbackCorrect": "O para sempre ganha rosto; Onésimo volta numa relação nova, de irmão amado.",
       "feedbackWrong": {
+        "a": "O versículo seguinte muda justamente o lugar relacional de Onésimo.",
         "b": "Receber para sempre é o oposto de esquecer depois da recepção.",
-        "c": "O texto não condiciona a duração a um desempenho futuro de Onésimo.",
-        "d": "O versículo seguinte muda justamente o lugar relacional de Onésimo."
+        "d": "O texto não condiciona a duração a um desempenho futuro de Onésimo."
       },
       "hint": "Veja o que muda na relação entre os dois versículos.",
       "learningObjective": "Relacionar a duração da recepção à nova relação de irmãos.",
@@ -606,24 +606,24 @@
       "options": [
         {
           "id": "a",
-          "text": "secretamente"
-        },
-        {
-          "id": "b",
           "text": "temporariamente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "definitivamente"
+        },
+        {
+          "id": "c",
+          "text": "secretamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele tenha se distanciado de ti temporariamente",
       "feedbackCorrect": "A distância foi por um tempo; o reencontro é pensado para sempre.",
       "feedbackWrong": {
-        "a": "O texto mede o tempo da distância, não fala de segredo.",
-        "c": "O contraste do versículo é com o para sempre do reencontro."
+        "b": "O contraste do versículo é com o para sempre do reencontro.",
+        "c": "O texto mede o tempo da distância, não fala de segredo."
       },
       "hint": "Compare o tempo da distância com o do reencontro.",
       "learningObjective": "Lembrar a palavra que contrasta distância breve e recepção duradoura.",
@@ -654,11 +654,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A antiga condição é celebrada"
+          "text": "Cristo mantém todas as barreiras"
         },
         {
           "id": "b",
-          "text": "Cristo mantém todas as barreiras"
+          "text": "A antiga condição é celebrada"
         },
         {
           "id": "c",
@@ -670,8 +670,8 @@
       "evidenceSpan": "tanto na carne quanto no Senhor",
       "feedbackCorrect": "Em Cristo, a relação entre escravo e senhor não continua como antes.",
       "feedbackWrong": {
-        "a": "A condição antiga é justamente o que não deve definir Onésimo.",
-        "b": "Gálatas reúne diferentes em Cristo; não celebra barreiras mantidas."
+        "a": "Gálatas reúne diferentes em Cristo; não celebra barreiras mantidas.",
+        "b": "A condição antiga é justamente o que não deve definir Onésimo."
       },
       "hint": "Veja o que acontece com as diferenças em Cristo.",
       "learningObjective": "Relacionar a nova relação em Filemom à unidade em Cristo.",
@@ -747,11 +747,11 @@
       "options": [
         {
           "id": "a",
-          "text": "própria mão"
+          "text": "para comigo"
         },
         {
           "id": "b",
-          "text": "para comigo"
+          "text": "própria mão"
         },
         {
           "id": "c",
@@ -763,8 +763,8 @@
       "evidenceSpan": "eu pagarei",
       "feedbackCorrect": "Paulo não só sugere; ele se compromete por escrito a pagar.",
       "feedbackWrong": {
-        "a": "Isso mostra que ele assinou; o compromisso de pagar vem logo depois.",
-        "b": "Isso aponta outra dívida citada; o pagamento assumido vem antes."
+        "a": "Isso aponta outra dívida citada; o pagamento assumido vem antes.",
+        "b": "Isso mostra que ele assinou; o compromisso de pagar vem logo depois."
       },
       "hint": "Procure a promessa direta de Paulo no versículo.",
       "learningObjective": "Sustentar com o texto o compromisso de Paulo de pagar.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo assume o custo para abrir caminho à recepção"
+          "text": "Paulo transfere a dívida para a igreja de Filemom"
         },
         {
           "id": "b",
-          "text": "Paulo usa dinheiro para comprar a decisão de Filemom"
-        },
-        {
-          "id": "c",
           "text": "Paulo prova que Onésimo não deve nada a ninguém"
         },
         {
+          "id": "c",
+          "text": "Paulo assume o custo para abrir caminho à recepção"
+        },
+        {
           "id": "d",
-          "text": "Paulo transfere a dívida para a igreja de Filemom"
+          "text": "Paulo usa dinheiro para comprar a decisão de Filemom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu, Paulo, escrevi isto com a minha própria mão",
       "feedbackCorrect": "Ao assumir a conta, Paulo remove um obstáculo para Filemom receber Onésimo.",
       "feedbackWrong": {
-        "b": "Ele assume um custo de Onésimo; não oferece pagamento pela decisão.",
-        "c": "O texto trabalha com a hipótese de dano ou dívida, e não com inocência provada.",
-        "d": "A conta fica com o próprio Paulo, assinada por sua mão."
+        "a": "A conta fica com o próprio Paulo, assinada por sua mão.",
+        "b": "O texto trabalha com a hipótese de dano ou dívida, e não com inocência provada.",
+        "d": "Ele assume um custo de Onésimo; não oferece pagamento pela decisão."
       },
       "hint": "Veja quem assume o custo e para que isso serve.",
       "learningObjective": "Escolher a interpretação sustentada pelo gesto de Paulo.",
@@ -877,23 +877,23 @@
       "options": [
         {
           "id": "a",
-          "text": "inimigo"
+          "text": "irmão"
         },
         {
           "id": "b",
-          "text": "irmão"
+          "text": "inimigo"
         },
         {
           "id": "c",
           "text": "estranho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como um irmão muito amado",
       "feedbackCorrect": "A palavra que muda a relação é irmão; Onésimo deve ser recebido assim.",
       "feedbackWrong": {
-        "a": "Inimigo vai contra o pedido de recepção feito por Paulo.",
+        "b": "Inimigo vai contra o pedido de recepção feito por Paulo.",
         "c": "Estranho mantém distância; o texto pede proximidade de família."
       },
       "hint": "Veja o novo nome da relação em Cristo.",
@@ -925,7 +925,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Receber sem qualquer vínculo"
+          "text": "Acolher em nome de outro"
         },
         {
           "id": "b",
@@ -933,16 +933,16 @@
         },
         {
           "id": "c",
-          "text": "Acolher em nome de outro"
+          "text": "Receber sem qualquer vínculo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "recebe-o, como se fosse eu",
       "feedbackCorrect": "Receber Onésimo como a Paulo ecoa receber alguém em nome de outro.",
       "feedbackWrong": {
-        "a": "O vínculo é justamente o que sustenta o pedido nos dois textos.",
-        "b": "Nos dois textos, a recepção atravessa um vínculo, e não a igualdade."
+        "b": "Nos dois textos, a recepção atravessa um vínculo, e não a igualdade.",
+        "c": "O vínculo é justamente o que sustenta o pedido nos dois textos."
       },
       "hint": "Repare na recepção feita em lugar de outra pessoa.",
       "learningObjective": "Ligar a recepção como a Paulo ao ensino de Jesus sobre receber.",

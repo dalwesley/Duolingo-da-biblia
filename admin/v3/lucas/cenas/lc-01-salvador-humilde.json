@@ -200,11 +200,11 @@
       "options": [
         {
           "id": "a",
-          "text": "grande alegria"
+          "text": "todo o povo"
         },
         {
           "id": "b",
-          "text": "todo o povo"
+          "text": "grande alegria"
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       "evidenceSpan": "aqui trago boas novas de grande alegria",
       "feedbackCorrect": "O anjo não traz ameaça, mas boas novas de grande alegria.",
       "feedbackWrong": {
-        "a": "Isso descreve o tamanho da alegria, não o que ele traz.",
-        "b": "Isso diz para quem é a notícia, não o que ele traz."
+        "a": "Isso diz para quem é a notícia, não o que ele traz.",
+        "b": "Isso descreve o tamanho da alegria, não o que ele traz."
       },
       "hint": "Veja o que o anjo diz que traz.",
       "learningObjective": "Observar o conteúdo do anúncio aos pastores.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Em uma manjedoura"
+          "text": "Em uma casa na cidade de Davi"
         },
         {
           "id": "b",
-          "text": "Nos campos com os pastores"
+          "text": "Em uma manjedoura"
         },
         {
           "id": "c",
@@ -252,17 +252,17 @@
         },
         {
           "id": "d",
-          "text": "Em uma casa na cidade de Davi"
+          "text": "Nos campos com os pastores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o deitou em uma manjedoura",
       "feedbackCorrect": "Sem lugar na hospedaria, o menino é deitado em uma manjedoura.",
       "feedbackWrong": {
-        "b": "Os pastores estavam nos campos, mas o menino não foi levado para lá.",
+        "a": "O texto fala da manjedoura, não de uma casa.",
         "c": "Não havia lugar para eles na hospedaria.",
-        "d": "O texto fala da manjedoura, não de uma casa."
+        "d": "Os pastores estavam nos campos, mas o menino não foi levado para lá."
       },
       "hint": "Leia o motivo dado no fim do versículo.",
       "learningObjective": "Observar o lugar simples do nascimento.",
@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pastores"
+          "text": "soldados"
         },
         {
           "id": "b",
@@ -338,16 +338,16 @@
         },
         {
           "id": "c",
-          "text": "soldados"
+          "text": "pastores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "havia pastores que estavam nos campos",
       "feedbackCorrect": "Eram trabalhadores do campo, em vigília durante a noite.",
       "feedbackWrong": {
-        "b": "O texto nomeia quem cuidava dos rebanhos naquela região.",
-        "c": "Não são guardas, mas quem cuidava dos rebanhos."
+        "a": "Não são guardas, mas quem cuidava dos rebanhos.",
+        "b": "O texto nomeia quem cuidava dos rebanhos naquela região."
       },
       "hint": "Quem trabalhava à noite naquela região?",
       "learningObjective": "Lembrar quem recebeu primeiro a notícia.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidade: Jesus nasce na cidade de Davi"
-        },
-        {
-          "id": "b",
           "text": "Israel: o Salvador vem para Israel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Salvador: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Cidade: Jesus nasce na cidade de Davi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Salvador, que é Cristo",
       "feedbackCorrect": "Salvador aparece nos dois versos: Jesus é anunciado como o Salvador.",
       "feedbackWrong": {
-        "a": "Cidade está só em Lucas 2:11. Procure a palavra que está nos dois versos.",
-        "b": "Israel está só em Atos 13:23. Procure a palavra que está nos dois versos."
+        "a": "Israel está só em Atos 13:23. Procure a palavra que está nos dois versos.",
+        "c": "Cidade está só em Lucas 2:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o título dado a Jesus nos dois versos.",
       "learningObjective": "Ligar o anúncio do Salvador no nascimento ao anúncio em Atos.",
@@ -475,20 +475,20 @@
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "hospedaria"
         },
         {
           "id": "c",
-          "text": "hospedaria"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque não havia lugar para eles na hospedaria",
       "feedbackCorrect": "Essa palavra abre o motivo de não haver lugar na hospedaria.",
       "feedbackWrong": {
         "a": "Isso é o lugar onde ele foi deitado, não o motivo.",
-        "c": "Isso é o lugar que estava sem vaga, não a palavra do motivo."
+        "b": "Isso é o lugar que estava sem vaga, não a palavra do motivo."
       },
       "hint": "Procure a palavra que dá o motivo no fim.",
       "learningObjective": "Reconhecer a palavra que marca a causa no texto.",
@@ -511,15 +511,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O temor prova que a notícia era só para eles"
+          "text": "A alegria apaga a glória que eles viram"
         },
         {
           "id": "b",
-          "text": "A luz afasta os pastores antes da mensagem"
+          "text": "O temor prova que a notícia era só para eles"
         },
         {
           "id": "c",
-          "text": "A alegria apaga a glória que eles viram"
+          "text": "A luz afasta os pastores antes da mensagem"
         },
         {
           "id": "d",
@@ -531,9 +531,9 @@
       "evidenceSpan": "ficaram tomados de grande temor",
       "feedbackCorrect": "O anjo responde ao medo com o convite a não temer e com alegria.",
       "feedbackWrong": {
-        "a": "A notícia é para todo o povo, não só para eles.",
-        "b": "Os pastores permanecem e ouvem o anúncio até o fim.",
-        "c": "A glória continua e leva ao louvor dos céus."
+        "a": "A glória continua e leva ao louvor dos céus.",
+        "b": "A notícia é para todo o povo, não só para eles.",
+        "c": "Os pastores permanecem e ouvem o anúncio até o fim."
       },
       "hint": "Compare o sentimento de 2:9 com a primeira fala de 2:10.",
       "learningObjective": "Relacionar o temor dos pastores à resposta do anjo.",
@@ -605,20 +605,20 @@
         },
         {
           "id": "b",
-          "text": "apareceu"
+          "text": "louvando"
         },
         {
           "id": "c",
-          "text": "louvando"
+          "text": "apareceu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "apareceu com o anjo uma multidão da milícia celestial",
       "feedbackCorrect": "De repente, uma multidão aparece com o anjo louvando a Deus.",
       "feedbackWrong": {
         "a": "Isso introduz as palavras do louvor, não a chegada dela.",
-        "c": "Isso descreve o que a multidão faz depois de aparecer."
+        "b": "Isso descreve o que a multidão faz depois de aparecer."
       },
       "hint": "Veja o verbo que abre a cena do louvor.",
       "learningObjective": "Compreender a entrada da multidão celestial.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus vem para salvar"
+          "text": "Pastores viram um sinal"
         },
         {
           "id": "b",
-          "text": "Um menino comum em Belém"
+          "text": "Jesus vem para salvar"
         },
         {
           "id": "c",
-          "text": "Pastores viram um sinal"
+          "text": "Um menino comum em Belém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nasceu para vocês o Salvador",
       "feedbackCorrect": "Nos dois textos, o menino que nasce vem para salvar o povo.",
       "feedbackWrong": {
-        "b": "Mateus dá ao nome Jesus o sentido de salvar dos pecados.",
-        "c": "O sinal aos pastores confirma, mas a ponte é a salvação."
+        "a": "O sinal aos pastores confirma, mas a ponte é a salvação.",
+        "c": "Mateus dá ao nome Jesus o sentido de salvar dos pecados."
       },
       "hint": "Veja o sentido do nome dado em Mateus.",
       "learningObjective": "Relacionar o Salvador de Lucas à missão de Jesus.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus traz salvação alcançando gente simples"
-        },
-        {
-          "id": "b",
-          "text": "O anúncio aos pastores foi mero acaso"
-        },
-        {
-          "id": "c",
           "text": "A humildade indica ausência de Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Salvação é só para quem tem prestígio"
+        },
+        {
+          "id": "c",
+          "text": "O anúncio aos pastores foi mero acaso"
+        },
+        {
+          "id": "d",
+          "text": "Deus traz salvação alcançando gente simples"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nasceu para vocês o Salvador",
       "feedbackCorrect": "Anunciado a pastores e para todo o povo, o Salvador alcança gente simples.",
       "feedbackWrong": {
-        "b": "O texto dá propósito ao anúncio e ao sinal aos pastores.",
-        "c": "Os céus louvam nesse nascimento, sinal da presença de Deus.",
-        "d": "O anúncio a pastores mostra o contrário do prestígio como porta."
+        "a": "Os céus louvam nesse nascimento, sinal da presença de Deus.",
+        "b": "O anúncio a pastores mostra o contrário do prestígio como porta.",
+        "c": "O texto dá propósito ao anúncio e ao sinal aos pastores."
       },
       "hint": "Compare quem ouve com o alcance dito pelo anjo.",
       "learningObjective": "Escolher a interpretação sustentada pelo anúncio.",
@@ -872,7 +872,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
+          "text": "Salvador"
         },
         {
           "id": "b",
@@ -880,16 +880,16 @@
         },
         {
           "id": "c",
-          "text": "Salvador"
+          "text": "Cristo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nasceu para vocês o Salvador",
       "feedbackCorrect": "O nome Salvador resume a missão do menino que nasceu.",
       "feedbackWrong": {
-        "a": "Cristo é título do enviado, mas a ação de salvar está no outro nome.",
-        "b": "Senhor mostra autoridade, mas o nome da missão vem antes."
+        "b": "Senhor mostra autoridade, mas o nome da missão vem antes.",
+        "c": "Cristo é título do enviado, mas a ação de salvar está no outro nome."
       },
       "hint": "É o nome ligado ao que ele veio fazer pelo povo.",
       "learningObjective": "Lembrar o termo central do anúncio.",
@@ -920,24 +920,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz sem um governante"
+          "text": "Glória só dos anjos"
         },
         {
           "id": "b",
-          "text": "Paz trazida pelo menino"
+          "text": "Paz sem um governante"
         },
         {
           "id": "c",
-          "text": "Glória só dos anjos"
+          "text": "Paz trazida pelo menino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "paz na terra",
       "feedbackCorrect": "Isaías anuncia um menino governante, e Lucas fala de paz na terra.",
       "feedbackWrong": {
-        "a": "Isaías liga a paz ao governo do menino que nasce.",
-        "c": "O louvor é a Deus, e a paz chega à terra pelo menino."
+        "a": "O louvor é a Deus, e a paz chega à terra pelo menino.",
+        "b": "Isaías liga a paz ao governo do menino que nasce."
       },
       "hint": "Veja quem Isaías diz que nasce e governa.",
       "learningObjective": "Ligar a paz de Lucas à promessa de Isaías.",

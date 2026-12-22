@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Obede"
+          "text": "vizinhas"
         },
         {
           "id": "b",
-          "text": "vizinhas"
+          "text": "Obede"
         },
         {
           "id": "c",
           "text": "Jessé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "chamaram seu nome de Obede",
       "feedbackCorrect": "As vizinhas deram o nome ao filho da moabita.",
       "feedbackWrong": {
-        "b": "Elas deram o nome; não são o nome dado.",
+        "a": "Elas deram o nome; não são o nome dado.",
         "c": "Esse é o filho dele, que vem na geração seguinte."
       },
       "hint": "Procure o nome depois da palavra nome.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Perez"
+          "text": "Davi"
         },
         {
           "id": "b",
-          "text": "Davi"
+          "text": "Perez"
         },
         {
           "id": "c",
           "text": "Obede"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "A lista inteira caminha até chegar a esse nome.",
       "feedbackWrong": {
-        "a": "Ele é o começo da lista, não o fim dela.",
+        "b": "Ele é o começo da lista, não o fim dela.",
         "c": "Ele é o avô, duas gerações antes do fim."
       },
       "hint": "É o nome que fecha o livro inteiro.",
@@ -476,7 +476,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Obede"
+          "text": "Boaz"
         },
         {
           "id": "b",
@@ -484,16 +484,16 @@
         },
         {
           "id": "c",
-          "text": "Boaz"
+          "text": "Obede"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Boaz gerou Obede",
       "feedbackCorrect": "O resgatador do capítulo anterior é o pai do menino.",
       "feedbackWrong": {
-        "a": "Ele é o filho gerado aqui, não quem o gerou.",
-        "b": "Ele é o pai de Boaz, uma geração antes."
+        "b": "Ele é o pai de Boaz, uma geração antes.",
+        "c": "Ele é o filho gerado aqui, não quem o gerou."
       },
       "hint": "Procure o nome logo antes do verbo gerou.",
       "learningObjective": "Relacionar Boaz ao nascimento de Obede.",
@@ -516,7 +516,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Coloca o menino numa linhagem que chega a Davi"
+          "text": "Troca a família de Noemi por outra em Moabe"
         },
         {
           "id": "b",
@@ -524,20 +524,20 @@
         },
         {
           "id": "c",
-          "text": "Troca a família de Noemi por outra em Moabe"
+          "text": "Coloca o menino numa linhagem que chega a Davi"
         },
         {
           "id": "d",
           "text": "Repete os nomes sem nenhuma ordem de gerações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Obede gerou Jessé, e Jessé gerou Davi",
       "feedbackCorrect": "Obede não é ponto final: dele a lista anda até Davi.",
       "feedbackWrong": {
+        "a": "A linhagem é a da família resgatada em Belém.",
         "b": "Ele gera Jessé: a história continua por ele.",
-        "c": "A linhagem é a da família resgatada em Belém.",
         "d": "Cada nome gera o seguinte, em ordem clara."
       },
       "hint": "Veja onde a lista termina.",
@@ -610,11 +610,11 @@
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "silencioso"
         },
         {
           "id": "c",
-          "text": "silencioso"
+          "text": "distante"
         }
       ],
       "correctOptionId": "a",
@@ -622,8 +622,8 @@
       "evidenceSpan": "Seja o Senhor bendito",
       "feedbackCorrect": "Quem voltou amarga agora ouve bênção ao Senhor.",
       "feedbackWrong": {
-        "b": "Elas celebram um Deus presente, não distante.",
-        "c": "A cena é de fala e celebração, não de silêncio."
+        "b": "A cena é de fala e celebração, não de silêncio.",
+        "c": "Elas celebram um Deus presente, não distante."
       },
       "hint": "Pense em como se louva a Deus numa festa.",
       "learningObjective": "Compreender o tom de louvor das mulheres.",
@@ -654,24 +654,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesma linhagem até Davi"
-        },
-        {
-          "id": "b",
           "text": "Volta definitiva para Moabe"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Um segundo filho de Noemi"
+        },
+        {
+          "id": "c",
+          "text": "Mesma linhagem até Davi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Este é o pai de Jessé, pai de Davi",
       "feedbackCorrect": "Mateus repete os mesmos nomes na genealogia de Jesus.",
       "feedbackWrong": {
-        "b": "A família fica em Belém e entra na história de Israel.",
-        "c": "Mateus lista gerações, não outro nascimento aqui."
+        "a": "A família fica em Belém e entra na história de Israel.",
+        "b": "Mateus lista gerações, não outro nascimento aqui."
       },
       "hint": "Compare os nomes dos dois textos.",
       "learningObjective": "Relacionar a genealogia de Rute à de Mateus.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pai de Davi"
+          "text": "as vizinhas"
         },
         {
           "id": "b",
-          "text": "um filho"
+          "text": "pai de Davi"
         },
         {
           "id": "c",
-          "text": "as vizinhas"
+          "text": "um filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pai de Jessé, pai de Davi",
       "feedbackCorrect": "Já no nome do menino, o texto aponta para o rei futuro.",
       "feedbackWrong": {
-        "b": "Isso anuncia o nascimento, não o destino da linhagem.",
-        "c": "Elas nomeiam o menino; o destino está no outro trecho."
+        "a": "Elas nomeiam o menino; o destino está no outro trecho.",
+        "c": "Isso anuncia o nascimento, não o destino da linhagem."
       },
       "hint": "Procure o nome do rei no fim do versículo.",
       "learningObjective": "Sustentar no texto o destino davídico da linhagem.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A fidelidade das viúvas entra na linhagem de Davi"
-        },
-        {
-          "id": "b",
-          "text": "Davi nasce direto de Boaz e Rute em Belém"
-        },
-        {
-          "id": "c",
           "text": "A genealogia prova que só reis importam a Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A história termina no menino, sem nenhum futuro"
+        },
+        {
+          "id": "c",
+          "text": "A fidelidade das viúvas entra na linhagem de Davi"
+        },
+        {
+          "id": "d",
+          "text": "Davi nasce direto de Boaz e Rute em Belém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não deixou de te conceder um redentor",
       "feedbackCorrect": "Duas viúvas sem futuro viram começo da linhagem do rei.",
       "feedbackWrong": {
-        "b": "Entre eles e Davi há Obede e Jessé, duas gerações.",
-        "c": "O texto celebra viúvas e uma estrangeira, não só reis.",
-        "d": "Obede gera Jessé: há futuro declarado no texto."
+        "a": "O texto celebra viúvas e uma estrangeira, não só reis.",
+        "b": "Obede gera Jessé: há futuro declarado no texto.",
+        "d": "Entre eles e Davi há Obede e Jessé, duas gerações."
       },
       "hint": "Junte as protagonistas com o último nome da lista.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o desfecho.",
@@ -878,7 +878,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Boaz"
+          "text": "Jessé"
         },
         {
           "id": "b",
@@ -886,16 +886,16 @@
         },
         {
           "id": "c",
-          "text": "Jessé"
+          "text": "Boaz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este é o pai de Jessé",
       "feedbackCorrect": "Ele é o elo do meio entre o menino e o rei.",
       "feedbackWrong": {
-        "a": "Boaz é o pai dele, não o filho.",
-        "b": "Salmon é o avô dele, duas gerações antes."
+        "b": "Salmon é o avô dele, duas gerações antes.",
+        "c": "Boaz é o pai dele, não o filho."
       },
       "hint": "É o nome entre o menino e o rei.",
       "learningObjective": "Lembrar o elo que liga Obede a Davi.",
@@ -926,7 +926,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O trono eterno de Obede"
+          "text": "Davi na linhagem de Jesus"
         },
         {
           "id": "b",
@@ -934,16 +934,16 @@
         },
         {
           "id": "c",
-          "text": "Davi na linhagem de Jesus"
+          "text": "O trono eterno de Obede"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "Mateus abre chamando Jesus de filho de Davi.",
       "feedbackWrong": {
-        "a": "Obede não reina: ele é elo da linhagem.",
-        "b": "Nenhum rei volta para Moabe nesses textos."
+        "b": "Nenhum rei volta para Moabe nesses textos.",
+        "c": "Obede não reina: ele é elo da linhagem."
       },
       "hint": "Veja o título de Jesus na abertura de Mateus.",
       "learningObjective": "Ligar a linhagem de Davi à vinda de Jesus.",

@@ -185,23 +185,23 @@
       "options": [
         {
           "id": "a",
-          "text": "os que choram"
+          "text": "consolados"
         },
         {
           "id": "b",
-          "text": "consolados"
+          "text": "os que choram"
         },
         {
           "id": "c",
           "text": "Bem-aventurados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Bem-aventurados os que choram",
       "feedbackCorrect": "Jesus abençoa justamente quem está chorando diante de Deus.",
       "feedbackWrong": {
-        "b": "Isso é o que eles serão, não quem eles são agora.",
+        "a": "Isso é o que eles serão, não quem eles são agora.",
         "c": "Isso é a declaração, não o grupo abençoado."
       },
       "hint": "Procure o grupo logo após a declaração inicial.",
@@ -225,29 +225,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Serão consolados"
-        },
-        {
-          "id": "b",
           "text": "Verão a Deus ainda hoje"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Serão chamados filhos de Deus"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Herdarão a terra de imediato"
+        },
+        {
+          "id": "d",
+          "text": "Serão consolados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "A promessa específica para quem chora é receber consolo de Deus.",
       "feedbackWrong": {
-        "b": "Ver a Deus é promessa aos puros de coração (5:8).",
-        "c": "Filhos de Deus é promessa aos pacificadores (5:9).",
-        "d": "Herdar a terra é promessa aos mansos (5:5)."
+        "a": "Ver a Deus é promessa aos puros de coração (5:8).",
+        "b": "Filhos de Deus é promessa aos pacificadores (5:9).",
+        "c": "Herdar a terra é promessa aos mansos (5:5)."
       },
       "hint": "Cada bem-aventurança tem sua promessa própria.",
       "learningObjective": "Observar a promessa de Mateus 5:4.",
@@ -315,23 +315,23 @@
       "options": [
         {
           "id": "a",
-          "text": "punidos"
+          "text": "consolados"
         },
         {
           "id": "b",
-          "text": "consolados"
+          "text": "punidos"
         },
         {
           "id": "c",
           "text": "ignorados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "Deus não ignora o choro do seu povo: ele promete consolo.",
       "feedbackWrong": {
-        "a": "A resposta prometida é consolo, não punição.",
+        "b": "A resposta prometida é consolo, não punição.",
         "c": "O choro abençoado não é ignorado por Deus."
       },
       "hint": "Pense numa resposta acolhedora de Deus.",
@@ -363,24 +363,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Choram: quem chora aparece só em Mateus"
-        },
-        {
-          "id": "b",
           "text": "Consolados: a mesma palavra nos dois textos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus: a palavra aparece em Mateus 5:4"
+        },
+        {
+          "id": "c",
+          "text": "Choram: quem chora aparece só em Mateus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "Consolados aparece nos dois textos: a promessa de consolo de Deus.",
       "feedbackWrong": {
-        "a": "Choram está só em Mateus 5:4. Procure a palavra que está nos dois versos.",
-        "c": "Deus está só em 2 Coríntios 1:4. Procure a palavra que está nos dois versos."
+        "b": "Deus está só em 2 Coríntios 1:4. Procure a palavra que está nos dois versos.",
+        "c": "Choram está só em Mateus 5:4. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure a promessa que Deus faz a quem sofre.",
       "learningObjective": "Ligar a promessa de consolo de Mateus 5:4 ao consolo de Deus em 2 Coríntios.",
@@ -496,11 +496,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Promete consolo só a quem nunca pecou"
+          "text": "Troca a humildade por tristeza permanente"
         },
         {
           "id": "b",
-          "text": "Troca a humildade por tristeza permanente"
+          "text": "Encerra as bem-aventuranças com o choro"
         },
         {
           "id": "c",
@@ -508,7 +508,7 @@
         },
         {
           "id": "d",
-          "text": "Encerra as bem-aventuranças com o choro"
+          "text": "Promete consolo só a quem nunca pecou"
         }
       ],
       "correctOptionId": "c",
@@ -516,9 +516,9 @@
       "evidenceSpan": "os que choram",
       "feedbackCorrect": "Humildade e choro retratam o mesmo coração que se volta para Deus.",
       "feedbackWrong": {
-        "a": "O texto não limita o consolo a pessoas perfeitas.",
-        "b": "O Sermão continua; o choro não substitui a humildade.",
-        "d": "Outras bem-aventuranças vêm depois de 5:4."
+        "a": "O Sermão continua; o choro não substitui a humildade.",
+        "b": "Outras bem-aventuranças vêm depois de 5:4.",
+        "d": "O texto não limita o consolo a pessoas perfeitas."
       },
       "hint": "Veja as duas bênçãos como retrato de um mesmo povo.",
       "learningObjective": "Relacionar as duas primeiras bem-aventuranças.",
@@ -586,23 +586,23 @@
       "options": [
         {
           "id": "a",
-          "text": "herdarão"
+          "text": "perderão"
         },
         {
           "id": "b",
-          "text": "perderão"
+          "text": "herdarão"
         },
         {
           "id": "c",
           "text": "venderão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "herdarão a terra",
       "feedbackCorrect": "Depois do consolo, Jesus promete herança aos mansos, não aos violentos.",
       "feedbackWrong": {
-        "b": "A promessa aos mansos é receber a terra.",
+        "a": "A promessa aos mansos é receber a terra.",
         "c": "Herança não se vende como conquista própria aqui."
       },
       "hint": "Pense em algo recebido como presente.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lágrimas sem qualquer esperança"
+          "text": "Choro afasta o consolo"
         },
         {
           "id": "b",
-          "text": "Deus enxuga toda lágrima"
+          "text": "Lágrimas sem qualquer esperança"
         },
         {
           "id": "c",
-          "text": "Choro afasta o consolo"
+          "text": "Deus enxuga toda lágrima"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "Deus enxuga as lágrimas de quem chora: é o consolo de Mateus 5:4 em ação.",
       "feedbackWrong": {
-        "a": "Apocalipse 21:4 não fala de lágrimas sem esperança: fala de Deus que as enxuga.",
-        "c": "Mateus 5:4 diz o contrário: quem chora recebe consolo."
+        "a": "Mateus 5:4 diz o contrário: quem chora recebe consolo.",
+        "b": "Apocalipse 21:4 não fala de lágrimas sem esperança: fala de Deus que as enxuga."
       },
       "hint": "Veja quem enxuga as lágrimas no fim.",
       "learningObjective": "Ligar o consolo de Mateus 5:4 ao Deus que enxuga as lágrimas.",
@@ -727,7 +727,7 @@
       "options": [
         {
           "id": "a",
-          "text": "serão consolados"
+          "text": "os que choram"
         },
         {
           "id": "b",
@@ -735,16 +735,16 @@
         },
         {
           "id": "c",
-          "text": "os que choram"
+          "text": "serão consolados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "A esperança de quem chora está no que Deus ainda vai fazer por ele.",
       "feedbackWrong": {
-        "b": "Isso declara a bênção, não a promessa futura.",
-        "c": "Isso descreve a condição presente, não a ação futura."
+        "a": "Isso descreve a condição presente, não a ação futura.",
+        "b": "Isso declara a bênção, não a promessa futura."
       },
       "hint": "Procure o verbo no futuro no fim da frase.",
       "learningObjective": "Sustentar no texto a esperança do consolo.",
@@ -767,29 +767,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só chora quem ainda não pertence ao Reino"
-        },
-        {
-          "id": "b",
           "text": "O consolo dispensa lamentar o que está errado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Quem chora deve esconder a dor para ter fé"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Lamentar com Deus abre espaço ao consolo dele"
+        },
+        {
+          "id": "d",
+          "text": "Só chora quem ainda não pertence ao Reino"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os que choram",
       "feedbackCorrect": "No Sermão, o lamento honesto não é o oposto da fé: é porta para o consolo.",
       "feedbackWrong": {
-        "a": "Quem chora está justamente entre os bem-aventurados.",
-        "b": "O consolo prometido alcança quem chora, não quem nega.",
-        "c": "Jesus abençoa o choro em vez de mandá-lo esconder."
+        "a": "O consolo prometido alcança quem chora, não quem nega.",
+        "b": "Jesus abençoa o choro em vez de mandá-lo esconder.",
+        "d": "Quem chora está justamente entre os bem-aventurados."
       },
       "hint": "Veja onde Jesus coloca quem chora no Reino.",
       "learningObjective": "Escolher a interpretação sustentada por 5:4.",
@@ -863,20 +863,20 @@
         },
         {
           "id": "b",
-          "text": "riqueza"
+          "text": "misericórdia"
         },
         {
           "id": "c",
-          "text": "misericórdia"
+          "text": "riqueza"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "alcançarão misericórdia",
       "feedbackCorrect": "A mesma lógica do consolo aparece aqui: Deus responde ao coração voltado a ele.",
       "feedbackWrong": {
         "a": "Quem pratica misericórdia recebe misericórdia, não vingança.",
-        "b": "A promessa é relacional com Deus, não material."
+        "c": "A promessa é relacional com Deus, não material."
       },
       "hint": "É o mesmo nome da qualidade abençoada.",
       "learningObjective": "Lembrar a promessa ligada ao coração compassivo.",
@@ -907,24 +907,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lágrimas sem qualquer esperança"
-        },
-        {
-          "id": "b",
           "text": "Alegria sem passar pela dor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Choro que vira alegria"
+        },
+        {
+          "id": "c",
+          "text": "Lágrimas sem qualquer esperança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão consolados",
       "feedbackCorrect": "Isaías troca o pranto por óleo de alegria; Jesus promete consolo a quem chora.",
       "feedbackWrong": {
-        "a": "Os dois textos dão futuro ao choro diante de Deus.",
-        "b": "A alegria prometida vem no lugar do pranto, não ignora a dor."
+        "a": "A alegria prometida vem no lugar do pranto, não ignora a dor.",
+        "c": "Os dois textos dão futuro ao choro diante de Deus."
       },
       "hint": "Veja o que Deus dá em lugar do pranto em Isaías.",
       "learningObjective": "Ligar o choro abençoado à alegria prometida.",

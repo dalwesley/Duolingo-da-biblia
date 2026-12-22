@@ -248,29 +248,29 @@
       "options": [
         {
           "id": "a",
-          "text": "João e Barnabé apenas"
-        },
-        {
-          "id": "b",
           "text": "Só Saulo, sem Barnabé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Barnabé e Saulo juntos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Pedro e João reunidos"
+        },
+        {
+          "id": "d",
+          "text": "João e Barnabé apenas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Separem-me, agora, Barnabé e Saulo",
       "feedbackCorrect": "O Espírito separa Barnabé e Saulo juntos.",
       "feedbackWrong": {
-        "a": "João acompanha como colaborador depois, em 13:5.",
-        "b": "Barnabé é nomeado junto com Saulo pelo Espírito.",
-        "d": "Pedro e João não são os separados em Antioquia."
+        "a": "Barnabé é nomeado junto com Saulo pelo Espírito.",
+        "c": "Pedro e João não são os separados em Antioquia.",
+        "d": "João acompanha como colaborador depois, em 13:5."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Revisar o envio de Antioquia.",
@@ -338,24 +338,24 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
+          "text": "escamas"
         },
         {
           "id": "b",
-          "text": "mãos"
+          "text": "olhos"
         },
         {
           "id": "c",
-          "text": "escamas"
+          "text": "mãos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como que umas escamas caíram dos seus olhos",
       "feedbackCorrect": "Como escamas caíram, e ele passou a ver.",
       "feedbackWrong": {
-        "a": "Olhos são de onde as escamas caem.",
-        "b": "Mãos foram impostas por Ananias antes disso."
+        "b": "Olhos são de onde as escamas caem.",
+        "c": "Mãos foram impostas por Ananias antes disso."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Revisar a cura de Saulo.",
@@ -443,23 +443,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Chipre"
+          "text": "Selêucia"
         },
         {
           "id": "b",
-          "text": "Selêucia"
+          "text": "Chipre"
         },
         {
           "id": "c",
           "text": "Espírito Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dali navegaram para Chipre",
       "feedbackCorrect": "De Selêucia navegaram para Chipre no envio.",
       "feedbackWrong": {
-        "b": "Selêucia é o porto de onde partiram.",
+        "a": "Selêucia é o porto de onde partiram.",
         "c": "O Espírito os enviou; o destino é uma ilha."
       },
       "hint": "Olhe o fim do versículo.",
@@ -562,7 +562,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "teme"
         },
         {
           "id": "b",
@@ -570,16 +570,16 @@
         },
         {
           "id": "c",
-          "text": "teme"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas, em qualquer nação, Deus aceita",
       "feedbackCorrect": "A palavra inicial contrasta com qualquer acepção.",
       "feedbackWrong": {
-        "b": "Nação mostra alcance, não marca o contraste.",
-        "c": "Temer descreve quem Deus aceita."
+        "a": "Temer descreve quem Deus aceita.",
+        "b": "Nação mostra alcance, não marca o contraste."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Revisar o contraste de Pedro.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só Barnabé continua a viagem"
+          "text": "A igreja cancela o envio anterior"
         },
         {
           "id": "b",
@@ -614,7 +614,7 @@
         },
         {
           "id": "d",
-          "text": "A igreja cancela o envio anterior"
+          "text": "Só Barnabé continua a viagem"
         }
       ],
       "correctOptionId": "c",
@@ -622,9 +622,9 @@
       "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
       "feedbackCorrect": "O Espírito que separa em Antioquia envia na viagem.",
       "feedbackWrong": {
-        "a": "Os dois viajam juntos desde a despedida.",
+        "a": "Eles partem e proclamam a palavra em Chipre.",
         "b": "Eles navegam para Chipre, não para Jerusalém.",
-        "d": "Eles partem e proclamam a palavra em Chipre."
+        "d": "Os dois viajam juntos desde a despedida."
       },
       "hint": "Compare o começo e o fim do trecho.",
       "learningObjective": "Relacionar separação e envio.",
@@ -740,24 +740,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A palavra não está acorrentada"
+          "text": "O apóstolo nunca fica preso"
         },
         {
           "id": "b",
-          "text": "Anúncio só em tempos fáceis"
+          "text": "A palavra não está acorrentada"
         },
         {
           "id": "c",
-          "text": "O apóstolo nunca fica preso"
+          "text": "Anúncio só em tempos fáceis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sem nenhum impedimento",
       "feedbackCorrect": "Paulo preso, mas a palavra segue livre em Roma.",
       "feedbackWrong": {
-        "b": "Ele ensina justamente numa situação difícil.",
-        "c": "Paulo está sob custódia enquanto ensina."
+        "a": "Paulo está sob custódia enquanto ensina.",
+        "c": "Ele ensina justamente numa situação difícil."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Relacionar palavra livre e prisão.",
@@ -798,7 +798,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "Israel"
         },
         {
           "id": "b",
@@ -806,16 +806,16 @@
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Disse-lhe, porém, o Senhor: Vai",
       "feedbackCorrect": "A palavra vira o medo para a escolha revelada.",
       "feedbackWrong": {
-        "b": "Gentios são destino, não a virada da fala.",
-        "c": "Israel fecha a lista de destinatários."
+        "a": "Israel fecha a lista de destinatários.",
+        "b": "Gentios são destino, não a virada da fala."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Revisar o contraste sobre Saulo.",
@@ -917,24 +917,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito Santo"
-        },
-        {
-          "id": "b",
           "text": "oprimidos pelo diabo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fazendo o bem"
+        },
+        {
+          "id": "c",
+          "text": "Espírito Santo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele andou por toda parte, fazendo o bem",
       "feedbackCorrect": "Ungido, Jesus andou fazendo o bem aos oprimidos.",
       "feedbackWrong": {
-        "a": "Isso é a unção que ele recebeu de Deus.",
-        "b": "Oprimidos são curados por ele, não sua ação."
+        "a": "Oprimidos são curados por ele, não sua ação.",
+        "c": "Isso é a unção que ele recebeu de Deus."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Revisar a ação de Jesus.",
@@ -957,29 +957,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele alcança gentios e chega a Roma"
-        },
-        {
-          "id": "b",
           "text": "Ele termina quando Paulo é preso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ele fica preso ao povo de origem"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ele depende só de circunstâncias fáceis"
+        },
+        {
+          "id": "d",
+          "text": "Ele alcança gentios e chega a Roma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "levar o meu nome diante dos gentios",
       "feedbackCorrect": "De Saulo escolhido a Roma, o evangelho alcança nações.",
       "feedbackWrong": {
-        "b": "Preso, Paulo ainda prega sem impedimento.",
-        "c": "Gentios, reis e Israel estão no chamado inicial.",
-        "d": "Jejum, rejeição e prisão acompanham o avanço."
+        "a": "Preso, Paulo ainda prega sem impedimento.",
+        "b": "Gentios, reis e Israel estão no chamado inicial.",
+        "c": "Jejum, rejeição e prisão acompanham o avanço."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Interpretar o avanço até os confins.",
@@ -1051,11 +1051,11 @@
         },
         {
           "id": "b",
-          "text": "verdade"
+          "text": "pessoas"
         },
         {
           "id": "c",
-          "text": "pessoas"
+          "text": "verdade"
         }
       ],
       "correctOptionId": "a",
@@ -1063,8 +1063,8 @@
       "evidenceSpan": "Deus não faz acepção de pessoas",
       "feedbackCorrect": "O termo resume o reconhecimento de Pedro em Cesareia.",
       "feedbackWrong": {
-        "b": "Verdade introduz a declaração de Pedro.",
-        "c": "Pessoas completa a expressão sobre favoritismo."
+        "b": "Pessoas completa a expressão sobre favoritismo.",
+        "c": "Verdade introduz a declaração de Pedro."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Revisar o termo sem acepção.",
@@ -1099,20 +1099,20 @@
         },
         {
           "id": "b",
-          "text": "Luz para os gentios"
+          "text": "Missão sem alcançar nações"
         },
         {
           "id": "c",
-          "text": "Missão sem alcançar nações"
+          "text": "Luz para os gentios"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levar o meu nome diante dos gentios",
       "feedbackCorrect": "O servo e Saulo levam a luz às nações gentias.",
       "feedbackWrong": {
         "a": "Isaías amplia a salvação até os confins.",
-        "c": "Reis e gentios estão no chamado de Saulo."
+        "b": "Reis e gentios estão no chamado de Saulo."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Ligar Saulo à luz para gentios.",

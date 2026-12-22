@@ -230,35 +230,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Já habitada pelo ser humano"
+          "text": "Sem forma e vazia"
         },
         {
           "id": "b",
-          "text": "Iluminada pelo sol"
+          "text": "Já habitada pelo ser humano"
         },
         {
           "id": "c",
-          "text": "Cheia de plantas e animais"
+          "text": "Iluminada pelo sol"
         },
         {
           "id": "d",
-          "text": "Sem forma e vazia"
+          "text": "Cheia de plantas e animais"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "a",
       "evidenceSpan": "estava sem forma e vazia",
       "feedbackCorrect": "O texto descreve a terra ainda sem forma e vazia, à espera da ação de Deus.",
       "feedbackWrong": {
-        "a": "O ser humano só é criado em Gênesis 1:27.",
-        "b": "Havia trevas; a luz só vem em Gênesis 1:3.",
-        "c": "Plantas e animais só aparecem nos dias seguintes (Gn 1:11–25)."
+        "b": "O ser humano só é criado em Gênesis 1:27.",
+        "c": "Havia trevas; a luz só vem em Gênesis 1:3.",
+        "d": "Plantas e animais só aparecem nos dias seguintes (Gn 1:11–25)."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Observar o estado inicial da terra.",
       "evidence": [
         "Gênesis 1:2"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-sem-gen-01-criador-04",
@@ -324,26 +324,26 @@
         },
         {
           "id": "b",
-          "text": "luz"
+          "text": "trevas"
         },
         {
           "id": "c",
-          "text": "trevas"
+          "text": "luz"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "havia trevas sobre a face do abismo",
       "feedbackCorrect": "Antes da luz havia trevas sobre o abismo: o ponto de partida que Deus vai transformar.",
       "feedbackWrong": {
         "a": "As águas aparecem no fim do versículo; sobre o abismo havia trevas.",
-        "b": "A luz só surge em Gênesis 1:3, quando Deus fala."
+        "c": "A luz só surge em Gênesis 1:3, quando Deus fala."
       },
       "hint": "O que existia antes de Deus fazer a luz?",
       "learningObjective": "Lembrar o cenário inicial da criação.",
       "evidence": [
         "Gênesis 1:1–2"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-01-criador-06",
@@ -505,7 +505,7 @@
         },
         {
           "id": "b",
-          "text": "Mostra a terra surgindo sem a ação de Deus"
+          "text": "Explica de que material Deus fez os céus"
         },
         {
           "id": "c",
@@ -513,16 +513,16 @@
         },
         {
           "id": "d",
-          "text": "Explica de que material Deus fez os céus"
+          "text": "Mostra a terra surgindo sem a ação de Deus"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A terra, porém, estava sem forma e vazia",
       "feedbackCorrect": "Depois de dizer que Deus criou tudo, o texto mostra a terra ainda sem forma, à espera dele.",
       "feedbackWrong": {
-        "b": "A terra está dentro do que Deus criou em 1:1.",
+        "b": "O texto não fala de material; fala de como a terra estava.",
         "c": "O texto não conta duas criações; continua a mesma cena.",
-        "d": "O texto não fala de material; fala de como a terra estava."
+        "d": "A terra está dentro do que Deus criou em 1:1."
       },
       "hint": "Pense no que o \"porém\" faz entre os dois versículos.",
       "learningObjective": "Relacionar a afirmação de 1:1 com a descrição de 1:2.",
@@ -732,7 +732,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trevas"
+          "text": "face do abismo"
         },
         {
           "id": "b",
@@ -740,15 +740,15 @@
         },
         {
           "id": "c",
-          "text": "face do abismo"
+          "text": "trevas"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o Espírito de Deus pairava sobre as águas",
       "feedbackCorrect": "O Espírito de Deus já está ali, sobre as águas, antes da primeira palavra.",
       "feedbackWrong": {
-        "a": "As trevas descrevem a terra antes da luz; a presença de Deus vem no fim do versículo.",
-        "c": "O abismo descreve o cenário, não a presença de Deus."
+        "a": "O abismo descreve o cenário, não a presença de Deus.",
+        "c": "As trevas descrevem a terra antes da luz; a presença de Deus vem no fim do versículo."
       },
       "hint": "Procure alguém, não um lugar.",
       "learningObjective": "Sustentar com o texto que Deus está presente desde o início.",
@@ -776,11 +776,11 @@
         },
         {
           "id": "b",
-          "text": "Deus fez o mundo e depois se afastou dele"
+          "text": "O caos existia antes de Deus, como matéria sem dono"
         },
         {
           "id": "c",
-          "text": "O caos existia antes de Deus, como matéria sem dono"
+          "text": "Deus fez o mundo e depois se afastou dele"
         },
         {
           "id": "d",
@@ -791,8 +791,8 @@
       "evidenceSpan": "No princípio, Deus criou os céus e a terra",
       "feedbackCorrect": "O texto começa com Deus criando, e seu Espírito já paira sobre a terra vazia.",
       "feedbackWrong": {
-        "b": "O Espírito presente sobre as águas desmente um Deus distante.",
-        "c": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
+        "b": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
+        "c": "O Espírito presente sobre as águas desmente um Deus distante.",
         "d": "Não há batalha: o Espírito paira em paz sobre as águas."
       },
       "hint": "Compare cada opção com o começo e o fim do trecho.",
@@ -868,26 +868,26 @@
         },
         {
           "id": "b",
-          "text": "criou"
+          "text": "encontrou"
         },
         {
           "id": "c",
-          "text": "encontrou"
+          "text": "criou"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "Deus criou os céus e a terra",
       "feedbackCorrect": "No texto, só Deus é sujeito desse verbo: ele faz existir, não só arruma.",
       "feedbackWrong": {
         "a": "Organizar supõe algo antes; o texto diz que Deus fez os céus e a terra.",
-        "c": "Deus não acha o mundo pronto; ele o faz existir."
+        "b": "Deus não acha o mundo pronto; ele o faz existir."
       },
       "hint": "É o verbo que dá nome à cena.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
       "evidence": [
         "Gênesis 1:1"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-01-criador-06",
@@ -912,18 +912,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma segunda criação do mundo"
-        },
-        {
-          "id": "b",
           "text": "Cristo presente na criação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Anjos ajudando Deus a criar"
+        },
+        {
+          "id": "c",
+          "text": "Uma segunda criação do mundo"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "No princípio, Deus criou",
       "evidence": [
         "Gênesis 1:1",
@@ -931,12 +931,12 @@
       ],
       "feedbackCorrect": "João relê Gênesis: o Verbo, Jesus, estava no princípio e tudo foi feito por meio dele.",
       "feedbackWrong": {
-        "a": "João fala da mesma criação de Gênesis, não de outra.",
-        "c": "Nenhum dos textos fala de anjos; tudo foi feito por meio do Verbo."
+        "b": "Nenhum dos textos fala de anjos; tudo foi feito por meio do Verbo.",
+        "c": "João fala da mesma criação de Gênesis, não de outra."
       },
       "hint": "Veja o que João diz sobre por meio de quem tudo foi feito.",
       "learningObjective": "Ligar a criação de Gênesis à pessoa de Cristo, como o NT faz.",
-      "correctAnswer": "b",
+      "correctAnswer": "a",
       "link": {
         "a": [
           "princípio",

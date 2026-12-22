@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Judá"
+        "text": "filhos"
       },
       {
         "id": "b",
-        "text": "Daniel"
+        "text": "Judá"
       },
       {
         "id": "c",
-        "text": "filhos"
+        "text": "Daniel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Daniel, Hananias, Misael e Azarias",
     "feedbackCorrect": "É Daniel quem, no versículo 8, pede para não se contaminar.",
     "feedbackWrong": {
-      "a": "Judá é a origem dos jovens, não o nome de um deles.",
-      "c": "O texto chama os quatro de filhos de Judá; o nome pedido é de um deles."
+      "a": "O texto chama os quatro de filhos de Judá; o nome pedido é de um deles.",
+      "b": "Judá é a origem dos jovens, não o nome de um deles."
     },
     "hint": "Pense no jovem que dá nome ao livro.",
     "learningObjective": "Identificar Daniel entre os jovens de Judá.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Por seis meses"
+        "text": "Por três anos"
       },
       {
         "id": "b",
-        "text": "Por três anos"
+        "text": "Por seis meses"
       },
       {
         "id": "c",
@@ -104,12 +104,12 @@
         "text": "Por um ano"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fossem mantidos por três anos",
     "feedbackCorrect": "O prazo definido pelo rei é de três anos de preparo.",
     "feedbackWrong": {
-      "a": "O rei define anos de preparo, não meses.",
+      "b": "O rei define anos de preparo, não meses.",
       "c": "Sete anos não aparecem neste trecho; o prazo é outro.",
       "d": "O texto não fala de um ano; leia o fim do versículo 5."
     },
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "liberdade"
-      },
-      {
-        "id": "b",
         "text": "misericórdia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "riqueza"
+      },
+      {
+        "id": "c",
+        "text": "liberdade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
     "feedbackCorrect": "O favor de Daniel diante do chefe é presente de Deus, não conquista dele.",
     "feedbackWrong": {
-      "a": "Daniel continua no palácio; o que ele recebe é favor diante do chefe.",
-      "c": "O texto não fala de bens; fala do favor de Deus diante do chefe."
+      "b": "O texto não fala de bens; fala do favor de Deus diante do chefe.",
+      "c": "Daniel continua no palácio; o que ele recebe é favor diante do chefe."
     },
     "hint": "Leia o começo do versículo 9.",
     "learningObjective": "Lembrar o que Deus concedeu a Daniel.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Daniel 1:8 comunica que se liga a este contexto?",
-    "prompt": "O que Daniel 1:8 comunica que se liga a este contexto?",
-    "cue": "O que Daniel 1:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
+    "prompt": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
+    "cue": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
     "verseRef": "Daniel 1:8",
     "passageText": "E Daniel decidiu firmemente em seu coração não se contaminar com as finas iguarias do rei nem com o vinho que ele bebia; por isso, pediu ao chefe dos eunucos que lhe permitisse não se contaminar.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E Daniel decidiu firmemente em seu coração não se contaminar com as finas iguarias do rei nem com o vinho que ele bebia; por isso, pediu ao chefe dos eunucos que lhe permitisse não se contaminar."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Daniel decide ser fiel a Deus mesmo longe de casa, no palácio do rei."
+      "ref": "Salmos 119:11",
+      "text": "Guardei a tua palavra no meu coração, para não pecar contra ti."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fidelidade decidida no coração"
+        "text": "Vinho: aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Obediência por medo do rei"
+        "text": "Eunucos: aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Recusa por gosto pessoal"
+        "text": "Coração: aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "decidiu firmemente em seu coração",
-    "feedbackCorrect": "A fidelidade de Daniel é decidida por dentro, antes de virar atitude.",
+    "feedbackCorrect": "Coração aparece nos dois versos: Daniel decide em seu coração, e o salmo guarda a palavra no coração.",
     "feedbackWrong": {
-      "b": "Daniel não age por medo do rei; ele decide diante de Deus.",
-      "c": "O texto fala de não se contaminar, não de gosto pessoal."
+      "a": "Vinho está só em Daniel 1:8. Procure a palavra que está nos dois versos.",
+      "b": "Eunucos está só em Daniel 1:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde a decisão acontece no versículo.",
-    "learningObjective": "Ligar Daniel 1:8 à decisão interior de fidelidade.",
+    "hint": "Veja onde Daniel toma a decisão.",
+    "learningObjective": "Ligar a decisão de Daniel no coração à palavra guardada no coração do salmo.",
     "evidence": [
-      "Daniel 1:8"
-    ]
+      "Daniel 1:8",
+      "Salmos 119:11"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "chefe dos eunucos",
+        "vinho"
+      ],
+      "b": [
+        "coração",
+        "tua palavra",
+        "pecar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A mesma palavra coração liga a decisão de Daniel à palavra guardada no salmo."
+    }
   },
   {
     "id": "daniel-cam-daniel-palacio-01-proposito-no-coracao-01",
@@ -302,11 +320,11 @@
     "options": [
       {
         "id": "a",
-        "text": "em seu coração"
+        "text": "do rei"
       },
       {
         "id": "b",
-        "text": "do rei"
+        "text": "em seu coração"
       },
       {
         "id": "c",
@@ -318,8 +336,8 @@
     "evidenceSpan": "por isso, pediu ao chefe dos eunucos",
     "feedbackCorrect": "A decisão no coração leva ao pedido: uma coisa vem da outra.",
     "feedbackWrong": {
-      "a": "Isso mostra onde Daniel decide, não o que liga decisão e pedido.",
-      "b": "Isso indica de quem é a comida, não a ligação entre decisão e pedido."
+      "a": "Isso indica de quem é a comida, não a ligação entre decisão e pedido.",
+      "b": "Isso mostra onde Daniel decide, não o que liga decisão e pedido."
     },
     "hint": "Procure as palavras logo antes do pedido.",
     "learningObjective": "Reconhecer a ligação entre decisão e pedido.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O chefe deixa de temer qualquer reação do rei"
+        "text": "Os outros jovens convencem o chefe antes"
       },
       {
         "id": "b",
-        "text": "Os outros jovens convencem o chefe antes"
+        "text": "Deus concede favor a Daniel diante dele"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "Deus concede favor a Daniel diante dele"
+        "text": "O chefe deixa de temer qualquer reação do rei"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
     "feedbackCorrect": "Antes da conversa avançar, o texto mostra Deus agindo a favor de Daniel.",
     "feedbackWrong": {
-      "a": "Em 1:10 o chefe ainda teme o rei; o favor vem de Deus.",
-      "b": "Quem fala com o chefe é Daniel, não os outros jovens.",
-      "c": "Daniel não negocia escondido; ele pede permissão abertamente."
+      "a": "Quem fala com o chefe é Daniel, não os outros jovens.",
+      "c": "Daniel não negocia escondido; ele pede permissão abertamente.",
+      "d": "Em 1:10 o chefe ainda teme o rei; o favor vem de Deus."
     },
     "hint": "Veja quem age no versículo 9.",
     "learningObjective": "Relacionar o favor de Deus com a conversa de Daniel.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "orgulho"
+        "text": "medo"
       },
       {
         "id": "b",
-        "text": "pressa"
+        "text": "orgulho"
       },
       {
         "id": "c",
-        "text": "medo"
+        "text": "pressa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tenho medo do meu senhor, o rei",
     "feedbackCorrect": "O chefe teme o rei, que definiu a comida e pode puni-lo.",
     "feedbackWrong": {
-      "a": "O chefe não se gaba; ele teme arriscar a própria vida.",
-      "b": "Ele não fala de urgência, e sim do risco diante do rei."
+      "b": "O chefe não se gaba; ele teme arriscar a própria vida.",
+      "c": "Ele não fala de urgência, e sim do risco diante do rei."
     },
     "hint": "Leia a primeira fala do chefe.",
     "learningObjective": "Compreender o temor do chefe diante do rei.",
@@ -480,11 +498,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Daniel dispensa a ajuda de Deus"
+        "text": "O favor depende só de simpatia"
       },
       {
         "id": "b",
-        "text": "O favor depende só de simpatia"
+        "text": "Daniel dispensa a ajuda de Deus"
       },
       {
         "id": "c",
@@ -496,15 +514,32 @@
     "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
     "feedbackCorrect": "Nos dois textos, é Deus quem muda o coração de quem está diante do fiel.",
     "feedbackWrong": {
-      "a": "Daniel recebe justamente aquilo que vem de Deus.",
-      "b": "O texto atribui o favor a Deus, não a uma simpatia natural."
+      "a": "O texto atribui o favor a Deus, não a uma simpatia natural.",
+      "b": "Daniel recebe justamente aquilo que vem de Deus."
     },
     "hint": "Veja quem concede algo em Daniel 1:9.",
     "learningObjective": "Relacionar o favor de Daniel à ação de Deus.",
     "evidence": [
       "Daniel 1:9",
       "Provérbios 16:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "misericórdia",
+        "chefe dos eunucos",
+        "entendimento"
+      ],
+      "b": [
+        "reconcilia",
+        "caminhos do homem",
+        "agradam ao Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Misericórdia e reconciliação mostram que o favor vem de Deus, não de simpatia."
+    }
   },
   {
     "id": "daniel-pro-daniel-palacio-01-proposito-no-coracao-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "chefe dos eunucos"
+        "text": "Deus concedeu"
       },
       {
         "id": "b",
-        "text": "Deus concedeu"
+        "text": "chefe dos eunucos"
       },
       {
         "id": "c",
         "text": "diante"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
     "feedbackCorrect": "Quem concede o favor é Deus; o chefe é quem está diante de Daniel.",
     "feedbackWrong": {
-      "a": "O chefe recebe Daniel; quem concede o favor é outro.",
+      "b": "O chefe recebe Daniel; quem concede o favor é outro.",
       "c": "Essa palavra só indica posição, não uma ação de Deus."
     },
     "hint": "Procure quem faz algo por Daniel.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nasce de decisão firme, não de improviso"
-      },
-      {
-        "id": "b",
         "text": "Nasce de nojo pela comida estrangeira"
       },
       {
+        "id": "b",
+        "text": "Exige abandonar o palácio e fugir"
+      },
+      {
         "id": "c",
-        "text": "Depende de o chefe ser simpático"
+        "text": "Nasce de decisão firme, não de improviso"
       },
       {
         "id": "d",
-        "text": "Exige abandonar o palácio e fugir"
+        "text": "Depende de o chefe ser simpático"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "decidiu firmemente em seu coração",
     "feedbackCorrect": "Daniel decide antes de agir: a fidelidade dele tem raiz no coração.",
     "feedbackWrong": {
-      "b": "O motivo dado é não se contaminar, não desgosto pela comida.",
-      "c": "O favor do chefe vem depois, e o texto o atribui a Deus.",
-      "d": "Daniel permanece no palácio; ele pede, não foge."
+      "a": "O motivo dado é não se contaminar, não desgosto pela comida.",
+      "b": "Daniel permanece no palácio; ele pede, não foge.",
+      "d": "O favor do chefe vem depois, e o texto o atribui a Deus."
     },
     "hint": "Volte à primeira parte do versículo 8.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre Daniel.",
@@ -686,23 +721,23 @@
     "options": [
       {
         "id": "a",
-        "text": "palácio"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "palácio"
       },
       {
         "id": "c",
         "text": "exílio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "decidiu firmemente em seu coração",
     "feedbackCorrect": "A decisão é interior: nasce no coração antes de virar palavras.",
     "feedbackWrong": {
-      "a": "O palácio é onde Daniel está, não onde a decisão é localizada.",
+      "b": "O palácio é onde Daniel está, não onde a decisão é localizada.",
       "c": "O exílio é o cenário, não o lugar onde o texto põe a decisão."
     },
     "hint": "Leia onde a decisão é localizada no versículo.",
@@ -738,27 +773,45 @@
       },
       {
         "id": "b",
-        "text": "Não se conformar com o mundo"
+        "text": "Buscar aprovação do palácio real"
       },
       {
         "id": "c",
-        "text": "Buscar aprovação do palácio real"
+        "text": "Não se conformar com o mundo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não se contaminar com as finas iguarias do rei",
     "feedbackCorrect": "Daniel e Paulo apontam o mesmo caminho: não tomar a forma do ambiente.",
     "feedbackWrong": {
       "a": "Daniel respeita o chefe e pede; ele não foge da autoridade.",
-      "c": "Daniel não busca aprovação; ele decide não se contaminar."
+      "b": "Daniel não busca aprovação; ele decide não se contaminar."
     },
     "hint": "Compare a atitude de Daniel com o conselho de Paulo.",
     "learningObjective": "Ligar a decisão de Daniel ao ensino de Paulo.",
     "evidence": [
       "Daniel 1:8",
       "Romanos 12:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "finas iguarias",
+        "chefe dos eunucos",
+        "decidiu firmemente"
+      ],
+      "b": [
+        "este mundo",
+        "transformem-se",
+        "experimentar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As finas iguarias do rei são o modo deste mundo, e Daniel não se conforma a ele.",
+      "ask": true
+    }
   },
   {
     "id": "daniel-sem-daniel-palacio-02-a-fornalha-01",
@@ -814,20 +867,20 @@
       },
       {
         "id": "b",
-        "text": "sua mão"
+        "text": "nosso Deus"
       },
       {
         "id": "c",
-        "text": "nosso Deus"
+        "text": "sua mão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Se o nosso Deus, a quem servimos, pode nos livrar",
     "feedbackCorrect": "A confiança deles está no Deus a quem eles servem.",
     "feedbackWrong": {
       "a": "O rei é quem ouve a resposta, não quem pode livrar.",
-      "b": "A mão citada é a do rei, de quem Deus os livraria."
+      "c": "A mão citada é a do rei, de quem Deus os livraria."
     },
     "hint": "Procure quem eles servem.",
     "learningObjective": "Identificar em quem os jovens confiam.",
@@ -850,11 +903,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Adorar a imagem de ouro"
+        "text": "Pedir ajuda aos outros jovens"
       },
       {
         "id": "b",
-        "text": "Pedir ajuda aos outros jovens"
+        "text": "Falar novamente com o rei"
       },
       {
         "id": "c",
@@ -862,17 +915,17 @@
       },
       {
         "id": "d",
-        "text": "Falar novamente com o rei"
+        "text": "Adorar a imagem de ouro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nem adoraremos a imagem de ouro que levantaste",
     "feedbackCorrect": "A recusa é clara: a imagem de ouro não será adorada por eles.",
     "feedbackWrong": {
-      "b": "Nenhum pedido de ajuda aparece na fala deles.",
-      "c": "Eles não anunciam fuga; permanecem diante do rei e respondem.",
-      "d": "É justamente falando ao rei que eles declaram a recusa."
+      "a": "Nenhum pedido de ajuda aparece na fala deles.",
+      "b": "É justamente falando ao rei que eles declaram a recusa.",
+      "c": "Eles não anunciam fuga; permanecem diante do rei e respondem."
     },
     "hint": "Leia o fim do versículo 18.",
     "learningObjective": "Observar a recusa dos jovens diante da imagem.",
@@ -940,7 +993,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deuses"
+        "text": "guardas"
       },
       {
         "id": "b",
@@ -948,16 +1001,16 @@
       },
       {
         "id": "c",
-        "text": "guardas"
+        "text": "deuses"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não serviremos a teus deuses",
     "feedbackCorrect": "Eles servem a Deus, e por isso não servem aos deuses do rei.",
     "feedbackWrong": {
-      "b": "Profetas não aparecem na fala; a disputa é sobre quem eles servem.",
-      "c": "Guardas não são citados; a recusa é sobre adoração."
+      "a": "Guardas não são citados; a recusa é sobre adoração.",
+      "b": "Profetas não aparecem na fala; a disputa é sobre quem eles servem."
     },
     "hint": "Pense no que o rei queria que adorassem.",
     "learningObjective": "Lembrar a quem os jovens não servirão.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Daniel 3:18 comunica que se liga a este contexto?",
-    "prompt": "O que Daniel 3:18 comunica que se liga a este contexto?",
-    "cue": "O que Daniel 3:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
+    "prompt": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
+    "cue": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
     "verseRef": "Daniel 3:18",
     "passageText": "E, se não for assim, saiba, ó rei, que não serviremos a teus deuses, nem adoraremos a imagem de ouro que levantaste.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "E, se não for assim, saiba, ó rei, que não serviremos a teus deuses, nem adoraremos a imagem de ouro que levantaste."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os jovens são ameaçados por se recusarem a adorar a imagem levantada pelo rei."
+      "ref": "Salmos 115:4",
+      "text": "Os ídolos deles são prata e ouro, produto das mãos dos homens."
     },
     "options": [
       {
         "id": "a",
-        "text": "Busca por favor do rei"
+        "text": "Imagem: aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Recusa de adorar outro deus"
+        "text": "Deuses: aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Medo de perder o cargo"
+        "text": "Ouro: aparece nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "nem adoraremos a imagem de ouro que levantaste",
-    "feedbackCorrect": "A imagem levantada pelo rei não recebe a adoração dos três.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "a imagem de ouro que levantaste",
+    "feedbackCorrect": "Ouro aparece nos dois versos: a imagem do rei e os ídolos são feitos de ouro.",
     "feedbackWrong": {
-      "a": "Eles não buscam agradar o rei; respondem com uma recusa.",
-      "c": "A fala deles não é cálculo de cargo, e sim fidelidade a Deus."
+      "a": "Imagem está só em Daniel 3:18. Procure a palavra que está nos dois versos.",
+      "b": "Deuses está só em Daniel 3:18. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que eles negam à imagem.",
-    "learningObjective": "Ligar Daniel 3:18 à recusa da idolatria.",
+    "hint": "Veja do que é feita a imagem do rei.",
+    "learningObjective": "Ligar a imagem de ouro do rei aos ídolos de ouro do salmo.",
     "evidence": [
-      "Daniel 3:18"
-    ]
+      "Daniel 3:18",
+      "Salmos 115:4"
+    ],
+    "link": {
+      "a": [
+        "ouro",
+        "imagem",
+        "serviremos"
+      ],
+      "b": [
+        "ouro",
+        "prata",
+        "mãos dos homens"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A mesma palavra ouro liga a imagem do rei aos ídolos de que fala o salmo."
+    }
   },
   {
     "id": "daniel-cam-daniel-palacio-02-a-fornalha-01",
@@ -1067,11 +1138,11 @@
       },
       {
         "id": "b",
-        "text": "teus deuses"
+        "text": "imagem de ouro"
       },
       {
         "id": "c",
-        "text": "imagem de ouro"
+        "text": "teus deuses"
       }
     ],
     "correctOptionId": "a",
@@ -1079,8 +1150,8 @@
     "evidenceSpan": "E, se não for assim, saiba, ó rei",
     "feedbackCorrect": "Eles consideram esse caso e, ainda assim, mantêm a recusa.",
     "feedbackWrong": {
-      "b": "Isso nomeia quem não será servido, não a hipótese aberta.",
-      "c": "Isso nomeia o que não será adorado, não a hipótese aberta."
+      "b": "Isso nomeia o que não será adorado, não a hipótese aberta.",
+      "c": "Isso nomeia quem não será servido, não a hipótese aberta."
     },
     "hint": "Procure a condição que admite outro desfecho.",
     "learningObjective": "Reconhecer a hipótese considerada pelos jovens.",
@@ -1103,7 +1174,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles aceitam adorar se o rei insistir mais"
+        "text": "Eles obedecem mesmo sem garantia de livramento"
       },
       {
         "id": "b",
@@ -1111,20 +1182,20 @@
       },
       {
         "id": "c",
-        "text": "Eles obedecem mesmo sem garantia de livramento"
+        "text": "Eles aceitam adorar se o rei insistir mais"
       },
       {
         "id": "d",
         "text": "Eles retiram a confiança que tinham em Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E, se não for assim, saiba, ó rei, que não serviremos a teus deuses",
     "feedbackCorrect": "A confiança do v. 17 não vira condição: sem garantia, eles obedecem.",
     "feedbackWrong": {
-      "a": "A resposta é o contrário: a imagem não será adorada.",
       "b": "A decisão já está tomada quando eles falam ao rei.",
+      "c": "A resposta é o contrário: a imagem não será adorada.",
       "d": "A confiança permanece; o que muda é só o cenário pensado."
     },
     "hint": "Veja o que continua igual nos dois casos.",
@@ -1193,24 +1264,24 @@
     "options": [
       {
         "id": "a",
-        "text": "abandonará"
+        "text": "silenciará"
       },
       {
         "id": "b",
-        "text": "livrará"
+        "text": "abandonará"
       },
       {
         "id": "c",
-        "text": "silenciará"
+        "text": "livrará"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ele certamente nos livrará da fornalha de fogo ardente",
     "feedbackCorrect": "Eles declaram que Deus os livrará da fornalha e da mão do rei.",
     "feedbackWrong": {
-      "a": "A confiança deles é justamente o contrário de abandono.",
-      "c": "Deus não é apresentado em silêncio, e sim como quem livra."
+      "a": "Deus não é apresentado em silêncio, e sim como quem livra.",
+      "b": "A confiança deles é justamente o contrário de abandono."
     },
     "hint": "Leia o verbo central do versículo 17.",
     "learningObjective": "Compreender a confiança declarada em Daniel 3:17.",
@@ -1241,31 +1312,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Servir a todos os deuses"
-      },
-      {
-        "id": "b",
         "text": "Não adorar outros deuses"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Adorar para evitar punição"
+      },
+      {
+        "id": "c",
+        "text": "Servir a todos os deuses"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não serviremos a teus deuses",
     "feedbackCorrect": "O mandamento e a resposta dos jovens guardam a mesma recusa.",
     "feedbackWrong": {
-      "a": "Eles declaram que não servirão aos deuses do rei.",
-      "c": "Os jovens recusam justamente a adoração exigida pela ameaça."
+      "b": "Os jovens recusam justamente a adoração exigida pela ameaça.",
+      "c": "Eles declaram que não servirão aos deuses do rei."
     },
     "hint": "Compare quem não deve ser adorado nos dois textos.",
     "learningObjective": "Relacionar a recusa dos jovens ao primeiro mandamento.",
     "evidence": [
       "Daniel 3:18",
       "Êxodo 20:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não serviremos",
+        "saiba, ó rei",
+        "levantaste"
+      ],
+      "b": [
+        "não te prostrarás",
+        "até a terceira",
+        "aborrecem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Recusar servir a outros deuses é o mesmo que não se prostrar diante deles."
+    }
   },
   {
     "id": "daniel-pro-daniel-palacio-02-a-fornalha-01",
@@ -1317,23 +1405,23 @@
     "options": [
       {
         "id": "a",
-        "text": "ó rei"
+        "text": "pode nos livrar"
       },
       {
         "id": "b",
-        "text": "pode nos livrar"
+        "text": "ó rei"
       },
       {
         "id": "c",
         "text": "sua mão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pode nos livrar",
     "feedbackCorrect": "A confiança se apoia no que Deus pode fazer, não no que o rei fará.",
     "feedbackWrong": {
-      "a": "O rei é o destinatário da fala, não o fundamento da confiança.",
+      "b": "O rei é o destinatário da fala, não o fundamento da confiança.",
       "c": "A mão do rei é a ameaça, não o fundamento da confiança."
     },
     "hint": "Procure a capacidade de Deus no versículo.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Fidelidade comprada por promessa de livramento"
-      },
-      {
-        "id": "b",
         "text": "Desobediência por orgulho pessoal ferido"
       },
       {
+        "id": "b",
+        "text": "Fidelidade que não depende do resultado imediato"
+      },
+      {
         "id": "c",
-        "text": "Confiança de que o fogo não era real"
+        "text": "Fidelidade comprada por promessa de livramento"
       },
       {
         "id": "d",
-        "text": "Fidelidade que não depende do resultado imediato"
+        "text": "Confiança de que o fogo não era real"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que não serviremos a teus deuses, nem adoraremos a imagem de ouro",
     "feedbackCorrect": "Com livramento ou sem ele, a adoração continua sendo só de Deus.",
     "feedbackWrong": {
-      "a": "Eles permanecem fiéis mesmo na hipótese de não haver livramento.",
-      "b": "A fala é sobre adoração a Deus, não sobre orgulho ferido.",
-      "c": "A fornalha é ameaça real; a fé deles não nega o perigo."
+      "a": "A fala é sobre adoração a Deus, não sobre orgulho ferido.",
+      "c": "Eles permanecem fiéis mesmo na hipótese de não haver livramento.",
+      "d": "A fornalha é ameaça real; a fé deles não nega o perigo."
     },
     "hint": "Veja o que não muda entre 3:17 e 3:18.",
     "learningObjective": "Escolher a interpretação sustentada por Daniel 3.",
@@ -1495,11 +1583,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Obedecer ao rei acima de Deus"
+        "text": "Evitar qualquer sofrimento por fé"
       },
       {
         "id": "b",
-        "text": "Evitar qualquer sofrimento por fé"
+        "text": "Obedecer ao rei acima de Deus"
       },
       {
         "id": "c",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "não serviremos a teus deuses",
     "feedbackCorrect": "Séculos depois, os apóstolos fazem a mesma escolha diante de autoridades.",
     "feedbackWrong": {
-      "a": "Os dois textos põem Deus acima da ordem humana contrária.",
-      "b": "Nenhum dos textos promete fugir do sofrimento."
+      "a": "Nenhum dos textos promete fugir do sofrimento.",
+      "b": "Os dois textos põem Deus acima da ordem humana contrária."
     },
     "hint": "Veja a quem cada texto obedece primeiro.",
     "learningObjective": "Ligar a fidelidade dos jovens à dos apóstolos.",
     "evidence": [
       "Daniel 3:18",
       "Atos 5:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "saiba, ó rei",
+        "imagem de ouro",
+        "levantaste"
+      ],
+      "b": [
+        "aos homens",
+        "os apóstolos",
+        "mais importante"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O rei é um homem: Daniel obedece a Deus antes do que ao poder humano.",
+      "ask": true
+    }
   },
   {
     "id": "daniel-sem-daniel-palacio-03-a-cova-dos-leoes-01",
@@ -1571,24 +1677,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dano"
-      },
-      {
-        "id": "b",
         "text": "seu anjo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "boca dos leões"
+      },
+      {
+        "id": "c",
+        "text": "dano"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Meu Deus enviou o seu anjo",
     "feedbackCorrect": "Deus enviou seu anjo, e os leões não fizeram dano a Daniel.",
     "feedbackWrong": {
-      "a": "Dano é o que os leões não puderam fazer, não quem foi enviado.",
-      "c": "A boca dos leões foi fechada; quem foi enviado é outro."
+      "b": "A boca dos leões foi fechada; quem foi enviado é outro.",
+      "c": "Dano é o que os leões não puderam fazer, não quem foi enviado."
     },
     "hint": "Procure quem foi enviado por Deus.",
     "learningObjective": "Identificar quem Deus enviou à cova.",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque tinha fé em seu Deus"
+        "text": "Porque os leões dormiram a noite toda"
       },
       {
         "id": "b",
@@ -1619,20 +1725,20 @@
       },
       {
         "id": "c",
-        "text": "Porque os leões dormiram a noite toda"
+        "text": "Porque tinha fé em seu Deus"
       },
       {
         "id": "d",
         "text": "Porque o rei desceu antes à cova"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque tinha fé em seu Deus",
     "feedbackCorrect": "O texto liga a saída sem dano à fé de Daniel em seu Deus.",
     "feedbackWrong": {
+      "a": "O texto fala do anjo de Deus, não do sono dos leões.",
       "b": "Havia leões: em 6:24 eles atacam os acusadores.",
-      "c": "O texto fala do anjo de Deus, não do sono dos leões.",
       "d": "O rei manda tirar Daniel, mas não entra na cova."
     },
     "hint": "Leia o fim do versículo 23.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Daniel 6:22 comunica que se liga a este contexto?",
-    "prompt": "O que Daniel 6:22 comunica que se liga a este contexto?",
-    "cue": "O que Daniel 6:22 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
+    "prompt": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
+    "cue": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
     "verseRef": "Daniel 6:22",
     "passageText": "Meu Deus enviou o seu anjo e fechou a boca dos leões, para que não me fizessem dano, pois em mim foi achada inocência diante dele; e também contra ti, ó rei, não cometi delito algum.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Meu Deus enviou o seu anjo e fechou a boca dos leões, para que não me fizessem dano, pois em mim foi achada inocência diante dele; e também contra ti, ó rei, não cometi delito algum."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Daniel foi lançado na cova dos leões e o rei volta de manhã para saber se ele vive."
+      "ref": "Salmos 91:11",
+      "text": "Pois aos seus anjos dará ordens a teu respeito, para que te guardem em todos os teus caminhos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus guardou Daniel na cova"
+        "text": "Inocência: aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Os leões protegeram Daniel sozinhos"
+        "text": "Anjo: aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "O rei lutou na cova"
+        "text": "Leões: aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "fechou a boca dos leões, para que não me fizessem dano",
-    "feedbackCorrect": "Na cova, foi Deus quem guardou Daniel, por meio do seu anjo.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "enviou o seu anjo",
+    "feedbackCorrect": "Anjo aparece nos dois versos: Deus envia o seu anjo, e o salmo fala dos anjos que guardam.",
     "feedbackWrong": {
-      "b": "Os leões foram impedidos por Deus; não agiram por conta própria.",
-      "c": "O rei fica fora da cova e chama Daniel de cima."
+      "a": "Inocência está só em Daniel 6:22. Procure a palavra que está nos dois versos.",
+      "c": "Leões está só em Daniel 6:22. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem age a favor de Daniel.",
-    "learningObjective": "Ligar Daniel 6:22 à proteção de Deus.",
+    "hint": "Veja quem Deus envia para proteger Daniel.",
+    "learningObjective": "Ligar o anjo enviado a Daniel aos anjos que guardam o fiel no salmo.",
     "evidence": [
-      "Daniel 6:22"
-    ]
+      "Daniel 6:22",
+      "Salmos 91:11"
+    ],
+    "link": {
+      "a": [
+        "anjo",
+        "leões",
+        "inocência"
+      ],
+      "b": [
+        "anjos",
+        "teus caminhos",
+        "guardem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Anjo e anjos são a mesma palavra: Deus guarda o fiel por meio deles."
+    }
   },
   {
     "id": "daniel-cam-daniel-palacio-03-a-cova-dos-leoes-01",
@@ -1824,23 +1948,23 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "porque"
       },
       {
         "id": "c",
         "text": "assim"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porque tinha fé em seu Deus",
     "feedbackCorrect": "A causa apontada pelo texto é a fé de Daniel em seu Deus.",
     "feedbackWrong": {
-      "b": "Essa palavra abre o versículo, mas não explica a causa.",
+      "a": "Essa palavra abre o versículo, mas não explica a causa.",
       "c": "Isso marca a retirada de Daniel, não a causa do livramento."
     },
     "hint": "Procure no fim do versículo.",
@@ -1868,25 +1992,25 @@
       },
       {
         "id": "b",
-        "text": "Mostra Daniel reclamando da noite na cova"
+        "text": "Mostra Daniel vivo, saudando o rei da cova"
       },
       {
         "id": "c",
-        "text": "Mostra Daniel pedindo vingança ao rei"
+        "text": "Mostra Daniel reclamando da noite na cova"
       },
       {
         "id": "d",
-        "text": "Mostra Daniel vivo, saudando o rei da cova"
+        "text": "Mostra Daniel pedindo vingança ao rei"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Então, Daniel falou ao rei: Ó rei, vive eternamente",
     "feedbackCorrect": "À pergunta angustiada, a resposta é uma saudação de alguém vivo.",
     "feedbackWrong": {
       "a": "Daniel segue reconhecendo o Deus a quem serve sem cessar.",
-      "b": "Não há reclamação na fala de Daniel ao rei.",
-      "c": "Daniel não pede vingança; ele saúda o rei e explica o livramento."
+      "c": "Não há reclamação na fala de Daniel ao rei.",
+      "d": "Daniel não pede vingança; ele saúda o rei e explica o livramento."
     },
     "hint": "Compare o tom da pergunta com o da resposta.",
     "learningObjective": "Relacionar a pergunta do rei e a resposta de Daniel.",
@@ -2002,31 +2126,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O fiel dispensa qualquer ajuda"
-      },
-      {
-        "id": "b",
         "text": "O perigo nunca alcança o fiel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O anjo do Senhor guarda"
+      },
+      {
+        "id": "c",
+        "text": "O fiel dispensa qualquer ajuda"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Meu Deus enviou o seu anjo",
     "feedbackCorrect": "Nos dois textos, Deus guarda os seus por meio do seu anjo.",
     "feedbackWrong": {
-      "a": "Daniel é guardado justamente pela ajuda enviada por Deus.",
-      "b": "Daniel entrou na cova; a guarda de Deus foi dentro do perigo."
+      "a": "Daniel entrou na cova; a guarda de Deus foi dentro do perigo.",
+      "c": "Daniel é guardado justamente pela ajuda enviada por Deus."
     },
     "hint": "Veja quem Deus envia nos dois textos.",
     "learningObjective": "Relacionar a guarda do anjo em Daniel e nos Salmos.",
     "evidence": [
       "Daniel 6:22",
       "Salmos 34:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "fechou a boca",
+        "inocência",
+        "delito"
+      ],
+      "b": [
+        "os livra",
+        "acampa-se ao redor",
+        "temem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Fechar a boca dos leões e livrar são o mesmo socorro: Deus guarda quem é fiel."
+    }
   },
   {
     "id": "daniel-pro-daniel-palacio-03-a-cova-dos-leoes-01",
@@ -2118,7 +2259,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os leões já estavam sem fome naquela noite"
+        "text": "O rei salva Daniel pela própria força"
       },
       {
         "id": "b",
@@ -2126,11 +2267,11 @@
       },
       {
         "id": "c",
-        "text": "O rei salva Daniel pela própria força"
+        "text": "A fé impede qualquer perigo na vida"
       },
       {
         "id": "d",
-        "text": "A fé impede qualquer perigo na vida"
+        "text": "Os leões já estavam sem fome naquela noite"
       }
     ],
     "correctOptionId": "b",
@@ -2138,9 +2279,9 @@
     "evidenceSpan": "Meu Deus enviou o seu anjo e fechou a boca dos leões",
     "feedbackCorrect": "A guarda de Deus acontece dentro da cova, não longe dela.",
     "feedbackWrong": {
-      "a": "Em 6:24 os leões atacam de imediato os acusadores.",
-      "c": "O rei só manda tirar Daniel; o livramento é atribuído a Deus.",
-      "d": "Daniel entrou na cova e passou a noite entre leões."
+      "a": "O rei só manda tirar Daniel; o livramento é atribuído a Deus.",
+      "c": "Daniel entrou na cova e passou a noite entre leões.",
+      "d": "Em 6:24 os leões atacam de imediato os acusadores."
     },
     "hint": "Veja onde a proteção de Deus acontece.",
     "learningObjective": "Escolher a interpretação sustentada por Daniel 6.",
@@ -2281,7 +2422,25 @@
     "evidence": [
       "Daniel 6:22",
       "Hebreus 11:33"
-    ]
+    ],
+    "link": {
+      "a": [
+        "inocência",
+        "dano",
+        "delito"
+      ],
+      "b": [
+        "pela fé",
+        "subjugaram reinos",
+        "obtiveram promessas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Daniel é achado inocente, e Hebreus diz que a fé fecha a boca dos leões.",
+      "ask": true
+    }
   },
   {
     "id": "daniel-sem-daniel-reinos-01-o-sonho-da-estatua-01",
@@ -2333,24 +2492,24 @@
     "options": [
       {
         "id": "a",
-        "text": "reino dividido"
+        "text": "de ferro"
       },
       {
         "id": "b",
-        "text": "de barro"
+        "text": "reino dividido"
       },
       {
         "id": "c",
-        "text": "de ferro"
+        "text": "de barro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "em parte de barro e em parte de ferro",
     "feedbackCorrect": "Barro e ferro se misturam nos pés: firmeza e fragilidade juntas.",
     "feedbackWrong": {
-      "a": "Isso é o que os pés significam, não um material deles.",
-      "c": "O ferro é o material firme; o fraco misturado a ele é outro."
+      "a": "O ferro é o material firme; o fraco misturado a ele é outro.",
+      "b": "Isso é o que os pés significam, não um material deles."
     },
     "hint": "Procure o material que não combina com ferro.",
     "learningObjective": "Identificar os materiais dos pés da estátua.",
@@ -2373,11 +2532,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Igual em força em todas as partes"
+        "text": "Totalmente forte, sem fraqueza alguma"
       },
       {
         "id": "b",
-        "text": "Totalmente forte, sem fraqueza alguma"
+        "text": "Frágil por completo, sem firmeza"
       },
       {
         "id": "c",
@@ -2385,7 +2544,7 @@
       },
       {
         "id": "d",
-        "text": "Frágil por completo, sem firmeza"
+        "text": "Igual em força em todas as partes"
       }
     ],
     "correctOptionId": "c",
@@ -2393,9 +2552,9 @@
     "evidenceSpan": "de um lado, o reino será forte, mas, de outro, será frágil",
     "feedbackCorrect": "Ferro e barro juntos: força de um lado, fragilidade de outro.",
     "feedbackWrong": {
-      "a": "O texto contrasta os dois lados do mesmo reino.",
-      "b": "O barro da mistura traz fragilidade ao reino.",
-      "d": "O ferro da mistura traz firmeza ao reino."
+      "a": "O barro da mistura traz fragilidade ao reino.",
+      "b": "O ferro da mistura traz firmeza ao reino.",
+      "d": "O texto contrasta os dois lados do mesmo reino."
     },
     "hint": "Leia os dois lados citados em 2:42.",
     "learningObjective": "Observar o contraste forte e frágil.",
@@ -2463,24 +2622,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pedra"
-      },
-      {
-        "id": "b",
         "text": "espada"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "coroa"
+      },
+      {
+        "id": "c",
+        "text": "pedra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "do monte foi cortada uma pedra, sem auxílio de mãos",
     "feedbackCorrect": "A pedra cortada sem mãos humanas esmiúça os materiais da estátua.",
     "feedbackWrong": {
-      "b": "Não há arma humana: o corte acontece sem auxílio de mãos.",
-      "c": "Coroa não aparece aqui; o que é cortado do monte é outra coisa."
+      "a": "Não há arma humana: o corte acontece sem auxílio de mãos.",
+      "b": "Coroa não aparece aqui; o que é cortado do monte é outra coisa."
     },
     "hint": "Leia o começo do versículo 45.",
     "learningObjective": "Lembrar a pedra do sonho de Nabucodonosor.",
@@ -2495,9 +2654,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Daniel 2:44 comunica que se liga a este contexto?",
-    "prompt": "O que Daniel 2:44 comunica que se liga a este contexto?",
-    "cue": "O que Daniel 2:44 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Daniel 2:44 a Salmos 103:19?",
+    "prompt": "Que palavra liga Daniel 2:44 a Salmos 103:19?",
+    "cue": "Que palavra liga Daniel 2:44 a Salmos 103:19?",
     "verseRef": "Daniel 2:44",
     "passageText": "Nos dias desses reis, o Deus do céu levantará um reino que nunca será destruído; esse reino não será passado a outro povo: esmiuçará e consumirá todos esses reinos, mas ele mesmo subsistirá para sempre.",
     "passageA": {
@@ -2505,36 +2664,54 @@
       "text": "Nos dias desses reis, o Deus do céu levantará um reino que nunca será destruído; esse reino não será passado a outro povo: esmiuçará e consumirá todos esses reinos, mas ele mesmo subsistirá para sempre."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Daniel interpreta o sonho de Nabucodonosor sobre pés de ferro e barro."
+      "ref": "Salmos 103:19",
+      "text": "O Senhor estabeleceu o seu trono nos céus, e o seu reino reina sobre tudo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus levanta reino eterno"
+        "text": "Destruído: aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "O barro vence o ferro sozinho"
+        "text": "Povo: aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Reinos humanos duram para sempre"
+        "text": "Reino: aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "o Deus do céu levantará um reino",
-    "feedbackCorrect": "Depois dos pés frágeis da estátua, Daniel anuncia o reino de Deus.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "levantará um reino que nunca será destruído",
+    "feedbackCorrect": "Reino aparece nos dois versos: Deus levanta um reino eterno, e o seu reino reina sobre tudo.",
     "feedbackWrong": {
-      "b": "Quem age no fim é Deus, não o barro por conta própria.",
-      "c": "Os reinos da estátua serão consumidos; não duram para sempre."
+      "a": "Destruído está só em Daniel 2:44. Procure a palavra que está nos dois versos.",
+      "b": "Povo está só em Daniel 2:44. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem levanta um reino no versículo.",
-    "learningObjective": "Ligar Daniel 2:44 ao reino levantado por Deus.",
+    "hint": "Veja o que Deus levanta no lugar dos reinos humanos.",
+    "learningObjective": "Ligar o reino que Deus levanta ao reino que o salmo diz que reina sobre tudo.",
     "evidence": [
-      "Daniel 2:44"
-    ]
+      "Daniel 2:44",
+      "Salmos 103:19"
+    ],
+    "link": {
+      "a": [
+        "reino",
+        "subsistirá",
+        "destruído"
+      ],
+      "b": [
+        "reino",
+        "sobre tudo",
+        "estabeleceu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A mesma palavra reino liga o reino de Deus, em Daniel, ao reinado do salmo."
+    }
   },
   {
     "id": "daniel-cam-daniel-reinos-01-o-sonho-da-estatua-01",
@@ -2586,24 +2763,24 @@
     "options": [
       {
         "id": "a",
-        "text": "por meio"
-      },
-      {
-        "id": "b",
         "text": "um ao outro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "assim como"
+      },
+      {
+        "id": "c",
+        "text": "por meio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assim como o ferro não se mistura com o barro",
     "feedbackCorrect": "A comparação fecha o sentido: alianças não viram unidade de verdade.",
     "feedbackWrong": {
-      "a": "Isso fala do meio das alianças, não da comparação final.",
-      "b": "Isso fala de quem não se liga, não da comparação usada."
+      "a": "Isso fala de quem não se liga, não da comparação usada.",
+      "c": "Isso fala do meio das alianças, não da comparação final."
     },
     "hint": "Procure perto do fim do versículo.",
     "learningObjective": "Reconhecer a comparação em Daniel 2:43.",
@@ -2630,25 +2807,25 @@
       },
       {
         "id": "b",
-        "text": "Elas tornam o reino impossível de dividir"
-      },
-      {
-        "id": "c",
         "text": "Elas unem os povos com firmeza total"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Elas tentam unir, mas não ligam de verdade"
+      },
+      {
+        "id": "d",
+        "text": "Elas tornam o reino impossível de dividir"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas não se ligarão um ao outro",
     "feedbackCorrect": "Há tentativa de união, mas ferro e barro não se ligam um ao outro.",
     "feedbackWrong": {
       "a": "A fragilidade do barro permanece na mistura.",
-      "b": "O reino já foi anunciado como dividido em 2:41.",
-      "c": "A comparação mostra justamente que a união não se firma."
+      "b": "A comparação mostra justamente que a união não se firma.",
+      "d": "O reino já foi anunciado como dividido em 2:41."
     },
     "hint": "Veja o que acontece com a tentativa de união.",
     "learningObjective": "Relacionar ferro e barro com as alianças.",
@@ -2716,7 +2893,7 @@
     "options": [
       {
         "id": "a",
-        "text": "alianças"
+        "text": "leis"
       },
       {
         "id": "b",
@@ -2724,16 +2901,16 @@
       },
       {
         "id": "c",
-        "text": "leis"
+        "text": "alianças"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eles se unirão por meio de alianças",
     "feedbackCorrect": "A união tentada é por alianças, mas não se firma como o ferro no barro.",
     "feedbackWrong": {
-      "b": "O texto não fala de união pela guerra, e sim de outro meio.",
-      "c": "Leis não são o meio citado para essa união."
+      "a": "Leis não são o meio citado para essa união.",
+      "b": "O texto não fala de união pela guerra, e sim de outro meio."
     },
     "hint": "Leia o meio citado no começo de 2:43.",
     "learningObjective": "Compreender o meio de união em Daniel 2:43.",
@@ -2788,7 +2965,24 @@
     "evidence": [
       "Daniel 2:44",
       "Salmos 145:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "subsistirá para sempre",
+        "esmiuçará",
+        "povo"
+      ],
+      "b": [
+        "dura por todas",
+        "Senhor é fiel",
+        "domínio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O reino que subsiste para sempre é o mesmo que o salmo chama de eterno."
+    }
   },
   {
     "id": "daniel-pro-daniel-reinos-01-o-sonho-da-estatua-01",
@@ -2840,11 +3034,11 @@
     "options": [
       {
         "id": "a",
-        "text": "outro povo"
+        "text": "desses reis"
       },
       {
         "id": "b",
-        "text": "desses reis"
+        "text": "outro povo"
       },
       {
         "id": "c",
@@ -2856,8 +3050,8 @@
     "evidenceSpan": "mas ele mesmo subsistirá para sempre",
     "feedbackCorrect": "A permanência é o fecho do anúncio: o reino de Deus subsiste.",
     "feedbackWrong": {
-      "a": "Isso fala a quem o reino não será passado, não de sua duração.",
-      "b": "Isso marca o tempo dos reis humanos, não a permanência."
+      "a": "Isso marca o tempo dos reis humanos, não a permanência.",
+      "b": "Isso fala a quem o reino não será passado, não de sua duração."
     },
     "hint": "Procure o fim do versículo 44.",
     "learningObjective": "Sustentar com o texto a permanência do reino.",
@@ -2884,25 +3078,25 @@
       },
       {
         "id": "b",
-        "text": "Permanecem intactos para outro povo herdar"
+        "text": "São passageiros diante do reino de Deus"
       },
       {
         "id": "c",
-        "text": "São eternos quando unem ferro e barro"
+        "text": "Permanecem intactos para outro povo herdar"
       },
       {
         "id": "d",
-        "text": "São passageiros diante do reino de Deus"
+        "text": "São eternos quando unem ferro e barro"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esmiuçará e consumirá todos esses reinos",
     "feedbackCorrect": "Os reinos da estátua passam; só o de Deus subsiste para sempre.",
     "feedbackWrong": {
       "a": "É o Deus do céu quem levanta o reino que consome os outros.",
-      "b": "O reino de Deus não será passado a outro povo (2:44).",
-      "c": "Ferro com barro é sinal de fragilidade, não de eternidade."
+      "c": "O reino de Deus não será passado a outro povo (2:44).",
+      "d": "Ferro com barro é sinal de fragilidade, não de eternidade."
     },
     "hint": "Compare o destino dos dois tipos de reino.",
     "learningObjective": "Escolher a interpretação sustentada por Daniel 2.",
@@ -3018,11 +3212,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus recebe reino passageiro"
+        "text": "Reino humano sem fim algum"
       },
       {
         "id": "b",
-        "text": "Reino humano sem fim algum"
+        "text": "Jesus recebe reino passageiro"
       },
       {
         "id": "c",
@@ -3034,15 +3228,33 @@
     "evidenceSpan": "um reino que nunca será destruído",
     "feedbackCorrect": "O anjo anuncia a Maria um reino sem fim, como o de Daniel 2:44.",
     "feedbackWrong": {
-      "a": "Lucas diz que o reino de Jesus não terá fim.",
-      "b": "Reinos humanos passam; o reino sem fim é o de Deus."
+      "a": "Reinos humanos passam; o reino sem fim é o de Deus.",
+      "b": "Lucas diz que o reino de Jesus não terá fim."
     },
     "hint": "Veja a duração do reino anunciado em Lucas.",
     "learningObjective": "Ligar o reino de Daniel ao reino de Jesus.",
     "evidence": [
       "Daniel 2:44",
       "Lucas 1:33"
-    ]
+    ],
+    "link": {
+      "a": [
+        "levantará",
+        "esmiuçará",
+        "consumirá"
+      ],
+      "b": [
+        "reinará eternamente",
+        "casa de Jacó",
+        "não conhecerá fim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de um reino eterno em Daniel se cumpre no reinado de Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "daniel-sem-daniel-reinos-02-desafio-daniel-01",
@@ -3098,20 +3310,20 @@
       },
       {
         "id": "b",
-        "text": "uma pedra"
+        "text": "o ouro"
       },
       {
         "id": "c",
-        "text": "o ouro"
+        "text": "uma pedra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "do monte foi cortada uma pedra, sem auxílio de mãos",
     "feedbackCorrect": "Sem mãos humanas, a pedra é cortada e esmiúça a estátua.",
     "feedbackWrong": {
       "a": "O ferro é um dos materiais esmiuçados, não o que é cortado do monte.",
-      "c": "O ouro também é esmiuçado; quem o vence vem do monte."
+      "b": "O ouro também é esmiuçado; quem o vence vem do monte."
     },
     "hint": "Procure o que sai do monte.",
     "learningObjective": "Identificar a pedra do sonho.",
@@ -3134,7 +3346,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um reino unido e inabalável"
+        "text": "Um reino dividido, com alguma firmeza"
       },
       {
         "id": "b",
@@ -3146,17 +3358,17 @@
       },
       {
         "id": "d",
-        "text": "Um reino dividido, com alguma firmeza"
+        "text": "Um reino unido e inabalável"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "isso será um reino dividido",
     "feedbackCorrect": "A mistura nos pés anuncia divisão, mesmo havendo firmeza do ferro.",
     "feedbackWrong": {
-      "a": "O anúncio é de divisão, não de unidade inabalável.",
       "b": "O texto fala da unidade do reino, não da falta de rei.",
-      "c": "Os pés têm ferro e barro juntos, não só barro."
+      "c": "Os pés têm ferro e barro juntos, não só barro.",
+      "d": "O anúncio é de divisão, não de unidade inabalável."
     },
     "hint": "Leia o significado dado no próprio versículo.",
     "learningObjective": "Observar o sentido dos pés da estátua.",
@@ -3224,24 +3436,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ofertas"
+        "text": "visitas"
       },
       {
         "id": "b",
-        "text": "perguntas"
+        "text": "ofertas"
       },
       {
         "id": "c",
-        "text": "visitas"
+        "text": "perguntas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ordenou que lhe fossem feitas ofertas de manjares",
     "feedbackCorrect": "O rei honra Daniel após a interpretação, mandando fazer-lhe ofertas.",
     "feedbackWrong": {
-      "b": "As perguntas já foram respondidas pelo sonho interpretado.",
-      "c": "Não é visita que o rei ordena, e sim honra a Daniel."
+      "a": "Não é visita que o rei ordena, e sim honra a Daniel.",
+      "c": "As perguntas já foram respondidas pelo sonho interpretado."
     },
     "hint": "Veja a ordem do rei no fim de 2:46.",
     "learningObjective": "Lembrar a reação de Nabucodonosor.",
@@ -3276,25 +3488,42 @@
       },
       {
         "id": "b",
-        "text": "O sonho é certo e fiel"
+        "text": "A interpretação depende do rei"
       },
       {
         "id": "c",
-        "text": "A interpretação depende do rei"
+        "text": "O sonho é certo e fiel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Certo é o sonho, e fiel é a sua interpretação",
     "feedbackCorrect": "Daniel encerra garantindo o sonho e sua interpretação ao rei.",
     "feedbackWrong": {
       "a": "Daniel atribui o sonho e seu sentido a Deus, não a si mesmo.",
-      "c": "A certeza vem de Deus, não da aprovação do rei."
+      "b": "A certeza vem de Deus, não da aprovação do rei."
     },
     "hint": "Leia o fecho do versículo 45.",
     "learningObjective": "Ligar Daniel 2:45 à certeza do sonho.",
     "evidence": [
       "Daniel 2:45"
+    ],
+    "pairs": [
+      {
+        "left": "Daniel",
+        "right": "Decide não se contaminar",
+        "ref": "Daniel 1:8"
+      },
+      {
+        "left": "Anjo",
+        "right": "Fecha a boca dos leões",
+        "ref": "Daniel 6:22"
+      },
+      {
+        "left": "Reino",
+        "right": "Nunca será destruído",
+        "ref": "Daniel 2:44"
+      }
     ]
   },
   {
@@ -3312,24 +3541,24 @@
     "options": [
       {
         "id": "a",
-        "text": "forte"
-      },
-      {
-        "id": "b",
         "text": "de ferro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "frágil"
+      },
+      {
+        "id": "c",
+        "text": "forte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
     "feedbackCorrect": "De um lado o reino será forte, sustentado pela parte de ferro.",
     "feedbackWrong": {
-      "b": "Isso indica o material, não a qualidade citada primeiro.",
-      "c": "Essa palavra descreve o outro lado do mesmo reino."
+      "a": "Isso indica o material, não a qualidade citada primeiro.",
+      "b": "Essa palavra descreve o outro lado do mesmo reino."
     },
     "hint": "Leia a primeira qualidade citada em 2:42.",
     "learningObjective": "Observar os dois lados do reino dos pés.",
@@ -3431,24 +3660,24 @@
     "options": [
       {
         "id": "a",
-        "text": "em parte"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "de um lado"
+        "text": "em parte"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "de um lado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
     "feedbackCorrect": "Entre forte e frágil, uma palavrinha vira o sentido da frase.",
     "feedbackWrong": {
-      "a": "Isso indica mistura parcial, não o contraste entre qualidades.",
-      "b": "Isso apresenta um dos lados, mas não marca a virada."
+      "b": "Isso indica mistura parcial, não o contraste entre qualidades.",
+      "c": "Isso apresenta um dos lados, mas não marca a virada."
     },
     "hint": "É a palavra mais curta do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -3471,28 +3700,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra o barro vencendo o ferro depressa"
+        "text": "Mostra força e fragilidade no mesmo reino"
       },
       {
         "id": "b",
-        "text": "Mostra um reino sem mistura alguma"
+        "text": "Mostra o barro vencendo o ferro depressa"
       },
       {
         "id": "c",
-        "text": "Mostra força e fragilidade no mesmo reino"
+        "text": "Mostra um reino sem mistura alguma"
       },
       {
         "id": "d",
         "text": "Mostra reinos distantes um do outro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o reino será forte, mas, de outro, será frágil",
     "feedbackCorrect": "O v. 42 traduz a mistura dos pés: um reino, duas faces.",
     "feedbackWrong": {
-      "a": "O texto não anuncia vitória rápida do barro sobre o ferro.",
-      "b": "A mistura de ferro e barro é justamente o centro do sinal.",
+      "b": "O texto não anuncia vitória rápida do barro sobre o ferro.",
+      "c": "A mistura de ferro e barro é justamente o centro do sinal.",
       "d": "Ferro e barro estão no mesmo reino, não em reinos distantes."
     },
     "hint": "Veja as duas qualidades citadas em 2:42.",
@@ -3561,23 +3790,23 @@
     "options": [
       {
         "id": "a",
-        "text": "consumirá"
+        "text": "poupará"
       },
       {
         "id": "b",
-        "text": "poupará"
+        "text": "consumirá"
       },
       {
         "id": "c",
         "text": "unirá"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esmiuçará e consumirá todos esses reinos",
     "feedbackCorrect": "Os reinos da estátua serão consumidos; o de Deus subsiste.",
     "feedbackWrong": {
-      "b": "O texto anuncia o fim desses reinos, não sua preservação.",
+      "a": "O texto anuncia o fim desses reinos, não sua preservação.",
       "c": "Unir é o que ferro e barro tentam e não conseguem."
     },
     "hint": "É o segundo verbo aplicado aos reinos em 2:44.",
@@ -3609,23 +3838,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Domínio humano sem fim"
+        "text": "Reino que não será destruído"
       },
       {
         "id": "b",
-        "text": "Reino que não será destruído"
+        "text": "Domínio humano sem fim"
       },
       {
         "id": "c",
         "text": "Reino passado a outro povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "um reino que nunca será destruído",
     "feedbackCorrect": "Em outra visão, Daniel ouve do mesmo reino que nunca será destruído.",
     "feedbackWrong": {
-      "a": "O domínio sem fim no texto é o de Deus, não o humano.",
+      "b": "O domínio sem fim no texto é o de Deus, não o humano.",
       "c": "Daniel 2:44 diz justamente que ele não será passado a outro povo."
     },
     "hint": "Compare o destino do reino nos dois textos.",
@@ -3633,6 +3862,23 @@
     "evidence": [
       "Daniel 2:44",
       "Daniel 7:14"
+    ],
+    "pairs": [
+      {
+        "left": "Imagem de ouro",
+        "right": "Levantada pelo rei",
+        "ref": "Daniel 3:18"
+      },
+      {
+        "left": "Anjo",
+        "right": "Fecha a boca dos leões",
+        "ref": "Daniel 6:22"
+      },
+      {
+        "left": "Pedra",
+        "right": "Cortada do monte sem mãos",
+        "ref": "Daniel 2:45"
+      }
     ]
   },
   {
@@ -3650,24 +3896,24 @@
     "options": [
       {
         "id": "a",
-        "text": "suaves perfumes"
-      },
-      {
-        "id": "b",
         "text": "se prostrou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ofertas de manjares"
+      },
+      {
+        "id": "c",
+        "text": "suaves perfumes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o rei Nabucodonosor se inclinou e se prostrou rosto em terra diante de Daniel",
     "feedbackCorrect": "O rei se prostra rosto em terra: a grandeza dele se curva.",
     "feedbackWrong": {
-      "a": "Isso acompanha as ofertas ordenadas, não a reverência do rei.",
-      "c": "Isso é o que ele ordena fazer, não a postura do próprio corpo."
+      "b": "Isso é o que ele ordena fazer, não a postura do próprio corpo.",
+      "c": "Isso acompanha as ofertas ordenadas, não a reverência do rei."
     },
     "hint": "Veja a postura do rei no começo de 2:46.",
     "learningObjective": "Relacionar a postura do rei com a interpretação.",
@@ -3773,20 +4019,20 @@
       },
       {
         "id": "b",
-        "text": "nunca será destruído"
+        "text": "desses reis"
       },
       {
         "id": "c",
-        "text": "desses reis"
+        "text": "nunca será destruído"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "um reino que nunca será destruído",
     "feedbackCorrect": "A negação é direta: esse reino nunca será destruído.",
     "feedbackWrong": {
       "a": "Isso fala da sucessão do reino, não diretamente de sua duração.",
-      "c": "Isso situa o tempo dos reis humanos, não a permanência."
+      "b": "Isso situa o tempo dos reis humanos, não a permanência."
     },
     "hint": "Procure a negação sobre o destino do reino.",
     "learningObjective": "Sustentar com o texto a eternidade do reino.",
@@ -3809,29 +4055,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Daniel deve ser adorado como um deus"
+        "text": "O sonho perde importância após a interpretação"
       },
       {
         "id": "b",
-        "text": "O mistério veio só da sabedoria humana"
-      },
-      {
-        "id": "c",
         "text": "Até o rei reconhece o Deus revelador"
       },
       {
+        "id": "c",
+        "text": "O mistério veio só da sabedoria humana"
+      },
+      {
         "id": "d",
-        "text": "O sonho perde importância após a interpretação"
+        "text": "Daniel deve ser adorado como um deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois você pôde desvendar este mistério",
     "feedbackCorrect": "A confissão final aponta para Deus como revelador, não para Daniel.",
     "feedbackWrong": {
-      "a": "O rei honra Daniel, mas confessa o Deus de Daniel.",
-      "b": "O rei conclui que Deus revelou o mistério por meio de Daniel.",
-      "d": "A reação do rei mostra o peso que o sonho ganha para ele."
+      "a": "A reação do rei mostra o peso que o sonho ganha para ele.",
+      "c": "O rei conclui que Deus revelou o mistério por meio de Daniel.",
+      "d": "O rei honra Daniel, mas confessa o Deus de Daniel."
     },
     "hint": "Leia para quem aponta a última frase do rei.",
     "learningObjective": "Interpretar a confissão de Nabucodonosor.",
@@ -3951,11 +4197,11 @@
       },
       {
         "id": "b",
-        "text": "Reino humano sem fim algum"
+        "text": "Jesus recebe reino passageiro"
       },
       {
         "id": "c",
-        "text": "Jesus recebe reino passageiro"
+        "text": "Reino humano sem fim algum"
       }
     ],
     "correctOptionId": "a",
@@ -3963,14 +4209,36 @@
     "evidenceSpan": "um reino que nunca será destruído",
     "feedbackCorrect": "O reino anunciado a Maria não terá fim, como o de Daniel 2:44.",
     "feedbackWrong": {
-      "b": "Os reinos humanos da estátua são consumidos no texto.",
-      "c": "Lucas anuncia um reino sem fim para Jesus."
+      "b": "Lucas anuncia um reino sem fim para Jesus.",
+      "c": "Os reinos humanos da estátua são consumidos no texto."
     },
     "hint": "Compare a duração do reino nos dois anúncios.",
     "learningObjective": "Ligar o reino de Daniel ao de Jesus.",
     "evidence": [
       "Daniel 2:44",
       "Lucas 1:33"
+    ],
+    "pairs": [
+      {
+        "left": "Daniel",
+        "right": "Decide não se contaminar",
+        "ref": "Daniel 1:8"
+      },
+      {
+        "left": "Imagem de ouro",
+        "right": "Levantada pelo rei",
+        "ref": "Daniel 3:18"
+      },
+      {
+        "left": "Anjo",
+        "right": "Fecha a boca dos leões",
+        "ref": "Daniel 6:22"
+      },
+      {
+        "left": "Pedra",
+        "right": "Cortada do monte sem mãos",
+        "ref": "Daniel 2:45"
+      }
     ]
   },
   {
@@ -3988,24 +4256,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor dos reis"
-      },
-      {
-        "id": "b",
         "text": "revelador de mistérios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus dos deuses"
+      },
+      {
+        "id": "c",
+        "text": "Senhor dos reis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor dos reis e o revelador de mistérios",
     "feedbackCorrect": "Acima de todos os reis, inclusive Nabucodonosor, está o Senhor.",
     "feedbackWrong": {
-      "b": "Esse título fala de mistérios revelados, não do governo sobre reis.",
-      "c": "Esse título fala da grandeza de Deus sobre outros deuses, não sobre reis."
+      "a": "Esse título fala de mistérios revelados, não do governo sobre reis.",
+      "b": "Esse título fala da grandeza de Deus sobre outros deuses, não sobre reis."
     },
     "hint": "Procure o título que cita reis diretamente.",
     "learningObjective": "Sustentar o senhorio de Deus sobre reis.",

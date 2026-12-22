@@ -261,35 +261,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Teriam de comer o pão com suor"
+          "text": "Seriam expulsos do jardim"
         },
         {
           "id": "b",
-          "text": "Seus olhos se abririam"
+          "text": "Teriam de comer o pão com suor"
         },
         {
           "id": "c",
-          "text": "Certamente morreriam"
+          "text": "Seus olhos se abririam"
         },
         {
           "id": "d",
-          "text": "Seriam expulsos do jardim"
+          "text": "Certamente morreriam"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "d",
       "evidenceSpan": "certamente morrerás",
       "feedbackCorrect": "A advertência de Deus é clara: no dia em que dela comeres, certamente morrerás.",
       "feedbackWrong": {
-        "a": "O suor aparece na sentença (3:19), não na ordem de 2:17.",
-        "b": "Quem promete olhos abertos é a serpente (3:5), não Deus.",
-        "d": "A saída do jardim vem depois (3:23); a advertência de Deus fala de morte."
+        "a": "A saída do jardim vem depois (3:23); a advertência de Deus fala de morte.",
+        "b": "O suor aparece na sentença (3:19), não na ordem de 2:17.",
+        "c": "Quem promete olhos abertos é a serpente (3:5), não Deus."
       },
       "hint": "Leia o fim de 2:17.",
       "learningObjective": "Observar a advertência que Deus deu sobre a árvore.",
       "evidence": [
         "Gênesis 2:16–17"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-02-04",
@@ -351,7 +351,7 @@
       "options": [
         {
           "id": "a",
-          "text": "figueira"
+          "text": "videira"
         },
         {
           "id": "b",
@@ -359,22 +359,22 @@
         },
         {
           "id": "c",
-          "text": "videira"
+          "text": "figueira"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "costuraram folhas de figueira e fizeram cintas para si",
       "feedbackCorrect": "Folhas de figueira: o casal tenta cobrir a própria vergonha com o que tem à mão.",
       "feedbackWrong": {
-        "b": "A folha de oliveira aparece no dilúvio (Gn 8:11); aqui são folhas de outra árvore.",
-        "c": "O texto não fala de videira; as folhas eram de outra árvore."
+        "a": "O texto não fala de videira; as folhas eram de outra árvore.",
+        "b": "A folha de oliveira aparece no dilúvio (Gn 8:11); aqui são folhas de outra árvore."
       },
       "hint": "Olhe o que eles costuraram para fazer cintas.",
       "learningObjective": "Lembrar como o casal tentou se cobrir depois de comer.",
       "evidence": [
         "Gênesis 3:7"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-02-06",
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles já se escondiam de Deus"
+          "text": "Antes havia inocência sem vergonha"
         },
         {
           "id": "b",
-          "text": "A nudez sempre foi vergonhosa"
+          "text": "Eles já se escondiam de Deus"
         },
         {
           "id": "c",
-          "text": "Antes havia inocência sem vergonha"
+          "text": "A nudez sempre foi vergonhosa"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "e não sentiam vergonha",
       "feedbackCorrect": "Antes da queda, estavam nus e sem vergonha; o que muda depois é a relação, não o corpo.",
       "feedbackWrong": {
-        "a": "Esconder-se de Deus só acontece depois de comer (3:8).",
-        "b": "2:25 diz o contrário: estavam nus e não sentiam vergonha."
+        "b": "Esconder-se de Deus só acontece depois de comer (3:8).",
+        "c": "2:25 diz o contrário: estavam nus e não sentiam vergonha."
       },
       "hint": "Compare o que sentiam antes e depois de comer.",
       "learningObjective": "Ligar a inocência de 2:25 à vergonha que surge em 3:7.",
@@ -423,7 +423,7 @@
         "Gênesis 2:25",
         "Gênesis 3:7"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "pairs": [
         {
           "left": "Jardim do Éden",
@@ -457,7 +457,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eva"
+          "text": "seres humanos"
         },
         {
           "id": "b",
@@ -465,22 +465,22 @@
         },
         {
           "id": "c",
-          "text": "seres humanos"
+          "text": "Eva"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "deu à sua mulher o nome de Eva",
       "feedbackCorrect": "Adão a chama de Eva, pois ela seria a mãe de todos os seres humanos.",
       "feedbackWrong": {
-        "b": "Adão é quem dá o nome; o nome dado é outro.",
-        "c": "\"Seres humanos\" explica o nome: ela é a mãe de todos."
+        "a": "\"Seres humanos\" explica o nome: ela é a mãe de todos.",
+        "b": "Adão é quem dá o nome; o nome dado é outro."
       },
       "hint": "Leia 3:20 e veja o motivo que Adão dá para o nome.",
       "learningObjective": "Identificar o nome que Adão dá à mulher depois da queda.",
       "evidence": [
         "Gênesis 3:20"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-02-08",
@@ -580,26 +580,26 @@
         },
         {
           "id": "b",
-          "text": "por isso"
+          "text": "enviou"
         },
         {
           "id": "c",
-          "text": "enviou"
+          "text": "por isso"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "O Senhor Deus, por isso, o enviou",
       "feedbackCorrect": "\"Por isso\" liga a saída do Éden à decisão de 3:22 sobre a árvore da vida.",
       "feedbackWrong": {
         "a": "\"A fim de\" diz para quê o homem sai, cultivar a terra; não liga ao que veio antes.",
-        "c": "\"Enviou\" é a ação; a ligação com 3:22 vem na expressão entre vírgulas."
+        "b": "\"Enviou\" é a ação; a ligação com 3:22 vem na expressão entre vírgulas."
       },
       "hint": "Leia 3:22 e veja como 3:23 se apoia nele.",
       "learningObjective": "Reconhecer a ligação entre a decisão de Deus e a saída do jardim.",
       "evidence": [
         "Gênesis 3:23"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-02-03",
@@ -616,35 +616,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Os dois confessam e pedem perdão"
-        },
-        {
-          "id": "b",
-          "text": "Os dois negam que comeram"
-        },
-        {
-          "id": "c",
           "text": "Cada um passa a culpa para outro"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Os dois confessam e pedem perdão"
+        },
+        {
+          "id": "c",
           "text": "Os dois acusam a serpente"
+        },
+        {
+          "id": "d",
+          "text": "Os dois negam que comeram"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "A mulher que me deste por esposa, ela me deu da árvore",
       "feedbackCorrect": "Adão aponta para a mulher; a mulher aponta para a serpente. Ninguém assume a culpa.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois pede perdão; cada um aponta para outro.",
-        "b": "Os dois admitem \"e eu comi\", mas só depois de pôr a culpa em outro.",
-        "d": "Só a mulher acusa a serpente; Adão aponta para a mulher."
+        "b": "Nenhum dos dois pede perdão; cada um aponta para outro.",
+        "c": "Só a mulher acusa a serpente; Adão aponta para a mulher.",
+        "d": "Os dois admitem \"e eu comi\", mas só depois de pôr a culpa em outro."
       },
       "hint": "Veja para quem cada um aponta antes de dizer \"e eu comi\".",
       "learningObjective": "Compreender como o pecado leva cada um a transferir a culpa.",
       "evidence": [
         "Gênesis 3:12–13"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-02-04",
@@ -812,30 +812,30 @@
       "options": [
         {
           "id": "a",
-          "text": "certamente"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "certamente"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "Mas da árvore do conhecimento do bem e do mal",
       "feedbackCorrect": "\"Mas\" abre a exceção: de toda árvore podiam comer, menos de uma.",
       "feedbackWrong": {
-        "a": "\"Certamente\" reforça a advertência; não marca a exceção.",
-        "b": "\"Porque\" dá o motivo da proibição; a exceção começa antes."
+        "b": "\"Certamente\" reforça a advertência; não marca a exceção.",
+        "c": "\"Porque\" dá o motivo da proibição; a exceção começa antes."
       },
       "hint": "Veja como o versículo se liga ao anterior.",
       "learningObjective": "Reconhecer o contraste entre a liberdade ampla e a única proibição.",
       "evidence": [
         "Gênesis 2:17"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-02-08",
@@ -931,30 +931,30 @@
       "options": [
         {
           "id": "a",
-          "text": "um de Nós"
-        },
-        {
-          "id": "b",
           "text": "conhecedor do bem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "viva eternamente"
+        },
+        {
+          "id": "c",
+          "text": "um de Nós"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "e coma, e viva eternamente",
       "feedbackCorrect": "Deus impede que o homem viva para sempre no estado de queda: a saída também protege.",
       "feedbackWrong": {
-        "a": "\"Um de Nós\" descreve a situação; o que Deus quer evitar vem no fim.",
-        "b": "Conhecer o bem e o mal já aconteceu; o que Deus quer evitar vem depois."
+        "a": "Conhecer o bem e o mal já aconteceu; o que Deus quer evitar vem depois.",
+        "c": "\"Um de Nós\" descreve a situação; o que Deus quer evitar vem no fim."
       },
       "hint": "Procure o que viria depois de comer da árvore da vida.",
       "learningObjective": "Sustentar com o texto que a saída do Éden também impede viver para sempre na queda.",
       "evidence": [
         "Gênesis 3:22"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-02-03",
@@ -971,35 +971,35 @@
       "options": [
         {
           "id": "a",
-          "text": "O homem deixa o jardim por decisão própria"
+          "text": "A árvore da vida é destruída depois da queda"
         },
         {
           "id": "b",
-          "text": "Há juízo, mas a árvore da vida fica guardada"
-        },
-        {
-          "id": "c",
           "text": "Deus abandona o homem para sempre, sem cuidado algum"
         },
         {
+          "id": "c",
+          "text": "O homem deixa o jardim por decisão própria"
+        },
+        {
           "id": "d",
-          "text": "A árvore da vida é destruída depois da queda"
+          "text": "Há juízo, mas a árvore da vida fica guardada"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "d",
       "evidenceSpan": "para guardar o caminho da árvore da vida",
       "feedbackCorrect": "A saída é juízo, mas a árvore é guardada, não destruída: o caminho à vida ainda existe.",
       "feedbackWrong": {
-        "a": "O texto diz que Deus o enviou e o expeliu; não foi escolha do homem.",
-        "c": "Deus veste o casal antes da saída (3:21) e dá ao homem trabalho na terra: não há abandono.",
-        "d": "Os querubins guardam o caminho da árvore; ela continua lá."
+        "a": "Os querubins guardam o caminho da árvore; ela continua lá.",
+        "b": "Deus veste o casal antes da saída (3:21) e dá ao homem trabalho na terra: não há abandono.",
+        "c": "O texto diz que Deus o enviou e o expeliu; não foi escolha do homem."
       },
       "hint": "Veja o que os querubins e a espada fazem.",
       "learningObjective": "Escolher a leitura que vê juízo e esperança na saída do Éden.",
       "evidence": [
         "Gênesis 3:23–24"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-02-04",
@@ -1063,7 +1063,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vestimentas"
+          "text": "tendas"
         },
         {
           "id": "b",
@@ -1071,22 +1071,22 @@
         },
         {
           "id": "c",
-          "text": "tendas"
+          "text": "vestimentas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "fez vestimentas de peles para Adão e sua mulher",
       "feedbackCorrect": "Depois do juízo, Deus mesmo veste o casal: a graça aparece antes da saída do jardim.",
       "feedbackWrong": {
-        "b": "Cintas foi o que o casal fez com folhas (3:7); Deus faz algo melhor, de peles.",
-        "c": "Deus não dá abrigo, mas roupas: ele mesmo os veste."
+        "a": "Deus não dá abrigo, mas roupas: ele mesmo os veste.",
+        "b": "Cintas foi o que o casal fez com folhas (3:7); Deus faz algo melhor, de peles."
       },
       "hint": "Veja o que Deus faz no fim do versículo.",
       "learningObjective": "Lembrar o gesto de cuidado de Deus no meio do juízo.",
       "evidence": [
         "Gênesis 3:21"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-02-06",
@@ -1111,23 +1111,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os justos são procurados"
+          "text": "Deus busca quem está perdido"
         },
         {
           "id": "b",
-          "text": "Deus espera o homem voltar sozinho"
+          "text": "Só os justos são procurados"
         },
         {
           "id": "c",
-          "text": "Deus busca quem está perdido"
+          "text": "Deus espera o homem voltar sozinho"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "E o Senhor Deus chamou o homem",
       "feedbackCorrect": "Deus chama quem se escondeu no Éden; em Jesus, ele vem buscar e salvar os perdidos.",
       "feedbackWrong": {
-        "a": "Quem se escondeu no Éden tinha pecado; Jesus veio justamente pelos perdidos.",
-        "b": "Nos dois textos a iniciativa é de Deus: ele chama e vem buscar."
+        "b": "Quem se escondeu no Éden tinha pecado; Jesus veio justamente pelos perdidos.",
+        "c": "Nos dois textos a iniciativa é de Deus: ele chama e vem buscar."
       },
       "hint": "Compare quem toma a iniciativa nos dois textos.",
       "learningObjective": "Ligar o chamado de Deus no Éden à missão de Jesus de buscar os perdidos.",
@@ -1135,7 +1135,7 @@
         "Gênesis 3:9",
         "Lucas 19:10"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "pairs": [
         {
           "left": "Roupas de pele",
@@ -1174,7 +1174,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tua voz"
+          "text": "no jardim"
         },
         {
           "id": "b",
@@ -1182,15 +1182,15 @@
         },
         {
           "id": "c",
-          "text": "no jardim"
+          "text": "tua voz"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "tive medo",
       "feedbackCorrect": "Antes havia comunhão; agora a voz de Deus provoca medo. O pecado mudou a relação.",
       "feedbackWrong": {
-        "a": "A voz de Deus não é o problema; o problema é o que ela agora provoca no homem.",
-        "c": "\"No jardim\" diz onde; a reação do homem vem depois."
+        "a": "\"No jardim\" diz onde; a reação do homem vem depois.",
+        "c": "A voz de Deus não é o problema; o problema é o que ela agora provoca no homem."
       },
       "hint": "Procure o sentimento que o homem confessa.",
       "learningObjective": "Sustentar com o texto que o pecado transforma a presença de Deus em ameaça.",

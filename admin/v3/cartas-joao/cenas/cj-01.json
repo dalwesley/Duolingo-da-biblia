@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deixa de ouvir a mensagem de João"
-        },
-        {
-          "id": "b",
           "text": "Tem comunhão uns com os outros"
         },
         {
+          "id": "b",
+          "text": "Deixa de ouvir a mensagem de João"
+        },
+        {
           "id": "c",
-          "text": "Nunca mais precisa confessar nada"
+          "text": "Vive isolado dos outros crentes"
         },
         {
           "id": "d",
-          "text": "Vive isolado dos outros crentes"
+          "text": "Nunca mais precisa confessar nada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temos comunhão uns com os outros",
       "feedbackCorrect": "Andar na luz aparece junto com a vida partilhada entre os irmãos.",
       "feedbackWrong": {
-        "a": "Ouvir a mensagem é o ponto de partida do capítulo.",
-        "c": "O mesmo trecho fala de purificação do pecado, não de dispensa dela.",
-        "d": "O texto liga esse andar à comunhão, não ao isolamento."
+        "b": "Ouvir a mensagem é o ponto de partida do capítulo.",
+        "c": "O texto liga esse andar à comunhão, não ao isolamento.",
+        "d": "O mesmo trecho fala de purificação do pecado, não de dispensa dela."
       },
       "hint": "Leia a parte do meio do versículo.",
       "learningObjective": "Observar o fruto de andar na luz.",
@@ -334,20 +334,20 @@
         },
         {
           "id": "b",
-          "text": "pecado"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "pecado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado",
       "feedbackCorrect": "A purificação vem de Jesus, não do esforço de quem anda na luz.",
       "feedbackWrong": {
         "a": "Filho identifica Jesus; quem purifica é nomeado antes.",
-        "b": "Pecado é aquilo de que somos purificados, não o que purifica."
+        "c": "Pecado é aquilo de que somos purificados, não o que purifica."
       },
       "hint": "Leia a última parte do versículo.",
       "learningObjective": "Lembrar quem purifica do pecado.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mensagem: aparece só em 1 João 1:5"
+          "text": "Anunciamos: aparece só em 1 João 1:5"
         },
         {
           "id": "b",
-          "text": "Trevas: a palavra que está nos dois versos"
+          "text": "Mensagem: aparece só em 1 João 1:5"
         },
         {
           "id": "c",
-          "text": "Anunciamos: aparece só em 1 João 1:5"
+          "text": "Trevas: a palavra que está nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nele não há treva nenhuma",
       "feedbackCorrect": "Treva e trevas aparecem nos dois versos: em Deus e em Jesus não há escuridão.",
       "feedbackWrong": {
-        "a": "Mensagem está só em 1 João 1:5. Procure a palavra que está nos dois versos.",
-        "c": "Anunciamos está só em 1 João 1:5. Procure a palavra que está nos dois versos."
+        "a": "Anunciamos está só em 1 João 1:5. Procure a palavra que está nos dois versos.",
+        "b": "Mensagem está só em 1 João 1:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o que a luz de Deus afasta.",
       "learningObjective": "Ligar a luz sem trevas de Deus à luz que Jesus traz ao mundo.",
@@ -511,15 +511,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Afirma que o caminho vivido não importa"
-        },
-        {
-          "id": "b",
           "text": "Repete o caminho das trevas com outras palavras"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Troca o tema para falar só de rituais"
+        },
+        {
+          "id": "c",
+          "text": "Afirma que o caminho vivido não importa"
         },
         {
           "id": "d",
@@ -531,9 +531,9 @@
       "evidenceSpan": "Se, porém, andarmos na luz",
       "feedbackCorrect": "Depois do alerta, o texto mostra o caminho contrário e seus frutos.",
       "feedbackWrong": {
-        "a": "O capítulo inteiro liga a comunhão ao caminho vivido.",
-        "b": "O caminho aqui é o oposto, não uma repetição.",
-        "c": "O tema continua sendo o modo de viver diante de Deus."
+        "a": "O caminho aqui é o oposto, não uma repetição.",
+        "b": "O tema continua sendo o modo de viver diante de Deus.",
+        "c": "O capítulo inteiro liga a comunhão ao caminho vivido."
       },
       "hint": "Repare na virada entre os dois versículos.",
       "learningObjective": "Relacionar o contraste entre 1 João 1:6 e 1:7.",
@@ -601,7 +601,7 @@
       "options": [
         {
           "id": "a",
-          "text": "confessarmos"
+          "text": "negarmos"
         },
         {
           "id": "b",
@@ -609,16 +609,16 @@
         },
         {
           "id": "c",
-          "text": "negarmos"
+          "text": "confessarmos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se confessarmos os nossos pecados",
       "feedbackCorrect": "O caminho do texto é admitir diante de Deus, não negar nem esconder.",
       "feedbackWrong": {
-        "b": "Esconder é o caminho das trevas que o capítulo rejeita.",
-        "c": "Negar é justamente o que os versículos 8 e 10 condenam."
+        "a": "Negar é justamente o que os versículos 8 e 10 condenam.",
+        "b": "Esconder é o caminho das trevas que o capítulo rejeita."
       },
       "hint": "É a atitude oposta a negar o pecado.",
       "learningObjective": "Compreender a resposta dada ao pecado no texto.",
@@ -742,7 +742,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fiel e justo"
+          "text": "toda injustiça"
         },
         {
           "id": "b",
@@ -750,16 +750,16 @@
         },
         {
           "id": "c",
-          "text": "toda injustiça"
+          "text": "fiel e justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele é fiel e justo para nos perdoar os pecados",
       "feedbackCorrect": "O perdão se apoia no caráter de Deus, não no merecimento de quem confessa.",
       "feedbackWrong": {
-        "b": "Isso é o que confessamos, não como Deus é.",
-        "c": "Isso é aquilo de que ele purifica, não o seu caráter."
+        "a": "Isso é aquilo de que ele purifica, não o seu caráter.",
+        "b": "Isso é o que confessamos, não como Deus é."
       },
       "hint": "Procure a descrição de Deus no meio do versículo.",
       "learningObjective": "Sustentar com o texto o caráter de Deus ao perdoar.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem crê já não precisa admitir pecado algum"
+          "text": "Confessar abre caminho para perdão e purificação"
         },
         {
           "id": "b",
-          "text": "Deus perdoa apenas quem nunca errou feio"
+          "text": "Quem crê já não precisa admitir pecado algum"
         },
         {
           "id": "c",
-          "text": "Negar o pecado protege a comunhão com Deus"
+          "text": "Deus perdoa apenas quem nunca errou feio"
         },
         {
           "id": "d",
-          "text": "Confessar abre caminho para perdão e purificação"
+          "text": "Negar o pecado protege a comunhão com Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Se confessarmos os nossos pecados",
       "feedbackCorrect": "Entre negar e confessar, o texto aponta a confissão como caminho.",
       "feedbackWrong": {
-        "a": "Dizer que não tem pecado é o erro dos versículos 8 e 10.",
-        "b": "A promessa é para quem confessa, não para quem nunca errou.",
-        "c": "Negar é chamado de engano e de mentira no trecho."
+        "b": "Dizer que não tem pecado é o erro dos versículos 8 e 10.",
+        "c": "A promessa é para quem confessa, não para quem nunca errou.",
+        "d": "Negar é chamado de engano e de mentira no trecho."
       },
       "hint": "Compare as duas atitudes que o trecho coloca lado a lado.",
       "learningObjective": "Escolher a interpretação sustentada sobre o pecado.",
@@ -872,11 +872,11 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "alegria"
         },
         {
           "id": "b",
-          "text": "alegria"
+          "text": "palavra"
         },
         {
           "id": "c",
@@ -888,8 +888,8 @@
       "evidenceSpan": "e a verdade não habita em nós",
       "feedbackCorrect": "Negar o pecado mostra que a verdade ainda não mora no coração.",
       "feedbackWrong": {
-        "a": "Palavra aparece no versículo 10; aqui o termo é outro.",
-        "b": "Alegria aparece no versículo 4, não neste diagnóstico."
+        "a": "Alegria aparece no versículo 4, não neste diagnóstico.",
+        "b": "Palavra aparece no versículo 10; aqui o termo é outro."
       },
       "hint": "É o contrário de viver na mentira.",
       "learningObjective": "Lembrar o termo que resume o diagnóstico de João.",

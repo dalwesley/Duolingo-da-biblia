@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dinheiro emprestado para pagar dívidas"
+          "text": "Permissão para deixar aquela cidade"
         },
         {
           "id": "b",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Permissão para deixar aquela cidade"
+          "text": "Dinheiro emprestado para pagar dívidas"
         }
       ],
       "correctOptionId": "b",
@@ -265,9 +265,9 @@
       "evidenceSpan": "Julga a minha causa contra o meu adversário",
       "feedbackCorrect": "O pedido dela é justiça numa causa, não favores.",
       "feedbackWrong": {
-        "a": "Nenhum empréstimo aparece no pedido dela.",
+        "a": "Ela não quer sair: ela quer justiça ali.",
         "c": "Emprego não é citado em nenhum momento.",
-        "d": "Ela não quer sair: ela quer justiça ali."
+        "d": "Nenhum empréstimo aparece no pedido dela."
       },
       "hint": "Ouça as palavras dela ao juiz.",
       "learningObjective": "Observar o pedido da viúva.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "jejuar"
+          "text": "calar"
         },
         {
           "id": "c",
-          "text": "calar"
+          "text": "jejuar"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "orar sempre e nunca desanimar",
       "feedbackCorrect": "Persistir é continuar sem perder o ânimo na espera.",
       "feedbackWrong": {
-        "b": "Jejum não aparece neste versículo.",
-        "c": "Falar com Deus é justamente o que devemos manter."
+        "b": "Falar com Deus é justamente o que devemos manter.",
+        "c": "Jejum não aparece neste versículo."
       },
       "hint": "Pense no que a viúva nunca fez.",
       "learningObjective": "Lembrar o alvo declarado da parábola.",
@@ -516,29 +516,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Se até ele atende, Deus fará justiça aos seus escolhidos"
+          "text": "Deus também precisa ser cansado para finalmente ouvir"
         },
         {
           "id": "b",
-          "text": "Deus respeita menos as pessoas do que aquele juiz"
-        },
-        {
-          "id": "c",
           "text": "Só quem grita mais alto é ouvido no céu por Deus"
         },
         {
+          "id": "c",
+          "text": "Deus respeita menos as pessoas do que aquele juiz"
+        },
+        {
           "id": "d",
-          "text": "Deus também precisa ser cansado para finalmente ouvir"
+          "text": "Se até ele atende, Deus fará justiça aos seus escolhidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "E Deus não fará justiça aos seus escolhidos",
       "feedbackCorrect": "Do pior juiz ao Pai justo: o argumento sobe, não desce.",
       "feedbackWrong": {
-        "b": "Deus escolhe e defende os seus; o juiz não respeitava ninguém.",
-        "c": "O ponto é justiça de Deus, não volume da voz.",
-        "d": "Deus não é o juiz relutante: ele é o contraste dele."
+        "a": "Deus não é o juiz relutante: ele é o contraste dele.",
+        "b": "O ponto é justiça de Deus, não volume da voz.",
+        "c": "Deus escolhe e defende os seus; o juiz não respeitava ninguém."
       },
       "hint": "Pense do menor para o maior no argumento.",
       "learningObjective": "Compreender o argumento do contraste na parábola.",
@@ -606,24 +606,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "espera"
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "justiça"
         },
         {
           "id": "c",
-          "text": "espera"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus não fará justiça aos seus escolhidos",
       "feedbackCorrect": "A resposta de Deus ao clamor é fazer justiça.",
       "feedbackWrong": {
-        "b": "Ele responde ao clamor, não com silêncio final.",
-        "c": "Esperar é o nosso lado; o dele é agir com justiça."
+        "a": "Esperar é o nosso lado; o dele é agir com justiça.",
+        "c": "Ele responde ao clamor, não com silêncio final."
       },
       "hint": "É a mesma palavra do pedido da viúva.",
       "learningObjective": "Compreender a promessa central da parábola.",
@@ -654,23 +654,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedir, buscar e bater"
+          "text": "Pedir uma vez e calar"
         },
         {
           "id": "b",
-          "text": "Pedir uma vez e calar"
+          "text": "Pedir, buscar e bater"
         },
         {
           "id": "c",
           "text": "Bater só em portas humanas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Julga a minha causa contra o meu adversário",
       "feedbackCorrect": "A viúva vive o pedir, buscar e bater sem desistir.",
       "feedbackWrong": {
-        "b": "Ela pediu muitas vezes, e Jesus manda continuar.",
+        "a": "Ela pediu muitas vezes, e Jesus manda continuar.",
         "c": "A perseverança dela aponta para orar a Deus."
       },
       "hint": "Veja os três verbos do ensino de Jesus.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É prova de que Deus demora por não se importar"
-        },
-        {
-          "id": "b",
-          "text": "É fé que continua clamando ao Deus justo"
-        },
-        {
-          "id": "c",
           "text": "É desnecessário depois da primeira oração feita"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "É prova de que Deus demora por não se importar"
+        },
+        {
+          "id": "c",
           "text": "É um jeito de cansar Deus até ele ceder a nós"
+        },
+        {
+          "id": "d",
+          "text": "É fé que continua clamando ao Deus justo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "encontrará, porventura, fé na terra?",
       "feedbackCorrect": "Jesus fecha falando de fé: persistir é continuar crendo.",
       "feedbackWrong": {
-        "a": "Ele promete justiça rapidamente aos que clamam.",
-        "c": "O ensino de abertura é orar sempre, sem parar.",
-        "d": "Deus não é o juiz cansado: ele é o justo que defende."
+        "a": "O ensino de abertura é orar sempre, sem parar.",
+        "b": "Ele promete justiça rapidamente aos que clamam.",
+        "c": "Deus não é o juiz cansado: ele é o justo que defende."
       },
       "hint": "Veja a última pergunta de Jesus na parábola.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -881,20 +881,20 @@
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "fé"
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "encontrará, porventura, fé na terra?",
       "feedbackCorrect": "A persistência que ele procura tem nome: fé que não desiste.",
       "feedbackWrong": {
         "a": "Reconhecimento humano não é o que ele procura.",
-        "b": "A viúva não tinha força: ela tinha perseverança crente."
+        "c": "A viúva não tinha força: ela tinha perseverança crente."
       },
       "hint": "É a palavra final da pergunta de Jesus.",
       "learningObjective": "Lembrar o que Jesus procura: fé perseverante.",

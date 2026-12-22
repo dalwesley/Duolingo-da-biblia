@@ -465,24 +465,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sobre"
+          "text": "como"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "sobre"
         },
         {
           "id": "c",
-          "text": "como"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o amor é forte como a morte",
       "feedbackCorrect": "Essa palavra introduz o motivo: o amor é forte como a morte.",
       "feedbackWrong": {
-        "a": "\"Sobre\" indica lugar, não motivo.",
-        "c": "\"Como\" compara; quem dá o motivo vem um pouco antes."
+        "a": "\"Como\" compara; quem dá o motivo vem um pouco antes.",
+        "b": "\"Sobre\" indica lugar, não motivo."
       },
       "hint": "Procure a palavra curta que dá o motivo.",
       "learningObjective": "Reconhecer a palavra que liga pedido e motivo.",
@@ -505,7 +505,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor só é forte enquanto tudo vai bem"
+          "text": "A força do amor depende das riquezas da casa"
         },
         {
           "id": "b",
@@ -517,7 +517,7 @@
         },
         {
           "id": "d",
-          "text": "A força do amor depende das riquezas da casa"
+          "text": "O amor só é forte enquanto tudo vai bem"
         }
       ],
       "correctOptionId": "b",
@@ -525,9 +525,9 @@
       "evidenceSpan": "As muitas águas não poderiam apagar esse amor",
       "feedbackCorrect": "Depois de dizer que o amor é forte, o texto mostra que nada o apaga.",
       "feedbackWrong": {
-        "a": "As águas representam aperto, e mesmo assim o amor permanece.",
+        "a": "As riquezas aparecem como tentativa de compra, não como base do amor.",
         "c": "O texto afirma justamente que as dificuldades não o apagam.",
-        "d": "As riquezas aparecem como tentativa de compra, não como base do amor."
+        "d": "As águas representam aperto, e mesmo assim o amor permanece."
       },
       "hint": "Pense no que as águas tentam fazer e não conseguem.",
       "learningObjective": "Relacionar a força declarada e a resistência do amor.",
@@ -595,24 +595,24 @@
       "options": [
         {
           "id": "a",
-          "text": "suaves"
-        },
-        {
-          "id": "b",
           "text": "intensas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "passageiras"
+        },
+        {
+          "id": "c",
+          "text": "suaves"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "labaredas intensas",
       "feedbackCorrect": "O fogo desse amor não é fraco: suas labaredas são intensas.",
       "feedbackWrong": {
-        "a": "O texto intensifica o fogo, não o suaviza.",
-        "c": "Um amor forte como a morte não é descrito como passageiro."
+        "b": "Um amor forte como a morte não é descrito como passageiro.",
+        "c": "O texto intensifica o fogo, não o suaviza."
       },
       "hint": "Veja o fim do versículo.",
       "learningObjective": "Compreender a intensidade do amor no trecho.",
@@ -643,7 +643,7 @@
       "options": [
         {
           "id": "a",
-          "text": "União fiel que permanece"
+          "text": "Amor que se apaga fácil"
         },
         {
           "id": "b",
@@ -651,16 +651,16 @@
         },
         {
           "id": "c",
-          "text": "Amor que se apaga fácil"
+          "text": "União fiel que permanece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "As muitas águas não poderiam apagar esse amor",
       "feedbackCorrect": "Nos dois textos, a união entre homem e mulher é feita para permanecer.",
       "feedbackWrong": {
-        "b": "Cantares diz que esse amor não se compra; Gênesis fala de união.",
-        "c": "Os dois textos apontam permanência, não algo que se apaga."
+        "a": "Os dois textos apontam permanência, não algo que se apaga.",
+        "b": "Cantares diz que esse amor não se compra; Gênesis fala de união."
       },
       "hint": "Veja o que une os dois e não se desfaz.",
       "learningObjective": "Relacionar Cantares e Gênesis na união que permanece.",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esse amor"
+          "text": "todos os bens"
         },
         {
           "id": "b",
@@ -744,16 +744,16 @@
         },
         {
           "id": "c",
-          "text": "todos os bens"
+          "text": "esse amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda que alguém desse todos os bens de sua casa por esse amor",
       "feedbackCorrect": "Mesmo todos os bens da casa não comprariam esse amor.",
       "feedbackWrong": {
-        "a": "O amor é o que está em jogo; o preço seriam os bens.",
-        "b": "As águas tentam apagar; o preço aparece na hipótese dos bens."
+        "b": "As águas tentam apagar; o preço aparece na hipótese dos bens.",
+        "c": "O amor é o que está em jogo; o preço seriam os bens."
       },
       "hint": "Veja a hipótese levantada no fim do versículo.",
       "learningObjective": "Sustentar com o texto que o amor não se compra.",
@@ -780,25 +780,25 @@
         },
         {
           "id": "b",
-          "text": "O amor fiel exige controle sobre o outro"
+          "text": "O amor dura enquanto houver riquezas"
         },
         {
           "id": "c",
-          "text": "O amor fiel se guarda e não está à venda"
+          "text": "O amor fiel exige controle sobre o outro"
         },
         {
           "id": "d",
-          "text": "O amor dura enquanto houver riquezas"
+          "text": "O amor fiel se guarda e não está à venda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Coloca-me como um selo sobre o teu coração",
       "feedbackCorrect": "O selo guarda no coração, e o amor declarado não se vende por bens.",
       "feedbackWrong": {
         "a": "Pedir para ficar no coração é compromisso, não só sentimento.",
-        "b": "Há um pedido de proximidade, não uma licença para controlar.",
-        "d": "Quem desse todos os bens por esse amor seria desprezado."
+        "b": "Quem desse todos os bens por esse amor seria desprezado.",
+        "c": "Há um pedido de proximidade, não uma licença para controlar."
       },
       "hint": "Junte a imagem do selo com a recusa da compra.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -868,7 +868,7 @@
       "options": [
         {
           "id": "a",
-          "text": "carta"
+          "text": "anel"
         },
         {
           "id": "b",
@@ -876,7 +876,7 @@
         },
         {
           "id": "c",
-          "text": "anel"
+          "text": "carta"
         }
       ],
       "correctOptionId": "b",
@@ -884,8 +884,8 @@
       "evidenceSpan": "Coloca-me como um selo sobre o teu coração",
       "feedbackCorrect": "A imagem central é essa marca guardada sobre o coração e o braço.",
       "feedbackWrong": {
-        "a": "Não há carta no trecho; há uma marca sobre o coração.",
-        "c": "O texto não fala de anel; a marca pedida tem outro nome."
+        "a": "O texto não fala de anel; a marca pedida tem outro nome.",
+        "c": "Não há carta no trecho; há uma marca sobre o coração."
       },
       "hint": "É a palavra-chave da cena.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -916,7 +916,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Desejo sem aliança alguma"
+          "text": "Amor que se entrega fielmente"
         },
         {
           "id": "b",
@@ -924,16 +924,16 @@
         },
         {
           "id": "c",
-          "text": "Amor que se entrega fielmente"
+          "text": "Desejo sem aliança alguma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Coloca-me como um selo sobre o teu coração",
       "feedbackCorrect": "Paulo descreve o amor do marido como entrega fiel pela esposa.",
       "feedbackWrong": {
-        "a": "Os dois textos falam de vínculo fiel, não de desejo solto.",
-        "b": "Em Efésios, amar é entregar-se, o contrário de distância."
+        "b": "Em Efésios, amar é entregar-se, o contrário de distância.",
+        "c": "Os dois textos falam de vínculo fiel, não de desejo solto."
       },
       "hint": "Veja como Paulo descreve o amor do marido.",
       "learningObjective": "Ligar Cantares ao amor que se entrega em Efésios.",

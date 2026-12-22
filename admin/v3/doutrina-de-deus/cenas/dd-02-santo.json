@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Assentado sobre um alto e sublime trono"
+          "text": "Dormindo dentro do templo"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Dormindo dentro do templo"
+          "text": "Escondido atrás do altar"
         },
         {
           "id": "d",
-          "text": "Escondido atrás do altar"
+          "text": "Assentado sobre um alto e sublime trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu vi o Senhor assentado sobre um alto e sublime trono",
       "feedbackCorrect": "Isaías vê o Senhor como Rei, assentado em um trono alto e sublime.",
       "feedbackWrong": {
+        "a": "O Senhor está assentado no trono, enchendo o templo com suas vestes.",
         "b": "A cena acontece no templo, com o Senhor no trono.",
-        "c": "O Senhor está assentado no trono, enchendo o templo com suas vestes.",
-        "d": "Nada esconde o Senhor; Isaías o vê no trono."
+        "c": "Nada esconde o Senhor; Isaías o vê no trono."
       },
       "hint": "Leia onde o Senhor está na visão.",
       "learningObjective": "Observar o Senhor como Rei na visão de Isaías.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "altar"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "altar"
+          "text": "templo"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "assentado sobre um alto e sublime trono",
       "feedbackCorrect": "O Senhor é visto como Rei, assentado em um trono alto e sublime.",
       "feedbackWrong": {
-        "a": "O templo é o lugar da visão; o Senhor está assentado sobre outra coisa.",
-        "c": "O altar aparece só no fim do trecho, com a brasa viva."
+        "a": "O altar aparece só no fim do trecho, com a brasa viva.",
+        "c": "O templo é o lugar da visão; o Senhor está assentado sobre outra coisa."
       },
       "hint": "Procure o assento do Rei na visão.",
       "learningObjective": "Lembrar como o Senhor aparece na visão.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória: só aparece em Isaías 6:3"
+          "text": "Santo: o Senhor é santo nos dois versos"
         },
         {
           "id": "b",
-          "text": "Santo: o Senhor é santo nos dois versos"
+          "text": "Glória: só aparece em Isaías 6:3"
         },
         {
           "id": "c",
           "text": "Monte: só aparece em Salmos 99:9"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Santo aparece nos dois versos: o Senhor é santo, e o povo se prostra diante dele.",
       "feedbackWrong": {
-        "a": "Glória está só em Isaías 6:3. Procure a palavra que está nos dois versos.",
+        "b": "Glória está só em Isaías 6:3. Procure a palavra que está nos dois versos.",
         "c": "Monte está só em Salmos 99:9. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja como o Senhor é descrito nos dois versos.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "impuros"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "perdido"
+          "text": "impuros"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "perdido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então eu disse",
       "feedbackCorrect": "Depois da visão e do clamor, Isaías reage confessando sua situação.",
       "feedbackWrong": {
-        "a": "\"Impuros\" descreve os lábios; a reação começa no início do verso.",
-        "b": "\"Perdido\" é o que ele sente; a reação começa antes dessa palavra."
+        "b": "\"Impuros\" descreve os lábios; a reação começa no início do verso.",
+        "c": "\"Perdido\" é o que ele sente; a reação começa antes dessa palavra."
       },
       "hint": "Procure a primeira palavra da fala de Isaías.",
       "learningObjective": "Reconhecer o marcador que liga a visão à reação de Isaías.",
@@ -512,15 +512,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao ouvir quem Deus é, ele pede para sair do templo"
+          "text": "Ao ouvir quem Deus é, ele se sente pronto e sem falta"
         },
         {
           "id": "b",
-          "text": "Ao ouvir quem Deus é, ele corrige os serafins"
+          "text": "Ao ouvir quem Deus é, ele pede para sair do templo"
         },
         {
           "id": "c",
-          "text": "Ao ouvir quem Deus é, ele se sente pronto e sem falta"
+          "text": "Ao ouvir quem Deus é, ele corrige os serafins"
         },
         {
           "id": "d",
@@ -532,9 +532,9 @@
       "evidenceSpan": "sou homem de lábios impuros",
       "feedbackCorrect": "Diante do Deus três vezes santo, Isaías percebe os próprios lábios impuros.",
       "feedbackWrong": {
-        "a": "Ele não pede para sair; confessa sua condição diante do Rei.",
-        "b": "Ele não corrige ninguém; reconhece a si mesmo no povo impuro.",
-        "c": "Ele diz estar perdido, não pronto nem sem falta."
+        "a": "Ele diz estar perdido, não pronto nem sem falta.",
+        "b": "Ele não pede para sair; confessa sua condição diante do Rei.",
+        "c": "Ele não corrige ninguém; reconhece a si mesmo no povo impuro."
       },
       "hint": "Veja o que Isaías diz de si logo depois do clamor.",
       "learningObjective": "Relacionar a santidade proclamada com a confissão de Isaías.",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Seres que escondem Deus"
+          "text": "Um silêncio total no céu"
         },
         {
           "id": "b",
@@ -658,7 +658,7 @@
         },
         {
           "id": "c",
-          "text": "Um silêncio total no céu"
+          "text": "Seres que escondem Deus"
         }
       ],
       "correctOptionId": "b",
@@ -666,8 +666,8 @@
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Nos dois textos, seres celestiais repetem sem parar que Deus é santo.",
       "feedbackWrong": {
-        "a": "Eles não escondem Deus; anunciam quem ele é.",
-        "c": "Nos dois textos há proclamação contínua, não silêncio."
+        "a": "Nos dois textos há proclamação contínua, não silêncio.",
+        "c": "Eles não escondem Deus; anunciam quem ele é."
       },
       "hint": "Compare o que os seres celestiais dizem nos dois textos.",
       "learningObjective": "Relacionar o clamor de Isaías com o louvor celestial do Apocalipse.",
@@ -743,23 +743,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lábios impuros"
+          "text": "meus olhos"
         },
         {
           "id": "b",
-          "text": "meus olhos"
+          "text": "lábios impuros"
         },
         {
           "id": "c",
           "text": "o Rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou homem de lábios impuros",
       "feedbackCorrect": "Ele não se compara ao povo; inclui a si mesmo entre os impuros.",
       "feedbackWrong": {
-        "b": "Os olhos viram o Rei; a descrição dele mesmo fala dos lábios.",
+        "a": "Os olhos viram o Rei; a descrição dele mesmo fala dos lábios.",
         "c": "O Rei é quem Isaías viu, não como ele se descreve."
       },
       "hint": "Procure como Isaías chama a si mesmo.",
@@ -787,7 +787,7 @@
         },
         {
           "id": "b",
-          "text": "Ele é glorioso e vem ao encontro de quem confessa"
+          "text": "Ele impressiona, mas não muda quem o vê"
         },
         {
           "id": "c",
@@ -795,17 +795,17 @@
         },
         {
           "id": "d",
-          "text": "Ele impressiona, mas não muda quem o vê"
+          "text": "Ele é glorioso e vem ao encontro de quem confessa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu vi o Senhor assentado sobre um alto e sublime trono",
       "feedbackCorrect": "O Rei glorioso é visto, Isaías confessa, e um serafim voa até ele.",
       "feedbackWrong": {
         "a": "A impureza é notada e nomeada por Isaías diante do Rei.",
-        "c": "Um serafim voa até Isaías: há aproximação, não distância fria.",
-        "d": "Isaías muda na hora: declara-se perdido e confessa seus lábios."
+        "b": "Isaías muda na hora: declara-se perdido e confessa seus lábios.",
+        "c": "Um serafim voa até Isaías: há aproximação, não distância fria."
       },
       "hint": "Siga a cena até o serafim que voa até Isaías.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o Deus santo.",
@@ -879,20 +879,20 @@
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "honra"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "toda a terra está repleta da sua glória",
       "feedbackCorrect": "Não é só o templo: toda a terra está repleta dessa presença gloriosa.",
       "feedbackWrong": {
         "a": "Não é reputação entre pessoas; é a presença que enche a terra.",
-        "c": "A palavra do texto fala da grandeza que enche a terra inteira."
+        "b": "A palavra do texto fala da grandeza que enche a terra inteira."
       },
       "hint": "É a palavra final da proclamação dos serafins.",
       "learningObjective": "Lembrar o termo que carrega o alcance da presença de Deus.",
@@ -923,24 +923,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Santidade sem obediência"
-        },
-        {
-          "id": "b",
           "text": "Chamados a ser santos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Santos só no templo"
+        },
+        {
+          "id": "c",
+          "text": "Santidade sem obediência"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Pedro liga quem Deus é ao modo de viver de quem pertence a ele.",
       "feedbackWrong": {
-        "a": "Pedro escreve a quem deve viver de modo santo em tudo.",
-        "c": "O chamado de Pedro vale para a vida toda, não só para o templo."
+        "b": "O chamado de Pedro vale para a vida toda, não só para o templo.",
+        "c": "Pedro escreve a quem deve viver de modo santo em tudo."
       },
       "hint": "Veja o chamado que Pedro faz a partir de quem Deus é.",
       "learningObjective": "Ligar a santidade de Deus ao chamado para uma vida santa.",

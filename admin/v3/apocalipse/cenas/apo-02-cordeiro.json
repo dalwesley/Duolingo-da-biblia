@@ -194,7 +194,7 @@
       "options": [
         {
           "id": "a",
-          "text": "anciãos"
+          "text": "seres viventes"
         },
         {
           "id": "b",
@@ -202,7 +202,7 @@
         },
         {
           "id": "c",
-          "text": "seres viventes"
+          "text": "anciãos"
         }
       ],
       "correctOptionId": "b",
@@ -210,8 +210,8 @@
       "evidenceSpan": "um Cordeiro de pé, como se tivesse sido morto",
       "feedbackCorrect": "No centro do trono está o Cordeiro de pé, como morto.",
       "feedbackWrong": {
-        "a": "Os anciãos estão ao redor; no meio está outro.",
-        "c": "Os seres viventes cercam o trono; o centro é de outro."
+        "a": "Os seres viventes cercam o trono; o centro é de outro.",
+        "c": "Os anciãos estão ao redor; no meio está outro."
       },
       "hint": "Procure o centro da cena.",
       "learningObjective": "Identificar o Cordeiro no trono.",
@@ -238,7 +238,7 @@
         },
         {
           "id": "b",
-          "text": "As lágrimas dos mártires"
+          "text": "As ofertas das igrejas"
         },
         {
           "id": "c",
@@ -246,7 +246,7 @@
         },
         {
           "id": "d",
-          "text": "As ofertas das igrejas"
+          "text": "As lágrimas dos mártires"
         }
       ],
       "correctOptionId": "c",
@@ -255,8 +255,8 @@
       "feedbackCorrect": "O próprio texto explica que o incenso são as orações dos santos.",
       "feedbackWrong": {
         "a": "Os cânticos vêm com harpas; as taças são outra coisa.",
-        "b": "O texto não liga as taças a lágrimas, mas a orações.",
-        "d": "O texto chama as taças de orações dos santos."
+        "b": "O texto chama as taças de orações dos santos.",
+        "d": "O texto não liga as taças a lágrimas, mas a orações."
       },
       "hint": "Leia a explicação no fim do versículo.",
       "learningObjective": "Observar o sentido do incenso.",
@@ -328,11 +328,11 @@
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "poder"
         },
         {
           "id": "c",
-          "text": "poder"
+          "text": "glória"
         }
       ],
       "correctOptionId": "a",
@@ -340,8 +340,8 @@
       "evidenceSpan": "e força, e honra, e glória, e louvor",
       "feedbackCorrect": "A lista de louvor ao Cordeiro termina com a palavra final do versículo.",
       "feedbackWrong": {
-        "b": "Essa palavra vem antes da última da lista.",
-        "c": "Essa palavra abre a lista, não a fecha."
+        "b": "Essa palavra abre a lista, não a fecha.",
+        "c": "Essa palavra vem antes da última da lista."
       },
       "hint": "Veja a última palavra da lista.",
       "learningObjective": "Lembrar o louvor ao Cordeiro.",
@@ -372,11 +372,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Tribo: só aparece em Apocalipse 5:9"
+          "text": "Compraste: o Cordeiro comprou para Deus"
         },
         {
           "id": "b",
-          "text": "Compraste: o Cordeiro comprou para Deus"
+          "text": "Tribo: só aparece em Apocalipse 5:9"
         },
         {
           "id": "c",
@@ -388,8 +388,8 @@
       "evidenceSpan": "de toda tribo, língua, povo e nação",
       "feedbackCorrect": "Língua aparece nos dois versos: Deus reúne gente de todos os povos e línguas.",
       "feedbackWrong": {
-        "a": "Tribo aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos.",
-        "b": "Compraste aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos."
+        "a": "Compraste aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos.",
+        "b": "Tribo aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de quais povos vêm os que foram comprados.",
       "learningObjective": "Ligar a salvação das nações em Apocalipse à visão de Daniel.",
@@ -469,11 +469,11 @@
         },
         {
           "id": "b",
-          "text": "taças de ouro"
+          "text": "uma harpa"
         },
         {
           "id": "c",
-          "text": "uma harpa"
+          "text": "taças de ouro"
         }
       ],
       "correctOptionId": "a",
@@ -481,8 +481,8 @@
       "evidenceSpan": "que são as orações dos santos",
       "feedbackCorrect": "O incenso das taças são as orações dos santos diante do Cordeiro.",
       "feedbackWrong": {
-        "b": "Isso é o recipiente; a explicação vem depois.",
-        "c": "A harpa acompanha o louvor; não explica o incenso."
+        "b": "A harpa acompanha o louvor; não explica o incenso.",
+        "c": "Isso é o recipiente; a explicação vem depois."
       },
       "hint": "Procure a explicação no fim do versículo.",
       "learningObjective": "Reconhecer a explicação do incenso.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele foi morto e comprou gente para Deus com seu sangue"
-        },
-        {
-          "id": "b",
-          "text": "Ele venceu os anciãos numa disputa no céu"
-        },
-        {
-          "id": "c",
           "text": "Ele recebeu o livro escondido dos outros"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ele é o ser mais antigo de toda a criação"
+        },
+        {
+          "id": "c",
+          "text": "Ele venceu os anciãos numa disputa no céu"
+        },
+        {
+          "id": "d",
+          "text": "Ele foi morto e comprou gente para Deus com seu sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
       "feedbackCorrect": "A dignidade do Cordeiro vem da sua morte que comprou gente para Deus.",
       "feedbackWrong": {
-        "b": "Não há disputa; há louvor unânime ao Cordeiro.",
-        "c": "Ele toma o livro abertamente da mão de quem está no trono.",
-        "d": "O cântico não fala de idade, mas da morte redentora."
+        "a": "Ele toma o livro abertamente da mão de quem está no trono.",
+        "b": "O cântico não fala de idade, mas da morte redentora.",
+        "c": "Não há disputa; há louvor unânime ao Cordeiro."
       },
       "hint": "Procure o motivo após a palavra digno.",
       "learningObjective": "Relacionar dignidade e morte do Cordeiro.",
@@ -595,24 +595,24 @@
       "options": [
         {
           "id": "a",
-          "text": "livro"
-        },
-        {
-          "id": "b",
           "text": "selos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sangue"
+        },
+        {
+          "id": "c",
+          "text": "livro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com o teu sangue, compraste para Deus",
       "feedbackCorrect": "Foi com o seu sangue que o Cordeiro comprou gente de todas as nações.",
       "feedbackWrong": {
-        "a": "O livro é o que o Cordeiro toma, não o preço da compra.",
-        "b": "Os selos são abertos no livro, não o preço pago."
+        "a": "Os selos são abertos no livro, não o preço pago.",
+        "c": "O livro é o que o Cordeiro toma, não o preço da compra."
       },
       "hint": "Veja o preço citado no cântico.",
       "learningObjective": "Compreender a compra pelo sangue.",
@@ -643,23 +643,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cordeiro que tira o pecado"
+          "text": "Um cordeiro apenas simbólico"
         },
         {
           "id": "b",
-          "text": "Um cordeiro apenas simbólico"
+          "text": "Cordeiro que tira o pecado"
         },
         {
           "id": "c",
           "text": "Sacrifício sem efeito no mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
       "feedbackCorrect": "João Batista anuncia o Cordeiro de Deus; no trono, ele compra as nações.",
       "feedbackWrong": {
-        "b": "Nos dois textos o Cordeiro age de verdade pelo mundo.",
+        "a": "Nos dois textos o Cordeiro age de verdade pelo mundo.",
         "c": "Em Apocalipse ele compra gente de toda nação com seu sangue."
       },
       "hint": "Compare o título dado a Jesus nos dois trechos.",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "foste morto"
+          "text": "novo cântico"
         },
         {
           "id": "b",
@@ -744,16 +744,16 @@
         },
         {
           "id": "c",
-          "text": "novo cântico"
+          "text": "foste morto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
       "feedbackCorrect": "O céu chama o Cordeiro de digno porque ele foi morto por nós.",
       "feedbackWrong": {
-        "b": "Isso mostra o alcance da compra, não o seu fundamento.",
-        "c": "Isso é a forma do louvor, não o motivo da dignidade."
+        "a": "Isso é a forma do louvor, não o motivo da dignidade.",
+        "b": "Isso mostra o alcance da compra, não o seu fundamento."
       },
       "hint": "Procure o motivo após a declaração de dignidade.",
       "learningObjective": "Sustentar a dignidade do Cordeiro com o texto.",
@@ -784,11 +784,11 @@
         },
         {
           "id": "c",
-          "text": "Quem conseguiu comprar a própria salvação"
+          "text": "Somente os anjos que cantam no céu"
         },
         {
           "id": "d",
-          "text": "Somente os anjos que cantam no céu"
+          "text": "Quem conseguiu comprar a própria salvação"
         }
       ],
       "correctOptionId": "a",
@@ -797,8 +797,8 @@
       "feedbackCorrect": "Os comprados vêm de todas as nações e são feitos reis e sacerdotes para Deus.",
       "feedbackWrong": {
         "b": "O texto lista toda tribo, língua, povo e nação.",
-        "c": "Quem compra é o Cordeiro, com seu sangue, não o salvo.",
-        "d": "Os anjos cantam; os comprados são gente das nações."
+        "c": "Os anjos cantam; os comprados são gente das nações.",
+        "d": "Quem compra é o Cordeiro, com seu sangue, não o salvo."
       },
       "hint": "Veja a origem e o destino dos comprados.",
       "learningObjective": "Escolher a interpretação sobre os salvos.",
@@ -866,24 +866,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdotes"
-        },
-        {
-          "id": "b",
           "text": "anjos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "anciãos"
+        },
+        {
+          "id": "c",
+          "text": "sacerdotes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E para o nosso Deus nos fizeste reis e sacerdotes",
       "feedbackCorrect": "O povo comprado é feito reis e sacerdotes para Deus.",
       "feedbackWrong": {
-        "b": "Anjos são outros seres da cena do trono.",
-        "c": "Anciãos adoram na cena; os comprados recebem outro papel."
+        "a": "Anjos são outros seres da cena do trono.",
+        "b": "Anciãos adoram na cena; os comprados recebem outro papel."
       },
       "hint": "Veja o segundo papel dado aos comprados.",
       "learningObjective": "Lembrar o papel do povo comprado.",
@@ -918,20 +918,20 @@
         },
         {
           "id": "b",
-          "text": "Um rei que nunca sofre"
+          "text": "Cordeiro levado à morte"
         },
         {
           "id": "c",
-          "text": "Cordeiro levado à morte"
+          "text": "Um rei que nunca sofre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um Cordeiro de pé, como se tivesse sido morto",
       "feedbackCorrect": "Isaías anuncia o servo como cordeiro à morte; João o vê de pé no trono.",
       "feedbackWrong": {
         "a": "A vitória do Cordeiro vem justamente da sua entrega até a morte.",
-        "b": "Nos dois textos o Cordeiro passa pelo sofrimento e pela morte."
+        "c": "Nos dois textos o Cordeiro passa pelo sofrimento e pela morte."
       },
       "hint": "Compare a figura do cordeiro nos dois trechos.",
       "learningObjective": "Ligar o Cordeiro do trono ao servo de Isaías.",

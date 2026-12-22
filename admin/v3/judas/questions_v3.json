@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Amados"
+        "text": "salvação comum"
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "Amados"
       },
       {
         "id": "c",
-        "text": "salvação comum"
+        "text": "fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "fé que foi entregue uma vez por todas aos santos",
     "feedbackCorrect": "O que foi entregue uma vez por todas aos santos é a fé recebida.",
     "feedbackWrong": {
-      "a": "Amados é como Judas chama os leitores no começo.",
-      "c": "A salvação comum era o assunto planejado da carta."
+      "a": "A salvação comum era o assunto planejado da carta.",
+      "b": "Amados é como Judas chama os leitores no começo."
     },
     "hint": "Procure o que os santos receberam.",
     "learningObjective": "Identificar a fé como o que foi entregue aos santos.",
@@ -93,25 +93,25 @@
       },
       {
         "id": "b",
-        "text": "Escondem dos santos"
+        "text": "Transformam em libertinagem"
       },
       {
         "id": "c",
-        "text": "Anunciam aos vizinhos"
+        "text": "Escondem dos santos"
       },
       {
         "id": "d",
-        "text": "Transformam em libertinagem"
+        "text": "Anunciam aos vizinhos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "transformam a graça de nosso Deus em libertinagem",
     "feedbackCorrect": "Eles usam a graça como desculpa para viver sem freio.",
     "feedbackWrong": {
       "a": "O texto diz o contrário, que eles a transformam em libertinagem.",
-      "b": "Nada é escondido dos santos no versículo citado.",
-      "c": "O texto não fala de anúncio, e sim de distorção da graça."
+      "c": "Nada é escondido dos santos no versículo citado.",
+      "d": "O texto não fala de anúncio, e sim de distorção da graça."
     },
     "hint": "Leia o meio do versículo.",
     "learningObjective": "Observar como os ímpios distorcem a graça.",
@@ -179,11 +179,11 @@
     "options": [
       {
         "id": "a",
-        "text": "convidados"
+        "text": "enviados"
       },
       {
         "id": "b",
-        "text": "enviados"
+        "text": "convidados"
       },
       {
         "id": "c",
@@ -195,8 +195,8 @@
     "evidenceSpan": "aos chamados, amados em Deus Pai e guardados em Jesus Cristo",
     "feedbackCorrect": "Os leitores são chamados, amados e guardados por Deus.",
     "feedbackWrong": {
-      "a": "Convidados não é a palavra que Judas usa aqui.",
-      "b": "O texto usa outra palavra antes de amados e guardados."
+      "a": "O texto usa outra palavra antes de amados e guardados.",
+      "b": "Convidados não é a palavra que Judas usa aqui."
     },
     "hint": "Veja a sequência de três descrições no versículo.",
     "learningObjective": "Lembrar como Judas descreve os leitores.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Judas 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Judas 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Judas 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+    "prompt": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+    "cue": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
     "verseRef": "Judas 1:3",
     "passageText": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A fé cristã foi entregue pelos apóstolos e não é reinventada."
+      "ref": "Gálatas 1:23",
+      "text": "Mas apenas ouviam dizer: Aquele que antes nos perseguia, agora prega a fé que outrora procurava destruir."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fé recebida, não inventada"
+        "text": "Fé: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Graça como desculpa"
+        "text": "Santos: os fiéis chamados por Deus"
       },
       {
         "id": "c",
-        "text": "Fé criada por cada geração"
+        "text": "Exortar: Judas pede ânimo à igreja"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "fé que foi entregue uma vez por todas aos santos",
-    "feedbackCorrect": "A fé foi entregue uma vez por todas, e não criada de novo.",
+    "evidenceSpan": "pela fé que foi entregue",
+    "feedbackCorrect": "A fé aparece nos dois versos: a fé que Judas defende é a que Paulo antes combatia.",
     "feedbackWrong": {
-      "b": "Essa é a distorção denunciada em Judas 1:4.",
-      "c": "O texto diz que ela foi entregue uma vez por todas."
+      "b": "Santos está só em Judas 1:3. Procure a palavra que está nos dois versos.",
+      "c": "Exortar está só em Judas 1:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quantas vezes a entrega aconteceu.",
-    "learningObjective": "Ligar Judas 1:3 à fé recebida e não inventada.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar a fé defendida por Judas à fé que Paulo prega.",
     "evidence": [
-      "Judas 1:3"
-    ]
+      "Judas 1:3",
+      "Gálatas 1:23"
+    ],
+    "link": {
+      "a": [
+        "fé",
+        "santos",
+        "exortá-los"
+      ],
+      "b": [
+        "fé",
+        "prega",
+        "destruir"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A fé que Judas manda defender é a que Paulo antes combatia e agora prega."
+    }
   },
   {
     "id": "judas-cam-jd-01-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dissimuladamente"
+        "text": "libertinagem"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "libertinagem"
+        "text": "dissimuladamente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "se introduziram dissimuladamente",
     "feedbackCorrect": "Eles entraram dissimuladamente, escondendo quem eram.",
     "feedbackWrong": {
-      "b": "Juízo é o destino anunciado, não o modo de entrar.",
-      "c": "Libertinagem descreve o uso errado da graça, não a entrada."
+      "a": "Libertinagem descreve o uso errado da graça, não a entrada.",
+      "b": "Juízo é o destino anunciado, não o modo de entrar."
     },
     "hint": "Procure a palavra ligada a introduzir-se.",
     "learningObjective": "Reconhecer como os impostores entraram na comunidade.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os leitores dispensam qualquer aviso"
-      },
-      {
-        "id": "b",
-        "text": "Um perigo entrou e ameaça a fé recebida"
-      },
-      {
-        "id": "c",
         "text": "A salvação comum deixou de importar"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ele prefere falar de si mesmo"
+      },
+      {
+        "id": "c",
+        "text": "Um perigo entrou e ameaça a fé recebida"
+      },
+      {
+        "id": "d",
+        "text": "Os leitores dispensam qualquer aviso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "senti-me obrigado a exortá-los a batalhar diligentemente",
     "feedbackCorrect": "Impostores entraram, e Judas se vê obrigado a exortar os amados.",
     "feedbackWrong": {
-      "a": "Ele escreve justamente para lembrar e exortar os leitores.",
-      "c": "Ele planejava escrever sobre a salvação comum com esforço.",
-      "d": "O foco dele é guardar os leitores, e não falar de si."
+      "a": "Ele planejava escrever sobre a salvação comum com esforço.",
+      "b": "O foco dele é guardar os leitores, e não falar de si.",
+      "d": "Ele escreve justamente para lembrar e exortar os leitores."
     },
     "hint": "Ligue o versículo 3 ao motivo dado no versículo 4.",
     "learningObjective": "Relacionar a mudança da carta ao perigo na comunidade.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "irmão"
-      },
-      {
-        "id": "b",
         "text": "Soberano"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vizinho"
+      },
+      {
+        "id": "c",
+        "text": "irmão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "negam o nosso único Soberano e Senhor, Jesus Cristo",
     "feedbackCorrect": "Ao viver sem freio, eles negam Jesus como único Soberano e Senhor.",
     "feedbackWrong": {
-      "a": "Irmão descreve Judas em relação a Tiago, não Jesus aqui.",
-      "c": "O título negado vem junto de Senhor no fim do versículo."
+      "b": "O título negado vem junto de Senhor no fim do versículo.",
+      "c": "Irmão descreve Judas em relação a Tiago, não Jesus aqui."
     },
     "hint": "Veja os dois títulos dados a Jesus no fim.",
     "learningObjective": "Compreender que distorcer a graça nega o Senhor.",
@@ -484,27 +502,44 @@
       },
       {
         "id": "b",
-        "text": "A graça ensina vida piedosa"
+        "text": "A graça serve ao pecado"
       },
       {
         "id": "c",
-        "text": "A graça serve ao pecado"
+        "text": "A graça ensina vida piedosa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "transformam a graça de nosso Deus em libertinagem",
     "feedbackCorrect": "Para Paulo, a graça ensina a renunciar à impiedade e viver bem.",
     "feedbackWrong": {
       "a": "Tito diz que a graça ensina a renunciar à impiedade.",
-      "c": "Usar a graça para pecar é a distorção que Judas denuncia."
+      "b": "Usar a graça para pecar é a distorção que Judas denuncia."
     },
     "hint": "Compare o que a graça faz nos dois textos.",
     "learningObjective": "Relacionar a graça em Judas e em Tito.",
     "evidence": [
       "Judas 1:4",
       "Tito 2:11–12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "graça",
+        "libertinagem",
+        "Soberano"
+      ],
+      "b": [
+        "ensinando-nos",
+        "todos os homens",
+        "século"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judas diz que a graça não é licença; Tito diz que a graça ensina a viver com piedade."
+    }
   },
   {
     "id": "judas-pro-jd-01-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "grande Dia"
+        "text": "estado original"
       },
       {
         "id": "b",
-        "text": "estado original"
+        "text": "grande Dia"
       },
       {
         "id": "c",
         "text": "próprio lar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não guardaram seu estado original",
     "feedbackCorrect": "Os anjos não guardaram o estado que Deus lhes havia dado.",
     "feedbackWrong": {
-      "a": "O grande Dia é o tempo do juízo, não o que guardariam.",
+      "b": "O grande Dia é o tempo do juízo, não o que guardariam.",
       "c": "O próprio lar é o que eles abandonaram depois."
     },
     "hint": "Leia a primeira parte do versículo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Isso é liberdade ensinada por Deus"
+        "text": "Isso nega Jesus como Senhor"
       },
       {
         "id": "b",
-        "text": "Isso mostra maturidade espiritual"
-      },
-      {
-        "id": "c",
         "text": "Isso prova amor por Jesus"
       },
       {
+        "id": "c",
+        "text": "Isso é liberdade ensinada por Deus"
+      },
+      {
         "id": "d",
-        "text": "Isso nega Jesus como Senhor"
+        "text": "Isso mostra maturidade espiritual"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "negam o nosso único Soberano e Senhor, Jesus Cristo",
     "feedbackCorrect": "Usar a graça para pecar é, no fundo, negar Jesus como Senhor.",
     "feedbackWrong": {
-      "a": "Deus não ensina liberdade para viver em libertinagem.",
-      "b": "Judas chama essas pessoas de ímpias, não de maduras.",
-      "c": "O texto liga essa prática a negar o Senhor, não a amá-lo."
+      "b": "O texto liga essa prática a negar o Senhor, não a amá-lo.",
+      "c": "Deus não ensina liberdade para viver em libertinagem.",
+      "d": "Judas chama essas pessoas de ímpias, não de maduras."
     },
     "hint": "Veja o que essa prática faz com Jesus no fim do versículo.",
     "learningObjective": "Escolher a interpretação que Judas 1:4 sustenta.",
@@ -686,23 +721,23 @@
     "options": [
       {
         "id": "a",
-        "text": "descanso"
+        "text": "juízo"
       },
       {
         "id": "b",
-        "text": "juízo"
+        "text": "descanso"
       },
       {
         "id": "c",
         "text": "retorno"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para o juízo do grande Dia",
     "feedbackCorrect": "Eles estão guardados sob trevas para o juízo do grande Dia.",
     "feedbackWrong": {
-      "a": "O texto fala de trevas e algemas, não de descanso.",
+      "b": "O texto fala de trevas e algemas, não de descanso.",
       "c": "Não há retorno prometido; há juízo marcado."
     },
     "hint": "Veja o destino marcado no fim do trecho.",
@@ -734,31 +769,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardar a fé até o fim"
+        "text": "Inventar uma fé nova"
       },
       {
         "id": "b",
-        "text": "Brigar com as pessoas"
+        "text": "Guardar a fé até o fim"
       },
       {
         "id": "c",
-        "text": "Inventar uma fé nova"
+        "text": "Brigar com as pessoas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "batalhar diligentemente pela fé",
     "feedbackCorrect": "Paulo termina a vida dizendo que guardou a fé recebida.",
     "feedbackWrong": {
-      "b": "Guardar a fé é firmeza no ensino, não briga com pessoas.",
-      "c": "A fé é entregue e guardada, não inventada de novo."
+      "a": "A fé é entregue e guardada, não inventada de novo.",
+      "c": "Guardar a fé é firmeza no ensino, não briga com pessoas."
     },
     "hint": "Veja o verbo que Paulo usa no fim da vida.",
     "learningObjective": "Ligar o chamado de Judas ao testemunho de Paulo.",
     "evidence": [
       "Judas 1:3",
       "2 Timóteo 4:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "batalhar",
+        "salvação comum",
+        "santos"
+      ],
+      "b": [
+        "combate",
+        "completei",
+        "guardei a fé"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judas manda lutar pela fé; Paulo diz que lutou e guardou a fé até o fim.",
+      "ask": true
+    }
   },
   {
     "id": "judas-sem-jd-02-01",
@@ -814,11 +867,11 @@
       },
       {
         "id": "b",
-        "text": "vida eterna"
+        "text": "nosso Senhor"
       },
       {
         "id": "c",
-        "text": "nosso Senhor"
+        "text": "vida eterna"
       }
     ],
     "correctOptionId": "a",
@@ -826,8 +879,8 @@
     "evidenceSpan": "Mantenham-se no amor de Deus",
     "feedbackCorrect": "Os crentes devem manter-se no amor de Deus enquanto aguardam.",
     "feedbackWrong": {
-      "b": "Vida eterna é o destino da espera, não o lugar de permanecer.",
-      "c": "Nosso Senhor é quem trará a misericórdia aguardada."
+      "b": "Nosso Senhor é quem trará a misericórdia aguardada.",
+      "c": "Vida eterna é o destino da espera, não o lugar de permanecer."
     },
     "hint": "Procure o lugar ligado ao verbo manter-se.",
     "learningObjective": "Identificar o amor de Deus como lugar de permanência.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Com zombaria"
-      },
-      {
-        "id": "b",
-        "text": "Com compaixão"
-      },
-      {
-        "id": "c",
         "text": "Com indiferença"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Com desprezo"
+      },
+      {
+        "id": "c",
+        "text": "Com compaixão"
+      },
+      {
+        "id": "d",
+        "text": "Com zombaria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tenham compaixão de alguns que estão na incerteza",
     "feedbackCorrect": "Quem está na incerteza deve receber compaixão, e não desprezo.",
     "feedbackWrong": {
-      "a": "Zombar é o caminho dos escarnecedores, não dos amados.",
-      "c": "Indiferença abandona quem o texto manda acolher.",
-      "d": "O texto manda compaixão, e não desprezo por quem duvida."
+      "a": "Indiferença abandona quem o texto manda acolher.",
+      "b": "O texto manda compaixão, e não desprezo por quem duvida.",
+      "d": "Zombar é o caminho dos escarnecedores, não dos amados."
     },
     "hint": "Leia a ordem dada no versículo.",
     "learningObjective": "Observar a compaixão com quem duvida.",
@@ -940,24 +993,24 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
-      },
-      {
-        "id": "b",
         "text": "compaixão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "desprezo"
+      },
+      {
+        "id": "c",
+        "text": "medo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tenham compaixão de alguns que estão na incerteza",
     "feedbackCorrect": "A resposta a quem duvida começa com compaixão.",
     "feedbackWrong": {
-      "a": "O temor aparece no versículo seguinte, ligado a salvar.",
-      "c": "Desprezo fecha a porta que o texto manda abrir."
+      "b": "Desprezo fecha a porta que o texto manda abrir.",
+      "c": "O temor aparece no versículo seguinte, ligado a salvar."
     },
     "hint": "É a atitude pedida logo no começo do versículo.",
     "learningObjective": "Lembrar a compaixão com quem está na incerteza.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Judas 1:20 comunica que se liga a este contexto?",
-    "prompt": "O que Judas 1:20 comunica que se liga a este contexto?",
-    "cue": "O que Judas 1:20 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
+    "prompt": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
+    "cue": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
     "verseRef": "Judas 1:20",
     "passageText": "Mas vocês, amados, edificando-se na sua fé santíssima, orando no Espírito Santo,",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Mas vocês, amados, edificando-se na sua fé santíssima, orando no Espírito Santo,"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os amados se fortalecem orando no Espírito Santo."
+      "ref": "1 Coríntios 14:4",
+      "text": "Aquele que fala em línguas estranhas edifica a si mesmo, mas o que profetiza edifica a igreja."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fortalecer-se orando no Espírito"
+        "text": "Línguas: Paulo fala de línguas estranhas"
       },
       {
         "id": "b",
-        "text": "Isolar-se de quem duvida"
+        "text": "Orando: a oração no Espírito em Judas"
       },
       {
         "id": "c",
-        "text": "Desistir da fé recebida"
+        "text": "Edificando: a mesma raiz nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "edificando-se na sua fé santíssima, orando no Espírito Santo",
-    "feedbackCorrect": "Edificar-se na fé acontece orando no Espírito Santo.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "edificando-se na sua fé santíssima",
+    "feedbackCorrect": "Edificando e edifica têm a mesma raiz: os dois versos falam de edificar.",
     "feedbackWrong": {
-      "b": "O texto seguinte manda ter compaixão de quem duvida.",
-      "c": "O chamado é edificar-se na fé, e não desistir dela."
+      "a": "Línguas está só em 1 Coríntios 14:4. Procure a palavra da mesma raiz nos dois versos.",
+      "b": "Orando está só em Judas 1:20. Procure a palavra da mesma raiz nos dois versos."
     },
-    "hint": "Veja o que acompanha edificar-se na fé.",
-    "learningObjective": "Ligar Judas 1:20 ao fortalecimento pela oração.",
+    "hint": "Procure a palavra da mesma raiz nos dois versos.",
+    "learningObjective": "Ligar edificar a fé e a igreja em Judas e em Paulo.",
     "evidence": [
-      "Judas 1:20"
-    ]
+      "Judas 1:20",
+      "1 Coríntios 14:4"
+    ],
+    "link": {
+      "a": [
+        "edificando-se",
+        "orando",
+        "Espírito Santo"
+      ],
+      "b": [
+        "edifica",
+        "línguas estranhas",
+        "profetiza"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam de edificar: a fé se fortalece, e a igreja é edificada."
+    }
   },
   {
     "id": "judas-cam-jd-02-01",
@@ -1063,7 +1134,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "amados"
       },
       {
         "id": "b",
@@ -1071,16 +1142,16 @@
       },
       {
         "id": "c",
-        "text": "amados"
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas vocês, amados",
     "feedbackCorrect": "O Mas separa os escarnecedores do caminho dos amados.",
     "feedbackWrong": {
-      "b": "Orando descreve a prática, não a virada do texto.",
-      "c": "Amados nomeia os leitores, mas não marca a virada."
+      "a": "Amados nomeia os leitores, mas não marca a virada.",
+      "b": "Orando descreve a prática, não a virada do texto."
     },
     "hint": "Procure a conjunção que muda o foco para os amados.",
     "learningObjective": "Reconhecer o contraste entre escarnecedores e amados.",
@@ -1107,7 +1178,7 @@
       },
       {
         "id": "b",
-        "text": "Orar fortalece a fé de quem permanece em Deus"
+        "text": "O amor de Deus depende só do esforço"
       },
       {
         "id": "c",
@@ -1115,17 +1186,17 @@
       },
       {
         "id": "d",
-        "text": "O amor de Deus depende só do esforço"
+        "text": "Orar fortalece a fé de quem permanece em Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "edificando-se na sua fé santíssima, orando no Espírito Santo",
     "feedbackCorrect": "Orando no Espírito, os amados se edificam e se mantêm no amor.",
     "feedbackWrong": {
       "a": "O texto junta oração e permanência no mesmo caminho.",
-      "c": "A oração acompanha a permanência, e não a substitui.",
-      "d": "A carta termina no Deus poderoso para guardar, não no esforço só."
+      "b": "A carta termina no Deus poderoso para guardar, não no esforço só.",
+      "c": "A oração acompanha a permanência, e não a substitui."
     },
     "hint": "Junte os verbos dos dois versículos.",
     "learningObjective": "Relacionar oração e permanência no amor de Deus.",
@@ -1197,20 +1268,20 @@
       },
       {
         "id": "b",
-        "text": "distância"
+        "text": "misericórdia"
       },
       {
         "id": "c",
-        "text": "misericórdia"
+        "text": "distância"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "aguardando a misericórdia de nosso Senhor Jesus Cristo",
     "feedbackCorrect": "Eles aguardam a misericórdia de Jesus para a vida eterna.",
     "feedbackWrong": {
       "a": "O que se aguarda é misericórdia, e não sentença.",
-      "b": "A espera é por misericórdia que aproxima, não distância."
+      "c": "A espera é por misericórdia que aproxima, não distância."
     },
     "hint": "Veja o que a espera recebe de Jesus.",
     "learningObjective": "Compreender a espera pela misericórdia de Jesus.",
@@ -1265,7 +1336,24 @@
     "evidence": [
       "Judas 1:21",
       "João 15:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Mantenham-se",
+        "aguardando",
+        "vida eterna"
+      ],
+      "b": [
+        "permaneçam",
+        "o Pai",
+        "amei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judas e Jesus pedem o mesmo: ficar firme no amor de Deus."
+    }
   },
   {
     "id": "judas-pro-jd-02-01",
@@ -1361,7 +1449,7 @@
       },
       {
         "id": "b",
-        "text": "Evitar qualquer pessoa em dúvida"
+        "text": "Ajudar com compaixão e cuidado"
       },
       {
         "id": "c",
@@ -1369,17 +1457,17 @@
       },
       {
         "id": "d",
-        "text": "Ajudar com compaixão e cuidado"
+        "text": "Evitar qualquer pessoa em dúvida"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Salvem os outros com temor, arrebatando-os do fogo",
     "feedbackCorrect": "O texto junta compaixão por pessoas e cuidado com o pecado.",
     "feedbackWrong": {
       "a": "O próprio texto pede temor ao salvar os outros.",
-      "b": "O texto manda arrebatar do fogo, e não evitar pessoas.",
-      "c": "Ajudar não aprova o pecado, que o texto manda detestar."
+      "c": "Ajudar não aprova o pecado, que o texto manda detestar.",
+      "d": "O texto manda arrebatar do fogo, e não evitar pessoas."
     },
     "hint": "Junte compaixão e temor do mesmo versículo.",
     "learningObjective": "Escolher a interpretação de Judas 1:23 sobre ajudar.",
@@ -1447,24 +1535,24 @@
     "options": [
       {
         "id": "a",
-        "text": "perguntas"
+        "text": "passeios"
       },
       {
         "id": "b",
-        "text": "tropeços"
+        "text": "perguntas"
       },
       {
         "id": "c",
-        "text": "passeios"
+        "text": "tropeços"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "poderoso para vos guardar de tropeços",
     "feedbackCorrect": "Deus pode guardar de tropeços e apresentar os crentes com alegria.",
     "feedbackWrong": {
-      "a": "Perguntas e dúvidas recebem compaixão, não esse nome aqui.",
-      "c": "O perigo nomeado no texto não é esse."
+      "a": "O perigo nomeado no texto não é esse.",
+      "b": "Perguntas e dúvidas recebem compaixão, não esse nome aqui."
     },
     "hint": "Veja o perigo do qual Deus guarda.",
     "learningObjective": "Lembrar que Deus guarda os crentes de tropeçar.",
@@ -1519,7 +1607,25 @@
     "evidence": [
       "Judas 1:24",
       "1 Pedro 1:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tropeços",
+        "poderoso",
+        "vos apresentar"
+      ],
+      "b": [
+        "salvação",
+        "pela fé",
+        "último tempo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judas promete guardar de tropeços; Pedro diz que essa guarda leva à salvação.",
+      "ask": true
+    }
   },
   {
     "id": "judas-sem-jd-boss-01",
@@ -1619,21 +1725,21 @@
       },
       {
         "id": "c",
-        "text": "Dissimuladamente, sem alarde"
+        "text": "A convite dos amados"
       },
       {
         "id": "d",
-        "text": "A convite dos amados"
+        "text": "Dissimuladamente, sem alarde"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se introduziram dissimuladamente",
     "feedbackCorrect": "Eles se introduziram dissimuladamente na comunidade.",
     "feedbackWrong": {
       "a": "O texto destaca justamente a entrada escondida.",
       "b": "Nenhuma carta dos apóstolos apresenta essas pessoas.",
-      "d": "Os amados não convidaram; eles se introduziram."
+      "c": "Os amados não convidaram; eles se introduziram."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Relembrar como os impostores entraram.",
@@ -1701,11 +1807,11 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
+        "text": "força"
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "justiça"
       },
       {
         "id": "c",
@@ -1717,8 +1823,8 @@
     "evidenceSpan": "Que a misericórdia, a paz e o amor de Deus sejam multiplicados em vocês",
     "feedbackCorrect": "Judas deseja misericórdia, paz e amor multiplicados nos leitores.",
     "feedbackWrong": {
-      "a": "A primeira palavra da saudação não é essa.",
-      "b": "Força não aparece nesta saudação de Judas."
+      "a": "Força não aparece nesta saudação de Judas.",
+      "b": "A primeira palavra da saudação não é essa."
     },
     "hint": "É a primeira bênção da lista.",
     "learningObjective": "Lembrar a saudação de Judas aos leitores.",
@@ -1749,29 +1855,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Chamados, amados e guardados"
-      },
-      {
-        "id": "b",
         "text": "Perdidos e sem amor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sozinhos e sem cuidado"
+      },
+      {
+        "id": "c",
+        "text": "Chamados, amados e guardados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "chamados, amados em Deus Pai e guardados em Jesus Cristo",
     "feedbackCorrect": "Os leitores são chamados, amados e guardados por Deus.",
     "feedbackWrong": {
-      "b": "Eles são amados em Deus Pai, e não perdidos sem amor.",
-      "c": "O texto afirma justamente o cuidado de Deus por eles."
+      "a": "Eles são amados em Deus Pai, e não perdidos sem amor.",
+      "b": "O texto afirma justamente o cuidado de Deus por eles."
     },
     "hint": "Veja as três descrições dos leitores.",
     "learningObjective": "Ligar Judas 1:1 ao cuidado de Deus pelos leitores.",
     "evidence": [
       "Judas 1:1"
+    ],
+    "pairs": [
+      {
+        "left": "Judas",
+        "right": "Servo de Jesus Cristo",
+        "ref": "Judas 1:1"
+      },
+      {
+        "left": "Homens ímpios",
+        "right": "Transformam a graça em libertinagem",
+        "ref": "Judas 1:4"
+      },
+      {
+        "left": "Fé",
+        "right": "Entregue uma vez por todas",
+        "ref": "Judas 1:3"
+      }
     ]
   },
   {
@@ -1912,20 +2035,20 @@
       },
       {
         "id": "b",
-        "text": "desprovidos"
+        "text": "divisões"
       },
       {
         "id": "c",
-        "text": "divisões"
+        "text": "desprovidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "desprovidos do Espírito",
     "feedbackCorrect": "Quem divide é descrito como desprovido do Espírito.",
     "feedbackWrong": {
       "a": "Sensuais descreve o modo de viver, não a falta citada.",
-      "c": "Divisões são o efeito causado, não a falta do Espírito."
+      "b": "Divisões são o efeito causado, não a falta do Espírito."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Reconhecer a marca de quem causa divisões.",
@@ -1948,7 +2071,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Impostores distorcem a graça na comunidade"
+        "text": "Os apóstolos mudaram o ensino"
       },
       {
         "id": "b",
@@ -1956,20 +2079,20 @@
       },
       {
         "id": "c",
-        "text": "Os apóstolos mudaram o ensino"
+        "text": "Impostores distorcem a graça na comunidade"
       },
       {
         "id": "d",
         "text": "A graça autoriza viver sem freio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "se introduziram dissimuladamente",
     "feedbackCorrect": "A urgência nasce dos impostores que distorcem a graça por dentro.",
     "feedbackWrong": {
+      "a": "A fé guardada é justamente a entregue pelos apóstolos.",
       "b": "A fé foi entregue, e não inventada pelos santos.",
-      "c": "A fé guardada é justamente a entregue pelos apóstolos.",
       "d": "Isso é a distorção denunciada, não o ensino da graça."
     },
     "hint": "Ligue o motivo do versículo 4 ao chamado do 3.",
@@ -2038,24 +2161,24 @@
     "options": [
       {
         "id": "a",
-        "text": "missionários"
+        "text": "guardiões"
       },
       {
         "id": "b",
-        "text": "escarnecedores"
+        "text": "missionários"
       },
       {
         "id": "c",
-        "text": "guardiões"
+        "text": "escarnecedores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "haverá escarnecedores que seguirão suas ímpias paixões",
     "feedbackCorrect": "Os apóstolos anunciaram escarnecedores guiados por paixões ímpias.",
     "feedbackWrong": {
-      "a": "O aviso não é sobre enviados, e sim sobre zombadores.",
-      "c": "Guardiões não é a palavra do aviso dos apóstolos."
+      "a": "Guardiões não é a palavra do aviso dos apóstolos.",
+      "b": "O aviso não é sobre enviados, e sim sobre zombadores."
     },
     "hint": "Veja quem surgiria nos últimos dias.",
     "learningObjective": "Compreender o aviso sobre os escarnecedores.",
@@ -2086,7 +2209,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A graça dispensa Jesus"
+        "text": "A graça serve ao pecado"
       },
       {
         "id": "b",
@@ -2094,7 +2217,7 @@
       },
       {
         "id": "c",
-        "text": "A graça serve ao pecado"
+        "text": "A graça dispensa Jesus"
       }
     ],
     "correctOptionId": "b",
@@ -2102,14 +2225,31 @@
     "evidenceSpan": "transformam a graça de nosso Deus em libertinagem",
     "feedbackCorrect": "Para Paulo, a graça ensina a renunciar à impiedade e viver bem.",
     "feedbackWrong": {
-      "a": "Negar Jesus é justamente a marca dos impostores.",
-      "c": "Usar a graça para pecar é a distorção que Judas denuncia."
+      "a": "Usar a graça para pecar é a distorção que Judas denuncia.",
+      "c": "Negar Jesus é justamente a marca dos impostores."
     },
     "hint": "Compare o que a graça faz nos dois textos.",
     "learningObjective": "Relacionar a graça em Judas e em Tito.",
     "evidence": [
       "Judas 1:4",
       "Tito 2:11–12"
+    ],
+    "pairs": [
+      {
+        "left": "Espírito Santo",
+        "right": "Oração que edifica a fé",
+        "ref": "Judas 1:20"
+      },
+      {
+        "left": "Misericórdia",
+        "right": "Espera a vida eterna",
+        "ref": "Judas 1:21"
+      },
+      {
+        "left": "Graça de Deus",
+        "right": "Ensina vida sensata, justa e piedosa",
+        "ref": "Tito 2:12"
+      }
     ]
   },
   {
@@ -2127,7 +2267,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vida eterna"
+        "text": "amor de Deus"
       },
       {
         "id": "b",
@@ -2135,16 +2275,16 @@
       },
       {
         "id": "c",
-        "text": "amor de Deus"
+        "text": "vida eterna"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para a vida eterna",
     "feedbackCorrect": "A espera pela misericórdia de Jesus mira a vida eterna.",
     "feedbackWrong": {
-      "b": "Nosso Senhor é quem trará a misericórdia aguardada.",
-      "c": "Amor de Deus é onde permanecer, não o alvo final citado."
+      "a": "Amor de Deus é onde permanecer, não o alvo final citado.",
+      "b": "Nosso Senhor é quem trará a misericórdia aguardada."
     },
     "hint": "Leia as últimas palavras do versículo.",
     "learningObjective": "Reconhecer a vida eterna como alvo da espera.",
@@ -2286,29 +2426,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ter compaixão aprovando tudo"
-      },
-      {
-        "id": "b",
         "text": "Aguardar sem ajudar ninguém"
       },
       {
+        "id": "b",
+        "text": "Ser firme dispensando compaixão"
+      },
+      {
         "id": "c",
-        "text": "Permanecer em Deus e ter compaixão"
+        "text": "Ter compaixão aprovando tudo"
       },
       {
         "id": "d",
-        "text": "Ser firme dispensando compaixão"
+        "text": "Permanecer em Deus e ter compaixão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Mantenham-se no amor de Deus",
     "feedbackCorrect": "Firmeza em Deus e compaixão por quem duvida andam juntas.",
     "feedbackWrong": {
-      "a": "Compaixão não aprova o pecado, tratado com temor no texto.",
-      "b": "Quem aguarda também é chamado a socorrer os outros.",
-      "d": "O texto seguinte manda ter compaixão de quem duvida."
+      "a": "Quem aguarda também é chamado a socorrer os outros.",
+      "b": "O texto seguinte manda ter compaixão de quem duvida.",
+      "c": "Compaixão não aprova o pecado, tratado com temor no texto."
     },
     "hint": "Junte os versículos 21 e 22 antes de escolher.",
     "learningObjective": "Escolher a leitura que junta firmeza e misericórdia.",
@@ -2378,24 +2518,24 @@
     "options": [
       {
         "id": "a",
-        "text": "divididos"
-      },
-      {
-        "id": "b",
         "text": "temerosos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "imaculados"
+      },
+      {
+        "id": "c",
+        "text": "divididos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para vos apresentar com exultação, imaculados diante da sua glória",
     "feedbackCorrect": "Deus apresentará os crentes imaculados, com exultação, diante da glória.",
     "feedbackWrong": {
-      "a": "Divididos descreve os escarnecedores, não os guardados.",
-      "b": "A apresentação é com exultação, e não com medo."
+      "a": "A apresentação é com exultação, e não com medo.",
+      "c": "Divididos descreve os escarnecedores, não os guardados."
     },
     "hint": "Veja a palavra junto de exultação no versículo.",
     "learningObjective": "Lembrar a apresentação final dos crentes por Deus.",
@@ -2430,26 +2570,48 @@
       },
       {
         "id": "b",
-        "text": "Guardados pelo poder de Deus"
+        "text": "Sem Deus para guardar"
       },
       {
         "id": "c",
-        "text": "Sem Deus para guardar"
+        "text": "Guardados pelo poder de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "poderoso para vos guardar de tropeços",
     "feedbackCorrect": "Nos dois textos, quem guarda os crentes é o poder de Deus.",
     "feedbackWrong": {
       "a": "Pedro liga a guarda ao poder de Deus, não ao esforço só.",
-      "c": "Os dois textos afirmam justamente essa guarda de Deus."
+      "b": "Os dois textos afirmam justamente essa guarda de Deus."
     },
     "hint": "Veja quem guarda nos dois textos.",
     "learningObjective": "Ligar a guarda de Deus em Judas e em Pedro.",
     "evidence": [
       "Judas 1:24",
       "1 Pedro 1:5"
+    ],
+    "pairs": [
+      {
+        "left": "Judas",
+        "right": "Servo de Jesus Cristo",
+        "ref": "Judas 1:1"
+      },
+      {
+        "left": "Deus",
+        "right": "Poderoso para guardar de tropeços",
+        "ref": "Judas 1:24"
+      },
+      {
+        "left": "Homens ímpios",
+        "right": "Negam o único Soberano",
+        "ref": "Judas 1:4"
+      },
+      {
+        "left": "Salvação",
+        "right": "Prestes a se revelar",
+        "ref": "1 Pedro 1:5"
+      }
     ]
   },
   {
@@ -2467,7 +2629,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juízo"
+        "text": "libertinagem"
       },
       {
         "id": "b",
@@ -2475,7 +2637,7 @@
       },
       {
         "id": "c",
-        "text": "libertinagem"
+        "text": "juízo"
       }
     ],
     "correctOptionId": "b",
@@ -2483,8 +2645,8 @@
     "evidenceSpan": "negam o nosso único Soberano e Senhor, Jesus Cristo",
     "feedbackCorrect": "Eles negam Jesus, o único Soberano e Senhor.",
     "feedbackWrong": {
-      "a": "Juízo é o destino anunciado, não o título de Jesus.",
-      "c": "Libertinagem é o uso errado da graça, não um título."
+      "a": "Libertinagem é o uso errado da graça, não um título.",
+      "c": "Juízo é o destino anunciado, não o título de Jesus."
     },
     "hint": "Leia os títulos no fim do versículo.",
     "learningObjective": "Sustentar que distorcer a graça nega o Senhor.",

@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "Escritura"
       },
       {
         "id": "b",
-        "text": "ensino"
+        "text": "Deus"
       },
       {
         "id": "c",
-        "text": "Escritura"
+        "text": "ensino"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
     "feedbackCorrect": "A Escritura é inspirada por ele, segundo o texto.",
     "feedbackWrong": {
-      "b": "O ensino é um dos usos dela, não sua fonte.",
-      "c": "Ela é o que recebe a inspiração, não quem inspira."
+      "a": "Ela é o que recebe a inspiração, não quem inspira.",
+      "c": "O ensino é um dos usos dela, não sua fonte."
     },
     "hint": "Procure a fonte dela no versículo.",
     "learningObjective": "Identificar Deus como fonte da Escritura.",
@@ -93,7 +93,7 @@
       },
       {
         "id": "b",
-        "text": "Para ensino, repreensão, correção e instrução"
+        "text": "Só para o ensino em público"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Só para o ensino em público"
+        "text": "Para ensino, repreensão, correção e instrução"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "útil para o ensino, para a repreensão, para a correção",
     "feedbackCorrect": "Paulo lista quatro usos ligados ao ensino e à correção.",
     "feedbackWrong": {
       "a": "O texto liga a Escritura à vida, não só à memória.",
-      "c": "Ela corrige justamente quem precisa mudar.",
-      "d": "O ensino é um uso entre outros citados por Paulo."
+      "b": "O ensino é um uso entre outros citados por Paulo.",
+      "c": "Ela corrige justamente quem precisa mudar."
     },
     "hint": "Conte os usos citados depois de útil.",
     "learningObjective": "Observar os usos da Escritura citados no texto.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "obra"
+        "text": "fé"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "obra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "completamente preparado para toda boa obra",
     "feedbackCorrect": "Ele fica preparado para toda boa ação a serviço de Deus.",
     "feedbackWrong": {
-      "b": "O versículo fala do que ele fará, não de um tipo de vida.",
-      "c": "A fé aparece em 3:15; aqui o foco é a prática."
+      "a": "A fé aparece em 3:15; aqui o foco é a prática.",
+      "b": "O versículo fala do que ele fará, não de um tipo de vida."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Lembrar o alvo prático da Escritura.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-    "cue": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
+    "prompt": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
+    "cue": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
     "verseRef": "2 Timóteo 3:16",
     "passageText": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A Escritura ensina, corrige e prepara quem serve a Deus."
+      "ref": "2 Pedro 1:20–21",
+      "text": "Sabendo, antes de tudo, que nenhuma profecia das Escrituras provém de interpretação privada. Porque a profecia nunca foi produzida pela vontade humana; ao contrário, homens santos de Deus falaram movidos pelo Espírito Santo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Palavras humanas sem autor divino"
+        "text": "Ensino: a Escritura ensina e corrige"
       },
       {
         "id": "b",
-        "text": "Deus fala e forma seu povo"
+        "text": "Santos: homens santos falam em Pedro"
       },
       {
         "id": "c",
-        "text": "Um livro só de regras antigas"
+        "text": "Escritura: a palavra aparece nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
-    "feedbackCorrect": "Ela vem de Deus e forma quem a recebe.",
+    "feedbackCorrect": "Escritura aparece nos dois versos: a Bíblia é palavra inspirada por Deus.",
     "feedbackWrong": {
-      "a": "O texto atribui sua origem a Deus, não só a humanos.",
-      "c": "Ela ensina e corrige para a vida, não só guarda regras."
+      "a": "Ensino está só em 2 Timóteo 3:16. Procure a palavra que está nos dois versos.",
+      "b": "Santos está só em 2 Pedro 1:21. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de quem ela vem e o que faz.",
-    "learningObjective": "Ligar a origem da Escritura à sua função formativa.",
+    "hint": "Veja de onde vem a profecia, segundo Pedro.",
+    "learningObjective": "Ligar a Escritura inspirada por Deus à palavra que Pedro chama de profecia.",
     "evidence": [
-      "2 Timóteo 3:16"
-    ]
+      "2 Timóteo 3:16",
+      "2 Pedro 1:20–21"
+    ],
+    "link": {
+      "a": [
+        "Escritura",
+        "ensino",
+        "correção"
+      ],
+      "b": [
+        "Escrituras",
+        "movidos",
+        "santos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos falam da Escritura como palavra que vem de Deus, não da vontade humana."
+    }
   },
   {
     "id": "teologia-sistematica-cam-ts-01-todo-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "toda boa obra"
-      },
-      {
-        "id": "b",
         "text": "homem de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Para que"
+      },
+      {
+        "id": "c",
+        "text": "toda boa obra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para que o homem de Deus seja perfeito",
     "feedbackCorrect": "Essa expressão abre a frase que declara o alvo da Escritura.",
     "feedbackWrong": {
-      "a": "Essa expressão diz o resultado final, não a marca de propósito.",
-      "b": "Essa expressão diz quem é preparado, não o propósito."
+      "a": "Essa expressão diz quem é preparado, não o propósito.",
+      "c": "Essa expressão diz o resultado final, não a marca de propósito."
     },
     "hint": "Procure o começo do versículo.",
     "learningObjective": "Reconhecer o marcador de propósito no texto.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A pessoa se prepara sozinha, sem a Escritura"
+        "text": "A Escritura prepara a pessoa de Deus para servir bem"
       },
       {
         "id": "b",
-        "text": "A Escritura prepara a pessoa de Deus para servir bem"
+        "text": "A Escritura inspira, mas deixa a pessoa despreparada"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "A Escritura inspira, mas deixa a pessoa despreparada"
+        "text": "A pessoa se prepara sozinha, sem a Escritura"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "completamente preparado para toda boa obra",
     "feedbackCorrect": "O versículo 17 mostra o alvo do que o 16 afirma.",
     "feedbackWrong": {
-      "a": "Quem prepara é a Escritura recebida, não o esforço isolado.",
+      "b": "O texto diz o contrário, que ela prepara por completo.",
       "c": "O alvo citado é a prática do bem, não só o passado.",
-      "d": "O texto diz o contrário, que ela prepara por completo."
+      "d": "Quem prepara é a Escritura recebida, não o esforço isolado."
     },
     "hint": "Veja o alvo declarado no versículo 17.",
     "learningObjective": "Relacionar a inspiração da Escritura ao seu alvo prático.",
@@ -480,23 +498,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A palavra guia e ensina"
+        "text": "A palavra esconde o caminho"
       },
       {
         "id": "b",
-        "text": "A palavra esconde o caminho"
+        "text": "A palavra guia e ensina"
       },
       {
         "id": "c",
         "text": "Cada um inventa seu caminho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus orienta a vida.",
     "feedbackWrong": {
-      "b": "O Salmo diz que ela ilumina o caminho, não o esconde.",
+      "a": "O Salmo diz que ela ilumina o caminho, não o esconde.",
       "c": "Quem guia é a palavra recebida, não a invenção pessoal."
     },
     "hint": "Veja o que a palavra faz pelos pés no Salmo.",
@@ -504,7 +522,24 @@
     "evidence": [
       "2 Timóteo 3:16",
       "Salmos 119:105"
-    ]
+    ],
+    "link": {
+      "a": [
+        "instrução",
+        "justiça",
+        "repreensão"
+      ],
+      "b": [
+        "lâmpada",
+        "meus pés",
+        "A tua palavra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo diz que a Escritura instrui; o salmo diz que a palavra é lâmpada no caminho."
+    }
   },
   {
     "id": "teologia-sistematica-pro-ts-01-todo-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "desde a infância"
+        "text": "sagradas letras"
       },
       {
         "id": "b",
@@ -564,7 +599,7 @@
       },
       {
         "id": "c",
-        "text": "sagradas letras"
+        "text": "desde a infância"
       }
     ],
     "correctOptionId": "b",
@@ -572,8 +607,8 @@
     "evidenceSpan": "pela fé em Cristo Jesus",
     "feedbackCorrect": "A fé citada no texto tem nele o seu centro.",
     "feedbackWrong": {
-      "a": "Isso marca desde quando Timóteo conhece as Escrituras.",
-      "c": "Elas tornam sábio, mas a fé está nele."
+      "a": "Elas tornam sábio, mas a fé está nele.",
+      "c": "Isso marca desde quando Timóteo conhece as Escrituras."
     },
     "hint": "Procure um nome próprio no fim.",
     "learningObjective": "Sustentar com o texto o centro da fé que salva.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela dispensa a fé em Cristo para salvar"
+        "text": "Ela inspira, mas não muda a vida de ninguém"
       },
       {
         "id": "b",
-        "text": "Ela vale só para líderes de igreja"
-      },
-      {
-        "id": "c",
         "text": "Ela vem de Deus e forma para boas obras"
       },
       {
+        "id": "c",
+        "text": "Ela vale só para líderes de igreja"
+      },
+      {
         "id": "d",
-        "text": "Ela inspira, mas não muda a vida de ninguém"
+        "text": "Ela dispensa a fé em Cristo para salvar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
     "feedbackCorrect": "Origem em Deus e formação para o bem andam juntas.",
     "feedbackWrong": {
-      "a": "O texto liga a salvação justamente à fé em Cristo.",
-      "b": "Timóteo a conhece desde a infância, não só como líder.",
-      "d": "Ela é útil para corrigir e preparar, logo muda a vida."
+      "a": "Ela é útil para corrigir e preparar, logo muda a vida.",
+      "c": "Timóteo a conhece desde a infância, não só como líder.",
+      "d": "O texto liga a salvação justamente à fé em Cristo."
     },
     "hint": "Junte origem e alvo nos dois versículos.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -686,11 +721,11 @@
     "options": [
       {
         "id": "a",
-        "text": "guardada"
+        "text": "ensinada"
       },
       {
         "id": "b",
-        "text": "ensinada"
+        "text": "guardada"
       },
       {
         "id": "c",
@@ -702,8 +737,8 @@
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
     "feedbackCorrect": "É a palavra que abre a afirmação de Paulo sobre ela.",
     "feedbackWrong": {
-      "a": "Guardar não é o que o versículo afirma sobre ela.",
-      "b": "Ensinar é um uso dela; sua origem é dita antes."
+      "a": "Ensinar é um uso dela; sua origem é dita antes.",
+      "b": "Guardar não é o que o versículo afirma sobre ela."
     },
     "hint": "É o adjetivo ligado a Deus no versículo.",
     "learningObjective": "Lembrar o termo que declara a origem da Escritura.",
@@ -738,11 +773,11 @@
       },
       {
         "id": "b",
-        "text": "Falar sem fazer nada"
+        "text": "Ouvir e esquecer a palavra"
       },
       {
         "id": "c",
-        "text": "Ouvir e esquecer a palavra"
+        "text": "Falar sem fazer nada"
       }
     ],
     "correctOptionId": "a",
@@ -750,15 +785,33 @@
     "evidenceSpan": "completamente preparado para toda boa obra",
     "feedbackCorrect": "Os dois textos unem palavra recebida e vida praticada.",
     "feedbackWrong": {
-      "b": "O preparo citado é para agir bem, não só falar.",
-      "c": "Tiago alerta justamente contra só ouvir e não praticar."
+      "b": "Tiago alerta justamente contra só ouvir e não praticar.",
+      "c": "O preparo citado é para agir bem, não só falar."
     },
     "hint": "Veja o que Tiago pede a quem ouve.",
     "learningObjective": "Ligar o preparo pela Escritura à prática da palavra.",
     "evidence": [
       "2 Timóteo 3:17",
       "Tiago 1:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "toda boa obra",
+        "perfeito",
+        "preparado"
+      ],
+      "b": [
+        "praticantes",
+        "ouvintes",
+        "enganando-se"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tiago diz que quem só ouve se engana; Paulo diz que a palavra leva à boa obra.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-sistematica-sem-ts-02-verdade-01",
@@ -850,7 +903,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza nesta vida"
+        "text": "Um reino só em Creta"
       },
       {
         "id": "b",
@@ -858,21 +911,21 @@
       },
       {
         "id": "c",
-        "text": "A vida eterna"
+        "text": "Riqueza nesta vida"
       },
       {
         "id": "d",
-        "text": "Um reino só em Creta"
+        "text": "A vida eterna"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "na esperança da vida eterna que Deus, que não pode mentir, prometeu",
     "feedbackCorrect": "A promessa antiga de Deus sustenta essa esperança.",
     "feedbackWrong": {
-      "a": "O texto fala de esperança eterna, não de bens materiais.",
+      "a": "A promessa é anterior aos tempos, não local.",
       "b": "Paulo é servo nessa carta, não busca fama.",
-      "d": "A promessa é anterior aos tempos, não local."
+      "c": "O texto fala de esperança eterna, não de bens materiais."
     },
     "hint": "Leia o começo do versículo 2.",
     "learningObjective": "Observar a promessa que sustenta a esperança.",
@@ -940,24 +993,24 @@
     "options": [
       {
         "id": "a",
-        "text": "eterna"
+        "text": "humana"
       },
       {
         "id": "b",
-        "text": "passageira"
+        "text": "eterna"
       },
       {
         "id": "c",
-        "text": "humana"
+        "text": "passageira"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "na esperança da vida eterna",
     "feedbackCorrect": "É a vida que Deus prometeu antes dos tempos.",
     "feedbackWrong": {
-      "b": "Ela foi prometida antes dos tempos, não é passageira.",
-      "c": "A esperança vem da promessa de Deus, não do esforço humano."
+      "a": "A esperança vem da promessa de Deus, não do esforço humano.",
+      "c": "Ela foi prometida antes dos tempos, não é passageira."
     },
     "hint": "Veja o adjetivo ligado à vida.",
     "learningObjective": "Lembrar a esperança prometida por Deus.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Tito 1:1 comunica que se liga a este contexto?",
-    "prompt": "O que Tito 1:1 comunica que se liga a este contexto?",
-    "cue": "O que Tito 1:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
+    "prompt": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
+    "cue": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
     "verseRef": "Tito 1:1",
     "passageText": "Paulo, servo de Deus e apóstolo de Jesus Cristo, com o propósito de promover a fé dos eleitos de Deus e o pleno conhecimento da verdade de acordo com a piedade.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Paulo, servo de Deus e apóstolo de Jesus Cristo, com o propósito de promover a fé dos eleitos de Deus e o pleno conhecimento da verdade de acordo com a piedade."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Conhecer a verdade de Deus muda o modo de viver."
+      "ref": "1 Timóteo 2:4",
+      "text": "Ele anseia que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade."
     },
     "options": [
       {
         "id": "a",
-        "text": "Verdade só para debates"
+        "text": "Verdade: a verdade aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ideias sem vida prática"
+        "text": "Paulo: Paulo escreve a Timóteo, em Tito"
       },
       {
         "id": "c",
-        "text": "Verdade vivida com piedade"
+        "text": "Apóstolo: o apóstolo é o que anseia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "conhecimento da verdade de acordo com a piedade",
-    "feedbackCorrect": "No texto, conhecer a verdade e viver diante de Deus andam juntos.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "o pleno conhecimento da verdade",
+    "feedbackCorrect": "Verdade aparece nos dois versos: o pleno conhecimento da verdade é o alvo.",
     "feedbackWrong": {
-      "a": "Paulo liga a verdade à piedade, não só à discussão.",
-      "b": "A verdade citada produz uma vida, não fica só na ideia."
+      "b": "Paulo está só em Tito 1:1. Procure a palavra que está nos dois versos.",
+      "c": "Apóstolo está só em Tito 1:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a palavra final do versículo.",
-    "learningObjective": "Ligar conhecimento da verdade à vida piedosa.",
+    "hint": "Veja o que Deus quer que todos conheçam.",
+    "learningObjective": "Ligar o conhecimento da verdade nos dois textos.",
     "evidence": [
-      "Tito 1:1"
-    ]
+      "Tito 1:1",
+      "1 Timóteo 2:4"
+    ],
+    "link": {
+      "a": [
+        "verdade",
+        "Paulo",
+        "apóstolo"
+      ],
+      "b": [
+        "verdade",
+        "anseia",
+        "homens"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tito e Timóteo falam do mesmo conhecimento da verdade, que Deus quer para todos."
+    }
   },
   {
     "id": "teologia-sistematica-cam-ts-02-verdade-01",
@@ -1063,7 +1134,7 @@
     "options": [
       {
         "id": "a",
-        "text": "de acordo com"
+        "text": "com o propósito"
       },
       {
         "id": "b",
@@ -1071,16 +1142,16 @@
       },
       {
         "id": "c",
-        "text": "com o propósito"
+        "text": "de acordo com"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "com o propósito de promover a fé dos eleitos de Deus",
     "feedbackCorrect": "Essa expressão introduz o alvo do trabalho de Paulo.",
     "feedbackWrong": {
-      "a": "Isso liga verdade e piedade, no fim do versículo.",
-      "b": "Isso diz quem Paulo é, não o alvo do seu serviço."
+      "b": "Isso diz quem Paulo é, não o alvo do seu serviço.",
+      "c": "Isso liga verdade e piedade, no fim do versículo."
     },
     "hint": "Procure onde Paulo diz para que serve.",
     "learningObjective": "Reconhecer o marcador de propósito no texto.",
@@ -1107,15 +1178,15 @@
       },
       {
         "id": "b",
-        "text": "Ela depende da força de vontade de cada pessoa"
-      },
-      {
-        "id": "c",
         "text": "Ela nasce de uma promessa feita só agora"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ela dispensa confiar no que Deus falou"
+      },
+      {
+        "id": "d",
+        "text": "Ela depende da força de vontade de cada pessoa"
       }
     ],
     "correctOptionId": "a",
@@ -1123,9 +1194,9 @@
     "evidenceSpan": "Deus, que não pode mentir, prometeu antes de todos os tempos eternos",
     "feedbackCorrect": "Quem prometeu não pode mentir, por isso a esperança é firme.",
     "feedbackWrong": {
-      "b": "O fundamento citado é a promessa de Deus, não a vontade humana.",
-      "c": "A promessa foi feita antes de todos os tempos.",
-      "d": "A esperança nasce justamente de confiar na palavra dele."
+      "b": "A promessa foi feita antes de todos os tempos.",
+      "c": "A esperança nasce justamente de confiar na palavra dele.",
+      "d": "O fundamento citado é a promessa de Deus, não a vontade humana."
     },
     "hint": "Veja quem prometeu e como ele é descrito.",
     "learningObjective": "Compreender o fundamento da esperança cristã.",
@@ -1193,24 +1264,24 @@
     "options": [
       {
         "id": "a",
-        "text": "viagem"
+        "text": "pregação"
       },
       {
         "id": "b",
-        "text": "leitura"
+        "text": "viagem"
       },
       {
         "id": "c",
-        "text": "pregação"
+        "text": "leitura"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "manifestou a sua palavra por meio da pregação que me foi confiada",
     "feedbackCorrect": "A palavra de Deus se manifestou por esse meio confiado a Paulo.",
     "feedbackWrong": {
-      "a": "A viagem não é citada; o meio é a palavra anunciada.",
-      "b": "O texto fala do anúncio confiado a Paulo."
+      "b": "A viagem não é citada; o meio é a palavra anunciada.",
+      "c": "O texto fala do anúncio confiado a Paulo."
     },
     "hint": "Leia o meio citado depois de palavra.",
     "learningObjective": "Compreender como a palavra foi manifestada.",
@@ -1241,11 +1312,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada pessoa inventa sua verdade"
+        "text": "A verdade conhecida aprisiona pessoas"
       },
       {
         "id": "b",
-        "text": "A verdade conhecida aprisiona pessoas"
+        "text": "Cada pessoa inventa sua verdade"
       },
       {
         "id": "c",
@@ -1257,15 +1328,32 @@
     "evidenceSpan": "o pleno conhecimento da verdade",
     "feedbackCorrect": "Nos dois textos, conhecer a verdade transforma a vida.",
     "feedbackWrong": {
-      "a": "A verdade vem de Deus e de Jesus, não da invenção pessoal.",
-      "b": "Jesus diz o contrário, que ela liberta quem a conhece."
+      "a": "Jesus diz o contrário, que ela liberta quem a conhece.",
+      "b": "A verdade vem de Deus e de Jesus, não da invenção pessoal."
     },
     "hint": "Veja o que Jesus diz que ela faz.",
     "learningObjective": "Relacionar conhecimento da verdade e liberdade.",
     "evidence": [
       "Tito 1:1",
       "João 8:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "piedade",
+        "eleitos",
+        "Paulo"
+      ],
+      "b": [
+        "libertará",
+        "conhecereis",
+        "verdade vos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tito liga a verdade à piedade; João diz que a verdade conhecida liberta."
+    }
   },
   {
     "id": "teologia-sistematica-pro-ts-02-verdade-01",
@@ -1317,24 +1405,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vida eterna"
-      },
-      {
-        "id": "b",
         "text": "tempos eternos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "na esperança"
+      },
+      {
+        "id": "c",
+        "text": "vida eterna"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "na esperança da vida eterna",
     "feedbackCorrect": "É isso que Deus prometeu e que sustenta quem crê.",
     "feedbackWrong": {
-      "b": "Isso marca quando Deus prometeu, não o conteúdo da promessa.",
-      "c": "Isso nomeia a atitude, não aquilo que se espera."
+      "a": "Isso marca quando Deus prometeu, não o conteúdo da promessa.",
+      "b": "Isso nomeia a atitude, não aquilo que se espera."
     },
     "hint": "Procure o conteúdo do que foi prometido.",
     "learningObjective": "Sustentar com o texto o conteúdo da esperança.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer a verdade deve virar vida piedosa"
-      },
-      {
-        "id": "b",
-        "text": "Conhecer a verdade serve só para vencer debates"
-      },
-      {
-        "id": "c",
         "text": "A piedade dispensa conhecer a verdade de Deus"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A verdade pode ser conhecida sem mudar nada"
+      },
+      {
+        "id": "c",
+        "text": "Conhecer a verdade deve virar vida piedosa"
+      },
+      {
+        "id": "d",
+        "text": "Conhecer a verdade serve só para vencer debates"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "conhecimento da verdade de acordo com a piedade",
     "feedbackCorrect": "Paulo não separa o que se conhece do modo de viver.",
     "feedbackWrong": {
-      "b": "O alvo citado inclui fé e piedade, não só debate.",
-      "c": "As duas andam juntas no mesmo versículo.",
-      "d": "O texto liga o conhecimento a uma vida diante de Deus."
+      "a": "As duas andam juntas no mesmo versículo.",
+      "b": "O texto liga o conhecimento a uma vida diante de Deus.",
+      "d": "O alvo citado inclui fé e piedade, não só debate."
     },
     "hint": "Compare cada opção com o fim do versículo.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -1447,24 +1535,24 @@
     "options": [
       {
         "id": "a",
-        "text": "história"
+        "text": "tradição"
       },
       {
         "id": "b",
-        "text": "verdade"
+        "text": "história"
       },
       {
         "id": "c",
-        "text": "tradição"
+        "text": "verdade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o pleno conhecimento da verdade de acordo com a piedade",
     "feedbackCorrect": "É o conhecimento que Paulo quer promover com seu serviço.",
     "feedbackWrong": {
-      "a": "O texto fala do que Deus revelou, não de história em geral.",
-      "c": "O foco é o que Deus fez conhecer, ligado à piedade."
+      "a": "O foco é o que Deus fez conhecer, ligado à piedade.",
+      "b": "O texto fala do que Deus revelou, não de história em geral."
     },
     "hint": "É o substantivo depois de conhecimento.",
     "learningObjective": "Lembrar o termo central da cena.",
@@ -1495,11 +1583,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus muda de ideia sempre"
+        "text": "Humanos nunca podem falhar"
       },
       {
         "id": "b",
-        "text": "Humanos nunca podem falhar"
+        "text": "Deus muda de ideia sempre"
       },
       {
         "id": "c",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "Deus, que não pode mentir, prometeu",
     "feedbackCorrect": "Nos dois textos, Deus fala e cumpre o que diz.",
     "feedbackWrong": {
-      "a": "Os textos afirmam o contrário sobre o caráter de Deus.",
-      "b": "O assunto é a fidelidade de Deus, não a perfeição humana."
+      "a": "O assunto é a fidelidade de Deus, não a perfeição humana.",
+      "b": "Os textos afirmam o contrário sobre o caráter de Deus."
     },
     "hint": "Veja como os dois textos descrevem Deus.",
     "learningObjective": "Ligar a promessa de Tito à fidelidade de Deus.",
     "evidence": [
       "Tito 1:2",
       "Números 23:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "prometeu",
+        "vida",
+        "tempos eternos"
+      ],
+      "b": [
+        "o cumprirá",
+        "se arrependa",
+        "filho do homem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tito diz que Deus prometeu; Números pergunta se, tendo prometido, ele não vai cumprir.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-sistematica-sem-ts-03-igreja-01",
@@ -1571,7 +1677,7 @@
     "options": [
       {
         "id": "a",
-        "text": "batismo"
+        "text": "fé"
       },
       {
         "id": "b",
@@ -1579,7 +1685,7 @@
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "batismo"
       }
     ],
     "correctOptionId": "b",
@@ -1587,8 +1693,8 @@
     "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
     "feedbackCorrect": "Ele é o primeiro nomeado nessa confissão de unidade.",
     "feedbackWrong": {
-      "a": "Ele é o sinal comum citado no fim, não a pessoa.",
-      "c": "Ela é a confiança comum, não a pessoa nomeada aqui."
+      "a": "Ela é a confiança comum, não a pessoa nomeada aqui.",
+      "c": "Ele é o sinal comum citado no fim, não a pessoa."
     },
     "hint": "Procure uma pessoa, não uma prática.",
     "learningObjective": "Identificar o Senhor único da igreja.",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um só corpo e um só Espírito"
+        "text": "Muitos corpos e muitos espíritos"
       },
       {
         "id": "b",
@@ -1623,17 +1729,17 @@
       },
       {
         "id": "d",
-        "text": "Muitos corpos e muitos espíritos"
+        "text": "Um só corpo e um só Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Há um só corpo e um só Espírito",
     "feedbackCorrect": "Paulo começa a lista da unidade por esses dois.",
     "feedbackWrong": {
+      "a": "O texto diz um só para os dois, não muitos.",
       "b": "O corpo aqui são as pessoas unidas, não um prédio.",
-      "c": "A esperança citada também é única no mesmo versículo.",
-      "d": "O texto diz um só para os dois, não muitos."
+      "c": "A esperança citada também é única no mesmo versículo."
     },
     "hint": "Leia a primeira parte de 4:4.",
     "learningObjective": "Observar o começo da lista da unidade.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 4:4 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 4:4 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 4:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 4:4 a Romanos 12:5?",
+    "prompt": "Que palavra liga Efésios 4:4 a Romanos 12:5?",
+    "cue": "Que palavra liga Efésios 4:4 a Romanos 12:5?",
     "verseRef": "Efésios 4:4",
     "passageText": "Há um só corpo e um só Espírito, assim como fostes chamados em uma única esperança da vossa vocação;",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Há um só corpo e um só Espírito, assim como fostes chamados em uma única esperança da vossa vocação;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Crentes diferentes formam juntos um só povo de Deus."
+      "ref": "Romanos 12:5",
+      "text": "Assim como nós, que somos muitos, formamos um só corpo em Cristo, também somos membros uns dos outros."
     },
     "options": [
       {
         "id": "a",
-        "text": "Muitos povos sem ligação"
+        "text": "Espírito: Deus une o povo pelo Espírito"
       },
       {
         "id": "b",
-        "text": "Um povo unido pelo Espírito"
+        "text": "Esperança: a esperança é uma só, em Efésios"
       },
       {
         "id": "c",
-        "text": "Cada crente vive isolado"
+        "text": "Corpo: a palavra aparece nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Há um só corpo e um só Espírito",
-    "feedbackCorrect": "Um corpo e um Espírito unem quem foi chamado.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Há um só corpo",
+    "feedbackCorrect": "Corpo aparece nos dois versos: somos muitos membros de um só corpo.",
     "feedbackWrong": {
-      "a": "A esperança e o Espírito são únicos para todos.",
-      "c": "O texto fala de um só corpo, não de isolamento."
+      "a": "Espírito está só em Efésios 4:4. Procure a palavra que está nos dois versos.",
+      "b": "Esperança está só em Efésios 4:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que é um só no versículo.",
-    "learningObjective": "Ligar a unidade do Espírito à vida da igreja.",
+    "hint": "Veja de que formas o povo de Deus é um só.",
+    "learningObjective": "Ligar a unidade do povo de Deus ao corpo de Cristo.",
     "evidence": [
-      "Efésios 4:4"
-    ]
+      "Efésios 4:4",
+      "Romanos 12:5"
+    ],
+    "link": {
+      "a": [
+        "corpo",
+        "Espírito",
+        "esperança"
+      ],
+      "b": [
+        "corpo",
+        "muitos",
+        "somos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Efésios e Romanos falam do mesmo corpo: muitos crentes formam um só povo."
+    }
   },
   {
     "id": "teologia-sistematica-cam-ts-03-igreja-01",
@@ -1954,24 +2078,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
-      },
-      {
-        "id": "b",
         "text": "Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Pai"
+      },
+      {
+        "id": "c",
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Um só Deus e Pai de todos, o qual está acima de todos",
     "feedbackCorrect": "Ele é apresentado assim no fechamento da lista.",
     "feedbackWrong": {
-      "a": "Esse título aparece em 4:5, ligado a Jesus.",
-      "b": "Ele é o Senhor da igreja, não o título usado aqui."
+      "a": "Ele é o Senhor da igreja, não o título usado aqui.",
+      "c": "Esse título aparece em 4:5, ligado a Jesus."
     },
     "hint": "Leia o começo de 4:6.",
     "learningObjective": "Compreender Deus como Pai comum dos crentes.",
@@ -2002,7 +2126,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Muitos espíritos, muitos corpos"
+        "text": "Um Espírito, um só corpo"
       },
       {
         "id": "b",
@@ -2010,23 +2134,40 @@
       },
       {
         "id": "c",
-        "text": "Um Espírito, um só corpo"
+        "text": "Muitos espíritos, muitos corpos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Há um só corpo e um só Espírito",
     "feedbackCorrect": "Nos dois textos, o Espírito forma um só corpo.",
     "feedbackWrong": {
-      "a": "Os dois textos insistem no um só, não em muitos.",
-      "b": "O corpo citado vive justamente pelo Espírito."
+      "b": "O corpo citado vive justamente pelo Espírito.",
+      "c": "Os dois textos insistem no um só, não em muitos."
     },
     "hint": "Compare o que os dois dizem do Espírito.",
     "learningObjective": "Relacionar a unidade da igreja em Paulo.",
     "evidence": [
       "Efésios 4:4",
       "1 Coríntios 12:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "chamados",
+        "esperança",
+        "única"
+      ],
+      "b": [
+        "batizados",
+        "gregos",
+        "escravos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Efésios diz que fomos chamados; Coríntios, que fomos batizados num só corpo."
+    }
   },
   {
     "id": "teologia-sistematica-pro-ts-03-igreja-01",
@@ -2078,7 +2219,7 @@
     "options": [
       {
         "id": "a",
-        "text": "corpo"
+        "text": "vocação"
       },
       {
         "id": "b",
@@ -2086,16 +2227,16 @@
       },
       {
         "id": "c",
-        "text": "vocação"
+        "text": "corpo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Há um só corpo e um só Espírito",
     "feedbackCorrect": "Essa imagem mostra muitos crentes unidos como um.",
     "feedbackWrong": {
-      "b": "Isso é o que se espera juntos, não a imagem da igreja.",
-      "c": "Isso é o chamado recebido, não a imagem usada."
+      "a": "Isso é o chamado recebido, não a imagem usada.",
+      "b": "Isso é o que se espera juntos, não a imagem da igreja."
     },
     "hint": "Procure a figura que reúne muitos em um.",
     "learningObjective": "Sustentar com o texto a imagem da igreja unida.",
@@ -2118,29 +2259,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela exige que todos tenham os mesmos dons"
-      },
-      {
-        "id": "b",
-        "text": "Ela depende de um só prédio para reunir"
-      },
-      {
-        "id": "c",
         "text": "Ela é dom do Espírito a ser guardado na paz"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Ela exige que todos tenham os mesmos dons"
+      },
+      {
+        "id": "c",
         "text": "Ela apaga a fé pessoal de cada crente"
+      },
+      {
+        "id": "d",
+        "text": "Ela depende de um só prédio para reunir"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
     "feedbackCorrect": "A unidade vem do Espírito e pede esforço na paz.",
     "feedbackWrong": {
-      "a": "O texto fala do chão comum, não de dons iguais.",
-      "b": "O corpo são pessoas unidas, não um lugar físico.",
-      "d": "A fé é comum, mas cada um é chamado pessoalmente."
+      "b": "O texto fala do chão comum, não de dons iguais.",
+      "c": "A fé é comum, mas cada um é chamado pessoalmente.",
+      "d": "O corpo são pessoas unidas, não um lugar físico."
     },
     "hint": "Veja de quem é a unidade em 4:3.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -2208,24 +2349,24 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
+        "text": "povo"
       },
       {
         "id": "b",
-        "text": "batismo"
+        "text": "caminho"
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "batismo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
     "feedbackCorrect": "Ele fecha a confissão curta do versículo 5.",
     "feedbackWrong": {
-      "a": "O texto não usa essa palavra nessa confissão.",
-      "c": "O povo é o corpo; aqui o termo é outro."
+      "a": "O povo é o corpo; aqui o termo é outro.",
+      "b": "O texto não usa essa palavra nessa confissão."
     },
     "hint": "É a última palavra da confissão.",
     "learningObjective": "Lembrar o sinal comum da fé confessada.",
@@ -2256,23 +2397,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Unidade do povo de Deus"
+        "text": "Cada crente crê sozinho"
       },
       {
         "id": "b",
-        "text": "Cada crente crê sozinho"
+        "text": "Unidade do povo de Deus"
       },
       {
         "id": "c",
         "text": "Divisão protege a igreja"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
     "feedbackCorrect": "Jesus ora por essa unidade e Paulo manda guardá-la.",
     "feedbackWrong": {
-      "b": "A fé é vivida em um só corpo, não no isolamento.",
+      "a": "A fé é vivida em um só corpo, não no isolamento.",
       "c": "Os dois textos buscam unir, não dividir o povo."
     },
     "hint": "Veja o pedido de Jesus por seus discípulos.",
@@ -2280,7 +2421,25 @@
     "evidence": [
       "Efésios 4:3",
       "João 17:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "unidade do Espírito",
+        "diligentemente",
+        "preservar"
+      ],
+      "b": [
+        "todos sejam um",
+        "Tu me enviaste",
+        "Pai"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Efésios pede preservar a unidade; João ora para que todos sejam um.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-sistematica-sem-ts-boss-01",
@@ -2332,7 +2491,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Escritura"
+        "text": "Deus"
       },
       {
         "id": "b",
@@ -2340,16 +2499,16 @@
       },
       {
         "id": "c",
-        "text": "Deus"
+        "text": "Escritura"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Toda a Escritura é inspirada por Deus",
     "feedbackCorrect": "Ela vem dele, segundo a afirmação de Paulo.",
     "feedbackWrong": {
-      "a": "Ela recebe a inspiração, não é quem inspira.",
-      "b": "Isso é um dos usos dela, não sua fonte."
+      "b": "Isso é um dos usos dela, não sua fonte.",
+      "c": "Ela recebe a inspiração, não é quem inspira."
     },
     "hint": "Procure a fonte dela no texto.",
     "learningObjective": "Revisar Deus como fonte da Escritura.",
@@ -2372,29 +2531,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só um prédio e um só lugar"
+        "text": "Muitos senhores e muitas fés"
       },
       {
         "id": "b",
-        "text": "Um só Senhor e uma única fé"
-      },
-      {
-        "id": "c",
         "text": "Muitos batismos sem ligação"
       },
       {
+        "id": "c",
+        "text": "Só um prédio e um só lugar"
+      },
+      {
         "id": "d",
-        "text": "Muitos senhores e muitas fés"
+        "text": "Um só Senhor e uma única fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
     "feedbackCorrect": "A confissão reúne Senhor, fé e batismo como únicos.",
     "feedbackWrong": {
-      "a": "A unidade é de pessoas em um corpo, não de lugar.",
-      "c": "O batismo citado também é único no texto.",
-      "d": "O texto usa um só e única, não muitos."
+      "a": "O texto usa um só e única, não muitos.",
+      "b": "O batismo citado também é único no texto.",
+      "c": "A unidade é de pessoas em um corpo, não de lugar."
     },
     "hint": "Conte quantas vezes aparece um só.",
     "learningObjective": "Revisar a confissão comum da igreja.",
@@ -2466,20 +2625,20 @@
       },
       {
         "id": "b",
-        "text": "esperança"
+        "text": "fé"
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "esperança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "fostes chamados em uma única esperança da vossa vocação",
     "feedbackCorrect": "O chamado vem com essa expectativa compartilhada.",
     "feedbackWrong": {
       "a": "Ela é o vínculo da unidade em 4:3.",
-      "c": "Ela é citada em 4:5 como única para todos."
+      "b": "Ela é citada em 4:5 como única para todos."
     },
     "hint": "Leia o fim de 4:4.",
     "learningObjective": "Revisar a esperança única do chamado.",
@@ -2514,25 +2673,42 @@
       },
       {
         "id": "b",
-        "text": "Pronto para toda boa obra"
+        "text": "Longe de qualquer serviço"
       },
       {
         "id": "c",
-        "text": "Longe de qualquer serviço"
+        "text": "Pronto para toda boa obra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "completamente preparado para toda boa obra",
     "feedbackCorrect": "O preparo citado mira a prática do bem.",
     "feedbackWrong": {
       "a": "Boa obra é ação, não só discurso bonito.",
-      "c": "O texto prepara para agir, não para se afastar."
+      "b": "O texto prepara para agir, não para se afastar."
     },
     "hint": "Veja o resultado final do versículo.",
     "learningObjective": "Ligar Escritura recebida e serviço prático.",
     "evidence": [
       "2 Timóteo 3:17"
+    ],
+    "pairs": [
+      {
+        "left": "Deus",
+        "right": "Inspirou a Escritura",
+        "ref": "2 Timóteo 3:16"
+      },
+      {
+        "left": "Paulo",
+        "right": "Apóstolo de Jesus Cristo",
+        "ref": "Tito 1:1"
+      },
+      {
+        "left": "Corpo",
+        "right": "Formado por muitos membros",
+        "ref": "Romanos 12:5"
+      }
     ]
   },
   {
@@ -2550,7 +2726,7 @@
     "options": [
       {
         "id": "a",
-        "text": "na esperança"
+        "text": "tempos eternos"
       },
       {
         "id": "b",
@@ -2558,7 +2734,7 @@
       },
       {
         "id": "c",
-        "text": "tempos eternos"
+        "text": "na esperança"
       }
     ],
     "correctOptionId": "b",
@@ -2566,8 +2742,8 @@
     "evidenceSpan": "na esperança da vida eterna que Deus, que não pode mentir, prometeu",
     "feedbackCorrect": "É o conteúdo da promessa antiga de Deus.",
     "feedbackWrong": {
-      "a": "Isso nomeia a espera, não o bem prometido.",
-      "c": "Isso diz quando ele prometeu, não o que prometeu."
+      "a": "Isso diz quando ele prometeu, não o que prometeu.",
+      "c": "Isso nomeia a espera, não o bem prometido."
     },
     "hint": "Procure o bem esperado por quem crê.",
     "learningObjective": "Revisar a promessa que sustenta a esperança.",
@@ -2713,7 +2889,7 @@
       },
       {
         "id": "b",
-        "text": "A fé comum dispensa ouvir a Escritura"
+        "text": "Cada igreja inventa sua própria verdade"
       },
       {
         "id": "c",
@@ -2721,7 +2897,7 @@
       },
       {
         "id": "d",
-        "text": "Cada igreja inventa sua própria verdade"
+        "text": "A fé comum dispensa ouvir a Escritura"
       }
     ],
     "correctOptionId": "a",
@@ -2729,9 +2905,9 @@
     "evidenceSpan": "Toda a Escritura é inspirada por Deus e útil para o ensino",
     "feedbackCorrect": "Ela ensina e corrige o povo que confessa uma só fé.",
     "feedbackWrong": {
-      "b": "A fé comum é alimentada pelo ensino dela.",
+      "b": "A verdade vem de Deus, não da invenção de grupos.",
       "c": "Ela reúne e forma, não isola os crentes.",
-      "d": "A verdade vem de Deus, não da invenção de grupos."
+      "d": "A fé comum é alimentada pelo ensino dela."
     },
     "hint": "Pense no que o ensino produz na igreja.",
     "learningObjective": "Relacionar Escritura e fé comum da igreja.",
@@ -2800,24 +2976,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
-      },
-      {
-        "id": "b",
         "text": "obra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fé"
+      },
+      {
+        "id": "c",
+        "text": "vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "completamente preparado para toda boa obra",
     "feedbackCorrect": "O preparo mira ações boas a serviço de Deus.",
     "feedbackWrong": {
-      "a": "O foco aqui é o que ele fará pelos outros.",
-      "c": "Ela aparece em 3:15, ligada à salvação."
+      "b": "Ela aparece em 3:15, ligada à salvação.",
+      "c": "O foco aqui é o que ele fará pelos outros."
     },
     "hint": "Leia o fim do versículo 17.",
     "learningObjective": "Compreender o alvo prático da Escritura.",
@@ -2852,26 +3028,43 @@
       },
       {
         "id": "b",
-        "text": "A verdade conhecida liberta e guia"
+        "text": "A verdade conhecida aprisiona pessoas"
       },
       {
         "id": "c",
-        "text": "A verdade conhecida aprisiona pessoas"
+        "text": "A verdade conhecida liberta e guia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o pleno conhecimento da verdade",
     "feedbackCorrect": "Conhecer a verdade, nos dois textos, transforma.",
     "feedbackWrong": {
       "a": "Ela vem de Deus, não da invenção pessoal.",
-      "c": "Jesus afirma que ela liberta quem a conhece."
+      "b": "Jesus afirma que ela liberta quem a conhece."
     },
     "hint": "Veja o efeito dela segundo Jesus.",
     "learningObjective": "Relacionar verdade conhecida e liberdade.",
     "evidence": [
       "Tito 1:1",
       "João 8:32"
+    ],
+    "pairs": [
+      {
+        "left": "Escritura",
+        "right": "Palavra que ensina e corrige",
+        "ref": "2 Timóteo 3:16"
+      },
+      {
+        "left": "Verdade",
+        "right": "Liberta quem a conhece",
+        "ref": "João 8:32"
+      },
+      {
+        "left": "Um só Espírito",
+        "right": "Batiza todos num corpo",
+        "ref": "1 Coríntios 12:13"
+      }
     ]
   },
   {
@@ -2889,11 +3082,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito"
+        "text": "unidade"
       },
       {
         "id": "b",
-        "text": "unidade"
+        "text": "Espírito"
       },
       {
         "id": "c",
@@ -2905,8 +3098,8 @@
     "evidenceSpan": "no vínculo da paz",
     "feedbackCorrect": "Essa palavra nomeia o laço que guarda a unidade.",
     "feedbackWrong": {
-      "a": "Ele dá a unidade que deve ser guardada.",
-      "b": "Isso é o que se preserva, não o laço citado."
+      "a": "Isso é o que se preserva, não o laço citado.",
+      "b": "Ele dá a unidade que deve ser guardada."
     },
     "hint": "Leia a expressão final do versículo.",
     "learningObjective": "Reconhecer o laço da unidade da igreja.",
@@ -3008,7 +3201,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esperança"
+        "text": "corpo"
       },
       {
         "id": "b",
@@ -3016,16 +3209,16 @@
       },
       {
         "id": "c",
-        "text": "corpo"
+        "text": "esperança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Há um só corpo e um só Espírito",
     "feedbackCorrect": "Essa imagem reúne muitos crentes como um só.",
     "feedbackWrong": {
-      "a": "Isso é o que se espera, não a imagem da igreja.",
-      "b": "Isso é o chamado, não a imagem usada por Paulo."
+      "b": "Isso é o chamado, não a imagem usada por Paulo.",
+      "c": "Isso é o que se espera, não a imagem da igreja."
     },
     "hint": "Procure a figura que reúne muitos em um.",
     "learningObjective": "Sustentar a imagem da igreja unida no texto.",
@@ -3048,7 +3241,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada crente vive sua verdade isolado"
+        "text": "Basta saber termos sem mudar a vida"
       },
       {
         "id": "b",
@@ -3056,11 +3249,11 @@
       },
       {
         "id": "c",
-        "text": "A igreja dispensa a Escritura para crer"
+        "text": "Cada crente vive sua verdade isolado"
       },
       {
         "id": "d",
-        "text": "Basta saber termos sem mudar a vida"
+        "text": "A igreja dispensa a Escritura para crer"
       }
     ],
     "correctOptionId": "b",
@@ -3068,9 +3261,9 @@
     "evidenceSpan": "Toda a Escritura é inspirada por Deus e útil para o ensino",
     "feedbackCorrect": "Escritura, piedade e unidade andam juntas nos textos.",
     "feedbackWrong": {
-      "a": "A fé confessada é comum, em um só corpo.",
-      "c": "É a Escritura que ensina e corrige essa fé.",
-      "d": "A verdade conduz à piedade e a boas obras."
+      "a": "A verdade conduz à piedade e a boas obras.",
+      "c": "A fé confessada é comum, em um só corpo.",
+      "d": "É a Escritura que ensina e corrige essa fé."
     },
     "hint": "Junte os três temas vistos na trilha.",
     "learningObjective": "Sintetizar Escritura, verdade e unidade da igreja.",
@@ -3140,24 +3333,24 @@
     "options": [
       {
         "id": "a",
-        "text": "verdade"
-      },
-      {
-        "id": "b",
         "text": "tradição"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "história"
+      },
+      {
+        "id": "c",
+        "text": "verdade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o pleno conhecimento da verdade de acordo com a piedade",
     "feedbackCorrect": "É o centro do serviço de Paulo nessa abertura.",
     "feedbackWrong": {
-      "b": "O foco é o que Deus fez conhecer, com piedade.",
-      "c": "O texto fala do que Deus revelou ao seu povo."
+      "a": "O foco é o que Deus fez conhecer, com piedade.",
+      "b": "O texto fala do que Deus revelou ao seu povo."
     },
     "hint": "É o substantivo depois de conhecimento.",
     "learningObjective": "Lembrar o termo central da verdade vivida.",
@@ -3192,26 +3385,48 @@
       },
       {
         "id": "b",
-        "text": "Unidade do povo de Deus"
+        "text": "Cada crente crê sozinho"
       },
       {
         "id": "c",
-        "text": "Cada crente crê sozinho"
+        "text": "Unidade do povo de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
     "feedbackCorrect": "Jesus ora por ela e Paulo manda a igreja guardá-la.",
     "feedbackWrong": {
       "a": "Os dois textos unem o povo, não o dividem.",
-      "c": "A vida citada é em um só corpo, não isolada."
+      "b": "A vida citada é em um só corpo, não isolada."
     },
     "hint": "Veja o pedido de Jesus pelos discípulos.",
     "learningObjective": "Ligar a oração de Jesus à unidade da igreja.",
     "evidence": [
       "Efésios 4:3",
       "João 17:21"
+    ],
+    "pairs": [
+      {
+        "left": "Ouvintes",
+        "right": "Enganam a si mesmos",
+        "ref": "Tiago 1:22"
+      },
+      {
+        "left": "Homem de Deus",
+        "right": "Pronto para toda boa obra",
+        "ref": "2 Timóteo 3:17"
+      },
+      {
+        "left": "Unidade do Espírito",
+        "right": "Guarda a união pela paz",
+        "ref": "Efésios 4:3"
+      },
+      {
+        "left": "Deus",
+        "right": "Não pode mentir",
+        "ref": "Tito 1:2"
+      }
     ]
   },
   {
@@ -3229,7 +3444,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sagradas letras"
+        "text": "Cristo Jesus"
       },
       {
         "id": "b",
@@ -3237,16 +3452,16 @@
       },
       {
         "id": "c",
-        "text": "Cristo Jesus"
+        "text": "sagradas letras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pela fé em Cristo Jesus",
     "feedbackCorrect": "A fé para a salvação está centrada nele.",
     "feedbackWrong": {
-      "a": "Elas ensinam o caminho, mas a fé está nele.",
-      "b": "Isso marca desde quando Timóteo as conhece."
+      "b": "Isso marca desde quando Timóteo as conhece.",
+      "c": "Elas ensinam o caminho, mas a fé está nele."
     },
     "hint": "Procure um nome próprio no fim.",
     "learningObjective": "Sustentar o centro da fé que salva.",

@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel"
-      },
-      {
-        "id": "b",
         "text": "Davi"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "filho de Jessé"
+      },
+      {
+        "id": "c",
+        "text": "Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não há herança para nós no filho de Jessé",
     "feedbackCorrect": "O povo chama Davi de filho de Jessé ao declarar que não tem herança nele.",
     "feedbackWrong": {
-      "a": "Israel é o povo que está falando, não o nome dado a Davi aqui.",
-      "b": "Davi é o nome citado antes, a forma pedida vem na frase da herança."
+      "a": "Davi é o nome citado antes, a forma pedida vem na frase da herança.",
+      "c": "Israel é o povo que está falando, não o nome dado a Davi aqui."
     },
     "hint": "Leia a frase sobre a herança do povo.",
     "learningObjective": "Identificar a fala de ruptura do povo em Siquém.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fardo"
+        "text": "jugo"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "jugo"
+        "text": "fardo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o pesado jugo que nos impôs",
     "feedbackCorrect": "O povo chama a servidão de jugo pesado e pede que Roboão o alivie.",
     "feedbackWrong": {
-      "a": "Fardo é a primeira imagem do versículo, a segunda é a pedida aqui.",
-      "b": "Povo é quem está falando com o rei, não a imagem da servidão."
+      "b": "Povo é quem está falando com o rei, não a imagem da servidão.",
+      "c": "Fardo é a primeira imagem do versículo, a segunda é a pedida aqui."
     },
     "hint": "Veja a segunda imagem usada pelo povo.",
     "learningObjective": "Lembrar a imagem do peso sobre o povo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
-    "cue": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
+    "prompt": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
+    "cue": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
     "verseRef": "1 Reis 12:20",
     "passageText": "E aconteceu que, ao ouvir todo o Israel que Jeroboão havia retornado, enviaram mensageiros e o chamaram para a assembleia, e o proclamaram rei sobre todo o Israel; somente a tribo de Judá permaneceu fiel à casa de Davi.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E aconteceu que, ao ouvir todo o Israel que Jeroboão havia retornado, enviaram mensageiros e o chamaram para a assembleia, e o proclamaram rei sobre todo o Israel; somente a tribo de Judá permaneceu fiel à casa de Davi."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Dez tribos seguem Jeroboão e rompem com a casa de Davi."
+      "ref": "Salmos 78:68",
+      "text": "Escolheu, porém, a tribo de Judá, o monte Sião, que Ele amava."
     },
     "options": [
       {
         "id": "a",
-        "text": "Benjamim lidera o norte rebelde"
+        "text": "Assembleia: o povo se reúne para proclamar"
       },
       {
         "id": "b",
-        "text": "Só Judá permanece com Davi"
+        "text": "Tribo de Judá: a mesma tribo nos dois versos"
       },
       {
         "id": "c",
-        "text": "Todas as tribos ficam com Roboão"
+        "text": "Rei: Israel proclama um rei novo"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
-    "feedbackCorrect": "No meio da ruptura geral, somente Judá permanece fiel à casa de Davi.",
+    "feedbackCorrect": "Tribo de Judá aparece nos dois versos: Judá fica com Davi, e Deus a escolheu.",
     "feedbackWrong": {
-      "a": "Benjamim aparece com Judá ao lado de Roboão, não liderando o norte.",
-      "c": "Todo Israel segue Jeroboão, só Judá fica com a casa de Davi."
+      "a": "Assembleia está só em 1 Reis 12:20. Procure a palavra que está nos dois versos.",
+      "c": "Rei está só em 1 Reis 12:20. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a exceção no fim do versículo.",
-    "learningObjective": "Ligar a proclamação de Jeroboão à fidelidade de Judá.",
+    "hint": "Veja qual tribo fica fiel a Davi.",
+    "learningObjective": "Ligar a tribo que fica com Davi à tribo escolhida no salmo.",
     "evidence": [
-      "1 Reis 12:20"
-    ]
+      "1 Reis 12:20",
+      "Salmos 78:68"
+    ],
+    "link": {
+      "a": [
+        "tribo de Judá",
+        "Jeroboão",
+        "mensageiros"
+      ],
+      "b": [
+        "tribo de Judá",
+        "monte Sião",
+        "Ele amava"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judá fica com Davi em 1 Reis; no salmo, Deus escolhe essa mesma tribo."
+    }
   },
   {
     "id": "reis-cam-reis-dividido-01-norte-e-sul-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "desprezou"
+        "text": "jovens"
       },
       {
         "id": "b",
@@ -310,7 +328,7 @@
       },
       {
         "id": "c",
-        "text": "jovens"
+        "text": "desprezou"
       }
     ],
     "correctOptionId": "b",
@@ -318,8 +336,8 @@
     "evidenceSpan": "Ele, porém, desprezou o conselho que os anciãos lhe haviam dado",
     "feedbackCorrect": "A palavra marca a virada, em vez de ouvir os anciãos Roboão os despreza.",
     "feedbackWrong": {
-      "a": "Desprezar é a ação de Roboão, a marca do contraste vem antes dela.",
-      "c": "Os jovens são o novo conselho ouvido, não a marca da virada."
+      "a": "Os jovens são o novo conselho ouvido, não a marca da virada.",
+      "c": "Desprezar é a ação de Roboão, a marca do contraste vem antes dela."
     },
     "hint": "Procure uma palavra curta entre vírgulas.",
     "learningObjective": "Reconhecer o marcador de contraste em 1 Reis 12:8.",
@@ -346,7 +364,7 @@
       },
       {
         "id": "b",
-        "text": "Os jovens mandam ouvir os anciãos antigos"
+        "text": "Os anciãos pedem castigo maior ao povo"
       },
       {
         "id": "c",
@@ -354,7 +372,7 @@
       },
       {
         "id": "d",
-        "text": "Os anciãos pedem castigo maior ao povo"
+        "text": "Os jovens mandam ouvir os anciãos antigos"
       }
     ],
     "correctOptionId": "a",
@@ -362,9 +380,9 @@
     "evidenceSpan": "Ele, porém, desprezou o conselho que os anciãos lhe haviam dado",
     "feedbackCorrect": "O porém marca a rejeição, Roboão deixa o conselho de servir e ouve os jovens.",
     "feedbackWrong": {
-      "b": "Os jovens puxam Roboão para longe do conselho dos anciãos.",
+      "b": "Castigo maior é ideia dos jovens, os anciãos pediram boas palavras.",
       "c": "Ele faz o contrário, despreza os anciãos e aumenta o jugo prometido.",
-      "d": "Castigo maior é ideia dos jovens, os anciãos pediram boas palavras."
+      "d": "Os jovens puxam Roboão para longe do conselho dos anciãos."
     },
     "hint": "Compare quem Roboão ouve em cada versículo.",
     "learningObjective": "Relacionar o conselho rejeitado à resposta de Roboão.",
@@ -432,11 +450,11 @@
     "options": [
       {
         "id": "a",
-        "text": "povo"
+        "text": "rei"
       },
       {
         "id": "b",
-        "text": "rei"
+        "text": "povo"
       },
       {
         "id": "c",
@@ -448,8 +466,8 @@
     "evidenceSpan": "esse acontecimento vinha do Senhor",
     "feedbackCorrect": "O texto atribui o acontecimento ao Senhor, cumprindo a palavra dita a Jeroboão.",
     "feedbackWrong": {
-      "a": "O povo é quem reage ao rei, a origem apontada pelo texto é outra.",
-      "b": "O rei não atendeu ao povo, mas o acontecimento vinha de Deus segundo o texto."
+      "a": "O rei não atendeu ao povo, mas o acontecimento vinha de Deus segundo o texto.",
+      "b": "O povo é quem reage ao rei, a origem apontada pelo texto é outra."
     },
     "hint": "Veja quem confirma a palavra anterior.",
     "learningObjective": "Compreender que Deus governa até a divisão do reino.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Tribos nunca serão reunidas"
-      },
-      {
-        "id": "b",
         "text": "Divisão é plano final de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus promete um só reino"
+      },
+      {
+        "id": "c",
+        "text": "Tribos nunca serão reunidas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Que parte temos nós com Davi",
     "feedbackCorrect": "Onde o povo rompe em dois, Ezequiel ouve de Deus a promessa de um só reino de novo.",
     "feedbackWrong": {
-      "a": "Ezequiel promete justamente o contrário, um só rei para todos.",
-      "b": "A divisão é juízo e dor na história, Deus promete reunir o povo depois."
+      "a": "A divisão é juízo e dor na história, Deus promete reunir o povo depois.",
+      "c": "Ezequiel promete justamente o contrário, um só rei para todos."
     },
     "hint": "Veja o que Deus promete fazer com os reinos.",
     "learningObjective": "Relacionar a divisão do reino à promessa de reunião.",
     "evidence": [
       "1 Reis 12:16",
       "Ezequiel 37:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todo o Israel",
+        "Não há herança",
+        "Às vossas tendas"
+      ],
+      "b": [
+        "uma só nação",
+        "montes",
+        "nunca mais"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel se separa em 1 Reis; Ezequiel promete uma só nação, sem nova divisão."
+    }
   },
   {
     "id": "reis-pro-reis-dividido-01-norte-e-sul-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "casa"
+        "text": "voltaram"
       },
       {
         "id": "b",
-        "text": "obedecendo à palavra"
+        "text": "casa"
       },
       {
         "id": "c",
-        "text": "voltaram"
+        "text": "obedecendo à palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "obedecendo à palavra do Senhor, voltaram",
     "feedbackCorrect": "O exército volta para casa obedecendo à palavra do Senhor dada por Semaías.",
     "feedbackWrong": {
-      "a": "Casa é o destino de cada soldado, não a atitude de obediência.",
-      "c": "Voltar é o movimento feito, a obediência à palavra vem expressa antes."
+      "a": "Voltar é o movimento feito, a obediência à palavra vem expressa antes.",
+      "b": "Casa é o destino de cada soldado, não a atitude de obediência."
     },
     "hint": "Procure a atitude antes do movimento de voltar.",
     "learningObjective": "Sustentar com o texto a obediência à palavra de Deus.",
@@ -596,11 +631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus manda reconquistar o norte à força"
+        "text": "Semaías apoia um ataque imediato"
       },
       {
         "id": "b",
-        "text": "Semaías apoia um ataque imediato"
+        "text": "Deus manda reconquistar o norte à força"
       },
       {
         "id": "c",
@@ -616,8 +651,8 @@
     "evidenceSpan": "Não subam nem pelejem contra seus irmãos",
     "feedbackCorrect": "Deus assume a divisão como obra sua e barra a guerra de Roboão contra os irmãos.",
     "feedbackWrong": {
-      "a": "A ordem é justamente não subir nem pelejar contra Israel.",
-      "b": "Semaías traz a ordem de voltar para casa, não de atacar.",
+      "a": "Semaías traz a ordem de voltar para casa, não de atacar.",
+      "b": "A ordem é justamente não subir nem pelejar contra Israel.",
       "d": "O texto liga a volta à obediência à palavra, não ao medo de Roboão."
     },
     "hint": "Veja quem Deus chama de irmãos no versículo.",
@@ -691,20 +726,20 @@
       },
       {
         "id": "b",
-        "text": "Israel"
+        "text": "Judá"
       },
       {
         "id": "c",
-        "text": "Judá"
+        "text": "Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
     "feedbackCorrect": "Somente Judá permanece com a casa de Davi quando Israel segue Jeroboão.",
     "feedbackWrong": {
       "a": "Davi é a casa servida pela tribo fiel, não o nome da tribo.",
-      "b": "Israel é o conjunto que segue Jeroboão, a exceção é outra tribo."
+      "c": "Israel é o conjunto que segue Jeroboão, a exceção é outra tribo."
     },
     "hint": "Veja a exceção no fim do versículo.",
     "learningObjective": "Lembrar quem permaneceu fiel à casa de Davi.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Unidade dispensa ouvir a Deus"
+        "text": "Irmãos unidos são uma bênção"
       },
       {
         "id": "b",
-        "text": "Divisão é sempre uma bênção"
+        "text": "Unidade dispensa ouvir a Deus"
       },
       {
         "id": "c",
-        "text": "Irmãos unidos são uma bênção"
+        "text": "Divisão é sempre uma bênção"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
     "feedbackCorrect": "Contra o pano de fundo da divisão, o Salmo celebra irmãos vivendo unidos como bênção.",
     "feedbackWrong": {
-      "a": "A unidade celebrada nasce de ouvir a Deus juntos, não de dispensá-lo.",
-      "b": "A divisão parte o povo de Deus, o Salmo chama de bom o contrário dela."
+      "b": "A unidade celebrada nasce de ouvir a Deus juntos, não de dispensá-lo.",
+      "c": "A divisão parte o povo de Deus, o Salmo chama de bom o contrário dela."
     },
     "hint": "Veja o que o Salmo chama de bom e agradável.",
     "learningObjective": "Ligar a divisão do reino ao valor da unidade do povo.",
     "evidence": [
       "1 Reis 12:20",
       "Salmos 133:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tribo de Judá",
+        "Jeroboão",
+        "mensageiros"
+      ],
+      "b": [
+        "irmãos",
+        "habitem unidos",
+        "bom e agradável"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "why": "Só a tribo de Judá ficou com Davi; o salmo louva irmãos que habitam unidos.",
+      "ask": true
+    }
   },
   {
     "id": "reis-sem-reis-dividido-02-elias-no-carmelo-01",
@@ -815,11 +868,11 @@
       },
       {
         "id": "b",
-        "text": "Baal"
+        "text": "povo"
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "Baal"
       }
     ],
     "correctOptionId": "a",
@@ -827,8 +880,8 @@
     "evidenceSpan": "Se o Senhor é Deus, segui-o",
     "feedbackCorrect": "A lógica de Elias é direta, se o Senhor é Deus, é a ele que se deve seguir.",
     "feedbackWrong": {
-      "b": "Baal só deve ser seguido se ele for Deus, a primeira hipótese é o Senhor.",
-      "c": "O povo é quem deve escolher, não aquele que deve ser seguido como Deus."
+      "b": "O povo é quem deve escolher, não aquele que deve ser seguido como Deus.",
+      "c": "Baal só deve ser seguido se ele for Deus, a primeira hipótese é o Senhor."
     },
     "hint": "Leia a primeira hipótese de Elias.",
     "learningObjective": "Identificar a escolha proposta por Elias ao povo.",
@@ -851,7 +904,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Onde ficarão os bezerros de Betel e Dã"
+        "text": "Quando subirá a Jerusalém para sacrificar"
       },
       {
         "id": "b",
@@ -859,7 +912,7 @@
       },
       {
         "id": "c",
-        "text": "Quando subirá a Jerusalém para sacrificar"
+        "text": "Onde ficarão os bezerros de Betel e Dã"
       },
       {
         "id": "d",
@@ -871,8 +924,8 @@
     "evidenceSpan": "Até quando coxeareis entre dois pensamentos",
     "feedbackCorrect": "Elias denuncia a indecisão, um povo mancando entre dois pensamentos sobre Deus.",
     "feedbackWrong": {
-      "a": "Os bezerros são de Jeroboão, Elias pergunta sobre a escolha do povo.",
-      "c": "Subir a Jerusalém era o medo de Jeroboão, não a pergunta de Elias aqui.",
+      "a": "Subir a Jerusalém era o medo de Jeroboão, não a pergunta de Elias aqui.",
+      "c": "Os bezerros são de Jeroboão, Elias pergunta sobre a escolha do povo.",
       "d": "Elias não trata de trono, trata de a quem o povo vai seguir."
     },
     "hint": "Leia a primeira frase de Elias.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "deuses"
-      },
-      {
-        "id": "b",
         "text": "pensamentos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tendas"
+      },
+      {
+        "id": "c",
+        "text": "deuses"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "coxeareis entre dois pensamentos",
     "feedbackCorrect": "São dois pensamentos disputando o povo, o Senhor ou Baal como Deus.",
     "feedbackWrong": {
-      "a": "A palavra que completa a imagem de mancar é outra neste versículo.",
-      "c": "Tendas lembram a ruptura em Siquém, não a fala de Elias aqui."
+      "b": "Tendas lembram a ruptura em Siquém, não a fala de Elias aqui.",
+      "c": "A palavra que completa a imagem de mancar é outra neste versículo."
     },
     "hint": "Veja a imagem que Elias usa para a indecisão.",
     "learningObjective": "Lembrar a imagem usada por Elias para a indecisão.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
-    "cue": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
+    "prompt": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
+    "cue": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
     "verseRef": "1 Reis 18:21",
     "passageText": "Então, Elias se aproximou de todo o povo e disse: Até quando coxeareis entre dois pensamentos? Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o. Porém, o povo nada lhe respondeu.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Então, Elias se aproximou de todo o povo e disse: Até quando coxeareis entre dois pensamentos? Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o. Porém, o povo nada lhe respondeu."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Desde Jeroboão, Israel adora bezerros e divide o coração entre deuses."
+      "ref": "Romanos 11:4",
+      "text": "Mas o que diz a resposta de Deus? Reservei para mim sete mil homens que não se curvaram diante de Baal."
     },
     "options": [
       {
         "id": "a",
-        "text": "Escolher quem é Deus de verdade"
+        "text": "Baal: o rival de Deus nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ficar calado diante de Deus"
+        "text": "Elias: o profeta pede escolha ao povo"
       },
       {
         "id": "c",
-        "text": "Servir aos dois sem escolher"
+        "text": "Povo: o povo não responde a Elias"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Se o Senhor é Deus, segui-o",
-    "feedbackCorrect": "Depois de gerações divididas, Elias chama o povo a escolher quem é Deus de verdade.",
+    "evidenceSpan": "Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o",
+    "feedbackCorrect": "Baal aparece nos dois versos: o povo é chamado a escolher entre o Senhor e Baal.",
     "feedbackWrong": {
-      "b": "O silêncio é o problema exposto, não a resposta que Elias espera.",
-      "c": "Servir aos dois é justamente o coxear que Elias denuncia."
+      "b": "Elias está só em 1 Reis 18:21. Procure a palavra que está nos dois versos.",
+      "c": "Povo está só em 1 Reis 18:21. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo que Elias repete para os dois lados.",
-    "learningObjective": "Ligar a pergunta de Elias à divisão antiga de Israel.",
+    "hint": "Veja qual deus rival aparece nos dois textos.",
+    "learningObjective": "Ligar a escolha entre Deus e Baal ao remanescente de Romanos.",
     "evidence": [
-      "1 Reis 18:21"
-    ]
+      "1 Reis 18:21",
+      "Romanos 11:4"
+    ],
+    "link": {
+      "a": [
+        "Baal",
+        "Elias",
+        "nada lhe respondeu"
+      ],
+      "b": [
+        "Baal",
+        "sete mil homens",
+        "Reservei para mim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Elias pede escolha entre Deus e Baal; Romanos lembra quem não se curvou ao Baal."
+    }
   },
   {
     "id": "reis-cam-reis-dividido-02-elias-no-carmelo-01",
@@ -1064,23 +1135,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Porém"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "Porém"
       },
       {
         "id": "c",
         "text": "Até"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Porém, o povo nada lhe respondeu",
     "feedbackCorrect": "Depois da pergunta direta, o contraste é o silêncio, o povo nada responde.",
     "feedbackWrong": {
-      "b": "Essa palavra abre a cena com Elias se aproximando do povo.",
+      "a": "Essa palavra abre a cena com Elias se aproximando do povo.",
       "c": "Essa palavra abre a pergunta sobre até quando coxear."
     },
     "hint": "Procure a palavra antes do silêncio do povo.",
@@ -1108,24 +1179,24 @@
       },
       {
         "id": "b",
-        "text": "O povo já havia abandonado Baal antes"
+        "text": "O silêncio mostra um povo ainda indeciso"
       },
       {
         "id": "c",
-        "text": "O silêncio mostra um povo ainda indeciso"
+        "text": "O povo já havia abandonado Baal antes"
       },
       {
         "id": "d",
         "text": "Elias dispensa qualquer resposta do povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o povo nada lhe respondeu",
     "feedbackCorrect": "Nada responder é a indecisão em cena, o povo ainda manca entre dois pensamentos.",
     "feedbackWrong": {
       "a": "Escolha firme pediria seguir ao Senhor, o texto registra silêncio.",
-      "b": "Se Baal já estivesse abandonado, não haveria dois pensamentos em disputa.",
+      "c": "Se Baal já estivesse abandonado, não haveria dois pensamentos em disputa.",
       "d": "Elias reúne o povo justamente para colocar a escolha diante dele."
     },
     "hint": "Relacione o silêncio com mancar entre dois lados.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seguiu"
-      },
-      {
-        "id": "b",
         "text": "clamou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "respondeu"
+      },
+      {
+        "id": "c",
+        "text": "seguiu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o povo nada lhe respondeu",
     "feedbackCorrect": "O povo nada respondeu, o silêncio confirma a indecisão que Elias denuncia.",
     "feedbackWrong": {
-      "a": "Seguir é o que Elias manda fazer, o povo ainda não faz nem isso nem responde.",
-      "b": "Não há clamor do povo aqui, há silêncio diante da pergunta."
+      "a": "Não há clamor do povo aqui, há silêncio diante da pergunta.",
+      "c": "Seguir é o que Elias manda fazer, o povo ainda não faz nem isso nem responde."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Compreender o silêncio como sinal de indecisão.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor é o único Deus"
+        "text": "Cada tribo escolhe seu deus"
       },
       {
         "id": "b",
-        "text": "Dois deuses dividem Israel"
+        "text": "Seguir um só Deus, não dois"
       },
       {
         "id": "c",
-        "text": "Cada tribo escolhe seu deus"
+        "text": "Dois deuses dividem Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Se o Senhor é Deus, segui-o",
-    "feedbackCorrect": "A confissão antiga de Israel sustenta Elias, o Senhor é o único Deus a seguir.",
+    "feedbackCorrect": "Elias fala de dois pensamentos; Deuteronômio diz que o Senhor é único, só ele se segue.",
     "feedbackWrong": {
-      "b": "A fé de Israel confessa um só Deus, não dois dividindo o povo.",
-      "c": "A escolha pedida é por um Deus só, não um deus por tribo."
+      "a": "A escolha pedida é por um Deus só, não um deus por tribo.",
+      "c": "A fé de Israel confessa um só Deus, não dois dividindo o povo."
     },
     "hint": "Veja o que Israel confessa sobre o Senhor.",
     "learningObjective": "Relacionar a escolha no Carmelo à confissão de Israel.",
     "evidence": [
       "1 Reis 18:21",
       "Deuteronômio 6:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "entre dois pensamentos",
+        "Baal",
+        "Até quando"
+      ],
+      "b": [
+        "único",
+        "Ouve, Israel",
+        "nosso Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Elias fala de dois pensamentos; Deuteronômio afirma que o Senhor é único."
+    }
   },
   {
     "id": "reis-pro-reis-dividido-02-elias-no-carmelo-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dois pensamentos"
+        "text": "nada lhe respondeu"
       },
       {
         "id": "b",
-        "text": "todo o povo"
+        "text": "dois pensamentos"
       },
       {
         "id": "c",
-        "text": "nada lhe respondeu"
+        "text": "todo o povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o povo nada lhe respondeu",
     "feedbackCorrect": "O nada responder sustenta a leitura, diante da escolha o povo segue indeciso.",
     "feedbackWrong": {
-      "a": "Dois pensamentos é a denúncia de Elias, a prova vem no silêncio final.",
-      "b": "Todo o povo diz quem estava reunido, não a atitude de indecisão."
+      "b": "Dois pensamentos é a denúncia de Elias, a prova vem no silêncio final.",
+      "c": "Todo o povo diz quem estava reunido, não a atitude de indecisão."
     },
     "hint": "Procure a reação final do povo reunido.",
     "learningObjective": "Sustentar com o texto a indecisão do povo.",
@@ -1362,25 +1450,25 @@
       },
       {
         "id": "b",
-        "text": "Fidelidade a Deus exige escolha clara"
+        "text": "O silêncio do povo equivale a fé firme"
       },
       {
         "id": "c",
-        "text": "Baal e o Senhor pedem o mesmo culto"
+        "text": "Fidelidade a Deus exige escolha clara"
       },
       {
         "id": "d",
-        "text": "O silêncio do povo equivale a fé firme"
+        "text": "Baal e o Senhor pedem o mesmo culto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Até quando coxeareis entre dois pensamentos",
     "feedbackCorrect": "Coxear tem prazo na pergunta de Elias, seguir a Deus pede uma escolha clara.",
     "feedbackWrong": {
       "a": "O até quando mostra que a indecisão não pode ser o estado final.",
-      "c": "Elias contrapõe os dois, seguir a um exclui seguir ao outro.",
-      "d": "O silêncio é falta de resposta, não sinal de uma fé já firme."
+      "b": "O silêncio é falta de resposta, não sinal de uma fé já firme.",
+      "d": "Elias contrapõe os dois, seguir a um exclui seguir ao outro."
     },
     "hint": "Veja o prazo que Elias põe na indecisão.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre fidelidade.",
@@ -1498,7 +1586,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Elias ora e Deus responde"
+        "text": "Elias age sem precisar orar"
       },
       {
         "id": "b",
@@ -1506,23 +1594,41 @@
       },
       {
         "id": "c",
-        "text": "Elias age sem precisar orar"
+        "text": "Elias ora e Deus responde"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Então, Elias se aproximou de todo o povo",
     "feedbackCorrect": "Tiago lembra Elias como homem de oração, o mesmo profeta que chama o povo a escolher.",
     "feedbackWrong": {
-      "b": "A oração de Elias alcança céu e povo, com seca e chuva sobre a terra.",
-      "c": "Tiago destaca justamente a oração fervorosa de Elias."
+      "a": "Tiago destaca justamente a oração fervorosa de Elias.",
+      "b": "A oração de Elias alcança céu e povo, com seca e chuva sobre a terra."
     },
     "hint": "Veja o que Tiago lembra sobre Elias.",
     "learningObjective": "Ligar o profeta do Carmelo ao ensino sobre oração.",
     "evidence": [
       "1 Reis 18:21",
       "Tiago 5:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "nada lhe respondeu",
+        "Baal",
+        "Até quando"
+      ],
+      "b": [
+        "orando com instância",
+        "não chovesse",
+        "mesmas emoções"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo nada responde, mas Elias ora com instância: a oração de um homem comum é ouvida.",
+      "ask": true
+    }
   },
   {
     "id": "reis-sem-reis-dividido-03-desafio-fidelidade-01",
@@ -1574,24 +1680,24 @@
     "options": [
       {
         "id": "a",
-        "text": "bezerros de ouro"
+        "text": "Jerusalém"
       },
       {
         "id": "b",
-        "text": "Israel"
+        "text": "bezerros de ouro"
       },
       {
         "id": "c",
-        "text": "Jerusalém"
+        "text": "Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fez dois bezerros de ouro",
     "feedbackCorrect": "O rei faz dois bezerros de ouro e os apresenta ao povo como deuses.",
     "feedbackWrong": {
-      "b": "Israel é o povo diante de quem o rei fala, não o que ele fabricou.",
-      "c": "Jerusalém é a cidade que o povo deixaria de subir, não o objeto feito."
+      "a": "Jerusalém é a cidade que o povo deixaria de subir, não o objeto feito.",
+      "c": "Israel é o povo diante de quem o rei fala, não o que ele fabricou."
     },
     "hint": "Veja o objeto fabricado pelo rei.",
     "learningObjective": "Revisar o objeto do culto criado por Jeroboão.",
@@ -1618,25 +1724,25 @@
       },
       {
         "id": "b",
-        "text": "Os dois juntos em Jerusalém"
-      },
-      {
-        "id": "c",
         "text": "Um em Betel e outro em Dã"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Um em Siquém e outro no Egito"
+      },
+      {
+        "id": "d",
+        "text": "Os dois juntos em Jerusalém"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Colocou um em Betel e o outro em Dã",
     "feedbackCorrect": "Betel e Dã viram os dois centros do novo culto no reino do norte.",
     "feedbackWrong": {
       "a": "O templo fica em Jerusalém, os bezerros vão para Betel e Dã.",
-      "b": "Jerusalém é justamente a cidade que Jeroboão quer evitar.",
-      "d": "Siquém é cidade de Jeroboão e Egito é fuga antiga, não lugar dos bezerros."
+      "c": "Siquém é cidade de Jeroboão e Egito é fuga antiga, não lugar dos bezerros.",
+      "d": "Jerusalém é justamente a cidade que Jeroboão quer evitar."
     },
     "hint": "Leia as duas cidades do versículo.",
     "learningObjective": "Revisar os lugares do culto de Jeroboão.",
@@ -1756,25 +1862,42 @@
       },
       {
         "id": "b",
-        "text": "Nenhuma tribo deixa Davi"
+        "text": "Só Judá fica com Davi"
       },
       {
         "id": "c",
-        "text": "Só Judá fica com Davi"
+        "text": "Nenhuma tribo deixa Davi"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
     "feedbackCorrect": "A exceção da ruptura é Judá, fiel à casa de Davi no meio da divisão.",
     "feedbackWrong": {
       "a": "Jeroboão reina sobre Israel no norte, Judá fica com Roboão.",
-      "b": "Todo Israel segue Jeroboão, a permanência é só de Judá."
+      "c": "Todo Israel segue Jeroboão, a permanência é só de Judá."
     },
     "hint": "Veja a exceção no fim do versículo.",
     "learningObjective": "Revisar a exceção fiel na divisão do reino.",
     "evidence": [
       "1 Reis 12:20"
+    ],
+    "pairs": [
+      {
+        "left": "Jeroboão",
+        "right": "Chamado à assembleia e proclamado rei",
+        "ref": "1 Reis 12:20"
+      },
+      {
+        "left": "Elias",
+        "right": "Aproximou-se de todo o povo",
+        "ref": "1 Reis 18:21"
+      },
+      {
+        "left": "Faraó",
+        "right": "Israel esteve debaixo da sua mão",
+        "ref": "2 Reis 17:7"
+      }
     ]
   },
   {
@@ -1792,11 +1915,11 @@
     "options": [
       {
         "id": "a",
-        "text": "povo"
+        "text": "Baal"
       },
       {
         "id": "b",
-        "text": "Baal"
+        "text": "povo"
       },
       {
         "id": "c",
@@ -1808,8 +1931,8 @@
     "evidenceSpan": "Se o Senhor é Deus, segui-o",
     "feedbackCorrect": "Se o Senhor é Deus, a resposta de Elias é segui-lo sem dividir o coração.",
     "feedbackWrong": {
-      "a": "O povo é quem precisa escolher, não quem deve ser adorado.",
-      "b": "Baal é a alternativa posta à prova, a primeira hipótese é o Senhor."
+      "a": "Baal é a alternativa posta à prova, a primeira hipótese é o Senhor.",
+      "b": "O povo é quem precisa escolher, não quem deve ser adorado."
     },
     "hint": "Leia a primeira hipótese de Elias.",
     "learningObjective": "Revisar a escolha proposta por Elias.",
@@ -1915,20 +2038,20 @@
       },
       {
         "id": "b",
-        "text": "desprezou"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "desprezou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele, porém, desprezou o conselho que os anciãos lhe haviam dado",
     "feedbackCorrect": "A palavra marca a virada, em vez de servir ao povo Roboão despreza o conselho.",
     "feedbackWrong": {
       "a": "Os jovens são o novo ouvido do rei, não a marca do contraste.",
-      "b": "Desprezar é a ação do rei, a marca da virada vem antes dela."
+      "c": "Desprezar é a ação do rei, a marca da virada vem antes dela."
     },
     "hint": "Procure uma palavra curta entre vírgulas.",
     "learningObjective": "Revisar o contraste na decisão de Roboão.",
@@ -1951,28 +2074,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo exigiu bezerros em assembleia geral"
-      },
-      {
-        "id": "b",
         "text": "O medo de perder o reino gerou um culto novo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Roboão autorizou o culto do reino do norte"
+      },
+      {
+        "id": "c",
+        "text": "O povo exigiu bezerros em assembleia geral"
       },
       {
         "id": "d",
         "text": "Deus ordenou altares longe de Jerusalém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Agora, o reino retornará à casa de Davi",
     "feedbackCorrect": "O culto novo nasce do medo, segurar o povo para o reino não voltar a Davi.",
     "feedbackWrong": {
-      "a": "Quem decide sozinho é Jeroboão, falando consigo mesmo.",
-      "c": "Roboão é o rei rival de quem Jeroboão quer se proteger.",
+      "b": "Roboão é o rei rival de quem Jeroboão quer se proteger.",
+      "c": "Quem decide sozinho é Jeroboão, falando consigo mesmo.",
       "d": "Nenhuma ordem de Deus aparece, a decisão nasce do medo do rei."
     },
     "hint": "Leia o que Jeroboão diz a si mesmo.",
@@ -2041,7 +2164,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rei"
+        "text": "povo"
       },
       {
         "id": "b",
@@ -2049,7 +2172,7 @@
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "rei"
       }
     ],
     "correctOptionId": "b",
@@ -2057,8 +2180,8 @@
     "evidenceSpan": "esse acontecimento vinha do Senhor",
     "feedbackCorrect": "O texto vê a mão do Senhor confirmando sua palavra mesmo na dureza de Roboão.",
     "feedbackWrong": {
-      "a": "O rei age com dureza, mas o acontecimento vinha do Senhor segundo o texto.",
-      "c": "O povo reage ao rei, a origem apontada pelo texto é divina."
+      "a": "O povo reage ao rei, a origem apontada pelo texto é divina.",
+      "c": "O rei age com dureza, mas o acontecimento vinha do Senhor segundo o texto."
     },
     "hint": "Veja quem confirma a palavra anterior.",
     "learningObjective": "Revisar o governo de Deus na divisão.",
@@ -2093,26 +2216,43 @@
       },
       {
         "id": "b",
-        "text": "Divisão é o plano final"
+        "text": "Deus promete um só reino"
       },
       {
         "id": "c",
-        "text": "Deus promete um só reino"
+        "text": "Divisão é o plano final"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Que parte temos nós com Davi",
     "feedbackCorrect": "Onde o povo se parte em dois, Ezequiel anuncia Deus reunindo em um só reino.",
     "feedbackWrong": {
       "a": "Ezequiel anuncia justamente um só rei sobre todos de novo.",
-      "b": "A divisão é dor e juízo, Deus promete reunir o seu povo depois."
+      "c": "A divisão é dor e juízo, Deus promete reunir o seu povo depois."
     },
     "hint": "Veja o que Deus promete aos reinos divididos.",
     "learningObjective": "Revisar a promessa de reunião do povo.",
     "evidence": [
       "1 Reis 12:16",
       "Ezequiel 37:22"
+    ],
+    "pairs": [
+      {
+        "left": "Davi",
+        "right": "Filho de Jessé",
+        "ref": "1 Reis 12:16"
+      },
+      {
+        "left": "Elias",
+        "right": "Coxeareis entre dois pensamentos",
+        "ref": "1 Reis 18:21"
+      },
+      {
+        "left": "Salomão",
+        "right": "Mulheres lhe desviaram o coração",
+        "ref": "1 Reis 11:4"
+      }
     ]
   },
   {
@@ -2130,24 +2270,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Dã"
+        "text": "pecado"
       },
       {
         "id": "b",
-        "text": "povo"
+        "text": "Dã"
       },
       {
         "id": "c",
-        "text": "pecado"
+        "text": "povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "esse ato se tornou um pecado",
     "feedbackCorrect": "O texto não trata o culto novo como neutro, ele se tornou um pecado.",
     "feedbackWrong": {
-      "a": "Dã é o lugar da adoração, não o nome que o texto dá ao ato.",
-      "b": "Povo é quem vai adorar em Dã, o juízo sobre o ato é outra palavra."
+      "b": "Dã é o lugar da adoração, não o nome que o texto dá ao ato.",
+      "c": "Povo é quem vai adorar em Dã, o juízo sobre o ato é outra palavra."
     },
     "hint": "Veja o juízo direto do narrador.",
     "learningObjective": "Revisar o juízo do texto sobre os bezerros.",
@@ -2249,24 +2389,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nada lhe respondeu"
-      },
-      {
-        "id": "b",
         "text": "dois pensamentos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "todo o povo"
+      },
+      {
+        "id": "c",
+        "text": "nada lhe respondeu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o povo nada lhe respondeu",
     "feedbackCorrect": "O silêncio final prova a indecisão, o povo ouve a escolha e não responde.",
     "feedbackWrong": {
-      "b": "Dois pensamentos é a denúncia, a prova vem na reação final.",
-      "c": "Todo o povo diz quem estava reunido, não a atitude deles."
+      "a": "Dois pensamentos é a denúncia, a prova vem na reação final.",
+      "b": "Todo o povo diz quem estava reunido, não a atitude deles."
     },
     "hint": "Procure a reação no fim do versículo.",
     "learningObjective": "Revisar a prova textual da indecisão do povo.",
@@ -2289,29 +2429,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus manda reconquistar o norte à força"
-      },
-      {
-        "id": "b",
-        "text": "Semaías incentiva o ataque a Israel"
-      },
-      {
-        "id": "c",
         "text": "Deus barra uma guerra entre irmãos"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Deus manda reconquistar o norte à força"
+      },
+      {
+        "id": "c",
         "text": "Roboão recua por medo do inimigo"
+      },
+      {
+        "id": "d",
+        "text": "Semaías incentiva o ataque a Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não subam nem pelejem contra seus irmãos",
     "feedbackCorrect": "Deus assume a divisão como obra sua e impede Roboão de guerrear os irmãos.",
     "feedbackWrong": {
-      "a": "A ordem é não subir nem pelejar, o contrário de reconquistar à força.",
-      "b": "Semaías traz a ordem de voltar para casa, não de atacar Israel.",
-      "d": "A volta é obediência à palavra do Senhor, não medo de Roboão."
+      "b": "A ordem é não subir nem pelejar, o contrário de reconquistar à força.",
+      "c": "A volta é obediência à palavra do Senhor, não medo de Roboão.",
+      "d": "Semaías traz a ordem de voltar para casa, não de atacar Israel."
     },
     "hint": "Veja como Deus chama o outro reino.",
     "learningObjective": "Revisar o governo de Deus após a divisão.",
@@ -2381,11 +2521,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Betel"
+        "text": "Dã"
       },
       {
         "id": "b",
-        "text": "Dã"
+        "text": "Betel"
       },
       {
         "id": "c",
@@ -2397,8 +2537,8 @@
     "evidenceSpan": "que os tiraram da terra do Egito",
     "feedbackCorrect": "Jeroboão atribui aos bezerros a libertação que foi obra do Senhor no êxodo.",
     "feedbackWrong": {
-      "a": "Betel é o outro lugar do bezerro, a libertação veio de outra terra.",
-      "b": "Dã recebe um bezerro, não é a terra da libertação lembrada."
+      "a": "Dã recebe um bezerro, não é a terra da libertação lembrada.",
+      "b": "Betel é o outro lugar do bezerro, a libertação veio de outra terra."
     },
     "hint": "Veja a história roubada por Jeroboão.",
     "learningObjective": "Revisar a falsificação da memória do êxodo.",
@@ -2429,30 +2569,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Oração não alcança o povo"
-      },
-      {
-        "id": "b",
         "text": "Elias dispensa a oração sempre"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Elias ora e Deus responde"
+      },
+      {
+        "id": "c",
+        "text": "Oração não alcança o povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Então, Elias se aproximou de todo o povo",
     "feedbackCorrect": "Tiago apresenta o mesmo Elias como homem de oração ouvida por Deus.",
     "feedbackWrong": {
-      "a": "A oração de Elias alcança a terra com seca e com chuva.",
-      "b": "Tiago destaca a oração fervorosa de Elias, não a dispensa dela."
+      "a": "Tiago destaca a oração fervorosa de Elias, não a dispensa dela.",
+      "c": "A oração de Elias alcança a terra com seca e com chuva."
     },
     "hint": "Veja o que Tiago lembra de Elias.",
     "learningObjective": "Revisar Elias como homem de oração.",
     "evidence": [
       "1 Reis 18:21",
       "Tiago 5:17"
+    ],
+    "pairs": [
+      {
+        "left": "Jeroboão",
+        "right": "Fez dois bezerros de ouro",
+        "ref": "1 Reis 12:28"
+      },
+      {
+        "left": "Elias",
+        "right": "Segui-o se o Senhor é Deus",
+        "ref": "1 Reis 18:21"
+      },
+      {
+        "left": "Judá",
+        "right": "Permaneceu fiel à casa de Davi",
+        "ref": "1 Reis 12:20"
+      },
+      {
+        "left": "Salomão",
+        "right": "Recebeu um coração sábio",
+        "ref": "1 Reis 3:12"
+      }
     ]
   },
   {
@@ -2470,24 +2632,24 @@
     "options": [
       {
         "id": "a",
-        "text": "voltaram"
-      },
-      {
-        "id": "b",
         "text": "casa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "obedecendo à palavra"
+      },
+      {
+        "id": "c",
+        "text": "voltaram"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "obedecendo à palavra do Senhor, voltaram",
     "feedbackCorrect": "O exército volta sem guerra porque obedece à palavra do Senhor por Semaías.",
     "feedbackWrong": {
-      "a": "Voltar é o movimento, a obediência à palavra vem dita antes.",
-      "b": "Casa é o destino de cada um, não a atitude de obediência."
+      "a": "Casa é o destino de cada um, não a atitude de obediência.",
+      "c": "Voltar é o movimento, a obediência à palavra vem dita antes."
     },
     "hint": "Procure a atitude antes de voltar.",
     "learningObjective": "Revisar a obediência que evita a guerra civil.",
@@ -2590,24 +2752,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Assíria"
+        "text": "Samaria"
       },
       {
         "id": "b",
-        "text": "Halah"
+        "text": "Assíria"
       },
       {
         "id": "c",
-        "text": "Samaria"
+        "text": "Halah"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "transportou Israel para a Assíria",
     "feedbackCorrect": "O povo vencido é levado para a Assíria, terra do rei que tomou Samaria.",
     "feedbackWrong": {
-      "b": "Halah é uma das cidades de destino, o reino é citado antes dela.",
-      "c": "Samaria é a cidade tomada, não o reino de destino do povo levado."
+      "a": "Samaria é a cidade tomada, não o reino de destino do povo levado.",
+      "c": "Halah é uma das cidades de destino, o reino é citado antes dela."
     },
     "hint": "Veja quem tomou Samaria no começo.",
     "learningObjective": "Identificar o destino do povo do norte.",
@@ -2630,7 +2792,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Foge inteiro para o reino de Judá"
+        "text": "É transportado para a Assíria"
       },
       {
         "id": "b",
@@ -2642,17 +2804,17 @@
       },
       {
         "id": "d",
-        "text": "É transportado para a Assíria"
+        "text": "Foge inteiro para o reino de Judá"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "transportou Israel para a Assíria",
     "feedbackCorrect": "O povo do norte é deportado para a Assíria e espalhado por cidades distantes.",
     "feedbackWrong": {
-      "a": "O destino citado é a Assíria, com cidades como Halah e Habor.",
       "b": "O Egito é a terra de onde Deus tirou Israel, não o destino aqui.",
-      "c": "Nenhum rei davídico é dado ao norte, o povo é levado cativo."
+      "c": "Nenhum rei davídico é dado ao norte, o povo é levado cativo.",
+      "d": "O destino citado é a Assíria, com cidades como Halah e Habor."
     },
     "hint": "Leia o verbo principal do versículo.",
     "learningObjective": "Observar a deportação de Israel para a Assíria.",
@@ -2724,11 +2886,11 @@
       },
       {
         "id": "b",
-        "text": "Faraó"
+        "text": "Assíria"
       },
       {
         "id": "c",
-        "text": "Assíria"
+        "text": "Faraó"
       }
     ],
     "correctOptionId": "a",
@@ -2736,8 +2898,8 @@
     "evidenceSpan": "que os fizera sair da terra do Egito",
     "feedbackCorrect": "O Deus contra quem pecaram é o mesmo que os fizera sair da terra do Egito.",
     "feedbackWrong": {
-      "b": "Faraó era o rei do Egito, a terra citada no versículo é outra palavra.",
-      "c": "A Assíria é o destino do cativeiro, não a terra da libertação antiga."
+      "b": "A Assíria é o destino do cativeiro, não a terra da libertação antiga.",
+      "c": "Faraó era o rei do Egito, a terra citada no versículo é outra palavra."
     },
     "hint": "Veja a libertação lembrada pelo texto.",
     "learningObjective": "Lembrar a libertação que torna o pecado mais grave.",
@@ -2752,9 +2914,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
-    "cue": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
+    "prompt": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
+    "cue": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
     "verseRef": "2 Reis 17:7",
     "passageText": "Porque aconteceu que os filhos de Israel pecaram contra o Senhor, seu Deus, que os fizera sair da terra do Egito, debaixo da mão de Faraó, rei do Egito; e temeram a outros deuses.",
     "passageA": {
@@ -2762,36 +2924,54 @@
       "text": "Porque aconteceu que os filhos de Israel pecaram contra o Senhor, seu Deus, que os fizera sair da terra do Egito, debaixo da mão de Faraó, rei do Egito; e temeram a outros deuses."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Israel foi levado para a Assíria depois de séculos de avisos dos profetas."
+      "ref": "Oseias 11:1",
+      "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
     },
     "options": [
       {
         "id": "a",
-        "text": "Pecado contra Deus libertador"
+        "text": "Faraó: o rei do Egito, só em 2 Reis"
       },
       {
         "id": "b",
-        "text": "Fé fiel até o fim"
+        "text": "Egito: Deus liberta Israel do Egito nos dois versos"
       },
       {
         "id": "c",
-        "text": "Derrota sem nenhuma causa"
+        "text": "Temeram: o povo teme outros deuses"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que os fizera sair da terra do Egito",
-    "feedbackCorrect": "A gravidade está aqui, pecaram contra o Deus que os libertou do Egito.",
+    "feedbackCorrect": "Egito aparece nos dois versos: Deus tirou Israel de lá, e Oseias lembra esse chamado.",
     "feedbackWrong": {
-      "b": "O povo temeu outros deuses, o contrário de uma fé fiel até o fim.",
-      "c": "O texto dá a causa com clareza, pecado contra o Senhor libertador."
+      "a": "Faraó está só em 2 Reis 17:7. Procure a palavra que está nos dois versos.",
+      "c": "Temeram está só em 2 Reis 17:7. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem Deus é para Israel no versículo.",
-    "learningObjective": "Ligar a queda de Samaria ao pecado contra o Libertador.",
+    "hint": "Veja de onde Deus tirou Israel.",
+    "learningObjective": "Ligar a saída do Egito à lembrança de Deus no profeta Oseias.",
     "evidence": [
-      "2 Reis 17:7"
-    ]
+      "2 Reis 17:7",
+      "Oseias 11:1"
+    ],
+    "link": {
+      "a": [
+        "Egito",
+        "pecaram",
+        "temeram"
+      ],
+      "b": [
+        "Egito",
+        "Israel",
+        "chamei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel pecou contra o Deus que o tirou do Egito; Oseias lembra o chamado de lá."
+    }
   },
   {
     "id": "reis-cam-reis-queda-reis-01-queda-de-samaria-01",
@@ -2843,24 +3023,24 @@
     "options": [
       {
         "id": "a",
-        "text": "obstinados"
+        "text": "ouviram"
       },
       {
         "id": "b",
-        "text": "pais"
+        "text": "obstinados"
       },
       {
         "id": "c",
-        "text": "ouviram"
+        "text": "pais"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se tornaram obstinados",
     "feedbackCorrect": "Em vez de ouvir, o povo se torna obstinado como os pais que não creram.",
     "feedbackWrong": {
-      "b": "Os pais são a comparação da dureza, a atitude é nomeada antes.",
-      "c": "Ouvir é justamente o que o texto nega, eles não ouviram a Deus."
+      "a": "Ouvir é justamente o que o texto nega, eles não ouviram a Deus.",
+      "c": "Os pais são a comparação da dureza, a atitude é nomeada antes."
     },
     "hint": "Procure como o povo ficou por dentro.",
     "learningObjective": "Reconhecer a dureza do povo diante dos profetas.",
@@ -2891,21 +3071,21 @@
       },
       {
         "id": "c",
-        "text": "O povo ouviu e voltou de imediato"
+        "text": "Deus advertiu antes, mas não foi ouvido"
       },
       {
         "id": "d",
-        "text": "Deus advertiu antes, mas não foi ouvido"
+        "text": "O povo ouviu e voltou de imediato"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Voltai-vos dos vossos maus caminhos",
     "feedbackCorrect": "A sequência é advertência e recusa, Deus chamou de volta e o povo endureceu.",
     "feedbackWrong": {
       "a": "Os profetas chamavam ao arrependimento, não aprovavam o mal.",
       "b": "Deus falou por todos os profetas e videntes, não houve silêncio.",
-      "c": "O texto diz o contrário, não ouviram e se tornaram obstinados."
+      "d": "O texto diz o contrário, não ouviram e se tornaram obstinados."
     },
     "hint": "Compare o chamado e a resposta nos versículos.",
     "learningObjective": "Relacionar advertência divina e recusa do povo.",
@@ -2977,20 +3157,20 @@
       },
       {
         "id": "b",
-        "text": "caminhos"
+        "text": "mandamentos"
       },
       {
         "id": "c",
-        "text": "mandamentos"
+        "text": "caminhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "guardai os meus mandamentos e os meus estatutos",
     "feedbackCorrect": "Voltar dos maus caminhos inclui guardar os mandamentos e estatutos do Senhor.",
     "feedbackWrong": {
       "a": "Profetas são os mensageiros do chamado, não o que se deve guardar aqui.",
-      "b": "Caminhos maus são o que o povo deve deixar, não guardar segundo o chamado."
+      "c": "Caminhos maus são o que o povo deve deixar, não guardar segundo o chamado."
     },
     "hint": "Veja o par de palavras do chamado de Deus.",
     "learningObjective": "Compreender o conteúdo do chamado ao arrependimento.",
@@ -3021,23 +3201,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Desobedecer traz juízo anunciado"
+        "text": "Ouvir profetas é algo opcional"
       },
       {
         "id": "b",
-        "text": "Ouvir profetas é algo opcional"
+        "text": "Desobedecer traz juízo anunciado"
       },
       {
         "id": "c",
         "text": "Deus nunca avisa antes do juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "guardai os meus mandamentos e os meus estatutos",
     "feedbackCorrect": "Desde Moisés o juízo pela desobediência estava anunciado, os profetas só o relembram.",
     "feedbackWrong": {
-      "b": "Não ouvir os profetas é justamente o caminho que leva à deportação.",
+      "a": "Não ouvir os profetas é justamente o caminho que leva à deportação.",
       "c": "Os dois textos são avisos claros dados muito antes da queda."
     },
     "hint": "Veja o que acontece com quem não ouve.",
@@ -3045,7 +3225,24 @@
     "evidence": [
       "2 Reis 17:13",
       "Deuteronômio 28:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "advertiu",
+        "videntes",
+        "estatutos"
+      ],
+      "b": [
+        "maldições virão",
+        "ouvidos",
+        "seu Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus avisa, e Deuteronômio anuncia as maldições para quem não obedece."
+    }
   },
   {
     "id": "reis-pro-reis-queda-reis-01-queda-de-samaria-01",
@@ -3097,24 +3294,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Judá"
-      },
-      {
-        "id": "b",
         "text": "presença"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "afastou"
+      },
+      {
+        "id": "c",
+        "text": "Judá"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o afastou da sua presença",
     "feedbackCorrect": "A consequência é ser afastado da presença do Senhor, restando apenas Judá.",
     "feedbackWrong": {
-      "a": "Judá é quem resta na terra, não a consequência sofrida por Israel.",
-      "b": "Presença é o lugar de onde Israel sai, a ação sofrida vem antes."
+      "a": "Presença é o lugar de onde Israel sai, a ação sofrida vem antes.",
+      "c": "Judá é quem resta na terra, não a consequência sofrida por Israel."
     },
     "hint": "Procure o verbo que Deus faz com Israel.",
     "learningObjective": "Sustentar com o texto a consequência da idolatria.",
@@ -3137,11 +3334,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Rejeitar a aliança leva a seguir ídolos"
+        "text": "Ídolos tornam o povo firme em Deus"
       },
       {
         "id": "b",
-        "text": "Ídolos tornam o povo firme em Deus"
+        "text": "A aliança não pedia ouvir advertências"
       },
       {
         "id": "c",
@@ -3149,17 +3346,17 @@
       },
       {
         "id": "d",
-        "text": "A aliança não pedia ouvir advertências"
+        "text": "Rejeitar a aliança leva a seguir ídolos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Rejeitaram os seus estatutos e a aliança",
     "feedbackCorrect": "O caminho da ruína é descrito assim, aliança rejeitada e vida atrás de ídolos.",
     "feedbackWrong": {
-      "b": "Seguir ídolos torna o povo vão, o contrário de firme em Deus.",
-      "c": "Deus havia ordenado não imitar as nações ao redor de Israel.",
-      "d": "As advertências faziam parte da aliança e foram rejeitadas com ela."
+      "a": "Seguir ídolos torna o povo vão, o contrário de firme em Deus.",
+      "b": "As advertências faziam parte da aliança e foram rejeitadas com ela.",
+      "c": "Deus havia ordenado não imitar as nações ao redor de Israel."
     },
     "hint": "Veja a ordem entre rejeitar e seguir no versículo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a ruína.",
@@ -3228,7 +3425,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nações"
+        "text": "aliança"
       },
       {
         "id": "b",
@@ -3236,16 +3433,16 @@
       },
       {
         "id": "c",
-        "text": "aliança"
+        "text": "nações"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Rejeitaram os seus estatutos e a aliança",
     "feedbackCorrect": "Estatutos e aliança foram rejeitados juntos, abrindo caminho para os ídolos.",
     "feedbackWrong": {
-      "a": "As nações são imitadas por Israel, a rejeição recai sobre Deus e sua palavra.",
-      "b": "Ídolos são seguidos pelo povo, não rejeitados por ele neste versículo."
+      "b": "Ídolos são seguidos pelo povo, não rejeitados por ele neste versículo.",
+      "c": "As nações são imitadas por Israel, a rejeição recai sobre Deus e sua palavra."
     },
     "hint": "Veja o que estava ligado aos pais de Israel.",
     "learningObjective": "Lembrar o termo que resume o pacto rejeitado.",
@@ -3276,31 +3473,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Abandonar Deus traz correção"
+        "text": "Deus nunca corrige seu povo"
       },
       {
         "id": "b",
-        "text": "Abandonar Deus traz liberdade"
+        "text": "Abandonar Deus traz correção"
       },
       {
         "id": "c",
-        "text": "Deus nunca corrige seu povo"
+        "text": "Abandonar Deus traz liberdade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "restou apenas a tribo de Judá",
     "feedbackCorrect": "Jeremias diz a Judá o que o norte viveu, abandonar ao Senhor traz correção amarga.",
     "feedbackWrong": {
-      "b": "O abandono termina em afastamento e cativeiro, não em liberdade.",
-      "c": "A queda de Samaria é justamente Deus corrigindo um povo avisado."
+      "a": "A queda de Samaria é justamente Deus corrigindo um povo avisado.",
+      "c": "O abandono termina em afastamento e cativeiro, não em liberdade."
     },
     "hint": "Veja o que Jeremias diz do próprio abandono.",
     "learningObjective": "Ligar a queda do norte ao aviso dado também a Judá.",
     "evidence": [
       "2 Reis 17:18",
       "Jeremias 2:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se indignou intensamente",
+        "restou apenas",
+        "tribo de Judá"
+      ],
+      "b": [
+        "te castigará",
+        "ídolos",
+        "temor de mim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeremias anuncia o castigo, e 2 Reis mostra a ira cumprida: o afastamento foi a correção.",
+      "ask": true
+    }
   },
   {
     "id": "reis-sem-reis-queda-reis-02-queda-de-jerusalem-01",
@@ -3352,23 +3567,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "Judá"
       },
       {
         "id": "b",
-        "text": "Judá"
+        "text": "Deus"
       },
       {
         "id": "c",
         "text": "Israel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Até Judá não observou os mandamentos do SENHOR",
     "feedbackCorrect": "A palavra até mostra a surpresa do texto, logo Judá também desobedece.",
     "feedbackWrong": {
-      "a": "Deus é quem dá os mandamentos, não quem deixa de guardá-los.",
+      "b": "Deus é quem dá os mandamentos, não quem deixa de guardá-los.",
       "c": "Israel é o exemplo seguido, o reino surpreendente aqui é outro."
     },
     "hint": "Veja a primeira palavra de surpresa do versículo.",
@@ -3392,29 +3607,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Expulsou os costumes vindos de Israel"
-      },
-      {
-        "id": "b",
-        "text": "Guardou tudo com fidelidade total"
-      },
-      {
-        "id": "c",
         "text": "Também não guardou os mandamentos"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Expulsou os costumes vindos de Israel"
+      },
+      {
+        "id": "c",
         "text": "Nunca foi advertida pelos profetas"
+      },
+      {
+        "id": "d",
+        "text": "Guardou tudo com fidelidade total"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "seguiu os costumes que Israel havia introduzido",
     "feedbackCorrect": "Judá segue os costumes de Israel em vez de guardar os mandamentos do Senhor.",
     "feedbackWrong": {
-      "a": "Ela segue os costumes de Israel, não os expulsa de seu meio.",
-      "b": "O texto diz o contrário, até Judá não observou os mandamentos.",
-      "d": "A advertência dos profetas era para Israel e também para Judá."
+      "b": "Ela segue os costumes de Israel, não os expulsa de seu meio.",
+      "c": "A advertência dos profetas era para Israel e também para Judá.",
+      "d": "O texto diz o contrário, até Judá não observou os mandamentos."
     },
     "hint": "Leia de quem Judá segue os costumes.",
     "learningObjective": "Observar a desobediência de Judá após a queda do norte.",
@@ -3482,7 +3697,7 @@
     "options": [
       {
         "id": "a",
-        "text": "costumes"
+        "text": "mandamentos"
       },
       {
         "id": "b",
@@ -3490,16 +3705,16 @@
       },
       {
         "id": "c",
-        "text": "mandamentos"
+        "text": "costumes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seguiu os costumes que Israel havia introduzido",
     "feedbackCorrect": "Judá troca os mandamentos de Deus pelos costumes introduzidos por Israel.",
     "feedbackWrong": {
-      "b": "Presença lembra o afastamento de Israel, não o que Judá segue aqui.",
-      "c": "Mandamentos são justamente o que Judá não observou segundo o texto."
+      "a": "Mandamentos são justamente o que Judá não observou segundo o texto.",
+      "b": "Presença lembra o afastamento de Israel, não o que Judá segue aqui."
     },
     "hint": "Veja o que foi introduzido por Israel.",
     "learningObjective": "Lembrar o que Judá imitou do reino do norte.",
@@ -3514,9 +3729,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Reis 17:19 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Reis 17:19 comunica que se liga a este contexto?",
-    "cue": "O que 2 Reis 17:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Reis 17:19 a Jeremias 3:11?",
+    "prompt": "Que palavra liga 2 Reis 17:19 a Jeremias 3:11?",
+    "cue": "Que palavra liga 2 Reis 17:19 a Jeremias 3:11?",
     "verseRef": "2 Reis 17:19",
     "passageText": "Até Judá não observou os mandamentos do SENHOR, seu Deus; antes, seguiu os costumes que Israel havia introduzido.",
     "passageA": {
@@ -3524,36 +3739,54 @@
       "text": "Até Judá não observou os mandamentos do SENHOR, seu Deus; antes, seguiu os costumes que Israel havia introduzido."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Samaria caiu e Judá viu de perto o juízo sobre o reino do norte."
+      "ref": "Jeremias 3:11",
+      "text": "E o SENHOR me disse: A pérfida Israel se mostrou mais justa do que a infiel Judá."
     },
     "options": [
       {
         "id": "a",
-        "text": "Judá fica imune ao pecado"
+        "text": "Judá: o sul segue o mesmo pecado"
       },
       {
         "id": "b",
-        "text": "Judá segue o mesmo caminho"
+        "text": "Observou: Judá guarda os mandamentos"
       },
       {
         "id": "c",
-        "text": "Norte não influencia Judá"
+        "text": "Costumes: Israel introduz costumes novos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "seguiu os costumes que Israel havia introduzido",
-    "feedbackCorrect": "Ver a queda do norte não basta, Judá segue o mesmo caminho de desobediência.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Até Judá não observou os mandamentos do SENHOR",
+    "feedbackCorrect": "Judá aparece nos dois versos: o reino do sul também se afasta do Senhor.",
     "feedbackWrong": {
-      "a": "O até do texto mostra Judá dentro do mesmo diagnóstico de pecado.",
-      "c": "Os costumes seguidos por Judá foram introduzidos justamente por Israel."
+      "b": "Observou está só em 2 Reis 17:19. Procure a palavra que está nos dois versos.",
+      "c": "Costumes está só em 2 Reis 17:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde vêm os costumes de Judá.",
-    "learningObjective": "Ligar a queda do norte ao risco vivido por Judá.",
+    "hint": "Veja qual reino segue o mesmo caminho.",
+    "learningObjective": "Ligar a queda de Judá ao pecado que Jeremias denuncia.",
     "evidence": [
-      "2 Reis 17:19"
-    ]
+      "2 Reis 17:19",
+      "Jeremias 3:11"
+    ],
+    "link": {
+      "a": [
+        "Judá",
+        "costumes",
+        "observou"
+      ],
+      "b": [
+        "Judá",
+        "mais justa",
+        "SENHOR"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judá aparece nos dois textos: o reino do sul também foge do Senhor."
+    }
   },
   {
     "id": "reis-cam-reis-queda-reis-02-queda-de-jerusalem-01",
@@ -3605,23 +3838,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "tempo"
       },
       {
         "id": "b",
-        "text": "tempo"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "deuses"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Temiam o SENHOR, mas, ao mesmo tempo",
     "feedbackCorrect": "A palavrinha expõe a divisão, temem ao Senhor mas servem a outros deuses.",
     "feedbackWrong": {
-      "b": "Tempo compõe a expressão ao mesmo tempo, a marca do contraste vem antes.",
+      "a": "Tempo compõe a expressão ao mesmo tempo, a marca do contraste vem antes.",
       "c": "Deuses são os servidos no outro lado, não a marca que liga os lados."
     },
     "hint": "Procure a palavra entre duas vírgulas.",
@@ -3645,29 +3878,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Culto fiel igual ao da aliança"
+        "text": "Temor ao Senhor misturado com ídolos"
       },
       {
         "id": "b",
-        "text": "Abandono total de qualquer culto"
+        "text": "Culto fiel igual ao da aliança"
       },
       {
         "id": "c",
-        "text": "Fé pura somente ao Senhor Deus"
+        "text": "Abandono total de qualquer culto"
       },
       {
         "id": "d",
-        "text": "Temor ao Senhor misturado com ídolos"
+        "text": "Fé pura somente ao Senhor Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Temiam o SENHOR, mas, ao mesmo tempo, serviam aos seus próprios deuses",
     "feedbackCorrect": "É uma fé dividida em dois cultos, diferente da aliança que pede só ao Senhor.",
     "feedbackWrong": {
-      "a": "A aliança manda não temer outros deuses, o contrário dessa mistura.",
-      "b": "Eles mantêm dois cultos ao mesmo tempo, não abandonam culto algum.",
-      "c": "Há mistura com deuses próprios, não uma fé somente ao Senhor."
+      "b": "A aliança manda não temer outros deuses, o contrário dessa mistura.",
+      "c": "Eles mantêm dois cultos ao mesmo tempo, não abandonam culto algum.",
+      "d": "Há mistura com deuses próprios, não uma fé somente ao Senhor."
     },
     "hint": "Veja os dois verbos ligados pelo contraste.",
     "learningObjective": "Relacionar a mistura de Samaria à aliança de Deus.",
@@ -3735,7 +3968,7 @@
     "options": [
       {
         "id": "a",
-        "text": "altares"
+        "text": "sacrifícios"
       },
       {
         "id": "b",
@@ -3743,16 +3976,16 @@
       },
       {
         "id": "c",
-        "text": "sacrifícios"
+        "text": "altares"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a Ele oferecereis sacrifícios",
     "feedbackCorrect": "Temor, prostração e sacrifícios pertencem só ao Senhor que tirou o povo do Egito.",
     "feedbackWrong": {
-      "a": "Altares não são a palavra final aqui, o culto devido é nomeado depois.",
-      "b": "Ídolos são o que a aliança proíbe servir, não o que oferecer a Deus."
+      "b": "Ídolos são o que a aliança proíbe servir, não o que oferecer a Deus.",
+      "c": "Altares não são a palavra final aqui, o culto devido é nomeado depois."
     },
     "hint": "Leia o último verbo do versículo.",
     "learningObjective": "Compreender o culto exclusivo devido ao Senhor.",
@@ -3783,7 +4016,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus libertador pede culto exclusivo"
+        "text": "Libertação dispensa temer a Deus"
       },
       {
         "id": "b",
@@ -3791,23 +4024,40 @@
       },
       {
         "id": "c",
-        "text": "Libertação dispensa temer a Deus"
+        "text": "Deus libertador pede culto exclusivo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que vos fez sair da terra do Egito com grande poder",
     "feedbackCorrect": "Nos dois textos o Deus que tira do Egito é quem deve ser temido e servido sozinho.",
     "feedbackWrong": {
-      "b": "A aliança exclui outros deuses do culto devido ao Senhor libertador.",
-      "c": "Ser libertado por Deus é motivo para temê-lo, não para dispensá-lo."
+      "a": "Ser libertado por Deus é motivo para temê-lo, não para dispensá-lo.",
+      "b": "A aliança exclui outros deuses do culto devido ao Senhor libertador."
     },
     "hint": "Compare quem tira o povo do Egito.",
     "learningObjective": "Relacionar a aliança de Reis ao Deus do êxodo.",
     "evidence": [
       "2 Reis 17:36",
       "Êxodo 20:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a Ele temereis",
+        "sacrifícios",
+        "grande poder"
+      ],
+      "b": [
+        "teu Deus",
+        "casa da servidão",
+        "o Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Deus que liberta pede temor exclusivo: é o teu Deus, e só a ele se presta culto."
+    }
   },
   {
     "id": "reis-pro-reis-queda-reis-02-queda-de-jerusalem-01",
@@ -3859,7 +4109,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deuses"
+        "text": "convosco"
       },
       {
         "id": "b",
@@ -3867,7 +4117,7 @@
       },
       {
         "id": "c",
-        "text": "convosco"
+        "text": "deuses"
       }
     ],
     "correctOptionId": "b",
@@ -3875,8 +4125,8 @@
     "evidenceSpan": "da aliança que estabeleci convosco, não vos esquecereis",
     "feedbackCorrect": "Esquecer a aliança é o caminho da queda, lembrá-la sustenta o temor ao Senhor.",
     "feedbackWrong": {
-      "a": "Outros deuses não devem ser temidos, o que guardar na memória é outra coisa.",
-      "c": "Essa palavra diz com quem Deus fez o pacto, não o que guardar na memória."
+      "a": "Essa palavra diz com quem Deus fez o pacto, não o que guardar na memória.",
+      "c": "Outros deuses não devem ser temidos, o que guardar na memória é outra coisa."
     },
     "hint": "Veja o que Deus estabeleceu com o povo.",
     "learningObjective": "Sustentar com o texto a memória da aliança.",
@@ -3899,7 +4149,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A lei escrita dispensa obedecer cada dia"
+        "text": "Temer outros deuses protege o povo"
       },
       {
         "id": "b",
@@ -3907,7 +4157,7 @@
       },
       {
         "id": "c",
-        "text": "Temer outros deuses protege o povo"
+        "text": "A lei escrita dispensa obedecer cada dia"
       },
       {
         "id": "d",
@@ -3919,9 +4169,9 @@
     "evidenceSpan": "não vos esquecereis nem temereis outros deuses",
     "feedbackCorrect": "Fidelidade diária nasce de não esquecer a aliança e não temer outros deuses.",
     "feedbackWrong": {
-      "a": "O cuidado pedido é para todos os dias, não dispensa da obediência.",
+      "a": "Temer outros deuses é proibido com clareza, não é proteção alguma.",
       "b": "Esquecer a aliança e temer outros deuses andam juntos na queda do povo.",
-      "c": "Temer outros deuses é proibido com clareza, não é proteção alguma."
+      "c": "O cuidado pedido é para todos os dias, não dispensa da obediência."
     },
     "hint": "Veja o que não esquecer e o que não temer.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre fidelidade.",
@@ -4042,27 +4292,45 @@
       },
       {
         "id": "b",
-        "text": "Deus desiste de fazer aliança"
+        "text": "Deus promete uma nova aliança"
       },
       {
         "id": "c",
-        "text": "Deus promete uma nova aliança"
+        "text": "Deus desiste de fazer aliança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "da aliança que estabeleci convosco",
     "feedbackCorrect": "Ao povo que esquece a aliança, Jeremias anuncia Deus fazendo uma aliança nova.",
     "feedbackWrong": {
       "a": "Esquecer a aliança é a doença diagnosticada, não um caminho suficiente.",
-      "b": "Deus não desiste, ele promete uma aliança nova com seu povo."
+      "c": "Deus não desiste, ele promete uma aliança nova com seu povo."
     },
     "hint": "Veja o que Jeremias anuncia para os dias futuros.",
     "learningObjective": "Ligar a aliança esquecida à promessa de aliança nova.",
     "evidence": [
       "2 Reis 17:38",
       "Jeremias 31:31"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não vos esquecereis",
+        "temereis outros deuses",
+        "convosco"
+      ],
+      "b": [
+        "nova aliança",
+        "vêm dias",
+        "casa de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo devia lembrar a aliança; Jeremias anuncia que Deus fará uma aliança nova.",
+      "ask": true
+    }
   },
   {
     "id": "reis-sem-reis-salomao-01-sabedoria-e-o-templo-01",
@@ -4154,29 +4422,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um exército maior que o de Davi"
-      },
-      {
-        "id": "b",
-        "text": "A morte de todos os seus inimigos"
-      },
-      {
-        "id": "c",
         "text": "Vida longa sem nenhuma condição"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Um coração sábio e inteligente sem igual"
+      },
+      {
+        "id": "c",
+        "text": "Um exército maior que o de Davi"
+      },
+      {
+        "id": "d",
+        "text": "A morte de todos os seus inimigos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "dei-lhe um coração sábio e inteligente",
     "feedbackCorrect": "Deus responde ao pedido dando um coração sábio e inteligente, sem igual antes ou depois.",
     "feedbackWrong": {
-      "a": "O texto fala do coração dado a Salomão, não de exército.",
-      "b": "Deus lembra em 3:11 que Salomão não pediu a morte dos inimigos.",
-      "c": "Vida longa aparece em 3:14 ligada a andar nos caminhos do Senhor."
+      "a": "Vida longa aparece em 3:14 ligada a andar nos caminhos do Senhor.",
+      "c": "O texto fala do coração dado a Salomão, não de exército.",
+      "d": "Deus lembra em 3:11 que Salomão não pediu a morte dos inimigos."
     },
     "hint": "Leia o que Deus diz que fez conforme o pedido.",
     "learningObjective": "Observar a resposta de Deus ao pedido de Salomão.",
@@ -4244,24 +4512,24 @@
     "options": [
       {
         "id": "a",
-        "text": "riquezas"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "sabedoria"
+        "text": "riquezas"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "sabedoria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas pediu sabedoria para discernir o que é justo",
     "feedbackCorrect": "Deus resume o pedido, Salomão pediu sabedoria para discernir o que é justo.",
     "feedbackWrong": {
-      "a": "Riquezas são justamente o que Deus diz que ele não pediu.",
-      "c": "A glória só aparece em 3:13, como presente não pedido."
+      "a": "A glória só aparece em 3:13, como presente não pedido.",
+      "b": "Riquezas são justamente o que Deus diz que ele não pediu."
     },
     "hint": "Veja o fim da fala de Deus no versículo.",
     "learningObjective": "Lembrar a palavra que resume o pedido de Salomão.",
@@ -4276,9 +4544,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
-    "cue": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
+    "prompt": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
+    "cue": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
     "verseRef": "1 Reis 3:9",
     "passageText": "Dá, portanto, ao teu servo um coração compreensivo para julgar o teu povo, a fim de que possa discernir com sabedoria entre o bem e o mal; pois quem seria capaz de julgar este tão grandioso povo?",
     "passageA": {
@@ -4286,36 +4554,54 @@
       "text": "Dá, portanto, ao teu servo um coração compreensivo para julgar o teu povo, a fim de que possa discernir com sabedoria entre o bem e o mal; pois quem seria capaz de julgar este tão grandioso povo?"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um rei novo precisa julgar um povo numeroso com justiça."
+      "ref": "Tiago 1:5",
+      "text": "E, se algum de vocês carece de sabedoria, peça-a a Deus, que a todos concede livremente e não censura, e ela lhe será oferecida."
     },
     "options": [
       {
         "id": "a",
-        "text": "Força para vencer inimigos"
+        "text": "Sabedoria: pedir sabedoria nos dois versos"
       },
       {
         "id": "b",
-        "text": "Sabedoria para governar com justiça"
+        "text": "Julgar: Salomão pede para julgar o povo"
       },
       {
         "id": "c",
-        "text": "Riqueza para enriquecer o reino"
+        "text": "Povo: Deus cuida do povo grandioso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "discernir com sabedoria entre o bem e o mal",
-    "feedbackCorrect": "O pedido de Salomão responde à tarefa, julgar um povo grande discernindo o bem e o mal.",
+    "feedbackCorrect": "Sabedoria aparece nos dois versos: quem a pede a recebe de Deus.",
     "feedbackWrong": {
-      "a": "Salomão não pede força contra inimigos, pede coração para julgar.",
-      "c": "Riquezas ele não pediu, Deus as deu depois por sua conta."
+      "b": "Julgar está só em 1 Reis 3:9. Procure a palavra que está nos dois versos.",
+      "c": "Povo está só em 1 Reis 3:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja entre o que Salomão quer discernir.",
-    "learningObjective": "Ligar o pedido de 1 Reis 3:9 à tarefa de julgar o povo.",
+    "hint": "Veja o que Salomão pede a Deus.",
+    "learningObjective": "Ligar o pedido de sabedoria de Salomão à promessa de Tiago.",
     "evidence": [
-      "1 Reis 3:9"
-    ]
+      "1 Reis 3:9",
+      "Tiago 1:5"
+    ],
+    "link": {
+      "a": [
+        "sabedoria",
+        "julgar",
+        "coração compreensivo"
+      ],
+      "b": [
+        "sabedoria",
+        "peça-a a Deus",
+        "concede livremente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salomão pede sabedoria para governar; Tiago diz que Deus a concede a quem pede."
+    }
   },
   {
     "id": "reis-cam-reis-salomao-01-sabedoria-e-o-templo-01",
@@ -4407,29 +4693,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus acrescenta bens que Salomão não havia pedido"
+        "text": "Salomão muda o pedido depois da resposta"
       },
       {
         "id": "b",
-        "text": "As riquezas provam que o pedido foi recusado"
-      },
-      {
-        "id": "c",
         "text": "Deus troca a sabedoria por riquezas e glória"
       },
       {
+        "id": "c",
+        "text": "Deus acrescenta bens que Salomão não havia pedido"
+      },
+      {
         "id": "d",
-        "text": "Salomão muda o pedido depois da resposta"
+        "text": "As riquezas provam que o pedido foi recusado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também te dei o que não pediste",
     "feedbackCorrect": "Deus mantém a sabedoria prometida e ainda acrescenta o que Salomão não pediu.",
     "feedbackWrong": {
-      "b": "O pedido agradou ao Senhor em 3:10, por isso ele responde e acrescenta.",
-      "c": "A sabedoria continua dada em 3:12, as riquezas são um acréscimo.",
-      "d": "Salomão não faz novo pedido, quem age em 3:13 é Deus."
+      "a": "Salomão não faz novo pedido, quem age em 3:13 é Deus.",
+      "b": "A sabedoria continua dada em 3:12, as riquezas são um acréscimo.",
+      "d": "O pedido agradou ao Senhor em 3:10, por isso ele responde e acrescenta."
     },
     "hint": "Veja quem toma a iniciativa no versículo.",
     "learningObjective": "Relacionar a generosidade de Deus ao pedido de Salomão.",
@@ -4497,24 +4783,24 @@
     "options": [
       {
         "id": "a",
-        "text": "exércitos"
-      },
-      {
-        "id": "b",
         "text": "terras"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "riquezas"
+      },
+      {
+        "id": "c",
+        "text": "exércitos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tanto riquezas quanto glória",
     "feedbackCorrect": "Deus dá o que não foi pedido, riquezas e glória além da sabedoria solicitada.",
     "feedbackWrong": {
-      "a": "O texto não fala de exércitos, fala de bens dados por Deus.",
-      "b": "Terras não são citadas aqui, o presente é descrito com outra palavra."
+      "a": "Terras não são citadas aqui, o presente é descrito com outra palavra.",
+      "c": "O texto não fala de exércitos, fala de bens dados por Deus."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Compreender que Deus acrescenta além do que foi pedido.",
@@ -4569,7 +4855,24 @@
     "evidence": [
       "1 Reis 3:9",
       "Provérbios 2:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Dá, portanto",
+        "julgar",
+        "grandioso povo"
+      ],
+      "b": [
+        "concede",
+        "da Sua boca",
+        "provêm"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salomão pede que Deus dê sabedoria; Provérbios diz que o Senhor a concede."
+    }
   },
   {
     "id": "reis-pro-reis-salomao-01-sabedoria-e-o-templo-01",
@@ -4661,28 +4964,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Governar bem começa por ouvir a Deus"
+        "text": "Deus aprova quem pede poder e fama"
       },
       {
         "id": "b",
-        "text": "A sabedoria serve para juntar riquezas"
+        "text": "Governar bem começa por ouvir a Deus"
       },
       {
         "id": "c",
-        "text": "Deus aprova quem pede poder e fama"
+        "text": "A sabedoria serve para juntar riquezas"
       },
       {
         "id": "d",
         "text": "Um povo grande dispensa justiça do rei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um coração compreensivo para julgar o teu povo",
     "feedbackCorrect": "Salomão pede coração para ouvir e julgar, e esse pedido é o que agrada ao Senhor.",
     "feedbackWrong": {
-      "b": "Riquezas ele não pediu, elas vieram depois como acréscimo de Deus.",
-      "c": "O que agradou ao Senhor foi pedir entendimento, não poder ou fama.",
+      "a": "O que agradou ao Senhor foi pedir entendimento, não poder ou fama.",
+      "c": "Riquezas ele não pediu, elas vieram depois como acréscimo de Deus.",
       "d": "É justamente pelo povo ser grande que ele pede discernimento para julgar."
     },
     "hint": "Veja o que exatamente agradou ao Senhor.",
@@ -4753,23 +5056,23 @@
     "options": [
       {
         "id": "a",
-        "text": "inteligente"
+        "text": "orgulhoso"
       },
       {
         "id": "b",
-        "text": "orgulhoso"
+        "text": "inteligente"
       },
       {
         "id": "c",
         "text": "temeroso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um coração sábio e inteligente",
     "feedbackCorrect": "Deus descreve o coração dado como sábio e inteligente, dom completo para julgar.",
     "feedbackWrong": {
-      "b": "Orgulho não aparece na descrição, o texto fala de um coração que discerne.",
+      "a": "Orgulho não aparece na descrição, o texto fala de um coração que discerne.",
       "c": "Medo não é a marca aqui, o coração dado entende e julga com justiça."
     },
     "hint": "Leia o par de palavras que descreve o coração.",
@@ -4801,31 +5104,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Alguém maior que Salomão chegou"
-      },
-      {
-        "id": "b",
         "text": "A sabedoria terminou com Salomão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Salomão é o maior para sempre"
+      },
+      {
+        "id": "c",
+        "text": "Alguém maior que Salomão chegou"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não houve ninguém igual a você",
     "feedbackCorrect": "Jesus retoma Salomão e aponta para si, aqui está quem é maior do que Salomão.",
     "feedbackWrong": {
-      "b": "A sabedoria de Salomão aponta adiante, não se encerra nele.",
-      "c": "O próprio Jesus diz haver alguém maior que Salomão presente."
+      "a": "A sabedoria de Salomão aponta adiante, não se encerra nele.",
+      "b": "O próprio Jesus diz haver alguém maior que Salomão presente."
     },
     "hint": "Veja como Jesus compara a si mesmo com Salomão.",
     "learningObjective": "Ligar a sabedoria de Salomão à pessoa de Jesus.",
     "evidence": [
       "1 Reis 3:12",
       "Mateus 12:42"
-    ]
+    ],
+    "link": {
+      "a": [
+        "nem depois",
+        "solicitação",
+        "dei-lhe"
+      ],
+      "b": [
+        "alguém maior",
+        "a condenará",
+        "confins da terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salomão ouve que ninguém virá depois; Mateus diz que alguém maior chegou.",
+      "ask": true
+    }
   },
   {
     "id": "reis-sem-reis-salomao-02-o-coracao-dividido-01",
@@ -4877,7 +5198,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Betel"
+        "text": "Dã"
       },
       {
         "id": "b",
@@ -4885,16 +5206,16 @@
       },
       {
         "id": "c",
-        "text": "Dã"
+        "text": "Betel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Colocou um em Betel e o outro em Dã",
     "feedbackCorrect": "Betel é a primeira cidade citada, o outro bezerro foi colocado em Dã.",
     "feedbackWrong": {
-      "b": "Essa palavra conta os bezerros, não nomeia a cidade pedida.",
-      "c": "Dã é a segunda cidade citada, a primeira vem antes dela."
+      "a": "Dã é a segunda cidade citada, a primeira vem antes dela.",
+      "b": "Essa palavra conta os bezerros, não nomeia a cidade pedida."
     },
     "hint": "Leia a ordem das cidades no versículo.",
     "learningObjective": "Identificar os lugares do novo culto de Jeroboão.",
@@ -4925,11 +5246,11 @@
       },
       {
         "id": "c",
-        "text": "Dois bezerros de bronze"
+        "text": "Um bezerro de prata"
       },
       {
         "id": "d",
-        "text": "Um bezerro de prata"
+        "text": "Dois bezerros de bronze"
       }
     ],
     "correctOptionId": "b",
@@ -4938,8 +5259,8 @@
     "feedbackCorrect": "Jeroboão fez dois bezerros de ouro e os apresentou como deuses de Israel.",
     "feedbackWrong": {
       "a": "Altares aparecem depois, aqui o rei faz os dois bezerros.",
-      "c": "O texto fala de ouro, não de bronze, para os dois bezerros.",
-      "d": "O material citado é ouro, e são dois bezerros, não um."
+      "c": "O material citado é ouro, e são dois bezerros, não um.",
+      "d": "O texto fala de ouro, não de bronze, para os dois bezerros."
     },
     "hint": "Veja o número e o material citados.",
     "learningObjective": "Observar o objeto criado por Jeroboão.",
@@ -5039,9 +5360,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
-    "cue": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
+    "prompt": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
+    "cue": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
     "verseRef": "1 Reis 12:29",
     "passageText": "Colocou um em Betel e o outro em Dã.",
     "passageA": {
@@ -5049,36 +5370,54 @@
       "text": "Colocou um em Betel e o outro em Dã."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jeroboão temia que o povo voltasse a Jerusalém e ao rei de Judá."
+      "ref": "Gênesis 28:19",
+      "text": "E chamou o nome daquele lugar de Betel, mas o nome daquela cidade antes era Luz."
     },
     "options": [
       {
         "id": "a",
-        "text": "Um só templo para todos"
+        "text": "Luz: o nome antigo da cidade"
       },
       {
         "id": "b",
-        "text": "Festa na cidade de Jerusalém"
+        "text": "Betel: o nome do lugar nos dois versos"
       },
       {
         "id": "c",
-        "text": "Dois altares longe de Jerusalém"
+        "text": "Dã: a outra cidade do bezerro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Colocou um em Betel e o outro em Dã",
-    "feedbackCorrect": "Betel e Dã viram centros de culto no norte, longe de Jerusalém.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Colocou um em Betel",
+    "feedbackCorrect": "Betel aparece nos dois versos: o mesmo lugar, nomeado por Jacó e usado por Jeroboão.",
     "feedbackWrong": {
-      "a": "Há dois lugares de culto, não um só templo reunindo o povo.",
-      "b": "A festa nova é em Betel, justamente para não subir a Jerusalém."
+      "a": "Luz está só em Gênesis 28:19. Procure a palavra que está nos dois versos.",
+      "c": "Dã está só em 1 Reis 12:29. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde os bezerros foram colocados.",
-    "learningObjective": "Ligar os bezerros ao medo de Jeroboão de perder o povo.",
+    "hint": "Veja o lugar onde Jeroboão colocou o primeiro bezerro.",
+    "learningObjective": "Ligar o altar de Betel de Jeroboão ao lugar que Jacó nomeou.",
     "evidence": [
-      "1 Reis 12:29"
-    ]
+      "1 Reis 12:29",
+      "Gênesis 28:19"
+    ],
+    "link": {
+      "a": [
+        "Betel",
+        "outro em Dã",
+        "colocou um"
+      ],
+      "b": [
+        "Betel",
+        "chamou o nome",
+        "Luz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeroboão põe um bezerro em Betel, o lugar que Jacó chamou assim."
+    }
   },
   {
     "id": "reis-cam-reis-salomao-02-o-coracao-dividido-01",
@@ -5130,24 +5469,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dois"
-      },
-      {
-        "id": "b",
         "text": "conselho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Pelo que"
+      },
+      {
+        "id": "c",
+        "text": "dois"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pelo que o rei, tendo tomado conselho, fez dois bezerros de ouro",
     "feedbackCorrect": "A expressão mostra consequência, por causa do medo o rei faz os bezerros.",
     "feedbackWrong": {
-      "a": "Essa palavra conta os bezerros, não liga causa e efeito.",
-      "b": "Conselho é o meio usado pelo rei, não a ligação com o medo anterior."
+      "a": "Conselho é o meio usado pelo rei, não a ligação com o medo anterior.",
+      "c": "Essa palavra conta os bezerros, não liga causa e efeito."
     },
     "hint": "Procure o começo do versículo.",
     "learningObjective": "Reconhecer a ligação de causa em 1 Reis 12:28.",
@@ -5260,23 +5599,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pecado"
+        "text": "altar"
       },
       {
         "id": "b",
-        "text": "altar"
+        "text": "pecado"
       },
       {
         "id": "c",
         "text": "festa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esse ato se tornou um pecado",
     "feedbackCorrect": "O texto julga o ato sem rodeios, aquilo se tornou um pecado para o povo.",
     "feedbackWrong": {
-      "b": "Altar é objeto do culto, o texto dá outro nome ao ato do rei.",
+      "a": "Altar é objeto do culto, o texto dá outro nome ao ato do rei.",
       "c": "Festa é o que Jeroboão inventa depois, não o juízo sobre o ato."
     },
     "hint": "Veja o juízo que o texto faz do ato.",
@@ -5308,31 +5647,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Culto fiel sem nenhum ídolo"
+        "text": "Bezerro feito à mão, chamado deus"
       },
       {
         "id": "b",
-        "text": "Bezerro chamado de deus libertador"
+        "text": "Bezerro aprovado pelo Senhor Deus"
       },
       {
         "id": "c",
-        "text": "Bezerro aprovado pelo Senhor Deus"
+        "text": "Culto fiel sem nenhum ídolo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aqui estão os seus deuses, ó Israel",
-    "feedbackCorrect": "Jeroboão repete a cena do deserto, um bezerro apresentado como o deus que tirou Israel do Egito.",
+    "feedbackCorrect": "Jeroboão repete Êxodo: um bezerro feito por mãos humanas, apresentado como o deus que tirou Israel do Egito.",
     "feedbackWrong": {
-      "a": "Há um ídolo no centro dos dois textos, feito para ser adorado.",
-      "c": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus."
+      "b": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus.",
+      "c": "Há um ídolo no centro dos dois textos, feito para ser adorado."
     },
-    "hint": "Compare a frase dita diante do bezerro.",
+    "hint": "Compare quem faz o bezerro nos dois textos.",
     "learningObjective": "Relacionar os bezerros de Jeroboão ao bezerro do deserto.",
     "evidence": [
       "1 Reis 12:28",
       "Êxodo 32:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "fez dois bezerros",
+        "tomado conselho",
+        "Já é difícil"
+      ],
+      "b": [
+        "moldou o ouro",
+        "recebeu",
+        "disseram"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeroboão fez bezerros, como no Êxodo se moldou um: ídolos feitos à mão e chamados deuses."
+    }
   },
   {
     "id": "reis-pro-reis-salomao-02-o-coracao-dividido-01",
@@ -5384,24 +5740,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seu pai"
-      },
-      {
-        "id": "b",
         "text": "outros deuses"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "desviaram o coração"
+      },
+      {
+        "id": "c",
+        "text": "seu pai"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "suas mulheres lhe desviaram o coração",
     "feedbackCorrect": "O verbo mostra a ação no coração, ele foi desviado para seguir outros deuses.",
     "feedbackWrong": {
-      "a": "O pai, Davi, é o contraste de fidelidade, não quem desvia Salomão.",
-      "b": "Outros deuses são o destino do desvio, não a ação sobre o coração."
+      "a": "Outros deuses são o destino do desvio, não a ação sobre o coração.",
+      "c": "O pai, Davi, é o contraste de fidelidade, não quem desvia Salomão."
     },
     "hint": "Procure o verbo ligado diretamente ao coração.",
     "learningObjective": "Sustentar com o texto o desvio do coração de Salomão.",
@@ -5424,29 +5780,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Davi teve o mesmo coração dividido"
-      },
-      {
-        "id": "b",
         "text": "Um coração dividido deixa de ser fiel"
       },
       {
+        "id": "b",
+        "text": "Davi teve o mesmo coração dividido"
+      },
+      {
         "id": "c",
-        "text": "Deus não pede fidelidade completa do rei"
+        "text": "Seguir outros deuses mantém a fidelidade"
       },
       {
         "id": "d",
-        "text": "Seguir outros deuses mantém a fidelidade"
+        "text": "Deus não pede fidelidade completa do rei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o seu coração não era completamente fiel ao Senhor",
     "feedbackCorrect": "O texto mede Salomão pela fidelidade completa e o contrapõe ao coração de Davi.",
     "feedbackWrong": {
-      "a": "Davi aparece como contraste fiel, não como coração dividido igual.",
-      "c": "A comparação com Davi mostra que fidelidade completa era o esperado.",
-      "d": "Seguir outros deuses é justamente o sinal da fidelidade perdida."
+      "b": "Davi aparece como contraste fiel, não como coração dividido igual.",
+      "c": "Seguir outros deuses é justamente o sinal da fidelidade perdida.",
+      "d": "A comparação com Davi mostra que fidelidade completa era o esperado."
     },
     "hint": "Compare Salomão com Davi no fim do versículo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre fidelidade.",
@@ -5516,23 +5872,23 @@
     "options": [
       {
         "id": "a",
-        "text": "coração"
+        "text": "altar"
       },
       {
         "id": "b",
-        "text": "altar"
+        "text": "coração"
       },
       {
         "id": "c",
         "text": "incenso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "conforme o que havia escolhido em seu coração",
     "feedbackCorrect": "A festa nasce da escolha do próprio coração do rei, não de uma ordem de Deus.",
     "feedbackWrong": {
-      "b": "O altar é o lugar do sacrifício, a escolha nasce em outro lugar segundo o texto.",
+      "a": "O altar é o lugar do sacrifício, a escolha nasce em outro lugar segundo o texto.",
       "c": "Incenso é queimado no fim, a decisão vem antes e de dentro do rei."
     },
     "hint": "Veja de onde nasce a invenção da festa.",
@@ -5564,30 +5920,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza garante coração fiel"
-      },
-      {
-        "id": "b",
         "text": "Coração não serve dois senhores"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Dois senhores fortalecem a fé"
+      },
+      {
+        "id": "c",
+        "text": "Riqueza garante coração fiel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não era completamente fiel ao Senhor",
     "feedbackCorrect": "Salomão dividido e o ensino de Jesus dizem o mesmo, não há coração fiel a dois senhores.",
     "feedbackWrong": {
-      "a": "Jesus contrapõe Deus e riquezas, riqueza não garante fidelidade alguma.",
-      "c": "Servir a dois senhores é justamente a divisão que destrói a fidelidade."
+      "b": "Servir a dois senhores é justamente a divisão que destrói a fidelidade.",
+      "c": "Jesus contrapõe Deus e riquezas, riqueza não garante fidelidade alguma."
     },
     "hint": "Veja o que Jesus diz sobre servir a dois senhores.",
     "learningObjective": "Ligar o coração dividido de Salomão ao ensino de Jesus.",
     "evidence": [
       "1 Reis 11:4",
       "Mateus 6:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "completamente fiel",
+        "velhice de Salomão",
+        "mulheres"
+      ],
+      "b": [
+        "Ninguém pode servir",
+        "às riquezas",
+        "desprezará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salomão tem coração dividido; Mateus diz que ninguém serve a dois senhores.",
+      "ask": true
+    }
   }
 ]

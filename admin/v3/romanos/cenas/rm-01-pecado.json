@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pecaram"
+          "text": "glória de Deus"
         },
         {
           "id": "b",
-          "text": "glória de Deus"
+          "text": "pecaram"
         },
         {
           "id": "c",
           "text": "carecem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos pecaram",
       "feedbackCorrect": "Todos pecaram: o diagnóstico de Paulo não deixa ninguém de fora.",
       "feedbackWrong": {
-        "b": "A glória de Deus é aquilo de que todos carecem.",
+        "a": "A glória de Deus é aquilo de que todos carecem.",
         "c": "Carecer é a condição; a ação afirmada antes é outra."
       },
       "hint": "Procure a ação atribuída a todos.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Por meio da fé em Jesus Cristo"
+          "text": "Por meio das obras da lei"
         },
         {
           "id": "b",
-          "text": "Por meio das obras da lei"
+          "text": "Por meio da fé em Jesus Cristo"
         },
         {
           "id": "c",
@@ -251,12 +251,12 @@
           "text": "Por meio da graça de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ninguém será justificado diante dele por meio das obras da lei",
       "feedbackCorrect": "As obras da lei não justificam; a lei dá pleno conhecimento do pecado.",
       "feedbackWrong": {
-        "a": "A fé em Jesus é o caminho da justiça, não o que o versículo nega.",
+        "b": "A fé em Jesus é o caminho da justiça, não o que o versículo nega.",
         "c": "O sangue de Cristo aparece em 3:25, não como meio negado aqui.",
         "d": "A graça justifica gratuitamente, segundo Romanos 3:24."
       },
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória: a glória de Deus que falta a todos"
-        },
-        {
-          "id": "b",
           "text": "Pecaram: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mundo: o mundo fora do evangelho"
+        },
+        {
+          "id": "c",
+          "text": "Glória: a glória de Deus que falta a todos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos pecaram e carecem da glória de Deus",
       "feedbackCorrect": "Pecaram aparece nos dois versos: todos pecaram, e o pecado entrou no mundo.",
       "feedbackWrong": {
-        "a": "Glória está só em Romanos 3:23. Procure a palavra que está nos dois versos.",
-        "c": "Mundo está só em Romanos 5:12. Procure a palavra que está nos dois versos."
+        "b": "Mundo está só em Romanos 5:12. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em Romanos 3:23. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que todos fizeram.",
       "learningObjective": "Ligar o pecado de todos ao relato de Romanos 5.",
@@ -467,24 +467,24 @@
       "options": [
         {
           "id": "a",
-          "text": "agora"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "justiça de Deus"
+          "text": "agora"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "justiça de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas agora a justiça de Deus",
       "feedbackCorrect": "A virada do argumento começa com a palavra que abre o versículo.",
       "feedbackWrong": {
-        "a": "Essa palavra marca o tempo novo, não abre o contraste.",
-        "b": "Esse é o tema anunciado, não a palavra de virada."
+        "b": "Essa palavra marca o tempo novo, não abre o contraste.",
+        "c": "Esse é o tema anunciado, não a palavra de virada."
       },
       "hint": "Olhe o início do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em Romanos 3:21.",
@@ -507,15 +507,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela pertence apenas a um povo escolhido"
+          "text": "Ela recompensa quem cumpre bem a lei"
         },
         {
           "id": "b",
-          "text": "Ela premia quem nunca reconheceu o pecado"
+          "text": "Ela pertence apenas a um povo escolhido"
         },
         {
           "id": "c",
-          "text": "Ela recompensa quem cumpre bem a lei"
+          "text": "Ela premia quem nunca reconheceu o pecado"
         },
         {
           "id": "d",
@@ -527,9 +527,9 @@
       "evidenceSpan": "para todos e sobre todos os que creem",
       "feedbackCorrect": "A justiça é para todos e sobre todos os que creem, sem distinção.",
       "feedbackWrong": {
-        "a": "O texto afirma que não há distinção entre os que creem.",
-        "b": "O contexto mostra todos pecando e precisando dessa justiça.",
-        "c": "O texto a separa das obras da lei em 3:21."
+        "a": "O texto a separa das obras da lei em 3:21.",
+        "b": "O texto afirma que não há distinção entre os que creem.",
+        "c": "O contexto mostra todos pecando e precisando dessa justiça."
       },
       "hint": "Veja quem recebe essa justiça no versículo 22.",
       "learningObjective": "Relacionar a justiça de Deus à fé em Jesus.",
@@ -601,11 +601,11 @@
         },
         {
           "id": "b",
-          "text": "trabalham"
+          "text": "obedecem"
         },
         {
           "id": "c",
-          "text": "obedecem"
+          "text": "trabalham"
         }
       ],
       "correctOptionId": "a",
@@ -613,8 +613,8 @@
       "evidenceSpan": "sobre todos os que creem",
       "feedbackCorrect": "A justiça é sobre todos os que creem, pois não há distinção.",
       "feedbackWrong": {
-        "b": "Trabalhar pela lei não é o caminho anunciado aqui.",
-        "c": "O verbo do texto fala de crer, não de cumprir obras."
+        "b": "O verbo do texto fala de crer, não de cumprir obras.",
+        "c": "Trabalhar pela lei não é o caminho anunciado aqui."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Compreender quem a justiça de Deus alcança.",
@@ -649,11 +649,11 @@
         },
         {
           "id": "b",
-          "text": "Viver pelas obras da lei"
+          "text": "Viver sem precisar crer"
         },
         {
           "id": "c",
-          "text": "Viver sem precisar crer"
+          "text": "Viver pelas obras da lei"
         }
       ],
       "correctOptionId": "a",
@@ -661,8 +661,8 @@
       "evidenceSpan": "por meio da fé em Jesus Cristo",
       "feedbackCorrect": "Habacuque já anunciava que o justo viverá pela fé.",
       "feedbackWrong": {
-        "b": "Romanos separa essa justiça das obras da lei.",
-        "c": "Os dois textos colocam a fé no centro da vida justa."
+        "b": "Os dois textos colocam a fé no centro da vida justa.",
+        "c": "Romanos separa essa justiça das obras da lei."
       },
       "hint": "Compare o meio pelo qual a justiça chega.",
       "learningObjective": "Relacionar Romanos 3:22 ao anúncio de Habacuque 2:4.",
@@ -738,23 +738,23 @@
       "options": [
         {
           "id": "a",
-          "text": "redenção"
+          "text": "gratuitamente"
         },
         {
           "id": "b",
-          "text": "gratuitamente"
+          "text": "redenção"
         },
         {
           "id": "c",
           "text": "Cristo Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
       "feedbackCorrect": "A justificação é presente gratuito, por graça, em Cristo Jesus.",
       "feedbackWrong": {
-        "a": "Esse termo nomeia o resgate em Cristo, não o custo ao pecador.",
+        "b": "Esse termo nomeia o resgate em Cristo, não o custo ao pecador.",
         "c": "Cristo é onde há redenção; o presente gratuito vem antes."
       },
       "hint": "Procure como o presente é dado.",
@@ -782,7 +782,7 @@
         },
         {
           "id": "b",
-          "text": "Só quem pecou pouco pode ser justificado"
+          "text": "Cada um se justifica pelo próprio mérito"
         },
         {
           "id": "c",
@@ -790,7 +790,7 @@
         },
         {
           "id": "d",
-          "text": "Cada um se justifica pelo próprio mérito"
+          "text": "Só quem pecou pouco pode ser justificado"
         }
       ],
       "correctOptionId": "a",
@@ -798,9 +798,9 @@
       "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
       "feedbackCorrect": "Todos pecaram, e a justificação vem gratuitamente, pela graça, em Cristo.",
       "feedbackWrong": {
-        "b": "Todos pecaram; a graça não é limitada aos que pecaram pouco.",
+        "b": "O texto fala de presente pela graça, não de mérito próprio.",
         "c": "A lei dá conhecimento do pecado, não justificação, em 3:20.",
-        "d": "O texto fala de presente pela graça, não de mérito próprio."
+        "d": "Todos pecaram; a graça não é limitada aos que pecaram pouco."
       },
       "hint": "Junte a necessidade de 3:23 ao presente de 3:24.",
       "learningObjective": "Escolher a interpretação sustentada sobre a justificação.",
@@ -868,24 +868,24 @@
       "options": [
         {
           "id": "a",
-          "text": "condenador"
+          "text": "acusador"
         },
         {
           "id": "b",
-          "text": "justificador"
+          "text": "condenador"
         },
         {
           "id": "c",
-          "text": "acusador"
+          "text": "justificador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "justo e justificador de quem tem fé em Jesus",
       "feedbackCorrect": "Deus permanece justo e, ao mesmo tempo, justifica quem crê.",
       "feedbackWrong": {
-        "a": "O texto afirma o contrário para quem tem fé em Jesus.",
-        "c": "Quem acusa não é o papel de Deus afirmado neste versículo."
+        "a": "Quem acusa não é o papel de Deus afirmado neste versículo.",
+        "b": "O texto afirma o contrário para quem tem fé em Jesus."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Lembrar o termo que une justiça e justificação em Deus.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Creu e Deus contou justiça"
+          "text": "Obedeceu e mereceu justiça"
         },
         {
           "id": "b",
-          "text": "Cumpriu a lei toda"
+          "text": "Creu e Deus contou justiça"
         },
         {
           "id": "c",
-          "text": "Obedeceu e mereceu justiça"
+          "text": "Cumpriu a lei toda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
       "feedbackCorrect": "Abraão creu, e isso lhe foi contado como justiça, como Paulo retoma.",
       "feedbackWrong": {
-        "b": "Abraão viveu antes da lei dada no Sinai.",
-        "c": "Gênesis liga a justiça ao crer, não ao merecer por obras."
+        "a": "Gênesis liga a justiça ao crer, não ao merecer por obras.",
+        "c": "Abraão viveu antes da lei dada no Sinai."
       },
       "hint": "Veja o que Abraão fez no texto de Gênesis.",
       "learningObjective": "Ligar a justificação pela fé ao exemplo de Abraão.",

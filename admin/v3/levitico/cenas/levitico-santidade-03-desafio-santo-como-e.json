@@ -209,23 +209,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sua mãe"
+          "text": "seu pai"
         },
         {
           "id": "b",
-          "text": "seu pai"
+          "text": "sua mãe"
         },
         {
           "id": "c",
           "text": "meus sábados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
       "feedbackCorrect": "A primeira pessoa citada no respeito é a mãe.",
       "feedbackWrong": {
-        "b": "O pai é citado logo depois, não em primeiro lugar.",
+        "a": "O pai é citado logo depois, não em primeiro lugar.",
         "c": "Isso é o que guardar, não quem respeitar primeiro."
       },
       "hint": "Procure a primeira pessoa citada.",
@@ -339,11 +339,11 @@
       "options": [
         {
           "id": "a",
-          "text": "perpétuo"
+          "text": "sagrado"
         },
         {
           "id": "b",
-          "text": "sagrado"
+          "text": "perpétuo"
         },
         {
           "id": "c",
@@ -355,8 +355,8 @@
       "evidenceSpan": "nem se façam deuses de metal fundido",
       "feedbackCorrect": "Fazer deuses desse jeito trocaria o Senhor por obra humana.",
       "feedbackWrong": {
-        "a": "Perpétuo descreve estatuto, não o metal dos deuses.",
-        "b": "O metal dos deuses proibidos não recebe esse nome aqui."
+        "a": "O metal dos deuses proibidos não recebe esse nome aqui.",
+        "b": "Perpétuo descreve estatuto, não o metal dos deuses."
       },
       "hint": "Veja como o metal é descrito.",
       "learningObjective": "Revisar a proibição de deuses fabricados.",
@@ -448,20 +448,20 @@
         },
         {
           "id": "b",
-          "text": "da carne"
+          "text": "no sangue"
         },
         {
           "id": "c",
-          "text": "no sangue"
+          "text": "da carne"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a vida da carne está no sangue",
       "feedbackCorrect": "A vida da carne está ligada ao que Deus deu no altar.",
       "feedbackWrong": {
         "a": "O altar é o destino dado, não onde a vida está.",
-        "b": "Carne é de quem a vida é descrita, não onde ela está."
+        "c": "Carne é de quem a vida é descrita, não onde ela está."
       },
       "hint": "Procure onde o texto diz que a vida está.",
       "learningObjective": "Revisar onde o texto coloca a vida.",
@@ -563,24 +563,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
-        },
-        {
-          "id": "b",
           "text": "toda a congregação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "santos"
+        },
+        {
+          "id": "c",
+          "text": "porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "Essa palavra mostra que ser santo nasce de quem Deus é.",
       "feedbackWrong": {
-        "b": "Isso é o público, não a ligação de causa.",
-        "c": "Isso é o chamado, não a palavra que traz o motivo."
+        "a": "Isso é o público, não a ligação de causa.",
+        "b": "Isso é o chamado, não a palavra que traz o motivo."
       },
       "hint": "Procure a ligação entre chamado e motivo.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele lembrava apenas a caça no campo"
+          "text": "Ele servia só para enfeitar o altar"
         },
         {
           "id": "b",
-          "text": "Deus o reservou para expiar pelo povo"
+          "text": "Ele lembrava apenas a caça no campo"
         },
         {
           "id": "c",
-          "text": "O povo podia comê-lo como alimento santo"
+          "text": "Deus o reservou para expiar pelo povo"
         },
         {
           "id": "d",
-          "text": "Ele servia só para enfeitar o altar"
+          "text": "O povo podia comê-lo como alimento santo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
       "feedbackCorrect": "Deus mesmo destina o sangue ao altar em favor do povo.",
       "feedbackWrong": {
-        "a": "No altar, o sangue tem papel dado por Deus.",
-        "c": "O sangue era proibido como comida.",
-        "d": "O texto fala de expiação, não de enfeite."
+        "a": "O texto fala de expiação, não de enfeite.",
+        "b": "No altar, o sangue tem papel dado por Deus.",
+        "d": "O sangue era proibido como comida."
       },
       "hint": "Veja quem dá o sangue e com que fim.",
       "learningObjective": "Compreender o propósito do sangue no altar.",
@@ -693,11 +693,11 @@
       "options": [
         {
           "id": "a",
-          "text": "gerações"
+          "text": "terras"
         },
         {
           "id": "b",
-          "text": "terras"
+          "text": "gerações"
         },
         {
           "id": "c",
@@ -709,8 +709,8 @@
       "evidenceSpan": "Não fareis segundo as práticas da terra do Egito",
       "feedbackCorrect": "O povo devia recusar o modo de viver dessas terras.",
       "feedbackWrong": {
-        "a": "Gerações aparecem em estatuto perpétuo, não aqui.",
-        "b": "Terras são os lugares citados, não o que seguir."
+        "a": "Terras são os lugares citados, não o que seguir.",
+        "b": "Gerações aparecem em estatuto perpétuo, não aqui."
       },
       "hint": "Pense no modo de viver daquelas terras.",
       "learningObjective": "Compreender a vida distinta pedida ao povo.",
@@ -799,23 +799,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Para"
+          "text": "campo aberto"
         },
         {
           "id": "b",
-          "text": "campo aberto"
+          "text": "Para"
         },
         {
           "id": "c",
           "text": "tragam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que os filhos de Israel tragam seus sacrifícios",
       "feedbackCorrect": "Essa palavra mostra que trazer ao Senhor tinha um fim.",
       "feedbackWrong": {
-        "b": "Isso é de onde os sacrifícios saíam, não a finalidade.",
+        "a": "Isso é de onde os sacrifícios saíam, não a finalidade.",
         "c": "Isso é a ação esperada, não a finalidade inicial."
       },
       "hint": "Procure a primeira palavra do versículo.",
@@ -918,23 +918,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nenhuma carne"
+          "text": "em seu sangue"
         },
         {
           "id": "b",
-          "text": "em seu sangue"
+          "text": "nenhuma carne"
         },
         {
           "id": "c",
           "text": "será eliminado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a vida de toda carne está em seu sangue",
       "feedbackCorrect": "O texto repete a ligação entre vida de toda carne e sangue.",
       "feedbackWrong": {
-        "a": "Isso fala do que não comer, não de onde está a vida.",
+        "b": "Isso fala do que não comer, não de onde está a vida.",
         "c": "Isso é consequência de comer, não onde está a vida."
       },
       "hint": "Procure a segunda afirmação sobre a vida.",
@@ -958,11 +958,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A santidade do povo nasce de quem Deus é"
+          "text": "Cada um define santidade do seu jeito"
         },
         {
           "id": "b",
-          "text": "Cada um define santidade do seu jeito"
+          "text": "Ser santo dispensa respeitar pai e mãe"
         },
         {
           "id": "c",
@@ -970,17 +970,17 @@
         },
         {
           "id": "d",
-          "text": "Ser santo dispensa respeitar pai e mãe"
+          "text": "A santidade do povo nasce de quem Deus é"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "O chamado não vem do povo e sim de quem Deus é.",
       "feedbackWrong": {
-        "b": "Quem chama e fundamenta é o Senhor.",
-        "c": "O motivo citado é Deus ser santo, não orgulho nacional.",
-        "d": "O respeito aos pais vem dentro do mesmo chamado."
+        "a": "Quem chama e fundamenta é o Senhor.",
+        "b": "O respeito aos pais vem dentro do mesmo chamado.",
+        "c": "O motivo citado é Deus ser santo, não orgulho nacional."
       },
       "hint": "Veja o motivo depois do chamado.",
       "learningObjective": "Escolher o fundamento da santidade.",
@@ -1050,7 +1050,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fome"
+          "text": "força"
         },
         {
           "id": "b",
@@ -1058,7 +1058,7 @@
         },
         {
           "id": "c",
-          "text": "força"
+          "text": "fome"
         }
       ],
       "correctOptionId": "b",
@@ -1066,8 +1066,8 @@
       "evidenceSpan": "fará expiação em virtude da vida",
       "feedbackCorrect": "A expiação acontece em virtude do que o sangue carrega.",
       "feedbackWrong": {
-        "a": "Fome não explica o sangue neste texto.",
-        "c": "O texto usa outra palavra para a expiação."
+        "a": "O texto usa outra palavra para a expiação.",
+        "c": "Fome não explica o sangue neste texto."
       },
       "hint": "Veja a última parte do versículo.",
       "learningObjective": "Lembrar o termo central do sangue no altar.",
@@ -1098,23 +1098,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesma frase sobre viver pela lei"
+          "text": "Copiar Egito e Canaã"
         },
         {
           "id": "b",
-          "text": "Copiar Egito e Canaã"
+          "text": "Mesma frase sobre viver pela lei"
         },
         {
           "id": "c",
           "text": "Regras sem nenhuma vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o homem viverá por meio deles",
       "feedbackCorrect": "Paulo cita Lv 18:5 para descrever a justiça que vem da lei e, logo depois, a contrasta com a justiça da fé.",
       "feedbackWrong": {
-        "b": "Paulo cita Levítico, não aprova copiar as nações.",
+        "a": "Paulo cita Levítico, não aprova copiar as nações.",
         "c": "O texto citado liga cumprir e viver."
       },
       "hint": "Compare a frase sobre viver nos dois trechos.",
@@ -1161,24 +1161,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifício pacífico"
-        },
-        {
-          "id": "b",
           "text": "sejais aceitos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ao SENHOR"
+        },
+        {
+          "id": "c",
+          "text": "sacrifício pacífico"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "oferecê-lo-eis para que sejais aceitos",
       "feedbackCorrect": "Oferecer do modo certo buscava ser aceito pelo Senhor.",
       "feedbackWrong": {
-        "a": "Isso é a oferta citada, não o fim buscado.",
-        "c": "Isso indica a quem oferecer, não o resultado."
+        "b": "Isso indica a quem oferecer, não o resultado.",
+        "c": "Isso é a oferta citada, não o fim buscado."
       },
       "hint": "Procure o fim depois de para que.",
       "learningObjective": "Sustentar o propósito do sacrifício pacífico.",

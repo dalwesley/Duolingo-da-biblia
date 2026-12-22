@@ -49,11 +49,11 @@
     "options": [
       {
         "id": "a",
-        "text": "propriedade"
+        "text": "Safira"
       },
       {
         "id": "b",
-        "text": "Safira"
+        "text": "propriedade"
       },
       {
         "id": "c",
@@ -65,8 +65,8 @@
     "evidenceSpan": "chamado Ananias",
     "feedbackCorrect": "Ananias, com Safira, vendeu a propriedade no começo do relato.",
     "feedbackWrong": {
-      "a": "A propriedade é o bem vendido, não uma pessoa.",
-      "b": "Safira é a mulher de Ananias, não o homem."
+      "a": "Safira é a mulher de Ananias, não o homem.",
+      "b": "A propriedade é o bem vendido, não uma pessoa."
     },
     "hint": "Procure o nome masculino no começo do versículo.",
     "learningObjective": "Identificar quem vende a propriedade em Atos 5:1.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Devolveu tudo ao comprador"
-      },
-      {
-        "id": "b",
         "text": "Repartiu o valor entre os jovens"
       },
       {
+        "id": "b",
+        "text": "Entregou tudo aos apóstolos"
+      },
+      {
         "id": "c",
-        "text": "Reteve uma parte do preço"
+        "text": "Devolveu tudo ao comprador"
       },
       {
         "id": "d",
-        "text": "Entregou tudo aos apóstolos"
+        "text": "Reteve uma parte do preço"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "reteve parte do preço",
     "feedbackCorrect": "Ele reteve parte do preço e depositou só o restante aos pés dos apóstolos.",
     "feedbackWrong": {
-      "a": "O texto não fala de devolução ao comprador.",
-      "b": "Os jovens aparecem só depois, para sepultar (5:6).",
-      "d": "Ele depositou só o restante, não o valor inteiro."
+      "a": "Os jovens aparecem só depois, para sepultar (5:6).",
+      "b": "Ele depositou só o restante, não o valor inteiro.",
+      "c": "O texto não fala de devolução ao comprador."
     },
     "hint": "Leia o que ele faz antes de depositar o restante.",
     "learningObjective": "Observar o que Ananias faz com parte do preço.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 5:4 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 5:4 comunica que se liga a este contexto?",
-    "cue": "O que Atos 5:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 5:4 a Salmos 139:23?",
+    "prompt": "Que palavra liga Atos 5:4 a Salmos 139:23?",
+    "cue": "Que palavra liga Atos 5:4 a Salmos 139:23?",
     "verseRef": "Atos 5:4",
     "passageText": "Não estava ela em seu poder após a venda? E, ao ser vendida, não estaria à sua disposição? Por que você concebeu esse desígnio em seu coração? Você não mentiu aos homens, mas a Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Não estava ela em seu poder após a venda? E, ao ser vendida, não estaria à sua disposição? Por que você concebeu esse desígnio em seu coração? Você não mentiu aos homens, mas a Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Pedro confronta Ananias por enganar a igreja com uma oferta parcial."
+      "ref": "Salmos 139:23",
+      "text": "Sonda-me, ó Deus, e conhece o meu coração; prova-me e conhece os meus pensamentos;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Mentira ao Espírito atinge Deus"
+        "text": "Coração: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus não vê o coração"
+        "text": "Mentira: aparece só em Atos 5:4"
       },
       {
         "id": "c",
-        "text": "Ananias mentiu só aos homens"
+        "text": "Poder: aparece só em Atos 5:4"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
-    "feedbackCorrect": "Para Pedro, mentir ao Espírito é mentir ao próprio Deus.",
+    "evidenceSpan": "em seu coração",
+    "feedbackCorrect": "Coração aparece nos dois versos: Deus vê o que está dentro da pessoa.",
     "feedbackWrong": {
-      "b": "Pedro expõe o que estava escondido no coração dele.",
-      "c": "Pedro diz exatamente o contrário no fim do versículo."
+      "b": "Mentira está só em Atos 5:4. Procure a palavra que está nos dois versos.",
+      "c": "Poder está só em Atos 5:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare os dois destinos da mentira no versículo.",
-    "learningObjective": "Ligar Atos 5:4 à ideia de que mentir ao Espírito é mentir a Deus.",
+    "hint": "Veja onde Ananias concebeu o plano.",
+    "learningObjective": "Ligar o plano escondido no coração à busca de Deus.",
     "evidence": [
-      "Atos 5:4"
-    ]
+      "Atos 5:4",
+      "Salmos 139:23"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "mentiu aos homens",
+        "em seu poder"
+      ],
+      "b": [
+        "coração",
+        "conhece",
+        "pensamentos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus conhece o coração, e Pedro mostra que nada ficou escondido no de Ananias."
+    }
   },
   {
     "id": "pneumatologia-cam-pn-01-pessoa-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "então"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "então"
       },
       {
         "id": "c",
         "text": "propriedade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Disse então Pedro",
     "feedbackCorrect": "A palavra marca a passagem da oferta para o confronto de Pedro.",
     "feedbackWrong": {
-      "b": "Coração é onde o desígnio nasce, não a ligação entre cenas.",
+      "a": "Coração é onde o desígnio nasce, não a ligação entre cenas.",
       "c": "A propriedade é o bem vendido, não a ligação entre cenas."
     },
     "hint": "Procure a palavra logo antes do nome de Pedro.",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra uma doação completa e sincera"
+        "text": "Mostra o engano que Pedro depois expõe"
       },
       {
         "id": "b",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "Mostra o engano que Pedro depois expõe"
+        "text": "Mostra uma doação completa e sincera"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "reteve parte do preço",
     "feedbackCorrect": "O versículo 2 narra a retenção escondida que Pedro expõe no versículo 3.",
     "feedbackWrong": {
-      "a": "Parte do preço ficou retida, sem ser declarada.",
       "b": "Safira sabia da retenção, conforme o versículo 2.",
-      "c": "Pedro não pede dinheiro; ele confronta a mentira."
+      "c": "Pedro não pede dinheiro; ele confronta a mentira.",
+      "d": "Parte do preço ficou retida, sem ser declarada."
     },
     "hint": "Compare o que é feito em segredo e o que Pedro revela.",
     "learningObjective": "Relacionar a ação escondida de Atos 5:2 ao confronto de 5:3.",
@@ -432,23 +450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Safira"
+        "text": "Satanás"
       },
       {
         "id": "b",
-        "text": "Satanás"
+        "text": "Safira"
       },
       {
         "id": "c",
         "text": "Pedro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por que Satanás encheu seu coração",
     "feedbackCorrect": "Pedro aponta a influência por trás do desígnio de mentir ao Espírito.",
     "feedbackWrong": {
-      "a": "Safira sabia da retenção, mas não é apontada assim por Pedro.",
+      "b": "Safira sabia da retenção, mas não é apontada assim por Pedro.",
       "c": "Pedro é quem confronta a mentira, não quem a inspira."
     },
     "hint": "Veja quem Pedro aponta como influência sobre Ananias.",
@@ -480,23 +498,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito é pessoa atuante"
+        "text": "Uma força sem vontade própria"
       },
       {
         "id": "b",
-        "text": "Uma força sem vontade própria"
+        "text": "O Espírito é pessoa atuante"
       },
       {
         "id": "c",
         "text": "Um símbolo apenas literário"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mentir ao Espírito Santo",
     "feedbackCorrect": "Mentir ao Espírito e ser ensinado por ele mostram alguém que age, não uma força vaga.",
     "feedbackWrong": {
-      "b": "Quem ensina e pode ser alvo de mentira não é força sem vontade.",
+      "a": "Quem ensina e pode ser alvo de mentira não é força sem vontade.",
       "c": "Nos dois textos o Espírito age de modo real e pessoal."
     },
     "hint": "Veja o que o Espírito faz nos dois trechos.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Atos 5:3",
       "João 14:26"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Espírito Santo",
+        "Satanás",
+        "coração"
+      ],
+      "b": [
+        "o Consolador",
+        "vos lembrará",
+        "todas as coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Consolador de João 14 é o Espírito Santo de Atos 5: a mesma pessoa, com outro nome."
+    }
   },
   {
     "id": "pneumatologia-pro-pn-01-pessoa-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "aos homens"
+        "text": "a Deus"
       },
       {
         "id": "b",
@@ -564,16 +599,16 @@
       },
       {
         "id": "c",
-        "text": "a Deus"
+        "text": "aos homens"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas a Deus",
     "feedbackCorrect": "Pedro conclui que a mentira foi feita a Deus, não só às pessoas.",
     "feedbackWrong": {
-      "a": "Pedro nega que a mentira tenha ficado só entre homens.",
-      "b": "O coração é onde o desígnio nasceu, não o alvo da mentira."
+      "b": "O coração é onde o desígnio nasceu, não o alvo da mentira.",
+      "c": "Pedro nega que a mentira tenha ficado só entre homens."
     },
     "hint": "Leia a conclusão de Pedro no fim do versículo.",
     "learningObjective": "Sustentar com o texto que a mentira foi feita a Deus.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele é Deus e age pessoalmente"
+        "text": "Ele é inferior aos apóstolos reunidos"
       },
       {
         "id": "b",
-        "text": "Ele é uma criação posterior de Deus"
-      },
-      {
-        "id": "c",
         "text": "Ele é uma força sem mente própria"
       },
       {
+        "id": "c",
+        "text": "Ele é Deus e age pessoalmente"
+      },
+      {
         "id": "d",
-        "text": "Ele é inferior aos apóstolos reunidos"
+        "text": "Ele é uma criação posterior de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
     "feedbackCorrect": "Mentir a ele é mentir a Deus, e ele é alvo pessoal do engano.",
     "feedbackWrong": {
-      "b": "O texto não apresenta o Espírito como criatura, mas como Deus.",
-      "c": "Uma força sem mente não seria alvo de mentira como Deus é.",
-      "d": "Pedro não coloca o Espírito abaixo dos apóstolos; ele o iguala a Deus no ato."
+      "a": "Pedro não coloca o Espírito abaixo dos apóstolos; ele o iguala a Deus no ato.",
+      "b": "Uma força sem mente não seria alvo de mentira como Deus é.",
+      "d": "O texto não apresenta o Espírito como criatura, mas como Deus."
     },
     "hint": "Veja como Pedro nomeia o alvo da mentira nos dois versículos.",
     "learningObjective": "Escolher a interpretação que Atos 5:3–4 sustenta sobre o Espírito.",
@@ -687,24 +722,24 @@
     "options": [
       {
         "id": "a",
-        "text": "profetas"
+        "text": "anjos"
       },
       {
         "id": "b",
-        "text": "homens"
+        "text": "profetas"
       },
       {
         "id": "c",
-        "text": "anjos"
+        "text": "homens"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
     "feedbackCorrect": "Pedro contrasta o alvo aparente com o alvo real da mentira.",
     "feedbackWrong": {
-      "a": "Profetas não são citados por Pedro neste confronto.",
-      "c": "Anjos não são citados por Pedro neste confronto."
+      "a": "Anjos não são citados por Pedro neste confronto.",
+      "b": "Profetas não são citados por Pedro neste confronto."
     },
     "hint": "Veja o contraste que Pedro faz no fim do versículo.",
     "learningObjective": "Lembrar o contraste entre o alvo aparente e o real.",
@@ -759,7 +794,25 @@
     "evidence": [
       "Atos 5:4",
       "Mateus 28:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a Deus",
+        "em seu poder",
+        "em seu coração"
+      ],
+      "b": [
+        "Espírito Santo",
+        "batizando-os",
+        "todas as nações"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Atos chama de Deus a quem se mente; Mateus põe o Espírito Santo com o Pai e o Filho.",
+      "ask": true
+    }
   },
   {
     "id": "pneumatologia-sem-pn-02-vida-01",
@@ -811,24 +864,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito de Deus"
-      },
-      {
-        "id": "b",
         "text": "carne"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cristo"
+      },
+      {
+        "id": "c",
+        "text": "Espírito de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Espírito de Deus habita em vocês",
     "feedbackCorrect": "Paulo diz que o Espírito de Deus habita em quem é de Cristo.",
     "feedbackWrong": {
-      "b": "A carne é o lado do qual os leitores já não vivem mais.",
-      "c": "Cristo aparece ligado ao Espírito neste versículo, não nesta frase."
+      "a": "A carne é o lado do qual os leitores já não vivem mais.",
+      "b": "Cristo aparece ligado ao Espírito neste versículo, não nesta frase."
     },
     "hint": "Procure o sujeito do verbo habitar.",
     "learningObjective": "Identificar quem habita em quem crê.",
@@ -851,7 +904,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os que nunca ouvem a Deus"
+        "text": "Os conduzidos pela própria carne"
       },
       {
         "id": "b",
@@ -859,7 +912,7 @@
       },
       {
         "id": "c",
-        "text": "Os conduzidos pela própria carne"
+        "text": "Os que nunca ouvem a Deus"
       },
       {
         "id": "d",
@@ -871,9 +924,9 @@
     "evidenceSpan": "todos os que são conduzidos pelo Espírito de Deus são filhos de Deus",
     "feedbackCorrect": "Paulo chama de filhos os que são conduzidos pelo Espírito de Deus.",
     "feedbackWrong": {
-      "a": "Filhos são os conduzidos por Deus, não os distantes dele.",
+      "a": "A carne conduz à morte, não à filiação (8:6).",
       "b": "Viver só para si é o caminho da carne, não o dos filhos.",
-      "c": "A carne conduz à morte, não à filiação (8:6)."
+      "c": "Filhos são os conduzidos por Deus, não os distantes dele."
     },
     "hint": "Leia quem recebe esse nome no versículo.",
     "learningObjective": "Observar quem Paulo chama de filhos de Deus.",
@@ -941,7 +994,7 @@
     "options": [
       {
         "id": "a",
-        "text": "morte"
+        "text": "guerra"
       },
       {
         "id": "b",
@@ -949,7 +1002,7 @@
       },
       {
         "id": "c",
-        "text": "guerra"
+        "text": "morte"
       }
     ],
     "correctOptionId": "b",
@@ -957,8 +1010,8 @@
     "evidenceSpan": "conduz à vida e à paz",
     "feedbackCorrect": "A inclinação do Espírito conduz à vida e também a esse outro presente.",
     "feedbackWrong": {
-      "a": "Morte é o destino da carne, não o do Espírito.",
-      "c": "Guerra não é citada por Paulo neste contraste."
+      "a": "Guerra não é citada por Paulo neste contraste.",
+      "c": "Morte é o destino da carne, não o do Espírito."
     },
     "hint": "Leia o fim do segundo lado do versículo.",
     "learningObjective": "Lembrar o destino de quem anda no Espírito.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 8:11 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 8:11 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 8:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 8:11 a Atos 2:24?",
+    "prompt": "Que palavra liga Romanos 8:11 a Atos 2:24?",
+    "cue": "Que palavra liga Romanos 8:11 a Atos 2:24?",
     "verseRef": "Romanos 8:11",
     "passageText": "E, se o Espírito daquele que ressuscitou a Jesus dentre os mortos habita em vocês, aquele que ressuscitou a Cristo Jesus também vivificará os vossos corpos mortais por meio do seu Espírito que em vocês habita.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "E, se o Espírito daquele que ressuscitou a Jesus dentre os mortos habita em vocês, aquele que ressuscitou a Cristo Jesus também vivificará os vossos corpos mortais por meio do seu Espírito que em vocês habita."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus ressuscitou Jesus dentre os mortos."
+      "ref": "Atos 2:24",
+      "text": "A quem Deus ressuscitou, rompendo os grilhões da morte; pois não era possível que fosse retido por ela."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus dará vida ao corpo"
+        "text": "Vivificará: aparece só em Romanos 8:11"
       },
       {
         "id": "b",
-        "text": "O corpo nunca importará"
+        "text": "Ressuscitou: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jesus continua entre mortos"
+        "text": "Corpos: aparece só em Romanos 8:11"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "também vivificará os vossos corpos mortais",
-    "feedbackCorrect": "O Deus que ressuscitou Jesus dará vida também aos corpos de quem crê.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "ressuscitou a Jesus dentre os mortos",
+    "feedbackCorrect": "Ressuscitou aparece nos dois versos: Deus venceu a morte em Jesus.",
     "feedbackWrong": {
-      "b": "Paulo inclui os corpos mortais na promessa de vida.",
-      "c": "O texto parte da ressurreição de Jesus como fato cumprido."
+      "a": "Vivificará está só em Romanos 8:11. Procure a palavra que está nos dois versos.",
+      "c": "Corpos está só em Romanos 8:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Deus fará, segundo o fim do versículo.",
-    "learningObjective": "Ligar Romanos 8:11 à promessa de vida para o corpo.",
+    "hint": "Veja quem Deus trouxe de volta da morte.",
+    "learningObjective": "Ligar a ressurreição de Jesus à vida que Deus dá ao corpo.",
     "evidence": [
-      "Romanos 8:11"
-    ]
+      "Romanos 8:11",
+      "Atos 2:24"
+    ],
+    "link": {
+      "a": [
+        "ressuscitou",
+        "vivificará",
+        "corpos mortais"
+      ],
+      "b": [
+        "ressuscitou",
+        "grilhões",
+        "Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus ressuscitou Jesus, e pelo mesmo Espírito dará vida aos corpos mortais."
+    }
   },
   {
     "id": "pneumatologia-cam-pn-02-vida-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "carne"
-      },
-      {
-        "id": "b",
         "text": "Porém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Espírito"
+      },
+      {
+        "id": "c",
+        "text": "carne"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Porém, vocês não estão na carne",
     "feedbackCorrect": "A palavra abre a virada, dos que estão na carne para os leitores em Cristo.",
     "feedbackWrong": {
-      "a": "Carne é um dos lados do contraste, não a palavra de virada.",
-      "c": "Espírito nomeia o novo lado, não a palavra que vira a frase."
+      "b": "Espírito nomeia o novo lado, não a palavra que vira a frase.",
+      "c": "Carne é um dos lados do contraste, não a palavra de virada."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste em Romanos 8:9.",
@@ -1108,15 +1179,15 @@
       },
       {
         "id": "b",
-        "text": "Eles continuam na carne como antes"
-      },
-      {
-        "id": "c",
         "text": "Eles agradam a Deus pela própria força"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Eles não precisam mais do Espírito"
+      },
+      {
+        "id": "d",
+        "text": "Eles continuam na carne como antes"
       }
     ],
     "correctOptionId": "a",
@@ -1124,9 +1195,9 @@
     "evidenceSpan": "vocês não estão na carne, mas no Espírito",
     "feedbackCorrect": "Depois do contraste, Paulo inclui os leitores no lado da vida, no Espírito.",
     "feedbackWrong": {
-      "b": "Paulo diz que eles não estão mais na carne.",
-      "c": "Quem está na carne não pode agradar a Deus (8:8).",
-      "d": "É justamente por ele habitar neles que estão no Espírito."
+      "b": "Quem está na carne não pode agradar a Deus (8:8).",
+      "c": "É justamente por ele habitar neles que estão no Espírito.",
+      "d": "Paulo diz que eles não estão mais na carne."
     },
     "hint": "Veja de que lado do contraste Paulo coloca os leitores.",
     "learningObjective": "Relacionar o contraste de Romanos 8:6 aos leitores de 8:9.",
@@ -1195,23 +1266,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mortificardes"
+        "text": "repetirdes"
       },
       {
         "id": "b",
-        "text": "repetirdes"
+        "text": "mortificardes"
       },
       {
         "id": "c",
         "text": "admirardes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pelo Espírito, mortificardes as obras do corpo",
     "feedbackCorrect": "Pelo Espírito, as obras do corpo são enfrentadas, e o destino é viver.",
     "feedbackWrong": {
-      "b": "Repetir essas obras leva à morte, segundo o mesmo versículo.",
+      "a": "Repetir essas obras leva à morte, segundo o mesmo versículo.",
       "c": "Admirar as obras do corpo é o contrário do que Paulo pede."
     },
     "hint": "É um verbo forte, ligado a fazer morrer.",
@@ -1227,9 +1298,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Romanos 8:14 a 1 Coríntios 6:19?",
-    "prompt": "O que liga Romanos 8:14 a 1 Coríntios 6:19?",
-    "cue": "O que liga Romanos 8:14 a 1 Coríntios 6:19?",
+    "question": "O que liga Romanos 8:14 a Gálatas 5:18?",
+    "prompt": "O que liga Romanos 8:14 a Gálatas 5:18?",
+    "cue": "O que liga Romanos 8:14 a Gálatas 5:18?",
     "verseRef": "Romanos 8:14",
     "passageText": "Pois todos os que são conduzidos pelo Espírito de Deus são filhos de Deus.",
     "passageA": {
@@ -1237,37 +1308,54 @@
       "text": "Pois todos os que são conduzidos pelo Espírito de Deus são filhos de Deus."
     },
     "passageB": {
-      "ref": "1 Coríntios 6:19",
-      "text": "Ou não sabeis que o vosso corpo é o templo do Espírito Santo, que habita em vós, o qual recebestes da parte de Deus, e que não sois de vós mesmos?"
+      "ref": "Gálatas 5:18",
+      "text": "Mas, se vocês forem guiados pelo Espírito, não estão sob a lei."
     },
     "options": [
       {
         "id": "a",
-        "text": "Filhos vivem sem o Espírito"
+        "text": "O Espírito conduz os filhos"
       },
       {
         "id": "b",
-        "text": "O Espírito habita e conduz"
+        "text": "A lei conduz os filhos"
       },
       {
         "id": "c",
-        "text": "O corpo impede Deus de agir"
+        "text": "Filhos vivem sem o Espírito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "são conduzidos pelo Espírito de Deus",
-    "feedbackCorrect": "Nos dois textos, o Espírito está presente por dentro, guiando os filhos.",
+    "feedbackCorrect": "Nos dois textos, é o Espírito quem guia os filhos de Deus.",
     "feedbackWrong": {
-      "a": "Ser filho e ser conduzido pelo Espírito andam juntos.",
-      "c": "O corpo é chamado templo, não obstáculo à ação de Deus."
+      "b": "Gálatas diz que quem é guiado pelo Espírito não está sob a lei.",
+      "c": "Ser filho e ser conduzido pelo Espírito andam juntos."
     },
-    "hint": "Veja onde o Espírito está nos dois trechos.",
+    "hint": "Veja quem guia nos dois trechos.",
     "learningObjective": "Relacionar a condução e a habitação do Espírito.",
     "evidence": [
       "Romanos 8:14",
-      "1 Coríntios 6:19"
-    ]
+      "Gálatas 5:18"
+    ],
+    "link": {
+      "a": [
+        "conduzidos",
+        "filhos",
+        "Deus"
+      ],
+      "b": [
+        "guiados",
+        "sob a lei",
+        "não estão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ser conduzido e ser guiado pelo Espírito dizem a mesma coisa: viver sob a direção dele."
+    }
   },
   {
     "id": "pneumatologia-pro-pn-02-vida-01",
@@ -1359,7 +1447,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O corpo ficará para sempre na morte"
+        "text": "Só a parte interior importa para Deus"
       },
       {
         "id": "b",
@@ -1371,7 +1459,7 @@
       },
       {
         "id": "d",
-        "text": "Só a parte interior importa para Deus"
+        "text": "O corpo ficará para sempre na morte"
       }
     ],
     "correctOptionId": "b",
@@ -1379,9 +1467,9 @@
     "evidenceSpan": "também vivificará os vossos corpos mortais",
     "feedbackCorrect": "O Espírito que levantou Jesus dará vida também aos corpos mortais.",
     "feedbackWrong": {
-      "a": "O texto promete vida aos corpos, não abandono na morte.",
+      "a": "Paulo inclui os corpos mortais na obra futura de Deus.",
       "c": "A ressurreição de Jesus é a base real da promessa, não só exemplo.",
-      "d": "Paulo inclui os corpos mortais na obra futura de Deus."
+      "d": "O texto promete vida aos corpos, não abandono na morte."
     },
     "hint": "Siga o que o Espírito já fez e o que ainda fará.",
     "learningObjective": "Escolher a interpretação que Romanos 8:11 sustenta sobre o corpo.",
@@ -1449,11 +1537,11 @@
     "options": [
       {
         "id": "a",
-        "text": "morte"
+        "text": "pecado"
       },
       {
         "id": "b",
-        "text": "pecado"
+        "text": "morte"
       },
       {
         "id": "c",
@@ -1465,8 +1553,8 @@
     "evidenceSpan": "o espírito é vida, por causa da justiça",
     "feedbackCorrect": "A vida interior vem da nova posição de quem está em Cristo.",
     "feedbackWrong": {
-      "a": "Morte descreve o corpo, não a causa da vida do espírito.",
-      "b": "O pecado é ligado à morte do corpo neste versículo."
+      "a": "O pecado é ligado à morte do corpo neste versículo.",
+      "b": "Morte descreve o corpo, não a causa da vida do espírito."
     },
     "hint": "Leia a causa no fim do versículo.",
     "learningObjective": "Lembrar a causa da vida em Romanos 8:10.",
@@ -1501,11 +1589,11 @@
       },
       {
         "id": "b",
-        "text": "Reino dispensa novo nascimento"
+        "text": "Espírito é desnecessário para crer"
       },
       {
         "id": "c",
-        "text": "Espírito é desnecessário para crer"
+        "text": "Reino dispensa novo nascimento"
       }
     ],
     "correctOptionId": "a",
@@ -1513,15 +1601,33 @@
     "evidenceSpan": "o Espírito de Deus habita em vocês",
     "feedbackCorrect": "Jesus fala de nascer do Espírito, e Paulo, de viver habitado por ele.",
     "feedbackWrong": {
-      "b": "Jesus condiciona entrar no reino a nascer do Espírito.",
-      "c": "Nos dois textos, o Espírito é indispensável à vida nova."
+      "b": "Nos dois textos, o Espírito é indispensável à vida nova.",
+      "c": "Jesus condiciona entrar no reino a nascer do Espírito."
     },
     "hint": "Veja o que os dois textos pedem do Espírito.",
     "learningObjective": "Ligar a habitação do Espírito ao novo nascimento.",
     "evidence": [
       "Romanos 8:9",
       "João 3:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "habita em vocês",
+        "na carne",
+        "não é dele"
+      ],
+      "b": [
+        "do Espírito",
+        "nascer da água",
+        "reino de Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo diz que o Espírito habita em quem é de Cristo; Jesus, que se nasce do Espírito.",
+      "ask": true
+    }
   },
   {
     "id": "pneumatologia-sem-pn-03-fruto-01",
@@ -1573,7 +1679,7 @@
     "options": [
       {
         "id": "a",
-        "text": "amor"
+        "text": "alegria"
       },
       {
         "id": "b",
@@ -1581,16 +1687,16 @@
       },
       {
         "id": "c",
-        "text": "alegria"
+        "text": "amor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "A lista abre com essa qualidade, antes de alegria e paz.",
     "feedbackWrong": {
-      "b": "Paz é a terceira qualidade da lista.",
-      "c": "Alegria vem logo depois da primeira qualidade citada."
+      "a": "Alegria vem logo depois da primeira qualidade citada.",
+      "b": "Paz é a terceira qualidade da lista."
     },
     "hint": "É a palavra logo depois do verbo ser.",
     "learningObjective": "Identificar a primeira qualidade do fruto.",
@@ -1613,29 +1719,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Elas são proibidas pela lei"
+        "text": "Elas valem só em dias santos"
       },
       {
         "id": "b",
-        "text": "Só algumas delas são aprovadas"
-      },
-      {
-        "id": "c",
         "text": "Contra elas não existe lei"
       },
       {
+        "id": "c",
+        "text": "Elas são proibidas pela lei"
+      },
+      {
         "id": "d",
-        "text": "Elas valem só em dias santos"
+        "text": "Só algumas delas são aprovadas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Contra essas coisas não existe lei",
     "feedbackCorrect": "Paulo fecha a lista dizendo que nenhuma lei condena esse caráter.",
     "feedbackWrong": {
-      "a": "Ele diz o contrário, que contra elas não há lei.",
-      "b": "A frase vale para todas as qualidades citadas.",
-      "d": "Paulo não liga o fruto a dias especiais."
+      "a": "Paulo não liga o fruto a dias especiais.",
+      "c": "Ele diz o contrário, que contra elas não há lei.",
+      "d": "A frase vale para todas as qualidades citadas."
     },
     "hint": "Leia a frase curta depois da lista.",
     "learningObjective": "Observar o que Paulo afirma sobre o fruto.",
@@ -1703,24 +1809,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
+        "text": "mansidão"
       },
       {
         "id": "b",
-        "text": "inveja"
+        "text": "ira"
       },
       {
         "id": "c",
-        "text": "mansidão"
+        "text": "inveja"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fidelidade, mansidão e autocontrole",
     "feedbackCorrect": "A lista fecha com fidelidade, essa qualidade e autocontrole.",
     "feedbackWrong": {
-      "a": "Ira pertence às obras da carne, não ao fruto.",
-      "b": "Inveja aparece nas obras da carne em 5:21."
+      "b": "Ira pertence às obras da carne, não ao fruto.",
+      "c": "Inveja aparece nas obras da carne em 5:21."
     },
     "hint": "Leia as duas últimas palavras da lista.",
     "learningObjective": "Lembrar o fim da lista do fruto do Espírito.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 5:25 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 5:25 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 5:25 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
+    "prompt": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
+    "cue": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
     "verseRef": "Gálatas 5:25",
     "passageText": "Se vivemos no Espírito, andemos também pelo Espírito.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "Se vivemos no Espírito, andemos também pelo Espírito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo fala de uma vida que começa e continua guiada pelo Espírito."
+      "ref": "Romanos 14:8",
+      "text": "Pois, se vivemos, vivemos para o Senhor; e se morremos, morremos para o Senhor. Assim, tanto na vida como na morte, somos do Senhor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Viver pede andar pelo Espírito"
+        "text": "Vivemos: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Viver dispensa andar guiado"
+        "text": "Andemos: aparece só em Gálatas 5:25"
       },
       {
         "id": "c",
-        "text": "Espírito só aparece no começo"
+        "text": "Espírito: aparece só em Gálatas 5:25"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "andemos também pelo Espírito",
-    "feedbackCorrect": "Quem vive no Espírito é chamado a andar por ele cada dia.",
+    "evidenceSpan": "Se vivemos no Espírito",
+    "feedbackCorrect": "Vivemos aparece nos dois versos: quem vive, vive para o Senhor.",
     "feedbackWrong": {
-      "b": "Paulo junta viver e andar, não os separa.",
-      "c": "O chamado é continuar andando, não só começar."
+      "b": "Andemos está só em Gálatas 5:25. Procure a palavra que está nos dois versos.",
+      "c": "Espírito está só em Gálatas 5:25. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o segundo verbo que Paulo liga ao Espírito.",
-    "learningObjective": "Ligar Gálatas 5:25 à vida diária guiada pelo Espírito.",
+    "hint": "Veja a palavra que Paulo repete para falar da vida.",
+    "learningObjective": "Ligar a vida no Espírito à vida para o Senhor.",
     "evidence": [
-      "Gálatas 5:25"
-    ]
+      "Gálatas 5:25",
+      "Romanos 14:8"
+    ],
+    "link": {
+      "a": [
+        "vivemos",
+        "andemos",
+        "pelo Espírito"
+      ],
+      "b": [
+        "vivemos",
+        "morremos",
+        "somos do Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem vive no Espírito vive para o Senhor, na vida e na morte."
+    }
   },
   {
     "id": "pneumatologia-cam-pn-03-fruto-01",
@@ -1826,24 +1950,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
-      },
-      {
-        "id": "b",
         "text": "fruto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Espírito"
+      },
+      {
+        "id": "c",
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas o fruto do Espírito é amor",
     "feedbackCorrect": "A palavra abre o contraste com tudo que veio antes na lista da carne.",
     "feedbackWrong": {
-      "b": "Fruto nomeia o que o Espírito produz, não a virada da frase.",
-      "c": "Espírito nomeia a fonte, não a palavra de virada."
+      "a": "Fruto nomeia o que o Espírito produz, não a virada da frase.",
+      "b": "Espírito nomeia a fonte, não a palavra de virada."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste em Gálatas 5:22.",
@@ -1866,29 +1990,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Continua a mesma lista sem nenhuma virada"
-      },
-      {
-        "id": "b",
-        "text": "Troca o tema para regras de comida"
-      },
-      {
-        "id": "c",
         "text": "Contrasta outra fonte, o agir do Espírito"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Continua a mesma lista sem nenhuma virada"
+      },
+      {
+        "id": "c",
         "text": "Cancela o que foi dito sobre a carne"
+      },
+      {
+        "id": "d",
+        "text": "Troca o tema para regras de comida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas o fruto do Espírito é amor",
     "feedbackCorrect": "Depois da carne, Paulo apresenta outra fonte de vida, o Espírito.",
     "feedbackWrong": {
-      "a": "A primeira palavra do versículo marca virada clara.",
-      "b": "O tema segue sendo a vida guiada por Deus.",
-      "d": "O alerta sobre a carne continua valendo no trecho."
+      "b": "A primeira palavra do versículo marca virada clara.",
+      "c": "O alerta sobre a carne continua valendo no trecho.",
+      "d": "O tema segue sendo a vida guiada por Deus."
     },
     "hint": "Repare na primeira palavra e na fonte citada.",
     "learningObjective": "Relacionar o fruto do Espírito às obras da carne.",
@@ -1956,24 +2080,24 @@
     "options": [
       {
         "id": "a",
-        "text": "andemos"
+        "text": "durmamos"
       },
       {
         "id": "b",
-        "text": "corramos"
+        "text": "andemos"
       },
       {
         "id": "c",
-        "text": "durmamos"
+        "text": "corramos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "andemos também pelo Espírito",
     "feedbackCorrect": "Viver no Espírito pede um andar diário guiado por ele.",
     "feedbackWrong": {
-      "b": "Correr não é a palavra que Paulo usa para a vida guiada.",
-      "c": "Dormir não é o chamado de Paulo neste versículo."
+      "a": "Dormir não é o chamado de Paulo neste versículo.",
+      "c": "Correr não é a palavra que Paulo usa para a vida guiada."
     },
     "hint": "É um verbo de caminhada diária.",
     "learningObjective": "Compreender o chamado de andar pelo Espírito.",
@@ -2004,31 +2128,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Vida conduzida pelo Espírito"
-      },
-      {
-        "id": "b",
         "text": "Vida sem direção de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Carne guiando os filhos"
+      },
+      {
+        "id": "c",
+        "text": "Vida conduzida pelo Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "andemos também pelo Espírito",
     "feedbackCorrect": "Andar pelo Espírito e ser conduzido por ele descrevem a mesma vida.",
     "feedbackWrong": {
-      "b": "Nos dois textos há direção clara de Deus pelo Espírito.",
-      "c": "A carne conduz à morte, não à vida dos filhos (Rm 8:6)."
+      "a": "Nos dois textos há direção clara de Deus pelo Espírito.",
+      "b": "A carne conduz à morte, não à vida dos filhos (Rm 8:6)."
     },
     "hint": "Compare o verbo dos dois trechos sobre o Espírito.",
     "learningObjective": "Relacionar andar e ser conduzido pelo Espírito.",
     "evidence": [
       "Gálatas 5:25",
       "Romanos 8:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "andemos",
+        "vivemos",
+        "Espírito"
+      ],
+      "b": [
+        "conduzidos",
+        "filhos",
+        "Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Andar pelo Espírito é ser conduzido por ele: a mesma vida, com outras palavras."
+    }
   },
   {
     "id": "pneumatologia-pro-pn-03-fruto-01",
@@ -2084,20 +2225,20 @@
       },
       {
         "id": "b",
-        "text": "crucificaram"
+        "text": "concupiscências"
       },
       {
         "id": "c",
-        "text": "concupiscências"
+        "text": "crucificaram"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "crucificaram a carne",
     "feedbackCorrect": "O verbo mostra ruptura decisiva com a vida guiada pela carne.",
     "feedbackWrong": {
       "a": "Paixões descrevem o que vem com a carne, não a ação feita.",
-      "c": "Concupiscências também descrevem a carne, não a ação dos crentes."
+      "b": "Concupiscências também descrevem a carne, não a ação dos crentes."
     },
     "hint": "Procure o verbo que os de Cristo praticam.",
     "learningObjective": "Sustentar com o texto a ruptura com a carne.",
@@ -2124,11 +2265,11 @@
       },
       {
         "id": "b",
-        "text": "Serve para provar superioridade aos outros"
+        "text": "Cada pessoa escolhe só um item da lista"
       },
       {
         "id": "c",
-        "text": "Cada pessoa escolhe só um item da lista"
+        "text": "Serve para provar superioridade aos outros"
       },
       {
         "id": "d",
@@ -2140,8 +2281,8 @@
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "Paulo atribui o caráter ao Espírito que produz, como árvore dá fruto.",
     "feedbackWrong": {
-      "b": "Paulo fecha o trecho contra vaidade e provocação (5:26).",
-      "c": "A lista vem junta, como um só fruto com várias qualidades.",
+      "b": "A lista vem junta, como um só fruto com várias qualidades.",
+      "c": "Paulo fecha o trecho contra vaidade e provocação (5:26).",
       "d": "A fonte citada é o Espírito, não a fuga de regras."
     },
     "hint": "Veja a quem Paulo atribui a lista inteira.",
@@ -2211,23 +2352,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo"
+        "text": "Cristo"
       },
       {
         "id": "b",
-        "text": "Cristo"
+        "text": "Paulo"
       },
       {
         "id": "c",
         "text": "Pedro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os que pertencem a Cristo Jesus crucificaram a carne",
     "feedbackCorrect": "A ruptura com a carne marca quem pertence a ele.",
     "feedbackWrong": {
-      "a": "Paulo escreve a carta, mas a pertença é ao Senhor citado.",
+      "b": "Paulo escreve a carta, mas a pertença é ao Senhor citado.",
       "c": "Pedro não é citado neste versículo de Gálatas."
     },
     "hint": "Veja o nome ligado ao verbo pertencer.",
@@ -2259,31 +2400,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Fruto nasce longe de Cristo"
+        "text": "Fruto nasce de permanecer em Cristo"
       },
       {
         "id": "b",
-        "text": "Ramos produzem sem a videira"
+        "text": "Fruto nasce longe de Cristo"
       },
       {
         "id": "c",
-        "text": "Fruto nasce de permanecer em Cristo"
+        "text": "Ramos produzem sem a videira"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "Jesus liga fruto a permanecer nele, e Paulo o chama de fruto do Espírito.",
     "feedbackWrong": {
-      "a": "Jesus diz que sem ele nada pode ser feito (Jo 15:5).",
-      "b": "O ramo só frutifica ligado à videira, diz Jesus."
+      "b": "Jesus diz que sem ele nada pode ser feito (Jo 15:5).",
+      "c": "O ramo só frutifica ligado à videira, diz Jesus."
     },
     "hint": "Veja a condição que Jesus põe para haver fruto.",
     "learningObjective": "Ligar o fruto do Espírito a permanecer em Cristo.",
     "evidence": [
       "Gálatas 5:22",
       "João 15:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "fruto do Espírito",
+        "mansidão",
+        "autocontrole"
+      ],
+      "b": [
+        "permanece em mim",
+        "sem mim nada",
+        "videira"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O fruto do Espírito vem de permanecer em Cristo, como o ramo que dá fruto na videira.",
+      "ask": true
+    }
   },
   {
     "id": "pneumatologia-sem-pn-boss-01",
@@ -2335,24 +2494,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
-      },
-      {
-        "id": "b",
         "text": "Espírito de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "carne"
+      },
+      {
+        "id": "c",
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Espírito de Deus habita em vocês",
     "feedbackCorrect": "Paulo liga estar no Espírito a ele habitar na pessoa.",
     "feedbackWrong": {
-      "a": "Cristo aparece ligado ao Espírito aqui, não nesta frase.",
-      "c": "A carne é o lado deixado por quem está em Cristo."
+      "b": "A carne é o lado deixado por quem está em Cristo.",
+      "c": "Cristo aparece ligado ao Espírito aqui, não nesta frase."
     },
     "hint": "Procure o sujeito do verbo habitar.",
     "learningObjective": "Revisar quem habita em quem é de Cristo.",
@@ -2379,15 +2538,15 @@
       },
       {
         "id": "b",
-        "text": "Inveja, embriaguez e glutonarias"
-      },
-      {
-        "id": "c",
         "text": "Idolatria, feitiçarias e inimizades"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ira, ciúmes e discórdias"
+      },
+      {
+        "id": "d",
+        "text": "Inveja, embriaguez e glutonarias"
       }
     ],
     "correctOptionId": "a",
@@ -2395,9 +2554,9 @@
     "evidenceSpan": "o fruto do Espírito é amor, alegria, paz",
     "feedbackCorrect": "A lista do fruto abre com essas três qualidades juntas.",
     "feedbackWrong": {
-      "b": "Essas aparecem nas obras da carne em 5:21.",
-      "c": "Essas abrem a lista das obras da carne em 5:20.",
-      "d": "Essas pertencem às obras da carne em 5:20."
+      "b": "Essas abrem a lista das obras da carne em 5:20.",
+      "c": "Essas pertencem às obras da carne em 5:20.",
+      "d": "Essas aparecem nas obras da carne em 5:21."
     },
     "hint": "Separe a lista do fruto da lista da carne.",
     "learningObjective": "Revisar o começo da lista do fruto do Espírito.",
@@ -2469,11 +2628,11 @@
       },
       {
         "id": "b",
-        "text": "iras"
+        "text": "invejas"
       },
       {
         "id": "c",
-        "text": "invejas"
+        "text": "iras"
       }
     ],
     "correctOptionId": "a",
@@ -2481,8 +2640,8 @@
     "evidenceSpan": "bondade, fidelidade, mansidão e autocontrole",
     "feedbackCorrect": "Depois de bondade, a lista segue com essa qualidade e fecha no autocontrole.",
     "feedbackWrong": {
-      "b": "Iras pertencem às obras da carne em 5:20.",
-      "c": "Invejas aparecem nas obras da carne em 5:21."
+      "b": "Invejas aparecem nas obras da carne em 5:21.",
+      "c": "Iras pertencem às obras da carne em 5:20."
     },
     "hint": "Leia a parte final da lista do fruto.",
     "learningObjective": "Revisar a ordem da lista do fruto.",
@@ -2536,6 +2695,23 @@
     "learningObjective": "Ligar Atos 5:4 à identidade do Espírito como Deus.",
     "evidence": [
       "Atos 5:4"
+    ],
+    "pairs": [
+      {
+        "left": "Pedro",
+        "right": "Confronta Ananias pela mentira",
+        "ref": "Atos 5:3"
+      },
+      {
+        "left": "Cristo",
+        "right": "Ressuscitado dentre os mortos",
+        "ref": "Romanos 8:11"
+      },
+      {
+        "left": "Videira",
+        "right": "Quem permanece dá muito fruto",
+        "ref": "João 15:5"
+      }
     ]
   },
   {
@@ -2557,20 +2733,20 @@
       },
       {
         "id": "b",
-        "text": "Espírito de Deus"
+        "text": "filhos de Deus"
       },
       {
         "id": "c",
-        "text": "filhos de Deus"
+        "text": "Espírito de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "são filhos de Deus",
     "feedbackCorrect": "Os conduzidos pelo Espírito recebem esse nome de família.",
     "feedbackWrong": {
       "a": "Conduzidos descreve como vivem, não o nome que recebem.",
-      "b": "Esse é quem conduz, não o nome dos conduzidos."
+      "c": "Esse é quem conduz, não o nome dos conduzidos."
     },
     "hint": "Leia o nome no fim do versículo.",
     "learningObjective": "Revisar o nome dos conduzidos pelo Espírito.",
@@ -2672,24 +2848,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fruto"
+        "text": "Mas"
       },
       {
         "id": "b",
-        "text": "Espírito"
+        "text": "fruto"
       },
       {
         "id": "c",
-        "text": "Mas"
+        "text": "Espírito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas o fruto do Espírito é amor",
     "feedbackCorrect": "A palavra abre o contraste com a lista anterior da carne.",
     "feedbackWrong": {
-      "a": "Fruto nomeia o resultado, não a palavra de virada.",
-      "b": "Espírito nomeia a fonte, não a palavra de virada."
+      "b": "Fruto nomeia o resultado, não a palavra de virada.",
+      "c": "Espírito nomeia a fonte, não a palavra de virada."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Reconhecer o contraste entre carne e Espírito.",
@@ -2712,11 +2888,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Um nega o que o outro afirma sobre ele"
+        "text": "Um fala de força e outro de uma pessoa"
       },
       {
         "id": "b",
-        "text": "Um fala de força e outro de uma pessoa"
+        "text": "Um nega o que o outro afirma sobre ele"
       },
       {
         "id": "c",
@@ -2732,8 +2908,8 @@
     "evidenceSpan": "o Espírito de Deus habita em vocês",
     "feedbackCorrect": "Em Atos ele é Deus, e em Romanos ele habita nos que são de Cristo.",
     "feedbackWrong": {
-      "a": "Os trechos se completam sobre quem ele é e onde ele age.",
-      "b": "Nos dois trechos ele age de modo pessoal, não como força vaga.",
+      "a": "Nos dois trechos ele age de modo pessoal, não como força vaga.",
+      "b": "Os trechos se completam sobre quem ele é e onde ele age.",
       "c": "Romanos fala da habitação interior, e Atos, da presença na igreja."
     },
     "hint": "Junte quem ele é em Atos com onde ele está em Romanos.",
@@ -2803,7 +2979,7 @@
     "options": [
       {
         "id": "a",
-        "text": "morrereis"
+        "text": "ficareis"
       },
       {
         "id": "b",
@@ -2811,7 +2987,7 @@
       },
       {
         "id": "c",
-        "text": "ficareis"
+        "text": "morrereis"
       }
     ],
     "correctOptionId": "b",
@@ -2819,8 +2995,8 @@
     "evidenceSpan": "certamente, vivereis",
     "feedbackCorrect": "Mortificar pelo Espírito tem como destino certo a vida.",
     "feedbackWrong": {
-      "a": "Morrer é o destino de viver segundo a carne neste versículo.",
-      "c": "Paulo usa um verbo de vida futura, não de permanência parada."
+      "a": "Paulo usa um verbo de vida futura, não de permanência parada.",
+      "c": "Morrer é o destino de viver segundo a carne neste versículo."
     },
     "hint": "Compare os dois destinos no mesmo versículo.",
     "learningObjective": "Compreender os destinos contrastados em Romanos 8:13.",
@@ -2851,30 +3027,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Filhos vivem sem o Espírito"
+        "text": "O corpo impede Deus de agir"
       },
       {
         "id": "b",
-        "text": "O Espírito habita e conduz"
+        "text": "Filhos vivem sem o Espírito"
       },
       {
         "id": "c",
-        "text": "O corpo impede Deus de agir"
+        "text": "O Espírito habita e conduz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "são conduzidos pelo Espírito de Deus",
     "feedbackCorrect": "Conduzidos por fora e templo por dentro mostram a mesma presença.",
     "feedbackWrong": {
-      "a": "Ser filho vem junto com ser conduzido por ele.",
-      "c": "O corpo é chamado templo do Espírito, não obstáculo."
+      "a": "O corpo é chamado templo do Espírito, não obstáculo.",
+      "b": "Ser filho vem junto com ser conduzido por ele."
     },
     "hint": "Veja onde o Espírito está nos dois trechos.",
     "learningObjective": "Relacionar condução e habitação do Espírito.",
     "evidence": [
       "Romanos 8:14",
       "1 Coríntios 6:19"
+    ],
+    "pairs": [
+      {
+        "left": "Consolador",
+        "right": "Ensina e lembra todas as coisas",
+        "ref": "João 14:26"
+      },
+      {
+        "left": "Templo",
+        "right": "Corpo onde o Espírito habita",
+        "ref": "1 Coríntios 6:19"
+      },
+      {
+        "left": "Filhos de Deus",
+        "right": "Conduzidos pelo Espírito",
+        "ref": "Romanos 8:14"
+      }
     ]
   },
   {
@@ -2896,11 +3089,11 @@
       },
       {
         "id": "b",
-        "text": "aos homens"
+        "text": "seu coração"
       },
       {
         "id": "c",
-        "text": "seu coração"
+        "text": "aos homens"
       }
     ],
     "correctOptionId": "a",
@@ -2908,8 +3101,8 @@
     "evidenceSpan": "mas a Deus",
     "feedbackCorrect": "Pedro conclui que a mentira ultrapassou as pessoas e chegou a Deus.",
     "feedbackWrong": {
-      "b": "Pedro nega que a mentira tenha ficado só entre homens.",
-      "c": "O coração é onde o desígnio nasceu, não o alvo final."
+      "b": "O coração é onde o desígnio nasceu, não o alvo final.",
+      "c": "Pedro nega que a mentira tenha ficado só entre homens."
     },
     "hint": "Leia a conclusão de Pedro no fim do versículo.",
     "learningObjective": "Relacionar a mentira de Ananias ao seu alvo real.",
@@ -3012,11 +3205,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ressuscitou"
+        "text": "mortais"
       },
       {
         "id": "b",
-        "text": "mortais"
+        "text": "ressuscitou"
       },
       {
         "id": "c",
@@ -3028,8 +3221,8 @@
     "evidenceSpan": "também vivificará os vossos corpos mortais",
     "feedbackCorrect": "A promessa futura repete, nos crentes, o que houve com Jesus.",
     "feedbackWrong": {
-      "a": "Esse verbo fala do passado de Jesus, não do futuro dos crentes.",
-      "b": "Mortais descreve os corpos, não a ação prometida."
+      "a": "Mortais descreve os corpos, não a ação prometida.",
+      "b": "Esse verbo fala do passado de Jesus, não do futuro dos crentes."
     },
     "hint": "Procure o verbo voltado ao futuro dos leitores.",
     "learningObjective": "Sustentar a promessa de vida para o corpo.",
@@ -3052,29 +3245,29 @@
     "options": [
       {
         "id": "a",
-        "text": "É Deus presente que habita e transforma"
-      },
-      {
-        "id": "b",
         "text": "É força impessoal sem ação própria"
       },
       {
+        "id": "b",
+        "text": "É Deus presente que habita e transforma"
+      },
+      {
         "id": "c",
-        "text": "Seu fruto depende só do esforço humano"
+        "text": "Sua habitação é só para alguns líderes"
       },
       {
         "id": "d",
-        "text": "Sua habitação é só para alguns líderes"
+        "text": "Seu fruto depende só do esforço humano"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
     "feedbackCorrect": "Deus em Atos, habitando em Romanos e frutificando em Gálatas.",
     "feedbackWrong": {
-      "b": "Mentir a ele como a Deus desmente uma força impessoal.",
-      "c": "Paulo chama o caráter de fruto do Espírito, não só de esforço.",
-      "d": "Romanos liga ter o Espírito a todo aquele que é de Cristo."
+      "a": "Mentir a ele como a Deus desmente uma força impessoal.",
+      "c": "Romanos liga ter o Espírito a todo aquele que é de Cristo.",
+      "d": "Paulo chama o caráter de fruto do Espírito, não só de esforço."
     },
     "hint": "Junte Atos 5, Romanos 8 e Gálatas 5 numa só frase.",
     "learningObjective": "Sintetizar a leitura da trilha sobre o Espírito.",
@@ -3146,23 +3339,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pecado"
+        "text": "justiça"
       },
       {
         "id": "b",
-        "text": "justiça"
+        "text": "pecado"
       },
       {
         "id": "c",
         "text": "morte"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o espírito é vida, por causa da justiça",
     "feedbackCorrect": "A vida de quem está em Cristo vem da nova posição diante de Deus.",
     "feedbackWrong": {
-      "a": "O pecado é ligado à morte do corpo neste versículo.",
+      "b": "O pecado é ligado à morte do corpo neste versículo.",
       "c": "Morte descreve o corpo, não a causa da vida interior."
     },
     "hint": "Leia a causa no fim do versículo.",
@@ -3194,30 +3387,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Fruto nasce de permanecer em Cristo"
-      },
-      {
-        "id": "b",
         "text": "Ramos produzem sem a videira"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Fruto nasce longe de Cristo"
+      },
+      {
+        "id": "c",
+        "text": "Fruto nasce de permanecer em Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "Jesus liga fruto a permanecer nele, e Paulo o atribui ao Espírito.",
     "feedbackWrong": {
-      "b": "O ramo só frutifica ligado à videira, ensina Jesus.",
-      "c": "Jesus diz que sem ele nada pode ser feito (Jo 15:5)."
+      "a": "O ramo só frutifica ligado à videira, ensina Jesus.",
+      "b": "Jesus diz que sem ele nada pode ser feito (Jo 15:5)."
     },
     "hint": "Veja a condição de Jesus para haver fruto.",
     "learningObjective": "Ligar o fruto do Espírito a permanecer em Cristo.",
     "evidence": [
       "Gálatas 5:22",
       "João 15:5"
+    ],
+    "pairs": [
+      {
+        "left": "Ananias",
+        "right": "Mentiu a Deus, não aos homens",
+        "ref": "Atos 5:4"
+      },
+      {
+        "left": "Ramos",
+        "right": "Sem mim nada podem fazer",
+        "ref": "João 15:5"
+      },
+      {
+        "left": "Fruto",
+        "right": "Amor, alegria, paz",
+        "ref": "Gálatas 5:22"
+      },
+      {
+        "left": "Reino de Deus",
+        "right": "Só entra quem nasce de novo",
+        "ref": "João 3:5"
+      }
     ]
   },
   {
@@ -3235,7 +3450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "habita"
+        "text": "carne"
       },
       {
         "id": "b",
@@ -3243,7 +3458,7 @@
       },
       {
         "id": "c",
-        "text": "carne"
+        "text": "habita"
       }
     ],
     "correctOptionId": "b",
@@ -3251,8 +3466,8 @@
     "evidenceSpan": "se alguém não tem o Espírito de Cristo, esse não é dele",
     "feedbackCorrect": "Ter esse Espírito é a marca de pertencer a Cristo, diz Paulo.",
     "feedbackWrong": {
-      "a": "Esse verbo diz onde o Espírito está, não o nome procurado.",
-      "c": "Carne é o lado oposto ao de quem pertence a Cristo."
+      "a": "Carne é o lado oposto ao de quem pertence a Cristo.",
+      "c": "Esse verbo diz onde o Espírito está, não o nome procurado."
     },
     "hint": "Leia o fim do versículo, sobre pertencer.",
     "learningObjective": "Sustentar quem marca pertencer a Cristo.",

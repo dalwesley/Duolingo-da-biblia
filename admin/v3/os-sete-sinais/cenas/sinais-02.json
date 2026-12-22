@@ -373,23 +373,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Morra: o filho já tinha morrido"
+          "text": "Desça: o pai quer Jesus em casa"
         },
         {
           "id": "b",
-          "text": "Desça: o pai quer Jesus em casa"
+          "text": "Morra: o filho já tinha morrido"
         },
         {
           "id": "c",
           "text": "Pediu: o pai manda outro pedir por ele"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "desça antes que meu filho morra",
       "feedbackCorrect": "O pai pede que Jesus desça até a casa do filho, nos dois versos.",
       "feedbackWrong": {
-        "a": "Em 4:47 o filho está à morte, ainda não morreu. Procure a palavra que está nos dois versos.",
+        "b": "Em 4:47 o filho está à morte, ainda não morreu. Procure a palavra que está nos dois versos.",
         "c": "Em 4:47 o próprio pai vai ao encontro de Jesus, ninguém pede por ele."
       },
       "hint": "Veja o que o pai quer que Jesus faça.",

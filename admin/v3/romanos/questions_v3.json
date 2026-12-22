@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pecaram"
+        "text": "glória de Deus"
       },
       {
         "id": "b",
-        "text": "glória de Deus"
+        "text": "pecaram"
       },
       {
         "id": "c",
         "text": "carecem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todos pecaram",
     "feedbackCorrect": "Todos pecaram: o diagnóstico de Paulo não deixa ninguém de fora.",
     "feedbackWrong": {
-      "b": "A glória de Deus é aquilo de que todos carecem.",
+      "a": "A glória de Deus é aquilo de que todos carecem.",
       "c": "Carecer é a condição; a ação afirmada antes é outra."
     },
     "hint": "Procure a ação atribuída a todos.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Por meio da fé em Jesus Cristo"
+        "text": "Por meio das obras da lei"
       },
       {
         "id": "b",
-        "text": "Por meio das obras da lei"
+        "text": "Por meio da fé em Jesus Cristo"
       },
       {
         "id": "c",
@@ -104,12 +104,12 @@
         "text": "Por meio da graça de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ninguém será justificado diante dele por meio das obras da lei",
     "feedbackCorrect": "As obras da lei não justificam; a lei dá pleno conhecimento do pecado.",
     "feedbackWrong": {
-      "a": "A fé em Jesus é o caminho da justiça, não o que o versículo nega.",
+      "b": "A fé em Jesus é o caminho da justiça, não o que o versículo nega.",
       "c": "O sangue de Cristo aparece em 3:25, não como meio negado aqui.",
       "d": "A graça justifica gratuitamente, segundo Romanos 3:24."
     },
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 3:23 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 3:23 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 3:23 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
+    "prompt": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
+    "cue": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
     "verseRef": "Romanos 3:23",
     "passageText": "Porque todos pecaram e carecem da glória de Deus,",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Porque todos pecaram e carecem da glória de Deus,"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Judeus e gentios estão todos sob o pecado e precisam do evangelho."
+      "ref": "Romanos 5:12",
+      "text": "Assim como por um só homem o pecado entrou no mundo, e pelo pecado a morte, assim também a morte passou a todos os homens, visto que todos pecaram."
     },
     "options": [
       {
         "id": "a",
-        "text": "Todos precisam de Deus"
+        "text": "Pecaram: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Só alguns pecaram"
+        "text": "Mundo: o mundo fora do evangelho"
       },
       {
         "id": "c",
-        "text": "A lei salva sozinha"
+        "text": "Glória: a glória de Deus que falta a todos"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "todos pecaram e carecem da glória de Deus",
-    "feedbackCorrect": "Todos pecaram e carecem da glória: ninguém se basta diante de Deus.",
+    "feedbackCorrect": "Pecaram aparece nos dois versos: todos pecaram, e o pecado entrou no mundo.",
     "feedbackWrong": {
-      "b": "O texto diz todos, sem deixar um grupo de fora.",
-      "c": "A lei mostra o pecado; ela não justifica ninguém."
+      "b": "Mundo está só em Romanos 5:12. Procure a palavra que está nos dois versos.",
+      "c": "Glória está só em Romanos 3:23. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem o versículo inclui.",
-    "learningObjective": "Ligar Romanos 3:23 à necessidade universal do evangelho.",
+    "hint": "Veja o que todos fizeram.",
+    "learningObjective": "Ligar o pecado de todos ao relato de Romanos 5.",
     "evidence": [
-      "Romanos 3:23"
-    ]
+      "Romanos 3:23",
+      "Romanos 5:12"
+    ],
+    "link": {
+      "a": [
+        "pecaram",
+        "glória",
+        "carecem"
+      ],
+      "b": [
+        "pecaram",
+        "mundo",
+        "homem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra pecaram aparece nos dois textos: todos pecaram, e o pecado entrou no mundo."
+    }
   },
   {
     "id": "romanos-cam-rm-01-pecado-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "agora"
+        "text": "Mas"
       },
       {
         "id": "b",
-        "text": "justiça de Deus"
+        "text": "agora"
       },
       {
         "id": "c",
-        "text": "Mas"
+        "text": "justiça de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas agora a justiça de Deus",
     "feedbackCorrect": "A virada do argumento começa com a palavra que abre o versículo.",
     "feedbackWrong": {
-      "a": "Essa palavra marca o tempo novo, não abre o contraste.",
-      "b": "Esse é o tema anunciado, não a palavra de virada."
+      "b": "Essa palavra marca o tempo novo, não abre o contraste.",
+      "c": "Esse é o tema anunciado, não a palavra de virada."
     },
     "hint": "Olhe o início do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste em Romanos 3:21.",
@@ -342,15 +360,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela pertence apenas a um povo escolhido"
+        "text": "Ela recompensa quem cumpre bem a lei"
       },
       {
         "id": "b",
-        "text": "Ela premia quem nunca reconheceu o pecado"
+        "text": "Ela pertence apenas a um povo escolhido"
       },
       {
         "id": "c",
-        "text": "Ela recompensa quem cumpre bem a lei"
+        "text": "Ela premia quem nunca reconheceu o pecado"
       },
       {
         "id": "d",
@@ -362,9 +380,9 @@
     "evidenceSpan": "para todos e sobre todos os que creem",
     "feedbackCorrect": "A justiça é para todos e sobre todos os que creem, sem distinção.",
     "feedbackWrong": {
-      "a": "O texto afirma que não há distinção entre os que creem.",
-      "b": "O contexto mostra todos pecando e precisando dessa justiça.",
-      "c": "O texto a separa das obras da lei em 3:21."
+      "a": "O texto a separa das obras da lei em 3:21.",
+      "b": "O texto afirma que não há distinção entre os que creem.",
+      "c": "O contexto mostra todos pecando e precisando dessa justiça."
     },
     "hint": "Veja quem recebe essa justiça no versículo 22.",
     "learningObjective": "Relacionar a justiça de Deus à fé em Jesus.",
@@ -436,11 +454,11 @@
       },
       {
         "id": "b",
-        "text": "trabalham"
+        "text": "obedecem"
       },
       {
         "id": "c",
-        "text": "obedecem"
+        "text": "trabalham"
       }
     ],
     "correctOptionId": "a",
@@ -448,8 +466,8 @@
     "evidenceSpan": "sobre todos os que creem",
     "feedbackCorrect": "A justiça é sobre todos os que creem, pois não há distinção.",
     "feedbackWrong": {
-      "b": "Trabalhar pela lei não é o caminho anunciado aqui.",
-      "c": "O verbo do texto fala de crer, não de cumprir obras."
+      "b": "O verbo do texto fala de crer, não de cumprir obras.",
+      "c": "Trabalhar pela lei não é o caminho anunciado aqui."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Compreender quem a justiça de Deus alcança.",
@@ -484,11 +502,11 @@
       },
       {
         "id": "b",
-        "text": "Viver pelas obras da lei"
+        "text": "Viver sem precisar crer"
       },
       {
         "id": "c",
-        "text": "Viver sem precisar crer"
+        "text": "Viver pelas obras da lei"
       }
     ],
     "correctOptionId": "a",
@@ -496,15 +514,32 @@
     "evidenceSpan": "por meio da fé em Jesus Cristo",
     "feedbackCorrect": "Habacuque já anunciava que o justo viverá pela fé.",
     "feedbackWrong": {
-      "b": "Romanos separa essa justiça das obras da lei.",
-      "c": "Os dois textos colocam a fé no centro da vida justa."
+      "b": "Os dois textos colocam a fé no centro da vida justa.",
+      "c": "Romanos separa essa justiça das obras da lei."
     },
     "hint": "Compare o meio pelo qual a justiça chega.",
     "learningObjective": "Relacionar Romanos 3:22 ao anúncio de Habacuque 2:4.",
     "evidence": [
       "Romanos 3:22",
       "Habacuque 2:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os que creem",
+        "para todos",
+        "não há distinção"
+      ],
+      "b": [
+        "justo",
+        "soberbo",
+        "afastará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem crê é o justo de Habacuque: viver pela fé, e não pela soberba."
+    }
   },
   {
     "id": "romanos-pro-rm-01-pecado-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "redenção"
+        "text": "gratuitamente"
       },
       {
         "id": "b",
-        "text": "gratuitamente"
+        "text": "redenção"
       },
       {
         "id": "c",
         "text": "Cristo Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
     "feedbackCorrect": "A justificação é presente gratuito, por graça, em Cristo Jesus.",
     "feedbackWrong": {
-      "a": "Esse termo nomeia o resgate em Cristo, não o custo ao pecador.",
+      "b": "Esse termo nomeia o resgate em Cristo, não o custo ao pecador.",
       "c": "Cristo é onde há redenção; o presente gratuito vem antes."
     },
     "hint": "Procure como o presente é dado.",
@@ -600,7 +635,7 @@
       },
       {
         "id": "b",
-        "text": "Só quem pecou pouco pode ser justificado"
+        "text": "Cada um se justifica pelo próprio mérito"
       },
       {
         "id": "c",
@@ -608,7 +643,7 @@
       },
       {
         "id": "d",
-        "text": "Cada um se justifica pelo próprio mérito"
+        "text": "Só quem pecou pouco pode ser justificado"
       }
     ],
     "correctOptionId": "a",
@@ -616,9 +651,9 @@
     "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
     "feedbackCorrect": "Todos pecaram, e a justificação vem gratuitamente, pela graça, em Cristo.",
     "feedbackWrong": {
-      "b": "Todos pecaram; a graça não é limitada aos que pecaram pouco.",
+      "b": "O texto fala de presente pela graça, não de mérito próprio.",
       "c": "A lei dá conhecimento do pecado, não justificação, em 3:20.",
-      "d": "O texto fala de presente pela graça, não de mérito próprio."
+      "d": "Todos pecaram; a graça não é limitada aos que pecaram pouco."
     },
     "hint": "Junte a necessidade de 3:23 ao presente de 3:24.",
     "learningObjective": "Escolher a interpretação sustentada sobre a justificação.",
@@ -686,24 +721,24 @@
     "options": [
       {
         "id": "a",
-        "text": "condenador"
+        "text": "acusador"
       },
       {
         "id": "b",
-        "text": "justificador"
+        "text": "condenador"
       },
       {
         "id": "c",
-        "text": "acusador"
+        "text": "justificador"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "justo e justificador de quem tem fé em Jesus",
     "feedbackCorrect": "Deus permanece justo e, ao mesmo tempo, justifica quem crê.",
     "feedbackWrong": {
-      "a": "O texto afirma o contrário para quem tem fé em Jesus.",
-      "c": "Quem acusa não é o papel de Deus afirmado neste versículo."
+      "a": "Quem acusa não é o papel de Deus afirmado neste versículo.",
+      "b": "O texto afirma o contrário para quem tem fé em Jesus."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o termo que une justiça e justificação em Deus.",
@@ -734,31 +769,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Creu e Deus contou justiça"
+        "text": "Obedeceu e mereceu justiça"
       },
       {
         "id": "b",
-        "text": "Cumpriu a lei toda"
+        "text": "Creu e Deus contou justiça"
       },
       {
         "id": "c",
-        "text": "Obedeceu e mereceu justiça"
+        "text": "Cumpriu a lei toda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
     "feedbackCorrect": "Abraão creu, e isso lhe foi contado como justiça, como Paulo retoma.",
     "feedbackWrong": {
-      "b": "Abraão viveu antes da lei dada no Sinai.",
-      "c": "Gênesis liga a justiça ao crer, não ao merecer por obras."
+      "a": "Gênesis liga a justiça ao crer, não ao merecer por obras.",
+      "c": "Abraão viveu antes da lei dada no Sinai."
     },
     "hint": "Veja o que Abraão fez no texto de Gênesis.",
     "learningObjective": "Ligar a justificação pela fé ao exemplo de Abraão.",
     "evidence": [
       "Romanos 3:24",
       "Gênesis 15:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "gratuitamente",
+        "através da redenção",
+        "Cristo Jesus"
+      ],
+      "b": [
+        "imputado como justiça",
+        "Senhor",
+        "creu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gratuitamente Deus conta como justiça o que nasce da fé, e Gênesis já diz isso.",
+      "ask": true
+    }
   },
   {
     "id": "romanos-sem-rm-02-justificacao-01",
@@ -814,11 +867,11 @@
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "Senhor Jesus Cristo"
       },
       {
         "id": "c",
-        "text": "Senhor Jesus Cristo"
+        "text": "fé"
       }
     ],
     "correctOptionId": "a",
@@ -826,8 +879,8 @@
     "evidenceSpan": "temos paz com Deus",
     "feedbackCorrect": "Justificados mediante a fé, temos paz com Deus em Cristo.",
     "feedbackWrong": {
-      "b": "Esse é o meio pelo qual fomos justificados, não o que temos com Deus.",
-      "c": "Cristo é por meio de quem temos essa relação com Deus."
+      "b": "Cristo é por meio de quem temos essa relação com Deus.",
+      "c": "Esse é o meio pelo qual fomos justificados, não o que temos com Deus."
     },
     "hint": "Procure a relação com Deus.",
     "learningObjective": "Identificar a paz com Deus em Romanos 5:1.",
@@ -854,7 +907,7 @@
       },
       {
         "id": "b",
-        "text": "A um prêmio pelas nossas obras"
+        "text": "A esta graça em que estamos firmes"
       },
       {
         "id": "c",
@@ -862,17 +915,17 @@
       },
       {
         "id": "d",
-        "text": "A esta graça em que estamos firmes"
+        "text": "A um prêmio pelas nossas obras"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "temos acesso pela fé a esta graça na qual estamos firmes",
     "feedbackCorrect": "Por meio de Cristo, pela fé, entramos nesta graça e nela estamos firmes.",
     "feedbackWrong": {
       "a": "O versículo seguinte fala de tribulações, não de ausência delas.",
-      "b": "O acesso é pela fé, não um prêmio por obras próprias.",
-      "c": "O acesso anunciado é à graça de Deus, não a julgar outros."
+      "c": "O acesso anunciado é à graça de Deus, não a julgar outros.",
+      "d": "O acesso é pela fé, não um prêmio por obras próprias."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar o acesso à graça em Romanos 5:2.",
@@ -940,23 +993,23 @@
     "options": [
       {
         "id": "a",
-        "text": "esperança"
+        "text": "cansaço"
       },
       {
         "id": "b",
-        "text": "cansaço"
+        "text": "esperança"
       },
       {
         "id": "c",
         "text": "desânimo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e a experiência, esperança",
     "feedbackCorrect": "A experiência, em quem crê, alimenta a esperança na glória de Deus.",
     "feedbackWrong": {
-      "b": "O texto aponta para frente, não para um fim esgotado.",
+      "a": "O texto aponta para frente, não para um fim esgotado.",
       "c": "A cadeia de Paulo termina em confiança, não em desistência."
     },
     "hint": "Veja aonde chega a cadeia.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 5:1 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 5:1 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 5:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
+    "prompt": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
+    "cue": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
     "verseRef": "Romanos 5:1",
     "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus declara justo o pecador que confia em Cristo, como Abraão creu."
+      "ref": "Gálatas 2:16",
+      "text": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada."
     },
     "options": [
       {
         "id": "a",
-        "text": "Paz com Deus pela fé"
+        "text": "Justificar: a mesma raiz nos dois versos"
       },
       {
         "id": "b",
-        "text": "Guerra com Deus para sempre"
+        "text": "Senhor: Senhor Jesus Cristo, só em Romanos"
       },
       {
         "id": "c",
-        "text": "Paz comprada por obras"
+        "text": "Paz: a paz com Deus está só em Romanos"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Justificados, pois, mediante a fé, temos paz com Deus",
-    "feedbackCorrect": "Quem é justificado mediante a fé tem paz com Deus em Cristo.",
+    "evidenceSpan": "Justificados, pois, mediante a fé",
+    "feedbackCorrect": "Justificados e justificado têm a mesma raiz: o homem é declarado justo pela fé.",
     "feedbackWrong": {
-      "b": "O texto anuncia o fim da guerra para quem crê.",
-      "c": "A paz vem mediante a fé em Cristo, não por compra."
+      "b": "Senhor está só em Romanos 5:1. Procure a palavra que está nos dois versos.",
+      "c": "Paz está só em Romanos 5:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o resultado de ser justificado.",
-    "learningObjective": "Ligar Romanos 5:1 à justificação pela fé.",
+    "hint": "Veja como o homem é declarado diante de Deus.",
+    "learningObjective": "Ligar a justificação pela fé de Romanos e de Gálatas.",
     "evidence": [
-      "Romanos 5:1"
-    ]
+      "Romanos 5:1",
+      "Gálatas 2:16"
+    ],
+    "link": {
+      "a": [
+        "Justificados",
+        "Senhor Jesus Cristo",
+        "temos paz"
+      ],
+      "b": [
+        "justificado",
+        "carne",
+        "lei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mesmo verbo nos dois textos: o homem é justificado pela fé, e não por obras da lei."
+    }
   },
   {
     "id": "romanos-cam-rm-02-justificacao-01",
@@ -1067,20 +1138,20 @@
       },
       {
         "id": "b",
-        "text": "tribulações"
+        "text": "produz"
       },
       {
         "id": "c",
-        "text": "produz"
+        "text": "tribulações"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a tribulação produz perseverança",
     "feedbackCorrect": "Esse verbo mostra que o sofrimento, em Deus, gera algo firme.",
     "feedbackWrong": {
       "a": "Essa palavra mostra o saber de quem crê, não a ligação dos frutos.",
-      "b": "Esse é o ponto de partida, não o verbo que produz fruto."
+      "c": "Esse é o ponto de partida, não o verbo que produz fruto."
     },
     "hint": "Procure a ação entre os dois nomes.",
     "learningObjective": "Reconhecer a relação de resultado em Romanos 5:3.",
@@ -1103,11 +1174,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A experiência apaga a confiança em Deus"
+        "text": "Sofrer com Deus gera firmeza e confiança futura"
       },
       {
         "id": "b",
-        "text": "Sofrer com Deus gera firmeza e confiança futura"
+        "text": "A experiência apaga a confiança em Deus"
       },
       {
         "id": "c",
@@ -1118,12 +1189,12 @@
         "text": "Sofrer prova que a fé da pessoa acabou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a tribulação produz perseverança",
     "feedbackCorrect": "A cadeia vai do sofrimento à firmeza, da vivência à confiança.",
     "feedbackWrong": {
-      "a": "A experiência alimenta a esperança, segundo o texto.",
+      "b": "A experiência alimenta a esperança, segundo o texto.",
       "c": "A confiança futura aparece no fim da cadeia, não no começo.",
       "d": "Paulo se gloria nas tribulações justamente por esse fruto."
     },
@@ -1193,7 +1264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sozinhos"
+        "text": "firmes"
       },
       {
         "id": "b",
@@ -1201,16 +1272,16 @@
       },
       {
         "id": "c",
-        "text": "firmes"
+        "text": "sozinhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a esta graça na qual estamos firmes",
     "feedbackCorrect": "Não entramos e saímos da graça: nela estamos firmes em Cristo.",
     "feedbackWrong": {
-      "a": "O acesso é por meio de Cristo, que nos firma na graça.",
-      "b": "A graça sustenta quem crê; não o deixa vazio."
+      "b": "A graça sustenta quem crê; não o deixa vazio.",
+      "c": "O acesso é por meio de Cristo, que nos firma na graça."
     },
     "hint": "Olhe o estado em que a graça nos mantém.",
     "learningObjective": "Compreender a firmeza do crente na graça.",
@@ -1245,27 +1316,44 @@
       },
       {
         "id": "b",
-        "text": "Provação sinal de abandono"
+        "text": "Provação que produz perseverança"
       },
       {
         "id": "c",
-        "text": "Provação que produz perseverança"
+        "text": "Provação sinal de abandono"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a tribulação produz perseverança",
     "feedbackCorrect": "Paulo e Tiago veem a provação gerando perseverança em quem crê.",
     "feedbackWrong": {
       "a": "A fé é provada justamente no meio da tribulação.",
-      "b": "Nos dois textos, a provação produz firmeza, não abandono."
+      "c": "Nos dois textos, a provação produz firmeza, não abandono."
     },
     "hint": "Compare o fruto nos dois textos.",
     "learningObjective": "Relacionar a perseverança em Romanos e em Tiago.",
     "evidence": [
       "Romanos 5:3",
       "Tiago 1:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tribulação",
+        "sabendo",
+        "produz"
+      ],
+      "b": [
+        "provação",
+        "fé",
+        "confirmada"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tribulação e provação são a mesma prova da fé, que gera perseverança."
+    }
   },
   {
     "id": "romanos-pro-rm-02-justificacao-01",
@@ -1317,23 +1405,23 @@
     "options": [
       {
         "id": "a",
-        "text": "glória de Deus"
+        "text": "pela fé"
       },
       {
         "id": "b",
-        "text": "pela fé"
+        "text": "glória de Deus"
       },
       {
         "id": "c",
         "text": "esta graça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "na esperança da glória de Deus",
     "feedbackCorrect": "O futuro de quem crê se volta para a glória de Deus.",
     "feedbackWrong": {
-      "b": "Esse é o meio do acesso, não o horizonte esperado.",
+      "a": "Esse é o meio do acesso, não o horizonte esperado.",
       "c": "Esse trecho fala da graça presente, não do futuro esperado."
     },
     "hint": "Procure para onde olha a esperança.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela é fruto de ser justificado pela fé em Cristo"
+        "text": "Ela é prêmio de quem juntou boas obras"
       },
       {
         "id": "b",
-        "text": "Ela é calma que a pessoa fabrica sozinha"
-      },
-      {
-        "id": "c",
         "text": "Ela depende de nunca mais sofrer tribulação"
       },
       {
+        "id": "c",
+        "text": "Ela é calma que a pessoa fabrica sozinha"
+      },
+      {
         "id": "d",
-        "text": "Ela é prêmio de quem juntou boas obras"
+        "text": "Ela é fruto de ser justificado pela fé em Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Justificados, pois, mediante a fé, temos paz com Deus",
     "feedbackCorrect": "A paz nasce da justificação mediante a fé, por meio de Cristo.",
     "feedbackWrong": {
-      "b": "A paz é com Deus e vem por meio de Cristo, não de si.",
-      "c": "Logo depois, Paulo fala de tribulações sem perder essa paz.",
-      "d": "O meio afirmado é a fé em Cristo, não obras acumuladas."
+      "a": "O meio afirmado é a fé em Cristo, não obras acumuladas.",
+      "b": "Logo depois, Paulo fala de tribulações sem perder essa paz.",
+      "c": "A paz é com Deus e vem por meio de Cristo, não de si."
     },
     "hint": "Ligue o começo do versículo ao seu fim.",
     "learningObjective": "Escolher a interpretação sustentada sobre a paz com Deus.",
@@ -1451,20 +1539,20 @@
       },
       {
         "id": "b",
-        "text": "Esquecidos"
+        "text": "Justificados"
       },
       {
         "id": "c",
-        "text": "Justificados"
+        "text": "Esquecidos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Justificados, pois, mediante a fé",
     "feedbackCorrect": "O versículo abre nomeando quem Deus declarou justo mediante a fé.",
     "feedbackWrong": {
       "a": "O texto anuncia o contrário para quem crê em Cristo.",
-      "b": "Deus firma na graça quem justifica, não o esquece."
+      "c": "Deus firma na graça quem justifica, não o esquece."
     },
     "hint": "Pense no que a fé fez com quem crê.",
     "learningObjective": "Lembrar o termo central de Romanos 5:1.",
@@ -1495,31 +1583,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Paz comprada por obras"
-      },
-      {
-        "id": "b",
         "text": "Paz sem Cristo algum"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cristo dá a sua paz"
+      },
+      {
+        "id": "c",
+        "text": "Paz comprada por obras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nos gloriamos na esperança da glória de Deus",
     "feedbackCorrect": "A paz com Deus vem por meio de Cristo, que dá a sua paz aos seus.",
     "feedbackWrong": {
-      "a": "O acesso é pela fé em Cristo, não por compra.",
-      "b": "Romanos liga essa paz a nosso Senhor Jesus Cristo."
+      "a": "Romanos liga essa paz a nosso Senhor Jesus Cristo.",
+      "c": "O acesso é pela fé em Cristo, não por compra."
     },
     "hint": "Veja quem dá a paz no texto de João.",
     "learningObjective": "Ligar a paz de Romanos 5 à paz dada por Cristo.",
     "evidence": [
       "Romanos 5:2",
       "João 14:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Por meio dele",
+        "acesso",
+        "glória de Deus"
+      ],
+      "b": [
+        "a minha paz",
+        "mundo",
+        "coração"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Por meio dele temos acesso à graça; em João, ele mesmo dá a sua paz.",
+      "ask": true
+    }
   },
   {
     "id": "romanos-sem-rm-03-vida-espirito-01",
@@ -1571,7 +1677,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo Jesus"
+        "text": "condenação"
       },
       {
         "id": "b",
@@ -1579,16 +1685,16 @@
       },
       {
         "id": "c",
-        "text": "condenação"
+        "text": "Cristo Jesus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "já não há condenação",
     "feedbackCorrect": "A sentença de condenação não pesa mais sobre quem está em Cristo.",
     "feedbackWrong": {
-      "a": "Cristo Jesus é onde a pessoa está, não o que foi removido.",
-      "b": "O Espírito é segundo quem se anda, não o que deixou de haver."
+      "b": "O Espírito é segundo quem se anda, não o que deixou de haver.",
+      "c": "Cristo Jesus é onde a pessoa está, não o que foi removido."
     },
     "hint": "Procure o que foi retirado.",
     "learningObjective": "Identificar o que já não há em Romanos 8:1.",
@@ -1611,11 +1717,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A distância das pessoas pecadoras"
+        "text": "O seu próprio esforço contínuo"
       },
       {
         "id": "b",
-        "text": "O esquecimento dos pecados passados"
+        "text": "A distância das pessoas pecadoras"
       },
       {
         "id": "c",
@@ -1623,7 +1729,7 @@
       },
       {
         "id": "d",
-        "text": "O seu próprio esforço contínuo"
+        "text": "O esquecimento dos pecados passados"
       }
     ],
     "correctOptionId": "c",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "a lei do Espírito da vida, em Cristo Jesus, me livrou",
     "feedbackCorrect": "Quem livra é a lei do Espírito da vida, em Cristo Jesus.",
     "feedbackWrong": {
-      "a": "Afastar-se de pessoas não é o que o versículo afirma.",
-      "b": "Esquecer o passado não é o agente nomeado no versículo.",
-      "d": "O texto credita a libertação ao Espírito em Cristo, não ao esforço."
+      "a": "O texto credita a libertação ao Espírito em Cristo, não ao esforço.",
+      "b": "Afastar-se de pessoas não é o que o versículo afirma.",
+      "d": "Esquecer o passado não é o agente nomeado no versículo."
     },
     "hint": "Leia quem age no versículo.",
     "learningObjective": "Observar quem liberta em Romanos 8:2.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 8:1 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 8:1 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 8:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
+    "prompt": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
+    "cue": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
     "verseRef": "Romanos 8:1",
     "passageText": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Unidos a Cristo, os cristãos morrem para o domínio do pecado e vivem pelo Espírito."
+      "ref": "Romanos 8:34",
+      "text": "Quem poderá nos condenar? É Cristo Jesus quem morreu, ou antes, quem ressuscitou dentre os mortos; ele está à direita de Deus e também intercede por nós."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vida longe do Espírito"
+        "text": "Andar: andar segundo o Espírito, nos dois versos"
       },
       {
         "id": "b",
-        "text": "Sem condenação em Cristo"
+        "text": "Condenação: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Condenação para quem crê"
+        "text": "Carne: não andam conforme a carne"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "já não há condenação para os que estão em Cristo Jesus",
-    "feedbackCorrect": "Estar em Cristo Jesus muda a sentença: já não há condenação.",
+    "feedbackCorrect": "Condenação e condenar têm a mesma raiz: em Cristo ninguém pode nos condenar.",
     "feedbackWrong": {
-      "a": "O versículo liga essa liberdade a andar segundo o Espírito.",
-      "c": "O texto afirma justamente o fim da condenação em Cristo."
+      "a": "Andar está só em Romanos 8:1. Procure a palavra que está nos dois versos.",
+      "c": "Carne está só em Romanos 8:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a nova situação em Cristo.",
-    "learningObjective": "Ligar Romanos 8:1 à nova vida em Cristo.",
+    "hint": "Veja quem pode condenar.",
+    "learningObjective": "Ligar a ausência de condenação em Cristo à pergunta de Romanos 8:34.",
     "evidence": [
-      "Romanos 8:1"
-    ]
+      "Romanos 8:1",
+      "Romanos 8:34"
+    ],
+    "link": {
+      "a": [
+        "condenação",
+        "carne",
+        "andam"
+      ],
+      "b": [
+        "condenar",
+        "morreu",
+        "intercede"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não há condenação em Cristo; quem poderá nos condenar? Cristo morreu e intercede por nós."
+    }
   },
   {
     "id": "romanos-cam-rm-03-vida-espirito-01",
@@ -1828,20 +1952,20 @@
       },
       {
         "id": "b",
-        "text": "Porque"
+        "text": "morte"
       },
       {
         "id": "c",
-        "text": "morte"
+        "text": "Porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porque a lei do Espírito da vida",
     "feedbackCorrect": "O versículo 2 começa explicando por que não há condenação.",
     "feedbackWrong": {
       "a": "Esse é quem liberta, não a palavra que abre a explicação.",
-      "c": "Esse é um dos poderes dos quais Paulo foi livrado."
+      "b": "Esse é um dos poderes dos quais Paulo foi livrado."
     },
     "hint": "Procure a palavra que introduz o motivo.",
     "learningObjective": "Reconhecer o marcador de causa em Romanos 8:2.",
@@ -1954,23 +2078,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito"
+        "text": "carne"
       },
       {
         "id": "b",
-        "text": "carne"
+        "text": "Espírito"
       },
       {
         "id": "c",
         "text": "pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas sim segundo o Espírito",
     "feedbackCorrect": "A nova vida é dirigida pelo Espírito, não pela carne.",
     "feedbackWrong": {
-      "b": "A carne é justamente a direção que o texto nega.",
+      "a": "A carne é justamente a direção que o texto nega.",
       "c": "O pecado foi condenado por Deus em Cristo, em 8:3."
     },
     "hint": "Veja o contrário da carne no versículo.",
@@ -2026,7 +2150,24 @@
     "evidence": [
       "Romanos 8:4",
       "Gálatas 5:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vivemos segundo",
+        "preceito da lei",
+        "cumprisse em nós"
+      ],
+      "b": [
+        "andem",
+        "desejos da carne",
+        "Digo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Viver segundo o Espírito é o mesmo que andar nele: Romanos e Gálatas dizem isso."
+    }
   },
   {
     "id": "romanos-pro-rm-03-vida-espirito-01",
@@ -2078,7 +2219,7 @@
     "options": [
       {
         "id": "a",
-        "text": "não há condenação"
+        "text": "segundo o Espírito"
       },
       {
         "id": "b",
@@ -2086,7 +2227,7 @@
       },
       {
         "id": "c",
-        "text": "segundo o Espírito"
+        "text": "não há condenação"
       }
     ],
     "correctOptionId": "b",
@@ -2094,8 +2235,8 @@
     "evidenceSpan": "para os que estão em Cristo Jesus",
     "feedbackCorrect": "A ausência de condenação vale para quem está em Cristo Jesus.",
     "feedbackWrong": {
-      "a": "Esse trecho anuncia o resultado, não o lugar em Cristo.",
-      "c": "Esse trecho mostra como a pessoa anda, não onde ela está."
+      "a": "Esse trecho mostra como a pessoa anda, não onde ela está.",
+      "c": "Esse trecho anuncia o resultado, não o lugar em Cristo."
     },
     "hint": "Procure a posição da pessoa em relação a Cristo.",
     "learningObjective": "Sustentar com o texto onde está quem não é condenado.",
@@ -2208,7 +2349,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pecado"
+        "text": "corpo"
       },
       {
         "id": "b",
@@ -2216,16 +2357,16 @@
       },
       {
         "id": "c",
-        "text": "corpo"
+        "text": "pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que pudesse condenar o pecado na carne",
     "feedbackCorrect": "Deus condenou o pecado, não abandonou as pessoas à carne.",
     "feedbackWrong": {
-      "b": "O alvo nomeado no versículo é bem específico.",
-      "c": "O Filho vem na semelhança da carne; o condenado é outro."
+      "a": "O Filho vem na semelhança da carne; o condenado é outro.",
+      "b": "O alvo nomeado no versículo é bem específico."
     },
     "hint": "Olhe o alvo da ação de Deus.",
     "learningObjective": "Lembrar o que Deus condenou em Romanos 8:3.",
@@ -2240,9 +2381,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
-    "prompt": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
-    "cue": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
+    "question": "O que liga Romanos 8:1 a Ezequiel 36:27?",
+    "prompt": "O que liga Romanos 8:1 a Ezequiel 36:27?",
+    "cue": "O que liga Romanos 8:1 a Ezequiel 36:27?",
     "verseRef": "Romanos 8:1",
     "passageText": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito.",
     "passageA": {
@@ -2250,37 +2391,55 @@
       "text": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito."
     },
     "passageB": {
-      "ref": "2 Coríntios 5:17",
-      "text": "Portanto, se alguém está em Cristo, é uma nova criação; as coisas antigas já passaram; eis que tudo se tornou novo."
+      "ref": "Ezequiel 36:27",
+      "text": "E colocarei dentro de vós o meu Espírito e farei com que andeis nos meus estatutos, guardeis os meus juízos e os observeis."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vida igual em Cristo"
+        "text": "Espírito só para os sem pecado"
       },
       {
         "id": "b",
-        "text": "Nova vida em Cristo"
+        "text": "Espírito no lugar de Deus"
       },
       {
         "id": "c",
-        "text": "Velha vida em Cristo"
+        "text": "Promessa do Espírito cumprida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para os que estão em Cristo Jesus",
-    "feedbackCorrect": "Estar em Cristo é nova criação e fim da antiga condenação.",
+    "feedbackCorrect": "Deus prometeu pôr o seu Espírito no povo; em Romanos, quem anda segundo o Espírito não é condenado.",
     "feedbackWrong": {
-      "a": "Em Cristo há mudança real, não uma vida sem novidade.",
-      "c": "Paulo anuncia novidade para quem está em Cristo."
+      "a": "Ezequiel 36:27 é promessa de Deus que dá o Espírito; não é prêmio para quem não peca.",
+      "b": "O Espírito leva a andar nos caminhos de Deus; ele não toma o lugar de Deus."
     },
-    "hint": "Veja o que Paulo diz de quem está em Cristo.",
-    "learningObjective": "Ligar Romanos 8:1 à nova criação em Cristo.",
+    "hint": "Veja o que Deus promete pôr dentro do povo.",
+    "learningObjective": "Ligar a promessa do Espírito em Ezequiel à vida segundo o Espírito em Romanos 8.",
     "evidence": [
       "Romanos 8:1",
-      "2 Coríntios 5:17"
-    ]
+      "Ezequiel 36:27"
+    ],
+    "link": {
+      "a": [
+        "segundo o Espírito",
+        "condenação",
+        "carne"
+      ],
+      "b": [
+        "dentro de vós",
+        "estatutos",
+        "observeis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus prometeu pôr o seu Espírito dentro do povo; em Romanos, vive-se segundo o Espírito.",
+      "ask": true
+    }
   },
   {
     "id": "romanos-sem-rm-04-israel-01",
@@ -2372,7 +2531,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela depende do conselho humano"
+        "text": "Ela é profunda e insondável"
       },
       {
         "id": "b",
@@ -2380,21 +2539,21 @@
       },
       {
         "id": "c",
-        "text": "Ela é rasa e fácil de medir"
+        "text": "Ela depende do conselho humano"
       },
       {
         "id": "d",
-        "text": "Ela é profunda e insondável"
+        "text": "Ela é rasa e fácil de medir"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ó profundidade das riquezas tanto da sabedoria quanto do conhecimento de Deus",
     "feedbackCorrect": "Paulo responde com espanto diante da profundidade de Deus.",
     "feedbackWrong": {
-      "a": "O versículo seguinte nega que alguém tenha sido seu conselheiro.",
       "b": "Sabedoria e caminhos de Deus aparecem juntos no louvor.",
-      "c": "O texto fala de profundidade, não de algo raso."
+      "c": "O versículo seguinte nega que alguém tenha sido seu conselheiro.",
+      "d": "O texto fala de profundidade, não de algo raso."
     },
     "hint": "Leia a exclamação de Paulo.",
     "learningObjective": "Observar o louvor à sabedoria de Deus em Romanos 11:33.",
@@ -2466,11 +2625,11 @@
       },
       {
         "id": "b",
-        "text": "pobreza"
+        "text": "pequenez"
       },
       {
         "id": "c",
-        "text": "pequenez"
+        "text": "pobreza"
       }
     ],
     "correctOptionId": "a",
@@ -2478,8 +2637,8 @@
     "evidenceSpan": "Ó profundidade das riquezas",
     "feedbackCorrect": "A exclamação celebra quão profundo é o agir de Deus.",
     "feedbackWrong": {
-      "b": "Paulo celebra riqueza e grandeza, não falta.",
-      "c": "Os caminhos de Deus são maiores do que Paulo pode sondar."
+      "b": "Os caminhos de Deus são maiores do que Paulo pode sondar.",
+      "c": "Paulo celebra riqueza e grandeza, não falta."
     },
     "hint": "É a primeira exclamação do versículo.",
     "learningObjective": "Lembrar a exclamação inicial de Romanos 11:33.",
@@ -2494,9 +2653,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 11:36 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 11:36 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 11:36 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
+    "prompt": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
+    "cue": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
     "verseRef": "Romanos 11:36",
     "passageText": "Porque dele, por meio dele, e para ele são todas as coisas; a ele, portanto, seja a glória eternamente. Amém!",
     "passageA": {
@@ -2504,36 +2663,54 @@
       "text": "Porque dele, por meio dele, e para ele são todas as coisas; a ele, portanto, seja a glória eternamente. Amém!"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo contempla a soberania, a misericórdia e a fidelidade de Deus em seu plano."
+      "ref": "Colossenses 1:16",
+      "text": "Porque nele foram criadas todas as coisas que existem nos céus e sobre a terra, as visíveis e as invisíveis, sejam tronos, sejam soberanias, sejam principados, sejam potestades. Todas as coisas foram criadas por meio dele e para ele."
     },
     "options": [
       {
         "id": "a",
-        "text": "Tudo depende só do homem"
+        "text": "Coisas: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Tudo foge das mãos dele"
+        "text": "Glória: a glória é dele, só em Romanos"
       },
       {
         "id": "c",
-        "text": "Tudo é dele e para ele"
+        "text": "Amém: o amém final de Romanos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "dele, por meio dele, e para ele são todas as coisas",
-    "feedbackCorrect": "Origem, meio e fim estão em Deus; a ele seja a glória.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "são todas as coisas",
+    "feedbackCorrect": "Coisas aparece nos dois versos: tudo é dele e para ele.",
     "feedbackWrong": {
-      "a": "A frase atribui todas as coisas a Deus, não só ao homem.",
-      "b": "O texto coloca todas as coisas nele, não fora dele."
+      "b": "Glória está só em Romanos 11:36. Procure a palavra que está nos dois versos.",
+      "c": "Amém está só em Romanos 11:36. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja origem e fim de todas as coisas.",
-    "learningObjective": "Ligar Romanos 11:36 à soberania fiel de Deus.",
+    "hint": "Veja o que existe por meio dele.",
+    "learningObjective": "Ligar o senhorio de Deus sobre todas as coisas em Romanos e Colossenses.",
     "evidence": [
-      "Romanos 11:36"
-    ]
+      "Romanos 11:36",
+      "Colossenses 1:16"
+    ],
+    "link": {
+      "a": [
+        "coisas",
+        "glória",
+        "Amém"
+      ],
+      "b": [
+        "coisas",
+        "criadas",
+        "céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tudo é dele e para ele: as coisas que Paulo cita em Romanos foram criadas por ele."
+    }
   },
   {
     "id": "romanos-cam-rm-04-israel-01",
@@ -2585,24 +2762,24 @@
     "options": [
       {
         "id": "a",
-        "text": "desobedientes"
-      },
-      {
-        "id": "b",
         "text": "para que"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "agora"
+      },
+      {
+        "id": "c",
+        "text": "desobedientes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que, por meio da misericórdia",
     "feedbackCorrect": "Essas palavras ligam a situação atual ao alvo de misericórdia.",
     "feedbackWrong": {
-      "a": "Esse é o estado atual, não a finalidade apontada.",
-      "c": "Essa palavra marca o tempo, não o alvo pretendido."
+      "b": "Essa palavra marca o tempo, não o alvo pretendido.",
+      "c": "Esse é o estado atual, não a finalidade apontada."
     },
     "hint": "Procure a ligação de finalidade.",
     "learningObjective": "Reconhecer o marcador de propósito em Romanos 11:31.",
@@ -2625,29 +2802,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o primeiro grupo precisou de misericórdia"
-      },
-      {
-        "id": "b",
-        "text": "A misericórdia recebida abre caminho à do outro"
-      },
-      {
-        "id": "c",
         "text": "Um grupo torna o outro incapaz de misericórdia"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A desobediência de um anula a ação de Deus"
+      },
+      {
+        "id": "c",
+        "text": "A misericórdia recebida abre caminho à do outro"
+      },
+      {
+        "id": "d",
+        "text": "Só o primeiro grupo precisou de misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "possam alcançar a misericórdia",
     "feedbackCorrect": "A misericórdia demonstrada a uns mira também alcançar os outros.",
     "feedbackWrong": {
-      "a": "Os dois grupos aparecem como desobedientes e alcançáveis.",
-      "c": "O texto mira o alcance da misericórdia, não o seu bloqueio.",
-      "d": "Deus usa até esse cenário para demonstrar misericórdia."
+      "a": "O texto mira o alcance da misericórdia, não o seu bloqueio.",
+      "b": "Deus usa até esse cenário para demonstrar misericórdia.",
+      "d": "Os dois grupos aparecem como desobedientes e alcançáveis."
     },
     "hint": "Siga quem recebe e quem pode alcançar.",
     "learningObjective": "Relacionar desobediência e misericórdia entre os grupos.",
@@ -2763,7 +2940,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus pobre em misericórdia"
+        "text": "Homem rico em mérito"
       },
       {
         "id": "b",
@@ -2771,7 +2948,7 @@
       },
       {
         "id": "c",
-        "text": "Homem rico em mérito"
+        "text": "Deus pobre em misericórdia"
       }
     ],
     "correctOptionId": "b",
@@ -2779,15 +2956,32 @@
     "evidenceSpan": "demonstrar misericórdia para com todos",
     "feedbackCorrect": "Nos dois textos, Deus age a partir da sua rica misericórdia.",
     "feedbackWrong": {
-      "a": "Efésios chama Deus de rico justamente nesse ponto.",
-      "c": "O centro dos textos é o agir de Deus, não mérito humano."
+      "a": "O centro dos textos é o agir de Deus, não mérito humano.",
+      "c": "Efésios chama Deus de rico justamente nesse ponto."
     },
     "hint": "Compare o caráter de Deus nos dois textos.",
     "learningObjective": "Relacionar a misericórdia de Deus em Romanos e Efésios.",
     "evidence": [
       "Romanos 11:32",
       "Efésios 2:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "misericórdia",
+        "desobediência",
+        "colocou"
+      ],
+      "b": [
+        "grande amor",
+        "rico",
+        "imensamente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo fala da misericórdia de Deus, e Efésios diz o mesmo com o grande amor."
+    }
   },
   {
     "id": "romanos-pro-rm-04-israel-01",
@@ -2879,29 +3073,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus precisa do conselho humano para agir"
-      },
-      {
-        "id": "b",
-        "text": "Ninguém aconselhou Deus nem lhe deu primeiro"
-      },
-      {
-        "id": "c",
         "text": "O homem deu algo a Deus antes de receber"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Deus precisa do conselho humano para agir"
+      },
+      {
+        "id": "c",
         "text": "Os caminhos de Deus são todos óbvios ao homem"
+      },
+      {
+        "id": "d",
+        "text": "Ninguém aconselhou Deus nem lhe deu primeiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quem conheceu a mente do Senhor? Ou quem foi o seu conselheiro?",
     "feedbackCorrect": "As perguntas de Paulo negam conselheiro e credor humanos de Deus.",
     "feedbackWrong": {
-      "a": "A pergunta retórica mostra que Deus não teve conselheiro.",
-      "c": "O versículo 35 pergunta quem lhe deu algo primeiro.",
-      "d": "O versículo anterior chama seus caminhos de inescrutáveis."
+      "a": "O versículo 35 pergunta quem lhe deu algo primeiro.",
+      "b": "A pergunta retórica mostra que Deus não teve conselheiro.",
+      "c": "O versículo anterior chama seus caminhos de inescrutáveis."
     },
     "hint": "Leia as perguntas como respostas esperadas.",
     "learningObjective": "Escolher a interpretação sustentada sobre Deus e o homem.",
@@ -2969,24 +3163,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vergonha"
+        "text": "dívida"
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "vergonha"
       },
       {
         "id": "c",
-        "text": "dívida"
+        "text": "glória"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a ele, portanto, seja a glória eternamente",
     "feedbackCorrect": "Pois tudo é dele e para ele, a glória é dele eternamente.",
     "feedbackWrong": {
-      "a": "O louvor de Paulo honra a Deus, não o envergonha.",
-      "c": "Ninguém pôs Deus em dívida, segundo 11:35."
+      "a": "Ninguém pôs Deus em dívida, segundo 11:35.",
+      "b": "O louvor de Paulo honra a Deus, não o envergonha."
     },
     "hint": "Olhe o fim do louvor de Paulo.",
     "learningObjective": "Lembrar o desfecho de louvor em Romanos 11:36.",
@@ -3017,31 +3211,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Caminhos iguais aos humanos"
-      },
-      {
-        "id": "b",
         "text": "Caminhos de Deus são maiores"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Caminhos humanos acima de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Caminhos iguais aos humanos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quão inescrutáveis os Seus caminhos",
     "feedbackCorrect": "Isaías e Paulo afirmam que os caminhos de Deus superam os nossos.",
     "feedbackWrong": {
-      "a": "A diferença entre os caminhos é justamente o ponto dos textos.",
-      "c": "Os dois textos colocam Deus acima dos caminhos humanos."
+      "b": "Os dois textos colocam Deus acima dos caminhos humanos.",
+      "c": "A diferença entre os caminhos é justamente o ponto dos textos."
     },
     "hint": "Compare de quem são os caminhos maiores.",
     "learningObjective": "Ligar os caminhos inescrutáveis de Deus a Isaías.",
     "evidence": [
       "Romanos 11:33",
       "Isaías 55:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "inescrutáveis",
+        "riquezas",
+        "profundidade"
+      ],
+      "b": [
+        "os meus caminhos",
+        "Senhor",
+        "pensamentos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo chama inescrutáveis os caminhos de Deus; Isaías diz que eles são mais altos.",
+      "ask": true
+    }
   },
   {
     "id": "romanos-sem-rm-05-culto-01",
@@ -3097,20 +3309,20 @@
       },
       {
         "id": "b",
-        "text": "culto racional"
+        "text": "sacrifício vivo"
       },
       {
         "id": "c",
-        "text": "sacrifício vivo"
+        "text": "culto racional"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como sacrifício vivo, santo e aceitável a Deus",
     "feedbackCorrect": "O corpo é apresentado como sacrifício vivo, santo e aceitável a Deus.",
     "feedbackWrong": {
       "a": "Pelas misericórdias é o motivo do pedido, não o modo da oferta.",
-      "b": "Esse é o nome desse culto, não o modo pedido antes dele."
+      "c": "Esse é o nome desse culto, não o modo pedido antes dele."
     },
     "hint": "Procure a comparação usada por Paulo.",
     "learningObjective": "Identificar a imagem de Romanos 12:1.",
@@ -3133,29 +3345,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Com este mundo presente"
+        "text": "Com a vontade de Deus"
       },
       {
         "id": "b",
-        "text": "Com os irmãos da igreja"
-      },
-      {
-        "id": "c",
         "text": "Com a renovação da mente"
       },
       {
+        "id": "c",
+        "text": "Com os irmãos da igreja"
+      },
+      {
         "id": "d",
-        "text": "Com a vontade de Deus"
+        "text": "Com este mundo presente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não se conformem com este mundo",
     "feedbackCorrect": "Em vez de copiar este mundo, a mente é renovada por Deus.",
     "feedbackWrong": {
-      "b": "O texto chama a viver como membros uns dos outros.",
-      "c": "A renovação da mente é o caminho da transformação aqui.",
-      "d": "A vontade de Deus é o que devemos experimentar, não rejeitar."
+      "a": "A vontade de Deus é o que devemos experimentar, não rejeitar.",
+      "b": "A renovação da mente é o caminho da transformação aqui.",
+      "c": "O texto chama a viver como membros uns dos outros."
     },
     "hint": "Leia a primeira ordem do versículo.",
     "learningObjective": "Observar a ordem inicial de Romanos 12:2.",
@@ -3223,23 +3435,23 @@
     "options": [
       {
         "id": "a",
-        "text": "coração"
+        "text": "mente"
       },
       {
         "id": "b",
-        "text": "mente"
+        "text": "coração"
       },
       {
         "id": "c",
         "text": "vontade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "transformem-se pela renovação da sua mente",
     "feedbackCorrect": "A transformação passa pela mente renovada por Deus.",
     "feedbackWrong": {
-      "a": "O órgão nomeado no versículo é bem específico.",
+      "b": "O órgão nomeado no versículo é bem específico.",
       "c": "A vontade de Deus é experimentada depois dessa renovação."
     },
     "hint": "Olhe o meio da transformação.",
@@ -3255,9 +3467,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Romanos 12:1 comunica que se liga a este contexto?",
-    "prompt": "O que Romanos 12:1 comunica que se liga a este contexto?",
-    "cue": "O que Romanos 12:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Romanos 12:1 a Hebreus 13:15?",
+    "prompt": "Que palavra liga Romanos 12:1 a Hebreus 13:15?",
+    "cue": "Que palavra liga Romanos 12:1 a Hebreus 13:15?",
     "verseRef": "Romanos 12:1",
     "passageText": "Rogo a vocês, irmãos, pelas misericórdias de Deus, que apresentem os seus corpos como sacrifício vivo, santo e aceitável a Deus, que é o seu culto racional.",
     "passageA": {
@@ -3265,36 +3477,54 @@
       "text": "Rogo a vocês, irmãos, pelas misericórdias de Deus, que apresentem os seus corpos como sacrifício vivo, santo e aceitável a Deus, que é o seu culto racional."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A graça recebida se torna serviço, amor, santidade e vida comunitária."
+      "ref": "Hebreus 13:15",
+      "text": "Portanto, por meio de Jesus, ofereçamos a Deus, sempre, sacrifício de louvor, que é o fruto dos lábios que confessam o seu nome."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vida inteira como culto"
+        "text": "Corpos: os corpos oferecidos a Deus em Romanos"
       },
       {
         "id": "b",
-        "text": "Corpo longe de Deus"
+        "text": "Sacrifício: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Culto só no templo"
+        "text": "Culto: o culto racional, só em Romanos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "que é o seu culto racional",
-    "feedbackCorrect": "Apresentar o corpo a Deus é chamado por Paulo de culto racional.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "sacrifício vivo, santo e aceitável a Deus",
+    "feedbackCorrect": "Sacrifício aparece nos dois versos: a vida inteira e o louvor são oferecidos a Deus.",
     "feedbackWrong": {
-      "b": "O corpo é justamente apresentado a Deus, não afastado dele.",
-      "c": "O culto aqui é o corpo apresentado, não um lugar apenas."
+      "a": "Corpos está só em Romanos 12:1. Procure a palavra que está nos dois versos.",
+      "c": "Culto está só em Romanos 12:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o nome que Paulo dá a essa entrega.",
-    "learningObjective": "Ligar Romanos 12:1 ao culto da vida inteira.",
+    "hint": "Veja o que se oferece a Deus.",
+    "learningObjective": "Ligar a oferta da vida a Deus em Romanos ao sacrifício de louvor em Hebreus.",
     "evidence": [
-      "Romanos 12:1"
-    ]
+      "Romanos 12:1",
+      "Hebreus 13:15"
+    ],
+    "link": {
+      "a": [
+        "sacrifício",
+        "corpos",
+        "misericórdias"
+      ],
+      "b": [
+        "sacrifício",
+        "louvor",
+        "confessam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo pede um sacrifício vivo; Hebreus fala de sacrifício de louvor a Deus."
+    }
   },
   {
     "id": "romanos-cam-rm-05-culto-01",
@@ -3346,7 +3576,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mundo"
+        "text": "mas"
       },
       {
         "id": "b",
@@ -3354,16 +3584,16 @@
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "mundo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas transformem-se pela renovação da sua mente",
     "feedbackCorrect": "A virada troca copiar o mundo por uma mente renovada.",
     "feedbackWrong": {
-      "a": "Esse é o modelo recusado, não a palavra de virada.",
-      "b": "Esse é o centro renovado, não a palavra que vira a frase."
+      "b": "Esse é o centro renovado, não a palavra que vira a frase.",
+      "c": "Esse é o modelo recusado, não a palavra de virada."
     },
     "hint": "Olhe a palavra curta entre as ordens.",
     "learningObjective": "Reconhecer o marcador de contraste em Romanos 12:2.",
@@ -3390,7 +3620,7 @@
       },
       {
         "id": "b",
-        "text": "Cada um deve se achar acima dos outros irmãos"
+        "text": "Cada um mede a si pela fé que Deus distribuiu"
       },
       {
         "id": "c",
@@ -3398,17 +3628,17 @@
       },
       {
         "id": "d",
-        "text": "Cada um mede a si pela fé que Deus distribuiu"
+        "text": "Cada um deve se achar acima dos outros irmãos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de acordo com a medida da fé que Deus distribuiu a cada um",
     "feedbackCorrect": "O pensar moderado é medido pela fé que Deus distribuiu a cada um.",
     "feedbackWrong": {
       "a": "A medida vem justamente do que Deus distribuiu a cada um.",
-      "b": "Paulo pede que ninguém pense de si além do adequado.",
-      "c": "A graça recebida leva à moderação, não ao orgulho."
+      "c": "A graça recebida leva à moderação, não ao orgulho.",
+      "d": "Paulo pede que ninguém pense de si além do adequado."
     },
     "hint": "Veja a medida citada no fim do versículo.",
     "learningObjective": "Relacionar autoavaliação e fé distribuída por Deus.",
@@ -3476,24 +3706,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estranhos"
-      },
-      {
-        "id": "b",
         "text": "membros"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "rivais"
+      },
+      {
+        "id": "c",
+        "text": "estranhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "também somos membros uns dos outros",
     "feedbackCorrect": "Um só corpo significa membros ligados uns aos outros.",
     "feedbackWrong": {
-      "a": "Em Cristo, os muitos não ficam estranhos entre si.",
-      "c": "O texto une os muitos em um só corpo, não em disputa."
+      "b": "O texto une os muitos em um só corpo, não em disputa.",
+      "c": "Em Cristo, os muitos não ficam estranhos entre si."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Compreender a ligação entre os membros do corpo.",
@@ -3508,9 +3738,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Romanos 12:5 a 1 Coríntios 12:27?",
-    "prompt": "O que liga Romanos 12:5 a 1 Coríntios 12:27?",
-    "cue": "O que liga Romanos 12:5 a 1 Coríntios 12:27?",
+    "question": "O que liga Romanos 12:5 a Filipenses 2:2?",
+    "prompt": "O que liga Romanos 12:5 a Filipenses 2:2?",
+    "cue": "O que liga Romanos 12:5 a Filipenses 2:2?",
     "verseRef": "Romanos 12:5",
     "passageText": "Assim como nós, que somos muitos, formamos um só corpo em Cristo, também somos membros uns dos outros.",
     "passageA": {
@@ -3518,37 +3748,54 @@
       "text": "Assim como nós, que somos muitos, formamos um só corpo em Cristo, também somos membros uns dos outros."
     },
     "passageB": {
-      "ref": "1 Coríntios 12:27",
-      "text": "Agora vocês são o corpo de Cristo, e individualmente são membros desse corpo."
+      "ref": "Filipenses 2:2",
+      "text": "Completem a minha alegria, de modo que sintam o mesmo amor, estejam plenamente unidos em alma e compartilhem o mesmo sentimento."
     },
     "options": [
       {
         "id": "a",
-        "text": "Membros sem qualquer ligação"
+        "text": "Unidos como um só corpo"
       },
       {
         "id": "b",
-        "text": "Um corpo, muitos membros"
+        "text": "Cada um por si na igreja"
       },
       {
         "id": "c",
-        "text": "Corpos separados em Cristo"
+        "text": "Alegria longe dos irmãos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "formamos um só corpo em Cristo",
-    "feedbackCorrect": "Nos dois textos, muitos membros diferentes formam um só corpo.",
+    "feedbackCorrect": "Paulo vê a igreja como um só corpo e pede que os irmãos vivam unidos.",
     "feedbackWrong": {
-      "a": "Os membros são uns dos outros, ligados no mesmo corpo.",
-      "c": "A imagem dos textos é de unidade, não de separação."
+      "b": "Em Romanos, os membros pertencem uns aos outros.",
+      "c": "Paulo diz que a alegria dele fica completa na união dos irmãos."
     },
-    "hint": "Compare a imagem usada nos dois textos.",
+    "hint": "Veja o que Paulo pede aos irmãos em Filipenses.",
     "learningObjective": "Relacionar o corpo de Cristo em Romanos e Coríntios.",
     "evidence": [
       "Romanos 12:5",
-      "1 Coríntios 12:27"
-    ]
+      "Filipenses 2:2"
+    ],
+    "link": {
+      "a": [
+        "um só corpo",
+        "somos muitos",
+        "Cristo"
+      ],
+      "b": [
+        "unidos",
+        "alegria",
+        "alma"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Formar um só corpo é estar unidos: Paulo pede aos irmãos que vivam unidos."
+    }
   },
   {
     "id": "romanos-pro-rm-05-culto-01",
@@ -3600,23 +3847,23 @@
     "options": [
       {
         "id": "a",
-        "text": "culto racional"
+        "text": "sacrifício vivo"
       },
       {
         "id": "b",
-        "text": "sacrifício vivo"
+        "text": "culto racional"
       },
       {
         "id": "c",
         "text": "irmãos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que é o seu culto racional",
     "feedbackCorrect": "Paulo nomeia a entrega do corpo como o culto racional a Deus.",
     "feedbackWrong": {
-      "b": "Esse trecho descreve a oferta, não o nome dado ao culto.",
+      "a": "Esse trecho descreve a oferta, não o nome dado ao culto.",
       "c": "Esse é o público chamado, não o nome da entrega."
     },
     "hint": "Procure o nome no fim do versículo.",
@@ -3644,7 +3891,7 @@
       },
       {
         "id": "b",
-        "text": "Funções diferentes não quebram a unidade do corpo"
+        "text": "Todos devem exercer exatamente a mesma função"
       },
       {
         "id": "c",
@@ -3652,17 +3899,17 @@
       },
       {
         "id": "d",
-        "text": "Todos devem exercer exatamente a mesma função"
+        "text": "Funções diferentes não quebram a unidade do corpo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não todos os membros exercem a mesma função",
     "feedbackCorrect": "Funções diferentes convivem com um só corpo e membros ligados.",
     "feedbackWrong": {
       "a": "O valor está no corpo inteiro formado por muitos membros.",
-      "c": "Os membros são uns dos outros, não isolados entre si.",
-      "d": "O texto diz que nem todos exercem a mesma função."
+      "b": "O texto diz que nem todos exercem a mesma função.",
+      "c": "Os membros são uns dos outros, não isolados entre si."
     },
     "hint": "Junte função diferente e corpo único.",
     "learningObjective": "Escolher a interpretação sustentada sobre unidade e diferença.",
@@ -3730,7 +3977,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fama"
+        "text": "fé"
       },
       {
         "id": "b",
@@ -3738,16 +3985,16 @@
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "fama"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a medida da fé que Deus distribuiu a cada um",
     "feedbackCorrect": "A medida para pensar de si é a fé que Deus distribuiu.",
     "feedbackWrong": {
-      "a": "Reconhecimento humano não é a medida citada por Paulo.",
-      "b": "O texto não mede ninguém por acaso ou destino cego."
+      "b": "O texto não mede ninguém por acaso ou destino cego.",
+      "c": "Reconhecimento humano não é a medida citada por Paulo."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar a medida dada por Deus em Romanos 12:3.",
@@ -3782,27 +4029,45 @@
       },
       {
         "id": "b",
-        "text": "Sacrifícios longe de Deus"
+        "text": "Sacrifícios vivos para Deus"
       },
       {
         "id": "c",
-        "text": "Sacrifícios vivos para Deus"
+        "text": "Sacrifícios longe de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "apresentem os seus corpos como sacrifício vivo",
     "feedbackCorrect": "Pedro e Paulo falam de vida oferecida a Deus como sacrifício.",
     "feedbackWrong": {
       "a": "O corpo apresentado é santo e aceitável a Deus aqui.",
-      "b": "Os sacrifícios dos dois textos são apresentados a Deus."
+      "c": "Os sacrifícios dos dois textos são apresentados a Deus."
     },
     "hint": "Compare a oferta descrita nos dois textos.",
     "learningObjective": "Ligar o sacrifício vivo de Romanos ao de Pedro.",
     "evidence": [
       "Romanos 12:1",
       "1 Pedro 2:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os seus corpos",
+        "culto racional",
+        "misericórdias"
+      ],
+      "b": [
+        "pedras vivas",
+        "Jesus Cristo",
+        "edificados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Oferecer o corpo como sacrifício vivo é ser pedra viva, edificada como casa espiritual.",
+      "ask": true
+    }
   },
   {
     "id": "romanos-sem-rm-06-desafio-01",
@@ -3854,24 +4119,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pecaram"
+        "text": "todos"
       },
       {
         "id": "b",
-        "text": "carecem"
+        "text": "pecaram"
       },
       {
         "id": "c",
-        "text": "todos"
+        "text": "carecem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todos pecaram",
     "feedbackCorrect": "Todos pecaram: é o ponto de partida do evangelho em Romanos.",
     "feedbackWrong": {
-      "b": "Carecer é a condição que segue a ação afirmada.",
-      "c": "Essa palavra mostra quem está incluído, não a ação feita."
+      "a": "Essa palavra mostra quem está incluído, não a ação feita.",
+      "c": "Carecer é a condição que segue a ação afirmada."
     },
     "hint": "Procure a ação de todos.",
     "learningObjective": "Revisar a ação universal em Romanos 3:23.",
@@ -3894,28 +4159,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Paz com Deus por meio de Cristo"
+        "text": "Guerra com Deus por meio de Cristo"
       },
       {
         "id": "b",
-        "text": "Mérito próprio diante de Deus"
+        "text": "Paz com Deus por meio de Cristo"
       },
       {
         "id": "c",
-        "text": "Guerra com Deus por meio de Cristo"
+        "text": "Mérito próprio diante de Deus"
       },
       {
         "id": "d",
         "text": "Isenção de toda tribulação futura"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "temos paz com Deus por meio de nosso Senhor Jesus Cristo",
     "feedbackCorrect": "Justificados mediante a fé, temos paz com Deus em Cristo.",
     "feedbackWrong": {
-      "b": "A paz vem por meio de Cristo, não de mérito próprio.",
-      "c": "O texto anuncia paz, não guerra, para quem crê.",
+      "a": "O texto anuncia paz, não guerra, para quem crê.",
+      "c": "A paz vem por meio de Cristo, não de mérito próprio.",
       "d": "Romanos 5:3 fala de tribulações logo depois da paz."
     },
     "hint": "Leia o resultado no versículo.",
@@ -3984,23 +4249,23 @@
     "options": [
       {
         "id": "a",
-        "text": "glória"
+        "text": "graça"
       },
       {
         "id": "b",
-        "text": "graça"
+        "text": "glória"
       },
       {
         "id": "c",
         "text": "tribulação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "temos acesso pela fé a esta graça na qual estamos firmes",
     "feedbackCorrect": "Pela fé em Cristo, entramos nesta graça e nela estamos firmes.",
     "feedbackWrong": {
-      "a": "A glória é esperada no fim do versículo, não onde estamos firmes.",
+      "b": "A glória é esperada no fim do versículo, não onde estamos firmes.",
       "c": "A tribulação aparece no versículo seguinte, com outro fruto."
     },
     "hint": "Olhe onde estamos firmes.",
@@ -4032,7 +4297,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Condenados sem qualquer esperança"
+        "text": "Justificados pelo próprio mérito"
       },
       {
         "id": "b",
@@ -4040,7 +4305,7 @@
       },
       {
         "id": "c",
-        "text": "Justificados pelo próprio mérito"
+        "text": "Condenados sem qualquer esperança"
       }
     ],
     "correctOptionId": "b",
@@ -4048,13 +4313,30 @@
     "evidenceSpan": "sendo justificados gratuitamente, por sua graça",
     "feedbackCorrect": "A justificação é gratuita, por graça, através da redenção em Cristo.",
     "feedbackWrong": {
-      "a": "Em Cristo há redenção para quem pecou, não só condenação.",
-      "c": "O texto fala de presente gratuito, não de mérito próprio."
+      "a": "O texto fala de presente gratuito, não de mérito próprio.",
+      "c": "Em Cristo há redenção para quem pecou, não só condenação."
     },
     "hint": "Veja como o presente é dado.",
     "learningObjective": "Ligar Romanos 3:24 à justificação gratuita.",
     "evidence": [
       "Romanos 3:24"
+    ],
+    "pairs": [
+      {
+        "left": "Abraão",
+        "right": "Creu, e isso lhe foi imputado",
+        "ref": "Gênesis 15:6"
+      },
+      {
+        "left": "Espírito",
+        "right": "Quem anda por ele, sem condenação",
+        "ref": "Romanos 8:1"
+      },
+      {
+        "left": "Corpos",
+        "right": "Sacrifício vivo, santo e aceitável",
+        "ref": "Romanos 12:1"
+      }
     ]
   },
   {
@@ -4072,24 +4354,24 @@
     "options": [
       {
         "id": "a",
-        "text": "condenação"
+        "text": "Espírito"
       },
       {
         "id": "b",
-        "text": "Cristo Jesus"
+        "text": "condenação"
       },
       {
         "id": "c",
-        "text": "Espírito"
+        "text": "Cristo Jesus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "já não há condenação",
     "feedbackCorrect": "Em Cristo Jesus, a condenação não pesa mais sobre quem crê.",
     "feedbackWrong": {
-      "b": "Cristo Jesus é onde a pessoa está, não o que foi removido.",
-      "c": "O Espírito é segundo quem se anda, não o que deixou de haver."
+      "a": "O Espírito é segundo quem se anda, não o que deixou de haver.",
+      "c": "Cristo Jesus é onde a pessoa está, não o que foi removido."
     },
     "hint": "Procure o que foi retirado.",
     "learningObjective": "Revisar a ausência de condenação em Romanos 8:1.",
@@ -4231,28 +4513,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o primeiro grupo precisou de misericórdia"
+        "text": "A misericórdia recebida mira alcançar o outro"
       },
       {
         "id": "b",
-        "text": "A misericórdia fecha a porta ao outro grupo"
+        "text": "Só o primeiro grupo precisou de misericórdia"
       },
       {
         "id": "c",
-        "text": "A misericórdia recebida mira alcançar o outro"
+        "text": "A misericórdia fecha a porta ao outro grupo"
       },
       {
         "id": "d",
         "text": "A desobediência anula qualquer ação de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "possam alcançar a misericórdia",
     "feedbackCorrect": "A misericórdia demonstrada a uns mira também alcançar os outros.",
     "feedbackWrong": {
-      "a": "Os dois grupos aparecem como desobedientes no trecho.",
-      "b": "O alvo do texto é que o outro também alcance misericórdia.",
+      "b": "Os dois grupos aparecem como desobedientes no trecho.",
+      "c": "O alvo do texto é que o outro também alcance misericórdia.",
       "d": "Deus demonstra misericórdia justamente nesse cenário."
     },
     "hint": "Siga quem recebe e quem pode alcançar.",
@@ -4321,24 +4603,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tribulação"
+        "text": "esperança"
       },
       {
         "id": "b",
-        "text": "perseverança"
+        "text": "tribulação"
       },
       {
         "id": "c",
-        "text": "esperança"
+        "text": "perseverança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a perseverança, experiência; e a experiência, esperança",
     "feedbackCorrect": "A perseverança amadurece em experiência, e esta em esperança.",
     "feedbackWrong": {
-      "a": "Essa abre a cadeia no versículo anterior, não aqui.",
-      "c": "Essa é a última palavra da cadeia, não a anterior à experiência."
+      "a": "Essa é a última palavra da cadeia, não a anterior à experiência.",
+      "b": "Essa abre a cadeia no versículo anterior, não aqui."
     },
     "hint": "Olhe o começo do versículo.",
     "learningObjective": "Compreender a ordem da cadeia em Romanos 5:4.",
@@ -4393,6 +4675,23 @@
     "evidence": [
       "Romanos 3:22",
       "Habacuque 2:4"
+    ],
+    "pairs": [
+      {
+        "left": "Obras da lei",
+        "right": "Ninguém é justificado por elas",
+        "ref": "Romanos 3:20"
+      },
+      {
+        "left": "Habacuque",
+        "right": "O justo viverá pela fé",
+        "ref": "Habacuque 2:4"
+      },
+      {
+        "left": "Jesus Cristo",
+        "right": "Nele está a redenção",
+        "ref": "Romanos 3:24"
+      }
     ]
   },
   {
@@ -4410,24 +4709,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todos"
+        "text": "desobediência"
       },
       {
         "id": "b",
-        "text": "misericórdia"
+        "text": "todos"
       },
       {
         "id": "c",
-        "text": "desobediência"
+        "text": "misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "demonstrar misericórdia para com todos",
     "feedbackCorrect": "O alvo de Deus no texto é demonstrar misericórdia para todos.",
     "feedbackWrong": {
-      "a": "Essa palavra mostra quem recebe, não o que é demonstrado.",
-      "c": "Essa é a condição de todos, não o presente demonstrado."
+      "a": "Essa é a condição de todos, não o presente demonstrado.",
+      "b": "Essa palavra mostra quem recebe, não o que é demonstrado."
     },
     "hint": "Olhe o alvo no fim.",
     "learningObjective": "Reconhecer o alvo de Deus em Romanos 11:32.",
@@ -4659,7 +4958,7 @@
     "options": [
       {
         "id": "a",
-        "text": "acusador"
+        "text": "condenador"
       },
       {
         "id": "b",
@@ -4667,7 +4966,7 @@
       },
       {
         "id": "c",
-        "text": "condenador"
+        "text": "acusador"
       }
     ],
     "correctOptionId": "b",
@@ -4675,8 +4974,8 @@
     "evidenceSpan": "justo e justificador de quem tem fé em Jesus",
     "feedbackCorrect": "Deus é justo e, ao mesmo tempo, justifica quem crê em Jesus.",
     "feedbackWrong": {
-      "a": "Acusar não é o papel de Deus afirmado neste versículo.",
-      "c": "Para quem tem fé em Jesus, o texto afirma o contrário."
+      "a": "Para quem tem fé em Jesus, o texto afirma o contrário.",
+      "c": "Acusar não é o papel de Deus afirmado neste versículo."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o termo central de Romanos 3:26.",
@@ -4707,30 +5006,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Obedeceu e mereceu justiça"
+        "text": "Cumpriu a lei toda sozinho"
       },
       {
         "id": "b",
-        "text": "Creu e foi contado justiça"
+        "text": "Obedeceu e mereceu justiça"
       },
       {
         "id": "c",
-        "text": "Cumpriu a lei toda sozinho"
+        "text": "Creu e foi contado justiça"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Justificados, pois, mediante a fé, temos paz com Deus",
     "feedbackCorrect": "Abraão creu, e isso lhe foi contado como justiça; Paulo retoma o fio.",
     "feedbackWrong": {
-      "a": "Gênesis liga a justiça ao crer, não ao merecer.",
-      "c": "Abraão viveu antes da lei dada no Sinai."
+      "a": "Abraão viveu antes da lei dada no Sinai.",
+      "b": "Gênesis liga a justiça ao crer, não ao merecer."
     },
     "hint": "Veja o que Abraão fez em Gênesis.",
     "learningObjective": "Ligar a justificação pela fé ao exemplo de Abraão.",
     "evidence": [
       "Romanos 5:1",
       "Gênesis 15:6"
+    ],
+    "pairs": [
+      {
+        "left": "Morte",
+        "right": "Passou a todos os homens",
+        "ref": "Romanos 5:12"
+      },
+      {
+        "left": "Espírito de adoção",
+        "right": "Clama: Aba, Pai",
+        "ref": "Romanos 8:15"
+      },
+      {
+        "left": "Um só corpo",
+        "right": "Somos membros uns dos outros",
+        "ref": "Romanos 12:5"
+      },
+      {
+        "left": "Carne",
+        "right": "Não se anda conforme ela",
+        "ref": "Romanos 8:1"
+      }
     ]
   },
   {
@@ -4752,11 +5073,11 @@
       },
       {
         "id": "b",
-        "text": "sacrifício vivo"
+        "text": "irmãos"
       },
       {
         "id": "c",
-        "text": "irmãos"
+        "text": "sacrifício vivo"
       }
     ],
     "correctOptionId": "a",
@@ -4764,8 +5085,8 @@
     "evidenceSpan": "que é o seu culto racional",
     "feedbackCorrect": "Paulo nomeia a entrega do corpo como culto racional a Deus.",
     "feedbackWrong": {
-      "b": "Esse trecho descreve a oferta, não o nome do culto.",
-      "c": "Esse é o público chamado, não o nome da entrega."
+      "b": "Esse é o público chamado, não o nome da entrega.",
+      "c": "Esse trecho descreve a oferta, não o nome do culto."
     },
     "hint": "Procure o nome no fim.",
     "learningObjective": "Sustentar o culto da vida inteira em Romanos 12:1.",

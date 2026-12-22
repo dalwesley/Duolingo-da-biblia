@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "campo"
+          "text": "servas"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "servas"
+          "text": "campo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fique perto das minhas servas",
       "feedbackCorrect": "Ela devia ficar perto das servas dele, não sozinha.",
       "feedbackWrong": {
-        "a": "O campo é o lugar; ela devia ficar junto de pessoas.",
-        "b": "Filha é como Boaz a chama, não junto de quem ficar."
+        "b": "Filha é como Boaz a chama, não junto de quem ficar.",
+        "c": "O campo é o lugar; ela devia ficar junto de pessoas."
       },
       "hint": "Procure o grupo que trabalhava com Boaz.",
       "learningObjective": "Identificar junto de quem Rute devia ficar.",
@@ -240,7 +240,7 @@
         },
         {
           "id": "b",
-          "text": "Esperar a chuva molhar o campo"
+          "text": "Beber da água tirada pelos moços"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Beber da água tirada pelos moços"
+          "text": "Esperar a chuva molhar o campo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "bebe do que os moços tiraram",
       "feedbackCorrect": "Ela podia ir aos vasos e beber do que os moços tiraram.",
       "feedbackWrong": {
         "a": "Ela não precisava sair do campo: havia vasos ali.",
-        "b": "A água já estava tirada nos vasos, à disposição dela.",
-        "c": "Noemi nem é citada nesta fala de Boaz."
+        "c": "Noemi nem é citada nesta fala de Boaz.",
+        "d": "A água já estava tirada nos vasos, à disposição dela."
       },
       "hint": "Veja o que já estava pronto nos vasos.",
       "learningObjective": "Observar a provisão de água em Rute 2:9.",
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sede"
+          "text": "sono"
         },
         {
           "id": "b",
-          "text": "sono"
+          "text": "sede"
         },
         {
           "id": "c",
           "text": "fome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quando tiveres sede",
       "feedbackCorrect": "Boaz pensou até na sede dela durante o trabalho.",
       "feedbackWrong": {
-        "b": "Descanso não aparece nesta instrução de Boaz.",
+        "a": "Descanso não aparece nesta instrução de Boaz.",
         "c": "Comida não é citada aqui; a fala é sobre beber."
       },
       "hint": "É a necessidade de quem trabalha ao sol.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Campo: o lugar de trabalho de Boaz"
+          "text": "Servas: as criadas que Boaz protege"
         },
         {
           "id": "b",
-          "text": "Colher e colheita: mesma raiz nos dois versos"
+          "text": "Campo: o lugar de trabalho de Boaz"
         },
         {
           "id": "c",
-          "text": "Servas: as criadas que Boaz protege"
+          "text": "Colher e colheita: mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não vá colher em outro campo",
       "feedbackCorrect": "Colher e colheita têm a mesma raiz: Rute colhe no campo de Boaz, e Jesus fala da colheita.",
       "feedbackWrong": {
-        "a": "Campo está só em Rute 2:8. Procure a palavra que está nos dois versos.",
-        "c": "Servas está só em Rute 2:8. Procure a palavra que está nos dois versos."
+        "a": "Servas está só em Rute 2:8. Procure a palavra que está nos dois versos.",
+        "b": "Campo está só em Rute 2:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o trabalho da colheita.",
       "learningObjective": "Ligar o colher de Rute ao trabalho da colheita de Jesus.",
@@ -507,11 +507,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Troca o campo de Boaz por outro campo melhor"
+          "text": "Manda Rute trabalhar longe das servas"
         },
         {
           "id": "b",
-          "text": "Manda Rute trabalhar longe das servas"
+          "text": "Dispensa Rute do trabalho no fim do dia"
         },
         {
           "id": "c",
@@ -519,7 +519,7 @@
         },
         {
           "id": "d",
-          "text": "Dispensa Rute do trabalho no fim do dia"
+          "text": "Troca o campo de Boaz por outro campo melhor"
         }
       ],
       "correctOptionId": "c",
@@ -527,9 +527,9 @@
       "evidenceSpan": "bebe do que os moços tiraram",
       "feedbackCorrect": "Primeiro o lugar, depois proteção dos moços e água nos vasos.",
       "feedbackWrong": {
-        "a": "O campo continua o mesmo; nada de troca é dito.",
-        "b": "É o contrário: ela deve ficar perto das servas.",
-        "d": "Ela continua colhendo; não há dispensa alguma."
+        "a": "É o contrário: ela deve ficar perto das servas.",
+        "b": "Ela continua colhendo; não há dispensa alguma.",
+        "d": "O campo continua o mesmo; nada de troca é dito."
       },
       "hint": "Compare o que cada versículo acrescenta.",
       "learningObjective": "Relacionar lugar, proteção e provisão nos dois versículos.",
@@ -601,11 +601,11 @@
         },
         {
           "id": "b",
-          "text": "sigam"
+          "text": "olhem"
         },
         {
           "id": "c",
-          "text": "olhem"
+          "text": "sigam"
         }
       ],
       "correctOptionId": "a",
@@ -613,8 +613,8 @@
       "evidenceSpan": "para que não te toquem",
       "feedbackCorrect": "A ordem protege o corpo e a honra da estrangeira no campo.",
       "feedbackWrong": {
-        "b": "Seguir é o que as servas fariam; a ordem é outra.",
-        "c": "Olhar não é proibido; a ordem é sobre contato."
+        "b": "Olhar não é proibido; a ordem é sobre contato.",
+        "c": "Seguir é o que as servas fariam; a ordem é outra."
       },
       "hint": "É um limite físico posto aos trabalhadores.",
       "learningObjective": "Compreender o conteúdo da ordem dada aos moços.",
@@ -645,23 +645,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Colheita guardada só ao dono"
+          "text": "Colheita deixada ao estrangeiro"
         },
         {
           "id": "b",
-          "text": "Colheita deixada ao estrangeiro"
+          "text": "Colheita guardada só ao dono"
         },
         {
           "id": "c",
           "text": "Trabalho proibido na colheita"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não vá colher em outro campo",
       "feedbackCorrect": "A lei deixava parte da colheita ao pobre e ao estrangeiro.",
       "feedbackWrong": {
-        "a": "A lei faz o oposto: manda não colher tudo.",
+        "b": "A lei faz o oposto: manda não colher tudo.",
         "c": "A lei regula a colheita, não a proíbe."
       },
       "hint": "Veja para quem sobrava parte da colheita.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "outro campo"
+          "text": "minhas servas"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "minhas servas"
+          "text": "outro campo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fique perto das minhas servas",
       "feedbackCorrect": "Ela não colhe isolada: é posta junto às servas dele.",
       "feedbackWrong": {
-        "a": "Outro campo é o que ela deve evitar, não acolhida.",
-        "b": "Isso mostra carinho de Boaz, mas a acolhida no grupo é outra."
+        "b": "Isso mostra carinho de Boaz, mas a acolhida no grupo é outra.",
+        "c": "Outro campo é o que ela deve evitar, não acolhida."
       },
       "hint": "Procure o grupo ao qual ela é incorporada.",
       "learningObjective": "Sustentar no texto a acolhida de Rute no grupo.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Rute manipula Boaz para garantir um lugar"
+          "text": "Estrangeiras deviam colher sempre sozinhas"
         },
         {
           "id": "b",
-          "text": "Boaz já a pede em casamento neste encontro"
-        },
-        {
-          "id": "c",
           "text": "Uma estrangeira vulnerável recebe proteção sem pedir"
         },
         {
+          "id": "c",
+          "text": "Rute manipula Boaz para garantir um lugar"
+        },
+        {
           "id": "d",
-          "text": "Estrangeiras deviam colher sempre sozinhas"
+          "text": "Boaz já a pede em casamento neste encontro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ouve, minha filha",
       "feedbackCorrect": "Chamada de filha e protegida antes de pedir qualquer coisa.",
       "feedbackWrong": {
-        "a": "Quem age primeiro é Boaz; ela nem pediu ainda.",
-        "b": "Nenhum pedido é feito neste encontro do campo.",
-        "d": "Boaz faz o oposto: põe ela junto das servas."
+        "a": "Boaz faz o oposto: põe ela junto das servas.",
+        "c": "Quem age primeiro é Boaz; ela nem pediu ainda.",
+        "d": "Nenhum pedido é feito neste encontro do campo."
       },
       "hint": "Veja como Boaz a trata desde a primeira palavra.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o favor.",
@@ -869,7 +869,7 @@
       "options": [
         {
           "id": "a",
-          "text": "viúva"
+          "text": "serva"
         },
         {
           "id": "b",
@@ -877,7 +877,7 @@
         },
         {
           "id": "c",
-          "text": "serva"
+          "text": "viúva"
         }
       ],
       "correctOptionId": "b",
@@ -885,8 +885,8 @@
       "evidenceSpan": "Ouve, minha filha",
       "feedbackCorrect": "Uma estrangeira é chamada de filha pelo dono do campo.",
       "feedbackWrong": {
-        "a": "Ela é viúva, mas Boaz a chama de outro jeito.",
-        "c": "Serva é como ela se chamará depois, não aqui."
+        "a": "Serva é como ela se chamará depois, não aqui.",
+        "c": "Ela é viúva, mas Boaz a chama de outro jeito."
       },
       "hint": "É um nome de família, não de trabalho.",
       "learningObjective": "Lembrar o nome que carrega a acolhida de Boaz.",
@@ -917,24 +917,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Viúvas sem nenhum defensor"
+          "text": "Colheita como castigo divino"
         },
         {
           "id": "b",
-          "text": "Deus defensor das viúvas"
+          "text": "Viúvas sem nenhum defensor"
         },
         {
           "id": "c",
-          "text": "Colheita como castigo divino"
+          "text": "Deus defensor das viúvas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que não te toquem",
       "feedbackCorrect": "O salmo chama Deus de juiz das viúvas; aqui ele age por Boaz.",
       "feedbackWrong": {
-        "a": "O salmo afirma justamente que elas têm defensor.",
-        "c": "Nenhum dos textos trata a colheita como castigo."
+        "a": "Nenhum dos textos trata a colheita como castigo.",
+        "b": "O salmo afirma justamente que elas têm defensor."
       },
       "hint": "Veja quem o salmo diz que Deus defende.",
       "learningObjective": "Ligar a proteção de Rute ao Deus defensor das viúvas.",

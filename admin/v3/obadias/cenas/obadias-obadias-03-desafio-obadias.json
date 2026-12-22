@@ -249,28 +249,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Pela violência contra Jacó"
-        },
-        {
-          "id": "b",
           "text": "Por lançar sortes em Jerusalém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Por confiar nos aliados"
+        },
+        {
+          "id": "c",
+          "text": "Pela violência contra Jacó"
         },
         {
           "id": "d",
           "text": "Por perder suas rochas altas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó, cobrir-te-ás de vergonha",
       "feedbackCorrect": "A causa da vergonha é a violência contra o irmão Jacó.",
       "feedbackWrong": {
-        "b": "Lançar sortes é 1:11; a causa em 1:10 é a violência.",
-        "c": "Aliados enganam Edom, mas a causa aqui é a violência.",
+        "a": "Lançar sortes é 1:11; a causa em 1:10 é a violência.",
+        "b": "Aliados enganam Edom, mas a causa aqui é a violência.",
         "d": "Perder altura é consequência, não a causa citada aqui."
       },
       "hint": "Leia a causa em 1:10.",
@@ -387,11 +387,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião perde sua herança"
+          "text": "Edom fica com o reino"
         },
         {
           "id": "b",
-          "text": "Edom fica com o reino"
+          "text": "Sião perde sua herança"
         },
         {
           "id": "c",
@@ -403,8 +403,8 @@
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "O livro inteiro termina entregando o reino ao Senhor.",
       "feedbackWrong": {
-        "a": "Sião é lugar de salvadores; a herança é retomada.",
-        "b": "Quem recebe o reino é o Senhor, não Edom."
+        "a": "Quem recebe o reino é o Senhor, não Edom.",
+        "b": "Sião é lugar de salvadores; a herança é retomada."
       },
       "hint": "Leia a última frase do livro.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
@@ -444,23 +444,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sortes"
+          "text": "bens"
         },
         {
           "id": "b",
-          "text": "bens"
+          "text": "sortes"
         },
         {
           "id": "c",
           "text": "portas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Sortes foram lançadas sobre Jerusalém pelos invasores.",
       "feedbackWrong": {
-        "b": "Bens foram levados pelos estranhos.",
+        "a": "Bens foram levados pelos estranhos.",
         "c": "Portas são por onde entram os estrangeiros."
       },
       "hint": "Veja o fim do versículo.",
@@ -603,7 +603,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra Edom perdoado sem juízo"
+          "text": "Mostra Jacó se vingando sozinho"
         },
         {
           "id": "b",
@@ -611,7 +611,7 @@
         },
         {
           "id": "c",
-          "text": "Mostra Jacó se vingando sozinho"
+          "text": "Mostra Edom perdoado sem juízo"
         },
         {
           "id": "d",
@@ -623,8 +623,8 @@
       "evidenceSpan": "como tu fizeste, assim também será feito a ti",
       "feedbackCorrect": "O feito contra o irmão volta sobre Edom no Dia do Senhor.",
       "feedbackWrong": {
-        "a": "Há juízo anunciado, não perdão sem resposta aqui.",
-        "c": "Quem devolve o feito é Deus, não Jacó por si.",
+        "a": "Quem devolve o feito é Deus, não Jacó por si.",
+        "c": "Há juízo anunciado, não perdão sem resposta aqui.",
         "d": "O Dia alcança todas as nações, diz o texto."
       },
       "hint": "Ligue o feito ao retorno.",
@@ -693,23 +693,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fizeste"
+          "text": "retornará"
         },
         {
           "id": "b",
-          "text": "retornará"
+          "text": "fizeste"
         },
         {
           "id": "c",
           "text": "virá"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
       "feedbackCorrect": "Retornar mostra o mal voltando sobre quem o fez.",
       "feedbackWrong": {
-        "a": "Fizeste é o ato passado de Edom.",
+        "b": "Fizeste é o ato passado de Edom.",
         "c": "Virá fala do Dia chegando, não do retorno."
       },
       "hint": "Procure o movimento de volta.",
@@ -741,7 +741,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Edom salvando Jerusalém"
+          "text": "Jerusalém sem inimigos"
         },
         {
           "id": "b",
@@ -749,7 +749,7 @@
         },
         {
           "id": "c",
-          "text": "Jerusalém sem inimigos"
+          "text": "Edom salvando Jerusalém"
         }
       ],
       "correctOptionId": "b",
@@ -757,8 +757,8 @@
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Os dois textos lembram Edom contra Jerusalém no dia dela.",
       "feedbackWrong": {
-        "a": "Nos dois, Edom está contra Jerusalém.",
-        "c": "Havia inimigos, e Edom entre eles."
+        "a": "Havia inimigos, e Edom entre eles.",
+        "c": "Nos dois, Edom está contra Jerusalém."
       },
       "hint": "Compare o papel de Edom.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
@@ -799,7 +799,7 @@
       "options": [
         {
           "id": "a",
-          "text": "deles"
+          "text": "quando"
         },
         {
           "id": "b",
@@ -807,16 +807,16 @@
         },
         {
           "id": "c",
-          "text": "quando"
+          "text": "deles"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quando os estranhos levaram os bens",
       "feedbackCorrect": "Quando marca o momento em que Edom se junta à invasão.",
       "feedbackWrong": {
-        "a": "Deles fecha a cena; o momento vem antes.",
-        "b": "Portas é o lugar de entrada, não o momento."
+        "b": "Portas é o lugar de entrada, não o momento.",
+        "c": "Deles fecha a cena; o momento vem antes."
       },
       "hint": "Procure a marca de tempo.",
       "learningObjective": "Reconhecer o momento do envolvimento.",
@@ -918,7 +918,7 @@
       "options": [
         {
           "id": "a",
-          "text": "reino"
+          "text": "salvadores"
         },
         {
           "id": "b",
@@ -926,16 +926,16 @@
         },
         {
           "id": "c",
-          "text": "salvadores"
+          "text": "reino"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "surgirão salvadores ao monte Sião",
       "feedbackCorrect": "Salvadores surgem em Sião no desfecho do livro.",
       "feedbackWrong": {
-        "a": "Reino é do Senhor; quem surge é outra palavra.",
-        "b": "Montanha é a de Esaú, julgada no desfecho."
+        "b": "Montanha é a de Esaú, julgada no desfecho.",
+        "c": "Reino é do Senhor; quem surge é outra palavra."
       },
       "hint": "Procure quem surge em Sião.",
       "learningObjective": "Sustentar o desfecho em Sião.",
@@ -958,11 +958,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Edom aponta países atuais nomeados"
+          "text": "Altura e violência ficam sem resposta"
         },
         {
           "id": "b",
-          "text": "Altura e violência ficam sem resposta"
+          "text": "Edom aponta países atuais nomeados"
         },
         {
           "id": "c",
@@ -978,8 +978,8 @@
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "Deus derruba a soberba, julga a violência e fica com o reino.",
       "feedbackWrong": {
-        "a": "Esaú é Edom no texto, não código de países atuais.",
-        "b": "Deus responde à soberba e à violência no livro.",
+        "a": "Deus responde à soberba e à violência no livro.",
+        "b": "Esaú é Edom no texto, não código de países atuais.",
         "d": "A vingança não é do leitor; o Dia é do Senhor."
       },
       "hint": "Junte começo, meio e fim do livro.",
@@ -1048,24 +1048,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juízo"
-        },
-        {
-          "id": "b",
           "text": "monte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reino"
+        },
+        {
+          "id": "c",
+          "text": "juízo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o reino será do Senhor",
       "feedbackCorrect": "A última palavra do livro entrega o reino ao Senhor.",
       "feedbackWrong": {
-        "a": "Juízo é a tarefa; o que é do Senhor vem depois.",
-        "b": "Monte é Sião; a posse final é outra palavra."
+        "a": "Monte é Sião; a posse final é outra palavra.",
+        "c": "Juízo é a tarefa; o que é do Senhor vem depois."
       },
       "hint": "Leia a frase final do livro.",
       "learningObjective": "Lembrar a palavra final de Obadias.",
@@ -1159,24 +1159,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maldade"
+          "text": "nações"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "maldade"
         },
         {
           "id": "c",
-          "text": "nações"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
       "feedbackCorrect": "A própria maldade de Edom volta sobre sua cabeça.",
       "feedbackWrong": {
-        "b": "O Senhor traz o Dia; o que volta é outra coisa.",
-        "c": "Nações são o alcance do Dia, não o que volta."
+        "a": "Nações são o alcance do Dia, não o que volta.",
+        "c": "O Senhor traz o Dia; o que volta é outra coisa."
       },
       "hint": "Procure o sujeito do retorno.",
       "learningObjective": "Sustentar o retorno do mal.",

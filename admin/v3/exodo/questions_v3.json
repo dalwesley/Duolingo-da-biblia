@@ -49,11 +49,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cidades-celeiros"
+        "text": "suas cargas"
       },
       {
         "id": "b",
-        "text": "suas cargas"
+        "text": "cidades-celeiros"
       },
       {
         "id": "c",
@@ -65,8 +65,8 @@
     "evidenceSpan": "colocaram sobre eles supervisores de obras",
     "feedbackCorrect": "O faraó usa chefes de trabalho para afligir Israel com cargas pesadas.",
     "feedbackWrong": {
-      "a": "Isso é o que Israel edifica, não quem manda no trabalho.",
-      "b": "Isso é o peso imposto ao povo, não quem manda no trabalho."
+      "a": "Isso é o peso imposto ao povo, não quem manda no trabalho.",
+      "b": "Isso é o que Israel edifica, não quem manda no trabalho."
     },
     "hint": "Procure quem foi posto sobre o povo.",
     "learningObjective": "Identificar os agentes da opressão em Êxodo 1:11.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Com linho e lã para tecidos"
-      },
-      {
-        "id": "b",
-        "text": "Com argila e fabricação de tijolos"
-      },
-      {
-        "id": "c",
         "text": "Com ferro e bronze para armas"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Com pedra e madeira para templos"
+      },
+      {
+        "id": "c",
+        "text": "Com linho e lã para tecidos"
+      },
+      {
+        "id": "d",
+        "text": "Com argila e fabricação de tijolos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "com dura servidão, na argila e na fabricação de tijolos",
     "feedbackCorrect": "O trabalho forçado era na argila e nos tijolos, além do campo.",
     "feedbackWrong": {
-      "a": "Tecidos não são citados entre os serviços impostos ao povo.",
-      "c": "Armas não aparecem no trabalho descrito em Êxodo 1:14.",
-      "d": "O texto fala do trabalho no campo e nos tijolos, não em templos."
+      "a": "Armas não aparecem no trabalho descrito em Êxodo 1:14.",
+      "b": "O texto fala do trabalho no campo e nos tijolos, não em templos.",
+      "c": "Tecidos não são citados entre os serviços impostos ao povo."
     },
     "hint": "Leia a lista de trabalhos do versículo.",
     "learningObjective": "Observar os trabalhos impostos a Israel.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "novo"
+        "text": "justo"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "justo"
+        "text": "novo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levantou-se um novo rei sobre o Egito",
     "feedbackCorrect": "É um rei que não conhecia José, sem vínculo com o passado de Israel.",
     "feedbackWrong": {
-      "b": "O texto não fala da idade dele, e sim de que era uma nova fase no Egito.",
-      "c": "O foco não é o caráter dele, e sim que ele não conhecia José."
+      "a": "O foco não é o caráter dele, e sim que ele não conhecia José.",
+      "b": "O texto não fala da idade dele, e sim de que era uma nova fase no Egito."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Lembrar que um rei sem memória de José inicia a opressão.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 1:12 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 1:12 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 1:12 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
+    "prompt": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
+    "cue": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
     "verseRef": "Êxodo 1:12",
     "passageText": "Mas, quanto mais os oprimiam, tanto mais se multiplicavam e tanto mais se espalhavam; de maneira que se inquietavam por causa dos filhos de Israel.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Mas, quanto mais os oprimiam, tanto mais se multiplicavam e tanto mais se espalhavam; de maneira que se inquietavam por causa dos filhos de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus faz o povo crescer mesmo sob opressão no Egito."
+      "ref": "Atos 7:17",
+      "text": "Mas, à medida que o tempo da promessa que Deus havia jurado a Abraão se aproximava, o povo cresceu e se multiplicou no Egito;"
     },
     "options": [
       {
         "id": "a",
-        "text": "O faraó protege Israel"
+        "text": "Inquietavam: os egípcios temem Israel"
       },
       {
         "id": "b",
-        "text": "Deus faz crescer sob opressão"
+        "text": "Promessa: Deus jurou a Abraão"
       },
       {
         "id": "c",
-        "text": "A opressão apaga o povo"
+        "text": "Multiplicar: o povo cresce nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tanto mais se multiplicavam",
-    "feedbackCorrect": "Mesmo afligido, o povo se multiplica, e o plano do faraó falha.",
+    "feedbackCorrect": "A raiz multiplic- aparece nos dois versos: o povo cresce mesmo sob opressão.",
     "feedbackWrong": {
-      "a": "O faraó aflige o povo com cargas, não o protege.",
-      "c": "O texto mostra crescimento, não desaparecimento do povo."
+      "a": "Inquietavam está só em Êxodo 1:12. Procure a palavra que está nos dois versos.",
+      "b": "Promessa está só em Atos 7:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que aumenta junto com a opressão.",
-    "learningObjective": "Ligar o crescimento de Israel à ação de Deus sob opressão.",
+    "hint": "Veja o que cresce mesmo com a opressão.",
+    "learningObjective": "Ligar o crescimento de Israel no Egito nos dois relatos.",
     "evidence": [
-      "Êxodo 1:12"
-    ]
+      "Êxodo 1:12",
+      "Atos 7:17"
+    ],
+    "link": {
+      "a": [
+        "multiplicavam",
+        "oprimiam",
+        "inquietavam"
+      ],
+      "b": [
+        "multiplicou",
+        "promessa",
+        "aproximava"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos dizem que o povo se multiplica no Egito, mesmo sob pressão."
+    }
   },
   {
     "id": "exodo-cam-exo-01-opressao-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
-      },
-      {
-        "id": "b",
         "text": "mais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "causa"
+      },
+      {
+        "id": "c",
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas, quanto mais os oprimiam",
     "feedbackCorrect": "A palavra inicial vira o esperado, pois a opressão produz crescimento.",
     "feedbackWrong": {
-      "b": "Essa palavra mede intensidade, mas não abre o contraste do versículo.",
-      "c": "Essa palavra aparece no fim, ligada à inquietação dos egípcios."
+      "a": "Essa palavra mede intensidade, mas não abre o contraste do versículo.",
+      "b": "Essa palavra aparece no fim, ligada à inquietação dos egípcios."
     },
     "hint": "Procure a palavra que vira o rumo esperado.",
     "learningObjective": "Reconhecer o marcador de contraste em Êxodo 1:12.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "libertavam"
-      },
-      {
-        "id": "b",
         "text": "oprimiam"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "protegiam"
+      },
+      {
+        "id": "c",
+        "text": "libertavam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quanto mais os oprimiam",
     "feedbackCorrect": "A pressão dos egípcios aumenta, e mesmo assim o povo se multiplica.",
     "feedbackWrong": {
-      "a": "Libertar é o oposto do que os supervisores fazem com o povo.",
-      "c": "Quem aflige com cargas não está protegendo o povo afligido."
+      "b": "Quem aflige com cargas não está protegendo o povo afligido.",
+      "c": "Libertar é o oposto do que os supervisores fazem com o povo."
     },
     "hint": "Leia o verbo ligado aos egípcios no versículo.",
     "learningObjective": "Compreender a ação que acompanha o crescimento de Israel.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O faraó muda de ideia"
+        "text": "Israel esquece sua história"
       },
       {
         "id": "b",
-        "text": "Deus ouve e lembra"
+        "text": "O faraó muda de ideia"
       },
       {
         "id": "c",
-        "text": "Israel esquece sua história"
+        "text": "Deus ouve e lembra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tanto mais se multiplicavam",
     "feedbackCorrect": "O povo oprimido cresce, e Deus ouve seu gemido lembrando a aliança.",
     "feedbackWrong": {
-      "a": "Nenhum dos trechos mostra arrependimento do faraó nesse ponto.",
-      "c": "Quem lembra no segundo trecho é Deus, não Israel esquecendo."
+      "a": "Quem lembra no segundo trecho é Deus, não Israel esquecendo.",
+      "b": "Nenhum dos trechos mostra arrependimento do faraó nesse ponto."
     },
     "hint": "Veja o que Deus faz ao ouvir o povo oprimido.",
     "learningObjective": "Relacionar a opressão com Deus ouvindo o clamor do povo.",
     "evidence": [
       "Êxodo 1:12",
       "Êxodo 2:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os oprimiam",
+        "espalhavam",
+        "inquietavam"
+      ],
+      "b": [
+        "o seu gemido",
+        "aliança",
+        "se lembrou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sob a opressão, Deus ouve o gemido do povo e se lembra da aliança."
+    }
   },
   {
     "id": "exodo-pro-exo-01-opressao-01",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A força do opressor decide sozinha o destino de Israel"
+        "text": "A opressão prova que Deus abandonou Israel no Egito"
       },
       {
         "id": "b",
@@ -608,7 +643,7 @@
       },
       {
         "id": "d",
-        "text": "A opressão prova que Deus abandonou Israel no Egito"
+        "text": "A força do opressor decide sozinha o destino de Israel"
       }
     ],
     "correctOptionId": "b",
@@ -616,9 +651,9 @@
     "evidenceSpan": "tanto mais se multiplicavam",
     "feedbackCorrect": "O faraó manda, mas o crescimento do povo escapa ao seu controle.",
     "feedbackWrong": {
-      "a": "O resultado contradiz a ideia de controle total do opressor.",
+      "a": "Crescer sob aflição não é sinal de abandono no rumo da história.",
       "c": "O crescimento sob opressão mostra limite claro desse controle.",
-      "d": "Crescer sob aflição não é sinal de abandono no rumo da história."
+      "d": "O resultado contradiz a ideia de controle total do opressor."
     },
     "hint": "Julgue cada leitura pelo resultado de Êxodo 1:12.",
     "learningObjective": "Escolher a interpretação sustentada sobre o limite do poder humano.",
@@ -691,20 +726,20 @@
       },
       {
         "id": "b",
-        "text": "liberdade"
+        "text": "tirania"
       },
       {
         "id": "c",
-        "text": "tirania"
+        "text": "liberdade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que lhes impuseram sob tirania",
     "feedbackCorrect": "O serviço imposto sob domínio cruel resume a experiência de Israel.",
     "feedbackWrong": {
       "a": "O texto chama o domínio de cruel, não de justo com o povo.",
-      "b": "Liberdade é justamente o que o povo ainda não tem no Egito."
+      "c": "Liberdade é justamente o que o povo ainda não tem no Egito."
     },
     "hint": "Leia como o texto chama o domínio do Egito.",
     "learningObjective": "Lembrar o termo que resume o domínio opressor.",
@@ -759,7 +794,25 @@
     "evidence": [
       "Êxodo 1:14",
       "Deuteronômio 26:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sob tirania",
+        "na argila",
+        "lhes impuseram"
+      ],
+      "b": [
+        "ouviu nossa voz",
+        "nosso Deus",
+        "atentando"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A tirania do Egito contrasta com o Deus que ouve a voz do povo.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-02-moises-01",
@@ -811,23 +864,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus de Isaque"
+        "text": "Deus de Abraão"
       },
       {
         "id": "b",
-        "text": "Deus de Abraão"
+        "text": "Deus de Isaque"
       },
       {
         "id": "c",
         "text": "Deus de Jacó"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Deus de Abraão, o Deus de Isaque e o Deus de Jacó",
     "feedbackCorrect": "Deus se liga à história de Abraão, Isaque e Jacó ao chamar Moisés.",
     "feedbackWrong": {
-      "a": "Isaque é citado depois de Abraão na apresentação de Deus.",
+      "b": "Isaque é citado depois de Abraão na apresentação de Deus.",
       "c": "Jacó fecha a lista dos patriarcas citados por Deus aqui."
     },
     "hint": "Leia a ordem dos nomes na fala de Deus.",
@@ -851,11 +904,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque o deserto estava muito quente"
+        "text": "Porque o lugar onde está é terra santa"
       },
       {
         "id": "b",
-        "text": "Porque o rebanho precisava descansar"
+        "text": "Porque o deserto estava muito quente"
       },
       {
         "id": "c",
@@ -863,17 +916,17 @@
       },
       {
         "id": "d",
-        "text": "Porque o lugar onde está é terra santa"
+        "text": "Porque o rebanho precisava descansar"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o lugar em que estás é terra santa",
     "feedbackCorrect": "A presença de Deus torna aquele lugar santo e pede reverência.",
     "feedbackWrong": {
-      "a": "O motivo dado por Deus é a santidade do lugar, não o calor.",
-      "b": "O rebanho não é o motivo da ordem dada a Moisés.",
-      "c": "Não há palácio aqui; Moisés está junto ao monte de Deus."
+      "b": "O motivo dado por Deus é a santidade do lugar, não o calor.",
+      "c": "Não há palácio aqui; Moisés está junto ao monte de Deus.",
+      "d": "O rebanho não é o motivo da ordem dada a Moisés."
     },
     "hint": "Leia o motivo que o próprio Deus apresenta.",
     "learningObjective": "Observar a reverência diante da presença de Deus.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "profana"
-      },
-      {
-        "id": "b",
         "text": "comum"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "santa"
+      },
+      {
+        "id": "c",
+        "text": "profana"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o lugar em que estás é terra santa",
     "feedbackCorrect": "Diante de Deus, aquele chão comum vira lugar de reverência.",
     "feedbackWrong": {
-      "a": "O texto afirma o contrário ao chamar o lugar diante de Deus.",
-      "b": "A presença de Deus distingue aquele lugar de um chão qualquer."
+      "a": "A presença de Deus distingue aquele lugar de um chão qualquer.",
+      "c": "O texto afirma o contrário ao chamar o lugar diante de Deus."
     },
     "hint": "Leia a última parte da ordem de Deus.",
     "learningObjective": "Lembrar que a presença de Deus torna o lugar santo.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 3:7 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 3:7 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 3:7 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 3:7 a Atos 7:34?",
+    "prompt": "Que palavra liga Êxodo 3:7 a Atos 7:34?",
+    "cue": "Que palavra liga Êxodo 3:7 a Atos 7:34?",
     "verseRef": "Êxodo 3:7",
     "passageText": "Disse ainda o Senhor: Certamente, tenho visto a aflição do meu povo que está no Egito, e ouvi o seu clamor por causa dos seus exatores, pois conheço seu sofrimento.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Disse ainda o Senhor: Certamente, tenho visto a aflição do meu povo que está no Egito, e ouvi o seu clamor por causa dos seus exatores, pois conheço seu sofrimento."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus vê a aflição do seu povo no Egito e ouve seu clamor."
+      "ref": "Atos 7:34",
+      "text": "Eu vi, de fato, a aflição do meu povo que está no Egito, ouvi o seu gemido; por isso desci para libertá-lo. Agora, vem, e eu te enviarei ao Egito."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus ignora o sofrimento"
+        "text": "Enviarei: Deus envia Moisés ao Egito"
       },
       {
         "id": "b",
-        "text": "O povo se livra sozinho"
+        "text": "Exatores: os opressores do povo"
       },
       {
         "id": "c",
-        "text": "Deus vê e ouve o povo"
+        "text": "Aflição: a dor do povo no Egito"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "tenho visto a aflição do meu povo",
-    "feedbackCorrect": "Deus não está longe; ele viu a aflição e ouviu o clamor do povo.",
+    "feedbackCorrect": "Aflição aparece nos dois versos: Deus vê a dor do povo no Egito.",
     "feedbackWrong": {
-      "a": "Deus afirma ter visto e ouvido, não ignorado o sofrimento.",
-      "b": "Quem desce para livrar é Deus, não o povo por sua força."
+      "a": "Enviarei está só em Atos 7:34. Procure a palavra que está nos dois versos.",
+      "b": "Exatores está só em Êxodo 3:7. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja os dois verbos que Deus usa sobre si.",
-    "learningObjective": "Ligar o chamado à atenção de Deus pelo povo oprimido.",
+    "hint": "Veja o que Deus vê no Egito.",
+    "learningObjective": "Ligar a aflição do povo, vista por Deus, nos dois relatos.",
     "evidence": [
-      "Êxodo 3:7"
-    ]
+      "Êxodo 3:7",
+      "Atos 7:34"
+    ],
+    "link": {
+      "a": [
+        "aflição",
+        "exatores",
+        "conheço"
+      ],
+      "b": [
+        "aflição",
+        "libertá-lo",
+        "enviarei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus vê a aflição do povo no Egito, e em Atos ele desce para libertá-lo."
+    }
   },
   {
     "id": "exodo-cam-exo-02-moises-01",
@@ -1064,7 +1135,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para"
+        "text": "terra"
       },
       {
         "id": "b",
@@ -1072,16 +1143,16 @@
       },
       {
         "id": "c",
-        "text": "terra"
+        "text": "para"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "desci para livrá-lo das mãos dos egípcios",
     "feedbackCorrect": "Deus desce com um alvo claro, livrar o povo das mãos dos egípcios.",
     "feedbackWrong": {
-      "b": "Esse termo indica de quem o povo será livrado, não o alvo.",
-      "c": "Esse termo nomeia o destino do povo, não o alvo da descida."
+      "a": "Esse termo nomeia o destino do povo, não o alvo da descida.",
+      "b": "Esse termo indica de quem o povo será livrado, não o alvo."
     },
     "hint": "Olhe o início da ação de Deus.",
     "learningObjective": "Reconhecer o marcador de propósito em Êxodo 3:8.",
@@ -1108,7 +1179,7 @@
       },
       {
         "id": "b",
-        "text": "Deus promete estar com Moisés na missão"
+        "text": "Deus troca Moisés por alguém mais confiante"
       },
       {
         "id": "c",
@@ -1116,17 +1187,17 @@
       },
       {
         "id": "d",
-        "text": "Deus troca Moisés por alguém mais confiante"
+        "text": "Deus promete estar com Moisés na missão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Certamente estarei contigo",
     "feedbackCorrect": "A resposta à fraqueza de Moisés é a presença prometida de Deus.",
     "feedbackWrong": {
       "a": "Deus não aponta prestígio de Moisés, e sim sua própria presença.",
-      "c": "O envio ao faraó continua; muda a garantia que Moisés recebe.",
-      "d": "Deus mantém o envio de Moisés, mesmo com a hesitação dele."
+      "b": "Deus mantém o envio de Moisés, mesmo com a hesitação dele.",
+      "c": "O envio ao faraó continua; muda a garantia que Moisés recebe."
     },
     "hint": "Veja o que Deus promete, e não o que Moisés tem.",
     "learningObjective": "Relacionar a hesitação de Moisés com a promessa de Deus.",
@@ -1194,7 +1265,7 @@
     "options": [
       {
         "id": "a",
-        "text": "depressa"
+        "text": "contigo"
       },
       {
         "id": "b",
@@ -1202,16 +1273,16 @@
       },
       {
         "id": "c",
-        "text": "contigo"
+        "text": "depressa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Certamente estarei contigo",
     "feedbackCorrect": "A garantia de Moisés não é sua força, e sim Deus com ele.",
     "feedbackWrong": {
-      "a": "Isso fala de velocidade, e o texto fala de presença de Deus.",
-      "b": "Deus promete companhia, não deixar Moisés por conta própria."
+      "b": "Deus promete companhia, não deixar Moisés por conta própria.",
+      "c": "Isso fala de velocidade, e o texto fala de presença de Deus."
     },
     "hint": "Leia a primeira frase da resposta de Deus.",
     "learningObjective": "Compreender a promessa que sustenta o chamado.",
@@ -1226,9 +1297,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Êxodo 3:14 a João 8:58?",
-    "prompt": "O que liga Êxodo 3:14 a João 8:58?",
-    "cue": "O que liga Êxodo 3:14 a João 8:58?",
+    "question": "O que liga Êxodo 3:14 a Apocalipse 1:8?",
+    "prompt": "O que liga Êxodo 3:14 a Apocalipse 1:8?",
+    "cue": "O que liga Êxodo 3:14 a Apocalipse 1:8?",
     "verseRef": "Êxodo 3:14",
     "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
     "passageA": {
@@ -1236,37 +1307,54 @@
       "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
     },
     "passageB": {
-      "ref": "João 8:58",
-      "text": "Disse-lhes Jesus: \"Em verdade, em verdade lhes digo: antes que Abraão existisse, EU SOU.\""
+      "ref": "Apocalipse 1:8",
+      "text": "Eu sou o Alfa e o Ômega, o Princípio e o Fim, diz o Senhor Deus, aquele que é, que era e que há de vir, o Todo-Poderoso."
     },
     "options": [
       {
         "id": "a",
-        "text": "Abraão cria o nome de Deus"
+        "text": "Deus revela-se como aquele que é"
       },
       {
         "id": "b",
-        "text": "Moisés volta no tempo de Jesus"
+        "text": "Abraão cria o nome de Deus"
       },
       {
         "id": "c",
-        "text": "Jesus assume o nome divino"
+        "text": "Moisés volta no tempo de Jesus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "EU SOU O QUE SOU",
-    "feedbackCorrect": "Jesus usa a mesma expressão e se coloca antes de Abraão existir.",
+    "feedbackCorrect": "Êxodo e Apocalipse dizem a mesma ideia: Deus é aquele que é.",
     "feedbackWrong": {
-      "a": "O nome é revelado por Deus, não criado por Abraão ou Moisés.",
-      "b": "João não fala de viagem de Moisés, e sim de quem Jesus é."
+      "b": "Abraão não aparece em nenhum dos dois versos.",
+      "c": "Jesus não aparece em nenhum dos dois versos; é o Senhor Deus quem fala."
     },
-    "hint": "Compare a expressão usada nos dois trechos.",
-    "learningObjective": "Relacionar o nome revelado a Moisés com a fala de Jesus.",
+    "hint": "Veja como Deus se apresenta nos dois textos.",
+    "learningObjective": "Ligar o nome EU SOU de Êxodo ao aquele que é de Apocalipse.",
     "evidence": [
       "Êxodo 3:14",
-      "João 8:58"
-    ]
+      "Apocalipse 1:8"
+    ],
+    "link": {
+      "a": [
+        "O QUE SOU",
+        "me enviou",
+        "filhos de Israel"
+      ],
+      "b": [
+        "aquele que é",
+        "há de vir",
+        "o Princípio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus se nomeia pelo ser: o que sou, e aquele que é."
+    }
   },
   {
     "id": "exodo-pro-exo-02-moises-01",
@@ -1358,7 +1446,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O nome prova que Deus depende da fé de Moisés para existir"
+        "text": "O nome esconde Deus para que ninguém o conheça de verdade"
       },
       {
         "id": "b",
@@ -1370,7 +1458,7 @@
       },
       {
         "id": "d",
-        "text": "O nome esconde Deus para que ninguém o conheça de verdade"
+        "text": "O nome prova que Deus depende da fé de Moisés para existir"
       }
     ],
     "correctOptionId": "b",
@@ -1378,9 +1466,9 @@
     "evidenceSpan": "EU SOU O QUE SOU",
     "feedbackCorrect": "Deus se apresenta por si mesmo ao povo que ele vai libertar.",
     "feedbackWrong": {
-      "a": "Deus já tinha visto, ouvido e descido antes de Moisés perguntar; ele não depende da fé de Moisés.",
+      "a": "Deus manda Moisés dizer o nome ao povo, não escondê-lo dele.",
       "c": "O nome responde à pergunta do povo, não é um truque de efeito.",
-      "d": "Deus manda Moisés dizer o nome ao povo, não escondê-lo dele."
+      "d": "Deus já tinha visto, ouvido e descido antes de Moisés perguntar; ele não depende da fé de Moisés."
     },
     "hint": "Veja a pergunta de Moisés e a resposta que Deus manda dar.",
     "learningObjective": "Escolher a interpretação sustentada sobre o nome de Deus.",
@@ -1453,20 +1541,20 @@
       },
       {
         "id": "b",
-        "text": "SOU"
+        "text": "era"
       },
       {
         "id": "c",
-        "text": "era"
+        "text": "SOU"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "EU SOU O QUE SOU",
     "feedbackCorrect": "Deus se apresenta no presente absoluto, dono de si e fiel ao povo.",
     "feedbackWrong": {
       "a": "Isso fala de chegada, não do nome que Deus revela de si.",
-      "c": "Isso limitaria Deus ao passado, e o texto o apresenta agora."
+      "b": "Isso limitaria Deus ao passado, e o texto o apresenta agora."
     },
     "hint": "Leia a fala de Deus citada no versículo.",
     "learningObjective": "Lembrar o termo central do nome revelado por Deus.",
@@ -1481,9 +1569,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Êxodo 3:5 a Atos 7:33?",
-    "prompt": "O que liga Êxodo 3:5 a Atos 7:33?",
-    "cue": "O que liga Êxodo 3:5 a Atos 7:33?",
+    "question": "O que liga Êxodo 3:5 a Hebreus 10:19?",
+    "prompt": "O que liga Êxodo 3:5 a Hebreus 10:19?",
+    "cue": "O que liga Êxodo 3:5 a Hebreus 10:19?",
     "verseRef": "Êxodo 3:5",
     "passageText": "E disse: Não te chegues para cá; tira as sandálias dos pés, pois o lugar em que estás é terra santa.",
     "passageA": {
@@ -1491,13 +1579,13 @@
       "text": "E disse: Não te chegues para cá; tira as sandálias dos pés, pois o lugar em que estás é terra santa."
     },
     "passageB": {
-      "ref": "Atos 7:33",
-      "text": "E disse o Senhor: \"Tire as sandálias dos pés, pois o lugar onde você está é terra santa.\""
+      "ref": "Hebreus 10:19",
+      "text": "Portanto, irmãos, temos a ousadia de entrar no Santo dos Santos pelo sangue de Jesus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Terra santa na presença divina"
+        "text": "Um templo feito por mãos humanas"
       },
       {
         "id": "b",
@@ -1505,23 +1593,41 @@
       },
       {
         "id": "c",
-        "text": "Um templo feito por mãos humanas"
+        "text": "Acesso à presença santa de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "o lugar em que estás é terra santa",
-    "feedbackCorrect": "Estêvão relê a sarça e repete que o lugar diante de Deus é santo.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Não te chegues para cá",
+    "feedbackCorrect": "Hebreus diz que agora há ousadia para entrar na presença de Deus.",
     "feedbackWrong": {
-      "b": "Moisés ouve e responde a Deus, não recusa sua voz aqui.",
-      "c": "Na sarça não há templo; há presença de Deus no deserto."
+      "a": "Na sarça não há templo; há presença de Deus no deserto.",
+      "b": "Moisés ouve e responde a Deus, não recusa sua voz aqui."
     },
-    "hint": "Veja o que os dois trechos dizem do lugar.",
-    "learningObjective": "Ligar a sarça à releitura de Estêvão no Novo Testamento.",
+    "hint": "Compare quem pode chegar perto de Deus nos dois trechos.",
+    "learningObjective": "Ligar a sarça à presença de Deus aberta em Hebreus.",
     "evidence": [
       "Êxodo 3:5",
-      "Atos 7:33"
-    ]
+      "Hebreus 10:19"
+    ],
+    "link": {
+      "a": [
+        "Não te chegues",
+        "sandálias dos pés",
+        "em que estás"
+      ],
+      "b": [
+        "ousadia de entrar",
+        "irmãos",
+        "sangue de Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés é barrado do lugar santo; em Hebreus, o crente entra com ousadia.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-03-pragas-01",
@@ -1577,20 +1683,20 @@
       },
       {
         "id": "b",
-        "text": "bordão de Arão"
+        "text": "cada um"
       },
       {
         "id": "c",
-        "text": "cada um"
+        "text": "bordão de Arão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o bordão de Arão devorou os bordões deles",
     "feedbackCorrect": "A vara de Arão engole as dos magos diante do faraó e dos oficiais.",
     "feedbackWrong": {
       "a": "Esses são os bordões engolidos, não quem faz a ação no texto.",
-      "c": "Isso indica cada mago lançando seu bordão, não quem devora."
+      "b": "Isso indica cada mago lançando seu bordão, não quem devora."
     },
     "hint": "Procure o sujeito da ação final do versículo.",
     "learningObjective": "Identificar o sinal do bordão de Arão diante do faraó.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 7:5 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 7:5 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 7:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
+    "prompt": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
+    "cue": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
     "verseRef": "Êxodo 7:5",
     "passageText": "Os egípcios saberão que eu sou o Senhor, quando eu estender a minha mão sobre o Egito e tirar do meio deles os filhos de Israel.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "Os egípcios saberão que eu sou o Senhor, quando eu estender a minha mão sobre o Egito e tirar do meio deles os filhos de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus quer que os egípcios saibam quem ele é de verdade."
+      "ref": "Êxodo 14:21",
+      "text": "Então, Moisés estendeu a mão sobre o mar, e o SENHOR, por um forte vento oriental que soprou toda aquela noite, fez o mar retirar-se, transformando-se em terra seca, e as águas foram divididas."
     },
     "options": [
       {
         "id": "a",
-        "text": "O faraó se revela deus"
+        "text": "Vento: o Senhor usa um vento forte"
       },
       {
         "id": "b",
-        "text": "Israel se esconde de Deus"
+        "text": "Estender: o gesto da mão de Deus"
       },
       {
         "id": "c",
-        "text": "Deus se revela como Senhor"
+        "text": "Saberão: os egípcios reconhecem o Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
-    "feedbackCorrect": "Os sinais mostram ao Egito que o Senhor é quem age e liberta.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "quando eu estender a minha mão",
+    "feedbackCorrect": "Estender e estendeu têm a mesma raiz: a mão de Deus age no Egito e no mar.",
     "feedbackWrong": {
-      "a": "Quem se faz conhecer pelos sinais é o Senhor, não o faraó.",
-      "b": "Israel é tirado do meio dos egípcios, não escondido de Deus."
+      "a": "Vento está só em Êxodo 14:21. Procure a palavra que está nos dois versos.",
+      "c": "Saberão está só em Êxodo 7:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem os egípcios virão a conhecer.",
-    "learningObjective": "Ligar os sinais ao conhecimento de quem Deus é.",
+    "hint": "Veja o gesto da mão de Deus.",
+    "learningObjective": "Ligar a mão estendida de Deus sobre o Egito e sobre o mar.",
     "evidence": [
-      "Êxodo 7:5"
-    ]
+      "Êxodo 7:5",
+      "Êxodo 14:21"
+    ],
+    "link": {
+      "a": [
+        "estender",
+        "saberão",
+        "o Egito"
+      ],
+      "b": [
+        "estendeu a mão",
+        "forte vento",
+        "terra seca"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus estende a mão sobre o Egito, e depois estende a mão sobre o mar."
+    }
   },
   {
     "id": "exodo-cam-exo-03-pragas-01",
@@ -1866,29 +1990,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele pede oração, mas busca só alívio das rãs"
+        "text": "Ele reconhece Moisés como novo rei do Egito"
       },
       {
         "id": "b",
-        "text": "Ele se arrepende e liberta Israel de coração"
-      },
-      {
-        "id": "c",
         "text": "Ele manda o povo embora antes de Moisés orar"
       },
       {
+        "id": "c",
+        "text": "Ele pede oração, mas busca só alívio das rãs"
+      },
+      {
         "id": "d",
-        "text": "Ele reconhece Moisés como novo rei do Egito"
+        "text": "Ele se arrepende e liberta Israel de coração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Rogai ao Senhor que afaste as rãs de mim e do meu povo",
     "feedbackCorrect": "Ele promete soltar o povo, mas seu foco está em se livrar das rãs.",
     "feedbackWrong": {
-      "b": "Logo depois do alívio, ele endurece o coração de novo.",
-      "c": "A saída prometida não acontece depois que as rãs morrem.",
-      "d": "O pedido é por oração ao Senhor, não por um novo rei."
+      "a": "O pedido é por oração ao Senhor, não por um novo rei.",
+      "b": "A saída prometida não acontece depois que as rãs morrem.",
+      "d": "Logo depois do alívio, ele endurece o coração de novo."
     },
     "hint": "Compare a promessa dele com o que faz no alívio.",
     "learningObjective": "Relacionar o pedido do faraó com sua resistência real.",
@@ -1956,7 +2080,7 @@
     "options": [
       {
         "id": "a",
-        "text": "endurecerei"
+        "text": "libertarei"
       },
       {
         "id": "b",
@@ -1964,16 +2088,16 @@
       },
       {
         "id": "c",
-        "text": "libertarei"
+        "text": "endurecerei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eu, porém, endurecerei o coração de Faraó",
     "feedbackCorrect": "Deus anuncia de antemão a dureza que acompanhará os sinais no Egito.",
     "feedbackWrong": {
-      "b": "O texto anuncia o contrário sobre o coração do faraó aqui.",
-      "c": "Libertar diz respeito a Israel, não ao coração do faraó."
+      "a": "Libertar diz respeito a Israel, não ao coração do faraó.",
+      "b": "O texto anuncia o contrário sobre o coração do faraó aqui."
     },
     "hint": "Leia a primeira parte da fala de Deus.",
     "learningObjective": "Compreender o anúncio prévio sobre o coração do faraó.",
@@ -1988,9 +2112,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Êxodo 7:17 a Êxodo 14:18?",
-    "prompt": "O que liga Êxodo 7:17 a Êxodo 14:18?",
-    "cue": "O que liga Êxodo 7:17 a Êxodo 14:18?",
+    "question": "O que liga Êxodo 7:17 a Salmos 105:29?",
+    "prompt": "O que liga Êxodo 7:17 a Salmos 105:29?",
+    "cue": "O que liga Êxodo 7:17 a Salmos 105:29?",
     "verseRef": "Êxodo 7:17",
     "passageText": "Assim diz o Senhor: Nisto saberás que eu sou o Senhor: Com esta vara que tenho em minha mão, ferirei as águas do rio, e elas se tornarão em sangue.",
     "passageA": {
@@ -1998,37 +2122,54 @@
       "text": "Assim diz o Senhor: Nisto saberás que eu sou o Senhor: Com esta vara que tenho em minha mão, ferirei as águas do rio, e elas se tornarão em sangue."
     },
     "passageB": {
-      "ref": "Êxodo 14:18",
-      "text": "E os egípcios saberão que eu sou o Senhor, quando eu for glorificado em Faraó, nos seus carros e nos seus cavaleiros."
+      "ref": "Salmos 105:29",
+      "text": "Ele transformou as águas deles em sangue e, assim, fez com que os peixes morressem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Egípcios saberão quem é Deus"
+        "text": "Os peixes sobrevivem à praga"
       },
       {
         "id": "b",
-        "text": "O faraó será sempre vencedor"
+        "text": "Deus transforma a água em sangue"
       },
       {
         "id": "c",
-        "text": "O rio protegerá o Egito"
+        "text": "O faraó vence a magia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Nisto saberás que eu sou o Senhor",
-    "feedbackCorrect": "Do rio ao mar, Deus se faz conhecer como Senhor diante do Egito.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "elas se tornarão em sangue",
+    "feedbackCorrect": "Tornar-se e transformou: as águas viram sangue pela ordem de Deus.",
     "feedbackWrong": {
-      "b": "No mar, o faraó e seu exército são vencidos pelo Senhor.",
-      "c": "O rio vira sangue e não protege o Egito do juízo de Deus."
+      "a": "O salmo diz que os peixes morreram, não que sobreviveram.",
+      "c": "Nenhum dos dois textos fala de vitória do faraó nessa praga."
     },
-    "hint": "Compare o que o Egito virá a saber nos dois trechos.",
-    "learningObjective": "Relacionar os sinais ao conhecimento de Deus no Egito.",
+    "hint": "Veja o que acontece com a água.",
+    "learningObjective": "Ligar a praga da água ao poder de Deus que a transforma.",
     "evidence": [
       "Êxodo 7:17",
-      "Êxodo 14:18"
-    ]
+      "Salmos 105:29"
+    ],
+    "link": {
+      "a": [
+        "tornarão",
+        "Nisto saberás",
+        "em minha mão"
+      ],
+      "b": [
+        "transformou",
+        "as águas deles",
+        "peixes morressem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A água de Êxodo vira sangue, e o salmo diz que Deus a transformou."
+    }
   },
   {
     "id": "exodo-pro-exo-03-pragas-01",
@@ -2080,24 +2221,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lançou"
-      },
-      {
-        "id": "b",
         "text": "transformaram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "devorou"
+      },
+      {
+        "id": "c",
+        "text": "lançou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o bordão de Arão devorou os bordões deles",
     "feedbackCorrect": "Um bordão engole os outros e mostra que Deus prevalece no sinal.",
     "feedbackWrong": {
-      "a": "Lançar é o gesto comum a todos antes do desfecho do sinal.",
-      "b": "Isso acontece com todos os bordões, não mostra quem prevalece."
+      "a": "Isso acontece com todos os bordões, não mostra quem prevalece.",
+      "c": "Lançar é o gesto comum a todos antes do desfecho do sinal."
     },
     "hint": "Procure o desfecho do confronto dos bordões.",
     "learningObjective": "Sustentar com o texto que o sinal de Deus prevalece.",
@@ -2120,7 +2261,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Todo sinal visível tem a mesma origem e o mesmo poder"
+        "text": "Imitar um sinal não iguala ninguém a Deus"
       },
       {
         "id": "b",
@@ -2128,20 +2269,20 @@
       },
       {
         "id": "c",
-        "text": "Imitar um sinal não iguala ninguém a Deus"
+        "text": "Todo sinal visível tem a mesma origem e o mesmo poder"
       },
       {
         "id": "d",
         "text": "O faraó deve confiar nos magos acima da palavra de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o bordão de Arão devorou os bordões deles",
     "feedbackCorrect": "Eles imitam, mas o bordão de Arão devora os deles diante do faraó.",
     "feedbackWrong": {
-      "a": "O texto distingue os sinais pelo desfecho diante do faraó.",
       "b": "O desfecho mostra limite deles, não poder recebido do Senhor.",
+      "c": "O texto distingue os sinais pelo desfecho diante do faraó.",
       "d": "Confiar neles mantém o faraó sem ouvir a ordem de libertar."
     },
     "hint": "Julgue a imitação pelo desfecho narrado no versículo.",
@@ -2211,24 +2352,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mago"
+        "text": "Senhor"
       },
       {
         "id": "b",
-        "text": "faraó"
+        "text": "mago"
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "faraó"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
     "feedbackCorrect": "Nem faraó nem magos se comparam ao Deus que manda e retira as rãs.",
     "feedbackWrong": {
-      "a": "Os magos imitam sinais, mas não sustentam essa comparação.",
-      "b": "O faraó é quem pede oração, não quem é incomparável aqui."
+      "b": "Os magos imitam sinais, mas não sustentam essa comparação.",
+      "c": "O faraó é quem pede oração, não quem é incomparável aqui."
     },
     "hint": "Leia o fim da fala de Moisés ao faraó.",
     "learningObjective": "Lembrar o termo que afirma a unicidade de Deus.",
@@ -2263,11 +2404,11 @@
       },
       {
         "id": "b",
-        "text": "Moisés age sem Deus no Egito"
+        "text": "O faraó conduz a libertação"
       },
       {
         "id": "c",
-        "text": "O faraó conduz a libertação"
+        "text": "Moisés age sem Deus no Egito"
       }
     ],
     "correctOptionId": "a",
@@ -2275,15 +2416,33 @@
     "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
     "feedbackCorrect": "Estêvão resume Moisés fazendo prodígios e sinais de Deus no Egito.",
     "feedbackWrong": {
-      "b": "Atos atribui os sinais à ação de Deus por meio de Moisés.",
-      "c": "Quem conduz a saída é Deus, contra a resistência do faraó."
+      "b": "Quem conduz a saída é Deus, contra a resistência do faraó.",
+      "c": "Atos atribui os sinais à ação de Deus por meio de Moisés."
     },
     "hint": "Veja como Estêvão resume os sinais do Egito.",
     "learningObjective": "Ligar os sinais do Egito à releitura de Estêvão.",
     "evidence": [
       "Êxodo 8:10",
       "Atos 7:36"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não existe ninguém",
+        "a tua palavra",
+        "Que seja"
+      ],
+      "b": [
+        "prodígios e sinais",
+        "quarenta anos",
+        "mar Vermelho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ninguém é como o Senhor, e os sinais do Egito mostram que só ele age.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-04-pascoa-01",
@@ -2339,20 +2498,20 @@
       },
       {
         "id": "b",
-        "text": "ambas as ombreiras"
+        "text": "verga da porta"
       },
       {
         "id": "c",
-        "text": "verga da porta"
+        "text": "ambas as ombreiras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o colocarão em ambas as ombreiras e na verga da porta",
     "feedbackCorrect": "O sangue marca primeiro os lados da porta, e depois a parte de cima.",
     "feedbackWrong": {
       "a": "Isso indica onde o cordeiro seria comido, não o lugar do sangue.",
-      "c": "Isso aparece depois, na parte de cima da porta da casa."
+      "b": "Isso aparece depois, na parte de cima da porta da casa."
     },
     "hint": "Leia a ordem dos lugares citados no versículo.",
     "learningObjective": "Identificar onde o sangue seria colocado nas casas.",
@@ -2375,29 +2534,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cozida em água, com pães levedados"
-      },
-      {
-        "id": "b",
-        "text": "Crua, com ervas frescas e vinho"
-      },
-      {
-        "id": "c",
         "text": "Assada no fogo, com pães asmos e ervas amargas"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Frita em azeite, com frutas e mel"
+      },
+      {
+        "id": "c",
+        "text": "Cozida em água, com pães levedados"
+      },
+      {
+        "id": "d",
+        "text": "Crua, com ervas frescas e vinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "comerão a carne assada no fogo, com pães asmos; a comerão com ervas amargas",
     "feedbackCorrect": "Assada no fogo, com pão sem fermento e ervas amargas naquela noite.",
     "feedbackWrong": {
-      "a": "Cozida em água é justamente o que o texto manda não fazer.",
-      "b": "Êxodo 12:9 proíbe comer a carne crua na noite da Páscoa.",
-      "d": "O preparo citado é no fogo, com pães asmos e ervas amargas."
+      "b": "O preparo citado é no fogo, com pães asmos e ervas amargas.",
+      "c": "Cozida em água é justamente o que o texto manda não fazer.",
+      "d": "Êxodo 12:9 proíbe comer a carne crua na noite da Páscoa."
     },
     "hint": "Leia o preparo e os acompanhamentos citados.",
     "learningObjective": "Observar como a refeição pascal seria feita.",
@@ -2465,24 +2624,24 @@
     "options": [
       {
         "id": "a",
-        "text": "amargas"
-      },
-      {
-        "id": "b",
         "text": "doces"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "frescas"
+      },
+      {
+        "id": "c",
+        "text": "amargas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a comerão com ervas amargas",
     "feedbackCorrect": "O sabor amargo acompanhava a memória da servidão que ficava para trás.",
     "feedbackWrong": {
-      "b": "O texto escolhe justamente o sabor oposto para aquela refeição.",
-      "c": "O texto não fala do frescor, e sim do caráter dessas ervas."
+      "a": "O texto escolhe justamente o sabor oposto para aquela refeição.",
+      "b": "O texto não fala do frescor, e sim do caráter dessas ervas."
     },
     "hint": "Leia o último acompanhamento citado no versículo.",
     "learningObjective": "Lembrar o acompanhamento da refeição pascal.",
@@ -2497,9 +2656,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 12:13 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 12:13 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 12:13 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 12:13 a Hebreus 11:28?",
+    "prompt": "Que palavra liga Êxodo 12:13 a Hebreus 11:28?",
+    "cue": "Que palavra liga Êxodo 12:13 a Hebreus 11:28?",
     "verseRef": "Êxodo 12:13",
     "passageText": "O sangue será um sinal nas casas em que estiverdes; quando eu vir o sangue, passarei por vós, e não haverá entre vós praga destruidora, quando eu ferir a terra do Egito.",
     "passageA": {
@@ -2507,36 +2666,54 @@
       "text": "O sangue será um sinal nas casas em que estiverdes; quando eu vir o sangue, passarei por vós, e não haverá entre vós praga destruidora, quando eu ferir a terra do Egito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O sangue nas portas marca as casas que Deus poupará naquela noite."
+      "ref": "Hebreus 11:28",
+      "text": "Pela fé, celebrou a Páscoa e a aspersão do sangue, para que o exterminador não tocasse nos primogênitos dos israelitas."
     },
     "options": [
       {
         "id": "a",
-        "text": "As casas se salvam sozinhas"
+        "text": "Sinal: Deus dá um sinal de escolha"
       },
       {
         "id": "b",
-        "text": "O faraó poupa as casas marcadas"
+        "text": "Sangue: marca que protege, nos dois versos"
       },
       {
         "id": "c",
-        "text": "Sangue protege as casas marcadas"
+        "text": "Primogênitos: os filhos mais velhos morrem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "quando eu vir o sangue, passarei por vós",
-    "feedbackCorrect": "Ao ver o sinal, Deus passa sem trazer a praga destruidora à casa.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "O sangue será um sinal",
+    "feedbackCorrect": "Sangue aparece nos dois versos: a marca de sangue protege da destruição.",
     "feedbackWrong": {
-      "a": "Quem passa e poupa é Deus ao ver o sinal nas portas.",
-      "b": "O faraó não é quem decide poupar as casas naquela noite."
+      "a": "Sinal está só em Êxodo 12:13. Procure a palavra que está nos dois versos.",
+      "c": "Primogênitos está só em Hebreus 11:28. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Deus faz ao ver o sinal.",
-    "learningObjective": "Ligar o sangue nas portas à proteção de Deus.",
+    "hint": "Veja o que protege as casas naquela noite.",
+    "learningObjective": "Ligar o sangue nas portas de Êxodo à fé de Hebreus.",
     "evidence": [
-      "Êxodo 12:13"
-    ]
+      "Êxodo 12:13",
+      "Hebreus 11:28"
+    ],
+    "link": {
+      "a": [
+        "sangue",
+        "sinal",
+        "nas casas"
+      ],
+      "b": [
+        "aspersão do sangue",
+        "exterminador",
+        "primogênitos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue marca as casas que a destruição poupa, e Hebreus o lê pela fé."
+    }
   },
   {
     "id": "exodo-cam-exo-04-pascoa-01",
@@ -2588,7 +2765,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sangue"
+        "text": "praga"
       },
       {
         "id": "b",
@@ -2596,7 +2773,7 @@
       },
       {
         "id": "c",
-        "text": "praga"
+        "text": "sangue"
       }
     ],
     "correctOptionId": "b",
@@ -2604,8 +2781,8 @@
     "evidenceSpan": "quando eu vir o sangue, passarei por vós",
     "feedbackCorrect": "Ao ver o sinal, Deus passa sem atingir as casas marcadas na noite.",
     "feedbackWrong": {
-      "a": "Isso é o sinal visto por Deus, não a ligação entre ver e passar.",
-      "c": "Isso é o que não haverá nas casas marcadas pelo sinal."
+      "a": "Isso é o que não haverá nas casas marcadas pelo sinal.",
+      "c": "Isso é o sinal visto por Deus, não a ligação entre ver e passar."
     },
     "hint": "Procure a palavra que marca o momento em que Deus vê o sangue.",
     "learningObjective": "Reconhecer a ligação entre o sinal e a ação de Deus.",
@@ -2766,31 +2943,48 @@
     "options": [
       {
         "id": "a",
-        "text": "João Batista repete a Páscoa antiga"
-      },
-      {
-        "id": "b",
         "text": "Jesus é o Cordeiro de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cordeiros salvam por si mesmos"
+      },
+      {
+        "id": "c",
+        "text": "João Batista repete a Páscoa antiga"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quando eu vir o sangue, passarei por vós",
     "feedbackCorrect": "João chama Jesus de Cordeiro de Deus; nele a imagem do cordeiro pascal se cumpre.",
     "feedbackWrong": {
-      "a": "João anuncia uma pessoa, não repete o rito da noite do Egito.",
-      "c": "Na Páscoa, quem poupa as casas é Deus ao ver o sinal dado."
+      "b": "Na Páscoa, quem poupa as casas é Deus ao ver o sinal dado.",
+      "c": "João anuncia uma pessoa, não repete o rito da noite do Egito."
     },
     "hint": "Veja como João chama Jesus ao vê-lo chegar.",
     "learningObjective": "Relacionar o cordeiro pascal com a apresentação de Jesus.",
     "evidence": [
       "Êxodo 12:13",
       "João 1:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "o sangue",
+        "ferir a terra",
+        "casas em que"
+      ],
+      "b": [
+        "Cordeiro de Deus",
+        "se aproximava",
+        "João viu Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue do cordeiro livrava as casas; João chama Jesus de Cordeiro de Deus."
+    }
   },
   {
     "id": "exodo-pro-exo-04-pascoa-01",
@@ -2842,24 +3036,24 @@
     "options": [
       {
         "id": "a",
-        "text": "deuses do Egito"
-      },
-      {
-        "id": "b",
         "text": "terra do Egito"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "todos os primogênitos"
+      },
+      {
+        "id": "c",
+        "text": "deuses do Egito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "executarei juízo sobre todos os deuses do Egito",
     "feedbackCorrect": "Naquela noite, o juízo alcança também os poderes adorados no Egito.",
     "feedbackWrong": {
-      "b": "Isso nomeia o lugar da passagem, não o alvo além das pessoas.",
-      "c": "Isso é o alvo principal citado antes, não o alvo além dele."
+      "a": "Isso nomeia o lugar da passagem, não o alvo além das pessoas.",
+      "b": "Isso é o alvo principal citado antes, não o alvo além dele."
     },
     "hint": "Procure um alvo que não é gente nem animal.",
     "learningObjective": "Sustentar com o texto o alcance do juízo daquela noite.",
@@ -2882,7 +3076,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus poupa as casas marcadas pelo sangue do cordeiro"
+        "text": "O faraó decide poupar quem marcou as portas"
       },
       {
         "id": "b",
@@ -2894,17 +3088,17 @@
       },
       {
         "id": "d",
-        "text": "O faraó decide poupar quem marcou as portas"
+        "text": "Deus poupa as casas marcadas pelo sangue do cordeiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quando eu vir o sangue, passarei por vós",
     "feedbackCorrect": "Quem vê o sangue e passa poupando a casa é o próprio Deus.",
     "feedbackWrong": {
+      "a": "O faraó não aparece poupando casas na promessa de Êxodo 12:13.",
       "b": "Ao sinal está ligada a promessa de não haver praga na casa.",
-      "c": "O texto põe a ação de poupar em Deus, não na força de Israel.",
-      "d": "O faraó não aparece poupando casas na promessa de Êxodo 12:13."
+      "c": "O texto põe a ação de poupar em Deus, não na força de Israel."
     },
     "hint": "Julgue cada leitura por quem vê o sinal e age.",
     "learningObjective": "Escolher a interpretação sustentada sobre a proteção pascal.",
@@ -2977,11 +3171,11 @@
       },
       {
         "id": "b",
-        "text": "festa"
+        "text": "ceia"
       },
       {
         "id": "c",
-        "text": "ceia"
+        "text": "festa"
       }
     ],
     "correctOptionId": "a",
@@ -2989,8 +3183,8 @@
     "evidenceSpan": "essa é a Páscoa do Senhor",
     "feedbackCorrect": "Aquela noite de passagem e saída recebe esse nome dado por Deus.",
     "feedbackWrong": {
-      "b": "Isso é genérico; o texto dá um nome próprio àquela noite.",
-      "c": "Isso descreve uma refeição, mas não é o nome dado aqui."
+      "b": "Isso descreve uma refeição, mas não é o nome dado aqui.",
+      "c": "Isso é genérico; o texto dá um nome próprio àquela noite."
     },
     "hint": "Leia a última frase do versículo sobre a refeição.",
     "learningObjective": "Lembrar o nome que carrega o sentido daquela noite.",
@@ -3021,23 +3215,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Sangue em portas ainda é exigido"
+        "text": "Cristo é o Cordeiro pascal"
       },
       {
         "id": "b",
-        "text": "Cristo é o Cordeiro pascal"
+        "text": "Sangue em portas ainda é exigido"
       },
       {
         "id": "c",
         "text": "Paulo manda repetir o rito egípcio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o colocarão em ambas as ombreiras e na verga da porta",
     "feedbackCorrect": "Paulo chama Cristo de nosso Cordeiro pascal oferecido por nós.",
     "feedbackWrong": {
-      "a": "A exigência daquela noite aponta para Cristo em Paulo, não se repete.",
+      "b": "A exigência daquela noite aponta para Cristo em Paulo, não se repete.",
       "c": "Paulo aponta para Cristo já oferecido, não para repetir o rito."
     },
     "hint": "Veja como Paulo chama Cristo nesse trecho.",
@@ -3045,7 +3239,25 @@
     "evidence": [
       "Êxodo 12:7",
       "1 Coríntios 5:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "o sangue",
+        "pegarão",
+        "nas casas"
+      ],
+      "b": [
+        "Cordeiro pascal",
+        "velho fermento",
+        "nova massa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue da Páscoa aponta para Cristo, o Cordeiro pascal oferecido por nós.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-05-mar-01",
@@ -3097,24 +3309,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mar em seco"
-      },
-      {
-        "id": "b",
         "text": "sua direita"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "águas formando"
+      },
+      {
+        "id": "c",
+        "text": "mar em seco"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os filhos de Israel atravessaram o mar em seco",
     "feedbackCorrect": "O povo passa pelo meio do mar como quem pisa em terra seca.",
     "feedbackWrong": {
-      "b": "Isso indica um dos lados das águas, não por onde passam.",
-      "c": "Isso descreve as águas dos lados, não o caminho do povo."
+      "a": "Isso indica um dos lados das águas, não por onde passam.",
+      "b": "Isso descreve as águas dos lados, não o caminho do povo."
     },
     "hint": "Procure o caminho pisado pelo povo.",
     "learningObjective": "Identificar a travessia de Israel pelo mar.",
@@ -3141,7 +3353,7 @@
       },
       {
         "id": "b",
-        "text": "Não temer e ver o livramento do Senhor"
+        "text": "Não falar com Moisés até o amanhecer"
       },
       {
         "id": "c",
@@ -3149,17 +3361,17 @@
       },
       {
         "id": "d",
-        "text": "Não falar com Moisés até o amanhecer"
+        "text": "Não temer e ver o livramento do Senhor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Não temais; aquietai-vos e vejam o livramento do Senhor",
     "feedbackCorrect": "Diante do medo, Moisés chama o povo a parar e ver Deus agir.",
     "feedbackWrong": {
       "a": "Nenhum prazo de sete dias é citado nessa fala de Moisés.",
-      "c": "A ordem aqui é sobre medo e confiança, não sobre voltar.",
-      "d": "Moisés fala justamente ao povo; não há silêncio até o amanhecer."
+      "b": "Moisés fala justamente ao povo; não há silêncio até o amanhecer.",
+      "c": "A ordem aqui é sobre medo e confiança, não sobre voltar."
     },
     "hint": "Leia a primeira ordem de Moisés ao povo.",
     "learningObjective": "Observar a resposta pedida ao povo encurralado.",
@@ -3259,9 +3471,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 14:14 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 14:14 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 14:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 14:14 a Efésios 6:12?",
+    "prompt": "Que palavra liga Êxodo 14:14 a Efésios 6:12?",
+    "cue": "Que palavra liga Êxodo 14:14 a Efésios 6:12?",
     "verseRef": "Êxodo 14:14",
     "passageText": "O Senhor lutará por vocês, e vocês se calarão.",
     "passageA": {
@@ -3269,36 +3481,54 @@
       "text": "O Senhor lutará por vocês, e vocês se calarão."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Entre o Egito e o mar, a salvação é do Senhor, não da força própria."
+      "ref": "Efésios 6:12",
+      "text": "Porque não lutamos contra o sangue e a carne, mas sim contra os principados, contra as potestades, contra os dominadores deste mundo tenebroso, contra as forças espirituais do mal, nas regiões celestes."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus luta pelo povo"
+        "text": "Luta: a batalha não é de carne e sangue"
       },
       {
         "id": "b",
-        "text": "O povo vence sozinho"
+        "text": "Calarão: vocês ficam em silêncio"
       },
       {
         "id": "c",
-        "text": "O mar salva por acaso"
+        "text": "Principados: forças espirituais do mal"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "O Senhor lutará por vocês, e vocês se calarão",
-    "feedbackCorrect": "Encurralado, Israel aprende que quem peleja por ele é o Senhor.",
+    "evidenceSpan": "O Senhor lutará por vocês",
+    "feedbackCorrect": "Luta, na mesma raiz de lutará, aparece nos dois versos: quem luta não é o povo.",
     "feedbackWrong": {
-      "b": "O texto tira a luta das mãos do povo e a põe nas de Deus.",
-      "c": "O mar se abre pela ação do Senhor, não por sorte do povo."
+      "b": "Calarão está só em Êxodo 14:14. Procure a palavra que está nos dois versos.",
+      "c": "Principados está só em Efésios 6:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem é o sujeito da luta anunciada.",
-    "learningObjective": "Ligar a travessia à ação salvadora do Senhor.",
+    "hint": "Veja quem trava a batalha nos dois textos.",
+    "learningObjective": "Ligar a batalha que Deus trava à luta espiritual de Efésios.",
     "evidence": [
-      "Êxodo 14:14"
-    ]
+      "Êxodo 14:14",
+      "Efésios 6:12"
+    ],
+    "link": {
+      "a": [
+        "lutará",
+        "calarão",
+        "O Senhor"
+      ],
+      "b": [
+        "lutamos",
+        "carne",
+        "principados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus luta pelo povo no Êxodo; em Efésios a luta não é de carne e sangue."
+    }
   },
   {
     "id": "exodo-cam-exo-05-mar-01",
@@ -3350,24 +3580,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mar"
+        "text": "para"
       },
       {
         "id": "b",
-        "text": "mão"
+        "text": "mar"
       },
       {
         "id": "c",
-        "text": "para"
+        "text": "mão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que os filhos de Israel passem pelo meio do mar em seco",
     "feedbackCorrect": "O mar se divide com um alvo, o povo passar pelo meio em seco.",
     "feedbackWrong": {
-      "a": "Isso é o que será dividido, não o alvo da ação de Deus.",
-      "b": "Isso é o que Moisés estende, não o alvo de dividir o mar."
+      "b": "Isso é o que será dividido, não o alvo da ação de Deus.",
+      "c": "Isso é o que Moisés estende, não o alvo de dividir o mar."
     },
     "hint": "Olhe o alvo da ordem dada a Moisés.",
     "learningObjective": "Reconhecer o marcador de propósito na ordem de Deus.",
@@ -3390,29 +3620,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se coloca entre Israel e os perseguidores"
-      },
-      {
-        "id": "b",
-        "text": "O faraó desiste de perseguir durante a noite toda"
-      },
-      {
-        "id": "c",
         "text": "Moisés negocia uma trégua com os cavaleiros"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Deus se coloca entre Israel e os perseguidores"
+      },
+      {
+        "id": "c",
         "text": "Israel se esconde sozinho atrás das águas do mar"
+      },
+      {
+        "id": "d",
+        "text": "O faraó desiste de perseguir durante a noite toda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "passou entre o acampamento dos egípcios e o acampamento de Israel",
     "feedbackCorrect": "Anjo e nuvem ficam entre os dois acampamentos durante a noite.",
     "feedbackWrong": {
-      "b": "Os egípcios continuam perto; só não podem se aproximar de Israel.",
-      "c": "Não há negociação; há separação feita pela presença de Deus.",
-      "d": "Quem se interpõe é Deus, não um esconderijo achado por Israel."
+      "a": "Não há negociação; há separação feita pela presença de Deus.",
+      "c": "Quem se interpõe é Deus, não um esconderijo achado por Israel.",
+      "d": "Os egípcios continuam perto; só não podem se aproximar de Israel."
     },
     "hint": "Veja onde a nuvem se posiciona naquela noite.",
     "learningObjective": "Relacionar a proteção de Deus com a travessia.",
@@ -3528,11 +3758,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel venceu pela espada"
+        "text": "Egípcios creram e se salvaram"
       },
       {
         "id": "b",
-        "text": "Egípcios creram e se salvaram"
+        "text": "Israel venceu pela espada"
       },
       {
         "id": "c",
@@ -3544,15 +3774,32 @@
     "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
     "feedbackCorrect": "Hebreus relê a travessia como passo de fé do povo de Deus.",
     "feedbackWrong": {
-      "a": "A travessia é livramento de Deus, não vitória pela espada.",
-      "b": "Os egípcios que tentaram passar foram vencidos nas águas."
+      "a": "Os egípcios que tentaram passar foram vencidos nas águas.",
+      "b": "A travessia é livramento de Deus, não vitória pela espada."
     },
     "hint": "Veja como Hebreus resume a travessia do povo.",
     "learningObjective": "Relacionar a confiança de Israel com a fé em Hebreus.",
     "evidence": [
       "Êxodo 14:31",
       "Hebreus 11:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "confiou no Senhor",
+        "seu servo",
+        "Israel viu"
+      ],
+      "b": [
+        "Pela fé",
+        "terra seca",
+        "mar Vermelho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Confiar no Senhor é a mesma fé que atravessa o mar em Hebreus."
+    }
   },
   {
     "id": "exodo-pro-exo-05-mar-01",
@@ -3608,20 +3855,20 @@
       },
       {
         "id": "b",
-        "text": "confiou"
+        "text": "viu"
       },
       {
         "id": "c",
-        "text": "viu"
+        "text": "confiou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
     "feedbackCorrect": "Depois de ver o poder de Deus, o povo responde confiando nele.",
     "feedbackWrong": {
       "a": "Temer acompanha a resposta, mas a fé é nomeada pelo outro verbo.",
-      "c": "Ver vem antes; a resposta de fé aparece ligada ao Senhor no fim."
+      "b": "Ver vem antes; a resposta de fé aparece ligada ao Senhor no fim."
     },
     "hint": "Procure a resposta final do povo a Deus.",
     "learningObjective": "Sustentar com o texto a resposta de fé de Israel.",
@@ -3644,29 +3891,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés obriga o povo a fingir confiança em Deus"
-      },
-      {
-        "id": "b",
         "text": "A confiança nasce de ver o livramento de Deus"
       },
       {
+        "id": "b",
+        "text": "Moisés obriga o povo a fingir confiança em Deus"
+      },
+      {
         "id": "c",
-        "text": "Confiar é desnecessário depois de sair do Egito"
+        "text": "O povo já confiava do mesmo jeito antes do mar"
       },
       {
         "id": "d",
-        "text": "O povo já confiava do mesmo jeito antes do mar"
+        "text": "Confiar é desnecessário depois de sair do Egito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
     "feedbackCorrect": "Israel vê o poder de Deus contra o Egito e responde com temor e fé.",
     "feedbackWrong": {
-      "a": "O texto descreve temor e fé do povo, não fingimento imposto.",
-      "c": "A confiança aparece justamente como fruto do livramento visto.",
-      "d": "Antes, o povo está com medo; a confiança é narrada depois de ver."
+      "b": "O texto descreve temor e fé do povo, não fingimento imposto.",
+      "c": "Antes, o povo está com medo; a confiança é narrada depois de ver.",
+      "d": "A confiança aparece justamente como fruto do livramento visto."
     },
     "hint": "Veja a ordem entre ver o poder e confiar.",
     "learningObjective": "Escolher a interpretação sustentada sobre a fé do povo.",
@@ -3736,24 +3983,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cananeus"
-      },
-      {
-        "id": "b",
         "text": "filisteus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "egípcios"
+      },
+      {
+        "id": "c",
+        "text": "cananeus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor livrou Israel naquele dia das mãos dos egípcios",
     "feedbackCorrect": "O livramento fecha o arco de quem escravizava e perseguia o povo.",
     "feedbackWrong": {
-      "a": "Esses povos aparecem depois na história, não na perseguição do mar.",
-      "b": "Quem persegue Israel até o mar é o exército do Egito."
+      "a": "Quem persegue Israel até o mar é o exército do Egito.",
+      "c": "Esses povos aparecem depois na história, não na perseguição do mar."
     },
     "hint": "Veja quem perseguia o povo até o mar.",
     "learningObjective": "Lembrar de quem Deus livrou Israel no mar.",
@@ -3784,15 +4031,15 @@
     "options": [
       {
         "id": "a",
-        "text": "O mar esconde o exército vivo"
+        "text": "Israel se afoga junto no mar"
       },
       {
         "id": "b",
-        "text": "Águas vencem os adversários"
+        "text": "O mesmo mar salva e julga"
       },
       {
         "id": "c",
-        "text": "Israel se afoga junto no mar"
+        "text": "O mar esconde o exército vivo"
       }
     ],
     "correctOptionId": "b",
@@ -3800,15 +4047,33 @@
     "evidenceSpan": "os filhos de Israel atravessaram o mar em seco",
     "feedbackCorrect": "O salmo relê o mar lembrando as águas sobre os adversários de Israel.",
     "feedbackWrong": {
-      "a": "O salmo fala de águas cobrindo, não de exército escondido vivo.",
-      "c": "Israel atravessa em seco; quem é vencido é o perseguidor."
+      "a": "Israel atravessa em seco; quem é vencido é o perseguidor.",
+      "c": "O salmo fala de águas cobrindo, não de exército escondido vivo."
     },
     "hint": "Compare o destino dos adversários nos dois trechos.",
     "learningObjective": "Ligar a travessia à memória cantada nos Salmos.",
     "evidence": [
       "Êxodo 14:22",
       "Salmos 106:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "em seco",
+        "à sua direita",
+        "à sua esquerda"
+      ],
+      "b": [
+        "cobriram",
+        "escapou",
+        "opressores"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mar fica seco para Israel e cobre os opressores: o mesmo mar salva e julga.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-06-mana-01",
@@ -3860,7 +4125,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pão"
+        "text": "povo"
       },
       {
         "id": "b",
@@ -3868,16 +4133,16 @@
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "pão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que vos farei chover do céu pão",
     "feedbackCorrect": "Pão do céu é o sustento que o povo colherá a cada manhã.",
     "feedbackWrong": {
-      "b": "Isso é de onde vem o sustento, não o alimento colhido.",
-      "c": "Isso é quem sai para colher, não o que cai do céu."
+      "a": "Isso é quem sai para colher, não o que cai do céu.",
+      "b": "Isso é de onde vem o sustento, não o alimento colhido."
     },
     "hint": "Procure o que será colhido pelo povo.",
     "learningObjective": "Identificar o alimento dado por Deus no deserto.",
@@ -3900,7 +4165,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ofereceu sacrifícios junto ao monte"
+        "text": "Pediu água com calma e esperou"
       },
       {
         "id": "b",
@@ -3912,7 +4177,7 @@
       },
       {
         "id": "d",
-        "text": "Pediu água com calma e esperou"
+        "text": "Ofereceu sacrifícios junto ao monte"
       }
     ],
     "correctOptionId": "c",
@@ -3920,9 +4185,9 @@
     "evidenceSpan": "toda a congregação dos filhos de Israel se queixou contra Moisés e Arão",
     "feedbackCorrect": "A fome vira queixa coletiva contra Moisés e Arão no deserto.",
     "feedbackWrong": {
-      "a": "Nenhum sacrifício é citado nessa chegada ao deserto de Sim.",
+      "a": "O texto fala de queixa aberta, não de pedido calmo ao líder.",
       "b": "O povo fala do Egito, mas não volta para lá durante a noite.",
-      "d": "O texto fala de queixa aberta, não de pedido calmo ao líder."
+      "d": "Nenhum sacrifício é citado nessa chegada ao deserto de Sim."
     },
     "hint": "Leia a atitude do povo ao chegar ao deserto.",
     "learningObjective": "Observar a reação do povo diante da fome.",
@@ -3990,24 +4255,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mesmo"
-      },
-      {
-        "id": "b",
         "text": "pouco"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "dobro"
+      },
+      {
+        "id": "c",
+        "text": "mesmo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "será o dobro do que colhem nos outros dias",
     "feedbackCorrect": "No sexto dia, a porção preparada sustenta também o dia seguinte.",
     "feedbackWrong": {
-      "a": "Nos outros dias é uma porção; no sexto, o texto muda a medida.",
-      "b": "A ordem é preparar mais, não menos, no sexto dia da semana."
+      "a": "A ordem é preparar mais, não menos, no sexto dia da semana.",
+      "c": "Nos outros dias é uma porção; no sexto, o texto muda a medida."
     },
     "hint": "Compare o sexto dia com os outros dias.",
     "learningObjective": "Lembrar a porção dobrada do sexto dia.",
@@ -4022,9 +4287,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 16:4 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 16:4 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 16:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
+    "prompt": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
+    "cue": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
     "verseRef": "Êxodo 16:4–5",
     "passageText": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não. E acontecerá que, no sexto dia, vocês prepararão o que colherem, e será o dobro do que colhem nos outros dias.",
     "passageA": {
@@ -4032,36 +4297,54 @@
       "text": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus sustenta o povo livre da fome, ensinando confiança dia a dia."
+      "ref": "Salmos 78:24",
+      "text": "E fez chover maná sobre eles, para que se alimentassem, e lhes deu o cereal do céu."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo volta ao Egito"
+        "text": "Chover: Deus faz chover sustento, nos dois versos"
       },
       {
         "id": "b",
-        "text": "O deserto alimenta sozinho"
+        "text": "Cereal: o alimento que Deus dá"
       },
       {
         "id": "c",
-        "text": "Deus sustenta a cada dia"
+        "text": "Prova: Deus testa o povo no deserto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "colherá diariamente a porção de cada dia",
-    "feedbackCorrect": "Um dia por vez, o povo aprende que seu sustento vem de Deus.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "vos farei chover do céu pão",
+    "feedbackCorrect": "Chover aparece nos dois versos: Deus faz chover o sustento do povo.",
     "feedbackWrong": {
-      "a": "Deus sustenta o povo no caminho, sem devolvê-lo à servidão.",
-      "b": "Quem faz chover o pão é Deus, não o deserto por si mesmo."
+      "b": "Cereal está só em Salmos 78:24. Procure a palavra que está nos dois versos.",
+      "c": "Prova está só em Êxodo 16:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o ritmo da colheita anunciada por Deus.",
-    "learningObjective": "Ligar o maná ao sustento diário de Deus.",
+    "hint": "Veja o que Deus faz cair do céu.",
+    "learningObjective": "Ligar a chuva de pão do céu de Êxodo ao sustento do salmo.",
     "evidence": [
-      "Êxodo 16:4"
-    ]
+      "Êxodo 16:4",
+      "Salmos 78:24"
+    ],
+    "link": {
+      "a": [
+        "chover",
+        "à prova",
+        "a minha lei"
+      ],
+      "b": [
+        "fez chover",
+        "cereal do céu",
+        "alimentassem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus faz chover o sustento no deserto, e o salmo lembra que ele o deu."
+    }
   },
   {
     "id": "exodo-cam-exo-06-mana-01",
@@ -4113,7 +4396,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para"
+        "text": "dia"
       },
       {
         "id": "b",
@@ -4121,16 +4404,16 @@
       },
       {
         "id": "c",
-        "text": "dia"
+        "text": "para"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que eu o coloque à prova",
     "feedbackCorrect": "A colheita diária forma o povo, provando se anda na lei de Deus.",
     "feedbackWrong": {
-      "b": "Isso indica a origem do pão, não o alvo da colheita diária.",
-      "c": "Isso marca o ritmo, não o alvo que Deus declara para o povo."
+      "a": "Isso marca o ritmo, não o alvo que Deus declara para o povo.",
+      "b": "Isso indica a origem do pão, não o alvo da colheita diária."
     },
     "hint": "Olhe o alvo declarado por Deus.",
     "learningObjective": "Reconhecer o marcador de propósito no maná.",
@@ -4247,20 +4530,20 @@
       },
       {
         "id": "b",
-        "text": "manhã"
+        "text": "tarde"
       },
       {
         "id": "c",
-        "text": "tarde"
+        "text": "manhã"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "à tarde, vocês saberão que foi o Senhor quem vos tirou da terra do Egito",
     "feedbackCorrect": "Antes da glória da manhã, o povo reconhece quem o libertou.",
     "feedbackWrong": {
       "a": "O texto divide a resposta entre dois momentos claros do dia.",
-      "b": "A manhã é ligada à glória vista pelo povo no versículo seguinte."
+      "c": "A manhã é ligada à glória vista pelo povo no versículo seguinte."
     },
     "hint": "Leia o primeiro momento citado por Moisés e Arão.",
     "learningObjective": "Compreender os dois momentos da resposta de Deus.",
@@ -4291,7 +4574,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deserto prova força humana"
+        "text": "Só pão sustenta o ser humano"
       },
       {
         "id": "b",
@@ -4299,7 +4582,7 @@
       },
       {
         "id": "c",
-        "text": "Só pão sustenta o ser humano"
+        "text": "Deserto prova força humana"
       }
     ],
     "correctOptionId": "b",
@@ -4307,15 +4590,32 @@
     "evidenceSpan": "colherá diariamente a porção de cada dia",
     "feedbackCorrect": "Moisés relê o maná como lição de viver de tudo que Deus diz.",
     "feedbackWrong": {
-      "a": "A lição é depender de Deus, não provar força própria no deserto.",
-      "c": "Deuteronômio nega justamente que só de pão viva o homem."
+      "a": "Deuteronômio nega justamente que só de pão viva o homem.",
+      "c": "A lição é depender de Deus, não provar força própria no deserto."
     },
     "hint": "Veja a lição que Moisés tira do maná depois.",
     "learningObjective": "Relacionar o maná com a dependência da palavra de Deus.",
     "evidence": [
       "Êxodo 16:4",
       "Deuteronômio 8:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a minha lei",
+        "à prova",
+        "colherá"
+      ],
+      "b": [
+        "procede da boca",
+        "somente de pão",
+        "homem não viverá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O homem vive do que procede da boca do Senhor, e não só de pão."
+    }
   },
   {
     "id": "exodo-pro-exo-06-mana-01",
@@ -4367,23 +4667,23 @@
     "options": [
       {
         "id": "a",
-        "text": "murmurações"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "murmurações"
       },
       {
         "id": "c",
         "text": "manhã"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pela manhã vereis a glória do Senhor",
     "feedbackCorrect": "A resposta de Deus à queixa é mostrar sua presença gloriosa ao povo.",
     "feedbackWrong": {
-      "a": "Isso é o que Deus ouviu do povo, não o que ele mostrará.",
+      "b": "Isso é o que Deus ouviu do povo, não o que ele mostrará.",
       "c": "Isso marca o momento do dia, não o que o povo verá de Deus."
     },
     "hint": "Procure o que Deus mostrará de si mesmo.",
@@ -4407,11 +4707,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus errou ao tirar o povo de onde comia a fartar"
+        "text": "Reclamar é o caminho que Deus aprova para ser ouvido"
       },
       {
         "id": "b",
-        "text": "O Egito era de fato o melhor lugar para Israel viver"
+        "text": "Deus errou ao tirar o povo de onde comia a fartar"
       },
       {
         "id": "c",
@@ -4419,7 +4719,7 @@
       },
       {
         "id": "d",
-        "text": "Reclamar é o caminho que Deus aprova para ser ouvido"
+        "text": "O Egito era de fato o melhor lugar para Israel viver"
       }
     ],
     "correctOptionId": "c",
@@ -4427,9 +4727,9 @@
     "evidenceSpan": "comíamos pão a fartar",
     "feedbackCorrect": "Escravo, o povo comia; livre e com fome, ele embeleza o passado.",
     "feedbackWrong": {
-      "a": "Deus responde com pão sem admitir erro na libertação do povo.",
-      "b": "A fartura lembrada era dentro da servidão que Deus desfez.",
-      "d": "Deus ouve apesar da queixa, não porque a aprove como caminho."
+      "a": "Deus ouve apesar da queixa, não porque a aprove como caminho.",
+      "b": "Deus responde com pão sem admitir erro na libertação do povo.",
+      "d": "A fartura lembrada era dentro da servidão que Deus desfez."
     },
     "hint": "Compare a lembrança do Egito com a condição real lá.",
     "learningObjective": "Escolher a interpretação sustentada sobre a memória do povo.",
@@ -4499,23 +4799,23 @@
     "options": [
       {
         "id": "a",
-        "text": "prova"
+        "text": "guerra"
       },
       {
         "id": "b",
-        "text": "guerra"
+        "text": "prova"
       },
       {
         "id": "c",
         "text": "festa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que eu o coloque à prova",
     "feedbackCorrect": "Cada manhã prova se o povo confia e anda segundo a lei de Deus.",
     "feedbackWrong": {
-      "b": "Nenhum confronto é citado como alvo da colheita diária.",
+      "a": "Nenhum confronto é citado como alvo da colheita diária.",
       "c": "O foco aqui é confiança testada, não celebração no deserto."
     },
     "hint": "Leia o alvo que Deus declara para a colheita.",
@@ -4531,9 +4831,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Êxodo 16:4 a João 6:31?",
-    "prompt": "O que liga Êxodo 16:4 a João 6:31?",
-    "cue": "O que liga Êxodo 16:4 a João 6:31?",
+    "question": "O que liga Êxodo 16:4 a João 6:51?",
+    "prompt": "O que liga Êxodo 16:4 a João 6:51?",
+    "cue": "O que liga Êxodo 16:4 a João 6:51?",
     "verseRef": "Êxodo 16:4",
     "passageText": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não.",
     "passageA": {
@@ -4541,37 +4841,55 @@
       "text": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não."
     },
     "passageB": {
-      "ref": "João 6:31",
-      "text": "Nossos pais comeram o maná no deserto, como está escrito: Deu-lhes a comer o pão do céu."
+      "ref": "João 6:51",
+      "text": "Sou o pão vivo que desceu do céu; se alguém comer deste pão viverá eternamente; e o pão que eu darei pela vida do mundo é a minha carne."
     },
     "options": [
       {
         "id": "a",
-        "text": "Maná continua caindo hoje igual"
-      },
-      {
-        "id": "b",
         "text": "Moisés é o pão da vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Jesus é o pão do céu"
+      },
+      {
+        "id": "c",
+        "text": "Maná continua caindo hoje igual"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eis que vos farei chover do céu pão",
-    "feedbackCorrect": "A multidão cita o maná, e Jesus se apresenta como o pão verdadeiro.",
+    "feedbackCorrect": "Jesus se apresenta como o pão vivo que desceu do céu, o que o maná anunciava.",
     "feedbackWrong": {
-      "a": "João não promete maná caindo, e sim aponta para Jesus presente.",
-      "b": "Moisés anuncia o pão; quem se apresenta como pão é Jesus."
+      "a": "Moisés anuncia o pão; quem se apresenta como pão é Jesus.",
+      "c": "João não promete maná caindo, e sim o pão que é Jesus."
     },
-    "hint": "Veja quem Jesus diz ser diante da multidão.",
+    "hint": "Veja quem diz ser o pão que desceu do céu.",
     "learningObjective": "Ligar o maná do deserto a Jesus em João.",
     "evidence": [
       "Êxodo 16:4",
-      "João 6:31"
-    ]
+      "João 6:51"
+    ],
+    "link": {
+      "a": [
+        "farei chover",
+        "cada dia",
+        "à prova"
+      ],
+      "b": [
+        "desceu do céu",
+        "viverá eternamente",
+        "vida do mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O pão que Deus fez chover do céu aponta para Jesus, o pão vivo que desceu.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-07-sinai-01",
@@ -4623,23 +4941,23 @@
     "options": [
       {
         "id": "a",
-        "text": "reino de sacerdotes"
+        "text": "nação santa"
       },
       {
         "id": "b",
-        "text": "nação santa"
+        "text": "reino de sacerdotes"
       },
       {
         "id": "c",
         "text": "filhos de Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
     "feedbackCorrect": "Todo o povo é chamado a servir diante de Deus como sacerdotes.",
     "feedbackWrong": {
-      "b": "Nação santa fala de separação; o título de serviço diante de Deus é outro.",
+      "a": "Nação santa fala de separação; o título de serviço diante de Deus é outro.",
       "c": "Isso nomeia a quem Moisés falará, não o título dado por Deus aqui."
     },
     "hint": "Pense em quem serve diante de Deus pelos outros.",
@@ -4667,25 +4985,25 @@
       },
       {
         "id": "b",
-        "text": "Por um caminho escondido feito pelo povo"
+        "text": "Sobre asas de águia, trazendo o povo até ele"
       },
       {
         "id": "c",
-        "text": "Nos ombros dos anciãos durante a travessia"
+        "text": "Por um caminho escondido feito pelo povo"
       },
       {
         "id": "d",
-        "text": "Sobre asas de águia, trazendo o povo até ele"
+        "text": "Nos ombros dos anciãos durante a travessia"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como os levei sobre asas de águia e os trouxe até Mim",
     "feedbackCorrect": "A imagem mostra Deus carregando o povo que não se salvou sozinho.",
     "feedbackWrong": {
       "a": "Carros do faraó foram vencidos no mar, não usados por Israel.",
-      "b": "Quem carrega o povo na imagem de Deus é o próprio Deus.",
-      "c": "Anciãos recebem as palavras depois; não carregam o povo aqui."
+      "c": "Quem carrega o povo na imagem de Deus é o próprio Deus.",
+      "d": "Anciãos recebem as palavras depois; não carregam o povo aqui."
     },
     "hint": "Leia a imagem que Deus usa para sua ação.",
     "learningObjective": "Observar como Deus descreve a libertação de Israel.",
@@ -4753,7 +5071,7 @@
     "options": [
       {
         "id": "a",
-        "text": "monte"
+        "text": "terra"
       },
       {
         "id": "b",
@@ -4761,7 +5079,7 @@
       },
       {
         "id": "c",
-        "text": "terra"
+        "text": "monte"
       }
     ],
     "correctOptionId": "b",
@@ -4769,8 +5087,8 @@
     "evidenceSpan": "e guardarem a minha aliança",
     "feedbackCorrect": "Ouvir e guardar a aliança marcam o povo que pertence a Deus.",
     "feedbackWrong": {
-      "a": "O monte é o lugar do encontro, não o compromisso do povo.",
-      "c": "A terra toda é de Deus; o que o povo guarda é outra coisa."
+      "a": "A terra toda é de Deus; o que o povo guarda é outra coisa.",
+      "c": "O monte é o lugar do encontro, não o compromisso do povo."
     },
     "hint": "Leia o segundo compromisso pedido ao povo.",
     "learningObjective": "Lembrar o compromisso central proposto no Sinai.",
@@ -4785,9 +5103,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 19:6 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 19:6 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 19:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
+    "prompt": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
+    "cue": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
     "verseRef": "Êxodo 19:6",
     "passageText": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel.",
     "passageA": {
@@ -4795,36 +5113,54 @@
       "text": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A libertação tem destino, um povo que pertence a Deus e serve diante das nações."
+      "ref": "Apocalipse 1:6",
+      "text": "E nos constituiu reino e sacerdotes para Deus, seu Pai; a ele sejam a glória e o domínio pelos séculos dos séculos. Amém!"
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo sem nenhuma vocação"
+        "text": "Glória: a glória é de Deus"
       },
       {
         "id": "b",
-        "text": "Libertos para servir a Deus"
+        "text": "Palavras: Moisés fala ao povo"
       },
       {
         "id": "c",
-        "text": "Libertos para viver isolados"
+        "text": "Reino: Deus faz do povo um reino"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
-    "feedbackCorrect": "Sair do Egito leva a pertencer a Deus e servir como sacerdotes.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "um reino de sacerdotes",
+    "feedbackCorrect": "Reino aparece nos dois versos: Deus faz do povo um reino de sacerdotes.",
     "feedbackWrong": {
-      "a": "O texto dá ao povo uma vocação clara diante das nações.",
-      "c": "Sacerdotes servem diante de Deus pelos outros, não isolados."
+      "a": "Glória está só em Apocalipse 1:6. Procure a palavra que está nos dois versos.",
+      "b": "Palavras está só em Êxodo 19:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o título que Deus dá ao povo liberto.",
-    "learningObjective": "Ligar a libertação à vocação de pertencer a Deus.",
+    "hint": "Veja o que Deus faz do povo.",
+    "learningObjective": "Ligar o reino de sacerdotes do Sinai ao reino de Apocalipse.",
     "evidence": [
-      "Êxodo 19:6"
-    ]
+      "Êxodo 19:6",
+      "Apocalipse 1:6"
+    ],
+    "link": {
+      "a": [
+        "reino",
+        "nação santa",
+        "palavras"
+      ],
+      "b": [
+        "reino",
+        "seu Pai",
+        "glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus faz de um povo um reino que lhe serve, nos dois textos."
+    }
   },
   {
     "id": "exodo-cam-exo-07-sinai-01",
@@ -4876,24 +5212,24 @@
     "options": [
       {
         "id": "a",
-        "text": "até Mim"
-      },
-      {
-        "id": "b",
         "text": "egípcios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "asas de águia"
+      },
+      {
+        "id": "c",
+        "text": "até Mim"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como os levei sobre asas de águia e os trouxe até Mim",
     "feedbackCorrect": "Deus carrega o povo como águia carrega os filhotes no voo.",
     "feedbackWrong": {
-      "a": "Isso indica o destino do povo, não a imagem com asas.",
-      "b": "Isso nomeia quem sofreu a ação de Deus, não a imagem usada."
+      "a": "Isso nomeia quem sofreu a ação de Deus, não a imagem usada.",
+      "c": "Isso indica o destino do povo, não a imagem com asas."
     },
     "hint": "Procure a imagem tirada da natureza na fala de Deus.",
     "learningObjective": "Reconhecer a imagem do cuidado de Deus no Sinai.",
@@ -4916,29 +5252,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo responde junto que fará o que Deus disse"
-      },
-      {
-        "id": "b",
-        "text": "O povo pede um rei antes de ouvir a proposta"
-      },
-      {
-        "id": "c",
         "text": "Os anciãos recusam ouvir as palavras de Deus"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "O povo responde junto que fará o que Deus disse"
+      },
+      {
+        "id": "c",
         "text": "Moisés responde sozinho, sem consultar o povo"
+      },
+      {
+        "id": "d",
+        "text": "O povo pede um rei antes de ouvir a proposta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todo o povo respondeu em uníssono",
     "feedbackCorrect": "Anciãos ouvem, e todo o povo responde junto que obedecerá a Deus.",
     "feedbackWrong": {
-      "b": "Nenhum pedido de rei aparece nessa chegada ao monte Sinai.",
-      "c": "Os anciãos recebem as palavras e o povo responde aceitando.",
-      "d": "Moisés relata a Deus justamente as palavras ditas pelo povo."
+      "a": "Os anciãos recebem as palavras e o povo responde aceitando.",
+      "c": "Moisés relata a Deus justamente as palavras ditas pelo povo.",
+      "d": "Nenhum pedido de rei aparece nessa chegada ao monte Sinai."
     },
     "hint": "Veja quem responde e de que modo responde.",
     "learningObjective": "Relacionar a proposta de Deus com a resposta do povo.",
@@ -5006,23 +5342,23 @@
     "options": [
       {
         "id": "a",
-        "text": "perdeu"
+        "text": "trouxe"
       },
       {
         "id": "b",
-        "text": "trouxe"
+        "text": "perdeu"
       },
       {
         "id": "c",
         "text": "deixou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e os trouxe até Mim",
     "feedbackCorrect": "O destino da libertação é o próprio Deus, não só sair do Egito.",
     "feedbackWrong": {
-      "a": "O povo chega diante do monte porque Deus o conduziu até ele.",
+      "b": "O povo chega diante do monte porque Deus o conduziu até ele.",
       "c": "Deus não abandona o povo no caminho entre Egito e Sinai."
     },
     "hint": "Leia o destino final da ação de Deus.",
@@ -5058,11 +5394,11 @@
       },
       {
         "id": "b",
-        "text": "Igreja sem vocação no mundo"
+        "text": "Sacerdotes só no Sinai antigo"
       },
       {
         "id": "c",
-        "text": "Sacerdotes só no Sinai antigo"
+        "text": "Igreja sem vocação no mundo"
       }
     ],
     "correctOptionId": "a",
@@ -5070,15 +5406,32 @@
     "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
     "feedbackCorrect": "Pedro aplica ao povo de Jesus as mesmas palavras do Sinai.",
     "feedbackWrong": {
-      "b": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras.",
-      "c": "Pedro relê Sinai para a igreja, não o encerra no passado."
+      "b": "Pedro relê Sinai para a igreja, não o encerra no passado.",
+      "c": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras."
     },
     "hint": "Veja como Pedro chama o povo de Deus.",
     "learningObjective": "Relacionar a vocação do Sinai com o povo de Jesus.",
     "evidence": [
       "Êxodo 19:6",
       "1 Pedro 2:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "um reino",
+        "você falará",
+        "filhos de Israel"
+      ],
+      "b": [
+        "sacerdócio real",
+        "das trevas",
+        "maravilhosa luz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel é chamado reino de sacerdotes; Pedro chama o povo de Deus sacerdócio real."
+    }
   },
   {
     "id": "exodo-pro-exo-07-sinai-01",
@@ -5130,24 +5483,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nação santa"
-      },
-      {
-        "id": "b",
         "text": "filhos de Israel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "reino de sacerdotes"
+      },
+      {
+        "id": "c",
+        "text": "nação santa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e uma nação santa",
     "feedbackCorrect": "Separado para Deus, o povo vive de modo distinto entre as nações.",
     "feedbackWrong": {
-      "b": "Isso nomeia a quem Moisés falará, não o trecho pedido aqui.",
-      "c": "Isso nomeia o serviço do povo, não sua separação para Deus."
+      "a": "Isso nomeia a quem Moisés falará, não o trecho pedido aqui.",
+      "b": "Isso nomeia o serviço do povo, não sua separação para Deus."
     },
     "hint": "Procure o trecho final sobre o caráter do povo.",
     "learningObjective": "Sustentar com o texto a santidade vocacional de Israel.",
@@ -5174,7 +5527,7 @@
       },
       {
         "id": "b",
-        "text": "A escolha depende do tamanho e da força de Israel"
+        "text": "Guardar a aliança torna desnecessária a graça de Deus"
       },
       {
         "id": "c",
@@ -5182,7 +5535,7 @@
       },
       {
         "id": "d",
-        "text": "Guardar a aliança torna desnecessária a graça de Deus"
+        "text": "A escolha depende do tamanho e da força de Israel"
       }
     ],
     "correctOptionId": "a",
@@ -5190,9 +5543,9 @@
     "evidenceSpan": "como os levei sobre asas de águia e os trouxe até Mim",
     "feedbackCorrect": "Asas de águia vêm antes do ouvir e guardar pedidos ao povo.",
     "feedbackWrong": {
-      "b": "O fundamento citado é a ação de Deus, não a força do povo.",
+      "b": "Sem a libertação prévia, não haveria povo para guardar aliança.",
       "c": "A obediência é resposta ao que Deus já fez, não conquista inicial.",
-      "d": "Sem a libertação prévia, não haveria povo para guardar aliança."
+      "d": "O fundamento citado é a ação de Deus, não a força do povo."
     },
     "hint": "Veja a ordem entre libertar e pedir obediência.",
     "learningObjective": "Escolher a interpretação sustentada sobre graça e aliança.",
@@ -5261,24 +5614,24 @@
     "options": [
       {
         "id": "a",
-        "text": "peculiar"
-      },
-      {
-        "id": "b",
         "text": "comum"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "temporária"
+      },
+      {
+        "id": "c",
+        "text": "peculiar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "serão a minha propriedade peculiar entre todos os povos",
     "feedbackCorrect": "Israel pertence a Deus de modo especial, sem deixar de servi-lo.",
     "feedbackWrong": {
-      "b": "O texto distingue esse povo entre todos, não o iguala a qualquer.",
-      "c": "A aliança não é apresentada como vínculo passageiro de Deus."
+      "a": "O texto distingue esse povo entre todos, não o iguala a qualquer.",
+      "b": "A aliança não é apresentada como vínculo passageiro de Deus."
     },
     "hint": "Leia o adjetivo ligado à propriedade de Deus.",
     "learningObjective": "Lembrar o termo que marca o pertencimento especial a Deus.",
@@ -5309,7 +5662,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo especial do Senhor Deus"
+        "text": "Escolha por força do povo"
       },
       {
         "id": "b",
@@ -5317,23 +5670,41 @@
       },
       {
         "id": "c",
-        "text": "Escolha por força do povo"
+        "text": "Povo especial do Senhor Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "serão a minha propriedade peculiar entre todos os povos",
     "feedbackCorrect": "Moisés relê o Sinai chamando Israel de povo santo e especial de Deus.",
     "feedbackWrong": {
-      "b": "Deuteronômio funda a escolha em Deus, não no tamanho do povo.",
-      "c": "Ser povo especial é dom da escolha de Deus, não conquista pela força."
+      "a": "Ser povo especial é dom da escolha de Deus, não conquista pela força.",
+      "b": "Deuteronômio funda a escolha em Deus, não no tamanho do povo."
     },
     "hint": "Veja como Moisés chama o povo escolhido depois.",
     "learningObjective": "Ligar o Sinai à releitura de Moisés em Deuteronômio.",
     "evidence": [
       "Êxodo 19:5",
       "Deuteronômio 7:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "propriedade peculiar",
+        "realmente ouvirem",
+        "toda a terra"
+      ],
+      "b": [
+        "povo especial",
+        "te escolheu",
+        "Senhor, teu Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de ser povo próprio se cumpre no povo especial que Deus escolheu.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-08-mandamentos-01",
@@ -5385,23 +5756,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "Egito"
       },
       {
         "id": "b",
-        "text": "Egito"
+        "text": "Senhor"
       },
       {
         "id": "c",
         "text": "servidão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eu sou o Senhor, teu Deus",
     "feedbackCorrect": "Deus se nomeia diante do povo que ele tirou da casa da servidão.",
     "feedbackWrong": {
-      "b": "Isso é o lugar de onde Deus tirou o povo liberto.",
+      "a": "Isso é o lugar de onde Deus tirou o povo liberto.",
       "c": "Isso é a condição da qual Deus tirou Israel no Egito."
     },
     "hint": "Procure como Deus se nomeia antes de falar da saída.",
@@ -5425,11 +5796,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Nenhum líder sobre o povo"
+        "text": "Outros deuses diante dele"
       },
       {
         "id": "b",
-        "text": "Outros deuses diante dele"
+        "text": "Outras tendas junto ao monte"
       },
       {
         "id": "c",
@@ -5437,17 +5808,17 @@
       },
       {
         "id": "d",
-        "text": "Outras tendas junto ao monte"
+        "text": "Nenhum líder sobre o povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não terás outros deuses diante de minha presença",
     "feedbackCorrect": "O primeiro mandamento guarda o lugar único de Deus no povo.",
     "feedbackWrong": {
-      "a": "Líderes como Moisés servem ao povo sob a palavra de Deus.",
+      "b": "O acampamento junto ao monte não é proibido neste mandamento.",
       "c": "Festas do povo não são o alvo desta primeira proibição.",
-      "d": "O acampamento junto ao monte não é proibido neste mandamento."
+      "d": "Líderes como Moisés servem ao povo sob a palavra de Deus."
     },
     "hint": "Leia a primeira proibição depois da apresentação.",
     "learningObjective": "Observar a exclusividade pedida por Deus.",
@@ -5515,24 +5886,24 @@
     "options": [
       {
         "id": "a",
-        "text": "muitos"
-      },
-      {
-        "id": "b",
         "text": "outros"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "bons"
+      },
+      {
+        "id": "c",
+        "text": "muitos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não terás outros deuses diante de minha presença",
     "feedbackCorrect": "Nenhum rival pode ocupar o lugar do Deus que libertou Israel.",
     "feedbackWrong": {
-      "a": "A questão não é a quantidade, e sim ter qualquer rival dele.",
-      "c": "O texto não abre exceção para rivais considerados bons."
+      "b": "O texto não abre exceção para rivais considerados bons.",
+      "c": "A questão não é a quantidade, e sim ter qualquer rival dele."
     },
     "hint": "Leia a palavra antes de deuses no mandamento.",
     "learningObjective": "Lembrar a exclusividade do primeiro mandamento.",
@@ -5547,9 +5918,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 20:2 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 20:2 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 20:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
+    "prompt": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
+    "cue": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
     "verseRef": "Êxodo 20:2",
     "passageText": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão.",
     "passageA": {
@@ -5557,36 +5928,54 @@
       "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Antes do não terás, vem o eu te tirei, e a lei caminha sobre a libertação."
+      "ref": "Miqueias 6:4",
+      "text": "Certamente, eu te fiz sair da terra do Egito e te libertei da casa da servidão; enviei à tua frente Moisés, Arão e Miriã."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo se liberta sozinho"
+        "text": "Moisés: Deus envia Moisés à frente"
       },
       {
         "id": "b",
-        "text": "Graça vem antes da regra"
+        "text": "Senhor: Deus fala sozinho no Sinai"
       },
       {
         "id": "c",
-        "text": "Regra vem antes da graça"
+        "text": "Servidão: a casa da servidão, nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
-    "feedbackCorrect": "Deus primeiro liberta o povo, e então lhe mostra como viver livre.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "da casa da servidão",
+    "feedbackCorrect": "Servidão aparece nos dois versos: Deus liberta da casa da servidão.",
     "feedbackWrong": {
-      "a": "Quem tira o povo da servidão é o próprio Deus que fala.",
-      "c": "A apresentação como libertador vem antes de qualquer proibição."
+      "a": "Moisés está só em Miqueias 6:4. Procure a palavra que está nos dois versos.",
+      "b": "Senhor está só em Êxodo 20:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a ordem entre libertar e mandar.",
-    "learningObjective": "Ligar os mandamentos à libertação prévia de Deus.",
+    "hint": "Veja de onde Deus tira o povo.",
+    "learningObjective": "Ligar a libertação da casa da servidão em Êxodo e Miqueias.",
     "evidence": [
-      "Êxodo 20:2"
-    ]
+      "Êxodo 20:2",
+      "Miqueias 6:4"
+    ],
+    "link": {
+      "a": [
+        "servidão",
+        "Senhor",
+        "teu Deus"
+      ],
+      "b": [
+        "servidão",
+        "Arão",
+        "Miriã"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus tira o povo da casa da servidão, e Miqueias lembra essa libertação."
+    }
   },
   {
     "id": "exodo-cam-exo-08-mandamentos-01",
@@ -5638,23 +6027,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "tirei"
       },
       {
         "id": "b",
-        "text": "tirei"
+        "text": "Deus"
       },
       {
         "id": "c",
         "text": "Egito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que te tirei da terra do Egito",
     "feedbackCorrect": "Antes de qualquer ordem, Deus já tirou o povo da casa da servidão.",
     "feedbackWrong": {
-      "a": "Isso nomeia quem age, não a ação já feita por ele.",
+      "b": "Isso nomeia quem age, não a ação já feita por ele.",
       "c": "Isso é o lugar de onde o povo foi tirado por Deus."
     },
     "hint": "Procure a ação passada de Deus pelo povo.",
@@ -5678,29 +6067,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo merece ordens por ter saído sozinho"
+        "text": "Deus liberta o povo antes de lhe dar ordens"
       },
       {
         "id": "b",
-        "text": "As ordens permitem que Deus comece a agir"
-      },
-      {
-        "id": "c",
         "text": "Moisés inventa ordens para organizar o acampamento"
       },
       {
+        "id": "c",
+        "text": "O povo merece ordens por ter saído sozinho"
+      },
+      {
         "id": "d",
-        "text": "Deus liberta o povo antes de lhe dar ordens"
+        "text": "As ordens permitem que Deus comece a agir"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
     "feedbackCorrect": "O Deus que fala é primeiro o Deus que tirou Israel da servidão.",
     "feedbackWrong": {
-      "a": "A saída é obra de Deus, não conquista que o povo fez sozinho.",
-      "b": "Deus já agiu libertando antes de pronunciar os mandamentos.",
-      "c": "Quem pronuncia todas essas palavras é o próprio Deus."
+      "b": "Quem pronuncia todas essas palavras é o próprio Deus.",
+      "c": "A saída é obra de Deus, não conquista que o povo fez sozinho.",
+      "d": "Deus já agiu libertando antes de pronunciar os mandamentos."
     },
     "hint": "Veja o que Deus diz de si antes de mandar.",
     "learningObjective": "Relacionar libertação e mandamentos no Sinai.",
@@ -5768,24 +6157,24 @@
     "options": [
       {
         "id": "a",
-        "text": "amam"
+        "text": "temem"
       },
       {
         "id": "b",
-        "text": "seguem"
+        "text": "amam"
       },
       {
         "id": "c",
-        "text": "temem"
+        "text": "seguem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "daqueles que me amam e guardam os meus mandamentos",
     "feedbackCorrect": "Amor a Deus e guarda dos mandamentos caminham juntos no Sinai.",
     "feedbackWrong": {
-      "b": "Seguir se aproxima, mas o texto escolhe um verbo de afeto.",
-      "c": "Temor aparece em outras cenas; aqui o verbo é de amor a Deus."
+      "a": "Temor aparece em outras cenas; aqui o verbo é de amor a Deus.",
+      "c": "Seguir se aproxima, mas o texto escolhe um verbo de afeto."
     },
     "hint": "Leia o verbo ligado ao coração do povo.",
     "learningObjective": "Compreender a ligação entre amor e obediência.",
@@ -5800,9 +6189,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
-    "prompt": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
-    "cue": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
+    "question": "O que liga Êxodo 20:2 a Colossenses 1:13?",
+    "prompt": "O que liga Êxodo 20:2 a Colossenses 1:13?",
+    "cue": "O que liga Êxodo 20:2 a Colossenses 1:13?",
     "verseRef": "Êxodo 20:2",
     "passageText": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão.",
     "passageA": {
@@ -5810,13 +6199,13 @@
       "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
     },
     "passageB": {
-      "ref": "Deuteronômio 5:6",
-      "text": "Eu sou o Senhor, teu Deus, que te tirei do Egito, da casa da servidão."
+      "ref": "Colossenses 1:13",
+      "text": "Ele nos libertou do domínio das trevas e nos transportou para o reino do Filho do seu amor;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Mesmo Deus libertador anuncia"
+        "text": "Deus liberta do domínio que escraviza"
       },
       {
         "id": "b",
@@ -5824,23 +6213,40 @@
       },
       {
         "id": "c",
-        "text": "Povo dispensa a libertação"
+        "text": "O povo se liberta sozinho"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito",
-    "feedbackCorrect": "Moisés repete no fim da vida as mesmas palavras do Sinai ao povo.",
+    "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
+    "feedbackCorrect": "Nos dois textos Deus tira o seu povo de um domínio que escraviza e o liberta.",
     "feedbackWrong": {
-      "b": "É o mesmo Senhor quem fala nos dois momentos da história.",
-      "c": "A libertação continua sendo a base das palavras repetidas."
+      "b": "É o mesmo Deus que age nos dois textos, não outro deus.",
+      "c": "Nos dois textos quem liberta é Deus, não o povo por si mesmo."
     },
-    "hint": "Compare a apresentação de Deus nos dois trechos.",
-    "learningObjective": "Relacionar os mandamentos com sua repetição por Moisés.",
+    "hint": "Veja quem tira o povo e de onde ele o tira.",
+    "learningObjective": "Ligar a libertação do Egito à libertação das trevas.",
     "evidence": [
       "Êxodo 20:2",
-      "Deuteronômio 5:6"
-    ]
+      "Colossenses 1:13"
+    ],
+    "link": {
+      "a": [
+        "te tirei",
+        "Eu sou",
+        "teu Deus"
+      ],
+      "b": [
+        "nos libertou",
+        "reino",
+        "trevas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus tira o povo da servidão do Egito, e Paulo diz que ele nos libertou das trevas."
+    }
   },
   {
     "id": "exodo-pro-exo-08-mandamentos-01",
@@ -5892,7 +6298,7 @@
     "options": [
       {
         "id": "a",
-        "text": "céus"
+        "text": "terra"
       },
       {
         "id": "b",
@@ -5900,7 +6306,7 @@
       },
       {
         "id": "c",
-        "text": "terra"
+        "text": "céus"
       }
     ],
     "correctOptionId": "b",
@@ -5908,8 +6314,8 @@
     "evidenceSpan": "Não farás para ti imagem esculpida",
     "feedbackCorrect": "Nenhuma imagem feita pelo povo pode representar o Deus libertador.",
     "feedbackWrong": {
-      "a": "Os céus são o lugar das semelhanças proibidas, não o objeto feito.",
-      "c": "A terra também é lugar citado, não o objeto fabricado pelo povo."
+      "a": "A terra também é lugar citado, não o objeto fabricado pelo povo.",
+      "c": "Os céus são o lugar das semelhanças proibidas, não o objeto feito."
     },
     "hint": "Procure o objeto feito pelas mãos do povo.",
     "learningObjective": "Sustentar com o texto a proibição de imagens.",
@@ -5932,29 +6338,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Seu juízo é maior e mais longo que sua fidelidade"
+        "text": "Sua fidelidade depende do humor com cada geração"
       },
       {
         "id": "b",
-        "text": "Ele ameaça sempre e ama só de vez em quando"
+        "text": "Seu juízo é maior e mais longo que sua fidelidade"
       },
       {
         "id": "c",
-        "text": "Seu amor alcança muito mais gerações que o juízo"
+        "text": "Ele ameaça sempre e ama só de vez em quando"
       },
       {
         "id": "d",
-        "text": "Sua fidelidade depende do humor com cada geração"
+        "text": "Seu amor alcança muito mais gerações que o juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "demonstrando amor e fidelidade a milhares de gerações",
     "feedbackCorrect": "Três ou quatro gerações de juízo, milhares de amor e fidelidade.",
     "feedbackWrong": {
-      "a": "Os números do texto mostram o amor com alcance muito maior.",
-      "b": "Amor a milhares de gerações não é gesto raro desse Deus.",
-      "d": "O texto apresenta fidelidade firme, não variação de humor."
+      "a": "O texto apresenta fidelidade firme, não variação de humor.",
+      "b": "Os números do texto mostram o amor com alcance muito maior.",
+      "c": "Amor a milhares de gerações não é gesto raro desse Deus."
     },
     "hint": "Compare os números dos dois versículos citados.",
     "learningObjective": "Escolher a interpretação sustentada sobre o caráter de Deus.",
@@ -6024,7 +6430,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cansado"
+        "text": "zeloso"
       },
       {
         "id": "b",
@@ -6032,16 +6438,16 @@
       },
       {
         "id": "c",
-        "text": "zeloso"
+        "text": "cansado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "sou um Deus zeloso",
     "feedbackCorrect": "Deus guarda com zelo o amor do povo que ele mesmo libertou do Egito.",
     "feedbackWrong": {
-      "a": "Cansaço não descreve o Deus que fala e age por seu povo.",
-      "b": "Deus está falando de perto ao povo, não distante dele no Sinai."
+      "b": "Deus está falando de perto ao povo, não distante dele no Sinai.",
+      "c": "Cansaço não descreve o Deus que fala e age por seu povo."
     },
     "hint": "Leia como Deus descreve a si mesmo.",
     "learningObjective": "Lembrar o termo que mostra o zelo de Deus.",
@@ -6076,11 +6482,11 @@
       },
       {
         "id": "b",
-        "text": "Dividir o coração com deuses"
+        "text": "Amar ídolos com moderação"
       },
       {
         "id": "c",
-        "text": "Amar ídolos com moderação"
+        "text": "Dividir o coração com deuses"
       }
     ],
     "correctOptionId": "a",
@@ -6088,15 +6494,33 @@
     "evidenceSpan": "Não terás outros deuses diante de minha presença",
     "feedbackCorrect": "Jesus resume a lei em amar o Senhor com todo o coração e alma.",
     "feedbackWrong": {
-      "b": "O primeiro mandamento fecha justamente essa divisão do coração.",
-      "c": "Jesus pede amor total a Deus, sem espaço para ídolos moderados."
+      "b": "Jesus pede amor total a Deus, sem espaço para ídolos moderados.",
+      "c": "O primeiro mandamento fecha justamente essa divisão do coração."
     },
     "hint": "Veja o tamanho do amor que Jesus pede a Deus.",
     "learningObjective": "Ligar o primeiro mandamento ao resumo de Jesus.",
     "evidence": [
       "Êxodo 20:3",
       "Mateus 22:37"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Não terás outros",
+        "minha presença",
+        "deuses"
+      ],
+      "b": [
+        "teu coração",
+        "tua alma",
+        "entendimento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não ter outros deuses é amar o Senhor com todo o coração, diz Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-09-bezerro-01",
@@ -6152,11 +6576,11 @@
       },
       {
         "id": "b",
-        "text": "monte"
+        "text": "Moisés"
       },
       {
         "id": "c",
-        "text": "Moisés"
+        "text": "monte"
       }
     ],
     "correctOptionId": "a",
@@ -6164,8 +6588,8 @@
     "evidenceSpan": "aproximou-se de Arão e lhe disse",
     "feedbackCorrect": "Sem Moisés visível, o povo pressiona Arão a fazer deuses para ele.",
     "feedbackWrong": {
-      "b": "Isso é o lugar de onde Moisés demora a descer na cena.",
-      "c": "Ele está no monte, e é sua demora que dispara o pedido do povo."
+      "b": "Ele está no monte, e é sua demora que dispara o pedido do povo.",
+      "c": "Isso é o lugar de onde Moisés demora a descer na cena."
     },
     "hint": "Procure quem recebe o pedido do povo.",
     "learningObjective": "Identificar quem recebe a pressão do povo.",
@@ -6188,29 +6612,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Argolas de ouro das orelhas da família"
-      },
-      {
-        "id": "b",
         "text": "Roupas festivas guardadas desde o Egito"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Madeira e bronze das ofertas do povo"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Pedras preciosas das tendas do acampamento"
+      },
+      {
+        "id": "d",
+        "text": "Argolas de ouro das orelhas da família"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Retirem as argolas de ouro das orelhas de suas mulheres, filhos e filhas",
     "feedbackCorrect": "O ouro pessoal das famílias vira matéria do ídolo feito por Arão.",
     "feedbackWrong": {
-      "b": "Roupas não são o material que Arão solicita ao povo aqui.",
-      "c": "Madeira e bronze aparecem em outros contextos, não neste pedido.",
-      "d": "Nenhuma pedra de tenda é pedida por Arão neste momento."
+      "a": "Roupas não são o material que Arão solicita ao povo aqui.",
+      "b": "Madeira e bronze aparecem em outros contextos, não neste pedido.",
+      "c": "Nenhuma pedra de tenda é pedida por Arão neste momento."
     },
     "hint": "Leia o material que Arão solicita às famílias.",
     "learningObjective": "Observar a origem do ouro do bezerro.",
@@ -6282,20 +6706,20 @@
       },
       {
         "id": "b",
-        "text": "cordeiro"
+        "text": "bezerro"
       },
       {
         "id": "c",
-        "text": "bezerro"
+        "text": "cordeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fez um bezerro fundido",
     "feedbackCorrect": "Um animal de ouro, feito à mão, é tratado como deus pelo povo.",
     "feedbackWrong": {
       "a": "Cavalos ligam ao exército do faraó, não ao ídolo de Arão.",
-      "b": "Cordeiro lembra a Páscoa, não a imagem feita junto ao monte."
+      "c": "Cordeiro lembra a Páscoa, não a imagem feita junto ao monte."
     },
     "hint": "Leia o animal citado no fim da fabricação.",
     "learningObjective": "Lembrar a forma do ídolo feito no deserto.",
@@ -6310,9 +6734,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 32:1 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 32:1 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 32:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
+    "prompt": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
+    "cue": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
     "verseRef": "Êxodo 32:1",
     "passageText": "Quando o povo viu que Moisés se demorava a descer do monte, aproximou-se de Arão e lhe disse: Levante-se, faça para nós deuses que vão à nossa frente; pois, a respeito deste Moisés, o homem que nos tirou da terra do Egito, não sabemos o que lhe aconteceu.",
     "passageA": {
@@ -6320,36 +6744,54 @@
       "text": "Quando o povo viu que Moisés se demorava a descer do monte, aproximou-se de Arão e lhe disse: Levante-se, faça para nós deuses que vão à nossa frente; pois, a respeito deste Moisés, o homem que nos tirou da terra do Egito, não sabemos o que lhe aconteceu."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A demora revela o coração, que prefere um ídolo visível a um Deus santo e livre."
+      "ref": "Atos 7:40",
+      "text": "Dizendo a Arão: Faze-nos deuses que caminhem à nossa frente; porque a este Moisés, que nos tirou da terra do Egito, não sabemos o que lhe aconteceu."
     },
     "options": [
       {
         "id": "a",
-        "text": "Demora revela impaciência do povo"
+        "text": "Descer: Moisés demora a descer do monte"
       },
       {
         "id": "b",
-        "text": "Moisés abandona o povo no monte"
+        "text": "Deuses: o povo pede deuses, nos dois versos"
       },
       {
         "id": "c",
-        "text": "Espera fortalece sempre o povo"
+        "text": "Caminhem: os deuses vão à frente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "o povo viu que Moisés se demorava a descer do monte",
-    "feedbackCorrect": "A espera expõe um povo que quer um deus visível e controlável.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "faça para nós deuses",
+    "feedbackCorrect": "Deuses aparece nos dois versos: o povo pede deuses que vão à frente.",
     "feedbackWrong": {
-      "b": "Moisés está com Deus no monte, não abandonando o povo.",
-      "c": "Aqui a espera não fortalece; ela expõe pressa e troca de Deus."
+      "a": "Descer está só em Êxodo 32:1. Procure a palavra que está nos dois versos.",
+      "c": "Caminhem está só em Atos 7:40. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o efeito da demora sobre o povo.",
-    "learningObjective": "Ligar a demora à impaciência idólatra do povo.",
+    "hint": "Veja o que o povo pede quando Moisés demora.",
+    "learningObjective": "Ligar o pedido de deuses de Êxodo ao relato de Estêvão.",
     "evidence": [
-      "Êxodo 32:1"
-    ]
+      "Êxodo 32:1",
+      "Atos 7:40"
+    ],
+    "link": {
+      "a": [
+        "deuses",
+        "descer do monte",
+        "Levante-se"
+      ],
+      "b": [
+        "deuses",
+        "Faze-nos",
+        "caminhem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo quer deuses que vão à frente, e Atos repete esse pedido."
+    }
   },
   {
     "id": "exodo-cam-exo-09-bezerro-01",
@@ -6401,7 +6843,7 @@
     "options": [
       {
         "id": "a",
-        "text": "demorava"
+        "text": "descer"
       },
       {
         "id": "b",
@@ -6409,16 +6851,16 @@
       },
       {
         "id": "c",
-        "text": "descer"
+        "text": "demorava"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Moisés se demorava a descer do monte",
     "feedbackCorrect": "A espera pela descida de Moisés é o gatilho do pedido a Arão.",
     "feedbackWrong": {
-      "b": "Isso é o lugar da espera, não o verbo da demora do líder.",
-      "c": "Isso é a ação esperada de Moisés, não a demora percebida."
+      "a": "Isso é a ação esperada de Moisés, não a demora percebida.",
+      "b": "Isso é o lugar da espera, não o verbo da demora do líder."
     },
     "hint": "Procure o verbo ligado ao tempo de espera.",
     "learningObjective": "Reconhecer o gatilho da impaciência do povo.",
@@ -6445,25 +6887,25 @@
       },
       {
         "id": "b",
-        "text": "Arão toma o ouro escondido, sem o povo saber"
-      },
-      {
-        "id": "c",
         "text": "O povo entrega o próprio ouro para Arão fazer"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O ouro vem de um tesouro achado no deserto"
+      },
+      {
+        "id": "d",
+        "text": "Arão toma o ouro escondido, sem o povo saber"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todo o povo tirou os brincos de ouro que tinham nas orelhas",
     "feedbackCorrect": "Não é só Arão; todo o povo tira e entrega seu ouro a ele.",
     "feedbackWrong": {
       "a": "O texto diz que todo o povo tirou os brincos e os trouxe.",
-      "b": "A entrega é aberta e coletiva, não um roubo escondido de Arão.",
-      "d": "O ouro sai das orelhas das famílias, não de tesouro achado."
+      "c": "O ouro sai das orelhas das famílias, não de tesouro achado.",
+      "d": "A entrega é aberta e coletiva, não um roubo escondido de Arão."
     },
     "hint": "Veja de onde sai o ouro entregue a Arão.",
     "learningObjective": "Relacionar o pedido do povo com sua participação ativa.",
@@ -6531,11 +6973,11 @@
     "options": [
       {
         "id": "a",
-        "text": "bronze"
+        "text": "prata"
       },
       {
         "id": "b",
-        "text": "prata"
+        "text": "bronze"
       },
       {
         "id": "c",
@@ -6547,8 +6989,8 @@
     "evidenceSpan": "Retirem as argolas de ouro das orelhas",
     "feedbackCorrect": "O bem mais precioso das famílias alimenta a fabricação do ídolo.",
     "feedbackWrong": {
-      "a": "Bronze aparece em outros objetos, não nas argolas pedidas.",
-      "b": "O metal pedido por Arão aqui é mais precioso que esse."
+      "a": "O metal pedido por Arão aqui é mais precioso que esse.",
+      "b": "Bronze aparece em outros objetos, não nas argolas pedidas."
     },
     "hint": "Leia o material das argolas citadas por Arão.",
     "learningObjective": "Compreender o custo pessoal envolvido no ídolo.",
@@ -6579,31 +7021,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Ídolo quebra o primeiro mandamento"
-      },
-      {
-        "id": "b",
         "text": "Bezerro cumpre a lei do Sinai"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus aprova deuses visíveis"
+      },
+      {
+        "id": "c",
+        "text": "Ídolo quebra o primeiro mandamento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Estes são os teus deuses, ó Israel",
     "feedbackCorrect": "Pouco depois do Sinai, o povo faz justamente o que Deus proibiu.",
     "feedbackWrong": {
-      "b": "Chamar o bezerro de deus contradiz a ordem dada no Sinai.",
-      "c": "A ordem foi não ter outros deuses, não fabricar um visível."
+      "a": "Chamar o bezerro de deus contradiz a ordem dada no Sinai.",
+      "b": "A ordem foi não ter outros deuses, não fabricar um visível."
     },
     "hint": "Compare o bezerro com a ordem dada no monte.",
     "learningObjective": "Relacionar o bezerro com o mandamento quebrado.",
     "evidence": [
       "Êxodo 32:4",
       "Êxodo 20:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "bezerro fundido",
+        "buril",
+        "tiraram da terra"
+      ],
+      "b": [
+        "outros deuses",
+        "Não terás",
+        "minha presença"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Um bezerro fundido é outro deus, e o primeiro mandamento o proíbe."
+    }
   },
   {
     "id": "exodo-pro-exo-09-bezerro-01",
@@ -6655,7 +7114,7 @@
     "options": [
       {
         "id": "a",
-        "text": "teus deuses"
+        "text": "terra do Egito"
       },
       {
         "id": "b",
@@ -6663,16 +7122,16 @@
       },
       {
         "id": "c",
-        "text": "terra do Egito"
+        "text": "teus deuses"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Estes são os teus deuses, ó Israel",
     "feedbackCorrect": "O povo chama a imagem de deus e lhe dá o crédito da libertação.",
     "feedbackWrong": {
-      "b": "Isso indica quem entregou o ouro, não a fala sobre o bezerro.",
-      "c": "Isso nomeia de onde Israel saiu, não quem recebe o crédito."
+      "a": "Isso nomeia de onde Israel saiu, não quem recebe o crédito.",
+      "b": "Isso indica quem entregou o ouro, não a fala sobre o bezerro."
     },
     "hint": "Procure como o povo nomeia a imagem feita.",
     "learningObjective": "Sustentar com o texto a troca do libertador.",
@@ -6787,23 +7246,23 @@
     "options": [
       {
         "id": "a",
-        "text": "fundido"
+        "text": "vivo"
       },
       {
         "id": "b",
-        "text": "vivo"
+        "text": "fundido"
       },
       {
         "id": "c",
         "text": "dourado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fez um bezerro fundido",
     "feedbackCorrect": "Feito em forma por mãos humanas, o bezerro é proclamado deus.",
     "feedbackWrong": {
-      "b": "A imagem é proclamada deus sem ter vida alguma dada por Deus.",
+      "a": "A imagem é proclamada deus sem ter vida alguma dada por Deus.",
       "c": "O ouro é a matéria, mas o texto usa outro termo para o feitio."
     },
     "hint": "Leia o adjetivo ligado ao bezerro feito.",
@@ -6835,23 +7294,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Permissão para novos ídolos"
+        "text": "Aviso contra a idolatria atual"
       },
       {
         "id": "b",
-        "text": "Aviso contra a idolatria atual"
+        "text": "Permissão para novos ídolos"
       },
       {
         "id": "c",
         "text": "Bezerro como exemplo de fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Estes são os teus deuses, ó Israel",
     "feedbackCorrect": "Paulo cita essa geração como aviso para a igreja não cair no mesmo erro.",
     "feedbackWrong": {
-      "a": "Paulo usa o episódio como alerta, nunca como permissão ao povo.",
+      "b": "Paulo usa o episódio como alerta, nunca como permissão ao povo.",
       "c": "O bezerro é exemplo de queda, não de fé a ser imitada hoje."
     },
     "hint": "Veja o uso que Paulo faz desse episódio antigo.",
@@ -6859,7 +7318,25 @@
     "evidence": [
       "Êxodo 32:4",
       "1 Coríntios 10:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "bezerro fundido",
+        "buril",
+        "tiraram da terra"
+      ],
+      "b": [
+        "idólatras",
+        "como alguns deles",
+        "está escrito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O bezerro fundido de Êxodo é o retrato da idolatria que Paulo proíbe.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-10-tabernaculo-01",
@@ -6915,20 +7392,20 @@
       },
       {
         "id": "b",
-        "text": "meio deles"
+        "text": "santuário"
       },
       {
         "id": "c",
-        "text": "santuário"
+        "text": "meio deles"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E me farão um santuário",
     "feedbackCorrect": "Um lugar santo no acampamento marca a presença de Deus no povo.",
     "feedbackWrong": {
       "a": "Isso é o que Deus fará no lugar feito pelo povo a seu pedido.",
-      "b": "Isso indica onde Deus estará, não o que o povo construirá."
+      "c": "Isso indica onde Deus estará, não o que o povo construirá."
     },
     "hint": "Procure a construção pedida por Deus.",
     "learningObjective": "Identificar a construção pedida por Deus ao povo.",
@@ -6955,7 +7432,7 @@
       },
       {
         "id": "b",
-        "text": "Para cozinhar no acampamento"
+        "text": "Para a luz do santuário"
       },
       {
         "id": "c",
@@ -6963,17 +7440,17 @@
       },
       {
         "id": "d",
-        "text": "Para a luz do santuário"
+        "text": "Para cozinhar no acampamento"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Azeite para a luz, especiarias para o óleo de unção",
     "feedbackCorrect": "Cada material tem um serviço ligado ao santuário de Deus no meio.",
     "feedbackWrong": {
       "a": "Nenhum carro de guerra recebe unção nesta lista de materiais.",
-      "b": "O azeite citado aqui serve à luz do santuário, não à cozinha.",
-      "c": "Especiarias ligam ao incenso e à unção, não a perfumar tendas."
+      "c": "Especiarias ligam ao incenso e à unção, não a perfumar tendas.",
+      "d": "O azeite citado aqui serve à luz do santuário, não à cozinha."
     },
     "hint": "Leia o primeiro uso citado para o azeite.",
     "learningObjective": "Observar os materiais e seus serviços no santuário.",
@@ -7041,24 +7518,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cedro"
+        "text": "pinheiro"
       },
       {
         "id": "b",
-        "text": "acácia"
+        "text": "cedro"
       },
       {
         "id": "c",
-        "text": "pinheiro"
+        "text": "acácia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Farão também uma arca de madeira de acácia",
     "feedbackCorrect": "Madeira comum do deserto, coberta de ouro, vira o móvel mais santo.",
     "feedbackWrong": {
-      "a": "Cedro aparece em outras construções, não na arca descrita aqui.",
-      "c": "O texto nomeia outra madeira para a arca do tabernáculo."
+      "a": "O texto nomeia outra madeira para a arca do tabernáculo.",
+      "b": "Cedro aparece em outras construções, não na arca descrita aqui."
     },
     "hint": "Leia o material citado logo após arca.",
     "learningObjective": "Lembrar o material da arca do tabernáculo.",
@@ -7073,9 +7550,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 25:8 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 25:8 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 25:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
+    "prompt": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
+    "cue": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
     "verseRef": "Êxodo 25:8",
     "passageText": "E me farão um santuário, para que eu possa habitar no meio deles.",
     "passageA": {
@@ -7083,36 +7560,54 @@
       "text": "E me farão um santuário, para que eu possa habitar no meio deles."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O objetivo não é só sair do Egito, e sim Deus no meio do acampamento."
+      "ref": "2 Coríntios 6:16",
+      "text": "E que conexão pode existir entre o santuário de Deus e os ídolos? Pois vocês são o santuário do Deus vivente, conforme Deus declarou: “Habitarei neles e andarei entre eles; eu serei o seu Deus, e eles serão o meu povo.”"
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus fica longe do acampamento"
+        "text": "Farão: o povo constrói o templo"
       },
       {
         "id": "b",
-        "text": "Povo dispensa a presença divina"
+        "text": "Povo: Deus fica com o meu povo"
       },
       {
         "id": "c",
-        "text": "Deus habita no meio do povo"
+        "text": "Santuário: a casa de Deus, nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "para que eu possa habitar no meio deles",
-    "feedbackCorrect": "Libertar é o começo; Deus quer morar com o povo no caminho.",
+    "evidenceSpan": "E me farão um santuário",
+    "feedbackCorrect": "Santuário aparece nos dois versos: Deus quer morar no meio do povo.",
     "feedbackWrong": {
-      "a": "O santuário é justamente para Deus estar no meio, não longe.",
-      "b": "O povo constrói o santuário a pedido do próprio Deus presente."
+      "a": "Farão está só em Êxodo 25:8. Procure a palavra que está nos dois versos.",
+      "b": "Povo está só em 2 Coríntios 6:16. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde Deus quer estar com seu povo.",
-    "learningObjective": "Ligar o tabernáculo à presença de Deus no caminho.",
+    "hint": "Veja onde Deus quer morar.",
+    "learningObjective": "Ligar o santuário de Êxodo ao templo do Deus vivo em Coríntios.",
     "evidence": [
-      "Êxodo 25:8"
-    ]
+      "Êxodo 25:8",
+      "2 Coríntios 6:16"
+    ],
+    "link": {
+      "a": [
+        "santuário",
+        "me farão",
+        "meio deles"
+      ],
+      "b": [
+        "santuário",
+        "o seu Deus",
+        "ídolos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O santuário que o povo faz é o lugar onde Deus quer morar, diz Paulo."
+    }
   },
   {
     "id": "exodo-cam-exo-10-tabernaculo-01",
@@ -7164,11 +7659,11 @@
     "options": [
       {
         "id": "a",
-        "text": "móveis"
+        "text": "tabernáculo"
       },
       {
         "id": "b",
-        "text": "tabernáculo"
+        "text": "móveis"
       },
       {
         "id": "c",
@@ -7180,8 +7675,8 @@
     "evidenceSpan": "como modelo do tabernáculo e para modelo de todos os seus móveis",
     "feedbackCorrect": "Nada é improvisado; Deus mostra como quer ser buscado pelo povo.",
     "feedbackWrong": {
-      "a": "Isso também segue o padrão, não é o padrão em si mesmo.",
-      "b": "Isso é a construção guiada pelo padrão que Deus apresenta."
+      "a": "Isso é a construção guiada pelo padrão que Deus apresenta.",
+      "b": "Isso também segue o padrão, não é o padrão em si mesmo."
     },
     "hint": "Procure o padrão que guia toda a obra.",
     "learningObjective": "Reconhecer o padrão divino na construção do santuário.",
@@ -7204,7 +7699,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A libertação termina sem presença de Deus"
+        "text": "Deus liberta para habitar no meio do povo"
       },
       {
         "id": "b",
@@ -7212,21 +7707,21 @@
       },
       {
         "id": "c",
-        "text": "O santuário substitui a memória do Egito"
+        "text": "A libertação termina sem presença de Deus"
       },
       {
         "id": "d",
-        "text": "Deus liberta para habitar no meio do povo"
+        "text": "O santuário substitui a memória do Egito"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "Sair da servidão leva a viver com Deus presente no acampamento.",
     "feedbackWrong": {
-      "a": "O santuário mostra presença continuada, não ausência de Deus.",
       "b": "Um lugar santo no meio é justamente o pedido de Deus aqui.",
-      "c": "A memória da libertação sustenta o povo que agora recebe Deus."
+      "c": "O santuário mostra presença continuada, não ausência de Deus.",
+      "d": "A memória da libertação sustenta o povo que agora recebe Deus."
     },
     "hint": "Junte sair do Egito com o propósito do santuário.",
     "learningObjective": "Relacionar libertação e presença de Deus no povo.",
@@ -7294,7 +7789,7 @@
     "options": [
       {
         "id": "a",
-        "text": "bruto"
+        "text": "velho"
       },
       {
         "id": "b",
@@ -7302,7 +7797,7 @@
       },
       {
         "id": "c",
-        "text": "velho"
+        "text": "bruto"
       }
     ],
     "correctOptionId": "b",
@@ -7310,8 +7805,8 @@
     "evidenceSpan": "a cobrirás com ouro puro; tanto por dentro como por fora",
     "feedbackCorrect": "O móvel central recebe o metal mais refinado por todos os lados.",
     "feedbackWrong": {
-      "a": "O texto qualifica o ouro de modo oposto ao material sem refino.",
-      "c": "Velho não descreve o ouro novo preparado para a arca santa."
+      "a": "Velho não descreve o ouro novo preparado para a arca santa.",
+      "c": "O texto qualifica o ouro de modo oposto ao material sem refino."
     },
     "hint": "Leia o adjetivo ligado ao ouro da arca.",
     "learningObjective": "Compreender o cuidado com o móvel central do santuário.",
@@ -7366,7 +7861,24 @@
     "evidence": [
       "Êxodo 25:8",
       "Êxodo 40:34"
-    ]
+    ],
+    "link": {
+      "a": [
+        "habitar",
+        "me farão",
+        "meio deles"
+      ],
+      "b": [
+        "glória do SENHOR",
+        "a nuvem cobriu",
+        "tenda da congregação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus quer habitar no meio do povo, e a glória enche a tenda pronta."
+    }
   },
   {
     "id": "exodo-pro-exo-10-tabernaculo-01",
@@ -7418,24 +7930,24 @@
     "options": [
       {
         "id": "a",
-        "text": "farão"
+        "text": "habitar"
       },
       {
         "id": "b",
-        "text": "santuário"
+        "text": "farão"
       },
       {
         "id": "c",
-        "text": "habitar"
+        "text": "santuário"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "Deus não só visita; ele quer morar no meio do seu povo no deserto.",
     "feedbackWrong": {
-      "a": "Isso é a ação do povo ao construir, não o morar de Deus.",
-      "b": "Isso é o lugar construído, não o verbo da presença de Deus."
+      "b": "Isso é a ação do povo ao construir, não o morar de Deus.",
+      "c": "Isso é o lugar construído, não o verbo da presença de Deus."
     },
     "hint": "Procure a ação que Deus fará no meio.",
     "learningObjective": "Sustentar com o texto a presença habitante de Deus.",
@@ -7466,11 +7978,11 @@
       },
       {
         "id": "c",
-        "text": "O povo prende Deus num espaço que ele controla"
+        "text": "Beleza e ouro são vaidade sem relação com Deus"
       },
       {
         "id": "d",
-        "text": "Beleza e ouro são vaidade sem relação com Deus"
+        "text": "O povo prende Deus num espaço que ele controla"
       }
     ],
     "correctOptionId": "b",
@@ -7479,8 +7991,8 @@
     "feedbackCorrect": "Deus pede casa no meio e ainda mostra o modelo de cada móvel.",
     "feedbackWrong": {
       "a": "O texto repete que tudo será conforme o modelo mostrado.",
-      "c": "Quem pede e desenha é Deus; o povo não o controla no santuário.",
-      "d": "Os materiais servem justamente à presença santa de Deus no meio."
+      "c": "Os materiais servem justamente à presença santa de Deus no meio.",
+      "d": "Quem pede e desenha é Deus; o povo não o controla no santuário."
     },
     "hint": "Julgue pelo propósito e pelo modelo citados.",
     "learningObjective": "Escolher a interpretação sustentada sobre o tabernáculo.",
@@ -7554,11 +8066,11 @@
       },
       {
         "id": "b",
-        "text": "acima"
+        "text": "longe"
       },
       {
         "id": "c",
-        "text": "longe"
+        "text": "acima"
       }
     ],
     "correctOptionId": "a",
@@ -7566,8 +8078,8 @@
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "Deus se coloca no centro do acampamento, não na margem da vida do povo.",
     "feedbackWrong": {
-      "b": "Posição espacial alta não é a expressão usada para essa presença.",
-      "c": "Isso é distância, e o pedido é justamente por presença no centro."
+      "b": "Isso é distância, e o pedido é justamente por presença no centro.",
+      "c": "Posição espacial alta não é a expressão usada para essa presença."
     },
     "hint": "Leia o lugar da presença entre o povo.",
     "learningObjective": "Lembrar o termo que mostra Deus no centro do povo.",
@@ -7602,27 +8114,45 @@
       },
       {
         "id": "b",
-        "text": "Deus habita entre os humanos"
+        "text": "Deus desiste de morar com gente"
       },
       {
         "id": "c",
-        "text": "Deus desiste de morar com gente"
+        "text": "Deus habita entre os humanos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "João diz que o Verbo se fez carne e habitou entre nós, cheio de glória.",
     "feedbackWrong": {
       "a": "A tenda antiga apontava presença; em Jesus, Deus vem em pessoa.",
-      "c": "João mostra o movimento contrário, Deus vindo morar entre nós."
+      "b": "João mostra o movimento contrário, Deus vindo morar entre nós."
     },
     "hint": "Veja o verbo de morar usado por João.",
     "learningObjective": "Ligar o tabernáculo à encarnação segundo João.",
     "evidence": [
       "Êxodo 25:8",
       "João 1:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "farão um santuário",
+        "no meio deles",
+        "possa habitar"
+      ],
+      "b": [
+        "se fez carne",
+        "cheio de graça",
+        "unigênito do Pai"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O santuário prometido se cumpre quando o Verbo se faz carne e habita entre nós.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-sem-exo-boss-01-01",
@@ -7674,7 +8204,7 @@
     "options": [
       {
         "id": "a",
-        "text": "águas"
+        "text": "terra"
       },
       {
         "id": "b",
@@ -7682,7 +8212,7 @@
       },
       {
         "id": "c",
-        "text": "terra"
+        "text": "águas"
       }
     ],
     "correctOptionId": "b",
@@ -7690,8 +8220,8 @@
     "evidenceSpan": "subiram rãs que cobriram a terra do Egito",
     "feedbackCorrect": "Rãs sobem das águas e tomam casas, quartos e fornos do Egito.",
     "feedbackWrong": {
-      "a": "As águas são o lugar de onde o sinal surge sobre a terra.",
-      "c": "Isso é o que fica coberto pelo sinal, não o que sobe."
+      "a": "Isso é o que fica coberto pelo sinal, não o que sobe.",
+      "c": "As águas são o lugar de onde o sinal surge sobre a terra."
     },
     "hint": "Procure quem se move sobre a terra.",
     "learningObjective": "Identificar o sinal que cobre a terra do Egito.",
@@ -7714,29 +8244,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Quarenta anos"
-      },
-      {
-        "id": "b",
-        "text": "Cento e vinte anos"
-      },
-      {
-        "id": "c",
         "text": "Trinta anos"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Quarenta anos"
+      },
+      {
+        "id": "c",
         "text": "Oitenta anos"
+      },
+      {
+        "id": "d",
+        "text": "Cento e vinte anos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Moisés estava com oitenta anos, e Arão, com oitenta e três",
     "feedbackCorrect": "Moisés tinha oitenta anos, e Arão oitenta e três, diante do faraó.",
     "feedbackWrong": {
-      "a": "Quarenta lembra outra fase da vida dele, não a idade dita aqui.",
-      "b": "Essa idade aparece no fim da vida de Moisés, não neste encontro.",
-      "c": "O texto é claro ao dar oitenta para Moisés neste momento."
+      "a": "O texto é claro ao dar oitenta para Moisés neste momento.",
+      "b": "Quarenta lembra outra fase da vida dele, não a idade dita aqui.",
+      "d": "Essa idade aparece no fim da vida de Moisés, não neste encontro."
     },
     "hint": "Leia as duas idades citadas no versículo.",
     "learningObjective": "Observar a idade de Moisés no confronto com o faraó.",
@@ -7808,20 +8338,20 @@
       },
       {
         "id": "b",
-        "text": "beber"
+        "text": "tocar"
       },
       {
         "id": "c",
-        "text": "tocar"
+        "text": "beber"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os egípcios não podiam beber a água dele",
     "feedbackCorrect": "O rio que dava vida ao Egito vira água impossível de beber.",
     "feedbackWrong": {
       "a": "Eles veem o sinal; o problema é usar aquela água para viver.",
-      "c": "O texto fala de beber a água, não de tocar no rio ferido."
+      "b": "O texto fala de beber a água, não de tocar no rio ferido."
     },
     "hint": "Leia o uso diário da água citado no versículo.",
     "learningObjective": "Lembrar o efeito do sangue nas águas para o Egito.",
@@ -7852,29 +8382,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus age e se revela"
-      },
-      {
-        "id": "b",
         "text": "O faraó liberta por bondade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Israel sai sem Deus agir"
+      },
+      {
+        "id": "c",
+        "text": "Deus age e se revela"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
     "feedbackCorrect": "Deus ouve, age no Egito e se faz conhecer como Senhor ao libertar.",
     "feedbackWrong": {
-      "b": "O faraó resiste aos sinais, não liberta o povo por bondade.",
-      "c": "Tirar Israel do meio dos egípcios é ação declarada de Deus."
+      "a": "O faraó resiste aos sinais, não liberta o povo por bondade.",
+      "b": "Tirar Israel do meio dos egípcios é ação declarada de Deus."
     },
     "hint": "Veja quem age e se faz conhecer no versículo.",
     "learningObjective": "Ligar os sinais à ação libertadora de Deus.",
     "evidence": [
       "Êxodo 7:5"
+    ],
+    "pairs": [
+      {
+        "left": "Faraó",
+        "right": "Coração endurecido, não os ouviu",
+        "ref": "Êxodo 7:13"
+      },
+      {
+        "left": "Moisés",
+        "right": "Tinha oitenta anos ao falar",
+        "ref": "Êxodo 7:7"
+      },
+      {
+        "left": "Egito",
+        "right": "Mão estendida sobre a terra",
+        "ref": "Êxodo 7:5"
+      }
     ]
   },
   {
@@ -7892,24 +8439,24 @@
     "options": [
       {
         "id": "a",
-        "text": "oficiais"
+        "text": "serpente"
       },
       {
         "id": "b",
-        "text": "bordão"
+        "text": "oficiais"
       },
       {
         "id": "c",
-        "text": "serpente"
+        "text": "bordão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele se transformou em serpente",
     "feedbackCorrect": "Lançado diante do faraó, o bordão de Arão vira serpente viva.",
     "feedbackWrong": {
-      "a": "Essas pessoas assistem ao sinal, não são o resultado dele.",
-      "b": "Isso é o objeto antes de ser lançado diante do faraó."
+      "b": "Essas pessoas assistem ao sinal, não são o resultado dele.",
+      "c": "Isso é o objeto antes de ser lançado diante do faraó."
     },
     "hint": "Leia o resultado do bordão lançado ao chão.",
     "learningObjective": "Observar o sinal do bordão diante do faraó.",
@@ -8011,24 +8558,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouviu"
+        "text": "Porém"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "ouviu"
       },
       {
         "id": "c",
-        "text": "Porém"
+        "text": "coração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Porém, o coração de Faraó se endureceu",
     "feedbackCorrect": "Apesar do sinal, o faraó se endurece e não ouve Moisés e Arão.",
     "feedbackWrong": {
-      "a": "Isso é o que o faraó não fez, não a virada da frase no início.",
-      "b": "Isso é o que se endurece, não a virada da frase no início."
+      "b": "Isso é o que o faraó não fez, não a virada da frase no início.",
+      "c": "Isso é o que se endurece, não a virada da frase no início."
     },
     "hint": "Procure a palavra que marca a virada depois do sinal.",
     "learningObjective": "Reconhecer o marcador de contraste na reação do faraó.",
@@ -8055,15 +8602,15 @@
       },
       {
         "id": "b",
-        "text": "Ele reconhece o Senhor e oferece sacrifícios"
-      },
-      {
-        "id": "c",
         "text": "Ele se arrepende e manda Israel embora na hora"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ele pede a Moisés que reverta o sinal no rio"
+      },
+      {
+        "id": "d",
+        "text": "Ele reconhece o Senhor e oferece sacrifícios"
       }
     ],
     "correctOptionId": "a",
@@ -8071,9 +8618,9 @@
     "evidenceSpan": "nem mesmo isso considerou em seu coração",
     "feedbackCorrect": "Ele vira as costas ao sinal e nem o considera no coração.",
     "feedbackWrong": {
-      "b": "Reconhecimento e culto não são a reação narrada neste ponto.",
-      "c": "A saída de Israel não acontece depois desse sinal no rio.",
-      "d": "Pedido de reversão aparece com as rãs, não aqui no rio."
+      "b": "A saída de Israel não acontece depois desse sinal no rio.",
+      "c": "Pedido de reversão aparece com as rãs, não aqui no rio.",
+      "d": "Reconhecimento e culto não são a reação narrada neste ponto."
     },
     "hint": "Veja o que ele faz ao sair da presença deles.",
     "learningObjective": "Relacionar o sinal no rio com a indiferença do faraó.",
@@ -8141,24 +8688,24 @@
     "options": [
       {
         "id": "a",
-        "text": "morreram"
-      },
-      {
-        "id": "b",
         "text": "voltaram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fugiram"
+      },
+      {
+        "id": "c",
+        "text": "morreram"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as rãs morreram nas casas, nos pátios e nos campos",
     "feedbackCorrect": "Deus faz segundo a palavra de Moisés, e as rãs morrem no Egito.",
     "feedbackWrong": {
-      "b": "Elas não voltam vivas ao rio neste relato da retirada do sinal.",
-      "c": "O texto diz que morreram nas casas, pátios e campos do Egito."
+      "a": "Elas não voltam vivas ao rio neste relato da retirada do sinal.",
+      "b": "O texto diz que morreram nas casas, pátios e campos do Egito."
     },
     "hint": "Leia o resultado do clamor de Moisés no versículo.",
     "learningObjective": "Compreender que Deus também retira o sinal enviado.",
@@ -8189,23 +8736,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Egito saberá quem é Deus"
+        "text": "Sinais escondem Deus do Egito"
       },
       {
         "id": "b",
-        "text": "Sinais escondem Deus do Egito"
+        "text": "Egito saberá quem é Deus"
       },
       {
         "id": "c",
         "text": "Faraó vencerá no fim"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
     "feedbackCorrect": "Do primeiro anúncio ao mar, Deus se faz conhecer diante do Egito.",
     "feedbackWrong": {
-      "b": "Os sinais têm justamente o alvo de revelar quem Deus é.",
+      "a": "Os sinais têm justamente o alvo de revelar quem Deus é.",
       "c": "No mar, o exército do faraó é vencido pelo Senhor glorificado."
     },
     "hint": "Compare o que o Egito virá a saber nos trechos.",
@@ -8213,6 +8760,23 @@
     "evidence": [
       "Êxodo 7:5",
       "Êxodo 14:18"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Posto como Deus diante do rei",
+        "ref": "Êxodo 7:1"
+      },
+      {
+        "left": "Arão",
+        "right": "Porta-voz que fala ao rei",
+        "ref": "Êxodo 7:2"
+      },
+      {
+        "left": "Egito",
+        "right": "Terra onde Deus multiplica sinais",
+        "ref": "Êxodo 7:3"
+      }
     ]
   },
   {
@@ -8234,20 +8798,20 @@
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "Amanhã"
       },
       {
         "id": "c",
-        "text": "Amanhã"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele respondeu: Amanhã",
     "feedbackCorrect": "Mesmo afligido pelas rãs, o faraó empurra a oração para amanhã.",
     "feedbackWrong": {
       "a": "Isso aparece na resposta de Moisés sobre o combinado, não na dele.",
-      "b": "Esse nome aparece na fala de Moisés sobre quem é incomparável."
+      "c": "Esse nome aparece na fala de Moisés sobre quem é incomparável."
     },
     "hint": "Procure o tempo que o faraó escolhe.",
     "learningObjective": "Observar a demora do faraó mesmo sob o sinal.",
@@ -8353,11 +8917,11 @@
       },
       {
         "id": "b",
-        "text": "Israel"
+        "text": "Egito"
       },
       {
         "id": "c",
-        "text": "Egito"
+        "text": "Israel"
       }
     ],
     "correctOptionId": "a",
@@ -8365,8 +8929,8 @@
     "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
     "feedbackCorrect": "Os sinais revelam ao Egito que o Deus de Israel é o Senhor.",
     "feedbackWrong": {
-      "b": "Israel é o povo tirado do meio dos egípcios por Deus.",
-      "c": "Egito é quem deve vir a conhecer quem Deus é de verdade."
+      "b": "Egito é quem deve vir a conhecer quem Deus é de verdade.",
+      "c": "Israel é o povo tirado do meio dos egípcios por Deus."
     },
     "hint": "Procure o nome pelo qual Deus se revela.",
     "learningObjective": "Sustentar com o texto o alvo revelador dos sinais.",
@@ -8484,20 +9048,20 @@
       },
       {
         "id": "b",
-        "text": "exércitos"
+        "text": "sinais"
       },
       {
         "id": "c",
-        "text": "sinais"
+        "text": "exércitos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "multiplicarei na terra do Egito os meus sinais e maravilhas",
     "feedbackCorrect": "Muitos atos de Deus mostrarão ao Egito quem é o Senhor.",
     "feedbackWrong": {
       "a": "Templos não fazem parte do anúncio de Deus sobre o Egito.",
-      "b": "Exércitos de Israel só saem depois, não são multiplicados aqui."
+      "c": "Exércitos de Israel só saem depois, não são multiplicados aqui."
     },
     "hint": "Leia o que acompanha maravilhas na fala de Deus.",
     "learningObjective": "Lembrar o termo que nomeia os atos de Deus no Egito.",
@@ -8528,30 +9092,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Sinais revelam o único Deus"
+        "text": "Faraó conduz a saída de Israel"
       },
       {
         "id": "b",
-        "text": "Moisés age sem Deus no Egito"
+        "text": "Sinais revelam o único Deus"
       },
       {
         "id": "c",
-        "text": "Faraó conduz a saída de Israel"
+        "text": "Moisés age sem Deus no Egito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
     "feedbackCorrect": "Estêvão resume Moisés fazendo prodígios e sinais de Deus no Egito.",
     "feedbackWrong": {
-      "b": "Atos liga os sinais à ação de Deus por meio de Moisés.",
-      "c": "Quem conduz a saída é Deus, contra a resistência do faraó."
+      "a": "Quem conduz a saída é Deus, contra a resistência do faraó.",
+      "c": "Atos liga os sinais à ação de Deus por meio de Moisés."
     },
     "hint": "Veja como Estêvão resume os sinais do Egito.",
     "learningObjective": "Ligar os sinais do Egito à memória de Estêvão.",
     "evidence": [
       "Êxodo 8:10",
       "Atos 7:36"
+    ],
+    "pairs": [
+      {
+        "left": "Faraó",
+        "right": "Não ouvirá vosso pedido",
+        "ref": "Êxodo 7:4"
+      },
+      {
+        "left": "Moisés",
+        "right": "Obedece ao que Deus ordenou",
+        "ref": "Êxodo 7:6"
+      },
+      {
+        "left": "Egito",
+        "right": "Mão estendida sobre a terra",
+        "ref": "Êxodo 7:5"
+      },
+      {
+        "left": "Sinais",
+        "right": "Multiplicados com maravilhas",
+        "ref": "Êxodo 7:3"
+      }
     ]
   },
   {
@@ -8729,29 +9315,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pediu um tempo para consultar o faraó"
+        "text": "Respondeu junto que faria tudo que Deus disse"
       },
       {
         "id": "b",
-        "text": "Recusou ouvir Moisés junto ao monte"
-      },
-      {
-        "id": "c",
         "text": "Escolheu um rei para falar por ele"
       },
       {
+        "id": "c",
+        "text": "Pediu um tempo para consultar o faraó"
+      },
+      {
         "id": "d",
-        "text": "Respondeu junto que faria tudo que Deus disse"
+        "text": "Recusou ouvir Moisés junto ao monte"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todo o povo respondeu em uníssono: Tudo o que o Senhor disse faremos",
     "feedbackCorrect": "Em uníssono, o povo aceita fazer tudo que o Senhor falou no Sinai.",
     "feedbackWrong": {
-      "a": "O faraó ficou no Egito; a resposta aqui é dada a Deus no monte.",
-      "b": "O povo ouve pelos anciãos e responde aceitando as palavras.",
-      "c": "Nenhuma escolha de rei aparece nesta chegada ao monte Sinai."
+      "b": "Nenhuma escolha de rei aparece nesta chegada ao monte Sinai.",
+      "c": "O faraó ficou no Egito; a resposta aqui é dada a Deus no monte.",
+      "d": "O povo ouve pelos anciãos e responde aceitando as palavras."
     },
     "hint": "Leia a resposta dada por todo o povo.",
     "learningObjective": "Observar a resposta coletiva do povo no Sinai.",
@@ -8823,20 +9409,20 @@
       },
       {
         "id": "b",
-        "text": "outros"
+        "text": "muitos"
       },
       {
         "id": "c",
-        "text": "muitos"
+        "text": "outros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não terás outros deuses diante de minha presença",
     "feedbackCorrect": "O Deus que libertou Israel não divide seu lugar com nenhum rival.",
     "feedbackWrong": {
       "a": "O texto não abre exceção para rivais considerados bons.",
-      "c": "A questão não é a quantidade, e sim ter qualquer rival dele."
+      "b": "A questão não é a quantidade, e sim ter qualquer rival dele."
     },
     "hint": "Leia a palavra antes de deuses no mandamento.",
     "learningObjective": "Lembrar a exclusividade do primeiro mandamento.",
@@ -8867,29 +9453,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus habita no meio do povo"
+        "text": "Povo termina longe de Deus"
       },
       {
         "id": "b",
-        "text": "Deserto apaga a presença divina"
+        "text": "Deus habita no meio do povo"
       },
       {
         "id": "c",
-        "text": "Povo termina longe de Deus"
+        "text": "Deserto apaga a presença divina"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "O arco do deserto chega a Deus morando no centro do acampamento.",
     "feedbackWrong": {
-      "b": "Sustento, aliança e santuário mostram presença o caminho todo.",
-      "c": "O fim do arco é presença no meio, não distância de Deus."
+      "a": "O fim do arco é presença no meio, não distância de Deus.",
+      "c": "Sustento, aliança e santuário mostram presença o caminho todo."
     },
     "hint": "Veja onde Deus quer estar com seu povo.",
     "learningObjective": "Ligar o desafio à presença de Deus no meio.",
     "evidence": [
       "Êxodo 25:8"
+    ],
+    "pairs": [
+      {
+        "left": "Maná",
+        "right": "Pão que chove do céu",
+        "ref": "Êxodo 16:4"
+      },
+      {
+        "left": "Sinai",
+        "right": "Monte onde Deus desceu em fogo",
+        "ref": "Êxodo 19:18"
+      },
+      {
+        "left": "Bezerro",
+        "right": "Moldou o ouro com buril",
+        "ref": "Êxodo 32:4"
+      }
     ]
   },
   {
@@ -9066,29 +9669,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo se recusa a participar do pedido a Arão"
+        "text": "O povo entrega o próprio ouro para Arão fazer"
       },
       {
         "id": "b",
-        "text": "O ouro é trazido pelos egípcios ao acampamento"
+        "text": "O povo se recusa a participar do pedido a Arão"
       },
       {
         "id": "c",
-        "text": "Arão age escondido, sem o povo entregar nada"
+        "text": "O ouro é trazido pelos egípcios ao acampamento"
       },
       {
         "id": "d",
-        "text": "O povo entrega o próprio ouro para Arão fazer"
+        "text": "Arão age escondido, sem o povo entregar nada"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todo o povo tirou os brincos de ouro que tinham nas orelhas",
     "feedbackCorrect": "A queda é coletiva; o povo tira das orelhas e entrega seu ouro.",
     "feedbackWrong": {
-      "a": "O texto afirma que todo o povo tirou e trouxe os brincos.",
-      "b": "O ouro sai das famílias de Israel, não de egípcios visitantes.",
-      "c": "A entrega é aberta e coletiva diante de Arão no acampamento."
+      "b": "O texto afirma que todo o povo tirou e trouxe os brincos.",
+      "c": "O ouro sai das famílias de Israel, não de egípcios visitantes.",
+      "d": "A entrega é aberta e coletiva diante de Arão no acampamento."
     },
     "hint": "Veja de quem são os brincos entregues a Arão.",
     "learningObjective": "Relacionar pedido e participação do povo no ídolo.",
@@ -9156,7 +9759,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cavalo"
+        "text": "bezerro"
       },
       {
         "id": "b",
@@ -9164,16 +9767,16 @@
       },
       {
         "id": "c",
-        "text": "bezerro"
+        "text": "cavalo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fez um bezerro fundido",
     "feedbackCorrect": "O ouro do povo vira o animal proclamado deus junto ao monte.",
     "feedbackWrong": {
-      "a": "Cavalos são do exército do faraó, não do ídolo feito por Arão.",
-      "b": "Cordeiro lembra a Páscoa do Egito, não a imagem do deserto."
+      "b": "Cordeiro lembra a Páscoa do Egito, não a imagem do deserto.",
+      "c": "Cavalos são do exército do faraó, não do ídolo feito por Arão."
     },
     "hint": "Leia o animal feito no fim da fabricação.",
     "learningObjective": "Compreender a forma do ídolo no desafio do deserto.",
@@ -9204,30 +9807,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Sacerdócio preso só ao Sinai"
+        "text": "Povo sacerdotal de Deus hoje"
       },
       {
         "id": "b",
-        "text": "Igreja sem missão no mundo"
+        "text": "Sacerdócio preso só ao Sinai"
       },
       {
         "id": "c",
-        "text": "Povo sacerdotal de Deus hoje"
+        "text": "Igreja sem missão no mundo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
     "feedbackCorrect": "Pedro toma as palavras do Sinai para o povo de Jesus no mundo.",
     "feedbackWrong": {
-      "a": "Pedro relê o Sinai para a igreja, não o encerra no passado.",
-      "b": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras."
+      "b": "Pedro relê o Sinai para a igreja, não o encerra no passado.",
+      "c": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras."
     },
     "hint": "Veja como Pedro chama o povo de Deus.",
     "learningObjective": "Relacionar a vocação do Sinai com a igreja.",
     "evidence": [
       "Êxodo 19:6",
       "1 Pedro 2:9"
+    ],
+    "pairs": [
+      {
+        "left": "Maná",
+        "right": "Alimento que desce do céu",
+        "ref": "Êxodo 16:4"
+      },
+      {
+        "left": "Sinai",
+        "right": "Monte coberto pela nuvem seis dias",
+        "ref": "Êxodo 24:16"
+      },
+      {
+        "left": "Santuário",
+        "right": "Glória do SENHOR o encheu",
+        "ref": "Êxodo 40:34"
+      }
     ]
   },
   {
@@ -9245,24 +9865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "manhã"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "murmurações"
+        "text": "manhã"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "murmurações"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pela manhã vereis a glória do Senhor",
     "feedbackCorrect": "Deus responde à queixa mostrando sua presença gloriosa ao povo.",
     "feedbackWrong": {
-      "a": "Isso marca o momento do dia, não o que Deus mostrará de si.",
-      "b": "Isso é o que Deus ouviu do povo, não o que ele mostrará."
+      "b": "Isso marca o momento do dia, não o que Deus mostrará de si.",
+      "c": "Isso é o que Deus ouviu do povo, não o que ele mostrará."
     },
     "hint": "Procure o que Deus mostrará de si mesmo.",
     "learningObjective": "Reconhecer a presença de Deus na provisão.",
@@ -9364,24 +9984,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pais"
-      },
-      {
-        "id": "b",
         "text": "filhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "zeloso"
+      },
+      {
+        "id": "c",
+        "text": "pais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sou um Deus zeloso",
     "feedbackCorrect": "Deus guarda com zelo o amor do povo que ele libertou da servidão.",
     "feedbackWrong": {
-      "a": "Isso aparece na visita da maldade citada, não no nome de Deus.",
-      "b": "Isso também é citado no juízo, não em como Deus se chama."
+      "a": "Isso também é citado no juízo, não em como Deus se chama.",
+      "c": "Isso aparece na visita da maldade citada, não no nome de Deus."
     },
     "hint": "Leia como Deus descreve a si mesmo.",
     "learningObjective": "Sustentar com o texto o zelo de Deus.",
@@ -9404,7 +10024,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A aliança apaga a memória da libertação do Egito"
+        "text": "Israel conquista Deus por sua força e tamanho"
       },
       {
         "id": "b",
@@ -9412,11 +10032,11 @@
       },
       {
         "id": "c",
-        "text": "Israel conquista Deus por sua força e tamanho"
+        "text": "Pertencer a Deus é privilégio sem nenhuma missão"
       },
       {
         "id": "d",
-        "text": "Pertencer a Deus é privilégio sem nenhuma missão"
+        "text": "A aliança apaga a memória da libertação do Egito"
       }
     ],
     "correctOptionId": "b",
@@ -9424,9 +10044,9 @@
     "evidenceSpan": "como os levei sobre asas de águia e os trouxe até Mim",
     "feedbackCorrect": "Asas de águia vêm antes do ouvir e guardar pedidos ao povo liberto.",
     "feedbackWrong": {
-      "a": "A aliança nasce justamente lembrando o que Deus fez no Egito.",
-      "c": "O fundamento é a ação de Deus, não a força ou tamanho de Israel.",
-      "d": "Reino de sacerdotes é missão, não privilégio fechado no povo."
+      "a": "O fundamento é a ação de Deus, não a força ou tamanho de Israel.",
+      "c": "Reino de sacerdotes é missão, não privilégio fechado no povo.",
+      "d": "A aliança nasce justamente lembrando o que Deus fez no Egito."
     },
     "hint": "Veja a ordem entre carregar o povo e propor aliança.",
     "learningObjective": "Escolher a interpretação sobre libertação e propósito.",
@@ -9500,20 +10120,20 @@
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "aliança"
       },
       {
         "id": "c",
-        "text": "aliança"
+        "text": "terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e guardarem a minha aliança",
     "feedbackCorrect": "Ouvir e guardar marcam o povo que pertence a Deus entre as nações.",
     "feedbackWrong": {
       "a": "O monte é lugar do encontro, não o compromisso a guardar.",
-      "b": "A terra toda já é de Deus; o povo guarda outro compromisso."
+      "c": "A terra toda já é de Deus; o povo guarda outro compromisso."
     },
     "hint": "Leia o segundo compromisso pedido ao povo.",
     "learningObjective": "Lembrar o centro da vocação no Sinai.",
@@ -9548,26 +10168,48 @@
       },
       {
         "id": "b",
-        "text": "Deus habita entre os humanos"
+        "text": "Tenda troca a presença divina"
       },
       {
         "id": "c",
-        "text": "Tenda troca a presença divina"
+        "text": "Deus habita entre os humanos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que eu possa habitar no meio deles",
     "feedbackCorrect": "João diz que o Verbo se fez carne e habitou entre nós com glória.",
     "feedbackWrong": {
       "a": "João mostra Deus vindo morar entre nós, não desistindo disso.",
-      "c": "A tenda apontava presença; em Jesus, Deus vem em pessoa ao mundo."
+      "b": "A tenda apontava presença; em Jesus, Deus vem em pessoa ao mundo."
     },
     "hint": "Veja o verbo de morar usado por João.",
     "learningObjective": "Ligar o tabernáculo à vinda de Jesus.",
     "evidence": [
       "Êxodo 25:8",
       "João 1:14"
+    ],
+    "pairs": [
+      {
+        "left": "Maná",
+        "right": "Pão do céu, dado a comer",
+        "ref": "João 6:31"
+      },
+      {
+        "left": "Sinai",
+        "right": "Monte da Arábia ligado a Agar",
+        "ref": "Gálatas 4:25"
+      },
+      {
+        "left": "Santuário",
+        "right": "Deus habita entre os humanos",
+        "ref": "João 1:14"
+      },
+      {
+        "left": "Bezerro",
+        "right": "Aviso contra a idolatria",
+        "ref": "1 Coríntios 10:7"
+      }
     ]
   },
   {
@@ -9585,24 +10227,24 @@
     "options": [
       {
         "id": "a",
-        "text": "bordadura de ouro"
+        "text": "ouro puro"
       },
       {
         "id": "b",
-        "text": "seu redor"
+        "text": "bordadura de ouro"
       },
       {
         "id": "c",
-        "text": "ouro puro"
+        "text": "seu redor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a cobrirás com ouro puro; tanto por dentro como por fora a cobrirás",
     "feedbackCorrect": "O móvel central do santuário é revestido do metal mais refinado.",
     "feedbackWrong": {
-      "a": "Isso é o acabamento ao redor, não a cobertura toda da arca.",
-      "b": "Isso indica onde fica a bordadura, não a cobertura da arca."
+      "b": "Isso é o acabamento ao redor, não a cobertura toda da arca.",
+      "c": "Isso indica onde fica a bordadura, não a cobertura da arca."
     },
     "hint": "Procure a cobertura completa da arca santa.",
     "learningObjective": "Sustentar com o texto o cuidado com a arca.",

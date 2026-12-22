@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "em amor"
-      },
-      {
-        "id": "b",
         "text": "diante dele"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "antes da fundação"
+      },
+      {
+        "id": "c",
+        "text": "em amor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nos escolheu nele antes da fundação do mundo",
     "feedbackCorrect": "A escolha é apresentada como anterior ao próprio mundo.",
     "feedbackWrong": {
-      "a": "Isso diz o modo da vida santa, não o momento da escolha.",
-      "b": "Isso diz diante de quem seremos santos, não quando fomos escolhidos."
+      "a": "Isso diz diante de quem seremos santos, não quando fomos escolhidos.",
+      "c": "Isso diz o modo da vida santa, não o momento da escolha."
     },
     "hint": "Procure a expressão de tempo no versículo.",
     "learningObjective": "Identificar quando o texto situa a escolha em Cristo.",
@@ -93,7 +93,7 @@
       },
       {
         "id": "b",
-        "text": "Redenção e remissão dos pecados"
+        "text": "Libertação por nossas obras"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Libertação por nossas obras"
+        "text": "Redenção e remissão dos pecados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "temos a redenção, pelo seu sangue",
     "feedbackCorrect": "Nele temos redenção pelo sangue e remissão dos pecados.",
     "feedbackWrong": {
       "a": "O texto fala de redenção dos pecados, não de riquezas.",
-      "c": "O versículo não promete ausência de sofrimento.",
-      "d": "A redenção vem pelo sangue de Cristo, não por nossas obras."
+      "b": "A redenção vem pelo sangue de Cristo, não por nossas obras.",
+      "c": "O versículo não promete ausência de sofrimento."
     },
     "hint": "Leia o que recebemos pelo sangue dele.",
     "learningObjective": "Observar o que recebemos em Cristo segundo Efésios 1:7.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "separação"
+        "text": "condenação"
       },
       {
         "id": "b",
-        "text": "adoção"
+        "text": "separação"
       },
       {
         "id": "c",
-        "text": "condenação"
+        "text": "adoção"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nos predestinou para a adoção de filhos",
     "feedbackCorrect": "Deus nos predestinou para sermos seus filhos por meio de Cristo.",
     "feedbackWrong": {
-      "a": "Deus nos aproxima como filhos, não nos mantém separados.",
-      "c": "O destino citado é o contrário, sermos recebidos como filhos."
+      "a": "O destino citado é o contrário, sermos recebidos como filhos.",
+      "b": "Deus nos aproxima como filhos, não nos mantém separados."
     },
     "hint": "Veja o destino que Deus nos deu como família.",
     "learningObjective": "Lembrar que Deus nos predestinou para a adoção de filhos.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
+    "prompt": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
+    "cue": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
     "verseRef": "Efésios 1:3",
     "passageText": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos tem abençoado com toda sorte de bênção espiritual nas regiões celestiais em Cristo.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos tem abençoado com toda sorte de bênção espiritual nas regiões celestiais em Cristo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus já nos deu em Cristo tudo o que importa para a vida com ele."
+      "ref": "Gênesis 12:2",
+      "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
     },
     "options": [
       {
         "id": "a",
-        "text": "Toda bênção em Cristo"
+        "text": "Bênção: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Bênçãos só no futuro"
+        "text": "Nação: só aparece em Gênesis 12:2"
       },
       {
         "id": "c",
-        "text": "Bênçãos por nosso mérito"
+        "text": "Celestiais: só aparece em Efésios 1:3"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "nos tem abençoado com toda sorte de bênção espiritual",
-    "feedbackCorrect": "Paulo diz que Deus já nos abençoou com toda bênção em Cristo.",
+    "evidenceSpan": "bênção espiritual",
+    "feedbackCorrect": "Bênção aparece nos dois versos: Deus abençoa em Cristo, e Abraão é feito bênção.",
     "feedbackWrong": {
-      "b": "O verbo está no passado, Deus já nos abençoou em Cristo.",
-      "c": "A bênção é dada em Cristo, não comprada por nosso mérito."
+      "b": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois versos.",
+      "c": "Celestiais está só em Efésios 1:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja com o que Deus já nos abençoou.",
-    "learningObjective": "Ligar Efésios 1:3 à bênção completa dada em Cristo.",
+    "hint": "Veja o que Deus faz com quem ele abençoa.",
+    "learningObjective": "Ligar a bênção espiritual de Efésios à bênção prometida a Abraão.",
     "evidence": [
-      "Efésios 1:3"
-    ]
+      "Efésios 1:3",
+      "Gênesis 12:2"
+    ],
+    "link": {
+      "a": [
+        "bênção",
+        "toda sorte",
+        "celestiais"
+      ],
+      "b": [
+        "bênção",
+        "grande nação",
+        "nome"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Bênção aparece nos dois: Deus abençoa em Cristo, e Abraão é feito bênção."
+    }
   },
   {
     "id": "efesios-cam-ef-01-bencaos-01",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela separa os filhos dos demais crentes"
+        "text": "Ela depende primeiro do esforço de cada pessoa"
       },
       {
         "id": "b",
@@ -350,11 +368,11 @@
       },
       {
         "id": "c",
-        "text": "Ela depende primeiro do esforço de cada pessoa"
+        "text": "Ela é prêmio para quem já vive sem falhas"
       },
       {
         "id": "d",
-        "text": "Ela é prêmio para quem já vive sem falhas"
+        "text": "Ela separa os filhos dos demais crentes"
       }
     ],
     "correctOptionId": "b",
@@ -362,9 +380,9 @@
     "evidenceSpan": "por meio de Jesus Cristo",
     "feedbackCorrect": "A adoção vem por meio de Jesus Cristo, segundo a vontade de Deus.",
     "feedbackWrong": {
-      "a": "O texto fala de sermos feitos filhos, não de separar crentes.",
-      "c": "O texto põe a iniciativa na vontade de Deus, não no esforço.",
-      "d": "A adoção vem antes, como presente, não como prêmio final."
+      "a": "O texto põe a iniciativa na vontade de Deus, não no esforço.",
+      "c": "A adoção vem antes, como presente, não como prêmio final.",
+      "d": "O texto fala de sermos feitos filhos, não de separar crentes."
     },
     "hint": "Veja por meio de quem e segundo quem ela acontece.",
     "learningObjective": "Relacionar a adoção à obra de Cristo e à vontade de Deus.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "parcialmente"
-      },
-      {
-        "id": "b",
         "text": "gratuitamente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "raramente"
+      },
+      {
+        "id": "c",
+        "text": "parcialmente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que nos concedeu gratuitamente no Amado",
     "feedbackCorrect": "A graça no Amado é presente, concedida sem cobrança.",
     "feedbackWrong": {
-      "a": "A graça é concedida de graça, não em partes medidas.",
-      "c": "O texto destaca a gratuidade, não a raridade da graça."
+      "b": "O texto destaca a gratuidade, não a raridade da graça.",
+      "c": "A graça é concedida de graça, não em partes medidas."
     },
     "hint": "Veja como a graça chegou até nós.",
     "learningObjective": "Compreender que a graça é concedida gratuitamente.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Perdão comprado por nós mesmos"
+        "text": "Fim de todo sofrimento agora"
       },
       {
         "id": "b",
-        "text": "Redenção e remissão em Cristo"
+        "text": "Perdão comprado por nós mesmos"
       },
       {
         "id": "c",
-        "text": "Fim de todo sofrimento agora"
+        "text": "Redenção e remissão em Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "temos a redenção, pelo seu sangue",
     "feedbackCorrect": "Nos dois textos, em Cristo há redenção e remissão dos pecados.",
     "feedbackWrong": {
-      "a": "A redenção é dele, pelo seu sangue, não compra nossa.",
-      "c": "Os dois textos falam de pecados perdoados, não de sofrimento."
+      "a": "Os dois textos falam de pecados perdoados, não de sofrimento.",
+      "b": "A redenção é dele, pelo seu sangue, não compra nossa."
     },
     "hint": "Compare o que recebemos nele nos dois textos.",
     "learningObjective": "Relacionar redenção e remissão em Efésios e Colossenses.",
     "evidence": [
       "Efésios 1:7",
       "Colossenses 1:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "redenção",
+        "sangue",
+        "riqueza"
+      ],
+      "b": [
+        "remissão",
+        "temos",
+        "Em quem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Redenção e remissão dizem a mesma libertação: perdão pago pelo sangue de Cristo."
+    }
   },
   {
     "id": "efesios-pro-ef-01-bencaos-01",
@@ -600,15 +635,15 @@
       },
       {
         "id": "b",
-        "text": "A escolha é recompensa por uma vida perfeita"
+        "text": "A escolha vale só para líderes da igreja"
       },
       {
         "id": "c",
-        "text": "A escolha torna desnecessária uma vida santa"
+        "text": "A escolha é recompensa por uma vida perfeita"
       },
       {
         "id": "d",
-        "text": "A escolha vale só para líderes da igreja"
+        "text": "A escolha torna desnecessária uma vida santa"
       }
     ],
     "correctOptionId": "a",
@@ -616,9 +651,9 @@
     "evidenceSpan": "para que fôssemos santos e irrepreensíveis diante dele em amor",
     "feedbackCorrect": "O próprio versículo liga a escolha ao alvo de uma vida santa.",
     "feedbackWrong": {
-      "b": "A escolha vem antes do mundo, não como recompensa final.",
-      "c": "O alvo declarado é justamente sermos santos diante dele.",
-      "d": "Paulo escreve aos santos em Éfeso, não só a líderes."
+      "b": "Paulo escreve aos santos em Éfeso, não só a líderes.",
+      "c": "A escolha vem antes do mundo, não como recompensa final.",
+      "d": "O alvo declarado é justamente sermos santos diante dele."
     },
     "hint": "Leia até o fim do versículo e veja o alvo.",
     "learningObjective": "Escolher a interpretação que Efésios 1:4 sustenta.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Filhos por nascimento natural"
-      },
-      {
-        "id": "b",
         "text": "Adotados que clamam Pai"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Filhos que vivem com medo"
+      },
+      {
+        "id": "c",
+        "text": "Filhos por nascimento natural"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nos predestinou para a adoção de filhos",
     "feedbackCorrect": "Feitos filhos, recebemos o Espírito pelo qual clamamos Pai.",
     "feedbackWrong": {
-      "a": "A filiação aqui é adoção por Deus, não nascimento natural.",
-      "c": "Romanos diz que não recebemos espírito de medo, mas de adoção."
+      "b": "Romanos diz que não recebemos espírito de medo, mas de adoção.",
+      "c": "A filiação aqui é adoção por Deus, não nascimento natural."
     },
     "hint": "Veja o que o Espírito nos leva a chamar Deus.",
     "learningObjective": "Ligar a adoção em Efésios ao clamor do Espírito em Romanos.",
     "evidence": [
       "Efésios 1:5",
       "Romanos 8:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "adoção",
+        "predestinou",
+        "vontade"
+      ],
+      "b": [
+        "clamamos",
+        "voltarem a viver",
+        "medo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A adoção de Efésios se vê no clamor de Romanos: quem é filho clama Pai.",
+      "ask": true
+    }
   },
   {
     "id": "efesios-sem-ef-02-graca-01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juntamente"
+        "text": "salvos"
       },
       {
         "id": "b",
-        "text": "mortos"
+        "text": "juntamente"
       },
       {
         "id": "c",
-        "text": "salvos"
+        "text": "mortos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Estando nós mortos em nossas transgressões",
     "feedbackCorrect": "Nosso estado era de morte em transgressões, até Deus agir.",
     "feedbackWrong": {
-      "a": "Isso diz com quem Deus nos deu vida, não nosso estado antes.",
-      "c": "Isso é o resultado da graça, não nosso estado anterior."
+      "a": "Isso é o resultado da graça, não nosso estado anterior.",
+      "b": "Isso diz com quem Deus nos deu vida, não nosso estado antes."
     },
     "hint": "Veja nosso estado antes da ação de Deus.",
     "learningObjective": "Identificar o estado anterior descrito em Efésios 2:5.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Fé"
-      },
-      {
-        "id": "b",
         "text": "Oração"
       },
       {
+        "id": "b",
+        "text": "Graça"
+      },
+      {
         "id": "c",
-        "text": "Obras"
+        "text": "Fé"
       },
       {
         "id": "d",
-        "text": "Graça"
+        "text": "Obras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não é resultado de obras",
     "feedbackCorrect": "Não é por obras, para que ninguém se glorie de si mesmo.",
     "feedbackWrong": {
-      "a": "A fé é o meio de receber, não o que o texto nega aqui.",
-      "b": "O versículo nega obras como base, não fala de oração.",
-      "d": "A graça é justamente a fonte da salvação em 2:8."
+      "a": "O versículo nega obras como base, não fala de oração.",
+      "b": "A graça é justamente a fonte da salvação em 2:8.",
+      "c": "A fé é o meio de receber, não o que o texto nega aqui."
     },
     "hint": "Leia a palavra logo depois de resultado.",
     "learningObjective": "Observar que a salvação não resulta de obras.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "donos"
-      },
-      {
-        "id": "b",
         "text": "juízes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "obra"
+      },
+      {
+        "id": "c",
+        "text": "donos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Porque somos obra de Deus",
     "feedbackCorrect": "Somos obra de Deus, criados em Cristo para boas obras.",
     "feedbackWrong": {
-      "a": "Deus é quem faz; nós somos o que ele fez, não seus donos.",
-      "b": "O texto nos coloca como obra dele, não como juízes dele."
+      "a": "O texto nos coloca como obra dele, não como juízes dele.",
+      "c": "Deus é quem faz; nós somos o que ele fez, não seus donos."
     },
     "hint": "Veja como Deus nos fez em Cristo.",
     "learningObjective": "Lembrar que somos obra de Deus em Cristo.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 2:8 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 2:8 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 2:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 2:8 a João 1:16?",
+    "prompt": "Que palavra liga Efésios 2:8 a João 1:16?",
+    "cue": "Que palavra liga Efésios 2:8 a João 1:16?",
     "verseRef": "Efésios 2:8",
     "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A salvação chega como presente de Deus, não como salário pelo que fizemos."
+      "ref": "João 1:16",
+      "text": "E todos nós temos recebido da sua plenitude, graça sobre graça."
     },
     "options": [
       {
         "id": "a",
-        "text": "Salvação como dom recebido"
+        "text": "Graça: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Salvação merecida pelos bons"
+        "text": "Fé: só aparece em Efésios 2:8"
       },
       {
         "id": "c",
-        "text": "Salvação comprada com obras"
+        "text": "Salvos: só aparece em Efésios 2:8"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "é um dom de Deus",
-    "feedbackCorrect": "A salvação é dom de Deus, recebido, e não salário pago.",
+    "evidenceSpan": "pela graça vocês são salvos",
+    "feedbackCorrect": "Graça aparece nos dois versos: o que recebemos vem de Deus, graça sobre graça.",
     "feedbackWrong": {
-      "b": "O texto chama a salvação de dom, não de merecimento.",
-      "c": "Efésios 2:9 nega que ela seja resultado de obras."
+      "b": "Fé está só em Efésios 2:8. Procure a palavra que está nos dois versos.",
+      "c": "Salvos está só em Efésios 2:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde vem a salvação no texto.",
-    "learningObjective": "Ligar Efésios 2:8 à salvação como dom de Deus.",
+    "hint": "Veja o que se recebe de Deus, nos dois versos.",
+    "learningObjective": "Ligar a salvação pela graça de Efésios à plenitude recebida em Cristo.",
     "evidence": [
-      "Efésios 2:8"
-    ]
+      "Efésios 2:8",
+      "João 1:16"
+    ],
+    "link": {
+      "a": [
+        "graça",
+        "salvos",
+        "fé"
+      ],
+      "b": [
+        "graça",
+        "plenitude",
+        "recebido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Graça aparece nos dois versos: o que recebemos vem de Deus, graça sobre graça."
+    }
   },
   {
     "id": "efesios-cam-ef-02-graca-01",
@@ -1069,20 +1140,20 @@
       },
       {
         "id": "b",
-        "text": "Porque"
+        "text": "vocês"
       },
       {
         "id": "c",
-        "text": "vocês"
+        "text": "Porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porque pela graça vocês são salvos",
     "feedbackCorrect": "A palavra inicial explica por que os leitores estão vivos em Cristo.",
     "feedbackWrong": {
       "a": "Isso mostra o meio, mas aparece depois da abertura.",
-      "c": "Isso nomeia quem é salvo, não abre a explicação."
+      "b": "Isso nomeia quem é salvo, não abre a explicação."
     },
     "hint": "Procure a conjunção que abre a explicação.",
     "learningObjective": "Reconhecer o marcador de explicação em Efésios 2:8.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele limita a graça a quem já fez o bem"
-      },
-      {
-        "id": "b",
-        "text": "Ele diz que esforço humano é o meio da salvação"
-      },
-      {
-        "id": "c",
         "text": "Ele troca a fé por obras como base da salvação"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ele reforça que ninguém pode se exaltar pelo próprio esforço"
+      },
+      {
+        "id": "c",
+        "text": "Ele diz que esforço humano é o meio da salvação"
+      },
+      {
+        "id": "d",
+        "text": "Ele limita a graça a quem já fez o bem"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não é resultado de obras",
     "feedbackCorrect": "Depois do dom, Paulo fecha a porta ao orgulho pelas obras.",
     "feedbackWrong": {
-      "a": "A graça alcança quem estava morto, não só quem fez o bem.",
-      "b": "O texto nega obras como resultado que produz salvação.",
-      "c": "A base continua sendo a graça recebida pela fé."
+      "a": "A base continua sendo a graça recebida pela fé.",
+      "c": "O texto nega obras como resultado que produz salvação.",
+      "d": "A graça alcança quem estava morto, não só quem fez o bem."
     },
     "hint": "Veja o que o segundo versículo nega.",
     "learningObjective": "Relacionar o dom de Efésios 2:8 com a negação de 2:9.",
@@ -1195,24 +1266,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ninguém"
-      },
-      {
-        "id": "b",
         "text": "todos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sempre"
+      },
+      {
+        "id": "c",
+        "text": "ninguém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que ninguém se glorie",
     "feedbackCorrect": "Se a salvação é dom, sobra gratidão, e não glória própria.",
     "feedbackWrong": {
-      "b": "O texto fecha a porta ao orgulho de qualquer pessoa.",
-      "c": "Isso é palavra de tempo, não responde quem se gloria."
+      "a": "O texto fecha a porta ao orgulho de qualquer pessoa.",
+      "b": "Isso é palavra de tempo, não responde quem se gloria."
     },
     "hint": "Veja quem fica sem motivo de orgulho.",
     "learningObjective": "Compreender que a graça exclui a glória própria.",
@@ -1247,27 +1318,44 @@
       },
       {
         "id": "b",
-        "text": "Vida como dom gratuito"
+        "text": "Vida como salário merecido"
       },
       {
         "id": "c",
-        "text": "Vida como salário merecido"
+        "text": "Vida como dom gratuito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é um dom de Deus",
     "feedbackCorrect": "Nos dois textos, o que Deus dá é presente, não salário.",
     "feedbackWrong": {
       "a": "Efésios afirma que a salvação não vem de nós.",
-      "c": "Romanos chama salário ao pecado; a vida é dom gratuito."
+      "b": "Romanos chama salário ao pecado; a vida é dom gratuito."
     },
     "hint": "Compare o que Deus dá nos dois textos.",
     "learningObjective": "Relacionar o dom em Efésios e em Romanos.",
     "evidence": [
       "Efésios 2:8",
       "Romanos 6:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "graça",
+        "salvos",
+        "fé"
+      ],
+      "b": [
+        "gratuito",
+        "morte",
+        "pecado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Graça e dom gratuito são a mesma ideia: salvação recebida, e não paga."
+    }
   },
   {
     "id": "efesios-pro-ef-02-graca-01",
@@ -1359,29 +1447,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Elas são o pagamento que compra a salvação"
-      },
-      {
-        "id": "b",
         "text": "Elas são fruto de quem Deus já recriou em Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Elas tornam a graça desnecessária para viver"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Elas servem para mostrar superioridade aos outros"
+      },
+      {
+        "id": "d",
+        "text": "Elas são o pagamento que compra a salvação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "criados em Cristo Jesus para boas obras",
     "feedbackCorrect": "As obras vêm depois da nova criação, como fruto dela.",
     "feedbackWrong": {
-      "a": "A salvação é dom antes das obras, não pagamento por elas.",
-      "c": "É a graça que nos recria justamente para essas obras.",
-      "d": "O texto liga as obras ao plano de Deus, não à vaidade."
+      "b": "É a graça que nos recria justamente para essas obras.",
+      "c": "O texto liga as obras ao plano de Deus, não à vaidade.",
+      "d": "A salvação é dom antes das obras, não pagamento por elas."
     },
     "hint": "Repare na ordem dos três versículos.",
     "learningObjective": "Escolher a interpretação que Efésios 2:8–10 sustenta.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lei"
-      },
-      {
-        "id": "b",
         "text": "fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "obra"
+      },
+      {
+        "id": "c",
+        "text": "lei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por meio da fé",
     "feedbackCorrect": "A graça é recebida por meio da confiança em Deus.",
     "feedbackWrong": {
-      "a": "O meio citado no texto não é a lei, e sim a confiança.",
-      "c": "Obras são negadas como base no versículo seguinte."
+      "b": "Obras são negadas como base no versículo seguinte.",
+      "c": "O meio citado no texto não é a lei, e sim a confiança."
     },
     "hint": "Veja o meio que o texto aponta.",
     "learningObjective": "Lembrar o termo central de Efésios 2:8.",
@@ -1499,31 +1587,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Salvos pelas nossas obras"
-      },
-      {
-        "id": "b",
         "text": "Salvos segundo a misericórdia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Salvos por merecer mais"
+      },
+      {
+        "id": "c",
+        "text": "Salvos pelas nossas obras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não é resultado de obras",
     "feedbackCorrect": "Nos dois textos, Deus salva por misericórdia, não por obras.",
     "feedbackWrong": {
-      "a": "Os dois textos negam as obras como base da salvação.",
-      "c": "Nenhum dos textos fala de merecer mais que os outros."
+      "b": "Nenhum dos textos fala de merecer mais que os outros.",
+      "c": "Os dois textos negam as obras como base da salvação."
     },
     "hint": "Compare a base da salvação nos dois textos.",
     "learningObjective": "Ligar Efésios 2:9 ao ensino de Tito sobre a misericórdia.",
     "evidence": [
       "Efésios 2:9",
       "Tito 3:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "obras",
+        "ninguém se glorie",
+        "resultado"
+      ],
+      "b": [
+        "misericórdia",
+        "lavar regenerador",
+        "Espírito Santo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não por obras, mas por misericórdia: a salvação vem da compaixão de Deus.",
+      "ask": true
+    }
   },
   {
     "id": "efesios-sem-ef-03-igreja-01",
@@ -1575,24 +1681,24 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
-      },
-      {
-        "id": "b",
         "text": "couraça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "verdade"
+      },
+      {
+        "id": "c",
+        "text": "justiça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cingindo-se com a verdade",
     "feedbackCorrect": "A primeira peça nomeada é cingir-se com a verdade.",
     "feedbackWrong": {
-      "a": "A justiça descreve a couraça, nomeada depois da verdade.",
-      "b": "A couraça é nomeada logo depois, como a peça que se veste."
+      "a": "A couraça é nomeada logo depois, como a peça que se veste.",
+      "c": "A justiça descreve a couraça, nomeada depois da verdade."
     },
     "hint": "Leia o começo da ordem final.",
     "learningObjective": "Identificar a primeira peça nomeada em Efésios 6:14.",
@@ -1615,7 +1721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Dominadores deste mundo"
+        "text": "Forças espirituais do mal"
       },
       {
         "id": "b",
@@ -1623,11 +1729,11 @@
       },
       {
         "id": "c",
-        "text": "Forças espirituais do mal"
+        "text": "Principados e potestades"
       },
       {
         "id": "d",
-        "text": "Principados e potestades"
+        "text": "Dominadores deste mundo"
       }
     ],
     "correctOptionId": "b",
@@ -1635,9 +1741,9 @@
     "evidenceSpan": "não lutamos contra o sangue e a carne",
     "feedbackCorrect": "A luta não é contra pessoas, e sim contra forças espirituais.",
     "feedbackWrong": {
-      "a": "Esses dominadores também são nomeados na luta.",
-      "c": "O texto nomeia essas forças como o lado da luta.",
-      "d": "Contra esses, sim, o texto diz que lutamos."
+      "a": "O texto nomeia essas forças como o lado da luta.",
+      "c": "Contra esses, sim, o texto diz que lutamos.",
+      "d": "Esses dominadores também são nomeados na luta."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar contra quem não é a luta em Efésios 6:12.",
@@ -1705,23 +1811,23 @@
     "options": [
       {
         "id": "a",
-        "text": "poder"
+        "text": "medo"
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "poder"
       },
       {
         "id": "c",
         "text": "esforço"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "na força do seu poder",
     "feedbackCorrect": "Fortalecemo-nos no Senhor e na força do poder dele.",
     "feedbackWrong": {
-      "b": "O medo não é fonte de força citada por Paulo aqui.",
+      "a": "O medo não é fonte de força citada por Paulo aqui.",
       "c": "O texto aponta para o poder do Senhor, não o nosso esforço."
     },
     "hint": "Veja a quem pertence a força citada.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 6:10 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 6:10 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 6:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 6:10 a Isaías 40:29?",
+    "prompt": "Que palavra liga Efésios 6:10 a Isaías 40:29?",
+    "cue": "Que palavra liga Efésios 6:10 a Isaías 40:29?",
     "verseRef": "Efésios 6:10",
     "passageText": "Finalmente, irmãos, fortaleçam-se no Senhor e na força do seu poder",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Finalmente, irmãos, fortaleçam-se no Senhor e na força do seu poder"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A força para permanecer firme não nasce de nós, vem do Senhor."
+      "ref": "Isaías 40:29",
+      "text": "Ele fortalece o cansado e renova as forças daquele que não tem nenhum vigor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Força só da vontade humana"
+        "text": "Cansado: só aparece em Isaías 40:29"
       },
       {
         "id": "b",
-        "text": "Firmeza sem ajuda de Deus"
+        "text": "Senhor: só aparece em Efésios 6:10"
       },
       {
         "id": "c",
-        "text": "Força recebida do Senhor"
+        "text": "Força: a palavra aparece nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "fortaleçam-se no Senhor e na força do seu poder",
-    "feedbackCorrect": "Paulo manda buscar no Senhor a força para ficar firmes.",
+    "evidenceSpan": "na força do seu poder",
+    "feedbackCorrect": "Força aparece nos dois versos: quem está cansado recebe força de Deus.",
     "feedbackWrong": {
-      "a": "O texto põe a fonte no Senhor e no poder dele.",
-      "b": "A firmeza aqui depende do Senhor, não dispensa Deus."
+      "a": "Cansado está só em Isaías 40:29. Procure a palavra que está nos dois versos.",
+      "b": "Senhor está só em Efésios 6:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde Paulo manda buscar força.",
-    "learningObjective": "Ligar Efésios 6:10 à força que vem do Senhor.",
+    "hint": "Veja quem dá força a quem está fraco.",
+    "learningObjective": "Ligar a força que vem do Senhor em Efésios à força que ele dá em Isaías.",
     "evidence": [
-      "Efésios 6:10"
-    ]
+      "Efésios 6:10",
+      "Isaías 40:29"
+    ],
+    "link": {
+      "a": [
+        "força",
+        "Senhor",
+        "irmãos"
+      ],
+      "b": [
+        "forças",
+        "renova",
+        "cansado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Força aparece nos dois versos: quem está fraco é fortalecido pelo Senhor."
+    }
   },
   {
     "id": "efesios-cam-ef-03-igreja-01",
@@ -1828,24 +1952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lutamos"
+        "text": "Porque"
       },
       {
         "id": "b",
-        "text": "contra"
+        "text": "lutamos"
       },
       {
         "id": "c",
-        "text": "Porque"
+        "text": "contra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Porque não lutamos contra o sangue e a carne",
     "feedbackCorrect": "A explicação começa mostrando que a luta não é contra pessoas.",
     "feedbackWrong": {
-      "a": "Isso diz o que fazemos, não abre a explicação do versículo.",
-      "b": "Isso indica oposição, mas aparece depois da abertura."
+      "b": "Isso diz o que fazemos, não abre a explicação do versículo.",
+      "c": "Isso indica oposição, mas aparece depois da abertura."
     },
     "hint": "Procure a conjunção que dá o motivo de vestir a armadura.",
     "learningObjective": "Reconhecer o marcador de explicação em Efésios 6:12.",
@@ -1872,25 +1996,25 @@
       },
       {
         "id": "b",
-        "text": "Vestir a armadura é o modo concreto de buscar força no Senhor"
+        "text": "A força do Senhor dispensa qualquer preparo nosso"
       },
       {
         "id": "c",
-        "text": "Vestir a armadura serve para vencer pessoas"
+        "text": "Vestir a armadura é o modo concreto de buscar força no Senhor"
       },
       {
         "id": "d",
-        "text": "A força do Senhor dispensa qualquer preparo nosso"
+        "text": "Vestir a armadura serve para vencer pessoas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "fortaleçam-se no Senhor e na força do seu poder",
     "feedbackCorrect": "Primeiro a fonte da força, depois o modo de permanecer firme.",
     "feedbackWrong": {
       "a": "A armadura vem justamente de Deus, a fonte da força.",
-      "c": "O versículo seguinte nega luta contra pessoas.",
-      "d": "O texto junta depender do Senhor e vestir a armadura."
+      "b": "O texto junta depender do Senhor e vestir a armadura.",
+      "d": "O versículo seguinte nega luta contra pessoas."
     },
     "hint": "Leia os dois versículos em sequência.",
     "learningObjective": "Relacionar a força no Senhor com vestir a armadura.",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "resistir"
+        "text": "fugir"
       },
       {
         "id": "b",
-        "text": "atacar"
+        "text": "resistir"
       },
       {
         "id": "c",
-        "text": "fugir"
+        "text": "atacar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que possam resistir no dia mau",
     "feedbackCorrect": "Com a armadura, resistimos no dia mau e ficamos firmes.",
     "feedbackWrong": {
-      "b": "O alvo citado é resistir e permanecer, não atacar pessoas.",
-      "c": "O texto fala de permanecer firme, não de fugir da luta."
+      "a": "O texto fala de permanecer firme, não de fugir da luta.",
+      "c": "O alvo citado é resistir e permanecer, não atacar pessoas."
     },
     "hint": "Veja o alvo de tomar a armadura.",
     "learningObjective": "Compreender o alvo de tomar a armadura no dia mau.",
@@ -2006,23 +2130,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Lutar contra pessoas"
+        "text": "Revestir-se para a luta"
       },
       {
         "id": "b",
-        "text": "Revestir-se para a luta"
+        "text": "Lutar contra pessoas"
       },
       {
         "id": "c",
         "text": "Confiar nas próprias armas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Revistam-se de toda a armadura de Deus",
     "feedbackCorrect": "Nos dois textos, Deus chama seu povo a se revestir.",
     "feedbackWrong": {
-      "a": "Efésios nega que a luta seja contra pessoas.",
+      "b": "Efésios nega que a luta seja contra pessoas.",
       "c": "As armas vêm de Deus e da luz, não de nós mesmos."
     },
     "hint": "Compare o verbo que os dois textos usam.",
@@ -2030,7 +2154,24 @@
     "evidence": [
       "Efésios 6:11",
       "Romanos 13:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "armadura",
+        "astutas ciladas",
+        "firmes"
+      ],
+      "b": [
+        "revistamo-nos",
+        "abandonemos",
+        "passou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Armadura e revestir-se são a mesma ação: vestir-se para a luta espiritual."
+    }
   },
   {
     "id": "efesios-pro-ef-03-igreja-01",
@@ -2082,24 +2223,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nos céus"
-      },
-      {
-        "id": "b",
         "text": "acepção de pessoas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "de lado"
+      },
+      {
+        "id": "c",
+        "text": "nos céus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "com Ele não há acepção de pessoas",
     "feedbackCorrect": "Diante do Senhor, servo e senhor estão no mesmo chão.",
     "feedbackWrong": {
-      "a": "Isso diz onde o Senhor está, não como ele trata a todos.",
-      "c": "Isso fala de deixar ameaças, não do trato igual de Deus."
+      "b": "Isso fala de deixar ameaças, não do trato igual de Deus.",
+      "c": "Isso diz onde o Senhor está, não como ele trata a todos."
     },
     "hint": "Procure como o Senhor trata servo e senhor.",
     "learningObjective": "Sustentar com o texto que Deus não faz acepção de pessoas.",
@@ -2126,25 +2267,25 @@
       },
       {
         "id": "b",
-        "text": "Exige atacar pessoas para defender a fé"
-      },
-      {
-        "id": "c",
         "text": "É contra qualquer pessoa que nos atrapalhe"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Não é contra pessoas, mas de ordem espiritual"
+      },
+      {
+        "id": "d",
+        "text": "Exige atacar pessoas para defender a fé"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não lutamos contra o sangue e a carne",
     "feedbackCorrect": "O texto tira pessoas do alvo e nomeia forças espirituais.",
     "feedbackWrong": {
       "a": "A força pedida está no Senhor, não no corpo ou na coragem.",
-      "b": "Atacar pessoas contradiz a negação que abre o versículo.",
-      "c": "O texto nega justamente pessoas como alvo da luta."
+      "b": "O texto nega justamente pessoas como alvo da luta.",
+      "d": "Atacar pessoas contradiz a negação que abre o versículo."
     },
     "hint": "Comece pelo que o versículo nega.",
     "learningObjective": "Escolher a interpretação que Efésios 6:12 sustenta.",
@@ -2217,20 +2358,20 @@
       },
       {
         "id": "b",
-        "text": "justiça"
+        "text": "aparência"
       },
       {
         "id": "c",
-        "text": "aparência"
+        "text": "justiça"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vestindo a couraça da justiça",
     "feedbackCorrect": "A couraça nomeada no texto é a da justiça.",
     "feedbackWrong": {
       "a": "A peça citada protege com justiça, não com vingança.",
-      "c": "O texto nomeia um caráter, não uma aparência externa."
+      "b": "O texto nomeia um caráter, não uma aparência externa."
     },
     "hint": "É a segunda peça nomeada no versículo.",
     "learningObjective": "Lembrar o termo que define a couraça em Efésios 6:14.",
@@ -2285,7 +2426,25 @@
     "evidence": [
       "Efésios 6:14",
       "1 Tessalonicenses 5:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "firmes",
+        "verdade",
+        "cingindo-se"
+      ],
+      "b": [
+        "revestindo-nos",
+        "capacete",
+        "sóbrios"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "Cingir-se e revestir-se: nos dois textos o crente se arma para permanecer firme.",
+      "ask": true
+    }
   },
   {
     "id": "efesios-sem-ef-04-desafio-01",
@@ -2337,24 +2496,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nosso Senhor"
+        "text": "Bendito seja"
       },
       {
         "id": "b",
-        "text": "nas regiões celestiais"
+        "text": "nosso Senhor"
       },
       {
         "id": "c",
-        "text": "Bendito seja"
+        "text": "nas regiões celestiais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nas regiões celestiais em Cristo",
     "feedbackCorrect": "As bênçãos espirituais estão nas regiões celestiais em Cristo.",
     "feedbackWrong": {
-      "a": "Isso nomeia Jesus, não o lugar citado no fim.",
-      "c": "Isso abre o louvor, não nomeia o lugar das bênçãos."
+      "a": "Isso abre o louvor, não nomeia o lugar das bênçãos.",
+      "b": "Isso nomeia Jesus, não o lugar citado no fim."
     },
     "hint": "Vá ao trecho final do versículo.",
     "learningObjective": "Identificar onde estão as bênçãos em Efésios 1:3.",
@@ -2381,7 +2540,7 @@
       },
       {
         "id": "b",
-        "text": "Fé"
+        "text": "Graça"
       },
       {
         "id": "c",
@@ -2389,7 +2548,7 @@
       },
       {
         "id": "d",
-        "text": "Graça"
+        "text": "Fé"
       }
     ],
     "correctOptionId": "a",
@@ -2397,9 +2556,9 @@
     "evidenceSpan": "não é resultado de obras",
     "feedbackCorrect": "Não é por obras, para que ninguém se glorie de si.",
     "feedbackWrong": {
-      "b": "A fé é o meio de receber, não o que o texto nega.",
+      "b": "A graça é justamente a fonte da salvação em 2:8.",
       "c": "O versículo nega obras como base, não fala de oração.",
-      "d": "A graça é justamente a fonte da salvação em 2:8."
+      "d": "A fé é o meio de receber, não o que o texto nega."
     },
     "hint": "Leia a palavra logo depois de resultado.",
     "learningObjective": "Observar que a salvação não resulta de obras.",
@@ -2471,11 +2630,11 @@
       },
       {
         "id": "b",
-        "text": "servos"
+        "text": "estranhos"
       },
       {
         "id": "c",
-        "text": "estranhos"
+        "text": "servos"
       }
     ],
     "correctOptionId": "a",
@@ -2483,8 +2642,8 @@
     "evidenceSpan": "nos predestinou para a adoção de filhos",
     "feedbackCorrect": "Deus nos predestinou para sermos recebidos como filhos.",
     "feedbackWrong": {
-      "b": "O destino citado é filiação, não apenas serviço.",
-      "c": "A adoção nos aproxima, não nos mantém estranhos a Deus."
+      "b": "A adoção nos aproxima, não nos mantém estranhos a Deus.",
+      "c": "O destino citado é filiação, não apenas serviço."
     },
     "hint": "Veja quem passa a fazer parte da família.",
     "learningObjective": "Lembrar a adoção de filhos em Efésios 1:5.",
@@ -2515,29 +2674,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Bênção só material"
+        "text": "Toda bênção em Cristo"
       },
       {
         "id": "b",
-        "text": "Toda bênção em Cristo"
+        "text": "Bênção só material"
       },
       {
         "id": "c",
         "text": "Bênção por mérito nosso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nos tem abençoado com toda sorte de bênção espiritual",
     "feedbackCorrect": "Paulo diz que Deus já nos abençoou com toda bênção em Cristo.",
     "feedbackWrong": {
-      "a": "O texto fala de bênção espiritual, não só de bens materiais.",
+      "b": "O texto fala de bênção espiritual, não só de bens materiais.",
       "c": "A bênção é dada em Cristo, não comprada por mérito."
     },
     "hint": "Veja com o que Deus nos abençoou.",
     "learningObjective": "Ligar Efésios 1:3 à bênção completa em Cristo.",
     "evidence": [
       "Efésios 1:3"
+    ],
+    "pairs": [
+      {
+        "left": "Diabo",
+        "right": "Tem astutas ciladas",
+        "ref": "Efésios 6:11"
+      },
+      {
+        "left": "Graça",
+        "right": "Dom de Deus, não obra nossa",
+        "ref": "Efésios 2:8"
+      },
+      {
+        "left": "Bênção",
+        "right": "Dada nas regiões celestiais",
+        "ref": "Efésios 1:3"
+      }
     ]
   },
   {
@@ -2555,7 +2731,7 @@
     "options": [
       {
         "id": "a",
-        "text": "carne"
+        "text": "principados"
       },
       {
         "id": "b",
@@ -2563,16 +2739,16 @@
       },
       {
         "id": "c",
-        "text": "principados"
+        "text": "carne"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "contra os principados, contra as potestades",
     "feedbackCorrect": "Os principados são nomeados entre os poderes da luta.",
     "feedbackWrong": {
-      "a": "A carne também faz parte do que o texto nega como alvo.",
-      "b": "O sangue faz parte da expressão que o texto nega como alvo."
+      "b": "O sangue faz parte da expressão que o texto nega como alvo.",
+      "c": "A carne também faz parte do que o texto nega como alvo."
     },
     "hint": "Leia a parte depois da negação inicial.",
     "learningObjective": "Identificar um poder nomeado na luta em Efésios 6:12.",
@@ -2674,7 +2850,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Portanto"
+        "text": "firmes"
       },
       {
         "id": "b",
@@ -2682,16 +2858,16 @@
       },
       {
         "id": "c",
-        "text": "firmes"
+        "text": "Portanto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Portanto, tomem toda a armadura de Deus",
     "feedbackCorrect": "Da natureza da luta, Paulo conclui que devemos tomar a armadura.",
     "feedbackWrong": {
-      "b": "Isso é a ordem que vem depois da conclusão tirada.",
-      "c": "Isso é o alvo final, permanecer de pé no dia mau."
+      "a": "Isso é o alvo final, permanecer de pé no dia mau.",
+      "b": "Isso é a ordem que vem depois da conclusão tirada."
     },
     "hint": "Procure a conjunção que tira a conclusão.",
     "learningObjective": "Reconhecer o marcador de conclusão em Efésios 6:13.",
@@ -2718,15 +2894,15 @@
       },
       {
         "id": "b",
-        "text": "A filiação cancela a chamada a uma vida santa"
+        "text": "A filiação vale só para quem nasceu em Israel"
       },
       {
         "id": "c",
-        "text": "A escolha depende da filiação que conquistamos"
+        "text": "A filiação cancela a chamada a uma vida santa"
       },
       {
         "id": "d",
-        "text": "A filiação vale só para quem nasceu em Israel"
+        "text": "A escolha depende da filiação que conquistamos"
       }
     ],
     "correctOptionId": "a",
@@ -2734,9 +2910,9 @@
     "evidenceSpan": "nos predestinou para a adoção de filhos",
     "feedbackCorrect": "Escolhidos em Cristo, somos também feitos filhos de Deus.",
     "feedbackWrong": {
-      "b": "A escolha já traz o alvo de uma vida santa em 1:4.",
-      "c": "A filiação é dada por Deus em Cristo, não conquistada.",
-      "d": "Paulo escreve a crentes em Éfeso, feitos filhos em Cristo."
+      "b": "Paulo escreve a crentes em Éfeso, feitos filhos em Cristo.",
+      "c": "A escolha já traz o alvo de uma vida santa em 1:4.",
+      "d": "A filiação é dada por Deus em Cristo, não conquistada."
     },
     "hint": "Leia os dois versículos em sequência.",
     "learningObjective": "Relacionar escolha e adoção em Efésios 1:4–5.",
@@ -2804,24 +2980,24 @@
     "options": [
       {
         "id": "a",
-        "text": "prontos"
+        "text": "fortes"
       },
       {
         "id": "b",
-        "text": "firmes"
+        "text": "prontos"
       },
       {
         "id": "c",
-        "text": "fortes"
+        "text": "firmes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que possam ficar firmes",
     "feedbackCorrect": "Vestida a armadura, o alvo é ficar firmes contra as ciladas.",
     "feedbackWrong": {
-      "a": "Estar pronto ajuda, mas a palavra citada é outra postura.",
-      "c": "A palavra do texto descreve a postura de quem não cede."
+      "a": "A palavra do texto descreve a postura de quem não cede.",
+      "b": "Estar pronto ajuda, mas a palavra citada é outra postura."
     },
     "hint": "Veja o alvo de vestir a armadura.",
     "learningObjective": "Compreender o alvo de ficar firmes em Efésios 6:11.",
@@ -2852,23 +3028,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem obras depois da graça"
+        "text": "Criados e zelosos de boas obras"
       },
       {
         "id": "b",
-        "text": "Criados e zelosos de boas obras"
+        "text": "Sem obras depois da graça"
       },
       {
         "id": "c",
         "text": "Obras que compram salvação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "criados em Cristo Jesus para boas obras",
     "feedbackCorrect": "Recriados em Cristo, somos um povo dedicado às boas obras.",
     "feedbackWrong": {
-      "a": "Os dois textos esperam boas obras de quem foi salvo.",
+      "b": "Os dois textos esperam boas obras de quem foi salvo.",
       "c": "As obras são fruto da salvação, não o preço dela."
     },
     "hint": "Compare o alvo de Deus nos dois textos.",
@@ -2876,6 +3052,23 @@
     "evidence": [
       "Efésios 2:10",
       "Tito 2:14"
+    ],
+    "pairs": [
+      {
+        "left": "Regiões celestiais",
+        "right": "Onde Deus nos abençoou em Cristo",
+        "ref": "Efésios 1:3"
+      },
+      {
+        "left": "Dom",
+        "right": "Vida eterna, não salário",
+        "ref": "Romanos 6:23"
+      },
+      {
+        "left": "Armas da luz",
+        "right": "Vestidas por quem larga as trevas",
+        "ref": "Romanos 13:12"
+      }
     ]
   },
   {
@@ -2893,24 +3086,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque"
-      },
-      {
-        "id": "b",
         "text": "meio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vocês"
+      },
+      {
+        "id": "c",
+        "text": "Porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porque pela graça vocês são salvos",
     "feedbackCorrect": "A palavra inicial explica a vida nova dada com Cristo.",
     "feedbackWrong": {
-      "b": "Isso mostra o meio, mas aparece depois da abertura.",
-      "c": "Isso nomeia quem é salvo, não abre a explicação."
+      "a": "Isso mostra o meio, mas aparece depois da abertura.",
+      "b": "Isso nomeia quem é salvo, não abre a explicação."
     },
     "hint": "Procure a conjunção que abre a explicação.",
     "learningObjective": "Reconhecer o marcador de explicação em Efésios 2:8.",
@@ -3018,20 +3211,20 @@
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "gratuitamente"
       },
       {
         "id": "c",
-        "text": "gratuitamente"
+        "text": "glória"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que nos concedeu gratuitamente no Amado",
     "feedbackCorrect": "A graça no Amado é concedida de graça, sem cobrança.",
     "feedbackWrong": {
       "a": "O Amado é em quem recebemos, não o modo da graça.",
-      "b": "A glória é o louvor que resulta, não o modo da concessão."
+      "c": "A glória é o louvor que resulta, não o modo da concessão."
     },
     "hint": "Veja de que modo a graça chegou.",
     "learningObjective": "Sustentar com o texto a gratuidade da graça.",
@@ -3054,11 +3247,11 @@
     "options": [
       {
         "id": "a",
-        "text": "É conquista de quem tem mais fé que outros"
+        "text": "É prêmio para quem nunca falha com Deus"
       },
       {
         "id": "b",
-        "text": "É prêmio para quem nunca falha com Deus"
+        "text": "É salário pago a quem faz boas obras"
       },
       {
         "id": "c",
@@ -3066,7 +3259,7 @@
       },
       {
         "id": "d",
-        "text": "É salário pago a quem faz boas obras"
+        "text": "É conquista de quem tem mais fé que outros"
       }
     ],
     "correctOptionId": "c",
@@ -3074,9 +3267,9 @@
     "evidenceSpan": "é um dom de Deus",
     "feedbackCorrect": "A salvação é dom de Deus, recebida pela fé, e não salário.",
     "feedbackWrong": {
-      "a": "A fé recebe o dom; não é moeda para superar os outros.",
-      "b": "Ela alcança quem estava morto, não só quem nunca falha.",
-      "d": "O texto chama salário ao contrário; aqui a salvação é dom."
+      "a": "Ela alcança quem estava morto, não só quem nunca falha.",
+      "b": "O texto chama salário ao contrário; aqui a salvação é dom.",
+      "d": "A fé recebe o dom; não é moeda para superar os outros."
     },
     "hint": "Junte os dois versículos e veja a base.",
     "learningObjective": "Escolher a interpretação que Efésios 2:8–9 sustenta.",
@@ -3146,24 +3339,24 @@
     "options": [
       {
         "id": "a",
-        "text": "força"
+        "text": "verdade"
       },
       {
         "id": "b",
-        "text": "coragem"
+        "text": "força"
       },
       {
         "id": "c",
-        "text": "verdade"
+        "text": "coragem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cingindo-se com a verdade",
     "feedbackCorrect": "A primeira peça nomeada é cingir-se com a verdade.",
     "feedbackWrong": {
-      "a": "A força vem do Senhor em 6:10; a peça aqui é outra.",
-      "b": "A coragem não é a peça nomeada neste versículo."
+      "b": "A força vem do Senhor em 6:10; a peça aqui é outra.",
+      "c": "A coragem não é a peça nomeada neste versículo."
     },
     "hint": "É a peça citada antes da couraça.",
     "learningObjective": "Lembrar o termo que abre a armadura em Efésios 6:14.",
@@ -3194,30 +3387,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Proteção feita por nós mesmos"
-      },
-      {
-        "id": "b",
         "text": "Luta contra carne e sangue"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Vestidos para permanecer no dia"
+      },
+      {
+        "id": "c",
+        "text": "Proteção feita por nós mesmos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Revistam-se de toda a armadura de Deus",
     "feedbackCorrect": "Nos dois textos, vestir as peças sustenta uma vida firme.",
     "feedbackWrong": {
-      "a": "As peças são ligadas a Deus, não feitas por nós mesmos.",
-      "b": "Efésios nega carne e sangue como alvo da luta."
+      "a": "Efésios nega carne e sangue como alvo da luta.",
+      "c": "As peças são ligadas a Deus, não feitas por nós mesmos."
     },
     "hint": "Compare o que os dois textos mandam vestir.",
     "learningObjective": "Ligar as peças vestidas em Efésios e em Tessalonicenses.",
     "evidence": [
       "Efésios 6:11",
       "1 Tessalonicenses 5:8"
+    ],
+    "pairs": [
+      {
+        "left": "Irmãos",
+        "right": "Fortalecidos no Senhor",
+        "ref": "Efésios 6:10"
+      },
+      {
+        "left": "Escravidão",
+        "right": "Viver com medo, como servo",
+        "ref": "Romanos 8:15"
+      },
+      {
+        "left": "Obras",
+        "right": "Ninguém pode se gabar",
+        "ref": "Efésios 2:9"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Lava e renova",
+        "ref": "Tito 3:5"
+      }
     ]
   },
   {
@@ -3235,23 +3450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "em Cristo Jesus"
+        "text": "de antemão"
       },
       {
         "id": "b",
-        "text": "de antemão"
+        "text": "em Cristo Jesus"
       },
       {
         "id": "c",
         "text": "obra de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "as quais Deus de antemão preparou para que andássemos nelas",
     "feedbackCorrect": "As boas obras foram preparadas por Deus antes de andarmos nelas.",
     "feedbackWrong": {
-      "a": "Isso diz onde fomos criados, não a preparação das obras.",
+      "b": "Isso diz onde fomos criados, não a preparação das obras.",
       "c": "Isso diz o que somos de Deus, não quando ele preparou."
     },
     "hint": "Procure quando Deus preparou essas obras.",

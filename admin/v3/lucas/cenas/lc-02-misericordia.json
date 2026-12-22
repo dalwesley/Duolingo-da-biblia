@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sobre os ombros"
+          "text": "ao encontrá-la"
         },
         {
           "id": "b",
-          "text": "ao encontrá-la"
+          "text": "sobre os ombros"
         },
         {
           "id": "c",
           "text": "transbordando de júbilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a coloca sobre os ombros",
       "feedbackCorrect": "Achada, a ovelha é carregada sobre os ombros com júbilo.",
       "feedbackWrong": {
-        "b": "Isso marca o momento do achado, não onde ela é colocada.",
+        "a": "Isso marca o momento do achado, não onde ela é colocada.",
         "c": "Isso descreve a alegria dele, não o lugar da ovelha."
       },
       "hint": "Veja o que ele faz logo ao achá-la.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Acende a candeia e procura com empenho"
-        },
-        {
-          "id": "b",
           "text": "Pede que as vizinhas varram a casa"
         },
         {
+          "id": "b",
+          "text": "Espera alguém devolver a moeda"
+        },
+        {
           "id": "c",
-          "text": "Compra outra dracma no mercado"
+          "text": "Acende a candeia e procura com empenho"
         },
         {
           "id": "d",
-          "text": "Espera alguém devolver a moeda"
+          "text": "Compra outra dracma no mercado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "acende a candeia, varre a casa",
       "feedbackCorrect": "Ela ilumina, varre e procura com empenho até encontrar.",
       "feedbackWrong": {
-        "b": "As vizinhas são chamadas só depois, para celebrar.",
-        "c": "O texto não fala de compra, mas de busca em casa.",
-        "d": "Ela mesma procura até encontrar, sem esperar devolução."
+        "a": "As vizinhas são chamadas só depois, para celebrar.",
+        "b": "Ela mesma procura até encontrar, sem esperar devolução.",
+        "d": "O texto não fala de compra, mas de busca em casa."
       },
       "hint": "Leia as três ações dela no versículo.",
       "learningObjective": "Observar o empenho da busca pela dracma.",
@@ -480,20 +480,20 @@
         },
         {
           "id": "b",
-          "text": "diligentemente"
+          "text": "candeia"
         },
         {
           "id": "c",
-          "text": "candeia"
+          "text": "diligentemente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a procura diligentemente até encontrá-la",
       "feedbackCorrect": "Ela procura diligentemente, sem desistir até encontrar.",
       "feedbackWrong": {
         "a": "Isso diz quanto ela tinha, não como ela procura.",
-        "c": "A candeia é o instrumento da busca, não o modo de buscar."
+        "b": "A candeia é o instrumento da busca, não o modo de buscar."
       },
       "hint": "Procure o advérbio que descreve como ela procura.",
       "learningObjective": "Reconhecer o empenho marcado no texto.",
@@ -516,11 +516,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A ovelha volta sozinha para o rebanho"
+          "text": "Quem buscou carrega com alegria o que achou"
         },
         {
           "id": "b",
-          "text": "A busca termina sem encontrar a ovelha"
+          "text": "A ovelha volta sozinha para o rebanho"
         },
         {
           "id": "c",
@@ -528,17 +528,17 @@
         },
         {
           "id": "d",
-          "text": "Quem buscou carrega com alegria o que achou"
+          "text": "A busca termina sem encontrar a ovelha"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a coloca sobre os ombros, transbordando de júbilo",
       "feedbackCorrect": "A busca de 15:4 termina em encontro e cuidado em 15:5.",
       "feedbackWrong": {
-        "a": "É ele quem vai buscar e carregar, não ela quem volta só.",
-        "b": "O texto diz que ele a encontra e a coloca nos ombros.",
-        "c": "Ele procura até encontrá-la, sem desistir."
+        "b": "É ele quem vai buscar e carregar, não ela quem volta só.",
+        "c": "Ele procura até encontrá-la, sem desistir.",
+        "d": "O texto diz que ele a encontra e a coloca nos ombros."
       },
       "hint": "Veja o desfecho da busca iniciada no verso anterior.",
       "learningObjective": "Relacionar busca e encontro na parábola.",
@@ -606,7 +606,7 @@
       "options": [
         {
           "id": "a",
-          "text": "afasta"
+          "text": "esconde"
         },
         {
           "id": "b",
@@ -614,7 +614,7 @@
         },
         {
           "id": "c",
-          "text": "esconde"
+          "text": "afasta"
         }
       ],
       "correctOptionId": "b",
@@ -622,8 +622,8 @@
       "evidenceSpan": "por causa de um pecador que se arrepende",
       "feedbackCorrect": "O céu se alegra por um pecador que se arrepende.",
       "feedbackWrong": {
-        "a": "Quem se afasta é o perdido antes do encontro, não o motivo da festa.",
-        "c": "O achado é celebrado abertamente, não escondido."
+        "a": "O achado é celebrado abertamente, não escondido.",
+        "c": "Quem se afasta é o perdido antes do encontro, não o motivo da festa."
       },
       "hint": "Veja a condição ligada ao júbilo no céu.",
       "learningObjective": "Compreender o arrependimento como motivo da alegria.",
@@ -658,11 +658,11 @@
         },
         {
           "id": "b",
-          "text": "Perder-se não tem importância"
+          "text": "Ovelhas cuidam de si mesmas"
         },
         {
           "id": "c",
-          "text": "Ovelhas cuidam de si mesmas"
+          "text": "Perder-se não tem importância"
         }
       ],
       "correctOptionId": "a",
@@ -670,8 +670,8 @@
       "evidenceSpan": "vai em busca daquela que se perdeu",
       "feedbackCorrect": "Em Ezequiel, o próprio Senhor diz que buscará suas ovelhas.",
       "feedbackWrong": {
-        "b": "A busca empenhada mostra o valor de quem se perdeu.",
-        "c": "Nos dois textos, as ovelhas precisam ser buscadas."
+        "b": "Nos dois textos, as ovelhas precisam ser buscadas.",
+        "c": "A busca empenhada mostra o valor de quem se perdeu."
       },
       "hint": "Veja quem se põe a buscar nos dois textos.",
       "learningObjective": "Relacionar a busca de Jesus à promessa de Ezequiel.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "um pecador"
+          "text": "da mesma maneira"
         },
         {
           "id": "b",
-          "text": "diante dos anjos"
+          "text": "um pecador"
         },
         {
           "id": "c",
-          "text": "da mesma maneira"
+          "text": "diante dos anjos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "há júbilo diante dos anjos de Deus",
       "feedbackCorrect": "Jesus situa o júbilo diante dos anjos de Deus.",
       "feedbackWrong": {
-        "a": "Isso é quem se arrepende, não o lugar da alegria.",
-        "c": "Isso liga as histórias, não diz onde há júbilo."
+        "a": "Isso liga as histórias, não diz onde há júbilo.",
+        "b": "Isso é quem se arrepende, não o lugar da alegria."
       },
       "hint": "Procure o lugar dessa alegria no fim da cena.",
       "learningObjective": "Sustentar com o texto a alegria no céu.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus despreza os noventa e nove justos"
-        },
-        {
-          "id": "b",
-          "text": "Deus se alegra sem chamar ao arrependimento"
-        },
-        {
-          "id": "c",
           "text": "Deus celebra a volta de quem se perdeu"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus espera o perdido voltar sozinho"
+        },
+        {
+          "id": "c",
+          "text": "Deus se alegra sem chamar ao arrependimento"
+        },
+        {
+          "id": "d",
+          "text": "Deus despreza os noventa e nove justos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "haverá maior júbilo no céu",
       "feedbackCorrect": "A alegria de Deus responde ao pecador que se arrepende e volta.",
       "feedbackWrong": {
-        "a": "O texto celebra um sem desprezar os outros do rebanho.",
-        "b": "O júbilo é justamente por um pecador que se arrepende.",
-        "d": "As histórias mostram Deus buscando, não apenas esperando."
+        "b": "As histórias mostram Deus buscando, não apenas esperando.",
+        "c": "O júbilo é justamente por um pecador que se arrepende.",
+        "d": "O texto celebra um sem desprezar os outros do rebanho."
       },
       "hint": "Veja o motivo do júbilo afirmado por Jesus.",
       "learningObjective": "Escolher a interpretação sustentada pelas parábolas.",
@@ -879,7 +879,7 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
+          "text": "temor"
         },
         {
           "id": "b",
@@ -887,7 +887,7 @@
         },
         {
           "id": "c",
-          "text": "temor"
+          "text": "silêncio"
         }
       ],
       "correctOptionId": "b",
@@ -895,8 +895,8 @@
       "evidenceSpan": "há júbilo diante dos anjos de Deus",
       "feedbackCorrect": "Diante dos anjos de Deus há júbilo pelo arrependido.",
       "feedbackWrong": {
-        "a": "O texto fala de festa no céu, não de silêncio.",
-        "c": "O temor não é a reação descrita para esse momento."
+        "a": "O temor não é a reação descrita para esse momento.",
+        "c": "O texto fala de festa no céu, não de silêncio."
       },
       "hint": "Veja a reação do céu nas duas histórias.",
       "learningObjective": "Lembrar o termo da alegria celestial.",
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria sem arrependimento algum"
+          "text": "Justos não precisam voltar"
         },
         {
           "id": "b",
@@ -935,7 +935,7 @@
         },
         {
           "id": "c",
-          "text": "Justos não precisam voltar"
+          "text": "Alegria sem arrependimento algum"
         }
       ],
       "correctOptionId": "b",
@@ -943,8 +943,8 @@
       "evidenceSpan": "por um pecador que se arrepende",
       "feedbackCorrect": "Paulo resume a missão: Cristo veio ao mundo salvar pecadores.",
       "feedbackWrong": {
-        "a": "Nos dois textos, pecadores são o alvo da salvação.",
-        "c": "O júbilo é por pecadores que se arrependem e voltam."
+        "a": "O júbilo é por pecadores que se arrependem e voltam.",
+        "c": "Nos dois textos, pecadores são o alvo da salvação."
       },
       "hint": "Veja quem Paulo diz que Cristo veio salvar.",
       "learningObjective": "Ligar a alegria de Lucas à missão de Cristo.",

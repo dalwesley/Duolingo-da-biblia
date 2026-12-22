@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Plena liberdade para mandar"
-      },
-      {
-        "id": "b",
         "text": "Permissão dada por Filemom"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Uma ordem vinda de Roma"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Apoio de uma igreja vizinha"
+      },
+      {
+        "id": "d",
+        "text": "Plena liberdade para mandar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "tenha plena liberdade em Cristo para te mandar",
     "feedbackCorrect": "Paulo afirma ter em Cristo plena liberdade para mandar o que é apropriado.",
     "feedbackWrong": {
-      "b": "A liberdade que ele cita está em Cristo, não numa permissão de Filemom.",
-      "c": "Roma não aparece no versículo; a base citada é Cristo.",
-      "d": "Nenhuma igreja vizinha é citada como base dessa liberdade."
+      "a": "A liberdade que ele cita está em Cristo, não numa permissão de Filemom.",
+      "b": "Roma não aparece no versículo; a base citada é Cristo.",
+      "c": "Nenhuma igreja vizinha é citada como base dessa liberdade."
     },
     "hint": "Veja em quem Paulo fundamenta essa liberdade.",
     "learningObjective": "Observar a liberdade que Paulo diz ter em Cristo.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cargo"
-      },
-      {
-        "id": "b",
         "text": "amor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "medo"
+      },
+      {
+        "id": "c",
+        "text": "cargo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "em nome do amor",
     "feedbackCorrect": "Paulo pede em nome do amor, e não pela força de um cargo.",
     "feedbackWrong": {
-      "a": "Ele não usa um cargo para pedir; a base aparece antes de seu nome.",
-      "c": "O pedido não nasce do medo; Paulo declara outra base no versículo."
+      "b": "O pedido não nasce do medo; Paulo declara outra base no versículo.",
+      "c": "Ele não usa um cargo para pedir; a base aparece antes de seu nome."
     },
     "hint": "Veja a base que Paulo declara para pedir.",
     "learningObjective": "Lembrar a base do pedido de Paulo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Filemom 1:10 comunica que se liga a este contexto?",
-    "prompt": "O que Filemom 1:10 comunica que se liga a este contexto?",
-    "cue": "O que Filemom 1:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Filemom 1:10 a Filipenses 2:22?",
+    "prompt": "Que palavra liga Filemom 1:10 a Filipenses 2:22?",
+    "cue": "Que palavra liga Filemom 1:10 a Filipenses 2:22?",
     "verseRef": "Filemom 1:10",
     "passageText": "Peço-te em favor de meu filho Onésimo, que gerei entre algemas.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Peço-te em favor de meu filho Onésimo, que gerei entre algemas."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo está preso, mas ali Onésimo se tornou seu filho na fé."
+      "ref": "Filipenses 2:22",
+      "text": "Mas vós conheceis seu caráter comprovado pois ele trabalhou junto comigo no evangelho, como um filho junto ao pai."
     },
     "options": [
       {
         "id": "a",
-        "text": "Filho gerado entre algemas"
+        "text": "Algemas: Paulo estava preso quando gerou Onésimo"
       },
       {
         "id": "b",
-        "text": "Companheiro de viagem antiga"
+        "text": "Trabalhou: Timóteo trabalhou com Paulo"
       },
       {
         "id": "c",
-        "text": "Filho de sangue de Paulo"
+        "text": "Filho: Onésimo é filho de Paulo na fé"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "meu filho Onésimo, que gerei entre algemas",
-    "feedbackCorrect": "Mesmo preso, Paulo gerou Onésimo na fé e o chama de filho.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "meu filho Onésimo",
+    "feedbackCorrect": "Filho aparece nos dois textos: Onésimo é filho na fé, como Timóteo é filho junto ao pai.",
     "feedbackWrong": {
-      "b": "O vínculo citado não é uma viagem, e sim a prisão de Paulo.",
-      "c": "Paulo não fala de sangue; fala de um filho gerado entre algemas."
+      "a": "Algemas está só em Filemom 1:10. Procure a palavra que está nos dois textos.",
+      "b": "Trabalhou está só em Filipenses 2:22. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja onde Paulo estava ao gerar Onésimo.",
-    "learningObjective": "Ligar Filemom 1:10 à prisão em que Onésimo se tornou filho de Paulo.",
+    "hint": "Quem Paulo chama de filho?",
+    "learningObjective": "Ligar Onésimo, gerado na prisão, ao filho na fé.",
     "evidence": [
-      "Filemom 1:10"
-    ]
+      "Filemom 1:10",
+      "Filipenses 2:22"
+    ],
+    "link": {
+      "a": [
+        "filho",
+        "gerei",
+        "entre algemas"
+      ],
+      "b": [
+        "filho",
+        "caráter comprovado",
+        "evangelho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo chama Onésimo de filho; Filipenses usa a mesma palavra para o filho junto ao pai."
+    }
   },
   {
     "id": "filemom-cam-fm-01-intercessao-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "nada"
+        "text": "Porém"
       },
       {
         "id": "b",
-        "text": "Porém"
+        "text": "nada"
       },
       {
         "id": "c",
         "text": "bondade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Porém, não quis fazer nada",
     "feedbackCorrect": "Depois de querer reter Onésimo, Paulo muda o rumo por respeito a Filemom.",
     "feedbackWrong": {
-      "a": "Essa palavra diz o que Paulo não fez; a virada vem na primeira palavra.",
+      "b": "Essa palavra diz o que Paulo não fez; a virada vem na primeira palavra.",
       "c": "A bondade é o alvo da decisão; a virada aparece no começo."
     },
     "hint": "Procure a conjunção que muda o rumo da frase.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele desiste de defender Onésimo diante de Filemom"
-      },
-      {
-        "id": "b",
         "text": "Ele quer que Filemom decida bem por vontade própria"
       },
       {
+        "id": "b",
+        "text": "Ele desiste de defender Onésimo diante de Filemom"
+      },
+      {
         "id": "c",
-        "text": "Ele entrega a decisão a uma autoridade romana"
+        "text": "Ele manda Onésimo ficar sem consultar Filemom"
       },
       {
         "id": "d",
-        "text": "Ele manda Onésimo ficar sem consultar Filemom"
+        "text": "Ele entrega a decisão a uma autoridade romana"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não quis fazer nada sem o teu consentimento",
     "feedbackCorrect": "Paulo espera o consentimento para que o bem de Filemom seja livre.",
     "feedbackWrong": {
-      "a": "Ele continua pedindo por Onésimo; só não decide no lugar de Filemom.",
-      "c": "Nenhuma autoridade romana entra na decisão citada no versículo.",
-      "d": "É o contrário; ele não quis agir sem Filemom concordar."
+      "b": "Ele continua pedindo por Onésimo; só não decide no lugar de Filemom.",
+      "c": "É o contrário; ele não quis agir sem Filemom concordar.",
+      "d": "Nenhuma autoridade romana entra na decisão citada no versículo."
     },
     "hint": "Veja o que Paulo não quis dispensar de Filemom.",
     "learningObjective": "Relacionar o pedido de Paulo ao consentimento de Filemom.",
@@ -433,11 +451,11 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "silêncio"
       },
       {
         "id": "b",
-        "text": "silêncio"
+        "text": "medo"
       },
       {
         "id": "c",
@@ -449,8 +467,8 @@
     "evidenceSpan": "sem o teu consentimento",
     "feedbackCorrect": "Paulo não quis fazer nada sem Filemom concordar com a decisão.",
     "feedbackWrong": {
-      "a": "O medo não é citado; Paulo espera uma concordância livre.",
-      "b": "O texto não fala de silêncio; fala de concordância de Filemom."
+      "a": "O texto não fala de silêncio; fala de concordância de Filemom.",
+      "b": "O medo não é citado; Paulo espera uma concordância livre."
     },
     "hint": "Veja o que Paulo espera antes de agir.",
     "learningObjective": "Lembrar o que Paulo respeita na decisão de Filemom.",
@@ -485,27 +503,44 @@
       },
       {
         "id": "b",
-        "text": "Onésimo irmão fiel e amado"
+        "text": "Onésimo escravo sem valor"
       },
       {
         "id": "c",
-        "text": "Onésimo escravo sem valor"
+        "text": "Onésimo irmão fiel e amado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "meu filho Onésimo",
     "feedbackCorrect": "Nos dois textos, Onésimo aparece ligado a Paulo por um vínculo de fé e afeto.",
     "feedbackWrong": {
       "a": "Paulo segue preso aqui; a ponte está em quem Onésimo se tornou.",
-      "c": "Em Colossenses, Onésimo não é tratado como alguém sem valor."
+      "b": "Em Colossenses, Onésimo não é tratado como alguém sem valor."
     },
     "hint": "Veja como Onésimo é apresentado nos dois textos.",
     "learningObjective": "Relacionar a apresentação de Onésimo em Filemom e Colossenses.",
     "evidence": [
       "Filemom 1:10",
       "Colossenses 4:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "filho",
+        "gerei",
+        "entre algemas"
+      ],
+      "b": [
+        "irmão fiel",
+        "vosso meio",
+        "farão saber"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo chama Onésimo de filho; Colossenses o chama de irmão fiel e amado."
+    }
   },
   {
     "id": "filemom-pro-fm-01-intercessao-01",
@@ -557,24 +592,24 @@
     "options": [
       {
         "id": "a",
-        "text": "meu coração"
-      },
-      {
-        "id": "b",
         "text": "própria pessoa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "de volta"
+      },
+      {
+        "id": "c",
+        "text": "meu coração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quero dizer, meu coração",
     "feedbackCorrect": "Paulo não devolve um objeto; envia alguém que chama de seu próprio coração.",
     "feedbackWrong": {
-      "b": "Essa expressão compara a recepção; o afeto maior vem no fim.",
-      "c": "Isso indica retorno, não o valor que Paulo dá a Onésimo."
+      "a": "Essa expressão compara a recepção; o afeto maior vem no fim.",
+      "b": "Isso indica retorno, não o valor que Paulo dá a Onésimo."
     },
     "hint": "Procure como Paulo se refere a Onésimo no fim.",
     "learningObjective": "Sustentar com o texto o valor de Onésimo para Paulo.",
@@ -597,7 +632,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo ameaça Filemom para forçar uma decisão"
+        "text": "Paulo quer apenas recuperar um ajudante útil"
       },
       {
         "id": "b",
@@ -605,7 +640,7 @@
       },
       {
         "id": "c",
-        "text": "Paulo quer apenas recuperar um ajudante útil"
+        "text": "Paulo ameaça Filemom para forçar uma decisão"
       },
       {
         "id": "d",
@@ -617,8 +652,8 @@
     "evidenceSpan": "como se fosse a minha própria pessoa",
     "feedbackCorrect": "Paulo pede que Onésimo seja recebido como a ele mesmo, com afeto profundo.",
     "feedbackWrong": {
-      "a": "Não há ameaça neste versículo; há um pedido carregado de afeto.",
-      "c": "A ajuda na prisão aparece em 1:13; aqui o destaque é o afeto.",
+      "a": "A ajuda na prisão aparece em 1:13; aqui o destaque é o afeto.",
+      "c": "Não há ameaça neste versículo; há um pedido carregado de afeto.",
       "d": "Quem é chamado de coração de Paulo não é tratado como objeto sem valor."
     },
     "hint": "Repare nas comparações que Paulo faz ao devolver Onésimo.",
@@ -689,24 +724,24 @@
     "options": [
       {
         "id": "a",
-        "text": "algemas"
-      },
-      {
-        "id": "b",
         "text": "viagens"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "igrejas"
+      },
+      {
+        "id": "c",
+        "text": "algemas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nas algemas que carrego por causa do evangelho",
     "feedbackCorrect": "Paulo escreve preso pelo evangelho e, mesmo assim, pensa em Filemom.",
     "feedbackWrong": {
-      "b": "Ele não fala de viagens aqui; fala da condição em que está preso.",
-      "c": "Igrejas não são a condição citada; veja o que ele carrega."
+      "a": "Ele não fala de viagens aqui; fala da condição em que está preso.",
+      "b": "Igrejas não são a condição citada; veja o que ele carrega."
     },
     "hint": "Veja a condição de Paulo ao escrever.",
     "learningObjective": "Lembrar o termo que marca a prisão de Paulo pelo evangelho.",
@@ -737,7 +772,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Amor que reanima o coração"
+        "text": "Amor sem efeito nos outros"
       },
       {
         "id": "b",
@@ -745,23 +780,41 @@
       },
       {
         "id": "c",
-        "text": "Amor sem efeito nos outros"
+        "text": "Amor que reanima o coração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o coração dos santos tem sido reanimado",
     "feedbackCorrect": "O amor de Filemom reanima os santos; João liga esse amor ao amor recebido de Deus.",
     "feedbackWrong": {
-      "b": "Nos dois textos, a fé se mostra no amor prático aos irmãos.",
-      "c": "O amor de Filemom tem efeito claro; ele reanima os santos."
+      "a": "O amor de Filemom tem efeito claro; ele reanima os santos.",
+      "b": "Nos dois textos, a fé se mostra no amor prático aos irmãos."
     },
     "hint": "Compare o efeito desse sentimento nos irmãos.",
     "learningObjective": "Ligar o amor de Filemom ao ensino de João sobre amar os irmãos.",
     "evidence": [
       "Filemom 1:7",
       "1 João 4:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "coração dos santos",
+        "grande alegria",
+        "consolo"
+      ],
+      "b": [
+        "uns aos outros",
+        "de tal maneira",
+        "devemos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O amor de Filemom reanima os santos; João diz que devemos amar uns aos outros.",
+      "ask": true
+    }
   },
   {
     "id": "filemom-sem-fm-02-reconciliacao-01",
@@ -817,11 +870,11 @@
       },
       {
         "id": "b",
-        "text": "irmão"
+        "text": "Senhor"
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "irmão"
       }
     ],
     "correctOptionId": "a",
@@ -829,8 +882,8 @@
     "evidenceSpan": "não mais como um escravo",
     "feedbackCorrect": "A condição que deve ficar para trás é a de escravo diante de Filemom.",
     "feedbackWrong": {
-      "b": "Irmão é a nova relação pedida, não a condição antiga.",
-      "c": "Senhor aparece no fim do versículo, ligado à nova relação."
+      "b": "Senhor aparece no fim do versículo, ligado à nova relação.",
+      "c": "Irmão é a nova relação pedida, não a condição antiga."
     },
     "hint": "Procure a condição que Paulo diz não valer mais.",
     "learningObjective": "Identificar a condição antiga de Onésimo no texto.",
@@ -853,29 +906,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedir a outra igreja que pague tudo"
+        "text": "Ignorar o dano como se nada houvesse"
       },
       {
         "id": "b",
-        "text": "Exigir pagamento imediato de Onésimo"
-      },
-      {
-        "id": "c",
         "text": "Colocar tudo na conta de Paulo"
       },
       {
+        "id": "c",
+        "text": "Exigir pagamento imediato de Onésimo"
+      },
+      {
         "id": "d",
-        "text": "Ignorar o dano como se nada houvesse"
+        "text": "Pedir a outra igreja que pague tudo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "coloca tudo em minha conta",
     "feedbackCorrect": "Paulo assume a conta para que o dano não feche a porta da recepção.",
     "feedbackWrong": {
-      "a": "Nenhuma outra igreja é citada; a conta vai para o próprio Paulo.",
-      "b": "Paulo não manda cobrar Onésimo; ele assume a conta em seu lugar.",
-      "d": "Ele não ignora o dano; nomeia o dano e se oferece para pagar."
+      "a": "Ele não ignora o dano; nomeia o dano e se oferece para pagar.",
+      "c": "Paulo não manda cobrar Onésimo; ele assume a conta em seu lugar.",
+      "d": "Nenhuma outra igreja é citada; a conta vai para o próprio Paulo."
     },
     "hint": "Veja em nome de quem fica a dívida.",
     "learningObjective": "Observar o gesto concreto de Paulo diante de uma possível dívida.",
@@ -943,23 +996,23 @@
     "options": [
       {
         "id": "a",
-        "text": "credor"
+        "text": "companheiro"
       },
       {
         "id": "b",
-        "text": "companheiro"
+        "text": "credor"
       },
       {
         "id": "c",
         "text": "estranho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tu me consideras um companheiro",
     "feedbackCorrect": "Se Paulo é companheiro de Filemom, Onésimo deve ser recebido como Paulo.",
     "feedbackWrong": {
-      "a": "Paulo não se apresenta cobrando; ele apela ao vínculo entre eles.",
+      "b": "Paulo não se apresenta cobrando; ele apela ao vínculo entre eles.",
       "c": "Um estranho não sustenta o pedido; o vínculo citado é próximo."
     },
     "hint": "Veja o vínculo entre Paulo e Filemom.",
@@ -975,9 +1028,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Filemom 1:17 comunica que se liga a este contexto?",
-    "prompt": "O que Filemom 1:17 comunica que se liga a este contexto?",
-    "cue": "O que Filemom 1:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Filemom 1:17 a João 13:20?",
+    "prompt": "Que palavra liga Filemom 1:17 a João 13:20?",
+    "cue": "Que palavra liga Filemom 1:17 a João 13:20?",
     "verseRef": "Filemom 1:17",
     "passageText": "Se, portanto, tu me consideras um companheiro, recebe-o, como se fosse eu.",
     "passageA": {
@@ -985,36 +1038,54 @@
       "text": "Se, portanto, tu me consideras um companheiro, recebe-o, como se fosse eu."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo pede que Filemom acolha Onésimo do mesmo modo que acolheria o próprio Paulo."
+      "ref": "João 13:20",
+      "text": "Em verdade, em verdade vos digo que, quem recebe aquele que eu enviar, a mim recebe; e quem me recebe, recebe aquele que me enviou."
     },
     "options": [
       {
         "id": "a",
-        "text": "Receber como um estranho"
+        "text": "Companheiro: Onésimo é companheiro de viagem"
       },
       {
         "id": "b",
-        "text": "Receber só por obrigação"
+        "text": "Recebe: receba Onésimo como se recebe Paulo"
       },
       {
         "id": "c",
-        "text": "Receber como ao próprio Paulo"
+        "text": "Verdade: é verdade que Paulo o ama"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "recebe-o, como se fosse eu",
-    "feedbackCorrect": "A medida da recepção de Onésimo é a recepção que Filemom daria a Paulo.",
+    "feedbackCorrect": "Recebe aparece nos dois textos: quem recebe o enviado recebe quem o enviou.",
     "feedbackWrong": {
-      "a": "Onésimo não deve ser tratado como estranho, e sim como o próprio Paulo.",
-      "b": "A comparação do versículo é com Paulo, não com uma obrigação fria."
+      "a": "Companheiro está só em Filemom 1:17. Procure a palavra que está nos dois textos.",
+      "c": "Verdade está só em João 13:20. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja a comparação que Paulo faz consigo mesmo.",
-    "learningObjective": "Ligar Filemom 1:17 à recepção de Onésimo como a Paulo.",
+    "hint": "Quem é recebido?",
+    "learningObjective": "Ligar o acolhimento de Onésimo ao acolhimento de Paulo.",
     "evidence": [
-      "Filemom 1:17"
-    ]
+      "Filemom 1:17",
+      "João 13:20"
+    ],
+    "link": {
+      "a": [
+        "recebe-o",
+        "companheiro",
+        "fosse eu"
+      ],
+      "b": [
+        "recebe aquele",
+        "enviar",
+        "verdade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem recebe o enviado recebe quem o enviou: Filemom deve receber Onésimo como a Paulo."
+    }
   },
   {
     "id": "filemom-cam-fm-02-reconciliacao-01",
@@ -1066,24 +1137,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "para sempre"
       },
       {
         "id": "b",
-        "text": "temporariamente"
+        "text": "para que"
       },
       {
         "id": "c",
-        "text": "para sempre"
+        "text": "temporariamente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que o recebas para sempre",
     "feedbackCorrect": "A expressão abre a finalidade; a distância pode servir a um reencontro duradouro.",
     "feedbackWrong": {
-      "b": "Essa palavra mede o tempo da distância, não introduz a finalidade.",
-      "c": "Isso diz a duração do reencontro; a ligação vem logo antes."
+      "a": "Isso diz a duração do reencontro; a ligação vem logo antes.",
+      "c": "Essa palavra mede o tempo da distância, não introduz a finalidade."
     },
     "hint": "Procure a expressão que abre a finalidade.",
     "learningObjective": "Reconhecer o marcador de propósito em Filemom 1:15.",
@@ -1106,7 +1177,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A recepção dura porque a relação mudou para irmão amado"
+        "text": "Onésimo voltará ao mesmo lugar de antes, sem mudança"
       },
       {
         "id": "b",
@@ -1114,21 +1185,21 @@
       },
       {
         "id": "c",
-        "text": "A recepção dura porque Onésimo provará ser mais obediente"
+        "text": "A recepção dura porque a relação mudou para irmão amado"
       },
       {
         "id": "d",
-        "text": "Onésimo voltará ao mesmo lugar de antes, sem mudança"
+        "text": "A recepção dura porque Onésimo provará ser mais obediente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como um irmão muito amado",
     "feedbackCorrect": "O para sempre ganha rosto; Onésimo volta numa relação nova, de irmão amado.",
     "feedbackWrong": {
+      "a": "O versículo seguinte muda justamente o lugar relacional de Onésimo.",
       "b": "Receber para sempre é o oposto de esquecer depois da recepção.",
-      "c": "O texto não condiciona a duração a um desempenho futuro de Onésimo.",
-      "d": "O versículo seguinte muda justamente o lugar relacional de Onésimo."
+      "d": "O texto não condiciona a duração a um desempenho futuro de Onésimo."
     },
     "hint": "Veja o que muda na relação entre os dois versículos.",
     "learningObjective": "Relacionar a duração da recepção à nova relação de irmãos.",
@@ -1196,24 +1267,24 @@
     "options": [
       {
         "id": "a",
-        "text": "secretamente"
-      },
-      {
-        "id": "b",
         "text": "temporariamente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "definitivamente"
+      },
+      {
+        "id": "c",
+        "text": "secretamente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele tenha se distanciado de ti temporariamente",
     "feedbackCorrect": "A distância foi por um tempo; o reencontro é pensado para sempre.",
     "feedbackWrong": {
-      "a": "O texto mede o tempo da distância, não fala de segredo.",
-      "c": "O contraste do versículo é com o para sempre do reencontro."
+      "b": "O contraste do versículo é com o para sempre do reencontro.",
+      "c": "O texto mede o tempo da distância, não fala de segredo."
     },
     "hint": "Compare o tempo da distância com o do reencontro.",
     "learningObjective": "Lembrar a palavra que contrasta distância breve e recepção duradoura.",
@@ -1244,11 +1315,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A antiga condição é celebrada"
+        "text": "Cristo mantém todas as barreiras"
       },
       {
         "id": "b",
-        "text": "Cristo mantém todas as barreiras"
+        "text": "A antiga condição é celebrada"
       },
       {
         "id": "c",
@@ -1260,15 +1331,32 @@
     "evidenceSpan": "tanto na carne quanto no Senhor",
     "feedbackCorrect": "Em Cristo, a relação entre escravo e senhor não continua como antes.",
     "feedbackWrong": {
-      "a": "A condição antiga é justamente o que não deve definir Onésimo.",
-      "b": "Gálatas reúne diferentes em Cristo; não celebra barreiras mantidas."
+      "a": "Gálatas reúne diferentes em Cristo; não celebra barreiras mantidas.",
+      "b": "A condição antiga é justamente o que não deve definir Onésimo."
     },
     "hint": "Veja o que acontece com as diferenças em Cristo.",
     "learningObjective": "Relacionar a nova relação em Filemom à unidade em Cristo.",
     "evidence": [
       "Filemom 1:16",
       "Gálatas 3:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "no Senhor",
+        "escravo",
+        "irmão muito amado"
+      ],
+      "b": [
+        "em Cristo Jesus",
+        "judeu nem grego",
+        "homem nem mulher"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "No Senhor, em Filemom, e em Cristo Jesus, em Gálatas: a mesma nova relação."
+    }
   },
   {
     "id": "filemom-pro-fm-02-reconciliacao-01",
@@ -1320,11 +1408,11 @@
     "options": [
       {
         "id": "a",
-        "text": "própria mão"
+        "text": "para comigo"
       },
       {
         "id": "b",
-        "text": "para comigo"
+        "text": "própria mão"
       },
       {
         "id": "c",
@@ -1336,8 +1424,8 @@
     "evidenceSpan": "eu pagarei",
     "feedbackCorrect": "Paulo não só sugere; ele se compromete por escrito a pagar.",
     "feedbackWrong": {
-      "a": "Isso mostra que ele assinou; o compromisso de pagar vem logo depois.",
-      "b": "Isso aponta outra dívida citada; o pagamento assumido vem antes."
+      "a": "Isso aponta outra dívida citada; o pagamento assumido vem antes.",
+      "b": "Isso mostra que ele assinou; o compromisso de pagar vem logo depois."
     },
     "hint": "Procure a promessa direta de Paulo no versículo.",
     "learningObjective": "Sustentar com o texto o compromisso de Paulo de pagar.",
@@ -1360,29 +1448,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo assume o custo para abrir caminho à recepção"
+        "text": "Paulo transfere a dívida para a igreja de Filemom"
       },
       {
         "id": "b",
-        "text": "Paulo usa dinheiro para comprar a decisão de Filemom"
-      },
-      {
-        "id": "c",
         "text": "Paulo prova que Onésimo não deve nada a ninguém"
       },
       {
+        "id": "c",
+        "text": "Paulo assume o custo para abrir caminho à recepção"
+      },
+      {
         "id": "d",
-        "text": "Paulo transfere a dívida para a igreja de Filemom"
+        "text": "Paulo usa dinheiro para comprar a decisão de Filemom"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eu, Paulo, escrevi isto com a minha própria mão",
     "feedbackCorrect": "Ao assumir a conta, Paulo remove um obstáculo para Filemom receber Onésimo.",
     "feedbackWrong": {
-      "b": "Ele assume um custo de Onésimo; não oferece pagamento pela decisão.",
-      "c": "O texto trabalha com a hipótese de dano ou dívida, e não com inocência provada.",
-      "d": "A conta fica com o próprio Paulo, assinada por sua mão."
+      "a": "A conta fica com o próprio Paulo, assinada por sua mão.",
+      "b": "O texto trabalha com a hipótese de dano ou dívida, e não com inocência provada.",
+      "d": "Ele assume um custo de Onésimo; não oferece pagamento pela decisão."
     },
     "hint": "Veja quem assume o custo e para que isso serve.",
     "learningObjective": "Escolher a interpretação sustentada pelo gesto de Paulo.",
@@ -1450,23 +1538,23 @@
     "options": [
       {
         "id": "a",
-        "text": "inimigo"
+        "text": "irmão"
       },
       {
         "id": "b",
-        "text": "irmão"
+        "text": "inimigo"
       },
       {
         "id": "c",
         "text": "estranho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como um irmão muito amado",
     "feedbackCorrect": "A palavra que muda a relação é irmão; Onésimo deve ser recebido assim.",
     "feedbackWrong": {
-      "a": "Inimigo vai contra o pedido de recepção feito por Paulo.",
+      "b": "Inimigo vai contra o pedido de recepção feito por Paulo.",
       "c": "Estranho mantém distância; o texto pede proximidade de família."
     },
     "hint": "Veja o novo nome da relação em Cristo.",
@@ -1482,9 +1570,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Filemom 1:17 a Mateus 10:40?",
-    "prompt": "O que liga Filemom 1:17 a Mateus 10:40?",
-    "cue": "O que liga Filemom 1:17 a Mateus 10:40?",
+    "question": "O que liga Filemom 1:17 a Mateus 18:5?",
+    "prompt": "O que liga Filemom 1:17 a Mateus 18:5?",
+    "cue": "O que liga Filemom 1:17 a Mateus 18:5?",
     "verseRef": "Filemom 1:17",
     "passageText": "Se, portanto, tu me consideras um companheiro, recebe-o, como se fosse eu.",
     "passageA": {
@@ -1492,13 +1580,13 @@
       "text": "Se, portanto, tu me consideras um companheiro, recebe-o, como se fosse eu."
     },
     "passageB": {
-      "ref": "Mateus 10:40",
-      "text": "Quem os recebe, recebe a mim; e quem me recebe, recebe aquele que me enviou."
+      "ref": "Mateus 18:5",
+      "text": "E quem receber uma criança, assim como esta, em meu nome, a mim me recebe."
     },
     "options": [
       {
         "id": "a",
-        "text": "Receber sem qualquer vínculo"
+        "text": "Acolher em nome de outro"
       },
       {
         "id": "b",
@@ -1506,23 +1594,41 @@
       },
       {
         "id": "c",
-        "text": "Acolher em nome de outro"
+        "text": "Receber sem qualquer vínculo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "recebe-o, como se fosse eu",
     "feedbackCorrect": "Receber Onésimo como a Paulo ecoa receber alguém em nome de outro.",
     "feedbackWrong": {
-      "a": "O vínculo é justamente o que sustenta o pedido nos dois textos.",
-      "b": "Nos dois textos, a recepção atravessa um vínculo, e não a igualdade."
+      "b": "Nos dois textos, a recepção atravessa um vínculo, e não a igualdade.",
+      "c": "O vínculo é justamente o que sustenta o pedido nos dois textos."
     },
     "hint": "Repare na recepção feita em lugar de outra pessoa.",
     "learningObjective": "Ligar a recepção como a Paulo ao ensino de Jesus sobre receber.",
     "evidence": [
       "Filemom 1:17",
-      "Mateus 10:40"
-    ]
+      "Mateus 18:5"
+    ],
+    "link": {
+      "a": [
+        "se fosse eu",
+        "companheiro",
+        "consideras"
+      ],
+      "b": [
+        "me recebe",
+        "uma criança",
+        "assim como esta"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Receber Onésimo como se fosse Paulo; em Mateus, quem recebe um pequeno recebe o próprio Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "filemom-sem-fm-03-desafio-01",
@@ -1574,7 +1680,7 @@
     "options": [
       {
         "id": "a",
-        "text": "algemas"
+        "text": "Onésimo"
       },
       {
         "id": "b",
@@ -1582,16 +1688,16 @@
       },
       {
         "id": "c",
-        "text": "Onésimo"
+        "text": "algemas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "meu filho Onésimo",
     "feedbackCorrect": "Paulo apresenta pelo nome o filho que gerou entre algemas.",
     "feedbackWrong": {
-      "a": "Isso nomeia a prisão de Paulo, não a pessoa pedida.",
-      "b": "Essa palavra abre o pedido; o nome do filho vem depois dela."
+      "b": "Essa palavra abre o pedido; o nome do filho vem depois dela.",
+      "c": "Isso nomeia a prisão de Paulo, não a pessoa pedida."
     },
     "hint": "Procure o nome próprio ligado a filho.",
     "learningObjective": "Identificar quem Paulo chama de filho.",
@@ -1614,7 +1720,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Filemom pagará tudo sozinho"
+        "text": "Onésimo pagará tudo de imediato"
       },
       {
         "id": "b",
@@ -1622,7 +1728,7 @@
       },
       {
         "id": "c",
-        "text": "Onésimo pagará tudo de imediato"
+        "text": "Filemom pagará tudo sozinho"
       },
       {
         "id": "d",
@@ -1634,8 +1740,8 @@
     "evidenceSpan": "eu pagarei",
     "feedbackCorrect": "Paulo escreve de próprio punho e se compromete a pagar.",
     "feedbackWrong": {
-      "a": "A conta não fica com Filemom; Paulo a assume em 1:18–19.",
-      "c": "Quem se compromete a pagar no versículo é o próprio Paulo.",
+      "a": "Quem se compromete a pagar no versículo é o próprio Paulo.",
+      "c": "A conta não fica com Filemom; Paulo a assume em 1:18–19.",
       "d": "Há custo assumido por Paulo, e não dívida simplesmente apagada."
     },
     "hint": "Veja quem assina o compromisso no versículo.",
@@ -1704,24 +1810,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coração"
+        "text": "lugar"
       },
       {
         "id": "b",
-        "text": "nome"
+        "text": "coração"
       },
       {
         "id": "c",
-        "text": "lugar"
+        "text": "nome"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "quero dizer, meu coração",
     "feedbackCorrect": "Paulo envia de volta alguém que chama de seu próprio coração.",
     "feedbackWrong": {
-      "b": "O texto não usa essa palavra aqui; veja o fim do versículo.",
-      "c": "Paulo não fala de um lugar; fala com afeto de uma pessoa."
+      "a": "Paulo não fala de um lugar; fala com afeto de uma pessoa.",
+      "c": "O texto não usa essa palavra aqui; veja o fim do versículo."
     },
     "hint": "Veja a palavra de afeto no fim do versículo.",
     "learningObjective": "Lembrar como Paulo se refere a Onésimo ao devolvê-lo.",
@@ -1752,7 +1858,7 @@
     "options": [
       {
         "id": "a",
-        "text": "De irmão a estranho"
+        "text": "De livre a prisioneiro"
       },
       {
         "id": "b",
@@ -1760,7 +1866,7 @@
       },
       {
         "id": "c",
-        "text": "De livre a prisioneiro"
+        "text": "De irmão a estranho"
       }
     ],
     "correctOptionId": "b",
@@ -1768,13 +1874,30 @@
     "evidenceSpan": "como um irmão muito amado",
     "feedbackCorrect": "A volta de Onésimo traz uma relação nova; de escravo a irmão amado.",
     "feedbackWrong": {
-      "a": "O movimento é de aproximação como irmão, e não de estranhamento.",
-      "c": "Quem está preso é Paulo; a mudança citada é a relação de Onésimo."
+      "a": "Quem está preso é Paulo; a mudança citada é a relação de Onésimo.",
+      "c": "O movimento é de aproximação como irmão, e não de estranhamento."
     },
     "hint": "Compare a condição antiga com a nova recepção.",
     "learningObjective": "Ligar Filemom 1:16 à mudança de relação de Onésimo.",
     "evidence": [
       "Filemom 1:16"
+    ],
+    "pairs": [
+      {
+        "left": "Onésimo",
+        "right": "Não mais como escravo",
+        "ref": "Filemom 1:16"
+      },
+      {
+        "left": "Paulo",
+        "right": "Peço em favor de meu filho",
+        "ref": "Filemom 1:10"
+      },
+      {
+        "left": "Filemom",
+        "right": "Recebe-o como se fosse eu",
+        "ref": "Filemom 1:17"
+      }
     ]
   },
   {
@@ -1792,7 +1915,7 @@
     "options": [
       {
         "id": "a",
-        "text": "seu amor"
+        "text": "grande alegria"
       },
       {
         "id": "b",
@@ -1800,7 +1923,7 @@
       },
       {
         "id": "c",
-        "text": "grande alegria"
+        "text": "seu amor"
       }
     ],
     "correctOptionId": "b",
@@ -1808,8 +1931,8 @@
     "evidenceSpan": "o coração dos santos tem sido reanimado",
     "feedbackCorrect": "O amor de Filemom já reanimou o coração dos santos antes deste pedido.",
     "feedbackWrong": {
-      "a": "Isso é a causa do efeito; o grupo reanimado vem na frase seguinte.",
-      "c": "Isso é o que Paulo sentiu; procure quem foi reanimado."
+      "a": "Isso é o que Paulo sentiu; procure quem foi reanimado.",
+      "c": "Isso é a causa do efeito; o grupo reanimado vem na frase seguinte."
     },
     "hint": "Procure o grupo alcançado pelo amor de Filemom.",
     "learningObjective": "Observar quem foi reanimado pelo amor de Filemom.",
@@ -1955,15 +2078,15 @@
       },
       {
         "id": "b",
-        "text": "Paulo aumenta a pressão sobre Filemom"
+        "text": "Paulo pede desculpas por não ter autoridade"
       },
       {
         "id": "c",
-        "text": "Paulo deixa Onésimo fora do pedido"
+        "text": "Paulo aumenta a pressão sobre Filemom"
       },
       {
         "id": "d",
-        "text": "Paulo pede desculpas por não ter autoridade"
+        "text": "Paulo deixa Onésimo fora do pedido"
       }
     ],
     "correctOptionId": "a",
@@ -1971,9 +2094,9 @@
     "evidenceSpan": "Peço-te, portanto, em nome do amor",
     "feedbackCorrect": "Tendo liberdade para mandar, Paulo escolhe o caminho do pedido pelo amor.",
     "feedbackWrong": {
-      "b": "O pedido pelo amor diminui a imposição, em vez de aumentar a pressão.",
-      "c": "O pedido seguinte é justamente em favor de Onésimo (1:10).",
-      "d": "Ele afirma ter liberdade para mandar; não se desculpa por falta dela."
+      "b": "Ele afirma ter liberdade para mandar; não se desculpa por falta dela.",
+      "c": "O pedido pelo amor diminui a imposição, em vez de aumentar a pressão.",
+      "d": "O pedido seguinte é justamente em favor de Onésimo (1:10)."
     },
     "hint": "Compare a possibilidade de 1:8 com a escolha de 1:9.",
     "learningObjective": "Relacionar a autoridade de Paulo à sua escolha de pedir.",
@@ -2043,7 +2166,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vontade"
+        "text": "obrigação"
       },
       {
         "id": "b",
@@ -2051,16 +2174,16 @@
       },
       {
         "id": "c",
-        "text": "obrigação"
+        "text": "vontade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não fosse por obrigação, mas de livre vontade",
     "feedbackCorrect": "Paulo quer bondade livre, e não um bem feito por obrigação.",
     "feedbackWrong": {
-      "a": "A vontade livre é justamente o que Paulo deseja proteger.",
-      "b": "A palavra do texto é mais específica; veja o contraste com livre vontade."
+      "b": "A palavra do texto é mais específica; veja o contraste com livre vontade.",
+      "c": "A vontade livre é justamente o que Paulo deseja proteger."
     },
     "hint": "Veja o contrário de livre vontade na frase.",
     "learningObjective": "Lembrar a palavra que Paulo rejeita para a bondade de Filemom.",
@@ -2115,6 +2238,23 @@
     "evidence": [
       "Filemom 1:10",
       "Colossenses 4:9"
+    ],
+    "pairs": [
+      {
+        "left": "Filemom",
+        "right": "Tu me consideras companheiro",
+        "ref": "Filemom 1:17"
+      },
+      {
+        "left": "Onésimo",
+        "right": "Irmão fiel e amado",
+        "ref": "Colossenses 4:9"
+      },
+      {
+        "left": "Paulo",
+        "right": "Gerei entre algemas",
+        "ref": "Filemom 1:10"
+      }
     ]
   },
   {
@@ -2132,23 +2272,23 @@
     "options": [
       {
         "id": "a",
-        "text": "de ti"
+        "text": "para que"
       },
       {
         "id": "b",
-        "text": "para que"
+        "text": "de ti"
       },
       {
         "id": "c",
         "text": "para sempre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que o recebas para sempre",
     "feedbackCorrect": "A expressão aponta a finalidade; receber Onésimo para sempre.",
     "feedbackWrong": {
-      "a": "Isso indica de quem Onésimo se distanciou, não a finalidade.",
+      "b": "Isso indica de quem Onésimo se distanciou, não a finalidade.",
       "c": "Isso diz a duração do reencontro; a finalidade se abre antes."
     },
     "hint": "Procure a expressão que abre a finalidade.",
@@ -2251,11 +2391,11 @@
     "options": [
       {
         "id": "a",
-        "text": "algum dano"
+        "text": "te deve"
       },
       {
         "id": "b",
-        "text": "te deve"
+        "text": "algum dano"
       },
       {
         "id": "c",
@@ -2267,8 +2407,8 @@
     "evidenceSpan": "coloca tudo em minha conta",
     "feedbackCorrect": "Paulo coloca a dívida em seu próprio nome para abrir caminho à recepção.",
     "feedbackWrong": {
-      "a": "Isso nomeia o problema; o destino da dívida vem no fim.",
-      "b": "Isso levanta a hipótese; a solução de Paulo vem depois."
+      "a": "Isso levanta a hipótese; a solução de Paulo vem depois.",
+      "b": "Isso nomeia o problema; o destino da dívida vem no fim."
     },
     "hint": "Procure o destino que Paulo dá à dívida.",
     "learningObjective": "Sustentar com o texto que Paulo assume a dívida.",
@@ -2291,7 +2431,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A graça mantém cada um no lugar antigo"
+        "text": "A relação muda de escravo para irmão amado"
       },
       {
         "id": "b",
@@ -2299,21 +2439,21 @@
       },
       {
         "id": "c",
-        "text": "Receber dispensa qualquer reparação de dano"
+        "text": "A graça mantém cada um no lugar antigo"
       },
       {
         "id": "d",
-        "text": "A relação muda de escravo para irmão amado"
+        "text": "Receber dispensa qualquer reparação de dano"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não mais como um escravo",
     "feedbackCorrect": "O pedido central muda a relação; Onésimo volta como irmão amado em Cristo.",
     "feedbackWrong": {
-      "a": "O texto não mantém o lugar antigo; ele o nega de forma explícita.",
       "b": "Paulo pede justamente que essa forma de tratar Onésimo fique para trás.",
-      "c": "Paulo assume a possível dívida em 1:18–19, em vez de dispensá-la."
+      "c": "O texto não mantém o lugar antigo; ele o nega de forma explícita.",
+      "d": "Paulo assume a possível dívida em 1:18–19, em vez de dispensá-la."
     },
     "hint": "Veja a relação que Paulo pede no fim da carta.",
     "learningObjective": "Escolher a interpretação sustentada pela carta sobre a relação nova.",
@@ -2386,11 +2526,11 @@
       },
       {
         "id": "b",
-        "text": "estranho"
+        "text": "inimigo"
       },
       {
         "id": "c",
-        "text": "inimigo"
+        "text": "estranho"
       }
     ],
     "correctOptionId": "a",
@@ -2398,8 +2538,8 @@
     "evidenceSpan": "como um irmão muito amado",
     "feedbackCorrect": "A nova relação tem nome de família; irmão, e não mais escravo.",
     "feedbackWrong": {
-      "b": "Estranho mantém distância; o texto pede proximidade de família.",
-      "c": "Inimigo contradiz o pedido de recepção feito por Paulo."
+      "b": "Inimigo contradiz o pedido de recepção feito por Paulo.",
+      "c": "Estranho mantém distância; o texto pede proximidade de família."
     },
     "hint": "Veja o novo nome da relação em Cristo.",
     "learningObjective": "Lembrar o termo que carrega a nova relação em Cristo.",
@@ -2430,30 +2570,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus mantém a distância"
-      },
-      {
-        "id": "b",
         "text": "Reconciliação sem relação nova"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus reconcilia em Cristo"
+      },
+      {
+        "id": "c",
+        "text": "Deus mantém a distância"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tanto na carne quanto no Senhor",
     "feedbackCorrect": "Paulo vive em Filemom a reconciliação que anuncia como obra de Deus em Cristo.",
     "feedbackWrong": {
-      "a": "Nos dois textos, Deus aproxima quem estava distante em Cristo.",
-      "b": "A reconciliação cria uma relação nova, visível entre irmãos."
+      "a": "A reconciliação cria uma relação nova, visível entre irmãos.",
+      "c": "Nos dois textos, Deus aproxima quem estava distante em Cristo."
     },
     "hint": "Veja a obra de Deus comum aos dois textos.",
     "learningObjective": "Ligar a recepção de Onésimo à reconciliação em Cristo.",
     "evidence": [
       "Filemom 1:16",
       "2 Coríntios 5:18"
+    ],
+    "pairs": [
+      {
+        "left": "Onésimo",
+        "right": "Não mais como escravo, irmão amado",
+        "ref": "Filemom 1:16"
+      },
+      {
+        "left": "Paulo",
+        "right": "Gerei entre algemas",
+        "ref": "Filemom 1:10"
+      },
+      {
+        "left": "Filemom",
+        "right": "Acolhe-o como a mim",
+        "ref": "Filemom 1:17"
+      },
+      {
+        "left": "Colossenses",
+        "right": "Eles farão saber tudo",
+        "ref": "Colossenses 4:9"
+      }
     ]
   },
   {
@@ -2471,7 +2633,7 @@
     "options": [
       {
         "id": "a",
-        "text": "eu pagarei"
+        "text": "devedor"
       },
       {
         "id": "b",
@@ -2479,16 +2641,16 @@
       },
       {
         "id": "c",
-        "text": "devedor"
+        "text": "eu pagarei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu pagarei",
     "feedbackCorrect": "Paulo assina e se compromete; o custo não volta para Onésimo nem Filemom.",
     "feedbackWrong": {
-      "b": "Isso mostra a assinatura; o compromisso de pagar vem logo depois.",
-      "c": "Isso cita outra dívida do texto; a promessa de Paulo vem antes."
+      "a": "Isso cita outra dívida do texto; a promessa de Paulo vem antes.",
+      "b": "Isso mostra a assinatura; o compromisso de pagar vem logo depois."
     },
     "hint": "Procure a promessa direta de Paulo no versículo.",
     "learningObjective": "Sustentar com o texto o compromisso final de Paulo.",

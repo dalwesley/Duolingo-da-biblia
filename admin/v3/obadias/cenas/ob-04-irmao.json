@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "violência"
+          "text": "vergonha"
         },
         {
           "id": "b",
-          "text": "vergonha"
+          "text": "violência"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "contra teu irmão Jacó",
       "feedbackCorrect": "Jacó é o irmão contra quem Edom cometeu violência.",
       "feedbackWrong": {
-        "a": "Violência é o ato; o irmão vem depois.",
-        "b": "Vergonha é a consequência, não o irmão."
+        "a": "Vergonha é a consequência, não o irmão.",
+        "b": "Violência é o ato; o irmão vem depois."
       },
       "hint": "Procure o nome do irmão.",
       "learningObjective": "Identificar Jacó como o irmão atingido.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Defenderam as portas da cidade"
+          "text": "Lançaram sortes sobre Jerusalém"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Lançaram sortes sobre Jerusalém"
+          "text": "Devolveram os bens levados"
         },
         {
           "id": "d",
-          "text": "Devolveram os bens levados"
+          "text": "Defenderam as portas da cidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Ao entrar pelas portas, eles lançaram sortes sobre Jerusalém.",
       "feedbackWrong": {
-        "a": "Eles entraram como invasores, não como defensores.",
         "b": "Os estranhos são aliados na invasão, não expulsos.",
-        "d": "Os bens foram levados, não devolvidos."
+        "c": "Os bens foram levados, não devolvidos.",
+        "d": "Eles entraram como invasores, não como defensores."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar a partilha de Jerusalém pelos invasores.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "vergonha"
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "glória"
         },
         {
           "id": "c",
-          "text": "vergonha"
+          "text": "força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cobrir-te-ás de vergonha",
       "feedbackCorrect": "A violência contra o irmão cobre Edom de vergonha.",
       "feedbackWrong": {
-        "a": "Glória é o contrário do que o texto anuncia.",
-        "b": "Força não é citada como consequência aqui."
+        "b": "Glória é o contrário do que o texto anuncia.",
+        "c": "Força não é citada como consequência aqui."
       },
       "hint": "Veja a consequência em 1:10.",
       "learningObjective": "Lembrar a consequência para Edom.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Estranhos: só em Obadias 1:11"
+          "text": "Bens: só em Obadias 1:11"
         },
         {
           "id": "c",
-          "text": "Bens: só em Obadias 1:11"
+          "text": "Estranhos: só em Obadias 1:11"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Sorte aparece nos dois versos: lançar sortes sobre a cidade é o mesmo gesto.",
       "feedbackWrong": {
-        "b": "Estranhos está só em Obadias 1:11. Procure a palavra que está nos dois versos.",
-        "c": "Bens está só em Obadias 1:11. Procure a palavra que está nos dois versos."
+        "b": "Bens está só em Obadias 1:11. Procure a palavra que está nos dois versos.",
+        "c": "Estranhos está só em Obadias 1:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o gesto de lançar algo sobre a cidade.",
       "learningObjective": "Ligar a partilha de Jerusalém pelos estrangeiros ao lançar de sortes em Joel.",
@@ -467,24 +467,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sortes"
-        },
-        {
-          "id": "b",
           "text": "quando"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "portas"
+        },
+        {
+          "id": "c",
+          "text": "sortes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quando os estranhos levaram os bens",
       "feedbackCorrect": "É quando os estranhos saqueiam que Edom aparece como um deles.",
       "feedbackWrong": {
-        "a": "Sortes é a partilha; a ligação com Edom vem na sequência.",
-        "c": "Portas é por onde entram; a ligação temporal vem antes."
+        "b": "Portas é por onde entram; a ligação temporal vem antes.",
+        "c": "Sortes é a partilha; a ligação com Edom vem na sequência."
       },
       "hint": "Procure a ligação de tempo.",
       "learningObjective": "Reconhecer o momento em que Edom se envolve.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra Jacó atacando Edom primeiro"
-        },
-        {
-          "id": "b",
-          "text": "Mostra Edom arrependido ajudando"
-        },
-        {
-          "id": "c",
           "text": "Mostra Edom fugindo dos invasores"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Mostra a causa da sua vergonha"
+        },
+        {
+          "id": "c",
+          "text": "Mostra Edom arrependido ajudando"
+        },
+        {
+          "id": "d",
+          "text": "Mostra Jacó atacando Edom primeiro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó",
       "feedbackCorrect": "O versículo 10 dá a causa; o 11 mostra Edom agindo na invasão.",
       "feedbackWrong": {
-        "a": "Quem sofre o ataque é Jacó, não Edom.",
-        "b": "Não há arrependimento nem ajuda no texto.",
-        "c": "Edom não foge; ele é contado entre os invasores."
+        "a": "Edom não foge; ele é contado entre os invasores.",
+        "c": "Não há arrependimento nem ajuda no texto.",
+        "d": "Quem sofre o ataque é Jacó, não Edom."
       },
       "hint": "Ligue a causa de 1:10 à cena de 1:11.",
       "learningObjective": "Relacionar causa e cena da invasão.",
@@ -601,20 +601,20 @@
         },
         {
           "id": "b",
-          "text": "sortes"
+          "text": "redes"
         },
         {
           "id": "c",
-          "text": "redes"
+          "text": "sortes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Sortes foram lançadas sobre Jerusalém na partilha dos invasores.",
       "feedbackWrong": {
         "a": "Pedras não são citadas no versículo.",
-        "c": "Redes não aparecem; a partilha é por sorteio."
+        "b": "Redes não aparecem; a partilha é por sorteio."
       },
       "hint": "Veja o que fazem ao entrar.",
       "learningObjective": "Compreender a partilha de Jerusalém.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém sem nenhum inimigo"
-        },
-        {
-          "id": "b",
           "text": "Edom defendendo Jerusalém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Edom no dia de Jerusalém"
+        },
+        {
+          "id": "c",
+          "text": "Jerusalém sem nenhum inimigo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lançando sortes sobre Jerusalém",
       "feedbackCorrect": "Os dois textos lembram Edom agindo contra Jerusalém no dia dela.",
       "feedbackWrong": {
-        "a": "Jerusalém tinha inimigos, e Edom entre eles.",
-        "b": "Nos dois textos Edom está contra Jerusalém, não a favor."
+        "a": "Nos dois textos Edom está contra Jerusalém, não a favor.",
+        "c": "Jerusalém tinha inimigos, e Edom entre eles."
       },
       "hint": "Veja o papel de Edom nos dois.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
@@ -782,25 +782,25 @@
         },
         {
           "id": "b",
-          "text": "Foi vítima dos invasores"
-        },
-        {
-          "id": "c",
           "text": "Foi culpado como um invasor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Foi defensor tardio do irmão"
+        },
+        {
+          "id": "d",
+          "text": "Foi vítima dos invasores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tu também eras um deles",
       "feedbackCorrect": "Edom foi contado como um dos invasores contra o irmão.",
       "feedbackWrong": {
         "a": "Neutro não é; ele enfrentou e participou.",
-        "b": "A vítima é Jacó; Edom está do outro lado.",
-        "d": "Não há defesa do irmão no texto; há enfrentamento."
+        "c": "Não há defesa do irmão no texto; há enfrentamento.",
+        "d": "A vítima é Jacó; Edom está do outro lado."
       },
       "hint": "Junte a causa de 1:10 com o fim de 1:11.",
       "learningObjective": "Escolher a interpretação sobre a culpa de Edom.",
@@ -868,24 +868,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vergonha"
+          "text": "sempre"
         },
         {
           "id": "b",
-          "text": "violência"
+          "text": "vergonha"
         },
         {
           "id": "c",
-          "text": "sempre"
+          "text": "violência"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó",
       "feedbackCorrect": "Violência nomeia o ato de Edom contra seu irmão Jacó.",
       "feedbackWrong": {
-        "a": "Vergonha é a consequência, não o ato.",
-        "c": "Sempre fala da duração do fim de Edom."
+        "a": "Sempre fala da duração do fim de Edom.",
+        "b": "Vergonha é a consequência, não o ato."
       },
       "hint": "É a palavra central do versículo.",
       "learningObjective": "Lembrar o termo central da cena.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Judá atacou Edom primeiro"
-        },
-        {
-          "id": "b",
           "text": "Edom agiu contra Judá"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Edom defendeu Judá"
+        },
+        {
+          "id": "c",
+          "text": "Judá atacou Edom primeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "violência cometida contra teu irmão Jacó",
       "feedbackCorrect": "Os dois textos apontam Edom agindo contra o povo de Jacó.",
       "feedbackWrong": {
-        "a": "Quem age contra o irmão aqui é Edom.",
-        "c": "Nos dois textos Edom age contra, não a favor."
+        "b": "Nos dois textos Edom age contra, não a favor.",
+        "c": "Quem age contra o irmão aqui é Edom."
       },
       "hint": "Veja contra quem Edom age.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",

@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "Senhor"
         },
         {
           "id": "c",
           "text": "rei Uzias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu vi o Senhor assentado",
       "feedbackCorrect": "Isaías viu o Senhor no trono, no mesmo ano em que o rei da terra morreu.",
       "feedbackWrong": {
-        "b": "O templo é o lugar que as vestes enchiam, não quem estava no trono.",
+        "a": "O templo é o lugar que as vestes enchiam, não quem estava no trono.",
         "c": "O rei Uzias tinha morrido; quem está no trono da visão é outro."
       },
       "hint": "Procure quem aparece logo depois de \"eu vi\".",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficou em completo silêncio"
+          "text": "Encheu-se de uma luz forte"
         },
         {
           "id": "b",
-          "text": "Encheu-se de uma luz forte"
+          "text": "Ficou em completo silêncio"
         },
         {
           "id": "c",
@@ -261,8 +261,8 @@
       "evidenceSpan": "a casa se encheu de fumaça",
       "feedbackCorrect": "Os umbrais tremem com a voz, e a casa se enche de fumaça.",
       "feedbackWrong": {
-        "a": "Havia uma voz clamando, tão forte que os umbrais se moveram.",
-        "b": "O texto fala de fumaça, não de luz.",
+        "a": "O texto fala de fumaça, não de luz.",
+        "b": "Havia uma voz clamando, tão forte que os umbrais se moveram.",
         "c": "As portas tremem, mas o texto não diz que a casa caiu."
       },
       "hint": "Leia o fim do versículo.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "doze"
+          "text": "quatro"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "quatro"
+          "text": "doze"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "cada um tinha seis asas",
       "feedbackCorrect": "Seis asas: duas cobriam o rosto, duas os pés, e duas serviam para voar.",
       "feedbackWrong": {
-        "a": "É menos: o versículo descreve três pares de asas.",
-        "c": "Conte os pares do versículo: rosto, pés e voo. São três pares."
+        "a": "Conte os pares do versículo: rosto, pés e voo. São três pares.",
+        "c": "É menos: o versículo descreve três pares de asas."
       },
       "hint": "Conte os pares de asas descritos no resto do versículo.",
       "learningObjective": "Lembrar a descrição dos serafins.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Uzias: o rei que morreu, só em Isaías"
+          "text": "Vestes: as vestes enchem o templo, só em Isaías"
         },
         {
           "id": "b",
-          "text": "Trono: a mesma palavra nos dois versos"
+          "text": "Uzias: o rei que morreu, só em Isaías"
         },
         {
           "id": "c",
-          "text": "Vestes: as vestes enchem o templo, só em Isaías"
+          "text": "Trono: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor assentado sobre um alto e sublime trono",
       "feedbackCorrect": "Trono aparece nos dois versos: o Senhor segue sentado no trono, acima de tudo.",
       "feedbackWrong": {
-        "a": "Uzias está só em Isaías 6:1. Procure a palavra que está nos dois versos.",
-        "c": "Vestes está só em Isaías 6:1. Procure a palavra que está nos dois versos."
+        "a": "Vestes está só em Isaías 6:1. Procure a palavra que está nos dois versos.",
+        "b": "Uzias está só em Isaías 6:1. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja onde o Senhor está sentado nos dois textos.",
       "learningObjective": "Ligar a visão de Isaías ao trono que João vê no céu.",
@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Pois"
         },
         {
           "id": "b",
@@ -480,16 +480,16 @@
         },
         {
           "id": "c",
-          "text": "Pois"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pois sou homem de lábios impuros",
       "feedbackCorrect": "\"Pois\" abre a explicação: ele é impuro e viu o Rei.",
       "feedbackWrong": {
-        "a": "\"Então\" marca quando Isaías fala, não por que ele fala.",
-        "b": "\"Perdido\" é como ele se sente; o motivo vem logo depois."
+        "b": "\"Perdido\" é como ele se sente; o motivo vem logo depois.",
+        "c": "\"Então\" marca quando Isaías fala, não por que ele fala."
       },
       "hint": "Olhe o que vem logo após o grito de Isaías.",
       "learningObjective": "Reconhecer o marcador de causa na confissão de Isaías.",
@@ -512,11 +512,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles se escondem porque Deus está irado com eles"
+          "text": "Cobrem o rosto para não ver Isaías"
         },
         {
           "id": "b",
-          "text": "Cobrem o rosto para não ver Isaías"
+          "text": "Eles se escondem porque Deus está irado com eles"
         },
         {
           "id": "c",
@@ -532,8 +532,8 @@
       "evidenceSpan": "com duas cobria o rosto",
       "feedbackCorrect": "Os que estão mais perto do trono cobrem o rosto e proclamam: Deus é santo.",
       "feedbackWrong": {
-        "a": "O texto não fala de ira; eles louvam a santidade do Senhor.",
-        "b": "Eles estão diante do Senhor; Isaías não é o centro da cena.",
+        "a": "Eles estão diante do Senhor; Isaías não é o centro da cena.",
+        "b": "O texto não fala de ira; eles louvam a santidade do Senhor.",
         "d": "Eles voam acima do trono; o texto não diz que o carregam."
       },
       "hint": "Compare o que eles fazem com o que eles dizem.",
@@ -606,20 +606,20 @@
         },
         {
           "id": "b",
-          "text": "agitaram"
+          "text": "fecharam"
         },
         {
           "id": "c",
-          "text": "fecharam"
+          "text": "agitaram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os umbrais das portas se agitaram",
       "feedbackCorrect": "A voz que proclama a santidade faz até a estrutura do templo tremer.",
       "feedbackWrong": {
         "a": "O texto não fala de portas se abrindo; fala dos umbrais tremendo.",
-        "c": "Nada se fecha no texto; os umbrais tremem com a voz."
+        "b": "Nada se fecha no texto; os umbrais tremem com a voz."
       },
       "hint": "Pense no efeito de uma voz muito forte sobre uma construção.",
       "learningObjective": "Compreender o efeito da santidade proclamada sobre o templo.",
@@ -743,23 +743,23 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a terra"
+          "text": "dos Exércitos"
         },
         {
           "id": "b",
-          "text": "dos Exércitos"
+          "text": "toda a terra"
         },
         {
           "id": "c",
           "text": "uns aos outros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda a terra está repleta da sua glória",
       "feedbackCorrect": "A visão acontece no templo, mas a glória do Deus santo enche o mundo inteiro.",
       "feedbackWrong": {
-        "b": "\"Dos Exércitos\" fala do poder do Senhor, não do alcance da glória.",
+        "a": "\"Dos Exércitos\" fala do poder do Senhor, não do alcance da glória.",
         "c": "\"Uns aos outros\" mostra como os serafins proclamam, não até onde vai a glória."
       },
       "hint": "Procure na segunda metade do versículo.",
@@ -783,11 +783,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é diferente de tudo, e até os serafins se cobrem"
+          "text": "Deus só é santo no céu; a terra fica de fora"
         },
         {
           "id": "b",
-          "text": "Santo quer dizer só que Deus é muito bonzinho"
+          "text": "Deus é diferente de tudo, e até os serafins se cobrem"
         },
         {
           "id": "c",
@@ -795,17 +795,17 @@
         },
         {
           "id": "d",
-          "text": "Deus só é santo no céu; a terra fica de fora"
+          "text": "Santo quer dizer só que Deus é muito bonzinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "Os serafins cobrem o rosto e repetem \"santo\" três vezes: Deus é diferente de tudo.",
       "feedbackWrong": {
-        "b": "Se fosse só bondade, os serafins não cobririam o rosto diante dele.",
+        "a": "O próprio clamor diz que toda a terra está repleta da sua glória.",
         "c": "Eles cobrem o rosto e proclamam a santidade de outro: só o Senhor é chamado santo.",
-        "d": "O próprio clamor diz que toda a terra está repleta da sua glória."
+        "d": "Se fosse só bondade, os serafins não cobririam o rosto diante dele."
       },
       "hint": "Compare cada opção com o que os serafins fazem e dizem.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a santidade de Deus.",
@@ -875,23 +875,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "altar"
         },
         {
           "id": "b",
-          "text": "altar"
+          "text": "trono"
         },
         {
           "id": "c",
           "text": "monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assentado sobre um alto e sublime trono",
       "feedbackCorrect": "O rei da terra morreu, mas o Senhor segue reinando: ele está no seu lugar de Rei.",
       "feedbackWrong": {
-        "b": "O altar aparece em Isaías 6:6; aqui é o lugar de onde o Senhor reina.",
+        "a": "O altar aparece em Isaías 6:6; aqui é o lugar de onde o Senhor reina.",
         "c": "O texto não fala de monte; fala de onde o Rei se assenta."
       },
       "hint": "Pense no lugar de onde um rei governa.",
@@ -923,24 +923,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Santo chama a ser santo"
+          "text": "Só os anjos precisam ser santos"
         },
         {
           "id": "b",
-          "text": "Santidade é só para o templo"
+          "text": "O Santo chama a ser santo"
         },
         {
           "id": "c",
-          "text": "Só os anjos precisam ser santos"
+          "text": "Santidade é só para o templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "O Deus que os serafins chamam de santo chama o seu povo a ser santo também.",
       "feedbackWrong": {
-        "b": "Pedro pede santidade \"em toda a vossa maneira de viver\", não só no templo.",
-        "c": "Pedro fala a quem foi chamado por Deus, não a anjos."
+        "a": "Pedro fala a quem foi chamado por Deus, não a anjos.",
+        "c": "Pedro pede santidade \"em toda a vossa maneira de viver\", não só no templo."
       },
       "hint": "Veja por que Pedro diz que o povo deve ser santo.",
       "learningObjective": "Ligar a santidade de Deus em Isaías ao chamado do seu povo no NT.",

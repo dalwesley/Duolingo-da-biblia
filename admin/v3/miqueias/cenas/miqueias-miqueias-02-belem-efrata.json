@@ -194,11 +194,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Judá"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "Judá"
         },
         {
           "id": "c",
@@ -210,8 +210,8 @@
       "evidenceSpan": "E você, Belém",
       "feedbackCorrect": "O reinante prometido sai desse lugar pequeno.",
       "feedbackWrong": {
-        "a": "Judá é a região maior; o lugar nomeado vem antes.",
-        "b": "Israel é o povo sobre quem ele reinará."
+        "a": "Israel é o povo sobre quem ele reinará.",
+        "b": "Judá é a região maior; o lugar nomeado vem antes."
       },
       "hint": "Pense na cidade de Davi.",
       "learningObjective": "Identificar Belém como lugar da promessa.",
@@ -238,25 +238,25 @@
         },
         {
           "id": "b",
-          "text": "Um exército de Judá"
-        },
-        {
-          "id": "c",
           "text": "Aquele que deve reinar em Israel"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Um grupo de sacerdotes"
+        },
+        {
+          "id": "d",
+          "text": "Um exército de Judá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
       "feedbackCorrect": "O texto promete alguém para reinar em Israel.",
       "feedbackWrong": {
         "a": "Profetas em grupo não são a promessa deste trecho.",
-        "b": "Um exército não é quem sai de Belém aqui.",
-        "d": "Sacerdotes não são o sujeito prometido neste versículo."
+        "c": "Sacerdotes não são o sujeito prometido neste versículo.",
+        "d": "Um exército não é quem sai de Belém aqui."
       },
       "hint": "Leia a segunda metade do versículo.",
       "learningObjective": "Observar quem sai de Belém.",
@@ -328,20 +328,20 @@
         },
         {
           "id": "b",
-          "text": "eternidade"
+          "text": "história"
         },
         {
           "id": "c",
-          "text": "história"
+          "text": "eternidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desde os dias da eternidade",
       "feedbackCorrect": "O fim do versículo aponta para uma origem muito antiga.",
       "feedbackWrong": {
         "a": "Juventude limitaria a origem a uma fase da vida.",
-        "c": "História comum não traduz o peso do fim do versículo."
+        "b": "História comum não traduz o peso do fim do versículo."
       },
       "hint": "Olhe as últimas palavras do versículo.",
       "learningObjective": "Lembrar a origem eterna do reinante.",
@@ -372,24 +372,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Judá: a mesma palavra nos dois versos"
-        },
-        {
-          "id": "b",
           "text": "Eternidade: só em Miqueias 5:2"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pequena: só em Miqueias 5:2"
+        },
+        {
+          "id": "c",
+          "text": "Judá: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "milhares de Judá",
       "feedbackCorrect": "Judá aparece nos dois versos: Belém fica na terra de Judá.",
       "feedbackWrong": {
-        "b": "Eternidade está só em Miqueias 5:2. Procure a palavra que está nos dois versos.",
-        "c": "Pequena está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
+        "a": "Eternidade está só em Miqueias 5:2. Procure a palavra que está nos dois versos.",
+        "b": "Pequena está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o nome da terra onde fica Belém.",
       "learningObjective": "Ligar a Belém pequena da promessa à Belém citada em Mateus.",
@@ -469,11 +469,11 @@
         },
         {
           "id": "b",
-          "text": "cujas"
+          "text": "desde"
         },
         {
           "id": "c",
-          "text": "desde"
+          "text": "cujas"
         }
       ],
       "correctOptionId": "a",
@@ -481,8 +481,8 @@
       "evidenceSpan": "embora sejas pequena demais",
       "feedbackCorrect": "Essa palavra abre a tensão entre tamanho e promessa.",
       "feedbackWrong": {
-        "b": "Cujas liga o reinante às suas origens.",
-        "c": "Desde marca origem no tempo, não contraste."
+        "b": "Desde marca origem no tempo, não contraste.",
+        "c": "Cujas liga o reinante às suas origens."
       },
       "hint": "Procure uma palavra curta logo depois do nome da cidade.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -509,25 +509,25 @@
         },
         {
           "id": "b",
-          "text": "Um lugar menor recebe uma missão maior"
+          "text": "Belém foi escolhida por ser a maior"
         },
         {
           "id": "c",
-          "text": "Judá inteira substitui a cidade nomeada"
+          "text": "Um lugar menor recebe uma missão maior"
         },
         {
           "id": "d",
-          "text": "Belém foi escolhida por ser a maior"
+          "text": "Judá inteira substitui a cidade nomeada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "embora sejas pequena demais",
       "feedbackCorrect": "A promessa não depende do tamanho do lugar escolhido.",
       "feedbackWrong": {
         "a": "O texto não diz que ela foi ignorada; ela é nomeada.",
-        "c": "A região maior não substitui o lugar nomeado.",
-        "d": "Se fosse grande, o contraste do versículo desapareceria."
+        "b": "Se fosse grande, o contraste do versículo desapareceria.",
+        "d": "A região maior não substitui o lugar nomeado."
       },
       "hint": "Pense no que Deus faz com um lugar pequeno.",
       "learningObjective": "Relacionar pequenez de Belém e promessa.",
@@ -647,20 +647,20 @@
         },
         {
           "id": "b",
-          "text": "Escribas apontam Belém prometida"
+          "text": "Mateus troca Belém por Nazaré"
         },
         {
           "id": "c",
-          "text": "Mateus troca Belém por Nazaré"
+          "text": "Escribas apontam Belém prometida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
       "feedbackCorrect": "Mateus mostra a promessa sendo citada séculos depois.",
       "feedbackWrong": {
         "a": "A promessa antiga é lembrada, não anulada.",
-        "c": "Mateus não troca o lugar; ele o confirma pela Escritura."
+        "b": "Mateus não troca o lugar; ele o confirma pela Escritura."
       },
       "hint": "Veja quem responde sobre o nascimento em Mateus.",
       "learningObjective": "Relacionar promessa de Belém e citação no Evangelho.",
@@ -736,23 +736,23 @@
       "options": [
         {
           "id": "a",
-          "text": "milhares de Judá"
+          "text": "tempos antigos"
         },
         {
           "id": "b",
-          "text": "tempos antigos"
+          "text": "milhares de Judá"
         },
         {
           "id": "c",
           "text": "pequena demais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "desde os tempos antigos",
       "feedbackCorrect": "Esse trecho sustenta que a história dele começa muito antes.",
       "feedbackWrong": {
-        "a": "Isso mede o tamanho de Belém, não a origem dele.",
+        "b": "Isso mede o tamanho de Belém, não a origem dele.",
         "c": "Isso descreve a cidade entre as outras, não o tempo."
       },
       "hint": "Procure a parte final do versículo.",
@@ -776,7 +776,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Belém foi citada por engano"
+          "text": "Vem pequeno, com origem muito antiga"
         },
         {
           "id": "b",
@@ -784,21 +784,21 @@
         },
         {
           "id": "c",
-          "text": "É só um chefe local qualquer"
+          "text": "Belém foi citada por engano"
         },
         {
           "id": "d",
-          "text": "Vem pequeno, com origem muito antiga"
+          "text": "É só um chefe local qualquer"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cujas origens são desde os tempos antigos",
       "feedbackCorrect": "Ele vem de lugar pequeno, mas sua história é muito anterior.",
       "feedbackWrong": {
-        "a": "A cidade é pequena; a promessa não é apresentada como erro.",
         "b": "O texto não limita a promessa a um reinado passageiro sem raiz.",
-        "c": "Um chefe comum não combina com origens tão antigas."
+        "c": "A cidade é pequena; a promessa não é apresentada como erro.",
+        "d": "Um chefe comum não combina com origens tão antigas."
       },
       "hint": "Junte o começo e o fim do versículo.",
       "learningObjective": "Escolher a interpretação sustentada por Miqueias 5:2.",

@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "neve"
+          "text": "limpo"
         },
         {
           "id": "c",
-          "text": "limpo"
+          "text": "neve"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Purifica-me com hissopo",
       "feedbackCorrect": "A imagem da purificação pedida a Deus usa o hissopo.",
       "feedbackWrong": {
-        "b": "A neve compara o resultado de ser lavado, não o meio citado antes.",
-        "c": "Limpo é o resultado esperado, não com o que ele pede purificação."
+        "b": "Limpo é o resultado esperado, não com o que ele pede purificação.",
+        "c": "A neve compara o resultado de ser lavado, não o meio citado antes."
       },
       "hint": "Procure o meio citado no começo.",
       "learningObjective": "Identificar a imagem da purificação.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Teu Santo Espírito"
+          "text": "A sua alegria"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "A sua alegria"
+          "text": "O seu povo"
         },
         {
           "id": "d",
-          "text": "O seu povo"
+          "text": "O Teu Santo Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nem me tires o Teu Santo Espírito",
       "feedbackCorrect": "Ele pede para não perder a presença do Santo Espírito de Deus.",
       "feedbackWrong": {
+        "a": "A alegria ele pede de volta no versículo seguinte.",
         "b": "Os pecados ele pede que sejam apagados, não guardados.",
-        "c": "A alegria ele pede de volta no versículo seguinte.",
-        "d": "O povo não é citado neste pedido de Salmos 51:11."
+        "c": "O povo não é citado neste pedido de Salmos 51:11."
       },
       "hint": "Leia a segunda parte do versículo.",
       "learningObjective": "Observar o pedido pela presença do Espírito.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pedra"
+          "text": "neve"
         },
         {
           "id": "b",
-          "text": "neve"
+          "text": "pedra"
         },
         {
           "id": "c",
           "text": "água"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mais alvo que a neve",
       "feedbackCorrect": "A comparação mostra limpeza completa: mais alvo que a neve.",
       "feedbackWrong": {
-        "a": "Pedra não aparece nesta comparação de limpeza.",
+        "b": "Pedra não aparece nesta comparação de limpeza.",
         "c": "Água não é a comparação usada no fim do versículo."
       },
       "hint": "Veja a comparação no fim do versículo.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito: o espírito renovado do salmista"
+          "text": "Povo: Deus chama um povo para si"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "Povo: Deus chama um povo para si"
+          "text": "Espírito: o espírito renovado do salmista"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "um coração puro",
       "feedbackCorrect": "Coração aparece nos dois versos: Deus escreve e renova o coração do seu povo.",
       "feedbackWrong": {
-        "a": "Espírito está só em Salmos 51:10. Procure a palavra que está nos dois versos.",
-        "c": "Povo está só em Jeremias 31:33. Procure a palavra que está nos dois versos."
+        "a": "Povo está só em Jeremias 31:33. Procure a palavra que está nos dois versos.",
+        "c": "Espírito está só em Salmos 51:10. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja onde Deus escreve a sua lei.",
       "learningObjective": "Ligar o coração que Deus renova ao pacto anunciado por Jeremias.",
@@ -476,23 +476,23 @@
       "options": [
         {
           "id": "a",
-          "text": "transgressores"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "transgressores"
         },
         {
           "id": "c",
           "text": "pecadores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, ensinarei",
       "feedbackCorrect": "Essa palavra liga a renovação recebida ao ensino que virá depois.",
       "feedbackWrong": {
-        "a": "Esses são quem será ensinado, não a marca do passo seguinte.",
+        "b": "Esses são quem será ensinado, não a marca do passo seguinte.",
         "c": "Esses são quem se converterá, no fim do versículo."
       },
       "hint": "Procure a palavra que liga o pedido ao que vem depois.",
@@ -516,29 +516,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Outros se convertem sem nenhuma relação com Deus"
-        },
-        {
-          "id": "b",
-          "text": "Ele ensinará outros antes de ser restaurado"
-        },
-        {
-          "id": "c",
           "text": "A alegria restaurada dispensa ensinar alguém"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Restaurado, ele passa a ensinar outros"
+        },
+        {
+          "id": "c",
+          "text": "Ele ensinará outros antes de ser restaurado"
+        },
+        {
+          "id": "d",
+          "text": "Outros se convertem sem nenhuma relação com Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, ensinarei aos transgressores os teus caminhos",
       "feedbackCorrect": "O ensino aparece como fruto seguinte da alegria e renovação pedidas.",
       "feedbackWrong": {
-        "a": "Ele ensinará os caminhos de Deus; a conversão é a ele.",
-        "b": "O Então mostra ensino depois do pedido de restauração.",
-        "c": "A alegria pedida leva ao ensino, não o dispensa."
+        "a": "A alegria pedida leva ao ensino, não o dispensa.",
+        "c": "O Então mostra ensino depois do pedido de restauração.",
+        "d": "Ele ensinará os caminhos de Deus; a conversão é a ele."
       },
       "hint": "Veja a ordem entre os dois versículos.",
       "learningObjective": "Relacionar restauração e ensino em Salmos 51.",
@@ -654,24 +654,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdão sem coração novo"
-        },
-        {
-          "id": "b",
           "text": "Deus dá coração novo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Coração feito pelo homem"
+        },
+        {
+          "id": "c",
+          "text": "Perdão sem coração novo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um coração puro",
       "feedbackCorrect": "O pedido do Salmo e a promessa de Ezequiel falam de coração dado por Deus.",
       "feedbackWrong": {
-        "a": "Os dois textos ligam o perdão a um coração transformado.",
-        "c": "Nos dois textos, quem dá o coração novo é Deus."
+        "b": "Nos dois textos, quem dá o coração novo é Deus.",
+        "c": "Os dois textos ligam o perdão a um coração transformado."
       },
       "hint": "Compare quem age sobre o coração.",
       "learningObjective": "Relacionar o coração de Salmos 51 com Ezequiel 36.",
@@ -787,28 +787,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A renovação é apenas uma aparência externa"
+          "text": "Deus é quem cria o coração puro nele"
         },
         {
           "id": "b",
-          "text": "Um espírito firme nasce só do esforço humano"
+          "text": "A renovação é apenas uma aparência externa"
         },
         {
           "id": "c",
-          "text": "Deus é quem cria o coração puro nele"
+          "text": "Um espírito firme nasce só do esforço humano"
         },
         {
           "id": "d",
           "text": "O salmista cria sozinho o próprio coração puro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cria em mim, ó Deus, um coração puro",
       "feedbackCorrect": "O pedido é feito a Deus porque é ele quem cria e renova por dentro.",
       "feedbackWrong": {
-        "a": "O texto fala de coração e espírito por dentro, não de aparência.",
-        "b": "O espírito renovado também é pedido a Deus no mesmo versículo.",
+        "b": "O texto fala de coração e espírito por dentro, não de aparência.",
+        "c": "O espírito renovado também é pedido a Deus no mesmo versículo.",
         "d": "O verbo é um pedido a Deus, não uma obra do salmista."
       },
       "hint": "Veja a quem o pedido é dirigido.",
@@ -882,20 +882,20 @@
         },
         {
           "id": "b",
-          "text": "puro"
+          "text": "duro"
         },
         {
           "id": "c",
-          "text": "duro"
+          "text": "puro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um coração puro",
       "feedbackCorrect": "O termo resume a renovação pedida: um coração limpo diante de Deus.",
       "feedbackWrong": {
         "a": "Oculto descreve o rosto em Salmos 13:1, não este coração.",
-        "c": "Coração duro é o contrário do que o salmista pede aqui."
+        "b": "Coração duro é o contrário do que o salmista pede aqui."
       },
       "hint": "Veja o adjetivo ligado ao coração.",
       "learningObjective": "Lembrar o termo central da renovação.",

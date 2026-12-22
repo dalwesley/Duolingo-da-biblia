@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estrangeiro"
+        "text": "viúva"
       },
       {
         "id": "b",
-        "text": "órfão"
+        "text": "estrangeiro"
       },
       {
         "id": "c",
-        "text": "viúva"
+        "text": "órfão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "faz justiça ao órfão e à viúva",
     "feedbackCorrect": "Deus defende primeiro quem perdeu o pai e não tem quem o sustente.",
     "feedbackWrong": {
-      "a": "O estrangeiro é amado por Deus; a justiça é citada antes para outros.",
-      "c": "A viúva vem logo depois; o primeiro citado é outro."
+      "a": "A viúva vem logo depois; o primeiro citado é outro.",
+      "b": "O estrangeiro é amado por Deus; a justiça é citada antes para outros."
     },
     "hint": "Pense em quem perdeu o pai.",
     "learningObjective": "Identificar quem Deus defende.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Céus, terra e tudo o que nela existe"
+        "text": "Somente o povo escolhido"
       },
       {
         "id": "b",
-        "text": "Só os céus acima das nuvens"
+        "text": "Céus, terra e tudo o que nela existe"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Somente o povo escolhido"
+        "text": "Só os céus acima das nuvens"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a terra e tudo o que nela existe",
     "feedbackCorrect": "Nada escapa ao Senhor: céus, terra e tudo o que nela existe são dele.",
     "feedbackWrong": {
-      "b": "O texto inclui também a terra e tudo o que nela existe.",
+      "a": "O povo é escolhido, mas tudo pertence a Deus.",
       "c": "O alcance é bem maior que uma só terra.",
-      "d": "O povo é escolhido, mas tudo pertence a Deus."
+      "d": "O texto inclui também a terra e tudo o que nela existe."
     },
     "hint": "Veja até onde vai o que é de Deus.",
     "learningObjective": "Observar que tudo pertence ao Senhor.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "deserto"
+        "text": "Egito"
       },
       {
         "id": "b",
-        "text": "Egito"
+        "text": "deserto"
       },
       {
         "id": "c",
         "text": "Moabe"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vocês também foram estrangeiros na terra do Egito",
     "feedbackCorrect": "Quem já foi estrangeiro no Egito sabe como tratar quem é de fora.",
     "feedbackWrong": {
-      "a": "O deserto foi caminho; a terra citada é a da antiga morada.",
+      "b": "O deserto foi caminho; a terra citada é a da antiga morada.",
       "c": "Moabe é a terra da despedida, não a da escravidão lembrada aqui."
     },
     "hint": "Lembre de onde Deus tirou Israel.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
+    "prompt": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
+    "cue": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
     "verseRef": "Deuteronômio 10:18",
     "passageText": "Que faz justiça ao órfão e à viúva, e que ama o estrangeiro, provendo-lhe pão e vestes.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Que faz justiça ao órfão e à viúva, e que ama o estrangeiro, provendo-lhe pão e vestes."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus cuida de quem não tem quem o defenda."
+      "ref": "Salmos 68:5",
+      "text": "Pai dos órfãos e juiz das viúvas é Deus em sua santa morada, no seu lugar sagrado."
     },
     "options": [
       {
         "id": "a",
-        "text": "Favor para os poderosos"
+        "text": "Estrangeiro: Deus ama o estrangeiro"
       },
       {
         "id": "b",
-        "text": "Justiça para quem não tem defesa"
+        "text": "Santo: Deus habita em sua santa morada"
       },
       {
         "id": "c",
-        "text": "Indiferença com quem sofre"
+        "text": "Órfão: Deus é pai e protetor dos órfãos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "faz justiça ao órfão e à viúva",
-    "feedbackCorrect": "O Deus grande se inclina para órfão, viúva e estrangeiro.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "faz justiça ao órfão",
+    "feedbackCorrect": "Órfão aparece nos dois versos: Deus cuida de quem não tem quem o defenda.",
     "feedbackWrong": {
-      "a": "Deus não faz acepção; ele defende quem não tem poder.",
-      "c": "O texto mostra Deus agindo a favor dos fracos."
+      "a": "Estrangeiro está só em Deuteronômio 10:18. Procure a palavra que está nos dois versos.",
+      "b": "Santo está só em Salmos 68:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a favor de quem Deus age.",
-    "learningObjective": "Ligar o cuidado de Deus aos mais fracos.",
+    "hint": "Veja quem Deus protege.",
+    "learningObjective": "Ligar o cuidado de Deus pelo órfão ao salmo.",
     "evidence": [
-      "Deuteronômio 10:18"
-    ]
+      "Deuteronômio 10:18",
+      "Salmos 68:5"
+    ],
+    "link": {
+      "a": [
+        "órfão",
+        "estrangeiro",
+        "pão"
+      ],
+      "b": [
+        "órfãos",
+        "juiz das viúvas",
+        "santa morada"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Órfão ecoa em órfãos: Deus faz justiça a quem não tem pai, como diz o salmo."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-alianca-01-bencaos-e-maldicoes-01",
@@ -346,11 +364,11 @@
       },
       {
         "id": "b",
-        "text": "Deus desiste de tocar o coração do povo"
+        "text": "O coração humano já basta sozinho"
       },
       {
         "id": "c",
-        "text": "O coração humano já basta sozinho"
+        "text": "Deus desiste de tocar o coração do povo"
       },
       {
         "id": "d",
@@ -362,8 +380,8 @@
     "evidenceSpan": "circuncidará o teu coração",
     "feedbackCorrect": "O chamado ao povo e a promessa de Deus se encontram no mesmo coração.",
     "feedbackWrong": {
-      "b": "Deus promete agir para que o povo o ame e viva.",
-      "c": "O texto mostra o coração precisando da ação de Deus.",
+      "b": "O texto mostra o coração precisando da ação de Deus.",
+      "c": "Deus promete agir para que o povo o ame e viva.",
       "d": "Em 30:6 é o próprio Deus quem age no coração."
     },
     "hint": "Compare quem age em cada texto.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cidade"
+        "text": "descendência"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "descendência"
+        "text": "cidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e o coração da tua descendência",
     "feedbackCorrect": "A promessa alcança os filhos: Deus quer corações abertos nas próximas gerações.",
     "feedbackWrong": {
-      "a": "Cidade não aparece; a promessa é para a família de quem ouve.",
-      "b": "A promessa é para a família que descende do ouvinte."
+      "b": "A promessa é para a família que descende do ouvinte.",
+      "c": "Cidade não aparece; a promessa é para a família de quem ouve."
     },
     "hint": "Pense em quem vem depois de você.",
     "learningObjective": "Compreender que a promessa alcança a descendência.",
@@ -464,9 +482,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Deuteronômio 10:17 a Atos 10:34?",
-    "prompt": "O que liga Deuteronômio 10:17 a Atos 10:34?",
-    "cue": "O que liga Deuteronômio 10:17 a Atos 10:34?",
+    "question": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
+    "prompt": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
+    "cue": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
     "verseRef": "Deuteronômio 10:17",
     "passageText": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;",
     "passageA": {
@@ -474,37 +492,54 @@
       "text": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;"
     },
     "passageB": {
-      "ref": "Atos 10:34",
-      "text": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;"
+      "ref": "Gálatas 2:6",
+      "text": "E, quanto àqueles que pareciam ser de maior influência (sejam o que forem no passado, Deus não aceita a aparência do homem), esses, digo, que me pareceram ser importantes, nada me acrescentaram."
     },
     "options": [
       {
         "id": "a",
-        "text": "Justiça depende de suborno"
-      },
-      {
-        "id": "b",
         "text": "Deus não favorece por aparência"
       },
       {
+        "id": "b",
+        "text": "Justiça depende de suborno"
+      },
+      {
         "id": "c",
-        "text": "Deus escolhe os mais ricos"
+        "text": "Deus escolhe os mais influentes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não faz acepção de pessoas",
-    "feedbackCorrect": "Pedro reconhece em Atos o mesmo Deus que Moisés anunciou.",
+    "feedbackCorrect": "Paulo ecoa Moisés: Deus não faz acepção de pessoas nem aceita a aparência.",
     "feedbackWrong": {
-      "a": "Deuteronômio diz que Deus não aceita suborno.",
-      "c": "Os dois textos negam favoritismo por posição ou riqueza."
+      "b": "Deuteronômio diz que Deus não aceita suborno.",
+      "c": "Os dois textos negam favoritismo por posição ou influência."
     },
     "hint": "Compare o que os dois dizem de Deus.",
-    "learningObjective": "Ligar a imparcialidade de Deus em Moisés e Pedro.",
+    "learningObjective": "Ligar a imparcialidade de Deus em Moisés e em Paulo.",
     "evidence": [
       "Deuteronômio 10:17",
-      "Atos 10:34"
-    ]
+      "Gálatas 2:6"
+    ],
+    "link": {
+      "a": [
+        "não faz acepção",
+        "Deus dos deuses",
+        "temível"
+      ],
+      "b": [
+        "aceita a aparência",
+        "maior influência",
+        "nada me acrescentaram"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés diz que Deus não faz acepção de pessoas; Paulo diz que ele não aceita a aparência."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-alianca-01-bencaos-e-maldicoes-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vivas"
-      },
-      {
-        "id": "b",
         "text": "circuncidará"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ames"
+      },
+      {
+        "id": "c",
+        "text": "vivas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "circuncidará o teu coração",
     "feedbackCorrect": "É Deus quem age no coração para que o povo o ame e viva.",
     "feedbackWrong": {
-      "a": "Viver é o alvo; a ação de Deus vem antes.",
-      "c": "Amar é o fruto da ação de Deus, não a ação citada."
+      "b": "Amar é o fruto da ação de Deus, não a ação citada.",
+      "c": "Viver é o alvo; a ação de Deus vem antes."
     },
     "hint": "Procure o verbo que tem Deus como sujeito.",
     "learningObjective": "Sustentar com o texto a ação de Deus no coração.",
@@ -600,7 +635,7 @@
       },
       {
         "id": "b",
-        "text": "Deus justo aceita presentes dos ricos"
+        "text": "Deus poderoso favorece os fortes"
       },
       {
         "id": "c",
@@ -608,7 +643,7 @@
       },
       {
         "id": "d",
-        "text": "Deus poderoso favorece os fortes"
+        "text": "Deus justo aceita presentes dos ricos"
       }
     ],
     "correctOptionId": "c",
@@ -617,8 +652,8 @@
     "feedbackCorrect": "A grandeza de Deus aparece defendendo órfão, viúva e estrangeiro.",
     "feedbackWrong": {
       "a": "O texto diz que ele ama o estrangeiro e lhe provê pão e vestes.",
-      "b": "O texto nega suborno: riqueza não compra o favor de Deus.",
-      "d": "Ele não faz acepção; sua força defende quem não tem defesa."
+      "b": "Ele não faz acepção; sua força defende quem não tem defesa.",
+      "d": "O texto nega suborno: riqueza não compra o favor de Deus."
     },
     "hint": "Junte a grandeza de Deus com quem ele defende.",
     "learningObjective": "Escolher a interpretação sustentada sobre Deus.",
@@ -687,24 +722,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juízes"
+        "text": "sinais"
       },
       {
         "id": "b",
-        "text": "testemunhas"
+        "text": "juízes"
       },
       {
         "id": "c",
-        "text": "sinais"
+        "text": "testemunhas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os céus e a terra hoje tomo como testemunhas",
     "feedbackCorrect": "A escolha é pública e séria: céus e terra testemunham o chamado.",
     "feedbackWrong": {
-      "a": "Quem julga é Deus; céus e terra têm outro papel aqui.",
-      "c": "O papel citado é de quem vê e pode lembrar a escolha."
+      "a": "O papel citado é de quem vê e pode lembrar a escolha.",
+      "b": "Quem julga é Deus; céus e terra têm outro papel aqui."
     },
     "hint": "Quem presencia um compromisso solene.",
     "learningObjective": "Lembrar o termo que marca a seriedade da escolha.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei longe do coração"
-      },
-      {
-        "id": "b",
         "text": "Coração transformado por Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Rito externo sem coração"
+      },
+      {
+        "id": "c",
+        "text": "Lei longe do coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "circuncidará o teu coração",
     "feedbackCorrect": "Paulo ecoa Moisés: o que vale é o coração transformado por Deus.",
     "feedbackWrong": {
-      "a": "Nos dois, a palavra de Deus chega ao coração.",
-      "c": "Os dois textos olham para dentro, não só para o rito."
+      "b": "Os dois textos olham para dentro, não só para o rito.",
+      "c": "Nos dois, a palavra de Deus chega ao coração."
     },
     "hint": "Compare onde a ação acontece.",
     "learningObjective": "Ligar a promessa do coração a Paulo.",
     "evidence": [
       "Deuteronômio 30:6",
       "Romanos 2:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "circuncidará",
+        "ames ao SENHOR",
+        "que vivas"
+      ],
+      "b": [
+        "no espírito",
+        "segundo a letra",
+        "louvor não provém"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de circuncidar o coração se cumpre na circuncisão no espírito.",
+      "ask": true
+    }
   },
   {
     "id": "deuteronomio-sem-deuteronomio-alianca-02-um-profeta-como-mois-01",
@@ -851,29 +904,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só para sacerdotes entenderem"
-      },
-      {
-        "id": "b",
-        "text": "Escondido além do mar"
-      },
-      {
-        "id": "c",
         "text": "Não muito difícil nem distante"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Muito difícil e distante"
+      },
+      {
+        "id": "c",
+        "text": "Escondido além do mar"
+      },
+      {
+        "id": "d",
+        "text": "Só para sacerdotes entenderem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não é muito difícil, nem está distante de ti",
     "feedbackCorrect": "O mandamento não foi feito para ficar fora do alcance do povo.",
     "feedbackWrong": {
-      "a": "A palavra é dada ao povo inteiro, na boca e no coração.",
-      "b": "Além do mar é o lugar que o texto nega em 30:13.",
-      "d": "O texto nega justamente isso: não é muito difícil nem distante."
+      "b": "O texto nega justamente isso: não é muito difícil nem distante.",
+      "c": "Além do mar é o lugar que o texto nega em 30:13.",
+      "d": "A palavra é dada ao povo inteiro, na boca e no coração."
     },
     "hint": "Repare nas duas negações.",
     "learningObjective": "Observar que o mandamento está ao alcance.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "rio"
-      },
-      {
-        "id": "b",
         "text": "mar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "monte"
+      },
+      {
+        "id": "c",
+        "text": "rio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Nem está além do mar",
     "feedbackCorrect": "Nem céu nem mar escondem a palavra: ela está perto.",
     "feedbackWrong": {
-      "a": "O texto fala de uma distância maior, cruzada por navio.",
-      "c": "Monte não é o lugar negado neste versículo."
+      "b": "Monte não é o lugar negado neste versículo.",
+      "c": "O texto fala de uma distância maior, cruzada por navio."
     },
     "hint": "Pense na maior distância do versículo.",
     "learningObjective": "Lembrar o segundo lugar onde a palavra não está.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 30:14 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 30:14 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 30:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 30:14 a Salmos 119:11?",
+    "prompt": "Que palavra liga Deuteronômio 30:14 a Salmos 119:11?",
+    "cue": "Que palavra liga Deuteronômio 30:14 a Salmos 119:11?",
     "verseRef": "Deuteronômio 30:14",
     "passageText": "Pois esta palavra está muito perto de ti, na tua boca e no teu coração, para a cumprires.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Pois esta palavra está muito perto de ti, na tua boca e no teu coração, para a cumprires."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Ninguém precisa buscar longe o que Deus já pôs perto."
+      "ref": "Salmos 119:11",
+      "text": "Guardei a tua palavra no meu coração, para não pecar contra ti."
     },
     "options": [
       {
         "id": "a",
-        "text": "Palavra escondida no céu"
+        "text": "Pecado: não pecar contra Deus"
       },
       {
         "id": "b",
-        "text": "Palavra perto para cumprir"
+        "text": "Boca: a palavra fica na boca"
       },
       {
         "id": "c",
-        "text": "Palavra além do mar"
+        "text": "Coração: guardar a palavra no coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "esta palavra está muito perto de ti",
-    "feedbackCorrect": "A palavra já está na boca e no coração, pronta para ser vivida.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "no teu coração",
+    "feedbackCorrect": "Coração aparece nos dois versos: a palavra guardada no coração.",
     "feedbackWrong": {
-      "a": "O texto nega que ela esteja nos céus, longe do povo.",
-      "c": "Além do mar é justamente onde ela não está."
+      "a": "Pecar está só em Salmos 119:11. Procure a palavra que está nos dois versos.",
+      "b": "Boca está só em Deuteronômio 30:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a distância que o texto afirma.",
-    "learningObjective": "Ligar a proximidade da palavra ao seu cumprimento.",
+    "hint": "Onde a palavra fica guardada?",
+    "learningObjective": "Ligar a palavra perto de quem ouve ao salmo que a guarda no coração.",
     "evidence": [
-      "Deuteronômio 30:14"
-    ]
+      "Deuteronômio 30:14",
+      "Salmos 119:11"
+    ],
+    "link": {
+      "a": [
+        "perto de ti",
+        "na tua boca",
+        "no teu coração"
+      ],
+      "b": [
+        "Guardei",
+        "no meu coração",
+        "para não pecar"
+      ],
+      "answer": [
+        2,
+        1
+      ],
+      "why": "O coração guarda a palavra que está perto de ti, como o salmista guardou a sua."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-alianca-02-um-profeta-como-mois-01",
@@ -1068,11 +1139,11 @@
       },
       {
         "id": "b",
-        "text": "muito"
+        "text": "boca"
       },
       {
         "id": "c",
-        "text": "boca"
+        "text": "muito"
       }
     ],
     "correctOptionId": "a",
@@ -1080,8 +1151,8 @@
     "evidenceSpan": "para a cumprires",
     "feedbackCorrect": "A palavra está perto com um alvo: ser cumprida na vida.",
     "feedbackWrong": {
-      "b": "Muito reforça a proximidade; a finalidade vem no fim.",
-      "c": "Boca é um dos lugares; a finalidade vem depois do coração."
+      "b": "Boca é um dos lugares; a finalidade vem depois do coração.",
+      "c": "Muito reforça a proximidade; a finalidade vem no fim."
     },
     "hint": "Procure a palavra curta no fim do versículo.",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Não é distante porque está perto, para ser cumprido"
+        "text": "Está perto, mas não precisa ser cumprido"
       },
       {
         "id": "b",
-        "text": "Está perto só para os sacerdotes ouvirem"
+        "text": "Não é distante porque está perto, para ser cumprido"
       },
       {
         "id": "c",
-        "text": "É fácil porque não pede nada do povo"
+        "text": "Está perto só para os sacerdotes ouvirem"
       },
       {
         "id": "d",
-        "text": "Está perto, mas não precisa ser cumprido"
+        "text": "É fácil porque não pede nada do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esta palavra está muito perto de ti",
     "feedbackCorrect": "A negação de 30:11 vira afirmação em 30:14: perto, na boca e no coração.",
     "feedbackWrong": {
-      "b": "Boca e coração são do povo que ouve Moisés, não de um grupo só.",
-      "c": "Perto não é vazio: a palavra está perto para ser cumprida.",
-      "d": "O fim do versículo diz o contrário: para a cumprires."
+      "a": "O fim do versículo diz o contrário: para a cumprires.",
+      "c": "Boca e coração são do povo que ouve Moisés, não de um grupo só.",
+      "d": "Perto não é vazio: a palavra está perto para ser cumprida."
     },
     "hint": "Junte a negação do começo com o fim do trecho.",
     "learningObjective": "Relacionar distância negada e proximidade afirmada.",
@@ -1194,11 +1265,11 @@
     "options": [
       {
         "id": "a",
-        "text": "rumos"
+        "text": "atalhos"
       },
       {
         "id": "b",
-        "text": "atalhos"
+        "text": "rumos"
       },
       {
         "id": "c",
@@ -1210,8 +1281,8 @@
     "evidenceSpan": "que andes nos seus caminhos",
     "feedbackCorrect": "Viver é andar nos caminhos do Senhor, não inventar o próprio rumo.",
     "feedbackWrong": {
-      "a": "A palavra do texto nomeia o andar ordenado por Deus.",
-      "b": "Atalho sugere desvio; o texto fala do andar com Deus."
+      "a": "Atalho sugere desvio; o texto fala do andar com Deus.",
+      "b": "A palavra do texto nomeia o andar ordenado por Deus."
     },
     "hint": "É por onde se anda com Deus.",
     "learningObjective": "Compreender a vida como andar nos caminhos de Deus.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra só nos céus distantes"
+        "text": "Paulo afasta a palavra do povo"
       },
       {
         "id": "b",
-        "text": "Paulo cita a palavra perto"
+        "text": "Paulo prega a palavra de Moisés"
       },
       {
         "id": "c",
-        "text": "Paulo afasta a palavra do povo"
+        "text": "Palavra só nos céus distantes"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "esta palavra está muito perto de ti",
-    "feedbackCorrect": "Paulo toma as palavras de Moisés para falar da palavra da fé.",
+    "feedbackCorrect": "Paulo toma as palavras de Moisés e diz que essa palavra da fé é a que ele prega.",
     "feedbackWrong": {
-      "a": "Os dois textos negam uma palavra escondida nos céus.",
-      "c": "Paulo repete que a palavra está perto, na boca e no coração."
+      "a": "Paulo repete que a palavra está perto, na boca e no coração.",
+      "c": "Os dois textos negam uma palavra escondida nos céus."
     },
-    "hint": "Compare boca e coração nos dois trechos.",
-    "learningObjective": "Ligar Moisés a Paulo na palavra perto.",
+    "hint": "O que Paulo faz com a palavra que estava na boca?",
+    "learningObjective": "Ligar a palavra na boca em Moisés à palavra pregada por Paulo.",
     "evidence": [
       "Deuteronômio 30:14",
       "Romanos 10:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "na tua boca",
+        "para a cumprires",
+        "muito perto"
+      ],
+      "b": [
+        "que pregamos",
+        "Mas que diz",
+        "palavra da fé"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés põe a palavra na boca do povo, e Paulo diz que é essa palavra que ele prega."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-alianca-02-um-profeta-como-mois-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "profeta"
+        "text": "semelhante a mim"
       },
       {
         "id": "b",
-        "text": "irmãos"
+        "text": "profeta"
       },
       {
         "id": "c",
-        "text": "semelhante a mim"
+        "text": "irmãos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "levantará um profeta do meio de você",
     "feedbackCorrect": "Deus levantará um profeta como Moisés, e o povo deve ouvi-lo.",
     "feedbackWrong": {
-      "b": "Os irmãos são o meio de onde ele vem; quem é levantado é outro.",
-      "c": "Isso descreve como ele será; o cargo vem antes."
+      "a": "Isso descreve como ele será; o cargo vem antes.",
+      "c": "Os irmãos são o meio de onde ele vem; quem é levantado é outro."
     },
     "hint": "Procure o sujeito levantado por Deus.",
     "learningObjective": "Sustentar com o texto a promessa do profeta.",
@@ -1362,7 +1450,7 @@
       },
       {
         "id": "b",
-        "text": "Vida ligada a amar e obedecer ao Senhor"
+        "text": "Vida garantida sem ouvir a Deus"
       },
       {
         "id": "c",
@@ -1370,17 +1458,17 @@
       },
       {
         "id": "d",
-        "text": "Vida garantida sem ouvir a Deus"
+        "text": "Vida ligada a amar e obedecer ao Senhor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "que ames o SENHOR, teu Deus",
     "feedbackCorrect": "A vida proposta se vive amando o Senhor e guardando seus mandamentos.",
     "feedbackWrong": {
       "a": "O mesmo versículo junta amar e andar nos caminhos dele.",
-      "c": "O texto separa vida e bem de morte e mal.",
-      "d": "A vida é ligada a ouvir e guardar, não à indiferença."
+      "b": "A vida é ligada a ouvir e guardar, não à indiferença.",
+      "c": "O texto separa vida e bem de morte e mal."
     },
     "hint": "Veja o que o versículo 16 junta com viver.",
     "learningObjective": "Escolher a interpretação sustentada sobre a vida.",
@@ -1450,7 +1538,7 @@
     "options": [
       {
         "id": "a",
-        "text": "verão"
+        "text": "seguirão"
       },
       {
         "id": "b",
@@ -1458,7 +1546,7 @@
       },
       {
         "id": "c",
-        "text": "seguirão"
+        "text": "verão"
       }
     ],
     "correctOptionId": "b",
@@ -1466,8 +1554,8 @@
     "evidenceSpan": "a ele vocês ouvirão",
     "feedbackCorrect": "A resposta ao profeta é ouvir: Deus fala, o povo escuta e obedece.",
     "feedbackWrong": {
-      "a": "Ver não basta; o texto pede escuta atenta.",
-      "c": "Seguir pode vir depois; a palavra do texto é de audição."
+      "a": "Seguir pode vir depois; a palavra do texto é de audição.",
+      "c": "Ver não basta; o texto pede escuta atenta."
     },
     "hint": "É a atitude do Shemá diante de Deus.",
     "learningObjective": "Lembrar o termo que resume a resposta ao profeta.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro cita o profeta prometido"
+        "text": "Pedro anula a promessa antiga"
       },
       {
         "id": "b",
-        "text": "Profeta sem ligação com Moisés"
+        "text": "Pedro cita o profeta prometido"
       },
       {
         "id": "c",
-        "text": "Pedro anula a promessa antiga"
+        "text": "Profeta sem ligação com Moisés"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "semelhante a mim; a ele vocês ouvirão",
     "feedbackCorrect": "Pedro toma as palavras de Moisés e as aplica ao profeta anunciado.",
     "feedbackWrong": {
-      "b": "O profeta é justamente semelhante a Moisés.",
-      "c": "Pedro confirma a promessa, citando Moisés ao povo."
+      "a": "Pedro confirma a promessa, citando Moisés ao povo.",
+      "c": "O profeta é justamente semelhante a Moisés."
     },
     "hint": "Veja quem Pedro cita no discurso.",
     "learningObjective": "Ligar a promessa do profeta à pregação de Pedro.",
     "evidence": [
       "Deuteronômio 18:15",
       "Atos 3:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "levantará um profeta",
+        "entre seus irmãos",
+        "semelhante a mim"
+      ],
+      "b": [
+        "vos suscitará",
+        "ouvireis em tudo",
+        "vosso Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus levantará um profeta; Pedro diz que ele foi suscitado, cumprindo a promessa.",
+      "ask": true
+    }
   },
   {
     "id": "deuteronomio-sem-deuteronomio-alianca-03-desafio-escolhei-a-v-01",
@@ -1574,24 +1680,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estrangeiro"
-      },
-      {
-        "id": "b",
         "text": "órfão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "viúva"
+      },
+      {
+        "id": "c",
+        "text": "estrangeiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e que ama o estrangeiro",
     "feedbackCorrect": "Deus ama quem está longe da sua terra e lhe dá pão e vestes.",
     "feedbackWrong": {
-      "b": "Ao órfão Deus faz justiça; o amor com sustento é citado para outro.",
-      "c": "À viúva Deus faz justiça; pão e vestes são para quem vem de fora."
+      "a": "Ao órfão Deus faz justiça; o amor com sustento é citado para outro.",
+      "b": "À viúva Deus faz justiça; pão e vestes são para quem vem de fora."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Identificar o amor prático de Deus ao estrangeiro.",
@@ -1704,24 +1810,24 @@
     "options": [
       {
         "id": "a",
-        "text": "morte"
+        "text": "maldição"
       },
       {
         "id": "b",
-        "text": "vida"
+        "text": "morte"
       },
       {
         "id": "c",
-        "text": "maldição"
+        "text": "vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu coloco diante de ti a vida e o bem",
     "feedbackCorrect": "Vida e bem andam juntos no caminho que Deus propõe.",
     "feedbackWrong": {
-      "a": "A morte vem com o mal, do outro lado da escolha.",
-      "c": "Maldição não aparece neste versículo; o par é vida e bem."
+      "a": "Maldição não aparece neste versículo; o par é vida e bem.",
+      "b": "A morte vem com o mal, do outro lado da escolha."
     },
     "hint": "Veja o primeiro par do versículo.",
     "learningObjective": "Lembrar o primeiro caminho proposto.",
@@ -1752,11 +1858,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Escolher morte e mal"
+        "text": "Ficar sem caminho algum"
       },
       {
         "id": "b",
-        "text": "Ficar sem caminho algum"
+        "text": "Escolher morte e mal"
       },
       {
         "id": "c",
@@ -1768,13 +1874,30 @@
     "evidenceSpan": "a vida e o bem, a morte e o mal",
     "feedbackCorrect": "O desafio é responder ao Deus que propõe a vida e o bem.",
     "feedbackWrong": {
-      "a": "Morte e mal são o caminho que Deus não quer para o povo.",
-      "b": "Há caminho proposto; falta o povo escolher bem."
+      "a": "Há caminho proposto; falta o povo escolher bem.",
+      "b": "Morte e mal são o caminho que Deus não quer para o povo."
     },
     "hint": "Veja qual lado Deus quer para o povo.",
     "learningObjective": "Ligar a proposta de Deus ao chamado para a vida.",
     "evidence": [
       "Deuteronômio 30:15"
+    ],
+    "pairs": [
+      {
+        "left": "Órfão",
+        "right": "Deus faz justiça para ele",
+        "ref": "Deuteronômio 10:18"
+      },
+      {
+        "left": "Israel",
+        "right": "O Senhor é o único Senhor",
+        "ref": "Deuteronômio 6:4"
+      },
+      {
+        "left": "Rocha",
+        "right": "Cujas obras são perfeitas",
+        "ref": "Deuteronômio 32:4"
+      }
     ]
   },
   {
@@ -1911,24 +2034,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para"
-      },
-      {
-        "id": "b",
         "text": "muito"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "boca"
+      },
+      {
+        "id": "c",
+        "text": "para"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para a cumprires",
     "feedbackCorrect": "Perto para ser cumprida: a palavra pede prática, não só audição.",
     "feedbackWrong": {
-      "b": "Muito reforça a proximidade; a finalidade vem no fim.",
-      "c": "Boca é lugar da palavra; a finalidade é outra palavra."
+      "a": "Muito reforça a proximidade; a finalidade vem no fim.",
+      "b": "Boca é lugar da palavra; a finalidade é outra palavra."
     },
     "hint": "Procure a palavra curta no fim.",
     "learningObjective": "Reconhecer o propósito da palavra perto.",
@@ -1951,7 +2074,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem é amado por Deus aprende a amar o de fora"
+        "text": "O amor de Deus é só para os de dentro"
       },
       {
         "id": "b",
@@ -1959,21 +2082,21 @@
       },
       {
         "id": "c",
-        "text": "O amor de Deus é só para os de dentro"
+        "text": "Deus ama, mas Israel pode ignorar o outro"
       },
       {
         "id": "d",
-        "text": "Deus ama, mas Israel pode ignorar o outro"
+        "text": "Quem é amado por Deus aprende a amar o de fora"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "e que ama o estrangeiro",
     "feedbackCorrect": "O amor de Deus ao estrangeiro vira ordem para Israel amar também.",
     "feedbackWrong": {
+      "a": "O amor de Deus alcança justamente quem é de fora.",
       "b": "Deus provê pão e vestes; Israel deve fazer o mesmo.",
-      "c": "O amor de Deus alcança justamente quem é de fora.",
-      "d": "A ordem é amar; ignorar quebra o espelho do amor de Deus."
+      "c": "A ordem é amar; ignorar quebra o espelho do amor de Deus."
     },
     "hint": "Veja o espelho entre Deus e Israel.",
     "learningObjective": "Relacionar o amor de Deus e o dever de Israel.",
@@ -2041,7 +2164,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cerviz"
+        "text": "mão"
       },
       {
         "id": "b",
@@ -2049,16 +2172,16 @@
       },
       {
         "id": "c",
-        "text": "mão"
+        "text": "cerviz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não endureçais mais a vossa cerviz",
     "feedbackCorrect": "Pescoço duro é a imagem de quem não se curva para ouvir Deus.",
     "feedbackWrong": {
-      "b": "A voz pode falar; o problema é a teimosia em não ouvir.",
-      "c": "A imagem é do pescoço que não se curva, não da mão."
+      "a": "A imagem é do pescoço que não se curva, não da mão.",
+      "b": "A voz pode falar; o problema é a teimosia em não ouvir."
     },
     "hint": "É a imagem de teimosia no corpo.",
     "learningObjective": "Compreender a imagem do coração endurecido.",
@@ -2089,30 +2212,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo cita a palavra perto"
-      },
-      {
-        "id": "b",
         "text": "Palavra sem boca nem coração"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Paulo esconde a palavra longe"
+      },
+      {
+        "id": "c",
+        "text": "Paulo cita a palavra perto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "na tua boca e no teu coração",
     "feedbackCorrect": "Paulo retoma Moisés: a palavra está perto, na boca e no coração.",
     "feedbackWrong": {
-      "b": "Os dois textos falam de boca e coração juntos.",
-      "c": "Paulo aproxima ainda mais, ligando a palavra à fé."
+      "a": "Os dois textos falam de boca e coração juntos.",
+      "b": "Paulo aproxima ainda mais, ligando a palavra à fé."
     },
     "hint": "Compare os lugares da palavra.",
     "learningObjective": "Ligar a palavra perto em Moisés e Paulo.",
     "evidence": [
       "Deuteronômio 30:14",
       "Romanos 10:8"
+    ],
+    "pairs": [
+      {
+        "left": "Josué",
+        "right": "Cheio do espírito de sabedoria",
+        "ref": "Deuteronômio 34:9"
+      },
+      {
+        "left": "A palavra",
+        "right": "Perto, na boca e no coração",
+        "ref": "Deuteronômio 30:14"
+      },
+      {
+        "left": "A terra",
+        "right": "Prometida sob juramento aos pais",
+        "ref": "Deuteronômio 31:7"
+      }
     ]
   },
   {
@@ -2134,11 +2274,11 @@
       },
       {
         "id": "b",
-        "text": "também"
+        "text": "portanto"
       },
       {
         "id": "c",
-        "text": "portanto"
+        "text": "também"
       }
     ],
     "correctOptionId": "a",
@@ -2146,8 +2286,8 @@
     "evidenceSpan": "pois vocês também foram estrangeiros",
     "feedbackCorrect": "O motivo é a memória: Israel sabe o que é ser estrangeiro.",
     "feedbackWrong": {
-      "b": "Também compara histórias; o marcador do motivo vem antes.",
-      "c": "Portanto liga a ordem; o motivo vem depois dela."
+      "b": "Portanto liga a ordem; o motivo vem depois dela.",
+      "c": "Também compara histórias; o marcador do motivo vem antes."
     },
     "hint": "Procure antes da lembrança do Egito.",
     "learningObjective": "Reconhecer o motivo do amor ao estrangeiro.",
@@ -2249,11 +2389,11 @@
     "options": [
       {
         "id": "a",
-        "text": "irmãos"
+        "text": "semelhante a mim"
       },
       {
         "id": "b",
-        "text": "semelhante a mim"
+        "text": "irmãos"
       },
       {
         "id": "c",
@@ -2265,8 +2405,8 @@
     "evidenceSpan": "levantará um profeta do meio de você",
     "feedbackCorrect": "A promessa é de um profeta como Moisés, levantado do meio do povo.",
     "feedbackWrong": {
-      "a": "Os irmãos são o meio de onde ele surge; quem é levantado é outro.",
-      "b": "Isso descreve sua semelhança; o cargo vem antes."
+      "a": "Isso descreve sua semelhança; o cargo vem antes.",
+      "b": "Os irmãos são o meio de onde ele surge; quem é levantado é outro."
     },
     "hint": "Procure quem Deus levanta.",
     "learningObjective": "Sustentar a promessa do profeta com o texto.",
@@ -2289,28 +2429,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Coração desviado leva a servir outros deuses"
-      },
-      {
-        "id": "b",
         "text": "Ouvir outros deuses mantém a vida do povo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Desvio do coração não muda nada na prática"
+      },
+      {
+        "id": "c",
+        "text": "Coração desviado leva a servir outros deuses"
       },
       {
         "id": "d",
         "text": "Servir outros deuses é escolher a vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "se o teu coração se desviar",
     "feedbackCorrect": "O desvio começa dentro e termina em servir outros deuses.",
     "feedbackWrong": {
-      "b": "O texto apresenta isso como caminho de morte, não de vida.",
-      "c": "Muda tudo: quem desvia deixa de ouvir e se inclina a outros deuses.",
+      "a": "O texto apresenta isso como caminho de morte, não de vida.",
+      "b": "Muda tudo: quem desvia deixa de ouvir e se inclina a outros deuses.",
       "d": "Escolher a vida é amar o Senhor, não servir outros deuses."
     },
     "hint": "Siga o coração até onde ele leva.",
@@ -2385,11 +2525,11 @@
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "força"
       },
       {
         "id": "c",
-        "text": "força"
+        "text": "terra"
       }
     ],
     "correctOptionId": "a",
@@ -2397,8 +2537,8 @@
     "evidenceSpan": "e de toda a tua alma",
     "feedbackCorrect": "Coração e alma: a promessa mira a pessoa inteira amando a Deus.",
     "feedbackWrong": {
-      "b": "Terra é onde se vive; o amor vem de dentro da pessoa.",
-      "c": "Força aparece em 6:5; aqui o par é outro."
+      "b": "Força aparece em 6:5; aqui o par é outro.",
+      "c": "Terra é onde se vive; o amor vem de dentro da pessoa."
     },
     "hint": "É o par do coração neste versículo.",
     "learningObjective": "Lembrar o termo do amor inteiro prometido.",
@@ -2453,6 +2593,28 @@
     "evidence": [
       "Deuteronômio 18:15",
       "Atos 3:22"
+    ],
+    "pairs": [
+      {
+        "left": "Órfão",
+        "right": "Deus faz justiça para ele",
+        "ref": "Deuteronômio 10:18"
+      },
+      {
+        "left": "Josué",
+        "right": "Cheio do espírito de sabedoria",
+        "ref": "Deuteronômio 34:9"
+      },
+      {
+        "left": "Rocha",
+        "right": "Cujas obras são perfeitas",
+        "ref": "Deuteronômio 32:4"
+      },
+      {
+        "left": "Israel",
+        "right": "O Senhor é o único Senhor",
+        "ref": "Deuteronômio 6:4"
+      }
     ]
   },
   {
@@ -2470,24 +2632,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvir"
-      },
-      {
-        "id": "b",
         "text": "servires"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "desviar"
+      },
+      {
+        "id": "c",
+        "text": "ouvir"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se o teu coração se desviar",
     "feedbackCorrect": "O afastamento começa no coração, antes de virar serviço a outros deuses.",
     "feedbackWrong": {
-      "a": "Não ouvir é consequência; o afastamento vem antes.",
-      "b": "Servir outros deuses é o fim do caminho do desvio."
+      "a": "Servir outros deuses é o fim do caminho do desvio.",
+      "c": "Não ouvir é consequência; o afastamento vem antes."
     },
     "hint": "Procure o verbo do afastamento.",
     "learningObjective": "Sustentar que o desvio começa no coração.",
@@ -2590,7 +2752,7 @@
     "options": [
       {
         "id": "a",
-        "text": "filho de Num"
+        "text": "espírito de sabedoria"
       },
       {
         "id": "b",
@@ -2598,16 +2760,16 @@
       },
       {
         "id": "c",
-        "text": "espírito de sabedoria"
+        "text": "filho de Num"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "estava repleto do espírito de sabedoria",
     "feedbackCorrect": "Josué assume preparado por Deus, cheio do espírito de sabedoria.",
     "feedbackWrong": {
-      "a": "Isso diz a filiação de Josué, não do que ele estava cheio.",
-      "b": "As mãos são de Moisés sobre ele; o que o preenche é outro."
+      "b": "As mãos são de Moisés sobre ele; o que o preenche é outro.",
+      "c": "Isso diz a filiação de Josué, não do que ele estava cheio."
     },
     "hint": "Procure o que preenche Josué.",
     "learningObjective": "Identificar a sabedoria dada a Josué.",
@@ -2630,29 +2792,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um novo rei para Israel"
-      },
-      {
-        "id": "b",
-        "text": "Uma despedida sem palavras"
-      },
-      {
-        "id": "c",
         "text": "A terra como herança pessoal"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A bênção sobre o povo"
+      },
+      {
+        "id": "c",
+        "text": "Um novo rei para Israel"
+      },
+      {
+        "id": "d",
+        "text": "Uma despedida sem palavras"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Esta é a bênção que Moisés, homem de Deus, deu",
     "feedbackCorrect": "Antes de morrer, Moisés abençoa o povo que liderou por tantos anos.",
     "feedbackWrong": {
-      "a": "Josué lidera depois, mas aqui o gesto é abençoar.",
-      "b": "Ele fala, e suas palavras são bênção sobre Israel.",
-      "c": "A herança citada em 33:4 é a lei, não terra pessoal."
+      "a": "A herança citada em 33:4 é a lei, não terra pessoal.",
+      "c": "Josué lidera depois, mas aqui o gesto é abençoar.",
+      "d": "Ele fala, e suas palavras são bênção sobre Israel."
     },
     "hint": "Veja o que Moisés dá ao povo antes de morrer.",
     "learningObjective": "Observar a bênção final de Moisés.",
@@ -2720,24 +2882,24 @@
     "options": [
       {
         "id": "a",
-        "text": "prêmio"
+        "text": "herança"
       },
       {
         "id": "b",
-        "text": "carga"
+        "text": "prêmio"
       },
       {
         "id": "c",
-        "text": "herança"
+        "text": "carga"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Moisés nos concedeu a lei como herança",
     "feedbackCorrect": "A lei fica como herança: um bem que passa e permanece com o povo.",
     "feedbackWrong": {
-      "a": "Herança não é prêmio por mérito; é bem deixado ao povo.",
-      "b": "O texto trata a lei como bem recebido, não como peso."
+      "b": "Herança não é prêmio por mérito; é bem deixado ao povo.",
+      "c": "O texto trata a lei como bem recebido, não como peso."
     },
     "hint": "É o que se deixa para quem vem depois.",
     "learningObjective": "Lembrar a lei como herança do povo.",
@@ -2752,9 +2914,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
+    "prompt": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
+    "cue": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
     "verseRef": "Deuteronômio 33:4",
     "passageText": "Moisés nos concedeu a lei como herança da congregação de Jacó.",
     "passageA": {
@@ -2762,36 +2924,54 @@
       "text": "Moisés nos concedeu a lei como herança da congregação de Jacó."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um líder sai, outro é levantado, e o povo continua ouvindo a palavra."
+      "ref": "Salmos 16:6",
+      "text": "As porções que me pertencem estão em lugares agradáveis; sim, é muito bela a minha herança."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo fica sem líder"
+        "text": "Lei: Moisés concede a lei ao povo"
       },
       {
         "id": "b",
-        "text": "Liderança passa, palavra fica"
+        "text": "Agradáveis: lugares bons para o salmista"
       },
       {
         "id": "c",
-        "text": "Promessa termina com Moisés"
+        "text": "Herança: a porção dada ao povo nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Moisés nos concedeu a lei como herança",
-    "feedbackCorrect": "A lei fica como herança: Moisés sai, a palavra permanece com o povo.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "como herança da congregação",
+    "feedbackCorrect": "Herança aparece nos dois versos: a parte que Deus dá ao seu povo.",
     "feedbackWrong": {
-      "a": "Josué é levantado e ouvido pelo povo.",
-      "c": "A promessa segue com Josué e com a lei herdada."
+      "a": "Lei está só em Deuteronômio 33:4. Procure a palavra que está nos dois versos.",
+      "b": "Agradáveis está só em Salmos 16:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem o povo ouve agora.",
-    "learningObjective": "Ligar a transição de liderança à continuidade.",
+    "hint": "O que cada um recebe de Deus?",
+    "learningObjective": "Ligar a herança de Israel à herança que o salmista celebra.",
     "evidence": [
-      "Deuteronômio 33:4"
-    ]
+      "Deuteronômio 33:4",
+      "Salmos 16:6"
+    ],
+    "link": {
+      "a": [
+        "como herança",
+        "Moisés nos concedeu",
+        "lei"
+      ],
+      "b": [
+        "a minha herança",
+        "lugares agradáveis",
+        "é muito bela"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Herança é a porção dada ao povo, e o salmista diz que a sua herança é bela."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-despedida-01-josue-designado-01",
@@ -2883,29 +3063,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel se sustenta sozinho na terra"
+        "text": "Deus eterno sustenta e afasta o inimigo"
       },
       {
         "id": "b",
-        "text": "O inimigo decide o futuro do povo"
-      },
-      {
-        "id": "c",
         "text": "A segurança vem só das muralhas"
       },
       {
+        "id": "c",
+        "text": "O inimigo decide o futuro do povo"
+      },
+      {
         "id": "d",
-        "text": "Deus eterno sustenta e afasta o inimigo"
+        "text": "Israel se sustenta sozinho na terra"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por baixo de ti estão os braços eternos",
     "feedbackCorrect": "Habitar seguro nasce de estar sustentado pelos braços eternos de Deus.",
     "feedbackWrong": {
-      "a": "Quem sustenta é Deus, habitação e braços do povo.",
-      "b": "É Deus quem expulsa o inimigo de diante de Israel.",
-      "c": "O texto não cita muralhas; cita Deus expulsando o inimigo."
+      "b": "O texto não cita muralhas; cita Deus expulsando o inimigo.",
+      "c": "É Deus quem expulsa o inimigo de diante de Israel.",
+      "d": "Quem sustenta é Deus, habitação e braços do povo."
     },
     "hint": "Veja quem está por baixo de Israel.",
     "learningObjective": "Relacionar sustento de Deus e segurança.",
@@ -2973,7 +3153,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fortes"
+        "text": "eternos"
       },
       {
         "id": "b",
@@ -2981,16 +3161,16 @@
       },
       {
         "id": "c",
-        "text": "eternos"
+        "text": "fortes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por baixo de ti estão os braços eternos",
     "feedbackCorrect": "O sustento não vence nem expira: são braços eternos.",
     "feedbackWrong": {
-      "a": "Fortes até cabe, mas a palavra do texto aponta duração sem fim.",
-      "b": "O texto nomeia os braços pela eternidade, não pela invisibilidade."
+      "b": "O texto nomeia os braços pela eternidade, não pela invisibilidade.",
+      "c": "Fortes até cabe, mas a palavra do texto aponta duração sem fim."
     },
     "hint": "É a mesma qualidade de Deus no começo.",
     "learningObjective": "Compreender a permanência do sustento de Deus.",
@@ -3021,31 +3201,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Josué fica sem Deus na liderança"
-      },
-      {
-        "id": "b",
         "text": "Moisés continua liderando o povo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Presença de Deus continua com Josué"
+      },
+      {
+        "id": "c",
+        "text": "Josué fica sem Deus na liderança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estava repleto do espírito de sabedoria",
     "feedbackCorrect": "Como foi com Moisés, Deus promete ser com Josué: a presença continua.",
     "feedbackWrong": {
-      "a": "Josué 1:5 promete que Deus não o deixará nem abandonará.",
-      "b": "Moisés morreu; quem continua presente é o Senhor."
+      "a": "Moisés morreu; quem continua presente é o Senhor.",
+      "c": "Josué 1:5 promete que Deus não o deixará nem abandonará."
     },
     "hint": "Compare a promessa feita no livro seguinte.",
     "learningObjective": "Ligar a sucessão de Josué à presença contínua.",
     "evidence": [
       "Deuteronômio 34:9",
       "Josué 1:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "repleto do espírito",
+        "filhos de Israel",
+        "fizeram conforme"
+      ],
+      "b": [
+        "serei contigo",
+        "não te deixarei",
+        "te poderá resistir"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Josué é cheio do espírito, e Deus promete estar com ele como esteve com Moisés."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-despedida-01-josue-designado-01",
@@ -3145,21 +3342,21 @@
       },
       {
         "id": "c",
-        "text": "Israel não precisa mais de palavra nem guia"
+        "text": "Josué continua, mas Moisés é sem igual como profeta"
       },
       {
         "id": "d",
-        "text": "Josué continua, mas Moisés é sem igual como profeta"
+        "text": "Israel não precisa mais de palavra nem guia"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nunca mais surgiu em Israel um profeta como Moisés",
     "feedbackCorrect": "Há continuidade com Josué, sem apagar a marca única de Moisés.",
     "feedbackWrong": {
       "a": "Josué estava repleto do espírito de sabedoria, dom de Deus.",
       "b": "O texto diz que nunca surgiu profeta como Moisés.",
-      "c": "O povo continua ouvindo Josué e a lei herdada."
+      "d": "O povo continua ouvindo Josué e a lei herdada."
     },
     "hint": "Junte a sucessão com o elogio final a Moisés.",
     "learningObjective": "Escolher a interpretação sobre sucessão e unicidade.",
@@ -3228,7 +3425,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sacerdote"
+        "text": "profeta"
       },
       {
         "id": "b",
@@ -3236,16 +3433,16 @@
       },
       {
         "id": "c",
-        "text": "profeta"
+        "text": "sacerdote"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nunca mais surgiu em Israel um profeta como Moisés",
     "feedbackCorrect": "Moisés é lembrado como profeta sem igual, que Deus tratou face a face.",
     "feedbackWrong": {
-      "a": "Sacerdotes servem no tabernáculo; Moisés é lembrado por falar com Deus.",
-      "b": "Rei é cargo posterior; o elogio aqui é outro."
+      "b": "Rei é cargo posterior; o elogio aqui é outro.",
+      "c": "Sacerdotes servem no tabernáculo; Moisés é lembrado por falar com Deus."
     },
     "hint": "É quem ouve e transmite a palavra.",
     "learningObjective": "Lembrar o termo que marca a unicidade de Moisés.",
@@ -3276,7 +3473,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Braços humanos sustentam Israel"
+        "text": "Povo sem morada em Deus"
       },
       {
         "id": "b",
@@ -3284,7 +3481,7 @@
       },
       {
         "id": "c",
-        "text": "Povo sem morada em Deus"
+        "text": "Braços humanos sustentam Israel"
       }
     ],
     "correctOptionId": "b",
@@ -3292,15 +3489,33 @@
     "evidenceSpan": "O Deus eterno é a tua habitação",
     "feedbackCorrect": "Nos dois textos, o lar seguro do povo de Deus é o próprio Deus.",
     "feedbackWrong": {
-      "a": "Os braços que sustentam são os eternos de Deus.",
-      "c": "Salmos chama Deus de refúgio de geração em geração."
+      "a": "Salmos chama Deus de refúgio de geração em geração.",
+      "c": "Os braços que sustentam são os eternos de Deus."
     },
     "hint": "Compare onde o povo mora seguro.",
     "learningObjective": "Ligar Deus como habitação em Moisés e no Salmo.",
     "evidence": [
       "Deuteronômio 33:27",
       "Salmos 90:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tua habitação",
+        "Destrói-o",
+        "expulsou o inimigo"
+      ],
+      "b": [
+        "nosso refúgio",
+        "geração em geração",
+        "Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus é a habitação do povo, e o salmo confessa o mesmo refúgio de geração em geração.",
+      "ask": true
+    }
   },
   {
     "id": "deuteronomio-sem-deuteronomio-despedida-02-cantico-de-moises-01",
@@ -3392,7 +3607,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Rio e mar em cheia"
+        "text": "Espada e escudo na batalha"
       },
       {
         "id": "b",
@@ -3404,7 +3619,7 @@
       },
       {
         "id": "d",
-        "text": "Espada e escudo na batalha"
+        "text": "Rio e mar em cheia"
       }
     ],
     "correctOptionId": "c",
@@ -3412,9 +3627,9 @@
     "evidenceSpan": "como chuviscos sobre a relva",
     "feedbackCorrect": "A palavra desce suave como chuva que faz a relva brotar.",
     "feedbackWrong": {
-      "a": "O texto fala de gotas e chuviscos, não de águas em fúria.",
+      "a": "Não há armas aqui; há chuva que rega a terra.",
       "b": "A imagem é de água suave, não de fogo destruidor.",
-      "d": "Não há armas aqui; há chuva que rega a terra."
+      "d": "O texto fala de gotas e chuviscos, não de águas em fúria."
     },
     "hint": "Veja o que cai sobre relva e brotos.",
     "learningObjective": "Observar a imagem da palavra como chuva.",
@@ -3486,11 +3701,11 @@
       },
       {
         "id": "b",
-        "text": "corações"
+        "text": "olhos"
       },
       {
         "id": "c",
-        "text": "olhos"
+        "text": "corações"
       }
     ],
     "correctOptionId": "a",
@@ -3498,8 +3713,8 @@
     "evidenceSpan": "Inclinai os ouvidos, ó céus",
     "feedbackCorrect": "Até céus e terra são chamados a ouvir o cântico de Moisés.",
     "feedbackWrong": {
-      "b": "O verbo inclinar se liga ao sentido da audição.",
-      "c": "Olhos veem; o chamado aqui é para escutar."
+      "b": "Olhos veem; o chamado aqui é para escutar.",
+      "c": "O verbo inclinar se liga ao sentido da audição."
     },
     "hint": "Pense no sentido usado para ouvir.",
     "learningObjective": "Lembrar o chamado universal à escuta.",
@@ -3514,9 +3729,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
+    "prompt": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
+    "cue": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
     "verseRef": "Deuteronômio 32:4",
     "passageText": "Ele é a Rocha, cujas obras são perfeitas, pois todos os seus caminhos são juízo; Deus é fidelidade, e nele não há injustiça; é justo e reto.",
     "passageA": {
@@ -3524,36 +3739,54 @@
       "text": "Ele é a Rocha, cujas obras são perfeitas, pois todos os seus caminhos são juízo; Deus é fidelidade, e nele não há injustiça; é justo e reto."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo pode confiar num Deus que não erra nem é injusto."
+      "ref": "Salmos 145:17",
+      "text": "Justo é o Senhor em todos os seus caminhos, benigno em todas as suas obras."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus injusto e falho"
+        "text": "Benigno: Deus é benigno com as obras"
       },
       {
         "id": "b",
-        "text": "Rocha justa e fiel"
+        "text": "Justo: Deus é justo nos dois versos"
       },
       {
         "id": "c",
-        "text": "Povo sem fundamento algum"
+        "text": "Rocha: Deus é a Rocha de Israel"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "Deus é fidelidade, e nele não há injustiça",
-    "feedbackCorrect": "A Rocha é firme porque Deus é justo, reto e fiel.",
+    "evidenceSpan": "é justo e reto",
+    "feedbackCorrect": "Justo aparece nos dois versos: Deus é justo em tudo o que faz.",
     "feedbackWrong": {
-      "a": "O texto nega injustiça em Deus: ele é justo e reto.",
-      "c": "O fundamento do povo é justamente a Rocha."
+      "a": "Benigno está só em Salmos 145:17. Procure a palavra que está nos dois versos.",
+      "c": "Rocha está só em Deuteronômio 32:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o caráter de Deus no fim.",
-    "learningObjective": "Ligar a Rocha ao caráter justo de Deus.",
+    "hint": "Como é o caráter de Deus nos dois versos?",
+    "learningObjective": "Ligar a justiça de Deus no cântico de Moisés ao salmo.",
     "evidence": [
-      "Deuteronômio 32:4"
-    ]
+      "Deuteronômio 32:4",
+      "Salmos 145:17"
+    ],
+    "link": {
+      "a": [
+        "Rocha",
+        "justo e reto",
+        "fidelidade"
+      ],
+      "b": [
+        "Justo",
+        "seus caminhos",
+        "benigno em todas"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Deus é justo e reto, e justo em todos os seus caminhos, como canta o salmo."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-despedida-02-cantico-de-moises-01",
@@ -3605,24 +3838,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todos"
+        "text": "cujas"
       },
       {
         "id": "b",
-        "text": "pois"
+        "text": "todos"
       },
       {
         "id": "c",
-        "text": "cujas"
+        "text": "pois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois todos os seus caminhos são juízo",
     "feedbackCorrect": "Essa palavra explica: os caminhos de Deus são juízo reto.",
     "feedbackWrong": {
-      "a": "Todos fala dos caminhos; o marcador do motivo vem antes.",
-      "c": "Cujas descreve as obras; o motivo vem depois delas."
+      "a": "Cujas descreve as obras; o motivo vem depois delas.",
+      "b": "Todos fala dos caminhos; o marcador do motivo vem antes."
     },
     "hint": "Procure uma palavra curta entre as afirmações.",
     "learningObjective": "Reconhecer o marcador de causa no cântico.",
@@ -3649,15 +3882,15 @@
       },
       {
         "id": "b",
-        "text": "A terra ignora as palavras de Moisés"
+        "text": "O cântico fica só entre Moisés e Deus"
       },
       {
         "id": "c",
-        "text": "O nome de Deus fica escondido do povo"
+        "text": "A terra ignora as palavras de Moisés"
       },
       {
         "id": "d",
-        "text": "O cântico fica só entre Moisés e Deus"
+        "text": "O nome de Deus fica escondido do povo"
       }
     ],
     "correctOptionId": "a",
@@ -3665,9 +3898,9 @@
     "evidenceSpan": "proclamarei o nome do SENHOR",
     "feedbackCorrect": "O chamado universal à escuta prepara a proclamação do nome do Senhor.",
     "feedbackWrong": {
-      "b": "A terra é chamada justamente a ouvir as palavras.",
-      "c": "Moisés proclama o nome em voz alta ao povo.",
-      "d": "Céus e terra são convidados a ouvir: nada é fechado."
+      "b": "Céus e terra são convidados a ouvir: nada é fechado.",
+      "c": "A terra é chamada justamente a ouvir as palavras.",
+      "d": "Moisés proclama o nome em voz alta ao povo."
     },
     "hint": "Junte quem ouve com o que é proclamado.",
     "learningObjective": "Relacionar chamado à escuta e proclamação.",
@@ -3735,24 +3968,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fogo"
-      },
-      {
-        "id": "b",
         "text": "vento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "orvalho"
+      },
+      {
+        "id": "c",
+        "text": "fogo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "destilem as minhas palavras como o orvalho",
     "feedbackCorrect": "Como orvalho, a palavra chega suave e faz a vida brotar.",
     "feedbackWrong": {
-      "a": "Fogo queima; aqui a palavra rega e vivifica.",
-      "b": "Vento não destila; a imagem é de umidade suave."
+      "a": "Vento não destila; a imagem é de umidade suave.",
+      "c": "Fogo queima; aqui a palavra rega e vivifica."
     },
     "hint": "É o que umedece a relva de manhã.",
     "learningObjective": "Compreender a suavidade da palavra.",
@@ -3787,11 +4020,11 @@
       },
       {
         "id": "b",
-        "text": "Chuva sem palavra de Deus"
+        "text": "Palavra seca e sem fruto"
       },
       {
         "id": "c",
-        "text": "Palavra seca e sem fruto"
+        "text": "Chuva sem palavra de Deus"
       }
     ],
     "correctOptionId": "a",
@@ -3799,15 +4032,32 @@
     "evidenceSpan": "Goteje a minha doutrina como a chuva",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus desce como chuva sobre a terra.",
     "feedbackWrong": {
-      "b": "Em Isaías a chuva é imagem da palavra que Deus envia.",
-      "c": "A chuva faz brotar; a palavra não é seca nem vazia."
+      "b": "A chuva faz brotar; a palavra não é seca nem vazia.",
+      "c": "Em Isaías a chuva é imagem da palavra que Deus envia."
     },
     "hint": "Compare a imagem da água que desce.",
     "learningObjective": "Ligar a palavra como chuva em Moisés e Isaías.",
     "evidence": [
       "Deuteronômio 32:2",
       "Isaías 55:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a minha doutrina",
+        "como o orvalho",
+        "sobre os brotos"
+      ],
+      "b": [
+        "a chuva",
+        "não retornam",
+        "reguem a terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A doutrina de Moisés desce como chuva, e a chuva de Isaías rega a terra e faz brotar."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-despedida-02-cantico-de-moises-01",
@@ -3863,20 +4113,20 @@
       },
       {
         "id": "b",
-        "text": "palavra do Senhor"
+        "text": "servo do Senhor"
       },
       {
         "id": "c",
-        "text": "servo do Senhor"
+        "text": "palavra do Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "morreu ali Moisés, servo do Senhor",
     "feedbackCorrect": "Moisés termina como começou a ser lembrado: servo do Senhor.",
     "feedbackWrong": {
       "a": "Isso é o lugar da morte, não o título de Moisés.",
-      "b": "Isso diz conforme o que ele morreu; seu título vem antes."
+      "c": "Isso diz conforme o que ele morreu; seu título vem antes."
     },
     "hint": "Procure o título logo depois do nome.",
     "learningObjective": "Sustentar o retrato final de Moisés como servo.",
@@ -3907,11 +4157,11 @@
       },
       {
         "id": "c",
-        "text": "A bênção apaga a lei deixada"
+        "text": "O servo termina afastado de Deus"
       },
       {
         "id": "d",
-        "text": "O servo termina afastado de Deus"
+        "text": "A bênção apaga a lei deixada"
       }
     ],
     "correctOptionId": "a",
@@ -3920,8 +4170,8 @@
     "feedbackCorrect": "Bênção, lei como herança e morte como servo: a despedida é fiel até o fim.",
     "feedbackWrong": {
       "b": "Ele deixa bênção sobre as tribos e a lei como herança.",
-      "c": "A bênção caminha com a lei deixada ao povo.",
-      "d": "O título final é servo do Senhor, sinal de fidelidade."
+      "c": "O título final é servo do Senhor, sinal de fidelidade.",
+      "d": "A bênção caminha com a lei deixada ao povo."
     },
     "hint": "Junte a bênção de 33:1 com o título de 34:5.",
     "learningObjective": "Escolher a interpretação sobre a despedida fiel.",
@@ -3990,24 +4240,24 @@
     "options": [
       {
         "id": "a",
-        "text": "distância"
+        "text": "silêncio"
       },
       {
         "id": "b",
-        "text": "fidelidade"
+        "text": "distância"
       },
       {
         "id": "c",
-        "text": "silêncio"
+        "text": "fidelidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus é fidelidade, e nele não há injustiça",
     "feedbackCorrect": "Deus é fidelidade pura: nele não há injustiça, só justiça e retidão.",
     "feedbackWrong": {
-      "a": "Deus se proclama e age; o texto o chama com outra palavra.",
-      "c": "O cântico todo é palavra de Deus proclamada, não silêncio."
+      "a": "O cântico todo é palavra de Deus proclamada, não silêncio.",
+      "b": "Deus se proclama e age; o texto o chama com outra palavra."
     },
     "hint": "É o oposto de alguém que falha com o outro.",
     "learningObjective": "Lembrar o termo que define o caráter de Deus.",
@@ -4042,27 +4292,45 @@
       },
       {
         "id": "b",
-        "text": "Cântico esquecido para sempre"
+        "text": "Cântico de Moisés ecoa no céu"
       },
       {
         "id": "c",
-        "text": "Cântico de Moisés ecoa no céu"
+        "text": "Cântico esquecido para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "proclamarei o nome do SENHOR",
     "feedbackCorrect": "Apocalipse entoa o cântico de Moisés junto ao cântico do Cordeiro.",
     "feedbackWrong": {
       "a": "Apocalipse junta o cântico de Moisés ao do Cordeiro.",
-      "b": "O cântico atravessa a Bíblia até o louvor final."
+      "c": "O cântico atravessa a Bíblia até o louvor final."
     },
     "hint": "Veja o título do cântico em Apocalipse.",
     "learningObjective": "Ligar o cântico de Moisés ao louvor final.",
     "evidence": [
       "Deuteronômio 32:3",
       "Apocalipse 15:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "proclamarei o nome",
+        "engrandecei",
+        "nosso Deus"
+      ],
+      "b": [
+        "cântico de Moisés",
+        "Rei das nações",
+        "Justos e verdadeiros"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés proclama o nome do Senhor em seu cântico, e no céu esse cântico volta a ser cantado.",
+      "ask": true
+    }
   },
   {
     "id": "deuteronomio-sem-deuteronomio-lembrar-01-recontar-a-jornada-01",
@@ -4114,23 +4382,23 @@
     "options": [
       {
         "id": "a",
-        "text": "alma"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "alma"
       },
       {
         "id": "c",
         "text": "força"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de todo o teu coração",
     "feedbackCorrect": "A lista começa pelo coração: o amor a Deus nasce de dentro.",
     "feedbackWrong": {
-      "a": "A alma vem depois; a lista começa por outra parte.",
+      "b": "A alma vem depois; a lista começa por outra parte.",
       "c": "A força fecha a lista; não é o primeiro item."
     },
     "hint": "Veja o primeiro item da lista.",
@@ -4154,7 +4422,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente aos sacerdotes"
+        "text": "Só no dia de festa"
       },
       {
         "id": "b",
@@ -4162,21 +4430,21 @@
       },
       {
         "id": "c",
-        "text": "Só no dia de festa"
+        "text": "Em casa e pelo caminho"
       },
       {
         "id": "d",
-        "text": "Em casa e pelo caminho"
+        "text": "Somente aos sacerdotes"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assentado em tua casa, e andando pelo caminho",
     "feedbackCorrect": "A palavra acompanha a vida comum: em casa, no caminho, ao deitar e ao levantar.",
     "feedbackWrong": {
-      "a": "Quem ensina aqui são os pais, falando aos filhos.",
+      "a": "O texto não limita a um dia; fala da vida diária inteira.",
       "b": "Ao levantar é só um dos momentos citados.",
-      "c": "O texto não limita a um dia; fala da vida diária inteira."
+      "d": "Quem ensina aqui são os pais, falando aos filhos."
     },
     "hint": "Veja os lugares e momentos citados.",
     "learningObjective": "Observar que a palavra é falada na vida diária.",
@@ -4244,7 +4512,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vizinhos"
+        "text": "filhos"
       },
       {
         "id": "b",
@@ -4252,16 +4520,16 @@
       },
       {
         "id": "c",
-        "text": "filhos"
+        "text": "vizinhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E as inculcarás a teus filhos",
     "feedbackCorrect": "Os pais gravam a palavra nos filhos, falando dela todo dia.",
     "feedbackWrong": {
-      "a": "O texto mira a próxima geração da própria casa.",
-      "b": "Não são reis; são os filhos de cada família."
+      "b": "Não são reis; são os filhos de cada família.",
+      "c": "O texto mira a próxima geração da própria casa."
     },
     "hint": "Pense na próxima geração.",
     "learningObjective": "Lembrar que as palavras são ensinadas aos filhos.",
@@ -4276,9 +4544,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
+    "prompt": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
+    "cue": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
     "verseRef": "Deuteronômio 6:4",
     "passageText": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor.",
     "passageA": {
@@ -4286,36 +4554,54 @@
       "text": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Israel deve amar um só Deus com tudo o que é."
+      "ref": "Efésios 4:5",
+      "text": "Um só Senhor, uma única fé, um único batismo;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Um só Senhor para amar"
+        "text": "Senhor: um só Senhor nos dois versos"
       },
       {
         "id": "b",
-        "text": "Muitos deuses para Israel"
+        "text": "Batismo: um batismo para o povo"
       },
       {
         "id": "c",
-        "text": "Deus divide seu lugar"
+        "text": "Nosso Deus: o Senhor é nosso Deus"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "é o único Senhor",
-    "feedbackCorrect": "Um só Senhor pede um amor sem divisão nem rivais.",
+    "feedbackCorrect": "Senhor aparece nos dois versos: Israel e a igreja confessam um só Senhor.",
     "feedbackWrong": {
-      "b": "Israel confessa um só Senhor, não muitos deuses.",
-      "c": "O texto diz o contrário: o Senhor é único."
+      "b": "Batismo está só em Efésios 4:5. Procure a palavra que está nos dois versos.",
+      "c": "Nosso Deus está só em Deuteronômio 6:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem o versículo apresenta.",
-    "learningObjective": "Ligar a confissão de um só Senhor ao amor inteiro.",
+    "hint": "Quantos Senhores há?",
+    "learningObjective": "Ligar a confissão de um só Senhor em Israel à unidade da fé cristã.",
     "evidence": [
-      "Deuteronômio 6:4"
-    ]
+      "Deuteronômio 6:4",
+      "Efésios 4:5"
+    ],
+    "link": {
+      "a": [
+        "o único Senhor",
+        "nosso Deus",
+        "Ouve, Israel"
+      ],
+      "b": [
+        "Um só Senhor",
+        "fé",
+        "batismo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel confessa o único Senhor, e Efésios repete: um só Senhor."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-lembrar-01-recontar-a-jornada-01",
@@ -4367,23 +4653,23 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
+        "text": "testar-te"
       },
       {
         "id": "b",
-        "text": "testar-te"
+        "text": "caminho"
       },
       {
         "id": "c",
         "text": "coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para humilhar-te e testar-te",
     "feedbackCorrect": "Deus guiou o povo também para provar o que havia em seu coração.",
     "feedbackWrong": {
-      "a": "Caminho é o percurso; a prova vem nos verbos seguintes.",
+      "b": "Caminho é o percurso; a prova vem nos verbos seguintes.",
       "c": "Coração é o que é revelado; a ação de provar vem antes."
     },
     "hint": "Procure um verbo depois de humilhar-te.",
@@ -4407,11 +4693,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A palavra guardada dentro vira ensino em casa"
+        "text": "O ensino substitui guardar a palavra"
       },
       {
         "id": "b",
-        "text": "O ensino substitui guardar a palavra"
+        "text": "Os filhos aprendem sem ouvir os pais"
       },
       {
         "id": "c",
@@ -4419,17 +4705,17 @@
       },
       {
         "id": "d",
-        "text": "Os filhos aprendem sem ouvir os pais"
+        "text": "A palavra guardada dentro vira ensino em casa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "estarão no teu coração",
     "feedbackCorrect": "Primeiro a palavra mora no coração; depois ela transborda no ensino diário.",
     "feedbackWrong": {
-      "b": "O ensino nasce da palavra guardada, não a substitui.",
-      "c": "O texto leva a palavra para o deitar e o levantar comuns.",
-      "d": "Os filhos ouvem os pais falando em casa e no caminho."
+      "a": "O ensino nasce da palavra guardada, não a substitui.",
+      "b": "Os filhos ouvem os pais falando em casa e no caminho.",
+      "c": "O texto leva a palavra para o deitar e o levantar comuns."
     },
     "hint": "Veja a ordem entre guardar e ensinar.",
     "learningObjective": "Relacionar palavra no coração e ensino aos filhos.",
@@ -4497,24 +4783,24 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
-      },
-      {
-        "id": "b",
         "text": "campo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "deserto"
+      },
+      {
+        "id": "c",
+        "text": "caminho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "andando pelo caminho",
     "feedbackCorrect": "A conversa sobre Deus acontece também fora de casa, no andar comum.",
     "feedbackWrong": {
-      "b": "O texto cita casa e o percurso diário, não o campo.",
-      "c": "O deserto ficou para trás; aqui o cenário é a vida na terra."
+      "a": "O texto cita casa e o percurso diário, não o campo.",
+      "b": "O deserto ficou para trás; aqui o cenário é a vida na terra."
     },
     "hint": "Veja o par de assentado em casa.",
     "learningObjective": "Compreender que a palavra acompanha o andar diário.",
@@ -4569,7 +4855,24 @@
     "evidence": [
       "Deuteronômio 6:5",
       "Mateus 22:37"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tua força",
+        "Amarás, portanto",
+        "teu Deus"
+      ],
+      "b": [
+        "Jesus lhe respondeu",
+        "teu entendimento",
+        "tua alma"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "why": "Jesus repete o mandamento e troca a força pelo entendimento, sem mudar o sentido."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-lembrar-01-recontar-a-jornada-01",
@@ -4661,11 +4964,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Amor apenas como emoção passageira"
+        "text": "Amor dividido entre muitos senhores"
       },
       {
         "id": "b",
-        "text": "Amor dividido entre muitos senhores"
+        "text": "Amor apenas como emoção passageira"
       },
       {
         "id": "c",
@@ -4681,8 +4984,8 @@
     "evidenceSpan": "Amarás, portanto, o Senhor, teu Deus",
     "feedbackCorrect": "Um só Senhor pede coração, alma e força: a pessoa inteira.",
     "feedbackWrong": {
-      "a": "Coração, alma e força vão além de uma emoção que passa.",
-      "b": "O Senhor é único; o amor não se reparte entre rivais.",
+      "a": "O Senhor é único; o amor não se reparte entre rivais.",
+      "b": "Coração, alma e força vão além de uma emoção que passa.",
       "c": "O ensino continua em casa e no caminho, fora do culto."
     },
     "hint": "Junte a confissão de um só Senhor com a lista do amor.",
@@ -4757,11 +5060,11 @@
       },
       {
         "id": "b",
-        "text": "tesouros"
+        "text": "rebanhos"
       },
       {
         "id": "c",
-        "text": "rebanhos"
+        "text": "tesouros"
       }
     ],
     "correctOptionId": "a",
@@ -4769,8 +5072,8 @@
     "evidenceSpan": "se guardarias ou não os seus mandamentos",
     "feedbackCorrect": "A prova do deserto mostrou se o povo guardaria o que Deus ordenou.",
     "feedbackWrong": {
-      "b": "O deserto provou a obediência, não o que o povo possuía.",
-      "c": "O texto fala do que Deus ordenou guardar, não de bens."
+      "b": "O texto fala do que Deus ordenou guardar, não de bens.",
+      "c": "O deserto provou a obediência, não o que o povo possuía."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Lembrar o termo que resume a prova do deserto.",
@@ -4801,7 +5104,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra guardada e meditada"
+        "text": "Palavra esquecida no caminho"
       },
       {
         "id": "b",
@@ -4809,23 +5112,41 @@
       },
       {
         "id": "c",
-        "text": "Palavra esquecida no caminho"
+        "text": "Palavra guardada e meditada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estarão no teu coração",
     "feedbackCorrect": "Nos dois textos, a palavra fica dentro e guia a vida todo dia.",
     "feedbackWrong": {
-      "b": "Josué recebe a palavra como líder de todo o povo.",
-      "c": "Josué manda meditar dia e noite, não esquecer."
+      "a": "Josué manda meditar dia e noite, não esquecer.",
+      "b": "Josué recebe a palavra como líder de todo o povo."
     },
     "hint": "Compare onde a palavra deve ficar.",
     "learningObjective": "Ligar a palavra no coração à meditação diária.",
     "evidence": [
       "Deuteronômio 6:6",
       "Josué 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "palavras",
+        "no teu coração",
+        "hoje te ordeno"
+      ],
+      "b": [
+        "medita nele",
+        "da tua boca",
+        "Livro desta Lei"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Guardar a palavra no coração é o mesmo que meditar nela dia e noite.",
+      "ask": true
+    }
   },
   {
     "id": "deuteronomio-sem-deuteronomio-lembrar-02-o-shema-01",
@@ -4881,11 +5202,11 @@
       },
       {
         "id": "b",
-        "text": "diante"
+        "text": "temam"
       },
       {
         "id": "c",
-        "text": "temam"
+        "text": "diante"
       }
     ],
     "correctOptionId": "a",
@@ -4893,8 +5214,8 @@
     "evidenceSpan": "sejam corajosos",
     "feedbackCorrect": "O povo é chamado a ser corajoso, sem temor nem terror.",
     "feedbackWrong": {
-      "b": "Diante indica frente a quem; não descreve o povo.",
-      "c": "Temer é justamente o que o povo não deve fazer."
+      "b": "Temer é justamente o que o povo não deve fazer.",
+      "c": "Diante indica frente a quem; não descreve o povo."
     },
     "hint": "Procure o contrário de temer.",
     "learningObjective": "Identificar o chamado à coragem.",
@@ -4917,29 +5238,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Adia a promessa da terra"
-      },
-      {
-        "id": "b",
         "text": "Vai adiante e não o abandona"
       },
       {
+        "id": "b",
+        "text": "Deixa Josué sozinho"
+      },
+      {
         "id": "c",
-        "text": "Fica longe do povo"
+        "text": "Adia a promessa da terra"
       },
       {
         "id": "d",
-        "text": "Deixa Josué sozinho"
+        "text": "Fica longe do povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor vai adiante de ti",
     "feedbackCorrect": "O Senhor vai à frente, está com Josué e não o deixa.",
     "feedbackWrong": {
-      "a": "A terra prometida segue de pé; Josué a fará herdar.",
-      "c": "O Senhor se aproxima: vai adiante e está com ele.",
-      "d": "A promessa é o contrário: Ele não deixará Josué."
+      "b": "A promessa é o contrário: Ele não deixará Josué.",
+      "c": "A terra prometida segue de pé; Josué a fará herdar.",
+      "d": "O Senhor se aproxima: vai adiante e está com ele."
     },
     "hint": "Leia as promessas do versículo inteiro.",
     "learningObjective": "Observar a promessa de presença a Josué.",
@@ -5007,23 +5328,23 @@
     "options": [
       {
         "id": "a",
-        "text": "carta"
+        "text": "lei"
       },
       {
         "id": "b",
-        "text": "lei"
+        "text": "carta"
       },
       {
         "id": "c",
         "text": "lista"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Moisés escreveu esta lei",
     "feedbackCorrect": "A lei escrita fica com o povo mesmo depois de Moisés.",
     "feedbackWrong": {
-      "a": "Não é uma carta pessoal; é o ensino de Deus para Israel.",
+      "b": "Não é uma carta pessoal; é o ensino de Deus para Israel.",
       "c": "O texto nomeia o que foi escrito com uma palavra maior."
     },
     "hint": "É o que será lido a todo o povo.",
@@ -5039,9 +5360,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
+    "prompt": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
+    "cue": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
     "verseRef": "Deuteronômio 31:8",
     "passageText": "O Senhor vai adiante de ti; Ele estará contigo, não te deixará, nem te abandonará; não temas, nem te atemorizes.",
     "passageA": {
@@ -5049,36 +5370,54 @@
       "text": "O Senhor vai adiante de ti; Ele estará contigo, não te deixará, nem te abandonará; não temas, nem te atemorizes."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Josué pode avançar sem medo porque Deus vai à frente."
+      "ref": "Isaías 41:10",
+      "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus vai adiante do povo"
+        "text": "Não temas: a mesma ordem nos dois versos"
       },
       {
         "id": "b",
-        "text": "Josué anda sozinho"
+        "text": "Abandono: Deus não abandona o povo"
       },
       {
         "id": "c",
-        "text": "O medo governa Josué"
+        "text": "Fortaleza: Deus fortalece com a mão direita"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "O Senhor vai adiante de ti",
-    "feedbackCorrect": "Josué não abre caminho sozinho: o Senhor vai adiante dele.",
+    "evidenceSpan": "não temas, nem te atemorizes",
+    "feedbackCorrect": "Não temas aparece nos dois versos: Deus vai adiante e está com quem o segue.",
     "feedbackWrong": {
-      "b": "O Senhor estará com Josué; ele não anda sozinho.",
-      "c": "A ordem é não temer, porque Deus está presente."
+      "b": "Abandono está só em Deuteronômio 31:8. Procure a palavra que está nos dois versos.",
+      "c": "Fortaleza está só em Isaías 41:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem vai primeiro.",
-    "learningObjective": "Ligar a coragem de Josué à presença de Deus.",
+    "hint": "Qual ordem Deus repete?",
+    "learningObjective": "Ligar a promessa de Deus diante do medo ao consolo de Isaías.",
     "evidence": [
-      "Deuteronômio 31:8"
-    ]
+      "Deuteronômio 31:8",
+      "Isaías 41:10"
+    ],
+    "link": {
+      "a": [
+        "vai adiante",
+        "não temas",
+        "te abandonará"
+      ],
+      "b": [
+        "Não temas",
+        "estou contigo",
+        "te fortaleço"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Deus diz 'não temas' nos dois versos: ele vai adiante e está com o seu povo."
+    }
   },
   {
     "id": "deuteronomio-cam-deuteronomio-lembrar-02-o-shema-01",
@@ -5134,20 +5473,20 @@
       },
       {
         "id": "b",
-        "text": "nem"
+        "text": "pois"
       },
       {
         "id": "c",
-        "text": "pois"
+        "text": "nem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois o Senhor, seu Deus, está com vocês",
     "feedbackCorrect": "Essa palavrinha apresenta o motivo: o Senhor está com o povo.",
     "feedbackWrong": {
       "a": "Diante aponta os inimigos, não o motivo da coragem.",
-      "b": "Nem liga promessas no fim; o motivo vem antes."
+      "c": "Nem liga promessas no fim; o motivo vem antes."
     },
     "hint": "Procure uma palavra curta antes da presença de Deus.",
     "learningObjective": "Reconhecer o marcador de causa no texto.",
@@ -5170,7 +5509,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só os sacerdotes ouvem a lei em silêncio"
+        "text": "A lei fica guardada sem leitura pública"
       },
       {
         "id": "b",
@@ -5178,7 +5517,7 @@
       },
       {
         "id": "c",
-        "text": "A lei fica guardada sem leitura pública"
+        "text": "Só os sacerdotes ouvem a lei em silêncio"
       },
       {
         "id": "d",
@@ -5190,8 +5529,8 @@
     "evidenceSpan": "Ao final de cada sete anos",
     "feedbackCorrect": "A cada sete anos, na festa, a lei é lida diante de todo o povo reunido.",
     "feedbackWrong": {
-      "a": "A leitura é perante todo o Israel, não um grupo fechado.",
-      "c": "A lei escrita é justamente para ser lida em público.",
+      "a": "A lei escrita é justamente para ser lida em público.",
+      "c": "A leitura é perante todo o Israel, não um grupo fechado.",
       "d": "O ciclo se repete a cada sete anos, no ano da remissão."
     },
     "hint": "Junte o tempo marcado com quem ouve.",
@@ -5260,23 +5599,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel"
+        "text": "Egito"
       },
       {
         "id": "b",
-        "text": "Egito"
+        "text": "Israel"
       },
       {
         "id": "c",
         "text": "Moabe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "perante todo o Israel",
     "feedbackCorrect": "Ninguém fica de fora: a lei é lida perante o povo inteiro.",
     "feedbackWrong": {
-      "b": "O Egito ficou para trás; quem ouve é o povo de Deus.",
+      "a": "O Egito ficou para trás; quem ouve é o povo de Deus.",
       "c": "Moabe é o lugar da despedida, não o público da leitura."
     },
     "hint": "Pense em quem se apresenta ao Senhor.",
@@ -5308,31 +5647,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus deixa quem confia nele"
-      },
-      {
-        "id": "b",
         "text": "Deus nunca abandona os seus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Coragem sem a presença de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Deus deixa quem confia nele"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não te deixará, nem te abandonará",
     "feedbackCorrect": "Hebreus repete a promessa: Deus não deixa nem abandona os seus.",
     "feedbackWrong": {
-      "a": "Os dois textos prometem o contrário: presença fiel.",
-      "c": "A coragem dos dois textos nasce da presença de Deus."
+      "b": "A coragem dos dois textos nasce da presença de Deus.",
+      "c": "Os dois textos prometem o contrário: presença fiel."
     },
     "hint": "Compare a promessa final dos dois trechos.",
     "learningObjective": "Ligar a promessa a Josué à promessa aos cristãos.",
     "evidence": [
       "Deuteronômio 31:8",
       "Hebreus 13:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vai adiante",
+        "não te deixará",
+        "não temas"
+      ],
+      "b": [
+        "te abandonarei",
+        "sem avareza",
+        "contentando-se"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Deixar e abandonar são a mesma promessa: Deus não se afasta de quem confia nele."
+    }
   },
   {
     "id": "deuteronomio-pro-deuteronomio-lembrar-02-o-shema-01",
@@ -5384,23 +5740,23 @@
     "options": [
       {
         "id": "a",
-        "text": "te atemorizes"
+        "text": "adiante de ti"
       },
       {
         "id": "b",
-        "text": "adiante de ti"
+        "text": "te atemorizes"
       },
       {
         "id": "c",
         "text": "não temas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor vai adiante de ti",
     "feedbackCorrect": "O Senhor vai à frente: Josué segue um Deus que já abriu o caminho.",
     "feedbackWrong": {
-      "a": "Isso é o que Josué não deve sentir; a presença vem antes.",
+      "b": "Isso é o que Josué não deve sentir; a presença vem antes.",
       "c": "Isso é a ordem a Josué, não o lugar onde Deus está."
     },
     "hint": "Procure a posição do Senhor em relação a Josué.",
@@ -5424,29 +5780,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Coragem dispensa ouvir a lei"
-      },
-      {
-        "id": "b",
         "text": "Coragem é ausência de inimigos"
       },
       {
+        "id": "b",
+        "text": "Coragem nasce da presença fiel de Deus"
+      },
+      {
         "id": "c",
-        "text": "Coragem pertence só a Josué"
+        "text": "Coragem dispensa ouvir a lei"
       },
       {
         "id": "d",
-        "text": "Coragem nasce da presença fiel de Deus"
+        "text": "Coragem pertence só a Josué"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele estará contigo",
     "feedbackCorrect": "Povo e líder são corajosos porque o Senhor está com eles e vai adiante.",
     "feedbackWrong": {
-      "a": "Logo depois, Moisés deixa a lei escrita para ser lida e ouvida.",
-      "b": "Há inimigos pela frente; a coragem não depende da ausência deles.",
-      "c": "Em 31:6 o chamado à coragem é feito ao povo inteiro."
+      "a": "Há inimigos pela frente; a coragem não depende da ausência deles.",
+      "c": "Logo depois, Moisés deixa a lei escrita para ser lida e ouvida.",
+      "d": "Em 31:6 o chamado à coragem é feito ao povo inteiro."
     },
     "hint": "Compare o chamado ao povo com o chamado a Josué.",
     "learningObjective": "Escolher a interpretação sustentada sobre a coragem.",
@@ -5516,24 +5872,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mente"
+        "text": "alma"
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "mente"
       },
       {
         "id": "c",
-        "text": "alma"
+        "text": "força"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de toda a tua alma",
     "feedbackCorrect": "Coração, alma e força: o Shemá pede a pessoa inteira para Deus.",
     "feedbackWrong": {
-      "a": "A palavra do texto é outra, entre coração e força.",
-      "b": "A força fecha a lista; a lacuna está no meio dela."
+      "b": "A palavra do texto é outra, entre coração e força.",
+      "c": "A força fecha a lista; a lacuna está no meio dela."
     },
     "hint": "Pense no que a pessoa é por dentro, além do coração.",
     "learningObjective": "Lembrar o termo central da lista do Shemá.",
@@ -5548,9 +5904,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
-    "prompt": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
-    "cue": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
+    "question": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
+    "prompt": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
+    "cue": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
     "verseRef": "Deuteronômio 6:5",
     "passageText": "Amarás, portanto, o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de toda a tua força.",
     "passageA": {
@@ -5558,36 +5914,54 @@
       "text": "Amarás, portanto, o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de toda a tua força."
     },
     "passageB": {
-      "ref": "Mateus 22:37",
-      "text": "Jesus lhe respondeu: \"Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.\""
+      "ref": "Romanos 13:10",
+      "text": "O amor não faz o mal ao próximo; assim, o cumprimento da lei é o amor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus troca Deus por outro senhor"
+        "text": "O amor cumpre toda a lei"
       },
       {
         "id": "b",
-        "text": "Amor dispensa o coração"
+        "text": "O amor dispensa a lei"
       },
       {
         "id": "c",
-        "text": "Jesus cita o maior mandamento"
+        "text": "Moisés e Paulo opõem duas leis"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Amarás, portanto, o Senhor, teu Deus",
-    "feedbackCorrect": "Jesus toma o Shemá como o grande e primeiro mandamento.",
+    "feedbackCorrect": "Moisés manda amar a Deus por inteiro; Paulo diz que o amor é o cumprimento da lei.",
     "feedbackWrong": {
-      "a": "Jesus confirma o mesmo Senhor e o mesmo amor inteiro.",
-      "b": "Nos dois textos o coração está no centro do amor."
+      "b": "Paulo não dispensa a lei: diz que o amor é o seu cumprimento.",
+      "c": "Os dois textos tratam do mesmo amor que cumpre a lei."
     },
-    "hint": "Veja o que Jesus faz com estas palavras.",
-    "learningObjective": "Ligar o Shemá ao ensino de Jesus.",
+    "hint": "Veja o que Paulo chama de cumprimento da lei.",
+    "learningObjective": "Ligar o mandamento de amar a Deus ao amor como cumprimento da lei.",
     "evidence": [
       "Deuteronômio 6:5",
-      "Mateus 22:37"
-    ]
+      "Romanos 13:10"
+    ],
+    "link": {
+      "a": [
+        "Amarás, portanto",
+        "tua alma",
+        "tua força"
+      ],
+      "b": [
+        "cumprimento da lei",
+        "ao próximo",
+        "o mal"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Amar a Deus por inteiro resume a lei, e Paulo diz que o amor é o seu cumprimento.",
+      "ask": true
+    }
   }
 ]

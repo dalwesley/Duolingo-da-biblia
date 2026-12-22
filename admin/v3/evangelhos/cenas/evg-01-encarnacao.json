@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela resplandece e não é dominada"
+          "text": "Ela surge só depois das trevas"
         },
         {
           "id": "b",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Ela surge só depois das trevas"
+          "text": "Ela resplandece e não é dominada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a luz resplandece nas trevas",
       "feedbackCorrect": "A luz brilha nas trevas, e elas não conseguem dominá-la.",
       "feedbackWrong": {
+        "a": "A luz já resplandece nas trevas presentes.",
         "b": "O texto diz o contrário, pois as trevas não a dominaram.",
-        "c": "A luz vem do Verbo, não das trevas.",
-        "d": "A luz já resplandece nas trevas presentes."
+        "c": "A luz vem do Verbo, não das trevas."
       },
       "hint": "Leia o versículo inteiro com atenção.",
       "learningObjective": "Observar a ação da luz nas trevas.",
@@ -328,7 +328,7 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "carne"
         },
         {
           "id": "b",
@@ -336,16 +336,16 @@
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "homem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E o Verbo se fez carne",
       "feedbackCorrect": "O Verbo assumiu natureza humana real para viver entre os homens.",
       "feedbackWrong": {
-        "a": "A palavra do texto é mais ampla e indica natureza humana.",
-        "b": "Servo descreve uma função, não o que ele se fez."
+        "b": "Servo descreve uma função, não o que ele se fez.",
+        "c": "A palavra do texto é mais ampla e indica natureza humana."
       },
       "hint": "Lembre a palavra que mostra humanidade real.",
       "learningObjective": "Lembrar que o Verbo se fez carne.",
@@ -376,7 +376,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tabernáculo: a tenda onde Deus habita"
+          "text": "Nuvem: a nuvem que cobre a tenda"
         },
         {
           "id": "b",
@@ -384,7 +384,7 @@
         },
         {
           "id": "c",
-          "text": "Nuvem: a nuvem que cobre a tenda"
+          "text": "Tabernáculo: a tenda onde Deus habita"
         }
       ],
       "correctOptionId": "b",
@@ -392,8 +392,8 @@
       "evidenceSpan": "vimos a sua glória",
       "feedbackCorrect": "Glória aparece nos dois versos: a glória de Deus enchia a tenda, e em Jesus ela se vê.",
       "feedbackWrong": {
-        "a": "Tabernáculo está só em Êxodo 40:34. Procure a palavra que está nos dois versos.",
-        "c": "Nuvem está só em Êxodo 40:34. Procure a palavra que está nos dois versos."
+        "a": "Nuvem está só em Êxodo 40:34. Procure a palavra que está nos dois versos.",
+        "c": "Tabernáculo está só em Êxodo 40:34. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o que foi visto, e o que enchia um lugar santo.",
       "learningObjective": "Ligar a glória vista em Jesus à glória que enchia a tenda.",
@@ -469,7 +469,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a fim"
+          "text": "da luz"
         },
         {
           "id": "b",
@@ -477,16 +477,16 @@
         },
         {
           "id": "c",
-          "text": "da luz"
+          "text": "a fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que testificasse a respeito da luz",
       "feedbackCorrect": "A vinda de João tinha um alvo ligado ao testemunho da luz.",
       "feedbackWrong": {
-        "b": "Isso diz o papel dele, não a finalidade indicada.",
-        "c": "A luz é o tema do testemunho, não a finalidade."
+        "a": "A luz é o tema do testemunho, não a finalidade.",
+        "b": "Isso diz o papel dele, não a finalidade indicada."
       },
       "hint": "Procure a expressão de finalidade no meio do versículo.",
       "learningObjective": "Reconhecer a finalidade da testemunha.",
@@ -509,11 +509,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos recebem sem precisar crer"
+          "text": "Uns criam, outros apenas observam"
         },
         {
           "id": "b",
-          "text": "Uns criam, outros apenas observam"
+          "text": "Todos rejeitam sem exceção"
         },
         {
           "id": "c",
@@ -521,7 +521,7 @@
         },
         {
           "id": "d",
-          "text": "Todos rejeitam sem exceção"
+          "text": "Todos recebem sem precisar crer"
         }
       ],
       "correctOptionId": "c",
@@ -529,9 +529,9 @@
       "evidenceSpan": "Mas a todos quantos o receberam",
       "feedbackCorrect": "Há contraste entre não receber e receber com fé, tornando-se filho de Deus.",
       "feedbackWrong": {
-        "a": "Receber está ligado a crer no nome dele.",
-        "b": "Criar é ação do Verbo, não resposta humana.",
-        "d": "O versículo 12 mostra pessoas que o receberam."
+        "a": "Criar é ação do Verbo, não resposta humana.",
+        "b": "O versículo 12 mostra pessoas que o receberam.",
+        "d": "Receber está ligado a crer no nome dele."
       },
       "hint": "Compare o fim do versículo 11 com o 12.",
       "learningObjective": "Compreender o contraste entre rejeição e fé.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Existia antes de todas as coisas"
+          "text": "Um segundo começo sem Deus"
         },
         {
           "id": "b",
-          "text": "Criado pelo Pai no começo"
+          "text": "Existia antes de todas as coisas"
         },
         {
           "id": "c",
-          "text": "Um segundo começo sem Deus"
+          "text": "Criado pelo Pai no começo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No princípio, era o Verbo",
       "feedbackCorrect": "No princípio e antes de todas as coisas: o Verbo existe antes da criação.",
       "feedbackWrong": {
-        "b": "Criado não está nos dois textos como ideia do Verbo. Procure a ligação do tempo.",
-        "c": "Sem Deus não combina com os dois textos. Procure quem existe antes de tudo."
+        "a": "Sem Deus não combina com os dois textos. Procure quem existe antes de tudo.",
+        "c": "Criado não está nos dois textos como ideia do Verbo. Procure a ligação do tempo."
       },
       "hint": "Veja o que existia antes de tudo.",
       "learningObjective": "Ligar a existência eterna do Verbo à supremacia de Cristo sobre a criação.",
@@ -742,7 +742,7 @@
       "options": [
         {
           "id": "a",
-          "text": "habitou entre nós"
+          "text": "sua glória"
         },
         {
           "id": "b",
@@ -750,16 +750,16 @@
         },
         {
           "id": "c",
-          "text": "sua glória"
+          "text": "habitou entre nós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "habitou entre nós",
       "feedbackCorrect": "Habitar entre nós sustenta que Deus se aproximou em pessoa.",
       "feedbackWrong": {
-        "b": "Isso descreve como ele veio, não onde ele viveu.",
-        "c": "A glória foi vista, mas a presença está no habitar."
+        "a": "A glória foi vista, mas a presença está no habitar.",
+        "b": "Isso descreve como ele veio, não onde ele viveu."
       },
       "hint": "Procure o verbo de moradia no versículo.",
       "learningObjective": "Sustentar a proximidade de Deus com o texto.",
@@ -782,7 +782,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é um homem que virou Deus"
+          "text": "Ele deixou de ser Deus ao nascer"
         },
         {
           "id": "b",
@@ -790,21 +790,21 @@
         },
         {
           "id": "c",
-          "text": "Ele deixou de ser Deus ao nascer"
+          "text": "Ele é Deus que se fez carne"
         },
         {
           "id": "d",
-          "text": "Ele é Deus que se fez carne"
+          "text": "Ele é um homem que virou Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Verbo era Deus",
       "feedbackCorrect": "O Verbo já era Deus no princípio e, sem deixar de sê-lo, se fez carne.",
       "feedbackWrong": {
-        "a": "No princípio ele já era Deus, antes de nascer.",
+        "a": "Ele se fez carne sem abandonar quem ele era.",
         "b": "João o chama de Deus, não só de mensageiro.",
-        "c": "Ele se fez carne sem abandonar quem ele era."
+        "d": "No princípio ele já era Deus, antes de nascer."
       },
       "hint": "Junte o primeiro e o último versículo do trecho.",
       "learningObjective": "Escolher a leitura sustentada sobre o Verbo.",
@@ -923,24 +923,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo criado sem o Verbo"
-        },
-        {
-          "id": "b",
           "text": "Anjos criaram todas as coisas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tudo criado por meio dele"
+        },
+        {
+          "id": "c",
+          "text": "Tudo criado sem o Verbo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Todas as coisas foram feitas por meio dele",
       "feedbackCorrect": "Os dois textos atribuem toda a criação à ação do Filho.",
       "feedbackWrong": {
-        "a": "João nega que algo tenha sido feito sem ele.",
-        "b": "A criação é atribuída a Deus por meio dele."
+        "a": "A criação é atribuída a Deus por meio dele.",
+        "c": "João nega que algo tenha sido feito sem ele."
       },
       "hint": "Veja por meio de quem tudo foi feito.",
       "learningObjective": "Ligar a criação em João e em Paulo.",

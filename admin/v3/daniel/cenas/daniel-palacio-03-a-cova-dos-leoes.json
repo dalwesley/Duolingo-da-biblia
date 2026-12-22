@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dano"
-        },
-        {
-          "id": "b",
           "text": "seu anjo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "boca dos leões"
+        },
+        {
+          "id": "c",
+          "text": "dano"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Meu Deus enviou o seu anjo",
       "feedbackCorrect": "Deus enviou seu anjo, e os leões não fizeram dano a Daniel.",
       "feedbackWrong": {
-        "a": "Dano é o que os leões não puderam fazer, não quem foi enviado.",
-        "c": "A boca dos leões foi fechada; quem foi enviado é outro."
+        "b": "A boca dos leões foi fechada; quem foi enviado é outro.",
+        "c": "Dano é o que os leões não puderam fazer, não quem foi enviado."
       },
       "hint": "Procure quem foi enviado por Deus.",
       "learningObjective": "Identificar quem Deus enviou à cova.",
@@ -240,7 +240,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque tinha fé em seu Deus"
+          "text": "Porque os leões dormiram a noite toda"
         },
         {
           "id": "b",
@@ -248,20 +248,20 @@
         },
         {
           "id": "c",
-          "text": "Porque os leões dormiram a noite toda"
+          "text": "Porque tinha fé em seu Deus"
         },
         {
           "id": "d",
           "text": "Porque o rei desceu antes à cova"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque tinha fé em seu Deus",
       "feedbackCorrect": "O texto liga a saída sem dano à fé de Daniel em seu Deus.",
       "feedbackWrong": {
+        "a": "O texto fala do anjo de Deus, não do sono dos leões.",
         "b": "Havia leões: em 6:24 eles atacam os acusadores.",
-        "c": "O texto fala do anjo de Deus, não do sono dos leões.",
         "d": "O rei manda tirar Daniel, mas não entra na cova."
       },
       "hint": "Leia o fim do versículo 23.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Anjo: aparece nos dois versos"
+          "text": "Inocência: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Leões: aparece nos dois versos"
+          "text": "Anjo: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Inocência: aparece nos dois versos"
+          "text": "Leões: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviou o seu anjo",
       "feedbackCorrect": "Anjo aparece nos dois versos: Deus envia o seu anjo, e o salmo fala dos anjos que guardam.",
       "feedbackWrong": {
-        "b": "Leões está só em Daniel 6:22. Procure a palavra que está nos dois versos.",
-        "c": "Inocência está só em Daniel 6:22. Procure a palavra que está nos dois versos."
+        "a": "Inocência está só em Daniel 6:22. Procure a palavra que está nos dois versos.",
+        "c": "Leões está só em Daniel 6:22. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem Deus envia para proteger Daniel.",
       "learningObjective": "Ligar o anjo enviado a Daniel aos anjos que guardam o fiel no salmo.",
@@ -471,23 +471,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "porque"
         },
         {
           "id": "c",
           "text": "assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque tinha fé em seu Deus",
       "feedbackCorrect": "A causa apontada pelo texto é a fé de Daniel em seu Deus.",
       "feedbackWrong": {
-        "b": "Essa palavra abre o versículo, mas não explica a causa.",
+        "a": "Essa palavra abre o versículo, mas não explica a causa.",
         "c": "Isso marca a retirada de Daniel, não a causa do livramento."
       },
       "hint": "Procure no fim do versículo.",
@@ -515,25 +515,25 @@
         },
         {
           "id": "b",
-          "text": "Mostra Daniel reclamando da noite na cova"
+          "text": "Mostra Daniel vivo, saudando o rei da cova"
         },
         {
           "id": "c",
-          "text": "Mostra Daniel pedindo vingança ao rei"
+          "text": "Mostra Daniel reclamando da noite na cova"
         },
         {
           "id": "d",
-          "text": "Mostra Daniel vivo, saudando o rei da cova"
+          "text": "Mostra Daniel pedindo vingança ao rei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, Daniel falou ao rei: Ó rei, vive eternamente",
       "feedbackCorrect": "À pergunta angustiada, a resposta é uma saudação de alguém vivo.",
       "feedbackWrong": {
         "a": "Daniel segue reconhecendo o Deus a quem serve sem cessar.",
-        "b": "Não há reclamação na fala de Daniel ao rei.",
-        "c": "Daniel não pede vingança; ele saúda o rei e explica o livramento."
+        "c": "Não há reclamação na fala de Daniel ao rei.",
+        "d": "Daniel não pede vingança; ele saúda o rei e explica o livramento."
       },
       "hint": "Compare o tom da pergunta com o da resposta.",
       "learningObjective": "Relacionar a pergunta do rei e a resposta de Daniel.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O fiel dispensa qualquer ajuda"
-        },
-        {
-          "id": "b",
           "text": "O perigo nunca alcança o fiel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O anjo do Senhor guarda"
+        },
+        {
+          "id": "c",
+          "text": "O fiel dispensa qualquer ajuda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu Deus enviou o seu anjo",
       "feedbackCorrect": "Nos dois textos, Deus guarda os seus por meio do seu anjo.",
       "feedbackWrong": {
-        "a": "Daniel é guardado justamente pela ajuda enviada por Deus.",
-        "b": "Daniel entrou na cova; a guarda de Deus foi dentro do perigo."
+        "a": "Daniel entrou na cova; a guarda de Deus foi dentro do perigo.",
+        "c": "Daniel é guardado justamente pela ajuda enviada por Deus."
       },
       "hint": "Veja quem Deus envia nos dois textos.",
       "learningObjective": "Relacionar a guarda do anjo em Daniel e nos Salmos.",
@@ -782,7 +782,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os leões já estavam sem fome naquela noite"
+          "text": "O rei salva Daniel pela própria força"
         },
         {
           "id": "b",
@@ -790,11 +790,11 @@
         },
         {
           "id": "c",
-          "text": "O rei salva Daniel pela própria força"
+          "text": "A fé impede qualquer perigo na vida"
         },
         {
           "id": "d",
-          "text": "A fé impede qualquer perigo na vida"
+          "text": "Os leões já estavam sem fome naquela noite"
         }
       ],
       "correctOptionId": "b",
@@ -802,9 +802,9 @@
       "evidenceSpan": "Meu Deus enviou o seu anjo e fechou a boca dos leões",
       "feedbackCorrect": "A guarda de Deus acontece dentro da cova, não longe dela.",
       "feedbackWrong": {
-        "a": "Em 6:24 os leões atacam de imediato os acusadores.",
-        "c": "O rei só manda tirar Daniel; o livramento é atribuído a Deus.",
-        "d": "Daniel entrou na cova e passou a noite entre leões."
+        "a": "O rei só manda tirar Daniel; o livramento é atribuído a Deus.",
+        "c": "Daniel entrou na cova e passou a noite entre leões.",
+        "d": "Em 6:24 os leões atacam de imediato os acusadores."
       },
       "hint": "Veja onde a proteção de Deus acontece.",
       "learningObjective": "Escolher a interpretação sustentada por Daniel 6.",

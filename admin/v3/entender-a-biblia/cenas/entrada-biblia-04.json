@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vara"
+          "text": "mar"
         },
         {
           "id": "b",
-          "text": "mar"
+          "text": "vara"
         },
         {
           "id": "c",
           "text": "filhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levante a sua vara",
       "feedbackCorrect": "Moisés levanta a vara e estende a mão sobre o mar, como o Senhor manda.",
       "feedbackWrong": {
-        "b": "O mar é sobre o que Moisés estende a mão; ele levanta outra coisa.",
+        "a": "O mar é sobre o que Moisés estende a mão; ele levanta outra coisa.",
         "c": "Os filhos de Israel são os que vão passar, não o que Moisés levanta."
       },
       "hint": "Procure o objeto que Moisés tem nas mãos.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Que confiava que Deus os livraria"
+          "text": "Que estava pronto para atravessar o mar"
         },
         {
           "id": "b",
-          "text": "Que era melhor servir aos egípcios que morrer"
+          "text": "Que confiava que Deus os livraria"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Que estava pronto para atravessar o mar"
+          "text": "Que era melhor servir aos egípcios que morrer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "melhor nos seria servir aos egípcios do que morrer no deserto",
       "feedbackCorrect": "Com medo, o povo prefere a escravidão no Egito a morrer no deserto.",
       "feedbackWrong": {
-        "a": "O povo não fala de confiança; acusa Moisés de levá-los para morrer.",
-        "c": "Ninguém fala em lutar; o povo quer voltar a servir aos egípcios.",
-        "d": "O povo ainda nem sabe da travessia; está reclamando de ter saído do Egito."
+        "a": "O povo ainda nem sabe da travessia; está reclamando de ter saído do Egito.",
+        "b": "O povo não fala de confiança; acusa Moisés de levá-los para morrer.",
+        "c": "Ninguém fala em lutar; o povo quer voltar a servir aos egípcios."
       },
       "hint": "Leia o fim de 14:12.",
       "learningObjective": "Observar a queixa do povo diante do perigo.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seco"
-        },
-        {
-          "id": "b",
           "text": "fila"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "barcos"
+        },
+        {
+          "id": "c",
+          "text": "seco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "passem pelo meio do mar em seco",
       "feedbackCorrect": "O mar se abre e o povo atravessa a pé, em chão seco.",
       "feedbackWrong": {
-        "b": "O texto não fala de fila; fala do chão por onde o povo passa.",
-        "c": "Não há barcos: o mar é dividido e o povo passa a pé."
+        "a": "O texto não fala de fila; fala do chão por onde o povo passa.",
+        "b": "Não há barcos: o mar é dividido e o povo passa a pé."
       },
       "hint": "Pense no chão por onde o povo vai pisar.",
       "learningObjective": "Lembrar como o povo atravessaria o mar.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lutará: Deus luta por seu povo nos dois versos"
+          "text": "Calar: o povo se cala e fica parado"
         },
         {
           "id": "b",
-          "text": "Trombeta: o som da trombeta chama o povo"
+          "text": "Lutará: Deus luta por seu povo nos dois versos"
         },
         {
           "id": "c",
-          "text": "Calar: o povo se cala e fica parado"
+          "text": "Trombeta: o som da trombeta chama o povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor lutará por vocês",
       "feedbackCorrect": "Lutará aparece nos dois versos: quem luta é Deus, não o povo.",
       "feedbackWrong": {
-        "b": "Trombeta está só em Neemias 4:20. Procure a palavra que está nos dois versos.",
-        "c": "Calar está só em Êxodo 14:14. Procure a palavra que está nos dois versos."
+        "a": "Calar está só em Êxodo 14:14. Procure a palavra que está nos dois versos.",
+        "c": "Trombeta está só em Neemias 4:20. Procure a palavra que está nos dois versos."
       },
       "hint": "Quem vai à frente na batalha?",
       "learningObjective": "Ligar a batalha de Deus no Êxodo à luta de Deus pelo povo de Neemias.",
@@ -480,20 +480,20 @@
         },
         {
           "id": "b",
-          "text": "hoje"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "hoje"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Moisés, porém, disse ao povo",
       "feedbackCorrect": "\"Porém\" vira a cena: o povo quer voltar, mas Moisés manda ficar firme.",
       "feedbackWrong": {
         "a": "\"Porque\" explica um motivo; o contraste vem no começo do versículo.",
-        "b": "\"Hoje\" diz quando o Senhor agirá, não marca contraste."
+        "c": "\"Hoje\" diz quando o Senhor agirá, não marca contraste."
       },
       "hint": "Procure uma palavra curta entre vírgulas, logo depois do nome de Moisés.",
       "learningObjective": "Reconhecer o marcador que separa o medo do povo da palavra de Moisés.",
@@ -516,11 +516,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pede que o povo negocie a paz com o faraó"
+          "text": "Manda o povo pegar em armas contra o faraó"
         },
         {
           "id": "b",
-          "text": "Concorda que era melhor voltar ao Egito"
+          "text": "Pede que o povo negocie a paz com o faraó"
         },
         {
           "id": "c",
@@ -528,7 +528,7 @@
         },
         {
           "id": "d",
-          "text": "Manda o povo pegar em armas contra o faraó"
+          "text": "Concorda que era melhor voltar ao Egito"
         }
       ],
       "correctOptionId": "c",
@@ -536,9 +536,9 @@
       "evidenceSpan": "Não temais; aquietai-vos",
       "feedbackCorrect": "O povo diz que vai morrer; Moisés responde: não temam, vejam o que o Senhor fará hoje.",
       "feedbackWrong": {
-        "a": "Não há negociação; Moisés aponta para o que o Senhor vai fazer.",
-        "b": "Moisés vai na direção contrária: o povo não deve voltar, e sim ver o livramento.",
-        "d": "Moisés não fala em armas; manda o povo se aquietar."
+        "a": "Moisés não fala em armas; manda o povo se aquietar.",
+        "b": "Não há negociação; Moisés aponta para o que o Senhor vai fazer.",
+        "d": "Moisés vai na direção contrária: o povo não deve voltar, e sim ver o livramento."
       },
       "hint": "Compare o medo de 14:12 com a primeira ordem de Moisés.",
       "learningObjective": "Compreender a resposta de Moisés como contraste com a queixa do povo.",
@@ -606,23 +606,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lutará"
+          "text": "esperará"
         },
         {
           "id": "b",
-          "text": "esperará"
+          "text": "lutará"
         },
         {
           "id": "c",
           "text": "orará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor lutará por vocês",
       "feedbackCorrect": "A batalha é do Senhor: ele age, e o povo só precisa confiar.",
       "feedbackWrong": {
-        "b": "O Senhor não fica esperando; ele age em favor do povo.",
+        "a": "O Senhor não fica esperando; ele age em favor do povo.",
         "c": "Quem clama é o povo; o Senhor responde agindo."
       },
       "hint": "É a ação que o Senhor faz no lugar do povo.",
@@ -654,11 +654,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo é salvo por merecer"
+          "text": "O faraó se arrepende no fim"
         },
         {
           "id": "b",
-          "text": "O faraó se arrepende no fim"
+          "text": "O povo é salvo por merecer"
         },
         {
           "id": "c",
@@ -670,8 +670,8 @@
       "evidenceSpan": "serei glorificado em Faraó",
       "feedbackCorrect": "Nos dois textos, o livramento revela o poder e a glória do Senhor.",
       "feedbackWrong": {
-        "a": "O salmo diz que Deus salvou \"por amor do seu nome\", não pelo mérito do povo.",
-        "b": "Nenhum dos textos fala de arrependimento do faraó; falam da glória de Deus."
+        "a": "Nenhum dos textos fala de arrependimento do faraó; falam da glória de Deus.",
+        "b": "O salmo diz que Deus salvou \"por amor do seu nome\", não pelo mérito do povo."
       },
       "hint": "Compare por que Deus age em cada texto.",
       "learningObjective": "Relacionar o livramento do mar com a glória de Deus nos Salmos.",
@@ -787,7 +787,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo foi salvo porque merecia"
+          "text": "O povo confia no Senhor e obedece quando ele manda"
         },
         {
           "id": "b",
@@ -795,21 +795,21 @@
         },
         {
           "id": "c",
-          "text": "O povo confia no Senhor e obedece quando ele manda"
+          "text": "O povo foi salvo por ter coragem e lutar bem"
         },
         {
           "id": "d",
-          "text": "O povo foi salvo por ter coragem e lutar bem"
+          "text": "O povo foi salvo porque merecia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor lutará por vocês",
       "feedbackCorrect": "O Senhor luta; o povo para de se desesperar e avança quando Deus manda.",
       "feedbackWrong": {
-        "a": "O povo acabou de reclamar e querer voltar; o livramento é graça, não prêmio.",
         "b": "Logo depois do \"calarão\", o Senhor manda o povo seguir em frente.",
-        "d": "O povo estava com medo; o texto diz que o Senhor lutaria por ele."
+        "c": "O povo estava com medo; o texto diz que o Senhor lutaria por ele.",
+        "d": "O povo acabou de reclamar e querer voltar; o livramento é graça, não prêmio."
       },
       "hint": "Leia os dois versículos juntos: o que cabe ao Senhor e o que cabe ao povo.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre fé e obediência.",
@@ -879,23 +879,23 @@
       "options": [
         {
           "id": "a",
-          "text": "livramento"
+          "text": "poder"
         },
         {
           "id": "b",
-          "text": "poder"
+          "text": "livramento"
         },
         {
           "id": "c",
           "text": "juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vejam o livramento do Senhor",
       "feedbackCorrect": "É salvação feita pelo Senhor: o povo não conquista, só vê e recebe.",
       "feedbackWrong": {
-        "b": "O poder de Deus vai aparecer, mas Moisés fala da salvação que o povo vai receber.",
+        "a": "O poder de Deus vai aparecer, mas Moisés fala da salvação que o povo vai receber.",
         "c": "Haverá juízo sobre os egípcios, mas Moisés fala do que o Senhor fará por vocês."
       },
       "hint": "É a palavra que resume o que Deus faz pelo povo nesta cena.",
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os fortes atravessaram o mar"
+          "text": "Uma vitória militar de Israel"
         },
         {
           "id": "b",
@@ -935,7 +935,7 @@
         },
         {
           "id": "c",
-          "text": "Uma vitória militar de Israel"
+          "text": "Só os fortes atravessaram o mar"
         }
       ],
       "correctOptionId": "b",
@@ -943,8 +943,8 @@
       "evidenceSpan": "passem pelo meio do mar em seco",
       "feedbackCorrect": "Paulo lê a travessia como figura do batismo: todos passaram pelo mar e foram batizados.",
       "feedbackWrong": {
-        "a": "Paulo insiste em \"todos\": todos atravessaram o mar.",
-        "c": "Paulo não fala de batalha; fala do povo inteiro passando pelo mar."
+        "a": "Paulo não fala de batalha; fala do povo inteiro passando pelo mar.",
+        "c": "Paulo insiste em \"todos\": todos atravessaram o mar."
       },
       "hint": "Veja o que Paulo diz que aconteceu \"na nuvem e no mar\".",
       "learningObjective": "Ligar a travessia do mar à leitura que o NT faz dela.",

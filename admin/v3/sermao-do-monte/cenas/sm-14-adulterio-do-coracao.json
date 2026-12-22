@@ -185,24 +185,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não cometerás adultério"
+          "text": "foi dito"
         },
         {
           "id": "b",
-          "text": "aos antigos"
+          "text": "Não cometerás adultério"
         },
         {
           "id": "c",
-          "text": "foi dito"
+          "text": "aos antigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não cometerás adultério",
       "feedbackCorrect": "Jesus parte do mandamento conhecido para mostrar a raiz dele no coração.",
       "feedbackWrong": {
-        "b": "Isso é a quem o mandamento foi transmitido antigamente.",
-        "c": "Isso introduz a citação, não é o mandamento citado."
+        "a": "Isso introduz a citação, não é o mandamento citado.",
+        "c": "Isso é a quem o mandamento foi transmitido antigamente."
       },
       "hint": "Procure a ordem curta citada por Jesus.",
       "learningObjective": "Identificar o mandamento de partida em 5:27.",
@@ -225,7 +225,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Com intenção de atravessar a rua"
+          "text": "Com intenção impura ao olhar"
         },
         {
           "id": "b",
@@ -237,17 +237,17 @@
         },
         {
           "id": "d",
-          "text": "Com intenção impura ao olhar"
+          "text": "Com intenção de atravessar a rua"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "olhar para uma mulher com intenção impura",
       "feedbackCorrect": "Não é ver por acaso: é olhar alimentando desejo que trai a aliança.",
       "feedbackWrong": {
-        "a": "A cena não é de rua, mas do coração diante de Deus.",
         "b": "Cumprimento comum não é o olhar descrito por Jesus.",
-        "c": "Ensinar não é o contexto desse versículo do Sermão."
+        "c": "Ensinar não é o contexto desse versículo do Sermão.",
+        "d": "A cena não é de rua, mas do coração diante de Deus."
       },
       "hint": "Veja o adjetivo que qualifica a intenção.",
       "learningObjective": "Observar a intenção citada em 5:28.",
@@ -315,11 +315,11 @@
       "options": [
         {
           "id": "a",
-          "text": "mercado"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "mercado"
         },
         {
           "id": "c",
@@ -331,8 +331,8 @@
       "evidenceSpan": "em seu coração",
       "feedbackCorrect": "Jesus trata o interior como lugar real de fidelidade ou de traição.",
       "feedbackWrong": {
-        "a": "Lugar público não é o foco dessa frase de Jesus.",
-        "b": "A cena não é de culto, mas do desejo alimentado."
+        "a": "A cena não é de culto, mas do desejo alimentado.",
+        "b": "Lugar público não é o foco dessa frase de Jesus."
       },
       "hint": "Pense no lugar que só Deus enxerga por completo.",
       "learningObjective": "Lembrar onde o adultério começa em 5:28.",
@@ -367,20 +367,20 @@
         },
         {
           "id": "b",
-          "text": "Olhar: só aparece em Mateus 5:28"
+          "text": "Coração: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Coração: a palavra aparece nos dois versos"
+          "text": "Olhar: só aparece em Mateus 5:28"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em seu coração",
       "feedbackCorrect": "Coração aparece nos dois versos: o desejo nasce dentro, e Provérbios manda guardá-lo.",
       "feedbackWrong": {
         "a": "Adultério está só em Mateus 5:28. Procure a palavra que está nos dois versos.",
-        "b": "Olhar está só em Mateus 5:28. Procure a palavra que está nos dois versos."
+        "c": "Olhar está só em Mateus 5:28. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense no lugar de onde nascem as ações.",
       "learningObjective": "Ligar o desejo do coração ao cuidado com ele.",
@@ -456,7 +456,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eu, porém"
+          "text": "uma mulher"
         },
         {
           "id": "b",
@@ -464,7 +464,7 @@
         },
         {
           "id": "c",
-          "text": "uma mulher"
+          "text": "Eu, porém"
         }
       ],
       "correctOptionId": "b",
@@ -472,8 +472,8 @@
       "evidenceSpan": "em seu coração",
       "feedbackCorrect": "O lugar nomeado por Jesus explica por que olho e mão entram no ensino.",
       "feedbackWrong": {
-        "a": "Isso introduz a palavra de Jesus, não localiza o pecado.",
-        "c": "Ela é a pessoa olhada, não o lugar do adultério interior."
+        "a": "Ela é a pessoa olhada, não o lugar do adultério interior.",
+        "c": "Isso introduz a palavra de Jesus, não localiza o pecado."
       },
       "hint": "Procure o lugar interior no fim do versículo.",
       "learningObjective": "Reconhecer o lugar do adultério interior.",
@@ -496,29 +496,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra a seriedade de cortar o que alimenta o desejo"
-        },
-        {
-          "id": "b",
-          "text": "Troca o coração por cirurgia literal obrigatória"
-        },
-        {
-          "id": "c",
           "text": "Limita o pecado a quem foi visto por outros"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Dispensa guardar os olhos de quem já crê"
+        },
+        {
+          "id": "c",
+          "text": "Mostra a seriedade de cortar o que alimenta o desejo"
+        },
+        {
+          "id": "d",
+          "text": "Troca o coração por cirurgia literal obrigatória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "te faz tropeçar",
       "feedbackCorrect": "Olho e mão são imagens radicais de cortar acessos ao pecado do coração.",
       "feedbackWrong": {
-        "b": "O foco continua no coração; a imagem é de urgência, não receita.",
-        "c": "Deus vê o coração mesmo quando ninguém mais vê.",
-        "d": "Guardar o olhar é justamente o ponto de 5:28–29."
+        "a": "Deus vê o coração mesmo quando ninguém mais vê.",
+        "b": "Guardar o olhar é justamente o ponto de 5:28–29.",
+        "d": "O foco continua no coração; a imagem é de urgência, não receita."
       },
       "hint": "Pergunte o que olho e mão alimentam no coração.",
       "learningObjective": "Relacionar desejo interior e corte radical.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pé"
+          "text": "olho"
         },
         {
           "id": "b",
@@ -594,16 +594,16 @@
         },
         {
           "id": "c",
-          "text": "olho"
+          "text": "pé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Se o teu olho direito",
       "feedbackCorrect": "O olho vem primeiro porque o ensino nasceu do olhar com intenção impura.",
       "feedbackWrong": {
-        "a": "Pé não aparece aqui; a mão vem no versículo seguinte.",
-        "b": "Ouvido não é citado nessa imagem de Jesus."
+        "b": "Ouvido não é citado nessa imagem de Jesus.",
+        "c": "Pé não aparece aqui; a mão vem no versículo seguinte."
       },
       "hint": "Volte ao sentido ligado ao olhar de 5:28.",
       "learningObjective": "Lembrar a primeira imagem radical de 5:29.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aliança com os olhos"
+          "text": "Olhar sem qualquer limite"
         },
         {
           "id": "b",
-          "text": "Desejo alimenta a fidelidade"
+          "text": "Aliança com os olhos"
         },
         {
           "id": "c",
-          "text": "Olhar sem qualquer limite"
+          "text": "Desejo alimenta a fidelidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "olhar para uma mulher com intenção impura",
       "feedbackCorrect": "Jó fala de aliança com os próprios olhos; Jesus guarda o olhar pelo coração.",
       "feedbackWrong": {
-        "b": "Desejo impuro trai a aliança, não a alimenta.",
-        "c": "Os dois textos põem limite santo sobre o olhar."
+        "a": "Os dois textos põem limite santo sobre o olhar.",
+        "c": "Desejo impuro trai a aliança, não a alimenta."
       },
       "hint": "Veja o compromisso que Jó fez com os olhos.",
       "learningObjective": "Relacionar o olhar guardado em Jesus e em Jó.",
@@ -767,11 +767,11 @@
       "options": [
         {
           "id": "a",
-          "text": "É preciso cortar com seriedade o que faz tropeçar"
+          "text": "Quem ninguém viu pecar está livre diante de Deus"
         },
         {
           "id": "b",
-          "text": "Basta evitar o ato se o desejo for alimentado"
+          "text": "É preciso cortar com seriedade o que faz tropeçar"
         },
         {
           "id": "c",
@@ -779,17 +779,17 @@
         },
         {
           "id": "d",
-          "text": "Quem ninguém viu pecar está livre diante de Deus"
+          "text": "Basta evitar o ato se o desejo for alimentado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "te faz tropeçar",
       "feedbackCorrect": "A fidelidade começa cortando acessos ao desejo, com a seriedade que Jesus usa.",
       "feedbackWrong": {
-        "b": "Jesus chama o desejo alimentado de adultério no coração.",
+        "a": "Deus vê o coração mesmo sem plateia humana alguma.",
         "c": "A imagem aponta urgência; o problema tratado é o coração.",
-        "d": "Deus vê o coração mesmo sem plateia humana alguma."
+        "d": "Jesus chama o desejo alimentado de adultério no coração."
       },
       "hint": "Junte o coração de 5:28 com a urgência de 5:29.",
       "learningObjective": "Escolher a interpretação sustentada por 5:27–30.",
@@ -862,20 +862,20 @@
         },
         {
           "id": "b",
-          "text": "divórcio"
+          "text": "herança"
         },
         {
           "id": "c",
-          "text": "herança"
+          "text": "divórcio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deve dar-lhe uma carta de divórcio",
       "feedbackCorrect": "Jesus cita o dito antigo para então proteger a aliança com sua palavra.",
       "feedbackWrong": {
         "a": "Dote não aparece nesse dito retomado por Jesus.",
-        "c": "Herança não é o documento citado por Jesus aqui."
+        "b": "Herança não é o documento citado por Jesus aqui."
       },
       "hint": "Pense no papel que encerrava o casamento no dito.",
       "learningObjective": "Lembrar o documento citado em 5:31.",
@@ -906,24 +906,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Adultério tratado como leve"
+          "text": "Desejo livre sem aliança"
         },
         {
           "id": "b",
-          "text": "Casamento honrado por Deus"
+          "text": "Adultério tratado como leve"
         },
         {
           "id": "c",
-          "text": "Desejo livre sem aliança"
+          "text": "Casamento honrado por Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em seu coração",
       "feedbackCorrect": "Jesus e Hebreus protegem a mesma aliança: honrada no ato e no coração.",
       "feedbackWrong": {
-        "a": "Os dois textos tratam o adultério com seriedade diante de Deus.",
-        "c": "A honra do casamento limita o desejo, não o libera."
+        "a": "A honra do casamento limita o desejo, não o libera.",
+        "b": "Os dois textos tratam o adultério com seriedade diante de Deus."
       },
       "hint": "Veja o valor que Hebreus dá ao casamento.",
       "learningObjective": "Ligar fidelidade do coração e honra do casamento.",

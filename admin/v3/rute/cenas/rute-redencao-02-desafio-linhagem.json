@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "Jessé"
+          "text": "filho"
         },
         {
           "id": "c",
-          "text": "filho"
+          "text": "Jessé"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "chamaram seu nome de Obede",
       "feedbackCorrect": "Esse é o nome do filho de Boaz e Rute.",
       "feedbackWrong": {
-        "b": "Esse nome é da geração seguinte, filho dele.",
-        "c": "Filho é o que ele é, não o nome que recebeu."
+        "b": "Filho é o que ele é, não o nome que recebeu.",
+        "c": "Esse nome é da geração seguinte, filho dele."
       },
       "hint": "Procure o nome do menino.",
       "learningObjective": "Identificar o nome do menino no desfecho.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um rei para governar Belém"
-        },
-        {
-          "id": "b",
-          "text": "Um sacerdote para o templo"
-        },
-        {
-          "id": "c",
           "text": "Um filho na família dela"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Um profeta para julgar Israel"
+        },
+        {
+          "id": "c",
+          "text": "Um sacerdote para o templo"
+        },
+        {
+          "id": "d",
+          "text": "Um rei para governar Belém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A Noemi nasceu um filho",
       "feedbackCorrect": "Para Noemi, o neto é celebrado como filho recebido.",
       "feedbackWrong": {
-        "a": "O rei vem gerações depois, não neste nascimento.",
-        "b": "Nenhum cargo de templo aparece nesta cena.",
-        "d": "Nenhum profeta é anunciado pelas vizinhas."
+        "b": "Nenhum profeta é anunciado pelas vizinhas.",
+        "c": "Nenhum cargo de templo aparece nesta cena.",
+        "d": "O rei vem gerações depois, não neste nascimento."
       },
       "hint": "Ouça a frase das vizinhas sobre Noemi.",
       "learningObjective": "Observar como as vizinhas anunciam o nascimento.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "Perez"
+          "text": "Davi"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "Perez"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "É o nome que fecha o livro e abre o futuro de Israel.",
       "feedbackWrong": {
         "a": "Ele é antepassado do menino, não filho de Jessé.",
-        "b": "Ele abre a lista, não a fecha."
+        "c": "Ele abre a lista, não a fecha."
       },
       "hint": "É o último nome do livro inteiro.",
       "learningObjective": "Lembrar o nome final da genealogia de Rute.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Volta sozinha para Moabe"
+          "text": "Esquecimento da dor passada"
         },
         {
           "id": "c",
-          "text": "Esquecimento da dor passada"
+          "text": "Volta sozinha para Moabe"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "não deixou de te conceder um redentor",
       "feedbackCorrect": "Quem voltou vazia ouve que Deus lhe concedeu um redentor.",
       "feedbackWrong": {
-        "b": "Ela permanece em Belém, agora com família.",
-        "c": "A dor não é apagada: ela é respondida com um neto."
+        "b": "A dor não é apagada: ela é respondida com um neto.",
+        "c": "Ela permanece em Belém, agora com família."
       },
       "hint": "Veja o que Deus concedeu, segundo elas.",
       "learningObjective": "Ligar a celebração à volta vazia de Noemi.",
@@ -440,7 +440,7 @@
       "options": [
         {
           "id": "a",
-          "text": "redentor"
+          "text": "Israel"
         },
         {
           "id": "b",
@@ -448,7 +448,7 @@
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "redentor"
         }
       ],
       "correctOptionId": "b",
@@ -456,8 +456,8 @@
       "evidenceSpan": "que o nome dele seja afamado em Israel",
       "feedbackCorrect": "Elas desejam fama ao nome do menino em Israel.",
       "feedbackWrong": {
-        "a": "Isso é o que Deus concedeu, não o desejo sobre o nome.",
-        "c": "Esse é o povo onde o nome seria conhecido."
+        "a": "Esse é o povo onde o nome seria conhecido.",
+        "c": "Isso é o que Deus concedeu, não o desejo sobre o nome."
       },
       "hint": "Procure o desejo delas sobre o nome dele.",
       "learningObjective": "Identificar o desejo das mulheres sobre o menino.",
@@ -559,24 +559,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Boaz"
+          "text": "Salmon"
         },
         {
           "id": "b",
-          "text": "Obede"
+          "text": "Boaz"
         },
         {
           "id": "c",
-          "text": "Salmon"
+          "text": "Obede"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Boaz gerou Obede",
       "feedbackCorrect": "O parente resgatador é o pai do menino celebrado.",
       "feedbackWrong": {
-        "b": "Ele é o menino gerado, não quem o gerou.",
-        "c": "Ele gerou Boaz, uma geração antes do menino."
+        "a": "Ele gerou Boaz, uma geração antes do menino.",
+        "c": "Ele é o menino gerado, não quem o gerou."
       },
       "hint": "Procure o sujeito do segundo gerou.",
       "learningObjective": "Relacionar o resgatador ao menino da genealogia.",
@@ -599,11 +599,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Levando a família de volta para a terra de Moabe"
+          "text": "Trocando o louvor das mulheres por novo lamento"
         },
         {
           "id": "b",
-          "text": "Trocando o louvor das mulheres por novo lamento"
+          "text": "Encerrando a história sem falar do futuro dele"
         },
         {
           "id": "c",
@@ -611,7 +611,7 @@
         },
         {
           "id": "d",
-          "text": "Encerrando a história sem falar do futuro dele"
+          "text": "Levando a família de volta para a terra de Moabe"
         }
       ],
       "correctOptionId": "c",
@@ -619,9 +619,9 @@
       "evidenceSpan": "chamaram seu nome de Obede",
       "feedbackCorrect": "O redentor celebrado ganha nome e descendência no texto.",
       "feedbackWrong": {
-        "a": "A família se firma em Belém, não volta a Moabe.",
-        "b": "O tom segue de celebração, agora com nome e linhagem.",
-        "d": "O futuro é declarado: pai de Jessé, pai do rei."
+        "a": "O tom segue de celebração, agora com nome e linhagem.",
+        "b": "O futuro é declarado: pai de Jessé, pai do rei.",
+        "d": "A família se firma em Belém, não volta a Moabe."
       },
       "hint": "Veja o que o versículo acrescenta ao louvor.",
       "learningObjective": "Relacionar a celebração ao nome e à linhagem.",
@@ -693,20 +693,20 @@
         },
         {
           "id": "b",
-          "text": "tardio"
+          "text": "bendito"
         },
         {
           "id": "c",
-          "text": "bendito"
+          "text": "tardio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Seja o Senhor bendito",
       "feedbackCorrect": "A resposta à dor de Noemi agora é louvor público.",
       "feedbackWrong": {
         "a": "Elas louvam um Deus que agiu, não distante.",
-        "b": "Nada de atraso é dito: o louvor é pelo presente."
+        "c": "Nada de atraso é dito: o louvor é pelo presente."
       },
       "hint": "É a palavra de louvor que abre a fala.",
       "learningObjective": "Compreender a virada do lamento ao louvor.",
@@ -741,20 +741,20 @@
         },
         {
           "id": "b",
-          "text": "Linhagem registrada também em Lucas"
+          "text": "Uma lista de reis de Moabe"
         },
         {
           "id": "c",
-          "text": "Uma lista de reis de Moabe"
+          "text": "Linhagem registrada também em Lucas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Obede gerou Jessé, e Jessé gerou Davi",
       "feedbackCorrect": "Lucas traz os mesmos nomes na genealogia de Jesus.",
       "feedbackWrong": {
         "a": "Lucas lista gerações; não reconta o nascimento.",
-        "c": "São gerações de Israel, não reis moabitas."
+        "b": "São gerações de Israel, não reis moabitas."
       },
       "hint": "Compare os nomes das duas listas.",
       "learningObjective": "Relacionar as genealogias de Rute e de Lucas.",
@@ -795,7 +795,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Obede"
+          "text": "Jessé"
         },
         {
           "id": "b",
@@ -803,16 +803,16 @@
         },
         {
           "id": "c",
-          "text": "Jessé"
+          "text": "Obede"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "Ele é o pai do rei e filho do menino de Belém.",
       "feedbackWrong": {
-        "a": "Ele é o avô do rei, uma geração antes.",
-        "b": "Ele é o rei gerado, não quem o gerou."
+        "b": "Ele é o rei gerado, não quem o gerou.",
+        "c": "Ele é o avô do rei, uma geração antes."
       },
       "hint": "Procure o sujeito do último gerou.",
       "learningObjective": "Identificar o elo entre Obede e o rei.",
@@ -918,20 +918,20 @@
         },
         {
           "id": "b",
-          "text": "pai de Davi"
+          "text": "deram um nome"
         },
         {
           "id": "c",
-          "text": "deram um nome"
+          "text": "pai de Davi"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pai de Jessé, pai de Davi",
       "feedbackCorrect": "Já no nome dado ao menino, o rei futuro é anunciado.",
       "feedbackWrong": {
         "a": "Isso anuncia o nascimento, não o destino real.",
-        "c": "Isso fala das vizinhas, não do destino do menino."
+        "b": "Isso fala das vizinhas, não do destino do menino."
       },
       "hint": "Procure o nome do rei no fim do versículo.",
       "learningObjective": "Sustentar no texto o destino da linhagem.",
@@ -954,11 +954,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A genealogia foi inventada sem base na história"
+          "text": "Viúvas fiéis não entram nos planos de Deus"
         },
         {
           "id": "b",
-          "text": "Viúvas fiéis não entram nos planos de Deus"
+          "text": "Deus só usa famílias poderosas e numerosas"
         },
         {
           "id": "c",
@@ -966,7 +966,7 @@
         },
         {
           "id": "d",
-          "text": "Deus só usa famílias poderosas e numerosas"
+          "text": "A genealogia foi inventada sem base na história"
         }
       ],
       "correctOptionId": "c",
@@ -974,9 +974,9 @@
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "Da eira de Belém à casa real: a fidelidade frutificou.",
       "feedbackWrong": {
-        "a": "O texto a apresenta como geração real da família.",
-        "b": "É justamente por elas que a linhagem continua.",
-        "d": "A linhagem passa por viúvas e uma estrangeira pobre."
+        "a": "É justamente por elas que a linhagem continua.",
+        "b": "A linhagem passa por viúvas e uma estrangeira pobre.",
+        "d": "O texto a apresenta como geração real da família."
       },
       "hint": "Junte as protagonistas com o fim da lista.",
       "learningObjective": "Escolher a interpretação que o desfecho sustenta.",
@@ -1045,11 +1045,11 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "exército"
         },
         {
           "id": "c",
@@ -1061,8 +1061,8 @@
       "evidenceSpan": "não deixou de te conceder um redentor",
       "feedbackCorrect": "A palavra resume o livro: Deus não a deixou sem resgate.",
       "feedbackWrong": {
-        "a": "Nenhum exército é concedido nesta celebração.",
-        "b": "Trono só virá com Davi, gerações depois dela."
+        "a": "Trono só virá com Davi, gerações depois dela.",
+        "b": "Nenhum exército é concedido nesta celebração."
       },
       "hint": "É a palavra-chave de toda a história dela.",
       "learningObjective": "Lembrar o termo que resume o desfecho de Noemi.",
@@ -1093,23 +1093,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O fim de toda genealogia"
+          "text": "Jesus raiz e descendente de Davi"
         },
         {
           "id": "b",
-          "text": "Jesus raiz e descendente de Davi"
+          "text": "O fim de toda genealogia"
         },
         {
           "id": "c",
           "text": "Um rei nascido em Moabe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jessé gerou Davi",
       "feedbackCorrect": "Jesus se apresenta como raiz e descendência dessa linhagem.",
       "feedbackWrong": {
-        "a": "A genealogia não termina: ela desemboca em Jesus.",
+        "b": "A genealogia não termina: ela desemboca em Jesus.",
         "c": "O rei nasce em Belém, não em Moabe."
       },
       "hint": "Veja como Jesus se apresenta no fim da Bíblia.",
@@ -1156,24 +1156,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esrom"
+          "text": "gerações"
         },
         {
           "id": "b",
-          "text": "Perez"
+          "text": "Esrom"
         },
         {
           "id": "c",
-          "text": "gerações"
+          "text": "Perez"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as gerações de Perez",
       "feedbackCorrect": "A lista recua até ele antes de andar até Davi.",
       "feedbackWrong": {
-        "a": "Ele é o segundo nome, gerado pelo primeiro.",
-        "c": "Isso é o título da lista, não um nome dela."
+        "a": "Isso é o título da lista, não um nome dela.",
+        "b": "Ele é o segundo nome, gerado pelo primeiro."
       },
       "hint": "Procure onde a lista começa.",
       "learningObjective": "Identificar o ponto de partida da genealogia.",

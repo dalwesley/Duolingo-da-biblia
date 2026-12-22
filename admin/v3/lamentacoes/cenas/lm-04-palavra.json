@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "inimigo"
+          "text": "tempos antigos"
         },
         {
           "id": "b",
-          "text": "tempos antigos"
+          "text": "inimigo"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "cumpriu a Sua palavra",
       "feedbackCorrect": "O Senhor cumpriu a sua palavra: o juízo não foi um acidente sem aviso.",
       "feedbackWrong": {
-        "a": "O inimigo se alegra depois; o que se cumpre é a palavra.",
-        "b": "Os tempos antigos dizem quando a palavra foi proclamada."
+        "a": "Os tempos antigos dizem quando a palavra foi proclamada.",
+        "b": "O inimigo se alegra depois; o que se cumpre é a palavra."
       },
       "hint": "Veja o que o verbo cumpriu alcança.",
       "learningObjective": "Identificar a palavra cumprida no juízo.",
@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A sua riqueza"
-        },
-        {
-          "id": "b",
           "text": "O caminho do exílio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A sua maldade"
+        },
+        {
+          "id": "c",
+          "text": "A sua riqueza"
         },
         {
           "id": "d",
           "text": "Os nomes dos inimigos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não revelaram a tua maldade",
       "feedbackCorrect": "Os profetas esconderam a maldade da cidade com visões falsas e insensatas.",
       "feedbackWrong": {
-        "a": "O texto não fala de riqueza escondida; fala da maldade não revelada.",
-        "b": "O cativeiro foi resultado das visões falsas, não algo revelado.",
+        "a": "O cativeiro foi resultado das visões falsas, não algo revelado.",
+        "c": "O texto não fala de riqueza escondida; fala da maldade não revelada.",
         "d": "Nomes de inimigos não aparecem; o ponto é a maldade oculta."
       },
       "hint": "Leia a primeira parte do versículo.",
@@ -330,11 +330,11 @@
         },
         {
           "id": "b",
-          "text": "sede"
+          "text": "medo"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "sede"
         }
       ],
       "correctOptionId": "a",
@@ -342,8 +342,8 @@
       "evidenceSpan": "desfalecem de fome",
       "feedbackCorrect": "As crianças desfalecem de fome: por elas, a cidade deve levantar as mãos.",
       "feedbackWrong": {
-        "b": "Sede não é citada aqui; as crianças desfalecem de fome.",
-        "c": "O texto nomeia a fome como causa do desfalecimento."
+        "b": "O texto nomeia a fome como causa do desfalecimento.",
+        "c": "Sede não é citada aqui; as crianças desfalecem de fome."
       },
       "hint": "Veja a causa no fim do versículo.",
       "learningObjective": "Lembrar a gravidade da fome na cidade.",
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Cumprir: a mesma raiz nos dois versos"
+          "text": "Tempos antigos: só aparece em Lamentações 2:17"
         },
         {
           "id": "c",
-          "text": "Tempos antigos: só aparece em Lamentações 2:17"
+          "text": "Cumprir: a mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cumpriu a Sua palavra",
       "feedbackCorrect": "Cumprir aparece nos dois versos: Deus cumpre o que disse ao seu povo.",
       "feedbackWrong": {
         "a": "Derrubou está só em Lamentações 2:17. Procure a palavra que está nos dois versos.",
-        "c": "Tempos antigos está só em Lamentações 2:17. Procure a palavra que está nos dois versos."
+        "b": "Tempos antigos está só em Lamentações 2:17. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus fez com a promessa feita.",
       "learningObjective": "Ligar o cumprimento da palavra de Deus em Lamentações 2:17 à oração de Salomão.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A formosura da cidade impede qualquer queda"
-        },
-        {
-          "id": "b",
           "text": "A zombaria prova que os profetas falaram verdade"
         },
         {
+          "id": "b",
+          "text": "A formosura da cidade impede qualquer queda"
+        },
+        {
           "id": "c",
-          "text": "Sem ouvir a verdade, a cidade vira motivo de zombaria"
+          "text": "Quem passa pelo caminho consola a cidade"
         },
         {
           "id": "d",
-          "text": "Quem passa pelo caminho consola a cidade"
+          "text": "Sem ouvir a verdade, a cidade vira motivo de zombaria"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a perfeição da formosura",
       "feedbackCorrect": "Sem a verdade dos profetas, a cidade formosa vira alvo de zombaria.",
       "feedbackWrong": {
-        "a": "A formosura passada não impediu a queda nem a zombaria.",
-        "b": "Os profetas falaram coisas vãs; a zombaria mostra a queda.",
-        "d": "Quem passa aplaude e assobia em zombaria, não em consolo."
+        "a": "Os profetas falaram coisas vãs; a zombaria mostra a queda.",
+        "b": "A formosura passada não impediu a queda nem a zombaria.",
+        "c": "Quem passa aplaude e assobia em zombaria, não em consolo."
       },
       "hint": "Pense no que a cidade deixou de ouvir.",
       "learningObjective": "Relacionar as visões falsas com a zombaria.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fonte"
+          "text": "ribeiro"
         },
         {
           "id": "b",
-          "text": "mar"
+          "text": "fonte"
         },
         {
           "id": "c",
-          "text": "ribeiro"
+          "text": "mar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "corram as tuas lágrimas como um ribeiro",
       "feedbackCorrect": "Lágrimas como um ribeiro, sem descanso: o luto vira clamor contínuo.",
       "feedbackWrong": {
-        "a": "Fonte é imagem de outros textos; aqui as lágrimas correm como ribeiro.",
-        "b": "A imagem do texto compara as lágrimas a outra água corrente."
+        "b": "Fonte é imagem de outros textos; aqui as lágrimas correm como ribeiro.",
+        "c": "A imagem do texto compara as lágrimas a outra água corrente."
       },
       "hint": "Veja a comparação do versículo.",
       "learningObjective": "Compreender a intensidade do clamor pedido.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A aliança previa o juízo"
+          "text": "A aliança nunca avisou nada"
         },
         {
           "id": "b",
-          "text": "O juízo cancela a aliança"
+          "text": "A aliança previa o juízo"
         },
         {
           "id": "c",
-          "text": "A aliança nunca avisou nada"
+          "text": "O juízo cancela a aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde os tempos antigos",
       "feedbackCorrect": "A aliança já avisava as maldições para a desobediência: o juízo foi previsto.",
       "feedbackWrong": {
-        "b": "O juízo cumpre a aliança; não a cancela como se nunca existisse.",
-        "c": "Deuteronômio avisa com clareza o que viria sobre a desobediência."
+        "a": "Deuteronômio avisa com clareza o que viria sobre a desobediência.",
+        "c": "O juízo cumpre a aliança; não a cancela como se nunca existisse."
       },
       "hint": "Compare o aviso antigo com o cumprimento.",
       "learningObjective": "Relacionar o juízo de Lamentações com o aviso da aliança.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tempos antigos"
+          "text": "não teve compaixão"
         },
         {
           "id": "b",
-          "text": "Sua palavra"
+          "text": "tempos antigos"
         },
         {
           "id": "c",
-          "text": "não teve compaixão"
+          "text": "Sua palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde os tempos antigos",
       "feedbackCorrect": "A palavra é dos tempos antigos: o juízo foi anunciado muito antes da queda.",
       "feedbackWrong": {
-        "b": "Isso é o que foi cumprido; o tempo da proclamação vem depois.",
-        "c": "Isso descreve a derrubada; o tempo antigo vem antes dela."
+        "a": "Isso descreve a derrubada; o tempo antigo vem antes dela.",
+        "c": "Isso é o que foi cumprido; o tempo da proclamação vem depois."
       },
       "hint": "Procure a marca de tempo.",
       "learningObjective": "Sustentar com o texto a antiguidade da palavra.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O inimigo escreveu sozinho a história"
-        },
-        {
-          "id": "b",
-          "text": "O inimigo se alegra dentro do juízo anunciado"
-        },
-        {
-          "id": "c",
           "text": "A alegria do inimigo prova inocência da cidade"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus perdeu o controle para o inimigo"
+        },
+        {
+          "id": "c",
+          "text": "O inimigo escreveu sozinho a história"
+        },
+        {
+          "id": "d",
+          "text": "O inimigo se alegra dentro do juízo anunciado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cumpriu a Sua palavra",
       "feedbackCorrect": "O inimigo se alegra, mas dentro do que o Senhor anunciou e cumpriu.",
       "feedbackWrong": {
-        "a": "Quem executa o plano e cumpre a palavra é o Senhor.",
-        "c": "A maldade não revelada mostra que a cidade não era inocente.",
-        "d": "O Senhor exalta o poder dos adversários; não perde o controle."
+        "a": "A maldade não revelada mostra que a cidade não era inocente.",
+        "b": "O Senhor exalta o poder dos adversários; não perde o controle.",
+        "c": "Quem executa o plano e cumpre a palavra é o Senhor."
       },
       "hint": "Veja quem cumpre a palavra no versículo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o inimigo.",
@@ -870,24 +870,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pranto"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "pranto"
         },
         {
           "id": "c",
-          "text": "coração"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "derrama, como água, teu coração diante do Senhor",
       "feedbackCorrect": "Derramar o coração diante do Senhor é o clamor de quem ainda pede por vida.",
       "feedbackWrong": {
-        "a": "Pranto acompanha o clamor, mas o que se derrama é o coração.",
-        "b": "Não é silêncio: é clamar e derramar o coração diante dele."
+        "b": "Pranto acompanha o clamor, mas o que se derrama é o coração.",
+        "c": "Não é silêncio: é clamar e derramar o coração diante dele."
       },
       "hint": "Veja a comparação com água.",
       "learningObjective": "Lembrar o clamor do coração diante do Senhor.",

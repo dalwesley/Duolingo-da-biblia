@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pediu um tempo para consultar o faraó"
+          "text": "Respondeu junto que faria tudo que Deus disse"
         },
         {
           "id": "b",
-          "text": "Recusou ouvir Moisés junto ao monte"
-        },
-        {
-          "id": "c",
           "text": "Escolheu um rei para falar por ele"
         },
         {
+          "id": "c",
+          "text": "Pediu um tempo para consultar o faraó"
+        },
+        {
           "id": "d",
-          "text": "Respondeu junto que faria tudo que Deus disse"
+          "text": "Recusou ouvir Moisés junto ao monte"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo o povo respondeu em uníssono: Tudo o que o Senhor disse faremos",
       "feedbackCorrect": "Em uníssono, o povo aceita fazer tudo que o Senhor falou no Sinai.",
       "feedbackWrong": {
-        "a": "O faraó ficou no Egito; a resposta aqui é dada a Deus no monte.",
-        "b": "O povo ouve pelos anciãos e responde aceitando as palavras.",
-        "c": "Nenhuma escolha de rei aparece nesta chegada ao monte Sinai."
+        "b": "Nenhuma escolha de rei aparece nesta chegada ao monte Sinai.",
+        "c": "O faraó ficou no Egito; a resposta aqui é dada a Deus no monte.",
+        "d": "O povo ouve pelos anciãos e responde aceitando as palavras."
       },
       "hint": "Leia a resposta dada por todo o povo.",
       "learningObjective": "Observar a resposta coletiva do povo no Sinai.",
@@ -351,20 +351,20 @@
         },
         {
           "id": "b",
-          "text": "outros"
+          "text": "muitos"
         },
         {
           "id": "c",
-          "text": "muitos"
+          "text": "outros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não terás outros deuses diante de minha presença",
       "feedbackCorrect": "O Deus que libertou Israel não divide seu lugar com nenhum rival.",
       "feedbackWrong": {
         "a": "O texto não abre exceção para rivais considerados bons.",
-        "c": "A questão não é a quantidade, e sim ter qualquer rival dele."
+        "b": "A questão não é a quantidade, e sim ter qualquer rival dele."
       },
       "hint": "Leia a palavra antes de deuses no mandamento.",
       "learningObjective": "Lembrar a exclusividade do primeiro mandamento.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus habita no meio do povo"
+          "text": "Povo termina longe de Deus"
         },
         {
           "id": "b",
-          "text": "Deserto apaga a presença divina"
+          "text": "Deus habita no meio do povo"
         },
         {
           "id": "c",
-          "text": "Povo termina longe de Deus"
+          "text": "Deserto apaga a presença divina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que eu possa habitar no meio deles",
       "feedbackCorrect": "O arco do deserto chega a Deus morando no centro do acampamento.",
       "feedbackWrong": {
-        "b": "Sustento, aliança e santuário mostram presença o caminho todo.",
-        "c": "O fim do arco é presença no meio, não distância de Deus."
+        "a": "O fim do arco é presença no meio, não distância de Deus.",
+        "c": "Sustento, aliança e santuário mostram presença o caminho todo."
       },
       "hint": "Veja onde Deus quer estar com seu povo.",
       "learningObjective": "Ligar o desafio à presença de Deus no meio.",
@@ -611,29 +611,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo se recusa a participar do pedido a Arão"
+          "text": "O povo entrega o próprio ouro para Arão fazer"
         },
         {
           "id": "b",
-          "text": "O ouro é trazido pelos egípcios ao acampamento"
+          "text": "O povo se recusa a participar do pedido a Arão"
         },
         {
           "id": "c",
-          "text": "Arão age escondido, sem o povo entregar nada"
+          "text": "O ouro é trazido pelos egípcios ao acampamento"
         },
         {
           "id": "d",
-          "text": "O povo entrega o próprio ouro para Arão fazer"
+          "text": "Arão age escondido, sem o povo entregar nada"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo o povo tirou os brincos de ouro que tinham nas orelhas",
       "feedbackCorrect": "A queda é coletiva; o povo tira das orelhas e entrega seu ouro.",
       "feedbackWrong": {
-        "a": "O texto afirma que todo o povo tirou e trouxe os brincos.",
-        "b": "O ouro sai das famílias de Israel, não de egípcios visitantes.",
-        "c": "A entrega é aberta e coletiva diante de Arão no acampamento."
+        "b": "O texto afirma que todo o povo tirou e trouxe os brincos.",
+        "c": "O ouro sai das famílias de Israel, não de egípcios visitantes.",
+        "d": "A entrega é aberta e coletiva diante de Arão no acampamento."
       },
       "hint": "Veja de quem são os brincos entregues a Arão.",
       "learningObjective": "Relacionar pedido e participação do povo no ídolo.",
@@ -701,7 +701,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cavalo"
+          "text": "bezerro"
         },
         {
           "id": "b",
@@ -709,16 +709,16 @@
         },
         {
           "id": "c",
-          "text": "bezerro"
+          "text": "cavalo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fez um bezerro fundido",
       "feedbackCorrect": "O ouro do povo vira o animal proclamado deus junto ao monte.",
       "feedbackWrong": {
-        "a": "Cavalos são do exército do faraó, não do ídolo feito por Arão.",
-        "b": "Cordeiro lembra a Páscoa do Egito, não a imagem do deserto."
+        "b": "Cordeiro lembra a Páscoa do Egito, não a imagem do deserto.",
+        "c": "Cavalos são do exército do faraó, não do ídolo feito por Arão."
       },
       "hint": "Leia o animal feito no fim da fabricação.",
       "learningObjective": "Compreender a forma do ídolo no desafio do deserto.",
@@ -749,24 +749,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdócio preso só ao Sinai"
+          "text": "Povo sacerdotal de Deus hoje"
         },
         {
           "id": "b",
-          "text": "Igreja sem missão no mundo"
+          "text": "Sacerdócio preso só ao Sinai"
         },
         {
           "id": "c",
-          "text": "Povo sacerdotal de Deus hoje"
+          "text": "Igreja sem missão no mundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
       "feedbackCorrect": "Pedro toma as palavras do Sinai para o povo de Jesus no mundo.",
       "feedbackWrong": {
-        "a": "Pedro relê o Sinai para a igreja, não o encerra no passado.",
-        "b": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras."
+        "b": "Pedro relê o Sinai para a igreja, não o encerra no passado.",
+        "c": "Nos dois trechos, pertencer a Deus inclui anunciar suas obras."
       },
       "hint": "Veja como Pedro chama o povo de Deus.",
       "learningObjective": "Relacionar a vocação do Sinai com a igreja.",
@@ -807,24 +807,24 @@
       "options": [
         {
           "id": "a",
-          "text": "manhã"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "murmurações"
+          "text": "manhã"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "murmurações"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela manhã vereis a glória do Senhor",
       "feedbackCorrect": "Deus responde à queixa mostrando sua presença gloriosa ao povo.",
       "feedbackWrong": {
-        "a": "Isso marca o momento do dia, não o que Deus mostrará de si.",
-        "b": "Isso é o que Deus ouviu do povo, não o que ele mostrará."
+        "b": "Isso marca o momento do dia, não o que Deus mostrará de si.",
+        "c": "Isso é o que Deus ouviu do povo, não o que ele mostrará."
       },
       "hint": "Procure o que Deus mostrará de si mesmo.",
       "learningObjective": "Reconhecer a presença de Deus na provisão.",
@@ -926,24 +926,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pais"
-        },
-        {
-          "id": "b",
           "text": "filhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "zeloso"
+        },
+        {
+          "id": "c",
+          "text": "pais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou um Deus zeloso",
       "feedbackCorrect": "Deus guarda com zelo o amor do povo que ele libertou da servidão.",
       "feedbackWrong": {
-        "a": "Isso aparece na visita da maldade citada, não no nome de Deus.",
-        "b": "Isso também é citado no juízo, não em como Deus se chama."
+        "a": "Isso também é citado no juízo, não em como Deus se chama.",
+        "c": "Isso aparece na visita da maldade citada, não no nome de Deus."
       },
       "hint": "Leia como Deus descreve a si mesmo.",
       "learningObjective": "Sustentar com o texto o zelo de Deus.",
@@ -966,7 +966,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A aliança apaga a memória da libertação do Egito"
+          "text": "Israel conquista Deus por sua força e tamanho"
         },
         {
           "id": "b",
@@ -974,11 +974,11 @@
         },
         {
           "id": "c",
-          "text": "Israel conquista Deus por sua força e tamanho"
+          "text": "Pertencer a Deus é privilégio sem nenhuma missão"
         },
         {
           "id": "d",
-          "text": "Pertencer a Deus é privilégio sem nenhuma missão"
+          "text": "A aliança apaga a memória da libertação do Egito"
         }
       ],
       "correctOptionId": "b",
@@ -986,9 +986,9 @@
       "evidenceSpan": "como os levei sobre asas de águia e os trouxe até Mim",
       "feedbackCorrect": "Asas de águia vêm antes do ouvir e guardar pedidos ao povo liberto.",
       "feedbackWrong": {
-        "a": "A aliança nasce justamente lembrando o que Deus fez no Egito.",
-        "c": "O fundamento é a ação de Deus, não a força ou tamanho de Israel.",
-        "d": "Reino de sacerdotes é missão, não privilégio fechado no povo."
+        "a": "O fundamento é a ação de Deus, não a força ou tamanho de Israel.",
+        "c": "Reino de sacerdotes é missão, não privilégio fechado no povo.",
+        "d": "A aliança nasce justamente lembrando o que Deus fez no Egito."
       },
       "hint": "Veja a ordem entre carregar o povo e propor aliança.",
       "learningObjective": "Escolher a interpretação sobre libertação e propósito.",
@@ -1062,20 +1062,20 @@
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "aliança"
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e guardarem a minha aliança",
       "feedbackCorrect": "Ouvir e guardar marcam o povo que pertence a Deus entre as nações.",
       "feedbackWrong": {
         "a": "O monte é lugar do encontro, não o compromisso a guardar.",
-        "b": "A terra toda já é de Deus; o povo guarda outro compromisso."
+        "c": "A terra toda já é de Deus; o povo guarda outro compromisso."
       },
       "hint": "Leia o segundo compromisso pedido ao povo.",
       "learningObjective": "Lembrar o centro da vocação no Sinai.",
@@ -1110,20 +1110,20 @@
         },
         {
           "id": "b",
-          "text": "Deus habita entre os humanos"
+          "text": "Tenda troca a presença divina"
         },
         {
           "id": "c",
-          "text": "Tenda troca a presença divina"
+          "text": "Deus habita entre os humanos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu possa habitar no meio deles",
       "feedbackCorrect": "João diz que o Verbo se fez carne e habitou entre nós com glória.",
       "feedbackWrong": {
         "a": "João mostra Deus vindo morar entre nós, não desistindo disso.",
-        "c": "A tenda apontava presença; em Jesus, Deus vem em pessoa ao mundo."
+        "b": "A tenda apontava presença; em Jesus, Deus vem em pessoa ao mundo."
       },
       "hint": "Veja o verbo de morar usado por João.",
       "learningObjective": "Ligar o tabernáculo à vinda de Jesus.",
@@ -1169,24 +1169,24 @@
       "options": [
         {
           "id": "a",
-          "text": "bordadura de ouro"
+          "text": "ouro puro"
         },
         {
           "id": "b",
-          "text": "seu redor"
+          "text": "bordadura de ouro"
         },
         {
           "id": "c",
-          "text": "ouro puro"
+          "text": "seu redor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a cobrirás com ouro puro; tanto por dentro como por fora a cobrirás",
       "feedbackCorrect": "O móvel central do santuário é revestido do metal mais refinado.",
       "feedbackWrong": {
-        "a": "Isso é o acabamento ao redor, não a cobertura toda da arca.",
-        "b": "Isso indica onde fica a bordadura, não a cobertura da arca."
+        "b": "Isso é o acabamento ao redor, não a cobertura toda da arca.",
+        "c": "Isso indica onde fica a bordadura, não a cobertura da arca."
       },
       "hint": "Procure a cobertura completa da arca santa.",
       "learningObjective": "Sustentar com o texto o cuidado com a arca.",

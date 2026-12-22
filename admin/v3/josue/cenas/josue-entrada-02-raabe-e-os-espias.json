@@ -191,24 +191,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
+          "text": "esta terra"
         },
         {
           "id": "b",
-          "text": "aos homens"
+          "text": "o Senhor"
         },
         {
           "id": "c",
-          "text": "esta terra"
+          "text": "aos homens"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Bem sei que o Senhor vos deu esta terra",
       "feedbackCorrect": "Raabe reconhece: foi o Senhor quem deu a terra ao seu povo.",
       "feedbackWrong": {
-        "b": "Os homens são os espias que ouvem Raabe; quem deu a terra é outro.",
-        "c": "A terra é o presente recebido; quem o deu aparece antes no versículo."
+        "a": "A terra é o presente recebido; quem o deu aparece antes no versículo.",
+        "c": "Os homens são os espias que ouvem Raabe; quem deu a terra é outro."
       },
       "hint": "Procure quem realiza a ação de dar a terra.",
       "learningObjective": "Identificar o Senhor como quem entrega a terra.",
@@ -231,29 +231,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel atravessou o deserto sem ajuda"
-        },
-        {
-          "id": "b",
-          "text": "Deus secou as águas do Mar Vermelho"
-        },
-        {
-          "id": "c",
           "text": "O Egito deixou Israel sair em paz"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Israel atravessou o deserto sem ajuda"
+        },
+        {
+          "id": "c",
           "text": "Moisés abriu um caminho nas montanhas"
+        },
+        {
+          "id": "d",
+          "text": "Deus secou as águas do Mar Vermelho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o Senhor secou as águas do Mar Vermelho",
       "feedbackCorrect": "A notícia do Mar Vermelho seco chegou a Jericó e espalhou pavor.",
       "feedbackWrong": {
-        "a": "Raabe atribui a travessia ao Senhor, e não ao esforço de Israel.",
-        "c": "O texto fala do mar seco diante do povo, não de uma saída em paz.",
-        "d": "O que Raabe cita são as águas do Mar Vermelho, não montanhas."
+        "a": "O texto fala do mar seco diante do povo, não de uma saída em paz.",
+        "b": "Raabe atribui a travessia ao Senhor, e não ao esforço de Israel.",
+        "c": "O que Raabe cita são as águas do Mar Vermelho, não montanhas."
       },
       "hint": "Veja o feito de Deus que Raabe cita primeiro.",
       "learningObjective": "Observar a notícia do êxodo que alcançou Raabe.",
@@ -325,11 +325,11 @@
         },
         {
           "id": "b",
-          "text": "animados"
+          "text": "armados"
         },
         {
           "id": "c",
-          "text": "armados"
+          "text": "animados"
         }
       ],
       "correctOptionId": "a",
@@ -337,8 +337,8 @@
       "evidenceSpan": "todos os moradores da terra estão desmaiados",
       "feedbackCorrect": "Diante do que Deus fez, os moradores da terra perderam o ânimo.",
       "feedbackWrong": {
-        "b": "É o contrário: o coração deles desmaiou de medo.",
-        "c": "O texto não fala de preparo para guerra, e sim de pavor."
+        "b": "O texto não fala de preparo para guerra, e sim de pavor.",
+        "c": "É o contrário: o coração deles desmaiou de medo."
       },
       "hint": "Veja o efeito do pavor sobre os moradores.",
       "learningObjective": "Lembrar o estado dos moradores diante de Israel.",
@@ -369,24 +369,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Desmaiou: o coração cai diante do medo"
-        },
-        {
-          "id": "b",
           "text": "Ânimo: falta coragem a Jericó"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus: só o Senhor é Deus, nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Desmaiou: o coração cai diante do medo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é Deus acima nos céus e embaixo na terra",
       "feedbackCorrect": "Deus aparece nos dois versos: só o Senhor é Deus em cima e embaixo.",
       "feedbackWrong": {
-        "a": "Desmaiou aparece só em Josué 2:11. Procure a palavra que está nos dois versos.",
-        "b": "Ânimo aparece só em Josué 2:11. Procure a palavra que está nos dois versos."
+        "a": "Ânimo aparece só em Josué 2:11. Procure a palavra que está nos dois versos.",
+        "c": "Desmaiou aparece só em Josué 2:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem é Deus em cima e embaixo.",
       "learningObjective": "Ligar o medo de Jericó ao único Deus, que reina em cima e embaixo.",
@@ -506,25 +506,25 @@
         },
         {
           "id": "b",
-          "text": "Raabe ignora as notícias sobre Israel"
-        },
-        {
-          "id": "c",
           "text": "O passado de Israel não afeta Jericó"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O que Deus fez gera medo e fé hoje"
+        },
+        {
+          "id": "d",
+          "text": "Raabe ignora as notícias sobre Israel"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pois ouvimos que o Senhor secou as águas do Mar Vermelho",
       "feedbackCorrect": "As obras passadas de Deus chegam como notícia e produzem efeito em Jericó.",
       "feedbackWrong": {
         "a": "O medo citado é do agir de Deus, não do número de soldados.",
-        "b": "Raabe repete em detalhes o que ouviu sobre Deus e Israel.",
-        "c": "Raabe mostra o contrário: o passado de Israel apavora Jericó hoje."
+        "b": "Raabe mostra o contrário: o passado de Israel apavora Jericó hoje.",
+        "d": "Raabe repete em detalhes o que ouviu sobre Deus e Israel."
       },
       "hint": "Pense no caminho que as notícias fizeram até Jericó.",
       "learningObjective": "Relacionar as obras passadas de Deus aos seus efeitos presentes.",
@@ -592,24 +592,24 @@
       "options": [
         {
           "id": "a",
-          "text": "secou"
+          "text": "cobriu"
         },
         {
           "id": "b",
-          "text": "agitou"
+          "text": "secou"
         },
         {
           "id": "c",
-          "text": "cobriu"
+          "text": "agitou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor secou as águas do Mar Vermelho",
       "feedbackCorrect": "A notícia que apavora Jericó é a do mar seco para Israel passar.",
       "feedbackWrong": {
-        "b": "O texto fala de águas secas para a travessia, não de agitação.",
-        "c": "As águas não cobrem Israel; Deus as seca diante do povo."
+        "a": "As águas não cobrem Israel; Deus as seca diante do povo.",
+        "c": "O texto fala de águas secas para a travessia, não de agitação."
       },
       "hint": "Veja o verbo ligado às águas na fala de Raabe.",
       "learningObjective": "Compreender o feito de Deus que Raabe relembra.",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Raabe acolhida pela fé"
-        },
-        {
-          "id": "b",
           "text": "Jericó salva pelas muralhas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espias salvos pela esperteza"
+        },
+        {
+          "id": "c",
+          "text": "Raabe acolhida pela fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor, o vosso Deus, é Deus",
       "feedbackCorrect": "Hebreus lê a história de Raabe como fé que acolhe e confia em Deus.",
       "feedbackWrong": {
-        "b": "As muralhas não salvam Jericó nem são o tema de Hebreus aqui.",
-        "c": "Hebreus destaca a fé de Raabe, não a esperteza dos espias."
+        "a": "As muralhas não salvam Jericó nem são o tema de Hebreus aqui.",
+        "b": "Hebreus destaca a fé de Raabe, não a esperteza dos espias."
       },
       "hint": "Veja como Hebreus resume a atitude de Raabe.",
       "learningObjective": "Relacionar a confissão de Raabe à fé lembrada em Hebreus.",
@@ -733,24 +733,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vossa presença"
+          "text": "nosso coração"
         },
         {
           "id": "b",
-          "text": "é Deus"
+          "text": "vossa presença"
         },
         {
           "id": "c",
-          "text": "nosso coração"
+          "text": "é Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor, o vosso Deus, é Deus acima nos céus",
       "feedbackCorrect": "Raabe não só teme: ela declara quem o Senhor é, nos céus e na terra.",
       "feedbackWrong": {
-        "a": "A presença citada é a de Israel; a fé fala do Senhor como Deus.",
-        "c": "O coração descreve o medo de Jericó; a confissão vem depois."
+        "a": "O coração descreve o medo de Jericó; a confissão vem depois.",
+        "b": "A presença citada é a de Israel; a fé fala do Senhor como Deus."
       },
       "hint": "Procure a declaração sobre quem o Senhor é.",
       "learningObjective": "Sustentar com o texto a fé confessada por Raabe.",
@@ -773,7 +773,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só quem nasceu em Israel pode conhecer Deus"
+          "text": "Quem ouve as obras de Deus pode crer nele"
         },
         {
           "id": "b",
@@ -781,20 +781,20 @@
         },
         {
           "id": "c",
-          "text": "Quem ouve as obras de Deus pode crer nele"
+          "text": "Só quem nasceu em Israel pode conhecer Deus"
         },
         {
           "id": "d",
           "text": "O medo dispensa qualquer confissão de fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor, o vosso Deus, é Deus acima nos céus e embaixo na terra",
       "feedbackCorrect": "De Jericó, Raabe ouve o que Deus fez e o confessa como Deus universal.",
       "feedbackWrong": {
-        "a": "Raabe não nasceu em Israel, e mesmo assim confessa o Senhor.",
         "b": "Ela declara Deus acima nos céus e embaixo na terra: sem fronteiras.",
+        "c": "Raabe não nasceu em Israel, e mesmo assim confessa o Senhor.",
         "d": "O medo de Raabe vem acompanhado de uma confissão clara sobre Deus."
       },
       "hint": "Compare a origem de Raabe com o alcance da sua confissão.",
@@ -913,11 +913,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Espias: a missão deles termina ali"
+          "text": "Jericó: fica de fora da promessa"
         },
         {
           "id": "b",
-          "text": "Jericó: fica de fora da promessa"
+          "text": "Espias: a missão deles termina ali"
         },
         {
           "id": "c",
@@ -929,8 +929,8 @@
       "evidenceSpan": "o Senhor vos deu esta terra",
       "feedbackCorrect": "A terra prometida chega a Raabe, que vive no meio de Israel.",
       "feedbackWrong": {
-        "a": "Espias não liga os dois textos. Procure o que Deus dá e o que se cumpre.",
-        "b": "Jericó não é deixada de fora: procure a promessa que chega a alguém."
+        "a": "Jericó não é deixada de fora: procure a promessa que chega a alguém.",
+        "b": "Espias não liga os dois textos. Procure o que Deus dá e o que se cumpre."
       },
       "hint": "Veja o que Deus disse que daria e o que aconteceu depois.",
       "learningObjective": "Ligar a terra que Deus dá à acolhida de Raabe no meio de Israel.",

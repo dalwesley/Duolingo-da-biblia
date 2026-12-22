@@ -204,23 +204,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ofertas pacíficas"
+          "text": "o holocausto"
         },
         {
           "id": "b",
-          "text": "o holocausto"
+          "text": "ofertas pacíficas"
         },
         {
           "id": "c",
           "text": "Tragam-me aqui"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E ele ofereceu o holocausto",
       "feedbackCorrect": "Saul manda trazer as ofertas e ele mesmo oferece o holocausto.",
       "feedbackWrong": {
-        "a": "As ofertas pacíficas são pedidas, mas o texto destaca o que ele ofereceu.",
+        "b": "As ofertas pacíficas são pedidas, mas o texto destaca o que ele ofereceu.",
         "c": "Essa é a ordem de Saul, não o nome da oferta apresentada."
       },
       "hint": "Leia o fim do versículo.",
@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Como insensata"
+          "text": "Como prudente"
         },
         {
           "id": "b",
@@ -252,21 +252,21 @@
         },
         {
           "id": "c",
-          "text": "Como prudente"
+          "text": "Como tardia apenas"
         },
         {
           "id": "d",
-          "text": "Como tardia apenas"
+          "text": "Como insensata"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Você agiu de forma insensata",
       "feedbackCorrect": "Samuel chama a atitude de insensata porque Saul não guardou o mandamento de Deus.",
       "feedbackWrong": {
+        "a": "Samuel não elogia a prudência; ele repreende o rei.",
         "b": "A questão não é coragem, mas não guardar a ordem de Deus.",
-        "c": "Samuel não elogia a prudência; ele repreende o rei.",
-        "d": "O problema não é só demora, é desobedecer ao mandamento."
+        "c": "O problema não é só demora, é desobedecer ao mandamento."
       },
       "hint": "Veja o adjetivo que Samuel usa.",
       "learningObjective": "Observar a avaliação de Samuel sobre Saul.",
@@ -382,7 +382,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Holocausto: a mesma palavra nos dois versos"
+          "text": "Tragam: Saul manda trazer as ofertas"
         },
         {
           "id": "b",
@@ -390,16 +390,16 @@
         },
         {
           "id": "c",
-          "text": "Tragam: Saul manda trazer as ofertas"
+          "text": "Holocausto: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ofereceu o holocausto",
       "feedbackCorrect": "Holocausto aparece nos dois versos: Saul oferece o que Samuel mandou esperar para oferecer.",
       "feedbackWrong": {
-        "b": "Esperar está só em 1 Samuel 10:8. Procure a palavra que está nos dois versos.",
-        "c": "Tragam está só em 1 Samuel 13:9. Procure a palavra que está nos dois versos."
+        "a": "Tragam está só em 1 Samuel 13:9. Procure a palavra que está nos dois versos.",
+        "b": "Esperar está só em 1 Samuel 10:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Saul oferece sem esperar.",
       "learningObjective": "Ligar o holocausto oferecido por Saul ao holocausto que Samuel mandou esperar.",
@@ -475,7 +475,7 @@
       "options": [
         {
           "id": "a",
-          "text": "por isso"
+          "text": "circunstâncias"
         },
         {
           "id": "b",
@@ -483,16 +483,16 @@
         },
         {
           "id": "c",
-          "text": "circunstâncias"
+          "text": "por isso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por isso, impulsionado pelas circunstâncias, ofereci holocaustos",
       "feedbackCorrect": "A expressão mostra a decisão como consequência do medo que Saul descreve.",
       "feedbackWrong": {
-        "b": "Essa palavra marca o tempo imaginado por Saul, não a ligação de causa.",
-        "c": "Essa palavra descreve a pressão, mas a ligação vem antes dela."
+        "a": "Essa palavra descreve a pressão, mas a ligação vem antes dela.",
+        "b": "Essa palavra marca o tempo imaginado por Saul, não a ligação de causa."
       },
       "hint": "Procure a ligação entre o medo e a oferta.",
       "learningObjective": "Reconhecer a marca de causa na fala de Saul.",
@@ -515,28 +515,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Samuel culpa apenas o povo"
+          "text": "Samuel vê desobediência ao mandamento"
         },
         {
           "id": "b",
-          "text": "Samuel aprova a pressa do rei"
+          "text": "Samuel culpa apenas o povo"
         },
         {
           "id": "c",
-          "text": "Samuel vê desobediência ao mandamento"
+          "text": "Samuel aprova a pressa do rei"
         },
         {
           "id": "d",
           "text": "Samuel anuncia vitória imediata"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ao não observar o mandamento",
       "feedbackCorrect": "Samuel interpreta a oferta apressada como não guardar o mandamento de Deus.",
       "feedbackWrong": {
-        "a": "A repreensão é dirigida diretamente a Saul.",
-        "b": "Samuel repreende, e não aprova, a atitude do rei.",
+        "b": "A repreensão é dirigida diretamente a Saul.",
+        "c": "Samuel repreende, e não aprova, a atitude do rei.",
         "d": "O anúncio trata do futuro do reino, não de vitória imediata."
       },
       "hint": "Veja o motivo que Samuel dá para a repreensão.",
@@ -605,7 +605,7 @@
       "options": [
         {
           "id": "a",
-          "text": "insensata"
+          "text": "sábia"
         },
         {
           "id": "b",
@@ -613,16 +613,16 @@
         },
         {
           "id": "c",
-          "text": "sábia"
+          "text": "insensata"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Você agiu de forma insensata",
       "feedbackCorrect": "A palavra de Samuel resume a atitude de quem não guardou o mandamento.",
       "feedbackWrong": {
-        "b": "Guardar o mandamento seria fidelidade, e Saul não o guardou.",
-        "c": "Samuel usa justamente o sentido contrário para repreender Saul."
+        "a": "Samuel usa justamente o sentido contrário para repreender Saul.",
+        "b": "Guardar o mandamento seria fidelidade, e Saul não o guardou."
       },
       "hint": "É a avaliação direta que Samuel faz do rei.",
       "learningObjective": "Lembrar a palavra que avalia a atitude de Saul.",
@@ -653,24 +653,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rito apaga qualquer erro"
+          "text": "Pressa agrada a Deus"
         },
         {
           "id": "b",
-          "text": "Obedecer vale mais que rito"
+          "text": "Rito apaga qualquer erro"
         },
         {
           "id": "c",
-          "text": "Pressa agrada a Deus"
+          "text": "Obedecer vale mais que rito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao não observar o mandamento",
       "feedbackCorrect": "Nos dois textos, Deus valoriza a vida obediente acima do gesto religioso apressado.",
       "feedbackWrong": {
-        "a": "A repreensão a Saul mostra que o rito não apaga a desobediência.",
-        "c": "A pressa de Saul é repreendida, não elogiada."
+        "a": "A pressa de Saul é repreendida, não elogiada.",
+        "b": "A repreensão a Saul mostra que o rito não apaga a desobediência."
       },
       "hint": "Compare o valor do sacrifício com o de agir bem.",
       "learningObjective": "Relacionar a repreensão a Saul com o ensino de Provérbios.",
@@ -746,24 +746,24 @@
       "options": [
         {
           "id": "a",
-          "text": "incircuncisos"
-        },
-        {
-          "id": "b",
           "text": "com poucos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "guarnição"
+        },
+        {
+          "id": "c",
+          "text": "incircuncisos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em livrar com muitos ou com poucos",
       "feedbackCorrect": "Jônatas crê que Deus pode livrar até com poucos, ao contrário do medo de Saul.",
       "feedbackWrong": {
-        "a": "Essa palavra descreve os filisteus, não a confiança de Jônatas.",
-        "c": "A guarnição é o alvo da travessia, não o motivo da confiança."
+        "b": "A guarnição é o alvo da travessia, não o motivo da confiança.",
+        "c": "Essa palavra descreve os filisteus, não a confiança de Jônatas."
       },
       "hint": "Procure o fim da frase sobre livrar.",
       "learningObjective": "Sustentar no texto a confiança de Jônatas.",
@@ -790,24 +790,24 @@
         },
         {
           "id": "b",
-          "text": "O povo escolherá livremente outro rei"
+          "text": "Deus busca um homem segundo seu coração"
         },
         {
           "id": "c",
-          "text": "Deus busca um homem segundo seu coração"
+          "text": "O povo escolherá livremente outro rei"
         },
         {
           "id": "d",
           "text": "O reino continua firme sem mudanças"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor já buscou para Si um homem que lhe agrada",
       "feedbackCorrect": "Samuel anuncia um reino que não fica e um novo líder buscado pelo próprio Deus.",
       "feedbackWrong": {
         "a": "Samuel continua profeta; ele não assume o trono.",
-        "b": "Quem busca o novo líder é Deus, não uma escolha livre do povo.",
+        "c": "Quem busca o novo líder é Deus, não uma escolha livre do povo.",
         "d": "O texto diz que o reino de Saul não subsistirá."
       },
       "hint": "Veja quem Deus já buscou para o seu povo.",
@@ -876,11 +876,11 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "palácio"
         },
         {
           "id": "b",
-          "text": "palácio"
+          "text": "exército"
         },
         {
           "id": "c",
@@ -892,8 +892,8 @@
       "evidenceSpan": "um homem que lhe agrada segundo o Seu coração",
       "feedbackCorrect": "O critério de Deus para o novo líder passa pelo coração, não só pela aparência.",
       "feedbackWrong": {
-        "a": "O texto não coloca força militar como critério do novo líder.",
-        "b": "O palácio nem aparece; o foco está no interior do homem."
+        "a": "O palácio nem aparece; o foco está no interior do homem.",
+        "b": "O texto não coloca força militar como critério do novo líder."
       },
       "hint": "É o critério interno que Deus valoriza.",
       "learningObjective": "Lembrar o termo que carrega o critério de Deus.",

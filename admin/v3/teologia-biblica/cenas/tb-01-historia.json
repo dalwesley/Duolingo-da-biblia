@@ -190,24 +190,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nos Profetas"
-        },
-        {
-          "id": "b",
           "text": "Lei de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nos Salmos"
+        },
+        {
+          "id": "c",
+          "text": "nos Profetas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nos Profetas e nos Salmos",
       "feedbackCorrect": "A lista termina com os Salmos, depois da Lei e dos Profetas.",
       "feedbackWrong": {
-        "a": "Os Profetas vêm no meio da lista.",
-        "b": "A Lei de Moisés abre a lista, não a fecha."
+        "a": "A Lei de Moisés abre a lista, não a fecha.",
+        "c": "Os Profetas vêm no meio da lista."
       },
       "hint": "Leia a lista até o fim.",
       "learningObjective": "Identificar a ordem das partes das Escrituras.",
@@ -320,24 +320,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aparecesse"
-        },
-        {
-          "id": "b",
           "text": "ressuscitasse"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "voltasse"
+        },
+        {
+          "id": "c",
+          "text": "aparecesse"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ressuscitasse dos mortos no terceiro dia",
       "feedbackCorrect": "Estava escrito que ele sofreria e voltaria à vida no terceiro dia.",
       "feedbackWrong": {
-        "a": "O texto fala de voltar dos mortos, não só aparecer.",
-        "c": "A palavra do texto é mais forte que apenas voltar."
+        "b": "A palavra do texto é mais forte que apenas voltar.",
+        "c": "O texto fala de voltar dos mortos, não só aparecer."
       },
       "hint": "Veja o que devia acontecer no terceiro dia.",
       "learningObjective": "Lembrar o anúncio da ressurreição no terceiro dia.",
@@ -372,20 +372,20 @@
         },
         {
           "id": "b",
-          "text": "Profetas: aparecem nos dois versos"
+          "text": "Manifestou: Deus se mostra de forma nova"
         },
         {
           "id": "c",
-          "text": "Manifestou: Deus se mostra de forma nova"
+          "text": "Profetas: aparecem nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nos Profetas e nos Salmos",
       "feedbackCorrect": "Profetas aparece nos dois versos: a lei e os profetas são testemunhas.",
       "feedbackWrong": {
         "a": "Cumpra está só em Lucas 24:44. Procure a palavra que está nos dois versos.",
-        "c": "Manifestou está só em Romanos 3:21. Procure a palavra que está nos dois versos."
+        "b": "Manifestou está só em Romanos 3:21. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem dá testemunho junto com a lei.",
       "learningObjective": "Ligar o testemunho da lei e dos profetas nos dois textos.",
@@ -465,20 +465,20 @@
         },
         {
           "id": "b",
-          "text": "para que"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que pudessem compreender as Escrituras",
       "feedbackCorrect": "A expressão mostra o fim da ação, que eles compreendessem.",
       "feedbackWrong": {
         "a": "Isso é o que eles compreenderiam, não a marca de fim.",
-        "c": "Essa palavra marca o momento, não o fim da ação."
+        "b": "Essa palavra marca o momento, não o fim da ação."
       },
       "hint": "Procure a expressão antes de compreenderem.",
       "learningObjective": "Reconhecer a marca de propósito no texto.",
@@ -639,11 +639,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé dispensa as Escrituras"
+          "text": "Ressurreição só espiritual"
         },
         {
           "id": "b",
-          "text": "Ressurreição só espiritual"
+          "text": "A fé dispensa as Escrituras"
         },
         {
           "id": "c",
@@ -655,8 +655,8 @@
       "evidenceSpan": "o Cristo sofresse e ressuscitasse dos mortos",
       "feedbackCorrect": "Paulo repete o mesmo resumo, conforme as Escrituras.",
       "feedbackWrong": {
-        "a": "Paulo insiste que tudo foi conforme as Escrituras.",
-        "b": "Os dois textos falam de morte e ressurreição reais."
+        "a": "Os dois textos falam de morte e ressurreição reais.",
+        "b": "Paulo insiste que tudo foi conforme as Escrituras."
       },
       "hint": "Compare sofrimento e terceiro dia nos dois textos.",
       "learningObjective": "Relacionar o resumo de Lucas ao de Paulo.",
@@ -732,23 +732,23 @@
       "options": [
         {
           "id": "a",
-          "text": "seu nome"
+          "text": "todas as nações"
         },
         {
           "id": "b",
-          "text": "todas as nações"
+          "text": "seu nome"
         },
         {
           "id": "c",
           "text": "por Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a todas as nações, começando por Jerusalém",
       "feedbackCorrect": "A mensagem começa em Jerusalém e alcança todos os povos.",
       "feedbackWrong": {
-        "a": "Isso diz em nome de quem se proclama, não até onde.",
+        "b": "Isso diz em nome de quem se proclama, não até onde.",
         "c": "Jerusalém é o ponto de partida, não o destino final."
       },
       "hint": "Procure o destino mais amplo da proclamação.",
@@ -772,29 +772,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada parte da Bíblia trata de assunto sem ligação"
-        },
-        {
-          "id": "b",
           "text": "Entender a Bíblia dispensa a ajuda de Jesus"
         },
         {
+          "id": "b",
+          "text": "Cada parte da Bíblia trata de assunto sem ligação"
+        },
+        {
           "id": "c",
-          "text": "As Escrituras só contam história antiga do povo"
+          "text": "Jesus é a chave para entender as Escrituras"
         },
         {
           "id": "d",
-          "text": "Jesus é a chave para entender as Escrituras"
+          "text": "As Escrituras só contam história antiga do povo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhes abriu o entendimento para que pudessem compreender as Escrituras",
       "feedbackCorrect": "Jesus abre o entendimento e se mostra no centro dos textos.",
       "feedbackWrong": {
-        "a": "Jesus liga Lei, Profetas e Salmos a si mesmo.",
-        "b": "Os discípulos só compreendem quando ele abre o entendimento.",
-        "c": "Os textos antigos falam a respeito dele, diz Jesus."
+        "a": "Os discípulos só compreendem quando ele abre o entendimento.",
+        "b": "Jesus liga Lei, Profetas e Salmos a si mesmo.",
+        "d": "Os textos antigos falam a respeito dele, diz Jesus."
       },
       "hint": "Compare o papel de Jesus nos dois versículos.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -862,7 +862,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cumpra"
+          "text": "ignore"
         },
         {
           "id": "b",
@@ -870,16 +870,16 @@
         },
         {
           "id": "c",
-          "text": "ignore"
+          "text": "cumpra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "É indispensável que se cumpra tudo",
       "feedbackCorrect": "Tudo o que foi escrito a respeito dele precisa se realizar.",
       "feedbackWrong": {
-        "b": "Não é repetir palavras, é acontecer o prometido.",
-        "c": "O texto afirma o contrário, que tudo se realizará."
+        "a": "O texto afirma o contrário, que tudo se realizará.",
+        "b": "Não é repetir palavras, é acontecer o prometido."
       },
       "hint": "Veja o verbo depois de indispensável que se.",
       "learningObjective": "Lembrar o termo que carrega o cumprimento das Escrituras.",
@@ -910,23 +910,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés sem ligação com Jesus"
+          "text": "Jesus explica tudo sobre si"
         },
         {
           "id": "b",
-          "text": "Jesus explica tudo sobre si"
+          "text": "Moisés sem ligação com Jesus"
         },
         {
           "id": "c",
           "text": "Discípulos entendem sozinhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "na Lei de Moisés, nos Profetas e nos Salmos",
       "feedbackCorrect": "No caminho e depois, Jesus mostra a si mesmo nas Escrituras.",
       "feedbackWrong": {
-        "a": "Jesus começa por Moisés para falar de si mesmo.",
+        "b": "Jesus começa por Moisés para falar de si mesmo.",
         "c": "Nos dois textos é Jesus quem explica as Escrituras."
       },
       "hint": "Veja quem explica e sobre quem ele fala.",

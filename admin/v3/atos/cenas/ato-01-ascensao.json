@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Samaria"
         },
         {
           "id": "b",
-          "text": "confins da terra"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "Samaria"
+          "text": "confins da terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tanto em Jerusalém como em toda a Judéia",
       "feedbackCorrect": "O testemunho começaria na cidade onde eles estavam.",
       "feedbackWrong": {
-        "b": "Os confins são o ponto final do mapa, não o começo.",
-        "c": "Samaria vem depois de Jerusalém e da Judeia no mapa de Jesus."
+        "a": "Samaria vem depois de Jerusalém e da Judeia no mapa de Jesus.",
+        "c": "Os confins são o ponto final do mapa, não o começo."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Identificar onde começa o testemunho.",
@@ -245,25 +245,25 @@
         },
         {
           "id": "b",
-          "text": "Uma nuvem"
-        },
-        {
-          "id": "c",
           "text": "A vista dos discípulos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Dois homens de branco"
+        },
+        {
+          "id": "d",
+          "text": "Uma nuvem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "uma nuvem o encobriu",
       "feedbackCorrect": "Uma nuvem encobriu Jesus enquanto os discípulos observavam.",
       "feedbackWrong": {
         "a": "O texto não fala de céu aberto nesta cena.",
-        "c": "Eles observavam; quem encobre Jesus é a nuvem.",
-        "d": "Os homens de branco surgem depois, ao lado dos discípulos."
+        "b": "Eles observavam; quem encobre Jesus é a nuvem.",
+        "c": "Os homens de branco surgem depois, ao lado dos discípulos."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Observar o relato da ascensão.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "céu"
+          "text": "vista"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "vista"
+          "text": "céu"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "Homens da Galileia, por que vocês estão olhando",
       "feedbackCorrect": "Eles são chamados de homens da Galileia pelos dois de branco.",
       "feedbackWrong": {
-        "a": "Céu é para onde olhavam; a região nomeia os homens.",
-        "c": "Vista é o que perdem de Jesus ao subir."
+        "a": "Vista é o que perdem de Jesus ao subir.",
+        "c": "Céu é para onde olhavam; a região nomeia os homens."
       },
       "hint": "Leia o começo da fala dos dois homens.",
       "learningObjective": "Lembrar a fala dos dois homens.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder: o poder aparece nos dois versos"
-        },
-        {
-          "id": "b",
           "text": "Testemunha: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Confins: a missão chega aos confins"
+        },
+        {
+          "id": "c",
+          "text": "Poder: o poder aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sereis minhas testemunhas",
       "feedbackCorrect": "Testemunha aparece nos dois versos: os discípulos devem dar testemunho da ressurreição.",
       "feedbackWrong": {
-        "a": "Poder está só em Atos 1:8. Procure a palavra que está nos dois versos.",
-        "c": "Confins está só em Atos 1:8. Procure a palavra que está nos dois versos."
+        "b": "Confins está só em Atos 1:8. Procure a palavra que está nos dois versos.",
+        "c": "Poder está só em Atos 1:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem deve ser testemunha.",
       "learningObjective": "Ligar a missão de testemunhar à escolha de uma testemunha da ressurreição.",
@@ -472,11 +472,11 @@
       "options": [
         {
           "id": "a",
-          "text": "água"
+          "text": "Espírito Santo"
         },
         {
           "id": "b",
-          "text": "Espírito Santo"
+          "text": "água"
         },
         {
           "id": "c",
@@ -488,8 +488,8 @@
       "evidenceSpan": "mas vocês serão batizados",
       "feedbackCorrect": "A palavrinha vira o contraste entre água e Espírito.",
       "feedbackWrong": {
-        "a": "A água descreve o batismo de João, não marca o contraste.",
-        "b": "O Espírito é o conteúdo novo; o contraste vem antes dele."
+        "a": "O Espírito é o conteúdo novo; o contraste vem antes dele.",
+        "b": "A água descreve o batismo de João, não marca o contraste."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus recusa as datas e mantém o foco na missão"
-        },
-        {
-          "id": "b",
           "text": "Jesus confirma a data da restauração"
         },
         {
+          "id": "b",
+          "text": "Jesus adia a resposta para depois da ascensão"
+        },
+        {
           "id": "c",
-          "text": "Jesus diz que o reino não virá mais"
+          "text": "Jesus recusa as datas e mantém o foco na missão"
         },
         {
           "id": "d",
-          "text": "Jesus adia a resposta para depois da ascensão"
+          "text": "Jesus diz que o reino não virá mais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não cabe a vocês conhecer os tempos ou as épocas",
       "feedbackCorrect": "Ele não entrega datas; o Pai reservou os tempos à sua autoridade.",
       "feedbackWrong": {
-        "b": "Ele não confirma data alguma na resposta.",
-        "c": "Ele não nega o reino; recusa só conhecer os tempos.",
-        "d": "Não há promessa de revelar a data depois."
+        "a": "Ele não confirma data alguma na resposta.",
+        "b": "Não há promessa de revelar a data depois.",
+        "d": "Ele não nega o reino; recusa só conhecer os tempos."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Relacionar pergunta e resposta sobre o reino.",
@@ -602,11 +602,11 @@
       "options": [
         {
           "id": "a",
-          "text": "poder"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "reino"
+          "text": "poder"
         },
         {
           "id": "c",
@@ -618,8 +618,8 @@
       "evidenceSpan": "que o Pai reservou sob sua exclusiva autoridade",
       "feedbackCorrect": "Os tempos e as épocas ficaram reservados à autoridade do Pai.",
       "feedbackWrong": {
-        "a": "O poder é prometido aos discípulos, não reservado dessa forma.",
-        "b": "A palavra ligada a reservou aparece antes, no plural inicial."
+        "a": "A palavra ligada a reservou aparece antes, no plural inicial.",
+        "b": "O poder é prometido aos discípulos, não reservado dessa forma."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Compreender o limite colocado por Jesus.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Partir direto para Samaria"
-        },
-        {
-          "id": "b",
           "text": "Esperar a promessa do Pai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Testemunhar sem nenhuma espera"
+        },
+        {
+          "id": "c",
+          "text": "Partir direto para Samaria"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "recebereis poder, ao descer sobre vós o Espírito Santo",
       "feedbackCorrect": "Nos dois textos, esperar em Jerusalém vem antes de testemunhar.",
       "feedbackWrong": {
-        "a": "Samaria é etapa posterior do mapa de Atos 1:8.",
-        "c": "Lucas manda permanecer na cidade até receber poder."
+        "b": "Lucas manda permanecer na cidade até receber poder.",
+        "c": "Samaria é etapa posterior do mapa de Atos 1:8."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Relacionar a ordem de esperar em Lucas e Atos.",
@@ -747,20 +747,20 @@
         },
         {
           "id": "b",
-          "text": "confins da terra"
+          "text": "minhas testemunhas"
         },
         {
           "id": "c",
-          "text": "minhas testemunhas"
+          "text": "confins da terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e até os confins da terra",
       "feedbackCorrect": "O testemunho não para perto; alcança o ponto mais distante.",
       "feedbackWrong": {
         "a": "Isso fala do poder recebido, não do alcance.",
-        "c": "Isso nomeia quem eles seriam, não até onde iriam."
+        "b": "Isso nomeia quem eles seriam, não até onde iriam."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Sustentar o alcance universal do testemunho.",
@@ -783,11 +783,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Conhecer datas é sinal de maturidade espiritual"
+          "text": "Jesus troca a curiosidade por datas pela missão de testemunhar"
         },
         {
           "id": "b",
-          "text": "Os discípulos já entendiam tudo sobre o reino"
+          "text": "Conhecer datas é sinal de maturidade espiritual"
         },
         {
           "id": "c",
@@ -795,17 +795,17 @@
         },
         {
           "id": "d",
-          "text": "Jesus troca a curiosidade por datas pela missão de testemunhar"
+          "text": "Os discípulos já entendiam tudo sobre o reino"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não cabe a vocês conhecer os tempos ou as épocas",
       "feedbackCorrect": "Jesus não alimenta datas; ele orienta os discípulos ao testemunho.",
       "feedbackWrong": {
-        "a": "Conhecer os tempos é justamente o que ele recusa a eles.",
-        "b": "A pergunta mostra que ainda buscavam datas e restauração imediata.",
-        "c": "Ele recusa os tempos, não anuncia cancelamento do reino."
+        "b": "Conhecer os tempos é justamente o que ele recusa a eles.",
+        "c": "Ele recusa os tempos, não anuncia cancelamento do reino.",
+        "d": "A pergunta mostra que ainda buscavam datas e restauração imediata."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -877,20 +877,20 @@
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "testemunhas"
         },
         {
           "id": "c",
-          "text": "testemunhas"
+          "text": "terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sereis minhas testemunhas",
       "feedbackCorrect": "Eles seriam testemunhas de Jesus, não donos de um calendário.",
       "feedbackWrong": {
         "a": "Isso é o que receberiam; quem seriam vem logo depois.",
-        "b": "Isso nomeia o destino final, não a identidade deles."
+        "c": "Isso nomeia o destino final, não a identidade deles."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Lembrar o termo que define a missão.",
@@ -921,23 +921,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito prometido a todos"
+          "text": "Datas reveladas aos profetas"
         },
         {
           "id": "b",
-          "text": "Datas reveladas aos profetas"
+          "text": "O Espírito prometido a todos"
         },
         {
           "id": "c",
           "text": "Testemunho só em Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao descer sobre vós o Espírito Santo",
       "feedbackCorrect": "Joel promete o Espírito derramado; Atos anuncia sua vinda.",
       "feedbackWrong": {
-        "b": "Joel fala do derramamento, não de datas do reino.",
+        "a": "Joel fala do derramamento, não de datas do reino.",
         "c": "O mapa de Atos ultrapassa Jerusalém até os confins."
       },
       "hint": "Releia o versículo com atenção.",

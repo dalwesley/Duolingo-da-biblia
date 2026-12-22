@@ -185,24 +185,24 @@
       "options": [
         {
           "id": "a",
-          "text": "irmão"
-        },
-        {
-          "id": "b",
           "text": "trave"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "argueiro"
+        },
+        {
+          "id": "c",
+          "text": "irmão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "observam o argueiro no olho do seu irmão",
       "feedbackCorrect": "O problema pequeno do outro parece enorme para quem não se enxerga.",
       "feedbackWrong": {
-        "a": "Ele é a pessoa observada, não o cisco no olho dela.",
-        "b": "Isso é o problema grande ignorado no próprio olho."
+        "a": "Isso é o problema grande ignorado no próprio olho.",
+        "c": "Ele é a pessoa observada, não o cisco no olho dela."
       },
       "hint": "Procure a palavra menor das duas citadas.",
       "learningObjective": "Identificar o argueiro de Mateus 7:3.",
@@ -229,25 +229,25 @@
         },
         {
           "id": "b",
-          "text": "Apontar o argueiro em público"
-        },
-        {
-          "id": "c",
           "text": "Remover a viga do próprio olho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Esperar o irmão remover sozinho"
+        },
+        {
+          "id": "d",
+          "text": "Apontar o argueiro em público"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Removam primeiro a viga do seu olho",
       "feedbackCorrect": "Primeiro eu diante de Deus; só então enxergo para ajudar meu irmão.",
       "feedbackWrong": {
         "a": "Ignorar a viga é justamente a cegueira de 7:3.",
-        "b": "Apontar sem se tratar é a hipocrisia condenada aqui.",
-        "d": "A ajuda ao irmão continua, mas depois do tratamento."
+        "c": "A ajuda ao irmão continua, mas depois do tratamento.",
+        "d": "Apontar sem se tratar é a hipocrisia condenada aqui."
       },
       "hint": "Veja a palavra primeiro na ordem de Jesus.",
       "learningObjective": "Observar a ordem de Jesus em 7:5.",
@@ -363,24 +363,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Argueiro: só aparece em Mateus 7:3"
+          "text": "Trave: só aparece em Mateus 7:3"
         },
         {
           "id": "b",
-          "text": "Irmão: a palavra aparece nos dois versos"
+          "text": "Argueiro: só aparece em Mateus 7:3"
         },
         {
           "id": "c",
-          "text": "Trave: só aparece em Mateus 7:3"
+          "text": "Irmão: a palavra aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "do seu irmão",
       "feedbackCorrect": "Irmão aparece nos dois versos: quem corrige deve cuidar de si mesmo.",
       "feedbackWrong": {
-        "a": "Argueiro está só em Mateus 7:3. Procure a palavra que está nos dois versos.",
-        "c": "Trave está só em Mateus 7:3. Procure a palavra que está nos dois versos."
+        "a": "Trave está só em Mateus 7:3. Procure a palavra que está nos dois versos.",
+        "b": "Argueiro está só em Mateus 7:3. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense em quem você observa e em quem você corrige.",
       "learningObjective": "Ligar o olhar para o irmão ao cuidado com o próprio coração.",
@@ -500,15 +500,15 @@
         },
         {
           "id": "b",
-          "text": "Cancela ajudar o irmão em qualquer situação"
+          "text": "Permite julgar depois de uma oração rápida"
         },
         {
           "id": "c",
-          "text": "Troca a viga própria por argueiro maior ainda"
+          "text": "Cancela ajudar o irmão em qualquer situação"
         },
         {
           "id": "d",
-          "text": "Permite julgar depois de uma oração rápida"
+          "text": "Troca a viga própria por argueiro maior ainda"
         }
       ],
       "correctOptionId": "a",
@@ -516,9 +516,9 @@
       "evidenceSpan": "vocês poderão ver claramente",
       "feedbackCorrect": "Não julgar condena a hipocrisia, não a ajuda humilde a quem errou.",
       "feedbackWrong": {
-        "b": "Tirar o argueiro do irmão continua no texto de 7:5.",
-        "c": "A troca proposta é de cegueira por visão clara para ajudar.",
-        "d": "Não é ritual rápido; é remover de verdade a própria viga."
+        "b": "Não é ritual rápido; é remover de verdade a própria viga.",
+        "c": "Tirar o argueiro do irmão continua no texto de 7:5.",
+        "d": "A troca proposta é de cegueira por visão clara para ajudar."
       },
       "hint": "Veja o destino final de quem removeu a viga.",
       "learningObjective": "Relacionar não julgar e ajuda sem hipocrisia.",
@@ -590,11 +590,11 @@
         },
         {
           "id": "b",
-          "text": "lágrima"
+          "text": "argueiro"
         },
         {
           "id": "c",
-          "text": "argueiro"
+          "text": "lágrima"
         }
       ],
       "correctOptionId": "a",
@@ -602,8 +602,8 @@
       "evidenceSpan": "Removam primeiro a viga do seu olho",
       "feedbackCorrect": "O maior objeto está, ironicamente, no olho de quem mais critica o irmão.",
       "feedbackWrong": {
-        "b": "Choro não é o objeto comparado por Jesus aqui.",
-        "c": "Isso é o cisco pequeno no olho da outra pessoa."
+        "b": "Isso é o cisco pequeno no olho da outra pessoa.",
+        "c": "Choro não é o objeto comparado por Jesus aqui."
       },
       "hint": "É o objeto maior dos dois comparados.",
       "learningObjective": "Lembrar a viga do próprio olho.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Olho nunca precisa tratar"
+          "text": "Arqueiro maior que trave"
         },
         {
           "id": "c",
-          "text": "Arqueiro maior que trave"
+          "text": "Olho nunca precisa tratar"
         }
       ],
       "correctOptionId": "a",
@@ -650,8 +650,8 @@
       "evidenceSpan": "primeiro a viga do seu olho",
       "feedbackCorrect": "Lucas registra o mesmo ensino com a pergunta direta sobre a trave própria.",
       "feedbackWrong": {
-        "b": "Tratar o próprio olho é justamente o centro do ensino.",
-        "c": "Nos dois textos, a trave própria é o problema maior."
+        "b": "Nos dois textos, a trave própria é o problema maior.",
+        "c": "Tratar o próprio olho é justamente o centro do ensino."
       },
       "hint": "Compare os dois objetos nos olhos citados.",
       "learningObjective": "Relacionar o ensino do argueiro nos Evangelhos.",
@@ -767,29 +767,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nunca se deve perceber erro em outra pessoa"
+          "text": "Quem trata a si pode condenar sem misericórdia"
         },
         {
           "id": "b",
-          "text": "A medida usada volta, então corrija sem hipocrisia"
-        },
-        {
-          "id": "c",
           "text": "Pecado do outro é sempre maior que o meu pecado"
         },
         {
+          "id": "c",
+          "text": "Nunca se deve perceber erro em outra pessoa"
+        },
+        {
           "id": "d",
-          "text": "Quem trata a si pode condenar sem misericórdia"
+          "text": "A medida usada volta, então corrija sem hipocrisia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com o critério com que julgarem, também serão julgados",
       "feedbackCorrect": "Mesma medida, viga tratada e ajuda clara: esse é o discernimento do Reino.",
       "feedbackWrong": {
-        "a": "Perceber o argueiro não é o erro; a hipocrisia é.",
-        "c": "A comparação de Jesus inverte esse orgulho (7:3).",
-        "d": "Visão clara serve para ajudar, não para condenar com frieza."
+        "a": "Visão clara serve para ajudar, não para condenar com frieza.",
+        "b": "A comparação de Jesus inverte esse orgulho (7:3).",
+        "c": "Perceber o argueiro não é o erro; a hipocrisia é."
       },
       "hint": "Junte a medida de 7:2 com a ordem de 7:5.",
       "learningObjective": "Escolher a interpretação sustentada por 7:1–5.",

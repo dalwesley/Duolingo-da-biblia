@@ -185,24 +185,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não matarás"
-        },
-        {
-          "id": "b",
           "text": "a julgamento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "aos antigos"
+        },
+        {
+          "id": "c",
+          "text": "Não matarás"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não matarás",
       "feedbackCorrect": "Jesus parte do mandamento conhecido para aprofundá-lo até o coração.",
       "feedbackWrong": {
-        "b": "Isso é a consequência de matar, não o mandamento.",
-        "c": "Isso é a quem o mandamento foi dito no passado."
+        "a": "Isso é a consequência de matar, não o mandamento.",
+        "b": "Isso é a quem o mandamento foi dito no passado."
       },
       "hint": "Procure a ordem curta citada por Jesus.",
       "learningObjective": "Identificar o mandamento de partida em 5:21.",
@@ -225,7 +225,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando lembrar que o irmão tem algo contra ela"
+          "text": "Quando ninguém estiver vendo a cena toda"
         },
         {
           "id": "b",
@@ -233,21 +233,21 @@
         },
         {
           "id": "c",
-          "text": "Quando o irmão vier primeiro implorar perdão"
+          "text": "Quando lembrar que o irmão tem algo contra ela"
         },
         {
           "id": "d",
-          "text": "Quando ninguém estiver vendo a cena toda"
+          "text": "Quando o irmão vier primeiro implorar perdão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "te lembrares de que teu irmão possui algo contra ti",
       "feedbackCorrect": "A memória da ofensa acende a iniciativa: quem lembra é quem vai primeiro.",
       "feedbackWrong": {
+        "a": "Visibilidade não é o critério; reconciliação é.",
         "b": "A interrupção é antes de apresentar, não depois dela.",
-        "c": "Jesus manda ir primeiro, sem esperar o outro se mover.",
-        "d": "Visibilidade não é o critério; reconciliação é."
+        "d": "Jesus manda ir primeiro, sem esperar o outro se mover."
       },
       "hint": "Veja o momento citado logo no altar.",
       "learningObjective": "Observar o gatilho da reconciliação em 5:23.",
@@ -315,7 +315,7 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "pressa"
         },
         {
           "id": "b",
@@ -323,7 +323,7 @@
         },
         {
           "id": "c",
-          "text": "pressa"
+          "text": "orgulho"
         }
       ],
       "correctOptionId": "b",
@@ -331,8 +331,8 @@
       "evidenceSpan": "Deixe sua oferta diante do altar",
       "feedbackCorrect": "A oferta pode esperar; o irmão ofendido não deve esperar segundo Jesus.",
       "feedbackWrong": {
-        "a": "Orgulho é justamente o que impede de ir reconciliar.",
-        "c": "Pressa não é algo que se deposita diante do altar."
+        "a": "Pressa não é algo que se deposita diante do altar.",
+        "c": "Orgulho é justamente o que impede de ir reconciliar."
       },
       "hint": "Pense no que a pessoa levou ao altar.",
       "learningObjective": "Lembrar o que é deixado no altar em 5:24.",
@@ -456,23 +456,23 @@
       "options": [
         {
           "id": "a",
-          "text": "se irar"
+          "text": "seu irmão"
         },
         {
           "id": "b",
-          "text": "seu irmão"
+          "text": "se irar"
         },
         {
           "id": "c",
           "text": "julgamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se irar contra seu irmão",
       "feedbackCorrect": "Antes da mão, o coração: Jesus trata a raiva guardada contra o irmão.",
       "feedbackWrong": {
-        "b": "Ele é o alvo da ira, não a ação praticada contra ele.",
+        "a": "Ele é o alvo da ira, não a ação praticada contra ele.",
         "c": "Isso é a consequência citada, não a ação do coração."
       },
       "hint": "Procure o verbo ligado ao sentimento interior.",
@@ -504,11 +504,11 @@
         },
         {
           "id": "c",
-          "text": "Limita o pecado ao ato externo consumado"
+          "text": "Dispensa julgamento para quem só pensou mal"
         },
         {
           "id": "d",
-          "text": "Dispensa julgamento para quem só pensou mal"
+          "text": "Limita o pecado ao ato externo consumado"
         }
       ],
       "correctOptionId": "b",
@@ -517,8 +517,8 @@
       "feedbackCorrect": "Do ato de matar à raiva e ao insulto: Jesus expõe a raiz do mandamento.",
       "feedbackWrong": {
         "a": "Jesus aprofunda o mandamento, não o substitui por dicas.",
-        "c": "O interior é justamente o novo foco dele aqui.",
-        "d": "A ira sem motivo é colocada sob julgamento em 5:22."
+        "c": "A ira sem motivo é colocada sob julgamento em 5:22.",
+        "d": "O interior é justamente o novo foco dele aqui."
       },
       "hint": "Veja até onde Jesus desce a partir do ato externo.",
       "learningObjective": "Compreender o aprofundamento do mandamento.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
-        },
-        {
-          "id": "b",
           "text": "irmão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "juiz"
+        },
+        {
+          "id": "c",
+          "text": "altar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não o entregue ao juiz",
       "feedbackCorrect": "Adiar a paz tem custo crescente: Jesus apressa quem está a caminho.",
       "feedbackWrong": {
-        "a": "O altar ficou para trás na cena da oferta interrompida.",
-        "b": "O irmão é quem deve ser procurado para reconciliar."
+        "a": "O irmão é quem deve ser procurado para reconciliar.",
+        "c": "O altar ficou para trás na cena da oferta interrompida."
       },
       "hint": "Pense em quem decide um caso levado adiante.",
       "learningObjective": "Lembrar a consequência de adiar a conciliação.",
@@ -771,25 +771,25 @@
         },
         {
           "id": "b",
-          "text": "Relações humanas não afetam a vida com Deus"
-        },
-        {
-          "id": "c",
           "text": "Reconciliar com o irmão vem antes de ofertar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A oferta no altar apaga qualquer conflito aberto"
+        },
+        {
+          "id": "d",
+          "text": "Relações humanas não afetam a vida com Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vá primeiro reconciliar-se com seu irmão",
       "feedbackCorrect": "Jesus interrompe o culto pela relação: o irmão vem primeiro que a oferta.",
       "feedbackWrong": {
         "a": "A iniciativa é de quem está ofertando e se lembrou.",
-        "b": "O próprio Jesus conecta altar e irmão nessa cena.",
-        "d": "Se apagasse, Jesus não mandaria pausar a oferta."
+        "c": "Se apagasse, Jesus não mandaria pausar a oferta.",
+        "d": "O próprio Jesus conecta altar e irmão nessa cena."
       },
       "hint": "Veja qual ação Jesus coloca na frente da outra.",
       "learningObjective": "Escolher a interpretação sustentada por 5:23–24.",
@@ -906,7 +906,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ira não produz justiça"
+          "text": "Justiça nasce da vingança"
         },
         {
           "id": "b",
@@ -914,16 +914,16 @@
         },
         {
           "id": "c",
-          "text": "Justiça nasce da vingança"
+          "text": "Ira não produz justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se irar contra seu irmão",
       "feedbackCorrect": "Tiago resume Jesus: a ira humana não produz a justiça que Deus deseja.",
       "feedbackWrong": {
-        "b": "Tiago nega que nossa raiva realize o que Deus quer.",
-        "c": "Vingança pessoal não é o caminho da justiça do Reino."
+        "a": "Vingança pessoal não é o caminho da justiça do Reino.",
+        "b": "Tiago nega que nossa raiva realize o que Deus quer."
       },
       "hint": "Veja o que Tiago diz que a ira não consegue fazer.",
       "learningObjective": "Ligar a ira tratada por Jesus ao ensino de Tiago.",

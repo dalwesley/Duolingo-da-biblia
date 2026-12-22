@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "vinho"
+          "text": "óleo"
         },
         {
           "id": "c",
-          "text": "óleo"
+          "text": "vinho"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "se encherão de trigo",
       "feedbackCorrect": "Eiras cheias de trigo marcam a volta da fartura ao povo.",
       "feedbackWrong": {
-        "b": "Vinho transborda nos lagares, não enche as eiras aqui.",
-        "c": "Óleo também é dos lagares, não das eiras neste verso."
+        "b": "Óleo também é dos lagares, não das eiras neste verso.",
+        "c": "Vinho transborda nos lagares, não enche as eiras aqui."
       },
       "hint": "Distinga o que vai para as eiras e para os lagares.",
       "learningObjective": "Identificar a fartura das eiras em Joel 2:24.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pastos verdejarão e árvores darão frutos"
-        },
-        {
-          "id": "b",
-          "text": "Os pastos secarão de vez"
-        },
-        {
-          "id": "c",
           "text": "O deserto ficará sem vida"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Pastos verdejarão e árvores darão frutos"
+        },
+        {
+          "id": "c",
           "text": "As árvores perderão os frutos"
+        },
+        {
+          "id": "d",
+          "text": "Os pastos secarão de vez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os pastos do deserto reverdecerão",
       "feedbackCorrect": "A vida volta ao campo, dos pastos às árvores frutíferas.",
       "feedbackWrong": {
-        "b": "O texto anuncia pastos reverdecendo, não secando de vez.",
-        "c": "Até o deserto volta a ter pasto verde neste anúncio.",
-        "d": "Figueira e videira produzirão com fartura, diz o verso."
+        "a": "Até o deserto volta a ter pasto verde neste anúncio.",
+        "c": "Figueira e videira produzirão com fartura, diz o verso.",
+        "d": "O texto anuncia pastos reverdecendo, não secando de vez."
       },
       "hint": "Leia o destino dado aos pastos logo no começo.",
       "learningObjective": "Observar a volta da vida ao campo em Joel 2:22.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Locusta: praga que aparece só em Joel"
+          "text": "Anos: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Anos: a mesma palavra nos dois versos"
+          "text": "Locusta: praga que aparece só em Joel"
         },
         {
           "id": "c",
           "text": "Pulgão: inseto que aparece só em Joel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os anos que foram consumidos",
       "feedbackCorrect": "Anos aparece nos dois versos: os anos perdidos são devolvidos.",
       "feedbackWrong": {
-        "a": "Locusta está só em Joel 2:25. Procure a palavra que está nos dois versos.",
+        "b": "Locusta está só em Joel 2:25. Procure a palavra que está nos dois versos.",
         "c": "Pulgão está só em Joel 2:25. Procure a palavra que está nos dois versos."
       },
       "hint": "O que Deus promete devolver?",
@@ -476,24 +476,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sobre"
+          "text": "depois"
         },
         {
           "id": "b",
-          "text": "toda"
+          "text": "sobre"
         },
         {
           "id": "c",
-          "text": "depois"
+          "text": "toda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "depois, derramarei",
       "feedbackCorrect": "Após restituir, Deus promete algo ainda maior ao povo.",
       "feedbackWrong": {
-        "a": "Sobre mostra sobre quem, não a ordem dos acontecimentos.",
-        "b": "Toda mostra o alcance, não a ordem dos acontecimentos."
+        "b": "Sobre mostra sobre quem, não a ordem dos acontecimentos.",
+        "c": "Toda mostra o alcance, não a ordem dos acontecimentos."
       },
       "hint": "Procure a palavra de tempo no começo do verso.",
       "learningObjective": "Reconhecer a sequência após a restauração.",
@@ -520,25 +520,25 @@
         },
         {
           "id": "b",
-          "text": "A restituição dispensa o louvor a Deus"
+          "text": "A restituição termina em louvor, não só fartura"
         },
         {
           "id": "c",
-          "text": "O louvor é trocado por vergonha futura"
+          "text": "A restituição dispensa o louvor a Deus"
         },
         {
           "id": "d",
-          "text": "A restituição termina em louvor, não só fartura"
+          "text": "O louvor é trocado por vergonha futura"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "louvarão o nome do Senhor",
       "feedbackCorrect": "Comer e se fartar desembocam em louvar o nome do Senhor.",
       "feedbackWrong": {
         "a": "Em 2:27 Deus se mostra no meio do povo, presente.",
-        "b": "O próprio versículo seguinte inclui louvor ao Senhor.",
-        "c": "O texto diz que o povo jamais será envergonhado."
+        "c": "O próprio versículo seguinte inclui louvor ao Senhor.",
+        "d": "O texto diz que o povo jamais será envergonhado."
       },
       "hint": "Veja onde a fartura de 2:26 desemboca.",
       "learningObjective": "Relacionar restituição e louvor em Joel 2:25–26.",
@@ -606,24 +606,24 @@
       "options": [
         {
           "id": "a",
-          "text": "secarão"
-        },
-        {
-          "id": "b",
           "text": "reverdecerão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sumirão"
+        },
+        {
+          "id": "c",
+          "text": "secarão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os pastos do deserto reverdecerão",
       "feedbackCorrect": "Até o deserto volta a ter pasto verde pela ação de Deus.",
       "feedbackWrong": {
-        "a": "Secar descreve o tempo da praga, não a promessa daqui.",
-        "c": "Os pastos reaparecem verdes, não somem da terra aqui."
+        "b": "Os pastos reaparecem verdes, não somem da terra aqui.",
+        "c": "Secar descreve o tempo da praga, não a promessa daqui."
       },
       "hint": "Leia o futuro prometido para os pastos.",
       "learningObjective": "Lembrar o destino dos pastos em Joel 2:22.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "outro"
+          "text": "meio de Israel"
         },
         {
           "id": "b",
-          "text": "seu Deus"
+          "text": "outro"
         },
         {
           "id": "c",
-          "text": "meio de Israel"
+          "text": "seu Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estou no meio de Israel",
       "feedbackCorrect": "Deus se faz conhecer presente, no meio do seu povo.",
       "feedbackWrong": {
-        "a": "Isso nega outro deus, não mostra o lugar da presença.",
-        "b": "Isso diz quem Deus é, não onde ele se mostra presente."
+        "b": "Isso nega outro deus, não mostra o lugar da presença.",
+        "c": "Isso diz quem Deus é, não onde ele se mostra presente."
       },
       "hint": "Procure a expressão de lugar com Israel.",
       "learningObjective": "Sustentar a presença de Deus no meio do povo.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O tempo volta atrás e apaga o passado"
-        },
-        {
-          "id": "b",
-          "text": "O povo restaurado já não louva a Deus"
-        },
-        {
-          "id": "c",
           "text": "Deus restaura e se faz conhecer ao povo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ela garante riqueza a qualquer leitor hoje"
+        },
+        {
+          "id": "c",
+          "text": "O povo restaurado já não louva a Deus"
+        },
+        {
+          "id": "d",
+          "text": "O tempo volta atrás e apaga o passado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E vocês saberão que estou no meio de Israel",
       "feedbackCorrect": "Restituir anos leva o povo a louvar e conhecer seu Deus.",
       "feedbackWrong": {
-        "a": "O texto segue para colheitas futuras, sem reverter o tempo.",
-        "b": "Em 2:26 o povo louva o nome do Senhor ao se fartar.",
-        "d": "A promessa é ao povo do texto e leva ao louvor, não à riqueza certa."
+        "b": "A promessa é ao povo do texto e leva ao louvor, não à riqueza certa.",
+        "c": "Em 2:26 o povo louva o nome do Senhor ao se fartar.",
+        "d": "O texto segue para colheitas futuras, sem reverter o tempo."
       },
       "hint": "Junte fartura, louvor e presença nos três versículos.",
       "learningObjective": "Escolher a leitura sustentada pela restauração de Joel.",
@@ -882,20 +882,20 @@
         },
         {
           "id": "b",
-          "text": "louvarão"
+          "text": "esquecerão"
         },
         {
           "id": "c",
-          "text": "esquecerão"
+          "text": "louvarão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se fartarão e louvarão o nome do Senhor",
       "feedbackCorrect": "A mesa cheia se transforma em louvor ao nome do Senhor.",
       "feedbackWrong": {
         "a": "O povo envergonhado é negado; o louvor é o que vem aqui.",
-        "c": "Quem se farta reconhece Deus, não o apaga da memória."
+        "b": "Quem se farta reconhece Deus, não o apaga da memória."
       },
       "hint": "Leia o verbo que acompanha o fartar-se.",
       "learningObjective": "Lembrar o louvor que segue a fartura em Joel 2:26.",

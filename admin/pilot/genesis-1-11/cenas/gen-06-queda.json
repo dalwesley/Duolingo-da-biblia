@@ -200,30 +200,30 @@
       "options": [
         {
           "id": "a",
-          "text": "no dia"
+          "text": "o bem"
         },
         {
           "id": "b",
-          "text": "seus olhos"
+          "text": "no dia"
         },
         {
           "id": "c",
-          "text": "o bem"
+          "text": "seus olhos"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "seus olhos se abrirão",
       "feedbackCorrect": "A serpente promete olhos abertos, como se Deus escondesse algo deles.",
       "feedbackWrong": {
-        "a": "\"No dia\" marca quando, não o que se abriria.",
-        "c": "\"O bem\" é o que ela diz que conheceriam, não o que se abriria."
+        "a": "\"O bem\" é o que ela diz que conheceriam, não o que se abriria.",
+        "b": "\"No dia\" marca quando, não o que se abriria."
       },
       "hint": "Veja o que a serpente promete que mudaria neles.",
       "learningObjective": "Observar a promessa que a serpente faz.",
       "evidence": [
         "Gênesis 3:5"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-sem-gen-06-queda-03",
@@ -244,7 +244,7 @@
         },
         {
           "id": "b",
-          "text": "Podem comer de todas, sem nenhuma exceção"
+          "text": "Podem comer de todas, menos da do meio do jardim"
         },
         {
           "id": "c",
@@ -252,23 +252,23 @@
         },
         {
           "id": "d",
-          "text": "Podem comer de todas, menos da do meio do jardim"
+          "text": "Podem comer de todas, sem nenhuma exceção"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "b",
       "evidenceSpan": "Do fruto das árvores do jardim podemos comer",
       "feedbackCorrect": "Ela corrige a serpente: podem comer das árvores; só a do meio é proibida.",
       "feedbackWrong": {
         "a": "É o contrário: justamente a árvore do meio é a que não podem comer.",
-        "b": "Ela mesma cita uma exceção: a árvore que está no meio do jardim.",
-        "c": "Essa é a insinuação da serpente; a mulher responde que podem comer das árvores."
+        "c": "Essa é a insinuação da serpente; a mulher responde que podem comer das árvores.",
+        "d": "Ela mesma cita uma exceção: a árvore que está no meio do jardim."
       },
       "hint": "Leia os dois versículos: o que é permitido e o que não é.",
       "learningObjective": "Observar a resposta da mulher à serpente.",
       "evidence": [
         "Gênesis 3:2–3"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-06-queda-04",
@@ -330,30 +330,30 @@
       "options": [
         {
           "id": "a",
-          "text": "pecarão"
-        },
-        {
-          "id": "b",
           "text": "sofrerão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "morrerão"
+        },
+        {
+          "id": "c",
+          "text": "pecarão"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "É certo que vocês não morrerão",
       "feedbackCorrect": "A serpente nega exatamente o aviso de Deus: \"certamente morrerás\" (2:17).",
       "feedbackWrong": {
-        "a": "A serpente não fala de pecado; ela nega a morte que Deus anunciou.",
-        "b": "O aviso que ela contradiz é sobre morte (2:17), não sobre sofrimento."
+        "a": "O aviso que ela contradiz é sobre morte (2:17), não sobre sofrimento.",
+        "c": "A serpente não fala de pecado; ela nega a morte que Deus anunciou."
       },
       "hint": "Compare com o aviso de Deus em 2:17.",
       "learningObjective": "Lembrar a mentira central da serpente.",
       "evidence": [
         "Gênesis 3:4"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-06-queda-06",
@@ -374,11 +374,11 @@
         },
         {
           "id": "b",
-          "text": "A serpente repete Deus com exatidão"
+          "text": "Deus tinha proibido todas as árvores"
         },
         {
           "id": "c",
-          "text": "Deus tinha proibido todas as árvores"
+          "text": "A serpente repete Deus com exatidão"
         }
       ],
       "correctOptionId": "a",
@@ -393,8 +393,8 @@
       },
       "feedbackCorrect": "Deus disse \"comerás livremente\"; a serpente fala como se Deus tivesse proibido tudo.",
       "feedbackWrong": {
-        "b": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu.",
-        "c": "Gênesis 2:16 libera toda árvore do jardim, menos uma."
+        "b": "Gênesis 2:16 libera toda árvore do jardim, menos uma.",
+        "c": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu."
       },
       "hint": "Compare o que Deus disse com a pergunta da serpente.",
       "learningObjective": "Notar como a serpente distorce a palavra de Deus.",
@@ -471,22 +471,22 @@
       "options": [
         {
           "id": "a",
-          "text": "tomou"
+          "text": "viu"
         },
         {
           "id": "b",
-          "text": "viu"
+          "text": "tomou"
         },
         {
           "id": "c",
           "text": "desejável"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "tomou do seu fruto",
       "feedbackCorrect": "Ela viu, desejou e tomou: o olhar se transforma em ação.",
       "feedbackWrong": {
-        "b": "\"Viu\" é o começo: ainda é olhar, não ato.",
+        "a": "\"Viu\" é o começo: ainda é olhar, não ato.",
         "c": "\"Desejável\" descreve o que ela sentia; o ato vem depois."
       },
       "hint": "Procure onde o olhar vira movimento das mãos.",
@@ -494,7 +494,7 @@
       "evidence": [
         "Gênesis 3:6"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-06-queda-03",
@@ -511,11 +511,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Nega o aviso de Deus, invertendo as palavras dele"
+          "text": "Explica o aviso de Deus com mais detalhes"
         },
         {
           "id": "b",
-          "text": "Explica o aviso de Deus com mais detalhes"
+          "text": "Nega o aviso de Deus, invertendo as palavras dele"
         },
         {
           "id": "c",
@@ -526,11 +526,11 @@
           "text": "Confirma o aviso para ganhar a confiança dela"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "É certo que vocês não morrerão",
       "feedbackCorrect": "Deus disse \"certamente morrerás\"; a serpente diz \"É certo que vocês não morrerão\".",
       "feedbackWrong": {
-        "b": "Ela não explica: contradiz, dizendo o oposto do que Deus falou.",
+        "a": "Ela não explica: contradiz, dizendo o oposto do que Deus falou.",
         "c": "Não há meio-termo: ela afirma que não morrerão.",
         "d": "Ela não confirma nada; diz o contrário do aviso de Deus."
       },
@@ -539,7 +539,7 @@
       "evidence": [
         "Gênesis 3:4"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-06-queda-04",
@@ -605,26 +605,26 @@
         },
         {
           "id": "b",
-          "text": "livremente"
+          "text": "raramente"
         },
         {
           "id": "c",
-          "text": "raramente"
+          "text": "livremente"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "De toda árvore do jardim comerás livremente",
       "feedbackCorrect": "A ordem de Deus começa pela generosidade, e não pela proibição.",
       "feedbackWrong": {
         "a": "Não há nada escondido: Deus fala abertamente e dá toda árvore.",
-        "c": "Deus não limita a frequência: dá toda árvore, com uma só exceção."
+        "b": "Deus não limita a frequência: dá toda árvore, com uma só exceção."
       },
       "hint": "Compare com a pergunta da serpente em 3:1.",
       "learningObjective": "Compreender a generosidade da ordem que a serpente distorce.",
       "evidence": [
         "Gênesis 2:16"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-06-queda-06",
@@ -746,26 +746,26 @@
         },
         {
           "id": "b",
-          "text": "como Deus"
+          "text": "no dia"
         },
         {
           "id": "c",
-          "text": "no dia"
+          "text": "como Deus"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "como Deus, conhecerão o bem e o mal",
       "feedbackCorrect": "A tentação é querer o lugar de Deus, em vez de confiar nele.",
       "feedbackWrong": {
         "a": "\"Se abrirão\" promete olhos abertos; a ambição maior vem no fim do versículo.",
-        "c": "\"No dia\" marca o tempo, não a oferta."
+        "b": "\"No dia\" marca o tempo, não a oferta."
       },
       "hint": "Procure a comparação no fim do versículo.",
       "learningObjective": "Sustentar com o texto que a tentação oferece o lugar de Deus.",
       "evidence": [
         "Gênesis 3:5"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-06-queda-03",
@@ -782,35 +782,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a mulher é responsável; o homem nem estava lá"
+          "text": "O homem é forçado pela mulher a comer"
         },
         {
           "id": "b",
-          "text": "Os dois desobedecem: ela come, e o marido também"
-        },
-        {
-          "id": "c",
           "text": "A culpa é só da serpente, e não dos dois"
         },
         {
+          "id": "c",
+          "text": "Só a mulher é responsável; o homem nem estava lá"
+        },
+        {
           "id": "d",
-          "text": "O homem é forçado pela mulher a comer"
+          "text": "Os dois desobedecem: ela come, e o marido também"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "d",
       "evidenceSpan": "deu também ao marido que estava com ela, e ele comeu",
       "feedbackCorrect": "Ela come e dá ao marido, que estava com ela; ele também come. Os dois desobedecem.",
       "feedbackWrong": {
-        "a": "O texto diz que o marido estava com ela e também comeu.",
-        "c": "A serpente engana, mas quem toma e come são a mulher e o marido.",
-        "d": "O texto não fala de força: ela deu, e ele comeu."
+        "a": "O texto não fala de força: ela deu, e ele comeu.",
+        "b": "A serpente engana, mas quem toma e come são a mulher e o marido.",
+        "c": "O texto diz que o marido estava com ela e também comeu."
       },
       "hint": "Leia até o fim do versículo e veja quem come.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a responsabilidade dos dois.",
       "evidence": [
         "Gênesis 3:6"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-06-queda-04",
@@ -874,7 +874,7 @@
       "options": [
         {
           "id": "a",
-          "text": "certamente"
+          "text": "talvez"
         },
         {
           "id": "b",
@@ -882,22 +882,22 @@
         },
         {
           "id": "c",
-          "text": "talvez"
+          "text": "certamente"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "certamente morrerás",
       "feedbackCorrect": "Deus fala com firmeza; a serpente copia a fórmula para negá-la: \"É certo que não\".",
       "feedbackWrong": {
-        "b": "O texto marca a certeza do aviso, não a velocidade da morte.",
-        "c": "O aviso de Deus não deixa dúvida; o \"talvez\" é o tom que a serpente gostaria."
+        "a": "O aviso de Deus não deixa dúvida; o \"talvez\" é o tom que a serpente gostaria.",
+        "b": "O texto marca a certeza do aviso, não a velocidade da morte."
       },
       "hint": "Compare com o \"É certo\" da serpente em 3:4.",
       "learningObjective": "Lembrar o termo que mostra a firmeza da palavra de Deus.",
       "evidence": [
         "Gênesis 2:17"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-06-queda-06",
@@ -914,18 +914,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar no que Deus disse"
+          "text": "Discutir com quem tenta"
         },
         {
           "id": "b",
-          "text": "Discutir com quem tenta"
+          "text": "Confiar no que Deus disse"
         },
         {
           "id": "c",
           "text": "Evitar todo tipo de alimento"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "É certo que vocês não morrerão",
       "passageA": {
         "ref": "Gênesis 3:4",
@@ -937,7 +937,7 @@
       },
       "feedbackCorrect": "No jardim, a palavra de Deus é contestada; no deserto, Jesus se firma nela.",
       "feedbackWrong": {
-        "b": "Jesus não entra na discussão: responde com o que Deus disse.",
+        "a": "Jesus não entra na discussão: responde com o que Deus disse.",
         "c": "O ponto não é o alimento, mas em que palavra se confia."
       },
       "hint": "Veja em que Jesus se apoia diante do tentador.",
@@ -946,7 +946,7 @@
         "Gênesis 3:4",
         "Mateus 4:1–4"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "link": {
         "a": [
           "serpente",

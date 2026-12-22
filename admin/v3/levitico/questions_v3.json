@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "as vestes"
+        "text": "seus filhos"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "seus filhos"
+        "text": "as vestes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Toma Arão e seus filhos com ele, e as vestes",
     "feedbackCorrect": "Além das pessoas, Moisés devia tomar também esses itens do serviço.",
     "feedbackWrong": {
-      "b": "O cesto também é tomado, mas é o último item da lista.",
-      "c": "Os filhos já são citados junto de Arão, não é o item pedido."
+      "a": "Os filhos já são citados junto de Arão, não é o item pedido.",
+      "b": "O cesto também é tomado, mas é o último item da lista."
     },
     "hint": "Leia a lista de itens na ordem do versículo.",
     "learningObjective": "Identificar itens da consagração.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Dentro do lugar mais santo"
+        "text": "À porta da tenda da congregação"
       },
       {
         "id": "b",
-        "text": "Ao redor do altar no pátio interno"
+        "text": "Dentro do lugar mais santo"
       },
       {
         "id": "c",
-        "text": "Fora do acampamento junto ao rio"
+        "text": "Ao redor do altar no pátio interno"
       },
       {
         "id": "d",
-        "text": "À porta da tenda da congregação"
+        "text": "Fora do acampamento junto ao rio"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a congregação se ajuntou à porta da tenda da congregação",
     "feedbackCorrect": "Todo o povo se reuniu no lugar público da consagração.",
     "feedbackWrong": {
-      "a": "A congregação não entrou no lugar mais santo.",
-      "b": "O ajuntamento citado é à porta, não ao redor do altar.",
-      "c": "O texto cita a porta da tenda, não um rio."
+      "b": "A congregação não entrou no lugar mais santo.",
+      "c": "O ajuntamento citado é à porta, não ao redor do altar.",
+      "d": "O texto cita a porta da tenda, não um rio."
     },
     "hint": "Veja o lugar citado no fim do versículo.",
     "learningObjective": "Observar onde o povo se reuniu.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "óleo"
+        "text": "sangue"
       },
       {
         "id": "b",
-        "text": "água"
+        "text": "óleo"
       },
       {
         "id": "c",
-        "text": "sangue"
+        "text": "água"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os lavou com água",
     "feedbackCorrect": "Antes das vestes e do óleo, eles foram lavados assim.",
     "feedbackWrong": {
-      "a": "O óleo vem depois, na unção, não nesta lavagem.",
-      "c": "O sangue aparece nas ofertas, não para lavar aqui."
+      "a": "O sangue aparece nas ofertas, não para lavar aqui.",
+      "b": "O óleo vem depois, na unção, não nesta lavagem."
     },
     "hint": "Veja com o que eles foram lavados.",
     "learningObjective": "Lembrar o primeiro preparo de Arão e filhos.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 8:12 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 8:12 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 8:12 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
+    "prompt": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
+    "cue": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
     "verseRef": "Levítico 8:12",
     "passageText": "Depois, derramou o óleo da unção sobre a cabeça de Arão e o ungiu para consagrá-lo.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Depois, derramou o óleo da unção sobre a cabeça de Arão e o ungiu para consagrá-lo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Arão foi separado para servir como sacerdote."
+      "ref": "Êxodo 29:7",
+      "text": "Você pegará o óleo da unção e o derramará sobre a cabeça dele; assim, o ungirá."
     },
     "options": [
       {
         "id": "a",
-        "text": "Escolhido pelo voto do povo"
+        "text": "Pegar: só aparece em Êxodo 29:7"
       },
       {
         "id": "b",
-        "text": "Nomeado rei de Israel"
+        "text": "Ungir: a mesma raiz nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Ungido para ser consagrado"
+        "text": "Consagrar: só aparece em Levítico 8:12"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e o ungiu para consagrá-lo",
-    "feedbackCorrect": "O óleo sobre a cabeça marcava Arão separado para o serviço.",
+    "feedbackCorrect": "Ungir aparece nos dois versos: Arão é ungido com o óleo sobre a cabeça.",
     "feedbackWrong": {
-      "a": "Quem ordena e consagra aqui é o Senhor por Moisés.",
-      "b": "Arão é separado para sacerdote, não para rei."
+      "a": "Pegar está só em Êxodo 29:7. Procure a palavra que está nos dois versos.",
+      "c": "Consagrar está só em Levítico 8:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a finalidade citada no fim do versículo.",
-    "learningObjective": "Ligar a unção à consagração de Arão.",
+    "hint": "Veja o que se faz com o óleo sobre a cabeça.",
+    "learningObjective": "Ligar a unção de Arão à ordem de ungir o sacerdote.",
     "evidence": [
-      "Levítico 8:12"
-    ]
+      "Levítico 8:12",
+      "Êxodo 29:7"
+    ],
+    "link": {
+      "a": [
+        "ungiu",
+        "consagrá-lo",
+        "derramou"
+      ],
+      "b": [
+        "ungirá",
+        "pegará",
+        "sobre a cabeça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Arão é ungido com o óleo, e a mesma ordem de ungir aparece em Êxodo."
+    }
   },
   {
     "id": "levitico-cam-levitico-sacerdocio-01-arao-e-os-sacerdotes-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
-      },
-      {
-        "id": "b",
         "text": "nele"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tomou"
+      },
+      {
+        "id": "c",
+        "text": "Então"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Então Moisés tomou o óleo da unção",
     "feedbackCorrect": "Essa palavra abre o passo de ungir o tabernáculo e seus objetos.",
     "feedbackWrong": {
-      "b": "Isso indica o tabernáculo, não o passo seguinte.",
-      "c": "Isso é a ação de Moisés, não a ligação da sequência."
+      "a": "Isso indica o tabernáculo, não o passo seguinte.",
+      "b": "Isso é a ação de Moisés, não a ligação da sequência."
     },
     "hint": "Procure a palavra que marca a sequência da consagração.",
     "learningObjective": "Reconhecer o marcador de sequência na consagração.",
@@ -346,25 +364,25 @@
       },
       {
         "id": "b",
-        "text": "Para que o altar secasse depois da unção"
-      },
-      {
-        "id": "c",
         "text": "Porque esse era o tempo da consagração deles"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Para esperar o povo se reunir de novo"
+      },
+      {
+        "id": "d",
+        "text": "Para que o altar secasse depois da unção"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "até o dia em que se completarem os dias da vossa consagração",
     "feedbackCorrect": "Os sete dias eram o tempo em que o Senhor os consagraria.",
     "feedbackWrong": {
       "a": "Não há viagem de Moisés citada nesses versículos.",
-      "b": "O texto liga os dias à consagração, não ao altar secar.",
-      "d": "O povo já estava reunido desde o começo do capítulo."
+      "c": "O povo já estava reunido desde o começo do capítulo.",
+      "d": "O texto liga os dias à consagração, não ao altar secar."
     },
     "hint": "Veja o que se completaria nesses dias.",
     "learningObjective": "Compreender o propósito dos sete dias.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ombro"
+        "text": "orelha"
       },
       {
         "id": "b",
-        "text": "testa"
+        "text": "ombro"
       },
       {
         "id": "c",
-        "text": "orelha"
+        "text": "testa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "na ponta da orelha direita de Arão",
     "feedbackCorrect": "O sangue tocava ouvir, agir e andar de Arão consagrado.",
     "feedbackWrong": {
-      "a": "O ombro não é citado entre as partes tocadas pelo sangue.",
-      "b": "A mitra ia sobre a cabeça, não é onde o sangue foi posto aqui."
+      "b": "O ombro não é citado entre as partes tocadas pelo sangue.",
+      "c": "A mitra ia sobre a cabeça, não é onde o sangue foi posto aqui."
     },
     "hint": "Releia a lista de lugares onde o sangue foi posto.",
     "learningObjective": "Compreender o alcance do sangue da consagração.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Levítico 8:12",
       "Hebreus 7:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Arão",
+        "cabeça",
+        "derramou"
+      ],
+      "b": [
+        "sumos sacerdotes",
+        "necessidade",
+        "diariamente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Arão foi o primeiro sumo sacerdote; Hebreus fala dos sumos sacerdotes que vieram depois dele."
+    }
   },
   {
     "id": "levitico-pro-levitico-sacerdocio-01-arao-e-os-sacerdotes-01",
@@ -688,24 +723,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sete"
+        "text": "três"
       },
       {
         "id": "b",
-        "text": "quarenta"
+        "text": "sete"
       },
       {
         "id": "c",
-        "text": "três"
+        "text": "quarenta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não saireis por sete dias",
     "feedbackCorrect": "Eles deviam permanecer à porta durante todo esse tempo.",
     "feedbackWrong": {
-      "b": "Quarenta não é o número citado para esses dias.",
-      "c": "O texto repete outro número de dias para a consagração."
+      "a": "O texto repete outro número de dias para a consagração.",
+      "c": "Quarenta não é o número citado para esses dias."
     },
     "hint": "Veja o número repetido no versículo.",
     "learningObjective": "Lembrar o tempo que marca a consagração.",
@@ -736,7 +771,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Arão substituído pela congregação"
+        "text": "Jesus grande sumo sacerdote"
       },
       {
         "id": "b",
@@ -744,23 +779,41 @@
       },
       {
         "id": "c",
-        "text": "Jesus grande sumo sacerdote"
+        "text": "Arão substituído pela congregação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "consagrou a Arão, suas vestes, seus filhos",
     "feedbackCorrect": "Hebreus apresenta Jesus como o grande sumo sacerdote que passou os céus.",
     "feedbackWrong": {
-      "a": "Hebreus aponta para Jesus, não para a congregação.",
-      "b": "Hebreus exalta Jesus, não dispensa a santidade."
+      "b": "Hebreus exalta Jesus, não dispensa a santidade.",
+      "c": "Hebreus aponta para Jesus, não para a congregação."
     },
     "hint": "Compare o sacerdote consagrado e Jesus em Hebreus.",
     "learningObjective": "Ligar Arão consagrado a Jesus sumo sacerdote.",
     "evidence": [
       "Levítico 8:30",
       "Hebreus 4:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Arão",
+        "aspergiu",
+        "suas vestes"
+      ],
+      "b": [
+        "grande sumo sacerdote",
+        "Filho de Deus",
+        "céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Arão, ungido sacerdote, aponta para Jesus, o grande sumo sacerdote.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-sacerdocio-02-nadabe-e-abiu-01",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nuvem que os cobriu em paz"
+        "text": "Água que os lavou de novo"
       },
       {
         "id": "b",
-        "text": "Voz que apenas os repreendeu"
-      },
-      {
-        "id": "c",
         "text": "Fogo que os consumiu"
       },
       {
+        "id": "c",
+        "text": "Nuvem que os cobriu em paz"
+      },
+      {
         "id": "d",
-        "text": "Água que os lavou de novo"
+        "text": "Voz que apenas os repreendeu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "saiu fogo da presença do Senhor e os consumiu",
     "feedbackCorrect": "Da presença do Senhor saiu o fogo que os consumiu.",
     "feedbackWrong": {
-      "a": "A nuvem de incenso não é o que sai aqui.",
-      "b": "O texto fala de fogo e morte, não só de voz.",
-      "d": "Não há nova lavagem neste versículo."
+      "a": "Não há nova lavagem neste versículo.",
+      "c": "A nuvem de incenso não é o que sai aqui.",
+      "d": "O texto fala de fogo e morte, não só de voz."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar o juízo sobre o fogo estranho.",
@@ -942,7 +995,7 @@
     "options": [
       {
         "id": "a",
-        "text": "farinha"
+        "text": "azeite"
       },
       {
         "id": "b",
@@ -950,7 +1003,7 @@
       },
       {
         "id": "c",
-        "text": "azeite"
+        "text": "farinha"
       }
     ],
     "correctOptionId": "b",
@@ -958,8 +1011,8 @@
     "evidenceSpan": "puseram incenso sobre este",
     "feedbackCorrect": "Sobre o fogo dos incensários eles colocaram isso.",
     "feedbackWrong": {
-      "a": "Farinha não é o que eles põem sobre o fogo aqui.",
-      "c": "Azeite aparece no pão da consagração, não sobre este fogo."
+      "a": "Azeite aparece no pão da consagração, não sobre este fogo.",
+      "c": "Farinha não é o que eles põem sobre o fogo aqui."
     },
     "hint": "Pense no que se queimava nos incensários.",
     "learningObjective": "Lembrar o que acompanhou o fogo estranho.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 10:1 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 10:1 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 10:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 10:1 a Números 3:4?",
+    "prompt": "Que palavra liga Levítico 10:1 a Números 3:4?",
+    "cue": "Que palavra liga Levítico 10:1 a Números 3:4?",
     "verseRef": "Levítico 10:1–2",
     "passageText": "E os filhos de Arão, Nadabe e Abiú, tomaram cada um o seu incensário, colocaram fogo neles, puseram incenso sobre este e trouxeram fogo estranho diante do Senhor, o que Ele não lhes havia ordenado. E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "E os filhos de Arão, Nadabe e Abiú, tomaram cada um o seu incensário, colocaram fogo neles, puseram incenso sobre este e trouxeram fogo estranho diante do Senhor, o que Ele não lhes havia ordenado."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Eles agiram sem que o Senhor lhes tivesse ordenado."
+      "ref": "Números 3:4",
+      "text": "Mas Nadabe e Abiú morreram perante o Senhor quando ofereceram fogo estranho perante o Senhor no deserto do Sinai e não tiveram filhos; porém Eleazar e Itamar oficiaram como sacerdotes diante de Arão, seu pai."
     },
     "options": [
       {
         "id": "a",
-        "text": "Incenso oferecido por estrangeiros"
+        "text": "Deserto: só aparece em Números 3:4"
       },
       {
         "id": "b",
-        "text": "Fogo sem ordem do Senhor"
+        "text": "Fogo: a mesma palavra nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Um novo rito aprovado por Deus"
+        "text": "Incensário: só aparece em Levítico 10:1"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "o que Ele não lhes havia ordenado",
-    "feedbackCorrect": "O fogo era estranho porque veio sem ordem do Senhor.",
+    "evidenceSpan": "trouxeram fogo estranho diante do Senhor",
+    "feedbackCorrect": "Fogo aparece nos dois versos: os filhos de Arão trouxeram fogo que o Senhor não ordenou.",
     "feedbackWrong": {
-      "a": "Quem traz são filhos de Arão, não estrangeiros.",
-      "c": "O texto diz que ele não havia ordenado aquilo."
+      "a": "Deserto está só em Números 3:4. Procure a palavra que está nos dois versos.",
+      "c": "Incensário está só em Levítico 10:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o Senhor não tinha feito.",
-    "learningObjective": "Ligar o fogo estranho à falta de ordem.",
+    "hint": "Procure o que foi trazido diante do Senhor.",
+    "learningObjective": "Ligar o fogo estranho de Nadabe e Abiú ao fogo que não foi ordenado.",
     "evidence": [
-      "Levítico 10:1–2"
-    ]
+      "Levítico 10:1",
+      "Números 3:4"
+    ],
+    "link": {
+      "a": [
+        "fogo estranho",
+        "incensário",
+        "ordenado"
+      ],
+      "b": [
+        "fogo estranho",
+        "Itamar",
+        "deserto do Sinai"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nadabe e Abiú ofereceram fogo estranho, algo que o Senhor não tinha ordenado."
+    }
   },
   {
     "id": "levitico-cam-levitico-sacerdocio-02-nadabe-e-abiu-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fez chegar"
-      },
-      {
-        "id": "b",
         "text": "restante do sangue"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Então"
+      },
+      {
+        "id": "c",
+        "text": "fez chegar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Então, fez chegar os filhos de Arão",
     "feedbackCorrect": "Essa palavra abre o passo do sangue aplicado aos filhos.",
     "feedbackWrong": {
-      "a": "Isso é a ação de Moisés, não a ligação da sequência.",
-      "b": "Isso é o que foi aspergido, não o marcador inicial."
+      "a": "Isso é o que foi aspergido, não o marcador inicial.",
+      "c": "Isso é a ação de Moisés, não a ligação da sequência."
     },
     "hint": "Procure a palavra que marca a sequência com os filhos.",
     "learningObjective": "Reconhecer sequência na consagração dos filhos.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Antes houve obediência ordenada e agora fogo não ordenado"
-      },
-      {
-        "id": "b",
-        "text": "A oferta movida também era fogo estranho"
-      },
-      {
-        "id": "c",
         "text": "O incensário aparece pela primeira vez só aqui"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Nos dois casos cada um inventou o próprio rito"
+      },
+      {
+        "id": "c",
+        "text": "A oferta movida também era fogo estranho"
+      },
+      {
+        "id": "d",
+        "text": "Antes houve obediência ordenada e agora fogo não ordenado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "trouxeram fogo estranho diante do Senhor",
     "feedbackCorrect": "Antes o rito segue a ordem; aqui eles trazem o não ordenado.",
     "feedbackWrong": {
-      "b": "A oferta movida foi entregue como o Senhor mandou.",
-      "c": "O contraste é a ordem, não a novidade do objeto.",
-      "d": "Na consagração, Moisés segue o que o Senhor ordenou."
+      "a": "O contraste é a ordem, não a novidade do objeto.",
+      "b": "Na consagração, Moisés segue o que o Senhor ordenou.",
+      "c": "A oferta movida foi entregue como o Senhor mandou."
     },
     "hint": "Compare ordenado e não ordenado.",
     "learningObjective": "Compreender o contraste entre consagração e fogo estranho.",
@@ -1200,20 +1271,20 @@
       },
       {
         "id": "b",
-        "text": "sagrada"
+        "text": "direita"
       },
       {
         "id": "c",
-        "text": "direita"
+        "text": "sagrada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "na ponta da orelha direita de Arão",
     "feedbackCorrect": "O sangue marcava o lado citado em ouvir, agir e andar.",
     "feedbackWrong": {
       "a": "O texto repete o outro lado do corpo.",
-      "b": "Sagrada descreve a coroa, não o lado citado aqui."
+      "c": "Sagrada descreve a coroa, não o lado citado aqui."
     },
     "hint": "Veja o lado repetido nas três partes.",
     "learningObjective": "Compreender o alcance da marca da consagração.",
@@ -1268,7 +1339,24 @@
     "evidence": [
       "Levítico 10:2",
       "Números 16:35"
-    ]
+    ],
+    "link": {
+      "a": [
+        "consumiu",
+        "morreram",
+        "perante o Senhor"
+      ],
+      "b": [
+        "ofereciam o incenso",
+        "duzentos",
+        "cinquenta"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nos dois casos o fogo do Senhor consumiu quem ofereceu incenso."
+    }
   },
   {
     "id": "levitico-pro-levitico-sacerdocio-02-nadabe-e-abiu-01",
@@ -1320,23 +1408,23 @@
     "options": [
       {
         "id": "a",
-        "text": "diante do Senhor"
+        "text": "fogo estranho"
       },
       {
         "id": "b",
-        "text": "fogo estranho"
+        "text": "diante do Senhor"
       },
       {
         "id": "c",
         "text": "seu incensário"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "trouxeram fogo estranho diante do Senhor",
     "feedbackCorrect": "O texto chama assim o fogo que Deus não havia ordenado.",
     "feedbackWrong": {
-      "a": "Isso diz onde foi trazido, não como o fogo é chamado.",
+      "b": "Isso diz onde foi trazido, não como o fogo é chamado.",
       "c": "Isso é o objeto de cada um, não o nome do fogo."
     },
     "hint": "Procure como o fogo é qualificado.",
@@ -1360,29 +1448,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O problema foi serem sacerdotes usando incensário"
-      },
-      {
-        "id": "b",
-        "text": "O incenso em si era proibido em todo o culto"
-      },
-      {
-        "id": "c",
         "text": "Deus os rejeitou por serem os filhos mais velhos"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O problema foi trazer o que Deus não ordenou"
+      },
+      {
+        "id": "c",
+        "text": "O incenso em si era proibido em todo o culto"
+      },
+      {
+        "id": "d",
+        "text": "O problema foi serem sacerdotes usando incensário"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o que Ele não lhes havia ordenado",
     "feedbackCorrect": "A causa apontada pelo texto é agir sem a ordem do Senhor.",
     "feedbackWrong": {
-      "a": "Eles eram filhos de Arão; o erro é o não ordenado.",
-      "b": "Incenso fazia parte do culto ordenado em outros textos.",
-      "c": "O texto não cita idade como causa do juízo."
+      "a": "O texto não cita idade como causa do juízo.",
+      "c": "Incenso fazia parte do culto ordenado em outros textos.",
+      "d": "Eles eram filhos de Arão; o erro é o não ordenado."
     },
     "hint": "Veja a explicação no fim do versículo.",
     "learningObjective": "Escolher a causa sustentada pelo texto.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "presença"
+        "text": "congregação"
       },
       {
         "id": "b",
-        "text": "tenda"
+        "text": "presença"
       },
       {
         "id": "c",
-        "text": "congregação"
+        "text": "tenda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "saiu fogo da presença do Senhor",
     "feedbackCorrect": "O juízo veio do próprio Senhor presente, não de acidente humano.",
     "feedbackWrong": {
-      "b": "Fogo não sai da tenda como lugar neste versículo.",
-      "c": "A congregação não é a origem citada para o fogo."
+      "a": "A congregação não é a origem citada para o fogo.",
+      "c": "Fogo não sai da tenda como lugar neste versículo."
     },
     "hint": "Veja a origem citada para o fogo.",
     "learningObjective": "Lembrar a origem do juízo sobre os dois.",
@@ -1483,9 +1571,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Levítico 10:2 a Hebreus 12:29?",
-    "prompt": "O que liga Levítico 10:2 a Hebreus 12:29?",
-    "cue": "O que liga Levítico 10:2 a Hebreus 12:29?",
+    "question": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
+    "prompt": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
+    "cue": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
     "verseRef": "Levítico 10:2",
     "passageText": "E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor.",
     "passageA": {
@@ -1493,37 +1581,55 @@
       "text": "E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor."
     },
     "passageB": {
-      "ref": "Hebreus 12:29",
-      "text": "Porque o nosso Deus é fogo que consome."
+      "ref": "Hebreus 12:28-29",
+      "text": "Portanto, recebendo um reino inabalável, mantenhamos a graça pela qual sirvamos a Deus de forma agradável, com reverência e santo temor. Porque o nosso Deus é fogo que consome."
     },
     "options": [
       {
         "id": "a",
-        "text": "Qualquer fogo humano agrada a Deus"
-      },
-      {
-        "id": "b",
         "text": "Santidade sem reverência alguma"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus santo é fogo consumidor"
+      },
+      {
+        "id": "c",
+        "text": "Qualquer fogo humano agrada a Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "saiu fogo da presença do Senhor",
     "feedbackCorrect": "Hebreus retoma a imagem de Deus como fogo consumidor.",
     "feedbackWrong": {
-      "a": "Hebreus chama Deus de fogo consumidor, não aprova invenção.",
-      "b": "O texto de Hebreus une adoração aceitável e reverência."
+      "a": "O texto de Hebreus une adoração aceitável e reverência.",
+      "c": "Hebreus chama Deus de fogo consumidor, não aprova invenção."
     },
     "hint": "Compare o fogo que sai de Deus nos dois trechos.",
     "learningObjective": "Ligar o juízo em Levítico ao Deus consumidor.",
     "evidence": [
       "Levítico 10:2",
-      "Hebreus 12:29"
-    ]
+      "Hebreus 12:28-29"
+    ],
+    "link": {
+      "a": [
+        "presença do Senhor",
+        "morreram",
+        "saiu"
+      ],
+      "b": [
+        "fogo que consome",
+        "reino inabalável",
+        "graça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A presença do Senhor que consumiu Nadabe e Abiú é o Deus que é fogo que consome.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-sacrificio-01-ofertas-ao-senhor-01",
@@ -1575,24 +1681,24 @@
     "options": [
       {
         "id": "a",
-        "text": "da carne"
+        "text": "sobre o altar"
       },
       {
         "id": "b",
-        "text": "no sangue"
+        "text": "da carne"
       },
       {
         "id": "c",
-        "text": "sobre o altar"
+        "text": "no sangue"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a vida da carne está no sangue",
     "feedbackCorrect": "A vida da carne está ligada ao sangue, por isso ele tem destino santo.",
     "feedbackWrong": {
-      "a": "A carne é de quem a vida é descrita, não onde ela está.",
-      "c": "O altar é o destino dado por Deus, não onde a vida está."
+      "a": "O altar é o destino dado por Deus, não onde a vida está.",
+      "b": "A carne é de quem a vida é descrita, não onde ela está."
     },
     "hint": "Procure onde o texto diz que a vida está.",
     "learningObjective": "Identificar onde o texto coloca a vida da carne.",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deverá caçar e cobrir o sangue"
+        "text": "Será eliminado do seu povo"
       },
       {
         "id": "b",
-        "text": "Será apenas avisado por Moisés"
-      },
-      {
-        "id": "c",
         "text": "Será afastado somente por sete dias"
       },
       {
+        "id": "c",
+        "text": "Deverá caçar e cobrir o sangue"
+      },
+      {
         "id": "d",
-        "text": "Será eliminado do seu povo"
+        "text": "Será apenas avisado por Moisés"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que comer sangue",
     "feedbackCorrect": "Quem comesse sangue seria eliminado do povo, diz o texto.",
     "feedbackWrong": {
-      "a": "Cobrir com pó é ordem para quem caça, não para quem come sangue.",
-      "b": "O texto não fala de aviso simples para quem come sangue.",
-      "c": "O texto não limita a pena a sete dias."
+      "b": "O texto não limita a pena a sete dias.",
+      "c": "Cobrir com pó é ordem para quem caça, não para quem come sangue.",
+      "d": "O texto não fala de aviso simples para quem come sangue."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a consequência de comer sangue.",
@@ -1709,20 +1815,20 @@
       },
       {
         "id": "b",
-        "text": "pó"
+        "text": "areia"
       },
       {
         "id": "c",
-        "text": "areia"
+        "text": "pó"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cobri-lo com pó",
     "feedbackCorrect": "O caçador devia derramar o sangue e cobri-lo com pó.",
     "feedbackWrong": {
       "a": "A água não é citada para cobrir o sangue da caça.",
-      "c": "O texto usa outra palavra para o que cobre o sangue."
+      "b": "O texto usa outra palavra para o que cobre o sangue."
     },
     "hint": "Veja o material citado no fim do versículo.",
     "learningObjective": "Lembrar como tratar o sangue da caça.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 17:11 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 17:11 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 17:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
+    "prompt": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
+    "cue": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
     "verseRef": "Levítico 17:11",
     "passageText": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus deu o sangue no altar porque a vida está nele."
+      "ref": "Gênesis 9:4",
+      "text": "Não comerão a carne com a sua vida, isto é, o seu sangue."
     },
     "options": [
       {
         "id": "a",
-        "text": "A vida dada no altar"
+        "text": "Sangue: a mesma palavra nos dois versículos"
       },
       {
         "id": "b",
-        "text": "Um alimento para o povo"
+        "text": "Comer: só aparece em Gênesis 9:4"
       },
       {
         "id": "c",
-        "text": "Um sinal sem valor"
+        "text": "Altar: só aparece em Levítico 17:11"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "eu o dei sobre o altar",
-    "feedbackCorrect": "Deus deu o sangue sobre o altar porque nele está a vida.",
+    "evidenceSpan": "a vida da carne está no sangue",
+    "feedbackCorrect": "Sangue aparece nos dois versos: a vida está no sangue, e ele não deve ser comido.",
     "feedbackWrong": {
-      "b": "O sangue não foi dado como comida ao povo.",
-      "c": "O texto dá ao sangue um papel dado por Deus."
+      "b": "Comer está só em Gênesis 9:4. Procure a palavra que está nos dois versos.",
+      "c": "Altar está só em Levítico 17:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o destino que Deus dá ao sangue.",
-    "learningObjective": "Ligar Levítico 17:11 ao sangue dado no altar.",
+    "hint": "Veja o que Deus deu sobre o altar.",
+    "learningObjective": "Ligar a vida no sangue à proibição de comer sangue.",
     "evidence": [
-      "Levítico 17:11"
-    ]
+      "Levítico 17:11",
+      "Gênesis 9:4"
+    ],
+    "link": {
+      "a": [
+        "sangue",
+        "expiar",
+        "altar"
+      ],
+      "b": [
+        "sangue",
+        "comerão",
+        "carne"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A vida está no sangue, por isso Deus o deu para expiar e não para comer."
+    }
   },
   {
     "id": "levitico-cam-levitico-sacrificio-01-ofertas-ao-senhor-01",
@@ -1828,24 +1952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "comerá sangue"
-      },
-      {
-        "id": "b",
         "text": "Por isso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tenho dito"
+      },
+      {
+        "id": "c",
+        "text": "comerá sangue"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Por isso, tenho dito",
     "feedbackCorrect": "Essa expressão mostra que a ordem nasce do motivo dado antes.",
     "feedbackWrong": {
-      "a": "Isso é a ordem dada, não a palavra que a liga ao motivo.",
-      "c": "Essa expressão introduz a fala, não a ligação com o motivo."
+      "b": "Essa expressão introduz a fala, não a ligação com o motivo.",
+      "c": "Isso é a ordem dada, não a palavra que a liga ao motivo."
     },
     "hint": "Procure a expressão que retoma o motivo dito antes.",
     "learningObjective": "Reconhecer o marcador que liga motivo e ordem.",
@@ -1868,29 +1992,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo podia usá-lo como alimento sagrado"
+        "text": "Moisés o escolheu como sinal da caça"
       },
       {
         "id": "b",
-        "text": "Ele servia só para marcar o altar por fora"
-      },
-      {
-        "id": "c",
         "text": "Deus o reservou para expiar pelo povo"
       },
       {
+        "id": "c",
+        "text": "Ele servia só para marcar o altar por fora"
+      },
+      {
         "id": "d",
-        "text": "Moisés o escolheu como sinal da caça"
+        "text": "O povo podia usá-lo como alimento sagrado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
     "feedbackCorrect": "Deus mesmo deu o sangue no altar com um propósito em favor do povo.",
     "feedbackWrong": {
-      "a": "O texto proíbe comer sangue e o destina ao altar.",
-      "b": "O texto diz que Deus o deu no altar para expiar.",
-      "d": "Quem dá o sangue no altar é Deus, diz o versículo."
+      "a": "Quem dá o sangue no altar é Deus, diz o versículo.",
+      "c": "O texto diz que Deus o deu no altar para expiar.",
+      "d": "O texto proíbe comer sangue e o destina ao altar."
     },
     "hint": "Veja quem dá o sangue e com que fim.",
     "learningObjective": "Compreender o propósito do sangue no altar.",
@@ -2010,27 +2134,44 @@
       },
       {
         "id": "b",
-        "text": "Sangue derramado traz perdão"
+        "text": "Sangue proibido como comida apenas"
       },
       {
         "id": "c",
-        "text": "Sangue proibido como comida apenas"
+        "text": "Sangue derramado traz perdão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "fará expiação em virtude da vida",
     "feedbackCorrect": "Nos dois textos, o sangue está ligado ao perdão dado por Deus.",
     "feedbackWrong": {
       "a": "Hebreus afirma quase tudo purificado com sangue.",
-      "c": "Hebreus fala do papel do sangue no perdão, não só de comida."
+      "b": "Hebreus fala do papel do sangue no perdão, não só de comida."
     },
     "hint": "Compare o papel do sangue nos dois trechos.",
     "learningObjective": "Relacionar expiação no altar e perdão em Hebreus.",
     "evidence": [
       "Levítico 17:11",
       "Hebreus 9:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "expiar",
+        "altar",
+        "vida"
+      ],
+      "b": [
+        "remissão",
+        "conforme a lei",
+        "todas as coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue dado para expiar é o que traz a remissão do pecado."
+    }
   },
   {
     "id": "levitico-pro-levitico-sacrificio-01-ofertas-ao-senhor-01",
@@ -2122,11 +2263,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada um podia ofertar onde achasse melhor"
+        "text": "Só os estrangeiros deviam ir à Tenda"
       },
       {
         "id": "b",
-        "text": "Só os estrangeiros deviam ir à Tenda"
+        "text": "Cada um podia ofertar onde achasse melhor"
       },
       {
         "id": "c",
@@ -2142,8 +2283,8 @@
     "evidenceSpan": "para oferecê-lo ao Senhor",
     "feedbackCorrect": "Oferecer ao Senhor acontecia no lugar que ele mesmo indicou.",
     "feedbackWrong": {
-      "a": "O texto condena quem não traz a oferta ao lugar indicado.",
-      "b": "A ordem alcança Israel e o estrangeiro.",
+      "a": "A ordem alcança Israel e o estrangeiro.",
+      "b": "O texto condena quem não traz a oferta ao lugar indicado.",
       "d": "O texto não separa intenção e obediência ao lugar."
     },
     "hint": "Veja o lugar citado e a consequência ligada a ele.",
@@ -2214,24 +2355,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
+        "text": "força"
       },
       {
         "id": "b",
-        "text": "fome"
+        "text": "vida"
       },
       {
         "id": "c",
-        "text": "força"
+        "text": "fome"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fará expiação em virtude da vida",
     "feedbackCorrect": "A expiação acontece em virtude daquilo que o sangue carrega.",
     "feedbackWrong": {
-      "b": "A fome não explica o papel do sangue no texto.",
-      "c": "O texto usa outra palavra para explicar a expiação."
+      "a": "O texto usa outra palavra para explicar a expiação.",
+      "c": "A fome não explica o papel do sangue no texto."
     },
     "hint": "Veja a última parte do versículo.",
     "learningObjective": "Lembrar o termo que carrega o sentido da expiação.",
@@ -2286,7 +2427,25 @@
     "evidence": [
       "Levítico 17:11",
       "Mateus 26:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vida",
+        "carne",
+        "altar"
+      ],
+      "b": [
+        "favor de muitos",
+        "remissão de pecados",
+        "nova aliança"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A vida dada no altar aponta para a vida de Jesus dada em favor de muitos.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-sacrificio-02-expiacao-pelo-pecado-01",
@@ -2338,24 +2497,24 @@
     "options": [
       {
         "id": "a",
-        "text": "diante do Senhor"
+        "text": "os dois bodes"
       },
       {
         "id": "b",
-        "text": "da congregação"
+        "text": "diante do Senhor"
       },
       {
         "id": "c",
-        "text": "os dois bodes"
+        "text": "da congregação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tomará os dois bodes e os colocará diante do Senhor",
     "feedbackCorrect": "Dois bodes eram postos diante do Senhor antes das sortes.",
     "feedbackWrong": {
-      "a": "Isso diz onde eles seriam colocados, não o que seria colocado.",
-      "b": "Isso completa o nome da tenda, não o que Arão tomaria."
+      "b": "Isso diz onde eles seriam colocados, não o que seria colocado.",
+      "c": "Isso completa o nome da tenda, não o que Arão tomaria."
     },
     "hint": "Procure o que Arão tomaria no começo.",
     "learningObjective": "Identificar os animais apresentados diante do Senhor.",
@@ -2386,21 +2545,21 @@
       },
       {
         "id": "c",
-        "text": "Bode enviado vivo"
+        "text": "Oferta pelo pecado"
       },
       {
         "id": "d",
-        "text": "Oferta pelo pecado"
+        "text": "Bode enviado vivo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o oferecerá como oferta pelo pecado",
     "feedbackCorrect": "O bode sobre o qual caiu a sorte para o Senhor era oferecido pelo pecado.",
     "feedbackWrong": {
       "a": "Manjares não são o destino citado para esse bode.",
       "b": "O bode da sorte para o Senhor não é chamado de holocausto aqui.",
-      "c": "O bode vivo é o da outra sorte, não o deste versículo."
+      "d": "O bode vivo é o da outra sorte, não o deste versículo."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Observar o destino do bode da sorte para o Senhor.",
@@ -2472,11 +2631,11 @@
       },
       {
         "id": "b",
-        "text": "bode"
+        "text": "novilho"
       },
       {
         "id": "c",
-        "text": "novilho"
+        "text": "bode"
       }
     ],
     "correctOptionId": "a",
@@ -2484,8 +2643,8 @@
     "evidenceSpan": "trará como oferta uma cabra sem defeito",
     "feedbackCorrect": "Ao conhecer o pecado, a pessoa trazia esse animal sem defeito.",
     "feedbackWrong": {
-      "b": "Em Levítico 4:28 o animal trazido recebe outro nome.",
-      "c": "O novilho aparece na oferta de Arão, não na desta pessoa."
+      "b": "O novilho aparece na oferta de Arão, não na desta pessoa.",
+      "c": "Em Levítico 4:28 o animal trazido recebe outro nome."
     },
     "hint": "Veja o animal citado depois de oferta.",
     "learningObjective": "Lembrar a oferta de quem pecou sem perceber.",
@@ -2500,9 +2659,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 16:10 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 16:10 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 16:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
+    "prompt": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
+    "cue": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
     "verseRef": "Levítico 16:10",
     "passageText": "Mas o bode sobre o qual cair a sorte para ser o bode expiatório será apresentado vivo diante do Senhor, para fazer expiação por meio dele e enviado ao deserto como bode expiatório.",
     "passageA": {
@@ -2510,36 +2669,54 @@
       "text": "Mas o bode sobre o qual cair a sorte para ser o bode expiatório será apresentado vivo diante do Senhor, para fazer expiação por meio dele e enviado ao deserto como bode expiatório."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um bode era apresentado vivo e depois enviado ao deserto."
+      "ref": "Mateus 4:1",
+      "text": "Então, Jesus foi conduzido pelo Espírito ao deserto, a fim de ser tentado pelo diabo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Dois bodes mortos no altar"
+        "text": "Deserto: a mesma palavra nos dois versículos"
       },
       {
         "id": "b",
-        "text": "Perdão sem nenhum bode"
+        "text": "Espírito: só aparece em Mateus 4:1"
       },
       {
         "id": "c",
-        "text": "O bode vivo enviado fora"
+        "text": "Bode: só aparece em Levítico 16:10"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "será apresentado vivo diante do Senhor",
-    "feedbackCorrect": "Um bode era apresentado vivo e depois enviado ao deserto.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "enviado ao deserto como bode expiatório",
+    "feedbackCorrect": "Deserto aparece nos dois versos: o bode era enviado ao deserto, e Jesus foi conduzido até lá.",
     "feedbackWrong": {
-      "a": "Apenas um caminho incluía bode vivo enviado ao deserto.",
-      "b": "Os bodes estão no centro do que o texto apresenta."
+      "b": "Espírito está só em Mateus 4:1. Procure a palavra que está nos dois versos.",
+      "c": "Bode está só em Levítico 16:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja se esse bode era morto ou apresentado vivo.",
-    "learningObjective": "Ligar Levítico 16:10 ao bode vivo enviado.",
+    "hint": "Pense para onde o bode era enviado.",
+    "learningObjective": "Ligar o bode enviado ao deserto à entrada de Jesus no deserto.",
     "evidence": [
-      "Levítico 16:10"
-    ]
+      "Levítico 16:10",
+      "Mateus 4:1"
+    ],
+    "link": {
+      "a": [
+        "deserto",
+        "bode",
+        "vivo"
+      ],
+      "b": [
+        "deserto",
+        "Espírito",
+        "tentado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O bode era enviado ao deserto; Jesus também foi conduzido ao deserto."
+    }
   },
   {
     "id": "levitico-cam-levitico-sacrificio-02-expiacao-pelo-pecado-01",
@@ -2591,24 +2768,24 @@
     "options": [
       {
         "id": "a",
-        "text": "apresentará"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "apresentará"
       },
       {
         "id": "c",
-        "text": "Então"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então Arão apresentará o bode",
     "feedbackCorrect": "Essa palavra liga o resultado das sortes à apresentação do bode.",
     "feedbackWrong": {
-      "a": "Isso é a ação de Arão, não a ligação com as sortes.",
-      "b": "Isso nomeia para quem é a sorte, não a sequência."
+      "b": "Isso é a ação de Arão, não a ligação com as sortes.",
+      "c": "Isso nomeia para quem é a sorte, não a sequência."
     },
     "hint": "Procure a palavra que liga as sortes ao passo seguinte.",
     "learningObjective": "Reconhecer o marcador de sequência depois das sortes.",
@@ -2635,7 +2812,7 @@
       },
       {
         "id": "b",
-        "text": "Ele era oferecido antes de qualquer sorteio"
+        "text": "Ele recebia o incenso dentro do véu"
       },
       {
         "id": "c",
@@ -2643,7 +2820,7 @@
       },
       {
         "id": "d",
-        "text": "Ele recebia o incenso dentro do véu"
+        "text": "Ele era oferecido antes de qualquer sorteio"
       }
     ],
     "correctOptionId": "c",
@@ -2652,8 +2829,8 @@
     "feedbackCorrect": "Um bode era oferecido e o outro era apresentado vivo e enviado.",
     "feedbackWrong": {
       "a": "O novilho é outra oferta, ligada a Arão e sua casa.",
-      "b": "As sortes vêm antes de qualquer destino dos bodes.",
-      "d": "O incenso é levado por Arão, não recebido por esse bode."
+      "b": "O incenso é levado por Arão, não recebido por esse bode.",
+      "d": "As sortes vêm antes de qualquer destino dos bodes."
     },
     "hint": "Compare vivo e oferecido nos dois versículos.",
     "learningObjective": "Compreender a diferença entre os dois bodes.",
@@ -2721,24 +2898,24 @@
     "options": [
       {
         "id": "a",
-        "text": "incensário"
-      },
-      {
-        "id": "b",
         "text": "véu"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "propiciatório"
+      },
+      {
+        "id": "c",
+        "text": "incensário"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tomará também o incensário cheio de brasas do altar",
     "feedbackCorrect": "Arão tomaria esse objeto com brasas e incenso para dentro do véu.",
     "feedbackWrong": {
-      "b": "O véu é o limite para onde Arão levaria o que tomou.",
-      "c": "Isso é o que a nuvem cobriria, não o que ele tomaria cheio de brasas."
+      "a": "O véu é o limite para onde Arão levaria o que tomou.",
+      "b": "Isso é o que a nuvem cobriria, não o que ele tomaria cheio de brasas."
     },
     "hint": "Procure o objeto ligado às brasas.",
     "learningObjective": "Compreender o preparo de Arão para entrar.",
@@ -2769,11 +2946,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sacerdote sem oferta própria"
+        "text": "Bode solto sem expiação"
       },
       {
         "id": "b",
-        "text": "Bode solto sem expiação"
+        "text": "Sacerdote sem oferta própria"
       },
       {
         "id": "c",
@@ -2785,15 +2962,32 @@
     "evidenceSpan": "para fazer expiação por meio dele",
     "feedbackCorrect": "Hebreus retoma o Dia da Expiação e a entrada anual com sangue.",
     "feedbackWrong": {
-      "a": "Hebreus lembra a entrada do sumo sacerdote, não a ausência de oferta.",
-      "b": "Hebreus fala de entrada com sangue, não de bode solto."
+      "a": "Hebreus fala de entrada com sangue, não de bode solto.",
+      "b": "Hebreus lembra a entrada do sumo sacerdote, não a ausência de oferta."
     },
     "hint": "Compare o dia anual tratado nos dois trechos.",
     "learningObjective": "Relacionar o Dia da Expiação em Levítico e Hebreus.",
     "evidence": [
       "Levítico 16:10",
       "Hebreus 9:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "diante do Senhor",
+        "sorte",
+        "vivo"
+      ],
+      "b": [
+        "sumo sacerdote",
+        "não sem sangue",
+        "pecados de ignorância"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Apresentado diante do Senhor, como o sumo sacerdote que entra uma vez por ano com sangue."
+    }
   },
   {
     "id": "levitico-pro-levitico-sacrificio-02-expiacao-pelo-pecado-01",
@@ -2845,11 +3039,11 @@
     "options": [
       {
         "id": "a",
-        "text": "o propiciatório"
+        "text": "sobre o fogo"
       },
       {
         "id": "b",
-        "text": "sobre o fogo"
+        "text": "o propiciatório"
       },
       {
         "id": "c",
@@ -2861,8 +3055,8 @@
     "evidenceSpan": "a fim de que não morra",
     "feedbackCorrect": "A nuvem do incenso cobriria o propiciatório para Arão não morrer.",
     "feedbackWrong": {
-      "a": "Isso é o que a nuvem cobriria, não o fim buscado por Arão.",
-      "b": "Isso descreve onde o incenso seria posto, não a finalidade."
+      "a": "Isso descreve onde o incenso seria posto, não a finalidade.",
+      "b": "Isso é o que a nuvem cobriria, não o fim buscado por Arão."
     },
     "hint": "Procure a finalidade no fim do versículo.",
     "learningObjective": "Sustentar com o texto o cuidado na entrada de Arão.",
@@ -2885,11 +3079,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Mesmo sem perceber, a culpa pedia oferta ao ser conhecida"
+        "text": "Pecado sem intenção nunca era culpa"
       },
       {
         "id": "b",
-        "text": "Pecado sem intenção nunca era culpa"
+        "text": "Bastava esquecer para estar perdoado"
       },
       {
         "id": "c",
@@ -2897,17 +3091,17 @@
       },
       {
         "id": "d",
-        "text": "Bastava esquecer para estar perdoado"
+        "text": "Mesmo sem perceber, a culpa pedia oferta ao ser conhecida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pecar por ignorância",
     "feedbackCorrect": "Pecar sem perceber não anulava a culpa quando o pecado era conhecido.",
     "feedbackWrong": {
-      "b": "O texto chama a pessoa de culpada mesmo pecando sem perceber.",
-      "c": "O texto fala de uma pessoa do povo da terra.",
-      "d": "Ao saber do pecado, a pessoa devia trazer oferta."
+      "a": "O texto chama a pessoa de culpada mesmo pecando sem perceber.",
+      "b": "Ao saber do pecado, a pessoa devia trazer oferta.",
+      "c": "O texto fala de uma pessoa do povo da terra."
     },
     "hint": "Veja o que muda quando o pecado é notificado.",
     "learningObjective": "Escolher a interpretação sustentada sobre culpa e oferta.",
@@ -2980,11 +3174,11 @@
       },
       {
         "id": "b",
-        "text": "aromático"
+        "text": "perpétuo"
       },
       {
         "id": "c",
-        "text": "perpétuo"
+        "text": "aromático"
       }
     ],
     "correctOptionId": "a",
@@ -2992,8 +3186,8 @@
     "evidenceSpan": "como bode expiatório",
     "feedbackCorrect": "Esse é o nome dado ao bode vivo enviado ao deserto.",
     "feedbackWrong": {
-      "b": "Aromático descreve o incenso, não o nome desse bode.",
-      "c": "Essa palavra não nomeia o bode apresentado vivo aqui."
+      "b": "Essa palavra não nomeia o bode apresentado vivo aqui.",
+      "c": "Aromático descreve o incenso, não o nome desse bode."
     },
     "hint": "Veja o nome dado no fim do versículo.",
     "learningObjective": "Lembrar o termo ligado ao bode vivo.",
@@ -3024,23 +3218,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Expiação repetida sem sangue"
+        "text": "Cristo entrou uma só vez"
       },
       {
         "id": "b",
-        "text": "Cristo entrou uma só vez"
+        "text": "Expiação repetida sem sangue"
       },
       {
         "id": "c",
         "text": "Bodes bastando para sempre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fará expiação por si e pela sua casa",
     "feedbackCorrect": "Hebreus mostra Cristo entrando uma só vez, além do rito anual.",
     "feedbackWrong": {
-      "a": "Hebreus destaca a entrada única de Cristo, não repetição sem sangue.",
+      "b": "Hebreus destaca a entrada única de Cristo, não repetição sem sangue.",
       "c": "Hebreus apresenta Cristo entrando de uma vez por todas."
     },
     "hint": "Compare a entrada anual e a entrada descrita em Hebreus.",
@@ -3048,7 +3242,25 @@
     "evidence": [
       "Levítico 16:11",
       "Hebreus 9:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "fará expiação",
+        "novilho",
+        "imolará"
+      ],
+      "b": [
+        "redenção eterna",
+        "próprio sangue",
+        "Santo dos Santos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Arão faz expiação ano após ano; Cristo obtém redenção eterna de uma vez.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-sacrificio-03-desafio-o-altar-01",
@@ -3140,29 +3352,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Oferta de manjares"
+        "text": "Oferta pelo pecado"
       },
       {
         "id": "b",
-        "text": "Bode enviado vivo"
-      },
-      {
-        "id": "c",
         "text": "Holocausto ao Senhor"
       },
       {
+        "id": "c",
+        "text": "Oferta de manjares"
+      },
+      {
         "id": "d",
-        "text": "Oferta pelo pecado"
+        "text": "Bode enviado vivo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o oferecerá como oferta pelo pecado",
     "feedbackCorrect": "O bode da sorte para o Senhor era oferecido pelo pecado.",
     "feedbackWrong": {
-      "a": "Manjares não são o destino citado para esse bode.",
-      "b": "O bode vivo é o da outra sorte.",
-      "c": "Esse não é o nome dado ao bode da sorte para o Senhor."
+      "b": "Esse não é o nome dado ao bode da sorte para o Senhor.",
+      "c": "Manjares não são o destino citado para esse bode.",
+      "d": "O bode vivo é o da outra sorte."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Revisar o destino do bode oferecido.",
@@ -3230,24 +3442,24 @@
     "options": [
       {
         "id": "a",
-        "text": "defeito"
-      },
-      {
-        "id": "b",
         "text": "pressa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "medo"
+      },
+      {
+        "id": "c",
+        "text": "defeito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "uma cabra sem defeito",
     "feedbackCorrect": "A cabra trazida pelo pecado devia ser sem defeito.",
     "feedbackWrong": {
-      "b": "A frase pede uma qualidade do animal, não um sentimento.",
-      "c": "O texto não pede cabra sem medo e sim com outra qualidade."
+      "a": "A frase pede uma qualidade do animal, não um sentimento.",
+      "b": "O texto não pede cabra sem medo e sim com outra qualidade."
     },
     "hint": "Veja a qualidade exigida do animal.",
     "learningObjective": "Revisar a exigência para a oferta pelo pecado.",
@@ -3278,29 +3490,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Sangue dado para expiar"
+        "text": "Sangue servido como comida"
       },
       {
         "id": "b",
-        "text": "Sangue servido como comida"
+        "text": "Sangue dado para expiar"
       },
       {
         "id": "c",
         "text": "Altar sem sangue algum"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
     "feedbackCorrect": "No altar, o sangue dado por Deus servia para expiar.",
     "feedbackWrong": {
-      "b": "O sangue não foi dado ao povo como comida.",
+      "a": "O sangue não foi dado ao povo como comida.",
       "c": "O texto coloca o sangue justamente sobre o altar."
     },
     "hint": "Veja o que Deus faz com o sangue.",
     "learningObjective": "Revisar o papel do sangue no altar.",
     "evidence": [
       "Levítico 17:11"
+    ],
+    "pairs": [
+      {
+        "left": "Arão",
+        "right": "Ungido com óleo sobre a cabeça",
+        "ref": "Levítico 8:12"
+      },
+      {
+        "left": "bode expiatório",
+        "right": "Apresentado vivo e enviado ao deserto",
+        "ref": "Levítico 16:10"
+      },
+      {
+        "left": "Sangue",
+        "right": "Nele está a vida da carne",
+        "ref": "Levítico 17:11"
+      }
     ]
   },
   {
@@ -3318,7 +3547,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deserto"
+        "text": "vivo"
       },
       {
         "id": "b",
@@ -3326,16 +3555,16 @@
       },
       {
         "id": "c",
-        "text": "vivo"
+        "text": "deserto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "será apresentado vivo diante do Senhor",
     "feedbackCorrect": "Esse bode era apresentado vivo, diferente do bode oferecido.",
     "feedbackWrong": {
-      "a": "Isso é o destino final, não como ele foi apresentado.",
-      "b": "Isso indica presença, não o estado do bode."
+      "b": "Isso indica presença, não o estado do bode.",
+      "c": "Isso é o destino final, não como ele foi apresentado."
     },
     "hint": "Procure o estado dele ao ser apresentado.",
     "learningObjective": "Revisar como o bode expiatório era apresentado.",
@@ -3437,23 +3666,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "Senhor"
       },
       {
         "id": "c",
         "text": "apresentará"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então Arão apresentará o bode",
     "feedbackCorrect": "Essa palavra liga as sortes à apresentação do bode.",
     "feedbackWrong": {
-      "a": "Isso nomeia o dono da sorte, não a sequência.",
+      "b": "Isso nomeia o dono da sorte, não a sequência.",
       "c": "Isso é a ação, não a ligação com as sortes."
     },
     "hint": "Procure a palavra que liga as sortes ao passo seguinte.",
@@ -3477,11 +3706,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A casa de Arão fica fora da expiação"
+        "text": "O povo dispensa qualquer oferta de Arão"
       },
       {
         "id": "b",
-        "text": "Só o bode resolve sem novilho algum"
+        "text": "A casa de Arão fica fora da expiação"
       },
       {
         "id": "c",
@@ -3489,7 +3718,7 @@
       },
       {
         "id": "d",
-        "text": "O povo dispensa qualquer oferta de Arão"
+        "text": "Só o bode resolve sem novilho algum"
       }
     ],
     "correctOptionId": "c",
@@ -3497,9 +3726,9 @@
     "evidenceSpan": "fará expiação por si e pela sua casa",
     "feedbackCorrect": "Antes do povo em geral, o texto cita Arão e sua casa.",
     "feedbackWrong": {
-      "a": "O versículo cita Arão e sua casa juntos.",
-      "b": "Há também o novilho da oferta de Arão.",
-      "d": "O texto inclui Arão trazendo oferta por si e sua casa."
+      "a": "O texto inclui Arão trazendo oferta por si e sua casa.",
+      "b": "O versículo cita Arão e sua casa juntos.",
+      "d": "Há também o novilho da oferta de Arão."
     },
     "hint": "Veja por quem é o novilho neste versículo.",
     "learningObjective": "Relacionar a oferta de Arão aos bodes.",
@@ -3567,24 +3796,24 @@
     "options": [
       {
         "id": "a",
-        "text": "propiciatório"
+        "text": "véu"
       },
       {
         "id": "b",
-        "text": "incensário"
+        "text": "propiciatório"
       },
       {
         "id": "c",
-        "text": "véu"
+        "text": "incensário"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cubra o propiciatório que está sobre o Testemunho",
     "feedbackCorrect": "A nuvem cobriria aquilo que estava sobre o Testemunho.",
     "feedbackWrong": {
-      "b": "Isso Arão tomava com brasas, não o que a nuvem cobria.",
-      "c": "O véu é o limite atravessado, não o que era coberto."
+      "a": "O véu é o limite atravessado, não o que era coberto.",
+      "c": "Isso Arão tomava com brasas, não o que a nuvem cobria."
     },
     "hint": "Procure o que estava sobre o Testemunho.",
     "learningObjective": "Compreender o cuidado na entrada de Arão.",
@@ -3615,7 +3844,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Entrada anual com sangue"
+        "text": "Bode solto sem expiação"
       },
       {
         "id": "b",
@@ -3623,22 +3852,39 @@
       },
       {
         "id": "c",
-        "text": "Bode solto sem expiação"
+        "text": "Entrada anual com sangue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para fazer expiação por meio dele",
     "feedbackCorrect": "Hebreus retoma o dia anual em que o sacerdote entrava com sangue.",
     "feedbackWrong": {
-      "b": "Hebreus cita justamente o sumo sacerdote.",
-      "c": "Hebreus fala da entrada anual, não de bode solto."
+      "a": "Hebreus fala da entrada anual, não de bode solto.",
+      "b": "Hebreus cita justamente o sumo sacerdote."
     },
     "hint": "Compare o rito anual nos dois trechos.",
     "learningObjective": "Relacionar Levítico e Hebreus no Dia da Expiação.",
     "evidence": [
       "Levítico 16:10",
       "Hebreus 9:7"
+    ],
+    "pairs": [
+      {
+        "left": "Arão",
+        "right": "Ungido com óleo sobre a cabeça",
+        "ref": "Levítico 8:12"
+      },
+      {
+        "left": "bode expiatório",
+        "right": "Apresentado vivo e enviado ao deserto",
+        "ref": "Levítico 16:10"
+      },
+      {
+        "left": "Sangue",
+        "right": "Nele está a vida da carne",
+        "ref": "Levítico 17:11"
+      }
     ]
   },
   {
@@ -3660,11 +3906,11 @@
       },
       {
         "id": "b",
-        "text": "brasas do altar"
+        "text": "dois punhados"
       },
       {
         "id": "c",
-        "text": "dois punhados"
+        "text": "brasas do altar"
       }
     ],
     "correctOptionId": "a",
@@ -3672,8 +3918,8 @@
     "evidenceSpan": "dois punhados de incenso aromático bem moído",
     "feedbackCorrect": "Arão levaria brasas e esse material bem moído para dentro.",
     "feedbackWrong": {
-      "b": "As brasas estavam no incensário, não eram o que foi moído.",
-      "c": "Isso mede a quantidade, não o que era aromático."
+      "b": "Isso mede a quantidade, não o que era aromático.",
+      "c": "As brasas estavam no incensário, não eram o que foi moído."
     },
     "hint": "Procure o que recebe a descrição bem moído.",
     "learningObjective": "Identificar o material levado para dentro do véu.",
@@ -3823,11 +4069,11 @@
       },
       {
         "id": "c",
-        "text": "O sangue podia ser comido pelo povo"
+        "text": "O bode vivo era castigo sem expiação"
       },
       {
         "id": "d",
-        "text": "O bode vivo era castigo sem expiação"
+        "text": "O sangue podia ser comido pelo povo"
       }
     ],
     "correctOptionId": "a",
@@ -3836,8 +4082,8 @@
     "feedbackCorrect": "Nos dois textos, Deus provê o meio para tratar o pecado.",
     "feedbackWrong": {
       "b": "Tudo é apresentado como ordem do Senhor ao povo.",
-      "c": "O sangue era proibido como comida e dado no altar.",
-      "d": "O texto liga o bode vivo a fazer expiação."
+      "c": "O texto liga o bode vivo a fazer expiação.",
+      "d": "O sangue era proibido como comida e dado no altar."
     },
     "hint": "Compare quem provê o meio nos dois trechos.",
     "learningObjective": "Escolher a interpretação que reúne os textos.",
@@ -3907,23 +4153,23 @@
     "options": [
       {
         "id": "a",
-        "text": "acampamento"
+        "text": "deserto"
       },
       {
         "id": "b",
-        "text": "deserto"
+        "text": "acampamento"
       },
       {
         "id": "c",
         "text": "véu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "enviado ao deserto como bode expiatório",
     "feedbackCorrect": "Apresentado vivo, esse bode era enviado para longe do povo.",
     "feedbackWrong": {
-      "a": "O bode vivo não ficava no acampamento e sim era enviado para fora.",
+      "b": "O bode vivo não ficava no acampamento e sim era enviado para fora.",
       "c": "Para dentro do véu Arão levava incenso, não esse bode."
     },
     "hint": "Veja o destino no fim do versículo.",
@@ -3979,6 +4225,28 @@
     "evidence": [
       "Levítico 17:11",
       "Hebreus 9:14"
+    ],
+    "pairs": [
+      {
+        "left": "Arão",
+        "right": "Ungido com óleo sobre a cabeça",
+        "ref": "Levítico 8:12"
+      },
+      {
+        "left": "bode expiatório",
+        "right": "Apresentado vivo e enviado ao deserto",
+        "ref": "Levítico 16:10"
+      },
+      {
+        "left": "Sangue",
+        "right": "Nele está a vida da carne",
+        "ref": "Levítico 17:11"
+      },
+      {
+        "left": "Nadabe e Abiú",
+        "right": "Trouxeram fogo estranho ao Senhor",
+        "ref": "Levítico 10:1"
+      }
     ]
   },
   {
@@ -3996,23 +4264,23 @@
     "options": [
       {
         "id": "a",
-        "text": "o propiciatório"
+        "text": "não morra"
       },
       {
         "id": "b",
-        "text": "não morra"
+        "text": "o propiciatório"
       },
       {
         "id": "c",
         "text": "sobre o fogo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a fim de que não morra",
     "feedbackCorrect": "A nuvem cobriria o propiciatório para Arão não morrer.",
     "feedbackWrong": {
-      "a": "Isso é o que a nuvem cobriria, não o fim buscado.",
+      "b": "Isso é o que a nuvem cobriria, não o fim buscado.",
       "c": "Isso é onde o incenso seria posto, não a finalidade."
     },
     "hint": "Procure a finalidade no fim do versículo.",
@@ -4115,23 +4383,23 @@
     "options": [
       {
         "id": "a",
-        "text": "toda a congregação"
+        "text": "Serão santos"
       },
       {
         "id": "b",
-        "text": "Serão santos"
+        "text": "toda a congregação"
       },
       {
         "id": "c",
         "text": "seu Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Falem a toda a congregação dos filhos de Israel",
     "feedbackCorrect": "Moisés devia falar ao povo inteiro reunido como congregação.",
     "feedbackWrong": {
-      "b": "Isso é o que devia ser dito, não a quem falar.",
+      "a": "Isso é o que devia ser dito, não a quem falar.",
       "c": "Isso nomeia o Senhor, não o público da fala."
     },
     "hint": "Procure o público no começo do versículo.",
@@ -4155,29 +4423,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sua mãe e seu pai"
-      },
-      {
-        "id": "b",
         "text": "Seus líderes e juízes"
       },
       {
+        "id": "b",
+        "text": "Sua mãe e seu pai"
+      },
+      {
         "id": "c",
-        "text": "Seus vizinhos e estrangeiros"
+        "text": "Seus filhos e netos"
       },
       {
         "id": "d",
-        "text": "Seus filhos e netos"
+        "text": "Seus vizinhos e estrangeiros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
     "feedbackCorrect": "A santidade começa também no respeito dentro de casa.",
     "feedbackWrong": {
-      "b": "Líderes não aparecem nesta ordem sobre respeito.",
-      "c": "Vizinhos não são os citados neste versículo.",
-      "d": "O respeito citado sobe uma geração, não desce."
+      "a": "Líderes não aparecem nesta ordem sobre respeito.",
+      "c": "O respeito citado sobe uma geração, não desce.",
+      "d": "Vizinhos não são os citados neste versículo."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar a santidade na família.",
@@ -4245,7 +4513,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sábados"
+        "text": "ídolos"
       },
       {
         "id": "b",
@@ -4253,16 +4521,16 @@
       },
       {
         "id": "c",
-        "text": "ídolos"
+        "text": "sábados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não se voltem para os ídolos",
     "feedbackCorrect": "Voltar-se para isso seria trocar o Senhor por outra coisa.",
     "feedbackWrong": {
-      "a": "Os sábados deviam ser guardados, não evitados.",
-      "b": "Pai e mãe deviam ser respeitados, não recusados."
+      "b": "Pai e mãe deviam ser respeitados, não recusados.",
+      "c": "Os sábados deviam ser guardados, não evitados."
     },
     "hint": "Leia a ordem que vem com a proibição.",
     "learningObjective": "Lembrar a recusa que acompanha a santidade.",
@@ -4277,9 +4545,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 19:2 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 19:2 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 19:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
+    "prompt": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
+    "cue": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
     "verseRef": "Levítico 19:2",
     "passageText": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo.",
     "passageA": {
@@ -4287,36 +4555,54 @@
       "text": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus chama todo o povo a refletir quem ele é."
+      "ref": "Êxodo 19:6",
+      "text": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Santos porque Deus é santo"
+        "text": "Reino: só aparece em Êxodo 19:6"
       },
       {
         "id": "b",
-        "text": "Santos por serem melhores"
+        "text": "Santo: a mesma raiz nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Separados sem nenhum Deus"
+        "text": "Congregação: só aparece em Levítico 19:2"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
-    "feedbackCorrect": "O povo é chamado a refletir a santidade do seu Deus.",
+    "feedbackCorrect": "Santo aparece nos dois versos: o povo é chamado a ser santo, uma nação santa.",
     "feedbackWrong": {
-      "b": "O motivo citado é quem Deus é, não orgulho do povo.",
-      "c": "O chamado nasce justamente do Senhor ser santo."
+      "a": "Reino está só em Êxodo 19:6. Procure a palavra que está nos dois versos.",
+      "c": "Congregação está só em Levítico 19:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o motivo depois do chamado.",
-    "learningObjective": "Ligar o chamado ao caráter de Deus.",
+    "hint": "Veja o que Deus chama o povo a ser.",
+    "learningObjective": "Ligar o povo que deve ser santo ao povo santo de Êxodo.",
     "evidence": [
-      "Levítico 19:2"
-    ]
+      "Levítico 19:2",
+      "Êxodo 19:6"
+    ],
+    "link": {
+      "a": [
+        "santos",
+        "SENHOR",
+        "digam-lhes"
+      ],
+      "b": [
+        "nação santa",
+        "reino de sacerdotes",
+        "palavras"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo deve ser santo, e em Êxodo ele é chamado nação santa."
+    }
   },
   {
     "id": "levitico-cam-levitico-santidade-01-sede-santos-01",
@@ -4372,20 +4658,20 @@
       },
       {
         "id": "b",
-        "text": "sou santo"
+        "text": "porque"
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "sou santo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
     "feedbackCorrect": "Essa palavra mostra que o chamado nasce de quem Deus é.",
     "feedbackWrong": {
       "a": "Isso é o chamado dado, não o motivo dele.",
-      "b": "Isso afirma quem Deus é, não a palavra que liga."
+      "c": "Isso afirma quem Deus é, não a palavra que liga."
     },
     "hint": "Procure a ligação entre chamado e motivo.",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -4408,29 +4694,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele fica só no santuário, longe da vida diária"
+        "text": "Ele troca Deus por regras sem relação com ele"
       },
       {
         "id": "b",
-        "text": "Ele dispensa a família em nome do culto"
-      },
-      {
-        "id": "c",
         "text": "Ele toca família e tempo guardado para Deus"
       },
       {
+        "id": "c",
+        "text": "Ele fica só no santuário, longe da vida diária"
+      },
+      {
         "id": "d",
-        "text": "Ele troca Deus por regras sem relação com ele"
+        "text": "Ele dispensa a família em nome do culto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
     "feedbackCorrect": "A santidade aparece em casa e no tempo separado para Deus.",
     "feedbackWrong": {
-      "a": "Logo depois vêm pais respeitados e sábados guardados.",
-      "b": "Respeitar pai e mãe está dentro do mesmo chamado.",
-      "d": "Cada ordem é fechada com o Senhor se apresentando."
+      "a": "Cada ordem é fechada com o Senhor se apresentando.",
+      "c": "Logo depois vêm pais respeitados e sábados guardados.",
+      "d": "Respeitar pai e mãe está dentro do mesmo chamado."
     },
     "hint": "Veja os dois exemplos do versículo seguinte.",
     "learningObjective": "Compreender a santidade na vida comum.",
@@ -4498,24 +4784,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ídolos"
+        "text": "sábados"
       },
       {
         "id": "b",
-        "text": "sacrifícios"
+        "text": "ídolos"
       },
       {
         "id": "c",
-        "text": "sábados"
+        "text": "sacrifícios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e guardará os meus sábados",
     "feedbackCorrect": "Família respeitada e tempo guardado caminham juntos.",
     "feedbackWrong": {
-      "a": "Ídolos deviam ser recusados, não guardados.",
-      "b": "Neste versículo, o guardado junto aos pais recebe outro nome."
+      "b": "Ídolos deviam ser recusados, não guardados.",
+      "c": "Neste versículo, o guardado junto aos pais recebe outro nome."
     },
     "hint": "Pense no tempo separado para Deus.",
     "learningObjective": "Compreender santidade em casa e no tempo.",
@@ -4530,9 +4816,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
-    "prompt": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
-    "cue": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
+    "question": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
+    "prompt": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
+    "cue": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
     "verseRef": "Levítico 19:2",
     "passageText": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo.",
     "passageA": {
@@ -4540,8 +4826,8 @@
       "text": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo."
     },
     "passageB": {
-      "ref": "1 Pedro 1:16",
-      "text": "Sede santos, pois eu sou santo."
+      "ref": "1 Pedro 1:15-16",
+      "text": "Mas, assim como é santo aquele que vos chamou, tornai-vos também santos em toda a vossa maneira de viver; Sede santos, pois eu sou santo."
     },
     "options": [
       {
@@ -4569,8 +4855,25 @@
     "learningObjective": "Relacionar o chamado em Levítico e Pedro.",
     "evidence": [
       "Levítico 19:2",
-      "1 Pedro 1:16"
-    ]
+      "1 Pedro 1:15-16"
+    ],
+    "link": {
+      "a": [
+        "SENHOR",
+        "congregação",
+        "filhos de Israel"
+      ],
+      "b": [
+        "vos chamou",
+        "maneira de viver",
+        "Sede santos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor, o Deus santo que fala a Israel, é quem chama o povo a ser santo."
+    }
   },
   {
     "id": "levitico-pro-levitico-santidade-01-sede-santos-01",
@@ -4622,24 +4925,24 @@
     "options": [
       {
         "id": "a",
-        "text": "metal fundido"
+        "text": "seu Deus"
       },
       {
         "id": "b",
-        "text": "Não se voltem"
+        "text": "metal fundido"
       },
       {
         "id": "c",
-        "text": "seu Deus"
+        "text": "Não se voltem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nem se façam deuses de metal fundido",
     "feedbackCorrect": "Os deuses proibidos seriam feitos desse material pelo povo.",
     "feedbackWrong": {
-      "b": "Isso é a ordem dada, não o material dos deuses.",
-      "c": "Isso nomeia o Senhor, não o material proibido."
+      "a": "Isso nomeia o Senhor, não o material proibido.",
+      "c": "Isso é a ordem dada, não o material dos deuses."
     },
     "hint": "Procure o material no fim do versículo.",
     "learningObjective": "Sustentar a recusa de deuses fabricados.",
@@ -4662,28 +4965,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela alcança culto, família e vida comum do povo"
+        "text": "Ela pertence só aos sacerdotes no santuário"
       },
       {
         "id": "b",
-        "text": "Ela dispensa respeitar pai e mãe"
+        "text": "Ela alcança culto, família e vida comum do povo"
       },
       {
         "id": "c",
-        "text": "Ela pertence só aos sacerdotes no santuário"
+        "text": "Ela dispensa respeitar pai e mãe"
       },
       {
         "id": "d",
         "text": "Ela permite ídolos feitos dentro de casa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Falem a toda a congregação dos filhos de Israel",
     "feedbackCorrect": "O chamado é para todo o povo e aparece na vida inteira.",
     "feedbackWrong": {
-      "b": "O respeito aos pais vem logo depois do chamado.",
-      "c": "A fala é a toda a congregação, não só a sacerdotes.",
+      "a": "A fala é a toda a congregação, não só a sacerdotes.",
+      "c": "O respeito aos pais vem logo depois do chamado.",
       "d": "O texto proíbe ídolos e deuses fundidos."
     },
     "hint": "Veja quem ouve e o que vem nos versículos seguintes.",
@@ -4755,7 +5058,7 @@
     "options": [
       {
         "id": "a",
-        "text": "santos"
+        "text": "fundidos"
       },
       {
         "id": "b",
@@ -4763,16 +5066,16 @@
       },
       {
         "id": "c",
-        "text": "fundidos"
+        "text": "santos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
     "feedbackCorrect": "Essa é a palavra que resume o chamado da cena inteira.",
     "feedbackWrong": {
-      "b": "Aceitos aparece no sacrifício, não no chamado principal.",
-      "c": "Fundidos descreve deuses proibidos, não o povo chamado."
+      "a": "Fundidos descreve deuses proibidos, não o povo chamado.",
+      "b": "Aceitos aparece no sacrifício, não no chamado principal."
     },
     "hint": "Veja o que o povo devia ser.",
     "learningObjective": "Lembrar o termo central da santidade.",
@@ -4807,11 +5110,11 @@
       },
       {
         "id": "b",
-        "text": "Santos por esforço próprio apenas"
+        "text": "Separados sem relação com Deus"
       },
       {
         "id": "c",
-        "text": "Separados sem relação com Deus"
+        "text": "Santos por esforço próprio apenas"
       }
     ],
     "correctOptionId": "a",
@@ -4819,15 +5122,33 @@
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
     "feedbackCorrect": "Paulo também liga o povo de Deus a ser santo diante dele.",
     "feedbackWrong": {
-      "b": "Efésios fala de escolha de Deus antes da fundação.",
-      "c": "Em Efésios, ser santo é diante dele."
+      "b": "Em Efésios, ser santo é diante dele.",
+      "c": "Efésios fala de escolha de Deus antes da fundação."
     },
     "hint": "Compare o chamado a ser santo nos dois trechos.",
     "learningObjective": "Ligar Levítico e Efésios no chamado à santidade.",
     "evidence": [
       "Levítico 19:2",
       "Efésios 1:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "SENHOR, seu Deus",
+        "digam-lhes",
+        "congregação"
+      ],
+      "b": [
+        "nos escolheu",
+        "antes da fundação",
+        "irrepreensíveis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor que manda ser santo é quem nos escolheu para isso.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-santidade-02-dia-da-expiacao-01",
@@ -4879,24 +5200,24 @@
     "options": [
       {
         "id": "a",
-        "text": "demônios"
-      },
-      {
-        "id": "b",
         "text": "sacrifícios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "gerações"
+      },
+      {
+        "id": "c",
+        "text": "demônios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nunca mais oferecerão seus sacrifícios aos demônios",
     "feedbackCorrect": "O povo devia encerrar de vez essa oferta proibida.",
     "feedbackWrong": {
-      "b": "Isso é o que era oferecido, não a quem era proibido oferecer.",
-      "c": "Gerações recebem o estatuto, não os sacrifícios proibidos."
+      "a": "Isso é o que era oferecido, não a quem era proibido oferecer.",
+      "b": "Gerações recebem o estatuto, não os sacrifícios proibidos."
     },
     "hint": "Procure o destino proibido dos sacrifícios.",
     "learningObjective": "Identificar a quem não oferecer mais.",
@@ -4919,7 +5240,7 @@
     "options": [
       {
         "id": "a",
-        "text": "De Moabe e de Amom"
+        "text": "Da Babilônia e da Pérsia"
       },
       {
         "id": "b",
@@ -4927,11 +5248,11 @@
       },
       {
         "id": "c",
-        "text": "Da Babilônia e da Pérsia"
+        "text": "Dos filisteus e de Tiro"
       },
       {
         "id": "d",
-        "text": "Dos filisteus e de Tiro"
+        "text": "De Moabe e de Amom"
       }
     ],
     "correctOptionId": "b",
@@ -4939,9 +5260,9 @@
     "evidenceSpan": "Não fareis segundo as práticas da terra do Egito",
     "feedbackCorrect": "Uma terra ficou para trás e a outra estava à frente do povo.",
     "feedbackWrong": {
-      "a": "Essas terras não são as duas citadas aqui.",
-      "c": "Esses nomes não aparecem neste versículo.",
-      "d": "O texto compara passado no Egito e futuro em Canaã."
+      "a": "Esses nomes não aparecem neste versículo.",
+      "c": "O texto compara passado no Egito e futuro em Canaã.",
+      "d": "Essas terras não são as duas citadas aqui."
     },
     "hint": "Veja as duas terras citadas.",
     "learningObjective": "Observar as práticas que Israel devia recusar.",
@@ -5009,23 +5330,23 @@
     "options": [
       {
         "id": "a",
-        "text": "viverá"
+        "text": "fugirá"
       },
       {
         "id": "b",
-        "text": "fugirá"
+        "text": "viverá"
       },
       {
         "id": "c",
         "text": "calará"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o homem viverá por meio deles",
     "feedbackCorrect": "Guardar o que Deus ordenou é apresentado como caminho de vida.",
     "feedbackWrong": {
-      "b": "O texto promete vida a quem cumpre, não fuga.",
+      "a": "O texto promete vida a quem cumpre, não fuga.",
       "c": "Calar não é o resultado citado para quem cumpre."
     },
     "hint": "Veja o resultado depois de cumpri-los.",
@@ -5041,9 +5362,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Levítico 18:5 comunica que se liga a este contexto?",
-    "prompt": "O que Levítico 18:5 comunica que se liga a este contexto?",
-    "cue": "O que Levítico 18:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Levítico 18:5 a Gálatas 3:12?",
+    "prompt": "Que palavra liga Levítico 18:5 a Gálatas 3:12?",
+    "cue": "Que palavra liga Levítico 18:5 a Gálatas 3:12?",
     "verseRef": "Levítico 18:5",
     "passageText": "Portanto, vocês guardarão os meus estatutos e os meus juízos; ao cumpri-los, o homem viverá por meio deles. Eu sou o Senhor.",
     "passageA": {
@@ -5051,36 +5372,54 @@
       "text": "Portanto, vocês guardarão os meus estatutos e os meus juízos; ao cumpri-los, o homem viverá por meio deles. Eu sou o Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus liga obediência aos seus estatutos com vida."
+      "ref": "Gálatas 3:12",
+      "text": "A lei não se fundamenta na fé; ao contrário, aquele que cumprir seus preceitos, por eles viverá."
     },
     "options": [
       {
         "id": "a",
-        "text": "Vida ao guardar estatutos"
+        "text": "Estatutos: só aparece em Levítico 18:5"
       },
       {
         "id": "b",
-        "text": "Regras sem relação com vida"
+        "text": "Cumprir: a mesma raiz nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Cópia das nações vizinhas"
+        "text": "Fundamenta: só aparece em Gálatas 3:12"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ao cumpri-los, o homem viverá por meio deles",
-    "feedbackCorrect": "Deus liga o guardar dos seus estatutos à vida do homem.",
+    "feedbackCorrect": "Cumprir aparece nos dois versos: quem cumpre os preceitos vive por eles.",
     "feedbackWrong": {
-      "b": "O texto liga cumprir os estatutos a viver por eles.",
-      "c": "Guardar os estatutos distingue o povo das nações."
+      "a": "Estatutos está só em Levítico 18:5. Procure a palavra que está nos dois versos.",
+      "c": "Fundamenta está só em Gálatas 3:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o resultado de cumprir os estatutos.",
-    "learningObjective": "Ligar obediência e vida em Levítico 18.",
+    "hint": "Veja o que o homem faz antes de viver.",
+    "learningObjective": "Ligar o cumprir dos estatutos de Levítico ao cumprir da lei em Gálatas.",
     "evidence": [
-      "Levítico 18:5"
-    ]
+      "Levítico 18:5",
+      "Gálatas 3:12"
+    ],
+    "link": {
+      "a": [
+        "cumpri-los",
+        "estatutos",
+        "juízos"
+      ],
+      "b": [
+        "cumprir",
+        "fundamenta",
+        "fé"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam de cumprir a lei; Gálatas fala também de fé."
+    }
   },
   {
     "id": "levitico-cam-levitico-santidade-02-dia-da-expiacao-01",
@@ -5132,24 +5471,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Canaã"
-      },
-      {
-        "id": "b",
         "text": "Egito"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "habitastes"
+      },
+      {
+        "id": "c",
+        "text": "Canaã"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "práticas da terra do Egito, onde habitastes",
     "feedbackCorrect": "A primeira terra citada é aquela onde o povo tinha habitado.",
     "feedbackWrong": {
-      "a": "Canaã é a segunda terra citada, não a primeira.",
-      "c": "Isso diz onde o povo morou, não o nome da terra."
+      "b": "Isso diz onde o povo morou, não o nome da terra.",
+      "c": "Canaã é a segunda terra citada, não a primeira."
     },
     "hint": "Procure a terra ligada ao passado do povo.",
     "learningObjective": "Reconhecer a ordem das terras citadas.",
@@ -5172,29 +5511,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Para alimentar somente o sacerdote"
+        "text": "Para oferecê-los ao Senhor no lugar dele"
       },
       {
         "id": "b",
-        "text": "Para evitar qualquer uso do altar"
+        "text": "Para alimentar somente o sacerdote"
       },
       {
         "id": "c",
-        "text": "Para escondê-los do restante do povo"
+        "text": "Para evitar qualquer uso do altar"
       },
       {
         "id": "d",
-        "text": "Para oferecê-los ao Senhor no lugar dele"
+        "text": "Para escondê-los do restante do povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Para que os filhos de Israel tragam seus sacrifícios",
     "feedbackCorrect": "Os sacrifícios saíam do campo aberto e iam ao Senhor, no lugar que ele indicou.",
     "feedbackWrong": {
-      "a": "A oferta era ao Senhor, não renda do sacerdote.",
-      "b": "Sangue e gordura iam justamente sobre o altar.",
-      "c": "O destino era o Senhor à porta da tenda, não esconder."
+      "b": "A oferta era ao Senhor, não renda do sacerdote.",
+      "c": "Sangue e gordura iam justamente sobre o altar.",
+      "d": "O destino era o Senhor à porta da tenda, não esconder."
     },
     "hint": "Veja o destino final dos sacrifícios.",
     "learningObjective": "Compreender o propósito de trazer os sacrifícios.",
@@ -5262,7 +5601,7 @@
     "options": [
       {
         "id": "a",
-        "text": "alimentar"
+        "text": "enfeitar"
       },
       {
         "id": "b",
@@ -5270,7 +5609,7 @@
       },
       {
         "id": "c",
-        "text": "enfeitar"
+        "text": "alimentar"
       }
     ],
     "correctOptionId": "b",
@@ -5278,8 +5617,8 @@
     "evidenceSpan": "para expiar por vocês",
     "feedbackCorrect": "O sangue no altar tinha um fim em favor do povo.",
     "feedbackWrong": {
-      "a": "No altar, o sangue não alimenta o povo.",
-      "c": "O texto não fala de enfeite para o altar aqui."
+      "a": "O texto não fala de enfeite para o altar aqui.",
+      "c": "No altar, o sangue não alimenta o povo."
     },
     "hint": "Procure a finalidade depois de altar.",
     "learningObjective": "Compreender a finalidade do sangue no altar.",
@@ -5294,9 +5633,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Levítico 17:11 a Hebreus 9:22?",
-    "prompt": "O que liga Levítico 17:11 a Hebreus 9:22?",
-    "cue": "O que liga Levítico 17:11 a Hebreus 9:22?",
+    "question": "O que liga Levítico 17:11 a 1 João 1:7?",
+    "prompt": "O que liga Levítico 17:11 a 1 João 1:7?",
+    "cue": "O que liga Levítico 17:11 a 1 João 1:7?",
     "verseRef": "Levítico 17:11",
     "passageText": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida.",
     "passageA": {
@@ -5304,8 +5643,8 @@
       "text": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida."
     },
     "passageB": {
-      "ref": "Hebreus 9:22",
-      "text": "Quase todas as coisas, conforme a lei, são purificadas com sangue; e, sem derramamento de sangue, não há remissão."
+      "ref": "1 João 1:7",
+      "text": "Se, porém, andarmos na luz, assim como Ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado."
     },
     "options": [
       {
@@ -5314,27 +5653,44 @@
       },
       {
         "id": "b",
-        "text": "Sangue e perdão dos pecados"
+        "text": "Sangue como comida sagrada"
       },
       {
         "id": "c",
-        "text": "Sangue como comida sagrada"
+        "text": "Sangue que purifica do pecado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é o sangue que fará expiação em virtude da vida",
-    "feedbackCorrect": "Nos dois textos, o sangue está ligado ao perdão de Deus.",
+    "feedbackCorrect": "Nos dois textos, o sangue está ligado à limpeza do pecado.",
     "feedbackWrong": {
-      "a": "Hebreus afirma quase tudo purificado com sangue.",
-      "c": "Hebreus liga sangue a perdão, não a refeição."
+      "a": "João afirma que o sangue de Jesus purifica de todo pecado.",
+      "b": "João liga o sangue à purificação, não a refeição."
     },
     "hint": "Compare o papel do sangue nos dois trechos.",
-    "learningObjective": "Relacionar sangue no altar e perdão em Hebreus.",
+    "learningObjective": "Relacionar o sangue da expiação e a purificação em João.",
     "evidence": [
       "Levítico 17:11",
-      "Hebreus 9:22"
-    ]
+      "1 João 1:7"
+    ],
+    "link": {
+      "a": [
+        "expiar",
+        "altar",
+        "vida"
+      ],
+      "b": [
+        "todo pecado",
+        "andarmos na luz",
+        "comunhão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue dado para expiar é o que purifica de todo pecado."
+    }
   },
   {
     "id": "levitico-pro-levitico-santidade-02-dia-da-expiacao-01",
@@ -5386,7 +5742,7 @@
     "options": [
       {
         "id": "a",
-        "text": "diante de vós"
+        "text": "Não vos contamineis"
       },
       {
         "id": "b",
@@ -5394,16 +5750,16 @@
       },
       {
         "id": "c",
-        "text": "Não vos contamineis"
+        "text": "diante de vós"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não vos contamineis com nenhuma dessas práticas",
     "feedbackCorrect": "A ordem é não se contaminar com aquelas práticas.",
     "feedbackWrong": {
-      "a": "Isso indica diante de quem as nações saem, não a ordem.",
-      "b": "Isso completa a ordem, mas o toque pedido é a ordem inicial."
+      "b": "Isso completa a ordem, mas o toque pedido é a ordem inicial.",
+      "c": "Isso indica diante de quem as nações saem, não a ordem."
     },
     "hint": "Procure a ordem, não o motivo.",
     "learningObjective": "Sustentar a separação das práticas das nações.",
@@ -5426,11 +5782,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Canaã podia ser copiada depois da conquista"
+        "text": "As nações expulsas eram modelo para Israel"
       },
       {
         "id": "b",
-        "text": "A vida do povo não devia copiar Egito nem Canaã"
+        "text": "Canaã podia ser copiada depois da conquista"
       },
       {
         "id": "c",
@@ -5438,17 +5794,17 @@
       },
       {
         "id": "d",
-        "text": "As nações expulsas eram modelo para Israel"
+        "text": "A vida do povo não devia copiar Egito nem Canaã"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Não fareis segundo as práticas da terra do Egito",
     "feedbackCorrect": "Israel devia viver distinto do passado e do futuro ao redor.",
     "feedbackWrong": {
-      "a": "As práticas de Canaã também são recusadas.",
-      "c": "O texto proíbe seguir tanto Egito quanto Canaã.",
-      "d": "Elas se contaminaram e foram expulsas, não servem de modelo."
+      "a": "Elas se contaminaram e foram expulsas, não servem de modelo.",
+      "b": "As práticas de Canaã também são recusadas.",
+      "c": "O texto proíbe seguir tanto Egito quanto Canaã."
     },
     "hint": "Veja as duas terras que cercam a história do povo.",
     "learningObjective": "Escolher a interpretação sobre vida distinta.",
@@ -5518,24 +5874,24 @@
     "options": [
       {
         "id": "a",
-        "text": "andeis"
+        "text": "pareis"
       },
       {
         "id": "b",
-        "text": "fujais"
+        "text": "andeis"
       },
       {
         "id": "c",
-        "text": "pareis"
+        "text": "fujais"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que andeis neles. Eu sou o Senhor, vosso Deus",
     "feedbackCorrect": "Os estatutos guardados deviam virar caminho de vida diária.",
     "feedbackWrong": {
-      "b": "Fugir é o contrário de andar nos estatutos.",
-      "c": "O texto não manda parar neles e sim andar."
+      "a": "O texto não manda parar neles e sim andar.",
+      "c": "Fugir é o contrário de andar nos estatutos."
     },
     "hint": "Veja o verbo depois de para que.",
     "learningObjective": "Lembrar que guardar vira andar.",
@@ -5550,9 +5906,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Levítico 18:3 a 1 Pedro 1:16?",
-    "prompt": "O que liga Levítico 18:3 a 1 Pedro 1:16?",
-    "cue": "O que liga Levítico 18:3 a 1 Pedro 1:16?",
+    "question": "O que liga Levítico 18:3 a 1 Pedro 1:15-16?",
+    "prompt": "O que liga Levítico 18:3 a 1 Pedro 1:15-16?",
+    "cue": "O que liga Levítico 18:3 a 1 Pedro 1:15-16?",
     "verseRef": "Levítico 18:3",
     "passageText": "Não fareis segundo as práticas da terra do Egito, onde habitastes, nem segundo as práticas da terra de Canaã, para onde vos levo, nem seguireis os seus estatutos.",
     "passageA": {
@@ -5560,8 +5916,8 @@
       "text": "Não fareis segundo as práticas da terra do Egito, onde habitastes, nem segundo as práticas da terra de Canaã, para onde vos levo, nem seguireis os seus estatutos."
     },
     "passageB": {
-      "ref": "1 Pedro 1:16",
-      "text": "Sede santos, pois eu sou santo."
+      "ref": "1 Pedro 1:15-16",
+      "text": "Mas, assim como é santo aquele que vos chamou, tornai-vos também santos em toda a vossa maneira de viver; Sede santos, pois eu sou santo."
     },
     "options": [
       {
@@ -5570,27 +5926,45 @@
       },
       {
         "id": "b",
-        "text": "Regras antigas sem vida nova"
+        "text": "Um povo distinto e santo"
       },
       {
         "id": "c",
-        "text": "Um povo distinto e santo"
+        "text": "Regras antigas sem vida nova"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não fareis segundo as práticas da terra do Egito",
     "feedbackCorrect": "Pedro mostra o outro lado e chama o povo a ser santo.",
     "feedbackWrong": {
       "a": "Pedro chama à santidade, não a copiar as nações.",
-      "b": "Pedro retoma a santidade como marca do povo."
+      "c": "Pedro retoma a santidade como marca do povo."
     },
     "hint": "Compare recusar práticas e ser santo.",
     "learningObjective": "Ligar vida distinta em Levítico e santidade em Pedro.",
     "evidence": [
       "Levítico 18:3",
-      "1 Pedro 1:16"
-    ]
+      "1 Pedro 1:15-16"
+    ],
+    "link": {
+      "a": [
+        "práticas",
+        "terra de Canaã",
+        "onde habitastes"
+      ],
+      "b": [
+        "maneira de viver",
+        "vos chamou",
+        "Sede santos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não copiar as práticas das nações é viver como povo santo, distinto.",
+      "ask": true
+    }
   },
   {
     "id": "levitico-sem-levitico-santidade-03-desafio-santo-como-e-01",
@@ -5642,23 +6016,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sua mãe"
+        "text": "seu pai"
       },
       {
         "id": "b",
-        "text": "seu pai"
+        "text": "sua mãe"
       },
       {
         "id": "c",
         "text": "meus sábados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
     "feedbackCorrect": "A primeira pessoa citada no respeito é a mãe.",
     "feedbackWrong": {
-      "b": "O pai é citado logo depois, não em primeiro lugar.",
+      "a": "O pai é citado logo depois, não em primeiro lugar.",
       "c": "Isso é o que guardar, não quem respeitar primeiro."
     },
     "hint": "Procure a primeira pessoa citada.",
@@ -5772,11 +6146,11 @@
     "options": [
       {
         "id": "a",
-        "text": "perpétuo"
+        "text": "sagrado"
       },
       {
         "id": "b",
-        "text": "sagrado"
+        "text": "perpétuo"
       },
       {
         "id": "c",
@@ -5788,8 +6162,8 @@
     "evidenceSpan": "nem se façam deuses de metal fundido",
     "feedbackCorrect": "Fazer deuses desse jeito trocaria o Senhor por obra humana.",
     "feedbackWrong": {
-      "a": "Perpétuo descreve estatuto, não o metal dos deuses.",
-      "b": "O metal dos deuses proibidos não recebe esse nome aqui."
+      "a": "O metal dos deuses proibidos não recebe esse nome aqui.",
+      "b": "Perpétuo descreve estatuto, não o metal dos deuses."
     },
     "hint": "Veja como o metal é descrito.",
     "learningObjective": "Revisar a proibição de deuses fabricados.",
@@ -5843,6 +6217,23 @@
     "learningObjective": "Revisar o fundamento do chamado.",
     "evidence": [
       "Levítico 19:2"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Recebe a palavra do Senhor",
+        "ref": "Levítico 19:1"
+      },
+      {
+        "left": "estrangeiro",
+        "right": "Também proibido de comer sangue",
+        "ref": "Levítico 17:12"
+      },
+      {
+        "left": "estatutos",
+        "right": "Ao cumpri-los, o homem viverá",
+        "ref": "Levítico 18:5"
+      }
     ]
   },
   {
@@ -5864,20 +6255,20 @@
       },
       {
         "id": "b",
-        "text": "da carne"
+        "text": "no sangue"
       },
       {
         "id": "c",
-        "text": "no sangue"
+        "text": "da carne"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a vida da carne está no sangue",
     "feedbackCorrect": "A vida da carne está ligada ao que Deus deu no altar.",
     "feedbackWrong": {
       "a": "O altar é o destino dado, não onde a vida está.",
-      "b": "Carne é de quem a vida é descrita, não onde ela está."
+      "c": "Carne é de quem a vida é descrita, não onde ela está."
     },
     "hint": "Procure onde o texto diz que a vida está.",
     "learningObjective": "Revisar onde o texto coloca a vida.",
@@ -5979,24 +6370,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
-      },
-      {
-        "id": "b",
         "text": "toda a congregação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "santos"
+      },
+      {
+        "id": "c",
+        "text": "porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
     "feedbackCorrect": "Essa palavra mostra que ser santo nasce de quem Deus é.",
     "feedbackWrong": {
-      "b": "Isso é o público, não a ligação de causa.",
-      "c": "Isso é o chamado, não a palavra que traz o motivo."
+      "a": "Isso é o público, não a ligação de causa.",
+      "b": "Isso é o chamado, não a palavra que traz o motivo."
     },
     "hint": "Procure a ligação entre chamado e motivo.",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -6019,29 +6410,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele lembrava apenas a caça no campo"
+        "text": "Ele servia só para enfeitar o altar"
       },
       {
         "id": "b",
-        "text": "Deus o reservou para expiar pelo povo"
+        "text": "Ele lembrava apenas a caça no campo"
       },
       {
         "id": "c",
-        "text": "O povo podia comê-lo como alimento santo"
+        "text": "Deus o reservou para expiar pelo povo"
       },
       {
         "id": "d",
-        "text": "Ele servia só para enfeitar o altar"
+        "text": "O povo podia comê-lo como alimento santo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
     "feedbackCorrect": "Deus mesmo destina o sangue ao altar em favor do povo.",
     "feedbackWrong": {
-      "a": "No altar, o sangue tem papel dado por Deus.",
-      "c": "O sangue era proibido como comida.",
-      "d": "O texto fala de expiação, não de enfeite."
+      "a": "O texto fala de expiação, não de enfeite.",
+      "b": "No altar, o sangue tem papel dado por Deus.",
+      "d": "O sangue era proibido como comida."
     },
     "hint": "Veja quem dá o sangue e com que fim.",
     "learningObjective": "Compreender o propósito do sangue no altar.",
@@ -6109,11 +6500,11 @@
     "options": [
       {
         "id": "a",
-        "text": "gerações"
+        "text": "terras"
       },
       {
         "id": "b",
-        "text": "terras"
+        "text": "gerações"
       },
       {
         "id": "c",
@@ -6125,8 +6516,8 @@
     "evidenceSpan": "Não fareis segundo as práticas da terra do Egito",
     "feedbackCorrect": "O povo devia recusar o modo de viver dessas terras.",
     "feedbackWrong": {
-      "a": "Gerações aparecem em estatuto perpétuo, não aqui.",
-      "b": "Terras são os lugares citados, não o que seguir."
+      "a": "Terras são os lugares citados, não o que seguir.",
+      "b": "Gerações aparecem em estatuto perpétuo, não aqui."
     },
     "hint": "Pense no modo de viver daquelas terras.",
     "learningObjective": "Compreender a vida distinta pedida ao povo.",
@@ -6181,6 +6572,23 @@
     "evidence": [
       "Levítico 19:2",
       "1 Pedro 1:16"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Recebe a palavra do Senhor",
+        "ref": "Levítico 19:1"
+      },
+      {
+        "left": "estrangeiro",
+        "right": "Também proibido de comer sangue",
+        "ref": "Levítico 17:12"
+      },
+      {
+        "left": "estatutos",
+        "right": "Ao cumpri-los, o homem viverá",
+        "ref": "Levítico 18:5"
+      }
     ]
   },
   {
@@ -6198,23 +6606,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Para"
+        "text": "campo aberto"
       },
       {
         "id": "b",
-        "text": "campo aberto"
+        "text": "Para"
       },
       {
         "id": "c",
         "text": "tragam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para que os filhos de Israel tragam seus sacrifícios",
     "feedbackCorrect": "Essa palavra mostra que trazer ao Senhor tinha um fim.",
     "feedbackWrong": {
-      "b": "Isso é de onde os sacrifícios saíam, não a finalidade.",
+      "a": "Isso é de onde os sacrifícios saíam, não a finalidade.",
       "c": "Isso é a ação esperada, não a finalidade inicial."
     },
     "hint": "Procure a primeira palavra do versículo.",
@@ -6317,23 +6725,23 @@
     "options": [
       {
         "id": "a",
-        "text": "nenhuma carne"
+        "text": "em seu sangue"
       },
       {
         "id": "b",
-        "text": "em seu sangue"
+        "text": "nenhuma carne"
       },
       {
         "id": "c",
         "text": "será eliminado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a vida de toda carne está em seu sangue",
     "feedbackCorrect": "O texto repete a ligação entre vida de toda carne e sangue.",
     "feedbackWrong": {
-      "a": "Isso fala do que não comer, não de onde está a vida.",
+      "b": "Isso fala do que não comer, não de onde está a vida.",
       "c": "Isso é consequência de comer, não onde está a vida."
     },
     "hint": "Procure a segunda afirmação sobre a vida.",
@@ -6357,11 +6765,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A santidade do povo nasce de quem Deus é"
+        "text": "Cada um define santidade do seu jeito"
       },
       {
         "id": "b",
-        "text": "Cada um define santidade do seu jeito"
+        "text": "Ser santo dispensa respeitar pai e mãe"
       },
       {
         "id": "c",
@@ -6369,17 +6777,17 @@
       },
       {
         "id": "d",
-        "text": "Ser santo dispensa respeitar pai e mãe"
+        "text": "A santidade do povo nasce de quem Deus é"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
     "feedbackCorrect": "O chamado não vem do povo e sim de quem Deus é.",
     "feedbackWrong": {
-      "b": "Quem chama e fundamenta é o Senhor.",
-      "c": "O motivo citado é Deus ser santo, não orgulho nacional.",
-      "d": "O respeito aos pais vem dentro do mesmo chamado."
+      "a": "Quem chama e fundamenta é o Senhor.",
+      "b": "O respeito aos pais vem dentro do mesmo chamado.",
+      "c": "O motivo citado é Deus ser santo, não orgulho nacional."
     },
     "hint": "Veja o motivo depois do chamado.",
     "learningObjective": "Escolher o fundamento da santidade.",
@@ -6449,7 +6857,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fome"
+        "text": "força"
       },
       {
         "id": "b",
@@ -6457,7 +6865,7 @@
       },
       {
         "id": "c",
-        "text": "força"
+        "text": "fome"
       }
     ],
     "correctOptionId": "b",
@@ -6465,8 +6873,8 @@
     "evidenceSpan": "fará expiação em virtude da vida",
     "feedbackCorrect": "A expiação acontece em virtude do que o sangue carrega.",
     "feedbackWrong": {
-      "a": "Fome não explica o sangue neste texto.",
-      "c": "O texto usa outra palavra para a expiação."
+      "a": "O texto usa outra palavra para a expiação.",
+      "c": "Fome não explica o sangue neste texto."
     },
     "hint": "Veja a última parte do versículo.",
     "learningObjective": "Lembrar o termo central do sangue no altar.",
@@ -6497,23 +6905,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Mesma frase sobre viver pela lei"
+        "text": "Copiar Egito e Canaã"
       },
       {
         "id": "b",
-        "text": "Copiar Egito e Canaã"
+        "text": "Mesma frase sobre viver pela lei"
       },
       {
         "id": "c",
         "text": "Regras sem nenhuma vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o homem viverá por meio deles",
     "feedbackCorrect": "Paulo cita Lv 18:5 para descrever a justiça que vem da lei e, logo depois, a contrasta com a justiça da fé.",
     "feedbackWrong": {
-      "b": "Paulo cita Levítico, não aprova copiar as nações.",
+      "a": "Paulo cita Levítico, não aprova copiar as nações.",
       "c": "O texto citado liga cumprir e viver."
     },
     "hint": "Compare a frase sobre viver nos dois trechos.",
@@ -6521,6 +6929,28 @@
     "evidence": [
       "Levítico 18:5",
       "Romanos 10:5"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Recebe a palavra do Senhor",
+        "ref": "Levítico 19:1"
+      },
+      {
+        "left": "estrangeiro",
+        "right": "Também proibido de comer sangue",
+        "ref": "Levítico 17:12"
+      },
+      {
+        "left": "estatutos",
+        "right": "Ao cumpri-los, o homem viverá",
+        "ref": "Levítico 18:5"
+      },
+      {
+        "left": "ídolos",
+        "right": "Não fazer deuses de metal fundido",
+        "ref": "Levítico 19:4"
+      }
     ]
   },
   {
@@ -6538,24 +6968,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sacrifício pacífico"
-      },
-      {
-        "id": "b",
         "text": "sejais aceitos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ao SENHOR"
+      },
+      {
+        "id": "c",
+        "text": "sacrifício pacífico"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "oferecê-lo-eis para que sejais aceitos",
     "feedbackCorrect": "Oferecer do modo certo buscava ser aceito pelo Senhor.",
     "feedbackWrong": {
-      "a": "Isso é a oferta citada, não o fim buscado.",
-      "c": "Isso indica a quem oferecer, não o resultado."
+      "b": "Isso indica a quem oferecer, não o resultado.",
+      "c": "Isso é a oferta citada, não o fim buscado."
     },
     "hint": "Procure o fim depois de para que.",
     "learningObjective": "Sustentar o propósito do sacrifício pacífico.",

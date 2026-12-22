@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Judá"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "Daniel"
+          "text": "Judá"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "Daniel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Daniel, Hananias, Misael e Azarias",
       "feedbackCorrect": "É Daniel quem, no versículo 8, pede para não se contaminar.",
       "feedbackWrong": {
-        "a": "Judá é a origem dos jovens, não o nome de um deles.",
-        "c": "O texto chama os quatro de filhos de Judá; o nome pedido é de um deles."
+        "a": "O texto chama os quatro de filhos de Judá; o nome pedido é de um deles.",
+        "b": "Judá é a origem dos jovens, não o nome de um deles."
       },
       "hint": "Pense no jovem que dá nome ao livro.",
       "learningObjective": "Identificar Daniel entre os jovens de Judá.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Por seis meses"
+          "text": "Por três anos"
         },
         {
           "id": "b",
-          "text": "Por três anos"
+          "text": "Por seis meses"
         },
         {
           "id": "c",
@@ -255,12 +255,12 @@
           "text": "Por um ano"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fossem mantidos por três anos",
       "feedbackCorrect": "O prazo definido pelo rei é de três anos de preparo.",
       "feedbackWrong": {
-        "a": "O rei define anos de preparo, não meses.",
+        "b": "O rei define anos de preparo, não meses.",
         "c": "Sete anos não aparecem neste trecho; o prazo é outro.",
         "d": "O texto não fala de um ano; leia o fim do versículo 5."
       },
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "liberdade"
-        },
-        {
-          "id": "b",
           "text": "misericórdia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "riqueza"
+        },
+        {
+          "id": "c",
+          "text": "liberdade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
       "feedbackCorrect": "O favor de Daniel diante do chefe é presente de Deus, não conquista dele.",
       "feedbackWrong": {
-        "a": "Daniel continua no palácio; o que ele recebe é favor diante do chefe.",
-        "c": "O texto não fala de bens; fala do favor de Deus diante do chefe."
+        "b": "O texto não fala de bens; fala do favor de Deus diante do chefe.",
+        "c": "Daniel continua no palácio; o que ele recebe é favor diante do chefe."
       },
       "hint": "Leia o começo do versículo 9.",
       "learningObjective": "Lembrar o que Deus concedeu a Daniel.",
@@ -378,7 +378,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Coração: aparece nos dois versos"
+          "text": "Vinho: aparece nos dois versos"
         },
         {
           "id": "b",
@@ -386,16 +386,16 @@
         },
         {
           "id": "c",
-          "text": "Vinho: aparece nos dois versos"
+          "text": "Coração: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "decidiu firmemente em seu coração",
       "feedbackCorrect": "Coração aparece nos dois versos: Daniel decide em seu coração, e o salmo guarda a palavra no coração.",
       "feedbackWrong": {
-        "b": "Eunucos está só em Daniel 1:8. Procure a palavra que está nos dois versos.",
-        "c": "Vinho está só em Daniel 1:8. Procure a palavra que está nos dois versos."
+        "a": "Vinho está só em Daniel 1:8. Procure a palavra que está nos dois versos.",
+        "b": "Eunucos está só em Daniel 1:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja onde Daniel toma a decisão.",
       "learningObjective": "Ligar a decisão de Daniel no coração à palavra guardada no coração do salmo.",
@@ -471,11 +471,11 @@
       "options": [
         {
           "id": "a",
-          "text": "em seu coração"
+          "text": "do rei"
         },
         {
           "id": "b",
-          "text": "do rei"
+          "text": "em seu coração"
         },
         {
           "id": "c",
@@ -487,8 +487,8 @@
       "evidenceSpan": "por isso, pediu ao chefe dos eunucos",
       "feedbackCorrect": "A decisão no coração leva ao pedido: uma coisa vem da outra.",
       "feedbackWrong": {
-        "a": "Isso mostra onde Daniel decide, não o que liga decisão e pedido.",
-        "b": "Isso indica de quem é a comida, não a ligação entre decisão e pedido."
+        "a": "Isso indica de quem é a comida, não a ligação entre decisão e pedido.",
+        "b": "Isso mostra onde Daniel decide, não o que liga decisão e pedido."
       },
       "hint": "Procure as palavras logo antes do pedido.",
       "learningObjective": "Reconhecer a ligação entre decisão e pedido.",
@@ -511,11 +511,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O chefe deixa de temer qualquer reação do rei"
+          "text": "Os outros jovens convencem o chefe antes"
         },
         {
           "id": "b",
-          "text": "Os outros jovens convencem o chefe antes"
+          "text": "Deus concede favor a Daniel diante dele"
         },
         {
           "id": "c",
@@ -523,17 +523,17 @@
         },
         {
           "id": "d",
-          "text": "Deus concede favor a Daniel diante dele"
+          "text": "O chefe deixa de temer qualquer reação do rei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
       "feedbackCorrect": "Antes da conversa avançar, o texto mostra Deus agindo a favor de Daniel.",
       "feedbackWrong": {
-        "a": "Em 1:10 o chefe ainda teme o rei; o favor vem de Deus.",
-        "b": "Quem fala com o chefe é Daniel, não os outros jovens.",
-        "c": "Daniel não negocia escondido; ele pede permissão abertamente."
+        "a": "Quem fala com o chefe é Daniel, não os outros jovens.",
+        "c": "Daniel não negocia escondido; ele pede permissão abertamente.",
+        "d": "Em 1:10 o chefe ainda teme o rei; o favor vem de Deus."
       },
       "hint": "Veja quem age no versículo 9.",
       "learningObjective": "Relacionar o favor de Deus com a conversa de Daniel.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "medo"
         },
         {
           "id": "b",
-          "text": "pressa"
+          "text": "orgulho"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "pressa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tenho medo do meu senhor, o rei",
       "feedbackCorrect": "O chefe teme o rei, que definiu a comida e pode puni-lo.",
       "feedbackWrong": {
-        "a": "O chefe não se gaba; ele teme arriscar a própria vida.",
-        "b": "Ele não fala de urgência, e sim do risco diante do rei."
+        "b": "O chefe não se gaba; ele teme arriscar a própria vida.",
+        "c": "Ele não fala de urgência, e sim do risco diante do rei."
       },
       "hint": "Leia a primeira fala do chefe.",
       "learningObjective": "Compreender o temor do chefe diante do rei.",
@@ -649,11 +649,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Daniel dispensa a ajuda de Deus"
+          "text": "O favor depende só de simpatia"
         },
         {
           "id": "b",
-          "text": "O favor depende só de simpatia"
+          "text": "Daniel dispensa a ajuda de Deus"
         },
         {
           "id": "c",
@@ -665,8 +665,8 @@
       "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
       "feedbackCorrect": "Nos dois textos, é Deus quem muda o coração de quem está diante do fiel.",
       "feedbackWrong": {
-        "a": "Daniel recebe justamente aquilo que vem de Deus.",
-        "b": "O texto atribui o favor a Deus, não a uma simpatia natural."
+        "a": "O texto atribui o favor a Deus, não a uma simpatia natural.",
+        "b": "Daniel recebe justamente aquilo que vem de Deus."
       },
       "hint": "Veja quem concede algo em Daniel 1:9.",
       "learningObjective": "Relacionar o favor de Daniel à ação de Deus.",
@@ -742,23 +742,23 @@
       "options": [
         {
           "id": "a",
-          "text": "chefe dos eunucos"
+          "text": "Deus concedeu"
         },
         {
           "id": "b",
-          "text": "Deus concedeu"
+          "text": "chefe dos eunucos"
         },
         {
           "id": "c",
           "text": "diante"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deus concedeu a Daniel misericórdia e entendimento",
       "feedbackCorrect": "Quem concede o favor é Deus; o chefe é quem está diante de Daniel.",
       "feedbackWrong": {
-        "a": "O chefe recebe Daniel; quem concede o favor é outro.",
+        "b": "O chefe recebe Daniel; quem concede o favor é outro.",
         "c": "Essa palavra só indica posição, não uma ação de Deus."
       },
       "hint": "Procure quem faz algo por Daniel.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nasce de decisão firme, não de improviso"
-        },
-        {
-          "id": "b",
           "text": "Nasce de nojo pela comida estrangeira"
         },
         {
+          "id": "b",
+          "text": "Exige abandonar o palácio e fugir"
+        },
+        {
           "id": "c",
-          "text": "Depende de o chefe ser simpático"
+          "text": "Nasce de decisão firme, não de improviso"
         },
         {
           "id": "d",
-          "text": "Exige abandonar o palácio e fugir"
+          "text": "Depende de o chefe ser simpático"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "decidiu firmemente em seu coração",
       "feedbackCorrect": "Daniel decide antes de agir: a fidelidade dele tem raiz no coração.",
       "feedbackWrong": {
-        "b": "O motivo dado é não se contaminar, não desgosto pela comida.",
-        "c": "O favor do chefe vem depois, e o texto o atribui a Deus.",
-        "d": "Daniel permanece no palácio; ele pede, não foge."
+        "a": "O motivo dado é não se contaminar, não desgosto pela comida.",
+        "b": "Daniel permanece no palácio; ele pede, não foge.",
+        "d": "O favor do chefe vem depois, e o texto o atribui a Deus."
       },
       "hint": "Volte à primeira parte do versículo 8.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre Daniel.",
@@ -872,23 +872,23 @@
       "options": [
         {
           "id": "a",
-          "text": "palácio"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "palácio"
         },
         {
           "id": "c",
           "text": "exílio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "decidiu firmemente em seu coração",
       "feedbackCorrect": "A decisão é interior: nasce no coração antes de virar palavras.",
       "feedbackWrong": {
-        "a": "O palácio é onde Daniel está, não onde a decisão é localizada.",
+        "b": "O palácio é onde Daniel está, não onde a decisão é localizada.",
         "c": "O exílio é o cenário, não o lugar onde o texto põe a decisão."
       },
       "hint": "Leia onde a decisão é localizada no versículo.",
@@ -924,20 +924,20 @@
         },
         {
           "id": "b",
-          "text": "Não se conformar com o mundo"
+          "text": "Buscar aprovação do palácio real"
         },
         {
           "id": "c",
-          "text": "Buscar aprovação do palácio real"
+          "text": "Não se conformar com o mundo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não se contaminar com as finas iguarias do rei",
       "feedbackCorrect": "Daniel e Paulo apontam o mesmo caminho: não tomar a forma do ambiente.",
       "feedbackWrong": {
         "a": "Daniel respeita o chefe e pede; ele não foge da autoridade.",
-        "c": "Daniel não busca aprovação; ele decide não se contaminar."
+        "b": "Daniel não busca aprovação; ele decide não se contaminar."
       },
       "hint": "Compare a atitude de Daniel com o conselho de Paulo.",
       "learningObjective": "Ligar a decisão de Daniel ao ensino de Paulo.",

@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Soldados do templo"
-      },
-      {
-        "id": "b",
-        "text": "Dois homens vestidos de branco"
-      },
-      {
-        "id": "c",
         "text": "Uma multidão de Jerusalém"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Pedro e João apenas"
+      },
+      {
+        "id": "c",
+        "text": "Dois homens vestidos de branco"
+      },
+      {
+        "id": "d",
+        "text": "Soldados do templo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "surgiram ao lado deles dois homens vestidos de branco",
     "feedbackCorrect": "Dois homens de branco surgem ao lado deles e fazem o anúncio da volta.",
     "feedbackWrong": {
-      "a": "O texto não cita soldados nessa cena.",
-      "c": "Nenhuma multidão aparece nessa cena do monte.",
-      "d": "Pedro e João fazem parte dos discípulos que olhavam."
+      "a": "Nenhuma multidão aparece nessa cena do monte.",
+      "b": "Pedro e João fazem parte dos discípulos que olhavam.",
+      "d": "O texto não cita soldados nessa cena."
     },
     "hint": "Leia quem surge ao lado deles.",
     "learningObjective": "Observar quem aparece aos discípulos.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "escuro"
-      },
-      {
-        "id": "b",
         "text": "branco"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "longo"
+      },
+      {
+        "id": "c",
+        "text": "escuro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "dois homens vestidos de branco",
     "feedbackCorrect": "Os dois homens que anunciam a volta estavam vestidos assim.",
     "feedbackWrong": {
-      "a": "O texto descreve a roupa com a cor clara, não essa.",
-      "c": "Isso descreveria comprimento, e o texto fala de cor."
+      "b": "Isso descreveria comprimento, e o texto fala de cor.",
+      "c": "O texto descreve a roupa com a cor clara, não essa."
     },
     "hint": "Veja como o texto descreve os dois homens.",
     "learningObjective": "Lembrar como os dois homens são descritos.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 1:11 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 1:11 comunica que se liga a este contexto?",
-    "cue": "O que Atos 1:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 1:11 a Lucas 24:51?",
+    "prompt": "Que palavra liga Atos 1:11 a Lucas 24:51?",
+    "cue": "Que palavra liga Atos 1:11 a Lucas 24:51?",
     "verseRef": "Atos 1:11",
     "passageText": "Homens da Galileia, por que vocês estão olhando para o céu? Esse Jesus que foi elevado entre vocês voltará da mesma maneira como o viram subir.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Homens da Galileia, por que vocês estão olhando para o céu? Esse Jesus que foi elevado entre vocês voltará da mesma maneira como o viram subir."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus subiu ao céu diante dos discípulos que olhavam."
+      "ref": "Lucas 24:51",
+      "text": "E aconteceu que, enquanto os abençoava, Ele se afastou deles, sendo elevado ao céu."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus nunca mais voltará"
+        "text": "Abençoava: Jesus abençoa os discípulos"
       },
       {
         "id": "b",
-        "text": "Os discípulos subiriam sozinhos"
+        "text": "Elevado: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jesus voltará como subiu"
+        "text": "Olhando: os homens olham para o céu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "voltará da mesma maneira como o viram subir",
-    "feedbackCorrect": "A promessa liga a volta futura ao modo da subida que eles viram.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "foi elevado entre vocês",
+    "feedbackCorrect": "Elevado aparece nos dois versos: Jesus sobe ao céu diante dos discípulos.",
     "feedbackWrong": {
-      "a": "O anúncio afirma justamente o contrário disso.",
-      "b": "Quem subiu foi Jesus; os discípulos ficam e ouvem a promessa."
+      "a": "Abençoava está só em Lucas 24:51. Procure a palavra que está nos dois versos.",
+      "c": "Olhando está só em Atos 1:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare a volta anunciada com a subida vista.",
-    "learningObjective": "Ligar a subida de Jesus à promessa da volta.",
+    "hint": "Veja como Jesus sai da vista dos discípulos.",
+    "learningObjective": "Ligar a subida de Jesus nos dois relatos.",
     "evidence": [
-      "Atos 1:11"
-    ]
+      "Atos 1:11",
+      "Lucas 24:51"
+    ],
+    "link": {
+      "a": [
+        "elevado",
+        "olhando",
+        "Homens da Galileia"
+      ],
+      "b": [
+        "elevado",
+        "abençoava",
+        "afastou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois relatos dizem que Jesus foi elevado ao céu diante dos discípulos."
+    }
   },
   {
     "id": "escatologia-cam-es-01-volta-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "enquanto"
+        "text": "fixamente"
       },
       {
         "id": "c",
-        "text": "fixamente"
+        "text": "enquanto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E, enquanto eles olhavam fixamente para o céu",
     "feedbackCorrect": "A palavra abre a cena e liga o surgimento ao olhar dos discípulos.",
     "feedbackWrong": {
       "a": "Isso descreve a roupa, não o tempo da cena.",
-      "c": "Isso diz como eles olhavam, não quando os homens surgem."
+      "b": "Isso diz como eles olhavam, não quando os homens surgem."
     },
     "hint": "Procure a palavra que abre a segunda parte.",
     "learningObjective": "Reconhecer a palavra que marca o momento da cena.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Manda que fiquem ali até ele voltar"
+        "text": "Revela o dia exato do retorno"
       },
       {
         "id": "b",
-        "text": "Revela o dia exato do retorno"
+        "text": "Manda que fiquem ali até ele voltar"
       },
       {
         "id": "c",
@@ -362,8 +380,8 @@
     "evidenceSpan": "por que vocês estão olhando para o céu",
     "feedbackCorrect": "A pergunta interrompe o olhar parado e aponta para a promessa e a tarefa.",
     "feedbackWrong": {
-      "a": "Logo depois eles voltam a Jerusalém e se reúnem em oração.",
-      "b": "O anúncio fala do modo da volta, sem dar data alguma.",
+      "a": "O anúncio fala do modo da volta, sem dar data alguma.",
+      "b": "Logo depois eles voltam a Jerusalém e se reúnem em oração.",
       "d": "Eles viram Jesus subir de verdade, diante dos olhos."
     },
     "hint": "Veja o efeito da pergunta dos dois homens.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "A volta seria só interior"
-      },
-      {
-        "id": "b",
         "text": "Jesus voltará para os seus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Os discípulos subiriam sozinhos"
+      },
+      {
+        "id": "c",
+        "text": "A volta seria só interior"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "voltará da mesma maneira como o viram subir",
     "feedbackCorrect": "Jesus prometeu voltar, e os dois homens confirmam essa promessa na subida.",
     "feedbackWrong": {
-      "a": "Nos dois textos ele volta de verdade para buscar os seus.",
-      "c": "Quem volta é Jesus; os discípulos são recebidos por ele."
+      "b": "Quem volta é Jesus; os discípulos são recebidos por ele.",
+      "c": "Nos dois textos ele volta de verdade para buscar os seus."
     },
     "hint": "Compare a promessa de Jesus com o anúncio.",
     "learningObjective": "Relacionar a promessa de Jesus à confirmação em Atos.",
     "evidence": [
       "Atos 1:11",
       "João 14:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "voltará",
+        "olhando",
+        "viram"
+      ],
+      "b": [
+        "receberei para mim",
+        "preparar um lugar",
+        "onde eu estiver"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Voltar e receber os seus é o que Jesus promete em João 14:3."
+    }
   },
   {
     "id": "escatologia-pro-es-01-volta-01",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele voltará de verdade, como subiu"
+        "text": "Ele já voltou e ninguém percebeu"
       },
       {
         "id": "b",
-        "text": "Ele voltará só no coração dos crentes"
-      },
-      {
-        "id": "c",
         "text": "Ele voltará em data que podemos marcar"
       },
       {
+        "id": "c",
+        "text": "Ele voltará só no coração dos crentes"
+      },
+      {
         "id": "d",
-        "text": "Ele já voltou e ninguém percebeu"
+        "text": "Ele voltará de verdade, como subiu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Esse Jesus que foi elevado entre vocês voltará",
     "feedbackCorrect": "O texto fala desse mesmo Jesus voltando do modo como foi visto subir.",
     "feedbackWrong": {
-      "b": "A volta é ligada à subida visível que eles presenciaram.",
-      "c": "O texto fala do modo da volta, sem revelar data.",
-      "d": "O anúncio aponta para uma volta futura, ainda esperada."
+      "a": "O anúncio aponta para uma volta futura, ainda esperada.",
+      "b": "O texto fala do modo da volta, sem revelar data.",
+      "c": "A volta é ligada à subida visível que eles presenciaram."
     },
     "hint": "Veja quem volta e como ele volta.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a volta.",
@@ -692,20 +727,20 @@
       },
       {
         "id": "b",
-        "text": "outra"
+        "text": "mesma"
       },
       {
         "id": "c",
-        "text": "mesma"
+        "text": "outra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "voltará da mesma maneira como o viram subir",
     "feedbackCorrect": "A volta é anunciada em ligação direta com o modo da subida vista.",
     "feedbackWrong": {
       "a": "Não é de qualquer jeito; é ligado à subida presenciada.",
-      "b": "O texto liga a volta justamente ao modo já visto."
+      "c": "O texto liga a volta justamente ao modo já visto."
     },
     "hint": "Veja a comparação feita no fim do versículo.",
     "learningObjective": "Lembrar o termo que liga a volta à subida.",
@@ -736,7 +771,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Esquecer a promessa feita"
+        "text": "Marcar a data certa"
       },
       {
         "id": "b",
@@ -744,7 +779,7 @@
       },
       {
         "id": "c",
-        "text": "Marcar a data certa"
+        "text": "Esquecer a promessa feita"
       }
     ],
     "correctOptionId": "b",
@@ -752,15 +787,33 @@
     "evidenceSpan": "voltará da mesma maneira como o viram subir",
     "feedbackCorrect": "A volta é certa, mas o dia é desconhecido; por isso Jesus manda vigiar.",
     "feedbackWrong": {
-      "a": "A promessa pede atenção constante, não esquecimento.",
-      "c": "Mateus diz que não sabemos o dia em que o Senhor virá."
+      "a": "Mateus diz que não sabemos o dia em que o Senhor virá.",
+      "c": "A promessa pede atenção constante, não esquecimento."
     },
     "hint": "Veja o que fazer quando o dia é desconhecido.",
     "learningObjective": "Ligar a certeza da volta à vigilância.",
     "evidence": [
       "Atos 1:11",
       "Mateus 24:42"
-    ]
+    ],
+    "link": {
+      "a": [
+        "voltará",
+        "subir",
+        "Homens da Galileia"
+      ],
+      "b": [
+        "vigilantes",
+        "em que dia",
+        "não sabem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A volta prometida em Atos é a razão da vigilância pedida em Mateus.",
+      "ask": true
+    }
   },
   {
     "id": "escatologia-sem-es-02-juizo-01",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Conforme sua riqueza na terra"
-      },
-      {
-        "id": "b",
         "text": "Conforme o nome da sua família"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Conforme o bem ou o mal praticado"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Conforme a opinião dos vizinhos"
+      },
+      {
+        "id": "d",
+        "text": "Conforme sua riqueza na terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cada um receba de acordo com o bem ou o mal que praticou por meio do corpo",
     "feedbackCorrect": "O recebimento está ligado ao bem ou ao mal praticado por meio do corpo.",
     "feedbackWrong": {
-      "a": "O texto não mede ninguém por bens ou dinheiro.",
-      "b": "O texto olha para a prática de cada um, não para a família.",
-      "d": "Quem está diante deles é Cristo, não os vizinhos."
+      "a": "O texto olha para a prática de cada um, não para a família.",
+      "c": "Quem está diante deles é Cristo, não os vizinhos.",
+      "d": "O texto não mede ninguém por bens ou dinheiro."
     },
     "hint": "Leia a segunda parte do versículo.",
     "learningObjective": "Observar a base do recebimento diante de Cristo.",
@@ -946,20 +999,20 @@
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "fé"
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "força"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "andamos por fé e não pelo que vemos",
     "feedbackCorrect": "Paulo descreve assim o andar de quem ainda não vê tudo.",
     "feedbackWrong": {
       "a": "O texto opõe justamente esse caminho ao que ele afirma.",
-      "b": "O texto não fala de esforço próprio nesse versículo."
+      "c": "O texto não fala de esforço próprio nesse versículo."
     },
     "hint": "Veja o contraste no fim do versículo.",
     "learningObjective": "Lembrar como Paulo descreve o andar do crente.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
-    "cue": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
+    "prompt": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
+    "cue": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
     "verseRef": "2 Coríntios 5:9",
     "passageText": "Por isso, nos esforçamos sempre para agradá-lo tanto na presença quanto na ausência.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Por isso, nos esforçamos sempre para agradá-lo tanto na presença quanto na ausência."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo vive por fé e deseja estar com o Senhor."
+      "ref": "Colossenses 1:10",
+      "text": "Para que andem de maneira digna do Senhor, agradando-Lhe em tudo, frutificando em toda boa obra e crescendo no pleno conhecimento de Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Viver só pelo que vê"
+        "text": "Presença: a palavra só está em 2 Coríntios"
       },
       {
         "id": "b",
-        "text": "Viver sem se importar"
+        "text": "Agradar: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Buscar agradar ao Senhor"
+        "text": "Obra: a palavra só está em Colossenses"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "nos esforçamos sempre para agradá-lo",
-    "feedbackCorrect": "Quem deseja estar com o Senhor se esforça para agradá-lo já agora.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "para agradá-lo tanto na presença",
+    "feedbackCorrect": "Agradar aparece nos dois versos: quem vive para o Senhor busca agradá-lo em tudo.",
     "feedbackWrong": {
-      "a": "O versículo 7 diz que andamos por fé, não pelo que vemos.",
-      "b": "Paulo fala de esforço constante, não de descuido."
+      "a": "Presença está só em 2 Coríntios 5:9. Procure a palavra que está nos dois versos.",
+      "c": "Obra está só em Colossenses 1:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o esforço que Paulo descreve.",
-    "learningObjective": "Ligar a vida pela fé ao desejo de agradar a Deus.",
+    "hint": "Veja o que Paulo quer fazer, esteja ele presente ou não.",
+    "learningObjective": "Ligar o desejo de agradar ao Senhor nos dois textos de Paulo.",
     "evidence": [
-      "2 Coríntios 5:9"
-    ]
+      "2 Coríntios 5:9",
+      "Colossenses 1:10"
+    ],
+    "link": {
+      "a": [
+        "agradá-lo",
+        "presença",
+        "ausência"
+      ],
+      "b": [
+        "agradando-Lhe",
+        "boa obra",
+        "conhecimento de Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos pedem agradar ao Senhor em tudo, presente ou ausente."
+    }
   },
   {
     "id": "escatologia-cam-es-02-juizo-01",
@@ -1065,23 +1136,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sempre"
+        "text": "Por isso"
       },
       {
         "id": "b",
-        "text": "Por isso"
+        "text": "sempre"
       },
       {
         "id": "c",
         "text": "ausência"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Por isso, nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "A expressão abre o versículo ligando o esforço ao desejo anterior.",
     "feedbackWrong": {
-      "a": "Isso diz com que constância, não o que liga as ideias.",
+      "b": "Isso diz com que constância, não o que liga as ideias.",
       "c": "Isso é uma das situações citadas, não a ligação."
     },
     "hint": "Procure no começo do versículo.",
@@ -1113,21 +1184,21 @@
       },
       {
         "id": "c",
-        "text": "Viver para agradar combina com prestar contas"
+        "text": "Prestar contas anula a vida pela fé"
       },
       {
         "id": "d",
-        "text": "Prestar contas anula a vida pela fé"
+        "text": "Viver para agradar combina com prestar contas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "Buscar agradar ao Senhor combina com saber que todos comparecerão diante dele.",
     "feedbackWrong": {
       "a": "O comparecimento reforça, e não apaga, esse esforço.",
       "b": "O versículo 10 inclui todos nós, sem limitar a líderes.",
-      "d": "Paulo junta os dois temas na mesma sequência de ideias."
+      "c": "Paulo junta os dois temas na mesma sequência de ideias."
     },
     "hint": "Pense por que o esforço faz sentido aqui.",
     "learningObjective": "Relacionar o esforço para agradar com o comparecimento.",
@@ -1199,20 +1270,20 @@
       },
       {
         "id": "b",
-        "text": "agradá-lo"
+        "text": "evitá-lo"
       },
       {
         "id": "c",
-        "text": "evitá-lo"
+        "text": "agradá-lo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "O esforço de Paulo tem um alvo claro em relação ao Senhor.",
     "feedbackWrong": {
       "a": "Paulo busca justamente o contrário de ignorar o Senhor.",
-      "c": "Ele deseja habitar com o Senhor, não fugir dele."
+      "b": "Ele deseja habitar com o Senhor, não fugir dele."
     },
     "hint": "Veja o alvo do esforço constante.",
     "learningObjective": "Compreender o alvo do esforço de Paulo.",
@@ -1243,11 +1314,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só alguns serão julgados"
+        "text": "O corpo nunca importará"
       },
       {
         "id": "b",
-        "text": "O corpo nunca importará"
+        "text": "Só alguns serão julgados"
       },
       {
         "id": "c",
@@ -1259,15 +1330,32 @@
     "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
     "feedbackCorrect": "Jesus fala dos que sairão dos túmulos, e Paulo de todos diante de Cristo.",
     "feedbackWrong": {
-      "a": "João fala de todos nos túmulos, e Paulo de todos nós.",
-      "b": "Paulo liga o recebimento ao que foi praticado pelo corpo."
+      "a": "Paulo liga o recebimento ao que foi praticado pelo corpo.",
+      "b": "João fala de todos nos túmulos, e Paulo de todos nós."
     },
     "hint": "Compare quem está incluído nos dois textos.",
     "learningObjective": "Relacionar o comparecimento em Paulo e em Jesus.",
     "evidence": [
       "2 Coríntios 5:10",
       "João 5:28–29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tribunal de Cristo",
+        "receba",
+        "comparecer"
+      ],
+      "b": [
+        "para o juízo",
+        "túmulos",
+        "sua voz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O tribunal de Cristo é o mesmo juízo: cada um presta contas a Deus."
+    }
   },
   {
     "id": "escatologia-pro-es-02-juizo-01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cada um"
+        "text": "por meio"
       },
       {
         "id": "b",
@@ -1327,7 +1415,7 @@
       },
       {
         "id": "c",
-        "text": "por meio"
+        "text": "cada um"
       }
     ],
     "correctOptionId": "b",
@@ -1335,8 +1423,8 @@
     "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
     "feedbackCorrect": "A abertura do versículo inclui todas as pessoas nesse comparecimento.",
     "feedbackWrong": {
-      "a": "Isso destaca cada pessoa no recebimento, não o alcance total.",
-      "c": "Isso introduz o meio das ações, não quem comparece."
+      "a": "Isso introduz o meio das ações, não quem comparece.",
+      "c": "Isso destaca cada pessoa no recebimento, não o alcance total."
     },
     "hint": "Procure logo no começo do versículo.",
     "learningObjective": "Sustentar com o texto que todos comparecerão.",
@@ -1359,11 +1447,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Viver por fé sem responsabilidade alguma"
+        "text": "Viver por fé buscando agradar a Deus"
       },
       {
         "id": "b",
-        "text": "Viver por fé buscando agradar a Deus"
+        "text": "Viver por fé sem responsabilidade alguma"
       },
       {
         "id": "c",
@@ -1374,12 +1462,12 @@
         "text": "Viver só pelo que os olhos enxergam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "Paulo junta andar por fé, buscar agradar e comparecer diante de Cristo.",
     "feedbackWrong": {
-      "a": "O esforço e o comparecimento mostram responsabilidade real.",
+      "b": "O esforço e o comparecimento mostram responsabilidade real.",
       "c": "O texto coloca esse encontro diante de todos nós.",
       "d": "Paulo diz o contrário ao opor fé ao que se vê."
     },
@@ -1449,24 +1537,24 @@
     "options": [
       {
         "id": "a",
-        "text": "corpo"
+        "text": "lugar"
       },
       {
         "id": "b",
-        "text": "nome"
+        "text": "corpo"
       },
       {
         "id": "c",
-        "text": "lugar"
+        "text": "nome"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que praticou por meio do corpo",
     "feedbackCorrect": "Paulo liga as ações praticadas à vida vivida aqui.",
     "feedbackWrong": {
-      "b": "O texto não fala de reputação nesse ponto final.",
-      "c": "O texto não fala do lugar onde a pessoa estava."
+      "a": "O texto não fala do lugar onde a pessoa estava.",
+      "c": "O texto não fala de reputação nesse ponto final."
     },
     "hint": "Veja o meio citado no fim do versículo.",
     "learningObjective": "Lembrar o termo que liga ação e vida presente.",
@@ -1501,27 +1589,45 @@
       },
       {
         "id": "b",
-        "text": "Só líderes darão contas"
+        "text": "Cada um dará contas"
       },
       {
         "id": "c",
-        "text": "Cada um dará contas"
+        "text": "Só líderes darão contas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cada um receba de acordo com o bem ou o mal que praticou por meio do corpo",
     "feedbackCorrect": "Paulo afirma nos dois textos que cada pessoa estará diante de Deus.",
     "feedbackWrong": {
       "a": "Romanos afirma justamente que cada um dará conta de si.",
-      "b": "Os dois textos incluem cada pessoa, não só líderes."
+      "c": "Os dois textos incluem cada pessoa, não só líderes."
     },
     "hint": "Veja quem está incluído em Romanos.",
     "learningObjective": "Ligar o comparecimento à prestação de contas.",
     "evidence": [
       "2 Coríntios 5:9–10",
       "Romanos 14:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tribunal de Cristo",
+        "praticou",
+        "meio do corpo"
+      ],
+      "b": [
+        "dará conta",
+        "de si mesmo",
+        "cada um"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Diante do tribunal de Cristo, cada um dará conta do que fez.",
+      "ask": true
+    }
   },
   {
     "id": "escatologia-sem-es-03-novo-01",
@@ -1613,29 +1719,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficará longe deles para sempre"
+        "text": "Deixará cada um por sua conta"
       },
       {
         "id": "b",
-        "text": "Habitará com eles como seu Deus"
-      },
-      {
-        "id": "c",
         "text": "Falará com eles só de longe"
       },
       {
+        "id": "c",
+        "text": "Ficará longe deles para sempre"
+      },
+      {
         "id": "d",
-        "text": "Deixará cada um por sua conta"
+        "text": "Habitará com eles como seu Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "A grande voz anuncia Deus morando com seu povo.",
     "feedbackWrong": {
-      "a": "A voz anuncia justamente a presença dele com eles.",
-      "c": "O texto fala de morar com eles, não de distância.",
-      "d": "Eles serão o povo dele, cuidados por sua presença."
+      "a": "Eles serão o povo dele, cuidados por sua presença.",
+      "b": "O texto fala de morar com eles, não de distância.",
+      "c": "A voz anuncia justamente a presença dele com eles."
     },
     "hint": "Ouça o que a grande voz anuncia.",
     "learningObjective": "Observar a promessa de Deus com seu povo.",
@@ -1703,24 +1809,24 @@
     "options": [
       {
         "id": "a",
-        "text": "poeira"
-      },
-      {
-        "id": "b",
         "text": "lágrima"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sombra"
+      },
+      {
+        "id": "c",
+        "text": "poeira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
     "feedbackCorrect": "A promessa fala do fim de todo choro na nova criação.",
     "feedbackWrong": {
-      "a": "O texto fala do choro do povo, não de sujeira nos olhos.",
-      "c": "O texto não cita isso ao falar dos olhos deles."
+      "b": "O texto não cita isso ao falar dos olhos deles.",
+      "c": "O texto fala do choro do povo, não de sujeira nos olhos."
     },
     "hint": "Pense no que acompanha luto e dor.",
     "learningObjective": "Lembrar o que Deus enxugará dos olhos.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 21:3 a João 1:14?",
+    "prompt": "Que palavra liga Apocalipse 21:3 a João 1:14?",
+    "cue": "Que palavra liga Apocalipse 21:3 a João 1:14?",
     "verseRef": "Apocalipse 21:3",
     "passageText": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus promete estar com seu povo na nova criação."
+      "ref": "João 1:14",
+      "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus morará com seu povo"
+        "text": "Trono: a palavra só está em Apocalipse"
       },
       {
         "id": "b",
-        "text": "Deus ficará bem longe"
+        "text": "Habitar: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "O povo ficará sem Deus"
+        "text": "Glória: a palavra só está em João"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
-    "feedbackCorrect": "A voz do trono anuncia a morada de Deus com os homens.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Ele habitará com eles",
+    "feedbackCorrect": "Habitar aparece nos dois versos: Deus escolhe morar com o seu povo.",
     "feedbackWrong": {
-      "b": "O anúncio é de presença com eles, não de distância.",
-      "c": "Ele será o Deus deles, presente no meio do povo."
+      "a": "Trono está só em Apocalipse 21:3. Procure a palavra que está nos dois versos.",
+      "c": "Glória está só em João 1:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde Deus estará na nova criação.",
-    "learningObjective": "Ligar Apocalipse 21:3 à presença de Deus.",
+    "hint": "Veja onde Deus escolhe morar com o povo.",
+    "learningObjective": "Ligar a morada de Deus com o povo à encarnação do Verbo.",
     "evidence": [
-      "Apocalipse 21:3"
-    ]
+      "Apocalipse 21:3",
+      "João 1:14"
+    ],
+    "link": {
+      "a": [
+        "habitará",
+        "trono",
+        "povo"
+      ],
+      "b": [
+        "habitou",
+        "Verbo",
+        "glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam de Deus morando com os seus: no povo e em Jesus."
+    }
   },
   {
     "id": "escatologia-cam-es-03-novo-01",
@@ -1866,7 +1990,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Com Deus presente, sofrimento tem fim"
+        "text": "O povo de Deus fica sem consolo algum"
       },
       {
         "id": "b",
@@ -1874,20 +1998,20 @@
       },
       {
         "id": "c",
-        "text": "O povo de Deus fica sem consolo algum"
+        "text": "Com Deus presente, sofrimento tem fim"
       },
       {
         "id": "d",
         "text": "João volta a ver a primeira terra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque as primeiras coisas já passaram",
     "feedbackCorrect": "Com o novo céu e a nova terra, as primeiras coisas e sua dor passam.",
     "feedbackWrong": {
+      "a": "Céu e terra novos aparecem juntos na mesma visão.",
       "b": "O versículo 4 anuncia o fim justamente dessas coisas.",
-      "c": "Céu e terra novos aparecem juntos na mesma visão.",
       "d": "A primeira terra é citada como a que já passou."
     },
     "hint": "Junte a novidade do início ao fim da dor.",
@@ -1960,11 +2084,11 @@
       },
       {
         "id": "b",
-        "text": "fome"
+        "text": "noite"
       },
       {
         "id": "c",
-        "text": "noite"
+        "text": "fome"
       }
     ],
     "correctOptionId": "a",
@@ -1972,8 +2096,8 @@
     "evidenceSpan": "e a morte não existirá mais",
     "feedbackCorrect": "O fim disso marca a diferença da nova criação.",
     "feedbackWrong": {
-      "b": "A lista fala de luto, pranto e dor, não disso.",
-      "c": "Esse item não aparece nessa lista do versículo 4."
+      "b": "Esse item não aparece nessa lista do versículo 4.",
+      "c": "A lista fala de luto, pranto e dor, não disso."
     },
     "hint": "Veja o primeiro item que deixa de existir.",
     "learningObjective": "Compreender o que chega ao fim na nova criação.",
@@ -2004,31 +2128,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O choro nunca terá fim"
+        "text": "Cada um seca o próprio choro"
       },
       {
         "id": "b",
-        "text": "Deus acabará com o choro"
+        "text": "Deus acaba com o choro"
       },
       {
         "id": "c",
-        "text": "Cada um seca o próprio choro"
+        "text": "O choro nunca terá fim"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
-    "feedbackCorrect": "Isaías já anunciava Deus acabando com o choro do seu povo.",
+    "feedbackCorrect": "Isaías já anunciava Deus destruindo a morte e enxugando o choro do seu povo.",
     "feedbackWrong": {
-      "a": "Os dois textos anunciam justamente o fim do choro.",
-      "c": "Nos dois textos quem age para consolar é Deus."
+      "a": "Nos dois textos quem age para consolar é Deus.",
+      "c": "Os dois textos anunciam justamente o fim do choro."
     },
-    "hint": "Compare quem age sobre os olhos nos dois.",
+    "hint": "Compare o que Deus faz com a morte nos dois textos.",
     "learningObjective": "Relacionar a promessa de Isaías ao seu cumprimento.",
     "evidence": [
       "Apocalipse 21:3–4",
       "Isaías 25:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não existirá mais",
+        "luto",
+        "de seus olhos"
+      ],
+      "b": [
+        "Destruirá",
+        "o Senhor falou",
+        "toda a terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nos dois versos Deus acaba com a morte, e com ela o choro e a dor."
+    }
   },
   {
     "id": "escatologia-pro-es-03-novo-01",
@@ -2080,7 +2221,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvi"
+        "text": "serão"
       },
       {
         "id": "b",
@@ -2088,7 +2229,7 @@
       },
       {
         "id": "c",
-        "text": "serão"
+        "text": "ouvi"
       }
     ],
     "correctOptionId": "b",
@@ -2096,8 +2237,8 @@
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "O verbo anuncia a morada de Deus no meio do seu povo.",
     "feedbackWrong": {
-      "a": "Isso é o que João faz ao ouvir a grande voz.",
-      "c": "Isso fala do povo, não da morada de Deus com ele."
+      "a": "Isso fala do povo, não da morada de Deus com ele.",
+      "c": "Isso é o que João faz ao ouvir a grande voz."
     },
     "hint": "Procure o que Deus fará com eles.",
     "learningObjective": "Sustentar com o texto a presença de Deus.",
@@ -2120,29 +2261,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Primeira terra durando para sempre"
+        "text": "Deus distante e choro sem fim"
       },
       {
         "id": "b",
-        "text": "Deus presente e sofrimento encerrado"
-      },
-      {
-        "id": "c",
         "text": "Nova terra sem a presença de Deus"
       },
       {
+        "id": "c",
+        "text": "Primeira terra durando para sempre"
+      },
+      {
         "id": "d",
-        "text": "Deus distante e choro sem fim"
+        "text": "Deus presente e sofrimento encerrado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "Deus mora com seu povo numa criação sem morte, luto nem dor.",
     "feedbackWrong": {
-      "a": "A primeira terra é citada como a que já passou.",
-      "c": "A voz do trono coloca Deus morando com os homens.",
-      "d": "O texto anuncia presença dele e fim do choro."
+      "a": "O texto anuncia presença dele e fim do choro.",
+      "b": "A voz do trono coloca Deus morando com os homens.",
+      "c": "A primeira terra é citada como a que já passou."
     },
     "hint": "Junte a morada de Deus ao fim da dor.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o futuro.",
@@ -2258,31 +2399,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperar novos céus justos"
+        "text": "Viver sem esperar nada"
       },
       {
         "id": "b",
-        "text": "A terra nunca mudará"
+        "text": "Esperar novos céus justos"
       },
       {
         "id": "c",
-        "text": "Viver sem esperar nada"
+        "text": "A terra nunca mudará"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Vi um novo céu e uma nova terra",
     "feedbackCorrect": "Pedro ensina a esperar os novos céus que João depois vê.",
     "feedbackWrong": {
-      "b": "Os dois textos falam de céu e terra renovados.",
-      "c": "Pedro chama justamente a aguardar essa promessa."
+      "a": "Pedro chama justamente a aguardar essa promessa.",
+      "c": "Os dois textos falam de céu e terra renovados."
     },
     "hint": "Veja o que Pedro manda esperar.",
     "learningObjective": "Ligar a visão de João à espera ensinada por Pedro.",
     "evidence": [
       "Apocalipse 21:1",
       "2 Pedro 3:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "um novo céu",
+        "o mar",
+        "passaram"
+      ],
+      "b": [
+        "a sua promessa",
+        "esperamos",
+        "habita a justiça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O novo céu que João viu é o que Pedro diz que Deus prometeu.",
+      "ask": true
+    }
   },
   {
     "id": "escatologia-sem-es-boss-01",
@@ -2334,23 +2493,23 @@
     "options": [
       {
         "id": "a",
-        "text": "foi elevado"
+        "text": "nuvem"
       },
       {
         "id": "b",
-        "text": "nuvem"
+        "text": "foi elevado"
       },
       {
         "id": "c",
         "text": "sua vista"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "uma nuvem o encobriu, afastando-o de sua vista",
     "feedbackCorrect": "Algo encobre Jesus no fim da subida diante deles.",
     "feedbackWrong": {
-      "a": "Isso diz o que houve com Jesus, não o que o encobriu.",
+      "b": "Isso diz o que houve com Jesus, não o que o encobriu.",
       "c": "Isso é de quem ele foi afastado, não o que o encobriu."
     },
     "hint": "Procure perto do fim do versículo.",
@@ -2374,29 +2533,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Diante dos líderes da cidade"
-      },
-      {
-        "id": "b",
         "text": "Diante do tribunal de Cristo"
       },
       {
+        "id": "b",
+        "text": "Diante dos líderes da cidade"
+      },
+      {
         "id": "c",
-        "text": "Diante da nossa própria família"
+        "text": "Diante dos nossos vizinhos"
       },
       {
         "id": "d",
-        "text": "Diante dos nossos vizinhos"
+        "text": "Diante da nossa própria família"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
     "feedbackCorrect": "Paulo nomeia diante de quem será esse comparecimento de todos.",
     "feedbackWrong": {
-      "a": "O texto não cita autoridades da cidade nesse encontro.",
-      "c": "O texto fala de todos diante de Cristo, não da família.",
-      "d": "Quem recebe cada um ali é Cristo, não os vizinhos."
+      "b": "O texto não cita autoridades da cidade nesse encontro.",
+      "c": "Quem recebe cada um ali é Cristo, não os vizinhos.",
+      "d": "O texto fala de todos diante de Cristo, não da família."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Revisar diante de quem todos comparecerão.",
@@ -2468,20 +2627,20 @@
       },
       {
         "id": "b",
-        "text": "branco"
+        "text": "longo"
       },
       {
         "id": "c",
-        "text": "longo"
+        "text": "branco"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "dois homens vestidos de branco",
     "feedbackCorrect": "Os dois homens do anúncio são descritos com essa cor.",
     "feedbackWrong": {
       "a": "O texto descreve a roupa com a cor clara, não essa.",
-      "c": "Isso seria comprimento, e o texto fala de cor."
+      "b": "Isso seria comprimento, e o texto fala de cor."
     },
     "hint": "Veja como os dois homens são descritos.",
     "learningObjective": "Revisar como os dois homens são descritos.",
@@ -2512,29 +2671,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperança firme na promessa"
+        "text": "Deus ficará bem longe"
       },
       {
         "id": "b",
-        "text": "O povo ficará sem Deus"
+        "text": "Esperança firme na promessa"
       },
       {
         "id": "c",
-        "text": "Deus ficará bem longe"
+        "text": "O povo ficará sem Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "Deus morando com seu povo sustenta a esperança firme do fim.",
     "feedbackWrong": {
-      "b": "Ele será o Deus deles, presente no meio do povo.",
-      "c": "O texto anuncia presença dele com o povo, não distância."
+      "a": "O texto anuncia presença dele com o povo, não distância.",
+      "c": "Ele será o Deus deles, presente no meio do povo."
     },
     "hint": "Veja onde Deus estará com seu povo.",
     "learningObjective": "Ligar a nova criação à esperança final.",
     "evidence": [
       "Apocalipse 21:3"
+    ],
+    "pairs": [
+      {
+        "left": "Jesus",
+        "right": "Voltará como subiu",
+        "ref": "Atos 1:11"
+      },
+      {
+        "left": "Tribunal de Cristo",
+        "right": "Recebe conforme praticou no corpo",
+        "ref": "2 Coríntios 5:10"
+      },
+      {
+        "left": "Tabernáculo",
+        "right": "Deus habita com seu povo",
+        "ref": "Apocalipse 21:3"
+      }
     ]
   },
   {
@@ -2552,24 +2728,24 @@
     "options": [
       {
         "id": "a",
-        "text": "luto"
+        "text": "lágrima"
       },
       {
         "id": "b",
-        "text": "pranto"
+        "text": "luto"
       },
       {
         "id": "c",
-        "text": "lágrima"
+        "text": "pranto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
     "feedbackCorrect": "A ação de Deus sobre os olhos abre a promessa desse versículo.",
     "feedbackWrong": {
-      "a": "Isso está na lista do que não haverá mais, depois.",
-      "b": "Isso também é da lista posterior, não dos olhos."
+      "b": "Isso está na lista do que não haverá mais, depois.",
+      "c": "Isso também é da lista posterior, não dos olhos."
     },
     "hint": "Procure logo no começo do versículo.",
     "learningObjective": "Revisar o que Deus enxugará dos olhos.",
@@ -2675,20 +2851,20 @@
       },
       {
         "id": "b",
-        "text": "Por isso"
+        "text": "ausência"
       },
       {
         "id": "c",
-        "text": "ausência"
+        "text": "Por isso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por isso, nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "A expressão abre o versículo ligando esforço e desejo pelo Senhor.",
     "feedbackWrong": {
       "a": "Isso diz a constância, não a ligação entre as ideias.",
-      "c": "Isso é uma situação citada, não a expressão de ligação."
+      "b": "Isso é uma situação citada, não a expressão de ligação."
     },
     "hint": "Procure no começo do versículo.",
     "learningObjective": "Reconhecer a ligação entre desejo e esforço.",
@@ -2715,7 +2891,7 @@
       },
       {
         "id": "b",
-        "text": "Só a nova criação importa de verdade"
+        "text": "A volta torna as contas desnecessárias"
       },
       {
         "id": "c",
@@ -2723,7 +2899,7 @@
       },
       {
         "id": "d",
-        "text": "A volta torna as contas desnecessárias"
+        "text": "Só a nova criação importa de verdade"
       }
     ],
     "correctOptionId": "c",
@@ -2732,8 +2908,8 @@
     "feedbackCorrect": "Cristo volta, todos comparecem diante dele e Deus renova tudo.",
     "feedbackWrong": {
       "a": "As promessas se completam na mesma esperança final.",
-      "b": "A trilha junta as três sem descartar nenhuma delas.",
-      "d": "Paulo mantém o comparecimento mesmo anunciando a volta."
+      "b": "Paulo mantém o comparecimento mesmo anunciando a volta.",
+      "d": "A trilha junta as três sem descartar nenhuma delas."
     },
     "hint": "Pense no caminho completo da esperança.",
     "learningObjective": "Relacionar volta, comparecimento e nova criação.",
@@ -2805,24 +2981,24 @@
     "options": [
       {
         "id": "a",
-        "text": "agradá-lo"
+        "text": "evitá-lo"
       },
       {
         "id": "b",
-        "text": "ignorá-lo"
+        "text": "agradá-lo"
       },
       {
         "id": "c",
-        "text": "evitá-lo"
+        "text": "ignorá-lo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nos esforçamos sempre para agradá-lo",
     "feedbackCorrect": "O esforço constante de Paulo tem esse alvo claro.",
     "feedbackWrong": {
-      "b": "Paulo busca o contrário de ignorar o Senhor.",
-      "c": "Ele deseja estar com o Senhor, não fugir dele."
+      "a": "Ele deseja estar com o Senhor, não fugir dele.",
+      "c": "Paulo busca o contrário de ignorar o Senhor."
     },
     "hint": "Veja o alvo do esforço constante.",
     "learningObjective": "Revisar o alvo do esforço de Paulo.",
@@ -2877,6 +3053,23 @@
     "evidence": [
       "Atos 1:11",
       "João 14:3"
+    ],
+    "pairs": [
+      {
+        "left": "Jesus",
+        "right": "Prepara um lugar para os seus",
+        "ref": "João 14:3"
+      },
+      {
+        "left": "Ressurreição",
+        "right": "Os que estão nos túmulos sairão",
+        "ref": "João 5:28"
+      },
+      {
+        "left": "Deus",
+        "right": "Enxugará toda lágrima",
+        "ref": "Apocalipse 21:4"
+      }
     ]
   },
   {
@@ -2894,7 +3087,7 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
+        "text": "nem"
       },
       {
         "id": "b",
@@ -2902,16 +3095,16 @@
       },
       {
         "id": "c",
-        "text": "nem"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque as primeiras coisas já passaram",
     "feedbackCorrect": "A palavra final liga o fim da dor ao fim das primeiras coisas.",
     "feedbackWrong": {
-      "b": "Isso reforça o fim da morte, sem explicar a causa.",
-      "c": "Isso soma itens à lista, sem explicar o motivo."
+      "a": "Isso soma itens à lista, sem explicar o motivo.",
+      "b": "Isso reforça o fim da morte, sem explicar a causa."
     },
     "hint": "Procure perto do fim do versículo.",
     "learningObjective": "Reconhecer a explicação do fim da dor.",
@@ -3053,29 +3246,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperar com medo e sem certeza"
-      },
-      {
-        "id": "b",
         "text": "Esperança firme em Deus que renova"
       },
       {
+        "id": "b",
+        "text": "Esperar com medo e sem certeza"
+      },
+      {
         "id": "c",
-        "text": "Esperar marcando datas no calendário"
+        "text": "Esperar sem mudar nada na vida"
       },
       {
         "id": "d",
-        "text": "Esperar sem mudar nada na vida"
+        "text": "Esperar marcando datas no calendário"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eis que faço novas todas as coisas",
     "feedbackCorrect": "A volta, o encontro com Cristo e a renovação sustentam esperança firme.",
     "feedbackWrong": {
-      "a": "As promessas são apresentadas como certas e verdadeiras.",
-      "c": "Nenhum texto revisado entrega data para marcar.",
-      "d": "Paulo liga essa esperança ao esforço para agradar."
+      "b": "As promessas são apresentadas como certas e verdadeiras.",
+      "c": "Paulo liga essa esperança ao esforço para agradar.",
+      "d": "Nenhum texto revisado entrega data para marcar."
     },
     "hint": "Junte as três promessas revistas.",
     "learningObjective": "Escolher a leitura final que os textos sustentam.",
@@ -3147,24 +3340,24 @@
     "options": [
       {
         "id": "a",
-        "text": "velhas"
+        "text": "novas"
       },
       {
         "id": "b",
-        "text": "poucas"
+        "text": "velhas"
       },
       {
         "id": "c",
-        "text": "novas"
+        "text": "poucas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eis que faço novas todas as coisas",
     "feedbackCorrect": "A fala do trono resume a renovação prometida por Deus.",
     "feedbackWrong": {
-      "a": "O texto anuncia o contrário disso sobre todas as coisas.",
-      "b": "O alcance é todas as coisas, não apenas algumas."
+      "b": "O texto anuncia o contrário disso sobre todas as coisas.",
+      "c": "O alcance é todas as coisas, não apenas algumas."
     },
     "hint": "Veja a fala de quem está no trono.",
     "learningObjective": "Lembrar o termo que resume a renovação final.",
@@ -3219,6 +3412,28 @@
     "evidence": [
       "Atos 1:11",
       "Mateus 24:42"
+    ],
+    "pairs": [
+      {
+        "left": "Tribunal de Cristo",
+        "right": "Cada um recebe o que praticou",
+        "ref": "2 Coríntios 5:10"
+      },
+      {
+        "left": "O Senhor",
+        "right": "Virá num dia que não sabemos",
+        "ref": "Mateus 24:42"
+      },
+      {
+        "left": "Mar",
+        "right": "Já não existe",
+        "ref": "Apocalipse 21:1"
+      },
+      {
+        "left": "Novos céus",
+        "right": "Esperados segundo a promessa",
+        "ref": "2 Pedro 3:13"
+      }
     ]
   },
   {
@@ -3236,24 +3451,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cada um"
-      },
-      {
-        "id": "b",
         "text": "todos nós"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "por meio"
+      },
+      {
+        "id": "c",
+        "text": "cada um"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
     "feedbackCorrect": "A abertura do versículo inclui todos nesse comparecimento.",
     "feedbackWrong": {
-      "a": "Isso destaca cada pessoa ao receber, não o alcance total.",
-      "c": "Isso introduz o meio das ações, não quem comparece."
+      "b": "Isso introduz o meio das ações, não quem comparece.",
+      "c": "Isso destaca cada pessoa ao receber, não o alcance total."
     },
     "hint": "Procure logo no começo do versículo.",
     "learningObjective": "Sustentar que todos comparecerão diante de Cristo.",

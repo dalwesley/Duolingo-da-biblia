@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Outros seres humanos, como servos"
+          "text": "O sol, a lua e as estrelas do céu"
         },
         {
           "id": "b",
-          "text": "O sol, a lua e as estrelas do céu"
+          "text": "Peixes, aves, animais e toda a terra"
         },
         {
           "id": "c",
@@ -248,23 +248,23 @@
         },
         {
           "id": "d",
-          "text": "Peixes, aves, animais e toda a terra"
+          "text": "Outros seres humanos, como servos"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "b",
       "evidenceSpan": "que ele tenha domínio sobre os peixes do mar",
       "feedbackCorrect": "A lista vai dos peixes aos répteis e inclui toda a terra; não inclui outras pessoas.",
       "feedbackWrong": {
-        "a": "A lista traz só criaturas; ninguém recebe domínio sobre outro ser humano.",
-        "b": "Os astros não estão na lista; eles governam o dia e a noite (1:16).",
-        "c": "Os domésticos estão na lista, mas ela inclui peixes, aves, répteis e toda a terra."
+        "a": "Os astros não estão na lista; eles governam o dia e a noite (1:16).",
+        "c": "Os domésticos estão na lista, mas ela inclui peixes, aves, répteis e toda a terra.",
+        "d": "A lista traz só criaturas; ninguém recebe domínio sobre outro ser humano."
       },
       "hint": "Leia a lista que vem depois de \"domínio\".",
       "learningObjective": "Observar o alcance do domínio dado ao ser humano.",
       "evidence": [
         "Gênesis 1:26"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-03-imagem-04",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "selvagens"
+          "text": "marinhos"
         },
         {
           "id": "b",
@@ -334,15 +334,15 @@
         },
         {
           "id": "c",
-          "text": "marinhos"
+          "text": "selvagens"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "sobre os animais domésticos",
       "feedbackCorrect": "\"Animais domésticos\" completam a lista: o domínio alcança todo tipo de criatura.",
       "feedbackWrong": {
-        "a": "Os selvagens aparecem em 1:24–25; nesta lista, o texto cita outros.",
-        "c": "Os seres do mar já estão no começo da lista, como \"peixes do mar\"."
+        "a": "Os seres do mar já estão no começo da lista, como \"peixes do mar\".",
+        "c": "Os selvagens aparecem em 1:24–25; nesta lista, o texto cita outros."
       },
       "hint": "Pense nos animais que vivem perto das pessoas.",
       "learningObjective": "Lembrar a lista das criaturas sob o domínio humano.",
@@ -374,22 +374,22 @@
       "options": [
         {
           "id": "a",
-          "text": "A imagem de Deus continua no homem"
+          "text": "O homem é mais um animal"
         },
         {
           "id": "b",
-          "text": "O homem é mais um animal"
+          "text": "A imagem de Deus continua no homem"
         },
         {
           "id": "c",
           "text": "A imagem se perde no dilúvio"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "à sua imagem",
       "feedbackCorrect": "\"Imagem\" liga os dois: mesmo depois do dilúvio, o homem segue feito à imagem de Deus.",
       "feedbackWrong": {
-        "b": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
+        "a": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
         "c": "Depois do dilúvio, Deus ainda diz que fez o homem à sua imagem."
       },
       "hint": "Veja por que Gênesis 9:6 protege a vida humana.",
@@ -398,7 +398,7 @@
         "Gênesis 1:27",
         "Gênesis 9:6"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "link": {
         "a": [
           "criou",
@@ -471,26 +471,26 @@
         },
         {
           "id": "b",
-          "text": "encham"
+          "text": "abençoou"
         },
         {
           "id": "c",
-          "text": "abençoou"
+          "text": "encham"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "E Deus os abençoou",
       "feedbackCorrect": "Primeiro vem a bênção; só depois a tarefa. O que Deus pede nasce do que ele dá.",
       "feedbackWrong": {
         "a": "\"Dominem\" é a última ordem do versículo, não a primeira ação de Deus.",
-        "b": "\"Encham\" já é parte da tarefa, dita depois da bênção."
+        "c": "\"Encham\" já é parte da tarefa, dita depois da bênção."
       },
       "hint": "Olhe o começo do versículo, antes das aspas.",
       "learningObjective": "Reconhecer que a bênção vem antes da tarefa.",
       "evidence": [
         "Gênesis 1:28"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-03-imagem-03",
@@ -507,11 +507,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O domínio vem porque o ser humano é mais forte que os animais"
+          "text": "O domínio é o que torna o ser humano imagem de Deus"
         },
         {
           "id": "b",
-          "text": "O domínio é o que torna o ser humano imagem de Deus"
+          "text": "O domínio vem porque o ser humano é mais forte que os animais"
         },
         {
           "id": "c",
@@ -526,8 +526,8 @@
       "evidenceSpan": "Façamos o homem à nossa imagem",
       "feedbackCorrect": "Deus faz o ser humano à sua imagem e, na mesma fala, lhe dá uma tarefa: governar em nome dele.",
       "feedbackWrong": {
-        "a": "O texto não fala de força; o domínio é dado por Deus.",
-        "b": "A ordem é inversa: primeiro a imagem, depois o domínio como tarefa.",
+        "a": "A ordem é inversa: primeiro a imagem, depois o domínio como tarefa.",
+        "b": "O texto não fala de força; o domínio é dado por Deus.",
         "d": "Quem dá o domínio continua sendo Deus; o ser humano governa sob ele."
       },
       "hint": "Veja o que vem primeiro na fala de Deus em 1:26.",
@@ -597,30 +597,30 @@
       "options": [
         {
           "id": "a",
-          "text": "temam"
+          "text": "deixem"
         },
         {
           "id": "b",
-          "text": "sujeitem"
+          "text": "temam"
         },
         {
           "id": "c",
-          "text": "deixem"
+          "text": "sujeitem"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "encham a terra e a sujeitem",
       "feedbackCorrect": "Sujeitar é pôr a terra em ordem sob o governo de Deus, como quem administra o que é dele.",
       "feedbackWrong": {
-        "a": "O texto não manda temer a terra; o ser humano é chamado a governá-la.",
-        "c": "Deus não manda largar a terra; manda encher e cuidar dela."
+        "a": "Deus não manda largar a terra; manda encher e cuidar dela.",
+        "b": "O texto não manda temer a terra; o ser humano é chamado a governá-la."
       },
       "hint": "Leia a lista de ordens que Deus dá em 1:28.",
       "learningObjective": "Compreender a tarefa que acompanha a bênção.",
       "evidence": [
         "Gênesis 1:28"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-03-imagem-06",
@@ -738,30 +738,30 @@
       "options": [
         {
           "id": "a",
-          "text": "homem e mulher"
-        },
-        {
-          "id": "b",
           "text": "o homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sua imagem"
+        },
+        {
+          "id": "c",
+          "text": "homem e mulher"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "homem e mulher os criou",
       "feedbackCorrect": "\"Homem e mulher os criou\" fecha a frase sobre a imagem: os dois a carregam juntos.",
       "feedbackWrong": {
-        "b": "\"O homem\" aqui é o ser humano; o versículo explica logo depois quem são.",
-        "c": "Esse trecho fala da imagem, mas não diz quem a recebe."
+        "a": "\"O homem\" aqui é o ser humano; o versículo explica logo depois quem são.",
+        "b": "Esse trecho fala da imagem, mas não diz quem a recebe."
       },
       "hint": "Olhe para o fim do versículo.",
       "learningObjective": "Sustentar com o texto que homem e mulher são igualmente imagem de Deus.",
       "evidence": [
         "Gênesis 1:27"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-03-imagem-03",
@@ -786,27 +786,27 @@
         },
         {
           "id": "c",
-          "text": "Toda pessoa tem dignidade porque foi feita à imagem de Deus"
+          "text": "Só o homem reflete Deus; a mulher vem em segundo plano"
         },
         {
           "id": "d",
-          "text": "Só o homem reflete Deus; a mulher vem em segundo plano"
+          "text": "Toda pessoa tem dignidade porque foi feita à imagem de Deus"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "d",
       "evidenceSpan": "à imagem de Deus o criou",
       "feedbackCorrect": "A dignidade vem do ato de Deus, não de feitos humanos, e vale para homem e mulher.",
       "feedbackWrong": {
         "a": "O ser humano ainda não fez nada: a imagem é dada antes de qualquer tarefa.",
         "b": "Refletir Deus não é ser Deus: o texto repete que o ser humano foi criado.",
-        "d": "O texto diz \"homem e mulher os criou\", logo depois de falar da imagem."
+        "c": "O texto diz \"homem e mulher os criou\", logo depois de falar da imagem."
       },
       "hint": "Pense em quem age no versículo e em quem recebe a imagem.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a dignidade humana.",
       "evidence": [
         "Gênesis 1:27"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-03-imagem-04",
@@ -874,26 +874,26 @@
         },
         {
           "id": "b",
-          "text": "vontade"
+          "text": "imagem"
         },
         {
           "id": "c",
-          "text": "imagem"
+          "text": "vontade"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Façamos o homem à nossa imagem",
       "feedbackCorrect": "\"Imagem\": o ser humano foi feito para refletir quem Deus é, como um retrato vivo.",
       "feedbackWrong": {
         "a": "O texto não fala de medida; fala de algo que reflete Deus.",
-        "b": "Deus age por sua vontade, mas o texto diz outra coisa sobre como o ser humano é feito."
+        "c": "Deus age por sua vontade, mas o texto diz outra coisa sobre como o ser humano é feito."
       },
       "hint": "É a palavra que o versículo seguinte repete duas vezes.",
       "learningObjective": "Lembrar o termo que carrega o sentido teológico da cena.",
       "evidence": [
         "Gênesis 1:26"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-pro-gen-03-imagem-06",
@@ -918,23 +918,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A semelhança é só aparência"
+          "text": "Só os crentes refletem Deus"
         },
         {
           "id": "b",
-          "text": "Respeito por quem reflete Deus"
+          "text": "A semelhança é só aparência"
         },
         {
           "id": "c",
-          "text": "Só os crentes refletem Deus"
+          "text": "Respeito por quem reflete Deus"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "conforme a nossa semelhança",
       "feedbackCorrect": "Tiago tira a consequência: quem foi feito à semelhança de Deus não deve ser amaldiçoado.",
       "feedbackWrong": {
-        "a": "Tiago não fala de aparência, e sim do valor de quem Deus fez.",
-        "c": "Tiago fala dos \"homens\" em geral, não só dos que creem."
+        "a": "Tiago fala dos \"homens\" em geral, não só dos que creem.",
+        "b": "Tiago não fala de aparência, e sim do valor de quem Deus fez."
       },
       "hint": "Veja por que Tiago acha grave amaldiçoar alguém.",
       "learningObjective": "Ligar a imagem de Deus ao respeito por toda pessoa.",
@@ -942,7 +942,7 @@
         "Gênesis 1:26",
         "Tiago 3:9"
       ],
-      "correctAnswer": "b",
+      "correctAnswer": "c",
       "link": {
         "a": [
           "Façamos",

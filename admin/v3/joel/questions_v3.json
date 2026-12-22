@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "palavra do Senhor"
+        "text": "Petuel"
       },
       {
         "id": "b",
@@ -57,7 +57,7 @@
       },
       {
         "id": "c",
-        "text": "Petuel"
+        "text": "palavra do Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -65,8 +65,8 @@
     "evidenceSpan": "dirigida a Joel, filho de Petuel",
     "feedbackCorrect": "Joel é quem recebe a palavra que abre o livro.",
     "feedbackWrong": {
-      "a": "Isso é o que foi dirigido, não a pessoa que recebeu.",
-      "c": "Petuel é o pai de quem recebe a palavra, não o destinatário."
+      "a": "Petuel é o pai de quem recebe a palavra, não o destinatário.",
+      "c": "Isso é o que foi dirigido, não a pessoa que recebeu."
     },
     "hint": "Procure um nome de pessoa no fim do versículo.",
     "learningObjective": "Identificar quem recebe a palavra em Joel 1:1.",
@@ -89,15 +89,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Contar somente aos anciãos da terra"
-      },
-      {
-        "id": "b",
         "text": "Esquecer antes da próxima colheita"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Guardar em segredo dentro da família"
+      },
+      {
+        "id": "c",
+        "text": "Contar somente aos anciãos da terra"
       },
       {
         "id": "d",
@@ -109,9 +109,9 @@
     "evidenceSpan": "Contem isso a seus filhos",
     "feedbackCorrect": "A memória deve atravessar as gerações, sem se perder.",
     "feedbackWrong": {
-      "a": "Anciãos ouvem em 1:2, mas contar é para os filhos.",
-      "b": "O texto manda contar adiante, não esquecer o ocorrido.",
-      "c": "O texto manda transmitir adiante, não guardar segredo."
+      "a": "O texto manda contar adiante, não esquecer o ocorrido.",
+      "b": "O texto manda transmitir adiante, não guardar segredo.",
+      "c": "Anciãos ouvem em 1:2, mas contar é para os filhos."
     },
     "hint": "Veja a cadeia de pessoas citada no versículo.",
     "learningObjective": "Observar o dever de transmitir a memória em Joel 1:3.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Joel 1:4 comunica que se liga a este contexto?",
-    "prompt": "O que Joel 1:4 comunica que se liga a este contexto?",
-    "cue": "O que Joel 1:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
+    "prompt": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
+    "cue": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
     "verseRef": "Joel 1:4",
     "passageText": "O que a lagarta deixou, comeu o gafanhoto; o que o gafanhoto deixou, comeu o gafanhoto migrador; e o que o gafanhoto migrador deixou, comeu o gafanhoto devorador; o que o gafanhoto devorador deixou, comeu o gafanhoto destruidor.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "O que a lagarta deixou, comeu o gafanhoto; o que o gafanhoto deixou, comeu o gafanhoto migrador; e o que o gafanhoto migrador deixou, comeu o gafanhoto devorador; o que o gafanhoto devorador deixou, comeu o gafanhoto destruidor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A perda passou de um devorador para outro até não restar."
+      "ref": "Malaquias 3:11",
+      "text": "E por causa de vocês, repreenderei o devorador, para que o fruto da terra não seja consumido e a vide no campo não seja estéril, diz o Senhor dos Exércitos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Colheita que se guarda"
+        "text": "Lagarta: aparece só em Joel 1:4"
       },
       {
         "id": "b",
-        "text": "Perda que se completa"
+        "text": "Devorador: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Plantio que recomeça"
+        "text": "Estéril: aparece só em Malaquias 3:11"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "comeu o gafanhoto destruidor",
-    "feedbackCorrect": "Um devorador após outro, até a perda se completar na terra.",
+    "evidenceSpan": "o que o gafanhoto devorador deixou",
+    "feedbackCorrect": "Devorador aparece nos dois versos: a praga que come tudo é a mesma que Malaquias repreende.",
     "feedbackWrong": {
-      "a": "Nada é guardado aqui; cada resto é comido pelo próximo.",
-      "c": "O versículo descreve perda, não um novo plantio começando."
+      "a": "Lagarta está só em Joel 1:4. Procure a palavra que está nos dois versos.",
+      "c": "Estéril está só em Malaquias 3:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que acontece com cada resto deixado.",
-    "learningObjective": "Ligar Joel 1:4 à perda que se completa aos poucos.",
+    "hint": "Qual é o nome da praga que come?",
+    "learningObjective": "Ligar o gafanhoto devorador de Joel ao devorador que Malaquias repreende.",
     "evidence": [
-      "Joel 1:4"
-    ]
+      "Joel 1:4",
+      "Malaquias 3:11"
+    ],
+    "link": {
+      "a": [
+        "lagarta",
+        "devorador",
+        "destruidor"
+      ],
+      "b": [
+        "devorador",
+        "estéril",
+        "vide"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Devorador aparece nos dois textos: a praga que come a terra é a que Malaquias repreende."
+    }
   },
   {
     "id": "joel-cam-jl-03-gafanhoto-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "gafanhoto"
+        "text": "deixou"
       },
       {
         "id": "b",
-        "text": "comeu"
+        "text": "gafanhoto"
       },
       {
         "id": "c",
-        "text": "deixou"
+        "text": "comeu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O que a lagarta deixou",
     "feedbackCorrect": "Cada sobra deixada vira comida do devorador seguinte.",
     "feedbackWrong": {
-      "a": "Isso nomeia quem devora, não o que é passado adiante.",
-      "b": "Comer é a ação de todos, não o que passa de um a outro."
+      "b": "Isso nomeia quem devora, não o que é passado adiante.",
+      "c": "Comer é a ação de todos, não o que passa de um a outro."
     },
     "hint": "Procure o verbo que liga um devorador ao próximo.",
     "learningObjective": "Reconhecer o elo da cadeia em Joel 1:4.",
@@ -342,28 +360,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A perda para logo no primeiro inseto"
-      },
-      {
-        "id": "b",
         "text": "A colheita volta entre um inseto e outro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cada devorador come o resto do anterior"
+      },
+      {
+        "id": "c",
+        "text": "A perda para logo no primeiro inseto"
       },
       {
         "id": "d",
         "text": "Os devoradores disputam a mesma folha"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "comeu o gafanhoto migrador",
     "feedbackCorrect": "A sobra de um vira o alimento do próximo, até esvaziar.",
     "feedbackWrong": {
-      "a": "A cadeia continua por vários devoradores seguidos.",
-      "b": "Nada volta a crescer entre um devorador e outro aqui.",
+      "a": "Nada volta a crescer entre um devorador e outro aqui.",
+      "c": "A cadeia continua por vários devoradores seguidos.",
       "d": "Não há disputa descrita, e sim sucessão de devoradores."
     },
     "hint": "Acompanhe o resto que sobra em cada etapa.",
@@ -485,27 +503,44 @@
       },
       {
         "id": "b",
-        "text": "Gafanhotos devoram a terra"
+        "text": "Colheita protegida da praga"
       },
       {
         "id": "c",
-        "text": "Colheita protegida da praga"
+        "text": "Gafanhotos devoram a terra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "comeu o gafanhoto",
     "feedbackCorrect": "Nos dois textos, gafanhotos consomem o verde da terra.",
     "feedbackWrong": {
       "a": "Os insetos não poupam planta alguma nos dois textos.",
-      "c": "Nos dois relatos a terra é devorada, não protegida."
+      "b": "Nos dois relatos a terra é devorada, não protegida."
     },
     "hint": "Compare o efeito dos insetos sobre as plantas.",
     "learningObjective": "Relacionar a praga de Joel à do Êxodo.",
     "evidence": [
       "Joel 1:4",
       "Êxodo 10:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "comeu",
+        "lagarta",
+        "deixou"
+      ],
+      "b": [
+        "devoraram",
+        "chuva de pedras",
+        "Egito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Comer e devorar: nos dois textos a praga consome tudo o que a terra dá."
+    }
   },
   {
     "id": "joel-pro-jl-03-gafanhoto-01",
@@ -561,20 +596,20 @@
       },
       {
         "id": "b",
-        "text": "dentes de leão"
+        "text": "uma nação"
       },
       {
         "id": "c",
-        "text": "uma nação"
+        "text": "dentes de leão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seus dentes são como os dentes de leão",
     "feedbackCorrect": "Dentes de leão retratam uma força que devora sem piedade.",
     "feedbackWrong": {
       "a": "Isso nomeia o alvo atingido, não a força do invasor.",
-      "c": "Isso nomeia quem veio, não a força devoradora comparada."
+      "b": "Isso nomeia quem veio, não a força devoradora comparada."
     },
     "hint": "Procure a comparação com um animal forte.",
     "learningObjective": "Sustentar a força do invasor com Joel 1:6.",
@@ -597,7 +632,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele nomeia um país atual específico"
+        "text": "Ele chega como perda que se completa"
       },
       {
         "id": "b",
@@ -605,21 +640,21 @@
       },
       {
         "id": "c",
-        "text": "Ele chega como perda que se completa"
+        "text": "Ele prova o pecado de uma só pessoa"
       },
       {
         "id": "d",
-        "text": "Ele prova o pecado de uma só pessoa"
+        "text": "Ele nomeia um país atual específico"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "comeu o gafanhoto destruidor",
     "feedbackCorrect": "A perda avança em cadeia, chamando o povo a ouvir Deus.",
     "feedbackWrong": {
-      "a": "Nenhum povo de hoje é nomeado ou descrito no texto.",
       "b": "O livro abre com a palavra do Senhor dirigida a Joel.",
-      "d": "O texto chama o povo inteiro a ouvir, sem isolar um culpado."
+      "c": "O texto chama o povo inteiro a ouvir, sem isolar um culpado.",
+      "d": "Nenhum povo de hoje é nomeado ou descrito no texto."
     },
     "hint": "Veja o efeito acumulado da cadeia de devoradores.",
     "learningObjective": "Escolher a leitura que Joel 1:4 sustenta sobre o juízo.",
@@ -760,7 +795,25 @@
     "evidence": [
       "Joel 1:3",
       "Salmos 78:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "transmitam",
+        "seus filhos",
+        "próxima"
+      ],
+      "b": [
+        "anunciaremos",
+        "louvores do Senhor",
+        "maravilhas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Transmitir aos filhos é anunciar: a fé passa de uma geração para a seguinte.",
+      "ask": true
+    }
   },
   {
     "id": "joel-sem-jl-04-coracao-01",
@@ -816,20 +869,20 @@
       },
       {
         "id": "b",
-        "text": "vosso coração"
+        "text": "jejum"
       },
       {
         "id": "c",
-        "text": "jejum"
+        "text": "vosso coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de todo o vosso coração",
     "feedbackCorrect": "A conversão pedida nasce do interior, de todo o coração.",
     "feedbackWrong": {
       "a": "Choro acompanha a volta, mas a fonte citada é mais funda.",
-      "c": "Jejum acompanha a volta, mas não é a fonte interior citada."
+      "b": "Jejum acompanha a volta, mas não é a fonte interior citada."
     },
     "hint": "Procure a parte interior da pessoa citada.",
     "learningObjective": "Identificar a fonte da conversão em Joel 2:12.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Silenciar o povo por sete dias"
-      },
-      {
-        "id": "b",
         "text": "Tocar trombeta e proclamar jejum"
       },
       {
+        "id": "b",
+        "text": "Celebrar colheita com festa longa"
+      },
+      {
         "id": "c",
-        "text": "Fechar as portas da assembleia"
+        "text": "Silenciar o povo por sete dias"
       },
       {
         "id": "d",
-        "text": "Celebrar colheita com festa longa"
+        "text": "Fechar as portas da assembleia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Toquem a trombeta em Sião",
     "feedbackCorrect": "Trombeta e jejum solene convocam todo o povo em Sião.",
     "feedbackWrong": {
-      "a": "O povo é convocado a se reunir, não a se calar por dias.",
-      "c": "A assembleia é convocada, não fechada ao povo aqui.",
-      "d": "O momento é de jejum solene, não de festa de colheita."
+      "b": "O momento é de jejum solene, não de festa de colheita.",
+      "c": "O povo é convocado a se reunir, não a se calar por dias.",
+      "d": "A assembleia é convocada, não fechada ao povo aqui."
     },
     "hint": "Leia os dois primeiros chamados do versículo.",
     "learningObjective": "Observar a convocação de Joel 2:15.",
@@ -942,7 +995,7 @@
     "options": [
       {
         "id": "a",
-        "text": "floresce"
+        "text": "treme"
       },
       {
         "id": "b",
@@ -950,16 +1003,16 @@
       },
       {
         "id": "c",
-        "text": "treme"
+        "text": "floresce"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a terra treme",
     "feedbackCorrect": "Terra que treme e céus abalados marcam a chegada do Dia.",
     "feedbackWrong": {
-      "a": "Nada floresce neste versículo de sinais do Dia.",
-      "b": "O cenário é de abalo e escurecimento, não de brilho aqui."
+      "b": "O cenário é de abalo e escurecimento, não de brilho aqui.",
+      "c": "Nada floresce neste versículo de sinais do Dia."
     },
     "hint": "Leia a primeira reação citada da terra.",
     "learningObjective": "Lembrar o abalo da terra em Joel 2:10.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Joel 2:13 comunica que se liga a este contexto?",
-    "prompt": "O que Joel 2:13 comunica que se liga a este contexto?",
-    "cue": "O que Joel 2:13 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Joel 2:13 a Ezequiel 36:26?",
+    "prompt": "Que palavra liga Joel 2:13 a Ezequiel 36:26?",
+    "cue": "Que palavra liga Joel 2:13 a Ezequiel 36:26?",
     "verseRef": "Joel 2:13",
     "passageText": "Rasgai o coração e não as vestes; convertei-vos ao Senhor, vosso Deus, pois ele é misericordioso, compassivo, tardio em se irar e grande em bondade. Ele se arrepende do mal.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Rasgai o coração e não as vestes; convertei-vos ao Senhor, vosso Deus, pois ele é misericordioso, compassivo, tardio em se irar e grande em bondade. Ele se arrepende do mal."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus não se contenta com gesto externo sem volta interior."
+      "ref": "Ezequiel 36:26",
+      "text": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne."
     },
     "options": [
       {
         "id": "a",
-        "text": "Aparência em vez de coração"
+        "text": "Coração: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Coração em vez de aparência"
+        "text": "Vestes: roupa que aparece só em Joel 2:13"
       },
       {
         "id": "c",
-        "text": "Vestes rasgadas bastam"
+        "text": "Misericordioso: atributo que aparece só em Joel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Rasgai o coração e não as vestes",
-    "feedbackCorrect": "Deus não se contenta com gesto externo sem volta interior.",
+    "feedbackCorrect": "Coração aparece nos dois versos: Deus pede o coração, não só a roupa.",
     "feedbackWrong": {
-      "a": "O texto inverte essa ordem e pede o interior primeiro.",
-      "c": "O versículo diz justamente que as vestes não bastam."
+      "b": "Vestes está só em Joel 2:13. Procure a palavra que está nos dois versos.",
+      "c": "Misericordioso está só em Joel 2:13. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que é pedido no lugar do gesto visível.",
-    "learningObjective": "Ligar Joel 2:13 à volta interior, não só externa.",
+    "hint": "O que Joel manda rasgar?",
+    "learningObjective": "Ligar o coração rasgado em Joel ao coração novo prometido em Ezequiel.",
     "evidence": [
-      "Joel 2:13"
-    ]
+      "Joel 2:13",
+      "Ezequiel 36:26"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "vestes",
+        "misericordioso"
+      ],
+      "b": [
+        "coração",
+        "espírito novo",
+        "darei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O coração que Joel manda rasgar é o coração novo que Ezequiel promete."
+    }
   },
   {
     "id": "joel-cam-jl-04-coracao-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vestes"
+        "text": "não"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "vestes"
       },
       {
         "id": "c",
-        "text": "não"
+        "text": "coração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e não as vestes",
     "feedbackCorrect": "O interior é afirmado e o gesto só externo é recusado.",
     "feedbackWrong": {
-      "a": "Vestes são o gesto recusado, não a palavrinha de separação.",
-      "b": "Coração é o que se pede, não a palavrinha de separação."
+      "b": "Vestes são o gesto recusado, não a palavrinha de separação.",
+      "c": "Coração é o que se pede, não a palavrinha de separação."
     },
     "hint": "Procure a palavrinha curta entre o pedido e as vestes.",
     "learningObjective": "Reconhecer o contraste marcado em Joel 2:13.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sua paciência e bondade abrem espaço para voltar"
+        "text": "Sua distância torna inútil qualquer volta"
       },
       {
         "id": "b",
-        "text": "Sua indiferença deixa o povo sem motivo"
-      },
-      {
-        "id": "c",
         "text": "Sua pressa em punir fecha a porta ao povo"
       },
       {
+        "id": "c",
+        "text": "Sua indiferença deixa o povo sem motivo"
+      },
+      {
         "id": "d",
-        "text": "Sua distância torna inútil qualquer volta"
+        "text": "Sua paciência e bondade abrem espaço para voltar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "tardio em se irar e grande em bondade",
     "feedbackCorrect": "Voltar faz sentido porque Deus é paciente e cheio de bondade.",
     "feedbackWrong": {
-      "b": "O texto destaca bondade ativa, não indiferença de Deus.",
-      "c": "Ele é tardio em irar-se, não apressado em punir o povo.",
-      "d": "Ele chama o povo a si, não se mostra distante aqui."
+      "a": "Ele chama o povo a si, não se mostra distante aqui.",
+      "b": "Ele é tardio em irar-se, não apressado em punir o povo.",
+      "c": "O texto destaca bondade ativa, não indiferença de Deus."
     },
     "hint": "Leia como Deus é descrito na segunda metade do verso.",
     "learningObjective": "Relacionar o caráter de Deus ao chamado à conversão.",
@@ -1196,7 +1267,7 @@
     "options": [
       {
         "id": "a",
-        "text": "bênção"
+        "text": "chuva"
       },
       {
         "id": "b",
@@ -1204,16 +1275,16 @@
       },
       {
         "id": "c",
-        "text": "chuva"
+        "text": "bênção"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "deixará após si uma bênção",
     "feedbackCorrect": "A esperança de Joel 2:14 inclui uma bênção deixada por Deus.",
     "feedbackWrong": {
-      "b": "Colheita pode vir da bênção, mas não é a palavra do verso.",
-      "c": "Chuva é dom de outro trecho, não a palavra usada aqui."
+      "a": "Chuva é dom de outro trecho, não a palavra usada aqui.",
+      "b": "Colheita pode vir da bênção, mas não é a palavra do verso."
     },
     "hint": "Leia a esperança expressa com quem sabe, no verso.",
     "learningObjective": "Lembrar a bênção esperada em Joel 2:14.",
@@ -1244,7 +1315,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Gesto externo substitui o coração"
+        "text": "Roupa rasgada impressiona Deus"
       },
       {
         "id": "b",
@@ -1252,7 +1323,7 @@
       },
       {
         "id": "c",
-        "text": "Roupa rasgada impressiona Deus"
+        "text": "Gesto externo substitui o coração"
       }
     ],
     "correctOptionId": "b",
@@ -1260,15 +1331,32 @@
     "evidenceSpan": "Rasgai o coração",
     "feedbackCorrect": "Nos dois textos, Deus valoriza o coração quebrantado e sincero.",
     "feedbackWrong": {
-      "a": "Os dois textos recusam trocar o interior pelo exterior.",
-      "c": "Joel pede o coração, não a roupa como prova de volta."
+      "a": "Joel pede o coração, não a roupa como prova de volta.",
+      "c": "Os dois textos recusam trocar o interior pelo exterior."
     },
     "hint": "Compare o que Deus não despreza no Salmo.",
     "learningObjective": "Relacionar o coração rasgado ao coração quebrantado.",
     "evidence": [
       "Joel 2:13",
       "Salmos 51:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Rasgai",
+        "convertei-vos",
+        "se arrepende"
+      ],
+      "b": [
+        "quebrantado",
+        "sacrifícios",
+        "desprezarás"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Rasgar é quebrar por dentro: Deus quer o coração quebrantado, não só o gesto."
+    }
   },
   {
     "id": "joel-pro-jl-04-coracao-01",
@@ -1320,7 +1408,7 @@
     "options": [
       {
         "id": "a",
-        "text": "em se irar"
+        "text": "as vestes"
       },
       {
         "id": "b",
@@ -1328,7 +1416,7 @@
       },
       {
         "id": "c",
-        "text": "as vestes"
+        "text": "em se irar"
       }
     ],
     "correctOptionId": "b",
@@ -1336,8 +1424,8 @@
     "evidenceSpan": "grande em bondade",
     "feedbackCorrect": "A grandeza de Deus aqui é medida pela bondade que ele tem.",
     "feedbackWrong": {
-      "a": "Isso fala da ira contida, não da bondade nomeada no fim.",
-      "c": "Vestes são o gesto externo, não a descrição de Deus."
+      "a": "Vestes são o gesto externo, não a descrição de Deus.",
+      "c": "Isso fala da ira contida, não da bondade nomeada no fim."
     },
     "hint": "Procure a última qualidade atribuída a Deus.",
     "learningObjective": "Sustentar a bondade de Deus com Joel 2:13.",
@@ -1360,7 +1448,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Rituais externos bastam sem o coração"
+        "text": "A volta sincera se apoia em quem Deus é"
       },
       {
         "id": "b",
@@ -1372,17 +1460,17 @@
       },
       {
         "id": "d",
-        "text": "A volta sincera se apoia em quem Deus é"
+        "text": "Rituais externos bastam sem o coração"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "convertei-vos ao Senhor, vosso Deus",
     "feedbackCorrect": "Voltar de coração faz sentido pelo caráter misericordioso dele.",
     "feedbackWrong": {
-      "a": "O texto pede o coração e recusa só o gesto externo.",
       "b": "Joel 2:14 diz quem sabe, sem prometer bênção automática.",
-      "c": "O Dia é chamado terrível em 2:11, logo Deus se ira sim."
+      "c": "O Dia é chamado terrível em 2:11, logo Deus se ira sim.",
+      "d": "O texto pede o coração e recusa só o gesto externo."
     },
     "hint": "Junte o pedido feito ao povo com quem Deus é.",
     "learningObjective": "Escolher a leitura sustentada por Joel 2:13.",
@@ -1455,20 +1543,20 @@
       },
       {
         "id": "b",
-        "text": "terrível"
+        "text": "suportável"
       },
       {
         "id": "c",
-        "text": "suportável"
+        "text": "terrível"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e mui terrível",
     "feedbackCorrect": "Grande e terrível é como o próprio texto qualifica o Dia.",
     "feedbackWrong": {
       "a": "O Dia é anunciado como presente e pesado, não distante aqui.",
-      "c": "O texto pergunta quem poderá suportá-lo, sem chamá-lo assim."
+      "b": "O texto pergunta quem poderá suportá-lo, sem chamá-lo assim."
     },
     "hint": "Leia o segundo adjetivo dado ao Dia.",
     "learningObjective": "Lembrar como Joel 2:11 qualifica o Dia do Senhor.",
@@ -1523,7 +1611,25 @@
     "evidence": [
       "Joel 2:13",
       "Salmos 34:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "convertei-vos",
+        "vestes",
+        "se arrepende"
+      ],
+      "b": [
+        "Perto está",
+        "espírito",
+        "oprimido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus está perto de quem se volta para ele: o quebrantado é quem se converte.",
+      "ask": true
+    }
   },
   {
     "id": "joel-sem-jl-05-anos-01",
@@ -1579,11 +1685,11 @@
       },
       {
         "id": "b",
-        "text": "vinho"
+        "text": "óleo"
       },
       {
         "id": "c",
-        "text": "óleo"
+        "text": "vinho"
       }
     ],
     "correctOptionId": "a",
@@ -1591,8 +1697,8 @@
     "evidenceSpan": "se encherão de trigo",
     "feedbackCorrect": "Eiras cheias de trigo marcam a volta da fartura ao povo.",
     "feedbackWrong": {
-      "b": "Vinho transborda nos lagares, não enche as eiras aqui.",
-      "c": "Óleo também é dos lagares, não das eiras neste verso."
+      "b": "Óleo também é dos lagares, não das eiras neste verso.",
+      "c": "Vinho transborda nos lagares, não enche as eiras aqui."
     },
     "hint": "Distinga o que vai para as eiras e para os lagares.",
     "learningObjective": "Identificar a fartura das eiras em Joel 2:24.",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pastos verdejarão e árvores darão frutos"
-      },
-      {
-        "id": "b",
-        "text": "Os pastos secarão de vez"
-      },
-      {
-        "id": "c",
         "text": "O deserto ficará sem vida"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Pastos verdejarão e árvores darão frutos"
+      },
+      {
+        "id": "c",
         "text": "As árvores perderão os frutos"
+      },
+      {
+        "id": "d",
+        "text": "Os pastos secarão de vez"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os pastos do deserto reverdecerão",
     "feedbackCorrect": "A vida volta ao campo, dos pastos às árvores frutíferas.",
     "feedbackWrong": {
-      "b": "O texto anuncia pastos reverdecendo, não secando de vez.",
-      "c": "Até o deserto volta a ter pasto verde neste anúncio.",
-      "d": "Figueira e videira produzirão com fartura, diz o verso."
+      "a": "Até o deserto volta a ter pasto verde neste anúncio.",
+      "c": "Figueira e videira produzirão com fartura, diz o verso.",
+      "d": "O texto anuncia pastos reverdecendo, não secando de vez."
     },
     "hint": "Leia o destino dado aos pastos logo no começo.",
     "learningObjective": "Observar a volta da vida ao campo em Joel 2:22.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Joel 2:25 comunica que se liga a este contexto?",
-    "prompt": "O que Joel 2:25 comunica que se liga a este contexto?",
-    "cue": "O que Joel 2:25 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Joel 2:25 a Salmos 90:15?",
+    "prompt": "Que palavra liga Joel 2:25 a Salmos 90:15?",
+    "cue": "Que palavra liga Joel 2:25 a Salmos 90:15?",
     "verseRef": "Joel 2:25",
     "passageText": "E eu restituirei a vocês os anos que foram consumidos pelo gafanhoto, pela locusta, pelo pulgão e pela lagarta, meu grande exército que enviei contra vocês.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "E eu restituirei a vocês os anos que foram consumidos pelo gafanhoto, pela locusta, pelo pulgão e pela lagarta, meu grande exército que enviei contra vocês."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus promete fartura depois dos anos de perda pela praga."
+      "ref": "Salmos 90:15",
+      "text": "Alegra-nos pelos dias em que nos afligiste e pelos anos em que suportamos a adversidade."
     },
     "options": [
       {
         "id": "a",
-        "text": "Anos perdidos para sempre"
+        "text": "Anos: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Praga tem a última palavra"
+        "text": "Locusta: praga que aparece só em Joel"
       },
       {
         "id": "c",
-        "text": "Deus devolve anos perdidos"
+        "text": "Pulgão: inseto que aparece só em Joel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "restituirei a vocês os anos",
-    "feedbackCorrect": "Os anos comidos pela praga são devolvidos por Deus ao povo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "os anos que foram consumidos",
+    "feedbackCorrect": "Anos aparece nos dois versos: os anos perdidos são devolvidos.",
     "feedbackWrong": {
-      "a": "A promessa é de devolução, não de perda definitiva aqui.",
-      "b": "Quem fala por último neste versículo é Deus, restituindo."
+      "b": "Locusta está só em Joel 2:25. Procure a palavra que está nos dois versos.",
+      "c": "Pulgão está só em Joel 2:25. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo que Deus usa sobre os anos.",
-    "learningObjective": "Ligar Joel 2:25 à restauração dos anos perdidos.",
+    "hint": "O que Deus promete devolver?",
+    "learningObjective": "Ligar os anos consumidos pela praga em Joel aos anos de dificuldade do salmo.",
     "evidence": [
-      "Joel 2:25"
-    ]
+      "Joel 2:25",
+      "Salmos 90:15"
+    ],
+    "link": {
+      "a": [
+        "anos",
+        "locusta",
+        "pulgão"
+      ],
+      "b": [
+        "anos",
+        "afligiste",
+        "suportamos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra anos une as duas passagens: os anos perdidos e os anos de dificuldade."
+    }
   },
   {
     "id": "joel-cam-jl-05-anos-01",
@@ -1828,24 +1952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sobre"
+        "text": "depois"
       },
       {
         "id": "b",
-        "text": "toda"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "depois"
+        "text": "toda"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "depois, derramarei",
     "feedbackCorrect": "Após restituir, Deus promete algo ainda maior ao povo.",
     "feedbackWrong": {
-      "a": "Sobre mostra sobre quem, não a ordem dos acontecimentos.",
-      "b": "Toda mostra o alcance, não a ordem dos acontecimentos."
+      "b": "Sobre mostra sobre quem, não a ordem dos acontecimentos.",
+      "c": "Toda mostra o alcance, não a ordem dos acontecimentos."
     },
     "hint": "Procure a palavra de tempo no começo do verso.",
     "learningObjective": "Reconhecer a sequência após a restauração.",
@@ -1872,25 +1996,25 @@
       },
       {
         "id": "b",
-        "text": "A restituição dispensa o louvor a Deus"
+        "text": "A restituição termina em louvor, não só fartura"
       },
       {
         "id": "c",
-        "text": "O louvor é trocado por vergonha futura"
+        "text": "A restituição dispensa o louvor a Deus"
       },
       {
         "id": "d",
-        "text": "A restituição termina em louvor, não só fartura"
+        "text": "O louvor é trocado por vergonha futura"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "louvarão o nome do Senhor",
     "feedbackCorrect": "Comer e se fartar desembocam em louvar o nome do Senhor.",
     "feedbackWrong": {
       "a": "Em 2:27 Deus se mostra no meio do povo, presente.",
-      "b": "O próprio versículo seguinte inclui louvor ao Senhor.",
-      "c": "O texto diz que o povo jamais será envergonhado."
+      "c": "O próprio versículo seguinte inclui louvor ao Senhor.",
+      "d": "O texto diz que o povo jamais será envergonhado."
     },
     "hint": "Veja onde a fartura de 2:26 desemboca.",
     "learningObjective": "Relacionar restituição e louvor em Joel 2:25–26.",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "secarão"
-      },
-      {
-        "id": "b",
         "text": "reverdecerão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sumirão"
+      },
+      {
+        "id": "c",
+        "text": "secarão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os pastos do deserto reverdecerão",
     "feedbackCorrect": "Até o deserto volta a ter pasto verde pela ação de Deus.",
     "feedbackWrong": {
-      "a": "Secar descreve o tempo da praga, não a promessa daqui.",
-      "c": "Os pastos reaparecem verdes, não somem da terra aqui."
+      "b": "Os pastos reaparecem verdes, não somem da terra aqui.",
+      "c": "Secar descreve o tempo da praga, não a promessa daqui."
     },
     "hint": "Leia o futuro prometido para os pastos.",
     "learningObjective": "Lembrar o destino dos pastos em Joel 2:22.",
@@ -2030,7 +2154,24 @@
     "evidence": [
       "Joel 2:25",
       "Salmos 126:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "restituirei",
+        "pelo gafanhoto",
+        "meu grande exército"
+      ],
+      "b": [
+        "colherão",
+        "lágrimas",
+        "semeiam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Restituir e colher: o que o gafanhoto comeu volta como colheita de júbilo."
+    }
   },
   {
     "id": "joel-pro-jl-05-anos-01",
@@ -2082,24 +2223,24 @@
     "options": [
       {
         "id": "a",
-        "text": "outro"
+        "text": "meio de Israel"
       },
       {
         "id": "b",
-        "text": "seu Deus"
+        "text": "outro"
       },
       {
         "id": "c",
-        "text": "meio de Israel"
+        "text": "seu Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "estou no meio de Israel",
     "feedbackCorrect": "Deus se faz conhecer presente, no meio do seu povo.",
     "feedbackWrong": {
-      "a": "Isso nega outro deus, não mostra o lugar da presença.",
-      "b": "Isso diz quem Deus é, não onde ele se mostra presente."
+      "b": "Isso nega outro deus, não mostra o lugar da presença.",
+      "c": "Isso diz quem Deus é, não onde ele se mostra presente."
     },
     "hint": "Procure a expressão de lugar com Israel.",
     "learningObjective": "Sustentar a presença de Deus no meio do povo.",
@@ -2122,29 +2263,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O tempo volta atrás e apaga o passado"
-      },
-      {
-        "id": "b",
-        "text": "O povo restaurado já não louva a Deus"
-      },
-      {
-        "id": "c",
         "text": "Deus restaura e se faz conhecer ao povo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela garante riqueza a qualquer leitor hoje"
+      },
+      {
+        "id": "c",
+        "text": "O povo restaurado já não louva a Deus"
+      },
+      {
+        "id": "d",
+        "text": "O tempo volta atrás e apaga o passado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E vocês saberão que estou no meio de Israel",
     "feedbackCorrect": "Restituir anos leva o povo a louvar e conhecer seu Deus.",
     "feedbackWrong": {
-      "a": "O texto segue para colheitas futuras, sem reverter o tempo.",
-      "b": "Em 2:26 o povo louva o nome do Senhor ao se fartar.",
-      "d": "A promessa é ao povo do texto e leva ao louvor, não à riqueza certa."
+      "b": "A promessa é ao povo do texto e leva ao louvor, não à riqueza certa.",
+      "c": "Em 2:26 o povo louva o nome do Senhor ao se fartar.",
+      "d": "O texto segue para colheitas futuras, sem reverter o tempo."
     },
     "hint": "Junte fartura, louvor e presença nos três versículos.",
     "learningObjective": "Escolher a leitura sustentada pela restauração de Joel.",
@@ -2217,20 +2358,20 @@
       },
       {
         "id": "b",
-        "text": "louvarão"
+        "text": "esquecerão"
       },
       {
         "id": "c",
-        "text": "esquecerão"
+        "text": "louvarão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "se fartarão e louvarão o nome do Senhor",
     "feedbackCorrect": "A mesa cheia se transforma em louvor ao nome do Senhor.",
     "feedbackWrong": {
       "a": "O povo envergonhado é negado; o louvor é o que vem aqui.",
-      "c": "Quem se farta reconhece Deus, não o apaga da memória."
+      "b": "Quem se farta reconhece Deus, não o apaga da memória."
     },
     "hint": "Leia o verbo que acompanha o fartar-se.",
     "learningObjective": "Lembrar o louvor que segue a fartura em Joel 2:26.",
@@ -2285,7 +2426,25 @@
     "evidence": [
       "Joel 2:27",
       "Êxodo 29:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "estou",
+        "não há outro",
+        "nunca será envergonhado"
+      ],
+      "b": [
+        "habitarei",
+        "serei",
+        "filhos de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estar no meio e habitar no meio: Deus promete morar com o seu povo.",
+      "ask": true
+    }
   },
   {
     "id": "joel-sem-joel-joel-01-gafanhotos-e-juizo-01",
@@ -2341,20 +2500,20 @@
       },
       {
         "id": "b",
-        "text": "minha terra"
+        "text": "uma nação"
       },
       {
         "id": "c",
-        "text": "uma nação"
+        "text": "minha terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "uma nação veio contra a minha terra",
     "feedbackCorrect": "Uma nação poderosa e inumerável é quem sobe contra a terra.",
     "feedbackWrong": {
       "a": "Leão compara os dentes do invasor, não nomeia quem veio.",
-      "b": "A terra é o alvo atingido, não quem veio contra ela."
+      "c": "A terra é o alvo atingido, não quem veio contra ela."
     },
     "hint": "Procure quem subiu contra a terra.",
     "learningObjective": "Identificar quem invade a terra em Joel 1:6.",
@@ -2377,29 +2536,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O sol vira trevas e a lua, sangue"
+        "text": "O povo volta a plantar a terra"
       },
       {
         "id": "b",
-        "text": "Os gafanhotos deixam a terra"
+        "text": "O sol vira trevas e a lua, sangue"
       },
       {
         "id": "c",
-        "text": "O Espírito é derramado sobre os servos"
+        "text": "Os gafanhotos deixam a terra"
       },
       {
         "id": "d",
-        "text": "O povo volta a plantar a terra"
+        "text": "O Espírito é derramado sobre os servos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O sol se tornará em trevas e a lua em sangue",
     "feedbackCorrect": "Sol e lua mudam antes que venha o grande e temível Dia.",
     "feedbackWrong": {
-      "b": "A saída da praga não é o sinal que o versículo anuncia.",
-      "c": "Os servos recebem o Espírito em 2:29, não neste sinal.",
-      "d": "Plantar de novo não é o sinal citado neste versículo."
+      "a": "Plantar de novo não é o sinal citado neste versículo.",
+      "c": "A saída da praga não é o sinal que o versículo anuncia.",
+      "d": "Os servos recebem o Espírito em 2:29, não neste sinal."
     },
     "hint": "Olhe os dois astros citados no versículo.",
     "learningObjective": "Observar os sinais que antecedem o Dia do Senhor.",
@@ -2467,24 +2626,24 @@
     "options": [
       {
         "id": "a",
-        "text": "prodígios"
-      },
-      {
-        "id": "b",
         "text": "castigos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "exércitos"
+      },
+      {
+        "id": "c",
+        "text": "prodígios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mostrarei prodígios no céu e na terra",
     "feedbackCorrect": "Deus anuncia sinais extraordinários no céu e também na terra.",
     "feedbackWrong": {
-      "b": "O texto fala do que Deus mostrará, não de castigos nomeados assim.",
-      "c": "Exército nomeia a praga em 2:25, não o que Deus mostra aqui."
+      "a": "O texto fala do que Deus mostrará, não de castigos nomeados assim.",
+      "b": "Exército nomeia a praga em 2:25, não o que Deus mostra aqui."
     },
     "hint": "Leia o primeiro verbo e o que vem logo depois dele.",
     "learningObjective": "Lembrar o que Deus mostrará em Joel 2:30.",
@@ -2499,9 +2658,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Joel 1:6 comunica que se liga a este contexto?",
-    "prompt": "O que Joel 1:6 comunica que se liga a este contexto?",
-    "cue": "O que Joel 1:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Joel 1:6 a Salmos 3:7?",
+    "prompt": "Que palavra liga Joel 1:6 a Salmos 3:7?",
+    "cue": "Que palavra liga Joel 1:6 a Salmos 3:7?",
     "verseRef": "Joel 1:6",
     "passageText": "Porque uma nação veio contra a minha terra, poderosa e inumerável; seus dentes são como os dentes de leão, e têm queixais de uma leoa.",
     "passageA": {
@@ -2509,36 +2668,54 @@
       "text": "Porque uma nação veio contra a minha terra, poderosa e inumerável; seus dentes são como os dentes de leão, e têm queixais de uma leoa."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Uma praga devoradora atingiu a terra como força invasora."
+      "ref": "Salmos 3:7",
+      "text": "Levanta-te, Senhor! Salva-me, meu Deus, pois feres os queixos de todos os meus inimigos e quebras os dentes dos ímpios."
     },
     "options": [
       {
         "id": "a",
-        "text": "Exército que protege a terra"
+        "text": "Nação: povo que aparece só em Joel 1:6"
       },
       {
         "id": "b",
-        "text": "Invasão que devora a terra"
+        "text": "Dentes: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Colheita guardada com fartura"
+        "text": "Leoa: animal que aparece só em Joel 1:6"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "uma nação veio contra a minha terra",
-    "feedbackCorrect": "A força invasora devora a terra como a praga devora a colheita.",
+    "evidenceSpan": "seus dentes são como os dentes de leão",
+    "feedbackCorrect": "Dentes aparece nos dois versos: a imagem do ataque que morde.",
     "feedbackWrong": {
-      "a": "Quem vem contra a terra a devora, não a protege.",
-      "c": "O versículo fala de invasão, não de colheita guardada."
+      "a": "Nação está só em Joel 1:6. Procure a palavra que está nos dois versos.",
+      "c": "Leoa está só em Joel 1:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o efeito de quem veio contra a terra.",
-    "learningObjective": "Ligar Joel 1:6 à perda que atinge a terra.",
+    "hint": "Qual parte do corpo aparece nos dois?",
+    "learningObjective": "Ligar a imagem dos dentes de Joel à imagem dos dentes do salmo.",
     "evidence": [
-      "Joel 1:6"
-    ]
+      "Joel 1:6",
+      "Salmos 3:7"
+    ],
+    "link": {
+      "a": [
+        "nação",
+        "dentes",
+        "leoa"
+      ],
+      "b": [
+        "dentes",
+        "ímpios",
+        "Levanta-te"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Dentes aparecem nos dois textos, como imagem do inimigo que ataca a terra."
+    }
   },
   {
     "id": "joel-cam-joel-joel-01-gafanhotos-e-juizo-01",
@@ -2594,11 +2771,11 @@
       },
       {
         "id": "b",
-        "text": "toda"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "toda"
       }
     ],
     "correctOptionId": "a",
@@ -2606,8 +2783,8 @@
     "evidenceSpan": "depois, derramarei",
     "feedbackCorrect": "A promessa é situada num tempo posterior ao que veio antes.",
     "feedbackWrong": {
-      "b": "Toda indica o alcance, não o momento da promessa.",
-      "c": "Sobre indica sobre quem, não o momento da promessa."
+      "b": "Sobre indica sobre quem, não o momento da promessa.",
+      "c": "Toda indica o alcance, não o momento da promessa."
     },
     "hint": "Procure a palavra de tempo logo no começo.",
     "learningObjective": "Reconhecer o marcador de tempo em Joel 2:28.",
@@ -2630,29 +2807,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A fartura prova que Deus se afastou de Israel"
-      },
-      {
-        "id": "b",
-        "text": "O louvor é trocado pela vergonha do povo"
-      },
-      {
-        "id": "c",
         "text": "Depois da fartura, o povo saberá que Deus está com ele"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "A fartura prova que Deus se afastou de Israel"
+      },
+      {
+        "id": "c",
         "text": "Depois da fartura, o povo já não precisa de Deus"
+      },
+      {
+        "id": "d",
+        "text": "O louvor é trocado pela vergonha do povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E vocês saberão que estou no meio de Israel",
     "feedbackCorrect": "À fartura segue o reconhecimento de que Deus está no meio do povo.",
     "feedbackWrong": {
-      "a": "Deus se mostra presente no meio de Israel, não ausente.",
-      "b": "O texto diz que o povo jamais será envergonhado.",
-      "d": "O texto aproxima o povo de Deus, não o afasta dele."
+      "b": "Deus se mostra presente no meio de Israel, não ausente.",
+      "c": "O texto aproxima o povo de Deus, não o afasta dele.",
+      "d": "O texto diz que o povo jamais será envergonhado."
     },
     "hint": "Leia o começo do versículo seguinte ao da fartura.",
     "learningObjective": "Relacionar fartura, louvor e presença de Deus.",
@@ -2720,7 +2897,7 @@
     "options": [
       {
         "id": "a",
-        "text": "envergonhado"
+        "text": "esquecido"
       },
       {
         "id": "b",
@@ -2728,16 +2905,16 @@
       },
       {
         "id": "c",
-        "text": "esquecido"
+        "text": "envergonhado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o meu povo nunca será envergonhado",
     "feedbackCorrect": "A presença de Deus no meio do povo afasta a vergonha prometida.",
     "feedbackWrong": {
-      "b": "Deus afirma estar no meio de Israel, não ter abandonado o povo.",
-      "c": "O povo saberá quem Deus é, não será deixado sem memória dele."
+      "a": "O povo saberá quem Deus é, não será deixado sem memória dele.",
+      "b": "Deus afirma estar no meio de Israel, não ter abandonado o povo."
     },
     "hint": "Leia a última afirmação do versículo.",
     "learningObjective": "Lembrar o fim da vergonha prometido em Joel 2:27.",
@@ -2792,7 +2969,24 @@
     "evidence": [
       "Joel 2:28",
       "Atos 2:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "velhos",
+        "derramarei",
+        "depois"
+      ],
+      "b": [
+        "idosos",
+        "vossos jovens",
+        "vossas filhas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Velhos e idosos são a mesma gente: o Espírito se derrama sobre todas as idades."
+    }
   },
   {
     "id": "joel-pro-joel-joel-01-gafanhotos-e-juizo-01",
@@ -2848,20 +3042,20 @@
       },
       {
         "id": "b",
-        "text": "meu Espírito"
+        "text": "os servos"
       },
       {
         "id": "c",
-        "text": "os servos"
+        "text": "meu Espírito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sobre os servos e sobre as servas",
     "feedbackCorrect": "Até quem servia recebe o Espírito prometido por Deus.",
     "feedbackWrong": {
       "a": "Isso marca o tempo, não um grupo que recebe o Espírito.",
-      "b": "O Espírito é o que é derramado, não um grupo de pessoas."
+      "c": "O Espírito é o que é derramado, não um grupo de pessoas."
     },
     "hint": "Procure pessoas, não o dom nem o tempo.",
     "learningObjective": "Sustentar que servos também recebem o Espírito.",
@@ -2884,11 +3078,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Filhos, filhas, velhos e jovens são alcançados"
+        "text": "Só os líderes do povo recebem o Espírito"
       },
       {
         "id": "b",
-        "text": "Só profetas de profissão recebem o Espírito"
+        "text": "Filhos, filhas, velhos e jovens são alcançados"
       },
       {
         "id": "c",
@@ -2896,17 +3090,17 @@
       },
       {
         "id": "d",
-        "text": "Só os líderes do povo recebem o Espírito"
+        "text": "Só profetas de profissão recebem o Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sobre toda a carne",
     "feedbackCorrect": "A lista mistura idade e sexo para mostrar alcance amplo.",
     "feedbackWrong": {
-      "b": "Filhos, filhas, velhos e jovens entram, não só profetas.",
+      "a": "O texto abre a promessa para muito além dos líderes.",
       "c": "Filhas são nomeadas junto com filhos no versículo.",
-      "d": "O texto abre a promessa para muito além dos líderes."
+      "d": "Filhos, filhas, velhos e jovens entram, não só profetas."
     },
     "hint": "Veja a variedade de pessoas nomeadas no versículo.",
     "learningObjective": "Escolher a leitura que o alcance de Joel 2:28 sustenta.",
@@ -2975,24 +3169,24 @@
     "options": [
       {
         "id": "a",
-        "text": "próximo"
-      },
-      {
-        "id": "b",
         "text": "temível"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "esperado"
+      },
+      {
+        "id": "c",
+        "text": "próximo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o grande e temível Dia do Senhor",
     "feedbackCorrect": "O Dia é grande e inspira temor, segundo o próprio texto.",
     "feedbackWrong": {
-      "a": "O texto qualifica o Dia pelo seu peso, não pela distância.",
-      "c": "Esperado não é a palavra que o versículo usa para o Dia."
+      "b": "Esperado não é a palavra que o versículo usa para o Dia.",
+      "c": "O texto qualifica o Dia pelo seu peso, não pela distância."
     },
     "hint": "Leia os dois adjetivos dados ao Dia.",
     "learningObjective": "Lembrar como Joel qualifica o Dia do Senhor.",
@@ -3023,7 +3217,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus derrama o seu Espírito"
+        "text": "O povo produz o Espírito"
       },
       {
         "id": "b",
@@ -3031,23 +3225,41 @@
       },
       {
         "id": "c",
-        "text": "O povo produz o Espírito"
+        "text": "Deus derrama o seu Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "derramarei o meu Espírito",
     "feedbackCorrect": "Nos dois textos é Deus quem toma a iniciativa de derramar.",
     "feedbackWrong": {
-      "b": "Os dois textos falam de derramar, não de reter o dom.",
-      "c": "O Espírito é dom de Deus, não produção do povo."
+      "a": "O Espírito é dom de Deus, não produção do povo.",
+      "b": "Os dois textos falam de derramar, não de reter o dom."
     },
     "hint": "Veja quem age do mesmo modo nos dois trechos.",
     "learningObjective": "Ligar a promessa do Espírito em Joel e em Isaías.",
     "evidence": [
       "Joel 2:28",
       "Isaías 44:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "toda a carne",
+        "sonharão",
+        "visões"
+      ],
+      "b": [
+        "tua posteridade",
+        "torrentes",
+        "terra seca"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Toda a carne recebe o Espírito, como a descendência prometida em Isaías.",
+      "ask": true
+    }
   },
   {
     "id": "joel-sem-joel-joel-02-derramarei-o-meu-esp-01",
@@ -3099,24 +3311,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vossos filhos"
+        "text": "vossos velhos"
       },
       {
         "id": "b",
-        "text": "toda a carne"
+        "text": "vossos filhos"
       },
       {
         "id": "c",
-        "text": "vossos velhos"
+        "text": "toda a carne"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sobre toda a carne",
     "feedbackCorrect": "A promessa abrange todas as pessoas, sem recorte de grupo.",
     "feedbackWrong": {
-      "a": "Filhos são parte do alcance, mas a frase maior vem antes.",
-      "c": "Velhos sonham dentro da promessa, mas o alcance é maior."
+      "a": "Velhos sonham dentro da promessa, mas o alcance é maior.",
+      "b": "Filhos são parte do alcance, mas a frase maior vem antes."
     },
     "hint": "Procure a expressão mais ampla do versículo.",
     "learningObjective": "Identificar o alcance da promessa em Joel 2:28.",
@@ -3139,29 +3351,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente os filhos mais velhos"
-      },
-      {
-        "id": "b",
         "text": "Somente os profetas antigos"
       },
       {
+        "id": "b",
+        "text": "Os servos e as servas"
+      },
+      {
         "id": "c",
-        "text": "Somente os moradores de Sião"
+        "text": "Somente os filhos mais velhos"
       },
       {
         "id": "d",
-        "text": "Os servos e as servas"
+        "text": "Somente os moradores de Sião"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sobre os servos e sobre as servas",
     "feedbackCorrect": "Quem servia, muitas vezes esquecido, também é incluído.",
     "feedbackWrong": {
-      "a": "Filhos aparecem em 2:28; aqui outros são acrescentados.",
-      "b": "Profetas antigos não são o acréscimo deste versículo.",
-      "c": "O versículo não limita o dom a moradores de um lugar."
+      "a": "Profetas antigos não são o acréscimo deste versículo.",
+      "c": "Filhos aparecem em 2:28; aqui outros são acrescentados.",
+      "d": "O versículo não limita o dom a moradores de um lugar."
     },
     "hint": "Leia quem é acrescentado com a palavra também.",
     "learningObjective": "Observar a inclusão dos servos em Joel 2:29.",
@@ -3229,24 +3441,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cargos"
+        "text": "visões"
       },
       {
         "id": "b",
-        "text": "sonhos"
+        "text": "cargos"
       },
       {
         "id": "c",
-        "text": "visões"
+        "text": "sonhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os jovens terão visões",
     "feedbackCorrect": "Aos jovens cabem visões, dentro da mesma promessa ampla.",
     "feedbackWrong": {
-      "a": "A promessa não fala de cargos para os jovens aqui.",
-      "b": "Sonhar é dito dos velhos; aos jovens cabe outra palavra."
+      "b": "A promessa não fala de cargos para os jovens aqui.",
+      "c": "Sonhar é dito dos velhos; aos jovens cabe outra palavra."
     },
     "hint": "Compare o que cabe aos velhos e o que cabe aos jovens.",
     "learningObjective": "Lembrar o que os jovens terão em Joel 2:28.",
@@ -3261,9 +3473,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Joel 2:28 comunica que se liga a este contexto?",
-    "prompt": "O que Joel 2:28 comunica que se liga a este contexto?",
-    "cue": "O que Joel 2:28 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
+    "prompt": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
+    "cue": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
     "verseRef": "Joel 2:28",
     "passageText": "E acontecerá que, depois, derramarei o meu Espírito sobre toda a carne; os vossos filhos e filhas profetizarão, os vossos velhos sonharão e os jovens terão visões;",
     "passageA": {
@@ -3271,36 +3483,54 @@
       "text": "E acontecerá que, depois, derramarei o meu Espírito sobre toda a carne; os vossos filhos e filhas profetizarão, os vossos velhos sonharão e os jovens terão visões;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A promessa alcança gente comum de todas as idades."
+      "ref": "Ezequiel 37:14",
+      "text": "Porei em vós o meu Espírito, e vivereis; vos estabelecerei na vossa própria terra. Então, sabereis que eu, o Senhor, falei isso e o realizei, diz o Senhor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Espírito sem profecia"
+        "text": "Espírito: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Espírito para toda a carne"
+        "text": "Visões: aparece só em Joel 2:28"
       },
       {
         "id": "c",
-        "text": "Espírito só para reis"
+        "text": "Carne: aparece só em Joel 2:28"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "sobre toda a carne",
-    "feedbackCorrect": "A promessa alcança gente comum, de idades e condições variadas.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "derramarei o meu Espírito",
+    "feedbackCorrect": "Espírito aparece nos dois versos: Deus põe o seu Espírito no povo.",
     "feedbackWrong": {
-      "a": "Filhos e filhas profetizarão, diz o próprio versículo.",
-      "c": "Reis nem são nomeados; o alcance é bem mais amplo."
+      "b": "Visões está só em Joel 2:28. Procure a palavra que está nos dois versos.",
+      "c": "Carne está só em Joel 2:28. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a amplitude de quem é alcançado.",
-    "learningObjective": "Ligar Joel 2:28 à inclusão de todas as pessoas.",
+    "hint": "Qual é a promessa que Deus faz de dar?",
+    "learningObjective": "Ligar o Espírito derramado em Joel ao Espírito posto no povo em Ezequiel.",
     "evidence": [
-      "Joel 2:28"
-    ]
+      "Joel 2:28",
+      "Ezequiel 37:14"
+    ],
+    "link": {
+      "a": [
+        "Espírito",
+        "carne",
+        "visões"
+      ],
+      "b": [
+        "Espírito",
+        "estabelecerei",
+        "realizei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Espírito que Joel promete é o mesmo que Ezequiel diz que Deus põe no povo."
+    }
   },
   {
     "id": "joel-cam-joel-joel-02-derramarei-o-meu-esp-01",
@@ -3356,20 +3586,20 @@
       },
       {
         "id": "b",
-        "text": "naqueles"
+        "text": "também"
       },
       {
         "id": "c",
-        "text": "também"
+        "text": "naqueles"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E também derramarei",
     "feedbackCorrect": "A promessa se alarga e inclui quem antes não era contado.",
     "feedbackWrong": {
       "a": "Sobre indica sobre quem, não o acréscimo à promessa.",
-      "b": "Naqueles marca o tempo, não o acréscimo de pessoas."
+      "c": "Naqueles marca o tempo, não o acréscimo de pessoas."
     },
     "hint": "Procure a palavra que soma gente nova à lista.",
     "learningObjective": "Reconhecer o marcador de inclusão em Joel 2:29.",
@@ -3392,29 +3622,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Limita a promessa a um grupo menor"
-      },
-      {
-        "id": "b",
         "text": "Encerra a promessa antes dos sinais"
       },
       {
+        "id": "b",
+        "text": "Limita a promessa a um grupo menor"
+      },
+      {
         "id": "c",
-        "text": "Troca o Espírito por sinais no céu"
+        "text": "Amplia a promessa para quem servia"
       },
       {
         "id": "d",
-        "text": "Amplia a promessa para quem servia"
+        "text": "Troca o Espírito por sinais no céu"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E também derramarei o meu Espírito sobre os servos",
     "feedbackCorrect": "O segundo versículo alarga a lista e inclui os servos.",
     "feedbackWrong": {
-      "a": "A lista cresce em 2:29, não diminui o alcance.",
-      "b": "A promessa continua e se amplia no versículo seguinte.",
-      "c": "O Espírito continua no centro; sinais vêm em 2:30."
+      "a": "A promessa continua e se amplia no versículo seguinte.",
+      "b": "A lista cresce em 2:29, não diminui o alcance.",
+      "d": "O Espírito continua no centro; sinais vêm em 2:30."
     },
     "hint": "Veja o que muda na lista de pessoas entre os versos.",
     "learningObjective": "Relacionar a ampliação de Joel 2:29 com 2:28.",
@@ -3530,7 +3760,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Profecia sem o Espírito"
+        "text": "Espírito restrito a Moisés"
       },
       {
         "id": "b",
@@ -3538,7 +3768,7 @@
       },
       {
         "id": "c",
-        "text": "Espírito restrito a Moisés"
+        "text": "Profecia sem o Espírito"
       }
     ],
     "correctOptionId": "b",
@@ -3546,15 +3776,32 @@
     "evidenceSpan": "sobre toda a carne",
     "feedbackCorrect": "Moisés deseja que todo o povo receba o Espírito de Deus.",
     "feedbackWrong": {
-      "a": "Nos dois textos, profetizar vem do Espírito dado por Deus.",
-      "c": "Moisés deseja justamente o contrário de um dom restrito."
+      "a": "Moisés deseja justamente o contrário de um dom restrito.",
+      "c": "Nos dois textos, profetizar vem do Espírito dado por Deus."
     },
     "hint": "Veja o desejo que Moisés expressa no outro trecho.",
     "learningObjective": "Relacionar o desejo de Moisés à promessa de Joel.",
     "evidence": [
       "Joel 2:28",
       "Números 11:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "toda a carne",
+        "sonharão",
+        "visões"
+      ],
+      "b": [
+        "todo o povo",
+        "Moisés",
+        "ciúmes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Toda a carne e todo o povo: o Espírito que Moisés desejou para todos."
+    }
   },
   {
     "id": "joel-pro-joel-joel-02-derramarei-o-meu-esp-01",
@@ -3606,24 +3853,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fogo"
+        "text": "sangue"
       },
       {
         "id": "b",
-        "text": "prodígios"
+        "text": "fogo"
       },
       {
         "id": "c",
-        "text": "sangue"
+        "text": "prodígios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mostrarei prodígios no céu e na terra",
     "feedbackCorrect": "Sinais extraordinários acompanham a promessa do Espírito.",
     "feedbackWrong": {
-      "a": "Fogo é um dos sinais listados, não o nome dado a todos.",
-      "c": "Sangue é um dos sinais listados, não o nome dado a todos."
+      "a": "Sangue é um dos sinais listados, não o nome dado a todos.",
+      "b": "Fogo é um dos sinais listados, não o nome dado a todos."
     },
     "hint": "Procure a palavra que resume todos os sinais.",
     "learningObjective": "Sustentar com o texto os sinais de Joel 2:30.",
@@ -3646,11 +3893,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus entrega o dom só a quem governa"
+        "text": "Deus restringe o dom a profetas de profissão"
       },
       {
         "id": "b",
-        "text": "Deus restringe o dom a profetas de profissão"
+        "text": "Deus inclui idades e condições diferentes"
       },
       {
         "id": "c",
@@ -3658,17 +3905,17 @@
       },
       {
         "id": "d",
-        "text": "Deus inclui idades e condições diferentes"
+        "text": "Deus entrega o dom só a quem governa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sobre toda a carne",
     "feedbackCorrect": "Jovens e velhos, filhos e filhas aparecem na mesma promessa.",
     "feedbackWrong": {
-      "a": "Servos em 2:29 mostram que governar não é condição.",
-      "b": "A lista vai muito além de profetas de profissão.",
-      "c": "Jovens e filhas desmentem um dom só para idosos."
+      "a": "A lista vai muito além de profetas de profissão.",
+      "c": "Jovens e filhas desmentem um dom só para idosos.",
+      "d": "Servos em 2:29 mostram que governar não é condição."
     },
     "hint": "Compare a lista inteira de pessoas do trecho.",
     "learningObjective": "Escolher a leitura sustentada pelo alcance de Joel 2:28.",
@@ -3742,11 +3989,11 @@
       },
       {
         "id": "b",
-        "text": "trevas"
+        "text": "luz"
       },
       {
         "id": "c",
-        "text": "luz"
+        "text": "trevas"
       }
     ],
     "correctOptionId": "a",
@@ -3754,8 +4001,8 @@
     "evidenceSpan": "a lua em sangue",
     "feedbackCorrect": "A lua em sangue é um dos sinais antes do grande Dia.",
     "feedbackWrong": {
-      "b": "Trevas é o que acontece com o sol, não com a lua aqui.",
-      "c": "O texto não fala de mais luz, e sim de mudança na lua."
+      "b": "O texto não fala de mais luz, e sim de mudança na lua.",
+      "c": "Trevas é o que acontece com o sol, não com a lua aqui."
     },
     "hint": "Não confunda o que acontece com o sol e com a lua.",
     "learningObjective": "Lembrar o sinal da lua em Joel 2:31.",
@@ -3790,27 +4037,45 @@
       },
       {
         "id": "b",
-        "text": "Pedro cita Joel em Pentecostes"
+        "text": "Uma promessa sem cumprimento citado"
       },
       {
         "id": "c",
-        "text": "Uma promessa sem cumprimento citado"
+        "text": "Pedro cita Joel em Pentecostes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "derramarei o meu Espírito",
     "feedbackCorrect": "No Pentecostes, Pedro lê o acontecimento com as palavras de Joel.",
     "feedbackWrong": {
       "a": "Atos repete a promessa sobre toda a carne, sem restringir.",
-      "c": "Pedro apresenta o Pentecostes com a profecia de Joel."
+      "b": "Pedro apresenta o Pentecostes com a profecia de Joel."
     },
     "hint": "Veja como Pedro explica o Pentecostes em Atos.",
     "learningObjective": "Ligar Joel 2:28 ao Pentecostes, como o Novo Testamento faz.",
     "evidence": [
       "Joel 2:28",
       "Atos 2:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "depois",
+        "filhos e filhas",
+        "toda a carne"
+      ],
+      "b": [
+        "últimos dias",
+        "diz o Senhor",
+        "sonhos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Joel diz 'depois' e Atos diz 'nos últimos dias': a mesma promessa do Espírito derramado.",
+      "ask": true
+    }
   },
   {
     "id": "joel-sem-joel-joel-03-desafio-joel-01",
@@ -3902,29 +4167,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os nomes das gerações passadas"
-      },
-      {
-        "id": "b",
         "text": "As trombetas tocadas em Sião"
       },
       {
+        "id": "b",
+        "text": "Os anos consumidos pela praga"
+      },
+      {
         "id": "c",
-        "text": "As vestes rasgadas no jejum"
+        "text": "Os nomes das gerações passadas"
       },
       {
         "id": "d",
-        "text": "Os anos consumidos pela praga"
+        "text": "As vestes rasgadas no jejum"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "restituirei a vocês os anos",
     "feedbackCorrect": "Os anos devorados pelos insetos são o objeto da promessa.",
     "feedbackWrong": {
-      "a": "Gerações aparecem em Joel 1:3, não como objeto devolvido.",
-      "b": "Trombeta aparece em 2:15, convocando, não sendo devolvida.",
-      "c": "Vestes pertencem ao chamado de 2:13, não a esta promessa."
+      "a": "Trombeta aparece em 2:15, convocando, não sendo devolvida.",
+      "c": "Gerações aparecem em Joel 1:3, não como objeto devolvido.",
+      "d": "Vestes pertencem ao chamado de 2:13, não a esta promessa."
     },
     "hint": "Leia o objeto direto da promessa feita por Deus.",
     "learningObjective": "Observar o objeto da restituição em Joel 2:25.",
@@ -3992,24 +4257,24 @@
     "options": [
       {
         "id": "a",
-        "text": "profetizarão"
-      },
-      {
-        "id": "b",
         "text": "cantarão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sonharão"
+      },
+      {
+        "id": "c",
+        "text": "profetizarão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "filhas profetizarão",
     "feedbackCorrect": "Filhos e filhas falarão movidos pelo Espírito derramado.",
     "feedbackWrong": {
-      "b": "O texto não usa esse verbo para filhos e filhas aqui.",
-      "c": "Sonhar cabe aos velhos, dentro da mesma promessa ampla."
+      "a": "O texto não usa esse verbo para filhos e filhas aqui.",
+      "b": "Sonhar cabe aos velhos, dentro da mesma promessa ampla."
     },
     "hint": "Compare a parte de filhos e filhas com a dos velhos.",
     "learningObjective": "Lembrar a ação de filhos e filhas em Joel 2:28.",
@@ -4040,29 +4305,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Plantio que recomeça"
-      },
-      {
-        "id": "b",
         "text": "Perda que se completa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Colheita que se guarda"
+      },
+      {
+        "id": "c",
+        "text": "Plantio que recomeça"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "comeu o gafanhoto destruidor",
     "feedbackCorrect": "Um devorador após outro esvazia a terra, sem deixar resto.",
     "feedbackWrong": {
-      "a": "O versículo descreve perda contínua, não novo plantio.",
-      "c": "Nenhum resto é guardado; cada sobra é comida adiante."
+      "b": "Nenhum resto é guardado; cada sobra é comida adiante.",
+      "c": "O versículo descreve perda contínua, não novo plantio."
     },
     "hint": "Acompanhe o resto deixado em cada etapa.",
     "learningObjective": "Ligar Joel 1:4 à perda progressiva da colheita.",
     "evidence": [
       "Joel 1:4"
+    ],
+    "pairs": [
+      {
+        "left": "Lagarta",
+        "right": "Deixou restos para o gafanhoto",
+        "ref": "Joel 1:4"
+      },
+      {
+        "left": "Nação",
+        "right": "Veio contra a terra, poderosa",
+        "ref": "Joel 1:6"
+      },
+      {
+        "left": "Velhos",
+        "right": "Sonham, e os jovens têm visões",
+        "ref": "Joel 2:28"
+      }
     ]
   },
   {
@@ -4203,20 +4485,20 @@
       },
       {
         "id": "b",
-        "text": "depois"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "depois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "depois, derramarei",
     "feedbackCorrect": "A promessa do Espírito vem após a restauração anunciada.",
     "feedbackWrong": {
       "a": "Toda indica o alcance, não o momento da promessa.",
-      "c": "Sobre indica sobre quem, não o momento da promessa."
+      "b": "Sobre indica sobre quem, não o momento da promessa."
     },
     "hint": "Procure a palavra de tempo logo no início.",
     "learningObjective": "Reconhecer o marcador temporal em Joel 2:28.",
@@ -4330,24 +4612,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pequena"
-      },
-      {
-        "id": "b",
         "text": "passageira"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "inumerável"
+      },
+      {
+        "id": "c",
+        "text": "pequena"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "poderosa e inumerável",
     "feedbackCorrect": "Poderosa e sem número é como o invasor é apresentado.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário sobre o tamanho dessa força.",
-      "b": "A força devasta a terra, não passa sem deixar marca."
+      "a": "A força devasta a terra, não passa sem deixar marca.",
+      "c": "O texto diz o contrário sobre o tamanho dessa força."
     },
     "hint": "Leia os dois adjetivos dados à nação invasora.",
     "learningObjective": "Lembrar a descrição do invasor em Joel 1:6.",
@@ -4378,23 +4660,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Roupa rasgada impressiona Deus"
+        "text": "Coração quebrantado agrada a Deus"
       },
       {
         "id": "b",
-        "text": "Coração quebrantado agrada a Deus"
+        "text": "Roupa rasgada impressiona Deus"
       },
       {
         "id": "c",
         "text": "Gesto externo substitui o interior"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Rasgai o coração",
     "feedbackCorrect": "Deus não despreza o coração quebrantado e contrito.",
     "feedbackWrong": {
-      "a": "Joel pede o coração, não a roupa como prova de volta.",
+      "b": "Joel pede o coração, não a roupa como prova de volta.",
       "c": "Os dois textos recusam trocar o interior pelo exterior."
     },
     "hint": "Veja o que Deus não despreza no Salmo citado.",
@@ -4402,6 +4684,23 @@
     "evidence": [
       "Joel 2:13",
       "Salmos 51:17"
+    ],
+    "pairs": [
+      {
+        "left": "Coração",
+        "right": "Rasgar por dentro, não as vestes",
+        "ref": "Joel 2:13"
+      },
+      {
+        "left": "Anos",
+        "right": "Restituídos pelo Senhor",
+        "ref": "Joel 2:25"
+      },
+      {
+        "left": "Espírito",
+        "right": "Derramado sobre toda a carne",
+        "ref": "Joel 2:28"
+      }
     ]
   },
   {
@@ -4419,24 +4718,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Contem isso"
+        "text": "seus filhos"
       },
       {
         "id": "b",
-        "text": "próxima geração"
+        "text": "Contem isso"
       },
       {
         "id": "c",
-        "text": "seus filhos"
+        "text": "próxima geração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "à próxima geração",
     "feedbackCorrect": "A memória atravessa filhos e chega à geração seguinte.",
     "feedbackWrong": {
-      "a": "Isso é o chamado a contar, não o destino final da memória.",
-      "c": "Filhos são um elo da cadeia, não o destino final citado."
+      "a": "Filhos são um elo da cadeia, não o destino final citado.",
+      "b": "Isso é o chamado a contar, não o destino final da memória."
     },
     "hint": "Procure o fim da cadeia de transmissão citada.",
     "learningObjective": "Reconhecer a transmissão às gerações em Joel 1:3.",
@@ -4538,23 +4837,23 @@
     "options": [
       {
         "id": "a",
-        "text": "meu grande exército"
+        "text": "os anos"
       },
       {
         "id": "b",
-        "text": "os anos"
+        "text": "meu grande exército"
       },
       {
         "id": "c",
         "text": "contra vocês"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "meu grande exército que enviei",
     "feedbackCorrect": "A praga é apresentada sob o governo e envio de Deus.",
     "feedbackWrong": {
-      "b": "Anos são o que foi consumido, não o nome dado à praga.",
+      "a": "Anos são o que foi consumido, não o nome dado à praga.",
       "c": "Isso diz o alvo do envio, não o nome dado à praga."
     },
     "hint": "Procure o nome que Deus dá a quem devorou.",
@@ -4578,29 +4877,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Juízo chama ao coração e Deus restaura"
-      },
-      {
-        "id": "b",
         "text": "Espírito fica só com os líderes"
       },
       {
+        "id": "b",
+        "text": "Juízo chama ao coração e Deus restaura"
+      },
+      {
         "id": "c",
-        "text": "Ritual externo basta sem o coração"
+        "text": "Restituição garante riqueza automática"
       },
       {
         "id": "d",
-        "text": "Restituição garante riqueza automática"
+        "text": "Ritual externo basta sem o coração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Rasgai o coração e não as vestes",
     "feedbackCorrect": "Joel liga juízo, volta sincera, restauração e Espírito.",
     "feedbackWrong": {
-      "b": "Filhos, servos e servas desmentem um dom restrito.",
-      "c": "O coração é pedido no lugar do gesto só externo.",
-      "d": "A promessa conduz a louvor, não a riqueza garantida."
+      "a": "Filhos, servos e servas desmentem um dom restrito.",
+      "c": "A promessa conduz a louvor, não a riqueza garantida.",
+      "d": "O coração é pedido no lugar do gesto só externo."
     },
     "hint": "Junte Joel 1, o chamado de 2:13 e as promessas.",
     "learningObjective": "Escolher a leitura que reúne o fio do livro de Joel.",
@@ -4670,7 +4969,7 @@
     "options": [
       {
         "id": "a",
-        "text": "evitar"
+        "text": "ignorar"
       },
       {
         "id": "b",
@@ -4678,7 +4977,7 @@
       },
       {
         "id": "c",
-        "text": "ignorar"
+        "text": "evitar"
       }
     ],
     "correctOptionId": "b",
@@ -4686,8 +4985,8 @@
     "evidenceSpan": "Quem o poderá suportar",
     "feedbackCorrect": "A pergunta do texto mostra o peso insuportável daquele Dia.",
     "feedbackWrong": {
-      "a": "O texto não fala de escapar, e sim de aguentar o Dia.",
-      "c": "Ignorar é o contrário da atenção que Joel pede ao povo."
+      "a": "Ignorar é o contrário da atenção que Joel pede ao povo.",
+      "c": "O texto não fala de escapar, e sim de aguentar o Dia."
     },
     "hint": "Leia a pergunta que fecha o versículo inteiro.",
     "learningObjective": "Lembrar o peso do Dia em Joel 2:11.",
@@ -4718,7 +5017,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Promessa sem palavra profética"
+        "text": "Pedro cita Joel em Pentecostes"
       },
       {
         "id": "b",
@@ -4726,22 +5025,44 @@
       },
       {
         "id": "c",
-        "text": "Pedro cita Joel em Pentecostes"
+        "text": "Promessa sem palavra profética"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "derramarei o meu Espírito",
     "feedbackCorrect": "Pedro explica o Pentecostes com as palavras do profeta Joel.",
     "feedbackWrong": {
-      "a": "Atos apresenta o fato como palavra de Joel cumprida ali.",
-      "b": "A citação repete o alcance sobre toda a carne, sem corte."
+      "b": "A citação repete o alcance sobre toda a carne, sem corte.",
+      "c": "Atos apresenta o fato como palavra de Joel cumprida ali."
     },
     "hint": "Veja como Pedro introduz a citação em Atos.",
     "learningObjective": "Ligar a promessa de Joel ao Pentecostes em Atos.",
     "evidence": [
       "Joel 2:28",
       "Atos 2:17"
+    ],
+    "pairs": [
+      {
+        "left": "Gafanhoto",
+        "right": "Comeu os anos que Deus devolve",
+        "ref": "Joel 2:25"
+      },
+      {
+        "left": "Dia do Senhor",
+        "right": "Quem o suportará",
+        "ref": "Joel 2:11"
+      },
+      {
+        "left": "Jovens",
+        "right": "Terão visões nos últimos dias",
+        "ref": "Atos 2:17"
+      },
+      {
+        "left": "Servos e servas",
+        "right": "Recebem também o Espírito",
+        "ref": "Joel 2:29"
+      }
     ]
   },
   {
@@ -4763,11 +5084,11 @@
       },
       {
         "id": "b",
-        "text": "meio de Israel"
+        "text": "seu Deus"
       },
       {
         "id": "c",
-        "text": "seu Deus"
+        "text": "meio de Israel"
       }
     ],
     "correctOptionId": "a",
@@ -4775,8 +5096,8 @@
     "evidenceSpan": "o meu povo nunca será envergonhado",
     "feedbackCorrect": "Presença de Deus no meio afasta a vergonha do seu povo.",
     "feedbackWrong": {
-      "b": "Isso mostra onde Deus está, não a promessa final citada.",
-      "c": "Isso afirma quem Deus é, não a promessa final ao povo."
+      "b": "Isso afirma quem Deus é, não a promessa final ao povo.",
+      "c": "Isso mostra onde Deus está, não a promessa final citada."
     },
     "hint": "Leia a última afirmação feita sobre o povo.",
     "learningObjective": "Sustentar o fim da vergonha prometido em Joel 2:27.",

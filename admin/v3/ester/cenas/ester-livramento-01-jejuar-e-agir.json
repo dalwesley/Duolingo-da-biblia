@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "judeus"
+          "text": "rei"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "judeus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "reúna todos os judeus que se encontram em Susã",
       "feedbackCorrect": "Ester quer todos os judeus de Susã jejuando por ela.",
       "feedbackWrong": {
-        "b": "As servas jejuam com Ester, mas a reunião é dos judeus.",
-        "c": "O rei é a quem Ester irá depois do jejum."
+        "a": "O rei é a quem Ester irá depois do jejum.",
+        "b": "As servas jejuam com Ester, mas a reunião é dos judeus."
       },
       "hint": "Procure o povo ao qual Ester pertence.",
       "learningObjective": "Identificar quem participa do jejum convocado.",
@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Por quarenta dias"
+          "text": "Por um dia"
         },
         {
           "id": "b",
@@ -252,7 +252,7 @@
         },
         {
           "id": "c",
-          "text": "Por um dia"
+          "text": "Por quarenta dias"
         },
         {
           "id": "d",
@@ -264,8 +264,8 @@
       "evidenceSpan": "não comam nem bebam por três dias",
       "feedbackCorrect": "O jejum pedido dura três dias, de dia e de noite.",
       "feedbackWrong": {
-        "a": "Quarenta dias não aparece neste pedido de Ester.",
-        "c": "O texto pede mais do que um único dia de jejum.",
+        "a": "O texto pede mais do que um único dia de jejum.",
+        "c": "Quarenta dias não aparece neste pedido de Ester.",
         "d": "Sete dias não é a duração citada por Ester."
       },
       "hint": "Leia a instrução sobre comer e beber.",
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejum: aparece nos dois versos"
+          "text": "Perecer: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Susã: aparece nos dois versos"
+          "text": "Jejum: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Perecer: aparece nos dois versos"
+          "text": "Susã: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e jejuem por mim",
       "feedbackCorrect": "Jejum aparece nos dois versos: o povo jejua antes de agir, como Ester, e Joel chama a jejuar.",
       "feedbackWrong": {
-        "b": "Susã está só em Ester 4:16. Procure a palavra que está nos dois versos.",
-        "c": "Perecer está só em Ester 4:16. Procure a palavra que está nos dois versos."
+        "a": "Perecer está só em Ester 4:16. Procure a palavra que está nos dois versos.",
+        "c": "Susã está só em Ester 4:16. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o povo faz antes de Ester ir ao rei.",
       "learningObjective": "Ligar o jejum de Ester ao jejum que Joel chama de conversão.",
@@ -515,29 +515,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O jejum prepara coletivamente a ida ao rei"
-        },
-        {
-          "id": "b",
-          "text": "O jejum substitui a ida ao rei"
-        },
-        {
-          "id": "c",
           "text": "O jejum é pedido apenas às servas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O jejum acontece depois da audiência"
+        },
+        {
+          "id": "c",
+          "text": "O jejum prepara coletivamente a ida ao rei"
+        },
+        {
+          "id": "d",
+          "text": "O jejum substitui a ida ao rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Depois, irei ter com o rei",
       "feedbackCorrect": "Todos jejuam primeiro; depois Ester vai ao rei.",
       "feedbackWrong": {
-        "b": "Ester jejua e também vai ao rei; uma coisa não cancela a outra.",
-        "c": "O pedido alcança todos os judeus de Susã, não só as servas.",
-        "d": "A ordem do texto coloca o jejum antes da audiência."
+        "a": "O pedido alcança todos os judeus de Susã, não só as servas.",
+        "b": "A ordem do texto coloca o jejum antes da audiência.",
+        "d": "Ester jejua e também vai ao rei; uma coisa não cancela a outra."
       },
       "hint": "Repare na ordem entre jejuar e ir ao rei.",
       "learningObjective": "Compreender a relação entre jejum coletivo e ação.",
@@ -605,24 +605,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fome"
-        },
-        {
-          "id": "b",
           "text": "noite"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lei"
+        },
+        {
+          "id": "c",
+          "text": "fome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ainda que isso contrarie a lei",
       "feedbackCorrect": "Ir sem ser chamada contrariava a norma que protegia o rei.",
       "feedbackWrong": {
-        "a": "A fome faz parte do jejum, não do risco da audiência.",
-        "b": "A noite marca a duração do jejum, não a norma contrariada."
+        "a": "A noite marca a duração do jejum, não a norma contrariada.",
+        "c": "A fome faz parte do jejum, não do risco da audiência."
       },
       "hint": "É o que tornava perigoso ir sem ser chamada.",
       "learningObjective": "Compreender o risco assumido por Ester.",
@@ -657,11 +657,11 @@
         },
         {
           "id": "b",
-          "text": "Agir sem buscar a Deus"
+          "text": "Jejum como castigo público"
         },
         {
           "id": "c",
-          "text": "Jejum como castigo público"
+          "text": "Agir sem buscar a Deus"
         }
       ],
       "correctOptionId": "a",
@@ -669,8 +669,8 @@
       "evidenceSpan": "jejuem por mim",
       "feedbackCorrect": "Nos dois textos, o povo jejua antes de um passo decisivo.",
       "feedbackWrong": {
-        "b": "Esdras liga o jejum a pedir a Deus antes de agir.",
-        "c": "Nenhum dos textos trata o jejum como punição pública."
+        "b": "Nenhum dos textos trata o jejum como punição pública.",
+        "c": "Esdras liga o jejum a pedir a Deus antes de agir."
       },
       "hint": "Compare o momento em que o jejum acontece.",
       "learningObjective": "Relacionar o jejum de Ester ao jejum antes de agir em Esdras.",
@@ -750,20 +750,20 @@
         },
         {
           "id": "b",
-          "text": "minhas servas"
+          "text": "se perecer"
         },
         {
           "id": "c",
-          "text": "se perecer"
+          "text": "minhas servas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se perecer, que assim aconteça",
       "feedbackCorrect": "Com essa frase, Ester aceita o custo da sua decisão.",
       "feedbackWrong": {
         "a": "Isso indica a duração do jejum, não o risco aceito.",
-        "b": "As servas acompanham o jejum; o risco está na frase final."
+        "c": "As servas acompanham o jejum; o risco está na frase final."
       },
       "hint": "Procure a condição citada no fim do versículo.",
       "learningObjective": "Sustentar no texto o risco assumido por Ester.",
@@ -790,7 +790,7 @@
         },
         {
           "id": "b",
-          "text": "Ela usa o jejum para fugir do rei"
+          "text": "Ela adia a decisão até ficar segura"
         },
         {
           "id": "c",
@@ -798,7 +798,7 @@
         },
         {
           "id": "d",
-          "text": "Ela adia a decisão até ficar segura"
+          "text": "Ela usa o jejum para fugir do rei"
         }
       ],
       "correctOptionId": "c",
@@ -807,8 +807,8 @@
       "feedbackCorrect": "Ester convoca todos ao jejum e vai ao rei mesmo podendo perecer.",
       "feedbackWrong": {
         "a": "Ela pede a participação de todos os judeus de Susã.",
-        "b": "Depois do jejum, ela afirma que irá ao rei.",
-        "d": "Não há segurança prometida; ela aceita perecer."
+        "b": "Não há segurança prometida; ela aceita perecer.",
+        "d": "Depois do jejum, ela afirma que irá ao rei."
       },
       "hint": "Junte o jejum coletivo com a frase final de Ester.",
       "learningObjective": "Escolher a interpretação sustentada pela decisão de Ester.",
@@ -881,20 +881,20 @@
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "O mês da ameaça se torna mês de festa para os judeus.",
       "feedbackWrong": {
         "a": "Quem passa a temer são os adversários, não os judeus salvos.",
-        "b": "O desfecho é celebrado com banquetes, não com silêncio."
+        "c": "O desfecho é celebrado com banquetes, não com silêncio."
       },
       "hint": "É o sentimento que substitui a tristeza no desfecho.",
       "learningObjective": "Lembrar a palavra que marca a virada final.",
@@ -925,24 +925,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pranto transformado em alegria"
-        },
-        {
-          "id": "b",
           "text": "Festa sem motivo lembrado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Luto guardado para sempre"
+        },
+        {
+          "id": "c",
+          "text": "Pranto transformado em alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
       "feedbackCorrect": "No salmo, Deus muda o pranto em alegria; em Ester, o luto vira festa.",
       "feedbackWrong": {
-        "b": "Ester 9 celebra justamente um livramento lembrado.",
-        "c": "Os dois textos falam de mudança do luto, não de permanência."
+        "a": "Ester 9 celebra justamente um livramento lembrado.",
+        "b": "Os dois textos falam de mudança do luto, não de permanência."
       },
       "hint": "Compare o sentimento inicial e o final nos dois textos.",
       "learningObjective": "Ligar a virada de Ester ao louvor pela tristeza transformada.",

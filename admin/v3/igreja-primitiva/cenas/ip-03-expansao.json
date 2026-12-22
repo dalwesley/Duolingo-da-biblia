@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "a Cristo"
-        },
-        {
-          "id": "b",
           "text": "à cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "desceu"
+        },
+        {
+          "id": "c",
+          "text": "a Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhes anunciou a Cristo",
       "feedbackCorrect": "Em Samaria, Filipe anunciava a pessoa de Cristo.",
       "feedbackWrong": {
-        "b": "Isso é o lugar para onde ele desceu, não quem anunciou.",
-        "c": "Isso é o movimento dele, não quem ele anunciou."
+        "a": "Isso é o lugar para onde ele desceu, não quem anunciou.",
+        "b": "Isso é o movimento dele, não quem ele anunciou."
       },
       "hint": "Procure o centro do anúncio dele.",
       "learningObjective": "Identificar o centro do anúncio de Filipe em Samaria.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente para a cidade de Roma"
-        },
-        {
-          "id": "b",
           "text": "Somente para a ilha de Chipre"
         },
         {
+          "id": "b",
+          "text": "Somente para a cidade de Roma"
+        },
+        {
           "id": "c",
-          "text": "Regiões da Judeia e Samaria"
+          "text": "Apenas para a cidade de Antioquia"
         },
         {
           "id": "d",
-          "text": "Apenas para a cidade de Antioquia"
+          "text": "Regiões da Judeia e Samaria"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "foram dispersos pelas regiões da Judeia e Samaria",
       "feedbackCorrect": "A dispersão alcançou primeiro a Judeia e Samaria.",
       "feedbackWrong": {
-        "a": "Roma aparece só no fim de Atos, não neste momento.",
-        "b": "Chipre aparece em Atos 11, junto de outras regiões.",
-        "d": "Antioquia aparece depois, em Atos 11:19-20."
+        "a": "Chipre aparece em Atos 11, junto de outras regiões.",
+        "b": "Roma aparece só no fim de Atos, não neste momento.",
+        "c": "Antioquia aparece depois, em Atos 11:19-20."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar o destino inicial dos crentes dispersos.",
@@ -471,7 +471,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nas casas"
+          "text": "entrando"
         },
         {
           "id": "b",
@@ -479,7 +479,7 @@
         },
         {
           "id": "c",
-          "text": "entrando"
+          "text": "nas casas"
         }
       ],
       "correctOptionId": "b",
@@ -487,8 +487,8 @@
       "evidenceSpan": "Saulo, porém, assolava a igreja",
       "feedbackCorrect": "Essa palavra vira a cena do sepultamento para a perseguição.",
       "feedbackWrong": {
-        "a": "Isso indica o lugar da ação, não a virada da cena.",
-        "c": "Isso descreve a ação dele nas casas, não o contraste."
+        "a": "Isso descreve a ação dele nas casas, não o contraste.",
+        "c": "Isso indica o lugar da ação, não a virada da cena."
       },
       "hint": "Procure uma palavra curta logo após o nome dele.",
       "learningObjective": "Reconhecer o marcador de contraste em Atos 8:3.",
@@ -519,21 +519,21 @@
         },
         {
           "id": "c",
-          "text": "A dispersão espalha também a proclamação"
+          "text": "A perseguição encerra a missão da igreja"
         },
         {
           "id": "d",
-          "text": "A perseguição encerra a missão da igreja"
+          "text": "A dispersão espalha também a proclamação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra",
       "feedbackCorrect": "Quem foi espalhado pela perseguição espalha também a palavra.",
       "feedbackWrong": {
         "a": "Eles proclamam justamente a palavra recebida.",
         "b": "Eles já estão fora de Jerusalém, em várias regiões.",
-        "d": "A proclamação continua por todas as regiões."
+        "c": "A proclamação continua por todas as regiões."
       },
       "hint": "Veja o que os dispersos fazem em seguida.",
       "learningObjective": "Relacionar perseguição, dispersão e proclamação.",
@@ -649,7 +649,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Samaria fora do plano"
+          "text": "Missão fica em Jerusalém"
         },
         {
           "id": "b",
@@ -657,7 +657,7 @@
         },
         {
           "id": "c",
-          "text": "Missão fica em Jerusalém"
+          "text": "Samaria fora do plano"
         }
       ],
       "correctOptionId": "b",
@@ -665,8 +665,8 @@
       "evidenceSpan": "desceu à cidade de Samaria, e lhes anunciou a Cristo",
       "feedbackCorrect": "Jesus havia anunciado testemunhas também em Samaria, e Filipe chega lá.",
       "feedbackWrong": {
-        "a": "Samaria está nomeada no plano de Atos 1:8.",
-        "c": "Atos 1:8 aponta para além de Jerusalém."
+        "a": "Atos 1:8 aponta para além de Jerusalém.",
+        "c": "Samaria está nomeada no plano de Atos 1:8."
       },
       "hint": "Compare o lugar citado nos dois textos.",
       "learningObjective": "Relacionar a ida a Samaria com a promessa de Atos 1:8.",
@@ -782,28 +782,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Perseguição prova abandono total de Deus"
+          "text": "A igreja só existe sem sofrimento algum"
         },
         {
           "id": "b",
-          "text": "Deus espalha a palavra mesmo na dispersão"
+          "text": "Perseguição prova abandono total de Deus"
         },
         {
           "id": "c",
-          "text": "A igreja só existe sem sofrimento algum"
+          "text": "Deus espalha a palavra mesmo na dispersão"
         },
         {
           "id": "d",
           "text": "Os dispersos deviam calar a fé recebida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "proclamando a palavra",
       "feedbackCorrect": "A perseguição dispersa pessoas, e essas pessoas anunciam a palavra.",
       "feedbackWrong": {
-        "a": "A proclamação continua justamente em meio à dispersão.",
-        "c": "A igreja aqui existe e age em meio ao sofrimento.",
+        "a": "A igreja aqui existe e age em meio ao sofrimento.",
+        "b": "A proclamação continua justamente em meio à dispersão.",
         "d": "O texto mostra o contrário, proclamação por onde iam."
       },
       "hint": "Veja o fruto imediato da dispersão no texto.",
@@ -877,20 +877,20 @@
         },
         {
           "id": "b",
-          "text": "ameaça"
+          "text": "evangelho"
         },
         {
           "id": "c",
-          "text": "evangelho"
+          "text": "ameaça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "anunciando-lhes o evangelho do Senhor Jesus",
       "feedbackCorrect": "Aos gregos era anunciada a boa notícia do Senhor Jesus.",
       "feedbackWrong": {
         "a": "Lucas nomeia o conteúdo com um termo preciso.",
-        "b": "O anúncio é boa notícia, e não ameaça aos ouvintes."
+        "c": "O anúncio é boa notícia, e não ameaça aos ouvintes."
       },
       "hint": "É o termo que nomeia a boa notícia.",
       "learningObjective": "Lembrar o termo central do anúncio aos gregos.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Evangelho só a um povo"
-        },
-        {
-          "id": "b",
           "text": "Fronteiras fecham a missão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Evangelho a todos os povos"
+        },
+        {
+          "id": "c",
+          "text": "Evangelho só a um povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "também falavam aos gregos",
       "feedbackCorrect": "Em Antioquia, o envio a todos os povos começa a se desenhar.",
       "feedbackWrong": {
-        "a": "Os gregos também ouvem, além dos judeus.",
-        "b": "A fronteira entre povos é justamente atravessada."
+        "a": "A fronteira entre povos é justamente atravessada.",
+        "c": "Os gregos também ouvem, além dos judeus."
       },
       "hint": "Veja a quem Jesus envia em Mateus.",
       "learningObjective": "Ligar o anúncio aos gregos ao envio de Jesus.",

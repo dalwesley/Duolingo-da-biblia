@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela resplandece e não é dominada"
+        "text": "Ela surge só depois das trevas"
       },
       {
         "id": "b",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Ela surge só depois das trevas"
+        "text": "Ela resplandece e não é dominada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a luz resplandece nas trevas",
     "feedbackCorrect": "A luz brilha nas trevas, e elas não conseguem dominá-la.",
     "feedbackWrong": {
+      "a": "A luz já resplandece nas trevas presentes.",
       "b": "O texto diz o contrário, pois as trevas não a dominaram.",
-      "c": "A luz vem do Verbo, não das trevas.",
-      "d": "A luz já resplandece nas trevas presentes."
+      "c": "A luz vem do Verbo, não das trevas."
     },
     "hint": "Leia o versículo inteiro com atenção.",
     "learningObjective": "Observar a ação da luz nas trevas.",
@@ -181,7 +181,7 @@
     "options": [
       {
         "id": "a",
-        "text": "homem"
+        "text": "carne"
       },
       {
         "id": "b",
@@ -189,16 +189,16 @@
       },
       {
         "id": "c",
-        "text": "carne"
+        "text": "homem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E o Verbo se fez carne",
     "feedbackCorrect": "O Verbo assumiu natureza humana real para viver entre os homens.",
     "feedbackWrong": {
-      "a": "A palavra do texto é mais ampla e indica natureza humana.",
-      "b": "Servo descreve uma função, não o que ele se fez."
+      "b": "Servo descreve uma função, não o que ele se fez.",
+      "c": "A palavra do texto é mais ampla e indica natureza humana."
     },
     "hint": "Lembre a palavra que mostra humanidade real.",
     "learningObjective": "Lembrar que o Verbo se fez carne.",
@@ -213,9 +213,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 1:14 comunica que se liga a este contexto?",
-    "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-    "cue": "O que João 1:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 1:14 a Êxodo 40:34?",
+    "prompt": "Que palavra liga João 1:14 a Êxodo 40:34?",
+    "cue": "Que palavra liga João 1:14 a Êxodo 40:34?",
     "verseRef": "João 1:14",
     "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
     "passageA": {
@@ -223,36 +223,54 @@
       "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus se aproximou e habitou entre os homens."
+      "ref": "Êxodo 40:34",
+      "text": "Então, a nuvem cobriu a tenda da congregação, e a glória do SENHOR encheu o tabernáculo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus ficou distante"
+        "text": "Nuvem: a nuvem que cobre a tenda"
       },
       {
         "id": "b",
-        "text": "O Verbo deixou de existir"
+        "text": "Glória: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Deus se fez presente"
+        "text": "Tabernáculo: a tenda onde Deus habita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "E o Verbo se fez carne e habitou entre nós",
-    "feedbackCorrect": "Ao se fazer carne, o Verbo torna Deus presente entre os homens.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "vimos a sua glória",
+    "feedbackCorrect": "Glória aparece nos dois versos: a glória de Deus enchia a tenda, e em Jesus ela se vê.",
     "feedbackWrong": {
-      "a": "Habitar entre nós mostra proximidade, não distância.",
-      "b": "O Verbo continua agindo, agora em carne humana."
+      "a": "Nuvem está só em Êxodo 40:34. Procure a palavra que está nos dois versos.",
+      "c": "Tabernáculo está só em Êxodo 40:34. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja onde o Verbo passa a habitar.",
-    "learningObjective": "Ligar a encarnação à proximidade de Deus.",
+    "hint": "Procure o que foi visto, e o que enchia um lugar santo.",
+    "learningObjective": "Ligar a glória vista em Jesus à glória que enchia a tenda.",
     "evidence": [
-      "João 1:14"
-    ]
+      "João 1:14",
+      "Êxodo 40:34"
+    ],
+    "link": {
+      "a": [
+        "glória",
+        "se fez carne",
+        "cheio de graça"
+      ],
+      "b": [
+        "glória do SENHOR",
+        "tabernáculo",
+        "nuvem cobriu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A glória vista em Jesus é a mesma que enchia o tabernáculo no deserto."
+    }
   },
   {
     "id": "evangelhos-cam-evg-01-encarnacao-01",
@@ -304,7 +322,7 @@
     "options": [
       {
         "id": "a",
-        "text": "a fim"
+        "text": "da luz"
       },
       {
         "id": "b",
@@ -312,16 +330,16 @@
       },
       {
         "id": "c",
-        "text": "da luz"
+        "text": "a fim"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que testificasse a respeito da luz",
     "feedbackCorrect": "A vinda de João tinha um alvo ligado ao testemunho da luz.",
     "feedbackWrong": {
-      "b": "Isso diz o papel dele, não a finalidade indicada.",
-      "c": "A luz é o tema do testemunho, não a finalidade."
+      "a": "A luz é o tema do testemunho, não a finalidade.",
+      "b": "Isso diz o papel dele, não a finalidade indicada."
     },
     "hint": "Procure a expressão de finalidade no meio do versículo.",
     "learningObjective": "Reconhecer a finalidade da testemunha.",
@@ -344,11 +362,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Todos recebem sem precisar crer"
+        "text": "Uns criam, outros apenas observam"
       },
       {
         "id": "b",
-        "text": "Uns criam, outros apenas observam"
+        "text": "Todos rejeitam sem exceção"
       },
       {
         "id": "c",
@@ -356,7 +374,7 @@
       },
       {
         "id": "d",
-        "text": "Todos rejeitam sem exceção"
+        "text": "Todos recebem sem precisar crer"
       }
     ],
     "correctOptionId": "c",
@@ -364,9 +382,9 @@
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "Há contraste entre não receber e receber com fé, tornando-se filho de Deus.",
     "feedbackWrong": {
-      "a": "Receber está ligado a crer no nome dele.",
-      "b": "Criar é ação do Verbo, não resposta humana.",
-      "d": "O versículo 12 mostra pessoas que o receberam."
+      "a": "Criar é ação do Verbo, não resposta humana.",
+      "b": "O versículo 12 mostra pessoas que o receberam.",
+      "d": "Receber está ligado a crer no nome dele."
     },
     "hint": "Compare o fim do versículo 11 com o 12.",
     "learningObjective": "Compreender o contraste entre rejeição e fé.",
@@ -468,9 +486,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga João 1:1 a Gênesis 1:1?",
-    "prompt": "O que liga João 1:1 a Gênesis 1:1?",
-    "cue": "O que liga João 1:1 a Gênesis 1:1?",
+    "question": "O que liga João 1:1 a Colossenses 1:17?",
+    "prompt": "O que liga João 1:1 a Colossenses 1:17?",
+    "cue": "O que liga João 1:1 a Colossenses 1:17?",
     "verseRef": "João 1:1",
     "passageText": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
     "passageA": {
@@ -478,37 +496,54 @@
       "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
     },
     "passageB": {
-      "ref": "Gênesis 1:1",
-      "text": "No princípio, Deus criou os céus e a terra."
+      "ref": "Colossenses 1:17",
+      "text": "Ele é antes de todas as coisas, e por meio dele todas as coisas subsistem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus presente no princípio"
+        "text": "Um segundo começo sem Deus"
       },
       {
         "id": "b",
-        "text": "O Verbo criado no princípio"
+        "text": "Existia antes de todas as coisas"
       },
       {
         "id": "c",
-        "text": "Um segundo começo sem Deus"
+        "text": "Criado pelo Pai no começo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "No princípio, era o Verbo",
-    "feedbackCorrect": "João retoma o princípio de Gênesis e mostra o Verbo já presente com Deus.",
+    "feedbackCorrect": "No princípio e antes de todas as coisas: o Verbo existe antes da criação.",
     "feedbackWrong": {
-      "b": "O Verbo já era no princípio, não foi criado nele.",
-      "c": "Nos dois textos Deus está presente no princípio."
+      "a": "Sem Deus não combina com os dois textos. Procure quem existe antes de tudo.",
+      "c": "Criado não está nos dois textos como ideia do Verbo. Procure a ligação do tempo."
     },
-    "hint": "Compare a primeira palavra dos dois textos.",
-    "learningObjective": "Relacionar o princípio de João ao de Gênesis.",
+    "hint": "Veja o que existia antes de tudo.",
+    "learningObjective": "Ligar a existência eterna do Verbo à supremacia de Cristo sobre a criação.",
     "evidence": [
       "João 1:1",
-      "Gênesis 1:1"
-    ]
+      "Colossenses 1:17"
+    ],
+    "link": {
+      "a": [
+        "no princípio",
+        "estava com Deus",
+        "o Verbo"
+      ],
+      "b": [
+        "antes de todas",
+        "subsistem",
+        "as coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "No princípio e antes de todas as coisas: o mesmo tempo sem começo."
+    }
   },
   {
     "id": "evangelhos-pro-evg-01-encarnacao-01",
@@ -560,7 +595,7 @@
     "options": [
       {
         "id": "a",
-        "text": "habitou entre nós"
+        "text": "sua glória"
       },
       {
         "id": "b",
@@ -568,16 +603,16 @@
       },
       {
         "id": "c",
-        "text": "sua glória"
+        "text": "habitou entre nós"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "habitou entre nós",
     "feedbackCorrect": "Habitar entre nós sustenta que Deus se aproximou em pessoa.",
     "feedbackWrong": {
-      "b": "Isso descreve como ele veio, não onde ele viveu.",
-      "c": "A glória foi vista, mas a presença está no habitar."
+      "a": "A glória foi vista, mas a presença está no habitar.",
+      "b": "Isso descreve como ele veio, não onde ele viveu."
     },
     "hint": "Procure o verbo de moradia no versículo.",
     "learningObjective": "Sustentar a proximidade de Deus com o texto.",
@@ -600,7 +635,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele é um homem que virou Deus"
+        "text": "Ele deixou de ser Deus ao nascer"
       },
       {
         "id": "b",
@@ -608,21 +643,21 @@
       },
       {
         "id": "c",
-        "text": "Ele deixou de ser Deus ao nascer"
+        "text": "Ele é Deus que se fez carne"
       },
       {
         "id": "d",
-        "text": "Ele é Deus que se fez carne"
+        "text": "Ele é um homem que virou Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Verbo era Deus",
     "feedbackCorrect": "O Verbo já era Deus no princípio e, sem deixar de sê-lo, se fez carne.",
     "feedbackWrong": {
-      "a": "No princípio ele já era Deus, antes de nascer.",
+      "a": "Ele se fez carne sem abandonar quem ele era.",
       "b": "João o chama de Deus, não só de mensageiro.",
-      "c": "Ele se fez carne sem abandonar quem ele era."
+      "d": "No princípio ele já era Deus, antes de nascer."
     },
     "hint": "Junte o primeiro e o último versículo do trecho.",
     "learningObjective": "Escolher a leitura sustentada sobre o Verbo.",
@@ -741,31 +776,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Tudo criado sem o Verbo"
-      },
-      {
-        "id": "b",
         "text": "Anjos criaram todas as coisas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Tudo criado por meio dele"
+      },
+      {
+        "id": "c",
+        "text": "Tudo criado sem o Verbo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Todas as coisas foram feitas por meio dele",
     "feedbackCorrect": "Os dois textos atribuem toda a criação à ação do Filho.",
     "feedbackWrong": {
-      "a": "João nega que algo tenha sido feito sem ele.",
-      "b": "A criação é atribuída a Deus por meio dele."
+      "a": "A criação é atribuída a Deus por meio dele.",
+      "c": "João nega que algo tenha sido feito sem ele."
     },
     "hint": "Veja por meio de quem tudo foi feito.",
     "learningObjective": "Ligar a criação em João e em Paulo.",
     "evidence": [
       "João 1:3",
       "Colossenses 1:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sem ele, nada",
+        "coisas",
+        "se fez"
+      ],
+      "b": [
+        "nele foram criadas",
+        "tronos",
+        "para ele"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sem ele nada se fez; nele foram criadas todas as coisas: o Verbo como Criador.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-02-batismo-01",
@@ -817,24 +870,24 @@
     "options": [
       {
         "id": "a",
-        "text": "uma voz"
-      },
-      {
-        "id": "b",
         "text": "meu Filho amado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "dos céus"
+      },
+      {
+        "id": "c",
+        "text": "uma voz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Este é o meu Filho amado",
     "feedbackCorrect": "A voz apresenta Jesus com uma relação única com o Pai.",
     "feedbackWrong": {
-      "a": "A voz é quem fala, não quem é chamado assim.",
-      "c": "Os céus são o lugar de onde vem a voz."
+      "b": "Os céus são o lugar de onde vem a voz.",
+      "c": "A voz é quem fala, não quem é chamado assim."
     },
     "hint": "Procure a apresentação feita pela voz.",
     "learningObjective": "Identificar Jesus como Filho amado.",
@@ -857,7 +910,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Da Galileia até João no Jordão"
+        "text": "De Belém com sua família"
       },
       {
         "id": "b",
@@ -865,20 +918,20 @@
       },
       {
         "id": "c",
-        "text": "De Belém com sua família"
+        "text": "Da Galileia até João no Jordão"
       },
       {
         "id": "d",
         "text": "De Nazaré direto ao templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus dirigiu-se da Galileia até João",
     "feedbackCorrect": "Jesus sai da Galileia e procura João próximo ao Jordão.",
     "feedbackWrong": {
+      "a": "Belém não é citada neste trecho.",
       "b": "O deserto vem depois, em Mateus 4.",
-      "c": "Belém não é citada neste trecho.",
       "d": "O destino é João no Jordão, não o templo."
     },
     "hint": "Veja o ponto de partida e o destino.",
@@ -953,11 +1006,11 @@
       },
       {
         "id": "b",
-        "text": "nuvem"
+        "text": "vento"
       },
       {
         "id": "c",
-        "text": "vento"
+        "text": "nuvem"
       }
     ],
     "correctOptionId": "a",
@@ -965,8 +1018,8 @@
     "evidenceSpan": "descendo como uma pomba",
     "feedbackCorrect": "O Espírito desce de forma visível, comparada a uma pomba.",
     "feedbackWrong": {
-      "b": "Nuvem não é a comparação usada neste versículo.",
-      "c": "Vento não é a imagem deste texto."
+      "b": "Vento não é a imagem deste texto.",
+      "c": "Nuvem não é a comparação usada neste versículo."
     },
     "hint": "Procure a comparação usada para a descida.",
     "learningObjective": "Lembrar a imagem da descida do Espírito.",
@@ -981,9 +1034,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 3:17 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 3:17 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 3:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
+    "prompt": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
+    "cue": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
     "verseRef": "Mateus 3:17",
     "passageText": "Eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me agrado.",
     "passageA": {
@@ -991,36 +1044,54 @@
       "text": "Eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me agrado."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus começa a missão ouvido como Filho amado do Pai."
+      "ref": "Oseias 11:1",
+      "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
     },
     "options": [
       {
         "id": "a",
-        "text": "Identidade declarada pelo Pai"
+        "text": "Voz: a voz de Deus nos dois versos"
       },
       {
         "id": "b",
-        "text": "A missão dispensa o Pai"
+        "text": "Filho: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jesus ainda busca identidade"
+        "text": "Proclamar: o decreto é proclamado em ambos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Este é o meu Filho amado",
-    "feedbackCorrect": "Antes da missão pública, o Pai declara quem Jesus é.",
+    "feedbackCorrect": "Filho aparece nos dois versos: o Pai declara quem é o seu Filho.",
     "feedbackWrong": {
-      "b": "Pai, Filho e Espírito estão presentes na cena.",
-      "c": "A voz declara, não deixa Jesus em busca."
+      "a": "Voz não está nos dois versos. Procure a palavra que está nos dois.",
+      "c": "Proclamar não está nos dois versos. Procure a palavra que está nos dois."
     },
-    "hint": "Ouça quem fala e o que é declarado.",
-    "learningObjective": "Ligar o batismo à identidade de Jesus.",
+    "hint": "Veja quem é declarado nos dois versos.",
+    "learningObjective": "Ligar a voz do Pai no batismo ao filho chamado do Egito em Oseias.",
     "evidence": [
-      "Mateus 3:17"
-    ]
+      "Mateus 3:17",
+      "Oseias 11:1"
+    ],
+    "link": {
+      "a": [
+        "Filho amado",
+        "voz dos céus",
+        "me agrado"
+      ],
+      "b": [
+        "meu filho",
+        "era jovem",
+        "do Egito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Filho aparece nos dois versos: Deus chama Israel de filho, como o Pai chama Jesus."
+    }
   },
   {
     "id": "evangelhos-cam-evg-02-batismo-01",
@@ -1072,24 +1143,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
-      },
-      {
-        "id": "b",
         "text": "sobre ele"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "logo"
+      },
+      {
+        "id": "c",
+        "text": "Então"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Então, os céus se lhe abriram",
     "feedbackCorrect": "Essa palavra liga a saída da água à abertura dos céus.",
     "feedbackWrong": {
-      "b": "Isso indica sobre quem o Espírito vem.",
-      "c": "Isso marca rapidez da saída, não a sequência seguinte."
+      "a": "Isso indica sobre quem o Espírito vem.",
+      "b": "Isso marca rapidez da saída, não a sequência seguinte."
     },
     "hint": "Procure a ligação entre sair da água e o céu abrir.",
     "learningObjective": "Reconhecer o marcador de sequência.",
@@ -1112,29 +1183,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque o Jordão estava impróprio"
-      },
-      {
-        "id": "b",
         "text": "Porque não conhecia Jesus ainda"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Porque queria batizar no templo"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Porque acha Jesus maior que ele"
+      },
+      {
+        "id": "d",
+        "text": "Porque o Jordão estava impróprio"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eu é que preciso ser batizado por você",
     "feedbackCorrect": "João reconhece que, na ordem das coisas, ele é quem precisaria de Jesus.",
     "feedbackWrong": {
-      "a": "O rio não é problema citado no texto.",
-      "b": "A fala mostra reconhecimento, não desconhecimento.",
-      "c": "O templo não entra na conversa dos dois."
+      "a": "A fala mostra reconhecimento, não desconhecimento.",
+      "b": "O templo não entra na conversa dos dois.",
+      "d": "O rio não é problema citado no texto."
     },
     "hint": "Ouça a justificativa do próprio João.",
     "learningObjective": "Compreender a hesitação de João.",
@@ -1206,7 +1277,7 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
+        "text": "lei"
       },
       {
         "id": "b",
@@ -1214,16 +1285,16 @@
       },
       {
         "id": "c",
-        "text": "lei"
+        "text": "justiça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cumprir toda a justiça",
     "feedbackCorrect": "O batismo é apresentado como parte do caminho justo diante de Deus.",
     "feedbackWrong": {
-      "b": "Tradição humana não é a palavra de Jesus aqui.",
-      "c": "Lei é tema próximo, mas a palavra do texto é outra."
+      "a": "Lei é tema próximo, mas a palavra do texto é outra.",
+      "b": "Tradição humana não é a palavra de Jesus aqui."
     },
     "hint": "Veja o substantivo no fim da resposta de Jesus.",
     "learningObjective": "Compreender o propósito do batismo.",
@@ -1278,7 +1349,24 @@
     "evidence": [
       "Mateus 3:16",
       "Isaías 42:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vindo sobre ele",
+        "logo da água",
+        "se lhe abriram"
+      ],
+      "b": [
+        "o meu Espírito",
+        "os gentios",
+        "proclamará a justiça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Espírito que vem sobre Jesus é o que o Pai pôs sobre o Servo escolhido."
+    }
   },
   {
     "id": "evangelhos-pro-evg-02-batismo-01",
@@ -1330,24 +1418,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dos céus"
+        "text": "me agrado"
       },
       {
         "id": "b",
-        "text": "uma voz"
+        "text": "dos céus"
       },
       {
         "id": "c",
-        "text": "me agrado"
+        "text": "uma voz"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "em quem me agrado",
     "feedbackCorrect": "O Pai não só nomeia o Filho, mas declara seu agrado nele.",
     "feedbackWrong": {
-      "a": "Isso indica a origem da voz, não o agrado.",
-      "b": "A voz é o meio da fala, não o conteúdo do agrado."
+      "b": "Isso indica a origem da voz, não o agrado.",
+      "c": "A voz é o meio da fala, não o conteúdo do agrado."
     },
     "hint": "Procure o sentimento do Pai no fim do versículo.",
     "learningObjective": "Sustentar o agrado do Pai com o texto.",
@@ -1370,29 +1458,29 @@
     "options": [
       {
         "id": "a",
-        "text": "João confere identidade a Jesus"
-      },
-      {
-        "id": "b",
         "text": "Missão cria a identidade de Jesus"
       },
       {
+        "id": "b",
+        "text": "Identidade vem antes da missão"
+      },
+      {
         "id": "c",
-        "text": "O Espírito chega após o sucesso"
+        "text": "João confere identidade a Jesus"
       },
       {
         "id": "d",
-        "text": "Identidade vem antes da missão"
+        "text": "O Espírito chega após o sucesso"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Este é o meu Filho amado",
     "feedbackCorrect": "Pai e Espírito confirmam quem Jesus é antes de ele ensinar e curar em público.",
     "feedbackWrong": {
-      "a": "Quem declara é a voz do Pai, não João.",
-      "b": "Ele já é declarado Filho antes de agir em público.",
-      "c": "O Espírito desce no batismo, no início, não após sucesso."
+      "a": "Ele já é declarado Filho antes de agir em público.",
+      "c": "Quem declara é a voz do Pai, não João.",
+      "d": "O Espírito desce no batismo, no início, não após sucesso."
     },
     "hint": "Veja em que momento a declaração acontece.",
     "learningObjective": "Escolher a leitura sobre identidade e missão.",
@@ -1464,24 +1552,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Profeta"
+        "text": "Servo"
       },
       {
         "id": "b",
-        "text": "Filho"
+        "text": "Profeta"
       },
       {
         "id": "c",
-        "text": "Servo"
+        "text": "Filho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Este é o meu Filho amado",
     "feedbackCorrect": "A relação declarada é de filiação amada, base do ministério.",
     "feedbackWrong": {
-      "a": "Profeta é título de outros, não desta declaração.",
-      "c": "Servo pode descrever missão, mas não é a palavra da voz."
+      "a": "Servo pode descrever missão, mas não é a palavra da voz.",
+      "b": "Profeta é título de outros, não desta declaração."
     },
     "hint": "Ouça o primeiro título dado pela voz.",
     "learningObjective": "Lembrar o termo da identidade de Jesus.",
@@ -1536,7 +1624,25 @@
     "evidence": [
       "Mateus 3:17",
       "Salmos 2:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "voz dos céus",
+        "Filho amado",
+        "me agrado"
+      ],
+      "b": [
+        "Ele me disse",
+        "Proclamarei o decreto",
+        "do Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A voz do céu cumpre o decreto: o Pai declara ao Filho no batismo o que o salmo anunciou.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-03-tentacao-01",
@@ -1628,29 +1734,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O diabo o arrastou sozinho"
+        "text": "O Espírito o conduziu"
       },
       {
         "id": "b",
-        "text": "João Batista o enviou"
+        "text": "O diabo o arrastou sozinho"
       },
       {
         "id": "c",
-        "text": "A multidão o seguiu"
+        "text": "João Batista o enviou"
       },
       {
         "id": "d",
-        "text": "O Espírito o conduziu"
+        "text": "A multidão o seguiu"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Jesus foi conduzido pelo Espírito ao deserto",
     "feedbackCorrect": "Quem conduz Jesus ao deserto é o Espírito, não o tentador.",
     "feedbackWrong": {
-      "a": "O diabo tenta, mas não conduz Jesus até lá.",
-      "b": "João aparece no batismo, não nesta condução.",
-      "c": "Não há multidão nesta cena do deserto."
+      "b": "O diabo tenta, mas não conduz Jesus até lá.",
+      "c": "João aparece no batismo, não nesta condução.",
+      "d": "Não há multidão nesta cena do deserto."
     },
     "hint": "Veja o sujeito do primeiro verbo do capítulo.",
     "learningObjective": "Observar quem conduz Jesus ao deserto.",
@@ -1724,20 +1830,20 @@
       },
       {
         "id": "b",
-        "text": "pedra"
+        "text": "palavra"
       },
       {
         "id": "c",
-        "text": "palavra"
+        "text": "pedra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas de toda palavra que procede da boca de Deus",
     "feedbackCorrect": "A vida humana é sustentada pela palavra que vem de Deus.",
     "feedbackWrong": {
       "a": "A fome é a necessidade, não o sustento afirmado.",
-      "b": "Pedra era a matéria da tentação anterior."
+      "c": "Pedra era a matéria da tentação anterior."
     },
     "hint": "Veja o contraste com o pão no versículo.",
     "learningObjective": "Lembrar o sustento afirmado por Jesus.",
@@ -1752,9 +1858,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 4:4 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 4:4 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 4:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
+    "prompt": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
+    "cue": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
     "verseRef": "Mateus 4:4",
     "passageText": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
     "passageA": {
@@ -1762,36 +1868,54 @@
       "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "No deserto, Jesus permanece fiel confiando na palavra de Deus."
+      "ref": "Jeremias 15:16",
+      "text": "Encontrei as tuas palavras e as consumi; as tuas palavras foram gozo e alegria para o meu coração, pois pelo teu nome sou chamado, ó Senhor, Deus dos Exércitos."
     },
     "options": [
       {
         "id": "a",
-        "text": "A palavra também sustenta"
+        "text": "Palavra: a palavra aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "A fome manda em Jesus"
+        "text": "Pão: o pão aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Só o pão sustenta"
+        "text": "Boca: a boca de Deus aparece nos dois"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "mas de toda palavra que procede da boca de Deus",
-    "feedbackCorrect": "Jesus confia na palavra do Pai mesmo com fome.",
+    "evidenceSpan": "toda palavra que procede da boca de Deus",
+    "feedbackCorrect": "Palavra aparece nos dois versos: a palavra de Deus sustenta quem a recebe.",
     "feedbackWrong": {
-      "b": "Jesus responde ao tentador, não obedece à fome.",
-      "c": "O texto amplia o sustento para além do pão."
+      "b": "Pão está só em Mateus 4:4. Procure a palavra que está nos dois versos.",
+      "c": "Boca está só em Mateus 4:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o contraste feito por Jesus.",
-    "learningObjective": "Ligar a resposta à fidelidade no deserto.",
+    "hint": "Procure o que alimenta, e não só o que se come.",
+    "learningObjective": "Ligar a palavra que sustenta em Mateus às palavras que Jeremias consumiu.",
     "evidence": [
-      "Mateus 4:4"
-    ]
+      "Mateus 4:4",
+      "Jeremias 15:16"
+    ],
+    "link": {
+      "a": [
+        "toda palavra",
+        "só de pão",
+        "procede da boca"
+      ],
+      "b": [
+        "tuas palavras",
+        "gozo e alegria",
+        "pelo teu nome"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra que sustenta Jesus é a que Jeremias recebeu e consumiu com alegria."
+    }
   },
   {
     "id": "evangelhos-cam-evg-03-tentacao-01",
@@ -1844,24 +1968,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "porém"
       },
       {
         "id": "b",
-        "text": "boca de Deus"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "boca de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas de toda palavra",
     "feedbackCorrect": "O contraste opõe pão apenas à palavra de Deus como sustento.",
     "feedbackWrong": {
-      "b": "Isso indica a origem, não a oposição.",
-      "c": "Isso introduz quem responde, não o contraste interno."
+      "a": "Isso introduz quem responde, não o contraste interno.",
+      "c": "Isso indica a origem, não a oposição."
     },
     "hint": "Procure a palavrinha que vira a frase.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -1884,29 +2008,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedindo ajuda imediata aos anjos"
-      },
-      {
-        "id": "b",
-        "text": "Citando a Escritura em cada resposta"
-      },
-      {
-        "id": "c",
         "text": "Fugindo do deserto a cada vez"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Pedindo ajuda imediata aos anjos"
+      },
+      {
+        "id": "c",
         "text": "Usando poder para calar o tentador"
+      },
+      {
+        "id": "d",
+        "text": "Citando a Escritura em cada resposta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Ele, porém, respondeu: Está escrito",
     "feedbackCorrect": "Em cada tentação, a resposta de Jesus começa pela Escritura.",
     "feedbackWrong": {
-      "a": "Anjos só servem Jesus no fim, após a partida do diabo.",
-      "c": "Jesus permanece e responde, não foge do deserto.",
-      "d": "Ele não usa milagre em proveito próprio nas respostas."
+      "a": "Jesus permanece e responde, não foge do deserto.",
+      "b": "Anjos só servem Jesus no fim, após a partida do diabo.",
+      "c": "Ele não usa milagre em proveito próprio nas respostas."
     },
     "hint": "Repare na fórmula repetida das respostas.",
     "learningObjective": "Compreender o padrão das respostas.",
@@ -1979,24 +2103,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele"
-      },
-      {
-        "id": "b",
         "text": "Satanás"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "anjos"
+      },
+      {
+        "id": "c",
+        "text": "Ele"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e somente a Ele renderás culto",
     "feedbackCorrect": "O culto exclusivo pertence ao Senhor, recusando a oferta do tentador.",
     "feedbackWrong": {
-      "b": "Satanás é quem pede adoração e é rejeitado.",
-      "c": "Anjos servem, mas não recebem culto aqui."
+      "a": "Satanás é quem pede adoração e é rejeitado.",
+      "b": "Anjos servem, mas não recebem culto aqui."
     },
     "hint": "Veja o pronome após a ordem de adorar.",
     "learningObjective": "Compreender a exclusividade da adoração.",
@@ -2031,27 +2155,44 @@
       },
       {
         "id": "b",
-        "text": "Pão sem palavra basta"
+        "text": "Nem só de pão"
       },
       {
         "id": "c",
-        "text": "Nem só de pão"
+        "text": "Pão sem palavra basta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não só de pão viverá o homem",
     "feedbackCorrect": "Jesus cita a lição do deserto de Israel sobre viver da palavra de Deus.",
     "feedbackWrong": {
       "a": "A frase é sobre sustento pela palavra, não milagre diário.",
-      "b": "Os dois textos negam que só pão sustente."
+      "c": "Os dois textos negam que só pão sustente."
     },
     "hint": "Compare a frase citada por Jesus.",
     "learningObjective": "Relacionar a citação ao deserto de Israel.",
     "evidence": [
       "Mateus 4:4",
       "Deuteronômio 8:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "toda palavra",
+        "Está escrito",
+        "respondeu"
+      ],
+      "b": [
+        "o que procede",
+        "com o maná",
+        "te humilhou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Toda palavra de Deus e tudo o que sai da sua boca: é isso que sustenta o homem."
+    }
   },
   {
     "id": "evangelhos-pro-evg-03-tentacao-01",
@@ -2103,24 +2244,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seu Deus"
+        "text": "somente a Ele"
       },
       {
         "id": "b",
-        "text": "Retire-se, Satanás"
+        "text": "seu Deus"
       },
       {
         "id": "c",
-        "text": "somente a Ele"
+        "text": "Retire-se, Satanás"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e somente a Ele renderás culto",
     "feedbackCorrect": "A exclusividade do culto sustenta a recusa de Jesus.",
     "feedbackWrong": {
-      "a": "Isso nomeia a quem adorar, não a exclusividade.",
-      "b": "Isso expulsa o tentador, não define o culto devido."
+      "b": "Isso nomeia a quem adorar, não a exclusividade.",
+      "c": "Isso expulsa o tentador, não define o culto devido."
     },
     "hint": "Procure a palavra de exclusividade.",
     "learningObjective": "Sustentar a adoração exclusiva.",
@@ -2143,7 +2284,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Livre de fome durante a prova"
+        "text": "Fiel ao Pai sem atalhos de poder"
       },
       {
         "id": "b",
@@ -2151,21 +2292,21 @@
       },
       {
         "id": "c",
-        "text": "Fiel ao Pai sem atalhos de poder"
+        "text": "Vencedor por usar poder para si"
       },
       {
         "id": "d",
-        "text": "Vencedor por usar poder para si"
+        "text": "Livre de fome durante a prova"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Jesus foi conduzido pelo Espírito ao deserto",
     "feedbackCorrect": "Jesus permanece fiel pela palavra, recusando atalhos e adoração falsa.",
     "feedbackWrong": {
-      "a": "O texto diz que ele teve fome após jejuar.",
       "b": "Quem o conduz ao deserto é o Espírito.",
-      "d": "Ele recusa usar poder em proveito próprio."
+      "c": "Ele recusa usar poder em proveito próprio.",
+      "d": "O texto diz que ele teve fome após jejuar."
     },
     "hint": "Junte condução, fome e respostas do capítulo.",
     "learningObjective": "Escolher a leitura sobre a fidelidade.",
@@ -2237,24 +2378,24 @@
     "options": [
       {
         "id": "a",
-        "text": "provarás"
+        "text": "colocarás"
       },
       {
         "id": "b",
-        "text": "saltarás"
+        "text": "provarás"
       },
       {
         "id": "c",
-        "text": "colocarás"
+        "text": "saltarás"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não colocarás à prova o Senhor, teu Deus",
     "feedbackCorrect": "Pular seria colocar Deus à prova, não confiar nele.",
     "feedbackWrong": {
-      "a": "A ideia é próxima, mas a forma do texto é outra.",
-      "b": "Saltar descreveria o ato, não a palavra citada."
+      "b": "A ideia é próxima, mas a forma do texto é outra.",
+      "c": "Saltar descreveria o ato, não a palavra citada."
     },
     "hint": "Veja a citação que Jesus opõe ao tentador.",
     "learningObjective": "Lembrar o termo contra pôr Deus à prova.",
@@ -2309,7 +2450,25 @@
     "evidence": [
       "Mateus 4:11",
       "Hebreus 4:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "diabo o abandonou",
+        "apareceram anjos",
+        "o serviram"
+      ],
+      "b": [
+        "sem pecado",
+        "sumo sacerdote",
+        "à nossa semelhança"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O diabo se afasta vencido: Jesus foi tentado em tudo e saiu sem pecado.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-04-sermao-01",
@@ -2361,7 +2520,7 @@
     "options": [
       {
         "id": "a",
-        "text": "os humildes"
+        "text": "dos céus"
       },
       {
         "id": "b",
@@ -2369,16 +2528,16 @@
       },
       {
         "id": "c",
-        "text": "dos céus"
+        "text": "os humildes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Bem-aventurados os humildes de espírito",
     "feedbackCorrect": "A primeira bem-aventurança começa por quem reconhece sua pobreza diante de Deus.",
     "feedbackWrong": {
-      "b": "Isso é a promessa, não quem é chamado feliz.",
-      "c": "Isso completa o lugar da promessa."
+      "a": "Isso completa o lugar da promessa.",
+      "b": "Isso é a promessa, não quem é chamado feliz."
     },
     "hint": "Procure as pessoas nomeadas após o anúncio de felicidade.",
     "learningObjective": "Identificar os primeiros bem-aventurados.",
@@ -2401,29 +2560,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Será esquecido por Deus"
-      },
-      {
-        "id": "b",
         "text": "Será farto"
       },
       {
+        "id": "b",
+        "text": "Será esquecido por Deus"
+      },
+      {
         "id": "c",
-        "text": "Será chamado de manso"
+        "text": "Será perseguido sem consolo"
       },
       {
         "id": "d",
-        "text": "Será perseguido sem consolo"
+        "text": "Será chamado de manso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois serão fartos",
     "feedbackCorrect": "A fome pela justiça de Deus não fica sem resposta, pois eles serão fartos.",
     "feedbackWrong": {
-      "a": "A promessa é de fartura, não de esquecimento.",
-      "c": "Mansos são o grupo do versículo anterior.",
-      "d": "Perseguição aparece em outro versículo, sem esta promessa."
+      "b": "A promessa é de fartura, não de esquecimento.",
+      "c": "Perseguição aparece em outro versículo, sem esta promessa.",
+      "d": "Mansos são o grupo do versículo anterior."
     },
     "hint": "Leia a promessa no fim do versículo.",
     "learningObjective": "Observar a promessa aos famintos de justiça.",
@@ -2493,24 +2652,24 @@
     "options": [
       {
         "id": "a",
-        "text": "puros"
-      },
-      {
-        "id": "b",
         "text": "mansos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "filhos"
+      },
+      {
+        "id": "c",
+        "text": "puros"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "serão chamados filhos de Deus",
     "feedbackCorrect": "Quem promove a paz é chamado filho de Deus.",
     "feedbackWrong": {
-      "a": "Puros de coração são o grupo do versículo 8.",
-      "b": "Mansos são outro grupo, do versículo 5."
+      "a": "Mansos são outro grupo, do versículo 5.",
+      "c": "Puros de coração são o grupo do versículo 8."
     },
     "hint": "Veja o nome dado no fim do versículo.",
     "learningObjective": "Lembrar o nome dos pacificadores.",
@@ -2525,9 +2684,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 5:3 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 5:3 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 5:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
+    "prompt": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
+    "cue": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
     "verseRef": "Mateus 5:3",
     "passageText": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus.",
     "passageA": {
@@ -2535,36 +2694,54 @@
       "text": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Reino começa na dependência humilde de Deus."
+      "ref": "Provérbios 3:34",
+      "text": "Certamente, ele escarnece dos escarnecedores, mas concede graça aos humildes."
     },
     "options": [
       {
         "id": "a",
-        "text": "Orgulho abre o reino"
+        "text": "Riqueza: os ricos herdam o reino"
       },
       {
         "id": "b",
-        "text": "Riqueza abre o reino"
+        "text": "Humildes: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Dependência abre o reino"
+        "text": "Reino: o reino dos céus nos dois versos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "deles é o reino dos céus",
-    "feedbackCorrect": "O reino pertence a quem chega humilde de espírito diante de Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Bem-aventurados os humildes de espírito",
+    "feedbackCorrect": "Humildes aparece nos dois versos: Deus dá graça e reino aos humildes.",
     "feedbackWrong": {
-      "a": "O texto valoriza humildade, não orgulho.",
-      "b": "A condição citada é pobreza de espírito."
+      "a": "Riqueza não está em nenhum dos dois versos. Procure a palavra que está nos dois.",
+      "c": "Reino está só em Mateus 5:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a atitude nomeada no versículo.",
-    "learningObjective": "Ligar a bem-aventurança à dependência.",
+    "hint": "Quem recebe o favor de Deus nos dois versos?",
+    "learningObjective": "Ligar a bênção dos humildes no sermão à graça dada aos humildes em Provérbios.",
     "evidence": [
-      "Mateus 5:3"
-    ]
+      "Mateus 5:3",
+      "Provérbios 3:34"
+    ],
+    "link": {
+      "a": [
+        "humildes de espírito",
+        "reino dos céus",
+        "Bem-aventurados"
+      ],
+      "b": [
+        "aos humildes",
+        "concede graça",
+        "escarnece"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os humildes de Mateus recebem graça de Deus, como diz Provérbios."
+    }
   },
   {
     "id": "evangelhos-cam-evg-04-sermao-01",
@@ -2617,7 +2794,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bem-aventurados"
+        "text": "reino"
       },
       {
         "id": "b",
@@ -2625,7 +2802,7 @@
       },
       {
         "id": "c",
-        "text": "reino"
+        "text": "Bem-aventurados"
       }
     ],
     "correctOptionId": "b",
@@ -2633,8 +2810,8 @@
     "evidenceSpan": "porque deles é o reino dos céus",
     "feedbackCorrect": "Essa palavrinha explica por que os humildes são felizes.",
     "feedbackWrong": {
-      "a": "Isso anuncia felicidade, não explica o motivo.",
-      "c": "Isso é parte da promessa, não a ligação."
+      "a": "Isso é parte da promessa, não a ligação.",
+      "c": "Isso anuncia felicidade, não explica o motivo."
     },
     "hint": "Procure a explicação após a vírgula.",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -2661,25 +2838,25 @@
       },
       {
         "id": "b",
-        "text": "Boas obras levam homens a glorificar o Pai"
-      },
-      {
-        "id": "c",
         "text": "A cidade no monte deve ser escondida"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Esconder a luz glorifica mais o Pai"
+      },
+      {
+        "id": "d",
+        "text": "Boas obras levam homens a glorificar o Pai"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para que vejam as suas boas obras e glorifiquem a seu Pai",
     "feedbackCorrect": "O brilho do discípulo aponta para Deus, não para si mesmo.",
     "feedbackWrong": {
       "a": "Quem é glorificado é o Pai que está nos céus.",
-      "c": "A cidade sobre o monte não pode ser ocultada.",
-      "d": "Esconder é o contrário do velador citado."
+      "b": "A cidade sobre o monte não pode ser ocultada.",
+      "c": "Esconder é o contrário do velador citado."
     },
     "hint": "Veja o destino da glória no capítulo.",
     "learningObjective": "Compreender a finalidade da luz.",
@@ -2798,7 +2975,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fortes tomarão a terra"
+        "text": "Mansos perderão a terra"
       },
       {
         "id": "b",
@@ -2806,7 +2983,7 @@
       },
       {
         "id": "c",
-        "text": "Mansos perderão a terra"
+        "text": "Fortes tomarão a terra"
       }
     ],
     "correctOptionId": "b",
@@ -2814,15 +2991,32 @@
     "evidenceSpan": "os mansos, porque herdarão a terra",
     "feedbackCorrect": "Jesus ecoa o salmo que promete a terra aos mansos.",
     "feedbackWrong": {
-      "a": "A promessa é aos mansos, não aos que tomam à força.",
-      "c": "Os dois textos prometem herança aos mansos."
+      "a": "Os dois textos prometem herança aos mansos.",
+      "c": "A promessa é aos mansos, não aos que tomam à força."
     },
     "hint": "Compare quem recebe a terra nos dois.",
     "learningObjective": "Relacionar Jesus ao salmo dos mansos.",
     "evidence": [
       "Mateus 5:5",
       "Salmos 37:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "mansos",
+        "herdarão a terra",
+        "Bem-aventurados"
+      ],
+      "b": [
+        "os humildes",
+        "deleitarão",
+        "abundância de paz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Mansos e humildes são os mesmos que herdam a terra; o salmo fala deles assim."
+    }
   },
   {
     "id": "evangelhos-pro-evg-04-sermao-01",
@@ -2875,23 +3069,23 @@
     "options": [
       {
         "id": "a",
-        "text": "boas obras"
+        "text": "seu Pai"
       },
       {
         "id": "b",
-        "text": "seu Pai"
+        "text": "boas obras"
       },
       {
         "id": "c",
         "text": "diante dos homens"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "glorifiquem a seu Pai que está nos céus",
     "feedbackCorrect": "A luz existe para que o Pai seja glorificado.",
     "feedbackWrong": {
-      "a": "Isso é o que os homens veem, não quem é glorificado.",
+      "b": "Isso é o que os homens veem, não quem é glorificado.",
       "c": "Isso indica diante de quem, não o alvo final."
     },
     "hint": "Procure quem é glorificado no fim.",
@@ -2915,29 +3109,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Feliz é quem evita toda perseguição"
-      },
-      {
-        "id": "b",
         "text": "Feliz é quem Deus acolhe na fraqueza"
       },
       {
+        "id": "b",
+        "text": "Feliz é quem domina os outros"
+      },
+      {
         "id": "c",
-        "text": "Feliz é quem nunca chora nem sofre"
+        "text": "Feliz é quem evita toda perseguição"
       },
       {
         "id": "d",
-        "text": "Feliz é quem domina os outros"
+        "text": "Feliz é quem nunca chora nem sofre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Bem-aventurados os humildes de espírito",
     "feedbackCorrect": "Choro, mansidão e até perseguição aparecem dentro da felicidade anunciada.",
     "feedbackWrong": {
-      "a": "Perseguidos por causa da justiça também são felizes.",
-      "c": "Quem chora é chamado bem-aventurado no texto.",
-      "d": "Aos mansos, não aos dominadores, é prometida a terra."
+      "b": "Aos mansos, não aos dominadores, é prometida a terra.",
+      "c": "Perseguidos por causa da justiça também são felizes.",
+      "d": "Quem chora é chamado bem-aventurado no texto."
     },
     "hint": "Junte os grupos chamados felizes no trecho.",
     "learningObjective": "Escolher a leitura sobre felicidade no reino.",
@@ -3009,23 +3203,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "terra"
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "Deus"
       },
       {
         "id": "c",
         "text": "reino"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois verão a Deus",
     "feedbackCorrect": "A pureza de coração é ligada à promessa de ver a Deus.",
     "feedbackWrong": {
-      "b": "Terra é a herança prometida aos mansos.",
+      "a": "Terra é a herança prometida aos mansos.",
       "c": "Reino é a promessa aos humildes e perseguidos."
     },
     "hint": "Veja a promessa própria deste grupo.",
@@ -3081,7 +3275,25 @@
     "evidence": [
       "Mateus 5:3",
       "Lucas 6:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "humildes de espírito",
+        "reino dos céus",
+        "Bem-aventurados"
+      ],
+      "b": [
+        "os pobres",
+        "erguendo os olhos",
+        "disse-lhes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem depende de Deus recebe o reino: a bênção que Lucas mostra aos discípulos.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-05-parabolas-01",
@@ -3133,24 +3345,24 @@
     "options": [
       {
         "id": "a",
-        "text": "por parábolas"
-      },
-      {
-        "id": "b",
         "text": "muitas coisas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "o semeador"
+      },
+      {
+        "id": "c",
+        "text": "por parábolas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eis que o semeador saiu a semear",
     "feedbackCorrect": "A parábola começa com a ação de quem espalha a semente.",
     "feedbackWrong": {
-      "a": "Isso é o modo de ensinar, não a pessoa da história.",
-      "b": "Isso quantifica o ensino, não nomeia quem semeia."
+      "a": "Isso quantifica o ensino, não nomeia quem semeia.",
+      "c": "Isso é o modo de ensinar, não a pessoa da história."
     },
     "hint": "Procure o personagem que age na história.",
     "learningObjective": "Identificar o personagem inicial da parábola.",
@@ -3173,29 +3385,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Entre os espinhos"
-      },
-      {
-        "id": "b",
         "text": "À beira do caminho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Em boa terra"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Em solo rochoso"
+      },
+      {
+        "id": "d",
+        "text": "Entre os espinhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E outra caiu em boa terra e produziu fruto",
     "feedbackCorrect": "Só na boa terra a semente produz fruto em abundância.",
     "feedbackWrong": {
-      "a": "Ali os espinhos sufocaram a planta.",
-      "b": "Ali as aves comeram a semente.",
-      "d": "Ali a planta secou por falta de raiz."
+      "a": "Ali as aves comeram a semente.",
+      "c": "Ali a planta secou por falta de raiz.",
+      "d": "Ali os espinhos sufocaram a planta."
     },
     "hint": "Veja o solo ligado ao fruto no texto.",
     "learningObjective": "Observar onde a semente frutifica.",
@@ -3297,9 +3509,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 13:8 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 13:8 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 13:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
+    "prompt": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
+    "cue": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
     "verseRef": "Mateus 13:8",
     "passageText": "E outra caiu em boa terra e produziu fruto: um grão produziu cem, outro sessenta e outro trinta.",
     "passageA": {
@@ -3307,36 +3519,54 @@
       "text": "E outra caiu em boa terra e produziu fruto: um grão produziu cem, outro sessenta e outro trinta."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Reino cresce pela Palavra acolhida em boa terra."
+      "ref": "Jeremias 17:8",
+      "text": "Será como a árvore plantada junto às águas, que estende suas raízes para o ribeiro e não teme quando vem o calor; sua folha permanece verde, e no ano da seca não se perturba, nem deixa de produzir frutos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Ouvir dispensa entender"
+        "text": "Terra: a semente cai na terra"
       },
       {
         "id": "b",
-        "text": "Semente sempre se perde"
+        "text": "Cem: a colheita de cem vezes"
       },
       {
         "id": "c",
-        "text": "Palavra acolhida frutifica"
+        "text": "Fruto: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "produziu fruto: um grão produziu cem",
-    "feedbackCorrect": "Na boa terra, a palavra acolhida produz fruto abundante.",
+    "evidenceSpan": "produziu fruto",
+    "feedbackCorrect": "Fruto aparece nos dois versos: a vida boa produz fruto no tempo certo.",
     "feedbackWrong": {
-      "a": "A explicação liga fruto a ouvir e compreender.",
-      "b": "Na boa terra a semente não se perde."
+      "a": "Terra está só em Mateus 13:8. Procure a palavra que está nos dois versos.",
+      "b": "Cem está só em Mateus 13:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o resultado na boa terra.",
-    "learningObjective": "Ligar a boa terra ao fruto da palavra.",
+    "hint": "Procure o que a semente ou a árvore entrega.",
+    "learningObjective": "Ligar o fruto da boa terra ao fruto da árvore junto às águas.",
     "evidence": [
-      "Mateus 13:8"
-    ]
+      "Mateus 13:8",
+      "Jeremias 17:8"
+    ],
+    "link": {
+      "a": [
+        "produziu fruto",
+        "boa terra",
+        "sessenta"
+      ],
+      "b": [
+        "frutos",
+        "ano da seca",
+        "folha"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em Mateus a boa terra dá fruto; em Jeremias a árvore plantada não deixa de dar frutos."
+    }
   },
   {
     "id": "evangelhos-cam-evg-05-parabolas-01",
@@ -3388,7 +3618,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ao sair"
+        "text": "porque"
       },
       {
         "id": "b",
@@ -3396,16 +3626,16 @@
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "ao sair"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque não tinha raiz",
     "feedbackCorrect": "A causa da seca é a ausência de raiz na planta.",
     "feedbackWrong": {
-      "a": "Isso marca o momento, não a causa.",
-      "b": "O sol é o agente, mas a causa é outra."
+      "b": "O sol é o agente, mas a causa é outra.",
+      "c": "Isso marca o momento, não a causa."
     },
     "hint": "Procure a explicação no fim do versículo.",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -3428,29 +3658,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cuidados e sedução das riquezas"
-      },
-      {
-        "id": "b",
         "text": "Falta total de audição da palavra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Perseguição imediata dos inimigos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Alegria rápida sem nenhum interesse"
+      },
+      {
+        "id": "d",
+        "text": "Cuidados e sedução das riquezas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "os cuidados deste mundo e a sedução das riquezas sufocam a palavra",
     "feedbackCorrect": "Cuidados e riquezas disputam o coração e deixam a palavra sem fruto.",
     "feedbackWrong": {
-      "b": "Esse ouvinte ouve, mas a palavra é sufocada.",
-      "c": "Perseguição é o problema do solo rochoso.",
-      "d": "Alegria imediata também descreve o solo rochoso."
+      "a": "Esse ouvinte ouve, mas a palavra é sufocada.",
+      "b": "Perseguição é o problema do solo rochoso.",
+      "c": "Alegria imediata também descreve o solo rochoso."
     },
     "hint": "Veja os dois rivais citados por Jesus.",
     "learningObjective": "Compreender o que sufoca a palavra.",
@@ -3521,24 +3751,24 @@
     "options": [
       {
         "id": "a",
-        "text": "queimada"
-      },
-      {
-        "id": "b",
         "text": "infrutífera"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "arrancada"
+      },
+      {
+        "id": "c",
+        "text": "queimada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e ela fica infrutífera",
     "feedbackCorrect": "Espinhos não arrancam a semente, mas impedem o fruto.",
     "feedbackWrong": {
-      "a": "Queimada pelo sol é o caso do solo rochoso.",
-      "c": "Arrancada é o que o maligno faz à beira do caminho."
+      "b": "Arrancada é o que o maligno faz à beira do caminho.",
+      "c": "Queimada pelo sol é o caso do solo rochoso."
     },
     "hint": "Veja o resultado final dessa planta.",
     "learningObjective": "Compreender o resultado dos espinhos.",
@@ -3569,11 +3799,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fechar ouvidos salva"
+        "text": "Ouvir e sempre entender"
       },
       {
         "id": "b",
-        "text": "Ouvir e sempre entender"
+        "text": "Fechar ouvidos salva"
       },
       {
         "id": "c",
@@ -3585,15 +3815,32 @@
     "evidenceSpan": "Ouvindo, ouvireis, mas não compreendereis",
     "feedbackCorrect": "Jesus cita Isaías sobre ouvir sem compreender de coração duro.",
     "feedbackWrong": {
-      "a": "Fechar os ouvidos é o problema, não a solução.",
-      "b": "A profecia citada fala justamente do contrário."
+      "a": "A profecia citada fala justamente do contrário.",
+      "b": "Fechar os ouvidos é o problema, não a solução."
     },
     "hint": "Compare a frase citada nos dois textos.",
     "learningObjective": "Relacionar a citação de Isaías em Jesus.",
     "evidence": [
       "Mateus 13:14",
       "Isaías 6:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não percebereis",
+        "Ouvindo, ouvireis",
+        "profecia de Isaías"
+      ],
+      "b": [
+        "não conheçam",
+        "Vá e diga",
+        "vejam realmente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não perceber e não conhecer dizem o mesmo: ouvir e ver sem entender."
+    }
   },
   {
     "id": "evangelhos-pro-evg-05-parabolas-01",
@@ -3689,25 +3936,25 @@
       },
       {
         "id": "b",
-        "text": "Solos mostram respostas à palavra"
-      },
-      {
-        "id": "c",
         "text": "Alegria inicial prova boa terra"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Solos são quatro mensagens diferentes"
+      },
+      {
+        "id": "d",
+        "text": "Solos mostram respostas à palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Quando alguém ouve a palavra do reino",
     "feedbackCorrect": "A mesma palavra encontra corações que a perdem, sufocam ou frutificam.",
     "feedbackWrong": {
       "a": "Quem semeia não troca a semente por solo.",
-      "c": "O rochoso recebe com alegria e mesmo assim cai.",
-      "d": "A semente é a mesma; mudam os solos."
+      "b": "O rochoso recebe com alegria e mesmo assim cai.",
+      "c": "A semente é a mesma; mudam os solos."
     },
     "hint": "Compare semente e solos na explicação.",
     "learningObjective": "Escolher a leitura sustentada dos solos.",
@@ -3779,23 +4026,23 @@
     "options": [
       {
         "id": "a",
-        "text": "semeador"
+        "text": "maligno"
       },
       {
         "id": "b",
-        "text": "maligno"
+        "text": "semeador"
       },
       {
         "id": "c",
         "text": "sol"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o maligno vem e arranca o que foi semeado em seu coração",
     "feedbackCorrect": "Quem não compreende perde a palavra pela ação do maligno.",
     "feedbackWrong": {
-      "a": "O semeador planta, não arranca a semente.",
+      "b": "O semeador planta, não arranca a semente.",
       "c": "O sol seca a planta do solo rochoso."
     },
     "hint": "Procure o agente na explicação do caminho.",
@@ -3827,23 +4074,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra boa sem coração bom"
+        "text": "Coração bom retém e frutifica"
       },
       {
         "id": "b",
-        "text": "Coração bom retém e frutifica"
+        "text": "Palavra boa sem coração bom"
       },
       {
         "id": "c",
         "text": "Fruto sem reter a palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aquele que ouve a palavra e a compreende",
     "feedbackCorrect": "Lucas também liga fruto ao coração que ouve e retém a palavra.",
     "feedbackWrong": {
-      "a": "Os dois textos valorizam o coração que acolhe.",
+      "b": "Os dois textos valorizam o coração que acolhe.",
       "c": "Reter a palavra faz parte do fruto em Lucas."
     },
     "hint": "Compare o coração da boa terra.",
@@ -3851,7 +4098,25 @@
     "evidence": [
       "Mateus 13:23",
       "Lucas 8:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a compreende",
+        "a cem",
+        "esse frutifica"
+      ],
+      "b": [
+        "coração bom",
+        "os que caíram",
+        "com perseverança"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Compreender a palavra é o que o coração bom guarda e faz render, como Lucas mostra.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-06-milagres-01",
@@ -3903,7 +4168,7 @@
     "options": [
       {
         "id": "a",
-        "text": "compaixão dela"
+        "text": "a ensinar-lhes"
       },
       {
         "id": "b",
@@ -3911,16 +4176,16 @@
       },
       {
         "id": "c",
-        "text": "a ensinar-lhes"
+        "text": "compaixão dela"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "teve compaixão dela, pois eram como ovelhas sem pastor",
     "feedbackCorrect": "Antes de ensinar ou alimentar, Jesus vê a multidão com compaixão.",
     "feedbackWrong": {
-      "b": "Isso é o tamanho dela, não o olhar de Jesus.",
-      "c": "Ensinar vem depois da compaixão."
+      "a": "Ensinar vem depois da compaixão.",
+      "b": "Isso é o tamanho dela, não o olhar de Jesus."
     },
     "hint": "Procure o sentimento de Jesus na cena.",
     "learningObjective": "Identificar a compaixão de Jesus.",
@@ -3943,29 +4208,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Doze pães e cinco peixes"
-      },
-      {
-        "id": "b",
         "text": "Dois pães e cinco peixes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cinco pães e dois peixes"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Sete pães e alguns peixes"
+      },
+      {
+        "id": "d",
+        "text": "Doze pães e cinco peixes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cinco pães e dois peixes",
     "feedbackCorrect": "O pouco disponível era cinco pães e dois peixes.",
     "feedbackWrong": {
-      "a": "Doze será o número dos cestos recolhidos depois.",
-      "b": "Os números estão invertidos nesta opção.",
-      "d": "Sete pães aparece em outra alimentação, não aqui."
+      "a": "Os números estão invertidos nesta opção.",
+      "c": "Sete pães aparece em outra alimentação, não aqui.",
+      "d": "Doze será o número dos cestos recolhidos depois."
     },
     "hint": "Confira a resposta dos discípulos a Jesus.",
     "learningObjective": "Observar a quantidade inicial de alimento.",
@@ -4067,9 +4332,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 6:34 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 6:34 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 6:34 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
+    "prompt": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
+    "cue": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
     "verseRef": "Marcos 6:34",
     "passageText": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, pois eram como ovelhas sem pastor; e começou a ensinar-lhes muitas coisas.",
     "passageA": {
@@ -4077,36 +4342,54 @@
       "text": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, pois eram como ovelhas sem pastor; e começou a ensinar-lhes muitas coisas."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Sinais revelam o Rei compassivo que cuida da multidão."
+      "ref": "Ezequiel 34:23",
+      "text": "Levantarei sobre elas um só pastor, e ele as apascentará; meu servo Davi é quem as apascentará; ele lhes servirá de pastor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Poder sem cuidado algum"
+        "text": "Multidão: a grande multidão nos dois versos"
       },
       {
         "id": "b",
-        "text": "Compaixão que ensina e cuida"
+        "text": "Ensinar: Jesus começa a ensinar em ambos"
       },
       {
         "id": "c",
-        "text": "Multidão sem nenhuma necessidade"
+        "text": "Pastor: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "teve compaixão dela",
-    "feedbackCorrect": "O poder de Jesus aparece unido ao cuidado com a multidão.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "ovelhas sem pastor",
+    "feedbackCorrect": "Pastor aparece nos dois versos: Jesus cuida do povo como o pastor que Deus promete.",
     "feedbackWrong": {
-      "a": "A compaixão vem antes do ensino e do alimento.",
-      "c": "Eram como ovelhas sem pastor, necessitadas."
+      "a": "Multidão está só em Marcos 6:34. Procure a palavra que está nos dois versos.",
+      "b": "Ensinar está só em Marcos 6:34. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o sentimento que move Jesus.",
-    "learningObjective": "Ligar o sinal à compaixão de Jesus.",
+    "hint": "Quem cuida das ovelhas quando elas não têm guia?",
+    "learningObjective": "Ligar a compaixão de Jesus ao pastor que Deus promete por Ezequiel.",
     "evidence": [
-      "Marcos 6:34"
-    ]
+      "Marcos 6:34",
+      "Ezequiel 34:23"
+    ],
+    "link": {
+      "a": [
+        "pastor",
+        "grande multidão",
+        "teve compaixão"
+      ],
+      "b": [
+        "um só pastor",
+        "servo Davi",
+        "Levantarei sobre elas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Marcos mostra o pastor que faltava; Ezequiel promete um só pastor para elas."
+    }
   },
   {
     "id": "evangelhos-cam-evg-06-milagres-01",
@@ -4158,24 +4441,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "duzentos denários"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vocês mesmos"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele, porém, respondendo, lhes disse",
     "feedbackCorrect": "A resposta de Jesus vai na direção oposta à proposta de despedir.",
     "feedbackWrong": {
-      "b": "Isso é a dúvida dos discípulos sobre custo.",
-      "c": "Isso indica quem deve agir, não o contraste."
+      "a": "Isso é a dúvida dos discípulos sobre custo.",
+      "b": "Isso indica quem deve agir, não o contraste."
     },
     "hint": "Procure a virada logo após a proposta deles.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -4202,11 +4485,11 @@
       },
       {
         "id": "b",
-        "text": "Ensinar substitui qualquer cuidado prático"
+        "text": "A multidão dispensa ensino por ter fome"
       },
       {
         "id": "c",
-        "text": "A multidão dispensa ensino por ter fome"
+        "text": "Ensinar substitui qualquer cuidado prático"
       },
       {
         "id": "d",
@@ -4218,8 +4501,8 @@
     "evidenceSpan": "e começou a ensinar-lhes muitas coisas",
     "feedbackCorrect": "Vendo ovelhas sem pastor, Jesus primeiro as ensina com compaixão.",
     "feedbackWrong": {
-      "b": "Depois ele também cuidará da fome da multidão.",
-      "c": "O ensino começa antes da alimentação no texto.",
+      "b": "O ensino começa antes da alimentação no texto.",
+      "c": "Depois ele também cuidará da fome da multidão.",
       "d": "A ordem do texto é ensinar e depois alimentar."
     },
     "hint": "Veja o que Jesus faz logo após ter compaixão.",
@@ -4291,24 +4574,24 @@
     "options": [
       {
         "id": "a",
-        "text": "partindo-os"
-      },
-      {
-        "id": "b",
         "text": "guardou-os"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vendeu-os"
+      },
+      {
+        "id": "c",
+        "text": "partindo-os"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "abençoou-os e, partindo-os, os entregou aos discípulos",
     "feedbackCorrect": "Abençoados e partidos, os pães são entregues para distribuição.",
     "feedbackWrong": {
-      "b": "Guardar seria reter o que foi dado à multidão.",
-      "c": "Não há venda; há distribuição à multidão."
+      "a": "Guardar seria reter o que foi dado à multidão.",
+      "b": "Não há venda; há distribuição à multidão."
     },
     "hint": "Veja o verbo entre abençoar e entregar.",
     "learningObjective": "Compreender abençoar, partir e entregar.",
@@ -4323,14 +4606,14 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Marcos 6:42 a Salmos 145:15?",
-    "prompt": "O que liga Marcos 6:42 a Salmos 145:15?",
-    "cue": "O que liga Marcos 6:42 a Salmos 145:15?",
-    "verseRef": "Marcos 6:42",
-    "passageText": "Todos comeram e se saciaram",
+    "question": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+    "prompt": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+    "cue": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+    "verseRef": "Marcos 6:41–42",
+    "passageText": "E, ao tomar os cinco pães e os dois peixes, erguendo os olhos ao céu, abençoou-os e, partindo-os, os entregou aos discípulos para que os distribuíssem à multidão. Também repartiu os dois peixes entre todos. Todos comeram e se saciaram",
     "passageA": {
-      "ref": "Marcos 6:42",
-      "text": "Todos comeram e se saciaram"
+      "ref": "Marcos 6:41–42",
+      "text": "E, ao tomar os cinco pães e os dois peixes, erguendo os olhos ao céu, abençoou-os e, partindo-os, os entregou aos discípulos para que os distribuíssem à multidão. Também repartiu os dois peixes entre todos. Todos comeram e se saciaram"
     },
     "passageB": {
       "ref": "Salmos 145:15",
@@ -4339,31 +4622,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada um se sustenta sozinho"
-      },
-      {
-        "id": "b",
         "text": "Deus sustenta quem espera"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Alimento só para poucos"
+      },
+      {
+        "id": "c",
+        "text": "Cada um se sustenta sozinho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Todos comeram e se saciaram",
     "feedbackCorrect": "O salmo diz que os olhos esperam em Deus, que dá alimento a seu tempo.",
     "feedbackWrong": {
-      "a": "Na cena, o sustento vem por meio de Jesus.",
-      "c": "Todos comeram, não apenas alguns escolhidos."
+      "b": "Todos comeram, não apenas alguns escolhidos.",
+      "c": "Na cena, o sustento vem por meio de Jesus."
     },
     "hint": "Compare quem dá o alimento nos dois.",
     "learningObjective": "Relacionar o sustento em Marcos e no salmo.",
     "evidence": [
-      "Marcos 6:42",
+      "Marcos 6:41–42",
       "Salmos 145:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se saciaram",
+        "partindo-os",
+        "abençoou-os"
+      ],
+      "b": [
+        "dás o alimento",
+        "a seu tempo",
+        "te esperam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Todos se saciaram: é Deus quem dá o alimento a seu tempo, como diz o salmo."
+    }
   },
   {
     "id": "evangelhos-pro-evg-06-milagres-01",
@@ -4420,11 +4720,11 @@
       },
       {
         "id": "b",
-        "text": "muitas coisas"
+        "text": "grande multidão"
       },
       {
         "id": "c",
-        "text": "grande multidão"
+        "text": "muitas coisas"
       }
     ],
     "correctOptionId": "a",
@@ -4432,8 +4732,8 @@
     "evidenceSpan": "pois eram como ovelhas sem pastor",
     "feedbackCorrect": "A comparação mostra gente sem guia, diante do pastor compassivo.",
     "feedbackWrong": {
-      "b": "Isso é o conteúdo do ensino, não a comparação.",
-      "c": "Isso mede a quantidade, não a condição espiritual."
+      "b": "Isso mede a quantidade, não a condição espiritual.",
+      "c": "Isso é o conteúdo do ensino, não a comparação."
     },
     "hint": "Procure a comparação com animais sem guia.",
     "learningObjective": "Sustentar o cuidado pastoral de Jesus.",
@@ -4460,25 +4760,25 @@
       },
       {
         "id": "b",
-        "text": "Sinais são cuidado, não espetáculo vazio"
+        "text": "Sinais dispensam ensino da palavra"
       },
       {
         "id": "c",
-        "text": "Sinais garantem riqueza a cada crente"
+        "text": "Sinais são cuidado, não espetáculo vazio"
       },
       {
         "id": "d",
-        "text": "Sinais dispensam ensino da palavra"
+        "text": "Sinais garantem riqueza a cada crente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Todos comeram e se saciaram",
     "feedbackCorrect": "Compaixão, ensino e saciedade mostram um Rei que cuida de pessoas reais.",
     "feedbackWrong": {
       "a": "Os discípulos distribuem o que Jesus abençoa e parte.",
-      "c": "A cena trata de fome de uma multidão, não de riqueza pessoal.",
-      "d": "Antes do alimento, Jesus ensina muitas coisas."
+      "b": "Antes do alimento, Jesus ensina muitas coisas.",
+      "d": "A cena trata de fome de uma multidão, não de riqueza pessoal."
     },
     "hint": "Junte compaixão, ensino e alimento da cena.",
     "learningObjective": "Escolher a leitura sustentada dos sinais.",
@@ -4554,11 +4854,11 @@
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "pressa"
       },
       {
         "id": "c",
-        "text": "pressa"
+        "text": "medo"
       }
     ],
     "correctOptionId": "a",
@@ -4566,8 +4866,8 @@
     "evidenceSpan": "teve compaixão dela",
     "feedbackCorrect": "É a compaixão que liga o olhar de Jesus ao ensino e ao alimento.",
     "feedbackWrong": {
-      "b": "Medo não descreve Jesus nesta cena.",
-      "c": "Pressa é dos discípulos diante da hora, não de Jesus."
+      "b": "Pressa é dos discípulos diante da hora, não de Jesus.",
+      "c": "Medo não descreve Jesus nesta cena."
     },
     "hint": "Veja o sentimento nomeado no versículo.",
     "learningObjective": "Lembrar o motor da ação de Jesus.",
@@ -4598,23 +4898,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Pouco alimento para muitos"
+        "text": "Fome sem resposta de Deus"
       },
       {
         "id": "b",
-        "text": "Fome sem resposta de Deus"
+        "text": "Pouco alimento para muitos"
       },
       {
         "id": "c",
         "text": "Muito alimento sem partilha"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E, ao tomar os cinco pães e os dois peixes",
     "feedbackCorrect": "Nos dois relatos, pouco pão posto diante de Deus alimenta muitos.",
     "feedbackWrong": {
-      "b": "Nos dois, Deus responde à fome do povo.",
+      "a": "Nos dois, Deus responde à fome do povo.",
       "c": "Nos dois, o pouco é partilhado com muitos."
     },
     "hint": "Compare a quantidade e o resultado.",
@@ -4622,7 +4922,25 @@
     "evidence": [
       "Marcos 6:41",
       "2 Reis 4:43"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os distribuíssem",
+        "abençoou-os",
+        "erguendo os olhos"
+      ],
+      "b": [
+        "Dá ao povo",
+        "vinte pães",
+        "de cevada"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Eliseu manda dar ao povo, e Jesus reparte: o pouco alimenta muitos.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-07-ceia-01",
@@ -4678,20 +4996,20 @@
       },
       {
         "id": "b",
-        "text": "por vocês"
+        "text": "nova aliança"
       },
       {
         "id": "c",
-        "text": "nova aliança"
+        "text": "por vocês"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
     "feedbackCorrect": "O cálice carrega o anúncio de uma aliança selada no sangue.",
     "feedbackWrong": {
       "a": "Isso é o meio da aliança, não o nome dela.",
-      "b": "Isso indica os beneficiários, não o nome dado."
+      "c": "Isso indica os beneficiários, não o nome dado."
     },
     "hint": "Procure o nome dado logo após o cálice.",
     "learningObjective": "Identificar o cálice da nova aliança.",
@@ -4714,7 +5032,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Adiar a Páscoa para outro ano"
+        "text": "Comer a Páscoa com os apóstolos"
       },
       {
         "id": "b",
@@ -4722,20 +5040,20 @@
       },
       {
         "id": "c",
-        "text": "Comer a Páscoa com os apóstolos"
+        "text": "Adiar a Páscoa para outro ano"
       },
       {
         "id": "d",
         "text": "Celebrar sozinho sem os doze"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Desejei ansiosamente comer convosco esta Páscoa",
     "feedbackCorrect": "Jesus quis partilhar aquela Páscoa antes de sofrer.",
     "feedbackWrong": {
-      "a": "Ele come a Páscoa agora, olhando para o reino.",
       "b": "Ele se põe à mesa, não foge da hora.",
+      "c": "Ele come a Páscoa agora, olhando para o reino.",
       "d": "Ele está à mesa com os doze apóstolos."
     },
     "hint": "Veja o desejo expresso por Jesus.",
@@ -4810,20 +5128,20 @@
       },
       {
         "id": "b",
-        "text": "mim"
+        "text": "Pai"
       },
       {
         "id": "c",
-        "text": "Pai"
+        "text": "mim"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "façam isto em memória de mim",
     "feedbackCorrect": "A ceia guarda a memória da pessoa e da entrega de Jesus.",
     "feedbackWrong": {
       "a": "Moisés lembra a Páscoa antiga, não esta ordem.",
-      "c": "O Pai é glorificado, mas a memória citada é de Jesus."
+      "b": "O Pai é glorificado, mas a memória citada é de Jesus."
     },
     "hint": "Veja as palavras finais sobre o pão.",
     "learningObjective": "Lembrar a memória ordenada por Jesus.",
@@ -4838,9 +5156,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 22:20 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 22:20 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 22:20 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 22:20 a Levítico 17:11?",
+    "prompt": "Que palavra liga Lucas 22:20 a Levítico 17:11?",
+    "cue": "Que palavra liga Lucas 22:20 a Levítico 17:11?",
     "verseRef": "Lucas 22:20",
     "passageText": "Da mesma forma, após a ceia, tomou o cálice, dizendo: Este cálice é a nova aliança no meu sangue, que é derramado por vocês.",
     "passageA": {
@@ -4848,36 +5166,54 @@
       "text": "Da mesma forma, após a ceia, tomou o cálice, dizendo: Este cálice é a nova aliança no meu sangue, que é derramado por vocês."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na ceia, Jesus interpreta sua morte como entrega pelos discípulos."
+      "ref": "Levítico 17:11",
+      "text": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida."
     },
     "options": [
       {
         "id": "a",
-        "text": "Sangue sem nenhum significado"
+        "text": "Sangue: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Aliança sem entrega alguma"
+        "text": "Aliança: a aliança aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Entrega selada no sangue"
+        "text": "Cálice: o cálice aparece nos dois versos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
-    "feedbackCorrect": "O cálice anuncia aliança firmada pela entrega de Jesus.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "no meu sangue",
+    "feedbackCorrect": "Sangue aparece nos dois versos: nele está a vida que faz a expiação.",
     "feedbackWrong": {
-      "a": "Jesus mesmo interpreta o cálice na ceia.",
-      "b": "O sangue derramado mostra entrega real."
+      "b": "Aliança está só em Lucas 22:20. Procure a palavra que está nos dois versos.",
+      "c": "Cálice está só em Lucas 22:20. Procure a palavra que está nos dois versos."
     },
-    "hint": "Ouça a interpretação do próprio Jesus.",
-    "learningObjective": "Ligar o cálice à entrega de Jesus.",
+    "hint": "Veja o que, nos dois versos, carrega a vida.",
+    "learningObjective": "Ligar o sangue derramado na ceia ao sangue que faz expiação na lei.",
     "evidence": [
-      "Lucas 22:20"
-    ]
+      "Lucas 22:20",
+      "Levítico 17:11"
+    ],
+    "link": {
+      "a": [
+        "sangue",
+        "nova aliança",
+        "cálice"
+      ],
+      "b": [
+        "sangue",
+        "vida da carne",
+        "expiação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O sangue derramado em Lucas é o que, em Levítico, faz expiação pela vida."
+    }
   },
   {
     "id": "evangelhos-cam-evg-07-ceia-01",
@@ -4929,7 +5265,7 @@
     "options": [
       {
         "id": "a",
-        "text": "por vocês"
+        "text": "nova aliança"
       },
       {
         "id": "b",
@@ -4937,7 +5273,7 @@
       },
       {
         "id": "c",
-        "text": "nova aliança"
+        "text": "por vocês"
       }
     ],
     "correctOptionId": "b",
@@ -4945,8 +5281,8 @@
     "evidenceSpan": "Da mesma forma, após a ceia, tomou o cálice",
     "feedbackCorrect": "O cálice vem depois, seguindo o mesmo gesto do pão.",
     "feedbackWrong": {
-      "a": "Isso indica por quem, não quando.",
-      "c": "Isso é o significado, não o momento."
+      "a": "Isso é o significado, não o momento.",
+      "c": "Isso indica por quem, não quando."
     },
     "hint": "Procure a marca de tempo no início.",
     "learningObjective": "Reconhecer a sequência da ceia.",
@@ -4973,7 +5309,7 @@
       },
       {
         "id": "b",
-        "text": "A ceia encerra o tema do reino"
+        "text": "Jesus olha para o cumprimento no reino"
       },
       {
         "id": "c",
@@ -4981,17 +5317,17 @@
       },
       {
         "id": "d",
-        "text": "Jesus olha para o cumprimento no reino"
+        "text": "A ceia encerra o tema do reino"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não a comerei mais até que se cumpra no reino de Deus",
     "feedbackCorrect": "A ceia presente aponta para uma ceia cumprida no reino.",
     "feedbackWrong": {
       "a": "Jesus é quem anuncia e conduz ao reino.",
-      "b": "O reino reaparece como horizonte da ceia.",
-      "c": "Ele fala do reino com expectativa futura."
+      "c": "Ele fala do reino com expectativa futura.",
+      "d": "O reino reaparece como horizonte da ceia."
     },
     "hint": "Veja o horizonte futuro das duas falas.",
     "learningObjective": "Compreender ceia e reino ligados.",
@@ -5063,24 +5399,24 @@
     "options": [
       {
         "id": "a",
-        "text": "reparti-o"
-      },
-      {
-        "id": "b",
         "text": "escondei-o"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "guardai-o"
+      },
+      {
+        "id": "c",
+        "text": "reparti-o"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tomai-o e reparti-o entre vós",
     "feedbackCorrect": "O cálice é partilhado entre todos, não retido por um só.",
     "feedbackWrong": {
-      "b": "Esconder não aparece na fala de Jesus.",
-      "c": "Guardar iria contra a ordem de partilhar."
+      "a": "Esconder não aparece na fala de Jesus.",
+      "b": "Guardar iria contra a ordem de partilhar."
     },
     "hint": "Veja a ordem dada após tomar o cálice.",
     "learningObjective": "Compreender a partilha do cálice.",
@@ -5111,23 +5447,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Promessa da nova aliança"
+        "text": "Aliança só com sangue animal"
       },
       {
         "id": "b",
-        "text": "Aliança só com sangue animal"
+        "text": "Promessa da nova aliança"
       },
       {
         "id": "c",
         "text": "Fim de toda aliança"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
     "feedbackCorrect": "Jeremias prometeu nova aliança; Jesus a anuncia no seu sangue.",
     "feedbackWrong": {
-      "b": "O sangue aqui é o do próprio Jesus.",
+      "a": "O sangue aqui é o do próprio Jesus.",
       "c": "Jesus fala de nova aliança, não de fim absoluto."
     },
     "hint": "Compare o nome da aliança nos dois.",
@@ -5135,7 +5471,24 @@
     "evidence": [
       "Lucas 22:20",
       "Jeremias 31:31"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a nova aliança",
+        "tomou o cálice",
+        "no meu sangue"
+      ],
+      "b": [
+        "estabelecerei",
+        "diz o Senhor",
+        "casa de Judá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A aliança nova que Jesus sela no sangue é a que o Senhor prometeu estabelecer."
+    }
   },
   {
     "id": "evangelhos-pro-evg-07-ceia-01",
@@ -5191,20 +5544,20 @@
       },
       {
         "id": "b",
-        "text": "entregue por vocês"
+        "text": "aos discípulos"
       },
       {
         "id": "c",
-        "text": "aos discípulos"
+        "text": "entregue por vocês"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que é entregue por vocês",
     "feedbackCorrect": "A entrega é pessoal e dirigida aos que estavam à mesa.",
     "feedbackWrong": {
       "a": "Isso é gratidão antes de partir, não a entrega.",
-      "c": "Isso indica quem recebe o pão partido."
+      "b": "Isso indica quem recebe o pão partido."
     },
     "hint": "Procure a finalidade no fim da fala do pão.",
     "learningObjective": "Sustentar a entrega por outros.",
@@ -5227,28 +5580,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Memória viva da entrega de Jesus"
+        "text": "Promessa de prosperidade aos fiéis"
       },
       {
         "id": "b",
-        "text": "Lembrança apenas dos milagres"
+        "text": "Memória viva da entrega de Jesus"
       },
       {
         "id": "c",
-        "text": "Promessa de prosperidade aos fiéis"
+        "text": "Lembrança apenas dos milagres"
       },
       {
         "id": "d",
         "text": "Ritual sem relação com a cruz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "façam isto em memória de mim",
     "feedbackCorrect": "Pão e cálice guardam corpo entregue e sangue da aliança.",
     "feedbackWrong": {
-      "b": "A memória é da entrega, não só dos milagres.",
-      "c": "O tema é entrega e aliança, não prosperidade.",
+      "a": "O tema é entrega e aliança, não prosperidade.",
+      "c": "A memória é da entrega, não só dos milagres.",
       "d": "Os símbolos apontam direto para a entrega na cruz."
     },
     "hint": "Junte pão, cálice e as falas de Jesus.",
@@ -5320,23 +5673,23 @@
     "options": [
       {
         "id": "a",
-        "text": "multidões"
+        "text": "vocês"
       },
       {
         "id": "b",
-        "text": "vocês"
+        "text": "multidões"
       },
       {
         "id": "c",
         "text": "anjos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que é derramado por vocês",
     "feedbackCorrect": "A entrega alcança pessoalmente os discípulos à mesa.",
     "feedbackWrong": {
-      "a": "Multidões não são nomeadas nesta fala.",
+      "b": "Multidões não são nomeadas nesta fala.",
       "c": "Anjos não são os beneficiários citados aqui."
     },
     "hint": "Veja os destinatários no fim do versículo.",
@@ -5392,7 +5745,25 @@
     "evidence": [
       "Lucas 22:19",
       "Êxodo 12:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "façam isto",
+        "entregue por vocês",
+        "tendo dado graças"
+      ],
+      "b": [
+        "o celebrareis",
+        "nas vossas gerações",
+        "Esse dia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Fazer isto em memória é celebrar, como Israel celebrava a libertação do Senhor.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-08-cruz-01",
@@ -5484,7 +5855,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Dois ladrões, um de cada lado"
+        "text": "Dois soldados romanos"
       },
       {
         "id": "b",
@@ -5492,20 +5863,20 @@
       },
       {
         "id": "c",
-        "text": "Dois soldados romanos"
+        "text": "Dois ladrões, um de cada lado"
       },
       {
         "id": "d",
         "text": "Dois profetas antigos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "crucificaram com ele dois ladrões",
     "feedbackCorrect": "Jesus é colocado no meio de dois ladrões crucificados.",
     "feedbackWrong": {
+      "a": "Soldados executam, não são crucificados ao lado.",
       "b": "Discípulos não são crucificados com ele aqui.",
-      "c": "Soldados executam, não são crucificados ao lado.",
       "d": "Profetas antigos não estão nesta cena."
     },
     "hint": "Veja quem está à direita e à esquerda.",
@@ -5608,9 +5979,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 15:39 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 15:39 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 15:39 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
+    "prompt": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
+    "cue": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
     "verseRef": "Marcos 15:39",
     "passageText": "E o centurião que estava diante dele, ao ver como ele expirou, disse: Verdadeiramente, este homem era o Filho de Deus.",
     "passageA": {
@@ -5618,36 +5989,54 @@
       "text": "E o centurião que estava diante dele, ao ver como ele expirou, disse: Verdadeiramente, este homem era o Filho de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na cruz, o amor se entrega até o fim, sem descer dela."
+      "ref": "Êxodo 4:22",
+      "text": "Dirás a Faraó: Assim diz o Senhor: Israel é meu filho, meu primogênito."
     },
     "options": [
       {
         "id": "a",
-        "text": "Um romano reconheceu o Filho"
+        "text": "Filho: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Jesus desceu da cruz"
+        "text": "Deus: o nome de Deus aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Ninguém reconheceu Jesus"
+        "text": "Expirou: Jesus expirou na cruz"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Verdadeiramente, este homem era o Filho de Deus",
-    "feedbackCorrect": "Até um oficial romano reconhece Jesus na cruz.",
+    "evidenceSpan": "este homem era o Filho de Deus",
+    "feedbackCorrect": "Filho aparece nos dois versos: o centurião reconhece o Filho de Deus na cruz.",
     "feedbackWrong": {
-      "b": "Jesus permanece na cruz até expirar.",
-      "c": "O centurião faz justamente esse reconhecimento."
+      "b": "Deus está só em Marcos 15:39. Procure a palavra que está nos dois versos.",
+      "c": "Expirou está só em Marcos 15:39. Procure a palavra que está nos dois versos."
     },
-    "hint": "Ouça a fala final da cena.",
-    "learningObjective": "Ligar a cruz ao reconhecimento de Jesus.",
+    "hint": "Veja de quem se diz que é filho nos dois versos.",
+    "learningObjective": "Ligar a confissão do centurião ao chamado de Israel como filho de Deus.",
     "evidence": [
-      "Marcos 15:39"
-    ]
+      "Marcos 15:39",
+      "Êxodo 4:22"
+    ],
+    "link": {
+      "a": [
+        "Filho de Deus",
+        "expirou",
+        "centurião"
+      ],
+      "b": [
+        "meu filho",
+        "a Faraó",
+        "Dirás"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Filho de Deus ecoa a palavra do Senhor sobre Israel: meu filho, meu primogênito."
+    }
   },
   {
     "id": "evangelhos-cam-evg-08-cruz-01",
@@ -5699,7 +6088,7 @@
     "options": [
       {
         "id": "a",
-        "text": "entre si"
+        "text": "mas"
       },
       {
         "id": "b",
@@ -5707,16 +6096,16 @@
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "entre si"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele salvou os outros, mas a si mesmo não pode salvar-se",
     "feedbackCorrect": "A zombaria opõe salvar outros a não salvar a si mesmo.",
     "feedbackWrong": {
-      "a": "Isso indica a conversa interna deles.",
-      "b": "Isso introduz a fala deles, não o contraste."
+      "b": "Isso introduz a fala deles, não o contraste.",
+      "c": "Isso indica a conversa interna deles."
     },
     "hint": "Procure a oposição no meio da frase.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -5743,7 +6132,7 @@
       },
       {
         "id": "b",
-        "text": "O véu cai semanas depois da cruz"
+        "text": "O véu protege Jesus dos insultos"
       },
       {
         "id": "c",
@@ -5751,7 +6140,7 @@
       },
       {
         "id": "d",
-        "text": "O véu protege Jesus dos insultos"
+        "text": "O véu cai semanas depois da cruz"
       }
     ],
     "correctOptionId": "c",
@@ -5760,8 +6149,8 @@
     "feedbackCorrect": "A sequência coloca o véu rasgado imediatamente após a morte.",
     "feedbackWrong": {
       "a": "O texto diz rasgou-se, não foi costurado.",
-      "b": "O rasgo acontece na mesma sequência da morte.",
-      "d": "O véu está no templo, não junto à cruz."
+      "b": "O véu está no templo, não junto à cruz.",
+      "d": "O rasgo acontece na mesma sequência da morte."
     },
     "hint": "Veja a ordem dos versículos 37 e 38.",
     "learningObjective": "Compreender a sequência morte e véu.",
@@ -5832,7 +6221,7 @@
     "options": [
       {
         "id": "a",
-        "text": "meio"
+        "text": "baixo"
       },
       {
         "id": "b",
@@ -5840,7 +6229,7 @@
       },
       {
         "id": "c",
-        "text": "baixo"
+        "text": "meio"
       }
     ],
     "correctOptionId": "b",
@@ -5848,8 +6237,8 @@
     "evidenceSpan": "rasgou-se em duas partes, de cima para baixo",
     "feedbackCorrect": "A direção do rasgo é apresentada de cima para baixo.",
     "feedbackWrong": {
-      "a": "Meio não é o ponto de partida citado.",
-      "c": "Baixo é o fim do movimento, não o começo pedido."
+      "a": "Baixo é o fim do movimento, não o começo pedido.",
+      "c": "Meio não é o ponto de partida citado."
     },
     "hint": "Veja a direção completa do rasgo.",
     "learningObjective": "Compreender a direção do véu rasgado.",
@@ -5880,7 +6269,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Clamor do justo abandonado"
+        "text": "Grito de vitória fácil"
       },
       {
         "id": "b",
@@ -5888,23 +6277,40 @@
       },
       {
         "id": "c",
-        "text": "Grito de vitória fácil"
+        "text": "Clamor do justo abandonado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Meu Deus, meu Deus, por que me desamparaste",
     "feedbackCorrect": "Jesus toma nos lábios o clamor inicial do salmo 22.",
     "feedbackWrong": {
-      "b": "Nos dois textos há palavras de clamor a Deus.",
-      "c": "O clamor expressa abandono, não vitória fácil."
+      "a": "O clamor expressa abandono, não vitória fácil.",
+      "b": "Nos dois textos há palavras de clamor a Deus."
     },
     "hint": "Compare a frase de Jesus com o salmo.",
     "learningObjective": "Relacionar o clamor à Escritura citada.",
     "evidence": [
       "Marcos 15:34",
       "Salmos 22:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "em alta voz",
+        "Eloí",
+        "Às três horas"
+      ],
+      "b": [
+        "meu bramido",
+        "estás longe",
+        "minha salvação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus clama, como o salmista, com as palavras de quem se sente longe de Deus."
+    }
   },
   {
     "id": "evangelhos-pro-evg-08-cruz-01",
@@ -5956,23 +6362,23 @@
     "options": [
       {
         "id": "a",
-        "text": "diante dele"
+        "text": "Filho de Deus"
       },
       {
         "id": "b",
-        "text": "Filho de Deus"
+        "text": "diante dele"
       },
       {
         "id": "c",
         "text": "ao ver"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Verdadeiramente, este homem era o Filho de Deus",
     "feedbackCorrect": "A fala do centurião nomeia quem Jesus é, visto na cruz.",
     "feedbackWrong": {
-      "a": "Isso é a posição do oficial, não a confissão.",
+      "b": "Isso é a posição do oficial, não a confissão.",
       "c": "Isso é o motivo, não o conteúdo confessado."
     },
     "hint": "Procure a declaração sobre Jesus.",
@@ -5996,7 +6402,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele não consegue responder aos insultos"
+        "text": "Ele permanece para se entregar até o fim"
       },
       {
         "id": "b",
@@ -6004,20 +6410,20 @@
       },
       {
         "id": "c",
-        "text": "Ele permanece para se entregar até o fim"
+        "text": "Ele não consegue responder aos insultos"
       },
       {
         "id": "d",
         "text": "Ele espera os chefes crerem primeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele salvou os outros, mas a si mesmo não pode salvar-se",
     "feedbackCorrect": "A zombaria diz sem querer a verdade, pois salvar outros pede permanecer.",
     "feedbackWrong": {
-      "a": "O texto não trata a permanência como incapacidade.",
       "b": "Ele expira na cruz; quem confessa é o centurião.",
+      "c": "O texto não trata a permanência como incapacidade.",
       "d": "Ele não condiciona sua entrega à fé dos chefes."
     },
     "hint": "Junte a zombaria à morte e à confissão.",
@@ -6090,24 +6496,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Profeta"
-      },
-      {
-        "id": "b",
         "text": "Rei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Filho"
+      },
+      {
+        "id": "c",
+        "text": "Profeta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este homem era o Filho de Deus",
     "feedbackCorrect": "O reconhecimento final nomeia Jesus como Filho de Deus.",
     "feedbackWrong": {
-      "a": "Profeta não é a palavra do centurião aqui.",
-      "b": "Rei foi o letreiro de acusação, não esta confissão."
+      "a": "Rei foi o letreiro de acusação, não esta confissão.",
+      "c": "Profeta não é a palavra do centurião aqui."
     },
     "hint": "Ouça o título central da confissão.",
     "learningObjective": "Lembrar o título confessado na cruz.",
@@ -6138,7 +6544,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Rei longe dos malfeitores"
+        "text": "Cruz sem Escritura cumprida"
       },
       {
         "id": "b",
@@ -6146,7 +6552,7 @@
       },
       {
         "id": "c",
-        "text": "Cruz sem Escritura cumprida"
+        "text": "Rei longe dos malfeitores"
       }
     ],
     "correctOptionId": "b",
@@ -6154,15 +6560,33 @@
     "evidenceSpan": "Ele foi contado com os malfeitores",
     "feedbackCorrect": "Marcos diz que se cumpriu a Escritura sobre ser contado com transgressores.",
     "feedbackWrong": {
-      "a": "Ele é crucificado entre dois ladrões.",
-      "c": "O próprio Marcos fala em Escritura cumprida."
+      "a": "O próprio Marcos fala em Escritura cumprida.",
+      "c": "Ele é crucificado entre dois ladrões."
     },
     "hint": "Veja a citação que Marcos apresenta.",
     "learningObjective": "Ligar a cruz ao servo de Isaías.",
     "evidence": [
       "Marcos 15:28",
       "Isaías 53:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "malfeitores",
+        "cumpriu-se",
+        "Escritura que diz"
+      ],
+      "b": [
+        "entre os transgressores",
+        "levou sobre si",
+        "intercedeu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Contado com malfeitores: Isaías anunciou que seria contado entre os transgressores.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-09-ressurreicao-01",
@@ -6218,20 +6642,20 @@
       },
       {
         "id": "b",
-        "text": "estava"
+        "text": "já ressuscitou"
       },
       {
         "id": "c",
-        "text": "já ressuscitou"
+        "text": "estava"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não está aqui, pois já ressuscitou",
     "feedbackCorrect": "A ação anunciada explica por que o corpo não está lá.",
     "feedbackWrong": {
       "a": "Isso lembra a promessa, não a ação cumprida.",
-      "b": "O texto nega justamente que ele esteja lá."
+      "c": "O texto nega justamente que ele esteja lá."
     },
     "hint": "Procure o verbo cumprido no anúncio.",
     "learningObjective": "Identificar a ressurreição anunciada.",
@@ -6254,29 +6678,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Maria Madalena e a outra Maria"
-      },
-      {
-        "id": "b",
         "text": "Os guardas do sepulcro"
       },
       {
+        "id": "b",
+        "text": "Os onze discípulos juntos"
+      },
+      {
         "id": "c",
-        "text": "Os principais sacerdotes"
+        "text": "Maria Madalena e a outra Maria"
       },
       {
         "id": "d",
-        "text": "Os onze discípulos juntos"
+        "text": "Os principais sacerdotes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Maria Madalena e a outra Maria foram ver o sepulcro",
     "feedbackCorrect": "As primeiras a chegar são as duas Marias, após o sábado.",
     "feedbackWrong": {
-      "b": "Guardas já estavam lá e tremeram.",
-      "c": "Sacerdotes aparecem depois, com os guardas.",
-      "d": "Os onze vão depois para a Galileia."
+      "a": "Guardas já estavam lá e tremeram.",
+      "b": "Os onze vão depois para a Galileia.",
+      "d": "Sacerdotes aparecem depois, com os guardas."
     },
     "hint": "Veja os nomes no primeiro versículo.",
     "learningObjective": "Observar quem chega primeiro ao sepulcro.",
@@ -6346,24 +6770,24 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
-      },
-      {
-        "id": "b",
         "text": "silêncio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pressa"
+      },
+      {
+        "id": "c",
+        "text": "medo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não tenham medo; pois sei que vocês buscam Jesus",
     "feedbackCorrect": "Antes do anúncio, o anjo acalma as mulheres assustadas.",
     "feedbackWrong": {
-      "b": "Silêncio seria o contrário de anunciar depois.",
-      "c": "Pressa vem na ordem de ir depressa, depois."
+      "a": "Silêncio seria o contrário de anunciar depois.",
+      "b": "Pressa vem na ordem de ir depressa, depois."
     },
     "hint": "Veja a primeira ordem do anjo.",
     "learningObjective": "Lembrar a palavra de calma do anjo.",
@@ -6378,9 +6802,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 28:6 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 28:6 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 28:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 28:6 a Atos 2:24?",
+    "prompt": "Que palavra liga Mateus 28:6 a Atos 2:24?",
+    "cue": "Que palavra liga Mateus 28:6 a Atos 2:24?",
     "verseRef": "Mateus 28:6",
     "passageText": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava.",
     "passageA": {
@@ -6388,36 +6812,54 @@
       "text": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O túmulo vazio lança a missão do Senhor vivo."
+      "ref": "Atos 2:24",
+      "text": "A quem Deus ressuscitou, rompendo os grilhões da morte; pois não era possível que fosse retido por ela."
     },
     "options": [
       {
         "id": "a",
-        "text": "Ele vive e venceu a morte"
+        "text": "Mortos: os mortos aparecem nos dois versos"
       },
       {
         "id": "b",
-        "text": "O sepulcro guardou Jesus"
+        "text": "Ressuscitou: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "A morte venceu Jesus"
+        "text": "Sepulcro: o túmulo aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Não está aqui, pois já ressuscitou",
-    "feedbackCorrect": "O túmulo vazio anuncia que a morte não tem a última palavra.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "já ressuscitou",
+    "feedbackCorrect": "Ressuscitou aparece nos dois versos: Deus rompe a morte, e o túmulo vazio anuncia isso.",
     "feedbackWrong": {
-      "b": "Ele não está mais onde o puseram.",
-      "c": "Ressuscitou mostra o contrário da derrota."
+      "a": "Mortos não está nos dois versos. Procure a palavra que está nos dois.",
+      "c": "Sepulcro não está em nenhum dos dois versos. Procure a palavra que está nos dois."
     },
-    "hint": "Ouça a explicação do sepulcro vazio.",
-    "learningObjective": "Ligar o túmulo vazio a Jesus vivo.",
+    "hint": "Procure o verbo que diz o que aconteceu com ele.",
+    "learningObjective": "Ligar o túmulo vazio à ressurreição anunciada em Atos.",
     "evidence": [
-      "Mateus 28:6"
-    ]
+      "Mateus 28:6",
+      "Atos 2:24"
+    ],
+    "link": {
+      "a": [
+        "já ressuscitou",
+        "Não está aqui",
+        "onde ele estava"
+      ],
+      "b": [
+        "ressuscitou",
+        "rompendo",
+        "não era possível"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ressuscitou aparece nos dois versos: Deus rompe a morte, e o túmulo vazio anuncia isso."
+    }
   },
   {
     "id": "evangelhos-cam-evg-09-ressurreicao-01",
@@ -6469,23 +6911,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Portanto"
+        "text": "discípulos"
       },
       {
         "id": "b",
-        "text": "discípulos"
+        "text": "Portanto"
       },
       {
         "id": "c",
         "text": "nações"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, vão e façam discípulos",
     "feedbackCorrect": "Essa palavra transforma a autoridade declarada em missão.",
     "feedbackWrong": {
-      "b": "Isso é quem deve ser feito, não a ligação.",
+      "a": "Isso é quem deve ser feito, não a ligação.",
       "c": "Isso é o alcance, não a ligação lógica."
     },
     "hint": "Procure a palavra que tira a conclusão da autoridade.",
@@ -6509,11 +6951,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Com silêncio absoluto por dias"
+        "text": "Com medo e grande alegria, correndo"
       },
       {
         "id": "b",
-        "text": "Com medo e grande alegria, correndo"
+        "text": "Com silêncio absoluto por dias"
       },
       {
         "id": "c",
@@ -6524,12 +6966,12 @@
         "text": "Com indiferença total ao anúncio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tomadas de medo e grande alegria, correram a anunciar",
     "feedbackCorrect": "Medo e alegria juntos as fazem correr para anunciar aos discípulos.",
     "feedbackWrong": {
-      "a": "Elas anunciam depressa, não guardam silêncio.",
+      "b": "Elas anunciam depressa, não guardam silêncio.",
       "c": "Raiva não descreve a reação delas no texto.",
       "d": "Elas correm para anunciar, não ignoram."
     },
@@ -6602,7 +7044,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Belém"
+        "text": "Jerusalém"
       },
       {
         "id": "b",
@@ -6610,7 +7052,7 @@
       },
       {
         "id": "c",
-        "text": "Jerusalém"
+        "text": "Belém"
       }
     ],
     "correctOptionId": "b",
@@ -6618,8 +7060,8 @@
     "evidenceSpan": "vai adiante de vocês para a Galileia",
     "feedbackCorrect": "O encontro com o Ressuscitado é marcado na Galileia.",
     "feedbackWrong": {
-      "a": "Belém pertence ao nascimento, não a este encontro.",
-      "c": "Jerusalém é onde estão, não o destino marcado."
+      "a": "Jerusalém é onde estão, não o destino marcado.",
+      "c": "Belém pertence ao nascimento, não a este encontro."
     },
     "hint": "Veja o destino no fim da fala do anjo.",
     "learningObjective": "Compreender o destino do encontro.",
@@ -6654,27 +7096,44 @@
       },
       {
         "id": "b",
-        "text": "Ressurreição só como símbolo"
+        "text": "Cristo ressuscitou de verdade"
       },
       {
         "id": "c",
-        "text": "Cristo ressuscitou de verdade"
+        "text": "Ressurreição só como símbolo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não está aqui, pois já ressuscitou",
     "feedbackCorrect": "Paulo chama o Cristo ressuscitado de primícias dos que dormem.",
     "feedbackWrong": {
       "a": "O sepulcro vazio nega que a morte o prenda.",
-      "b": "Paulo trata a ressurreição como fato inicial."
+      "c": "Paulo trata a ressurreição como fato inicial."
     },
     "hint": "Compare o anúncio com a confissão de Paulo.",
     "learningObjective": "Relacionar a ressurreição em Mateus e Paulo.",
     "evidence": [
       "Mateus 28:6",
       "1 Coríntios 15:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Não está aqui",
+        "ele havia dito",
+        "onde ele estava"
+      ],
+      "b": [
+        "dentre os mortos",
+        "as primícias",
+        "tornando-se"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O túmulo vazio e o Cristo fora dentre os mortos dizem a mesma verdade."
+    }
   },
   {
     "id": "evangelhos-pro-evg-09-ressurreicao-01",
@@ -6726,24 +7185,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estou convosco"
-      },
-      {
-        "id": "b",
         "text": "todos os dias"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vos ordenei"
+      },
+      {
+        "id": "c",
+        "text": "estou convosco"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e eis que estou convosco todos os dias",
     "feedbackCorrect": "A missão não é solitária, pois Jesus promete presença diária.",
     "feedbackWrong": {
-      "b": "Isso é a duração, sem dizer quem está presente.",
-      "c": "Isso remete às ordens, não à presença prometida."
+      "a": "Isso é a duração, sem dizer quem está presente.",
+      "b": "Isso remete às ordens, não à presença prometida."
     },
     "hint": "Procure a promessa de companhia de Jesus.",
     "learningObjective": "Sustentar a presença prometida.",
@@ -6766,29 +7225,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Missão nasce da autoridade de Jesus"
-      },
-      {
-        "id": "b",
-        "text": "Missão depende só da coragem humana"
-      },
-      {
-        "id": "c",
         "text": "Missão dispensa ensinar o que Jesus mandou"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Missão nasce da autoridade de Jesus"
+      },
+      {
+        "id": "c",
         "text": "Missão é só para uma nação fechada"
+      },
+      {
+        "id": "d",
+        "text": "Missão depende só da coragem humana"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Toda a autoridade me foi dada no céu e na terra",
     "feedbackCorrect": "Autoridade universal, alcance universal e presença prometida sustentam o envio.",
     "feedbackWrong": {
-      "b": "A base declarada é a autoridade dele, não a coragem.",
-      "c": "Ensinar a observar tudo faz parte do envio.",
-      "d": "O alcance é todas as nações, sem fechamento."
+      "a": "Ensinar a observar tudo faz parte do envio.",
+      "c": "O alcance é todas as nações, sem fechamento.",
+      "d": "A base declarada é a autoridade dele, não a coragem."
     },
     "hint": "Junte autoridade, alcance e presença prometida.",
     "learningObjective": "Escolher a leitura sustentada da missão.",
@@ -6908,31 +7367,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Discípulos veem primeiro sozinhos"
+        "text": "Mulheres guardam total silêncio"
       },
       {
         "id": "b",
-        "text": "Mulheres encontram e anunciam"
+        "text": "Discípulos veem primeiro sozinhos"
       },
       {
         "id": "c",
-        "text": "Mulheres guardam total silêncio"
+        "text": "Mulheres encontram e anunciam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus veio ao seu encontro",
     "feedbackCorrect": "Nos dois relatos, mulheres encontram o Senhor vivo e anunciam.",
     "feedbackWrong": {
-      "a": "As mulheres são as primeiras mensageiras aqui.",
-      "c": "Elas correm a anunciar aos discípulos."
+      "a": "Elas correm a anunciar aos discípulos.",
+      "b": "As mulheres são as primeiras mensageiras aqui."
     },
     "hint": "Compare quem encontra Jesus primeiro.",
     "learningObjective": "Ligar as mulheres mensageiras da ressurreição.",
     "evidence": [
       "Mateus 28:9",
       "João 20:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ao seu encontro",
+        "adoraram-no",
+        "abraçando seus pés"
+      ],
+      "b": [
+        "Vi o Senhor",
+        "Maria Madalena",
+        "essas coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus vem ao encontro das mulheres, e Maria vai dizer: vi o Senhor.",
+      "ask": true
+    }
   },
   {
     "id": "evangelhos-sem-evg-boss-01-01",
@@ -6984,24 +7461,24 @@
     "options": [
       {
         "id": "a",
-        "text": "logo da água"
+        "text": "Espírito de Deus"
       },
       {
         "id": "b",
-        "text": "os céus"
+        "text": "logo da água"
       },
       {
         "id": "c",
-        "text": "Espírito de Deus"
+        "text": "os céus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Espírito de Deus descendo como uma pomba",
     "feedbackCorrect": "O Espírito desce visivelmente sobre Jesus no batismo.",
     "feedbackWrong": {
-      "a": "Isso é o momento da saída, não quem desce.",
-      "b": "Os céus se abrem, mas quem desce é outro."
+      "b": "Isso é o momento da saída, não quem desce.",
+      "c": "Os céus se abrem, mas quem desce é outro."
     },
     "hint": "Procure quem faz a ação de descer.",
     "learningObjective": "Revisar a descida do Espírito.",
@@ -7028,7 +7505,7 @@
       },
       {
         "id": "b",
-        "text": "Fome"
+        "text": "Medo do deserto"
       },
       {
         "id": "c",
@@ -7036,17 +7513,17 @@
       },
       {
         "id": "d",
-        "text": "Medo do deserto"
+        "text": "Fome"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "teve fome",
     "feedbackCorrect": "A fome após o jejum prepara a primeira tentação do pão.",
     "feedbackWrong": {
       "a": "O texto nomeia outra necessidade física.",
-      "c": "A necessidade citada prepara a tentação do pão.",
-      "d": "Medo não é citado neste versículo."
+      "b": "Medo não é citado neste versículo.",
+      "c": "A necessidade citada prepara a tentação do pão."
     },
     "hint": "Veja a palavra final do versículo.",
     "learningObjective": "Revisar o jejum de Jesus.",
@@ -7120,11 +7597,11 @@
       },
       {
         "id": "b",
-        "text": "nome"
+        "text": "sangue"
       },
       {
         "id": "c",
-        "text": "sangue"
+        "text": "nome"
       }
     ],
     "correctOptionId": "a",
@@ -7132,8 +7609,8 @@
     "evidenceSpan": "deu-lhes o poder de se tornarem filhos de Deus",
     "feedbackCorrect": "Receber e crer estão ligados a tornar-se filho de Deus.",
     "feedbackWrong": {
-      "b": "Nome é em quem eles creem, não o que recebem.",
-      "c": "Isso é quem recebe, não o resultado de crer."
+      "b": "Isso é quem recebe, não o resultado de crer.",
+      "c": "Nome é em quem eles creem, não o que recebem."
     },
     "hint": "Veja o presente dado a quem recebe.",
     "learningObjective": "Revisar o dom de filiação.",
@@ -7187,6 +7664,23 @@
     "learningObjective": "Ligar encarnação à eternidade do Verbo.",
     "evidence": [
       "João 1:1"
+    ],
+    "pairs": [
+      {
+        "left": "Verbo",
+        "right": "Estava com Deus no princípio",
+        "ref": "João 1:1"
+      },
+      {
+        "left": "Jordão",
+        "right": "Onde Jesus é batizado",
+        "ref": "Mateus 3:13"
+      },
+      {
+        "left": "Pedras",
+        "right": "Tentador manda virar pães",
+        "ref": "Mateus 4:3"
+      }
     ]
   },
   {
@@ -7204,24 +7698,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Satanás"
-      },
-      {
-        "id": "b",
         "text": "Ao Senhor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "culto"
+      },
+      {
+        "id": "c",
+        "text": "Satanás"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ao Senhor, seu Deus, adorarás",
     "feedbackCorrect": "A adoração final da tentação pertence só ao Senhor.",
     "feedbackWrong": {
-      "a": "Satanás pede adoração e é rejeitado.",
-      "c": "Culto é a ação devida, não a pessoa adorada."
+      "b": "Culto é a ação devida, não a pessoa adorada.",
+      "c": "Satanás pede adoração e é rejeitado."
     },
     "hint": "Procure o destinatário da adoração.",
     "learningObjective": "Revisar a adoração exclusiva.",
@@ -7366,29 +7860,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A voz do Pai surge só no deserto"
+        "text": "João conduz Jesus ao deserto"
       },
       {
         "id": "b",
-        "text": "O tentador duvida da identidade já declarada"
-      },
-      {
-        "id": "c",
         "text": "O batismo acontece depois da tentação"
       },
       {
+        "id": "c",
+        "text": "A voz do Pai surge só no deserto"
+      },
+      {
         "id": "d",
-        "text": "João conduz Jesus ao deserto"
+        "text": "O tentador duvida da identidade já declarada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Se você é Filho de Deus",
     "feedbackCorrect": "O tentador questiona justamente o Filho declarado no Jordão.",
     "feedbackWrong": {
-      "a": "A voz é ouvida no batismo, em Mateus 3.",
-      "c": "A ordem é batismo primeiro, deserto depois.",
-      "d": "Quem conduz ao deserto é o Espírito."
+      "a": "Quem conduz ao deserto é o Espírito.",
+      "b": "A ordem é batismo primeiro, deserto depois.",
+      "c": "A voz é ouvida no batismo, em Mateus 3."
     },
     "hint": "Compare a frase do tentador com a voz.",
     "learningObjective": "Compreender o elo entre batismo e tentação.",
@@ -7531,6 +8025,23 @@
     "evidence": [
       "Mateus 4:4",
       "Deuteronômio 8:3"
+    ],
+    "pairs": [
+      {
+        "left": "João",
+        "right": "Testemunha da luz",
+        "ref": "João 1:6–7"
+      },
+      {
+        "left": "Espírito",
+        "right": "Desce como pomba sobre Jesus",
+        "ref": "Mateus 3:16"
+      },
+      {
+        "left": "Anjos",
+        "right": "Servem Jesus depois da tentação",
+        "ref": "Mateus 4:11"
+      }
     ]
   },
   {
@@ -7548,24 +8059,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Veio para"
-      },
-      {
-        "id": "b",
         "text": "não o receberam"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "era seu"
+      },
+      {
+        "id": "c",
+        "text": "Veio para"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas os seus não o receberam",
     "feedbackCorrect": "A vinda aos seus encontra rejeição, antes do contraste da fé.",
     "feedbackWrong": {
-      "a": "Isso inicia a vinda, não a reação.",
-      "c": "Isso indica posse, não a resposta deles."
+      "b": "Isso indica posse, não a resposta deles.",
+      "c": "Isso inicia a vinda, não a reação."
     },
     "hint": "Procure a resposta negativa dos seus.",
     "learningObjective": "Revisar a rejeição do Verbo.",
@@ -7670,23 +8181,23 @@
     "options": [
       {
         "id": "a",
-        "text": "filhos de Deus"
+        "text": "no seu nome"
       },
       {
         "id": "b",
-        "text": "no seu nome"
+        "text": "filhos de Deus"
       },
       {
         "id": "c",
         "text": "quantos o receberam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "poder de se tornarem filhos de Deus",
     "feedbackCorrect": "Crer no nome está ligado a tornar-se filho de Deus.",
     "feedbackWrong": {
-      "b": "Isso é o objeto da fé, não o resultado dela.",
+      "a": "Isso é o objeto da fé, não o resultado dela.",
       "c": "Isso é quem recebe, não o resultado de crer."
     },
     "hint": "Procure o resultado de receber e crer.",
@@ -7710,28 +8221,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Pai abandona Jesus no deserto"
+        "text": "Espírito tenta Jesus no deserto"
       },
       {
         "id": "b",
-        "text": "Filho declarado permanece fiel na prova"
+        "text": "Pai abandona Jesus no deserto"
       },
       {
         "id": "c",
-        "text": "Espírito tenta Jesus no deserto"
+        "text": "Filho declarado permanece fiel na prova"
       },
       {
         "id": "d",
         "text": "Filho se define só após vencer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Este é o meu Filho amado, em quem me agrado",
     "feedbackCorrect": "Declarado Filho, Jesus é conduzido pelo Espírito e não cede.",
     "feedbackWrong": {
-      "a": "O Espírito conduz, o Pai já declarou seu agrado.",
-      "c": "Quem tenta é o diabo; o Espírito conduz.",
+      "a": "Quem tenta é o diabo; o Espírito conduz.",
+      "b": "O Espírito conduz, o Pai já declarou seu agrado.",
       "d": "A declaração vem antes da prova do deserto."
     },
     "hint": "Junte voz do Pai e condução do Espírito.",
@@ -7804,7 +8315,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vontade"
+        "text": "justiça"
       },
       {
         "id": "b",
@@ -7812,16 +8323,16 @@
       },
       {
         "id": "c",
-        "text": "justiça"
+        "text": "vontade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "assim nos convém cumprir toda a justiça",
     "feedbackCorrect": "Mesmo sem precisar, Jesus entra no caminho justo por obediência.",
     "feedbackWrong": {
-      "a": "Vontade não é o substantivo usado aqui.",
-      "b": "Batismo é o ato, não o que se cumpre segundo ele."
+      "b": "Batismo é o ato, não o que se cumpre segundo ele.",
+      "c": "Vontade não é o substantivo usado aqui."
     },
     "hint": "Veja o alvo no fim da resposta.",
     "learningObjective": "Lembrar o cumprimento na obediência.",
@@ -7876,6 +8387,28 @@
     "evidence": [
       "Mateus 4:11",
       "Hebreus 4:15"
+    ],
+    "pairs": [
+      {
+        "left": "Voz dos céus",
+        "right": "Diz que se agrada de Jesus",
+        "ref": "Mateus 3:17"
+      },
+      {
+        "left": "Cidade Santa",
+        "right": "Tentação no alto do templo",
+        "ref": "Mateus 4:5"
+      },
+      {
+        "left": "Luz",
+        "right": "A verdadeira, vinda ao mundo",
+        "ref": "João 1:9"
+      },
+      {
+        "left": "Filhos",
+        "right": "Nascidos de Deus, não da carne",
+        "ref": "João 1:12–13"
+      }
     ]
   },
   {
@@ -7897,11 +8430,11 @@
       },
       {
         "id": "b",
-        "text": "por enquanto"
+        "text": "convém"
       },
       {
         "id": "c",
-        "text": "convém"
+        "text": "por enquanto"
       }
     ],
     "correctOptionId": "a",
@@ -7909,8 +8442,8 @@
     "evidenceSpan": "Então, ele o permitiu",
     "feedbackCorrect": "Após a explicação de Jesus, João permite o batismo.",
     "feedbackWrong": {
-      "b": "Isso marca o momento, não a concordância.",
-      "c": "Isso é o motivo de Jesus, não a ação de João."
+      "b": "Isso é o motivo de Jesus, não a ação de João.",
+      "c": "Isso marca o momento, não a concordância."
     },
     "hint": "Procure a ação final de João Batista.",
     "learningObjective": "Revisar a concordância de João.",
@@ -8019,20 +8552,20 @@
       },
       {
         "id": "b",
-        "text": "outro trinta"
+        "text": "boa terra"
       },
       {
         "id": "c",
-        "text": "boa terra"
+        "text": "outro trinta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E outra caiu em boa terra e produziu fruto",
     "feedbackCorrect": "Só a boa terra é ligada ao fruto na parábola.",
     "feedbackWrong": {
       "a": "Isso mede o fruto, não indica o solo.",
-      "b": "Isso também mede quantidade produzida."
+      "c": "Isso também mede quantidade produzida."
     },
     "hint": "Procure o solo ligado ao fruto.",
     "learningObjective": "Revisar a boa terra frutífera.",
@@ -8055,15 +8588,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Como festa sem convidados"
+        "text": "Como exército preparado"
       },
       {
         "id": "b",
-        "text": "Como alunos sem perguntas"
+        "text": "Como festa sem convidados"
       },
       {
         "id": "c",
-        "text": "Como exército preparado"
+        "text": "Como alunos sem perguntas"
       },
       {
         "id": "d",
@@ -8075,9 +8608,9 @@
     "evidenceSpan": "pois eram como ovelhas sem pastor",
     "feedbackCorrect": "A comparação mostra gente sem guia diante de Jesus.",
     "feedbackWrong": {
-      "a": "A imagem usada é de rebanho sem guia.",
-      "b": "Eles recebem ensino, não são descritos assim.",
-      "c": "Não há imagem militar nesta cena."
+      "a": "Não há imagem militar nesta cena.",
+      "b": "A imagem usada é de rebanho sem guia.",
+      "c": "Eles recebem ensino, não são descritos assim."
     },
     "hint": "Veja a comparação após a compaixão.",
     "learningObjective": "Revisar a condição da multidão.",
@@ -8195,7 +8728,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra ouvida se perde"
+        "text": "Coração duro frutifica"
       },
       {
         "id": "b",
@@ -8203,7 +8736,7 @@
       },
       {
         "id": "c",
-        "text": "Coração duro frutifica"
+        "text": "Palavra ouvida se perde"
       }
     ],
     "correctOptionId": "b",
@@ -8211,13 +8744,30 @@
     "evidenceSpan": "aquele que ouve a palavra e a compreende",
     "feedbackCorrect": "A boa terra frutifica porque ouve e compreende a palavra.",
     "feedbackWrong": {
-      "a": "Perder a palavra é o solo do caminho.",
-      "c": "Coração endurecido não ouve nem entende."
+      "a": "Coração endurecido não ouve nem entende.",
+      "c": "Perder a palavra é o solo do caminho."
     },
     "hint": "Veja a marca da boa terra.",
     "learningObjective": "Ligar a palavra ao fruto.",
     "evidence": [
       "Mateus 13:23"
+    ],
+    "pairs": [
+      {
+        "left": "Mansos",
+        "right": "Herdarão a terra",
+        "ref": "Mateus 5:5"
+      },
+      {
+        "left": "Grão",
+        "right": "Produziu cem, sessenta ou trinta",
+        "ref": "Mateus 13:8"
+      },
+      {
+        "left": "Pães",
+        "right": "Jesus abençoou e partiu",
+        "ref": "Marcos 6:41"
+      }
     ]
   },
   {
@@ -8235,7 +8785,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vão olhar"
+        "text": "dois peixes"
       },
       {
         "id": "b",
@@ -8243,16 +8793,16 @@
       },
       {
         "id": "c",
-        "text": "dois peixes"
+        "text": "Vão olhar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cinco pães e dois peixes",
     "feedbackCorrect": "Dois peixes acompanhavam os cinco pães disponíveis.",
     "feedbackWrong": {
-      "a": "Isso é a ordem de Jesus, não a quantidade.",
-      "b": "Isso é a outra parte da resposta numérica."
+      "b": "Isso é a outra parte da resposta numérica.",
+      "c": "Isso é a ordem de Jesus, não a quantidade."
     },
     "hint": "Procure o segundo número da resposta.",
     "learningObjective": "Revisar os peixes disponíveis.",
@@ -8396,7 +8946,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir Jesus dispensa qualquer resposta"
+        "text": "Só multidões, nunca discípulos, ouvem"
       },
       {
         "id": "b",
@@ -8408,7 +8958,7 @@
       },
       {
         "id": "d",
-        "text": "Só multidões, nunca discípulos, ouvem"
+        "text": "Ouvir Jesus dispensa qualquer resposta"
       }
     ],
     "correctOptionId": "b",
@@ -8416,9 +8966,9 @@
     "evidenceSpan": "Quem tem ouvidos para ouvir, que ouça",
     "feedbackCorrect": "Nos dois ensinos, ouvir Jesus pede resposta de vida e fruto.",
     "feedbackWrong": {
-      "a": "A boa terra responde compreendendo e frutificando.",
+      "a": "Discípulos perguntam e recebem explicação.",
       "c": "Aos discípulos é dado conhecer os mistérios.",
-      "d": "Discípulos perguntam e recebem explicação."
+      "d": "A boa terra responde compreendendo e frutificando."
     },
     "hint": "Veja o chamado aos ouvidos na parábola.",
     "learningObjective": "Compreender o ouvir que responde.",
@@ -8490,23 +9040,23 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
+        "text": "pães"
       },
       {
         "id": "b",
-        "text": "pães"
+        "text": "olhos"
       },
       {
         "id": "c",
         "text": "peixes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "erguendo os olhos ao céu, abençoou-os",
     "feedbackCorrect": "Antes de partir, Jesus olha ao céu e abençoa o alimento.",
     "feedbackWrong": {
-      "b": "Pães são tomados e partidos, não erguidos assim.",
+      "a": "Pães são tomados e partidos, não erguidos assim.",
       "c": "Peixes são repartidos entre todos depois."
     },
     "hint": "Veja o gesto antes da bênção.",
@@ -8542,26 +9092,43 @@
       },
       {
         "id": "b",
-        "text": "Mansos ficam sem herança"
+        "text": "Mansos recebem a terra"
       },
       {
         "id": "c",
-        "text": "Mansos recebem a terra"
+        "text": "Mansos ficam sem herança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os mansos, porque herdarão a terra",
     "feedbackCorrect": "Jesus retoma a promessa do salmo aos mansos.",
     "feedbackWrong": {
       "a": "A promessa é justamente aos mansos.",
-      "b": "Os dois textos prometem herança aos mansos."
+      "c": "Os dois textos prometem herança aos mansos."
     },
     "hint": "Compare os herdeiros nos dois textos.",
     "learningObjective": "Relacionar Sermão e salmo.",
     "evidence": [
       "Mateus 5:5",
       "Salmos 37:11"
+    ],
+    "pairs": [
+      {
+        "left": "Cidade no monte",
+        "right": "Não pode ficar escondida",
+        "ref": "Mateus 5:14"
+      },
+      {
+        "left": "Ovelhas",
+        "right": "Jesus tem compaixão e ensina",
+        "ref": "Marcos 6:34"
+      },
+      {
+        "left": "Sol",
+        "right": "Secou o que não tinha raiz",
+        "ref": "Mateus 13:6"
+      }
     ]
   },
   {
@@ -8702,24 +9269,24 @@
     "options": [
       {
         "id": "a",
-        "text": "verão a Deus"
-      },
-      {
-        "id": "b",
         "text": "puros de coração"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Bem-aventurados"
+      },
+      {
+        "id": "c",
+        "text": "verão a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois verão a Deus",
     "feedbackCorrect": "A promessa aos puros aponta para a visão de Deus.",
     "feedbackWrong": {
-      "b": "Isso é a condição, não a promessa final.",
-      "c": "Isso anuncia felicidade, não o que verão."
+      "a": "Isso é a condição, não a promessa final.",
+      "b": "Isso anuncia felicidade, não o que verão."
     },
     "hint": "Procure a promessa no fim da frase.",
     "learningObjective": "Sustentar a promessa aos puros.",
@@ -8742,7 +9309,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Reino é só discurso sem prática"
+        "text": "Fruto vem sem ouvir a palavra"
       },
       {
         "id": "b",
@@ -8750,7 +9317,7 @@
       },
       {
         "id": "c",
-        "text": "Fruto vem sem ouvir a palavra"
+        "text": "Reino é só discurso sem prática"
       },
       {
         "id": "d",
@@ -8762,9 +9329,9 @@
     "evidenceSpan": "Bem-aventurados os humildes de espírito",
     "feedbackCorrect": "Valores, palavra frutífera e compaixão descrevem o mesmo reino.",
     "feedbackWrong": {
-      "a": "Ensino, fruto e alimento mostram prática real.",
+      "a": "A boa terra frutifica ouvindo e compreendendo.",
       "b": "Jesus ensina antes de alimentar a multidão.",
-      "c": "A boa terra frutifica ouvindo e compreendendo."
+      "c": "Ensino, fruto e alimento mostram prática real."
     },
     "hint": "Junte monte, parábola e multidão alimentada.",
     "learningObjective": "Escolher a leitura do bloco.",
@@ -8836,24 +9403,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alimentar-lhes"
-      },
-      {
-        "id": "b",
         "text": "ensinar-lhes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "despedir-lhes"
+      },
+      {
+        "id": "c",
+        "text": "alimentar-lhes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e começou a ensinar-lhes muitas coisas",
     "feedbackCorrect": "Compaixão leva primeiro ao ensino de ovelhas sem pastor.",
     "feedbackWrong": {
-      "a": "Alimentar vem depois, com pães e peixes.",
-      "c": "Despedir era a sugestão dos discípulos."
+      "b": "Despedir era a sugestão dos discípulos.",
+      "c": "Alimentar vem depois, com pães e peixes."
     },
     "hint": "Veja a ação logo após a compaixão.",
     "learningObjective": "Lembrar ensino antes do alimento.",
@@ -8884,30 +9451,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra sem coração frutifica"
-      },
-      {
-        "id": "b",
         "text": "Coração bom frutifica ouvindo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Solo duro produz fruto"
+      },
+      {
+        "id": "c",
+        "text": "Palavra sem coração frutifica"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aquele que ouve a palavra e a compreende",
     "feedbackCorrect": "Lucas liga fruto ao coração bom que retém a palavra ouvida.",
     "feedbackWrong": {
-      "a": "Nos dois, o coração acolhedor é decisivo.",
-      "c": "Solo duro perde ou sufoca a palavra."
+      "b": "Solo duro perde ou sufoca a palavra.",
+      "c": "Nos dois, o coração acolhedor é decisivo."
     },
     "hint": "Compare o coração da boa terra.",
     "learningObjective": "Ligar a boa terra entre evangelhos.",
     "evidence": [
       "Mateus 13:23",
       "Lucas 8:15"
+    ],
+    "pairs": [
+      {
+        "left": "Sal",
+        "right": "Inútil quando perde o sabor",
+        "ref": "Mateus 5:13"
+      },
+      {
+        "left": "Espinhos",
+        "right": "Sufocam a palavra",
+        "ref": "Mateus 13:22"
+      },
+      {
+        "left": "Boa terra",
+        "right": "Ouve, compreende e frutifica",
+        "ref": "Mateus 13:23"
+      },
+      {
+        "left": "Dois peixes",
+        "right": "Repartidos entre todos",
+        "ref": "Marcos 6:41"
+      }
     ]
   },
   {
@@ -9047,11 +9636,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cima para baixo"
+        "text": "duas partes"
       },
       {
         "id": "b",
-        "text": "duas partes"
+        "text": "cima para baixo"
       },
       {
         "id": "c",
@@ -9063,8 +9652,8 @@
     "evidenceSpan": "E o véu do templo rasgou-se em duas partes",
     "feedbackCorrect": "O rasgo do véu acompanha a morte de Jesus no relato.",
     "feedbackWrong": {
-      "a": "Isso é a direção do rasgo.",
-      "b": "Isso é como se rasgou, não o que se rasgou."
+      "a": "Isso é como se rasgou, não o que se rasgou.",
+      "b": "Isso é a direção do rasgo."
     },
     "hint": "Procure o objeto que sofre a ação.",
     "learningObjective": "Revisar o véu rasgado.",
@@ -9087,11 +9676,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Quebrou a pedra em pedaços"
+        "text": "Selou a pedra com os guardas"
       },
       {
         "id": "b",
-        "text": "Selou a pedra com os guardas"
+        "text": "Quebrou a pedra em pedaços"
       },
       {
         "id": "c",
@@ -9107,8 +9696,8 @@
     "evidenceSpan": "rolou a pedra da entrada e sentou-se sobre ela",
     "feedbackCorrect": "O anjo rola a pedra e senta-se sobre ela diante dos guardas.",
     "feedbackWrong": {
-      "a": "A pedra é rolada, não quebrada no texto.",
-      "b": "Selar seria fechar, o contrário do gesto.",
+      "a": "Selar seria fechar, o contrário do gesto.",
+      "b": "A pedra é rolada, não quebrada no texto.",
       "d": "As mulheres veem o sepulcro aberto depois."
     },
     "hint": "Veja o gesto do anjo ao descer.",
@@ -9179,24 +9768,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vinagre"
+        "text": "brado"
       },
       {
         "id": "b",
-        "text": "esponja"
+        "text": "vinagre"
       },
       {
         "id": "c",
-        "text": "brado"
+        "text": "esponja"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E Jesus, soltando um grande brado, expirou",
     "feedbackCorrect": "Um grande brado precede a morte de Jesus no relato.",
     "feedbackWrong": {
-      "a": "Vinagre foi oferecido antes, em uma esponja.",
-      "b": "Esponja foi o meio de oferecer bebida."
+      "b": "Vinagre foi oferecido antes, em uma esponja.",
+      "c": "Esponja foi o meio de oferecer bebida."
     },
     "hint": "Veja o som final de Jesus.",
     "learningObjective": "Revisar o brado final.",
@@ -9227,7 +9816,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sepulcro guarda o corpo"
+        "text": "Entrega termina em vida"
       },
       {
         "id": "b",
@@ -9235,21 +9824,38 @@
       },
       {
         "id": "c",
-        "text": "Entrega termina em vida"
+        "text": "Sepulcro guarda o corpo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não está aqui, pois já ressuscitou",
     "feedbackCorrect": "Quem se entregou na cruz é anunciado vivo no sepulcro.",
     "feedbackWrong": {
-      "a": "Ele não está mais no lugar do corpo.",
-      "b": "A ressurreição honra, não apaga, a entrega."
+      "b": "A ressurreição honra, não apaga, a entrega.",
+      "c": "Ele não está mais no lugar do corpo."
     },
     "hint": "Ligue cruz e sepulcro vazio.",
     "learningObjective": "Ligar entrega e ressurreição.",
     "evidence": [
       "Mateus 28:6"
+    ],
+    "pairs": [
+      {
+        "left": "Cálice",
+        "right": "Nova aliança derramada por vocês",
+        "ref": "Lucas 22:20"
+      },
+      {
+        "left": "Gólgota",
+        "right": "Lugar da Caveira",
+        "ref": "Marcos 15:22"
+      },
+      {
+        "left": "Sepulcro",
+        "right": "Saíram com medo e grande alegria",
+        "ref": "Mateus 28:8"
+      }
     ]
   },
   {
@@ -9271,20 +9877,20 @@
       },
       {
         "id": "b",
-        "text": "dado graças"
+        "text": "de mim"
       },
       {
         "id": "c",
-        "text": "de mim"
+        "text": "dado graças"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "façam isto em memória de mim",
     "feedbackCorrect": "A ceia guarda a memória da entrega de Jesus.",
     "feedbackWrong": {
       "a": "Isso indica quem recebe o pão.",
-      "b": "Isso é a gratidão antes de partir o pão."
+      "c": "Isso é a gratidão antes de partir o pão."
     },
     "hint": "Procure a pessoa lembrada no gesto.",
     "learningObjective": "Revisar a memória da ceia.",
@@ -9388,24 +9994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Galileia"
+        "text": "discípulos"
       },
       {
         "id": "b",
-        "text": "depressa"
+        "text": "Galileia"
       },
       {
         "id": "c",
-        "text": "discípulos"
+        "text": "depressa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vão depressa e digam aos seus discípulos",
     "feedbackCorrect": "O anúncio da ressurreição é urgente para os discípulos.",
     "feedbackWrong": {
-      "a": "Isso é o destino do encontro.",
-      "c": "Isso é quem deve ouvir, não a pressa."
+      "a": "Isso é quem deve ouvir, não a pressa.",
+      "b": "Isso é o destino do encontro."
     },
     "hint": "Procure o advérbio de urgência.",
     "learningObjective": "Reconhecer a urgência do anúncio.",
@@ -9428,29 +10034,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A cruz cancela o sentido da ceia"
+        "text": "A ceia interpreta a morte que virá"
       },
       {
         "id": "b",
-        "text": "A ceia substitui qualquer entrega real"
-      },
-      {
-        "id": "c",
         "text": "O cálice fala só de uma festa futura"
       },
       {
+        "id": "c",
+        "text": "A cruz cancela o sentido da ceia"
+      },
+      {
         "id": "d",
-        "text": "A ceia interpreta a morte que virá"
+        "text": "A ceia substitui qualquer entrega real"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que é entregue por vocês",
     "feedbackCorrect": "Corpo entregue e sangue derramado antecipam a cruz.",
     "feedbackWrong": {
-      "a": "A cruz cumpre o que a ceia anuncia.",
-      "b": "A entrega é real e acontece na cruz depois.",
-      "c": "O futuro do reino existe, mas a fala é da entrega."
+      "b": "O futuro do reino existe, mas a fala é da entrega.",
+      "c": "A cruz cumpre o que a ceia anuncia.",
+      "d": "A entrega é real e acontece na cruz depois."
     },
     "hint": "Junte corpo entregue e sangue derramado.",
     "learningObjective": "Compreender ceia como interpretação.",
@@ -9521,11 +10127,11 @@
     "options": [
       {
         "id": "a",
-        "text": "alegria"
+        "text": "medo"
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "alegria"
       },
       {
         "id": "c",
@@ -9537,8 +10143,8 @@
     "evidenceSpan": "Então, Jesus lhes disse: Não temais",
     "feedbackCorrect": "O Jesus vivo repete a calma do anjo às mulheres.",
     "feedbackWrong": {
-      "a": "Alegria elas já têm ao correr do sepulcro.",
-      "b": "A palavra usada por Jesus é o verbo desta opção vizinha."
+      "a": "A palavra usada por Jesus é o verbo desta opção vizinha.",
+      "b": "Alegria elas já têm ao correr do sepulcro."
     },
     "hint": "Veja a primeira fala de Jesus a elas.",
     "learningObjective": "Compreender a calma do Ressuscitado.",
@@ -9569,30 +10175,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Nenhuma aliança futura"
-      },
-      {
-        "id": "b",
         "text": "Nova aliança prometida e selada"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Aliança antiga repetida igual"
+      },
+      {
+        "id": "c",
+        "text": "Nenhuma aliança futura"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
     "feedbackCorrect": "Jeremias prometeu; Jesus anuncia a aliança no seu sangue.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de aliança por vir e cumprida.",
-      "c": "Nova indica cumprimento, não repetição igual."
+      "b": "Nova indica cumprimento, não repetição igual.",
+      "c": "Os dois textos falam de aliança por vir e cumprida."
     },
     "hint": "Compare o nome da aliança.",
     "learningObjective": "Relacionar promessa e ceia.",
     "evidence": [
       "Lucas 22:20",
       "Jeremias 31:31"
+    ],
+    "pairs": [
+      {
+        "left": "Eloí",
+        "right": "Meu Deus, por que me desamparaste",
+        "ref": "Marcos 15:34"
+      },
+      {
+        "left": "Pedra",
+        "right": "Rolada por um anjo do Senhor",
+        "ref": "Mateus 28:2"
+      },
+      {
+        "left": "Pão",
+        "right": "Isto é o meu corpo",
+        "ref": "Lucas 22:19"
+      }
     ]
   },
   {
@@ -9610,23 +10233,23 @@
     "options": [
       {
         "id": "a",
-        "text": "uma esponja"
+        "text": "uma cana"
       },
       {
         "id": "b",
-        "text": "uma cana"
+        "text": "uma esponja"
       },
       {
         "id": "c",
         "text": "beber"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "embeber uma esponja em vinagre",
     "feedbackCorrect": "A esponja embebida é levantada a Jesus na cruz.",
     "feedbackWrong": {
-      "b": "A cana sustenta a esponja, não é embebida.",
+      "a": "A cana sustenta a esponja, não é embebida.",
       "c": "Beber é a finalidade, não o objeto embebido."
     },
     "hint": "Procure o objeto molhado no vinagre.",
@@ -9731,7 +10354,7 @@
     "options": [
       {
         "id": "a",
-        "text": "o partiu"
+        "text": "em memória"
       },
       {
         "id": "b",
@@ -9739,7 +10362,7 @@
       },
       {
         "id": "c",
-        "text": "em memória"
+        "text": "o partiu"
       }
     ],
     "correctOptionId": "b",
@@ -9747,8 +10370,8 @@
     "evidenceSpan": "que é entregue por vocês",
     "feedbackCorrect": "O corpo de Jesus é entregue em favor dos discípulos.",
     "feedbackWrong": {
-      "a": "Partir é o gesto com o pão, não a finalidade.",
-      "c": "Isso é a ordem de lembrar, não a entrega."
+      "a": "Isso é a ordem de lembrar, não a entrega.",
+      "c": "Partir é o gesto com o pão, não a finalidade."
     },
     "hint": "Procure a finalidade da entrega.",
     "learningObjective": "Sustentar a entrega por outros.",
@@ -9771,29 +10394,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ceia sem cruz e cruz sem vida"
+        "text": "Entregue por nós e vivo para sempre"
       },
       {
         "id": "b",
-        "text": "Ressurreição apaga a entrega passada"
-      },
-      {
-        "id": "c",
         "text": "Centurião e anjo contam mentiras"
       },
       {
+        "id": "c",
+        "text": "Ressurreição apaga a entrega passada"
+      },
+      {
         "id": "d",
-        "text": "Entregue por nós e vivo para sempre"
+        "text": "Ceia sem cruz e cruz sem vida"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
     "feedbackCorrect": "A entrega anunciada se cumpre na cruz e vence no sepulcro vazio.",
     "feedbackWrong": {
-      "a": "Os três momentos se interpretam mutuamente.",
-      "b": "O vivo continua sendo o que se entregou.",
-      "c": "Centurião confessa e anjo anuncia a verdade."
+      "b": "Centurião confessa e anjo anuncia a verdade.",
+      "c": "O vivo continua sendo o que se entregou.",
+      "d": "Os três momentos se interpretam mutuamente."
     },
     "hint": "Junte os três momentos finais.",
     "learningObjective": "Escolher a leitura do desafio final.",
@@ -9869,20 +10492,20 @@
       },
       {
         "id": "b",
-        "text": "Escritura"
+        "text": "sorte"
       },
       {
         "id": "c",
-        "text": "sorte"
+        "text": "Escritura"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E cumpriu-se a Escritura que diz",
     "feedbackCorrect": "A cruz entre ladrões é lida como Escritura cumprida.",
     "feedbackWrong": {
       "a": "Acusação foi o letreiro sobre Jesus.",
-      "c": "Sorte foi lançada sobre as vestes dele."
+      "b": "Sorte foi lançada sobre as vestes dele."
     },
     "hint": "Veja o que o narrador declara cumprido.",
     "learningObjective": "Lembrar o cumprimento na cruz.",
@@ -9913,23 +10536,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Ressuscitado como primícias vivas"
+        "text": "Anúncio sem corpo vazio"
       },
       {
         "id": "b",
-        "text": "Anúncio sem corpo vazio"
+        "text": "Ressuscitado como primícias vivas"
       },
       {
         "id": "c",
         "text": "Morte como última palavra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não está aqui, pois já ressuscitou",
     "feedbackCorrect": "Paulo chama Cristo ressuscitado de primícias dos que dormem.",
     "feedbackWrong": {
-      "b": "O lugar vazio sustenta o anúncio do anjo.",
+      "a": "O lugar vazio sustenta o anúncio do anjo.",
       "c": "A ressurreição nega a última palavra da morte."
     },
     "hint": "Compare anúncio e confissão de Paulo.",
@@ -9937,6 +10560,28 @@
     "evidence": [
       "Mateus 28:6",
       "1 Coríntios 15:20"
+    ],
+    "pairs": [
+      {
+        "left": "Escritura",
+        "right": "Ele foi contado com os malfeitores",
+        "ref": "Marcos 15:28"
+      },
+      {
+        "left": "Terremoto",
+        "right": "Um anjo desceu do céu",
+        "ref": "Mateus 28:2"
+      },
+      {
+        "left": "Galileia",
+        "right": "Lá me verão",
+        "ref": "Mateus 28:10"
+      },
+      {
+        "left": "Cálice",
+        "right": "Nova aliança derramada por vocês",
+        "ref": "Lucas 22:20"
+      }
     ]
   },
   {

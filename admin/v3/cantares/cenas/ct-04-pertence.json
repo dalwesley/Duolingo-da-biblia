@@ -203,7 +203,7 @@
       "options": [
         {
           "id": "a",
-          "text": "os lírios"
+          "text": "seu rebanho"
         },
         {
           "id": "b",
@@ -211,7 +211,7 @@
         },
         {
           "id": "c",
-          "text": "seu rebanho"
+          "text": "os lírios"
         }
       ],
       "correctOptionId": "b",
@@ -219,8 +219,8 @@
       "evidenceSpan": "ele apascenta o seu rebanho entre os lírios",
       "feedbackCorrect": "Quem apascenta entre os lírios é o amado dela.",
       "feedbackWrong": {
-        "a": "Os lírios são o lugar, não quem apascenta.",
-        "c": "O rebanho é apascentado; quem apascenta é outra pessoa."
+        "a": "O rebanho é apascentado; quem apascenta é outra pessoa.",
+        "c": "Os lírios são o lugar, não quem apascenta."
       },
       "hint": "Procure quem faz a ação no fim do versículo.",
       "learningObjective": "Identificar quem apascenta entre os lírios.",
@@ -243,7 +243,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Frutos amargos"
+          "text": "Folhas secas"
         },
         {
           "id": "b",
@@ -251,21 +251,21 @@
         },
         {
           "id": "c",
-          "text": "Folhas secas"
+          "text": "Os seus figos"
         },
         {
           "id": "d",
-          "text": "Os seus figos"
+          "text": "Frutos amargos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A figueira começou a produzir os seus figos",
       "feedbackCorrect": "Os figos começando são um dos sinais da primavera no poema.",
       "feedbackWrong": {
-        "a": "O texto não fala de amargor; fala de começo de fruto.",
+        "a": "Folhas secas seriam sinal contrário ao da cena de primavera.",
         "b": "Quem está em flor são as videiras, não a figueira.",
-        "c": "Folhas secas seriam sinal contrário ao da cena de primavera."
+        "d": "O texto não fala de amargor; fala de começo de fruto."
       },
       "hint": "Leia o começo do versículo.",
       "learningObjective": "Observar um sinal da primavera no texto.",
@@ -333,23 +333,23 @@
       "options": [
         {
           "id": "a",
-          "text": "gazelas"
+          "text": "raposinhas"
         },
         {
           "id": "b",
-          "text": "raposinhas"
+          "text": "gazelas"
         },
         {
           "id": "c",
           "text": "pombas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "as raposinhas que devastam os vinhedos",
       "feedbackCorrect": "Pequenas, mas capazes de devastar a vinha que está em flor.",
       "feedbackWrong": {
-        "a": "As gazelas aparecem como imagem do amado, não como ameaça.",
+        "b": "As gazelas aparecem como imagem do amado, não como ameaça.",
         "c": "A pomba é imagem da amada, não do que devasta a vinha."
       },
       "hint": "Pense em bichos pequenos e espertos.",
@@ -381,24 +381,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amado: aparece só em Cantares 2:16"
-        },
-        {
-          "id": "b",
           "text": "Rebanho: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lírios: flor que aparece só em Cantares"
+        },
+        {
+          "id": "c",
+          "text": "Amado: aparece só em Cantares 2:16"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele apascenta o seu rebanho",
       "feedbackCorrect": "Rebanho aparece nos dois versos: o povo é o rebanho que o pastor cuida.",
       "feedbackWrong": {
-        "a": "Amado está só em Cantares 2:16. Procure a palavra que está nos dois versos.",
-        "c": "Lírios está só em Cantares 2:16. Procure a palavra que está nos dois versos."
+        "b": "Lírios está só em Cantares 2:16. Procure a palavra que está nos dois versos.",
+        "c": "Amado está só em Cantares 2:16. Procure a palavra que está nos dois versos."
       },
       "hint": "Quem o pastor cuida?",
       "learningObjective": "Ligar o pastor e seu rebanho em Cantares ao povo de Deus em Salmos.",
@@ -474,23 +474,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "rosto"
         },
         {
           "id": "b",
-          "text": "rosto"
+          "text": "porque"
         },
         {
           "id": "c",
           "text": "voz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque a tua voz é doce",
       "feedbackCorrect": "Essa palavra explica: a voz é doce e o rosto, amável.",
       "feedbackWrong": {
-        "b": "O rosto é parte do motivo; a ligação vem antes dele.",
+        "a": "O rosto é parte do motivo; a ligação vem antes dele.",
         "c": "A voz é o que ele quer ouvir; o motivo é introduzido depois."
       },
       "hint": "Procure a palavra que introduz o motivo.",
@@ -514,7 +514,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois de chamar para vir, ele pede rosto e voz"
+          "text": "O convite é cancelado por um pedido de distância"
         },
         {
           "id": "b",
@@ -522,20 +522,20 @@
         },
         {
           "id": "c",
-          "text": "O convite é cancelado por um pedido de distância"
+          "text": "Depois de chamar para vir, ele pede rosto e voz"
         },
         {
           "id": "d",
           "text": "A primavera termina e o convite perde o sentido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mostra-me o teu rosto, faze-me ouvir a tua voz",
       "feedbackCorrect": "O convite continua: vir, mostrar o rosto e deixar ouvir a voz.",
       "feedbackWrong": {
+        "a": "Não há cancelamento; o pedido aproxima ainda mais os dois.",
         "b": "Ele pede justamente para ouvir a voz dela.",
-        "c": "Não há cancelamento; o pedido aproxima ainda mais os dois.",
         "d": "As flores e os figos sustentam o convite, não o anulam."
       },
       "hint": "Siga o que ele pede depois de chamá-la.",
@@ -604,24 +604,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perfume"
+          "text": "fruto"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "perfume"
         },
         {
           "id": "c",
-          "text": "fruto"
+          "text": "sombra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as videiras em flor exalam seu perfume",
       "feedbackCorrect": "Até o ar da cena anuncia primavera: as videiras exalam seu perfume.",
       "feedbackWrong": {
-        "b": "Sombra não é citada; o que se espalha é um aroma.",
-        "c": "Fruto é o que a figueira começa a produzir, noutra parte."
+        "a": "Fruto é o que a figueira começa a produzir, noutra parte.",
+        "c": "Sombra não é citada; o que se espalha é um aroma."
       },
       "hint": "Pense no que se sente no ar.",
       "learningObjective": "Compreender o cenário de primavera do convite.",
@@ -652,24 +652,24 @@
       "options": [
         {
           "id": "a",
-          "text": "União de uma só carne"
-        },
-        {
-          "id": "b",
           "text": "Separação dos dois lados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vínculo só de palavras"
+        },
+        {
+          "id": "c",
+          "text": "União de uma só carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Meu amado é meu, e eu sou dele",
       "feedbackCorrect": "Gênesis fala de união total; Cantares a expressa como pertença mútua.",
       "feedbackWrong": {
-        "b": "Os dois textos aproximam os dois, não os separam.",
-        "c": "Uma só carne é mais que palavras: é vida unida."
+        "a": "Os dois textos aproximam os dois, não os separam.",
+        "b": "Uma só carne é mais que palavras: é vida unida."
       },
       "hint": "Veja como Gênesis descreve os dois.",
       "learningObjective": "Relacionar pertença mútua e união de Gênesis.",
@@ -749,11 +749,11 @@
         },
         {
           "id": "b",
-          "text": "volta"
+          "text": "montes"
         },
         {
           "id": "c",
-          "text": "montes"
+          "text": "volta"
         }
       ],
       "correctOptionId": "a",
@@ -761,8 +761,8 @@
       "evidenceSpan": "Até que o dia refresque",
       "feedbackCorrect": "Essa palavra abre o prazo: até o dia refrescar e as sombras fugirem.",
       "feedbackWrong": {
-        "b": "\"Volta\" é o pedido feito a ele; o limite vem antes.",
-        "c": "Os montes são o cenário do fim, não o limite de tempo."
+        "b": "Os montes são o cenário do fim, não o limite de tempo.",
+        "c": "\"Volta\" é o pedido feito a ele; o limite vem antes."
       },
       "hint": "Veja o que marca o prazo do pedido.",
       "learningObjective": "Sustentar com o texto o limite de tempo.",
@@ -785,11 +785,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A pertença é recíproca, dos dois lados"
+          "text": "Um possui e o outro apenas obedece"
         },
         {
           "id": "b",
-          "text": "Um possui e o outro apenas obedece"
+          "text": "Pertencer dispensa cuidar da vinha"
         },
         {
           "id": "c",
@@ -797,17 +797,17 @@
         },
         {
           "id": "d",
-          "text": "Pertencer dispensa cuidar da vinha"
+          "text": "A pertença é recíproca, dos dois lados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Meu amado é meu, e eu sou dele",
       "feedbackCorrect": "A mesma frase coloca os dois como um do outro, em reciprocidade.",
       "feedbackWrong": {
-        "b": "Não há um dono e um possuído; a frase é espelhada.",
-        "c": "Logo antes, ele pede para ouvir a voz dela, que é doce.",
-        "d": "Logo antes, o texto manda guardar a vinha das raposinhas."
+        "a": "Não há um dono e um possuído; a frase é espelhada.",
+        "b": "Logo antes, o texto manda guardar a vinha das raposinhas.",
+        "c": "Logo antes, ele pede para ouvir a voz dela, que é doce."
       },
       "hint": "Repare no espelho da frase.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -877,24 +877,24 @@
       "options": [
         {
           "id": "a",
-          "text": "deles"
+          "text": "dele"
         },
         {
           "id": "b",
-          "text": "dela"
+          "text": "deles"
         },
         {
           "id": "c",
-          "text": "dele"
+          "text": "dela"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e eu sou dele",
       "feedbackCorrect": "Ela se declara dele, assim como ele é dela: os dois lados se completam.",
       "feedbackWrong": {
-        "a": "O texto usa o singular: ela é de uma pessoa só.",
-        "b": "Ela não se declara de outra mulher; o par da frase é o amado."
+        "b": "O texto usa o singular: ela é de uma pessoa só.",
+        "c": "Ela não se declara de outra mulher; o par da frase é o amado."
       },
       "hint": "Veja o par da primeira metade da frase.",
       "learningObjective": "Lembrar o lado dela na pertença mútua.",
@@ -929,20 +929,20 @@
         },
         {
           "id": "b",
-          "text": "Pertença só de um lado"
+          "text": "Pertença mútua no casamento"
         },
         {
           "id": "c",
-          "text": "Pertença mútua no casamento"
+          "text": "Pertença só de um lado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu amado é meu, e eu sou dele",
       "feedbackCorrect": "Paulo ensina a mesma reciprocidade entre marido e mulher.",
       "feedbackWrong": {
         "a": "Os textos aproximam marido e mulher, não os distanciam.",
-        "b": "Nos dois textos, a pertença é dos dois lados."
+        "c": "Nos dois textos, a pertença é dos dois lados."
       },
       "hint": "Veja o que Paulo diz dos dois, e não só de um.",
       "learningObjective": "Ligar Cantares à pertença mútua em Paulo.",

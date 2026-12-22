@@ -203,24 +203,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Calebe"
-        },
-        {
-          "id": "b",
           "text": "Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "povo"
+        },
+        {
+          "id": "c",
+          "text": "Calebe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Calebe fez o povo silenciar diante de Moisés",
       "feedbackCorrect": "Calebe silencia o povo e chama todos a subirem confiantes.",
       "feedbackWrong": {
-        "b": "Moisés está presente, mas quem silencia o povo é outro.",
-        "c": "O povo é silenciado; procure quem age sobre ele."
+        "a": "Moisés está presente, mas quem silencia o povo é outro.",
+        "b": "O povo é silenciado; procure quem age sobre ele."
       },
       "hint": "Procure quem toma a palavra diante de Moisés.",
       "learningObjective": "Identificar Calebe na cena dos espias.",
@@ -243,7 +243,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente os sacerdotes da tribo"
+          "text": "Um homem, príncipe entre eles"
         },
         {
           "id": "b",
@@ -251,21 +251,21 @@
         },
         {
           "id": "c",
-          "text": "Todas as crianças da tribo"
+          "text": "Somente os sacerdotes da tribo"
         },
         {
           "id": "d",
-          "text": "Um homem, príncipe entre eles"
+          "text": "Todas as crianças da tribo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vocês enviarão um homem, sendo cada um príncipe entre eles",
       "feedbackCorrect": "Cada tribo envia um homem, líder entre os seus.",
       "feedbackWrong": {
-        "a": "Os enviados são príncipes das tribos, não só sacerdotes.",
         "b": "Moisés envia homens de Israel, um de cada tribo.",
-        "c": "O envio é de um homem por tribo, não das crianças."
+        "c": "Os enviados são príncipes das tribos, não só sacerdotes.",
+        "d": "O envio é de um homem por tribo, não das crianças."
       },
       "hint": "Conte quantos vão por tribo.",
       "learningObjective": "Observar como os espias são escolhidos.",
@@ -381,7 +381,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Calebe: só aparece em Números 13:30"
+          "text": "Temer: só aparece em Deuteronômio 1:21"
         },
         {
           "id": "b",
@@ -389,7 +389,7 @@
         },
         {
           "id": "c",
-          "text": "Temer: só aparece em Deuteronômio 1:21"
+          "text": "Calebe: só aparece em Números 13:30"
         }
       ],
       "correctOptionId": "b",
@@ -397,8 +397,8 @@
       "evidenceSpan": "Vamos subir e possuí-la",
       "feedbackCorrect": "Possuir aparece nos dois versos: o povo é chamado a subir e possuir a terra que Deus deu.",
       "feedbackWrong": {
-        "a": "Calebe está só em Números 13:30. Procure a palavra que está nos dois versos.",
-        "c": "Temer está só em Deuteronômio 1:21. Procure a palavra que está nos dois versos."
+        "a": "Temer está só em Deuteronômio 1:21. Procure a palavra que está nos dois versos.",
+        "c": "Calebe está só em Números 13:30. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o povo deve fazer com a terra.",
       "learningObjective": "Ligar o convite de Calebe a subir e possuir a terra ao mesmo convite em Deuteronômio.",
@@ -514,7 +514,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Confirma que o povo já subiu e venceu"
+          "text": "Contradiz Calebe olhando só a força inimiga"
         },
         {
           "id": "b",
@@ -522,21 +522,21 @@
         },
         {
           "id": "c",
-          "text": "Contradiz Calebe olhando só a força inimiga"
+          "text": "Repete a confiança de Calebe com outras palavras"
         },
         {
           "id": "d",
-          "text": "Repete a confiança de Calebe com outras palavras"
+          "text": "Confirma que o povo já subiu e venceu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não conseguiremos subir contra aquele povo",
       "feedbackCorrect": "Os outros espias olham a força inimiga e contradizem Calebe.",
       "feedbackWrong": {
-        "a": "Ninguém subiu ainda; a decisão está diante do povo.",
         "b": "Não há novo envio; há discordância do relatório.",
-        "d": "Eles dizem o contrário: não conseguiremos subir."
+        "c": "Eles dizem o contrário: não conseguiremos subir.",
+        "d": "Ninguém subiu ainda; a decisão está diante do povo."
       },
       "hint": "Compare o verbo subir nos dois versículos.",
       "learningObjective": "Relacionar os dois relatórios opostos.",
@@ -604,7 +604,7 @@
       "options": [
         {
           "id": "a",
-          "text": "voltar"
+          "text": "subir"
         },
         {
           "id": "b",
@@ -612,16 +612,16 @@
         },
         {
           "id": "c",
-          "text": "subir"
+          "text": "voltar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vamos subir e possuí-la",
       "feedbackCorrect": "Calebe propõe subir e possuir a terra, sem voltar atrás.",
       "feedbackWrong": {
-        "a": "Voltar é o contrário do chamado de Calebe.",
-        "b": "Ele não pede espera; chama a agir com confiança."
+        "b": "Ele não pede espera; chama a agir com confiança.",
+        "c": "Voltar é o contrário do chamado de Calebe."
       },
       "hint": "Pense no contrário de voltar atrás.",
       "learningObjective": "Compreender a resposta ativa de Calebe.",
@@ -652,11 +652,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés envia novos espias"
+          "text": "Calebe nega ter espiado"
         },
         {
           "id": "b",
-          "text": "Calebe nega ter espiado"
+          "text": "Moisés envia novos espias"
         },
         {
           "id": "c",
@@ -668,8 +668,8 @@
       "evidenceSpan": "Calebe fez o povo silenciar",
       "feedbackCorrect": "Anos depois, Calebe lembra quando Moisés o enviou a espiar a terra.",
       "feedbackWrong": {
-        "a": "Josué 14 olha para trás, para o envio já feito.",
-        "b": "Em Josué, Calebe conta justamente essa missão antiga."
+        "a": "Em Josué, Calebe conta justamente essa missão antiga.",
+        "b": "Josué 14 olha para trás, para o envio já feito."
       },
       "hint": "Veja quem conta a própria história em Josué.",
       "learningObjective": "Relacionar Calebe em Números e Josué.",
@@ -876,7 +876,7 @@
       "options": [
         {
           "id": "a",
-          "text": "perto"
+          "text": "forte"
         },
         {
           "id": "b",
@@ -884,16 +884,16 @@
         },
         {
           "id": "c",
-          "text": "forte"
+          "text": "perto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque é mais forte do que nós",
       "feedbackCorrect": "Os espias medem só a força inimiga e concluem que não dá.",
       "feedbackWrong": {
-        "a": "A comparação não é de distância, mas de força.",
-        "b": "O problema deles não é a distância da terra."
+        "b": "O problema deles não é a distância da terra.",
+        "c": "A comparação não é de distância, mas de força."
       },
       "hint": "Veja a comparação no fim do versículo.",
       "learningObjective": "Lembrar o argumento do medo dos espias.",
@@ -924,7 +924,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Falta de fé fecha a entrada"
+          "text": "Espiar dispensa confiar"
         },
         {
           "id": "b",
@@ -932,16 +932,16 @@
         },
         {
           "id": "c",
-          "text": "Espiar dispensa confiar"
+          "text": "Falta de fé fecha a entrada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não conseguiremos subir contra aquele povo",
       "feedbackCorrect": "Hebreus lê essa geração como quem não entrou por falta de fé.",
       "feedbackWrong": {
-        "b": "A terra era promessa de Deus desde 13:2.",
-        "c": "O relatório sem fé é justamente o problema em Hebreus."
+        "a": "O relatório sem fé é justamente o problema em Hebreus.",
+        "b": "A terra era promessa de Deus desde 13:2."
       },
       "hint": "Veja o motivo que Hebreus dá para não entrarem.",
       "learningObjective": "Ligar o medo dos espias à leitura de Hebreus.",

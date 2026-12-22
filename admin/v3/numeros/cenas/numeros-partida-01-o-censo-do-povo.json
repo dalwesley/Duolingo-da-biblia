@@ -207,7 +207,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nuvem"
+          "text": "tabernáculo"
         },
         {
           "id": "b",
@@ -215,16 +215,16 @@
         },
         {
           "id": "c",
-          "text": "tabernáculo"
+          "text": "nuvem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a nuvem o cobriu, ou seja, a tenda do Testemunho",
       "feedbackCorrect": "A nuvem cobriu o tabernáculo, a tenda do Testemunho.",
       "feedbackWrong": {
-        "a": "A nuvem é quem cobre; procure o que ela cobre.",
-        "b": "A tenda do Testemunho explica o nome, mas o texto primeiro diz o que foi erguido e coberto."
+        "b": "A tenda do Testemunho explica o nome, mas o texto primeiro diz o que foi erguido e coberto.",
+        "c": "A nuvem é quem cobre; procure o que ela cobre."
       },
       "hint": "Procure o que foi erguido naquele dia.",
       "learningObjective": "Identificar o tabernáculo sob a nuvem.",
@@ -247,29 +247,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos, nominalmente, cabeça por cabeça"
+          "text": "Somente os sacerdotes e levitas"
         },
         {
           "id": "b",
-          "text": "Apenas as crianças de cada família"
-        },
-        {
-          "id": "c",
           "text": "Apenas os chefes de cada tribo"
         },
         {
+          "id": "c",
+          "text": "Todos, nominalmente, cabeça por cabeça"
+        },
+        {
           "id": "d",
-          "text": "Somente os sacerdotes e levitas"
+          "text": "Apenas as crianças de cada família"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contando todos os homens, nominalmente, cabeça por cabeça",
       "feedbackCorrect": "A contagem alcança todos os homens, um por um, pelo nome.",
       "feedbackWrong": {
-        "b": "O censo conta os homens, cabeça por cabeça.",
-        "c": "Os chefes ajudam, mas a contagem é de todos os homens.",
-        "d": "O texto manda contar a congregação, não só sacerdotes."
+        "a": "O texto manda contar a congregação, não só sacerdotes.",
+        "b": "Os chefes ajudam, mas a contagem é de todos os homens.",
+        "d": "O censo conta os homens, cabeça por cabeça."
       },
       "hint": "Leia como a contagem é feita no fim do versículo.",
       "learningObjective": "Observar o alcance e o modo do censo.",
@@ -385,23 +385,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tenda: só aparece em Números 9:17"
+          "text": "Nuvem: a mesma palavra nos dois versículos"
         },
         {
           "id": "b",
-          "text": "Nuvem: a mesma palavra nos dois versículos"
+          "text": "Tenda: só aparece em Números 9:17"
         },
         {
           "id": "c",
           "text": "Caminho: só aparece em Neemias 9:19"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Sempre que a nuvem se erguia sobre a tenda",
       "feedbackCorrect": "Nuvem aparece nos dois versos: a coluna de nuvem guiava o povo pelo caminho.",
       "feedbackWrong": {
-        "a": "Tenda está só em Números 9:17. Procure a palavra que está nos dois versos.",
+        "b": "Tenda está só em Números 9:17. Procure a palavra que está nos dois versos.",
         "c": "Caminho está só em Neemias 9:19. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que se move junto com o povo.",
@@ -478,7 +478,7 @@
       "options": [
         {
           "id": "a",
-          "text": "acampamento"
+          "text": "partiam"
         },
         {
           "id": "b",
@@ -486,7 +486,7 @@
         },
         {
           "id": "c",
-          "text": "partiam"
+          "text": "acampamento"
         }
       ],
       "correctOptionId": "b",
@@ -494,8 +494,8 @@
       "evidenceSpan": "Conforme o mandado do Senhor",
       "feedbackCorrect": "Partir e acampar acontecem conforme o mandado do Senhor.",
       "feedbackWrong": {
-        "a": "Acampamento é um dos movimentos, não a ligação com o mandado.",
-        "c": "Partir é um dos movimentos; a ligação com Deus vem antes."
+        "a": "Partir é um dos movimentos; a ligação com Deus vem antes.",
+        "c": "Acampamento é um dos movimentos, não a ligação com o mandado."
       },
       "hint": "Procure a palavra que liga os dois movimentos à ordem do Senhor.",
       "learningObjective": "Reconhecer o que liga a marcha ao mandado de Deus.",
@@ -518,11 +518,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés decide o ritmo sem ouvir a Deus"
+          "text": "O povo parte por vontade própria e para por cansaço"
         },
         {
           "id": "b",
-          "text": "O povo parte por vontade própria e para por cansaço"
+          "text": "Moisés decide o ritmo sem ouvir a Deus"
         },
         {
           "id": "c",
@@ -538,8 +538,8 @@
       "evidenceSpan": "Conforme o mandado do Senhor, os filhos de Israel partiam",
       "feedbackCorrect": "Os dois movimentos, partir e acampar, obedecem à direção de Deus.",
       "feedbackWrong": {
-        "a": "A instrução vem do Senhor por meio de Moisés (9:23).",
-        "b": "O texto liga os dois movimentos ao mandado, não ao cansaço.",
+        "a": "O texto liga os dois movimentos ao mandado, não ao cansaço.",
+        "b": "A instrução vem do Senhor por meio de Moisés (9:23).",
         "d": "A nuvem parada também manda: o povo fica acampado."
       },
       "hint": "Veja a quem os dois movimentos obedecem.",
@@ -612,11 +612,11 @@
         },
         {
           "id": "b",
-          "text": "voltavam"
+          "text": "ficavam"
         },
         {
           "id": "c",
-          "text": "ficavam"
+          "text": "voltavam"
         }
       ],
       "correctOptionId": "a",
@@ -624,8 +624,8 @@
       "evidenceSpan": "os filhos de Israel partiam",
       "feedbackCorrect": "Conforme o mandado, o povo partia; conforme o mandado, acampava.",
       "feedbackWrong": {
-        "b": "O texto não fala de voltar, mas do movimento de saída.",
-        "c": "Ficar descreve a espera, não o movimento pareado com acampar."
+        "b": "Ficar descreve a espera, não o movimento pareado com acampar.",
+        "c": "O texto não fala de voltar, mas do movimento de saída."
       },
       "hint": "Veja o primeiro movimento citado no versículo.",
       "learningObjective": "Compreender que partir também é obediência.",
@@ -656,7 +656,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A nuvem esconde a tenda"
+          "text": "O povo foge do deserto"
         },
         {
           "id": "b",
@@ -664,7 +664,7 @@
         },
         {
           "id": "c",
-          "text": "O povo foge do deserto"
+          "text": "A nuvem esconde a tenda"
         }
       ],
       "correctOptionId": "b",
@@ -672,8 +672,8 @@
       "evidenceSpan": "a nuvem se erguia sobre a tenda",
       "feedbackCorrect": "Nos dois textos, quando a nuvem se levanta, Israel parte.",
       "feedbackWrong": {
-        "a": "A nuvem não esconde: ela sinaliza a hora de partir.",
-        "c": "Não é fuga; é marcha guiada por Deus."
+        "a": "Não é fuga; é marcha guiada por Deus.",
+        "c": "A nuvem não esconde: ela sinaliza a hora de partir."
       },
       "hint": "Compare o que acontece quando a nuvem se levanta.",
       "learningObjective": "Relacionar a nuvem guia em Êxodo e Números.",
@@ -749,24 +749,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cumpriam"
+          "text": "partiam"
         },
         {
           "id": "b",
-          "text": "alojavam"
+          "text": "cumpriam"
         },
         {
           "id": "c",
-          "text": "partiam"
+          "text": "alojavam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cumpriam seu dever em relação ao Senhor",
       "feedbackCorrect": "O povo cumpria seu dever para com o Senhor, ao partir e ao acampar.",
       "feedbackWrong": {
-        "b": "Alojar-se é um movimento; procure o verbo do dever.",
-        "c": "Partir é um movimento; a obediência aparece no verbo seguinte."
+        "a": "Partir é um movimento; a obediência aparece no verbo seguinte.",
+        "c": "Alojar-se é um movimento; procure o verbo do dever."
       },
       "hint": "Procure perto do fim do versículo.",
       "learningObjective": "Sustentar com o texto a obediência do povo.",
@@ -789,7 +789,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar o povo prova confiança só em números"
+          "text": "O censo apaga as famílias dentro da multidão"
         },
         {
           "id": "b",
@@ -797,7 +797,7 @@
         },
         {
           "id": "c",
-          "text": "O censo apaga as famílias dentro da multidão"
+          "text": "Contar o povo prova confiança só em números"
         },
         {
           "id": "d",
@@ -809,8 +809,8 @@
       "evidenceSpan": "Levantai o censo de toda a congregação dos filhos de Israel",
       "feedbackCorrect": "O censo conta nome por nome um povo que Deus reúne e organiza.",
       "feedbackWrong": {
-        "a": "A contagem é ordem de Deus, não substituto da confiança nele.",
-        "c": "A contagem é por famílias e casas, nome por nome.",
+        "a": "A contagem é por famílias e casas, nome por nome.",
+        "c": "A contagem é ordem de Deus, não substituto da confiança nele.",
         "d": "O censo mira os aptos para a guerra, sem excluir o povo de Deus."
       },
       "hint": "Repare que a contagem é nominal e por famílias.",
@@ -884,20 +884,20 @@
         },
         {
           "id": "b",
-          "text": "marcha"
+          "text": "guerra"
         },
         {
           "id": "c",
-          "text": "guerra"
+          "text": "marcha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que são capazes de ir à guerra em Israel",
       "feedbackCorrect": "A contagem organiza homens capazes de ir à guerra por Israel.",
       "feedbackWrong": {
         "a": "A tenda é o centro do acampamento, não o destino dos contados.",
-        "b": "A marcha é o caminho; o texto nomeia o serviço dos contados."
+        "c": "A marcha é o caminho; o texto nomeia o serviço dos contados."
       },
       "hint": "Veja a finalidade da contagem no versículo.",
       "learningObjective": "Lembrar a finalidade do censo dos homens.",

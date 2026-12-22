@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santificação"
+          "text": "prostituição"
         },
         {
           "id": "b",
-          "text": "prostituição"
+          "text": "santificação"
         },
         {
           "id": "c",
           "text": "vontade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a santificação de vocês",
       "feedbackCorrect": "A vontade de Deus nomeada aqui é a santificação deles.",
       "feedbackWrong": {
-        "b": "Da prostituição eles devem se abster, não é a vontade de Deus.",
+        "a": "Da prostituição eles devem se abster, não é a vontade de Deus.",
         "c": "Vontade é a palavra que apresenta; o conteúdo vem depois."
       },
       "hint": "Procure o conteúdo depois dos dois-pontos.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem nenhuma atenção ao que faz"
+          "text": "Em santificação e honra"
         },
         {
           "id": "b",
-          "text": "Com vergonha e desprezo pelo corpo"
-        },
-        {
-          "id": "c",
           "text": "Seguindo qualquer desejo do momento"
         },
         {
+          "id": "c",
+          "text": "Com vergonha e desprezo pelo corpo"
+        },
+        {
           "id": "d",
-          "text": "Em santificação e honra"
+          "text": "Sem nenhuma atenção ao que faz"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dominar o próprio corpo em santificação e honra",
       "feedbackCorrect": "O domínio do corpo acontece em santificação e honra.",
       "feedbackWrong": {
-        "a": "Paulo pede domínio consciente do próprio corpo.",
-        "b": "O texto fala de honra, não de desprezo pelo corpo.",
-        "c": "O desejo sem freio é o caminho rejeitado no verso seguinte."
+        "b": "O desejo sem freio é o caminho rejeitado no verso seguinte.",
+        "c": "O texto fala de honra, não de desprezo pelo corpo.",
+        "d": "Paulo pede domínio consciente do próprio corpo."
       },
       "hint": "Leia as duas palavras que acompanham o domínio.",
       "learningObjective": "Observar como o corpo deve ser tratado.",
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Santificação: aparece nos dois versos"
+          "text": "Vontade: a vontade de Deus, só em Tessalonicenses"
         },
         {
           "id": "c",
-          "text": "Vontade: a vontade de Deus, só em Tessalonicenses"
+          "text": "Santificação: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a santificação de vocês",
       "feedbackCorrect": "Santificação aparece nos dois versos: os dois textos pedem uma vida santa.",
       "feedbackWrong": {
         "a": "Paz está só em Hebreus 12:14. Procure a palavra que está nos dois versos.",
-        "c": "Vontade está só em 1 Tessalonicenses 4:3. Procure a palavra que está nos dois versos."
+        "b": "Vontade está só em 1 Tessalonicenses 4:3. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a pessoa precisa buscar para ver o Senhor.",
       "learningObjective": "Ligar a santificação pedida em Tessalonicenses à santificação de Hebreus.",
@@ -467,24 +467,24 @@
       "options": [
         {
           "id": "a",
-          "text": "gentios"
-        },
-        {
-          "id": "b",
           "text": "paixão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "não"
+        },
+        {
+          "id": "c",
+          "text": "gentios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não segundo a paixão da lascívia",
       "feedbackCorrect": "A vida deles toma outra direção, diferente de quem não conhece a Deus.",
       "feedbackWrong": {
-        "a": "Os gentios são o mau exemplo; a negação vem no início.",
-        "b": "A paixão desenfreada descreve o caminho rejeitado."
+        "a": "A paixão desenfreada descreve o caminho rejeitado.",
+        "c": "Os gentios são o mau exemplo; a negação vem no início."
       },
       "hint": "Procure a palavra curta no começo do versículo.",
       "learningObjective": "Reconhecer o contraste com quem não conhece a Deus.",
@@ -507,15 +507,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Prejudicar o irmão não afeta a santidade"
+          "text": "Os negócios ficam fora do cuidado de Deus"
         },
         {
           "id": "b",
-          "text": "A vida santa só diz respeito ao interior"
+          "text": "Prejudicar o irmão não afeta a santidade"
         },
         {
           "id": "c",
-          "text": "Os negócios ficam fora do cuidado de Deus"
+          "text": "A vida santa só diz respeito ao interior"
         },
         {
           "id": "d",
@@ -527,9 +527,9 @@
       "evidenceSpan": "Ninguém prejudique nem engane seu irmão em negócio algum",
       "feedbackCorrect": "A pureza do corpo e a justiça com o irmão andam juntas.",
       "feedbackWrong": {
-        "a": "Enganar o irmão está dentro do mesmo chamado à santidade.",
-        "b": "O texto sai do corpo para o trato concreto com o irmão.",
-        "c": "Deus é apresentado como quem julga também essas coisas."
+        "a": "Deus é apresentado como quem julga também essas coisas.",
+        "b": "Enganar o irmão está dentro do mesmo chamado à santidade.",
+        "c": "O texto sai do corpo para o trato concreto com o irmão."
       },
       "hint": "Veja quem mais aparece depois do verso sobre o corpo.",
       "learningObjective": "Relacionar santidade pessoal e justiça com o irmão.",
@@ -597,11 +597,11 @@
       "options": [
         {
           "id": "a",
-          "text": "respeite"
+          "text": "ouça"
         },
         {
           "id": "b",
-          "text": "ouça"
+          "text": "respeite"
         },
         {
           "id": "c",
@@ -613,8 +613,8 @@
       "evidenceSpan": "Ninguém prejudique nem engane seu irmão",
       "feedbackCorrect": "Além de não prejudicar, o irmão não pode ser enganado.",
       "feedbackWrong": {
-        "a": "Respeitar é o dever; a lacuna pede o ato proibido aqui.",
-        "b": "Ouvir o irmão é bom, mas não é a palavra proibida no texto."
+        "a": "Ouvir o irmão é bom, mas não é a palavra proibida no texto.",
+        "b": "Respeitar é o dever; a lacuna pede o ato proibido aqui."
       },
       "hint": "É o segundo ato proibido no versículo.",
       "learningObjective": "Compreender a proteção do irmão contra o engano.",
@@ -738,11 +738,11 @@
       "options": [
         {
           "id": "a",
-          "text": "corpo"
+          "text": "cada"
         },
         {
           "id": "b",
-          "text": "cada"
+          "text": "corpo"
         },
         {
           "id": "c",
@@ -754,8 +754,8 @@
       "evidenceSpan": "em santificação e honra",
       "feedbackCorrect": "O corpo não é desprezado: ele é tratado com honra diante de Deus.",
       "feedbackWrong": {
-        "a": "O corpo é o que deve ser dominado; o valor dele vem depois.",
-        "b": "Cada um indica quem deve agir, não o valor do corpo."
+        "a": "Cada um indica quem deve agir, não o valor do corpo.",
+        "b": "O corpo é o que deve ser dominado; o valor dele vem depois."
       },
       "hint": "Procure o que acompanha a santificação no domínio do corpo.",
       "learningObjective": "Sustentar com o texto o valor do corpo.",

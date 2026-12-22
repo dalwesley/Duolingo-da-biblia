@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém"
+        "text": "Samaria"
       },
       {
         "id": "b",
-        "text": "confins da terra"
+        "text": "Jerusalém"
       },
       {
         "id": "c",
-        "text": "Samaria"
+        "text": "confins da terra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tanto em Jerusalém como em toda a Judéia",
     "feedbackCorrect": "O testemunho começaria na cidade onde eles estavam.",
     "feedbackWrong": {
-      "b": "Os confins são o ponto final do mapa, não o começo.",
-      "c": "Samaria vem depois de Jerusalém e da Judeia no mapa de Jesus."
+      "a": "Samaria vem depois de Jerusalém e da Judeia no mapa de Jesus.",
+      "c": "Os confins são o ponto final do mapa, não o começo."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Identificar onde começa o testemunho.",
@@ -93,25 +93,25 @@
       },
       {
         "id": "b",
-        "text": "Uma nuvem"
-      },
-      {
-        "id": "c",
         "text": "A vista dos discípulos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Dois homens de branco"
+      },
+      {
+        "id": "d",
+        "text": "Uma nuvem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "uma nuvem o encobriu",
     "feedbackCorrect": "Uma nuvem encobriu Jesus enquanto os discípulos observavam.",
     "feedbackWrong": {
       "a": "O texto não fala de céu aberto nesta cena.",
-      "c": "Eles observavam; quem encobre Jesus é a nuvem.",
-      "d": "Os homens de branco surgem depois, ao lado dos discípulos."
+      "b": "Eles observavam; quem encobre Jesus é a nuvem.",
+      "c": "Os homens de branco surgem depois, ao lado dos discípulos."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Observar o relato da ascensão.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "céu"
+        "text": "vista"
       },
       {
         "id": "b",
@@ -187,7 +187,7 @@
       },
       {
         "id": "c",
-        "text": "vista"
+        "text": "céu"
       }
     ],
     "correctOptionId": "b",
@@ -195,8 +195,8 @@
     "evidenceSpan": "Homens da Galileia, por que vocês estão olhando",
     "feedbackCorrect": "Eles são chamados de homens da Galileia pelos dois de branco.",
     "feedbackWrong": {
-      "a": "Céu é para onde olhavam; a região nomeia os homens.",
-      "c": "Vista é o que perdem de Jesus ao subir."
+      "a": "Vista é o que perdem de Jesus ao subir.",
+      "c": "Céu é para onde olhavam; a região nomeia os homens."
     },
     "hint": "Leia o começo da fala dos dois homens.",
     "learningObjective": "Lembrar a fala dos dois homens.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 1:8 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 1:8 comunica que se liga a este contexto?",
-    "cue": "O que Atos 1:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 1:8 a Atos 1:22?",
+    "prompt": "Que palavra liga Atos 1:8 a Atos 1:22?",
+    "cue": "Que palavra liga Atos 1:8 a Atos 1:22?",
     "verseRef": "Atos 1:8",
     "passageText": "Mas recebereis poder, ao descer sobre vós o Espírito Santo; e sereis minhas testemunhas tanto em Jerusalém como em toda a Judéia e Samaria, e até os confins da terra.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Mas recebereis poder, ao descer sobre vós o Espírito Santo; e sereis minhas testemunhas tanto em Jerusalém como em toda a Judéia e Samaria, e até os confins da terra."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Antes de agir, os discípulos deveriam esperar a promessa do Pai."
+      "ref": "Atos 1:22",
+      "text": "Desde o batismo de João até o dia em que foi levado dentre nós, um desses deve ser testemunha conosco da sua ressurreição."
     },
     "options": [
       {
         "id": "a",
-        "text": "Poder para ser testemunhas"
+        "text": "Testemunha: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Conhecer todas as datas"
+        "text": "Confins: a missão chega aos confins"
       },
       {
         "id": "c",
-        "text": "Agir sem esperar nada"
+        "text": "Poder: o poder aparece nos dois versos"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "recebereis poder",
-    "feedbackCorrect": "O poder prometido serve ao testemunho, após a espera obediente.",
+    "evidenceSpan": "sereis minhas testemunhas",
+    "feedbackCorrect": "Testemunha aparece nos dois versos: os discípulos devem dar testemunho da ressurreição.",
     "feedbackWrong": {
-      "b": "Jesus recusa revelar tempos e épocas em 1:7.",
-      "c": "Jesus manda esperar o Espírito antes da missão."
+      "b": "Confins está só em Atos 1:8. Procure a palavra que está nos dois versos.",
+      "c": "Poder está só em Atos 1:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar Atos 1:8 à espera pelo Espírito.",
+    "hint": "Veja quem deve ser testemunha.",
+    "learningObjective": "Ligar a missão de testemunhar à escolha de uma testemunha da ressurreição.",
     "evidence": [
-      "Atos 1:8"
-    ]
+      "Atos 1:8",
+      "Atos 1:22"
+    ],
+    "link": {
+      "a": [
+        "testemunhas",
+        "recebereis poder",
+        "confins da terra"
+      ],
+      "b": [
+        "testemunha",
+        "da sua ressurreição",
+        "dentre nós"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Atos 1:8 e 1:22 falam do mesmo testemunho: os discípulos são testemunhas."
+    }
   },
   {
     "id": "atos-cam-ato-01-ascensao-01",
@@ -302,11 +320,11 @@
     "options": [
       {
         "id": "a",
-        "text": "água"
+        "text": "Espírito Santo"
       },
       {
         "id": "b",
-        "text": "Espírito Santo"
+        "text": "água"
       },
       {
         "id": "c",
@@ -318,8 +336,8 @@
     "evidenceSpan": "mas vocês serão batizados",
     "feedbackCorrect": "A palavrinha vira o contraste entre água e Espírito.",
     "feedbackWrong": {
-      "a": "A água descreve o batismo de João, não marca o contraste.",
-      "b": "O Espírito é o conteúdo novo; o contraste vem antes dele."
+      "a": "O Espírito é o conteúdo novo; o contraste vem antes dele.",
+      "b": "A água descreve o batismo de João, não marca o contraste."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus recusa as datas e mantém o foco na missão"
-      },
-      {
-        "id": "b",
         "text": "Jesus confirma a data da restauração"
       },
       {
+        "id": "b",
+        "text": "Jesus adia a resposta para depois da ascensão"
+      },
+      {
         "id": "c",
-        "text": "Jesus diz que o reino não virá mais"
+        "text": "Jesus recusa as datas e mantém o foco na missão"
       },
       {
         "id": "d",
-        "text": "Jesus adia a resposta para depois da ascensão"
+        "text": "Jesus diz que o reino não virá mais"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não cabe a vocês conhecer os tempos ou as épocas",
     "feedbackCorrect": "Ele não entrega datas; o Pai reservou os tempos à sua autoridade.",
     "feedbackWrong": {
-      "b": "Ele não confirma data alguma na resposta.",
-      "c": "Ele não nega o reino; recusa só conhecer os tempos.",
-      "d": "Não há promessa de revelar a data depois."
+      "a": "Ele não confirma data alguma na resposta.",
+      "b": "Não há promessa de revelar a data depois.",
+      "d": "Ele não nega o reino; recusa só conhecer os tempos."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar pergunta e resposta sobre o reino.",
@@ -432,11 +450,11 @@
     "options": [
       {
         "id": "a",
-        "text": "poder"
+        "text": "reino"
       },
       {
         "id": "b",
-        "text": "reino"
+        "text": "poder"
       },
       {
         "id": "c",
@@ -448,8 +466,8 @@
     "evidenceSpan": "que o Pai reservou sob sua exclusiva autoridade",
     "feedbackCorrect": "Os tempos e as épocas ficaram reservados à autoridade do Pai.",
     "feedbackWrong": {
-      "a": "O poder é prometido aos discípulos, não reservado dessa forma.",
-      "b": "A palavra ligada a reservou aparece antes, no plural inicial."
+      "a": "A palavra ligada a reservou aparece antes, no plural inicial.",
+      "b": "O poder é prometido aos discípulos, não reservado dessa forma."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Compreender o limite colocado por Jesus.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Partir direto para Samaria"
-      },
-      {
-        "id": "b",
         "text": "Esperar a promessa do Pai"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Testemunhar sem nenhuma espera"
+      },
+      {
+        "id": "c",
+        "text": "Partir direto para Samaria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "recebereis poder, ao descer sobre vós o Espírito Santo",
     "feedbackCorrect": "Nos dois textos, esperar em Jerusalém vem antes de testemunhar.",
     "feedbackWrong": {
-      "a": "Samaria é etapa posterior do mapa de Atos 1:8.",
-      "c": "Lucas manda permanecer na cidade até receber poder."
+      "b": "Lucas manda permanecer na cidade até receber poder.",
+      "c": "Samaria é etapa posterior do mapa de Atos 1:8."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar a ordem de esperar em Lucas e Atos.",
     "evidence": [
       "Atos 1:8",
       "Lucas 24:49"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Espírito Santo",
+        "testemunhas",
+        "confins da terra"
+      ],
+      "b": [
+        "promessa",
+        "permaneçam",
+        "cidade de Jerusalém"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Espírito Santo é a promessa do Pai, que Lucas 24:49 manda esperar."
+    }
   },
   {
     "id": "atos-pro-ato-01-ascensao-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "confins da terra"
+        "text": "minhas testemunhas"
       },
       {
         "id": "c",
-        "text": "minhas testemunhas"
+        "text": "confins da terra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e até os confins da terra",
     "feedbackCorrect": "O testemunho não para perto; alcança o ponto mais distante.",
     "feedbackWrong": {
       "a": "Isso fala do poder recebido, não do alcance.",
-      "c": "Isso nomeia quem eles seriam, não até onde iriam."
+      "b": "Isso nomeia quem eles seriam, não até onde iriam."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Sustentar o alcance universal do testemunho.",
@@ -596,11 +631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer datas é sinal de maturidade espiritual"
+        "text": "Jesus troca a curiosidade por datas pela missão de testemunhar"
       },
       {
         "id": "b",
-        "text": "Os discípulos já entendiam tudo sobre o reino"
+        "text": "Conhecer datas é sinal de maturidade espiritual"
       },
       {
         "id": "c",
@@ -608,17 +643,17 @@
       },
       {
         "id": "d",
-        "text": "Jesus troca a curiosidade por datas pela missão de testemunhar"
+        "text": "Os discípulos já entendiam tudo sobre o reino"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não cabe a vocês conhecer os tempos ou as épocas",
     "feedbackCorrect": "Jesus não alimenta datas; ele orienta os discípulos ao testemunho.",
     "feedbackWrong": {
-      "a": "Conhecer os tempos é justamente o que ele recusa a eles.",
-      "b": "A pergunta mostra que ainda buscavam datas e restauração imediata.",
-      "c": "Ele recusa os tempos, não anuncia cancelamento do reino."
+      "b": "Conhecer os tempos é justamente o que ele recusa a eles.",
+      "c": "Ele recusa os tempos, não anuncia cancelamento do reino.",
+      "d": "A pergunta mostra que ainda buscavam datas e restauração imediata."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -690,20 +725,20 @@
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "testemunhas"
       },
       {
         "id": "c",
-        "text": "testemunhas"
+        "text": "terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sereis minhas testemunhas",
     "feedbackCorrect": "Eles seriam testemunhas de Jesus, não donos de um calendário.",
     "feedbackWrong": {
       "a": "Isso é o que receberiam; quem seriam vem logo depois.",
-      "b": "Isso nomeia o destino final, não a identidade deles."
+      "c": "Isso nomeia o destino final, não a identidade deles."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Lembrar o termo que define a missão.",
@@ -734,23 +769,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito prometido a todos"
+        "text": "Datas reveladas aos profetas"
       },
       {
         "id": "b",
-        "text": "Datas reveladas aos profetas"
+        "text": "O Espírito prometido a todos"
       },
       {
         "id": "c",
         "text": "Testemunho só em Jerusalém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ao descer sobre vós o Espírito Santo",
     "feedbackCorrect": "Joel promete o Espírito derramado; Atos anuncia sua vinda.",
     "feedbackWrong": {
-      "b": "Joel fala do derramamento, não de datas do reino.",
+      "a": "Joel fala do derramamento, não de datas do reino.",
       "c": "O mapa de Atos ultrapassa Jerusalém até os confins."
     },
     "hint": "Releia o versículo com atenção.",
@@ -758,7 +793,25 @@
     "evidence": [
       "Atos 1:8",
       "Joel 2:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Espírito Santo",
+        "testemunhas",
+        "Jerusalém"
+      ],
+      "b": [
+        "toda a carne",
+        "filhos e filhas",
+        "jovens terão visões"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Espírito que Joel prometeu é o que Atos 1:8 dá às testemunhas.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-02-pentecostes-01",
@@ -810,24 +863,24 @@
     "options": [
       {
         "id": "a",
-        "text": "direita de Deus"
+        "text": "do Pai"
       },
       {
         "id": "b",
-        "text": "vocês veem"
+        "text": "direita de Deus"
       },
       {
         "id": "c",
-        "text": "do Pai"
+        "text": "vocês veem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "exaltado à direita de Deus",
     "feedbackCorrect": "Jesus exaltado ocupa o lugar de honra ao lado de Deus.",
     "feedbackWrong": {
-      "b": "Isso é o que a multidão via, não o lugar de Jesus.",
-      "c": "Do Pai ele recebeu a promessa; o lugar da exaltação vem antes."
+      "a": "Do Pai ele recebeu a promessa; o lugar da exaltação vem antes.",
+      "c": "Isso é o que a multidão via, não o lugar de Jesus."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Identificar o lugar da exaltação.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Profeta como Davi"
-      },
-      {
-        "id": "b",
-        "text": "Senhor e Cristo"
-      },
-      {
-        "id": "c",
         "text": "Rei de Jerusalém apenas"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Profeta como Davi"
+      },
+      {
+        "id": "c",
         "text": "Juiz somente dos gentios"
+      },
+      {
+        "id": "d",
+        "text": "Senhor e Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Deus o tornou Senhor e Cristo",
     "feedbackCorrect": "Pedro conclui que Deus tornou Jesus Senhor e Cristo.",
     "feedbackWrong": {
-      "a": "Davi é citado, mas o título final é outro.",
-      "c": "O título dado vai além de um rei local.",
-      "d": "A fala é dirigida a toda a casa de Israel."
+      "a": "O título dado vai além de um rei local.",
+      "b": "Davi é citado, mas o título final é outro.",
+      "c": "A fala é dirigida a toda a casa de Israel."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Observar a conclusão do sermão.",
@@ -940,11 +993,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro"
+        "text": "Jesus"
       },
       {
         "id": "b",
-        "text": "Jesus"
+        "text": "Pedro"
       },
       {
         "id": "c",
@@ -956,8 +1009,8 @@
     "evidenceSpan": "Pois Davi não subiu aos céus",
     "feedbackCorrect": "Pedro distingue Davi daquele que se assenta à direita de Deus.",
     "feedbackWrong": {
-      "a": "Quem fala é Pedro; o assunto da frase é outro nome.",
-      "b": "Jesus é justamente o exaltado à direita de Deus."
+      "a": "Jesus é justamente o exaltado à direita de Deus.",
+      "b": "Quem fala é Pedro; o assunto da frase é outro nome."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Lembrar de quem Pedro fala em 2:34.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 2:32 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 2:32 comunica que se liga a este contexto?",
-    "cue": "O que Atos 2:32 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 2:32 a Atos 5:32?",
+    "prompt": "Que palavra liga Atos 2:32 a Atos 5:32?",
+    "cue": "Que palavra liga Atos 2:32 a Atos 5:32?",
     "verseRef": "Atos 2:32",
     "passageText": "Deus ressuscitou Jesus, e todos nós somos testemunhas disso.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Deus ressuscitou Jesus, e todos nós somos testemunhas disso."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os apóstolos anunciavam publicamente o Jesus ressuscitado."
+      "ref": "Atos 5:32",
+      "text": "E nós somos testemunhas desses fatos, assim como o Espírito Santo, que Deus concedeu àqueles que lhe obedecem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus ainda está morto"
+        "text": "Ressuscitou: a palavra está nos dois versos"
       },
       {
         "id": "b",
-        "text": "Testemunhas da ressurreição de Jesus"
+        "text": "Testemunhas: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Um espetáculo sem mensagem"
+        "text": "Jesus: o nome de Jesus aparece nos dois versos"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "todos nós somos testemunhas disso",
-    "feedbackCorrect": "O anúncio nasce de testemunhas da ressurreição.",
+    "feedbackCorrect": "Testemunhas aparece nos dois versos: os apóstolos são testemunhas do que viram.",
     "feedbackWrong": {
-      "a": "Pedro afirma justamente que Deus o ressuscitou.",
-      "c": "Há mensagem clara sobre Jesus ressuscitado e exaltado."
+      "a": "Ressuscitou está só em Atos 2:32. Procure a palavra que está nos dois versos.",
+      "c": "Jesus está só em Atos 2:32. Procure a palavra que está nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar o sermão ao testemunho da ressurreição.",
+    "hint": "Procure quem viu e anuncia o que aconteceu.",
+    "learningObjective": "Ligar a ressurreição ao testemunho dos discípulos.",
     "evidence": [
-      "Atos 2:32"
-    ]
+      "Atos 2:32",
+      "Atos 5:32"
+    ],
+    "link": {
+      "a": [
+        "testemunhas",
+        "ressuscitou",
+        "Jesus"
+      ],
+      "b": [
+        "testemunhas",
+        "Espírito Santo",
+        "obedecem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os apóstolos são testemunhas do que viram, como diz Atos 5:32."
+    }
   },
   {
     "id": "atos-cam-ato-02-pentecostes-01",
@@ -1067,20 +1138,20 @@
       },
       {
         "id": "b",
-        "text": "ouvem"
+        "text": "Portanto"
       },
       {
         "id": "c",
-        "text": "Portanto"
+        "text": "ouvem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, exaltado à direita de Deus",
     "feedbackCorrect": "A palavra inicial mostra a consequência da ressurreição.",
     "feedbackWrong": {
       "a": "A promessa é recebida; a ligação vem na primeira palavra.",
-      "b": "Ouvir é reação da multidão, não a ligação."
+      "c": "Ouvir é reação da multidão, não a ligação."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Reconhecer o marcador de resultado.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Prova que Israel não precisava reconhecer nada"
-      },
-      {
-        "id": "b",
         "text": "Mostra que Davi apontou um Senhor maior que ele"
       },
       {
+        "id": "b",
+        "text": "Prova que Israel não precisava reconhecer nada"
+      },
+      {
         "id": "c",
-        "text": "Mostra que Davi ocupou o lugar à direita"
+        "text": "Substitui a ressurreição por um salmo antigo"
       },
       {
         "id": "d",
-        "text": "Substitui a ressurreição por um salmo antigo"
+        "text": "Mostra que Davi ocupou o lugar à direita"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor disse ao meu Senhor",
     "feedbackCorrect": "Davi falou de outro Senhor, e Pedro aplica isso a Jesus.",
     "feedbackWrong": {
-      "a": "Pedro conclui chamando Israel a ter certeza sobre Jesus.",
-      "c": "Pedro diz que Davi não subiu aos céus.",
-      "d": "O salmo acompanha a ressurreição anunciada em 2:32."
+      "b": "Pedro conclui chamando Israel a ter certeza sobre Jesus.",
+      "c": "O salmo acompanha a ressurreição anunciada em 2:32.",
+      "d": "Pedro diz que Davi não subiu aos céus."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar a citação de Davi à conclusão.",
@@ -1193,11 +1264,11 @@
     "options": [
       {
         "id": "a",
-        "text": "palavra"
+        "text": "multidão"
       },
       {
         "id": "b",
-        "text": "multidão"
+        "text": "palavra"
       },
       {
         "id": "c",
@@ -1209,8 +1280,8 @@
     "evidenceSpan": "tendo recebido do Pai a promessa do Espírito Santo",
     "feedbackCorrect": "Ele recebeu do Pai a promessa do Espírito Santo.",
     "feedbackWrong": {
-      "a": "A palavra-chave está ligada ao Espírito Santo recebido.",
-      "b": "A multidão vê e ouve; não é o que ele recebe do Pai."
+      "a": "A multidão vê e ouve; não é o que ele recebe do Pai.",
+      "b": "A palavra-chave está ligada ao Espírito Santo recebido."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Compreender o passo antes do derramamento.",
@@ -1241,23 +1312,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito derramado sobre todos"
+        "text": "Um rei sentado em Jerusalém"
       },
       {
         "id": "b",
-        "text": "Um rei sentado em Jerusalém"
+        "text": "O Espírito derramado sobre todos"
       },
       {
         "id": "c",
         "text": "Línguas como fim em si"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele derramou o que agora vocês veem e ouvem",
     "feedbackCorrect": "Pedro lê o Pentecostes como cumprimento da promessa de Joel.",
     "feedbackWrong": {
-      "b": "Joel fala do derramamento do Espírito, não de um trono local.",
+      "a": "Joel fala do derramamento do Espírito, não de um trono local.",
       "c": "O derramamento aponta para Jesus exaltado, não para si mesmo."
     },
     "hint": "Releia o versículo com atenção.",
@@ -1265,7 +1336,24 @@
     "evidence": [
       "Atos 2:33",
       "Joel 2:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a promessa",
+        "exaltado à direita",
+        "agora vocês veem"
+      ],
+      "b": [
+        "meu Espírito",
+        "filhos e filhas",
+        "velhos sonharão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa é o Espírito derramado: Pedro mostra o cumprimento de Joel."
+    }
   },
   {
     "id": "atos-pro-ato-02-pentecostes-01",
@@ -1317,7 +1405,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor e Cristo"
+        "text": "vocês crucificaram"
       },
       {
         "id": "b",
@@ -1325,16 +1413,16 @@
       },
       {
         "id": "c",
-        "text": "vocês crucificaram"
+        "text": "Senhor e Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus o tornou Senhor e Cristo",
     "feedbackCorrect": "Os títulos finais mostram Jesus como Senhor e Ungido.",
     "feedbackWrong": {
-      "b": "Isso nomeia os ouvintes, não o governo de Jesus.",
-      "c": "Isso lembra a cruz, não nomeia seu governo presente."
+      "a": "Isso lembra a cruz, não nomeia seu governo presente.",
+      "b": "Isso nomeia os ouvintes, não o governo de Jesus."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Sustentar com o texto o senhorio de Jesus.",
@@ -1361,25 +1449,25 @@
       },
       {
         "id": "b",
-        "text": "Um sinal sem ligação com a ressurreição"
-      },
-      {
-        "id": "c",
         "text": "O Jesus exaltado derramando o Espírito prometido"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Uma prova de que Davi subiu aos céus"
+      },
+      {
+        "id": "d",
+        "text": "Um sinal sem ligação com a ressurreição"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele derramou o que agora vocês veem e ouvem",
     "feedbackCorrect": "O que se vê e ouve vem do Jesus ressuscitado e exaltado.",
     "feedbackWrong": {
       "a": "Pedro centra tudo em Jesus, não na experiência isolada.",
-      "b": "O sermão começa justamente pela ressurreição.",
-      "d": "Pedro afirma que Davi não subiu aos céus."
+      "c": "Pedro afirma que Davi não subiu aos céus.",
+      "d": "O sermão começa justamente pela ressurreição."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Escolher a interpretação sustentada pelo sermão.",
@@ -1447,7 +1535,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel"
+        "text": "Senhor"
       },
       {
         "id": "b",
@@ -1455,16 +1543,16 @@
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus o tornou Senhor e Cristo",
     "feedbackCorrect": "O primeiro título nomeia Jesus como quem governa sobre todos.",
     "feedbackWrong": {
-      "a": "Israel é o povo chamado a reconhecer, não um título.",
-      "b": "Esse é o segundo título da dupla final."
+      "b": "Esse é o segundo título da dupla final.",
+      "c": "Israel é o povo chamado a reconhecer, não um título."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o termo central da conclusão.",
@@ -1495,11 +1583,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Inimigos já destruídos para sempre"
+        "text": "Davi sentado à direita"
       },
       {
         "id": "b",
-        "text": "Davi sentado à direita"
+        "text": "Inimigos já destruídos para sempre"
       },
       {
         "id": "c",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "O Senhor disse ao meu Senhor",
     "feedbackCorrect": "Pedro cita o salmo para falar do Jesus exaltado.",
     "feedbackWrong": {
-      "a": "O salmo fala de inimigos sob os pés, em processo.",
-      "b": "Davi não subiu; ele anuncia outro Senhor."
+      "a": "Davi não subiu; ele anuncia outro Senhor.",
+      "b": "O salmo fala de inimigos sob os pés, em processo."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar a citação de Pedro ao salmo de Davi.",
     "evidence": [
       "Atos 2:34–35",
       "Salmos 110:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Davi não subiu",
+        "aos céus",
+        "declarou"
+      ],
+      "b": [
+        "meu Senhor",
+        "inimigos",
+        "teus pés"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Davi não subiu aos céus; o Senhor do salmo está à direita de Deus.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-03-comunhao-01",
@@ -1571,24 +1677,24 @@
     "options": [
       {
         "id": "a",
-        "text": "doutrina dos apóstolos"
-      },
-      {
-        "id": "b",
         "text": "partir do pão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "orações"
+      },
+      {
+        "id": "c",
+        "text": "doutrina dos apóstolos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "no partir do pão e nas orações",
     "feedbackCorrect": "A mesa partilhada estava no centro da vida em comum.",
     "feedbackWrong": {
-      "a": "Isso é o ensino, não a prática da mesa.",
-      "c": "Isso é a oração, prática distinta da mesa."
+      "b": "Isso é a oração, prática distinta da mesa.",
+      "c": "Isso é o ensino, não a prática da mesa."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Identificar a prática da mesa.",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mais de dez mil pessoas"
+        "text": "Quase três mil pessoas"
       },
       {
         "id": "b",
@@ -1619,21 +1725,21 @@
       },
       {
         "id": "c",
-        "text": "Quase três mil pessoas"
+        "text": "Apenas os doze apóstolos"
       },
       {
         "id": "d",
-        "text": "Apenas os doze apóstolos"
+        "text": "Mais de dez mil pessoas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quase três mil pessoas",
     "feedbackCorrect": "Quase três mil acolheram a palavra e foram batizados.",
     "feedbackWrong": {
-      "a": "O texto fala em quase três mil, não dez mil.",
       "b": "Esse número não aparece neste versículo.",
-      "d": "Os batizados foram muito além dos apóstolos."
+      "c": "Os batizados foram muito além dos apóstolos.",
+      "d": "O texto fala em quase três mil, não dez mil."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Observar o resultado do sermão.",
@@ -1705,20 +1811,20 @@
       },
       {
         "id": "b",
-        "text": "necessidade"
+        "text": "propriedades"
       },
       {
         "id": "c",
-        "text": "propriedades"
+        "text": "necessidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "à medida que alguém tinha necessidade",
     "feedbackCorrect": "A distribuição seguia a necessidade de cada pessoa.",
     "feedbackWrong": {
       "a": "Bens eram vendidos; a entrega seguia outro critério.",
-      "c": "Propriedades eram vendidas; o critério da entrega é outra palavra."
+      "b": "Propriedades eram vendidas; o critério da entrega é outra palavra."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o critério da partilha.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 2:44 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 2:44 comunica que se liga a este contexto?",
-    "cue": "O que Atos 2:44 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 2:44 a Atos 4:32?",
+    "prompt": "Que palavra liga Atos 2:44 a Atos 4:32?",
+    "cue": "Que palavra liga Atos 2:44 a Atos 4:32?",
     "verseRef": "Atos 2:44",
     "passageText": "Todos os que criam estavam juntos e tinham tudo em comum.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Todos os que criam estavam juntos e tinham tudo em comum."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os que criam viviam juntos e partilhavam o que tinham."
+      "ref": "Atos 4:32",
+      "text": "A multidão dos que criam era de um só coração e de uma só alma; ninguém considerava exclusivamente sua nem uma das coisas que possuía, mas tudo, entre eles, lhes era comum."
     },
     "options": [
       {
         "id": "a",
-        "text": "Cada um isolado de todos"
+        "text": "Possuía: a palavra que está nos dois versos"
       },
       {
         "id": "b",
-        "text": "Fé sem nenhuma partilha"
+        "text": "Juntos: a palavra que está nos dois versos"
       },
       {
         "id": "c",
-        "text": "Vida e bens em comum"
+        "text": "Comum: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "tinham tudo em comum",
-    "feedbackCorrect": "Estar juntos e ter tudo em comum marcava a comunidade.",
+    "feedbackCorrect": "Comum aparece nos dois versos: os que creem partilham o que têm.",
     "feedbackWrong": {
-      "a": "O texto diz que estavam juntos, não isolados.",
-      "b": "A fé deles se mostrava também na partilha."
+      "a": "Possuía está só em Atos 4:32. Procure a palavra que está nos dois versos.",
+      "b": "Juntos está só em Atos 2:44. Procure a palavra que está nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar o versículo à vida partilhada.",
+    "hint": "Veja o que os que creem têm em comum.",
+    "learningObjective": "Ligar a vida em comum da igreja à partilha de Atos 4.",
     "evidence": [
-      "Atos 2:44"
-    ]
+      "Atos 2:44",
+      "Atos 4:32"
+    ],
+    "link": {
+      "a": [
+        "comum",
+        "estavam juntos",
+        "os que criam"
+      ],
+      "b": [
+        "comum",
+        "ninguém considerava",
+        "possuía"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os que creem têm tudo em comum, e Atos 4 mostra essa partilha."
+    }
   },
   {
     "id": "atos-cam-ato-03-comunhao-01",
@@ -1824,24 +1948,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alegria"
-      },
-      {
-        "id": "b",
         "text": "igreja"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Assim"
+      },
+      {
+        "id": "c",
+        "text": "alegria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Assim, foram batizados os que acolheram",
     "feedbackCorrect": "A primeira palavra mostra o resultado do acolhimento.",
     "feedbackWrong": {
-      "a": "Alegria descreve como acolheram, não a ligação.",
-      "b": "Igreja é onde se somaram, não o marcador."
+      "a": "Igreja é onde se somaram, não o marcador.",
+      "c": "Alegria descreve como acolheram, não a ligação."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Reconhecer o marcador de resultado.",
@@ -1864,7 +1988,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Limita a partilha somente aos apóstolos"
+        "text": "Transforma a partilha em taxa obrigatória fixa"
       },
       {
         "id": "b",
@@ -1872,7 +1996,7 @@
       },
       {
         "id": "c",
-        "text": "Transforma a partilha em taxa obrigatória fixa"
+        "text": "Limita a partilha somente aos apóstolos"
       },
       {
         "id": "d",
@@ -1884,9 +2008,9 @@
     "evidenceSpan": "distribuindo o produto entre todos",
     "feedbackCorrect": "Ter tudo em comum aparece na distribuição conforme a necessidade.",
     "feedbackWrong": {
-      "a": "A distribuição era entre todos, não só aos apóstolos.",
+      "a": "O critério era a necessidade, não uma taxa fixa.",
       "b": "O versículo seguinte exemplifica, não cancela, o anterior.",
-      "c": "O critério era a necessidade, não uma taxa fixa."
+      "c": "A distribuição era entre todos, não só aos apóstolos."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar o princípio e a prática da partilha.",
@@ -1954,24 +2078,24 @@
     "options": [
       {
         "id": "a",
-        "text": "comunhão"
-      },
-      {
-        "id": "b",
         "text": "apóstolos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "perseveravam"
+      },
+      {
+        "id": "c",
+        "text": "comunhão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos",
     "feedbackCorrect": "O verbo inicial mostra continuidade, não impulso passageiro.",
     "feedbackWrong": {
-      "a": "Isso nomeia a vida partilhada, não a continuidade.",
-      "b": "Isso nomeia de quem era o ensino recebido."
+      "a": "Isso nomeia de quem era o ensino recebido.",
+      "c": "Isso nomeia a vida partilhada, não a continuidade."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Compreender a perseverança da comunidade.",
@@ -2002,31 +2126,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Não abandonar a reunião comum"
+        "text": "Reunir apenas em dias especiais"
       },
       {
         "id": "b",
-        "text": "Viver a fé sempre sozinho"
+        "text": "Não abandonar a reunião comum"
       },
       {
         "id": "c",
-        "text": "Reunir apenas em dias especiais"
+        "text": "Viver a fé sempre sozinho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos",
     "feedbackCorrect": "Perseverar juntos combina com não abandonar a vida em comum.",
     "feedbackWrong": {
-      "b": "Os dois textos valorizam a vida reunida, não o isolamento.",
-      "c": "A perseverança era contínua, não só ocasional."
+      "a": "A perseverança era contínua, não só ocasional.",
+      "c": "Os dois textos valorizam a vida reunida, não o isolamento."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar perseverança e vida reunida.",
     "evidence": [
       "Atos 2:42",
       "Hebreus 10:25"
-    ]
+    ],
+    "link": {
+      "a": [
+        "comunhão",
+        "doutrina dos apóstolos",
+        "orações"
+      ],
+      "b": [
+        "nos reunir",
+        "Dia se aproxima",
+        "costume de alguns"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Viver a comunhão é não deixar de se reunir, como manda Hebreus 10:25."
+    }
   },
   {
     "id": "atos-pro-ato-03-comunhao-01",
@@ -2078,7 +2219,7 @@
     "options": [
       {
         "id": "a",
-        "text": "temor"
+        "text": "sinais"
       },
       {
         "id": "b",
@@ -2086,16 +2227,16 @@
       },
       {
         "id": "c",
-        "text": "sinais"
+        "text": "temor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Em cada alma havia temor",
     "feedbackCorrect": "Havia reverência em todos, junto aos sinais dos apóstolos.",
     "feedbackWrong": {
-      "b": "Prodígios eram feitos, não o sentimento descrito.",
-      "c": "Sinais acompanhavam, mas o sentimento vem antes."
+      "a": "Sinais acompanhavam, mas o sentimento vem antes.",
+      "b": "Prodígios eram feitos, não o sentimento descrito."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Sustentar a reverência da comunidade.",
@@ -2260,27 +2401,45 @@
       },
       {
         "id": "b",
-        "text": "Amor visível entre os discípulos"
+        "text": "Partilha apenas por obrigação fria"
       },
       {
         "id": "c",
-        "text": "Partilha apenas por obrigação fria"
+        "text": "Amor visível entre os discípulos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Todos os que criam estavam juntos",
     "feedbackCorrect": "A vida partilhada torna visível o amor entre discípulos.",
     "feedbackWrong": {
       "a": "A partilha descrita é sinal de amor, não frieza numérica.",
-      "c": "O critério era a necessidade, com vida em comum."
+      "b": "O critério era a necessidade, com vida em comum."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar comunhão ao amor visível de João.",
     "evidence": [
       "Atos 2:44–45",
       "João 13:35"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tudo em comum",
+        "propriedades e bens",
+        "estavam juntos"
+      ],
+      "b": [
+        "amor",
+        "saberão",
+        "meus discípulos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Partilhar tudo em comum é o amor que mostra quem são os discípulos.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-04-estevao-01",
@@ -2332,23 +2491,23 @@
     "options": [
       {
         "id": "a",
-        "text": "cidade"
+        "text": "Saulo"
       },
       {
         "id": "b",
-        "text": "Saulo"
+        "text": "cidade"
       },
       {
         "id": "c",
         "text": "testemunhas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "um jovem chamado Saulo",
     "feedbackCorrect": "Saulo aparece pela primeira vez guardando as vestes.",
     "feedbackWrong": {
-      "a": "A cidade é o lugar de onde o expulsaram.",
+      "b": "A cidade é o lugar de onde o expulsaram.",
       "c": "As testemunhas deixam as vestes; o jovem tem outro nome."
     },
     "hint": "Olhe o fim do versículo.",
@@ -2372,28 +2531,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Um anjo com vestes brancas"
-      },
-      {
-        "id": "b",
         "text": "Uma nuvem sobre o céu"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O Filho do Homem"
+      },
+      {
+        "id": "c",
+        "text": "Um anjo com vestes brancas"
       },
       {
         "id": "d",
         "text": "Davi sentado no trono"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Filho do Homem em pé à destra de Deus",
     "feedbackCorrect": "Ele anuncia o Filho do Homem em pé à direita de Deus.",
     "feedbackWrong": {
-      "a": "Anjos de branco aparecem na ascensão, não nesta fala.",
-      "b": "Ele fala de céus abertos e do Filho do Homem.",
+      "a": "Ele fala de céus abertos e do Filho do Homem.",
+      "c": "Anjos de branco aparecem na ascensão, não nesta fala.",
       "d": "Davi não é quem Estêvão vê nesta visão."
     },
     "hint": "Releia o versículo com atenção.",
@@ -2462,23 +2621,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus"
+        "text": "Senhor"
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "Jesus"
       },
       {
         "id": "c",
         "text": "espírito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Senhor Jesus, recebe o meu espírito",
     "feedbackCorrect": "Ele invoca o Senhor Jesus ao entregar o espírito.",
     "feedbackWrong": {
-      "a": "O nome vem acompanhado do título que abre a invocação.",
+      "b": "O nome vem acompanhado do título que abre a invocação.",
       "c": "Espírito é o que ele entrega, não quem recebe."
     },
     "hint": "Releia o versículo com atenção.",
@@ -2494,9 +2653,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 7:60 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 7:60 comunica que se liga a este contexto?",
-    "cue": "O que Atos 7:60 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 7:60 a Romanos 4:8?",
+    "prompt": "Que palavra liga Atos 7:60 a Romanos 4:8?",
+    "cue": "Que palavra liga Atos 7:60 a Romanos 4:8?",
     "verseRef": "Atos 7:60",
     "passageText": "E, ajoelhando-se, clamou em alta voz: Senhor, não lhes imputes este pecado! Com estas palavras, adormeceu.",
     "passageA": {
@@ -2504,36 +2663,54 @@
       "text": "E, ajoelhando-se, clamou em alta voz: Senhor, não lhes imputes este pecado! Com estas palavras, adormeceu."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Estêvão foi apedrejado após anunciar o que viu no céu."
+      "ref": "Romanos 4:8",
+      "text": "Bem-aventurado o homem a quem o Senhor jamais imputará pecado."
     },
     "options": [
       {
         "id": "a",
-        "text": "Perdão pedido pelos algozes"
+        "text": "Clamou: o grito aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ódio contra os algozes"
+        "text": "Imputar: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Silêncio diante da morte"
+        "text": "Adormeceu: a morte aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Senhor, não lhes imputes este pecado",
-    "feedbackCorrect": "Mesmo morrendo, ele pede perdão para quem o mata.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "não lhes imputes este pecado",
+    "feedbackCorrect": "Imputar aparece nos dois versos com a mesma raiz: Deus não imputa o pecado.",
     "feedbackWrong": {
-      "b": "Sua última fala pede justamente o contrário do ódio.",
-      "c": "Ele clama em alta voz, não fica em silêncio."
+      "a": "Clamou está só em Atos 7:60. Procure a palavra que tem a mesma raiz nos dois versos.",
+      "c": "Adormeceu está só em Atos 7:60. Procure a palavra que tem a mesma raiz nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar a última fala ao perdão.",
+    "hint": "Veja o que Estêvão pede a Deus sobre o pecado.",
+    "learningObjective": "Ligar o pedido de Estêvão ao que Deus não imputa, em Romanos.",
     "evidence": [
-      "Atos 7:60"
-    ]
+      "Atos 7:60",
+      "Romanos 4:8"
+    ],
+    "link": {
+      "a": [
+        "não lhes imputes",
+        "adormeceu",
+        "ajoelhando-se"
+      ],
+      "b": [
+        "jamais imputará",
+        "Bem-aventurado",
+        "o homem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estêvão pede que Deus não impute o pecado, como diz Romanos 4:8."
+    }
   },
   {
     "id": "atos-cam-ato-04-estevao-01",
@@ -2585,7 +2762,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvidos"
+        "text": "porém"
       },
       {
         "id": "b",
@@ -2593,16 +2770,16 @@
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "ouvidos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eles, porém, gritando em alta voz",
     "feedbackCorrect": "A palavra mostra a virada dos ouvintes contra Estêvão.",
     "feedbackWrong": {
-      "a": "Ouvidos são tapados; o contraste vem antes.",
-      "b": "Unânimes descreve o ataque, não marca a virada."
+      "b": "Unânimes descreve o ataque, não marca a virada.",
+      "c": "Ouvidos são tapados; o contraste vem antes."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -2629,7 +2806,7 @@
       },
       {
         "id": "b",
-        "text": "Saulo impede o apedrejamento no fim"
+        "text": "As pedras param após a primeira oração"
       },
       {
         "id": "c",
@@ -2637,7 +2814,7 @@
       },
       {
         "id": "d",
-        "text": "As pedras param após a primeira oração"
+        "text": "Saulo impede o apedrejamento no fim"
       }
     ],
     "correctOptionId": "a",
@@ -2645,9 +2822,9 @@
     "evidenceSpan": "As testemunhas deixaram suas vestes aos pés de um jovem chamado Saulo",
     "feedbackCorrect": "Saulo está presente sustentando, com as vestes, a execução.",
     "feedbackWrong": {
-      "b": "Ninguém impede; o apedrejamento continua até 7:60.",
+      "b": "As pedras continuam enquanto ele ora em 7:59.",
       "c": "Ele foi expulso da cidade, não levado de volta.",
-      "d": "As pedras continuam enquanto ele ora em 7:59."
+      "d": "Ninguém impede; o apedrejamento continua até 7:60."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar a presença de Saulo à execução.",
@@ -2715,11 +2892,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ajoelhou"
+        "text": "clamou"
       },
       {
         "id": "b",
-        "text": "clamou"
+        "text": "ajoelhou"
       },
       {
         "id": "c",
@@ -2731,8 +2908,8 @@
     "evidenceSpan": "Com estas palavras, adormeceu",
     "feedbackCorrect": "Após o clamor de perdão, o texto diz que ele adormeceu.",
     "feedbackWrong": {
-      "a": "Ajoelhar descreve a postura durante o clamor.",
-      "b": "Clamar é a ação anterior à palavra final sobre sua morte."
+      "a": "Clamar é a ação anterior à palavra final sobre sua morte.",
+      "b": "Ajoelhar descreve a postura durante o clamor."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Compreender a palavra final da cena.",
@@ -2767,27 +2944,44 @@
       },
       {
         "id": "b",
-        "text": "Vingança pedida ao céu"
+        "text": "Perdão pedido pelos algozes"
       },
       {
         "id": "c",
-        "text": "Perdão pedido pelos algozes"
+        "text": "Vingança pedida ao céu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Senhor, não lhes imputes este pecado",
     "feedbackCorrect": "Estêvão ecoa Jesus pedindo perdão por quem o mata.",
     "feedbackWrong": {
       "a": "Os dois clamam em voz alta ao morrer.",
-      "b": "Os dois pedem perdão, não vingança, aos algozes."
+      "c": "Os dois pedem perdão, não vingança, aos algozes."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar o perdão de Estêvão ao de Jesus.",
     "evidence": [
       "Atos 7:60",
       "Lucas 23:34"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não lhes imputes",
+        "ajoelhando-se",
+        "adormeceu"
+      ],
+      "b": [
+        "perdoa-lhes",
+        "lançaram sortes",
+        "repartindo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estêvão pede que o pecado não seja imputado; Jesus pede o perdão."
+    }
   },
   {
     "id": "atos-pro-ato-04-estevao-01",
@@ -2843,20 +3037,20 @@
       },
       {
         "id": "b",
-        "text": "Filho do Homem"
+        "text": "céus abertos"
       },
       {
         "id": "c",
-        "text": "céus abertos"
+        "text": "Filho do Homem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Filho do Homem em pé à destra de Deus",
     "feedbackCorrect": "Ele nomeia Jesus como o Filho do Homem em pé.",
     "feedbackWrong": {
       "a": "Isso indica o lugar, não o título usado.",
-      "c": "Isso descreve o céu, não o título de Jesus."
+      "b": "Isso descreve o céu, não o título de Jesus."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Sustentar o título dado a Jesus.",
@@ -2879,28 +3073,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele entrega o espírito e perdoa os algozes"
+        "text": "Ele amaldiçoa quem o apedreja"
       },
       {
         "id": "b",
-        "text": "Ele pede vingança imediata contra Saulo"
+        "text": "Ele entrega o espírito e perdoa os algozes"
       },
       {
         "id": "c",
-        "text": "Ele amaldiçoa quem o apedreja"
+        "text": "Ele pede vingança imediata contra Saulo"
       },
       {
         "id": "d",
         "text": "Ele nega Jesus para escapar das pedras"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Senhor Jesus, recebe o meu espírito",
     "feedbackCorrect": "Ele confia o espírito a Jesus e pede perdão aos algozes.",
     "feedbackWrong": {
-      "b": "Não há pedido de vingança em suas últimas palavras.",
-      "c": "Sua fala pede que o pecado não seja imputado a eles.",
+      "a": "Sua fala pede que o pecado não seja imputado a eles.",
+      "c": "Não há pedido de vingança em suas últimas palavras.",
       "d": "Ele invoca o Senhor Jesus, não o nega."
     },
     "hint": "Compare o começo e o fim do trecho.",
@@ -2969,7 +3163,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito"
+        "text": "céu"
       },
       {
         "id": "b",
@@ -2977,16 +3171,16 @@
       },
       {
         "id": "c",
-        "text": "céu"
+        "text": "Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cheio do Espírito Santo, fixou os olhos no céu",
     "feedbackCorrect": "A primeira palavra completa o nome de quem o enchia.",
     "feedbackWrong": {
-      "b": "Glória é o que ele viu, não de quem estava cheio.",
-      "c": "Céu é para onde ele fixou os olhos."
+      "a": "Céu é para onde ele fixou os olhos.",
+      "b": "Glória é o que ele viu, não de quem estava cheio."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Lembrar quem enchia Estêvão.",
@@ -3017,31 +3211,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus à direita de Deus"
-      },
-      {
-        "id": "b",
         "text": "Um servo sem nenhuma visão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Inimigos já sem nenhum poder"
+      },
+      {
+        "id": "c",
+        "text": "Jesus à direita de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus, que estava à sua direita",
     "feedbackCorrect": "O salmo e a visão colocam Jesus à direita de Deus.",
     "feedbackWrong": {
-      "b": "Estêvão justamente vê Jesus exaltado à direita.",
-      "c": "O salmo ainda fala de inimigos sob os pés."
+      "a": "Estêvão justamente vê Jesus exaltado à direita.",
+      "b": "O salmo ainda fala de inimigos sob os pés."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar a visão ao salmo da exaltação.",
     "evidence": [
       "Atos 7:55",
       "Salmos 110:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Jesus",
+        "fixou os olhos",
+        "glória de Deus"
+      ],
+      "b": [
+        "meu Senhor",
+        "inimigos",
+        "pés"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estêvão vê Jesus à direita de Deus, e o salmo chama o Senhor de meu Senhor.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-05-saulo-01",
@@ -3097,20 +3309,20 @@
       },
       {
         "id": "b",
-        "text": "mãos"
+        "text": "Ananias"
       },
       {
         "id": "c",
-        "text": "Ananias"
+        "text": "mãos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um homem chamado Ananias entrar",
     "feedbackCorrect": "Ananias é o discípulo enviado ao encontro de Saulo.",
     "feedbackWrong": {
       "a": "Vista é o que Saulo recuperaria, não um nome.",
-      "b": "Mãos são impostas por ele; o nome vem antes."
+      "c": "Mãos são impostas por ele; o nome vem antes."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Identificar quem foi enviado a Saulo.",
@@ -3133,11 +3345,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele voltou a Jerusalém"
+        "text": "Ele prendeu os discípulos"
       },
       {
         "id": "b",
-        "text": "Ele prendeu os discípulos"
+        "text": "Ele ficou três dias sem comer"
       },
       {
         "id": "c",
@@ -3145,7 +3357,7 @@
       },
       {
         "id": "d",
-        "text": "Ele ficou três dias sem comer"
+        "text": "Ele voltou a Jerusalém"
       }
     ],
     "correctOptionId": "c",
@@ -3153,9 +3365,9 @@
     "evidenceSpan": "ele passou a ver; a seguir, levantando-se foi batizado",
     "feedbackCorrect": "Ele volta a ver, levanta-se e é batizado em seguida.",
     "feedbackWrong": {
-      "a": "Ele permanece em Damasco com os discípulos (9:19).",
-      "b": "O perseguidor agora é batizado, não persegue mais ali.",
-      "d": "Comer vem depois, em 9:19, já fortalecido."
+      "a": "O perseguidor agora é batizado, não persegue mais ali.",
+      "b": "Comer vem depois, em 9:19, já fortalecido.",
+      "d": "Ele permanece em Damasco com os discípulos (9:19)."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Observar o desfecho do encontro.",
@@ -3227,20 +3439,20 @@
       },
       {
         "id": "b",
-        "text": "nome"
+        "text": "todos"
       },
       {
         "id": "c",
-        "text": "todos"
+        "text": "nome"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para prender todos os que invocam o teu nome",
     "feedbackCorrect": "A autorização era contra todos os que invocavam o nome.",
     "feedbackWrong": {
       "a": "Os sacerdotes deram a autorização; não eram o alvo dela.",
-      "b": "Nome é invocado pelos discípulos, não quem seria preso."
+      "c": "Nome é invocado pelos discípulos, não quem seria preso."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Lembrar o alvo da antiga missão de Saulo.",
@@ -3255,9 +3467,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 9:15 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 9:15 comunica que se liga a este contexto?",
-    "cue": "O que Atos 9:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 9:15 a Atos 22:21?",
+    "prompt": "Que palavra liga Atos 9:15 a Atos 22:21?",
+    "cue": "Que palavra liga Atos 9:15 a Atos 22:21?",
     "verseRef": "Atos 9:15",
     "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
     "passageA": {
@@ -3265,36 +3477,54 @@
       "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Saulo perseguia os discípulos e foi encontrado pelo Senhor."
+      "ref": "Atos 22:21",
+      "text": "E Ele me disse: Vai, porque eu te enviarei para longe, aos gentios."
     },
     "options": [
       {
         "id": "a",
-        "text": "Um inimigo sem nenhuma esperança"
+        "text": "Reis: os reis ouvem o evangelho em ambos"
       },
       {
         "id": "b",
-        "text": "Graça que alcança um perseguidor"
+        "text": "Instrumento: o escolhido aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Mérito que compra uma missão"
+        "text": "Gentios: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "este é um instrumento escolhido",
-    "feedbackCorrect": "O perseguidor é alcançado e chamado pelo Senhor.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "para levar o meu nome diante dos gentios",
+    "feedbackCorrect": "Gentios aparece nos dois versos: o Senhor envia para levar o nome aos gentios.",
     "feedbackWrong": {
-      "a": "O Senhor o chama justamente de instrumento escolhido.",
-      "c": "Ele perseguia quando foi escolhido; não houve mérito."
+      "a": "Reis está só em Atos 9:15. Procure a palavra que está nos dois versos.",
+      "b": "Instrumento está só em Atos 9:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar a escolha de Saulo à graça.",
+    "hint": "Veja para quem o Senhor envia.",
+    "learningObjective": "Ligar a missão aos gentios em Atos 9 ao envio de Atos 22.",
     "evidence": [
-      "Atos 9:15"
-    ]
+      "Atos 9:15",
+      "Atos 22:21"
+    ],
+    "link": {
+      "a": [
+        "gentios",
+        "instrumento escolhido",
+        "reis"
+      ],
+      "b": [
+        "gentios",
+        "Vai",
+        "longe"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em Atos 9 e 22, o Senhor envia a missão aos gentios."
+    }
   },
   {
     "id": "atos-cam-ato-05-saulo-01",
@@ -3346,11 +3576,11 @@
     "options": [
       {
         "id": "a",
-        "text": "gentios"
+        "text": "Israel"
       },
       {
         "id": "b",
-        "text": "Israel"
+        "text": "gentios"
       },
       {
         "id": "c",
@@ -3362,8 +3592,8 @@
     "evidenceSpan": "Disse-lhe, porém, o Senhor",
     "feedbackCorrect": "A palavra vira o receio para a revelação da escolha.",
     "feedbackWrong": {
-      "a": "Gentios são destino da missão, não o marcador.",
-      "b": "Israel também é destino, não a virada da conversa."
+      "a": "Israel também é destino, não a virada da conversa.",
+      "b": "Gentios são destino da missão, não o marcador."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -3390,25 +3620,25 @@
       },
       {
         "id": "b",
-        "text": "Diz que os relatos sobre Saulo eram falsos"
+        "text": "Revela que o perseguidor foi escolhido pelo Senhor"
       },
       {
         "id": "c",
-        "text": "Manda Ananias fugir de Damasco depressa"
+        "text": "Diz que os relatos sobre Saulo eram falsos"
       },
       {
         "id": "d",
-        "text": "Revela que o perseguidor foi escolhido pelo Senhor"
+        "text": "Manda Ananias fugir de Damasco depressa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é um instrumento escolhido para levar o meu nome",
     "feedbackCorrect": "Ao medo, o Senhor responde com a escolha de Saulo.",
     "feedbackWrong": {
       "a": "A ordem é ir até Saulo, não prendê-lo.",
-      "b": "O Senhor não nega o passado; revela um novo chamado.",
-      "c": "Ananias vai à casa e impõe as mãos sobre Saulo."
+      "c": "O Senhor não nega o passado; revela um novo chamado.",
+      "d": "Ananias vai à casa e impõe as mãos sobre Saulo."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Relacionar receio e resposta do Senhor.",
@@ -3476,24 +3706,24 @@
     "options": [
       {
         "id": "a",
-        "text": "visão"
-      },
-      {
-        "id": "b",
         "text": "olhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mãos"
+      },
+      {
+        "id": "c",
+        "text": "visão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "impondo-lhe as mãos, disse",
     "feedbackCorrect": "Ananias impõe as mãos ao anunciar a cura da visão.",
     "feedbackWrong": {
-      "a": "Visão é recuperada; o gesto vem antes dela.",
-      "b": "Olhos são de Saulo; o gesto de Ananias usa outra palavra."
+      "a": "Olhos são de Saulo; o gesto de Ananias usa outra palavra.",
+      "c": "Visão é recuperada; o gesto vem antes dela."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Compreender o gesto de Ananias.",
@@ -3524,23 +3754,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Prender quem invoca Jesus"
+        "text": "Testemunho até os confins"
       },
       {
         "id": "b",
-        "text": "Testemunho até os confins"
+        "text": "Prender quem invoca Jesus"
       },
       {
         "id": "c",
         "text": "Ficar somente em Jerusalém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "levar o meu nome diante dos gentios",
     "feedbackCorrect": "Saulo levará o nome para além de Jerusalém, como no mapa.",
     "feedbackWrong": {
-      "a": "Prender discípulos era a antiga missão de Saulo.",
+      "b": "Prender discípulos era a antiga missão de Saulo.",
       "c": "O nome iria a gentios, reis e filhos de Israel."
     },
     "hint": "Releia o versículo com atenção.",
@@ -3548,7 +3778,24 @@
     "evidence": [
       "Atos 9:15",
       "Atos 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "instrumento escolhido",
+        "dos reis",
+        "filhos de Israel"
+      ],
+      "b": [
+        "minhas testemunhas",
+        "confins da terra",
+        "recebereis poder"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Saulo é instrumento escolhido, como as testemunhas que levam o nome."
+    }
   },
   {
     "id": "atos-pro-ato-05-saulo-01",
@@ -3600,7 +3847,7 @@
     "options": [
       {
         "id": "a",
-        "text": "gentios"
+        "text": "reis"
       },
       {
         "id": "b",
@@ -3608,16 +3855,16 @@
       },
       {
         "id": "c",
-        "text": "reis"
+        "text": "gentios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levar o meu nome diante dos gentios",
     "feedbackCorrect": "Os gentios abrem a lista de destinatários do nome.",
     "feedbackWrong": {
-      "b": "Isso é o que ele levaria, não a quem levaria.",
-      "c": "Reis vêm depois dos gentios na lista do Senhor."
+      "a": "Reis vêm depois dos gentios na lista do Senhor.",
+      "b": "Isso é o que ele levaria, não a quem levaria."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Sustentar o alcance do chamado de Saulo.",
@@ -3640,28 +3887,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela alcança um perseguidor e o torna instrumento"
+        "text": "Ela depende do aval de Ananias para agir"
       },
       {
         "id": "b",
-        "text": "Ela alcança só quem nunca errou feio"
+        "text": "Ela alcança um perseguidor e o torna instrumento"
       },
       {
         "id": "c",
-        "text": "Ela depende do aval de Ananias para agir"
+        "text": "Ela alcança só quem nunca errou feio"
       },
       {
         "id": "d",
         "text": "Ela apaga o passado sem mudar a pessoa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é um instrumento escolhido para levar o meu nome",
     "feedbackCorrect": "O perseguidor conhecido pelos males é feito instrumento.",
     "feedbackWrong": {
-      "b": "Saulo vinha prender discípulos quando foi escolhido.",
-      "c": "Ananias obedece, mas quem escolhe Saulo é o Senhor.",
+      "a": "Ananias obedece, mas quem escolhe Saulo é o Senhor.",
+      "c": "Saulo vinha prender discípulos quando foi escolhido.",
       "d": "Saulo muda de perseguidor para batizado e discípulo."
     },
     "hint": "Compare o começo e o fim do trecho.",
@@ -3730,11 +3977,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nome"
+        "text": "gentios"
       },
       {
         "id": "b",
-        "text": "gentios"
+        "text": "nome"
       },
       {
         "id": "c",
@@ -3746,8 +3993,8 @@
     "evidenceSpan": "este é um instrumento escolhido para levar o meu nome",
     "feedbackCorrect": "É a palavra que transforma perseguidor em enviado.",
     "feedbackWrong": {
-      "a": "Nome é levado por ele, não o seu novo papel.",
-      "b": "Gentios são destinatários, não como Saulo é visto."
+      "a": "Gentios são destinatários, não como Saulo é visto.",
+      "b": "Nome é levado por ele, não o seu novo papel."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Lembrar o termo do novo chamado.",
@@ -3782,27 +4029,45 @@
       },
       {
         "id": "b",
-        "text": "Luz para os gentios"
+        "text": "Um nome só para Israel"
       },
       {
         "id": "c",
-        "text": "Um nome só para Israel"
+        "text": "Luz para os gentios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levar o meu nome diante dos gentios",
     "feedbackCorrect": "O servo como luz e Saulo levam o nome às nações.",
     "feedbackWrong": {
       "a": "O chamado aponta missão às nações, não perseguição.",
-      "c": "Isaías amplia o alcance para além de Israel."
+      "b": "Isaías amplia o alcance para além de Israel."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar o chamado de Saulo à luz para gentios.",
     "evidence": [
       "Atos 9:15",
       "Isaías 49:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "instrumento escolhido",
+        "meu nome",
+        "dos reis"
+      ],
+      "b": [
+        "constituí como luz",
+        "minha salvação",
+        "tribos de Jacó"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Saulo é o servo escolhido que Isaías anunciou como luz para os gentios.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-06-gentios-01",
@@ -3894,29 +4159,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Com autoridade dos sacerdotes"
+        "text": "Com fama entre as nações"
       },
       {
         "id": "b",
-        "text": "Com óleo do templo apenas"
+        "text": "Com autoridade dos sacerdotes"
       },
       {
         "id": "c",
-        "text": "Com o Espírito Santo e poder"
+        "text": "Com óleo do templo apenas"
       },
       {
         "id": "d",
-        "text": "Com fama entre as nações"
+        "text": "Com o Espírito Santo e poder"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "como Deus o ungiu com o Espírito Santo e poder",
     "feedbackCorrect": "Deus o ungiu com o Espírito Santo e poder.",
     "feedbackWrong": {
-      "a": "Quem unge é Deus, não autoridades humanas.",
-      "b": "A unção descrita é com o Espírito Santo e poder.",
-      "d": "Fama não é o que o versículo diz que ele recebeu."
+      "a": "Fama não é o que o versículo diz que ele recebeu.",
+      "b": "Quem unge é Deus, não autoridades humanas.",
+      "c": "A unção descrita é com o Espírito Santo e poder."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Observar a unção de Jesus anunciada.",
@@ -4016,9 +4281,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 10:34 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 10:34 comunica que se liga a este contexto?",
-    "cue": "O que Atos 10:34 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
+    "prompt": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
+    "cue": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
     "verseRef": "Atos 10:34",
     "passageText": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;",
     "passageA": {
@@ -4026,36 +4291,54 @@
       "text": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Pedro entrou na casa de Cornélio, um gentio que temia a Deus."
+      "ref": "Deuteronômio 10:17",
+      "text": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Gentios ficam sempre de fora"
+        "text": "Pedro: Pedro fala nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus só aceita um povo"
+        "text": "Suborno: Deus não aceita suborno em ambos"
       },
       {
         "id": "c",
-        "text": "Deus não favorece um povo"
+        "text": "Acepção: a mesma expressão nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "Deus não faz acepção de pessoas",
-    "feedbackCorrect": "Na casa de um gentio, Pedro reconhece Deus sem favoritismo.",
+    "evidenceSpan": "não faz acepção de pessoas",
+    "feedbackCorrect": "Acepção de pessoas aparece nos dois versos: é a mesma afirmação sobre Deus.",
     "feedbackWrong": {
-      "a": "Pedro está dentro da casa anunciando Jesus a eles.",
-      "b": "Ele afirma justamente que não há acepção de pessoas."
+      "a": "Pedro está só em Atos 10:34. Procure a expressão que está nos dois versos.",
+      "b": "Suborno está só em Deuteronômio 10:17. Procure a expressão que está nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar a declaração à porta aberta aos gentios.",
+    "hint": "Procure o que Deus não faz com as pessoas.",
+    "learningObjective": "Ligar a imparcialidade de Deus, dita por Pedro, à lei de Deuteronômio.",
     "evidence": [
-      "Atos 10:34"
-    ]
+      "Atos 10:34",
+      "Deuteronômio 10:17"
+    ],
+    "link": {
+      "a": [
+        "acepção de pessoas",
+        "reconheço",
+        "Pedro"
+      ],
+      "b": [
+        "acepção de pessoas",
+        "aceita suborno",
+        "temível"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus não faz acepção de pessoas: o mesmo ensino está em Deuteronômio."
+    }
   },
   {
     "id": "atos-cam-ato-06-gentios-01",
@@ -4147,7 +4430,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cornélio dispensou ouvir qualquer palavra"
+        "text": "A oração impediu a vinda de Pedro"
       },
       {
         "id": "b",
@@ -4155,7 +4438,7 @@
       },
       {
         "id": "c",
-        "text": "A oração impediu a vinda de Pedro"
+        "text": "Cornélio dispensou ouvir qualquer palavra"
       },
       {
         "id": "d",
@@ -4167,8 +4450,8 @@
     "evidenceSpan": "a sua oração foi ouvida",
     "feedbackCorrect": "Ouvida a oração, Cornélio manda chamar Pedro e o recebe.",
     "feedbackWrong": {
-      "a": "Eles se reúnem prontos para ouvir tudo de Pedro.",
-      "c": "A oração ouvida é justamente o caminho da vinda.",
+      "a": "A oração ouvida é justamente o caminho da vinda.",
+      "c": "Eles se reúnem prontos para ouvir tudo de Pedro.",
       "d": "Há mensageiro, chamado e prontidão; não é acaso."
     },
     "hint": "Compare o começo e o fim do trecho.",
@@ -4309,7 +4592,24 @@
     "evidence": [
       "Atos 10:34",
       "Romanos 2:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "acepção de pessoas",
+        "reconheço",
+        "Pedro"
+      ],
+      "b": [
+        "favoritismo",
+        "diante de Deus",
+        "não há"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Acepção de pessoas e favoritismo dizem a mesma coisa: Deus trata a todos igual."
+    }
   },
   {
     "id": "atos-pro-ato-06-gentios-01",
@@ -4361,24 +4661,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus estava com"
-      },
-      {
-        "id": "b",
         "text": "fazendo o bem"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Espírito Santo"
+      },
+      {
+        "id": "c",
+        "text": "Deus estava com"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele andou por toda parte, fazendo o bem",
     "feedbackCorrect": "Ungido, Jesus andou fazendo o bem e curando oprimidos.",
     "feedbackWrong": {
-      "a": "Isso explica a presença de Deus, não o que fazia.",
-      "c": "Isso descreve a unção recebida, não a ação dele."
+      "b": "Isso descreve a unção recebida, não a ação dele.",
+      "c": "Isso explica a presença de Deus, não o que fazia."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Sustentar a ação de Jesus anunciada.",
@@ -4401,11 +4701,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem nunca precisa ouvir sobre Jesus"
+        "text": "Quem o teme em qualquer nação"
       },
       {
         "id": "b",
-        "text": "Quem o teme em qualquer nação"
+        "text": "Somente quem Pedro aprova pessoalmente"
       },
       {
         "id": "c",
@@ -4413,17 +4713,17 @@
       },
       {
         "id": "d",
-        "text": "Somente quem Pedro aprova pessoalmente"
+        "text": "Quem nunca precisa ouvir sobre Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "em qualquer nação, Deus aceita aquele que o teme",
     "feedbackCorrect": "O critério não é a nação de origem, mas temer a Deus.",
     "feedbackWrong": {
-      "a": "A casa toda se reúne para ouvir sobre Jesus.",
+      "b": "Pedro reconhece a obra de Deus; não cria um crivo pessoal.",
       "c": "Pedro amplia para qualquer nação, sem acepção.",
-      "d": "Pedro reconhece a obra de Deus; não cria um crivo pessoal."
+      "d": "A casa toda se reúne para ouvir sobre Jesus."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Escolher a interpretação sustentada por Pedro.",
@@ -4491,24 +4791,24 @@
     "options": [
       {
         "id": "a",
-        "text": "acepção"
-      },
-      {
-        "id": "b",
         "text": "pessoas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "verdade"
+      },
+      {
+        "id": "c",
+        "text": "acepção"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus não faz acepção de pessoas",
     "feedbackCorrect": "É o termo central do reconhecimento de Pedro.",
     "feedbackWrong": {
-      "b": "Pessoas completa a expressão; o termo-chave vem antes.",
-      "c": "Verdade introduz o reconhecimento, não nomeia favoritismo."
+      "a": "Pessoas completa a expressão; o termo-chave vem antes.",
+      "b": "Verdade introduz o reconhecimento, não nomeia favoritismo."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Lembrar o termo central da cena.",
@@ -4539,7 +4839,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bênção presa a um só povo"
+        "text": "Bênção para todas as famílias"
       },
       {
         "id": "b",
@@ -4547,23 +4847,41 @@
       },
       {
         "id": "c",
-        "text": "Bênção para todas as famílias"
+        "text": "Bênção presa a um só povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "este é o Senhor de todos",
     "feedbackCorrect": "A promessa a Abraão alcança todas as famílias em Jesus.",
     "feedbackWrong": {
-      "a": "Gênesis promete bênção a todas as famílias da terra.",
-      "b": "Pedro anuncia o evangelho da paz a uma casa gentia."
+      "b": "Pedro anuncia o evangelho da paz a uma casa gentia.",
+      "c": "Gênesis promete bênção a todas as famílias da terra."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar Jesus Senhor de todos à promessa antiga.",
     "evidence": [
       "Atos 10:36",
       "Gênesis 12:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Senhor de todos",
+        "Ele enviou",
+        "Jesus Cristo"
+      ],
+      "b": [
+        "famílias da terra",
+        "amaldiçoarei",
+        "serão benditas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor de todos cumpre a bênção prometida a todas as famílias da terra.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-07-missoes-01",
@@ -4615,24 +4933,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Barnabé"
+        "text": "Antioquia"
       },
       {
         "id": "b",
-        "text": "Cirene"
+        "text": "Barnabé"
       },
       {
         "id": "c",
-        "text": "Antioquia"
+        "text": "Cirene"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Na igreja que estava em Antioquia",
     "feedbackCorrect": "Antioquia é a base de onde os enviados partiriam.",
     "feedbackWrong": {
-      "a": "A forma simples do nome aparece no começo do versículo.",
-      "b": "Cirene é a origem de Lúcio, não a cidade da igreja."
+      "b": "A forma simples do nome aparece no começo do versículo.",
+      "c": "Cirene é a origem de Lúcio, não a cidade da igreja."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Identificar a cidade da igreja que envia.",
@@ -4655,11 +4973,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Escreveram cartas às sinagogas"
+        "text": "Escolheram um novo apóstolo"
       },
       {
         "id": "b",
-        "text": "Escolheram um novo apóstolo"
+        "text": "Venderam bens da igreja"
       },
       {
         "id": "c",
@@ -4667,7 +4985,7 @@
       },
       {
         "id": "d",
-        "text": "Venderam bens da igreja"
+        "text": "Escreveram cartas às sinagogas"
       }
     ],
     "correctOptionId": "c",
@@ -4675,9 +4993,9 @@
     "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
     "feedbackCorrect": "Jejum, oração e imposição de mãos marcam a despedida.",
     "feedbackWrong": {
-      "a": "Cartas não aparecem neste envio de Antioquia.",
-      "b": "Nenhum substituto é escolhido nesta cena.",
-      "d": "Nenhuma venda é citada nesta despedida."
+      "a": "Nenhum substituto é escolhido nesta cena.",
+      "b": "Nenhuma venda é citada nesta despedida.",
+      "d": "Cartas não aparecem neste envio de Antioquia."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Observar como a igreja despede os enviados.",
@@ -4749,20 +5067,20 @@
       },
       {
         "id": "b",
-        "text": "Selêucia"
+        "text": "Chipre"
       },
       {
         "id": "c",
-        "text": "Chipre"
+        "text": "Selêucia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "dali navegaram para Chipre",
     "feedbackCorrect": "De Selêucia navegaram para a ilha de Chipre.",
     "feedbackWrong": {
       "a": "Salamina é cidade já em Chipre, citada no versículo seguinte.",
-      "b": "Selêucia é o porto de saída, não o destino da navegação."
+      "c": "Selêucia é o porto de saída, não o destino da navegação."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o destino da primeira navegação.",
@@ -4777,9 +5095,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 13:2 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 13:2 comunica que se liga a este contexto?",
-    "cue": "O que Atos 13:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 13:2 a Romanos 8:30?",
+    "prompt": "Que palavra liga Atos 13:2 a Romanos 8:30?",
+    "cue": "Que palavra liga Atos 13:2 a Romanos 8:30?",
     "verseRef": "Atos 13:2",
     "passageText": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\"",
     "passageA": {
@@ -4787,36 +5105,54 @@
       "text": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A igreja de Antioquia servia ao Senhor e jejuava reunida."
+      "ref": "Romanos 8:30",
+      "text": "E aos que predestinou, a esses também chamou; e aos que chamou, a esses também justificou; e aos que justificou, a esses também glorificou."
     },
     "options": [
       {
         "id": "a",
-        "text": "Decisão sem nenhuma oração"
+        "text": "Separar: a palavra que está nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ouvir o Espírito no jejum"
+        "text": "Chamado: a mesma raiz de chamar nos dois versos"
       },
       {
         "id": "c",
-        "text": "Envio feito às pressas"
+        "text": "Barnabé: a palavra que está nos dois versos"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam",
-    "feedbackCorrect": "O Espírito fala a uma igreja que serve e jejua.",
+    "evidenceSpan": "a obra a que os tenho chamado",
+    "feedbackCorrect": "Chamado e chamou vêm da mesma raiz: Deus chama para a obra.",
     "feedbackWrong": {
-      "a": "Serviço e jejum cercam a fala do Espírito.",
-      "c": "Há jejum e oração antes e depois, não pressa."
+      "a": "Separar está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos.",
+      "c": "Barnabé está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos."
     },
-    "hint": "Releia o versículo com atenção.",
-    "learningObjective": "Ligar o envio à escuta no jejum.",
+    "hint": "Veja quem chama e quem é chamado.",
+    "learningObjective": "Ligar o envio para a obra ao chamado de Deus em Romanos.",
     "evidence": [
-      "Atos 13:2"
-    ]
+      "Atos 13:2",
+      "Romanos 8:30"
+    ],
+    "link": {
+      "a": [
+        "chamado",
+        "Barnabé e Saulo",
+        "Separem-me"
+      ],
+      "b": [
+        "chamou",
+        "predestinou",
+        "justificou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Chamado e chamou: Deus chama para a obra, como diz Romanos 8:30."
+    }
   },
   {
     "id": "atos-cam-ato-07-missoes-01",
@@ -4908,28 +5244,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A igreja volta atrás no chamado dos dois"
-      },
-      {
-        "id": "b",
         "text": "O Espírito que separou é quem os envia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Barnabé fica e só Saulo navega"
+      },
+      {
+        "id": "c",
+        "text": "A igreja volta atrás no chamado dos dois"
       },
       {
         "id": "d",
         "text": "O destino muda para Jerusalém no fim"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
     "feedbackCorrect": "Quem separou em Antioquia é quem envia na viagem.",
     "feedbackWrong": {
-      "a": "Eles partem e proclamam a palavra, sem retorno do chamado.",
-      "c": "Os dois são despedidos juntos e viajam juntos.",
+      "b": "Os dois são despedidos juntos e viajam juntos.",
+      "c": "Eles partem e proclamam a palavra, sem retorno do chamado.",
       "d": "Eles descem a Selêucia e navegam para Chipre."
     },
     "hint": "Compare o começo e o fim do trecho.",
@@ -4998,7 +5334,7 @@
     "options": [
       {
         "id": "a",
-        "text": "agora"
+        "text": "obra"
       },
       {
         "id": "b",
@@ -5006,16 +5342,16 @@
       },
       {
         "id": "c",
-        "text": "obra"
+        "text": "agora"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para a obra a que os tenho chamado",
     "feedbackCorrect": "A separação tinha um destino claro dado pelo Espírito.",
     "feedbackWrong": {
-      "a": "Agora marca urgência, não o destino da separação.",
-      "b": "Chamado descreve a origem; o destino usa outra palavra curta."
+      "b": "Chamado descreve a origem; o destino usa outra palavra curta.",
+      "c": "Agora marca urgência, não o destino da separação."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Compreender o propósito da separação.",
@@ -5046,31 +5382,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Enviados a anunciar o evangelho"
+        "text": "Viagem sem nenhuma palavra"
       },
       {
         "id": "b",
-        "text": "Anúncio sem ninguém enviar"
+        "text": "Enviados a anunciar o evangelho"
       },
       {
         "id": "c",
-        "text": "Viagem sem nenhuma palavra"
+        "text": "Anúncio sem ninguém enviar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
     "feedbackCorrect": "Paulo celebra quem é enviado a anunciar; aqui eles são enviados.",
     "feedbackWrong": {
-      "b": "O texto destaca justamente que foram enviados.",
-      "c": "Em Salamina eles proclamam a palavra de Deus."
+      "a": "Em Salamina eles proclamam a palavra de Deus.",
+      "c": "O texto destaca justamente que foram enviados."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar envio e anúncio do evangelho.",
     "evidence": [
       "Atos 13:4",
       "Romanos 10:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "enviados pelo Espírito",
+        "navegaram para Chipre",
+        "desceram a Selêucia"
+      ],
+      "b": [
+        "dos que anunciam",
+        "coisas boas",
+        "está escrito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os enviados pelo Espírito são os que anunciam o evangelho, como diz Romanos."
+    }
   },
   {
     "id": "atos-pro-ato-07-missoes-01",
@@ -5122,23 +5475,23 @@
     "options": [
       {
         "id": "a",
-        "text": "palavra de Deus"
+        "text": "colaborador"
       },
       {
         "id": "b",
-        "text": "colaborador"
+        "text": "palavra de Deus"
       },
       {
         "id": "c",
         "text": "sinagogas judaicas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "proclamavam a palavra de Deus nas sinagogas judaicas",
     "feedbackCorrect": "Enviados, eles proclamam a palavra de Deus em Salamina.",
     "feedbackWrong": {
-      "b": "Colaborador descreve João, não o anúncio.",
+      "a": "Colaborador descreve João, não o anúncio.",
       "c": "Sinagogas são o lugar, não o conteúdo proclamado."
     },
     "hint": "Releia o versículo com atenção.",
@@ -5162,11 +5515,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A igreja decide sozinha sem ouvir Deus"
+        "text": "Barnabé se oferece sem nenhum chamado"
       },
       {
         "id": "b",
-        "text": "Barnabé se oferece sem nenhum chamado"
+        "text": "O Espírito chama e a igreja despede em oração"
       },
       {
         "id": "c",
@@ -5174,17 +5527,17 @@
       },
       {
         "id": "d",
-        "text": "O Espírito chama e a igreja despede em oração"
+        "text": "A igreja decide sozinha sem ouvir Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
     "feedbackCorrect": "O Espírito separa e envia; a igreja ora e impõe as mãos.",
     "feedbackWrong": {
-      "a": "O Espírito fala enquanto servem e jejuam em 13:2.",
-      "b": "Os dois são separados pelo Espírito, não por oferta própria.",
-      "c": "A igreja jejua, ora e impõe as mãos em 13:3."
+      "a": "Os dois são separados pelo Espírito, não por oferta própria.",
+      "c": "A igreja jejua, ora e impõe as mãos em 13:3.",
+      "d": "O Espírito fala enquanto servem e jejuam em 13:2."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Escolher a interpretação sobre o envio.",
@@ -5256,20 +5609,20 @@
       },
       {
         "id": "b",
-        "text": "colaborador"
+        "text": "mestre"
       },
       {
         "id": "c",
-        "text": "mestre"
+        "text": "colaborador"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tinham também João como colaborador",
     "feedbackCorrect": "João acompanha os enviados servindo na missão.",
     "feedbackWrong": {
       "a": "Profetas também estavam em Antioquia; João tem outro papel.",
-      "c": "Mestres estavam na igreja de Antioquia, outro papel aqui."
+      "b": "Mestres estavam na igreja de Antioquia, outro papel aqui."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o papel de João na viagem.",
@@ -5300,23 +5653,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Poder sem nenhuma missão"
+        "text": "Testemunho até os confins"
       },
       {
         "id": "b",
-        "text": "Testemunho até os confins"
+        "text": "Poder sem nenhuma missão"
       },
       {
         "id": "c",
         "text": "Testemunho preso a Jerusalém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para a obra a que os tenho chamado",
     "feedbackCorrect": "Antioquia envia quem levará o testemunho mais longe.",
     "feedbackWrong": {
-      "a": "O poder de Atos 1:8 serve justamente ao testemunho.",
+      "b": "O poder de Atos 1:8 serve justamente ao testemunho.",
       "c": "O mapa de Jesus ultrapassa Jerusalém até os confins."
     },
     "hint": "Releia o versículo com atenção.",
@@ -5324,7 +5677,25 @@
     "evidence": [
       "Atos 13:2",
       "Atos 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "para a obra",
+        "serviam ao Senhor",
+        "jejuavam"
+      ],
+      "b": [
+        "confins da terra",
+        "recebereis poder",
+        "Jerusalém"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A obra para que o Espírito separa Barnabé e Saulo leva a testemunha aos confins.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-08-roma-01",
@@ -5380,20 +5751,20 @@
       },
       {
         "id": "b",
-        "text": "impedimento"
+        "text": "Reino de Deus"
       },
       {
         "id": "c",
-        "text": "Reino de Deus"
+        "text": "impedimento"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pregando o Reino de Deus",
     "feedbackCorrect": "O Reino de Deus era o centro da sua pregação ali.",
     "feedbackWrong": {
       "a": "Ousadia descreve como ele ensinava, não o conteúdo.",
-      "b": "Impedimento é justamente o que não havia no ensino."
+      "c": "Impedimento é justamente o que não havia no ensino."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Identificar o conteúdo da pregação.",
@@ -5416,7 +5787,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Aos gentios, que a ouvirão"
+        "text": "Somente aos discípulos antigos"
       },
       {
         "id": "b",
@@ -5424,21 +5795,21 @@
       },
       {
         "id": "c",
-        "text": "Somente aos discípulos antigos"
+        "text": "Somente aos judeus de Roma"
       },
       {
         "id": "d",
-        "text": "Somente aos judeus de Roma"
+        "text": "Aos gentios, que a ouvirão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a salvação de Deus foi enviada aos gentios",
     "feedbackCorrect": "Paulo anuncia a salvação enviada aos gentios.",
     "feedbackWrong": {
+      "a": "O anúncio se abre aos gentios, não se fecha nos antigos.",
       "b": "Soldados não são citados neste anúncio final.",
-      "c": "O anúncio se abre aos gentios, não se fecha nos antigos.",
-      "d": "Ele fala após parte dos judeus rejeitar a palavra."
+      "c": "Ele fala após parte dos judeus rejeitar a palavra."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Observar o anúncio aos gentios.",
@@ -5506,23 +5877,23 @@
     "options": [
       {
         "id": "a",
-        "text": "gentios"
+        "text": "todos"
       },
       {
         "id": "b",
-        "text": "todos"
+        "text": "gentios"
       },
       {
         "id": "c",
         "text": "judeus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "recebia todos os que o procuravam",
     "feedbackCorrect": "Ele recebia todos os que o procuravam naquela casa.",
     "feedbackWrong": {
-      "a": "Gentios são citados no anúncio de 28:28, outro momento.",
+      "b": "Gentios são citados no anúncio de 28:28, outro momento.",
       "c": "Judeus aparecem no versículo anterior se afastando."
     },
     "hint": "Olhe o fim do versículo.",
@@ -5538,9 +5909,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 28:31 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 28:31 comunica que se liga a este contexto?",
-    "cue": "O que Atos 28:31 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 28:31 a Atos 1:3?",
+    "prompt": "Que palavra liga Atos 28:31 a Atos 1:3?",
+    "cue": "Que palavra liga Atos 28:31 a Atos 1:3?",
     "verseRef": "Atos 28:31",
     "passageText": "Pregando o Reino de Deus e, com toda a ousadia, ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento",
     "passageA": {
@@ -5548,36 +5919,54 @@
       "text": "Pregando o Reino de Deus e, com toda a ousadia, ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo estava sob custódia em Roma, numa casa alugada."
+      "ref": "Atos 1:3",
+      "text": "A eles também, após ter sofrido, apresentou-se vivo, com muitas provas incontestáveis, aparecendo-lhes durante quarenta dias e falando a respeito do reino de Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Pregação só com liberdade total"
+        "text": "Quarenta: quarenta dias aparecem nos dois"
       },
       {
         "id": "b",
-        "text": "Palavra totalmente parada"
+        "text": "Ousadia: a ousadia aparece nos dois versos"
       },
       {
         "id": "c",
-        "text": "Palavra sem nenhum impedimento"
+        "text": "Reino de Deus: o mesmo tema nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "sem nenhum impedimento",
-    "feedbackCorrect": "Preso, ele ainda ensinava sobre Jesus sem impedimento.",
+    "evidenceSpan": "Pregando o Reino de Deus",
+    "feedbackCorrect": "Reino de Deus aparece nos dois versos: o assunto é o mesmo Reino.",
     "feedbackWrong": {
-      "a": "Ele ensina justamente sem ter liberdade total.",
-      "b": "O fim do livro diz o contrário sobre o ensino dele."
+      "a": "Quarenta está só em Atos 1:3. Procure a expressão que está nos dois versos.",
+      "b": "Ousadia está só em Atos 28:31. Procure a expressão que está nos dois versos."
     },
-    "hint": "Olhe o fim do versículo.",
-    "learningObjective": "Ligar o fim de Atos à palavra livre.",
+    "hint": "Veja sobre o que se fala em cada verso.",
+    "learningObjective": "Ligar o ensino de Paulo ao ensino sobre o Reino de Deus.",
     "evidence": [
-      "Atos 28:31"
-    ]
+      "Atos 28:31",
+      "Atos 1:3"
+    ],
+    "link": {
+      "a": [
+        "Reino de Deus",
+        "ousadia",
+        "sem nenhum impedimento"
+      ],
+      "b": [
+        "reino de Deus",
+        "quarenta dias",
+        "provas incontestáveis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Reino de Deus é o assunto do ensino de Atos 28 e de Atos 1."
+    }
   },
   {
     "id": "atos-cam-ato-08-roma-01",
@@ -5629,24 +6018,24 @@
     "options": [
       {
         "id": "a",
-        "text": "gentios"
+        "text": "portanto"
       },
       {
         "id": "b",
-        "text": "ouvirão"
+        "text": "gentios"
       },
       {
         "id": "c",
-        "text": "portanto"
+        "text": "ouvirão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Saiba, portanto, que a salvação de Deus",
     "feedbackCorrect": "A palavra mostra a consequência do coração endurecido.",
     "feedbackWrong": {
-      "a": "Gentios recebem a salvação; a ligação vem antes.",
-      "b": "Ouvirão é a resposta deles, não o marcador."
+      "b": "Gentios recebem a salvação; a ligação vem antes.",
+      "c": "Ouvirão é a resposta deles, não o marcador."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Reconhecer o marcador de resultado.",
@@ -5669,29 +6058,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A prisão encerra de vez o ensino dele"
-      },
-      {
-        "id": "b",
-        "text": "Mesmo em custódia, ele ensina sem impedimento"
-      },
-      {
-        "id": "c",
         "text": "Ele só ensina após ser totalmente solto"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A casa alugada impede qualquer visita útil"
+      },
+      {
+        "id": "c",
+        "text": "A prisão encerra de vez o ensino dele"
+      },
+      {
+        "id": "d",
+        "text": "Mesmo em custódia, ele ensina sem impedimento"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento",
     "feedbackCorrect": "Na casa sob custódia, o ensino continua sem impedimento.",
     "feedbackWrong": {
-      "a": "Ele prega o Reino com ousadia naquela situação.",
-      "c": "O ensino acontece durante os dois anos ali, não depois.",
-      "d": "Ele recebia todos os que o procuravam na casa."
+      "a": "O ensino acontece durante os dois anos ali, não depois.",
+      "b": "Ele recebia todos os que o procuravam na casa.",
+      "c": "Ele prega o Reino com ousadia naquela situação."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Relacionar custódia e pregação livre.",
@@ -5759,24 +6148,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ousadia"
-      },
-      {
-        "id": "b",
         "text": "Reino"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "impedimento"
+      },
+      {
+        "id": "c",
+        "text": "ousadia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "com toda a ousadia, ensinava as coisas",
     "feedbackCorrect": "Ele ensinava com toda a ousadia, mesmo sob custódia.",
     "feedbackWrong": {
-      "b": "Reino é o conteúdo pregado, não a atitude dele.",
-      "c": "Impedimento é negado no fim, não a atitude."
+      "a": "Reino é o conteúdo pregado, não a atitude dele.",
+      "b": "Impedimento é negado no fim, não a atitude."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Compreender a atitude de Paulo ao ensinar.",
@@ -5807,31 +6196,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O mensageiro nunca sofre nada"
+        "text": "Ensino apenas quando tudo facilita"
       },
       {
         "id": "b",
-        "text": "A palavra não está acorrentada"
+        "text": "O mensageiro nunca sofre nada"
       },
       {
         "id": "c",
-        "text": "Ensino apenas quando tudo facilita"
+        "text": "A palavra não está acorrentada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sem nenhum impedimento",
     "feedbackCorrect": "Paulo preso, mas a palavra de Deus segue sem correntes.",
     "feedbackWrong": {
-      "a": "Paulo sofre em custódia enquanto a palavra avança.",
-      "c": "Ele ensina justamente numa situação difícil em Roma."
+      "a": "Ele ensina justamente numa situação difícil em Roma.",
+      "b": "Paulo sofre em custódia enquanto a palavra avança."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar a palavra livre e o apóstolo preso.",
     "evidence": [
       "Atos 28:31",
       "2 Timóteo 2:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sem nenhum impedimento",
+        "Pregando",
+        "Senhor Jesus Cristo"
+      ],
+      "b": [
+        "não está algemada",
+        "estou sofrendo",
+        "malfeitor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sem impedimento e não algemada: a palavra não fica presa, mesmo com Paulo preso."
+    }
   },
   {
     "id": "atos-pro-ato-08-roma-01",
@@ -5883,24 +6289,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvirão"
-      },
-      {
-        "id": "b",
         "text": "gentios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "salvação de Deus"
+      },
+      {
+        "id": "c",
+        "text": "ouvirão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a salvação de Deus foi enviada aos gentios",
     "feedbackCorrect": "Os gentios são os destinatários anunciados por Paulo.",
     "feedbackWrong": {
-      "a": "Isso é a resposta deles ao ouvirem a salvação.",
-      "c": "Isso é o que foi enviado, não a quem foi enviado."
+      "b": "Isso é o que foi enviado, não a quem foi enviado.",
+      "c": "Isso é a resposta deles ao ouvirem a salvação."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Sustentar o alcance final do anúncio.",
@@ -5923,29 +6329,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo desiste após a discussão em Roma"
+        "text": "A palavra avança aos gentios sem impedimento"
       },
       {
         "id": "b",
-        "text": "O Reino só será pregado após sua soltura"
-      },
-      {
-        "id": "c",
         "text": "A missão fracassa com Paulo preso"
       },
       {
+        "id": "c",
+        "text": "Paulo desiste após a discussão em Roma"
+      },
+      {
         "id": "d",
-        "text": "A palavra avança aos gentios sem impedimento"
+        "text": "O Reino só será pregado após sua soltura"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento",
     "feedbackCorrect": "O livro fecha com a palavra avançando, não com fracasso.",
     "feedbackWrong": {
-      "a": "Após a discussão, ele permanece anunciando em Roma.",
-      "b": "A pregação acontece durante a custódia, não só depois.",
-      "c": "Ele recebe todos e prega com ousadia por dois anos."
+      "b": "Ele recebe todos e prega com ousadia por dois anos.",
+      "c": "Após a discussão, ele permanece anunciando em Roma.",
+      "d": "A pregação acontece durante a custódia, não só depois."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Escolher a interpretação do desfecho de Atos.",
@@ -6014,7 +6420,7 @@
     "options": [
       {
         "id": "a",
-        "text": "impedimento"
+        "text": "Reino"
       },
       {
         "id": "b",
@@ -6022,16 +6428,16 @@
       },
       {
         "id": "c",
-        "text": "Reino"
+        "text": "impedimento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sem nenhum impedimento",
     "feedbackCorrect": "Sem nenhum impedimento fecha o livro de Atos.",
     "feedbackWrong": {
-      "b": "Ousadia descreve a atitude; a barreira negada é outra.",
-      "c": "Reino é o conteúdo; a palavra final nega uma barreira."
+      "a": "Reino é o conteúdo; a palavra final nega uma barreira.",
+      "b": "Ousadia descreve a atitude; a barreira negada é outra."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o termo final do livro.",
@@ -6062,31 +6468,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Salvação até os confins"
-      },
-      {
-        "id": "b",
         "text": "Gentios sem ouvir nada"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Salvação presa a um povo"
+      },
+      {
+        "id": "c",
+        "text": "Salvação até os confins"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a salvação de Deus foi enviada aos gentios",
     "feedbackCorrect": "Isaías e Paulo veem a salvação alcançando as nações.",
     "feedbackWrong": {
-      "b": "Paulo afirma que os gentios ouvirão a salvação.",
-      "c": "A promessa antiga já mirava os confins da terra."
+      "a": "Paulo afirma que os gentios ouvirão a salvação.",
+      "b": "A promessa antiga já mirava os confins da terra."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar o anúncio final à promessa aos confins.",
     "evidence": [
       "Atos 28:28",
       "Isaías 49:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "salvação de Deus",
+        "ouvirão",
+        "Saiba"
+      ],
+      "b": [
+        "confins da terra",
+        "tribos de Jacó",
+        "remanescentes de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A salvação de Deus enviada aos gentios cumpre a promessa de ir até os confins.",
+      "ask": true
+    }
   },
   {
     "id": "atos-sem-ato-boss-01-01",
@@ -6182,25 +6606,25 @@
       },
       {
         "id": "b",
-        "text": "Na doutrina e nas orações"
-      },
-      {
-        "id": "c",
         "text": "Apenas nas vendas de bens"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Nas viagens missionárias"
+      },
+      {
+        "id": "d",
+        "text": "Na doutrina e nas orações"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "perseveravam na doutrina dos apóstolos e na comunhão",
     "feedbackCorrect": "Doutrina, comunhão, partir do pão e orações formam o ritmo.",
     "feedbackWrong": {
       "a": "Sinais são citados em 2:43, não nesta lista.",
-      "c": "Vendas aparecem em 2:45, não substituem a lista.",
-      "d": "Viagens vêm depois, fora de Jerusalém inicial."
+      "b": "Vendas aparecem em 2:45, não substituem a lista.",
+      "c": "Viagens vêm depois, fora de Jerusalém inicial."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar os pilares da comunidade.",
@@ -6272,11 +6696,11 @@
       },
       {
         "id": "b",
-        "text": "vista"
+        "text": "alturas"
       },
       {
         "id": "c",
-        "text": "alturas"
+        "text": "vista"
       }
     ],
     "correctOptionId": "a",
@@ -6284,8 +6708,8 @@
     "evidenceSpan": "uma nuvem o encobriu",
     "feedbackCorrect": "Uma nuvem o encobriu da vista dos discípulos.",
     "feedbackWrong": {
-      "b": "Vista é dos discípulos que observavam a subida.",
-      "c": "Alturas indicam para onde ele foi elevado."
+      "b": "Alturas indicam para onde ele foi elevado.",
+      "c": "Vista é dos discípulos que observavam a subida."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar a ascensão de Jesus.",
@@ -6316,7 +6740,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Testemunhas da ressurreição de Jesus"
+        "text": "Um Jesus ainda morto"
       },
       {
         "id": "b",
@@ -6324,21 +6748,38 @@
       },
       {
         "id": "c",
-        "text": "Um Jesus ainda morto"
+        "text": "Testemunhas da ressurreição de Jesus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "todos nós somos testemunhas disso",
     "feedbackCorrect": "Pedro anuncia como testemunha da ressurreição.",
     "feedbackWrong": {
-      "b": "O conteúdo é Jesus ressuscitado e exaltado.",
-      "c": "Ele afirma que Deus ressuscitou Jesus."
+      "a": "Ele afirma que Deus ressuscitou Jesus.",
+      "b": "O conteúdo é Jesus ressuscitado e exaltado."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar Pentecostes à ressurreição.",
     "evidence": [
       "Atos 2:32"
+    ],
+    "pairs": [
+      {
+        "left": "Davi",
+        "right": "Não subiu aos céus",
+        "ref": "Atos 2:34"
+      },
+      {
+        "left": "Saulo",
+        "right": "Instrumento escolhido para levar o nome",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Pedro",
+        "right": "Reconhece que Deus não faz acepção",
+        "ref": "Atos 10:34"
+      }
     ]
   },
   {
@@ -6356,23 +6797,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Saulo"
+        "text": "cidade"
       },
       {
         "id": "b",
-        "text": "cidade"
+        "text": "Saulo"
       },
       {
         "id": "c",
         "text": "vestes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um jovem chamado Saulo",
     "feedbackCorrect": "Saulo guarda as vestes de quem apedreja Estêvão.",
     "feedbackWrong": {
-      "b": "Cidade é de onde Estêvão foi expulso.",
+      "a": "Cidade é de onde Estêvão foi expulso.",
       "c": "Vestes são deixadas aos pés do jovem."
     },
     "hint": "Olhe o fim do versículo.",
@@ -6475,24 +6916,24 @@
     "options": [
       {
         "id": "a",
-        "text": "água"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "dias"
+        "text": "água"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "dias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas vocês serão batizados com o Espírito Santo",
     "feedbackCorrect": "A palavrinha separa água de Espírito no contraste.",
     "feedbackWrong": {
-      "a": "Água descreve o batismo de João Batista.",
-      "b": "Dias indicam o tempo próximo da promessa."
+      "b": "Água descreve o batismo de João Batista.",
+      "c": "Dias indicam o tempo próximo da promessa."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar o contraste dos batismos.",
@@ -6515,29 +6956,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cancela a vida em comum anterior"
-      },
-      {
-        "id": "b",
         "text": "Cria uma taxa igual para todos"
       },
       {
+        "id": "b",
+        "text": "Cancela a vida em comum anterior"
+      },
+      {
         "id": "c",
-        "text": "Exemplifica ter tudo em comum"
+        "text": "Restringe a partilha aos apóstolos"
       },
       {
         "id": "d",
-        "text": "Restringe a partilha aos apóstolos"
+        "text": "Exemplifica ter tudo em comum"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "distribuindo o produto entre todos",
     "feedbackCorrect": "A distribuição conforme a necessidade exemplifica o comum.",
     "feedbackWrong": {
-      "a": "O versículo seguinte pratica o anterior, não cancela.",
-      "b": "O critério era a necessidade de cada um.",
-      "d": "A distribuição era entre todos que precisavam."
+      "a": "O critério era a necessidade de cada um.",
+      "b": "O versículo seguinte pratica o anterior, não cancela.",
+      "c": "A distribuição era entre todos que precisavam."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar a partilha da comunidade.",
@@ -6605,24 +7046,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dois"
+        "text": "três"
       },
       {
         "id": "b",
-        "text": "cinco"
+        "text": "dois"
       },
       {
         "id": "c",
-        "text": "três"
+        "text": "cinco"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quase três mil pessoas",
     "feedbackCorrect": "Quase três mil se somaram à igreja naquele dia.",
     "feedbackWrong": {
-      "a": "O texto fala em quase três mil, não dois mil.",
-      "b": "Quase cinco mil aparece depois, em Atos 4:4."
+      "b": "O texto fala em quase três mil, não dois mil.",
+      "c": "Quase cinco mil aparece depois, em Atos 4:4."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Revisar o fruto do sermão.",
@@ -6653,30 +7094,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Partir sem nenhuma espera"
-      },
-      {
-        "id": "b",
         "text": "Conhecer datas do reino"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Esperar a promessa do Pai"
+      },
+      {
+        "id": "c",
+        "text": "Partir sem nenhuma espera"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "recebereis poder, ao descer sobre vós o Espírito Santo",
     "feedbackCorrect": "Nos dois, esperar a promessa precede o testemunho.",
     "feedbackWrong": {
-      "a": "Lucas manda permanecer na cidade até o poder.",
-      "b": "Jesus recusa revelar tempos em Atos 1:7."
+      "a": "Jesus recusa revelar tempos em Atos 1:7.",
+      "c": "Lucas manda permanecer na cidade até o poder."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar espera em Lucas e Atos.",
     "evidence": [
       "Atos 1:8",
       "Lucas 24:49"
+    ],
+    "pairs": [
+      {
+        "left": "Jesus",
+        "right": "Ressuscitado por Deus",
+        "ref": "Atos 2:32"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Desce sobre vós, com poder",
+        "ref": "Atos 1:8"
+      },
+      {
+        "left": "Barnabé",
+        "right": "Separado para a obra",
+        "ref": "Atos 13:2"
+      }
     ]
   },
   {
@@ -6694,24 +7152,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvidos"
-      },
-      {
-        "id": "b",
         "text": "porém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "alta voz"
+      },
+      {
+        "id": "c",
+        "text": "ouvidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eles, porém, gritando em alta voz",
     "feedbackCorrect": "A palavra marca a virada hostil dos ouvintes.",
     "feedbackWrong": {
-      "a": "Ouvidos tapados são a ação hostil deles.",
-      "c": "Alta voz descreve os gritos contra ele."
+      "b": "Alta voz descreve os gritos contra ele.",
+      "c": "Ouvidos tapados são a ação hostil deles."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Revisar o contraste em Estêvão.",
@@ -6817,20 +7275,20 @@
       },
       {
         "id": "b",
-        "text": "Filho do Homem"
+        "text": "céus abertos"
       },
       {
         "id": "c",
-        "text": "céus abertos"
+        "text": "Filho do Homem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Filho do Homem em pé à destra de Deus",
     "feedbackCorrect": "Estêvão nomeia Jesus Filho do Homem em pé.",
     "feedbackWrong": {
       "a": "Destra indica o lugar onde Jesus está.",
-      "c": "Céus abertos descrevem o que ele vê ao redor."
+      "b": "Céus abertos descrevem o que ele vê ao redor."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar o título na visão.",
@@ -6857,25 +7315,25 @@
       },
       {
         "id": "b",
-        "text": "Poder para prever todas as datas"
-      },
-      {
-        "id": "c",
         "text": "Experiência sem anunciar Jesus"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Poder para testemunhar de Jesus"
+      },
+      {
+        "id": "d",
+        "text": "Poder para prever todas as datas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "recebereis poder, ao descer sobre vós o Espírito Santo",
     "feedbackCorrect": "Do Pentecostes a Estêvão, o poder serve ao testemunho.",
     "feedbackWrong": {
       "a": "A comunidade inteira persevera e testemunha junta.",
-      "b": "Jesus recusa datas e aponta a missão em 1:7–8.",
-      "c": "Pedro e Estêvão anunciam Jesus com esse poder."
+      "b": "Pedro e Estêvão anunciam Jesus com esse poder.",
+      "d": "Jesus recusa datas e aponta a missão em 1:7–8."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Interpretar a finalidade do poder.",
@@ -6991,7 +7449,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Perdão pedido pelos algozes"
+        "text": "Medo diante da morte"
       },
       {
         "id": "b",
@@ -6999,22 +7457,44 @@
       },
       {
         "id": "c",
-        "text": "Medo diante da morte"
+        "text": "Perdão pedido pelos algozes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Senhor, não lhes imputes este pecado",
     "feedbackCorrect": "Estêvão ecoa Jesus perdoando quem o está matando.",
     "feedbackWrong": {
-      "b": "Os dois pedem perdão, não vingança.",
-      "c": "Os dois confiam e clamam ao morrer."
+      "a": "Os dois confiam e clamam ao morrer.",
+      "b": "Os dois pedem perdão, não vingança."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar Estêvão ao perdão de Jesus.",
     "evidence": [
       "Atos 7:60",
       "Lucas 23:34"
+    ],
+    "pairs": [
+      {
+        "left": "Espírito Santo",
+        "right": "Desce sobre vós, com poder",
+        "ref": "Atos 1:8"
+      },
+      {
+        "left": "Davi",
+        "right": "Não subiu aos céus",
+        "ref": "Atos 2:34"
+      },
+      {
+        "left": "Saulo",
+        "right": "Instrumento escolhido para levar o nome",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Pedro",
+        "right": "Reconhece que Deus não faz acepção",
+        "ref": "Atos 10:34"
+      }
     ]
   },
   {
@@ -7032,11 +7512,11 @@
     "options": [
       {
         "id": "a",
-        "text": "promessa"
+        "text": "vocês veem"
       },
       {
         "id": "b",
-        "text": "vocês veem"
+        "text": "promessa"
       },
       {
         "id": "c",
@@ -7048,8 +7528,8 @@
     "evidenceSpan": "exaltado à direita de Deus, tendo recebido",
     "feedbackCorrect": "Exaltado à direita, ele recebe e derrama a promessa.",
     "feedbackWrong": {
-      "a": "Promessa é recebida do Pai após a exaltação.",
-      "b": "A multidão vê o resultado do derramamento."
+      "a": "A multidão vê o resultado do derramamento.",
+      "b": "Promessa é recebida do Pai após a exaltação."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar a exaltação de Jesus.",
@@ -7191,29 +7671,29 @@
     "options": [
       {
         "id": "a",
-        "text": "João e Barnabé apenas"
-      },
-      {
-        "id": "b",
         "text": "Só Saulo, sem Barnabé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Barnabé e Saulo juntos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Pedro e João reunidos"
+      },
+      {
+        "id": "d",
+        "text": "João e Barnabé apenas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Separem-me, agora, Barnabé e Saulo",
     "feedbackCorrect": "O Espírito separa Barnabé e Saulo juntos.",
     "feedbackWrong": {
-      "a": "João acompanha como colaborador depois, em 13:5.",
-      "b": "Barnabé é nomeado junto com Saulo pelo Espírito.",
-      "d": "Pedro e João não são os separados em Antioquia."
+      "a": "Barnabé é nomeado junto com Saulo pelo Espírito.",
+      "c": "Pedro e João não são os separados em Antioquia.",
+      "d": "João acompanha como colaborador depois, em 13:5."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar o envio de Antioquia.",
@@ -7281,24 +7761,24 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
+        "text": "escamas"
       },
       {
         "id": "b",
-        "text": "mãos"
+        "text": "olhos"
       },
       {
         "id": "c",
-        "text": "escamas"
+        "text": "mãos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como que umas escamas caíram dos seus olhos",
     "feedbackCorrect": "Como escamas caíram, e ele passou a ver.",
     "feedbackWrong": {
-      "a": "Olhos são de onde as escamas caem.",
-      "b": "Mãos foram impostas por Ananias antes disso."
+      "b": "Olhos são de onde as escamas caem.",
+      "c": "Mãos foram impostas por Ananias antes disso."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar a cura de Saulo.",
@@ -7352,6 +7832,23 @@
     "learningObjective": "Ligar o fim de Atos à palavra livre.",
     "evidence": [
       "Atos 28:31"
+    ],
+    "pairs": [
+      {
+        "left": "Saulo",
+        "right": "Instrumento escolhido para levar o nome",
+        "ref": "Atos 9:15"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Ali seriam minhas testemunhas",
+        "ref": "Atos 1:8"
+      },
+      {
+        "left": "Davi",
+        "right": "Não subiu aos céus",
+        "ref": "Atos 2:34"
+      }
     ]
   },
   {
@@ -7369,23 +7866,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Chipre"
+        "text": "Selêucia"
       },
       {
         "id": "b",
-        "text": "Selêucia"
+        "text": "Chipre"
       },
       {
         "id": "c",
         "text": "Espírito Santo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "dali navegaram para Chipre",
     "feedbackCorrect": "De Selêucia navegaram para Chipre no envio.",
     "feedbackWrong": {
-      "b": "Selêucia é o porto de onde partiram.",
+      "a": "Selêucia é o porto de onde partiram.",
       "c": "O Espírito os enviou; o destino é uma ilha."
     },
     "hint": "Olhe o fim do versículo.",
@@ -7488,7 +7985,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "teme"
       },
       {
         "id": "b",
@@ -7496,16 +7993,16 @@
       },
       {
         "id": "c",
-        "text": "teme"
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas, em qualquer nação, Deus aceita",
     "feedbackCorrect": "A palavra inicial contrasta com qualquer acepção.",
     "feedbackWrong": {
-      "b": "Nação mostra alcance, não marca o contraste.",
-      "c": "Temer descreve quem Deus aceita."
+      "a": "Temer descreve quem Deus aceita.",
+      "b": "Nação mostra alcance, não marca o contraste."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Revisar o contraste de Pedro.",
@@ -7528,7 +8025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só Barnabé continua a viagem"
+        "text": "A igreja cancela o envio anterior"
       },
       {
         "id": "b",
@@ -7540,7 +8037,7 @@
       },
       {
         "id": "d",
-        "text": "A igreja cancela o envio anterior"
+        "text": "Só Barnabé continua a viagem"
       }
     ],
     "correctOptionId": "c",
@@ -7548,9 +8045,9 @@
     "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
     "feedbackCorrect": "O Espírito que separa em Antioquia envia na viagem.",
     "feedbackWrong": {
-      "a": "Os dois viajam juntos desde a despedida.",
+      "a": "Eles partem e proclamam a palavra em Chipre.",
       "b": "Eles navegam para Chipre, não para Jerusalém.",
-      "d": "Eles partem e proclamam a palavra em Chipre."
+      "d": "Os dois viajam juntos desde a despedida."
     },
     "hint": "Compare o começo e o fim do trecho.",
     "learningObjective": "Relacionar separação e envio.",
@@ -7666,30 +8163,47 @@
     "options": [
       {
         "id": "a",
-        "text": "A palavra não está acorrentada"
+        "text": "O apóstolo nunca fica preso"
       },
       {
         "id": "b",
-        "text": "Anúncio só em tempos fáceis"
+        "text": "A palavra não está acorrentada"
       },
       {
         "id": "c",
-        "text": "O apóstolo nunca fica preso"
+        "text": "Anúncio só em tempos fáceis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sem nenhum impedimento",
     "feedbackCorrect": "Paulo preso, mas a palavra segue livre em Roma.",
     "feedbackWrong": {
-      "b": "Ele ensina justamente numa situação difícil.",
-      "c": "Paulo está sob custódia enquanto ensina."
+      "a": "Paulo está sob custódia enquanto ensina.",
+      "c": "Ele ensina justamente numa situação difícil."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Relacionar palavra livre e prisão.",
     "evidence": [
       "Atos 28:31",
       "2 Timóteo 2:9"
+    ],
+    "pairs": [
+      {
+        "left": "Barnabé",
+        "right": "Separado para a obra",
+        "ref": "Atos 13:2"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Desce sobre vós, com poder",
+        "ref": "Atos 1:8"
+      },
+      {
+        "left": "Pedro",
+        "right": "Reconhece que Deus não faz acepção",
+        "ref": "Atos 10:34"
+      }
     ]
   },
   {
@@ -7707,7 +8221,7 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
+        "text": "Israel"
       },
       {
         "id": "b",
@@ -7715,16 +8229,16 @@
       },
       {
         "id": "c",
-        "text": "Israel"
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Disse-lhe, porém, o Senhor: Vai",
     "feedbackCorrect": "A palavra vira o medo para a escolha revelada.",
     "feedbackWrong": {
-      "b": "Gentios são destino, não a virada da fala.",
-      "c": "Israel fecha a lista de destinatários."
+      "a": "Israel fecha a lista de destinatários.",
+      "b": "Gentios são destino, não a virada da fala."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Revisar o contraste sobre Saulo.",
@@ -7826,24 +8340,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito Santo"
-      },
-      {
-        "id": "b",
         "text": "oprimidos pelo diabo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fazendo o bem"
+      },
+      {
+        "id": "c",
+        "text": "Espírito Santo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele andou por toda parte, fazendo o bem",
     "feedbackCorrect": "Ungido, Jesus andou fazendo o bem aos oprimidos.",
     "feedbackWrong": {
-      "a": "Isso é a unção que ele recebeu de Deus.",
-      "b": "Oprimidos são curados por ele, não sua ação."
+      "a": "Oprimidos são curados por ele, não sua ação.",
+      "c": "Isso é a unção que ele recebeu de Deus."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar a ação de Jesus.",
@@ -7866,29 +8380,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele alcança gentios e chega a Roma"
-      },
-      {
-        "id": "b",
         "text": "Ele termina quando Paulo é preso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ele fica preso ao povo de origem"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ele depende só de circunstâncias fáceis"
+      },
+      {
+        "id": "d",
+        "text": "Ele alcança gentios e chega a Roma"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "levar o meu nome diante dos gentios",
     "feedbackCorrect": "De Saulo escolhido a Roma, o evangelho alcança nações.",
     "feedbackWrong": {
-      "b": "Preso, Paulo ainda prega sem impedimento.",
-      "c": "Gentios, reis e Israel estão no chamado inicial.",
-      "d": "Jejum, rejeição e prisão acompanham o avanço."
+      "a": "Preso, Paulo ainda prega sem impedimento.",
+      "b": "Gentios, reis e Israel estão no chamado inicial.",
+      "c": "Jejum, rejeição e prisão acompanham o avanço."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Interpretar o avanço até os confins.",
@@ -7960,11 +8474,11 @@
       },
       {
         "id": "b",
-        "text": "verdade"
+        "text": "pessoas"
       },
       {
         "id": "c",
-        "text": "pessoas"
+        "text": "verdade"
       }
     ],
     "correctOptionId": "a",
@@ -7972,8 +8486,8 @@
     "evidenceSpan": "Deus não faz acepção de pessoas",
     "feedbackCorrect": "O termo resume o reconhecimento de Pedro em Cesareia.",
     "feedbackWrong": {
-      "b": "Verdade introduz a declaração de Pedro.",
-      "c": "Pessoas completa a expressão sobre favoritismo."
+      "b": "Pessoas completa a expressão sobre favoritismo.",
+      "c": "Verdade introduz a declaração de Pedro."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Revisar o termo sem acepção.",
@@ -8008,26 +8522,48 @@
       },
       {
         "id": "b",
-        "text": "Luz para os gentios"
+        "text": "Missão sem alcançar nações"
       },
       {
         "id": "c",
-        "text": "Missão sem alcançar nações"
+        "text": "Luz para os gentios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levar o meu nome diante dos gentios",
     "feedbackCorrect": "O servo e Saulo levam a luz às nações gentias.",
     "feedbackWrong": {
       "a": "Isaías amplia a salvação até os confins.",
-      "c": "Reis e gentios estão no chamado de Saulo."
+      "b": "Reis e gentios estão no chamado de Saulo."
     },
     "hint": "Releia o versículo com atenção.",
     "learningObjective": "Ligar Saulo à luz para gentios.",
     "evidence": [
       "Atos 9:15",
       "Isaías 49:6"
+    ],
+    "pairs": [
+      {
+        "left": "Jesus",
+        "right": "Ressuscitado por Deus",
+        "ref": "Atos 2:32"
+      },
+      {
+        "left": "Chipre",
+        "right": "Aonde navegaram de Selêucia",
+        "ref": "Atos 13:4"
+      },
+      {
+        "left": "Pedro",
+        "right": "Reconhece que Deus não faz acepção",
+        "ref": "Atos 10:34"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Desce sobre vós, com poder",
+        "ref": "Atos 1:8"
+      }
     ]
   },
   {

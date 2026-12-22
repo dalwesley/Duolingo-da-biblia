@@ -53,20 +53,20 @@
       },
       {
         "id": "b",
-        "text": "O Senhor"
+        "text": "fortaleza"
       },
       {
         "id": "c",
-        "text": "fortaleza"
+        "text": "O Senhor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é bom",
     "feedbackCorrect": "O versículo começa apresentando o Senhor, que é bom.",
     "feedbackWrong": {
       "a": "Isso nomeia o dia difícil, e não quem protege.",
-      "c": "Isso diz como ele protege, e não quem ele é."
+      "b": "Isso diz como ele protege, e não quem ele é."
     },
     "hint": "Procure o sujeito da primeira parte.",
     "learningObjective": "Identificar o Senhor como sujeito de Naum 1:7.",
@@ -89,28 +89,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Mudam de lugar sozinhos"
-      },
-      {
-        "id": "b",
         "text": "Enchem-se de repente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Secam diante do Senhor"
+      },
+      {
+        "id": "c",
+        "text": "Mudam de lugar sozinhos"
       },
       {
         "id": "d",
         "text": "Cobrem os montes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele repreende o mar, e o faz secar",
     "feedbackCorrect": "Ele repreende o mar e o faz secar, e exaure todos os rios.",
     "feedbackWrong": {
-      "a": "Quem age sobre as águas é o Senhor, e não elas mesmas.",
-      "b": "O movimento é o contrário, pois as águas secam.",
+      "a": "O movimento é o contrário, pois as águas secam.",
+      "c": "Quem age sobre as águas é o Senhor, e não elas mesmas.",
       "d": "Os montes tremem em outro versículo, sem serem cobertos."
     },
     "hint": "Veja a ação do Senhor sobre as águas.",
@@ -183,11 +183,11 @@
       },
       {
         "id": "b",
-        "text": "ventos"
+        "text": "rios"
       },
       {
         "id": "c",
-        "text": "rios"
+        "text": "ventos"
       }
     ],
     "correctOptionId": "a",
@@ -195,8 +195,8 @@
     "evidenceSpan": "Os montes tremem diante dele",
     "feedbackCorrect": "Os montes tremem diante dele e as colinas se derretem.",
     "feedbackWrong": {
-      "b": "Essa palavra não aparece neste versículo.",
-      "c": "Os rios secam no versículo anterior, e não aqui."
+      "b": "Os rios secam no versículo anterior, e não aqui.",
+      "c": "Essa palavra não aparece neste versículo."
     },
     "hint": "Olhe quem reage primeiro no versículo.",
     "learningObjective": "Lembrar quem treme diante do Senhor.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Naum 1:7 comunica que se liga a este contexto?",
-    "prompt": "O que Naum 1:7 comunica que se liga a este contexto?",
-    "cue": "O que Naum 1:7 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Naum 1:7 a Salmos 9:9?",
+    "prompt": "Que palavra liga Naum 1:7 a Salmos 9:9?",
+    "cue": "Que palavra liga Naum 1:7 a Salmos 9:9?",
     "verseRef": "Naum 1:7",
     "passageText": "O Senhor é bom, é fortaleza no dia da angústia e conhece os que nele se refugiam.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "O Senhor é bom, é fortaleza no dia da angústia e conhece os que nele se refugiam."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Judá vive dias de aperto sob a opressão assíria."
+      "ref": "Salmos 9:9",
+      "text": "O Senhor é também um alto refúgio para os oprimidos, um abrigo nas horas de angústia."
     },
     "options": [
       {
         "id": "a",
-        "text": "O Senhor protege quem confia"
+        "text": "Fortaleza: força que Deus dá aos fiéis"
       },
       {
         "id": "b",
-        "text": "Deus abandona quem sofre"
+        "text": "Oprimidos: quem sofre opressão em Salmos"
       },
       {
         "id": "c",
-        "text": "A força humana basta"
+        "text": "Refúgio: a mesma raiz de refugiam nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "é fortaleza no dia da angústia",
-    "feedbackCorrect": "Na angústia, o Senhor é fortaleza de quem nele se refugia.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "os que nele se refugiam",
+    "feedbackCorrect": "Refúgio e refugiam têm a mesma raiz: quem se refugia no Senhor é abrigado.",
     "feedbackWrong": {
-      "b": "O versículo diz o contrário sobre quem se refugia nele.",
-      "c": "A proteção vem do Senhor, e não da força do povo."
+      "a": "Fortaleza está só em Naum 1:7. Procure a palavra da mesma raiz nos dois versos.",
+      "b": "Oprimidos está só em Salmos 9:9. Procure a palavra da mesma raiz nos dois versos."
     },
-    "hint": "Veja a promessa feita a quem confia.",
-    "learningObjective": "Ligar Naum 1:7 ao refúgio em dias difíceis.",
+    "hint": "Procure a palavra da mesma raiz nos dois versos.",
+    "learningObjective": "Ligar o refúgio no Senhor em Naum e em Salmos.",
     "evidence": [
-      "Naum 1:7"
-    ]
+      "Naum 1:7",
+      "Salmos 9:9"
+    ],
+    "link": {
+      "a": [
+        "se refugiam",
+        "conhece",
+        "é bom"
+      ],
+      "b": [
+        "refúgio",
+        "oprimidos",
+        "horas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam de refúgio: quem se refugia no Senhor é abrigado no aperto."
+    }
   },
   {
     "id": "naum-cam-naum-naum-01-o-senhor-e-bom-01",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A força de Deus assusta e também acolhe"
-      },
-      {
-        "id": "b",
         "text": "Deus muda de ideia a cada versículo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Quem confia dispensa sua bondade"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "A ira dele anula sua bondade"
+      },
+      {
+        "id": "d",
+        "text": "A força de Deus assusta e também acolhe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "O Senhor é bom",
     "feedbackCorrect": "O Deus que ninguém enfrenta é o mesmo que acolhe quem se refugia.",
     "feedbackWrong": {
-      "b": "Não há mudança de ideia, mas dois lados do mesmo Senhor.",
-      "c": "Quem se refugia recebe justamente a bondade dele.",
-      "d": "Juízo e bondade aparecem juntos, sem um apagar o outro."
+      "a": "Não há mudança de ideia, mas dois lados do mesmo Senhor.",
+      "b": "Quem se refugia recebe justamente a bondade dele.",
+      "c": "Juízo e bondade aparecem juntos, sem um apagar o outro."
     },
     "hint": "Compare os dois versículos em sequência.",
     "learningObjective": "Relacionar juízo e refúgio em Naum 1:6–7.",
@@ -436,11 +454,11 @@
       },
       {
         "id": "b",
-        "text": "iluminarão"
+        "text": "protegerão"
       },
       {
         "id": "c",
-        "text": "protegerão"
+        "text": "iluminarão"
       }
     ],
     "correctOptionId": "a",
@@ -448,8 +466,8 @@
     "evidenceSpan": "as trevas perseguirão os seus inimigos",
     "feedbackCorrect": "As trevas perseguirão os inimigos do Senhor.",
     "feedbackWrong": {
-      "b": "Trevas e luz se opõem; a ação aqui é perseguir.",
-      "c": "A ação anunciada contra eles é outra, bem diferente."
+      "b": "A ação anunciada contra eles é outra, bem diferente.",
+      "c": "Trevas e luz se opõem; a ação aqui é perseguir."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Compreender o desfecho dos inimigos em 1:8.",
@@ -484,27 +502,44 @@
       },
       {
         "id": "b",
-        "text": "Deus é refúgio na aflição"
+        "text": "O refúgio está nas muralhas"
       },
       {
         "id": "c",
-        "text": "O refúgio está nas muralhas"
+        "text": "Deus é refúgio na aflição"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é fortaleza no dia da angústia",
     "feedbackCorrect": "Nos dois textos, Deus é refúgio presente na aflição.",
     "feedbackWrong": {
       "a": "Os dois textos falam de socorro dentro da aflição.",
-      "c": "O refúgio é o próprio Deus, e não muros humanos."
+      "b": "O refúgio é o próprio Deus, e não muros humanos."
     },
     "hint": "Compare o que Deus é nos dois textos.",
     "learningObjective": "Relacionar o refúgio em Naum e nos Salmos.",
     "evidence": [
       "Naum 1:7",
       "Salmos 46:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dia da angústia",
+        "conhece",
+        "é bom"
+      ],
+      "b": [
+        "tribulações",
+        "Deus",
+        "nosso refúgio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Aperto e tribulações são a mesma dor: Deus socorre quem está na aflição."
+    }
   },
   {
     "id": "naum-pro-naum-naum-01-o-senhor-e-bom-01",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar significa nunca sofrer aperto"
+        "text": "Sua bondade depende da força humana"
       },
       {
         "id": "b",
@@ -604,11 +639,11 @@
       },
       {
         "id": "c",
-        "text": "Ele protege sem nunca julgar ninguém"
+        "text": "Confiar significa nunca sofrer aperto"
       },
       {
         "id": "d",
-        "text": "Sua bondade depende da força humana"
+        "text": "Ele protege sem nunca julgar ninguém"
       }
     ],
     "correctOptionId": "b",
@@ -616,9 +651,9 @@
     "evidenceSpan": "O Senhor é bom",
     "feedbackCorrect": "O refúgio de 1:7 vem no meio de um anúncio de juízo.",
     "feedbackWrong": {
-      "a": "A promessa é proteção no aperto, e não ausência dele.",
-      "c": "O capítulo inteiro anuncia juízo sobre a cidade violenta.",
-      "d": "Quem protege é o Senhor; a parte humana é refugiar-se."
+      "a": "Quem protege é o Senhor; a parte humana é refugiar-se.",
+      "c": "A promessa é proteção no aperto, e não ausência dele.",
+      "d": "O capítulo inteiro anuncia juízo sobre a cidade violenta."
     },
     "hint": "Lembre o assunto do capítulo inteiro.",
     "learningObjective": "Escolher a leitura que o capítulo sustenta.",
@@ -688,7 +723,7 @@
     "options": [
       {
         "id": "a",
-        "text": "poupará"
+        "text": "consumirá"
       },
       {
         "id": "b",
@@ -696,16 +731,16 @@
       },
       {
         "id": "c",
-        "text": "consumirá"
+        "text": "poupará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele mesmo vos consumirá de todo",
     "feedbackCorrect": "Ele mesmo consumirá de todo quem se levanta contra ele.",
     "feedbackWrong": {
-      "a": "O contexto é de juízo, e não de livramento para eles.",
-      "b": "A ação dele é aberta e final, e não escondê-los."
+      "b": "A ação dele é aberta e final, e não escondê-los.",
+      "c": "O contexto é de juízo, e não de livramento para eles."
     },
     "hint": "Leia a segunda frase do versículo.",
     "learningObjective": "Lembrar o desfecho de quem se opõe ao Senhor.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus poupa quem se converte"
-      },
-      {
-        "id": "b",
         "text": "Mudar de caminho nada muda"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Nínive nunca ouviu Deus"
+      },
+      {
+        "id": "c",
+        "text": "Deus poupa quem se converte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Em Jonas, Nínive se converte e é poupada pelo mesmo Senhor.",
     "feedbackWrong": {
-      "b": "Em Jonas, a conversão muda o desfecho da cidade.",
-      "c": "Em Jonas, a cidade ouve e se converte do mau caminho."
+      "a": "Em Jonas, a conversão muda o desfecho da cidade.",
+      "b": "Em Jonas, a cidade ouve e se converte do mau caminho."
     },
     "hint": "Veja o que a cidade faz em Jonas.",
     "learningObjective": "Ligar o refúgio de Naum à misericórdia em Jonas.",
     "evidence": [
       "Naum 1:7",
       "Jonas 3:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "é bom",
+        "fortaleza",
+        "dia da angústia"
+      ],
+      "b": [
+        "se arrependeu",
+        "viu as obras",
+        "se converteram"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Naum diz que o Senhor é bom; Jonas mostra Deus se arrependendo do mal que faria.",
+      "ask": true
+    }
   },
   {
     "id": "naum-sem-naum-naum-02-queda-da-cidade-crue-01",
@@ -816,11 +869,11 @@
       },
       {
         "id": "b",
-        "text": "roubo"
+        "text": "mentiras"
       },
       {
         "id": "c",
-        "text": "mentiras"
+        "text": "roubo"
       }
     ],
     "correctOptionId": "a",
@@ -828,8 +881,8 @@
     "evidenceSpan": "Ai da cidade sanguinária",
     "feedbackCorrect": "Logo de início, a cidade é chamada de sanguinária.",
     "feedbackWrong": {
-      "b": "Isso também a enche, mas vem depois do nome dela.",
-      "c": "Isso diz do que ela está cheia, depois do nome dela."
+      "b": "Isso diz do que ela está cheia, depois do nome dela.",
+      "c": "Isso também a enche, mas vem depois do nome dela."
     },
     "hint": "Pense na marca de violência da cidade.",
     "learningObjective": "Identificar o nome dado à cidade em 3:1.",
@@ -856,25 +909,25 @@
       },
       {
         "id": "b",
-        "text": "Mentiras e roubo"
-      },
-      {
-        "id": "c",
         "text": "Festas e cantos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Colheitas e rebanhos"
+      },
+      {
+        "id": "d",
+        "text": "Mentiras e roubo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "cheia de mentiras e de roubo",
     "feedbackCorrect": "A cidade está cheia de mentiras e de roubo.",
     "feedbackWrong": {
       "a": "Templos não são o assunto deste versículo.",
-      "c": "Nada de festa é citado; o texto fala de engano e roubo.",
-      "d": "O campo não aparece; a cidade vive de mentira e roubo."
+      "b": "Nada de festa é citado; o texto fala de engano e roubo.",
+      "c": "O campo não aparece; a cidade vive de mentira e roubo."
     },
     "hint": "Leia o meio do versículo.",
     "learningObjective": "Observar do que a cidade está cheia.",
@@ -942,7 +995,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vezes"
+        "text": "semanas"
       },
       {
         "id": "b",
@@ -950,16 +1003,16 @@
       },
       {
         "id": "c",
-        "text": "semanas"
+        "text": "vezes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a angústia não se levantará por duas vezes",
     "feedbackCorrect": "Por duas vezes ela não se levantará: o fim é definitivo.",
     "feedbackWrong": {
-      "b": "A palavra do texto é curta e conta repetições.",
-      "c": "A contagem do texto não é de tempo semanal."
+      "a": "A contagem do texto não é de tempo semanal.",
+      "b": "A palavra do texto é curta e conta repetições."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Lembrar a garantia de Naum 1:9.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Naum 1:8 comunica que se liga a este contexto?",
-    "prompt": "O que Naum 1:8 comunica que se liga a este contexto?",
-    "cue": "O que Naum 1:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Naum 1:8 a Mateus 8:12?",
+    "prompt": "Que palavra liga Naum 1:8 a Mateus 8:12?",
+    "cue": "Que palavra liga Naum 1:8 a Mateus 8:12?",
     "verseRef": "Naum 1:8",
     "passageText": "Com uma inundação transbordante, Ele acabará de uma vez com o lugar desta cidade; e as trevas perseguirão os seus inimigos.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Com uma inundação transbordante, Ele acabará de uma vez com o lugar desta cidade; e as trevas perseguirão os seus inimigos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A cidade opressora chega ao fim anunciado por Deus."
+      "ref": "Mateus 8:12",
+      "text": "E os filhos do reino serão lançados nas trevas exteriores; ali haverá choro e ranger de dentes."
     },
     "options": [
       {
         "id": "a",
-        "text": "Cidade sem fim anunciado"
+        "text": "Trevas: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Opressão para sempre garantida"
+        "text": "Inimigos: os que se opõem a Deus em Mateus"
       },
       {
         "id": "c",
-        "text": "Fim anunciado da opressora"
+        "text": "Choro: o pranto dos que são julgados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
-    "feedbackCorrect": "De uma vez, o Senhor acabará com o lugar da cidade.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "as trevas perseguirão",
+    "feedbackCorrect": "Trevas aparece nos dois versos: o castigo da cidade e dos que são lançados fora.",
     "feedbackWrong": {
-      "a": "O anúncio é justamente de fim para a cidade.",
-      "b": "A garantia do livro é o contrário disso."
+      "b": "Inimigos está só em Naum 1:8. Procure a palavra que está nos dois versos.",
+      "c": "Choro está só em Mateus 8:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo principal do versículo.",
-    "learningObjective": "Ligar Naum 1:8 ao fim da cidade opressora.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar o castigo das trevas em Naum e em Mateus.",
     "evidence": [
-      "Naum 1:8"
-    ]
+      "Naum 1:8",
+      "Mateus 8:12"
+    ],
+    "link": {
+      "a": [
+        "trevas",
+        "inimigos",
+        "inundação transbordante"
+      ],
+      "b": [
+        "trevas",
+        "choro",
+        "filhos do reino"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Trevas aparece nos dois versos: o castigo de quem se opõe a Deus é o mesmo."
+    }
   },
   {
     "id": "naum-cam-naum-naum-02-queda-da-cidade-crue-01",
@@ -1069,20 +1140,20 @@
       },
       {
         "id": "b",
-        "text": "não"
+        "text": "angústia"
       },
       {
         "id": "c",
-        "text": "angústia"
+        "text": "não"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a angústia não se levantará por duas vezes",
     "feedbackCorrect": "A negação garante que a opressão não volta a se levantar.",
     "feedbackWrong": {
       "a": "Isso conta as vezes, e não a palavra que nega.",
-      "c": "Isso nomeia o sofrimento, e não o que o nega."
+      "b": "Isso nomeia o sofrimento, e não o que o nega."
     },
     "hint": "Procure uma palavra curta antes do verbo.",
     "learningObjective": "Reconhecer a negação que encerra a opressão.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Seu povo pediu para cair"
-      },
-      {
-        "id": "b",
-        "text": "Sua violência nunca foi abandonada"
-      },
-      {
-        "id": "c",
         "text": "Seus muros já estavam velhos"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Seu povo pediu para cair"
+      },
+      {
+        "id": "c",
         "text": "Sua riqueza atraiu inveja alheia"
+      },
+      {
+        "id": "d",
+        "text": "Sua violência nunca foi abandonada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não se libera de sua presa",
     "feedbackCorrect": "A cidade não larga a presa: a violência persiste.",
     "feedbackWrong": {
-      "a": "Nenhum pedido do povo aparece no texto.",
-      "c": "O motivo é moral, e não o estado dos muros.",
-      "d": "Inveja alheia não é citada como motivo algum."
+      "a": "O motivo é moral, e não o estado dos muros.",
+      "b": "Nenhum pedido do povo aparece no texto.",
+      "c": "Inveja alheia não é citada como motivo algum."
     },
     "hint": "Veja o que a cidade se recusa a soltar.",
     "learningObjective": "Relacionar o juízo à violência persistente.",
@@ -1243,7 +1314,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus esqueceu a cidade"
+        "text": "Nínive nunca se converteu"
       },
       {
         "id": "b",
@@ -1251,7 +1322,7 @@
       },
       {
         "id": "c",
-        "text": "Nínive nunca se converteu"
+        "text": "Deus esqueceu a cidade"
       }
     ],
     "correctOptionId": "b",
@@ -1259,15 +1330,32 @@
     "evidenceSpan": "Ai da cidade sanguinária",
     "feedbackCorrect": "A mesma cidade, poupada em Jonas, volta à violência.",
     "feedbackWrong": {
-      "a": "Ele a chama de novo pelo nome, gerações depois.",
-      "c": "Em Jonas ela se converte e é poupada por Deus."
+      "a": "Em Jonas ela se converte e é poupada por Deus.",
+      "c": "Ele a chama de novo pelo nome, gerações depois."
     },
     "hint": "Lembre o desfecho da cidade em Jonas.",
     "learningObjective": "Relacionar a Nínive de Naum à de Jonas.",
     "evidence": [
       "Naum 3:1",
       "Jonas 3:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Ai da cidade",
+        "cheia de mentiras",
+        "roubo"
+      ],
+      "b": [
+        "não o fez",
+        "se converteram",
+        "viu as obras"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em Jonas Deus não castigou Nínive; em Naum, a cidade volta ao mal e recebe o Ai."
+    }
   },
   {
     "id": "naum-pro-naum-naum-02-queda-da-cidade-crue-01",
@@ -1319,24 +1407,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mentiras"
-      },
-      {
-        "id": "b",
         "text": "sua presa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "roubo"
+      },
+      {
+        "id": "c",
+        "text": "mentiras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não se libera de sua presa",
     "feedbackCorrect": "A cidade não libera sua presa: não larga quem oprime.",
     "feedbackWrong": {
-      "a": "Isso enche a cidade, mas não é o que ela retém.",
-      "c": "Isso é prática dela, e não quem ela segura."
+      "b": "Isso é prática dela, e não quem ela segura.",
+      "c": "Isso enche a cidade, mas não é o que ela retém."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Sustentar a violência persistente com o texto.",
@@ -1359,15 +1447,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Motivo para comemorar vingança"
+        "text": "Prova de que Deus abandonou Judá"
       },
       {
         "id": "b",
-        "text": "Convite a odiar povos atuais"
+        "text": "Motivo para comemorar vingança"
       },
       {
         "id": "c",
-        "text": "Prova de que Deus abandonou Judá"
+        "text": "Convite a odiar povos atuais"
       },
       {
         "id": "d",
@@ -1379,9 +1467,9 @@
     "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
     "feedbackCorrect": "É juízo sobre violência antiga e persistente, e consolo a Judá.",
     "feedbackWrong": {
-      "a": "O texto consola os oprimidos, sem festa de ódio.",
-      "b": "A Assíria antiga não representa povo algum de hoje.",
-      "c": "A queda do opressor é justamente cuidado com Judá."
+      "a": "A queda do opressor é justamente cuidado com Judá.",
+      "b": "O texto consola os oprimidos, sem festa de ódio.",
+      "c": "A Assíria antiga não representa povo algum de hoje."
     },
     "hint": "Pense em quem sofria sob essa cidade.",
     "learningObjective": "Escolher a leitura fiel e cuidadosa da queda.",
@@ -1450,24 +1538,24 @@
     "options": [
       {
         "id": "a",
-        "text": "palha"
-      },
-      {
-        "id": "b",
         "text": "sombra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pedra"
+      },
+      {
+        "id": "c",
+        "text": "palha"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "serão inteiramente consumidos como palha seca",
     "feedbackCorrect": "Como palha seca, eles serão inteiramente consumidos.",
     "feedbackWrong": {
-      "b": "A imagem é de material seco que o fogo consome.",
-      "c": "Pedra não seca nem queima como a imagem do texto."
+      "a": "A imagem é de material seco que o fogo consome.",
+      "b": "Pedra não seca nem queima como a imagem do texto."
     },
     "hint": "Pense em algo seco que queima rápido.",
     "learningObjective": "Lembrar a imagem do fim dos inimigos.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Arrependimento sempre recusado"
+        "text": "Violência aprovada por Deus"
       },
       {
         "id": "b",
-        "text": "Chamado antigo ao arrependimento"
+        "text": "Arrependimento sempre recusado"
       },
       {
         "id": "c",
-        "text": "Violência aprovada por Deus"
+        "text": "Chamado antigo ao arrependimento"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
     "feedbackCorrect": "Em Jonas, até o rei chama a cidade a deixar a violência.",
     "feedbackWrong": {
-      "a": "Naquela geração, a cidade atendeu ao chamado.",
-      "c": "Em Jonas, a ordem é deixar a violência das mãos."
+      "a": "Em Jonas, a ordem é deixar a violência das mãos.",
+      "b": "Naquela geração, a cidade atendeu ao chamado."
     },
     "hint": "Veja o decreto do rei em Jonas.",
     "learningObjective": "Ligar a queda ao chamado antigo de Jonas.",
     "evidence": [
       "Naum 1:8",
       "Jonas 3:7–8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "acabará",
+        "inundação transbordante",
+        "inimigos"
+      ],
+      "b": [
+        "se converterá",
+        "pano de saco",
+        "mandado do rei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Naum anuncia o fim da cidade; Jonas mostra que antes ela foi chamada a se converter.",
+      "ask": true
+    }
   },
   {
     "id": "naum-sem-naum-naum-03-desafio-naum-01",
@@ -1574,24 +1680,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o mar"
-      },
-      {
-        "id": "b",
         "text": "todos os rios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "a flor"
+      },
+      {
+        "id": "c",
+        "text": "o mar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele repreende o mar, e o faz secar",
     "feedbackCorrect": "Ele repreende o mar e o faz secar.",
     "feedbackWrong": {
-      "b": "Esses ele exaure, em outra ação do versículo.",
-      "c": "Essa murcha no fim, sem ser o alvo da repreensão."
+      "a": "Esses ele exaure, em outra ação do versículo.",
+      "b": "Essa murcha no fim, sem ser o alvo da repreensão."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar a ação do Senhor sobre o mar.",
@@ -1618,11 +1724,11 @@
       },
       {
         "id": "b",
-        "text": "A cidade murada"
+        "text": "Os exércitos fortes"
       },
       {
         "id": "c",
-        "text": "Os exércitos fortes"
+        "text": "A cidade murada"
       },
       {
         "id": "d",
@@ -1635,8 +1741,8 @@
     "feedbackCorrect": "A pergunta do texto espera resposta negativa: ninguém.",
     "feedbackWrong": {
       "a": "Reis também estão sob o furor que ninguém enfrenta.",
-      "b": "Muros não aparecem como proteção neste versículo.",
-      "c": "Força militar não sustenta ninguém diante dele."
+      "b": "Força militar não sustenta ninguém diante dele.",
+      "c": "Muros não aparecem como proteção neste versículo."
     },
     "hint": "Veja a pergunta que abre o versículo.",
     "learningObjective": "Observar que ninguém resiste ao Senhor.",
@@ -1704,7 +1810,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fogo"
+        "text": "água"
       },
       {
         "id": "b",
@@ -1712,16 +1818,16 @@
       },
       {
         "id": "c",
-        "text": "água"
+        "text": "fogo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A sua indignação se derrama como fogo",
     "feedbackCorrect": "A indignação se derrama como fogo sobre as rochas.",
     "feedbackWrong": {
-      "b": "O vento não é a comparação usada aqui.",
-      "c": "Água é imagem de outro versículo, e não desta ira."
+      "a": "Água é imagem de outro versículo, e não desta ira.",
+      "b": "O vento não é a comparação usada aqui."
     },
     "hint": "Procure a comparação do fim.",
     "learningObjective": "Lembrar a imagem da ira em Naum 1:6.",
@@ -1752,29 +1858,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus acolhe quem confia"
+        "text": "O aperto vence sempre"
       },
       {
         "id": "b",
-        "text": "O aperto vence sempre"
+        "text": "Deus acolhe quem confia"
       },
       {
         "id": "c",
         "text": "Confiar nunca é preciso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Ele conhece de perto os que nele se refugiam.",
     "feedbackWrong": {
-      "b": "Na angústia, ele é fortaleza de quem confia.",
+      "a": "Na angústia, ele é fortaleza de quem confia.",
       "c": "O versículo valoriza justamente quem se refugia nele."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Ligar Naum 1:7 à confiança no aperto.",
     "evidence": [
       "Naum 1:7"
+    ],
+    "pairs": [
+      {
+        "left": "Nínive",
+        "right": "Cidade sanguinária",
+        "ref": "Naum 3:1"
+      },
+      {
+        "left": "Montes",
+        "right": "Tremem diante dele",
+        "ref": "Naum 1:5"
+      },
+      {
+        "left": "Basã e Carmelo",
+        "right": "Pastagens que murcham",
+        "ref": "Naum 1:4"
+      }
     ]
   },
   {
@@ -1792,7 +1915,7 @@
     "options": [
       {
         "id": "a",
-        "text": "bêbados"
+        "text": "palha seca"
       },
       {
         "id": "b",
@@ -1800,16 +1923,16 @@
       },
       {
         "id": "c",
-        "text": "palha seca"
+        "text": "bêbados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "serão inteiramente consumidos como palha seca",
     "feedbackCorrect": "Como palha seca, serão inteiramente consumidos.",
     "feedbackWrong": {
-      "a": "Isso descreve o estado deles, e não a comparação final.",
-      "b": "Isso descreve como se entrelaçam, e não a comparação final."
+      "b": "Isso descreve como se entrelaçam, e não a comparação final.",
+      "c": "Isso descreve o estado deles, e não a comparação final."
     },
     "hint": "Leia a comparação do fim.",
     "learningObjective": "Observar a comparação final de Naum 1:10.",
@@ -1915,20 +2038,20 @@
       },
       {
         "id": "b",
-        "text": "não"
+        "text": "angústia"
       },
       {
         "id": "c",
-        "text": "angústia"
+        "text": "não"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a angústia não se levantará por duas vezes",
     "feedbackCorrect": "A negação garante o fim definitivo da opressão.",
     "feedbackWrong": {
       "a": "Isso conta as vezes, e não a palavra que nega.",
-      "c": "Isso nomeia o sofrimento, e não o que o nega."
+      "b": "Isso nomeia o sofrimento, e não o que o nega."
     },
     "hint": "Procure uma palavra curta antes do verbo.",
     "learningObjective": "Reconhecer a negação que encerra a opressão.",
@@ -2041,7 +2164,7 @@
     "options": [
       {
         "id": "a",
-        "text": "inimigos"
+        "text": "vizinhos"
       },
       {
         "id": "b",
@@ -2049,16 +2172,16 @@
       },
       {
         "id": "c",
-        "text": "vizinhos"
+        "text": "inimigos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as trevas perseguirão os seus inimigos",
     "feedbackCorrect": "As trevas perseguirão os inimigos do Senhor.",
     "feedbackWrong": {
-      "b": "A relação citada no texto é de oposição a ele.",
-      "c": "Vizinhos não são citados neste versículo."
+      "a": "Vizinhos não são citados neste versículo.",
+      "b": "A relação citada no texto é de oposição a ele."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Compreender quem enfrenta o juízo em 1:8.",
@@ -2089,7 +2212,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Nínive nunca ouviu Deus"
+        "text": "Mudar de caminho nada muda"
       },
       {
         "id": "b",
@@ -2097,7 +2220,7 @@
       },
       {
         "id": "c",
-        "text": "Mudar de caminho nada muda"
+        "text": "Nínive nunca ouviu Deus"
       }
     ],
     "correctOptionId": "b",
@@ -2105,14 +2228,31 @@
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Em Jonas, a cidade se converte e é poupada por ele.",
     "feedbackWrong": {
-      "a": "Em Jonas, a cidade ouve e muda de caminho.",
-      "c": "Em Jonas, a conversão muda o desfecho dela."
+      "a": "Em Jonas, a conversão muda o desfecho dela.",
+      "c": "Em Jonas, a cidade ouve e muda de caminho."
     },
     "hint": "Veja o desfecho da cidade em Jonas.",
     "learningObjective": "Relacionar refúgio em Naum e misericórdia em Jonas.",
     "evidence": [
       "Naum 1:7",
       "Jonas 3:10"
+    ],
+    "pairs": [
+      {
+        "left": "O Senhor",
+        "right": "Fortaleza no dia da angústia",
+        "ref": "Naum 1:7"
+      },
+      {
+        "left": "Nínive",
+        "right": "Cheia de mentiras e roubo",
+        "ref": "Naum 3:1"
+      },
+      {
+        "left": "Mar e rios",
+        "right": "Secam com a repreensão",
+        "ref": "Naum 1:4"
+      }
     ]
   },
   {
@@ -2249,24 +2389,24 @@
     "options": [
       {
         "id": "a",
-        "text": "é bom"
-      },
-      {
-        "id": "b",
         "text": "se refugiam"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "da angústia"
+      },
+      {
+        "id": "c",
+        "text": "é bom"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Deus conhece de perto os que nele se refugiam.",
     "feedbackWrong": {
-      "a": "Isso descreve o caráter dele, e não a ação com quem confia.",
-      "c": "Isso nomeia o tempo difícil, e não a ação dele."
+      "b": "Isso nomeia o tempo difícil, e não a ação dele.",
+      "c": "Isso descreve o caráter dele, e não a ação com quem confia."
     },
     "hint": "Procure pessoas, e não o tempo difícil.",
     "learningObjective": "Sustentar que Deus conhece quem confia.",
@@ -2289,29 +2429,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Distante de quem passa por aperto"
-      },
-      {
-        "id": "b",
         "text": "Refúgio em Deus em meio ao juízo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Só acolhe, sem julgar a violência"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Só ameaça, sem acolher ninguém"
+      },
+      {
+        "id": "d",
+        "text": "Distante de quem passa por aperto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor é bom",
     "feedbackCorrect": "Ele acolhe quem confia enquanto julga a cidade cruel.",
     "feedbackWrong": {
-      "a": "Ele é fortaleza justamente no dia do aperto.",
-      "c": "A cidade violenta enfrenta juízo anunciado.",
-      "d": "Ele conhece quem nele se refugia, diz o texto."
+      "b": "A cidade violenta enfrenta juízo anunciado.",
+      "c": "Ele conhece quem nele se refugia, diz o texto.",
+      "d": "Ele é fortaleza justamente no dia do aperto."
     },
     "hint": "Junte a cena toda, e não um lado só.",
     "learningObjective": "Escolher a leitura integral de Naum.",
@@ -2380,24 +2520,24 @@
     "options": [
       {
         "id": "a",
-        "text": "esconderá"
+        "text": "consumirá"
       },
       {
         "id": "b",
-        "text": "poupará"
+        "text": "esconderá"
       },
       {
         "id": "c",
-        "text": "consumirá"
+        "text": "poupará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele mesmo vos consumirá de todo",
     "feedbackCorrect": "Ele mesmo consumirá de todo quem se levanta contra ele.",
     "feedbackWrong": {
-      "a": "A ação dele é aberta e final, e não escondê-los.",
-      "b": "O contexto é de juízo, e não de livramento para eles."
+      "b": "A ação dele é aberta e final, e não escondê-los.",
+      "c": "O contexto é de juízo, e não de livramento para eles."
     },
     "hint": "Leia a segunda frase do versículo.",
     "learningObjective": "Lembrar o desfecho de quem se opõe ao Senhor.",
@@ -2428,11 +2568,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A aflição nunca alcança ninguém"
+        "text": "O refúgio está nas muralhas"
       },
       {
         "id": "b",
-        "text": "O refúgio está nas muralhas"
+        "text": "A aflição nunca alcança ninguém"
       },
       {
         "id": "c",
@@ -2444,14 +2584,36 @@
     "evidenceSpan": "é fortaleza no dia da angústia",
     "feedbackCorrect": "Nos dois textos, Deus é refúgio presente na aflição.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de socorro dentro da aflição.",
-      "b": "O refúgio é o próprio Deus, e não muros humanos."
+      "a": "O refúgio é o próprio Deus, e não muros humanos.",
+      "b": "Os dois textos falam de socorro dentro da aflição."
     },
     "hint": "Compare o que Deus é nos dois textos.",
     "learningObjective": "Relacionar o refúgio em Naum e nos Salmos.",
     "evidence": [
       "Naum 1:7",
       "Salmos 46:1"
+    ],
+    "pairs": [
+      {
+        "left": "Naum",
+        "right": "Chamado de elcosita",
+        "ref": "Naum 1:1"
+      },
+      {
+        "left": "Nínive",
+        "right": "Cidade sanguinária",
+        "ref": "Naum 3:1"
+      },
+      {
+        "left": "O Senhor",
+        "right": "Conhece quem nele se refugia",
+        "ref": "Naum 1:7"
+      },
+      {
+        "left": "Inimigos",
+        "right": "Perseguidos pelas trevas",
+        "ref": "Naum 1:8"
+      }
     ]
   },
   {
@@ -2473,20 +2635,20 @@
       },
       {
         "id": "b",
-        "text": "mentiras"
+        "text": "sua presa"
       },
       {
         "id": "c",
-        "text": "sua presa"
+        "text": "mentiras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não se libera de sua presa",
     "feedbackCorrect": "A cidade não libera sua presa: não larga quem oprime.",
     "feedbackWrong": {
       "a": "Isso é prática dela, e não quem ela segura.",
-      "b": "Isso enche a cidade, mas não é o que ela retém."
+      "c": "Isso enche a cidade, mas não é o que ela retém."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Sustentar a violência persistente com o texto.",

@@ -213,7 +213,7 @@
       "options": [
         {
           "id": "a",
-          "text": "as vestes"
+          "text": "seus filhos"
         },
         {
           "id": "b",
@@ -221,16 +221,16 @@
         },
         {
           "id": "c",
-          "text": "seus filhos"
+          "text": "as vestes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Toma Arão e seus filhos com ele, e as vestes",
       "feedbackCorrect": "Além das pessoas, Moisés devia tomar também esses itens do serviço.",
       "feedbackWrong": {
-        "b": "O cesto também é tomado, mas é o último item da lista.",
-        "c": "Os filhos já são citados junto de Arão, não é o item pedido."
+        "a": "Os filhos já são citados junto de Arão, não é o item pedido.",
+        "b": "O cesto também é tomado, mas é o último item da lista."
       },
       "hint": "Leia a lista de itens na ordem do versículo.",
       "learningObjective": "Identificar itens da consagração.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dentro do lugar mais santo"
+          "text": "À porta da tenda da congregação"
         },
         {
           "id": "b",
-          "text": "Ao redor do altar no pátio interno"
+          "text": "Dentro do lugar mais santo"
         },
         {
           "id": "c",
-          "text": "Fora do acampamento junto ao rio"
+          "text": "Ao redor do altar no pátio interno"
         },
         {
           "id": "d",
-          "text": "À porta da tenda da congregação"
+          "text": "Fora do acampamento junto ao rio"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a congregação se ajuntou à porta da tenda da congregação",
       "feedbackCorrect": "Todo o povo se reuniu no lugar público da consagração.",
       "feedbackWrong": {
-        "a": "A congregação não entrou no lugar mais santo.",
-        "b": "O ajuntamento citado é à porta, não ao redor do altar.",
-        "c": "O texto cita a porta da tenda, não um rio."
+        "b": "A congregação não entrou no lugar mais santo.",
+        "c": "O ajuntamento citado é à porta, não ao redor do altar.",
+        "d": "O texto cita a porta da tenda, não um rio."
       },
       "hint": "Veja o lugar citado no fim do versículo.",
       "learningObjective": "Observar onde o povo se reuniu.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "óleo"
+          "text": "sangue"
         },
         {
           "id": "b",
-          "text": "água"
+          "text": "óleo"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "água"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os lavou com água",
       "feedbackCorrect": "Antes das vestes e do óleo, eles foram lavados assim.",
       "feedbackWrong": {
-        "a": "O óleo vem depois, na unção, não nesta lavagem.",
-        "c": "O sangue aparece nas ofertas, não para lavar aqui."
+        "a": "O sangue aparece nas ofertas, não para lavar aqui.",
+        "b": "O óleo vem depois, na unção, não nesta lavagem."
       },
       "hint": "Veja com o que eles foram lavados.",
       "learningObjective": "Lembrar o primeiro preparo de Arão e filhos.",
@@ -391,7 +391,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Consagrar: só aparece em Levítico 8:12"
+          "text": "Pegar: só aparece em Êxodo 29:7"
         },
         {
           "id": "b",
@@ -399,7 +399,7 @@
         },
         {
           "id": "c",
-          "text": "Pegar: só aparece em Êxodo 29:7"
+          "text": "Consagrar: só aparece em Levítico 8:12"
         }
       ],
       "correctOptionId": "b",
@@ -407,8 +407,8 @@
       "evidenceSpan": "e o ungiu para consagrá-lo",
       "feedbackCorrect": "Ungir aparece nos dois versos: Arão é ungido com o óleo sobre a cabeça.",
       "feedbackWrong": {
-        "a": "Consagrar está só em Levítico 8:12. Procure a palavra que está nos dois versos.",
-        "c": "Pegar está só em Êxodo 29:7. Procure a palavra que está nos dois versos."
+        "a": "Pegar está só em Êxodo 29:7. Procure a palavra que está nos dois versos.",
+        "c": "Consagrar está só em Levítico 8:12. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que se faz com o óleo sobre a cabeça.",
       "learningObjective": "Ligar a unção de Arão à ordem de ungir o sacerdote.",
@@ -484,24 +484,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
           "text": "nele"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tomou"
+        },
+        {
+          "id": "c",
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então Moisés tomou o óleo da unção",
       "feedbackCorrect": "Essa palavra abre o passo de ungir o tabernáculo e seus objetos.",
       "feedbackWrong": {
-        "b": "Isso indica o tabernáculo, não o passo seguinte.",
-        "c": "Isso é a ação de Moisés, não a ligação da sequência."
+        "a": "Isso indica o tabernáculo, não o passo seguinte.",
+        "b": "Isso é a ação de Moisés, não a ligação da sequência."
       },
       "hint": "Procure a palavra que marca a sequência da consagração.",
       "learningObjective": "Reconhecer o marcador de sequência na consagração.",
@@ -528,25 +528,25 @@
         },
         {
           "id": "b",
-          "text": "Para que o altar secasse depois da unção"
-        },
-        {
-          "id": "c",
           "text": "Porque esse era o tempo da consagração deles"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Para esperar o povo se reunir de novo"
+        },
+        {
+          "id": "d",
+          "text": "Para que o altar secasse depois da unção"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até o dia em que se completarem os dias da vossa consagração",
       "feedbackCorrect": "Os sete dias eram o tempo em que o Senhor os consagraria.",
       "feedbackWrong": {
         "a": "Não há viagem de Moisés citada nesses versículos.",
-        "b": "O texto liga os dias à consagração, não ao altar secar.",
-        "d": "O povo já estava reunido desde o começo do capítulo."
+        "c": "O povo já estava reunido desde o começo do capítulo.",
+        "d": "O texto liga os dias à consagração, não ao altar secar."
       },
       "hint": "Veja o que se completaria nesses dias.",
       "learningObjective": "Compreender o propósito dos sete dias.",
@@ -614,24 +614,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ombro"
+          "text": "orelha"
         },
         {
           "id": "b",
-          "text": "testa"
+          "text": "ombro"
         },
         {
           "id": "c",
-          "text": "orelha"
+          "text": "testa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "na ponta da orelha direita de Arão",
       "feedbackCorrect": "O sangue tocava ouvir, agir e andar de Arão consagrado.",
       "feedbackWrong": {
-        "a": "O ombro não é citado entre as partes tocadas pelo sangue.",
-        "b": "A mitra ia sobre a cabeça, não é onde o sangue foi posto aqui."
+        "b": "O ombro não é citado entre as partes tocadas pelo sangue.",
+        "c": "A mitra ia sobre a cabeça, não é onde o sangue foi posto aqui."
       },
       "hint": "Releia a lista de lugares onde o sangue foi posto.",
       "learningObjective": "Compreender o alcance do sangue da consagração.",
@@ -887,24 +887,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sete"
+          "text": "três"
         },
         {
           "id": "b",
-          "text": "quarenta"
+          "text": "sete"
         },
         {
           "id": "c",
-          "text": "três"
+          "text": "quarenta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não saireis por sete dias",
       "feedbackCorrect": "Eles deviam permanecer à porta durante todo esse tempo.",
       "feedbackWrong": {
-        "b": "Quarenta não é o número citado para esses dias.",
-        "c": "O texto repete outro número de dias para a consagração."
+        "a": "O texto repete outro número de dias para a consagração.",
+        "c": "Quarenta não é o número citado para esses dias."
       },
       "hint": "Veja o número repetido no versículo.",
       "learningObjective": "Lembrar o tempo que marca a consagração.",
@@ -935,7 +935,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Arão substituído pela congregação"
+          "text": "Jesus grande sumo sacerdote"
         },
         {
           "id": "b",
@@ -943,16 +943,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus grande sumo sacerdote"
+          "text": "Arão substituído pela congregação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "consagrou a Arão, suas vestes, seus filhos",
       "feedbackCorrect": "Hebreus apresenta Jesus como o grande sumo sacerdote que passou os céus.",
       "feedbackWrong": {
-        "a": "Hebreus aponta para Jesus, não para a congregação.",
-        "b": "Hebreus exalta Jesus, não dispensa a santidade."
+        "b": "Hebreus exalta Jesus, não dispensa a santidade.",
+        "c": "Hebreus aponta para Jesus, não para a congregação."
       },
       "hint": "Compare o sacerdote consagrado e Jesus em Hebreus.",
       "learningObjective": "Ligar Arão consagrado a Jesus sumo sacerdote.",

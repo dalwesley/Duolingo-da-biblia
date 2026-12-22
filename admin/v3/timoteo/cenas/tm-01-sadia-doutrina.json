@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "leitura"
+          "text": "exortação"
         },
         {
           "id": "b",
@@ -204,7 +204,7 @@
         },
         {
           "id": "c",
-          "text": "exortação"
+          "text": "leitura"
         }
       ],
       "correctOptionId": "b",
@@ -212,8 +212,8 @@
       "evidenceSpan": "Persista na leitura, na exortação e no ensino",
       "feedbackCorrect": "A lista se fecha com o ensino, prática central do trabalho de Timóteo.",
       "feedbackWrong": {
-        "a": "A leitura abre a lista; a prática pedida é a última.",
-        "c": "A exortação é a segunda da lista; falta a última."
+        "a": "A exortação é a segunda da lista; falta a última.",
+        "c": "A leitura abre a lista; a prática pedida é a última."
       },
       "hint": "Veja a última palavra da lista.",
       "learningObjective": "Identificar as práticas citadas em 1 Timóteo 4:13.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Por profecia, com imposição das mãos do presbitério"
+          "text": "Por herança recebida de sua família"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Por nomeação feita por um único líder"
+          "text": "Por profecia, com imposição das mãos do presbitério"
         },
         {
           "id": "d",
-          "text": "Por herança recebida de sua família"
+          "text": "Por nomeação feita por um único líder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o qual foi concedido por meio de profecia",
       "feedbackCorrect": "O dom veio por meio de profecia, com a imposição das mãos do presbitério.",
       "feedbackWrong": {
+        "a": "O dom não é herança de família; foi concedido por meio de profecia.",
         "b": "O texto não fala de escolha da multidão, mas de profecia e imposição de mãos.",
-        "c": "As mãos são do presbitério, um grupo, e não de um só líder.",
-        "d": "O dom não é herança de família; foi concedido por meio de profecia."
+        "d": "As mãos são do presbitério, um grupo, e não de um só líder."
       },
       "hint": "Leia como o dom chegou a Timóteo.",
       "learningObjective": "Observar a origem do dom de Timóteo.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dom"
+          "text": "progresso"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "progresso"
+          "text": "dom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não seja negligente em relação ao dom que está em você",
       "feedbackCorrect": "Paulo chama de presente aquilo que Timóteo recebeu e não deve deixar de lado.",
       "feedbackWrong": {
-        "b": "O ensino é prática de 4:13; aqui Paulo fala do que está em Timóteo.",
-        "c": "O progresso aparece em 4:15 como resultado, não como o que foi concedido."
+        "a": "O progresso aparece em 4:15 como resultado, não como o que foi concedido.",
+        "b": "O ensino é prática de 4:13; aqui Paulo fala do que está em Timóteo."
       },
       "hint": "Olhe o começo do versículo 14.",
       "learningObjective": "Lembrar o que Timóteo recebeu e não deve negligenciar.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Firme: a constância que o texto pede"
+          "text": "Evidente: o avanço que todos veem"
         },
         {
           "id": "b",
-          "text": "Progresso: a palavra que aparece nos dois versos"
+          "text": "Firme: a constância que o texto pede"
         },
         {
           "id": "c",
-          "text": "Evidente: o avanço que todos veem"
+          "text": "Progresso: a palavra que aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seu progresso se torne evidente",
       "feedbackCorrect": "Progresso aparece nos dois versos: o avanço da fé deve ser visível para todos.",
       "feedbackWrong": {
-        "a": "Firme está só em 1 Timóteo 4:15. Procure a palavra que está nos dois versos.",
-        "c": "Evidente está só em 1 Timóteo 4:15. Procure a palavra que está nos dois versos."
+        "a": "Evidente está só em 1 Timóteo 4:15. Procure a palavra que está nos dois versos.",
+        "b": "Firme está só em 1 Timóteo 4:15. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense no que cresce na fé e aparece para todos.",
       "learningObjective": "Ligar o progresso que deve ser visível em Timóteo ao progresso da fé em Filipenses.",
@@ -467,24 +467,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
+          "text": "todos"
         },
         {
           "id": "b",
-          "text": "firme"
+          "text": "para"
         },
         {
           "id": "c",
-          "text": "todos"
+          "text": "firme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que seu progresso se torne evidente a todos",
       "feedbackCorrect": "A dedicação tem um alvo: que o progresso de Timóteo se torne evidente.",
       "feedbackWrong": {
-        "b": "Firme descreve como permanecer; o alvo vem logo depois.",
-        "c": "Todos são quem verá o progresso, não a marca do alvo."
+        "a": "Todos são quem verá o progresso, não a marca do alvo.",
+        "c": "Firme descreve como permanecer; o alvo vem logo depois."
       },
       "hint": "Observe a ligação entre esforço e efeito visível.",
       "learningObjective": "Reconhecer o marcador de propósito em 1 Timóteo 4:15.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A dedicação constante torna visível o avanço de Timóteo"
-        },
-        {
-          "id": "b",
           "text": "O dom recebido elimina qualquer esforço contínuo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O avanço dispensa a prática diária do ensino"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A visibilidade serve à fama pessoal de Timóteo"
+        },
+        {
+          "id": "d",
+          "text": "A dedicação constante torna visível o avanço de Timóteo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Dedique-se a estas coisas e mantenha-se firme nelas",
       "feedbackCorrect": "Depois de falar do dom, Paulo liga dedicação constante a um avanço que todos veem.",
       "feedbackWrong": {
-        "b": "O dom não elimina esforço; Paulo manda não o negligenciar.",
-        "c": "Paulo pede justamente o contrário: dedicar-se e manter-se firme.",
-        "d": "O fim do avanço visível é o bem de quem ouve, não fama pessoal."
+        "a": "O dom não elimina esforço; Paulo manda não o negligenciar.",
+        "b": "Paulo pede justamente o contrário: dedicar-se e manter-se firme.",
+        "c": "O fim do avanço visível é o bem de quem ouve, não fama pessoal."
       },
       "hint": "Junte o dom de 4:14 com a dedicação de 4:15.",
       "learningObjective": "Relacionar dom recebido e dedicação constante.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
-        },
-        {
-          "id": "b",
           "text": "progresso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "regresso"
+        },
+        {
+          "id": "c",
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "seu progresso se torne evidente a todos",
       "feedbackCorrect": "A dedicação firme produz um avanço que a comunidade consegue perceber.",
       "feedbackWrong": {
-        "a": "O que se torna evidente é o avanço, não um afastamento silencioso.",
-        "c": "O texto fala de avanço pela dedicação, não de retrocesso."
+        "b": "O texto fala de avanço pela dedicação, não de retrocesso.",
+        "c": "O que se torna evidente é o avanço, não um afastamento silencioso."
       },
       "hint": "Veja o resultado esperado no fim do versículo.",
       "learningObjective": "Compreender o fruto visível da dedicação.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cuidar de si e dos outros"
-        },
-        {
-          "id": "b",
           "text": "Ensinar sem cuidar da vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cuidar só da própria imagem"
+        },
+        {
+          "id": "c",
+          "text": "Cuidar de si e dos outros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cuide de si mesmo e da doutrina",
       "feedbackCorrect": "Nos dois textos, quem cuida de outros começa cuidando de si mesmo.",
       "feedbackWrong": {
-        "b": "Os dois textos juntam vida cuidada e cuidado com os outros.",
-        "c": "Não é imagem: é cuidar de si para também cuidar do rebanho."
+        "a": "Os dois textos juntam vida cuidada e cuidado com os outros.",
+        "b": "Não é imagem: é cuidar de si para também cuidar do rebanho."
       },
       "hint": "Compare quem recebe cuidado nos dois trechos.",
       "learningObjective": "Relacionar o cuidado de si ao cuidado com a igreja.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "si mesmo"
+          "text": "ouvem"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "ouvem"
+          "text": "si mesmo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cuide de si mesmo e da doutrina",
       "feedbackCorrect": "Antes de alcançar quem ouve, Timóteo deve cuidar de si mesmo.",
       "feedbackWrong": {
-        "b": "A doutrina é o ensino cuidado; o cuidado pessoal vem antes dela.",
-        "c": "Quem ouve recebe o fruto; o cuidado pessoal é de Timóteo."
+        "a": "Quem ouve recebe o fruto; o cuidado pessoal é de Timóteo.",
+        "b": "A doutrina é o ensino cuidado; o cuidado pessoal vem antes dela."
       },
       "hint": "Procure o cuidado voltado ao próprio Timóteo.",
       "learningObjective": "Sustentar com o texto o cuidado pessoal de quem ensina.",
@@ -778,29 +778,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida pessoal e ensino fiel caminham juntos"
-        },
-        {
-          "id": "b",
           "text": "Só o ensino importa, não a vida pessoal"
         },
         {
+          "id": "b",
+          "text": "O avanço visível busca fama pessoal"
+        },
+        {
           "id": "c",
-          "text": "O dom recebido dispensa dedicação diária"
+          "text": "Vida pessoal e ensino fiel caminham juntos"
         },
         {
           "id": "d",
-          "text": "O avanço visível busca fama pessoal"
+          "text": "O dom recebido dispensa dedicação diária"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cuide de si mesmo e da doutrina",
       "feedbackCorrect": "O texto não separa: quem ensina cuida da própria vida e do ensino ao mesmo tempo.",
       "feedbackWrong": {
-        "b": "O cuidado consigo mesmo vem primeiro na frase de Paulo.",
-        "c": "Paulo manda persistir nesses deveres, e não descansar no dom.",
-        "d": "O fruto citado é salvar quem ouve, e não fama de Timóteo."
+        "a": "O cuidado consigo mesmo vem primeiro na frase de Paulo.",
+        "b": "O fruto citado é salvar quem ouve, e não fama de Timóteo.",
+        "d": "Paulo manda persistir nesses deveres, e não descansar no dom."
       },
       "hint": "Veja as duas responsabilidades na mesma frase.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre quem ensina.",
@@ -872,11 +872,11 @@
         },
         {
           "id": "b",
-          "text": "reputação"
+          "text": "aparência"
         },
         {
           "id": "c",
-          "text": "aparência"
+          "text": "reputação"
         }
       ],
       "correctOptionId": "a",
@@ -884,8 +884,8 @@
       "evidenceSpan": "Cuide de si mesmo e da doutrina",
       "feedbackCorrect": "O ensino guardado é, junto com a vida, responsabilidade de quem serve.",
       "feedbackWrong": {
-        "b": "O foco não é a imagem diante dos outros, mas o ensino fiel.",
-        "c": "Paulo não fala de aparência, mas do ensino que Timóteo guarda."
+        "b": "Paulo não fala de aparência, mas do ensino que Timóteo guarda.",
+        "c": "O foco não é a imagem diante dos outros, mas o ensino fiel."
       },
       "hint": "Veja a segunda responsabilidade na frase.",
       "learningObjective": "Lembrar o termo que une vida e ensino.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Leitura sem qualquer prática"
-        },
-        {
-          "id": "b",
           "text": "Escritura útil para ensinar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ensino sem base nas Escrituras"
+        },
+        {
+          "id": "c",
+          "text": "Leitura sem qualquer prática"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Persista na leitura, na exortação e no ensino",
       "feedbackCorrect": "A leitura persistente de Timóteo se apoia na Escritura, útil para ensinar.",
       "feedbackWrong": {
-        "a": "A leitura de 4:13 anda junto com exortação e ensino práticos.",
-        "c": "Paulo afirma que a Escritura é útil justamente para ensinar."
+        "b": "Paulo afirma que a Escritura é útil justamente para ensinar.",
+        "c": "A leitura de 4:13 anda junto com exortação e ensino práticos."
       },
       "hint": "Veja para que a Escritura serve no segundo trecho.",
       "learningObjective": "Ligar a leitura persistente à utilidade da Escritura.",

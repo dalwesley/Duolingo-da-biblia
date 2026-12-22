@@ -221,24 +221,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vestes brancas"
-        },
-        {
-          "id": "b",
           "text": "palmas nas mãos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "grande multidão"
+        },
+        {
+          "id": "c",
+          "text": "vestes brancas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "segurando palmas nas mãos",
       "feedbackCorrect": "A multidão de vestes brancas segurava palmas nas mãos.",
       "feedbackWrong": {
-        "a": "Isso é o que ela vestia, não o que segurava.",
-        "c": "Isso é a própria multidão, não o que segurava."
+        "b": "Isso é a própria multidão, não o que segurava.",
+        "c": "Isso é o que ela vestia, não o que segurava."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar o que a multidão segurava.",
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A queda da grande Babilônia"
-        },
-        {
-          "id": "b",
-          "text": "A riqueza eterna dos mercadores"
-        },
-        {
-          "id": "c",
           "text": "A subida de uma nova rainha"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O retorno do luxo das nações"
+        },
+        {
+          "id": "c",
+          "text": "A queda da grande Babilônia"
+        },
+        {
+          "id": "d",
+          "text": "A riqueza eterna dos mercadores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Caiu! Caiu a grande Babilônia",
       "feedbackCorrect": "O anúncio repetido do anjo é a queda da grande Babilônia.",
       "feedbackWrong": {
-        "b": "Os mercadores se enriqueceram dela, mas lamentarão a queda.",
-        "c": "Babilônia se vê como rainha, mas o anúncio é de queda.",
-        "d": "O luxo dela é causa do juízo, não promessa de retorno."
+        "a": "Babilônia se vê como rainha, mas o anúncio é de queda.",
+        "b": "O luxo dela é causa do juízo, não promessa de retorno.",
+        "d": "Os mercadores se enriqueceram dela, mas lamentarão a queda."
       },
       "hint": "Ouça o grito repetido do anjo.",
       "learningObjective": "Revisar o anúncio da queda de Babilônia.",
@@ -355,20 +355,20 @@
         },
         {
           "id": "b",
-          "text": "nova"
+          "text": "velha"
         },
         {
           "id": "c",
-          "text": "velha"
+          "text": "nova"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vi um novo céu e uma nova terra",
       "feedbackCorrect": "João vê um novo céu e uma nova terra feitos por Deus.",
       "feedbackWrong": {
         "a": "A primeira terra é a que já passou.",
-        "c": "O texto fala de novidade, não de velhice."
+        "b": "O texto fala de novidade, não de velhice."
       },
       "hint": "Veja como é a terra depois da primeira.",
       "learningObjective": "Lembrar o novo céu e a nova terra.",
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus morando com seu povo"
+          "text": "Deus longe do seu povo"
         },
         {
           "id": "b",
-          "text": "Deus longe do seu povo"
+          "text": "Deus morando com seu povo"
         },
         {
           "id": "c",
           "text": "Povo sem Deus presente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "O coração da nova criação é Deus morando com o seu povo.",
       "feedbackWrong": {
-        "b": "A voz do trono anuncia a presença de Deus.",
+        "a": "A voz do trono anuncia a presença de Deus.",
         "c": "Eles serão seu povo, e ele será o Deus deles."
       },
       "hint": "Ouça a voz que vem do trono.",
@@ -456,24 +456,24 @@
       "options": [
         {
           "id": "a",
-          "text": "suas pragas"
+          "text": "seus pecados"
         },
         {
           "id": "b",
-          "text": "povo meu"
+          "text": "suas pragas"
         },
         {
           "id": "c",
-          "text": "seus pecados"
+          "text": "povo meu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Retirai-vos dela, povo meu",
       "feedbackCorrect": "Deus chama os seus de povo meu ao ordenar que saiam de Babilônia.",
       "feedbackWrong": {
-        "a": "Isso é o que o povo não deve compartilhar.",
-        "c": "Isso é o que o povo deve evitar ser cúmplice."
+        "a": "Isso é o que o povo deve evitar ser cúmplice.",
+        "b": "Isso é o que o povo não deve compartilhar."
       },
       "hint": "Procure o nome que Deus dá aos seus.",
       "learningObjective": "Observar o chamado ao povo de Deus.",
@@ -579,20 +579,20 @@
         },
         {
           "id": "b",
-          "text": "estará"
+          "text": "habitará"
         },
         {
           "id": "c",
-          "text": "habitará"
+          "text": "estará"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "Deus não visita de passagem: ele habitará com o seu povo.",
       "feedbackWrong": {
         "a": "Isso diz o que os homens serão, não o que Deus fará.",
-        "b": "Isso reforça a presença, mas a ação principal vem antes."
+        "c": "Isso reforça a presença, mas a ação principal vem antes."
       },
       "hint": "Procure a ação principal de Deus.",
       "learningObjective": "Reconhecer a morada de Deus com o povo.",
@@ -615,7 +615,7 @@
       "options": [
         {
           "id": "a",
-          "text": "João deixa de olhar para o trono depois das listas"
+          "text": "Depois dos contados por tribo, surge uma multidão incontável"
         },
         {
           "id": "b",
@@ -623,20 +623,20 @@
         },
         {
           "id": "c",
-          "text": "Depois dos contados por tribo, surge uma multidão incontável"
+          "text": "João deixa de olhar para o trono depois das listas"
         },
         {
           "id": "d",
           "text": "As listas provam que só há um povo na visão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Depois dessas coisas, olhei, e eis uma grande multidão",
       "feedbackCorrect": "Depois dos doze mil por tribo, João vê uma multidão que ninguém pode contar.",
       "feedbackWrong": {
-        "a": "A multidão está justamente diante do trono.",
         "b": "O texto não cancela os selados; amplia a visão.",
+        "c": "A multidão está justamente diante do trono.",
         "d": "A multidão vem de todas as nações e línguas."
       },
       "hint": "Compare o contado com o incontável.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chão"
+          "text": "céu"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "chão"
         },
         {
           "id": "c",
-          "text": "céu"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os seus pecados se acumularam até ao céu",
       "feedbackCorrect": "Os pecados dela se acumularam até ao céu, e Deus se lembrou deles.",
       "feedbackWrong": {
-        "a": "O texto eleva a medida dos pecados bem mais alto.",
-        "b": "O texto não usa essa palavra para essa altura."
+        "b": "O texto eleva a medida dos pecados bem mais alto.",
+        "c": "O texto não usa essa palavra para essa altura."
       },
       "hint": "Veja até onde os pecados chegaram.",
       "learningObjective": "Compreender a medida do juízo anunciado.",
@@ -811,7 +811,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dela"
+          "text": "para"
         },
         {
           "id": "b",
@@ -819,16 +819,16 @@
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "dela"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que não sejais cúmplices de seus pecados",
       "feedbackCorrect": "O povo sai com um propósito: não ser cúmplice dos pecados dela.",
       "feedbackWrong": {
-        "a": "Isso diz de onde sair, não o propósito.",
-        "b": "Isso diz quem deve sair, não por que sair."
+        "b": "Isso diz quem deve sair, não por que sair.",
+        "c": "Isso diz de onde sair, não o propósito."
       },
       "hint": "Procure a palavra antes do motivo.",
       "learningObjective": "Reconhecer o propósito do chamado.",
@@ -930,24 +930,24 @@
       "options": [
         {
           "id": "a",
-          "text": "toda lágrima"
-        },
-        {
-          "id": "b",
           "text": "não existirá mais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "primeiras coisas"
+        },
+        {
+          "id": "c",
+          "text": "toda lágrima"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus enxugará de seus olhos toda lágrima",
       "feedbackCorrect": "Deus mesmo enxuga toda lágrima dos olhos do seu povo.",
       "feedbackWrong": {
-        "b": "Isso fala da morte que acaba, não do gesto.",
-        "c": "Isso explica por que a dor acaba, não o gesto."
+        "a": "Isso fala da morte que acaba, não do gesto.",
+        "b": "Isso explica por que a dor acaba, não o gesto."
       },
       "hint": "Procure o que Deus enxuga.",
       "learningObjective": "Sustentar o consolo de Deus com o texto.",
@@ -970,28 +970,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus presente com seu povo, sem morte nem dor"
+          "text": "A dor continua escondida aos olhos de Deus"
         },
         {
           "id": "b",
-          "text": "Deus distante, e o povo sozinho para sempre"
+          "text": "Deus presente com seu povo, sem morte nem dor"
         },
         {
           "id": "c",
-          "text": "A dor continua escondida aos olhos de Deus"
+          "text": "Deus distante, e o povo sozinho para sempre"
         },
         {
           "id": "d",
           "text": "O povo vive isolado, sem ser povo de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "O futuro é comunhão plena: Deus com seu povo, sem lágrimas nem morte.",
       "feedbackWrong": {
-        "b": "Deus habitará com eles e será o Deus deles.",
-        "c": "Deus enxuga as lágrimas; a dor não continua.",
+        "a": "Deus enxuga as lágrimas; a dor não continua.",
+        "c": "Deus habitará com eles e será o Deus deles.",
         "d": "Eles serão seu povo reunido junto dele."
       },
       "hint": "Junte presença de Deus e fim da dor.",
@@ -1060,24 +1060,24 @@
       "options": [
         {
           "id": "a",
-          "text": "honra"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "Salvação"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "Salvação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro",
       "feedbackCorrect": "O clamor começa atribuindo a salvação a Deus e ao Cordeiro.",
       "feedbackWrong": {
-        "a": "Essa palavra também aparece depois, em 7:12.",
-        "c": "Essa palavra aparece no louvor de 7:12."
+        "a": "Essa palavra aparece no louvor de 7:12.",
+        "b": "Essa palavra também aparece depois, em 7:12."
       },
       "hint": "Veja a primeira palavra do clamor.",
       "learningObjective": "Lembrar a quem pertence a salvação.",
@@ -1112,11 +1112,11 @@
         },
         {
           "id": "b",
-          "text": "Fim de toda criação"
+          "text": "Mesma terra sem mudança"
         },
         {
           "id": "c",
-          "text": "Mesma terra sem mudança"
+          "text": "Fim de toda criação"
         }
       ],
       "correctOptionId": "a",
@@ -1124,8 +1124,8 @@
       "evidenceSpan": "Vi um novo céu e uma nova terra",
       "feedbackCorrect": "Isaías já anunciava novo céu e nova terra; João os vê chegando.",
       "feedbackWrong": {
-        "b": "É renovação da criação, não seu fim total.",
-        "c": "Nos dois Deus cria algo novo, não deixa tudo igual."
+        "b": "Nos dois Deus cria algo novo, não deixa tudo igual.",
+        "c": "É renovação da criação, não seu fim total."
       },
       "hint": "Compare o que Deus cria nos trechos.",
       "learningObjective": "Ligar a nova criação a Isaías.",
@@ -1171,24 +1171,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ao Cordeiro"
+          "text": "nosso Deus"
         },
         {
           "id": "b",
-          "text": "em alta voz"
+          "text": "ao Cordeiro"
         },
         {
           "id": "c",
-          "text": "nosso Deus"
+          "text": "em alta voz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro",
       "feedbackCorrect": "A salvação é atribuída a Deus no trono e também ao Cordeiro.",
       "feedbackWrong": {
-        "b": "Isso é como a multidão clama, não a quem ela atribui.",
-        "c": "Esse é o primeiro destinatário; falta o segundo."
+        "a": "Esse é o primeiro destinatário; falta o segundo.",
+        "c": "Isso é como a multidão clama, não a quem ela atribui."
       },
       "hint": "Procure o segundo nome do clamor.",
       "learningObjective": "Sustentar o louvor ao Cordeiro no desfecho.",

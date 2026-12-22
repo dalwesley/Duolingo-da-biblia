@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Abel"
+          "text": "irmão"
         },
         {
           "id": "b",
-          "text": "irmão"
+          "text": "Abel"
         },
         {
           "id": "c",
@@ -220,8 +220,8 @@
       "evidenceSpan": "Vamos ao campo.",
       "feedbackCorrect": "Caim chama Abel ao campo, e é lá que ele se levanta contra o irmão.",
       "feedbackWrong": {
-        "a": "Abel é quem foi chamado; a pergunta é para onde.",
-        "b": "\"Irmão\" diz quem Abel era para Caim, não o lugar."
+        "a": "\"Irmão\" diz quem Abel era para Caim, não o lugar.",
+        "b": "Abel é quem foi chamado; a pergunta é para onde."
       },
       "hint": "Procure um lugar dentro da fala de Caim.",
       "learningObjective": "Observar onde acontece o primeiro assassinato.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pediu perdão e trouxe outra oferta"
+          "text": "Irou-se muito, e seu semblante se alterou"
         },
         {
           "id": "b",
-          "text": "Irou-se muito, e seu semblante se alterou"
+          "text": "Pediu perdão e trouxe outra oferta"
         },
         {
           "id": "c",
@@ -260,11 +260,11 @@
           "text": "Foi embora na hora para a terra de Node"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "E Caim se irou sobremaneira, e seu semblante se alterou.",
       "feedbackCorrect": "O texto registra a ira de Caim e o rosto alterado: o que ele sente aparece por fora.",
       "feedbackWrong": {
-        "a": "O texto não mostra arrependimento; mostra ira.",
+        "b": "O texto não mostra arrependimento; mostra ira.",
         "c": "Caim não acusa Abel aqui; o texto fala da sua ira e do seu semblante.",
         "d": "A ida para Node só vem depois do crime (4:16)."
       },
@@ -273,7 +273,7 @@
       "evidence": [
         "Gênesis 4:5"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-sem-gen-08-caim-04",
@@ -339,26 +339,26 @@
         },
         {
           "id": "b",
-          "text": "túmulo"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "túmulo"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "A voz do sangue do teu irmão clama a mim desde a terra.",
       "feedbackCorrect": "O sangue de Abel \"tem voz\": a violência feita no campo chega até Deus.",
       "feedbackWrong": {
         "a": "O texto não fala do corpo, e sim do que foi derramado na terra.",
-        "b": "Não há túmulo na cena; o que clama vem da própria terra onde Abel caiu."
+        "c": "Não há túmulo na cena; o que clama vem da própria terra onde Abel caiu."
       },
       "hint": "Veja o que tem voz na segunda frase do versículo.",
       "learningObjective": "Lembrar que Deus ouve o clamor da vítima.",
       "evidence": [
         "Gênesis 4:10"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-08-caim-06",
@@ -387,19 +387,19 @@
         },
         {
           "id": "b",
-          "text": "Deus não sabia onde Abel estava"
+          "text": "Abel tinha fugido de Caim"
         },
         {
           "id": "c",
-          "text": "Abel tinha fugido de Caim"
+          "text": "Deus não sabia onde Abel estava"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Onde está Abel, teu irmão?",
       "feedbackCorrect": "\"Irmão\" está nos dois: Caim esconde o irmão, mas o sangue dele fala com Deus.",
       "feedbackWrong": {
-        "b": "Deus pergunta, mas logo mostra que já sabe: o sangue clama.",
-        "c": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu."
+        "b": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu.",
+        "c": "Deus pergunta, mas logo mostra que já sabe: o sangue clama."
       },
       "hint": "Veja o que Deus responde depois do \"não sei\" de Caim.",
       "learningObjective": "Ver que o crime de Caim não fica escondido de Deus.",
@@ -516,35 +516,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus aprova a ira de Caim como justa"
+          "text": "Deus o adverte a tempo de fazer o certo"
         },
         {
           "id": "b",
-          "text": "Deus explica que a oferta de Abel valia mais"
-        },
-        {
-          "id": "c",
           "text": "Deus o condena sem lhe dar nenhuma saída"
         },
         {
+          "id": "c",
+          "text": "Deus explica que a oferta de Abel valia mais"
+        },
+        {
           "id": "d",
-          "text": "Deus o adverte a tempo de fazer o certo"
+          "text": "Deus aprova a ira de Caim como justa"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "a",
       "evidenceSpan": "Por que estás irado",
       "feedbackCorrect": "Antes do crime, Deus pergunta e adverte: ainda há tempo de agir corretamente.",
       "feedbackWrong": {
-        "a": "Deus pergunta \"Por que estás irado?\": ele questiona a ira, não a aprova.",
-        "b": "Deus não compara o valor das ofertas; fala do que Caim deve fazer agora.",
-        "c": "Há saída: \"Se você agir corretamente, não será aceito?\""
+        "b": "Há saída: \"Se você agir corretamente, não será aceito?\"",
+        "c": "Deus não compara o valor das ofertas; fala do que Caim deve fazer agora.",
+        "d": "Deus pergunta \"Por que estás irado?\": ele questiona a ira, não a aprova."
       },
       "hint": "Veja se Deus fala antes ou depois de Caim agir.",
       "learningObjective": "Compreender que Deus confronta Caim antes do crime, oferecendo um caminho.",
       "evidence": [
         "Gênesis 4:6–7"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-08-caim-04",
@@ -606,30 +606,30 @@
       "options": [
         {
           "id": "a",
-          "text": "queixou"
-        },
-        {
-          "id": "b",
           "text": "irou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "levantou"
+        },
+        {
+          "id": "c",
+          "text": "queixou"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Caim se levantou contra seu irmão Abel e o matou",
       "feedbackCorrect": "A ira que Deus mandou dominar vira ataque: Caim se ergue contra o irmão.",
       "feedbackWrong": {
-        "a": "Caim não só reclama: ele ataca e mata o irmão.",
-        "b": "A ira veio antes (4:5); aqui ela já virou ação contra Abel."
+        "a": "A ira veio antes (4:5); aqui ela já virou ação contra Abel.",
+        "c": "Caim não só reclama: ele ataca e mata o irmão."
       },
       "hint": "Leia o que Caim faz no campo, na segunda metade de 4:8.",
       "learningObjective": "Compreender a passagem da ira para a violência.",
       "evidence": [
         "Gênesis 4:8"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-08-caim-06",
@@ -654,23 +654,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A ira nunca tem consequências"
+          "text": "Do ódio ao assassinato"
         },
         {
           "id": "b",
-          "text": "O que se sente não importa"
+          "text": "A ira nunca tem consequências"
         },
         {
           "id": "c",
-          "text": "Do ódio ao assassinato"
+          "text": "O que se sente não importa"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "E Caim se irou sobremaneira",
       "feedbackCorrect": "João mostra o que Caim revela: o ódio ao irmão já carrega a semente do assassinato.",
       "feedbackWrong": {
-        "a": "Em Caim, a ira não dominada terminou em morte (4:8).",
-        "b": "João diz o contrário: odiar o irmão já é ser assassino, antes de qualquer ato."
+        "b": "Em Caim, a ira não dominada terminou em morte (4:8).",
+        "c": "João diz o contrário: odiar o irmão já é ser assassino, antes de qualquer ato."
       },
       "hint": "Compare o que Caim sente com o que João diz de quem odeia.",
       "learningObjective": "Relacionar a ira de Caim com o ensino de João sobre o ódio.",
@@ -678,7 +678,7 @@
         "Gênesis 4:5",
         "1 João 3:15"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "link": {
         "a": [
           "oferta",
@@ -749,30 +749,30 @@
       "options": [
         {
           "id": "a",
-          "text": "será aceito"
+          "text": "está à porta"
         },
         {
           "id": "b",
-          "text": "agir corretamente"
+          "text": "será aceito"
         },
         {
           "id": "c",
-          "text": "está à porta"
+          "text": "agir corretamente"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "o pecado está à porta",
       "feedbackCorrect": "O pecado espreita na entrada, pronto para dominar quem não o domina.",
       "feedbackWrong": {
-        "a": "\"Será aceito\" é a promessa para quem age bem, não a ameaça.",
-        "b": "\"Agir corretamente\" é o caminho oposto; a ameaça vem na segunda parte."
+        "b": "\"Será aceito\" é a promessa para quem age bem, não a ameaça.",
+        "c": "\"Agir corretamente\" é o caminho oposto; a ameaça vem na segunda parte."
       },
       "hint": "Procure onde o pecado se encontra, na segunda metade do versículo.",
       "learningObjective": "Sustentar com o texto a imagem do pecado como ameaça próxima.",
       "evidence": [
         "Gênesis 4:7"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-08-caim-03",
@@ -797,27 +797,27 @@
         },
         {
           "id": "c",
-          "text": "Deus já sabe o que houve e chama Caim a responder"
+          "text": "Deus só registra o fato, sem pedir contas a ninguém"
         },
         {
           "id": "d",
-          "text": "Deus só registra o fato, sem pedir contas a ninguém"
+          "text": "Deus já sabe o que houve e chama Caim a responder"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "d",
       "evidenceSpan": "A voz do sangue do teu irmão clama a mim desde a terra.",
       "feedbackCorrect": "Deus ouve o sangue que clama: ele sabe, e pergunta para que Caim responda.",
       "feedbackWrong": {
         "a": "Deus mesmo diz que o sangue de Abel clama a ele: nada lhe escapou.",
         "b": "A pergunta \"Onde está Abel, teu irmão?\" mostra que Caim respondia pelo irmão.",
-        "d": "\"O que fizeste?\" pede contas; logo vem a sentença (4:11–12)."
+        "c": "\"O que fizeste?\" pede contas; logo vem a sentença (4:11–12)."
       },
       "hint": "Veja o que Deus diz que chega até ele.",
       "learningObjective": "Escolher a leitura que vê na pergunta de Deus um chamado à responsabilidade.",
       "evidence": [
         "Gênesis 4:10"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-08-caim-04",
@@ -881,30 +881,30 @@
       "options": [
         {
           "id": "a",
-          "text": "senhor"
-        },
-        {
-          "id": "b",
           "text": "juiz"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "guardião"
+        },
+        {
+          "id": "c",
+          "text": "senhor"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "sou eu o guardião do meu irmão?",
       "feedbackCorrect": "Caim nega ser guardião, mas a pergunta de Deus mostra que ele respondia pelo irmão.",
       "feedbackWrong": {
-        "a": "Caim não fala de mandar no irmão; fala de cuidar dele, e nega esse papel.",
-        "b": "Caim não fala de julgar; ele nega o papel de cuidar do irmão."
+        "a": "Caim não fala de julgar; ele nega o papel de cuidar do irmão.",
+        "c": "Caim não fala de mandar no irmão; fala de cuidar dele, e nega esse papel."
       },
       "hint": "Olhe a resposta de Caim no fim do versículo.",
       "learningObjective": "Lembrar o termo que carrega a responsabilidade pelo outro.",
       "evidence": [
         "Gênesis 4:9"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-pro-gen-08-caim-06",
@@ -929,7 +929,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O preço maior da oferta"
+          "text": "A preferência pelo irmão mais novo"
         },
         {
           "id": "b",
@@ -937,15 +937,15 @@
         },
         {
           "id": "c",
-          "text": "A preferência pelo irmão mais novo"
+          "text": "O preço maior da oferta"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o Senhor se agradou de Abel e de sua oferta",
       "feedbackCorrect": "Hebreus diz o que Gênesis não explica: Abel ofereceu pela fé, e Deus se agradou.",
       "feedbackWrong": {
-        "a": "Hebreus não fala de preço, mas de fé: \"Pela fé, Abel ofereceu\".",
-        "c": "O texto não liga a aprovação à idade; Hebreus aponta a fé de Abel."
+        "a": "O texto não liga a aprovação à idade; Hebreus aponta a fé de Abel.",
+        "c": "Hebreus não fala de preço, mas de fé: \"Pela fé, Abel ofereceu\"."
       },
       "hint": "Veja a expressão que abre Hebreus 11:4.",
       "learningObjective": "Ligar a aprovação de Abel à fé, como Hebreus faz.",

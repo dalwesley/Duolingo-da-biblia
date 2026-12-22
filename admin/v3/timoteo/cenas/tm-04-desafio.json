@@ -253,28 +253,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ser fechado às pessoas"
-        },
-        {
-          "id": "b",
           "text": "Ser dado ao vinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ser apto para ensinar"
+        },
+        {
+          "id": "c",
+          "text": "Ser fechado às pessoas"
         },
         {
           "id": "d",
           "text": "Ser violento e briguento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "hospitaleiro e apto para ensinar",
       "feedbackCorrect": "A lista fecha com hospitalidade e aptidão para ensinar.",
       "feedbackWrong": {
-        "a": "O bispo deve ser hospitaleiro, aberto às pessoas.",
-        "b": "Em 3:3 Paulo diz o contrário: não dado ao vinho.",
+        "a": "Em 3:3 Paulo diz o contrário: não dado ao vinho.",
+        "c": "O bispo deve ser hospitaleiro, aberto às pessoas.",
         "d": "O texto pede conduta pacífica, e não violência."
       },
       "hint": "Leia o fim da lista em 3:2.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
-        },
-        {
-          "id": "b",
           "text": "dom"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cargo"
+        },
+        {
+          "id": "c",
+          "text": "nome"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não seja negligente em relação ao dom que está em você",
       "feedbackCorrect": "O que Deus concedeu a Timóteo não deve ser deixado de lado.",
       "feedbackWrong": {
-        "a": "O foco não é reputação, mas aquilo que ele recebeu de Deus.",
-        "c": "Paulo não fala de posição, mas do que foi concedido a Timóteo."
+        "b": "Paulo não fala de posição, mas do que foi concedido a Timóteo.",
+        "c": "O foco não é reputação, mas aquilo que ele recebeu de Deus."
       },
       "hint": "Olhe o começo do versículo 14.",
       "learningObjective": "Revisar o dom que Timóteo deve cuidar.",
@@ -448,11 +448,11 @@
       "options": [
         {
           "id": "a",
-          "text": "algemas"
+          "text": "misericórdia"
         },
         {
           "id": "b",
-          "text": "misericórdia"
+          "text": "algemas"
         },
         {
           "id": "c",
@@ -464,8 +464,8 @@
       "evidenceSpan": "muitas vezes, me deu ânimo",
       "feedbackCorrect": "Enquanto muitos abandonaram Paulo, Onesíforo o animou muitas vezes.",
       "feedbackWrong": {
-        "a": "Algemas são a prisão de Paulo, não o que Onesíforo lhe deu.",
-        "b": "Misericórdia é pedida para a casa dele; o dom a Paulo é outro."
+        "a": "Misericórdia é pedida para a casa dele; o dom a Paulo é outro.",
+        "b": "Algemas são a prisão de Paulo, não o que Onesíforo lhe deu."
       },
       "hint": "Veja o que Paulo recebeu dele.",
       "learningObjective": "Revisar o exemplo de Onesíforo.",
@@ -697,24 +697,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "igreja"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "igreja"
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que governe bem a sua própria casa",
       "feedbackCorrect": "A liderança se prova primeiro no lugar mais próximo de quem lidera.",
       "feedbackWrong": {
-        "b": "Paulo não cita a cidade, mas a casa de quem lidera.",
-        "c": "A igreja vem em 3:5, como passo depois da prova em casa."
+        "a": "A igreja vem em 3:5, como passo depois da prova em casa.",
+        "c": "Paulo não cita a cidade, mas a casa de quem lidera."
       },
       "hint": "Veja o lugar citado antes da igreja.",
       "learningObjective": "Revisar onde a liderança se prova primeiro.",
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cuidar só da própria imagem"
+          "text": "Ensinar sem cuidar da vida"
         },
         {
           "id": "b",
@@ -753,7 +753,7 @@
         },
         {
           "id": "c",
-          "text": "Ensinar sem cuidar da vida"
+          "text": "Cuidar só da própria imagem"
         }
       ],
       "correctOptionId": "b",
@@ -761,8 +761,8 @@
       "evidenceSpan": "Cuide de si mesmo e da doutrina",
       "feedbackCorrect": "Nos dois textos, cuidar de outros começa por cuidar de si mesmo.",
       "feedbackWrong": {
-        "a": "Não é questão de imagem, mas de cuidado real e fiel.",
-        "c": "Os dois trechos juntam vida cuidada e cuidado com o rebanho."
+        "a": "Os dois trechos juntam vida cuidada e cuidado com o rebanho.",
+        "c": "Não é questão de imagem, mas de cuidado real e fiel."
       },
       "hint": "Compare quem recebe cuidado nos dois trechos.",
       "learningObjective": "Revisar o cuidado de si e do rebanho.",
@@ -970,21 +970,21 @@
         },
         {
           "id": "c",
-          "text": "Paulo sofre, mas confia sem se envergonhar"
+          "text": "A confiança em Cristo elimina o sofrimento"
         },
         {
           "id": "d",
-          "text": "A confiança em Cristo elimina o sofrimento"
+          "text": "Paulo sofre, mas confia sem se envergonhar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não me envergonho",
       "feedbackCorrect": "O sofrimento é real, mas a confiança em Cristo sustenta Paulo nele.",
       "feedbackWrong": {
         "a": "Paulo declara justamente que não se envergonha.",
         "b": "Paulo fala abertamente do que está sofrendo.",
-        "d": "A confiança sustenta no sofrimento, e não o apaga."
+        "c": "A confiança sustenta no sofrimento, e não o apaga."
       },
       "hint": "Junte sofrimento e confiança no mesmo verso.",
       "learningObjective": "Revisar a perseverança sem vergonha no evangelho.",
@@ -1052,24 +1052,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rumo"
-        },
-        {
-          "id": "b",
           "text": "costume"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "padrão"
+        },
+        {
+          "id": "c",
+          "text": "rumo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Conserva o padrão das sãs palavras",
       "feedbackCorrect": "O ensino recebido de Paulo forma uma medida a manter com fé e amor.",
       "feedbackWrong": {
-        "a": "O texto usa palavra de medida e forma, não de direção.",
-        "b": "Não é hábito qualquer, mas a forma do ensino recebido."
+        "a": "Não é hábito qualquer, mas a forma do ensino recebido.",
+        "c": "O texto usa palavra de medida e forma, não de direção."
       },
       "hint": "Pense num modelo que serve de medida.",
       "learningObjective": "Revisar o ensino como padrão a conservar.",
@@ -1100,23 +1100,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida sem passar por Cristo"
+          "text": "Cristo traz vida verdadeira"
         },
         {
           "id": "b",
-          "text": "Cristo traz vida verdadeira"
+          "text": "Vida sem passar por Cristo"
         },
         {
           "id": "c",
           "text": "A morte vence no fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trouxe à luz a vida e a imortalidade",
       "feedbackCorrect": "Paulo e João apontam o mesmo: em Cristo, a vida vence a morte.",
       "feedbackWrong": {
-        "a": "Nos dois trechos, a vida está ligada à pessoa de Cristo.",
+        "b": "Nos dois trechos, a vida está ligada à pessoa de Cristo.",
         "c": "Os dois textos anunciam a derrota da morte em Cristo."
       },
       "hint": "Veja quem Jesus diz ser em João 11.",
@@ -1163,7 +1163,7 @@
       "options": [
         {
           "id": "a",
-          "text": "bom depósito"
+          "text": "nós"
         },
         {
           "id": "b",
@@ -1171,7 +1171,7 @@
         },
         {
           "id": "c",
-          "text": "nós"
+          "text": "bom depósito"
         }
       ],
       "correctOptionId": "b",
@@ -1179,8 +1179,8 @@
       "evidenceSpan": "por meio do Espírito Santo que habita em nós",
       "feedbackCorrect": "A guarda do evangelho é por meio de quem habita em nós.",
       "feedbackWrong": {
-        "a": "O depósito é o que se guarda; o meio vem depois dele.",
-        "c": "Nós somos onde ele habita, não o meio da guarda."
+        "a": "Nós somos onde ele habita, não o meio da guarda.",
+        "c": "O depósito é o que se guarda; o meio vem depois dele."
       },
       "hint": "Procure uma pessoa, não uma coisa.",
       "learningObjective": "Revisar a ação do Espírito na guarda do evangelho.",

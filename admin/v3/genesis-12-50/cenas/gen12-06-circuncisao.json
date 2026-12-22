@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sinal de aliança"
+          "text": "carne"
         },
         {
           "id": "b",
-          "text": "prepúcio"
+          "text": "sinal de aliança"
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "prepúcio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso será um sinal de aliança entre mim e vocês",
       "feedbackCorrect": "A circuncisão é apresentada como sinal da aliança entre Deus e eles.",
       "feedbackWrong": {
-        "b": "Isso é o que será cortado, não o que o ato significa.",
-        "c": "Isso é onde o sinal é feito, não o nome do ato."
+        "a": "Isso é onde o sinal é feito, não o nome do ato.",
+        "c": "Isso é o que será cortado, não o que o ato significa."
       },
       "hint": "Procure o significado que Deus dá ao ato.",
       "learningObjective": "Identificar o significado da circuncisão.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Rebeca"
-        },
-        {
-          "id": "b",
           "text": "Agar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sara"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Milca"
+        },
+        {
+          "id": "d",
+          "text": "Rebeca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o nome dela será Sara",
       "feedbackCorrect": "Deus muda o nome de Sarai para Sara e promete abençoá-la com um filho.",
       "feedbackWrong": {
-        "a": "Rebeca só entra na história na geração seguinte, com Isaque.",
-        "b": "Agar é a serva egípcia, não a mulher que recebe nome novo aqui.",
-        "d": "Milca é parente citada em outra parte da história da família."
+        "a": "Agar é a serva egípcia, não a mulher que recebe nome novo aqui.",
+        "c": "Milca é parente citada em outra parte da história da família.",
+        "d": "Rebeca só entra na história na geração seguinte, com Isaque."
       },
       "hint": "Leia o nome novo dado por Deus.",
       "learningObjective": "Observar o nome novo de Sara.",
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "Naor"
         },
         {
           "id": "b",
@@ -351,7 +351,7 @@
         },
         {
           "id": "c",
-          "text": "Naor"
+          "text": "Isaque"
         }
       ],
       "correctOptionId": "b",
@@ -359,8 +359,8 @@
       "evidenceSpan": "o seu nome não será mais Abrão, mas Abraão",
       "feedbackCorrect": "Deus muda o nome de Abrão para Abraão, pai de numerosas nações.",
       "feedbackWrong": {
-        "a": "Isaque é o filho que ainda nascerá de Sara.",
-        "c": "Naor é parente de Abraão, não o nome novo dele."
+        "a": "Naor é parente de Abraão, não o nome novo dele.",
+        "c": "Isaque é o filho que ainda nascerá de Sara."
       },
       "hint": "Leia o nome novo dado por Deus.",
       "learningObjective": "Lembrar o nome novo de Abraão.",
@@ -484,24 +484,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "aliança"
+          "text": "Isaque"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "aliança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas a minha aliança estabelecerei com Isaque",
       "feedbackCorrect": "Essa palavra vira a frase para Isaque, após a bênção prometida a Ismael.",
       "feedbackWrong": {
-        "a": "Isaque é o filho citado depois do contraste, não o marcador.",
-        "b": "Aliança é o tema da frase, não a palavra de contraste."
+        "b": "Isaque é o filho citado depois do contraste, não o marcador.",
+        "c": "Aliança é o tema da frase, não a palavra de contraste."
       },
       "hint": "Procure onde a fala deixa Ismael e passa para Isaque.",
       "learningObjective": "Reconhecer o marcador de contraste sobre a aliança.",
@@ -524,7 +524,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele abençoa Ismael, mas promete Isaque"
+          "text": "Ele adia qualquer resposta sobre os dois"
         },
         {
           "id": "b",
@@ -532,21 +532,21 @@
         },
         {
           "id": "c",
-          "text": "Ele adia qualquer resposta sobre os dois"
+          "text": "Ele troca Isaque por Ismael na aliança"
         },
         {
           "id": "d",
-          "text": "Ele troca Isaque por Ismael na aliança"
+          "text": "Ele abençoa Ismael, mas promete Isaque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Quanto a Ismael, também ouvi você",
       "feedbackCorrect": "Deus ouve Abraão, abençoa Ismael e mantém a aliança com Isaque que nascerá.",
       "feedbackWrong": {
+        "a": "A resposta é dada na mesma conversa, sem adiamento.",
         "b": "Ismael recebe bênção, descendência numerosa e doze príncipes prometidos.",
-        "c": "A resposta é dada na mesma conversa, sem adiamento.",
-        "d": "A aliança permanece prometida a Isaque, filho de Sara."
+        "c": "A aliança permanece prometida a Isaque, filho de Sara."
       },
       "hint": "Veja o que Deus promete a cada filho.",
       "learningObjective": "Compreender a resposta de Deus sobre os dois filhos.",
@@ -614,24 +614,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perpétua"
+          "text": "secreta"
         },
         {
           "id": "b",
-          "text": "temporária"
+          "text": "perpétua"
         },
         {
           "id": "c",
-          "text": "secreta"
+          "text": "temporária"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como uma aliança perpétua",
       "feedbackCorrect": "A aliança é apresentada como perpétua, atravessando as gerações seguintes.",
       "feedbackWrong": {
-        "b": "Ela é feita para durar pelas gerações, não por um tempo curto.",
-        "c": "A aliança é anunciada abertamente a Abraão e à descendência."
+        "a": "A aliança é anunciada abertamente a Abraão e à descendência.",
+        "c": "Ela é feita para durar pelas gerações, não por um tempo curto."
       },
       "hint": "Veja a duração que Deus dá à aliança.",
       "learningObjective": "Compreender a duração da aliança prometida.",
@@ -662,23 +662,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Um costume sem relação com fé"
+          "text": "Sinal ligado à fé de Abraão"
         },
         {
           "id": "b",
-          "text": "Sinal ligado à fé de Abraão"
+          "text": "Um costume sem relação com fé"
         },
         {
           "id": "c",
           "text": "Marca só para uma geração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isso será um sinal de aliança",
       "feedbackCorrect": "Paulo chama a circuncisão de sinal e selo da justiça que Abraão teve pela fé.",
       "feedbackWrong": {
-        "a": "Paulo liga o sinal justamente à fé que Abraão já tinha.",
+        "b": "Paulo liga o sinal justamente à fé que Abraão já tinha.",
         "c": "Gênesis fala de aliança pelas gerações, não de um só momento."
       },
       "hint": "Veja como Paulo nomeia esse sinal.",
@@ -755,24 +755,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "Sara"
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "Isaque"
         },
         {
           "id": "c",
-          "text": "Sara"
+          "text": "filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você o chamará de Isaque",
       "feedbackCorrect": "Deus nomeia Isaque, filho de Sara, como aquele com quem fará a aliança.",
       "feedbackWrong": {
-        "b": "Filho é genérico; o texto dá um nome ao filho da aliança.",
-        "c": "Sara é a mãe do filho prometido, não o nome dele."
+        "a": "Sara é a mãe do filho prometido, não o nome dele.",
+        "c": "Filho é genérico; o texto dá um nome ao filho da aliança."
       },
       "hint": "Procure o nome próprio dado por Deus.",
       "learningObjective": "Sustentar com quem a aliança é estabelecida.",
@@ -795,29 +795,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os nomes são prêmio pelo esforço deles"
-        },
-        {
-          "id": "b",
-          "text": "Os nomes encerram a promessa de Deus"
-        },
-        {
-          "id": "c",
           "text": "Os nomes apagam a história deles"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Os nomes são prêmio pelo esforço deles"
+        },
+        {
+          "id": "c",
           "text": "Os nomes anunciam o futuro prometido"
+        },
+        {
+          "id": "d",
+          "text": "Os nomes encerram a promessa de Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por pai de numerosas nações eu o constituí",
       "feedbackCorrect": "Os nomes novos apontam para nações e reis que Deus promete fazer deles proceder.",
       "feedbackWrong": {
-        "a": "Quem constitui Abraão pai de nações é Deus, por promessa.",
-        "b": "Os nomes abrem o futuro da promessa, não o encerram.",
-        "c": "Os nomes novos continuam a história, ligando-a ao futuro prometido."
+        "a": "Os nomes novos continuam a história, ligando-a ao futuro prometido.",
+        "b": "Quem constitui Abraão pai de nações é Deus, por promessa.",
+        "d": "Os nomes abrem o futuro da promessa, não o encerram."
       },
       "hint": "Veja o futuro ligado a cada nome novo.",
       "learningObjective": "Escolher a interpretação sustentada sobre os nomes.",
@@ -890,20 +890,20 @@
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "Canaã"
         },
         {
           "id": "c",
-          "text": "Canaã"
+          "text": "Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda a terra de Canaã",
       "feedbackCorrect": "Deus promete toda a terra de Canaã, onde Abraão peregrinava, à sua descendência.",
       "feedbackWrong": {
         "a": "Harã é o lugar de onde Abraão partiu, não a terra da promessa.",
-        "b": "O Egito é terra de passagem na história, não a terra prometida aqui."
+        "c": "O Egito é terra de passagem na história, não a terra prometida aqui."
       },
       "hint": "Veja o nome da terra onde ele peregrina.",
       "learningObjective": "Lembrar a terra ligada à aliança.",

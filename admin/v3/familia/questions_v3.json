@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Maridos"
+        "text": "Cristo"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "Cristo"
+        "text": "Maridos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cristo amou a igreja",
     "feedbackCorrect": "O marido ama olhando para Cristo, que se entregou pela igreja.",
     "feedbackWrong": {
-      "a": "Os maridos recebem a ordem; o modelo vem depois.",
-      "b": "A igreja é quem foi amada; o modelo é quem amou."
+      "b": "A igreja é quem foi amada; o modelo é quem amou.",
+      "c": "Os maridos recebem a ordem; o modelo vem depois."
     },
     "hint": "Procure quem faz a ação de amar.",
     "learningObjective": "Identificar Cristo como modelo do amor do marido.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Os dois se tornam uma só carne"
+        "text": "A mulher deixa de ter família"
       },
       {
         "id": "b",
-        "text": "A mulher deixa de ter família"
+        "text": "Os dois se tornam uma só carne"
       },
       {
         "id": "c",
@@ -104,12 +104,12 @@
         "text": "Os dois continuam vivendo separados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os dois se tornarão uma só carne",
     "feedbackCorrect": "Unidos, marido e mulher se tornam uma só carne, diz o texto.",
     "feedbackWrong": {
-      "b": "O texto não apaga a família de ninguém; fala da nova união.",
+      "a": "O texto não apaga a família de ninguém; fala da nova união.",
       "c": "O movimento é deixar pai e mãe para unir-se à mulher.",
       "d": "O texto fala de união, não de vida separada."
     },
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "respeite"
+        "text": "despreze"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "despreze"
+        "text": "respeite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a esposa respeite o marido",
     "feedbackCorrect": "O versículo fecha o trecho ligando amor do marido e respeito da esposa.",
     "feedbackWrong": {
-      "b": "Ignorar é o contrário do cuidado que o trecho ensina.",
-      "c": "Desprezar contradiz o respeito pedido no fim do versículo."
+      "a": "Desprezar contradiz o respeito pedido no fim do versículo.",
+      "b": "Ignorar é o contrário do cuidado que o trecho ensina."
     },
     "hint": "Leia a última parte do trecho.",
     "learningObjective": "Lembrar o respeito pedido à esposa em Efésios 5:33.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 5:28 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 5:28 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 5:28 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
+    "prompt": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
+    "cue": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
     "verseRef": "Efésios 5:28",
     "passageText": "Assim também os maridos devem amar a suas próprias esposas como a si mesmos. Quem ama a esposa, ama a si mesmo.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Assim também os maridos devem amar a suas próprias esposas como a si mesmos. Quem ama a esposa, ama a si mesmo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Em casa, cuidar do outro é também cuidar de quem Deus uniu a você."
+      "ref": "Colossenses 3:19",
+      "text": "Maridos, amem suas esposas e não as tratem com amargura."
     },
     "options": [
       {
         "id": "a",
-        "text": "Cuidar apenas de si mesmo"
+        "text": "Mesmos: a palavra só está em Efésios"
       },
       {
         "id": "b",
-        "text": "Ignorar quem está ao lado"
+        "text": "Esposas: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Cuidar do outro como de si"
+        "text": "Amargura: a palavra só está em Colossenses"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Quem ama a esposa, ama a si mesmo",
-    "feedbackCorrect": "Quem ama a esposa ama a si mesmo; o cuidado com o outro volta ao próprio casal.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "amar a suas próprias esposas",
+    "feedbackCorrect": "Esposas aparece nos dois versos: o marido deve amar a esposa.",
     "feedbackWrong": {
-      "a": "O texto não separa o marido da esposa; quem ama um, ama o outro.",
-      "b": "Ignorar é o contrário de amar como a si mesmo."
+      "a": "Mesmos está só em Efésios 5:28. Procure a palavra que está nos dois versos.",
+      "c": "Amargura está só em Colossenses 3:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a ligação entre amar a esposa e amar a si.",
-    "learningObjective": "Ligar Efésios 5:28 ao cuidado mútuo no casamento.",
+    "hint": "Veja como o marido deve tratar a esposa.",
+    "learningObjective": "Ligar o amor do marido à esposa nos dois textos.",
     "evidence": [
-      "Efésios 5:28"
-    ]
+      "Efésios 5:28",
+      "Colossenses 3:19"
+    ],
+    "link": {
+      "a": [
+        "esposas",
+        "próprias",
+        "si mesmos"
+      ],
+      "b": [
+        "esposas",
+        "amargura",
+        "tratem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos falam dos maridos e de suas esposas: amar, sem amargura."
+    }
   },
   {
     "id": "familia-cam-fm-01-alianca-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "uns aos outros"
+        "text": "no temor"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "no temor"
+        "text": "uns aos outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sujeitem-se uns aos outros no temor de Cristo",
     "feedbackCorrect": "A ordem é para todos, uns aos outros, antes de falar de cada papel em casa.",
     "feedbackWrong": {
-      "b": "Isso nomeia diante de quem vivemos, não a reciprocidade.",
-      "c": "Isso diz o clima da sujeição, não quem se sujeita a quem."
+      "a": "Isso diz o clima da sujeição, não quem se sujeita a quem.",
+      "b": "Isso nomeia diante de quem vivemos, não a reciprocidade."
     },
     "hint": "Procure quem se sujeita a quem.",
     "learningObjective": "Reconhecer a sujeição mútua que abre o trecho.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele se entrega para afastar a igreja de si"
+        "text": "Ele ama a igreja só quando ela já está perfeita"
       },
       {
         "id": "b",
-        "text": "Ele ama a igreja só quando ela já está perfeita"
+        "text": "Ele exige que a igreja se purifique sozinha"
       },
       {
         "id": "c",
@@ -354,7 +372,7 @@
       },
       {
         "id": "d",
-        "text": "Ele exige que a igreja se purifique sozinha"
+        "text": "Ele se entrega para afastar a igreja de si"
       }
     ],
     "correctOptionId": "c",
@@ -362,9 +380,9 @@
     "evidenceSpan": "Para santificá-la, purificando-a mediante a lavagem da água pela palavra",
     "feedbackCorrect": "A entrega de Cristo tem um alvo; ele se dá para santificar a igreja.",
     "feedbackWrong": {
-      "a": "A entrega aproxima e santifica, não afasta a igreja.",
-      "b": "Cristo se entrega antes, para purificar a igreja.",
-      "d": "É Cristo quem age para santificar, não a igreja sozinha."
+      "a": "Cristo se entrega antes, para purificar a igreja.",
+      "b": "É Cristo quem age para santificar, não a igreja sozinha.",
+      "d": "A entrega aproxima e santifica, não afasta a igreja."
     },
     "hint": "Repare na palavra que mostra o alvo da entrega.",
     "learningObjective": "Relacionar a entrega de Cristo ao seu alvo de santificar.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seus filhos"
-      },
-      {
-        "id": "b",
         "text": "si mesmos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "seus pais"
+      },
+      {
+        "id": "c",
+        "text": "seus filhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como a si mesmos",
     "feedbackCorrect": "O marido ama a esposa como a si mesmo; o cuidado é de um só corpo.",
     "feedbackWrong": {
-      "a": "Filhos não são a comparação feita neste versículo.",
-      "c": "Pais aparecem em outro versículo, sobre deixar e unir-se."
+      "b": "Pais aparecem em outro versículo, sobre deixar e unir-se.",
+      "c": "Filhos não são a comparação feita neste versículo."
     },
     "hint": "Leia a comparação no meio do versículo.",
     "learningObjective": "Compreender o amor do marido como cuidado de si e do outro.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Voltar para casa dos pais"
-      },
-      {
-        "id": "b",
         "text": "Deixar, unir-se e ser um"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Viver sem compromisso algum"
+      },
+      {
+        "id": "c",
+        "text": "Voltar para casa dos pais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o homem deixará seu pai e sua mãe",
     "feedbackCorrect": "Paulo cita Gênesis; deixar os pais e unir-se forma uma só carne.",
     "feedbackWrong": {
-      "a": "O movimento do texto é sair da casa dos pais, não voltar.",
-      "c": "A união descrita é compromisso profundo, não ausência dele."
+      "b": "A união descrita é compromisso profundo, não ausência dele.",
+      "c": "O movimento do texto é sair da casa dos pais, não voltar."
     },
     "hint": "Compare os verbos dos dois trechos.",
     "learningObjective": "Relacionar o casamento em Efésios à criação em Gênesis.",
     "evidence": [
       "Efésios 5:31",
       "Gênesis 2:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se unirá",
+        "deixará",
+        "seu pai"
+      ],
+      "b": [
+        "uma só carne",
+        "o homem",
+        "Portanto"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Unir-se à mulher é o que faz os dois se tornarem uma só carne."
+    }
   },
   {
     "id": "familia-pro-fm-01-alianca-01",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cabeça é amar entregando-se, não dominando"
+        "text": "Cabeça é exigir tudo sem se entregar nada"
       },
       {
         "id": "b",
-        "text": "Cabeça é cuidar apenas de si mesmo sempre"
+        "text": "Cabeça é amar entregando-se, não dominando"
       },
       {
         "id": "c",
-        "text": "Cabeça é mandar sem nunca servir o outro"
+        "text": "Cabeça é cuidar apenas de si mesmo sempre"
       },
       {
         "id": "d",
-        "text": "Cabeça é exigir tudo sem se entregar nada"
+        "text": "Cabeça é mandar sem nunca servir o outro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a si mesmo se entregou por ela",
     "feedbackCorrect": "A medida da cabeça é Cristo, que se entregou pela igreja que ama.",
     "feedbackWrong": {
-      "b": "O texto manda alimentar e cuidar do outro, não só de si.",
-      "c": "Cristo cabeça se entregou; mandar sem servir inverte o modelo.",
-      "d": "Exigir sem entrega contradiz Cristo, que se deu pela igreja."
+      "a": "Exigir sem entrega contradiz Cristo, que se deu pela igreja.",
+      "c": "O texto manda alimentar e cuidar do outro, não só de si.",
+      "d": "Cristo cabeça se entregou; mandar sem servir inverte o modelo."
     },
     "hint": "Veja o que Cristo fez pela igreja.",
     "learningObjective": "Escolher a leitura de cabeça que o texto sustenta.",
@@ -688,23 +723,23 @@
     "options": [
       {
         "id": "a",
-        "text": "evitará"
+        "text": "deixará"
       },
       {
         "id": "b",
-        "text": "deixará"
+        "text": "evitará"
       },
       {
         "id": "c",
         "text": "esquecerá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o homem deixará seu pai e sua mãe",
     "feedbackCorrect": "Deixar pai e mãe é o primeiro passo para unir-se e ser uma só carne.",
     "feedbackWrong": {
-      "a": "O texto não fala de evitar os pais, mas de nova prioridade.",
+      "b": "O texto não fala de evitar os pais, mas de nova prioridade.",
       "c": "Deixar não é esquecer; é sair para formar a nova união."
     },
     "hint": "É o primeiro verbo do versículo sobre o homem.",
@@ -736,7 +771,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar as necessidades do outro"
+        "text": "Tratar com cuidado e entendimento"
       },
       {
         "id": "b",
@@ -744,23 +779,41 @@
       },
       {
         "id": "c",
-        "text": "Tratar com cuidado e entendimento"
+        "text": "Ignorar as necessidades do outro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a alimenta e cuida dela",
     "feedbackCorrect": "Nos dois textos, o marido trata a esposa com cuidado, nunca com dureza.",
     "feedbackWrong": {
-      "a": "Os dois textos chamam a atenção para o outro, não a ignorá-lo.",
-      "b": "Dureza contradiz alimentar, cuidar e tratar com entendimento."
+      "b": "Dureza contradiz alimentar, cuidar e tratar com entendimento.",
+      "c": "Os dois textos chamam a atenção para o outro, não a ignorá-lo."
     },
     "hint": "Compare o cuidado descrito nos dois trechos.",
     "learningObjective": "Ligar o cuidado do marido em Efésios e em Pedro.",
     "evidence": [
       "Efésios 5:29",
       "1 Pedro 3:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "cuida dela",
+        "igreja",
+        "Cristo"
+      ],
+      "b": [
+        "com discernimento",
+        "vida comum",
+        "orações"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Cuidar como Cristo cuida da igreja pede discernimento, como ensina Pedro.",
+      "ask": true
+    }
   },
   {
     "id": "familia-sem-fm-02-pais-filhos-01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro mandamento"
+        "text": "tua mãe"
       },
       {
         "id": "b",
-        "text": "teu pai"
+        "text": "primeiro mandamento"
       },
       {
         "id": "c",
-        "text": "tua mãe"
+        "text": "teu pai"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que é o primeiro mandamento com promessa",
     "feedbackCorrect": "Honrar pai e mãe é o primeiro mandamento com promessa, diz Paulo.",
     "feedbackWrong": {
-      "b": "Isso diz quem honrar, não como o mandamento é descrito.",
-      "c": "Isso também diz quem honrar; a descrição vem depois."
+      "a": "Isso também diz quem honrar; a descrição vem depois.",
+      "c": "Isso diz quem honrar, não como o mandamento é descrito."
     },
     "hint": "Leia a segunda parte do versículo.",
     "learningObjective": "Identificar a honra como mandamento com promessa.",
@@ -852,7 +905,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só enquanto são bem pequenos"
+        "text": "Porque os pais nunca erram"
       },
       {
         "id": "b",
@@ -860,21 +913,21 @@
       },
       {
         "id": "c",
-        "text": "Porque isso é justo"
+        "text": "Só enquanto são bem pequenos"
       },
       {
         "id": "d",
-        "text": "Porque os pais nunca erram"
+        "text": "Porque isso é justo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois isso é justo",
     "feedbackCorrect": "Paulo dá a razão no próprio versículo; obedecer no Senhor é justo.",
     "feedbackWrong": {
-      "a": "O versículo não limita a obediência aos bem pequenos.",
+      "a": "O texto não diz que pais nunca erram; diz que obedecer é justo.",
       "b": "Obedecer no Senhor não dispensa conversa em família.",
-      "d": "O texto não diz que pais nunca erram; diz que obedecer é justo."
+      "c": "O versículo não limita a obediência aos bem pequenos."
     },
     "hint": "Leia a razão no fim do versículo.",
     "learningObjective": "Observar a razão da obediência dos filhos.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "justo"
+        "text": "pesado"
       },
       {
         "id": "b",
-        "text": "opcional"
+        "text": "justo"
       },
       {
         "id": "c",
-        "text": "pesado"
+        "text": "opcional"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois isso é justo",
     "feedbackCorrect": "Obedecer aos pais no Senhor é justo, afirma o texto de Paulo.",
     "feedbackWrong": {
-      "b": "O versículo não trata a obediência como algo sem importância.",
-      "c": "O texto afirma o contrário; isso é justo."
+      "a": "O texto afirma o contrário; isso é justo.",
+      "c": "O versículo não trata a obediência como algo sem importância."
     },
     "hint": "Leia a última palavra do versículo.",
     "learningObjective": "Lembrar que obedecer no Senhor é justo.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Efésios 6:2 comunica que se liga a este contexto?",
-    "prompt": "O que Efésios 6:2 comunica que se liga a este contexto?",
-    "cue": "O que Efésios 6:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
+    "prompt": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
+    "cue": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
     "verseRef": "Efésios 6:2",
     "passageText": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Em casa, honrar pai e mãe faz parte da vida com Deus."
+      "ref": "Provérbios 1:8",
+      "text": "Filho meu, ouça o ensino de seu pai e não abandone a instrução de sua mãe."
     },
     "options": [
       {
         "id": "a",
-        "text": "Viver longe dos pais"
+        "text": "Mãe: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ignorar pai e mãe"
+        "text": "Promessa: a palavra só está em Efésios"
       },
       {
         "id": "c",
-        "text": "Honrar pai e mãe"
+        "text": "Instrução: a palavra só está em Provérbios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Honra teu pai e tua mãe",
-    "feedbackCorrect": "O mandamento de honrar pai e mãe atravessa a vida da família com Deus.",
+    "feedbackCorrect": "Mãe aparece nos dois versos: honrar a mãe é ouvir o que ela ensina.",
     "feedbackWrong": {
-      "a": "O contexto fala de honra em casa, não de distância.",
-      "b": "Ignorar é o contrário de honrar pai e mãe."
+      "b": "Promessa está só em Efésios 6:2. Procure a palavra que está nos dois versos.",
+      "c": "Instrução está só em Provérbios 1:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo que abre o mandamento.",
-    "learningObjective": "Ligar Efésios 6:2 à honra aos pais em casa.",
+    "hint": "Veja de quem o filho deve ouvir o ensino.",
+    "learningObjective": "Ligar o respeito aos pais ao ensino que vem deles.",
     "evidence": [
-      "Efésios 6:2"
-    ]
+      "Efésios 6:2",
+      "Provérbios 1:8"
+    ],
+    "link": {
+      "a": [
+        "mãe",
+        "promessa",
+        "primeiro mandamento"
+      ],
+      "b": [
+        "mãe",
+        "ensino",
+        "abandone"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos põem a mãe junto ao pai: ouvir o ensino dela é honrá-la."
+    }
   },
   {
     "id": "familia-cam-fm-02-pais-filhos-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "Senhor"
       },
       {
         "id": "b",
-        "text": "ira"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "ira"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas criem-nos na disciplina",
     "feedbackCorrect": "Depois do limite, o texto vira para o positivo; criar no Senhor.",
     "feedbackWrong": {
-      "b": "Isso é o que os pais não devem causar nos filhos.",
-      "c": "Isso diz segundo quem criar, não a virada do ensino."
+      "a": "Isso diz segundo quem criar, não a virada do ensino.",
+      "c": "Isso é o que os pais não devem causar nos filhos."
     },
     "hint": "Procure uma palavra curta no meio do versículo.",
     "learningObjective": "Reconhecer a virada de Efésios 6:4.",
@@ -1195,23 +1266,23 @@
     "options": [
       {
         "id": "a",
-        "text": "fácil"
+        "text": "longa"
       },
       {
         "id": "b",
-        "text": "longa"
+        "text": "fácil"
       },
       {
         "id": "c",
         "text": "curta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tenhas uma vida longa sobre a terra",
     "feedbackCorrect": "A promessa fala de ir bem e de vida longa sobre a terra.",
     "feedbackWrong": {
-      "a": "O texto não promete facilidade; fala de ir bem e viver.",
+      "b": "O texto não promete facilidade; fala de ir bem e viver.",
       "c": "O texto fala do contrário; vida longa sobre a terra."
     },
     "hint": "Leia o adjetivo ligado à vida.",
@@ -1227,9 +1298,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Efésios 6:2 a Êxodo 20:12?",
-    "prompt": "O que liga Efésios 6:2 a Êxodo 20:12?",
-    "cue": "O que liga Efésios 6:2 a Êxodo 20:12?",
+    "question": "O que liga Efésios 6:2 a Colossenses 3:20?",
+    "prompt": "O que liga Efésios 6:2 a Colossenses 3:20?",
+    "cue": "O que liga Efésios 6:2 a Colossenses 3:20?",
     "verseRef": "Efésios 6:2",
     "passageText": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa.",
     "passageA": {
@@ -1237,37 +1308,54 @@
       "text": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa."
     },
     "passageB": {
-      "ref": "Êxodo 20:12",
-      "text": "Honra teu pai e tua mãe, para que se prolonguem os teus dias na terra que o Senhor, teu Deus, te dá."
+      "ref": "Colossenses 3:20",
+      "text": "Filhos, em tudo, obedeçam a seus pais; pois isso é agradável ao Senhor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Esquecer os pais idosos"
+        "text": "Obedecer só quando convém"
       },
       {
         "id": "b",
-        "text": "Honrar pai e mãe"
+        "text": "Honrar é obedecer aos pais"
       },
       {
         "id": "c",
-        "text": "Honrar somente a mãe"
+        "text": "Esquecer os pais idosos"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "Honra teu pai e tua mãe",
-    "feedbackCorrect": "Paulo cita o mandamento de Êxodo; honrar pai e mãe continua valendo.",
+    "feedbackCorrect": "Paulo repete o mesmo ensino: honrar pai e mãe é obedecer a eles, e isso agrada ao Senhor.",
     "feedbackWrong": {
-      "a": "Esquecer os pais é o contrário de honrá-los.",
-      "c": "Os dois textos falam de pai e mãe, não só da mãe."
+      "a": "Colossenses diz \"em tudo\", não só quando convém.",
+      "c": "Esquecer os pais é o contrário de honrá-los."
     },
-    "hint": "Compare o mandamento nos dois trechos.",
+    "hint": "Compare o que se pede aos filhos nos dois trechos.",
     "learningObjective": "Relacionar Efésios 6:2 ao mandamento de Êxodo.",
     "evidence": [
       "Efésios 6:2",
-      "Êxodo 20:12"
-    ]
+      "Colossenses 3:20"
+    ],
+    "link": {
+      "a": [
+        "Honra teu pai",
+        "promessa",
+        "primeiro mandamento"
+      ],
+      "b": [
+        "obedeçam",
+        "em tudo",
+        "agradável"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Honrar pai e mãe é obedecer a eles, e isso agrada ao Senhor."
+    }
   },
   {
     "id": "familia-pro-fm-02-pais-filhos-01",
@@ -1359,11 +1447,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pais certos nunca precisam instruir os filhos"
+        "text": "Filhos obedecem apenas por medo dos pais"
       },
       {
         "id": "b",
-        "text": "Filhos obedecem apenas por medo dos pais"
+        "text": "Quanto mais ira, melhor fica a disciplina"
       },
       {
         "id": "c",
@@ -1371,7 +1459,7 @@
       },
       {
         "id": "d",
-        "text": "Quanto mais ira, melhor fica a disciplina"
+        "text": "Pais certos nunca precisam instruir os filhos"
       }
     ],
     "correctOptionId": "c",
@@ -1379,9 +1467,9 @@
     "evidenceSpan": "criem-nos na disciplina e na admoestação do Senhor",
     "feedbackCorrect": "O texto sustenta firmeza com limite; disciplina sem provocar os filhos.",
     "feedbackWrong": {
-      "a": "O texto manda criar e instruir; instrução faz parte do caminho.",
-      "b": "A obediência pedida é no Senhor e justa, não só por medo.",
-      "d": "Provocar à ira é justamente o que o texto proíbe aos pais."
+      "a": "A obediência pedida é no Senhor e justa, não só por medo.",
+      "b": "Provocar à ira é justamente o que o texto proíbe aos pais.",
+      "d": "O texto manda criar e instruir; instrução faz parte do caminho."
     },
     "hint": "Não separe as duas metades do versículo.",
     "learningObjective": "Escolher a leitura de criação que o texto sustenta.",
@@ -1454,11 +1542,11 @@
       },
       {
         "id": "b",
-        "text": "castigo"
+        "text": "ameaça"
       },
       {
         "id": "c",
-        "text": "ameaça"
+        "text": "castigo"
       }
     ],
     "correctOptionId": "a",
@@ -1466,8 +1554,8 @@
     "evidenceSpan": "que é o primeiro mandamento com promessa",
     "feedbackCorrect": "É o primeiro mandamento com promessa, e ela aparece no versículo seguinte.",
     "feedbackWrong": {
-      "b": "Castigo não é a palavra do texto; há uma promessa ligada.",
-      "c": "O texto fala de um bem prometido, não de uma ameaça."
+      "b": "O texto fala de um bem prometido, não de uma ameaça.",
+      "c": "Castigo não é a palavra do texto; há uma promessa ligada."
     },
     "hint": "Leia a última palavra do versículo.",
     "learningObjective": "Lembrar a promessa ligada ao mandamento de honrar.",
@@ -1522,7 +1610,25 @@
     "evidence": [
       "Efésios 6:4",
       "Colossenses 3:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "provoquem",
+        "na disciplina",
+        "admoestação"
+      ],
+      "b": [
+        "não se desanimem",
+        "os seus filhos",
+        "Pais"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Provocar os filhos leva ao desânimo, e Colossenses avisa os pais disso.",
+      "ask": true
+    }
   },
   {
     "id": "familia-sem-fm-03-comunidade-01",
@@ -1578,20 +1684,20 @@
       },
       {
         "id": "b",
-        "text": "lei"
+        "text": "cargas"
       },
       {
         "id": "c",
-        "text": "cargas"
+        "text": "lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Levem as cargas uns dos outros",
     "feedbackCorrect": "O chamado é concreto; levar as cargas uns dos outros na comunidade.",
     "feedbackWrong": {
       "a": "Isso diz de quem são, não o que levamos pelo outro.",
-      "b": "Isso é o que se cumpre ao ajudar, não o que se leva."
+      "c": "Isso é o que se cumpre ao ajudar, não o que se leva."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Identificar as cargas que levamos uns dos outros.",
@@ -1614,15 +1720,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Com total indiferença"
-      },
-      {
-        "id": "b",
         "text": "Com vergonha em público"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Com palavras de condenação"
+      },
+      {
+        "id": "c",
+        "text": "Com total indiferença"
       },
       {
         "id": "d",
@@ -1634,9 +1740,9 @@
     "evidenceSpan": "deveis restaurá-lo com espírito de brandura",
     "feedbackCorrect": "A restauração é com brandura, e quem restaura cuida também de si.",
     "feedbackWrong": {
-      "a": "O texto manda restaurar, não ignorar quem caiu.",
-      "b": "Envergonhar é o contrário da brandura que Paulo pede.",
-      "c": "Condenar não combina com restaurar com espírito de brandura."
+      "a": "Envergonhar é o contrário da brandura que Paulo pede.",
+      "b": "Condenar não combina com restaurar com espírito de brandura.",
+      "c": "O texto manda restaurar, não ignorar quem caiu."
     },
     "hint": "Procure o espírito da restauração.",
     "learningObjective": "Observar a brandura na restauração do irmão.",
@@ -1708,20 +1814,20 @@
       },
       {
         "id": "b",
-        "text": "oportunidade"
+        "text": "certeza"
       },
       {
         "id": "c",
-        "text": "certeza"
+        "text": "oportunidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "enquanto tivermos a oportunidade",
     "feedbackCorrect": "Enquanto há oportunidade, a comunidade faz o bem sem adiar.",
     "feedbackWrong": {
       "a": "O texto fala de aproveitar o momento, não de dar desculpas.",
-      "c": "Não é certeza sobre tudo; é a chance de fazer o bem agora."
+      "b": "Não é certeza sobre tudo; é a chance de fazer o bem agora."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Lembrar de fazer o bem enquanto há oportunidade.",
@@ -1736,9 +1842,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 6:10 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 6:10 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 6:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
+    "prompt": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
+    "cue": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
     "verseRef": "Gálatas 6:10",
     "passageText": "Assim, enquanto tivermos a oportunidade, façamos o bem a todos, mas principalmente aos que pertencem à família da fé.",
     "passageA": {
@@ -1746,36 +1852,54 @@
       "text": "Assim, enquanto tivermos a oportunidade, façamos o bem a todos, mas principalmente aos que pertencem à família da fé."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Fazer o bem alcança todos, com cuidado especial pela família da fé."
+      "ref": "Efésios 3:15",
+      "text": "Do qual toda a família recebe o nome tanto no céu como sobre a terra."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fazer o bem a todos"
+        "text": "Bem: a palavra só está em Gálatas"
       },
       {
         "id": "b",
-        "text": "Fazer o bem por obrigação"
+        "text": "Família: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Fazer o bem só a si"
+        "text": "Nome: a palavra só está em Efésios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "façamos o bem a todos",
-    "feedbackCorrect": "O bem alcança todos, com atenção principal à família da fé.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "à família da fé",
+    "feedbackCorrect": "Família aparece nos dois versos: o bem começa dentro da família de Deus.",
     "feedbackWrong": {
-      "b": "O foco do texto é o alcance do bem, não fazê-lo por obrigação.",
-      "c": "O texto abre o bem para todos, não só para si mesmo."
+      "a": "Bem está só em Gálatas 6:10. Procure a palavra que está nos dois versos.",
+      "c": "Nome está só em Efésios 3:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a quem o bem deve alcançar.",
-    "learningObjective": "Ligar Gálatas 6:10 ao bem feito a todos.",
+    "hint": "Veja a família que Deus forma, no céu e na terra.",
+    "learningObjective": "Ligar o cuidado com a família da fé à família que Deus forma.",
     "evidence": [
-      "Gálatas 6:10"
-    ]
+      "Gálatas 6:10",
+      "Efésios 3:15"
+    ],
+    "link": {
+      "a": [
+        "família",
+        "façamos o bem",
+        "oportunidade"
+      ],
+      "b": [
+        "família",
+        "nome",
+        "terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gálatas e Efésios falam da família de Deus: o bem começa dentro dela."
+    }
   },
   {
     "id": "familia-cam-fm-03-comunidade-01",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "emprestado"
+        "text": "alheio"
       },
       {
         "id": "b",
-        "text": "próprio"
+        "text": "emprestado"
       },
       {
         "id": "c",
-        "text": "alheio"
+        "text": "próprio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cada um carregará o seu próprio fardo",
     "feedbackCorrect": "Ajudar o outro não apaga o fardo que é de cada um carregar.",
     "feedbackWrong": {
-      "a": "O texto não fala de fardo emprestado; fala do seu próprio.",
-      "c": "Ajudamos nas cargas, mas o fardo aqui é de cada um."
+      "a": "Ajudamos nas cargas, mas o fardo aqui é de cada um.",
+      "b": "O texto não fala de fardo emprestado; fala do seu próprio."
     },
     "hint": "Leia o adjetivo ligado a fardo.",
     "learningObjective": "Compreender a responsabilidade de cada um pelo seu fardo.",
@@ -2010,27 +2134,44 @@
       },
       {
         "id": "b",
-        "text": "Esconder o erro para sempre"
+        "text": "Trazer de volta quem erra"
       },
       {
         "id": "c",
-        "text": "Trazer de volta quem erra"
+        "text": "Esconder o erro para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "deveis restaurá-lo com espírito de brandura",
     "feedbackCorrect": "Nos dois textos, quem errou é trazido de volta, não descartado.",
     "feedbackWrong": {
       "a": "Afastar de vez é o contrário de restaurar com brandura.",
-      "b": "Esconder não restaura; os textos chamam a trazer de volta."
+      "c": "Esconder não restaura; os textos chamam a trazer de volta."
     },
     "hint": "Veja o destino de quem errou nos dois trechos.",
     "learningObjective": "Relacionar a restauração em Gálatas e em Tiago.",
     "evidence": [
       "Gálatas 6:1",
       "Tiago 5:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "restaurá-lo",
+        "brandura",
+        "tentados"
+      ],
+      "b": [
+        "converter um pecador",
+        "cobrirá uma multidão",
+        "da morte"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Restaurar quem caiu é o mesmo que converter o pecador do caminho errado."
+    }
   },
   {
     "id": "familia-pro-fm-03-comunidade-01",
@@ -2122,11 +2263,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem se examina perde a fé nos outros"
+        "text": "A autoimportância vazia leva ao autoengano"
       },
       {
         "id": "b",
-        "text": "A autoimportância vazia leva ao autoengano"
+        "text": "Quem se examina perde a fé nos outros"
       },
       {
         "id": "c",
@@ -2137,12 +2278,12 @@
         "text": "Comparar-se com outros prova nosso valor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "engana a si mesmo",
     "feedbackCorrect": "Quem se julga importante sem ser, engana a si mesmo, diz Paulo.",
     "feedbackWrong": {
-      "a": "Examinar-se protege do engano, não enfraquece a fé.",
+      "b": "Examinar-se protege do engano, não enfraquece a fé.",
       "c": "Em 6:4, cada um deve provar as suas próprias obras.",
       "d": "O texto manda provar as próprias obras, não se comparar (6:4)."
     },
@@ -2212,24 +2353,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tudo"
+        "text": "nada"
       },
       {
         "id": "b",
-        "text": "muito"
+        "text": "tudo"
       },
       {
         "id": "c",
-        "text": "nada"
+        "text": "muito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não sendo nada, engana a si mesmo",
     "feedbackCorrect": "Julgar-se alguma coisa sem ser é enganar a si mesmo, alerta Paulo.",
     "feedbackWrong": {
-      "a": "O texto não diz tudo; diz o contrário do que a pessoa julga.",
-      "b": "Muito também inverte o alerta contra o autoengano."
+      "b": "O texto não diz tudo; diz o contrário do que a pessoa julga.",
+      "c": "Muito também inverte o alerta contra o autoengano."
     },
     "hint": "Leia o contraste no meio do versículo.",
     "learningObjective": "Lembrar o alerta contra o autoengano em Gálatas 6:3.",
@@ -2284,7 +2425,25 @@
     "evidence": [
       "Gálatas 6:2",
       "Romanos 15:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "cargas",
+        "lei de Cristo",
+        "cumprindo"
+      ],
+      "b": [
+        "fraquezas",
+        "somos fortes",
+        "nos agradar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Levar as cargas é suportar as fraquezas dos outros, como a lei de Cristo pede.",
+      "ask": true
+    }
   },
   {
     "id": "familia-sem-fm-04-desafio-01",
@@ -2340,20 +2499,20 @@
       },
       {
         "id": "b",
-        "text": "igreja"
+        "text": "Cristo"
       },
       {
         "id": "c",
-        "text": "Cristo"
+        "text": "igreja"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Cristo amou a igreja",
     "feedbackCorrect": "Cristo amou a igreja e se entregou por ela; esse é o modelo do lar.",
     "feedbackWrong": {
       "a": "Os maridos recebem a ordem de amar como Cristo amou.",
-      "c": "Cristo é quem ama; toque quem foi amado por ele."
+      "b": "Cristo é quem ama; toque quem foi amado por ele."
     },
     "hint": "Procure quem recebe o amor de Cristo.",
     "learningObjective": "Identificar a igreja como amada por Cristo.",
@@ -2380,25 +2539,25 @@
       },
       {
         "id": "b",
-        "text": "Tradição apenas de algumas famílias"
-      },
-      {
-        "id": "c",
         "text": "Conselho dado só para adultos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Primeiro mandamento com promessa"
+      },
+      {
+        "id": "d",
+        "text": "Tradição apenas de algumas famílias"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que é o primeiro mandamento com promessa",
     "feedbackCorrect": "Honrar pai e mãe é o primeiro mandamento com promessa, diz Paulo.",
     "feedbackWrong": {
       "a": "O texto destaca a importância ligando o mandamento a promessa.",
-      "b": "É mandamento de Deus, não costume de algumas famílias.",
-      "c": "O chamado é dado a filhos, não só a adultos."
+      "b": "O chamado é dado a filhos, não só a adultos.",
+      "d": "É mandamento de Deus, não costume de algumas famílias."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a honra como mandamento com promessa.",
@@ -2466,23 +2625,23 @@
     "options": [
       {
         "id": "a",
-        "text": "respeite"
+        "text": "ignore"
       },
       {
         "id": "b",
-        "text": "ignore"
+        "text": "respeite"
       },
       {
         "id": "c",
         "text": "despreze"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a esposa respeite o marido",
     "feedbackCorrect": "Amor do marido e respeito da esposa fecham juntos o trecho da aliança.",
     "feedbackWrong": {
-      "b": "Ignorar é o contrário do cuidado mútuo do trecho.",
+      "a": "Ignorar é o contrário do cuidado mútuo do trecho.",
       "c": "Desprezar contradiz o respeito pedido no versículo."
     },
     "hint": "Leia a última parte do trecho da aliança.",
@@ -2518,11 +2677,11 @@
       },
       {
         "id": "b",
-        "text": "Criar sem nenhuma orientação"
+        "text": "Criar provocando todos os dias"
       },
       {
         "id": "c",
-        "text": "Criar provocando todos os dias"
+        "text": "Criar sem nenhuma orientação"
       }
     ],
     "correctOptionId": "a",
@@ -2530,13 +2689,30 @@
     "evidenceSpan": "não provoquem seus filhos à ira",
     "feedbackCorrect": "Criar no Senhor une firmeza e o limite de não provocar os filhos.",
     "feedbackWrong": {
-      "b": "Sem orientação nega a disciplina e a instrução do Senhor.",
-      "c": "Provocar é justamente o que o texto manda evitar."
+      "b": "Provocar é justamente o que o texto manda evitar.",
+      "c": "Sem orientação nega a disciplina e a instrução do Senhor."
     },
     "hint": "Junte o limite e o ensino do versículo.",
     "learningObjective": "Ligar Efésios 6:4 à criação firme sem provocação.",
     "evidence": [
       "Efésios 6:4"
+    ],
+    "pairs": [
+      {
+        "left": "Maridos",
+        "right": "Amam a esposa como a si",
+        "ref": "Efésios 5:28"
+      },
+      {
+        "left": "Filhos",
+        "right": "Honram pai e mãe",
+        "ref": "Efésios 6:2"
+      },
+      {
+        "left": "Família da fé",
+        "right": "Recebe o bem em primeiro lugar",
+        "ref": "Gálatas 6:10"
+      }
     ]
   },
   {
@@ -2554,23 +2730,23 @@
     "options": [
       {
         "id": "a",
-        "text": "cargas"
+        "text": "lei"
       },
       {
         "id": "b",
-        "text": "lei"
+        "text": "cargas"
       },
       {
         "id": "c",
         "text": "outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Levem as cargas uns dos outros",
     "feedbackCorrect": "O lar que serve também carrega as cargas uns dos outros.",
     "feedbackWrong": {
-      "b": "Isso é o que se cumpre ao ajudar, não o que se leva.",
+      "a": "Isso é o que se cumpre ao ajudar, não o que se leva.",
       "c": "Isso diz de quem são, não o que levamos pelo outro."
     },
     "hint": "Leia o começo do versículo.",
@@ -2677,11 +2853,11 @@
       },
       {
         "id": "b",
-        "text": "ira"
+        "text": "Senhor"
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "ira"
       }
     ],
     "correctOptionId": "a",
@@ -2689,8 +2865,8 @@
     "evidenceSpan": "mas criem-nos na disciplina",
     "feedbackCorrect": "Depois do limite, o texto vira para criar os filhos no Senhor.",
     "feedbackWrong": {
-      "b": "Isso é o que os pais não devem causar nos filhos.",
-      "c": "Isso diz segundo quem criar, não a virada do ensino."
+      "b": "Isso diz segundo quem criar, não a virada do ensino.",
+      "c": "Isso é o que os pais não devem causar nos filhos."
     },
     "hint": "Procure uma palavra curta no meio do versículo.",
     "learningObjective": "Reconhecer a virada de Efésios 6:4.",
@@ -2713,7 +2889,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo amou a igreja sem se entregar"
+        "text": "O marido deve cuidar apenas de si mesmo"
       },
       {
         "id": "b",
@@ -2721,21 +2897,21 @@
       },
       {
         "id": "c",
-        "text": "O marido deve cuidar apenas de si mesmo"
+        "text": "Amar a esposa é também amar a si mesmo"
       },
       {
         "id": "d",
-        "text": "Amar a esposa é também amar a si mesmo"
+        "text": "Cristo amou a igreja sem se entregar"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Quem ama a esposa, ama a si mesmo",
     "feedbackCorrect": "O amor pela esposa e por si mesmo aparece unido, como um só corpo.",
     "feedbackWrong": {
-      "a": "Cristo se entregou pela igreja; esse é o ponto de 5:25.",
+      "a": "Cuidar só de si nega o amor que alimenta o outro (5:29).",
       "b": "O texto une os dois amores, não dispensa um deles.",
-      "c": "Cuidar só de si nega o amor que alimenta o outro (5:29)."
+      "d": "Cristo se entregou pela igreja; esse é o ponto de 5:25."
     },
     "hint": "Leia a segunda frase de Efésios 5:28.",
     "learningObjective": "Relacionar amar a esposa e amar a si mesmo.",
@@ -2807,20 +2983,20 @@
       },
       {
         "id": "b",
-        "text": "curta"
+        "text": "longa"
       },
       {
         "id": "c",
-        "text": "longa"
+        "text": "curta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tenhas uma vida longa sobre a terra",
     "feedbackCorrect": "A promessa ligada à honra fala de ir bem e de vida longa.",
     "feedbackWrong": {
       "a": "O texto não promete facilidade; fala de ir bem e viver.",
-      "b": "O texto fala do contrário; vida longa sobre a terra."
+      "c": "O texto fala do contrário; vida longa sobre a terra."
     },
     "hint": "Leia o adjetivo ligado à vida.",
     "learningObjective": "Compreender a promessa ligada à honra aos pais.",
@@ -2851,30 +3027,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Viver sem compromisso algum"
-      },
-      {
-        "id": "b",
         "text": "Deixar, unir-se e ser um"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Voltar para casa dos pais"
+      },
+      {
+        "id": "c",
+        "text": "Viver sem compromisso algum"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o homem deixará seu pai e sua mãe",
     "feedbackCorrect": "Paulo cita Gênesis; deixar e unir-se forma uma só carne.",
     "feedbackWrong": {
-      "a": "A união descrita é compromisso profundo, não ausência dele.",
-      "c": "O movimento do texto é sair da casa dos pais, não voltar."
+      "b": "O movimento do texto é sair da casa dos pais, não voltar.",
+      "c": "A união descrita é compromisso profundo, não ausência dele."
     },
     "hint": "Compare os verbos dos dois trechos.",
     "learningObjective": "Relacionar o casamento em Efésios à criação em Gênesis.",
     "evidence": [
       "Efésios 5:31",
       "Gênesis 2:24"
+    ],
+    "pairs": [
+      {
+        "left": "Homem",
+        "right": "Deixa pai e mãe",
+        "ref": "Gênesis 2:24"
+      },
+      {
+        "left": "Espirituais",
+        "right": "Restauram com brandura",
+        "ref": "Gálatas 6:1"
+      },
+      {
+        "left": "Filhos",
+        "right": "Obedecem em tudo",
+        "ref": "Colossenses 3:20"
+      }
     ]
   },
   {
@@ -2892,24 +3085,24 @@
     "options": [
       {
         "id": "a",
-        "text": "uns aos outros"
-      },
-      {
-        "id": "b",
         "text": "no temor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "de Cristo"
+      },
+      {
+        "id": "c",
+        "text": "uns aos outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sujeitem-se uns aos outros no temor de Cristo",
     "feedbackCorrect": "A ordem abre a trilha da família; todos, uns aos outros, em Cristo.",
     "feedbackWrong": {
-      "b": "Isso diz o clima da sujeição, não quem se sujeita a quem.",
-      "c": "Isso nomeia diante de quem vivemos, não a reciprocidade."
+      "a": "Isso diz o clima da sujeição, não quem se sujeita a quem.",
+      "b": "Isso nomeia diante de quem vivemos, não a reciprocidade."
     },
     "hint": "Procure quem se sujeita a quem.",
     "learningObjective": "Reconhecer a sujeição mútua que abre o trecho.",
@@ -3011,23 +3204,23 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro mandamento"
+        "text": "teu pai"
       },
       {
         "id": "b",
-        "text": "teu pai"
+        "text": "primeiro mandamento"
       },
       {
         "id": "c",
         "text": "tua mãe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que é o primeiro mandamento com promessa",
     "feedbackCorrect": "Honrar pai e mãe é o primeiro mandamento com promessa, diz Paulo.",
     "feedbackWrong": {
-      "b": "Isso diz quem honrar, não como o mandamento é descrito.",
+      "a": "Isso diz quem honrar, não como o mandamento é descrito.",
       "c": "Isso também diz quem honrar; a descrição vem depois."
     },
     "hint": "Leia a segunda parte do versículo.",
@@ -3051,7 +3244,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ausência total de disciplina em casa"
+        "text": "Disciplina que usa a ira para controlar"
       },
       {
         "id": "b",
@@ -3059,7 +3252,7 @@
       },
       {
         "id": "c",
-        "text": "Disciplina que usa a ira para controlar"
+        "text": "Ausência total de disciplina em casa"
       },
       {
         "id": "d",
@@ -3071,9 +3264,9 @@
     "evidenceSpan": "criem-nos na disciplina e na admoestação do Senhor",
     "feedbackCorrect": "O texto sustenta firmeza com limite; disciplina sem provocar à ira.",
     "feedbackWrong": {
-      "a": "O texto manda criar na disciplina; não é ausência de ensino.",
+      "a": "Usar a ira é justamente o que o texto proíbe aos pais.",
       "b": "Os pais são chamados a criar os filhos no Senhor.",
-      "c": "Usar a ira é justamente o que o texto proíbe aos pais."
+      "c": "O texto manda criar na disciplina; não é ausência de ensino."
     },
     "hint": "Não separe firmeza e limite no versículo.",
     "learningObjective": "Escolher a leitura de disciplina que o texto sustenta.",
@@ -3215,6 +3408,28 @@
     "evidence": [
       "Gálatas 6:2",
       "Romanos 15:1"
+    ],
+    "pairs": [
+      {
+        "left": "Igreja",
+        "right": "Cristo alimenta e cuida dela",
+        "ref": "Efésios 5:29"
+      },
+      {
+        "left": "Mulher",
+        "right": "Herdeira da mesma graça de vida",
+        "ref": "1 Pedro 3:7"
+      },
+      {
+        "left": "Fortes",
+        "right": "Suportam as fraquezas dos fracos",
+        "ref": "Romanos 15:1"
+      },
+      {
+        "left": "Filhos",
+        "right": "Não devem ser irritados",
+        "ref": "Colossenses 3:21"
+      }
     ]
   },
   {
@@ -3232,23 +3447,23 @@
     "options": [
       {
         "id": "a",
-        "text": "falta"
+        "text": "brandura"
       },
       {
         "id": "b",
-        "text": "brandura"
+        "text": "falta"
       },
       {
         "id": "c",
         "text": "tentados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "com espírito de brandura",
     "feedbackCorrect": "A restauração do lar que serve é com brandura, não com dureza.",
     "feedbackWrong": {
-      "a": "Isso é o que aconteceu com o irmão, não o espírito de quem ajuda.",
+      "b": "Isso é o que aconteceu com o irmão, não o espírito de quem ajuda.",
       "c": "Isso é o risco de quem restaura, não o espírito pedido."
     },
     "hint": "Procure o espírito de quem restaura.",

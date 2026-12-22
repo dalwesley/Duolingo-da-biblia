@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "diante do Senhor"
+          "text": "os dois bodes"
         },
         {
           "id": "b",
-          "text": "da congregação"
+          "text": "diante do Senhor"
         },
         {
           "id": "c",
-          "text": "os dois bodes"
+          "text": "da congregação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tomará os dois bodes e os colocará diante do Senhor",
       "feedbackCorrect": "Dois bodes eram postos diante do Senhor antes das sortes.",
       "feedbackWrong": {
-        "a": "Isso diz onde eles seriam colocados, não o que seria colocado.",
-        "b": "Isso completa o nome da tenda, não o que Arão tomaria."
+        "b": "Isso diz onde eles seriam colocados, não o que seria colocado.",
+        "c": "Isso completa o nome da tenda, não o que Arão tomaria."
       },
       "hint": "Procure o que Arão tomaria no começo.",
       "learningObjective": "Identificar os animais apresentados diante do Senhor.",
@@ -257,21 +257,21 @@
         },
         {
           "id": "c",
-          "text": "Bode enviado vivo"
+          "text": "Oferta pelo pecado"
         },
         {
           "id": "d",
-          "text": "Oferta pelo pecado"
+          "text": "Bode enviado vivo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o oferecerá como oferta pelo pecado",
       "feedbackCorrect": "O bode sobre o qual caiu a sorte para o Senhor era oferecido pelo pecado.",
       "feedbackWrong": {
         "a": "Manjares não são o destino citado para esse bode.",
         "b": "O bode da sorte para o Senhor não é chamado de holocausto aqui.",
-        "c": "O bode vivo é o da outra sorte, não o deste versículo."
+        "d": "O bode vivo é o da outra sorte, não o deste versículo."
       },
       "hint": "Veja o fim do versículo.",
       "learningObjective": "Observar o destino do bode da sorte para o Senhor.",
@@ -343,11 +343,11 @@
         },
         {
           "id": "b",
-          "text": "bode"
+          "text": "novilho"
         },
         {
           "id": "c",
-          "text": "novilho"
+          "text": "bode"
         }
       ],
       "correctOptionId": "a",
@@ -355,8 +355,8 @@
       "evidenceSpan": "trará como oferta uma cabra sem defeito",
       "feedbackCorrect": "Ao conhecer o pecado, a pessoa trazia esse animal sem defeito.",
       "feedbackWrong": {
-        "b": "Em Levítico 4:28 o animal trazido recebe outro nome.",
-        "c": "O novilho aparece na oferta de Arão, não na desta pessoa."
+        "b": "O novilho aparece na oferta de Arão, não na desta pessoa.",
+        "c": "Em Levítico 4:28 o animal trazido recebe outro nome."
       },
       "hint": "Veja o animal citado depois de oferta.",
       "learningObjective": "Lembrar a oferta de quem pecou sem perceber.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bode: só aparece em Levítico 16:10"
-        },
-        {
-          "id": "b",
           "text": "Deserto: a mesma palavra nos dois versículos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espírito: só aparece em Mateus 4:1"
+        },
+        {
+          "id": "c",
+          "text": "Bode: só aparece em Levítico 16:10"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enviado ao deserto como bode expiatório",
       "feedbackCorrect": "Deserto aparece nos dois versos: o bode era enviado ao deserto, e Jesus foi conduzido até lá.",
       "feedbackWrong": {
-        "a": "Bode está só em Levítico 16:10. Procure a palavra que está nos dois versos.",
-        "c": "Espírito está só em Mateus 4:1. Procure a palavra que está nos dois versos."
+        "b": "Espírito está só em Mateus 4:1. Procure a palavra que está nos dois versos.",
+        "c": "Bode está só em Levítico 16:10. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense para onde o bode era enviado.",
       "learningObjective": "Ligar o bode enviado ao deserto à entrada de Jesus no deserto.",
@@ -480,24 +480,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apresentará"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "apresentará"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então Arão apresentará o bode",
       "feedbackCorrect": "Essa palavra liga o resultado das sortes à apresentação do bode.",
       "feedbackWrong": {
-        "a": "Isso é a ação de Arão, não a ligação com as sortes.",
-        "b": "Isso nomeia para quem é a sorte, não a sequência."
+        "b": "Isso é a ação de Arão, não a ligação com as sortes.",
+        "c": "Isso nomeia para quem é a sorte, não a sequência."
       },
       "hint": "Procure a palavra que liga as sortes ao passo seguinte.",
       "learningObjective": "Reconhecer o marcador de sequência depois das sortes.",
@@ -524,7 +524,7 @@
         },
         {
           "id": "b",
-          "text": "Ele era oferecido antes de qualquer sorteio"
+          "text": "Ele recebia o incenso dentro do véu"
         },
         {
           "id": "c",
@@ -532,7 +532,7 @@
         },
         {
           "id": "d",
-          "text": "Ele recebia o incenso dentro do véu"
+          "text": "Ele era oferecido antes de qualquer sorteio"
         }
       ],
       "correctOptionId": "c",
@@ -541,8 +541,8 @@
       "feedbackCorrect": "Um bode era oferecido e o outro era apresentado vivo e enviado.",
       "feedbackWrong": {
         "a": "O novilho é outra oferta, ligada a Arão e sua casa.",
-        "b": "As sortes vêm antes de qualquer destino dos bodes.",
-        "d": "O incenso é levado por Arão, não recebido por esse bode."
+        "b": "O incenso é levado por Arão, não recebido por esse bode.",
+        "d": "As sortes vêm antes de qualquer destino dos bodes."
       },
       "hint": "Compare vivo e oferecido nos dois versículos.",
       "learningObjective": "Compreender a diferença entre os dois bodes.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "incensário"
-        },
-        {
-          "id": "b",
           "text": "véu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "propiciatório"
+        },
+        {
+          "id": "c",
+          "text": "incensário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tomará também o incensário cheio de brasas do altar",
       "feedbackCorrect": "Arão tomaria esse objeto com brasas e incenso para dentro do véu.",
       "feedbackWrong": {
-        "b": "O véu é o limite para onde Arão levaria o que tomou.",
-        "c": "Isso é o que a nuvem cobriria, não o que ele tomaria cheio de brasas."
+        "a": "O véu é o limite para onde Arão levaria o que tomou.",
+        "b": "Isso é o que a nuvem cobriria, não o que ele tomaria cheio de brasas."
       },
       "hint": "Procure o objeto ligado às brasas.",
       "learningObjective": "Compreender o preparo de Arão para entrar.",
@@ -658,11 +658,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdote sem oferta própria"
+          "text": "Bode solto sem expiação"
         },
         {
           "id": "b",
-          "text": "Bode solto sem expiação"
+          "text": "Sacerdote sem oferta própria"
         },
         {
           "id": "c",
@@ -674,8 +674,8 @@
       "evidenceSpan": "para fazer expiação por meio dele",
       "feedbackCorrect": "Hebreus retoma o Dia da Expiação e a entrada anual com sangue.",
       "feedbackWrong": {
-        "a": "Hebreus lembra a entrada do sumo sacerdote, não a ausência de oferta.",
-        "b": "Hebreus fala de entrada com sangue, não de bode solto."
+        "a": "Hebreus fala de entrada com sangue, não de bode solto.",
+        "b": "Hebreus lembra a entrada do sumo sacerdote, não a ausência de oferta."
       },
       "hint": "Compare o dia anual tratado nos dois trechos.",
       "learningObjective": "Relacionar o Dia da Expiação em Levítico e Hebreus.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "o propiciatório"
+          "text": "sobre o fogo"
         },
         {
           "id": "b",
-          "text": "sobre o fogo"
+          "text": "o propiciatório"
         },
         {
           "id": "c",
@@ -767,8 +767,8 @@
       "evidenceSpan": "a fim de que não morra",
       "feedbackCorrect": "A nuvem do incenso cobriria o propiciatório para Arão não morrer.",
       "feedbackWrong": {
-        "a": "Isso é o que a nuvem cobriria, não o fim buscado por Arão.",
-        "b": "Isso descreve onde o incenso seria posto, não a finalidade."
+        "a": "Isso descreve onde o incenso seria posto, não a finalidade.",
+        "b": "Isso é o que a nuvem cobriria, não o fim buscado por Arão."
       },
       "hint": "Procure a finalidade no fim do versículo.",
       "learningObjective": "Sustentar com o texto o cuidado na entrada de Arão.",
@@ -791,11 +791,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesmo sem perceber, a culpa pedia oferta ao ser conhecida"
+          "text": "Pecado sem intenção nunca era culpa"
         },
         {
           "id": "b",
-          "text": "Pecado sem intenção nunca era culpa"
+          "text": "Bastava esquecer para estar perdoado"
         },
         {
           "id": "c",
@@ -803,17 +803,17 @@
         },
         {
           "id": "d",
-          "text": "Bastava esquecer para estar perdoado"
+          "text": "Mesmo sem perceber, a culpa pedia oferta ao ser conhecida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pecar por ignorância",
       "feedbackCorrect": "Pecar sem perceber não anulava a culpa quando o pecado era conhecido.",
       "feedbackWrong": {
-        "b": "O texto chama a pessoa de culpada mesmo pecando sem perceber.",
-        "c": "O texto fala de uma pessoa do povo da terra.",
-        "d": "Ao saber do pecado, a pessoa devia trazer oferta."
+        "a": "O texto chama a pessoa de culpada mesmo pecando sem perceber.",
+        "b": "Ao saber do pecado, a pessoa devia trazer oferta.",
+        "c": "O texto fala de uma pessoa do povo da terra."
       },
       "hint": "Veja o que muda quando o pecado é notificado.",
       "learningObjective": "Escolher a interpretação sustentada sobre culpa e oferta.",
@@ -886,11 +886,11 @@
         },
         {
           "id": "b",
-          "text": "aromático"
+          "text": "perpétuo"
         },
         {
           "id": "c",
-          "text": "perpétuo"
+          "text": "aromático"
         }
       ],
       "correctOptionId": "a",
@@ -898,8 +898,8 @@
       "evidenceSpan": "como bode expiatório",
       "feedbackCorrect": "Esse é o nome dado ao bode vivo enviado ao deserto.",
       "feedbackWrong": {
-        "b": "Aromático descreve o incenso, não o nome desse bode.",
-        "c": "Essa palavra não nomeia o bode apresentado vivo aqui."
+        "b": "Essa palavra não nomeia o bode apresentado vivo aqui.",
+        "c": "Aromático descreve o incenso, não o nome desse bode."
       },
       "hint": "Veja o nome dado no fim do versículo.",
       "learningObjective": "Lembrar o termo ligado ao bode vivo.",
@@ -930,23 +930,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Expiação repetida sem sangue"
+          "text": "Cristo entrou uma só vez"
         },
         {
           "id": "b",
-          "text": "Cristo entrou uma só vez"
+          "text": "Expiação repetida sem sangue"
         },
         {
           "id": "c",
           "text": "Bodes bastando para sempre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fará expiação por si e pela sua casa",
       "feedbackCorrect": "Hebreus mostra Cristo entrando uma só vez, além do rito anual.",
       "feedbackWrong": {
-        "a": "Hebreus destaca a entrada única de Cristo, não repetição sem sangue.",
+        "b": "Hebreus destaca a entrada única de Cristo, não repetição sem sangue.",
         "c": "Hebreus apresenta Cristo entrando de uma vez por todas."
       },
       "hint": "Compare a entrada anual e a entrada descrita em Hebreus.",

@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vocês"
+          "text": "esta casa"
         },
         {
           "id": "b",
-          "text": "casas apaineladas"
+          "text": "vocês"
         },
         {
           "id": "c",
-          "text": "esta casa"
+          "text": "casas apaineladas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "habitar em casas apaineladas",
       "feedbackCorrect": "As casas do povo já estavam bem acabadas por dentro.",
       "feedbackWrong": {
-        "a": "Isso indica quem habitava, não como eram as casas.",
-        "c": "Isso aponta a casa do Senhor, não a casa do povo."
+        "a": "Isso aponta a casa do Senhor, não a casa do povo.",
+        "b": "Isso indica quem habitava, não como eram as casas."
       },
       "hint": "Procure o acabamento das casas do povo.",
       "learningObjective": "Identificar como o texto descreve as casas do povo.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Faltava madeira para começar"
+          "text": "A casa já estava terminada"
         },
         {
           "id": "b",
-          "text": "O rei tinha proibido a obra"
+          "text": "Faltava madeira para começar"
         },
         {
           "id": "c",
@@ -252,7 +252,7 @@
         },
         {
           "id": "d",
-          "text": "A casa já estava terminada"
+          "text": "O rei tinha proibido a obra"
         }
       ],
       "correctOptionId": "c",
@@ -260,9 +260,9 @@
       "evidenceSpan": "Não veio ainda o tempo, o tempo em que a Casa do Senhor deve ser edificada",
       "feedbackCorrect": "O povo adiava a obra dizendo que o tempo ainda não tinha chegado.",
       "feedbackWrong": {
-        "a": "A madeira só é citada no chamado de Ageu 1:8.",
-        "b": "O texto não fala de proibição do rei nesta fala.",
-        "d": "A casa estava em ruínas, como mostra Ageu 1:4."
+        "a": "A casa estava em ruínas, como mostra Ageu 1:4.",
+        "b": "A madeira só é citada no chamado de Ageu 1:8.",
+        "d": "O texto não fala de proibição do rei nesta fala."
       },
       "hint": "Leia a fala atribuída ao povo.",
       "learningObjective": "Observar a desculpa usada para adiar a obra.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "obras"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "ruínas"
+          "text": "obras"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "ruínas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "enquanto esta casa permanece em ruínas",
       "feedbackCorrect": "A casa do Senhor permanecia abandonada, sem reconstrução.",
       "feedbackWrong": {
-        "a": "A obra ainda não tinha começado; a casa seguia caída.",
-        "c": "Não há celebração citada; há abandono da casa."
+        "a": "Não há celebração citada; há abandono da casa.",
+        "b": "A obra ainda não tinha começado; a casa seguia caída."
       },
       "hint": "Veja o fim do versículo, sobre a casa do Senhor.",
       "learningObjective": "Lembrar o estado da casa do Senhor em Ageu 1:4.",
@@ -382,20 +382,20 @@
         },
         {
           "id": "b",
-          "text": "Ruínas: a casa de Deus estava destruída"
+          "text": "Casa: a mesma palavra, a casa de Deus"
         },
         {
           "id": "c",
-          "text": "Casa: a mesma palavra, a casa de Deus"
+          "text": "Ruínas: a casa de Deus estava destruída"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enquanto esta casa permanece em ruínas",
       "feedbackCorrect": "Casa aparece nos dois textos: a casa do Senhor em ruínas e a Casa de Deus.",
       "feedbackWrong": {
         "a": "Habitar está só em Ageu 1:4. Procure a palavra que está nos dois textos.",
-        "b": "Ruínas está só em Ageu 1:4. Procure a palavra que está nos dois textos."
+        "c": "Ruínas está só em Ageu 1:4. Procure a palavra que está nos dois textos."
       },
       "hint": "Veja de qual casa cada texto fala.",
       "learningObjective": "Ligar a casa do Senhor em ruínas à Casa de Deus.",
@@ -471,23 +471,23 @@
       "options": [
         {
           "id": "a",
-          "text": "para casa"
+          "text": "por causa"
         },
         {
           "id": "b",
-          "text": "por causa"
+          "text": "para casa"
         },
         {
           "id": "c",
           "text": "cada um"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "A expressão introduz o motivo explicado por Deus.",
       "feedbackWrong": {
-        "a": "Isso indica destino, não o motivo apresentado.",
+        "b": "Isso indica destino, não o motivo apresentado.",
         "c": "Isso indica quem corria para a própria casa."
       },
       "hint": "Procure a expressão que explica o porquê.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa do Senhor seguia deixada de lado"
-        },
-        {
-          "id": "b",
-          "text": "As sementes eram poucas naquele ano"
-        },
-        {
-          "id": "c",
           "text": "Faltavam trabalhadores para a colheita"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O povo plantava em terra de outro povo"
+        },
+        {
+          "id": "c",
+          "text": "A casa do Senhor seguia deixada de lado"
+        },
+        {
+          "id": "d",
+          "text": "As sementes eram poucas naquele ano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "Cada um cuidava da própria casa enquanto a do Senhor seguia abandonada.",
       "feedbackWrong": {
-        "b": "O povo semeava muito, como diz Ageu 1:6.",
-        "c": "O texto não atribui o problema à falta de gente.",
-        "d": "Não há menção a plantar em terra alheia."
+        "a": "O texto não atribui o problema à falta de gente.",
+        "b": "Não há menção a plantar em terra alheia.",
+        "d": "O povo semeava muito, como diz Ageu 1:6."
       },
       "hint": "Ligue o rendimento ao estado da casa do Senhor.",
       "learningObjective": "Relacionar o pouco rendimento à casa deixada de lado.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
-        },
-        {
-          "id": "b",
           "text": "pedras"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "madeira"
+        },
+        {
+          "id": "c",
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tragam madeira e construam a casa",
       "feedbackCorrect": "A ordem é prática: subir, trazer o material e construir.",
       "feedbackWrong": {
-        "a": "O ouro só aparece em Ageu 2:8, como posse de Deus.",
-        "b": "O material nomeado neste versículo é outro."
+        "a": "O material nomeado neste versículo é outro.",
+        "c": "O ouro só aparece em Ageu 2:8, como posse de Deus."
       },
       "hint": "Leia a ordem dada depois de subir ao monte.",
       "learningObjective": "Compreender a ação concreta pedida ao povo.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Parar todo trabalho humano"
-        },
-        {
-          "id": "b",
           "text": "A casa antes de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus antes das próprias coisas"
+        },
+        {
+          "id": "c",
+          "text": "Parar todo trabalho humano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "construam a casa; dela me agradarei e serei glorificado",
       "feedbackCorrect": "Nos dois textos, o que é de Deus vem antes das demais buscas.",
       "feedbackWrong": {
-        "a": "Os dois textos chamam a agir, com a ordem certa.",
-        "b": "Ageu confronta justamente pôr a casa própria antes."
+        "a": "Ageu confronta justamente pôr a casa própria antes.",
+        "c": "Os dois textos chamam a agir, com a ordem certa."
       },
       "hint": "Compare a ordem das buscas nos dois textos.",
       "learningObjective": "Relacionar Ageu 1:8 ao chamado de buscar Deus primeiro.",
@@ -742,23 +742,23 @@
       "options": [
         {
           "id": "a",
-          "text": "não se saciam"
+          "text": "saquitel furado"
         },
         {
           "id": "b",
-          "text": "saquitel furado"
+          "text": "não se saciam"
         },
         {
           "id": "c",
           "text": "ninguém se aquece"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "recebe-o em um saquitel furado",
       "feedbackCorrect": "O salário cai em saco furado: entra, mas não fica nem sustenta.",
       "feedbackWrong": {
-        "a": "Isso fala da bebida que não sacia, não do salário.",
+        "b": "Isso fala da bebida que não sacia, não do salário.",
         "c": "Isso fala da roupa que não aquece, não do salário."
       },
       "hint": "Procure o fim do versículo, sobre quem recebe pagamento.",
@@ -790,11 +790,11 @@
         },
         {
           "id": "c",
-          "text": "Deus abandonou o povo para sempre"
+          "text": "Edificar garante riqueza ao povo"
         },
         {
           "id": "d",
-          "text": "Edificar garante riqueza ao povo"
+          "text": "Deus abandonou o povo para sempre"
         }
       ],
       "correctOptionId": "b",
@@ -803,8 +803,8 @@
       "feedbackCorrect": "Deus confronta a ordem das escolhas e chama o povo a reconsiderar o caminho.",
       "feedbackWrong": {
         "a": "O chamado é de volta a Deus, não compra do seu favor.",
-        "c": "Deus fala e chama; não anuncia abandono definitivo.",
-        "d": "O texto não promete riqueza em troca da reconstrução."
+        "c": "O texto não promete riqueza em troca da reconstrução.",
+        "d": "Deus fala e chama; não anuncia abandono definitivo."
       },
       "hint": "Veja o chamado de Ageu 1:5 sobre os caminhos.",
       "learningObjective": "Escolher a leitura sustentada pelo confronto de Ageu 1.",
@@ -873,11 +873,11 @@
       "options": [
         {
           "id": "a",
-          "text": "muito"
+          "text": "dobro"
         },
         {
           "id": "b",
-          "text": "dobro"
+          "text": "muito"
         },
         {
           "id": "c",
@@ -889,8 +889,8 @@
       "evidenceSpan": "Semeiam muito, mas colhem pouco",
       "feedbackCorrect": "Muito esforço e colheita pequena resumem o retrato do povo.",
       "feedbackWrong": {
-        "a": "Muito é o que semeiam, não o que colhem.",
-        "b": "O texto mostra escassez, não colheita dobrada."
+        "a": "O texto mostra escassez, não colheita dobrada.",
+        "b": "Muito é o que semeiam, não o que colhem."
       },
       "hint": "Compare o semear com o colher na primeira frase.",
       "learningObjective": "Lembrar o contraste central de Ageu 1:6.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa humana basta"
-        },
-        {
-          "id": "b",
           "text": "Construir dispensa confiar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem Deus a obra é vã"
+        },
+        {
+          "id": "c",
+          "text": "A casa humana basta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "construam a casa; dela me agradarei e serei glorificado",
       "feedbackCorrect": "Construir a casa só tem sentido porque é o Senhor quem está nela.",
       "feedbackWrong": {
-        "a": "Os dois textos apontam para Deus, não para a obra sozinha.",
-        "b": "O salmo mostra que edificar sem o Senhor é inútil."
+        "a": "O salmo mostra que edificar sem o Senhor é inútil.",
+        "c": "Os dois textos apontam para Deus, não para a obra sozinha."
       },
       "hint": "Veja quem o salmo põe no centro da construção.",
       "learningObjective": "Ligar a reconstrução à dependência do Senhor.",

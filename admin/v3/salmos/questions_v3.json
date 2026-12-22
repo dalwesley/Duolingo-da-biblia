@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para sempre"
-      },
-      {
-        "id": "b",
         "text": "Teu rosto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "de mim"
+      },
+      {
+        "id": "c",
+        "text": "para sempre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ocultarás de mim o Teu rosto",
     "feedbackCorrect": "Ele sente o rosto de Deus oculto, imagem da falta de resposta visível.",
     "feedbackWrong": {
-      "a": "Isso fala da duração que ele teme, não do que está oculto.",
-      "c": "Isso diz de quem o rosto está oculto, não o que está oculto."
+      "b": "Isso diz de quem o rosto está oculto, não o que está oculto.",
+      "c": "Isso fala da duração que ele teme, não do que está oculto."
     },
     "hint": "Procure o que pertence a Deus na frase.",
     "learningObjective": "Identificar a imagem do rosto oculto.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Tristeza"
-      },
-      {
-        "id": "b",
-        "text": "Orgulho"
-      },
-      {
-        "id": "c",
         "text": "Alegria"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Pressa"
+      },
+      {
+        "id": "c",
+        "text": "Orgulho"
+      },
+      {
+        "id": "d",
+        "text": "Tristeza"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "com tristeza no coração dia após dia",
     "feedbackCorrect": "O lamento nomeia a tristeza diária sem disfarçar a dor.",
     "feedbackWrong": {
-      "b": "O texto fala de tristeza, não de orgulho do coração.",
-      "c": "A alegria só é pedida em outros Salmos; aqui o sentimento é outro.",
-      "d": "O problema é a demora sentida, mas o sentimento nomeado é tristeza."
+      "a": "A alegria só é pedida em outros Salmos; aqui o sentimento é outro.",
+      "b": "O problema é a demora sentida, mas o sentimento nomeado é tristeza.",
+      "c": "O texto fala de tristeza, não de orgulho do coração."
     },
     "hint": "Leia o sentimento citado no meio do versículo.",
     "learningObjective": "Observar o sentimento nomeado no lamento.",
@@ -183,20 +183,20 @@
       },
       {
         "id": "b",
-        "text": "olhos"
+        "text": "inimigos"
       },
       {
         "id": "c",
-        "text": "inimigos"
+        "text": "olhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ilumina os meus olhos",
     "feedbackCorrect": "Ele pede olhos iluminados, imagem de vida e ajuda recebida de Deus.",
     "feedbackWrong": {
       "a": "Caminhos não são citados neste pedido de Salmos 13:3.",
-      "c": "Os inimigos aparecem no versículo seguinte, não neste pedido."
+      "b": "Os inimigos aparecem no versículo seguinte, não neste pedido."
     },
     "hint": "Veja o pedido feito a Deus.",
     "learningObjective": "Lembrar o pedido por luz em Salmos 13:3.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Salmos 13:5 comunica que se liga a este contexto?",
-    "prompt": "O que Salmos 13:5 comunica que se liga a este contexto?",
-    "cue": "O que Salmos 13:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Salmos 13:5 a Isaías 12:2?",
+    "prompt": "Que palavra liga Salmos 13:5 a Isaías 12:2?",
+    "cue": "Que palavra liga Salmos 13:5 a Isaías 12:2?",
     "verseRef": "Salmos 13:5",
     "passageText": "Mas eu confio na tua graça; o meu coração se regozije na tua salvação.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Mas eu confio na tua graça; o meu coração se regozije na tua salvação."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Mesmo sem resposta imediata, o salmista termina confiando na graça de Deus."
+      "ref": "Isaías 12:2",
+      "text": "Eis que Deus é a minha salvação; confiarei nele e não temerei, pois o SENHOR Deus é a minha força e o meu cântico; ele se tornou a minha salvação."
     },
     "options": [
       {
         "id": "a",
-        "text": "Confiança depois do lamento"
+        "text": "Graça: a graça de Deus sustenta quem espera"
       },
       {
         "id": "b",
-        "text": "Vitória do inimigo"
+        "text": "Salvação: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Desistência da oração"
+        "text": "Descanso: o salmista descansa em Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Mas eu confio na tua graça",
-    "feedbackCorrect": "Depois de perguntar e pedir, ele afirma confiar na graça de Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "na tua salvação",
+    "feedbackCorrect": "Salvação aparece nos dois versos: Deus é a salvação de quem confia nele.",
     "feedbackWrong": {
-      "b": "O inimigo é justamente quem ele pede que não vença.",
-      "c": "Ele não desiste: continua falando com Deus até confiar."
+      "a": "Graça está só em Salmos 13:5. Procure a palavra que está nos dois versos.",
+      "c": "Descanso não está nos dois versos. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja como a oração termina.",
-    "learningObjective": "Ligar Salmos 13:5 à confiança após o lamento.",
+    "hint": "Veja o que Deus é para quem confia nele.",
+    "learningObjective": "Ligar a confiança do salmo à salvação que Deus dá.",
     "evidence": [
-      "Salmos 13:5"
-    ]
+      "Salmos 13:5",
+      "Isaías 12:2"
+    ],
+    "link": {
+      "a": [
+        "salvação",
+        "graça",
+        "coração"
+      ],
+      "b": [
+        "salvação",
+        "cântico",
+        "temerei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salvação aparece nos dois versos: o salmista confia no Deus que é a sua salvação."
+    }
   },
   {
     "id": "salmos-cam-salmos-lamento-01-ate-quando-senhor-01",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele agradece por uma resposta já recebida"
-      },
-      {
-        "id": "b",
         "text": "Ele transforma a dor em pedido dirigido a Deus"
       },
       {
+        "id": "b",
+        "text": "Ele agradece por uma resposta já recebida"
+      },
+      {
         "id": "c",
-        "text": "Ele encerra a oração e muda de assunto"
+        "text": "Ele acusa Deus e abandona a conversa"
       },
       {
         "id": "d",
-        "text": "Ele acusa Deus e abandona a conversa"
+        "text": "Ele encerra a oração e muda de assunto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Atenta para mim, ó Senhor, meu Deus",
     "feedbackCorrect": "As perguntas viram pedido: ele chama Deus a olhar para ele.",
     "feedbackWrong": {
-      "a": "O texto não conta resposta recebida; ele ainda está pedindo.",
-      "c": "A oração continua nos versículos seguintes, com o mesmo tema.",
-      "d": "Ele continua falando com Deus, não abandona a conversa."
+      "b": "O texto não conta resposta recebida; ele ainda está pedindo.",
+      "c": "Ele continua falando com Deus, não abandona a conversa.",
+      "d": "A oração continua nos versículos seguintes, com o mesmo tema."
     },
     "hint": "Veja o movimento das perguntas ao pedido.",
     "learningObjective": "Relacionar as perguntas do lamento com o pedido.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "morte"
+        "text": "descanso"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "descanso"
+        "text": "morte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que eu não caia no sono da morte",
     "feedbackCorrect": "O pedido por luz está ligado a permanecer vivo diante de Deus.",
     "feedbackWrong": {
-      "b": "Noite não é citada neste pedido; o perigo nomeado é outro.",
-      "c": "Ele não pede descanso aqui, mas livramento da morte."
+      "a": "Ele não pede descanso aqui, mas livramento da morte.",
+      "b": "Noite não é citada neste pedido; o perigo nomeado é outro."
     },
     "hint": "Veja o perigo citado no fim do versículo.",
     "learningObjective": "Compreender o propósito do pedido por luz.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Esconder a dor de Deus"
-      },
-      {
-        "id": "b",
         "text": "Esperar em Deus na tristeza"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Confiar apenas no inimigo"
+      },
+      {
+        "id": "c",
+        "text": "Esconder a dor de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas eu confio na tua graça",
     "feedbackCorrect": "Nos dois Salmos, a alma triste é chamada a esperar em Deus.",
     "feedbackWrong": {
-      "a": "Os dois Salmos expõem a dor a Deus, não a escondem dele.",
-      "c": "O inimigo é o problema nos Salmos, nunca o apoio da confiança."
+      "b": "O inimigo é o problema nos Salmos, nunca o apoio da confiança.",
+      "c": "Os dois Salmos expõem a dor a Deus, não a escondem dele."
     },
     "hint": "Compare a atitude final dos dois Salmos.",
     "learningObjective": "Relacionar a confiança de Salmos 13 com Salmos 42.",
     "evidence": [
       "Salmos 13:5",
       "Salmos 42:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "confio",
+        "graça",
+        "coração"
+      ],
+      "b": [
+        "Espera",
+        "abatida",
+        "perturbas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Confiar na graça e esperar em Deus são a mesma atitude diante da tristeza."
+    }
   },
   {
     "id": "salmos-pro-salmos-lamento-01-ate-quando-senhor-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tua graça"
+        "text": "meu coração"
       },
       {
         "id": "b",
-        "text": "meu coração"
+        "text": "tua graça"
       },
       {
         "id": "c",
         "text": "tua salvação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "confio na tua graça",
     "feedbackCorrect": "A confiança dele se apoia na graça de Deus, mesmo sem ver a resposta.",
     "feedbackWrong": {
-      "b": "O coração é quem se alegrará; a confiança tem outro apoio.",
+      "a": "O coração é quem se alegrará; a confiança tem outro apoio.",
       "c": "A salvação é motivo de alegria; a confiança é declarada na graça."
     },
     "hint": "Veja o verbo confiar e o que vem depois dele.",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Perguntar a Deus é sempre falta de fé"
+        "text": "Confiar exige fingir que não há sofrimento"
       },
       {
         "id": "b",
@@ -604,7 +639,7 @@
       },
       {
         "id": "c",
-        "text": "Confiar exige fingir que não há sofrimento"
+        "text": "Perguntar a Deus é sempre falta de fé"
       },
       {
         "id": "d",
@@ -616,8 +651,8 @@
     "evidenceSpan": "Mas eu confio na tua graça",
     "feedbackCorrect": "O Salmo inteiro mostra perguntas honestas chegando à confiança na graça.",
     "feedbackWrong": {
-      "a": "Quem pergunta aqui termina confiando, não sem fé.",
-      "c": "A confiança aparece sem negar a tristeza citada antes.",
+      "a": "A confiança aparece sem negar a tristeza citada antes.",
+      "c": "Quem pergunta aqui termina confiando, não sem fé.",
       "d": "A dor é exposta a Deus com palavras claras, não escondida."
     },
     "hint": "Veja o caminho inteiro do Salmo.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
+        "text": "justiça"
       },
       {
         "id": "b",
@@ -694,7 +729,7 @@
       },
       {
         "id": "c",
-        "text": "justiça"
+        "text": "graça"
       }
     ],
     "correctOptionId": "b",
@@ -702,8 +737,8 @@
     "evidenceSpan": "se regozije na tua salvação",
     "feedbackCorrect": "A alegria esperada está na salvação que vem de Deus.",
     "feedbackWrong": {
-      "a": "Graça é onde ele confia; a alegria é ligada a outro termo.",
-      "c": "Justiça não é citada neste versículo final."
+      "a": "Justiça não é citada neste versículo final.",
+      "c": "Graça é onde ele confia; a alegria é ligada a outro termo."
     },
     "hint": "Veja o motivo da alegria no fim.",
     "learningObjective": "Lembrar o termo que carrega a esperança final.",
@@ -734,31 +769,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Silêncio total diante de Deus"
-      },
-      {
-        "id": "b",
         "text": "Alegria apenas sem sofrimento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Alegria em Deus apesar das perdas"
+      },
+      {
+        "id": "c",
+        "text": "Silêncio total diante de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o meu coração se regozije na tua salvação",
     "feedbackCorrect": "Nos dois textos, a alegria em Deus aparece em meio à falta e à dor.",
     "feedbackWrong": {
-      "a": "Os dois textos falam com Deus e sobre ele, não calam diante dele.",
-      "b": "Nos dois casos há sofrimento presente, e ainda assim há alegria em Deus."
+      "a": "Nos dois casos há sofrimento presente, e ainda assim há alegria em Deus.",
+      "c": "Os dois textos falam com Deus e sobre ele, não calam diante dele."
     },
     "hint": "Compare a alegria citada nos dois textos.",
     "learningObjective": "Ligar a confiança de Salmos 13 à alegria de Habacuque.",
     "evidence": [
       "Salmos 13:5",
       "Habacuque 3:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "confio",
+        "graça",
+        "salvação"
+      ],
+      "b": [
+        "alegro",
+        "Contudo",
+        "Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Confiar na graça e alegrar-se no Senhor mesmo na perda: a fé segue firme.",
+      "ask": true
+    }
   },
   {
     "id": "salmos-sem-salmos-lamento-02-criai-em-mim-um-cora-01",
@@ -814,11 +867,11 @@
       },
       {
         "id": "b",
-        "text": "neve"
+        "text": "limpo"
       },
       {
         "id": "c",
-        "text": "limpo"
+        "text": "neve"
       }
     ],
     "correctOptionId": "a",
@@ -826,8 +879,8 @@
     "evidenceSpan": "Purifica-me com hissopo",
     "feedbackCorrect": "A imagem da purificação pedida a Deus usa o hissopo.",
     "feedbackWrong": {
-      "b": "A neve compara o resultado de ser lavado, não o meio citado antes.",
-      "c": "Limpo é o resultado esperado, não com o que ele pede purificação."
+      "b": "Limpo é o resultado esperado, não com o que ele pede purificação.",
+      "c": "A neve compara o resultado de ser lavado, não o meio citado antes."
     },
     "hint": "Procure o meio citado no começo.",
     "learningObjective": "Identificar a imagem da purificação.",
@@ -850,7 +903,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Teu Santo Espírito"
+        "text": "A sua alegria"
       },
       {
         "id": "b",
@@ -858,21 +911,21 @@
       },
       {
         "id": "c",
-        "text": "A sua alegria"
+        "text": "O seu povo"
       },
       {
         "id": "d",
-        "text": "O seu povo"
+        "text": "O Teu Santo Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nem me tires o Teu Santo Espírito",
     "feedbackCorrect": "Ele pede para não perder a presença do Santo Espírito de Deus.",
     "feedbackWrong": {
+      "a": "A alegria ele pede de volta no versículo seguinte.",
       "b": "Os pecados ele pede que sejam apagados, não guardados.",
-      "c": "A alegria ele pede de volta no versículo seguinte.",
-      "d": "O povo não é citado neste pedido de Salmos 51:11."
+      "c": "O povo não é citado neste pedido de Salmos 51:11."
     },
     "hint": "Leia a segunda parte do versículo.",
     "learningObjective": "Observar o pedido pela presença do Espírito.",
@@ -940,23 +993,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pedra"
+        "text": "neve"
       },
       {
         "id": "b",
-        "text": "neve"
+        "text": "pedra"
       },
       {
         "id": "c",
         "text": "água"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mais alvo que a neve",
     "feedbackCorrect": "A comparação mostra limpeza completa: mais alvo que a neve.",
     "feedbackWrong": {
-      "a": "Pedra não aparece nesta comparação de limpeza.",
+      "b": "Pedra não aparece nesta comparação de limpeza.",
       "c": "Água não é a comparação usada no fim do versículo."
     },
     "hint": "Veja a comparação no fim do versículo.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Salmos 51:10 comunica que se liga a este contexto?",
-    "prompt": "O que Salmos 51:10 comunica que se liga a este contexto?",
-    "cue": "O que Salmos 51:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Salmos 51:10 a Jeremias 31:33?",
+    "prompt": "Que palavra liga Salmos 51:10 a Jeremias 31:33?",
+    "cue": "Que palavra liga Salmos 51:10 a Jeremias 31:33?",
     "verseRef": "Salmos 51:10",
     "passageText": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quem se arrepende pede a Deus não só perdão, mas um coração renovado."
+      "ref": "Jeremias 31:33",
+      "text": "Mas este é o pacto que firmarei com a casa de Israel depois daqueles dias, diz o Senhor: na mente, imprimirei as minhas leis e também as inscreverei no coração; serei o seu Deus, e eles serão o meu povo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Perdão sem nenhuma mudança"
+        "text": "Povo: Deus chama um povo para si"
       },
       {
         "id": "b",
-        "text": "Esforço humano sozinho"
+        "text": "Coração: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Coração criado por Deus"
+        "text": "Espírito: o espírito renovado do salmista"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Cria em mim, ó Deus, um coração puro",
-    "feedbackCorrect": "O contexto resume o pedido: um coração criado pelo próprio Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "um coração puro",
+    "feedbackCorrect": "Coração aparece nos dois versos: Deus escreve e renova o coração do seu povo.",
     "feedbackWrong": {
-      "a": "O pedido inclui mudança por dentro, não só perdão declarado.",
-      "b": "Quem cria o coração é Deus, a quem o pedido é dirigido."
+      "a": "Povo está só em Jeremias 31:33. Procure a palavra que está nos dois versos.",
+      "c": "Espírito está só em Salmos 51:10. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a quem o pedido é feito.",
-    "learningObjective": "Ligar Salmos 51:10 ao coração criado por Deus.",
+    "hint": "Veja onde Deus escreve a sua lei.",
+    "learningObjective": "Ligar o coração que Deus renova ao pacto anunciado por Jeremias.",
     "evidence": [
-      "Salmos 51:10"
-    ]
+      "Salmos 51:10",
+      "Jeremias 31:33"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "espírito inabalável",
+        "renova"
+      ],
+      "b": [
+        "coração",
+        "imprimirei",
+        "povo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Coração aparece nos dois versos: Deus escreve e renova o coração de quem é dele."
+    }
   },
   {
     "id": "salmos-cam-salmos-lamento-02-criai-em-mim-um-cora-01",
@@ -1063,23 +1134,23 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressores"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "transgressores"
       },
       {
         "id": "c",
         "text": "pecadores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, ensinarei",
     "feedbackCorrect": "Essa palavra liga a renovação recebida ao ensino que virá depois.",
     "feedbackWrong": {
-      "a": "Esses são quem será ensinado, não a marca do passo seguinte.",
+      "b": "Esses são quem será ensinado, não a marca do passo seguinte.",
       "c": "Esses são quem se converterá, no fim do versículo."
     },
     "hint": "Procure a palavra que liga o pedido ao que vem depois.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Outros se convertem sem nenhuma relação com Deus"
-      },
-      {
-        "id": "b",
-        "text": "Ele ensinará outros antes de ser restaurado"
-      },
-      {
-        "id": "c",
         "text": "A alegria restaurada dispensa ensinar alguém"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Restaurado, ele passa a ensinar outros"
+      },
+      {
+        "id": "c",
+        "text": "Ele ensinará outros antes de ser restaurado"
+      },
+      {
+        "id": "d",
+        "text": "Outros se convertem sem nenhuma relação com Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Então, ensinarei aos transgressores os teus caminhos",
     "feedbackCorrect": "O ensino aparece como fruto seguinte da alegria e renovação pedidas.",
     "feedbackWrong": {
-      "a": "Ele ensinará os caminhos de Deus; a conversão é a ele.",
-      "b": "O Então mostra ensino depois do pedido de restauração.",
-      "c": "A alegria pedida leva ao ensino, não o dispensa."
+      "a": "A alegria pedida leva ao ensino, não o dispensa.",
+      "c": "O Então mostra ensino depois do pedido de restauração.",
+      "d": "Ele ensinará os caminhos de Deus; a conversão é a ele."
     },
     "hint": "Veja a ordem entre os dois versículos.",
     "learningObjective": "Relacionar restauração e ensino em Salmos 51.",
@@ -1241,31 +1312,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Perdão sem coração novo"
-      },
-      {
-        "id": "b",
         "text": "Deus dá coração novo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Coração feito pelo homem"
+      },
+      {
+        "id": "c",
+        "text": "Perdão sem coração novo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "um coração puro",
     "feedbackCorrect": "O pedido do Salmo e a promessa de Ezequiel falam de coração dado por Deus.",
     "feedbackWrong": {
-      "a": "Os dois textos ligam o perdão a um coração transformado.",
-      "c": "Nos dois textos, quem dá o coração novo é Deus."
+      "b": "Nos dois textos, quem dá o coração novo é Deus.",
+      "c": "Os dois textos ligam o perdão a um coração transformado."
     },
     "hint": "Compare quem age sobre o coração.",
     "learningObjective": "Relacionar o coração de Salmos 51 com Ezequiel 36.",
     "evidence": [
       "Salmos 51:10",
       "Ezequiel 36:26"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Cria em mim",
+        "renova",
+        "inabalável"
+      ],
+      "b": [
+        "darei",
+        "pedra",
+        "tirarei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Criar um coração novo no salmo é o que Deus promete dar em Ezequiel."
+    }
   },
   {
     "id": "salmos-pro-salmos-lamento-02-criai-em-mim-um-cora-01",
@@ -1357,28 +1445,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A renovação é apenas uma aparência externa"
+        "text": "Deus é quem cria o coração puro nele"
       },
       {
         "id": "b",
-        "text": "Um espírito firme nasce só do esforço humano"
+        "text": "A renovação é apenas uma aparência externa"
       },
       {
         "id": "c",
-        "text": "Deus é quem cria o coração puro nele"
+        "text": "Um espírito firme nasce só do esforço humano"
       },
       {
         "id": "d",
         "text": "O salmista cria sozinho o próprio coração puro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cria em mim, ó Deus, um coração puro",
     "feedbackCorrect": "O pedido é feito a Deus porque é ele quem cria e renova por dentro.",
     "feedbackWrong": {
-      "a": "O texto fala de coração e espírito por dentro, não de aparência.",
-      "b": "O espírito renovado também é pedido a Deus no mesmo versículo.",
+      "b": "O texto fala de coração e espírito por dentro, não de aparência.",
+      "c": "O espírito renovado também é pedido a Deus no mesmo versículo.",
       "d": "O verbo é um pedido a Deus, não uma obra do salmista."
     },
     "hint": "Veja a quem o pedido é dirigido.",
@@ -1452,20 +1540,20 @@
       },
       {
         "id": "b",
-        "text": "puro"
+        "text": "duro"
       },
       {
         "id": "c",
-        "text": "duro"
+        "text": "puro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "um coração puro",
     "feedbackCorrect": "O termo resume a renovação pedida: um coração limpo diante de Deus.",
     "feedbackWrong": {
       "a": "Oculto descreve o rosto em Salmos 13:1, não este coração.",
-      "c": "Coração duro é o contrário do que o salmista pede aqui."
+      "b": "Coração duro é o contrário do que o salmista pede aqui."
     },
     "hint": "Veja o adjetivo ligado ao coração.",
     "learningObjective": "Lembrar o termo central da renovação.",
@@ -1520,7 +1608,25 @@
     "evidence": [
       "Salmos 51:9",
       "Salmos 32:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "apaga",
+        "rosto",
+        "Esconde"
+      ],
+      "b": [
+        "perdoada",
+        "Bem-aventurado",
+        "transgressão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Pedir que Deus apague o pecado e ser perdoado: quem é perdoado é feliz.",
+      "ask": true
+    }
   },
   {
     "id": "salmos-sem-salmos-lamento-03-desafio-orar-os-salm-01",
@@ -1576,20 +1682,20 @@
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "tristeza"
       },
       {
         "id": "c",
-        "text": "tristeza"
+        "text": "coração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com tristeza no coração",
     "feedbackCorrect": "O lamento nomeia a tristeza diária sem disfarçar a dor.",
     "feedbackWrong": {
       "a": "O inimigo é citado depois, como ameaça ao redor dele.",
-      "b": "Coração é onde o sentimento está, não o sentimento citado."
+      "c": "Coração é onde o sentimento está, não o sentimento citado."
     },
     "hint": "Procure o sentimento nomeado.",
     "learningObjective": "Identificar o sentimento do lamento.",
@@ -1612,29 +1718,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os seus pecados"
-      },
-      {
-        "id": "b",
-        "text": "A sua tristeza"
-      },
-      {
-        "id": "c",
         "text": "Os seus inimigos"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O Teu Santo Espírito"
+      },
+      {
+        "id": "c",
+        "text": "Os seus pecados"
+      },
+      {
+        "id": "d",
+        "text": "A sua tristeza"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nem me tires o Teu Santo Espírito",
     "feedbackCorrect": "Ele pede para não perder a presença do Santo Espírito de Deus.",
     "feedbackWrong": {
-      "a": "Os pecados ele pede que sejam apagados em Salmos 51:9.",
-      "b": "A tristeza é de Salmos 13:2, não deste pedido.",
-      "c": "Inimigos aparecem em Salmos 13, não neste versículo."
+      "a": "Inimigos aparecem em Salmos 13, não neste versículo.",
+      "c": "Os pecados ele pede que sejam apagados em Salmos 51:9.",
+      "d": "A tristeza é de Salmos 13:2, não deste pedido."
     },
     "hint": "Leia a segunda parte do versículo.",
     "learningObjective": "Observar o pedido pela presença do Espírito.",
@@ -1702,24 +1808,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sempre"
+        "text": "graça"
       },
       {
         "id": "b",
-        "text": "noite"
+        "text": "sempre"
       },
       {
         "id": "c",
-        "text": "graça"
+        "text": "noite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Esquecer-te-ás de mim para sempre",
     "feedbackCorrect": "O temor dele é ser esquecido para sempre por Deus.",
     "feedbackWrong": {
-      "b": "Noite não é citada neste temor de Salmos 13:1.",
-      "c": "Graça é a confiança do fim do Salmo, não este temor."
+      "a": "Graça é a confiança do fim do Salmo, não este temor.",
+      "c": "Noite não é citada neste temor de Salmos 13:1."
     },
     "hint": "Veja a duração citada na pergunta.",
     "learningObjective": "Lembrar o temor expresso no lamento.",
@@ -1750,7 +1856,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Da oração ao silêncio"
+        "text": "Do lamento à confiança"
       },
       {
         "id": "b",
@@ -1758,21 +1864,38 @@
       },
       {
         "id": "c",
-        "text": "Do lamento à confiança"
+        "text": "Da oração ao silêncio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas eu confio na tua graça",
     "feedbackCorrect": "O Salmo caminha das perguntas honestas à confiança na graça.",
     "feedbackWrong": {
-      "a": "Ele continua falando com Deus até o fim do Salmo.",
-      "b": "O caminho é o contrário: do desespero sentido à confiança."
+      "b": "O caminho é o contrário: do desespero sentido à confiança.",
+      "c": "Ele continua falando com Deus até o fim do Salmo."
     },
     "hint": "Veja como a oração termina.",
     "learningObjective": "Ligar Salmos 13:5 ao caminho do lamento à confiança.",
     "evidence": [
       "Salmos 13:5"
+    ],
+    "pairs": [
+      {
+        "left": "Graça",
+        "right": "Auxílio em tempo oportuno",
+        "ref": "Hebreus 4:16"
+      },
+      {
+        "left": "Coração",
+        "right": "Troca a pedra por carne",
+        "ref": "Ezequiel 36:26"
+      },
+      {
+        "left": "Pastor",
+        "right": "Leva os cordeirinhos no colo",
+        "ref": "Isaías 40:11"
+      }
     ]
   },
   {
@@ -1909,7 +2032,7 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressores"
+        "text": "Então"
       },
       {
         "id": "b",
@@ -1917,16 +2040,16 @@
       },
       {
         "id": "c",
-        "text": "Então"
+        "text": "transgressores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, ensinarei",
     "feedbackCorrect": "Essa palavra liga a renovação pedida ao ensino que virá depois.",
     "feedbackWrong": {
-      "a": "Esses são quem será ensinado, não a marca do passo seguinte.",
-      "b": "Esses são os caminhos de Deus ensinados, citados depois."
+      "b": "Esses são os caminhos de Deus ensinados, citados depois.",
+      "c": "Esses são quem será ensinado, não a marca do passo seguinte."
     },
     "hint": "Procure a palavra que liga o pedido ao que vem depois.",
     "learningObjective": "Reconhecer o marcador de resultado em Salmos 51:13.",
@@ -1949,7 +2072,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A alegria restaurada dispensa ensinar alguém"
+        "text": "Renovado, ele passa a ensinar outros"
       },
       {
         "id": "b",
@@ -1957,21 +2080,21 @@
       },
       {
         "id": "c",
-        "text": "Renovado, ele passa a ensinar outros"
+        "text": "Outros se convertem longe dos caminhos de Deus"
       },
       {
         "id": "d",
-        "text": "Outros se convertem longe dos caminhos de Deus"
+        "text": "A alegria restaurada dispensa ensinar alguém"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, ensinarei aos transgressores os teus caminhos",
     "feedbackCorrect": "O ensino aparece como fruto seguinte da renovação e da alegria pedidas.",
     "feedbackWrong": {
-      "a": "A alegria pedida leva ao ensino, não o dispensa.",
       "b": "O Então mostra o ensino depois do pedido de restauração.",
-      "d": "Ele ensinará justamente os caminhos de Deus a outros."
+      "c": "Ele ensinará justamente os caminhos de Deus a outros.",
+      "d": "A alegria pedida leva ao ensino, não o dispensa."
     },
     "hint": "Veja a ordem entre restauração e ensino.",
     "learningObjective": "Relacionar renovação e ensino neste desafio.",
@@ -2040,24 +2163,24 @@
     "options": [
       {
         "id": "a",
-        "text": "inabalável"
+        "text": "puro"
       },
       {
         "id": "b",
-        "text": "voluntário"
+        "text": "inabalável"
       },
       {
         "id": "c",
-        "text": "puro"
+        "text": "voluntário"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sustenta-me com um espírito voluntário",
     "feedbackCorrect": "Ele pede um espírito disposto, sustentado pelo próprio Deus.",
     "feedbackWrong": {
-      "a": "Inabalável é o espírito de Salmos 51:10, não o deste pedido.",
-      "c": "Puro descreve o coração de Salmos 51:10, não este espírito."
+      "a": "Puro descreve o coração de Salmos 51:10, não este espírito.",
+      "b": "Inabalável é o espírito de Salmos 51:10, não o deste pedido."
     },
     "hint": "Veja o adjetivo do fim do versículo.",
     "learningObjective": "Compreender o pedido por um espírito disposto.",
@@ -2112,6 +2235,23 @@
     "evidence": [
       "Salmos 51:10",
       "Ezequiel 36:26"
+    ],
+    "pairs": [
+      {
+        "left": "Salvação",
+        "right": "Exulta no Deus que liberta",
+        "ref": "Habacuque 3:18"
+      },
+      {
+        "left": "Ímpios",
+        "right": "Caminho que perece",
+        "ref": "Salmos 1:6"
+      },
+      {
+        "left": "Iniquidades",
+        "right": "Apagadas pelo Senhor",
+        "ref": "Salmos 51:9"
+      }
     ]
   },
   {
@@ -2129,24 +2269,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coração"
-      },
-      {
-        "id": "b",
         "text": "graça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Mas"
+      },
+      {
+        "id": "c",
+        "text": "coração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas eu confio na tua graça",
     "feedbackCorrect": "Essa palavra abre a virada: depois da dor, ele afirma sua confiança.",
     "feedbackWrong": {
-      "a": "Essa palavra fala de quem se alegrará, citada depois.",
-      "b": "Essa palavra diz o apoio da confiança, não marca a virada."
+      "a": "Essa palavra diz o apoio da confiança, não marca a virada.",
+      "c": "Essa palavra fala de quem se alegrará, citada depois."
     },
     "hint": "Procure a palavra que muda o tom da oração.",
     "learningObjective": "Reconhecer o marcador de contraste neste desafio.",
@@ -2253,20 +2393,20 @@
       },
       {
         "id": "b",
-        "text": "coração puro"
+        "text": "Cria em mim"
       },
       {
         "id": "c",
-        "text": "Cria em mim"
+        "text": "coração puro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Cria em mim, ó Deus",
     "feedbackCorrect": "O pedido coloca Deus como quem cria o coração novo no salmista.",
     "feedbackWrong": {
       "a": "Isso diz onde a renovação acontece, citada na segunda parte.",
-      "b": "Isso é o que será criado, não a ação pedida a Deus."
+      "c": "Isso é o que será criado, não a ação pedida a Deus."
     },
     "hint": "Procure o verbo dirigido a Deus.",
     "learningObjective": "Sustentar com o texto que Deus cria o coração novo.",
@@ -2289,29 +2429,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar exige negar qualquer sofrimento"
+        "text": "A renovação depende só do esforço humano"
       },
       {
         "id": "b",
-        "text": "Orar é esconder de Deus dor e culpa"
-      },
-      {
-        "id": "c",
         "text": "Deus ouve lamento e renova o coração"
       },
       {
+        "id": "c",
+        "text": "Orar é esconder de Deus dor e culpa"
+      },
+      {
         "id": "d",
-        "text": "A renovação depende só do esforço humano"
+        "text": "Confiar exige negar qualquer sofrimento"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas eu confio na tua graça",
     "feedbackCorrect": "Um Salmo leva a dor a Deus; o outro leva a culpa e pede coração novo.",
     "feedbackWrong": {
-      "a": "Salmos 13 confia sem negar a tristeza citada antes.",
-      "b": "Os dois Salmos expõem dor e culpa a Deus com palavras claras.",
-      "d": "Salmos 51 pede que Deus crie o coração, não o esforço sozinho."
+      "a": "Salmos 51 pede que Deus crie o coração, não o esforço sozinho.",
+      "c": "Os dois Salmos expõem dor e culpa a Deus com palavras claras.",
+      "d": "Salmos 13 confia sem negar a tristeza citada antes."
     },
     "hint": "Junte o tema das duas orações.",
     "learningObjective": "Escolher a interpretação conjunta dos dois Salmos.",
@@ -2454,6 +2594,28 @@
     "evidence": [
       "Salmos 13:5",
       "Habacuque 3:18"
+    ],
+    "pairs": [
+      {
+        "left": "Lei",
+        "right": "Meditar de dia e de noite",
+        "ref": "Salmos 1:2"
+      },
+      {
+        "left": "Alma",
+        "right": "Espera em Deus e o louvará",
+        "ref": "Salmos 42:11"
+      },
+      {
+        "left": "Pastor",
+        "right": "Nada lhe falta",
+        "ref": "Salmos 23:1"
+      },
+      {
+        "left": "Coração",
+        "right": "Deus cria em mim pureza",
+        "ref": "Salmos 51:10"
+      }
     ]
   },
   {
@@ -2471,7 +2633,7 @@
     "options": [
       {
         "id": "a",
-        "text": "me tires"
+        "text": "Tua presença"
       },
       {
         "id": "b",
@@ -2479,7 +2641,7 @@
       },
       {
         "id": "c",
-        "text": "Tua presença"
+        "text": "me tires"
       }
     ],
     "correctOptionId": "b",
@@ -2487,8 +2649,8 @@
     "evidenceSpan": "nem me tires o Teu Santo Espírito",
     "feedbackCorrect": "Ele pede para não perder o Santo Espírito, a presença de Deus com ele.",
     "feedbackWrong": {
-      "a": "Isso faz parte do pedido, mas não nomeia quem ele pede não perder.",
-      "c": "Da presença ele pede para não ser afastado; o tirar é dito do Espírito."
+      "a": "Da presença ele pede para não ser afastado; o tirar é dito do Espírito.",
+      "c": "Isso faz parte do pedido, mas não nomeia quem ele pede não perder."
     },
     "hint": "Veja o objeto do verbo tirar.",
     "learningObjective": "Sustentar com o texto o pedido pela presença do Espírito.",
@@ -2590,7 +2752,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pecadores"
+        "text": "ímpios"
       },
       {
         "id": "b",
@@ -2598,16 +2760,16 @@
       },
       {
         "id": "c",
-        "text": "ímpios"
+        "text": "pecadores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "conselho dos ímpios",
     "feedbackCorrect": "O primeiro grupo citado é o dos ímpios, cujo conselho ele recusa.",
     "feedbackWrong": {
-      "a": "Os pecadores aparecem no caminho em que ele não se detém.",
-      "b": "Os escarnecedores aparecem na roda em que ele não se assenta."
+      "b": "Os escarnecedores aparecem na roda em que ele não se assenta.",
+      "c": "Os pecadores aparecem no caminho em que ele não se detém."
     },
     "hint": "Veja de quem é o conselho no versículo.",
     "learningObjective": "Identificar quem o bem-aventurado não ouve.",
@@ -2630,28 +2792,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Na roda dos escarnecedores"
+        "text": "Na casa do Senhor"
       },
       {
         "id": "b",
-        "text": "Junto às águas de descanso"
+        "text": "Na roda dos escarnecedores"
       },
       {
         "id": "c",
-        "text": "Na casa do Senhor"
+        "text": "Junto às águas de descanso"
       },
       {
         "id": "d",
         "text": "Nos pastos verdejantes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nem se assenta na roda dos escarnecedores",
     "feedbackCorrect": "O texto diz que ele não se assenta na roda dos escarnecedores.",
     "feedbackWrong": {
-      "b": "As águas de descanso estão em Salmos 23:2, não neste versículo.",
-      "c": "A casa do Senhor aparece em Salmos 23:6.",
+      "a": "A casa do Senhor aparece em Salmos 23:6.",
+      "c": "As águas de descanso estão em Salmos 23:2, não neste versículo.",
       "d": "Os pastos verdejantes estão em Salmos 23:2."
     },
     "hint": "Leia a última parte do versículo.",
@@ -2752,9 +2914,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Salmos 1:2 comunica que se liga a este contexto?",
-    "prompt": "O que Salmos 1:2 comunica que se liga a este contexto?",
-    "cue": "O que Salmos 1:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Salmos 1:2 a Salmos 119:97?",
+    "prompt": "Que palavra liga Salmos 1:2 a Salmos 119:97?",
+    "cue": "Que palavra liga Salmos 1:2 a Salmos 119:97?",
     "verseRef": "Salmos 1:2",
     "passageText": "Antes, o seu prazer está na lei do Senhor, e na sua lei medita de dia e de noite.",
     "passageA": {
@@ -2762,36 +2924,54 @@
       "text": "Antes, o seu prazer está na lei do Senhor, e na sua lei medita de dia e de noite."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O bem-aventurado encontra alegria na palavra de Deus e pensa nela sempre."
+      "ref": "Salmos 119:97",
+      "text": "Quanto amo a tua lei! É a minha meditação todos os dias!"
     },
     "options": [
       {
         "id": "a",
-        "text": "Prazer constante na lei"
+        "text": "Lei: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Conselho dos ímpios"
+        "text": "Amor: quem ama a palavra de Deus"
       },
       {
         "id": "c",
-        "text": "Fuga de toda leitura"
+        "text": "Noite: o salmista medita de dia e de noite"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "o seu prazer está na lei do Senhor",
-    "feedbackCorrect": "O contexto resume o versículo: alegria na lei e pensamento constante nela.",
+    "evidenceSpan": "na lei do Senhor",
+    "feedbackCorrect": "Lei aparece nos dois versos: o salmista ama a lei de Deus e medita nela.",
     "feedbackWrong": {
-      "b": "O conselho dos ímpios é o que ele evita, em Salmos 1:1.",
-      "c": "Ele não foge da leitura; ele medita na lei sempre."
+      "b": "Amor não está nos dois versos. Procure a palavra que está nos dois versos.",
+      "c": "Noite está só em Salmos 1:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que ocupa o coração dele.",
-    "learningObjective": "Ligar Salmos 1:2 ao prazer constante na lei.",
+    "hint": "Veja o que o salmista ama e medita.",
+    "learningObjective": "Ligar o prazer na lei de Deus ao amor que o salmo 119 expressa.",
     "evidence": [
-      "Salmos 1:2"
-    ]
+      "Salmos 1:2",
+      "Salmos 119:97"
+    ],
+    "link": {
+      "a": [
+        "lei",
+        "Senhor",
+        "noite"
+      ],
+      "b": [
+        "lei",
+        "amo",
+        "meditação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Lei aparece nos dois versos: o salmista ama a lei de Deus e medita nela."
+    }
   },
   {
     "id": "salmos-cam-salmos-louvor-01-bem-aventurado-o-hom-01",
@@ -2883,29 +3063,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra onde ele busca direção em vez de maus conselhos"
-      },
-      {
-        "id": "b",
         "text": "Explica que refletir dispensa obedecer à lei"
       },
       {
+        "id": "b",
+        "text": "Mostra que ele aceita qualquer conselho recebido"
+      },
+      {
         "id": "c",
-        "text": "Afirma que a lei serve apenas para a noite"
+        "text": "Mostra onde ele busca direção em vez de maus conselhos"
       },
       {
         "id": "d",
-        "text": "Mostra que ele aceita qualquer conselho recebido"
+        "text": "Afirma que a lei serve apenas para a noite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Antes, o seu prazer está na lei do Senhor",
     "feedbackCorrect": "Ao mau conselho recusado, o texto opõe o prazer na lei do Senhor.",
     "feedbackWrong": {
-      "b": "Pensar na lei de forma contínua é caminho de obediência, não dispensa dela.",
-      "c": "A reflexão é de dia e de noite, não só em um período.",
-      "d": "Ele recusa o conselho dos ímpios; não aceita qualquer direção."
+      "a": "Pensar na lei de forma contínua é caminho de obediência, não dispensa dela.",
+      "b": "Ele recusa o conselho dos ímpios; não aceita qualquer direção.",
+      "d": "A reflexão é de dia e de noite, não só em um período."
     },
     "hint": "Pense no contraste entre os dois versículos.",
     "learningObjective": "Relacionar a recusa de Salmos 1:1 com o prazer de Salmos 1:2.",
@@ -2973,7 +3153,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ignora"
+        "text": "esquece"
       },
       {
         "id": "b",
@@ -2981,7 +3161,7 @@
       },
       {
         "id": "c",
-        "text": "esquece"
+        "text": "ignora"
       }
     ],
     "correctOptionId": "b",
@@ -2989,8 +3169,8 @@
     "evidenceSpan": "na sua lei medita de dia e de noite",
     "feedbackCorrect": "Ele não apenas lê: ele pensa na lei de forma contínua.",
     "feedbackWrong": {
-      "a": "O texto mostra atenção constante à lei, não descuido com ela.",
-      "c": "O hábito descrito é o oposto de esquecer a lei."
+      "a": "O hábito descrito é o oposto de esquecer a lei.",
+      "c": "O texto mostra atenção constante à lei, não descuido com ela."
     },
     "hint": "Veja a ação repetida no fim do versículo.",
     "learningObjective": "Compreender a meditação contínua na lei.",
@@ -3021,7 +3201,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugir da lei"
+        "text": "Meditar dia e noite"
       },
       {
         "id": "b",
@@ -3029,23 +3209,40 @@
       },
       {
         "id": "c",
-        "text": "Meditar dia e noite"
+        "text": "Fugir da lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "medita de dia e de noite",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus ocupa o pensamento dia e noite.",
     "feedbackWrong": {
-      "a": "Os dois textos aproximam o leitor da lei, não o afastam dela.",
-      "b": "Ouvir escarnecedores é o que Salmos 1:1 manda evitar."
+      "b": "Ouvir escarnecedores é o que Salmos 1:1 manda evitar.",
+      "c": "Os dois textos aproximam o leitor da lei, não o afastam dela."
     },
     "hint": "Compare o hábito citado nos dois textos.",
     "learningObjective": "Relacionar Salmos 1:2 com Josué 1:8.",
     "evidence": [
       "Salmos 1:2",
       "Josué 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "medita",
+        "prazer",
+        "lei do Senhor"
+      ],
+      "b": [
+        "Não se afaste",
+        "prosperar",
+        "bem-sucedido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Não deixar a lei sair da boca é o mesmo que meditar nela dia e noite."
+    }
   },
   {
     "id": "salmos-pro-salmos-louvor-01-bem-aventurado-o-hom-01",
@@ -3097,23 +3294,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tu estás comigo"
+        "text": "sombra da morte"
       },
       {
         "id": "b",
-        "text": "sombra da morte"
+        "text": "tu estás comigo"
       },
       {
         "id": "c",
         "text": "mal nenhum"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tu estás comigo",
     "feedbackCorrect": "A presença do Senhor com ele é o centro da confiança no vale.",
     "feedbackWrong": {
-      "b": "Isso descreve o cenário difícil, não a presença do Senhor.",
+      "a": "Isso descreve o cenário difícil, não a presença do Senhor.",
       "c": "Isso diz o que ele não teme; a presença vem na explicação seguinte."
     },
     "hint": "Procure a frase que fala de companhia.",
@@ -3137,11 +3334,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A felicidade vem de ouvir todos os conselhos igualmente"
+        "text": "A felicidade dispensa qualquer direção para a vida"
       },
       {
         "id": "b",
-        "text": "A felicidade está em viver guiado pela palavra de Deus"
+        "text": "A felicidade vem de ouvir todos os conselhos igualmente"
       },
       {
         "id": "c",
@@ -3149,17 +3346,17 @@
       },
       {
         "id": "d",
-        "text": "A felicidade dispensa qualquer direção para a vida"
+        "text": "A felicidade está em viver guiado pela palavra de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Antes, o seu prazer está na lei do Senhor",
     "feedbackCorrect": "A felicidade é ligada a recusar maus conselhos e amar a lei de Deus.",
     "feedbackWrong": {
-      "a": "O texto manda não andar conforme o conselho dos ímpios.",
-      "c": "É justamente na lei do Senhor que está o prazer dele.",
-      "d": "O bem-aventurado tem uma direção clara: a lei do Senhor."
+      "a": "O bem-aventurado tem uma direção clara: a lei do Senhor.",
+      "b": "O texto manda não andar conforme o conselho dos ímpios.",
+      "c": "É justamente na lei do Senhor que está o prazer dele."
     },
     "hint": "Compare cada opção com os dois versículos.",
     "learningObjective": "Escolher a interpretação que Salmos 1 sustenta sobre a felicidade.",
@@ -3276,31 +3473,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Felicidade de quem confia"
-      },
-      {
-        "id": "b",
         "text": "Medo de toda companhia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Prazer nos maus conselhos"
+      },
+      {
+        "id": "c",
+        "text": "Felicidade de quem confia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Bem-aventurado o homem",
     "feedbackCorrect": "Os dois textos chamam de feliz quem vive voltado para Deus.",
     "feedbackWrong": {
-      "b": "O texto recusa más companhias, não toda companhia.",
-      "c": "Salmos 1:1 recusa os maus conselhos, não tem prazer neles."
+      "a": "O texto recusa más companhias, não toda companhia.",
+      "b": "Salmos 1:1 recusa os maus conselhos, não tem prazer neles."
     },
     "hint": "Compare como os dois textos chamam esse homem.",
     "learningObjective": "Ligar Salmos 1:1 à felicidade de quem confia em Deus.",
     "evidence": [
       "Salmos 1:1",
       "Jeremias 17:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "conselho dos ímpios",
+        "Bem-aventurado",
+        "assenta"
+      ],
+      "b": [
+        "confia",
+        "esperança",
+        "SENHOR"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Seguir o conselho dos ímpios ou confiar no SENHOR são caminhos opostos, e só o segundo abençoa.",
+      "ask": true
+    }
   },
   {
     "id": "salmos-sem-salmos-louvor-02-o-senhor-e-o-meu-pas-01",
@@ -3356,20 +3571,20 @@
       },
       {
         "id": "b",
-        "text": "meu pastor"
+        "text": "faltará"
       },
       {
         "id": "c",
-        "text": "faltará"
+        "text": "meu pastor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "O salmista chama o Senhor de seu pastor logo na abertura.",
     "feedbackWrong": {
       "a": "Essa palavra fala do que não faltará, não do título do Senhor.",
-      "c": "Essa palavra fala do suprimento, não de quem o Senhor é."
+      "b": "Essa palavra fala do suprimento, não de quem o Senhor é."
     },
     "hint": "Procure como ele chama o Senhor.",
     "learningObjective": "Identificar o Senhor como pastor.",
@@ -3396,7 +3611,7 @@
       },
       {
         "id": "b",
-        "text": "Do vale da sombra"
+        "text": "Do sono da morte"
       },
       {
         "id": "c",
@@ -3404,7 +3619,7 @@
       },
       {
         "id": "d",
-        "text": "Do sono da morte"
+        "text": "Do vale da sombra"
       }
     ],
     "correctOptionId": "a",
@@ -3412,9 +3627,9 @@
     "evidenceSpan": "leva-me para junto das águas de descanso",
     "feedbackCorrect": "Depois dos pastos, o texto fala das águas de descanso.",
     "feedbackWrong": {
-      "b": "O vale aparece em Salmos 23:4, em outro momento do Salmo.",
+      "b": "Essa expressão é de Salmos 13:3, não deste Salmo.",
       "c": "Essa imagem é de Salmos 1:1, não deste versículo.",
-      "d": "Essa expressão é de Salmos 13:3, não deste Salmo."
+      "d": "O vale aparece em Salmos 23:4, em outro momento do Salmo."
     },
     "hint": "Leia a segunda parte do versículo.",
     "learningObjective": "Observar para onde o pastor conduz.",
@@ -3482,24 +3697,24 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
-      },
-      {
-        "id": "b",
         "text": "descanso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "morte"
+      },
+      {
+        "id": "c",
+        "text": "justiça"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "águas de descanso",
     "feedbackCorrect": "As águas são de descanso: o pastor conduz a um lugar de repouso.",
     "feedbackWrong": {
-      "a": "Justiça aparece nas veredas de Salmos 23:3, não nas águas.",
-      "c": "Morte aparece no vale de Salmos 23:4, não nas águas."
+      "b": "Morte aparece no vale de Salmos 23:4, não nas águas.",
+      "c": "Justiça aparece nas veredas de Salmos 23:3, não nas águas."
     },
     "hint": "Veja o nome dado às águas.",
     "learningObjective": "Lembrar o descanso oferecido pelo pastor.",
@@ -3514,9 +3729,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Salmos 23:1 comunica que se liga a este contexto?",
-    "prompt": "O que Salmos 23:1 comunica que se liga a este contexto?",
-    "cue": "O que Salmos 23:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Salmos 23:1 a Isaías 40:11?",
+    "prompt": "Que palavra liga Salmos 23:1 a Isaías 40:11?",
+    "cue": "Que palavra liga Salmos 23:1 a Isaías 40:11?",
     "verseRef": "Salmos 23:1",
     "passageText": "O Senhor é o meu pastor; nada me faltará.",
     "passageA": {
@@ -3524,36 +3739,54 @@
       "text": "O Senhor é o meu pastor; nada me faltará."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Senhor cuida de quem ele guia, como um pastor cuida das ovelhas."
+      "ref": "Isaías 40:11",
+      "text": "Como pastor, ele apascentará seu rebanho; recolherá os cordeirinhos em seus braços e os levará no seio; guiará com mansidão as ovelhas que amamentam."
     },
     "options": [
       {
         "id": "a",
-        "text": "Caminho sem guia"
+        "text": "Pastor: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus cuida e supre"
+        "text": "Rebanho: Deus junta o rebanho no colo"
       },
       {
         "id": "c",
-        "text": "Ovelhas sem pastor"
+        "text": "Faltar: nada falta a quem Deus guia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor é o meu pastor",
-    "feedbackCorrect": "Se o Senhor é o pastor, o cuidado e o suprimento vêm dele.",
+    "feedbackCorrect": "Pastor aparece nos dois versos: Deus mesmo cuida do seu rebanho.",
     "feedbackWrong": {
-      "a": "O pastor guia; o caminho não é percorrido sem direção.",
-      "c": "O versículo afirma justamente que há um pastor presente."
+      "b": "Rebanho está só em Isaías 40:11. Procure a palavra que está nos dois versos.",
+      "c": "Faltar está só em Salmos 23:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem guia o salmista.",
-    "learningObjective": "Ligar Salmos 23:1 ao cuidado do pastor.",
+    "hint": "Veja quem cuida das ovelhas.",
+    "learningObjective": "Ligar o cuidado do pastor do salmo ao cuidado de Deus em Isaías.",
     "evidence": [
-      "Salmos 23:1"
-    ]
+      "Salmos 23:1",
+      "Isaías 40:11"
+    ],
+    "link": {
+      "a": [
+        "pastor",
+        "nada me faltará",
+        "Senhor"
+      ],
+      "b": [
+        "pastor",
+        "braços",
+        "ovelhas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Pastor aparece nos dois versos: Deus mesmo cuida do seu rebanho, como um pastor."
+    }
   },
   {
     "id": "salmos-cam-salmos-louvor-02-o-senhor-e-o-meu-pas-01",
@@ -3605,11 +3838,11 @@
     "options": [
       {
         "id": "a",
-        "text": "comigo"
+        "text": "Ainda"
       },
       {
         "id": "b",
-        "text": "Ainda"
+        "text": "comigo"
       },
       {
         "id": "c",
@@ -3621,8 +3854,8 @@
     "evidenceSpan": "porque tu estás comigo",
     "feedbackCorrect": "Essa palavra liga o não temer à presença do Senhor com ele.",
     "feedbackWrong": {
-      "a": "Essa palavra fala de companhia, mas não introduz a explicação.",
-      "b": "Essa palavra abre a hipótese do vale, não a razão de não temer."
+      "a": "Essa palavra abre a hipótese do vale, não a razão de não temer.",
+      "b": "Essa palavra fala de companhia, mas não introduz a explicação."
     },
     "hint": "Procure a ligação entre não temer e estar acompanhado.",
     "learningObjective": "Reconhecer o marcador de causa em Salmos 23:4.",
@@ -3649,7 +3882,7 @@
       },
       {
         "id": "b",
-        "text": "Ele guia sem se importar com seu caráter"
+        "text": "Ele guia apenas quando não há perigo algum"
       },
       {
         "id": "c",
@@ -3657,7 +3890,7 @@
       },
       {
         "id": "d",
-        "text": "Ele guia apenas quando não há perigo algum"
+        "text": "Ele guia sem se importar com seu caráter"
       }
     ],
     "correctOptionId": "a",
@@ -3665,9 +3898,9 @@
     "evidenceSpan": "por amor do teu nome",
     "feedbackCorrect": "A guia do pastor está ligada ao nome e ao caráter do próprio Deus.",
     "feedbackWrong": {
-      "b": "O texto liga a guia justamente ao nome de Deus.",
+      "b": "No versículo seguinte, a guia continua até dentro do vale.",
       "c": "O motivo citado é o nome de Deus, não a força do salmista.",
-      "d": "No versículo seguinte, a guia continua até dentro do vale."
+      "d": "O texto liga a guia justamente ao nome de Deus."
     },
     "hint": "Veja o motivo citado no fim do versículo.",
     "learningObjective": "Relacionar a guia de Deus ao seu nome.",
@@ -3735,7 +3968,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sombra"
+        "text": "descanso"
       },
       {
         "id": "b",
@@ -3743,7 +3976,7 @@
       },
       {
         "id": "c",
-        "text": "descanso"
+        "text": "sombra"
       }
     ],
     "correctOptionId": "b",
@@ -3751,8 +3984,8 @@
     "evidenceSpan": "guia-me pelas veredas da justiça",
     "feedbackCorrect": "O pastor não guia por qualquer caminho, mas por caminhos retos.",
     "feedbackWrong": {
-      "a": "Sombra descreve o vale de Salmos 23:4, não as veredas.",
-      "c": "Descanso descreve as águas de Salmos 23:2, não as veredas."
+      "a": "Descanso descreve as águas de Salmos 23:2, não as veredas.",
+      "c": "Sombra descreve o vale de Salmos 23:4, não as veredas."
     },
     "hint": "Veja o nome das veredas.",
     "learningObjective": "Compreender o caminho pelo qual Deus guia.",
@@ -3783,7 +4016,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pastores humanos são eternos"
+        "text": "Ovelhas sem nenhum cuidado"
       },
       {
         "id": "b",
@@ -3791,7 +4024,7 @@
       },
       {
         "id": "c",
-        "text": "Ovelhas sem nenhum cuidado"
+        "text": "Pastores humanos são eternos"
       }
     ],
     "correctOptionId": "b",
@@ -3799,15 +4032,32 @@
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "Nos dois textos, é o próprio Deus quem pastoreia o seu povo.",
     "feedbackWrong": {
-      "a": "O pastor dos dois textos é o próprio Deus, não líderes humanos.",
-      "c": "Os dois textos afirmam o cuidado de Deus, não abandono."
+      "a": "Os dois textos afirmam o cuidado de Deus, não abandono.",
+      "c": "O pastor dos dois textos é o próprio Deus, não líderes humanos."
     },
     "hint": "Veja quem pastoreia nos dois textos.",
     "learningObjective": "Relacionar o pastor de Salmos 23 com Ezequiel 34.",
     "evidence": [
       "Salmos 23:1",
       "Ezequiel 34:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pastor",
+        "nada me faltará",
+        "Senhor"
+      ],
+      "b": [
+        "apascentarei",
+        "repousar",
+        "farei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Apascentar é o que pastor faz: o próprio Deus cuida do seu povo como pastor."
+    }
   },
   {
     "id": "salmos-pro-salmos-louvor-02-o-senhor-e-o-meu-pas-01",
@@ -3863,20 +4113,20 @@
       },
       {
         "id": "b",
-        "text": "tu estás comigo"
+        "text": "sombra da morte"
       },
       {
         "id": "c",
-        "text": "sombra da morte"
+        "text": "tu estás comigo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tu estás comigo",
     "feedbackCorrect": "A confiança se apoia na presença do Senhor, não na ausência do vale.",
     "feedbackWrong": {
       "a": "Isso diz o que ele não teme; o apoio vem da presença de Deus.",
-      "c": "Isso descreve o lugar difícil, não o apoio da confiança."
+      "b": "Isso descreve o lugar difícil, não o apoio da confiança."
     },
     "hint": "Procure a frase de companhia.",
     "learningObjective": "Sustentar com o texto a confiança na presença de Deus.",
@@ -3899,11 +4149,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A presença de Deus sustenta confiança no vale"
+        "text": "O vale prova que Deus abandonou o salmista"
       },
       {
         "id": "b",
-        "text": "Vara e cajado são sinais de rejeição divina"
+        "text": "A presença de Deus sustenta confiança no vale"
       },
       {
         "id": "c",
@@ -3911,17 +4161,17 @@
       },
       {
         "id": "d",
-        "text": "O vale prova que Deus abandonou o salmista"
+        "text": "Vara e cajado são sinais de rejeição divina"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a tua vara e o teu cajado me confortam",
     "feedbackCorrect": "O conforto vem de Deus presente com vara e cajado dentro do vale.",
     "feedbackWrong": {
-      "b": "No texto, vara e cajado confortam, não rejeitam.",
+      "a": "O texto afirma o contrário: tu estás comigo.",
       "c": "O texto fala de andar pelo vale, não de ser poupado dele.",
-      "d": "O texto afirma o contrário: tu estás comigo."
+      "d": "No texto, vara e cajado confortam, não rejeitam."
     },
     "hint": "Veja o que traz conforto dentro do vale.",
     "learningObjective": "Escolher a interpretação que Salmos 23:4 sustenta sobre o medo.",
@@ -3991,24 +4241,24 @@
     "options": [
       {
         "id": "a",
-        "text": "misericórdia"
+        "text": "sombra"
       },
       {
         "id": "b",
-        "text": "inimigos"
+        "text": "misericórdia"
       },
       {
         "id": "c",
-        "text": "sombra"
+        "text": "inimigos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a bondade e a misericórdia me seguirão",
     "feedbackCorrect": "Bondade e misericórdia acompanham quem confia, todos os dias.",
     "feedbackWrong": {
-      "b": "Inimigos aparecem no banquete de Salmos 23:5, não seguindo o salmista.",
-      "c": "Sombra faz parte do vale de Salmos 23:4, não do acompanhamento final."
+      "a": "Sombra faz parte do vale de Salmos 23:4, não do acompanhamento final.",
+      "c": "Inimigos aparecem no banquete de Salmos 23:5, não seguindo o salmista."
     },
     "hint": "Veja a dupla que acompanha o salmista.",
     "learningObjective": "Lembrar o termo que resume o acompanhamento de Deus.",
@@ -4039,7 +4289,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus, o bom pastor"
+        "text": "Um pastor que abandona"
       },
       {
         "id": "b",
@@ -4047,22 +4297,40 @@
       },
       {
         "id": "c",
-        "text": "Um pastor que abandona"
+        "text": "Jesus, o bom pastor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "Jesus se apresenta com a mesma imagem: o bom pastor do povo de Deus.",
     "feedbackWrong": {
-      "b": "Nos dois textos as ovelhas têm um pastor que as guia.",
-      "c": "Nos dois textos o pastor cuida; nenhum fala de abandono."
+      "a": "Nos dois textos o pastor cuida; nenhum fala de abandono.",
+      "b": "Nos dois textos as ovelhas têm um pastor que as guia."
     },
     "hint": "Veja como Jesus se apresenta em João.",
     "learningObjective": "Ligar o pastor de Salmos 23 a Jesus em João.",
     "evidence": [
       "Salmos 23:1",
       "João 10:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "nada me faltará",
+        "Senhor",
+        "pastor"
+      ],
+      "b": [
+        "entrega",
+        "vida",
+        "bom"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nada me faltará se cumpre em Jesus, que entrega a vida pelas ovelhas.",
+      "ask": true
+    }
   }
 ]

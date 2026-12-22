@@ -277,31 +277,31 @@
         },
         {
           "id": "b",
-          "text": "Belo, mas perigoso"
+          "text": "Muito bom"
         },
         {
           "id": "c",
-          "text": "Bom, mas ainda incompleto"
+          "text": "Belo, mas perigoso"
         },
         {
           "id": "d",
-          "text": "Muito bom"
+          "text": "Bom, mas ainda incompleto"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "b",
       "evidenceSpan": "eis que era muito bom",
       "feedbackCorrect": "Deus olha a obra inteira e diz que era muito bom: o mundo começa bom, não quebrado.",
       "feedbackWrong": {
         "a": "Nada precisava de conserto antes da desobediência de Gênesis 3.",
-        "b": "O texto não vê perigo na criação; a avaliação é \"muito bom\".",
-        "c": "O texto não fala de obra incompleta; a avaliação é \"muito bom\"."
+        "c": "O texto não vê perigo na criação; a avaliação é \"muito bom\".",
+        "d": "O texto não fala de obra incompleta; a avaliação é \"muito bom\"."
       },
       "hint": "Leia a avaliação no meio do versículo.",
       "learningObjective": "Observar a avaliação de Deus sobre a criação.",
       "evidence": [
         "Gênesis 1:31"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-final-04",
@@ -363,11 +363,11 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "muralha"
         },
         {
           "id": "b",
-          "text": "muralha"
+          "text": "casa"
         },
         {
           "id": "c",
@@ -378,8 +378,8 @@
       "evidenceSpan": "uma torre cujo topo chegue até os céus",
       "feedbackCorrect": "Uma torre com o topo nos céus: o símbolo de um povo que queria subir sem Deus.",
       "feedbackWrong": {
-        "a": "Não era uma casa; era uma construção cujo topo chegasse aos céus.",
-        "b": "O texto não fala de muralha; fala de algo alto, com topo nos céus."
+        "a": "O texto não fala de muralha; fala de algo alto, com topo nos céus.",
+        "b": "Não era uma casa; era uma construção cujo topo chegasse aos céus."
       },
       "hint": "Veja o que tinha um topo que chegaria aos céus.",
       "learningObjective": "Lembrar o projeto de Babel.",
@@ -468,30 +468,30 @@
       "options": [
         {
           "id": "a",
-          "text": "gerações"
-        },
-        {
-          "id": "b",
           "text": "contemporâneos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "gerações"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Noé andava com Deus",
       "feedbackCorrect": "No meio de uma geração violenta, Noé andava com Deus.",
       "feedbackWrong": {
-        "a": "\"Gerações\" abre a história da família de Noé, não diz com quem ele andava.",
-        "b": "Noé vivia entre os contemporâneos, mas o texto diz com quem ele andava."
+        "a": "Noé vivia entre os contemporâneos, mas o texto diz com quem ele andava.",
+        "c": "\"Gerações\" abre a história da família de Noé, não diz com quem ele andava."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Identificar a relação de Noé com Deus.",
       "evidence": [
         "Gênesis 6:9"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-final-08",
@@ -627,35 +627,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus declara que a serpente venceu de vez"
-        },
-        {
-          "id": "b",
           "text": "Deus desfaz o pecado como se nada tivesse acontecido"
         },
         {
+          "id": "b",
+          "text": "Em meio ao juízo, Deus anuncia a derrota da serpente"
+        },
+        {
           "id": "c",
-          "text": "Deus promete que a mulher nunca mais sofrerá"
+          "text": "Deus declara que a serpente venceu de vez"
         },
         {
           "id": "d",
-          "text": "Em meio ao juízo, Deus anuncia a derrota da serpente"
+          "text": "Deus promete que a mulher nunca mais sofrerá"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "b",
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "O juízo sobre a serpente já traz esperança: um descendente da mulher lhe ferirá a cabeça.",
       "feedbackWrong": {
-        "a": "A serpente fere o calcanhar, mas tem a cabeça ferida: ela não vence.",
-        "b": "O pecado tem consequências reais; a promessa vem dentro do juízo.",
-        "c": "O texto fala de conflito e ferida, não de uma vida sem sofrimento."
+        "a": "O pecado tem consequências reais; a promessa vem dentro do juízo.",
+        "c": "A serpente fere o calcanhar, mas tem a cabeça ferida: ela não vence.",
+        "d": "O texto fala de conflito e ferida, não de uma vida sem sofrimento."
       },
       "hint": "Compare o que acontece com a cabeça e com o calcanhar.",
       "learningObjective": "Relacionar a queda com a promessa dada no juízo.",
       "evidence": [
         "Gênesis 3:15"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-final-04",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "guardou"
+          "text": "tomou"
         },
         {
           "id": "b",
@@ -727,22 +727,22 @@
         },
         {
           "id": "c",
-          "text": "tomou"
+          "text": "guardou"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "tomou do seu fruto, comeu",
       "feedbackCorrect": "O olhar vira desejo, e o desejo vira ação: ela estende a mão e pega o fruto.",
       "feedbackWrong": {
-        "a": "O texto não diz que ela guardou o fruto; mostra a mão que pega o que era proibido.",
-        "b": "Comer vem em seguida; antes, o texto mostra a mão que pega o fruto."
+        "b": "Comer vem em seguida; antes, o texto mostra a mão que pega o fruto.",
+        "c": "O texto não diz que ela guardou o fruto; mostra a mão que pega o que era proibido."
       },
       "hint": "Veja o que a mulher faz logo após desejar o fruto.",
       "learningObjective": "Compreender a passagem do desejo à ação na queda.",
       "evidence": [
         "Gênesis 3:6"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-final-06",
@@ -767,22 +767,22 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a mulher pecou"
+          "text": "O pecado entra no mundo"
         },
         {
           "id": "b",
-          "text": "O pecado entra no mundo"
+          "text": "Só a mulher pecou"
         },
         {
           "id": "c",
           "text": "O pecado some com o tempo"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "deu também ao marido que estava com ela, e ele comeu",
       "feedbackCorrect": "Paulo relê Gênesis 3: por um só homem o pecado entrou no mundo, e pelo pecado a morte.",
       "feedbackWrong": {
-        "a": "Paulo fala de \"um só homem\"; o homem também comeu (Gn 3:6).",
+        "b": "Paulo fala de \"um só homem\"; o homem também comeu (Gn 3:6).",
         "c": "Paulo diz o contrário: pelo pecado, a morte passou a todos."
       },
       "hint": "Veja o que Paulo diz que entrou no mundo.",
@@ -791,7 +791,7 @@
         "Gênesis 3:6",
         "Romanos 5:12"
       ],
-      "correctAnswer": "b",
+      "correctAnswer": "a",
       "pairs": [
         {
           "left": "Noé",
@@ -946,11 +946,11 @@
       "options": [
         {
           "id": "a",
-          "text": "tua descendência"
+          "text": "inimizade"
         },
         {
           "id": "b",
-          "text": "inimizade"
+          "text": "tua descendência"
         },
         {
           "id": "c",
@@ -961,8 +961,8 @@
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "O descendente da mulher fere a cabeça da serpente: a vitória vem da linhagem dela.",
       "feedbackWrong": {
-        "a": "\"Tua descendência\" é a da serpente, que fere só o calcanhar.",
-        "b": "\"Inimizade\" descreve o conflito, não quem vence."
+        "a": "\"Inimizade\" descreve o conflito, não quem vence.",
+        "b": "\"Tua descendência\" é a da serpente, que fere só o calcanhar."
       },
       "hint": "Veja quem fere a cabeça, e não o calcanhar.",
       "learningObjective": "Sustentar com o texto a esperança anunciada em Gênesis 3:15.",
@@ -986,7 +986,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gênesis 1–11 é só uma coleção de fracassos"
+          "text": "Deus não desiste e abre um caminho de bênção"
         },
         {
           "id": "b",
@@ -994,27 +994,27 @@
         },
         {
           "id": "c",
-          "text": "Deus não desiste e abre um caminho de bênção"
+          "text": "Depois do pecado, Deus abandonou o mundo"
         },
         {
           "id": "d",
-          "text": "Depois do pecado, Deus abandonou o mundo"
+          "text": "Gênesis 1–11 é só uma coleção de fracassos"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "em você todas as famílias da terra serão benditas",
       "feedbackCorrect": "Depois da queda, do dilúvio e de Babel, Deus promete abençoar todas as famílias da terra.",
       "feedbackWrong": {
-        "a": "Em cada queda Deus age: veste, protege, preserva e, aqui, promete bênção.",
         "b": "A promessa alcança todas as famílias da terra por meio de Abrão.",
-        "d": "Deus fala, chama e promete: não é um Deus que abandonou o mundo."
+        "c": "Deus fala, chama e promete: não é um Deus que abandonou o mundo.",
+        "d": "Em cada queda Deus age: veste, protege, preserva e, aqui, promete bênção."
       },
       "hint": "Compare cada opção com o fim de 12:3.",
       "learningObjective": "Escolher a leitura que liga Gênesis 1–11 à promessa a Abrão.",
       "evidence": [
         "Gênesis 12:2–3"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-final-04",
@@ -1126,23 +1126,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A terra nunca foi amaldiçoada"
+          "text": "O fim da maldição"
         },
         {
           "id": "b",
-          "text": "A maldição dura para sempre"
+          "text": "A terra nunca foi amaldiçoada"
         },
         {
           "id": "c",
-          "text": "O fim da maldição"
+          "text": "A maldição dura para sempre"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "maldita é a terra por sua causa",
       "feedbackCorrect": "A maldição que começa em Gênesis 3 termina no fim da Bíblia: nunca mais haverá maldição.",
       "feedbackWrong": {
-        "a": "Gênesis 3:17 afirma a maldição; Apocalipse anuncia o seu fim.",
-        "b": "Apocalipse diz o contrário: \"nunca mais haverá qualquer maldição\"."
+        "b": "Gênesis 3:17 afirma a maldição; Apocalipse anuncia o seu fim.",
+        "c": "Apocalipse diz o contrário: \"nunca mais haverá qualquer maldição\"."
       },
       "hint": "Compare o começo e o fim da Bíblia sobre a maldição.",
       "learningObjective": "Ligar a maldição da queda ao seu fim na nova criação.",
@@ -1150,7 +1150,7 @@
         "Gênesis 3:17",
         "Apocalipse 22:3"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "pairs": [
         {
           "left": "Sangue de Abel",
@@ -1189,22 +1189,22 @@
       "options": [
         {
           "id": "a",
-          "text": "à porta"
+          "text": "dominá-lo"
         },
         {
           "id": "b",
-          "text": "dominá-lo"
+          "text": "à porta"
         },
         {
           "id": "c",
           "text": "deseja você"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "mas você deve dominá-lo",
       "feedbackCorrect": "\"Você deve dominá-lo\": o pecado ronda, mas Caim ainda é responsável e pode resistir.",
       "feedbackWrong": {
-        "a": "\"À porta\" mostra o pecado perto, não a chance de resistir.",
+        "b": "\"À porta\" mostra o pecado perto, não a chance de resistir.",
         "c": "\"Deseja você\" mostra a força do pecado, não a resposta de Caim."
       },
       "hint": "Veja o que Deus diz que Caim deve fazer.",
@@ -1212,7 +1212,7 @@
       "evidence": [
         "Gênesis 4:7"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-final-08",

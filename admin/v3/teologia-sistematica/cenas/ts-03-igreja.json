@@ -190,7 +190,7 @@
       "options": [
         {
           "id": "a",
-          "text": "batismo"
+          "text": "fé"
         },
         {
           "id": "b",
@@ -198,7 +198,7 @@
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "batismo"
         }
       ],
       "correctOptionId": "b",
@@ -206,8 +206,8 @@
       "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
       "feedbackCorrect": "Ele é o primeiro nomeado nessa confissão de unidade.",
       "feedbackWrong": {
-        "a": "Ele é o sinal comum citado no fim, não a pessoa.",
-        "c": "Ela é a confiança comum, não a pessoa nomeada aqui."
+        "a": "Ela é a confiança comum, não a pessoa nomeada aqui.",
+        "c": "Ele é o sinal comum citado no fim, não a pessoa."
       },
       "hint": "Procure uma pessoa, não uma prática.",
       "learningObjective": "Identificar o Senhor único da igreja.",
@@ -230,7 +230,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um só corpo e um só Espírito"
+          "text": "Muitos corpos e muitos espíritos"
         },
         {
           "id": "b",
@@ -242,17 +242,17 @@
         },
         {
           "id": "d",
-          "text": "Muitos corpos e muitos espíritos"
+          "text": "Um só corpo e um só Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Há um só corpo e um só Espírito",
       "feedbackCorrect": "Paulo começa a lista da unidade por esses dois.",
       "feedbackWrong": {
+        "a": "O texto diz um só para os dois, não muitos.",
         "b": "O corpo aqui são as pessoas unidas, não um prédio.",
-        "c": "A esperança citada também é única no mesmo versículo.",
-        "d": "O texto diz um só para os dois, não muitos."
+        "c": "A esperança citada também é única no mesmo versículo."
       },
       "hint": "Leia a primeira parte de 4:4.",
       "learningObjective": "Observar o começo da lista da unidade.",
@@ -372,20 +372,20 @@
         },
         {
           "id": "b",
-          "text": "Corpo: a palavra aparece nos dois versos"
+          "text": "Esperança: a esperança é uma só, em Efésios"
         },
         {
           "id": "c",
-          "text": "Esperança: a esperança é uma só, em Efésios"
+          "text": "Corpo: a palavra aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Há um só corpo",
       "feedbackCorrect": "Corpo aparece nos dois versos: somos muitos membros de um só corpo.",
       "feedbackWrong": {
         "a": "Espírito está só em Efésios 4:4. Procure a palavra que está nos dois versos.",
-        "c": "Esperança está só em Efésios 4:4. Procure a palavra que está nos dois versos."
+        "b": "Esperança está só em Efésios 4:4. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de que formas o povo de Deus é um só.",
       "learningObjective": "Ligar a unidade do povo de Deus ao corpo de Cristo.",
@@ -591,24 +591,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
           "text": "Cristo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pai"
+        },
+        {
+          "id": "c",
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Um só Deus e Pai de todos, o qual está acima de todos",
       "feedbackCorrect": "Ele é apresentado assim no fechamento da lista.",
       "feedbackWrong": {
-        "a": "Esse título aparece em 4:5, ligado a Jesus.",
-        "b": "Ele é o Senhor da igreja, não o título usado aqui."
+        "a": "Ele é o Senhor da igreja, não o título usado aqui.",
+        "c": "Esse título aparece em 4:5, ligado a Jesus."
       },
       "hint": "Leia o começo de 4:6.",
       "learningObjective": "Compreender Deus como Pai comum dos crentes.",
@@ -639,7 +639,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Muitos espíritos, muitos corpos"
+          "text": "Um Espírito, um só corpo"
         },
         {
           "id": "b",
@@ -647,16 +647,16 @@
         },
         {
           "id": "c",
-          "text": "Um Espírito, um só corpo"
+          "text": "Muitos espíritos, muitos corpos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Há um só corpo e um só Espírito",
       "feedbackCorrect": "Nos dois textos, o Espírito forma um só corpo.",
       "feedbackWrong": {
-        "a": "Os dois textos insistem no um só, não em muitos.",
-        "b": "O corpo citado vive justamente pelo Espírito."
+        "b": "O corpo citado vive justamente pelo Espírito.",
+        "c": "Os dois textos insistem no um só, não em muitos."
       },
       "hint": "Compare o que os dois dizem do Espírito.",
       "learningObjective": "Relacionar a unidade da igreja em Paulo.",
@@ -732,7 +732,7 @@
       "options": [
         {
           "id": "a",
-          "text": "corpo"
+          "text": "vocação"
         },
         {
           "id": "b",
@@ -740,16 +740,16 @@
         },
         {
           "id": "c",
-          "text": "vocação"
+          "text": "corpo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Há um só corpo e um só Espírito",
       "feedbackCorrect": "Essa imagem mostra muitos crentes unidos como um.",
       "feedbackWrong": {
-        "b": "Isso é o que se espera juntos, não a imagem da igreja.",
-        "c": "Isso é o chamado recebido, não a imagem usada."
+        "a": "Isso é o chamado recebido, não a imagem usada.",
+        "b": "Isso é o que se espera juntos, não a imagem da igreja."
       },
       "hint": "Procure a figura que reúne muitos em um.",
       "learningObjective": "Sustentar com o texto a imagem da igreja unida.",
@@ -772,29 +772,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela exige que todos tenham os mesmos dons"
-        },
-        {
-          "id": "b",
-          "text": "Ela depende de um só prédio para reunir"
-        },
-        {
-          "id": "c",
           "text": "Ela é dom do Espírito a ser guardado na paz"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ela exige que todos tenham os mesmos dons"
+        },
+        {
+          "id": "c",
           "text": "Ela apaga a fé pessoal de cada crente"
+        },
+        {
+          "id": "d",
+          "text": "Ela depende de um só prédio para reunir"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
       "feedbackCorrect": "A unidade vem do Espírito e pede esforço na paz.",
       "feedbackWrong": {
-        "a": "O texto fala do chão comum, não de dons iguais.",
-        "b": "O corpo são pessoas unidas, não um lugar físico.",
-        "d": "A fé é comum, mas cada um é chamado pessoalmente."
+        "b": "O texto fala do chão comum, não de dons iguais.",
+        "c": "A fé é comum, mas cada um é chamado pessoalmente.",
+        "d": "O corpo são pessoas unidas, não um lugar físico."
       },
       "hint": "Veja de quem é a unidade em 4:3.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -862,24 +862,24 @@
       "options": [
         {
           "id": "a",
-          "text": "caminho"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "batismo"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "batismo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
       "feedbackCorrect": "Ele fecha a confissão curta do versículo 5.",
       "feedbackWrong": {
-        "a": "O texto não usa essa palavra nessa confissão.",
-        "c": "O povo é o corpo; aqui o termo é outro."
+        "a": "O povo é o corpo; aqui o termo é outro.",
+        "b": "O texto não usa essa palavra nessa confissão."
       },
       "hint": "É a última palavra da confissão.",
       "learningObjective": "Lembrar o sinal comum da fé confessada.",
@@ -910,23 +910,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Unidade do povo de Deus"
+          "text": "Cada crente crê sozinho"
         },
         {
           "id": "b",
-          "text": "Cada crente crê sozinho"
+          "text": "Unidade do povo de Deus"
         },
         {
           "id": "c",
           "text": "Divisão protege a igreja"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
       "feedbackCorrect": "Jesus ora por essa unidade e Paulo manda guardá-la.",
       "feedbackWrong": {
-        "b": "A fé é vivida em um só corpo, não no isolamento.",
+        "a": "A fé é vivida em um só corpo, não no isolamento.",
         "c": "Os dois textos buscam unir, não dividir o povo."
       },
       "hint": "Veja o pedido de Jesus por seus discípulos.",

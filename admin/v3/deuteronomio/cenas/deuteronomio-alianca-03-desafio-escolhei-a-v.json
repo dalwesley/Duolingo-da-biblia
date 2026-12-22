@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estrangeiro"
-        },
-        {
-          "id": "b",
           "text": "órfão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "viúva"
+        },
+        {
+          "id": "c",
+          "text": "estrangeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e que ama o estrangeiro",
       "feedbackCorrect": "Deus ama quem está longe da sua terra e lhe dá pão e vestes.",
       "feedbackWrong": {
-        "b": "Ao órfão Deus faz justiça; o amor com sustento é citado para outro.",
-        "c": "À viúva Deus faz justiça; pão e vestes são para quem vem de fora."
+        "a": "Ao órfão Deus faz justiça; o amor com sustento é citado para outro.",
+        "b": "À viúva Deus faz justiça; pão e vestes são para quem vem de fora."
       },
       "hint": "Procure o fim do versículo.",
       "learningObjective": "Identificar o amor prático de Deus ao estrangeiro.",
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "morte"
+          "text": "maldição"
         },
         {
           "id": "b",
-          "text": "vida"
+          "text": "morte"
         },
         {
           "id": "c",
-          "text": "maldição"
+          "text": "vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu coloco diante de ti a vida e o bem",
       "feedbackCorrect": "Vida e bem andam juntos no caminho que Deus propõe.",
       "feedbackWrong": {
-        "a": "A morte vem com o mal, do outro lado da escolha.",
-        "c": "Maldição não aparece neste versículo; o par é vida e bem."
+        "a": "Maldição não aparece neste versículo; o par é vida e bem.",
+        "b": "A morte vem com o mal, do outro lado da escolha."
       },
       "hint": "Veja o primeiro par do versículo.",
       "learningObjective": "Lembrar o primeiro caminho proposto.",
@@ -395,11 +395,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolher morte e mal"
+          "text": "Ficar sem caminho algum"
         },
         {
           "id": "b",
-          "text": "Ficar sem caminho algum"
+          "text": "Escolher morte e mal"
         },
         {
           "id": "c",
@@ -411,8 +411,8 @@
       "evidenceSpan": "a vida e o bem, a morte e o mal",
       "feedbackCorrect": "O desafio é responder ao Deus que propõe a vida e o bem.",
       "feedbackWrong": {
-        "a": "Morte e mal são o caminho que Deus não quer para o povo.",
-        "b": "Há caminho proposto; falta o povo escolher bem."
+        "a": "Há caminho proposto; falta o povo escolher bem.",
+        "b": "Morte e mal são o caminho que Deus não quer para o povo."
       },
       "hint": "Veja qual lado Deus quer para o povo.",
       "learningObjective": "Ligar a proposta de Deus ao chamado para a vida.",
@@ -571,24 +571,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
-        },
-        {
-          "id": "b",
           "text": "muito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "boca"
+        },
+        {
+          "id": "c",
+          "text": "para"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a cumprires",
       "feedbackCorrect": "Perto para ser cumprida: a palavra pede prática, não só audição.",
       "feedbackWrong": {
-        "b": "Muito reforça a proximidade; a finalidade vem no fim.",
-        "c": "Boca é lugar da palavra; a finalidade é outra palavra."
+        "a": "Muito reforça a proximidade; a finalidade vem no fim.",
+        "b": "Boca é lugar da palavra; a finalidade é outra palavra."
       },
       "hint": "Procure a palavra curta no fim.",
       "learningObjective": "Reconhecer o propósito da palavra perto.",
@@ -611,7 +611,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem é amado por Deus aprende a amar o de fora"
+          "text": "O amor de Deus é só para os de dentro"
         },
         {
           "id": "b",
@@ -619,21 +619,21 @@
         },
         {
           "id": "c",
-          "text": "O amor de Deus é só para os de dentro"
+          "text": "Deus ama, mas Israel pode ignorar o outro"
         },
         {
           "id": "d",
-          "text": "Deus ama, mas Israel pode ignorar o outro"
+          "text": "Quem é amado por Deus aprende a amar o de fora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "e que ama o estrangeiro",
       "feedbackCorrect": "O amor de Deus ao estrangeiro vira ordem para Israel amar também.",
       "feedbackWrong": {
+        "a": "O amor de Deus alcança justamente quem é de fora.",
         "b": "Deus provê pão e vestes; Israel deve fazer o mesmo.",
-        "c": "O amor de Deus alcança justamente quem é de fora.",
-        "d": "A ordem é amar; ignorar quebra o espelho do amor de Deus."
+        "c": "A ordem é amar; ignorar quebra o espelho do amor de Deus."
       },
       "hint": "Veja o espelho entre Deus e Israel.",
       "learningObjective": "Relacionar o amor de Deus e o dever de Israel.",
@@ -701,7 +701,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cerviz"
+          "text": "mão"
         },
         {
           "id": "b",
@@ -709,16 +709,16 @@
         },
         {
           "id": "c",
-          "text": "mão"
+          "text": "cerviz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não endureçais mais a vossa cerviz",
       "feedbackCorrect": "Pescoço duro é a imagem de quem não se curva para ouvir Deus.",
       "feedbackWrong": {
-        "b": "A voz pode falar; o problema é a teimosia em não ouvir.",
-        "c": "A imagem é do pescoço que não se curva, não da mão."
+        "a": "A imagem é do pescoço que não se curva, não da mão.",
+        "b": "A voz pode falar; o problema é a teimosia em não ouvir."
       },
       "hint": "É a imagem de teimosia no corpo.",
       "learningObjective": "Compreender a imagem do coração endurecido.",
@@ -749,24 +749,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo cita a palavra perto"
-        },
-        {
-          "id": "b",
           "text": "Palavra sem boca nem coração"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Paulo esconde a palavra longe"
+        },
+        {
+          "id": "c",
+          "text": "Paulo cita a palavra perto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "na tua boca e no teu coração",
       "feedbackCorrect": "Paulo retoma Moisés: a palavra está perto, na boca e no coração.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de boca e coração juntos.",
-        "c": "Paulo aproxima ainda mais, ligando a palavra à fé."
+        "a": "Os dois textos falam de boca e coração juntos.",
+        "b": "Paulo aproxima ainda mais, ligando a palavra à fé."
       },
       "hint": "Compare os lugares da palavra.",
       "learningObjective": "Ligar a palavra perto em Moisés e Paulo.",
@@ -811,11 +811,11 @@
         },
         {
           "id": "b",
-          "text": "também"
+          "text": "portanto"
         },
         {
           "id": "c",
-          "text": "portanto"
+          "text": "também"
         }
       ],
       "correctOptionId": "a",
@@ -823,8 +823,8 @@
       "evidenceSpan": "pois vocês também foram estrangeiros",
       "feedbackCorrect": "O motivo é a memória: Israel sabe o que é ser estrangeiro.",
       "feedbackWrong": {
-        "b": "Também compara histórias; o marcador do motivo vem antes.",
-        "c": "Portanto liga a ordem; o motivo vem depois dela."
+        "b": "Portanto liga a ordem; o motivo vem depois dela.",
+        "c": "Também compara histórias; o marcador do motivo vem antes."
       },
       "hint": "Procure antes da lembrança do Egito.",
       "learningObjective": "Reconhecer o motivo do amor ao estrangeiro.",
@@ -926,11 +926,11 @@
       "options": [
         {
           "id": "a",
-          "text": "irmãos"
+          "text": "semelhante a mim"
         },
         {
           "id": "b",
-          "text": "semelhante a mim"
+          "text": "irmãos"
         },
         {
           "id": "c",
@@ -942,8 +942,8 @@
       "evidenceSpan": "levantará um profeta do meio de você",
       "feedbackCorrect": "A promessa é de um profeta como Moisés, levantado do meio do povo.",
       "feedbackWrong": {
-        "a": "Os irmãos são o meio de onde ele surge; quem é levantado é outro.",
-        "b": "Isso descreve sua semelhança; o cargo vem antes."
+        "a": "Isso descreve sua semelhança; o cargo vem antes.",
+        "b": "Os irmãos são o meio de onde ele surge; quem é levantado é outro."
       },
       "hint": "Procure quem Deus levanta.",
       "learningObjective": "Sustentar a promessa do profeta com o texto.",
@@ -966,28 +966,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Coração desviado leva a servir outros deuses"
-        },
-        {
-          "id": "b",
           "text": "Ouvir outros deuses mantém a vida do povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Desvio do coração não muda nada na prática"
+        },
+        {
+          "id": "c",
+          "text": "Coração desviado leva a servir outros deuses"
         },
         {
           "id": "d",
           "text": "Servir outros deuses é escolher a vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se o teu coração se desviar",
       "feedbackCorrect": "O desvio começa dentro e termina em servir outros deuses.",
       "feedbackWrong": {
-        "b": "O texto apresenta isso como caminho de morte, não de vida.",
-        "c": "Muda tudo: quem desvia deixa de ouvir e se inclina a outros deuses.",
+        "a": "O texto apresenta isso como caminho de morte, não de vida.",
+        "b": "Muda tudo: quem desvia deixa de ouvir e se inclina a outros deuses.",
         "d": "Escolher a vida é amar o Senhor, não servir outros deuses."
       },
       "hint": "Siga o coração até onde ele leva.",
@@ -1062,11 +1062,11 @@
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "força"
         },
         {
           "id": "c",
-          "text": "força"
+          "text": "terra"
         }
       ],
       "correctOptionId": "a",
@@ -1074,8 +1074,8 @@
       "evidenceSpan": "e de toda a tua alma",
       "feedbackCorrect": "Coração e alma: a promessa mira a pessoa inteira amando a Deus.",
       "feedbackWrong": {
-        "b": "Terra é onde se vive; o amor vem de dentro da pessoa.",
-        "c": "Força aparece em 6:5; aqui o par é outro."
+        "b": "Força aparece em 6:5; aqui o par é outro.",
+        "c": "Terra é onde se vive; o amor vem de dentro da pessoa."
       },
       "hint": "É o par do coração neste versículo.",
       "learningObjective": "Lembrar o termo do amor inteiro prometido.",
@@ -1169,24 +1169,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvir"
-        },
-        {
-          "id": "b",
           "text": "servires"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "desviar"
+        },
+        {
+          "id": "c",
+          "text": "ouvir"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se o teu coração se desviar",
       "feedbackCorrect": "O afastamento começa no coração, antes de virar serviço a outros deuses.",
       "feedbackWrong": {
-        "a": "Não ouvir é consequência; o afastamento vem antes.",
-        "b": "Servir outros deuses é o fim do caminho do desvio."
+        "a": "Servir outros deuses é o fim do caminho do desvio.",
+        "c": "Não ouvir é consequência; o afastamento vem antes."
       },
       "hint": "Procure o verbo do afastamento.",
       "learningObjective": "Sustentar que o desvio começa no coração.",

@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "separou"
-        },
-        {
-          "id": "b",
           "text": "trevas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "a luz"
+        },
+        {
+          "id": "c",
+          "text": "separou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus viu que a luz era boa",
       "feedbackCorrect": "A primeira coisa que a Bíblia chama de boa é a luz que Deus fez.",
       "feedbackWrong": {
-        "a": "\"Separou\" é uma ação de Deus, não o que ele viu.",
-        "b": "As trevas são separadas da luz; o texto não diz que eram boas."
+        "a": "As trevas são separadas da luz; o texto não diz que eram boas.",
+        "c": "\"Separou\" é uma ação de Deus, não o que ele viu."
       },
       "hint": "Procure o que vem logo antes de \"era boa\".",
       "learningObjective": "Identificar o que Deus aprova no começo da história.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela surge sozinha das trevas"
+          "text": "O Espírito a acende sobre as águas"
         },
         {
           "id": "b",
-          "text": "O Espírito a acende sobre as águas"
+          "text": "Ela surge sozinha das trevas"
         },
         {
           "id": "c",
@@ -261,8 +261,8 @@
       "evidenceSpan": "Disse Deus: \"Que haja luz\"; e houve luz",
       "feedbackCorrect": "Deus diz \"Que haja luz\", e a luz existe: basta a palavra dele.",
       "feedbackWrong": {
-        "a": "A luz não nasce das trevas; ela vem da palavra de Deus.",
-        "b": "O Espírito pairava sobre as águas (Gn 1:2); a luz vem quando Deus fala.",
+        "a": "O Espírito pairava sobre as águas (Gn 1:2); a luz vem quando Deus fala.",
+        "b": "A luz não nasce das trevas; ela vem da palavra de Deus.",
         "d": "O texto ainda não falou do sol; a luz vem da palavra de Deus."
       },
       "hint": "Leia o começo do versículo.",
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "monte"
+          "text": "abismo"
         },
         {
           "id": "c",
-          "text": "abismo"
+          "text": "monte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "havia trevas sobre a face do abismo",
       "feedbackCorrect": "Trevas sobre o abismo: o cenário escuro e fundo onde a história vai começar a ganhar forma.",
       "feedbackWrong": {
         "a": "O texto não fala de terra seca aqui; fala de um abismo coberto de trevas.",
-        "b": "Não há montes ainda; a terra estava sem forma e vazia."
+        "c": "Não há montes ainda; a terra estava sem forma e vazia."
       },
       "hint": "Pense em algo fundo e escuro, ligado às águas.",
       "learningObjective": "Lembrar o cenário antes da luz.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Princípio: o começo de tudo nos dois versos"
+          "text": "Verbo: o Verbo estava com Deus"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Verbo: o Verbo estava com Deus"
+          "text": "Princípio: o começo de tudo nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "No princípio, Deus criou",
       "feedbackCorrect": "Princípio aparece nos dois versos: a história começa com Deus.",
       "feedbackWrong": {
-        "b": "Céus está só em Gênesis 1:1. Procure a palavra que está nos dois versos.",
-        "c": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos."
+        "a": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos.",
+        "b": "Céus está só em Gênesis 1:1. Procure a palavra que está nos dois versos."
       },
       "hint": "Com que palavra os dois versos começam?",
       "learningObjective": "Ligar o começo da criação ao começo do Evangelho de João.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chamou"
+          "text": "Noite"
         },
         {
           "id": "b",
-          "text": "primeiro"
+          "text": "chamou"
         },
         {
           "id": "c",
-          "text": "Noite"
+          "text": "primeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o primeiro dia",
       "feedbackCorrect": "\"Primeiro\" abre uma contagem: se há um primeiro dia, a história vai continuar.",
       "feedbackWrong": {
-        "a": "\"Chamou\" mostra Deus dando nomes, não uma sequência.",
-        "c": "\"Noite\" é o nome dado às trevas; não indica que algo vai continuar."
+        "a": "\"Noite\" é o nome dado às trevas; não indica que algo vai continuar.",
+        "b": "\"Chamou\" mostra Deus dando nomes, não uma sequência."
       },
       "hint": "Procure uma palavra que abre uma contagem.",
       "learningObjective": "Reconhecer o marcador de sequência no texto.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Acaba com as trevas para sempre"
+          "text": "Deixa a luz e as trevas misturadas"
         },
         {
           "id": "b",
-          "text": "Pede ao ser humano que dê os nomes"
-        },
-        {
-          "id": "c",
           "text": "Aprova a luz, separa e dá nome a cada parte"
         },
         {
+          "id": "c",
+          "text": "Pede ao ser humano que dê os nomes"
+        },
+        {
           "id": "d",
-          "text": "Deixa a luz e as trevas misturadas"
+          "text": "Acaba com as trevas para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e separou a luz das trevas",
       "feedbackCorrect": "Deus vê que a luz é boa, separa luz e trevas e dá nome a cada uma: ele põe ordem.",
       "feedbackWrong": {
-        "a": "As trevas continuam e recebem nome: Noite. Deus as põe em ordem.",
-        "b": "Aqui quem dá os nomes é Deus; o ser humano ainda não foi criado.",
-        "d": "O texto diz que Deus separou a luz das trevas."
+        "a": "O texto diz que Deus separou a luz das trevas.",
+        "c": "Aqui quem dá os nomes é Deus; o ser humano ainda não foi criado.",
+        "d": "As trevas continuam e recebem nome: Noite. Deus as põe em ordem."
       },
       "hint": "Siga os verbos: viu, separou, chamou.",
       "learningObjective": "Relacionar a criação da luz com a ordem que Deus estabelece.",
@@ -602,11 +602,11 @@
       "options": [
         {
           "id": "a",
-          "text": "tirou"
+          "text": "escondeu"
         },
         {
           "id": "b",
-          "text": "escondeu"
+          "text": "tirou"
         },
         {
           "id": "c",
@@ -618,8 +618,8 @@
       "evidenceSpan": "e separou a luz das trevas",
       "feedbackCorrect": "Separar é pôr cada coisa no seu lugar: a história começa com Deus trazendo ordem.",
       "feedbackWrong": {
-        "a": "As trevas não somem; continuam, com nome de Noite. Deus as distingue da luz.",
-        "b": "A luz não é escondida; ela é posta no seu lugar, ao lado das trevas."
+        "a": "A luz não é escondida; ela é posta no seu lugar, ao lado das trevas.",
+        "b": "As trevas não somem; continuam, com nome de Noite. Deus as distingue da luz."
       },
       "hint": "É a ação que põe cada coisa no seu lugar.",
       "learningObjective": "Lembrar a ação de Deus que traz ordem.",
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "das trevas"
+          "text": "era boa"
         },
         {
           "id": "b",
@@ -751,16 +751,16 @@
         },
         {
           "id": "c",
-          "text": "era boa"
+          "text": "das trevas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deus viu que a luz era boa",
       "feedbackCorrect": "Deus olha o que fez e aprova: a história começa com um mundo bom, não estragado.",
       "feedbackWrong": {
-        "a": "\"Das trevas\" diz de onde a luz foi separada, não a aprovação de Deus.",
-        "b": "Separar mostra ordem; a aprovação está no que Deus viu."
+        "b": "Separar mostra ordem; a aprovação está no que Deus viu.",
+        "c": "\"Das trevas\" diz de onde a luz foi separada, não a aprovação de Deus."
       },
       "hint": "Procure o que Deus achou do que fez.",
       "learningObjective": "Sustentar com o texto que a criação começa boa.",
@@ -783,7 +783,7 @@
       "options": [
         {
           "id": "a",
-          "text": "É o começo da história que a Bíblia inteira conta"
+          "text": "Mostra um mundo que já nasce estragado pelo mal"
         },
         {
           "id": "b",
@@ -791,21 +791,21 @@
         },
         {
           "id": "c",
-          "text": "Mostra um mundo que já nasce estragado pelo mal"
+          "text": "É uma introdução solta, sem ligação com o resto"
         },
         {
           "id": "d",
-          "text": "É uma introdução solta, sem ligação com o resto"
+          "text": "É o começo da história que a Bíblia inteira conta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "No princípio, Deus criou os céus e a terra",
       "feedbackCorrect": "Tudo o que vem depois acontece no mundo que Deus criou aqui: é o primeiro passo da história.",
       "feedbackWrong": {
+        "a": "O vazio e o escuro são ponto de partida; Deus vê que o que faz é bom (Gn 1:4).",
         "b": "O primeiro sujeito é Deus: \"No princípio, Deus criou\".",
-        "c": "O vazio e o escuro são ponto de partida; Deus vê que o que faz é bom (Gn 1:4).",
-        "d": "O Deus que cria aqui é o mesmo que, no fim da Bíblia, faz tudo novo."
+        "c": "O Deus que cria aqui é o mesmo que, no fim da Bíblia, faz tudo novo."
       },
       "hint": "Compare cada opção com quem age e com o que vem depois.",
       "learningObjective": "Escolher a leitura que coloca Gênesis 1 como começo da história bíblica.",
@@ -879,20 +879,20 @@
         },
         {
           "id": "b",
-          "text": "princípio"
+          "text": "céu"
         },
         {
           "id": "c",
-          "text": "céu"
+          "text": "princípio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "No princípio, Deus criou",
       "feedbackCorrect": "Antes de tudo começar, Deus já está lá: a história da Bíblia parte dele.",
       "feedbackWrong": {
         "a": "O texto não fala de silêncio; fala do começo de tudo.",
-        "c": "Os céus são o que Deus criou, não o tempo em que tudo começa."
+        "b": "Os céus são o que Deus criou, não o tempo em que tudo começa."
       },
       "hint": "É a palavra que diz quando tudo começou.",
       "learningObjective": "Lembrar o termo que abre a história bíblica.",
@@ -927,11 +927,11 @@
         },
         {
           "id": "b",
-          "text": "Só apóstolos recebem essa luz"
+          "text": "Paulo fala da luz do sol"
         },
         {
           "id": "c",
-          "text": "Paulo fala da luz do sol"
+          "text": "Só apóstolos recebem essa luz"
         }
       ],
       "correctOptionId": "a",
@@ -939,8 +939,8 @@
       "evidenceSpan": "Disse Deus: \"Que haja luz\"",
       "feedbackCorrect": "Paulo lembra Gênesis: o Deus que fez a luz no começo faz brilhar a luz de Cristo em nós.",
       "feedbackWrong": {
-        "b": "Paulo diz \"em nossos corações\": a luz é para quem crê.",
-        "c": "Paulo fala da luz que ilumina o conhecimento da glória de Deus em Cristo."
+        "b": "Paulo fala da luz que ilumina o conhecimento da glória de Deus em Cristo.",
+        "c": "Paulo diz \"em nossos corações\": a luz é para quem crê."
       },
       "hint": "Veja o que Paulo cita de Gênesis e onde essa luz brilha agora.",
       "learningObjective": "Ver como o NT relê a luz da criação na obra de Cristo.",

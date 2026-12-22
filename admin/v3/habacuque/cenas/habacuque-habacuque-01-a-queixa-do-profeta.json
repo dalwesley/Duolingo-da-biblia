@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "minha queixa"
-        },
-        {
-          "id": "b",
           "text": "torre de vigia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fortaleza"
+        },
+        {
+          "id": "c",
+          "text": "minha queixa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estarei na minha torre de vigia",
       "feedbackCorrect": "Ele se coloca na torre de vigia, como sentinela à espera da resposta.",
       "feedbackWrong": {
-        "a": "A queixa é o motivo da espera, não o lugar onde ele se coloca.",
-        "c": "A fortaleza é citada junto, mas o posto de vigia vem antes dela."
+        "b": "A fortaleza é citada junto, mas o posto de vigia vem antes dela.",
+        "c": "A queixa é o motivo da espera, não o lugar onde ele se coloca."
       },
       "hint": "Procure o posto de observação no começo.",
       "learningObjective": "Identificar onde Habacuque se coloca para esperar em Deus.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardá-la só para o profeta"
-        },
-        {
-          "id": "b",
           "text": "Contá-la apenas aos reis"
         },
         {
+          "id": "b",
+          "text": "Escondê-la até o fim"
+        },
+        {
           "id": "c",
-          "text": "Escrevê-la clara em tábuas"
+          "text": "Guardá-la só para o profeta"
         },
         {
           "id": "d",
-          "text": "Escondê-la até o fim"
+          "text": "Escrevê-la clara em tábuas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Escreva a visão e a torne clara em tábuas",
       "feedbackCorrect": "A visão deve ser escrita de forma clara, para quem passa correndo ler.",
       "feedbackWrong": {
-        "a": "A ordem é tornar a visão clara para ser lida, não guardá-la.",
-        "b": "O texto fala de quem passa correndo, não de um recado só a reis.",
-        "d": "Nada deve ser escondido; a visão vai para tábuas bem claras."
+        "a": "O texto fala de quem passa correndo, não de um recado só a reis.",
+        "b": "Nada deve ser escondido; a visão vai para tábuas bem claras.",
+        "c": "A ordem é tornar a visão clara para ser lida, não guardá-la."
       },
       "hint": "Veja a ordem que o Senhor dá ao profeta.",
       "learningObjective": "Observar a ordem de Deus para registrar a visão.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pedras"
+          "text": "folhas"
         },
         {
           "id": "b",
-          "text": "tábuas"
+          "text": "pedras"
         },
         {
           "id": "c",
-          "text": "folhas"
+          "text": "tábuas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a torne clara em tábuas",
       "feedbackCorrect": "Escrita em tábuas, a visão fica clara para quem passa correndo.",
       "feedbackWrong": {
-        "a": "O suporte citado no versículo é outro; releia a ordem do Senhor.",
-        "c": "O texto não fala desse material; veja onde a visão é escrita."
+        "a": "O texto não fala desse material; veja onde a visão é escrita.",
+        "b": "O suporte citado no versículo é outro; releia a ordem do Senhor."
       },
       "hint": "Veja o suporte da escrita no versículo.",
       "learningObjective": "Lembrar onde a visão deveria ser registrada.",
@@ -515,7 +515,7 @@
         },
         {
           "id": "b",
-          "text": "Ele já sabe tudo o que Deus dirá"
+          "text": "A queixa dele encerra o diálogo com Deus"
         },
         {
           "id": "c",
@@ -523,7 +523,7 @@
         },
         {
           "id": "d",
-          "text": "A queixa dele encerra o diálogo com Deus"
+          "text": "Ele já sabe tudo o que Deus dirá"
         }
       ],
       "correctOptionId": "c",
@@ -532,8 +532,8 @@
       "feedbackCorrect": "O clamor não é o fim; Habacuque vigia para ouvir o que Deus dirá.",
       "feedbackWrong": {
         "a": "Ele permanece no posto de vigia, à espera da resposta.",
-        "b": "Ele vigia justamente porque ainda vai ouvir Deus.",
-        "d": "O diálogo continua; Deus responde em Habacuque 2:2."
+        "b": "O diálogo continua; Deus responde em Habacuque 2:2.",
+        "d": "Ele vigia justamente porque ainda vai ouvir Deus."
       },
       "hint": "Pense no passo seguinte ao clamor.",
       "learningObjective": "Relacionar o clamor do profeta com a espera pela resposta.",
@@ -651,7 +651,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvor sem nenhuma dor"
+          "text": "Silêncio diante da injustiça"
         },
         {
           "id": "b",
@@ -659,7 +659,7 @@
         },
         {
           "id": "c",
-          "text": "Silêncio diante da injustiça"
+          "text": "Louvor sem nenhuma dor"
         }
       ],
       "correctOptionId": "b",
@@ -667,8 +667,8 @@
       "evidenceSpan": "Até quando, Senhor, clamarei eu",
       "feedbackCorrect": "Nos dois textos, quem sofre pergunta a Deus até quando, sem soltar a fé.",
       "feedbackWrong": {
-        "a": "Os dois textos nascem da dor, não de um louvor sem luta.",
-        "c": "Nenhum dos dois se cala; ambos levam a pergunta a Deus."
+        "a": "Nenhum dos dois se cala; ambos levam a pergunta a Deus.",
+        "c": "Os dois textos nascem da dor, não de um louvor sem luta."
       },
       "hint": "Compare a primeira pergunta dos dois textos.",
       "learningObjective": "Relacionar o clamor de Habacuque ao clamor dos Salmos.",
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vigiarei"
+          "text": "colocarei-me"
         },
         {
           "id": "b",
@@ -752,16 +752,16 @@
         },
         {
           "id": "c",
-          "text": "colocarei-me"
+          "text": "vigiarei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e vigiarei para ver o que Deus me dirá",
       "feedbackCorrect": "Esperar, aqui, é vigiar atento, como quem guarda um posto.",
       "feedbackWrong": {
-        "b": "Esse verbo fala de estar no lugar; a vigilância vem no verbo seguinte.",
-        "c": "Esse verbo fala de se colocar no posto, não de guardar atento."
+        "a": "Esse verbo fala de se colocar no posto, não de guardar atento.",
+        "b": "Esse verbo fala de estar no lugar; a vigilância vem no verbo seguinte."
       },
       "hint": "Procure a ação de quem guarda um posto.",
       "learningObjective": "Sustentar com o texto que esperar em Deus é ativo.",
@@ -784,29 +784,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus só ouve quem nunca duvida"
-        },
-        {
-          "id": "b",
           "text": "Quem questiona deve afastar-se de Deus"
         },
         {
+          "id": "b",
+          "text": "Deus só ouve quem nunca duvida"
+        },
+        {
           "id": "c",
-          "text": "A queixa honesta pode virar espera confiante"
+          "text": "Perguntar a Deus é sempre falta de fé"
         },
         {
           "id": "d",
-          "text": "Perguntar a Deus é sempre falta de fé"
+          "text": "A queixa honesta pode virar espera confiante"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "qual será a resposta que terei à minha queixa",
       "feedbackCorrect": "Habacuque pergunta, vigia e ouve Deus; a queixa vira espera confiante.",
       "feedbackWrong": {
-        "a": "O próprio Habacuque duvida, clama e é ouvido por Deus.",
-        "b": "O profeta se aproxima de Deus com a queixa, não se afasta dele.",
-        "d": "Deus responde ao profeta que pergunta; não o trata como sem fé."
+        "a": "O profeta se aproxima de Deus com a queixa, não se afasta dele.",
+        "b": "O próprio Habacuque duvida, clama e é ouvido por Deus.",
+        "c": "Deus responde ao profeta que pergunta; não o trata como sem fé."
       },
       "hint": "Siga o caminho do profeta do clamor à vigia.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a queixa a Deus.",
@@ -924,23 +924,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Responder no lugar de Deus"
+          "text": "Esperar confiante no Senhor"
         },
         {
           "id": "b",
-          "text": "Esperar confiante no Senhor"
+          "text": "Responder no lugar de Deus"
         },
         {
           "id": "c",
           "text": "Desistir de aguardar resposta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vigiarei para ver o que Deus me dirá",
       "feedbackCorrect": "O vigia de Habacuque e o salmista aguardam o Senhor com confiança.",
       "feedbackWrong": {
-        "a": "Nos dois, quem espera olha para Deus, e não responde por ele.",
+        "b": "Nos dois, quem espera olha para Deus, e não responde por ele.",
         "c": "Os dois textos falam de aguardar, não de abandonar a espera."
       },
       "hint": "Veja a atitude de quem aguarda nos dois textos.",

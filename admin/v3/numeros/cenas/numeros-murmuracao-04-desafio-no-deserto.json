@@ -211,24 +211,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cada tribo"
-        },
-        {
-          "id": "b",
           "text": "Canaã"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "filhos de Israel"
+        },
+        {
+          "id": "c",
+          "text": "cada tribo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "espiar a terra de Canaã",
       "feedbackCorrect": "A terra espiada é Canaã, prometida aos filhos de Israel.",
       "feedbackWrong": {
-        "a": "Isso diz de onde sai cada enviado, não a terra.",
-        "c": "Eles são os destinatários da promessa, não a terra."
+        "b": "Eles são os destinatários da promessa, não a terra.",
+        "c": "Isso diz de onde sai cada enviado, não a terra."
       },
       "hint": "Procure o nome da terra prometida.",
       "learningObjective": "Identificar a terra dos espias no desafio.",
@@ -251,29 +251,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos os homens de Israel"
-        },
-        {
-          "id": "b",
-          "text": "Duzentos e cinquenta homens"
-        },
-        {
-          "id": "c",
           "text": "Doze homens, um por tribo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Todos os homens de Israel"
+        },
+        {
+          "id": "c",
           "text": "Setenta homens dos anciãos"
+        },
+        {
+          "id": "d",
+          "text": "Duzentos e cinquenta homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "consumiu os duzentos e cinquenta homens que ofereciam o incenso",
       "feedbackCorrect": "O fogo consumiu os duzentos e cinquenta homens do incenso.",
       "feedbackWrong": {
-        "a": "O juízo alcança um grupo citado, não todo Israel.",
-        "c": "Doze lembra os espias, não os homens do incenso.",
-        "d": "Setenta são os anciãos de outra cena (11:16)."
+        "a": "Doze lembra os espias, não os homens do incenso.",
+        "b": "O juízo alcança um grupo citado, não todo Israel.",
+        "c": "Setenta são os anciãos de outra cena (11:16)."
       },
       "hint": "Procure o número junto aos homens do incenso.",
       "learningObjective": "Observar o número dos homens do incenso.",
@@ -389,24 +389,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar e subir à terra"
-        },
-        {
-          "id": "b",
           "text": "Desistir na porta da terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Voltar para o Egito"
+        },
+        {
+          "id": "c",
+          "text": "Confiar e subir à terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vamos subir e possuí-la",
       "feedbackCorrect": "Calebe responde ao medo chamando o povo a confiar e subir.",
       "feedbackWrong": {
-        "b": "Calebe chama a subir, não a desistir na porta.",
-        "c": "O chamado é para frente, à terra, não de volta."
+        "a": "Calebe chama a subir, não a desistir na porta.",
+        "b": "O chamado é para frente, à terra, não de volta."
       },
       "hint": "Veja o chamado de Calebe ao povo.",
       "learningObjective": "Ligar Calebe à confiança na promessa.",
@@ -446,24 +446,24 @@
       "options": [
         {
           "id": "a",
-          "text": "serpente"
-        },
-        {
-          "id": "b",
           "text": "bronze"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "haste"
+        },
+        {
+          "id": "c",
+          "text": "serpente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Moisés fez uma serpente de bronze",
       "feedbackCorrect": "A serpente levantada por Moisés é de bronze.",
       "feedbackWrong": {
-        "a": "Serpente é a forma; o material vem em seguida.",
-        "c": "A haste é o suporte onde ela é colocada."
+        "b": "A haste é o suporte onde ela é colocada.",
+        "c": "Serpente é a forma; o material vem em seguida."
       },
       "hint": "Procure de que ela foi feita.",
       "learningObjective": "Identificar o material da serpente levantada.",
@@ -565,24 +565,24 @@
       "options": [
         {
           "id": "a",
-          "text": "homens"
-        },
-        {
-          "id": "b",
           "text": "Porém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mais forte"
+        },
+        {
+          "id": "c",
+          "text": "homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porém os homens que estavam com ele disseram",
       "feedbackCorrect": "O porém marca a virada da confiança para o medo.",
       "feedbackWrong": {
-        "a": "Homens são quem discorda; a marca vem antes do nome.",
-        "c": "Isso é o argumento do medo, não a marca de oposição."
+        "b": "Isso é o argumento do medo, não a marca de oposição.",
+        "c": "Homens são quem discorda; a marca vem antes do nome."
       },
       "hint": "Procure a palavra que vira a cena contra Calebe.",
       "learningObjective": "Reconhecer o contraste entre os espias.",
@@ -609,11 +609,11 @@
         },
         {
           "id": "b",
-          "text": "O povo aumenta a reclamação contra Moisés"
+          "text": "Deus nega qualquer saída para os mordidos"
         },
         {
           "id": "c",
-          "text": "Deus nega qualquer saída para os mordidos"
+          "text": "O povo aumenta a reclamação contra Moisés"
         },
         {
           "id": "d",
@@ -625,8 +625,8 @@
       "evidenceSpan": "Pecamos, pois falamos contra o Senhor e contra você",
       "feedbackCorrect": "A murmuração vira confissão, e o povo pede a oração de Moisés.",
       "feedbackWrong": {
-        "b": "O tom de 21:7 é confissão, não nova reclamação.",
-        "c": "A saída vem na serpente levantada por ordem de Deus.",
+        "b": "A saída vem na serpente levantada por ordem de Deus.",
+        "c": "O tom de 21:7 é confissão, não nova reclamação.",
         "d": "Moisés intercede pelo povo logo em seguida."
       },
       "hint": "Veja a primeira palavra da fala do povo.",
@@ -695,7 +695,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mês"
+          "text": "semana"
         },
         {
           "id": "b",
@@ -703,7 +703,7 @@
         },
         {
           "id": "c",
-          "text": "semana"
+          "text": "mês"
         }
       ],
       "correctOptionId": "b",
@@ -711,8 +711,8 @@
       "evidenceSpan": "cada dia representando um ano",
       "feedbackCorrect": "Cada dia dos espias representa um ano no deserto.",
       "feedbackWrong": {
-        "a": "A conta passa de dias direto para a unidade maior citada.",
-        "c": "Semana não fecha os quarenta anos do anúncio."
+        "a": "Semana não fecha os quarenta anos do anúncio.",
+        "c": "A conta passa de dias direto para a unidade maior citada."
       },
       "hint": "É a palavra que dá o tamanho da consequência.",
       "learningObjective": "Compreender dia por ano nos quarenta anos.",
@@ -805,20 +805,20 @@
         },
         {
           "id": "b",
-          "text": "falamos"
+          "text": "Pecamos"
         },
         {
           "id": "c",
-          "text": "Pecamos"
+          "text": "falamos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pecamos, pois falamos contra o Senhor",
       "feedbackCorrect": "A confissão começa com o povo dizendo que pecou.",
       "feedbackWrong": {
         "a": "Orar é o pedido feito a Moisés depois de confessar.",
-        "b": "Falar foi o pecado; a confissão vem numa palavra antes."
+        "c": "Falar foi o pecado; a confissão vem numa palavra antes."
       },
       "hint": "Procure como o povo nomeia o que fez.",
       "learningObjective": "Reconhecer a confissão do povo no desafio.",
@@ -920,24 +920,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descerem"
-        },
-        {
-          "id": "b",
           "text": "abrir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "desprezaram"
+        },
+        {
+          "id": "c",
+          "text": "descerem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "então saberão que estes homens desprezaram o Senhor",
       "feedbackCorrect": "O sinal revelaria que os rebeldes desprezaram o Senhor.",
       "feedbackWrong": {
-        "a": "Descer é o destino deles ao abismo, não a atitude.",
-        "b": "Abrir é ação da terra, não a atitude dos rebeldes."
+        "a": "Abrir é ação da terra, não a atitude dos rebeldes.",
+        "c": "Descer é o destino deles ao abismo, não a atitude."
       },
       "hint": "Procure o verbo ligado diretamente ao Senhor.",
       "learningObjective": "Sustentar a gravidade da rebelião no desafio.",
@@ -960,7 +960,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A promessa de Deus falha quando há inimigos"
+          "text": "Olhar para a saída de Deus é gesto sem fé"
         },
         {
           "id": "b",
@@ -968,21 +968,21 @@
         },
         {
           "id": "c",
-          "text": "Medo e murmuração andam longe da promessa"
+          "text": "A promessa de Deus falha quando há inimigos"
         },
         {
           "id": "d",
-          "text": "Olhar para a saída de Deus é gesto sem fé"
+          "text": "Medo e murmuração andam longe da promessa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois com certeza prevaleceremos contra ela",
       "feedbackCorrect": "Medo nos espias e murmuração no deserto se afastam da promessa.",
       "feedbackWrong": {
-        "a": "A promessa não falha; o povo é que não entra por medo.",
+        "a": "Olhar é justamente confiar do modo que Deus mandou.",
         "b": "Em 21:7, a confissão abre caminho para intercessão e vida.",
-        "d": "Olhar é justamente confiar do modo que Deus mandou."
+        "c": "A promessa não falha; o povo é que não entra por medo."
       },
       "hint": "Compare Calebe com o povo que murmura.",
       "learningObjective": "Escolher a leitura do bloco das murmurações.",
@@ -1051,23 +1051,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sarava"
+          "text": "morria"
         },
         {
           "id": "b",
-          "text": "morria"
+          "text": "sarava"
         },
         {
           "id": "c",
           "text": "fugia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se olhava para a serpente de bronze, sarava",
       "feedbackCorrect": "Quem olhava para a serpente de bronze sarava.",
       "feedbackWrong": {
-        "b": "Morrer era o fim sem a saída levantada por Deus.",
+        "a": "Morrer era o fim sem a saída levantada por Deus.",
         "c": "A saída não é fugir, mas olhar como Deus mandou."
       },
       "hint": "É o verbo final da cena da serpente.",
@@ -1099,24 +1099,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escondido do povo ferido"
+          "text": "Um bronze adorado como deus"
         },
         {
           "id": "b",
-          "text": "Levantado para dar vida"
+          "text": "Escondido do povo ferido"
         },
         {
           "id": "c",
-          "text": "Um bronze adorado como deus"
+          "text": "Levantado para dar vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a coloca sobre uma haste",
       "feedbackCorrect": "Jesus liga a serpente levantada por Moisés à sua elevação.",
       "feedbackWrong": {
-        "a": "Ela é levantada para ser vista pelos mordidos.",
-        "c": "João fala de vida ao ser levantado, não de adorar bronze."
+        "a": "João fala de vida ao ser levantado, não de adorar bronze.",
+        "b": "Ela é levantada para ser vista pelos mordidos."
       },
       "hint": "Veja o verbo que Jesus usa para si.",
       "learningObjective": "Ligar a serpente levantada à palavra de Jesus.",
@@ -1162,23 +1162,23 @@
       "options": [
         {
           "id": "a",
-          "text": "prevaleceremos"
+          "text": "silenciar"
         },
         {
           "id": "b",
-          "text": "silenciar"
+          "text": "prevaleceremos"
         },
         {
           "id": "c",
           "text": "possuí-la"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois com certeza prevaleceremos contra ela",
       "feedbackCorrect": "Calebe declara com certeza que o povo prevalecerá.",
       "feedbackWrong": {
-        "b": "Silenciar prepara a fala; a vitória vem declarada depois.",
+        "a": "Silenciar prepara a fala; a vitória vem declarada depois.",
         "c": "Possuir é o objetivo; vencer é declarado em outro verbo."
       },
       "hint": "Procure o verbo no fim da fala de Calebe.",

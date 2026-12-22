@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
-        },
-        {
-          "id": "b",
           "text": "juízes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "das mãos"
+        },
+        {
+          "id": "c",
+          "text": "o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor levantou juízes",
       "feedbackCorrect": "É o Senhor quem levanta juízes para libertar o povo.",
       "feedbackWrong": {
-        "b": "Juízes são os levantados, não quem levanta.",
-        "c": "Isso indica de onde o povo é tirado, não quem age."
+        "a": "Juízes são os levantados, não quem levanta.",
+        "b": "Isso indica de onde o povo é tirado, não quem age."
       },
       "hint": "Procure quem faz a ação de levantar.",
       "learningObjective": "Identificar o Senhor como quem levanta juízes.",
@@ -240,7 +240,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Chamou um rei para governar o povo"
+          "text": "Partiu cada um para a sua tribo"
         },
         {
           "id": "b",
@@ -248,21 +248,21 @@
         },
         {
           "id": "c",
-          "text": "Reconstruiu as cidades e habitou nelas"
+          "text": "Chamou um rei para governar o povo"
         },
         {
           "id": "d",
-          "text": "Partiu cada um para a sua tribo"
+          "text": "Reconstruiu as cidades e habitou nelas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "reconstruíram as cidades e habitaram nelas",
       "feedbackCorrect": "Ao voltar às suas propriedades, Benjamim reconstruiu as cidades.",
       "feedbackWrong": {
-        "a": "O refrão de 21:25 diz que não havia rei em Israel.",
+        "a": "A partida para as tribos é descrita em 21:24, com Israel.",
         "b": "Quem levanta juízes é o Senhor, como mostra 2:16.",
-        "d": "A partida para as tribos é descrita em 21:24, com Israel."
+        "c": "O refrão de 21:25 diz que não havia rei em Israel."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar o retorno de Benjamim às cidades.",
@@ -330,23 +330,23 @@
       "options": [
         {
           "id": "a",
-          "text": "levantou"
+          "text": "libertaram"
         },
         {
           "id": "b",
-          "text": "libertaram"
+          "text": "levantou"
         },
         {
           "id": "c",
           "text": "saqueavam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que os libertaram das mãos dos que os saqueavam",
       "feedbackCorrect": "Os juízes libertaram o povo das mãos dos saqueadores.",
       "feedbackWrong": {
-        "a": "Levantar foi a ação do Senhor em favor do povo.",
+        "b": "Levantar foi a ação do Senhor em favor do povo.",
         "c": "Saquear era a ação dos opressores, não dos juízes."
       },
       "hint": "Veja a ação dos juízes no meio do versículo.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "cada um"
         },
         {
           "id": "b",
-          "text": "sua tribo"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "cada um"
+          "text": "sua tribo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, os filhos de Israel partiram dali",
       "feedbackCorrect": "A palavra inicial marca a passagem para a dispersão das tribos.",
       "feedbackWrong": {
-        "b": "Isso diz um dos destinos, não a ligação da narrativa.",
-        "c": "Isso mostra como o povo se divide, não o marcador inicial."
+        "a": "Isso mostra como o povo se divide, não o marcador inicial.",
+        "c": "Isso diz um dos destinos, não a ligação da narrativa."
       },
       "hint": "Procure a palavra que liga este passo ao anterior.",
       "learningObjective": "Reconhecer o marcador de sequência em 21:24.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem rei, o povo recebe juízes levantados por Deus"
-        },
-        {
-          "id": "b",
-          "text": "Sem juízes, o povo se liberta por si mesmo"
-        },
-        {
-          "id": "c",
           "text": "Com saqueadores, o Senhor abandona o povo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Com um rei, o povo dispensa qualquer juiz"
+        },
+        {
+          "id": "c",
+          "text": "Sem rei, o povo recebe juízes levantados por Deus"
+        },
+        {
+          "id": "d",
+          "text": "Sem juízes, o povo se liberta por si mesmo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor levantou juízes",
       "feedbackCorrect": "Num povo sem rei, o Senhor levanta juízes que libertam dos saqueadores.",
       "feedbackWrong": {
-        "b": "O livramento vem por juízes levantados pelo Senhor, não por si.",
-        "c": "O Senhor age em favor do povo, mesmo no meio do saque.",
-        "d": "O refrão diz que não havia rei; juízes são levantados nesse cenário."
+        "a": "O Senhor age em favor do povo, mesmo no meio do saque.",
+        "b": "O refrão diz que não havia rei; juízes são levantados nesse cenário.",
+        "d": "O livramento vem por juízes levantados pelo Senhor, não por si."
       },
       "hint": "Junte a falta de rei com a iniciativa do Senhor.",
       "learningObjective": "Relacionar o refrão final ao padrão dos juízes.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juiz"
-        },
-        {
-          "id": "b",
           "text": "rei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "povo"
+        },
+        {
+          "id": "c",
+          "text": "juiz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "O refrão afirma a ausência de rei em Israel naqueles dias.",
       "feedbackWrong": {
-        "a": "Juízes eram levantados pelo Senhor, como mostra 2:16.",
-        "c": "O povo está presente; o que falta é rei, diz o refrão."
+        "b": "O povo está presente; o que falta é rei, diz o refrão.",
+        "c": "Juízes eram levantados pelo Senhor, como mostra 2:16."
       },
       "hint": "Olhe a primeira parte do refrão.",
       "learningObjective": "Compreender a ausência apontada pelo refrão.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel dispensa libertadores"
-        },
-        {
-          "id": "b",
           "text": "Juízes lembrados pela fé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Juízes viram reis perpétuos"
+        },
+        {
+          "id": "c",
+          "text": "Israel dispensa libertadores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor levantou juízes",
       "feedbackCorrect": "Hebreus cita nomes de juízes entre os que agiram pela fé.",
       "feedbackWrong": {
-        "a": "Hebreus os lembra com honra, não como dispensáveis.",
-        "c": "Os juízes não viram reis; o livro insiste que não havia rei."
+        "b": "Os juízes não viram reis; o livro insiste que não havia rei.",
+        "c": "Hebreus os lembra com honra, não como dispensáveis."
       },
       "hint": "Veja como Hebreus cita os nomes desse tempo.",
       "learningObjective": "Relacionar os juízes à lembrança de Hebreus 11.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "que os libertaram"
-        },
-        {
-          "id": "b",
           "text": "levantou juízes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "das mãos"
+        },
+        {
+          "id": "c",
+          "text": "que os libertaram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor levantou juízes",
       "feedbackCorrect": "A ação do Senhor é levantar juízes que libertam o povo.",
       "feedbackWrong": {
-        "a": "Isso descreve o efeito por meio dos juízes levantados.",
-        "c": "Isso indica de onde o povo sai, não a ação do Senhor."
+        "b": "Isso indica de onde o povo sai, não a ação do Senhor.",
+        "c": "Isso descreve o efeito por meio dos juízes levantados."
       },
       "hint": "Procure o verbo ligado ao Senhor.",
       "learningObjective": "Sustentar com o texto a ação do Senhor.",
@@ -787,15 +787,15 @@
         },
         {
           "id": "b",
-          "text": "A crise prova que Deus deixou o povo"
+          "text": "A força do povo torna Deus desnecessário"
         },
         {
           "id": "c",
-          "text": "Deus só age quando o povo merece ajuda"
+          "text": "A crise prova que Deus deixou o povo"
         },
         {
           "id": "d",
-          "text": "A força do povo torna Deus desnecessário"
+          "text": "Deus só age quando o povo merece ajuda"
         }
       ],
       "correctOptionId": "a",
@@ -803,9 +803,9 @@
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "Mesmo saqueado, o povo recebe juízes porque o Senhor os levanta.",
       "feedbackWrong": {
-        "b": "Levantar juízes é agir pelo povo, não abandoná-lo.",
-        "c": "O texto não põe merecimento como condição; põe a ação do Senhor.",
-        "d": "Quem levanta os libertadores é o Senhor, não a força do povo."
+        "b": "Quem levanta os libertadores é o Senhor, não a força do povo.",
+        "c": "Levantar juízes é agir pelo povo, não abandoná-lo.",
+        "d": "O texto não põe merecimento como condição; põe a ação do Senhor."
       },
       "hint": "Veja de quem parte a ajuda na crise.",
       "learningObjective": "Escolher a interpretação sustentada sobre a crise.",
@@ -876,24 +876,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tenda"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "herança"
+          "text": "tenda"
         },
         {
           "id": "c",
-          "text": "cidade"
+          "text": "herança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a sua família e para a sua herança",
       "feedbackCorrect": "Tribo, família e herança: cada um volta ao seu lugar sem direção comum.",
       "feedbackWrong": {
-        "a": "Tendas não fecham a lista de 21:24; a herança fecha.",
-        "c": "Cidades reconstruídas aparecem em 21:23, com Benjamim."
+        "a": "Cidades reconstruídas aparecem em 21:23, com Benjamim.",
+        "b": "Tendas não fecham a lista de 21:24; a herança fecha."
       },
       "hint": "Veja o último destino citado no versículo.",
       "learningObjective": "Lembrar o termo que fecha a dispersão.",
@@ -924,23 +924,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus deu juízes a Israel"
+          "text": "Samuel encerra sem juízes antes"
         },
         {
           "id": "b",
-          "text": "Samuel encerra sem juízes antes"
+          "text": "Deus deu juízes a Israel"
         },
         {
           "id": "c",
           "text": "Israel sempre teve um rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor levantou juízes",
       "feedbackCorrect": "Paulo resume: Deus deu juízes a Israel até o tempo de Samuel.",
       "feedbackWrong": {
-        "b": "Paulo diz que houve juízes até Samuel, não que faltaram antes.",
+        "a": "Paulo diz que houve juízes até Samuel, não que faltaram antes.",
         "c": "O refrão de Juízes diz que não havia rei naquele tempo."
       },
       "hint": "Veja o resumo que Paulo faz desse período.",

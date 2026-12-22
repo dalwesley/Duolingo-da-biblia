@@ -213,20 +213,20 @@
         },
         {
           "id": "b",
-          "text": "bordão de Arão"
+          "text": "cada um"
         },
         {
           "id": "c",
-          "text": "cada um"
+          "text": "bordão de Arão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o bordão de Arão devorou os bordões deles",
       "feedbackCorrect": "A vara de Arão engole as dos magos diante do faraó e dos oficiais.",
       "feedbackWrong": {
         "a": "Esses são os bordões engolidos, não quem faz a ação no texto.",
-        "c": "Isso indica cada mago lançando seu bordão, não quem devora."
+        "b": "Isso indica cada mago lançando seu bordão, não quem devora."
       },
       "hint": "Procure o sujeito da ação final do versículo.",
       "learningObjective": "Identificar o sinal do bordão de Arão diante do faraó.",
@@ -387,7 +387,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saberão: os egípcios reconhecem o Senhor"
+          "text": "Vento: o Senhor usa um vento forte"
         },
         {
           "id": "b",
@@ -395,7 +395,7 @@
         },
         {
           "id": "c",
-          "text": "Vento: o Senhor usa um vento forte"
+          "text": "Saberão: os egípcios reconhecem o Senhor"
         }
       ],
       "correctOptionId": "b",
@@ -403,8 +403,8 @@
       "evidenceSpan": "quando eu estender a minha mão",
       "feedbackCorrect": "Estender e estendeu têm a mesma raiz: a mão de Deus age no Egito e no mar.",
       "feedbackWrong": {
-        "a": "Saberão está só em Êxodo 7:5. Procure a palavra que está nos dois versos.",
-        "c": "Vento está só em Êxodo 14:21. Procure a palavra que está nos dois versos."
+        "a": "Vento está só em Êxodo 14:21. Procure a palavra que está nos dois versos.",
+        "c": "Saberão está só em Êxodo 7:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o gesto da mão de Deus.",
       "learningObjective": "Ligar a mão estendida de Deus sobre o Egito e sobre o mar.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele pede oração, mas busca só alívio das rãs"
+          "text": "Ele reconhece Moisés como novo rei do Egito"
         },
         {
           "id": "b",
-          "text": "Ele se arrepende e liberta Israel de coração"
-        },
-        {
-          "id": "c",
           "text": "Ele manda o povo embora antes de Moisés orar"
         },
         {
+          "id": "c",
+          "text": "Ele pede oração, mas busca só alívio das rãs"
+        },
+        {
           "id": "d",
-          "text": "Ele reconhece Moisés como novo rei do Egito"
+          "text": "Ele se arrepende e liberta Israel de coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Rogai ao Senhor que afaste as rãs de mim e do meu povo",
       "feedbackCorrect": "Ele promete soltar o povo, mas seu foco está em se livrar das rãs.",
       "feedbackWrong": {
-        "b": "Logo depois do alívio, ele endurece o coração de novo.",
-        "c": "A saída prometida não acontece depois que as rãs morrem.",
-        "d": "O pedido é por oração ao Senhor, não por um novo rei."
+        "a": "O pedido é por oração ao Senhor, não por um novo rei.",
+        "b": "A saída prometida não acontece depois que as rãs morrem.",
+        "d": "Logo depois do alívio, ele endurece o coração de novo."
       },
       "hint": "Compare a promessa dele com o que faz no alívio.",
       "learningObjective": "Relacionar o pedido do faraó com sua resistência real.",
@@ -610,7 +610,7 @@
       "options": [
         {
           "id": "a",
-          "text": "endurecerei"
+          "text": "libertarei"
         },
         {
           "id": "b",
@@ -618,16 +618,16 @@
         },
         {
           "id": "c",
-          "text": "libertarei"
+          "text": "endurecerei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu, porém, endurecerei o coração de Faraó",
       "feedbackCorrect": "Deus anuncia de antemão a dureza que acompanhará os sinais no Egito.",
       "feedbackWrong": {
-        "b": "O texto anuncia o contrário sobre o coração do faraó aqui.",
-        "c": "Libertar diz respeito a Israel, não ao coração do faraó."
+        "a": "Libertar diz respeito a Israel, não ao coração do faraó.",
+        "b": "O texto anuncia o contrário sobre o coração do faraó aqui."
       },
       "hint": "Leia a primeira parte da fala de Deus.",
       "learningObjective": "Compreender o anúncio prévio sobre o coração do faraó.",
@@ -658,7 +658,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O faraó vence a magia"
+          "text": "Os peixes sobrevivem à praga"
         },
         {
           "id": "b",
@@ -666,7 +666,7 @@
         },
         {
           "id": "c",
-          "text": "Os peixes sobrevivem à praga"
+          "text": "O faraó vence a magia"
         }
       ],
       "correctOptionId": "b",
@@ -674,8 +674,8 @@
       "evidenceSpan": "elas se tornarão em sangue",
       "feedbackCorrect": "Tornar-se e transformou: as águas viram sangue pela ordem de Deus.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois textos fala de vitória do faraó nessa praga.",
-        "c": "O salmo diz que os peixes morreram, não que sobreviveram."
+        "a": "O salmo diz que os peixes morreram, não que sobreviveram.",
+        "c": "Nenhum dos dois textos fala de vitória do faraó nessa praga."
       },
       "hint": "Veja o que acontece com a água.",
       "learningObjective": "Ligar a praga da água ao poder de Deus que a transforma.",
@@ -751,24 +751,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lançou"
-        },
-        {
-          "id": "b",
           "text": "transformaram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "devorou"
+        },
+        {
+          "id": "c",
+          "text": "lançou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o bordão de Arão devorou os bordões deles",
       "feedbackCorrect": "Um bordão engole os outros e mostra que Deus prevalece no sinal.",
       "feedbackWrong": {
-        "a": "Lançar é o gesto comum a todos antes do desfecho do sinal.",
-        "b": "Isso acontece com todos os bordões, não mostra quem prevalece."
+        "a": "Isso acontece com todos os bordões, não mostra quem prevalece.",
+        "c": "Lançar é o gesto comum a todos antes do desfecho do sinal."
       },
       "hint": "Procure o desfecho do confronto dos bordões.",
       "learningObjective": "Sustentar com o texto que o sinal de Deus prevalece.",
@@ -791,7 +791,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo sinal visível tem a mesma origem e o mesmo poder"
+          "text": "Imitar um sinal não iguala ninguém a Deus"
         },
         {
           "id": "b",
@@ -799,20 +799,20 @@
         },
         {
           "id": "c",
-          "text": "Imitar um sinal não iguala ninguém a Deus"
+          "text": "Todo sinal visível tem a mesma origem e o mesmo poder"
         },
         {
           "id": "d",
           "text": "O faraó deve confiar nos magos acima da palavra de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o bordão de Arão devorou os bordões deles",
       "feedbackCorrect": "Eles imitam, mas o bordão de Arão devora os deles diante do faraó.",
       "feedbackWrong": {
-        "a": "O texto distingue os sinais pelo desfecho diante do faraó.",
         "b": "O desfecho mostra limite deles, não poder recebido do Senhor.",
+        "c": "O texto distingue os sinais pelo desfecho diante do faraó.",
         "d": "Confiar neles mantém o faraó sem ouvir a ordem de libertar."
       },
       "hint": "Julgue a imitação pelo desfecho narrado no versículo.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mago"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "faraó"
+          "text": "mago"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
       "feedbackCorrect": "Nem faraó nem magos se comparam ao Deus que manda e retira as rãs.",
       "feedbackWrong": {
-        "a": "Os magos imitam sinais, mas não sustentam essa comparação.",
-        "b": "O faraó é quem pede oração, não quem é incomparável aqui."
+        "b": "Os magos imitam sinais, mas não sustentam essa comparação.",
+        "c": "O faraó é quem pede oração, não quem é incomparável aqui."
       },
       "hint": "Leia o fim da fala de Moisés ao faraó.",
       "learningObjective": "Lembrar o termo que afirma a unicidade de Deus.",
@@ -934,11 +934,11 @@
         },
         {
           "id": "b",
-          "text": "Moisés age sem Deus no Egito"
+          "text": "O faraó conduz a libertação"
         },
         {
           "id": "c",
-          "text": "O faraó conduz a libertação"
+          "text": "Moisés age sem Deus no Egito"
         }
       ],
       "correctOptionId": "a",
@@ -946,8 +946,8 @@
       "evidenceSpan": "não existe ninguém como o Senhor, nosso Deus",
       "feedbackCorrect": "Estêvão resume Moisés fazendo prodígios e sinais de Deus no Egito.",
       "feedbackWrong": {
-        "b": "Atos atribui os sinais à ação de Deus por meio de Moisés.",
-        "c": "Quem conduz a saída é Deus, contra a resistência do faraó."
+        "b": "Quem conduz a saída é Deus, contra a resistência do faraó.",
+        "c": "Atos atribui os sinais à ação de Deus por meio de Moisés."
       },
       "hint": "Veja como Estêvão resume os sinais do Egito.",
       "learningObjective": "Ligar os sinais do Egito à releitura de Estêvão.",

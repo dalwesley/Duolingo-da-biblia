@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casas apaineladas"
+          "text": "vocês"
         },
         {
           "id": "b",
-          "text": "esta casa"
+          "text": "casas apaineladas"
         },
         {
           "id": "c",
-          "text": "vocês"
+          "text": "esta casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitar em casas apaineladas",
       "feedbackCorrect": "As casas do povo já estavam bem acabadas por dentro.",
       "feedbackWrong": {
-        "b": "Isso aponta a casa do Senhor, não a do povo.",
-        "c": "Isso indica quem habitava, não como eram as casas."
+        "a": "Isso indica quem habitava, não como eram as casas.",
+        "c": "Isso aponta a casa do Senhor, não a do povo."
       },
       "hint": "Procure o acabamento das casas do povo.",
       "learningObjective": "Relembrar como o texto descreve as casas do povo.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Abençoar o povo"
+          "text": "Trocar o governador de Judá"
         },
         {
           "id": "b",
-          "text": "Parar toda colheita futura"
+          "text": "Abençoar o povo"
         },
         {
           "id": "c",
-          "text": "Fechar o celeiro do povo"
+          "text": "Parar toda colheita futura"
         },
         {
           "id": "d",
-          "text": "Trocar o governador de Judá"
+          "text": "Fechar o celeiro do povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas, desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "Mesmo sem fruto visível ainda, Deus promete abençoar desde aquele dia.",
       "feedbackWrong": {
-        "b": "A promessa é de bênção futura, não de parar colheitas.",
-        "c": "O celeiro vazio é o ponto de partida, não a promessa.",
-        "d": "Zorobabel continua governador; 2:23 fala de escolha."
+        "a": "Zorobabel continua governador; 2:23 fala de escolha.",
+        "c": "A promessa é de bênção futura, não de parar colheitas.",
+        "d": "O celeiro vazio é o ponto de partida, não a promessa."
       },
       "hint": "Leia a última parte do versículo.",
       "learningObjective": "Relembrar a promessa de bênção em Ageu 2:19.",
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "muito"
+          "text": "dobro"
         },
         {
           "id": "b",
@@ -351,7 +351,7 @@
         },
         {
           "id": "c",
-          "text": "dobro"
+          "text": "muito"
         }
       ],
       "correctOptionId": "b",
@@ -359,8 +359,8 @@
       "evidenceSpan": "Semeiam muito, mas colhem pouco",
       "feedbackCorrect": "Muito esforço e colheita pequena resumem o retrato inicial.",
       "feedbackWrong": {
-        "a": "Muito é o que semeiam, não o que colhem.",
-        "c": "O texto mostra escassez, não colheita dobrada."
+        "a": "O texto mostra escassez, não colheita dobrada.",
+        "c": "Muito é o que semeiam, não o que colhem."
       },
       "hint": "Compare semear e colher na primeira frase.",
       "learningObjective": "Lembrar o contraste central de Ageu 1:6.",
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Servo rejeitado por Deus"
+          "text": "Servo escolhido por Deus"
         },
         {
           "id": "b",
-          "text": "Servo escolhido por Deus"
+          "text": "Servo rejeitado por Deus"
         },
         {
           "id": "c",
           "text": "Rei escolhido pelo povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "te farei como um anel de selar, porque te escolhi",
       "feedbackCorrect": "Deus mesmo escolhe Zorobabel e o guarda como seu anel.",
       "feedbackWrong": {
-        "a": "A imagem aqui é de escolha, não de rejeição.",
+        "b": "A imagem aqui é de escolha, não de rejeição.",
         "c": "Quem escolhe é Deus, como o texto afirma."
       },
       "hint": "Veja o motivo dado no fim do versículo.",
@@ -448,24 +448,24 @@
       "options": [
         {
           "id": "a",
-          "text": "filho de Salatiel"
-        },
-        {
-          "id": "b",
           "text": "servo meu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "anel de selar"
+        },
+        {
+          "id": "c",
+          "text": "filho de Salatiel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "te farei como um anel de selar, porque te escolhi",
       "feedbackCorrect": "Deus fará de Zorobabel como seu anel pessoal de autoridade.",
       "feedbackWrong": {
-        "a": "Isso diz a família dele, não a imagem usada.",
-        "b": "Isso diz a função de Zorobabel, não a imagem usada."
+        "a": "Isso diz a função de Zorobabel, não a imagem usada.",
+        "c": "Isso diz a família dele, não a imagem usada."
       },
       "hint": "Procure a comparação com um objeto pessoal.",
       "learningObjective": "Identificar a imagem final de Ageu 2:23.",
@@ -567,24 +567,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para casa"
-        },
-        {
-          "id": "b",
           "text": "por causa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cada um"
+        },
+        {
+          "id": "c",
+          "text": "para casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "A expressão introduz o motivo explicado por Deus.",
       "feedbackWrong": {
-        "a": "Isso indica destino, não o motivo apresentado.",
-        "c": "Isso indica quem corria para a própria casa."
+        "b": "Isso indica quem corria para a própria casa.",
+        "c": "Isso indica destino, não o motivo apresentado."
       },
       "hint": "Procure a expressão que explica o porquê.",
       "learningObjective": "Reconhecer o marcador de causa em Ageu 1:9.",
@@ -607,7 +607,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os líderes ouvem, sem o povo"
+          "text": "O povo adia a obra por mais um ano"
         },
         {
           "id": "b",
@@ -615,11 +615,11 @@
         },
         {
           "id": "c",
-          "text": "O povo adia a obra por mais um ano"
+          "text": "O povo pede outro profeta no lugar"
         },
         {
           "id": "d",
-          "text": "O povo pede outro profeta no lugar"
+          "text": "Só os líderes ouvem, sem o povo"
         }
       ],
       "correctOptionId": "b",
@@ -627,9 +627,9 @@
       "evidenceSpan": "e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus",
       "feedbackCorrect": "Ouvir e temer viram ação: todos se põem a trabalhar na casa.",
       "feedbackWrong": {
-        "a": "O restante do povo também atende à voz do Senhor.",
-        "c": "O povo começa a obra, não adia de novo.",
-        "d": "Não há pedido de outro profeta; há obediência."
+        "a": "O povo começa a obra, não adia de novo.",
+        "c": "Não há pedido de outro profeta; há obediência.",
+        "d": "O restante do povo também atende à voz do Senhor."
       },
       "hint": "Siga do ouvir até o fazer nos versículos.",
       "learningObjective": "Relacionar a escuta do povo ao começo da obra.",
@@ -697,7 +697,7 @@
       "options": [
         {
           "id": "a",
-          "text": "madeira"
+          "text": "ouro"
         },
         {
           "id": "b",
@@ -705,16 +705,16 @@
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "madeira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tragam madeira e construam a casa",
       "feedbackCorrect": "A ordem é prática: subir, trazer o material e construir.",
       "feedbackWrong": {
-        "b": "O material nomeado neste versículo é outro.",
-        "c": "O ouro só aparece em Ageu 2:8, como posse de Deus."
+        "a": "O ouro só aparece em Ageu 2:8, como posse de Deus.",
+        "b": "O material nomeado neste versículo é outro."
       },
       "hint": "Leia a ordem depois de subir ao monte.",
       "learningObjective": "Compreender a ação concreta pedida ao povo.",
@@ -745,24 +745,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus sempre com os seus"
+          "text": "Presença só no templo pronto"
         },
         {
           "id": "b",
-          "text": "Deus longe de quem trabalha"
+          "text": "Deus sempre com os seus"
         },
         {
           "id": "c",
-          "text": "Presença só no templo pronto"
+          "text": "Deus longe de quem trabalha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu sou convosco, diz o SENHOR",
       "feedbackCorrect": "A promessa de presença atravessa Ageu e chega às palavras de Jesus.",
       "feedbackWrong": {
-        "b": "Os dois textos prometem companhia, não distância.",
-        "c": "Em Ageu, Deus está com o povo durante a obra."
+        "a": "Em Ageu, Deus está com o povo durante a obra.",
+        "c": "Os dois textos prometem companhia, não distância."
       },
       "hint": "Compare a promessa feita nos dois textos.",
       "learningObjective": "Relacionar a presença prometida em Ageu e em Jesus.",
@@ -966,24 +966,24 @@
         },
         {
           "id": "b",
-          "text": "O tamanho da casa mede o amor de Deus"
+          "text": "Deus reordena, acompanha e abençoa o povo"
         },
         {
           "id": "c",
-          "text": "Deus reordena, acompanha e abençoa o povo"
+          "text": "O tamanho da casa mede o amor de Deus"
         },
         {
           "id": "d",
           "text": "Deus só age depois da casa terminada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus",
       "feedbackCorrect": "Ageu mostra Deus confrontando, estando junto e prometendo bênção.",
       "feedbackWrong": {
         "a": "Não há troca por riqueza; há chamado, presença e promessa.",
-        "b": "A casa parecia nada, e Deus mesmo promete sua glória.",
+        "c": "A casa parecia nada, e Deus mesmo promete sua glória.",
         "d": "Deus promete estar com o povo durante a obra."
       },
       "hint": "Junte confronto, presença e promessa do livro.",
@@ -1053,24 +1053,24 @@
       "options": [
         {
           "id": "a",
-          "text": "abençoarei"
+          "text": "exigir"
         },
         {
           "id": "b",
-          "text": "esquecer"
+          "text": "abençoarei"
         },
         {
           "id": "c",
-          "text": "exigir"
+          "text": "esquecer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas, desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "Antes de haver fruto visível, Deus já promete sua bênção.",
       "feedbackWrong": {
-        "b": "O texto promete o contrário: cuidado a partir daquele dia.",
-        "c": "A palavra final é promessa de dom, não de exigência."
+        "a": "A palavra final é promessa de dom, não de exigência.",
+        "c": "O texto promete o contrário: cuidado a partir daquele dia."
       },
       "hint": "Leia o verbo final, na primeira pessoa.",
       "learningObjective": "Lembrar o verbo da promessa final ao povo.",
@@ -1168,11 +1168,11 @@
         },
         {
           "id": "b",
-          "text": "mensageiro do SENHOR"
+          "text": "falou ao povo"
         },
         {
           "id": "c",
-          "text": "falou ao povo"
+          "text": "mensageiro do SENHOR"
         }
       ],
       "correctOptionId": "a",
@@ -1180,8 +1180,8 @@
       "evidenceSpan": "Eu sou convosco, diz o SENHOR",
       "feedbackCorrect": "A promessa é curta e direta: Deus está com o povo.",
       "feedbackWrong": {
-        "b": "Isso apresenta quem fala, não a promessa feita.",
-        "c": "Isso descreve o ato de falar, não o conteúdo prometido."
+        "b": "Isso descreve o ato de falar, não o conteúdo prometido.",
+        "c": "Isso apresenta quem fala, não a promessa feita."
       },
       "hint": "Procure a fala atribuída ao Senhor.",
       "learningObjective": "Sustentar com o texto a promessa de presença.",

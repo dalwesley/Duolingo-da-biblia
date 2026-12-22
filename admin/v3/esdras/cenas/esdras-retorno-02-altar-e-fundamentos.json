@@ -194,11 +194,11 @@
       "options": [
         {
           "id": "a",
-          "text": "címbalos"
+          "text": "trombetas"
         },
         {
           "id": "b",
-          "text": "trombetas"
+          "text": "címbalos"
         },
         {
           "id": "c",
@@ -210,8 +210,8 @@
       "evidenceSpan": "Quando os construtores lançaram os alicerces do templo do Senhor",
       "feedbackCorrect": "A obra recomeça pela base; só depois virão as demais partes.",
       "feedbackWrong": {
-        "a": "Címbalos são instrumentos dos levitas, não a obra lançada.",
-        "b": "Trombetas são tocadas pelos sacerdotes durante o louvor."
+        "a": "Trombetas são tocadas pelos sacerdotes durante o louvor.",
+        "b": "Címbalos são instrumentos dos levitas, não a obra lançada."
       },
       "hint": "Procure a obra feita no início do versículo.",
       "learningObjective": "Identificar o que foi lançado na retomada do templo.",
@@ -234,29 +234,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os reis da Pérsia"
-        },
-        {
-          "id": "b",
           "text": "Todo o povo ao mesmo tempo"
         },
         {
+          "id": "b",
+          "text": "Os reis da Pérsia"
+        },
+        {
           "id": "c",
-          "text": "Os construtores da obra"
+          "text": "Os levitas, filhos de Asafe"
         },
         {
           "id": "d",
-          "text": "Os levitas, filhos de Asafe"
+          "text": "Os construtores da obra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e os levitas, filhos de Asafe, com címbalos",
       "feedbackCorrect": "Os levitas filhos de Asafe conduzem a música com címbalos.",
       "feedbackWrong": {
-        "a": "Nenhum rei persa participa dessa cena de louvor.",
-        "b": "O povo canta e grita; os címbalos são dos levitas.",
-        "c": "Os construtores lançam os alicerces; a música é dos levitas."
+        "a": "O povo canta e grita; os címbalos são dos levitas.",
+        "b": "Nenhum rei persa participa dessa cena de louvor.",
+        "d": "Os construtores lançam os alicerces; a música é dos levitas."
       },
       "hint": "Leia quem está com os instrumentos de percussão.",
       "learningObjective": "Observar quem conduz a música na fundação.",
@@ -328,20 +328,20 @@
         },
         {
           "id": "b",
-          "text": "fundação"
+          "text": "demolição"
         },
         {
           "id": "c",
-          "text": "demolição"
+          "text": "fundação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao louvarem ao Senhor pela fundação do seu templo",
       "feedbackCorrect": "A alegria é pela base do templo finalmente lançada.",
       "feedbackWrong": {
         "a": "O momento celebra começo de obra, e não ruína.",
-        "c": "Nada é demolido aqui; uma base nova é lançada."
+        "b": "Nada é demolido aqui; uma base nova é lançada."
       },
       "hint": "Pense no que acabou de ser lançado.",
       "learningObjective": "Lembrar o motivo do júbilo na fundação.",
@@ -372,7 +372,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvando: a palavra só está em Esdras"
+          "text": "Zorobabel: a palavra só está em Zacarias"
         },
         {
           "id": "b",
@@ -380,7 +380,7 @@
         },
         {
           "id": "c",
-          "text": "Zorobabel: a palavra só está em Zacarias"
+          "text": "Louvando: a palavra só está em Esdras"
         }
       ],
       "correctOptionId": "b",
@@ -388,8 +388,8 @@
       "evidenceSpan": "pela fundação do seu templo",
       "feedbackCorrect": "Fundação aparece nos dois versos: a casa de Deus começa pelos alicerces.",
       "feedbackWrong": {
-        "a": "Louvando está só em Esdras 3:11. Procure a palavra que está nos dois versos.",
-        "c": "Zorobabel está só em Zacarias 4:9. Procure a palavra que está nos dois versos."
+        "a": "Zorobabel está só em Zacarias 4:9. Procure a palavra que está nos dois versos.",
+        "c": "Louvando está só em Esdras 3:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que se lança antes de levantar a casa.",
       "learningObjective": "Ligar os alicerces do templo que voltam a ser lançados.",
@@ -505,29 +505,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo reclama do tamanho pequeno da obra"
-        },
-        {
-          "id": "b",
           "text": "O canto lamenta o fim definitivo do templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cada família canta sozinha, sem unidade"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O povo celebra em resposta, grato pela bondade divina"
+        },
+        {
+          "id": "d",
+          "text": "O povo reclama do tamanho pequeno da obra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E cantavam alternadamente, louvando e rendendo graças ao Senhor",
       "feedbackCorrect": "Grupos se respondem cantando, agradecendo a bondade do Senhor.",
       "feedbackWrong": {
-        "a": "A reação registrada é júbilo, e não reclamação.",
-        "b": "A fundação é celebrada como recomeço, não como fim.",
-        "c": "O canto é conjunto e responsivo, com todo o povo."
+        "a": "A fundação é celebrada como recomeço, não como fim.",
+        "b": "O canto é conjunto e responsivo, com todo o povo.",
+        "d": "A reação registrada é júbilo, e não reclamação."
       },
       "hint": "Observe o clima e a forma do canto do povo.",
       "learningObjective": "Compreender o canto responsivo como gratidão pela fundação.",
@@ -595,24 +595,24 @@
       "options": [
         {
           "id": "a",
-          "text": "medir"
+          "text": "louvar"
         },
         {
           "id": "b",
-          "text": "julgar"
+          "text": "medir"
         },
         {
           "id": "c",
-          "text": "louvar"
+          "text": "julgar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com címbalos, para louvar ao Senhor",
       "feedbackCorrect": "Os instrumentos existem para o louvor, segundo a ordem de Davi.",
       "feedbackWrong": {
-        "a": "Medir seria tarefa da obra, não dos músicos com címbalos.",
-        "b": "Não há julgamento aqui; a cena é de celebração."
+        "b": "Medir seria tarefa da obra, não dos músicos com címbalos.",
+        "c": "Não há julgamento aqui; a cena é de celebração."
       },
       "hint": "Veja a finalidade dos instrumentos no versículo.",
       "learningObjective": "Compreender a finalidade do louvor na fundação.",
@@ -643,7 +643,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é bom para sempre"
+          "text": "A bondade depende das circunstâncias"
         },
         {
           "id": "b",
@@ -651,16 +651,16 @@
         },
         {
           "id": "c",
-          "text": "A bondade depende das circunstâncias"
+          "text": "Ele é bom para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel",
       "feedbackCorrect": "Os dois textos celebram o Senhor bom cuja misericórdia não acaba.",
       "feedbackWrong": {
-        "b": "O povo do retorno canta no presente a mesma verdade antiga.",
-        "c": "Ambos afirmam bondade e misericórdia que permanecem."
+        "a": "Ambos afirmam bondade e misericórdia que permanecem.",
+        "b": "O povo do retorno canta no presente a mesma verdade antiga."
       },
       "hint": "Compare o refrão cantado nos dois textos.",
       "learningObjective": "Relacionar o canto da fundação ao louvor dos Salmos.",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "grandes"
+          "text": "eterna"
         },
         {
           "id": "b",
@@ -744,16 +744,16 @@
         },
         {
           "id": "c",
-          "text": "eterna"
+          "text": "grandes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois a sua misericórdia é eterna sobre Israel",
       "feedbackCorrect": "A misericórdia cantada não tem prazo; ela é eterna sobre Israel.",
       "feedbackWrong": {
-        "a": "Essa palavra descreve os gritos, não a misericórdia.",
-        "b": "Essa palavra descreve a forma do canto, não sua duração."
+        "b": "Essa palavra descreve a forma do canto, não sua duração.",
+        "c": "Essa palavra descreve os gritos, não a misericórdia."
       },
       "hint": "Procure quanto dura aquilo que Deus é para Israel.",
       "learningObjective": "Sustentar com o texto a duração da misericórdia de Deus.",
@@ -776,7 +776,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só se deve louvar quando tudo estiver pronto"
+          "text": "A adoração vem junto com os primeiros passos"
         },
         {
           "id": "b",
@@ -788,17 +788,17 @@
         },
         {
           "id": "d",
-          "text": "A adoração vem junto com os primeiros passos"
+          "text": "Só se deve louvar quando tudo estiver pronto"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para louvar ao Senhor, conforme as determinações de Davi, rei de Israel",
       "feedbackCorrect": "Já nos alicerces, o povo louva seguindo a herança recebida de Davi.",
       "feedbackWrong": {
-        "a": "O louvor explode na fundação, muito antes do fim.",
         "b": "O louvor segue determinações de Davi, ligando passado e recomeço.",
-        "c": "A base é justamente o motivo do canto agradecido."
+        "c": "A base é justamente o motivo do canto agradecido.",
+        "d": "O louvor explode na fundação, muito antes do fim."
       },
       "hint": "Veja quando o louvor acontece na linha da obra.",
       "learningObjective": "Escolher a interpretação sustentada sobre louvor e recomeço.",
@@ -867,23 +867,23 @@
       "options": [
         {
           "id": "a",
-          "text": "bom"
+          "text": "distante"
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "bom"
         },
         {
           "id": "c",
           "text": "severo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "reconhecendo que Ele é bom",
       "feedbackCorrect": "O povo recomeça declarando quem Deus é; sua bondade sustenta a obra.",
       "feedbackWrong": {
-        "b": "O canto aproxima; Deus é celebrado como presente e bom.",
+        "a": "O canto aproxima; Deus é celebrado como presente e bom.",
         "c": "A ênfase do canto é a misericórdia eterna, não severidade."
       },
       "hint": "É a primeira declaração do canto do povo.",

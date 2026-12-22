@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "compaixão dela"
+          "text": "a ensinar-lhes"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "a ensinar-lhes"
+          "text": "compaixão dela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "teve compaixão dela, pois eram como ovelhas sem pastor",
       "feedbackCorrect": "Antes de ensinar ou alimentar, Jesus vê a multidão com compaixão.",
       "feedbackWrong": {
-        "b": "Isso é o tamanho dela, não o olhar de Jesus.",
-        "c": "Ensinar vem depois da compaixão."
+        "a": "Ensinar vem depois da compaixão.",
+        "b": "Isso é o tamanho dela, não o olhar de Jesus."
       },
       "hint": "Procure o sentimento de Jesus na cena.",
       "learningObjective": "Identificar a compaixão de Jesus.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Doze pães e cinco peixes"
-        },
-        {
-          "id": "b",
           "text": "Dois pães e cinco peixes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cinco pães e dois peixes"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Sete pães e alguns peixes"
+        },
+        {
+          "id": "d",
+          "text": "Doze pães e cinco peixes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cinco pães e dois peixes",
       "feedbackCorrect": "O pouco disponível era cinco pães e dois peixes.",
       "feedbackWrong": {
-        "a": "Doze será o número dos cestos recolhidos depois.",
-        "b": "Os números estão invertidos nesta opção.",
-        "d": "Sete pães aparece em outra alimentação, não aqui."
+        "a": "Os números estão invertidos nesta opção.",
+        "c": "Sete pães aparece em outra alimentação, não aqui.",
+        "d": "Doze será o número dos cestos recolhidos depois."
       },
       "hint": "Confira a resposta dos discípulos a Jesus.",
       "learningObjective": "Observar a quantidade inicial de alimento.",
@@ -380,20 +380,20 @@
         },
         {
           "id": "b",
-          "text": "Pastor: a mesma palavra nos dois versos"
+          "text": "Ensinar: Jesus começa a ensinar em ambos"
         },
         {
           "id": "c",
-          "text": "Ensinar: Jesus começa a ensinar em ambos"
+          "text": "Pastor: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ovelhas sem pastor",
       "feedbackCorrect": "Pastor aparece nos dois versos: Jesus cuida do povo como o pastor que Deus promete.",
       "feedbackWrong": {
         "a": "Multidão está só em Marcos 6:34. Procure a palavra que está nos dois versos.",
-        "c": "Ensinar está só em Marcos 6:34. Procure a palavra que está nos dois versos."
+        "b": "Ensinar está só em Marcos 6:34. Procure a palavra que está nos dois versos."
       },
       "hint": "Quem cuida das ovelhas quando elas não têm guia?",
       "learningObjective": "Ligar a compaixão de Jesus ao pastor que Deus promete por Ezequiel.",
@@ -469,24 +469,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "duzentos denários"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vocês mesmos"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele, porém, respondendo, lhes disse",
       "feedbackCorrect": "A resposta de Jesus vai na direção oposta à proposta de despedir.",
       "feedbackWrong": {
-        "b": "Isso é a dúvida dos discípulos sobre custo.",
-        "c": "Isso indica quem deve agir, não o contraste."
+        "a": "Isso é a dúvida dos discípulos sobre custo.",
+        "b": "Isso indica quem deve agir, não o contraste."
       },
       "hint": "Procure a virada logo após a proposta deles.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -513,11 +513,11 @@
         },
         {
           "id": "b",
-          "text": "Ensinar substitui qualquer cuidado prático"
+          "text": "A multidão dispensa ensino por ter fome"
         },
         {
           "id": "c",
-          "text": "A multidão dispensa ensino por ter fome"
+          "text": "Ensinar substitui qualquer cuidado prático"
         },
         {
           "id": "d",
@@ -529,8 +529,8 @@
       "evidenceSpan": "e começou a ensinar-lhes muitas coisas",
       "feedbackCorrect": "Vendo ovelhas sem pastor, Jesus primeiro as ensina com compaixão.",
       "feedbackWrong": {
-        "b": "Depois ele também cuidará da fome da multidão.",
-        "c": "O ensino começa antes da alimentação no texto.",
+        "b": "O ensino começa antes da alimentação no texto.",
+        "c": "Depois ele também cuidará da fome da multidão.",
         "d": "A ordem do texto é ensinar e depois alimentar."
       },
       "hint": "Veja o que Jesus faz logo após ter compaixão.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "partindo-os"
-        },
-        {
-          "id": "b",
           "text": "guardou-os"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vendeu-os"
+        },
+        {
+          "id": "c",
+          "text": "partindo-os"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "abençoou-os e, partindo-os, os entregou aos discípulos",
       "feedbackCorrect": "Abençoados e partidos, os pães são entregues para distribuição.",
       "feedbackWrong": {
-        "b": "Guardar seria reter o que foi dado à multidão.",
-        "c": "Não há venda; há distribuição à multidão."
+        "a": "Guardar seria reter o que foi dado à multidão.",
+        "b": "Não há venda; há distribuição à multidão."
       },
       "hint": "Veja o verbo entre abençoar e entregar.",
       "learningObjective": "Compreender abençoar, partir e entregar.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um se sustenta sozinho"
-        },
-        {
-          "id": "b",
           "text": "Deus sustenta quem espera"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Alimento só para poucos"
+        },
+        {
+          "id": "c",
+          "text": "Cada um se sustenta sozinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Todos comeram e se saciaram",
       "feedbackCorrect": "O salmo diz que os olhos esperam em Deus, que dá alimento a seu tempo.",
       "feedbackWrong": {
-        "a": "Na cena, o sustento vem por meio de Jesus.",
-        "c": "Todos comeram, não apenas alguns escolhidos."
+        "b": "Todos comeram, não apenas alguns escolhidos.",
+        "c": "Na cena, o sustento vem por meio de Jesus."
       },
       "hint": "Compare quem dá o alimento nos dois.",
       "learningObjective": "Relacionar o sustento em Marcos e no salmo.",
@@ -748,11 +748,11 @@
         },
         {
           "id": "b",
-          "text": "muitas coisas"
+          "text": "grande multidão"
         },
         {
           "id": "c",
-          "text": "grande multidão"
+          "text": "muitas coisas"
         }
       ],
       "correctOptionId": "a",
@@ -760,8 +760,8 @@
       "evidenceSpan": "pois eram como ovelhas sem pastor",
       "feedbackCorrect": "A comparação mostra gente sem guia, diante do pastor compassivo.",
       "feedbackWrong": {
-        "b": "Isso é o conteúdo do ensino, não a comparação.",
-        "c": "Isso mede a quantidade, não a condição espiritual."
+        "b": "Isso mede a quantidade, não a condição espiritual.",
+        "c": "Isso é o conteúdo do ensino, não a comparação."
       },
       "hint": "Procure a comparação com animais sem guia.",
       "learningObjective": "Sustentar o cuidado pastoral de Jesus.",
@@ -788,25 +788,25 @@
         },
         {
           "id": "b",
-          "text": "Sinais são cuidado, não espetáculo vazio"
+          "text": "Sinais dispensam ensino da palavra"
         },
         {
           "id": "c",
-          "text": "Sinais garantem riqueza a cada crente"
+          "text": "Sinais são cuidado, não espetáculo vazio"
         },
         {
           "id": "d",
-          "text": "Sinais dispensam ensino da palavra"
+          "text": "Sinais garantem riqueza a cada crente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Todos comeram e se saciaram",
       "feedbackCorrect": "Compaixão, ensino e saciedade mostram um Rei que cuida de pessoas reais.",
       "feedbackWrong": {
         "a": "Os discípulos distribuem o que Jesus abençoa e parte.",
-        "c": "A cena trata de fome de uma multidão, não de riqueza pessoal.",
-        "d": "Antes do alimento, Jesus ensina muitas coisas."
+        "b": "Antes do alimento, Jesus ensina muitas coisas.",
+        "d": "A cena trata de fome de uma multidão, não de riqueza pessoal."
       },
       "hint": "Junte compaixão, ensino e alimento da cena.",
       "learningObjective": "Escolher a leitura sustentada dos sinais.",
@@ -882,11 +882,11 @@
         },
         {
           "id": "b",
-          "text": "medo"
+          "text": "pressa"
         },
         {
           "id": "c",
-          "text": "pressa"
+          "text": "medo"
         }
       ],
       "correctOptionId": "a",
@@ -894,8 +894,8 @@
       "evidenceSpan": "teve compaixão dela",
       "feedbackCorrect": "É a compaixão que liga o olhar de Jesus ao ensino e ao alimento.",
       "feedbackWrong": {
-        "b": "Medo não descreve Jesus nesta cena.",
-        "c": "Pressa é dos discípulos diante da hora, não de Jesus."
+        "b": "Pressa é dos discípulos diante da hora, não de Jesus.",
+        "c": "Medo não descreve Jesus nesta cena."
       },
       "hint": "Veja o sentimento nomeado no versículo.",
       "learningObjective": "Lembrar o motor da ação de Jesus.",
@@ -926,23 +926,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pouco alimento para muitos"
+          "text": "Fome sem resposta de Deus"
         },
         {
           "id": "b",
-          "text": "Fome sem resposta de Deus"
+          "text": "Pouco alimento para muitos"
         },
         {
           "id": "c",
           "text": "Muito alimento sem partilha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E, ao tomar os cinco pães e os dois peixes",
       "feedbackCorrect": "Nos dois relatos, pouco pão posto diante de Deus alimenta muitos.",
       "feedbackWrong": {
-        "b": "Nos dois, Deus responde à fome do povo.",
+        "a": "Nos dois, Deus responde à fome do povo.",
         "c": "Nos dois, o pouco é partilhado com muitos."
       },
       "hint": "Compare a quantidade e o resultado.",

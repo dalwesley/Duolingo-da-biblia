@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nos Profetas"
-      },
-      {
-        "id": "b",
         "text": "Lei de Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "nos Salmos"
+      },
+      {
+        "id": "c",
+        "text": "nos Profetas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nos Profetas e nos Salmos",
     "feedbackCorrect": "A lista termina com os Salmos, depois da Lei e dos Profetas.",
     "feedbackWrong": {
-      "a": "Os Profetas vêm no meio da lista.",
-      "b": "A Lei de Moisés abre a lista, não a fecha."
+      "a": "A Lei de Moisés abre a lista, não a fecha.",
+      "c": "Os Profetas vêm no meio da lista."
     },
     "hint": "Leia a lista até o fim.",
     "learningObjective": "Identificar a ordem das partes das Escrituras.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "aparecesse"
-      },
-      {
-        "id": "b",
         "text": "ressuscitasse"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "voltasse"
+      },
+      {
+        "id": "c",
+        "text": "aparecesse"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ressuscitasse dos mortos no terceiro dia",
     "feedbackCorrect": "Estava escrito que ele sofreria e voltaria à vida no terceiro dia.",
     "feedbackWrong": {
-      "a": "O texto fala de voltar dos mortos, não só aparecer.",
-      "c": "A palavra do texto é mais forte que apenas voltar."
+      "b": "A palavra do texto é mais forte que apenas voltar.",
+      "c": "O texto fala de voltar dos mortos, não só aparecer."
     },
     "hint": "Veja o que devia acontecer no terceiro dia.",
     "learningObjective": "Lembrar o anúncio da ressurreição no terceiro dia.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lucas 24:44 comunica que se liga a este contexto?",
-    "prompt": "O que Lucas 24:44 comunica que se liga a este contexto?",
-    "cue": "O que Lucas 24:44 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
+    "prompt": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
+    "cue": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
     "verseRef": "Lucas 24:44–45",
     "passageText": "E disse-lhes: Estas são as palavras que lhes falei enquanto ainda estava com vocês: É indispensável que se cumpra tudo o que a meu respeito está escrito na Lei de Moisés, nos Profetas e nos Salmos. Então, lhes abriu o entendimento para que pudessem compreender as Escrituras.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E disse-lhes: Estas são as palavras que lhes falei enquanto ainda estava com vocês: É indispensável que se cumpra tudo o que a meu respeito está escrito na Lei de Moisés, nos Profetas e nos Salmos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Antes de morrer, Jesus já tinha falado aos discípulos sobre si."
+      "ref": "Romanos 3:21",
+      "text": "Mas agora a justiça de Deus, testemunhada pela lei e pelos profetas, se manifestou de forma independente da lei."
     },
     "options": [
       {
         "id": "a",
-        "text": "Escrituras sem ligação com Jesus"
+        "text": "Cumpra: tudo precisa se cumprir, em Lucas"
       },
       {
         "id": "b",
-        "text": "Tudo aponta para Jesus"
+        "text": "Manifestou: Deus se mostra de forma nova"
       },
       {
         "id": "c",
-        "text": "Palavras esquecidas sem cumprimento"
+        "text": "Profetas: aparecem nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "tudo o que a meu respeito está escrito",
-    "feedbackCorrect": "Tudo o que está escrito a respeito dele deve se cumprir.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "nos Profetas e nos Salmos",
+    "feedbackCorrect": "Profetas aparece nos dois versos: a lei e os profetas são testemunhas.",
     "feedbackWrong": {
-      "a": "O texto liga as Escrituras diretamente a Jesus.",
-      "c": "Jesus diz que suas palavras se cumprirão, não serão esquecidas."
+      "a": "Cumpra está só em Lucas 24:44. Procure a palavra que está nos dois versos.",
+      "b": "Manifestou está só em Romanos 3:21. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a respeito de quem tudo foi escrito.",
-    "learningObjective": "Ligar Lucas 24:44 à pessoa de Jesus.",
+    "hint": "Veja quem dá testemunho junto com a lei.",
+    "learningObjective": "Ligar o testemunho da lei e dos profetas nos dois textos.",
     "evidence": [
-      "Lucas 24:44–45"
-    ]
+      "Lucas 24:44",
+      "Romanos 3:21"
+    ],
+    "link": {
+      "a": [
+        "Profetas",
+        "cumpra",
+        "escrito"
+      ],
+      "b": [
+        "profetas",
+        "justiça de Deus",
+        "manifestou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos citam os profetas junto com a lei, como testemunhas do que Deus faz."
+    }
   },
   {
     "id": "teologia-biblica-cam-tb-01-historia-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "para que"
+        "text": "Então"
       },
       {
         "id": "c",
-        "text": "Então"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que pudessem compreender as Escrituras",
     "feedbackCorrect": "A expressão mostra o fim da ação, que eles compreendessem.",
     "feedbackWrong": {
       "a": "Isso é o que eles compreenderiam, não a marca de fim.",
-      "c": "Essa palavra marca o momento, não o fim da ação."
+      "b": "Essa palavra marca o momento, não o fim da ação."
     },
     "hint": "Procure a expressão antes de compreenderem.",
     "learningObjective": "Reconhecer a marca de propósito no texto.",
@@ -480,11 +498,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A fé dispensa as Escrituras"
+        "text": "Ressurreição só espiritual"
       },
       {
         "id": "b",
-        "text": "Ressurreição só espiritual"
+        "text": "A fé dispensa as Escrituras"
       },
       {
         "id": "c",
@@ -496,15 +514,32 @@
     "evidenceSpan": "o Cristo sofresse e ressuscitasse dos mortos",
     "feedbackCorrect": "Paulo repete o mesmo resumo, conforme as Escrituras.",
     "feedbackWrong": {
-      "a": "Paulo insiste que tudo foi conforme as Escrituras.",
-      "b": "Os dois textos falam de morte e ressurreição reais."
+      "a": "Os dois textos falam de morte e ressurreição reais.",
+      "b": "Paulo insiste que tudo foi conforme as Escrituras."
     },
     "hint": "Compare sofrimento e terceiro dia nos dois textos.",
     "learningObjective": "Relacionar o resumo de Lucas ao de Paulo.",
     "evidence": [
       "Lucas 24:46",
       "1 Coríntios 15:3–4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sofresse",
+        "necessário",
+        "terceiro dia"
+      ],
+      "b": [
+        "por nossos pecados",
+        "Entreguei",
+        "foi sepultado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Lucas diz que o Cristo devia sofrer; Paulo, que ele morreu pelos nossos pecados."
+    }
   },
   {
     "id": "teologia-biblica-pro-tb-01-historia-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "seu nome"
+        "text": "todas as nações"
       },
       {
         "id": "b",
-        "text": "todas as nações"
+        "text": "seu nome"
       },
       {
         "id": "c",
         "text": "por Jerusalém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a todas as nações, começando por Jerusalém",
     "feedbackCorrect": "A mensagem começa em Jerusalém e alcança todos os povos.",
     "feedbackWrong": {
-      "a": "Isso diz em nome de quem se proclama, não até onde.",
+      "b": "Isso diz em nome de quem se proclama, não até onde.",
       "c": "Jerusalém é o ponto de partida, não o destino final."
     },
     "hint": "Procure o destino mais amplo da proclamação.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada parte da Bíblia trata de assunto sem ligação"
-      },
-      {
-        "id": "b",
         "text": "Entender a Bíblia dispensa a ajuda de Jesus"
       },
       {
+        "id": "b",
+        "text": "Cada parte da Bíblia trata de assunto sem ligação"
+      },
+      {
         "id": "c",
-        "text": "As Escrituras só contam história antiga do povo"
+        "text": "Jesus é a chave para entender as Escrituras"
       },
       {
         "id": "d",
-        "text": "Jesus é a chave para entender as Escrituras"
+        "text": "As Escrituras só contam história antiga do povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lhes abriu o entendimento para que pudessem compreender as Escrituras",
     "feedbackCorrect": "Jesus abre o entendimento e se mostra no centro dos textos.",
     "feedbackWrong": {
-      "a": "Jesus liga Lei, Profetas e Salmos a si mesmo.",
-      "b": "Os discípulos só compreendem quando ele abre o entendimento.",
-      "c": "Os textos antigos falam a respeito dele, diz Jesus."
+      "a": "Os discípulos só compreendem quando ele abre o entendimento.",
+      "b": "Jesus liga Lei, Profetas e Salmos a si mesmo.",
+      "d": "Os textos antigos falam a respeito dele, diz Jesus."
     },
     "hint": "Compare o papel de Jesus nos dois versículos.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cumpra"
+        "text": "ignore"
       },
       {
         "id": "b",
@@ -694,16 +729,16 @@
       },
       {
         "id": "c",
-        "text": "ignore"
+        "text": "cumpra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "É indispensável que se cumpra tudo",
     "feedbackCorrect": "Tudo o que foi escrito a respeito dele precisa se realizar.",
     "feedbackWrong": {
-      "b": "Não é repetir palavras, é acontecer o prometido.",
-      "c": "O texto afirma o contrário, que tudo se realizará."
+      "a": "O texto afirma o contrário, que tudo se realizará.",
+      "b": "Não é repetir palavras, é acontecer o prometido."
     },
     "hint": "Veja o verbo depois de indispensável que se.",
     "learningObjective": "Lembrar o termo que carrega o cumprimento das Escrituras.",
@@ -734,23 +769,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés sem ligação com Jesus"
+        "text": "Jesus explica tudo sobre si"
       },
       {
         "id": "b",
-        "text": "Jesus explica tudo sobre si"
+        "text": "Moisés sem ligação com Jesus"
       },
       {
         "id": "c",
         "text": "Discípulos entendem sozinhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "na Lei de Moisés, nos Profetas e nos Salmos",
     "feedbackCorrect": "No caminho e depois, Jesus mostra a si mesmo nas Escrituras.",
     "feedbackWrong": {
-      "a": "Jesus começa por Moisés para falar de si mesmo.",
+      "b": "Jesus começa por Moisés para falar de si mesmo.",
       "c": "Nos dois textos é Jesus quem explica as Escrituras."
     },
     "hint": "Veja quem explica e sobre quem ele fala.",
@@ -758,7 +793,25 @@
     "evidence": [
       "Lucas 24:44",
       "Lucas 24:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a meu respeito",
+        "indispensável",
+        "ainda estava"
+      ],
+      "b": [
+        "explicou-lhes",
+        "começando por Moisés",
+        "todos os profetas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus diz que tudo está escrito a seu respeito, e depois ele mesmo explica isso.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-biblica-sem-tb-02-promessa-01",
@@ -810,24 +863,24 @@
     "options": [
       {
         "id": "a",
-        "text": "muitos"
+        "text": "Cristo"
       },
       {
         "id": "b",
-        "text": "Abraão"
+        "text": "muitos"
       },
       {
         "id": "c",
-        "text": "Cristo"
+        "text": "Abraão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que é Cristo",
     "feedbackCorrect": "Paulo fecha o versículo nomeando Cristo como a descendência.",
     "feedbackWrong": {
-      "a": "Paulo afasta justamente a ideia de muitos neste ponto.",
-      "b": "Abraão recebe as promessas, não é a descendência aqui."
+      "b": "Paulo afasta justamente a ideia de muitos neste ponto.",
+      "c": "Abraão recebe as promessas, não é a descendência aqui."
     },
     "hint": "Leia o nome no fim do versículo.",
     "learningObjective": "Identificar Cristo como a descendência prometida.",
@@ -854,15 +907,15 @@
       },
       {
         "id": "b",
-        "text": "Apenas a quem guardasse a lei"
+        "text": "Somente aos filhos de Abraão"
       },
       {
         "id": "c",
-        "text": "Somente aos moradores de Jerusalém"
+        "text": "Apenas a quem guardasse a lei"
       },
       {
         "id": "d",
-        "text": "Somente aos filhos de Abraão"
+        "text": "Somente aos moradores de Jerusalém"
       }
     ],
     "correctOptionId": "a",
@@ -870,9 +923,9 @@
     "evidenceSpan": "a bênção de Abraão chegasse aos gentios, em Jesus Cristo",
     "feedbackCorrect": "A bênção prometida a Abraão alcança os gentios em Cristo.",
     "feedbackWrong": {
-      "b": "A bênção chega em Cristo e é recebida pela fé.",
-      "c": "Jerusalém não é o limite nomeado neste versículo.",
-      "d": "O texto amplia a bênção para além desse círculo."
+      "b": "O texto amplia a bênção para além desse círculo.",
+      "c": "A bênção chega em Cristo e é recebida pela fé.",
+      "d": "Jerusalém não é o limite nomeado neste versículo."
     },
     "hint": "Veja quem recebe e em quem isso acontece.",
     "learningObjective": "Observar o alcance da bênção de Abraão.",
@@ -940,24 +993,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dificilmente"
+        "text": "gratuitamente"
       },
       {
         "id": "b",
-        "text": "parcialmente"
+        "text": "dificilmente"
       },
       {
         "id": "c",
-        "text": "gratuitamente"
+        "text": "parcialmente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "foi gratuitamente que Deus a concedeu a Abraão",
     "feedbackCorrect": "A herança foi presente de Deus, não pagamento por esforço.",
     "feedbackWrong": {
-      "a": "O texto fala de presente, não de caminho difícil.",
-      "b": "Deus concedeu por inteiro, como presente completo."
+      "b": "O texto fala de presente, não de caminho difícil.",
+      "c": "Deus concedeu por inteiro, como presente completo."
     },
     "hint": "Veja como o presente foi dado a Abraão.",
     "learningObjective": "Lembrar que a herança é presente de Deus.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 3:16 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 3:16 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 3:16 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
+    "prompt": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
+    "cue": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
     "verseRef": "Gálatas 3:16",
     "passageText": "Ora, as promessas foram feitas a Abraão e à sua descendência. Não diz: \"E às descendências, como se estivesse falando de muitos, mas sim de uma só: E à tua descendência, que é Cristo.\"",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Ora, as promessas foram feitas a Abraão e à sua descendência. Não diz: \"E às descendências, como se estivesse falando de muitos, mas sim de uma só: E à tua descendência, que é Cristo.\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus fez promessas a Abraão muito antes de Jesus nascer."
+      "ref": "Romanos 4:13",
+      "text": "Pois a promessa de que ele seria herdeiro do mundo não foi feita pela lei a Abraão nem à sua descendência mas sim mediante a justiça da fé."
     },
     "options": [
       {
         "id": "a",
-        "text": "A promessa aponta para Cristo"
+        "text": "Muitos: Deus fala de muitos povos"
       },
       {
         "id": "b",
-        "text": "Promessa sem destino certo"
+        "text": "Lei: a lei é o caminho da promessa"
       },
       {
         "id": "c",
-        "text": "Abraão maior que seu descendente"
+        "text": "Promessa: a promessa aparece nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "E à tua descendência, que é Cristo",
-    "feedbackCorrect": "Paulo lê a promessa antiga apontando para Cristo.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "as promessas foram feitas a Abraão",
+    "feedbackCorrect": "Promessa aparece nos dois versos: Deus fez promessas a Abraão, e elas apontam para Cristo.",
     "feedbackWrong": {
-      "b": "A promessa tem destino nomeado no fim do versículo.",
-      "c": "O foco de Paulo é o descendente prometido, Cristo."
+      "a": "Muitos está só em Gálatas 3:16. Procure a palavra que está nos dois versos.",
+      "b": "Lei está só em Romanos 4:13. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem o fim do versículo nomeia.",
-    "learningObjective": "Ligar a promessa a Abraão à pessoa de Cristo.",
+    "hint": "Veja o que Deus fez a Abraão e à sua descendência.",
+    "learningObjective": "Ligar a promessa feita a Abraão ao Cristo da descendência.",
     "evidence": [
-      "Gálatas 3:16"
-    ]
+      "Gálatas 3:16",
+      "Romanos 4:13"
+    ],
+    "link": {
+      "a": [
+        "promessas",
+        "Cristo",
+        "muitos"
+      ],
+      "b": [
+        "promessa",
+        "justiça da fé",
+        "lei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As duas cartas falam da promessa feita a Abraão, que não vem pela lei."
+    }
   },
   {
     "id": "teologia-biblica-cam-tb-02-promessa-01",
@@ -1193,7 +1264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressões"
+        "text": "viagens"
       },
       {
         "id": "b",
@@ -1201,16 +1272,16 @@
       },
       {
         "id": "c",
-        "text": "viagens"
+        "text": "transgressões"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ela foi adicionada por causa das transgressões",
     "feedbackCorrect": "A lei veio por causa das faltas do povo, até Cristo vir.",
     "feedbackWrong": {
-      "b": "O motivo nomeado é moral, não falta de certeza.",
-      "c": "Viagens do povo não são o motivo citado aqui."
+      "a": "Viagens do povo não são o motivo citado aqui.",
+      "b": "O motivo nomeado é moral, não falta de certeza."
     },
     "hint": "Veja o motivo logo após a pergunta de Paulo.",
     "learningObjective": "Compreender por que a lei foi adicionada.",
@@ -1241,23 +1312,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Bênção de Abraão às nações"
+        "text": "Bênção restrita a um povo"
       },
       {
         "id": "b",
-        "text": "Bênção restrita a um povo"
+        "text": "Bênção de Abraão às nações"
       },
       {
         "id": "c",
         "text": "Famílias sem promessa de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
     "feedbackCorrect": "Paulo vê a bênção das famílias chegando aos gentios.",
     "feedbackWrong": {
-      "b": "Gênesis promete bênção a todas as famílias da terra.",
+      "a": "Gênesis promete bênção a todas as famílias da terra.",
       "c": "Os dois textos falam de bênção prometida por Deus."
     },
     "hint": "Compare quem é abençoado nos dois textos.",
@@ -1265,7 +1336,24 @@
     "evidence": [
       "Gálatas 3:14",
       "Gênesis 12:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "gentios",
+        "Espírito prometido",
+        "pela fé"
+      ],
+      "b": [
+        "famílias da terra",
+        "amaldiçoarei",
+        "te abençoarem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gálatas diz que a bênção chega aos gentios; Gênesis, às famílias da terra."
+    }
   },
   {
     "id": "teologia-biblica-pro-tb-02-promessa-01",
@@ -1317,7 +1405,7 @@
     "options": [
       {
         "id": "a",
-        "text": "da lei"
+        "text": "está escrito"
       },
       {
         "id": "b",
@@ -1325,7 +1413,7 @@
       },
       {
         "id": "c",
-        "text": "está escrito"
+        "text": "da lei"
       }
     ],
     "correctOptionId": "b",
@@ -1333,8 +1421,8 @@
     "evidenceSpan": "tornando-se ele mesmo maldição em nosso lugar",
     "feedbackCorrect": "Ele se torna maldição no lugar de quem estava sob ela.",
     "feedbackWrong": {
-      "a": "Isso diz de onde ele nos livrou, não o lugar tomado.",
-      "c": "Isso introduz a citação, não a troca de lugar."
+      "a": "Isso introduz a citação, não a troca de lugar.",
+      "c": "Isso diz de onde ele nos livrou, não o lugar tomado."
     },
     "hint": "Procure onde Cristo se colocou por nós.",
     "learningObjective": "Sustentar com o texto a troca feita por Cristo.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "As promessas falam só de muitos descendentes"
+        "text": "As promessas se concentram em Cristo"
       },
       {
         "id": "b",
-        "text": "Cristo é um exemplo entre muitos prometidos"
+        "text": "As promessas falam só de muitos descendentes"
       },
       {
         "id": "c",
-        "text": "A promessa perdeu força com o passar do tempo"
+        "text": "Cristo é um exemplo entre muitos prometidos"
       },
       {
         "id": "d",
-        "text": "As promessas se concentram em Cristo"
+        "text": "A promessa perdeu força com o passar do tempo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E à tua descendência, que é Cristo",
     "feedbackCorrect": "Paulo concentra a promessa num descendente, que é Cristo.",
     "feedbackWrong": {
-      "a": "Paulo destaca o singular contra a ideia de muitos aqui.",
-      "b": "Cristo é nomeado como a própria descendência prometida.",
-      "c": "Séculos depois, Paulo trata a promessa como viva."
+      "b": "Paulo destaca o singular contra a ideia de muitos aqui.",
+      "c": "Cristo é nomeado como a própria descendência prometida.",
+      "d": "Séculos depois, Paulo trata a promessa como viva."
     },
     "hint": "Veja o nome que fecha o argumento do versículo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1447,7 +1535,7 @@
     "options": [
       {
         "id": "a",
-        "text": "descendência"
+        "text": "família"
       },
       {
         "id": "b",
@@ -1455,16 +1543,16 @@
       },
       {
         "id": "c",
-        "text": "família"
+        "text": "descendência"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as promessas foram feitas a Abraão e à sua descendência",
     "feedbackCorrect": "A palavra no singular carrega o argumento inteiro de Paulo.",
     "feedbackWrong": {
-      "b": "O termo escolhido por Paulo aponta para Cristo.",
-      "c": "A palavra de Paulo é mais precisa que família aqui."
+      "a": "A palavra de Paulo é mais precisa que família aqui.",
+      "b": "O termo escolhido por Paulo aponta para Cristo."
     },
     "hint": "É a palavra que Paulo compara no singular.",
     "learningObjective": "Lembrar o termo que carrega o sentido da promessa.",
@@ -1495,7 +1583,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Promessas dependem do esforço humano"
+        "text": "Cristo confirma só algumas promessas"
       },
       {
         "id": "b",
@@ -1503,7 +1591,7 @@
       },
       {
         "id": "c",
-        "text": "Cristo confirma só algumas promessas"
+        "text": "Promessas dependem do esforço humano"
       }
     ],
     "correctOptionId": "b",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "E à tua descendência, que é Cristo",
     "feedbackCorrect": "Para Paulo, as promessas de Deus encontram seu sim nele.",
     "feedbackWrong": {
-      "a": "O sim está em Cristo, não no esforço de quem ouve.",
-      "c": "Paulo fala de todas as promessas, quantas forem."
+      "a": "Paulo fala de todas as promessas, quantas forem.",
+      "c": "O sim está em Cristo, não no esforço de quem ouve."
     },
     "hint": "Veja o que Paulo diz do sim de Deus.",
     "learningObjective": "Ligar a promessa a Abraão ao sim de Deus em Cristo.",
     "evidence": [
       "Gálatas 3:16",
       "2 Coríntios 1:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Cristo",
+        "Abraão",
+        "muitos"
+      ],
+      "b": [
+        "se cumprem nele",
+        "declaramos",
+        "sim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gálatas aponta Cristo como a descendência; Coríntios, que as promessas se cumprem nele.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-biblica-sem-tb-03-reino-01",
@@ -1571,7 +1677,7 @@
     "options": [
       {
         "id": "a",
-        "text": "reino de Deus"
+        "text": "evangelho"
       },
       {
         "id": "b",
@@ -1579,16 +1685,16 @@
       },
       {
         "id": "c",
-        "text": "evangelho"
+        "text": "reino de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o reino de Deus está próximo",
     "feedbackCorrect": "O que está próximo, anuncia Jesus, é o governo de Deus.",
     "feedbackWrong": {
-      "b": "Isso está cumprido, não é o que está próximo.",
-      "c": "Isso é a boa notícia a ser crida, no fim do verso."
+      "a": "Isso é a boa notícia a ser crida, no fim do verso.",
+      "b": "Isso está cumprido, não é o que está próximo."
     },
     "hint": "Procure o que vem antes de está próximo.",
     "learningObjective": "Identificar o centro do anúncio de Jesus.",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Para o deserto, ficar sozinho"
+        "text": "Para Nazaré, rever sua família"
       },
       {
         "id": "b",
@@ -1619,7 +1725,7 @@
       },
       {
         "id": "c",
-        "text": "Para Nazaré, rever sua família"
+        "text": "Para o deserto, ficar sozinho"
       },
       {
         "id": "d",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "Jesus foi para a Galileia, pregando o evangelho de Deus",
     "feedbackCorrect": "Marcos situa o começo da pregação de Jesus na Galileia.",
     "feedbackWrong": {
-      "a": "O deserto vem antes, nos versículos anteriores.",
+      "a": "O texto nomeia outra região para a pregação.",
       "b": "Jerusalém aparece no fim do caminho, não no começo.",
-      "c": "O texto nomeia outra região para a pregação."
+      "c": "O deserto vem antes, nos versículos anteriores."
     },
     "hint": "Veja o lugar nomeado no versículo.",
     "learningObjective": "Observar onde começa a pregação de Jesus.",
@@ -1701,24 +1807,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pregadores"
+        "text": "pescadores"
       },
       {
         "id": "b",
-        "text": "discípulos"
+        "text": "pregadores"
       },
       {
         "id": "c",
-        "text": "pescadores"
+        "text": "discípulos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu os tornarei pescadores de homens",
     "feedbackCorrect": "Quem pescava peixes passaria a reunir pessoas para Jesus.",
     "feedbackWrong": {
-      "a": "A imagem usada por Jesus vem do ofício deles no mar.",
-      "b": "Eles serão seguidores, mas a imagem é a do ofício."
+      "b": "A imagem usada por Jesus vem do ofício deles no mar.",
+      "c": "Eles serão seguidores, mas a imagem é a do ofício."
     },
     "hint": "Pense no ofício deles junto ao mar.",
     "learningObjective": "Lembrar a imagem usada no chamado dos pescadores.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 1:15 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 1:15 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 1:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 1:15 a Romanos 1:16?",
+    "prompt": "Que palavra liga Marcos 1:15 a Romanos 1:16?",
+    "cue": "Que palavra liga Marcos 1:15 a Romanos 1:16?",
     "verseRef": "Marcos 1:14–15",
     "passageText": "Depois que João foi preso, Jesus foi para a Galileia, pregando o evangelho de Deus. O tempo está cumprido, e o reino de Deus está próximo; arrependam-se e creiam no evangelho.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "O tempo está cumprido, e o reino de Deus está próximo; arrependam-se e creiam no evangelho."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus começa a anunciar as boas notícias de Deus na Galileia."
+      "ref": "Romanos 1:16",
+      "text": "Porque não me envergonho do evangelho, pois é o poder de Deus para a salvação de todo aquele que crê, primeiramente do judeu e também do grego."
     },
     "options": [
       {
         "id": "a",
-        "text": "Tempo ainda muito distante"
+        "text": "Judeu: o judeu ouve primeiro, em Romanos"
       },
       {
         "id": "b",
-        "text": "O reino chegou perto"
+        "text": "Tempo: o tempo está cumprido, em Marcos"
       },
       {
         "id": "c",
-        "text": "Boa notícia sem chamado nenhum"
+        "text": "Evangelho: aparece nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "o reino de Deus está próximo",
-    "feedbackCorrect": "A pregação de Jesus anuncia a chegada próxima do governo de Deus.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "creiam no evangelho",
+    "feedbackCorrect": "Evangelho aparece nos dois versos: é a mesma boa notícia, anunciada e crida.",
     "feedbackWrong": {
-      "a": "Jesus diz que o tempo se cumpriu, não que falta muito.",
-      "c": "O anúncio termina com um chamado claro a crer."
+      "a": "Judeu está só em Romanos 1:16. Procure a palavra que está nos dois versos.",
+      "b": "Tempo está só em Marcos 1:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que a fala diz sobre o tempo.",
-    "learningObjective": "Ligar Marcos 1:15 ao começo da pregação de Jesus.",
+    "hint": "Veja a boa notícia que Marcos manda crer.",
+    "learningObjective": "Ligar o evangelho que Marcos manda crer ao poder de Deus que Paulo aponta.",
     "evidence": [
-      "Marcos 1:14–15"
-    ]
+      "Marcos 1:15",
+      "Romanos 1:16"
+    ],
+    "link": {
+      "a": [
+        "evangelho",
+        "próximo",
+        "tempo"
+      ],
+      "b": [
+        "evangelho",
+        "envergonho",
+        "judeu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Marcos e Paulo falam do mesmo evangelho: uma boa notícia que se anuncia e se crê."
+    }
   },
   {
     "id": "teologia-biblica-cam-tb-03-reino-01",
@@ -1864,28 +1988,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Mudar de rumo e confiar na boa notícia"
+        "text": "Apenas admirar as palavras de Jesus"
       },
       {
         "id": "b",
-        "text": "Decorar a mensagem para repetir depois"
+        "text": "Mudar de rumo e confiar na boa notícia"
       },
       {
         "id": "c",
-        "text": "Apenas admirar as palavras de Jesus"
+        "text": "Decorar a mensagem para repetir depois"
       },
       {
         "id": "d",
         "text": "Esperar sem mudar nada na vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "arrependam-se e creiam no evangelho",
     "feedbackCorrect": "O anúncio pede mudança de rumo e confiança na boa notícia.",
     "feedbackWrong": {
-      "b": "Repetir de cor não substitui mudar de rumo e crer.",
-      "c": "Admirar sem responder não é o pedido de Jesus.",
+      "a": "Admirar sem responder não é o pedido de Jesus.",
+      "c": "Repetir de cor não substitui mudar de rumo e crer.",
       "d": "O tempo cumprido pede resposta, não espera passiva."
     },
     "hint": "Veja os dois pedidos no fim do versículo.",
@@ -1954,23 +2078,23 @@
     "options": [
       {
         "id": "a",
-        "text": "quarenta"
+        "text": "doze"
       },
       {
         "id": "b",
-        "text": "doze"
+        "text": "quarenta"
       },
       {
         "id": "c",
         "text": "sete"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "permaneceu no deserto durante quarenta dias",
     "feedbackCorrect": "Foram dias de tentação antes do anúncio na Galileia.",
     "feedbackWrong": {
-      "b": "Doze lembra os apóstolos, mas não é este número.",
+      "a": "Doze lembra os apóstolos, mas não é este número.",
       "c": "O número do texto é bem maior que uma semana."
     },
     "hint": "É o mesmo número dos anos de Israel no deserto.",
@@ -2002,7 +2126,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus prega só em Jerusalém"
+        "text": "Reino dispensa qualquer resposta"
       },
       {
         "id": "b",
@@ -2010,7 +2134,7 @@
       },
       {
         "id": "c",
-        "text": "Reino dispensa qualquer resposta"
+        "text": "Jesus prega só em Jerusalém"
       }
     ],
     "correctOptionId": "b",
@@ -2018,15 +2142,32 @@
     "evidenceSpan": "arrependam-se e creiam no evangelho",
     "feedbackCorrect": "Mateus registra o mesmo anúncio e o mesmo chamado.",
     "feedbackWrong": {
-      "a": "Os dois situam a pregação na Galileia, não em Jerusalém.",
-      "c": "Nos dois textos o anúncio vem com chamado claro."
+      "a": "Nos dois textos o anúncio vem com chamado claro.",
+      "c": "Os dois situam a pregação na Galileia, não em Jerusalém."
     },
     "hint": "Compare o pedido que acompanha o anúncio.",
     "learningObjective": "Relacionar o anúncio do reino nos dois evangelhos.",
     "evidence": [
       "Marcos 1:15",
       "Mateus 4:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "creiam no evangelho",
+        "reino de Deus",
+        "próximo"
+      ],
+      "b": [
+        "Arrependam-se",
+        "Desde então",
+        "dizer"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Marcos chama a crer no evangelho; Mateus resume a mesma resposta: arrepender-se."
+    }
   },
   {
     "id": "teologia-biblica-pro-tb-03-reino-01",
@@ -2122,7 +2263,7 @@
       },
       {
         "id": "b",
-        "text": "O governo de Deus se aproxima e chama à confiança"
+        "text": "Pede fé sem nenhuma mudança de rumo"
       },
       {
         "id": "c",
@@ -2130,17 +2271,17 @@
       },
       {
         "id": "d",
-        "text": "Pede fé sem nenhuma mudança de rumo"
+        "text": "O governo de Deus se aproxima e chama à confiança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o reino de Deus está próximo",
     "feedbackCorrect": "O governo de Deus se aproxima em Jesus e pede resposta.",
     "feedbackWrong": {
       "a": "Próximo e com chamado, ele já toca o presente de quem ouve.",
-      "c": "O anúncio vem ligado a arrependimento e fé, não a território.",
-      "d": "O mesmo versículo pede mudar de rumo e crer."
+      "b": "O mesmo versículo pede mudar de rumo e crer.",
+      "c": "O anúncio vem ligado a arrependimento e fé, não a território."
     },
     "hint": "Junte anúncio e chamado do mesmo versículo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2258,31 +2399,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Daniel anuncia outro deus"
-      },
-      {
-        "id": "b",
         "text": "Reino de Deus não terá fim"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Reinos humanos duram para sempre"
+      },
+      {
+        "id": "c",
+        "text": "Daniel anuncia outro deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o reino de Deus está próximo",
     "feedbackCorrect": "Daniel viu um reino eterno; Jesus anuncia sua chegada.",
     "feedbackWrong": {
-      "a": "Daniel fala do domínio dado pelo próprio Deus.",
-      "c": "Daniel contrasta esse reino com os que passam."
+      "b": "Daniel contrasta esse reino com os que passam.",
+      "c": "Daniel fala do domínio dado pelo próprio Deus."
     },
     "hint": "Veja quanto tempo dura o reino em Daniel.",
     "learningObjective": "Ligar o reino anunciado por Jesus à promessa antiga.",
     "evidence": [
       "Marcos 1:15",
       "Daniel 7:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "reino de Deus",
+        "evangelho",
+        "tempo está cumprido"
+      ],
+      "b": [
+        "não será destruído",
+        "servissem",
+        "línguas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Marcos anuncia o reino próximo; Daniel promete que esse reino nunca será destruído.",
+      "ask": true
+    }
   },
   {
     "id": "teologia-biblica-sem-tb-boss-01",
@@ -2334,24 +2493,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nos Profetas"
-      },
-      {
-        "id": "b",
         "text": "Lei de Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "nos Salmos"
+      },
+      {
+        "id": "c",
+        "text": "nos Profetas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nos Profetas e nos Salmos",
     "feedbackCorrect": "A lista de Jesus termina com os Salmos.",
     "feedbackWrong": {
-      "a": "Os Profetas estão no meio da lista.",
-      "b": "A Lei de Moisés abre a lista de Jesus."
+      "a": "A Lei de Moisés abre a lista de Jesus.",
+      "c": "Os Profetas estão no meio da lista."
     },
     "hint": "Leia a lista até o fim.",
     "learningObjective": "Revisar as partes das Escrituras nomeadas.",
@@ -2374,7 +2533,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente o povo da Galileia"
+        "text": "Apenas os mestres da lei"
       },
       {
         "id": "b",
@@ -2382,21 +2541,21 @@
       },
       {
         "id": "c",
-        "text": "Apenas os mestres da lei"
+        "text": "Cristo, o descendente prometido"
       },
       {
         "id": "d",
-        "text": "Cristo, o descendente prometido"
+        "text": "Somente o povo da Galileia"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E à tua descendência, que é Cristo",
     "feedbackCorrect": "Paulo nomeia Cristo como a descendência da promessa.",
     "feedbackWrong": {
-      "a": "A Galileia nem aparece neste texto de Paulo.",
+      "a": "Mestres da lei não são nomeados neste versículo.",
       "b": "Paulo destaca uma só descendência neste argumento.",
-      "c": "Mestres da lei não são nomeados neste versículo."
+      "d": "A Galileia nem aparece neste texto de Paulo."
     },
     "hint": "Veja o nome no fim do versículo.",
     "learningObjective": "Revisar a promessa feita a Abraão.",
@@ -2464,23 +2623,23 @@
     "options": [
       {
         "id": "a",
-        "text": "discípulos"
+        "text": "pescadores"
       },
       {
         "id": "b",
-        "text": "pescadores"
+        "text": "discípulos"
       },
       {
         "id": "c",
         "text": "pregadores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu os tornarei pescadores de homens",
     "feedbackCorrect": "A imagem do novo chamado vem do ofício deles no mar.",
     "feedbackWrong": {
-      "a": "Seguidores eles são, mas a imagem é a do ofício.",
+      "b": "Seguidores eles são, mas a imagem é a do ofício.",
       "c": "A imagem de Jesus vem do trabalho deles com redes."
     },
     "hint": "Pense no trabalho deles no mar.",
@@ -2512,7 +2671,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Textos antigos já esquecidos"
+        "text": "Histórias soltas sem centro"
       },
       {
         "id": "b",
@@ -2520,7 +2679,7 @@
       },
       {
         "id": "c",
-        "text": "Histórias soltas sem centro"
+        "text": "Textos antigos já esquecidos"
       }
     ],
     "correctOptionId": "b",
@@ -2528,13 +2687,30 @@
     "evidenceSpan": "tudo o que a meu respeito está escrito",
     "feedbackCorrect": "Os escritos antigos ganham centro na pessoa de Jesus.",
     "feedbackWrong": {
-      "a": "Jesus trata os textos como vivos e a se cumprir.",
-      "c": "Jesus liga os textos a si, não os deixa soltos."
+      "a": "Jesus liga os textos a si, não os deixa soltos.",
+      "c": "Jesus trata os textos como vivos e a se cumprir."
     },
     "hint": "Veja a respeito de quem tudo foi escrito.",
     "learningObjective": "Revisar a unidade da história bíblica.",
     "evidence": [
       "Lucas 24:44–45"
+    ],
+    "pairs": [
+      {
+        "left": "Abraão",
+        "right": "Recebe as promessas de Deus",
+        "ref": "Gálatas 3:16"
+      },
+      {
+        "left": "Cristo",
+        "right": "Morreu por nossos pecados",
+        "ref": "1 Coríntios 15:3"
+      },
+      {
+        "left": "Reino de Deus",
+        "right": "Está próximo, pede arrependimento",
+        "ref": "Marcos 1:15"
+      }
     ]
   },
   {
@@ -2552,11 +2728,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Abraão"
+        "text": "fé"
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "Abraão"
       },
       {
         "id": "c",
@@ -2568,8 +2744,8 @@
     "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
     "feedbackCorrect": "A bênção antiga alcança povos além do círculo de Abraão.",
     "feedbackWrong": {
-      "a": "Abraão é a origem da bênção, não seu destino aqui.",
-      "b": "A fé é o meio de receber, não quem recebe aqui."
+      "a": "A fé é o meio de receber, não quem recebe aqui.",
+      "b": "Abraão é a origem da bênção, não seu destino aqui."
     },
     "hint": "Procure o povo nomeado como destino.",
     "learningObjective": "Revisar o alcance da bênção de Abraão.",
@@ -2671,24 +2847,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "depois"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "quatrocentos"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Isso, porém, afirmo",
     "feedbackCorrect": "Essa palavra vira o argumento antes de citar a lei.",
     "feedbackWrong": {
-      "b": "Essa palavra marca tempo, não a ressalva feita.",
-      "c": "Isso faz parte do tempo citado por Paulo."
+      "a": "Essa palavra marca tempo, não a ressalva feita.",
+      "b": "Isso faz parte do tempo citado por Paulo."
     },
     "hint": "Procure palavra curta entre vírgulas.",
     "learningObjective": "Reconhecer a ressalva no argumento de Paulo.",
@@ -2711,11 +2887,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles compreenderam sozinhos com o tempo"
+        "text": "Jesus abriu o entendimento deles para isso"
       },
       {
         "id": "b",
-        "text": "Outros mestres explicaram tudo depois"
+        "text": "Eles compreenderam sozinhos com o tempo"
       },
       {
         "id": "c",
@@ -2723,17 +2899,17 @@
       },
       {
         "id": "d",
-        "text": "Jesus abriu o entendimento deles para isso"
+        "text": "Outros mestres explicaram tudo depois"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lhes abriu o entendimento para que pudessem compreender as Escrituras",
     "feedbackCorrect": "A compreensão nasce da ação de Jesus sobre eles.",
     "feedbackWrong": {
-      "a": "O texto credita a abertura a Jesus, não ao tempo.",
-      "b": "Nenhum outro mestre é citado neste versículo.",
-      "c": "Admiração havia antes; entender vem da ação dele."
+      "b": "O texto credita a abertura a Jesus, não ao tempo.",
+      "c": "Admiração havia antes; entender vem da ação dele.",
+      "d": "Nenhum outro mestre é citado neste versículo."
     },
     "hint": "Veja quem age para que eles compreendam.",
     "learningObjective": "Relacionar compreensão das Escrituras à ação de Jesus.",
@@ -2801,24 +2977,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dificilmente"
+        "text": "parcialmente"
       },
       {
         "id": "b",
-        "text": "gratuitamente"
+        "text": "dificilmente"
       },
       {
         "id": "c",
-        "text": "parcialmente"
+        "text": "gratuitamente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "foi gratuitamente que Deus a concedeu a Abraão",
     "feedbackCorrect": "A herança é presente gratuito, não salário por esforço.",
     "feedbackWrong": {
-      "a": "O texto fala de presente, não de custo alto.",
-      "c": "O presente de Deus é inteiro, não pela metade."
+      "a": "O presente de Deus é inteiro, não pela metade.",
+      "b": "O texto fala de presente, não de custo alto."
     },
     "hint": "Veja o modo como o presente foi dado.",
     "learningObjective": "Compreender a herança como presente de Deus.",
@@ -2849,7 +3025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Famílias fora do plano de Deus"
+        "text": "Bênção de Abraão às nações"
       },
       {
         "id": "b",
@@ -2857,22 +3033,39 @@
       },
       {
         "id": "c",
-        "text": "Bênção de Abraão às nações"
+        "text": "Famílias fora do plano de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
     "feedbackCorrect": "A bênção das famílias chega aos gentios em Cristo.",
     "feedbackWrong": {
-      "a": "Os dois textos incluem as famílias no plano.",
-      "b": "Gênesis abre a bênção para todas as famílias."
+      "b": "Gênesis abre a bênção para todas as famílias.",
+      "c": "Os dois textos incluem as famílias no plano."
     },
     "hint": "Compare quem recebe a bênção nos textos.",
     "learningObjective": "Relacionar promessa antiga e alcance aos gentios.",
     "evidence": [
       "Gálatas 3:14",
       "Gênesis 12:3"
+    ],
+    "pairs": [
+      {
+        "left": "Gentios",
+        "right": "Alcançados pela bênção de Abraão",
+        "ref": "Gálatas 3:14"
+      },
+      {
+        "left": "Terceiro dia",
+        "right": "Ressuscitou, conforme as Escrituras",
+        "ref": "1 Coríntios 15:4"
+      },
+      {
+        "left": "Evangelho",
+        "right": "Boa notícia que Jesus anuncia",
+        "ref": "Marcos 1:15"
+      }
     ]
   },
   {
@@ -2894,20 +3087,20 @@
       },
       {
         "id": "b",
-        "text": "Depois"
+        "text": "Galileia"
       },
       {
         "id": "c",
-        "text": "Galileia"
+        "text": "Depois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Depois que João foi preso",
     "feedbackCorrect": "Essa palavra liga a prisão de João à pregação de Jesus.",
     "feedbackWrong": {
       "a": "Isso aconteceu com João, não marca a ligação.",
-      "c": "Isso nomeia o lugar, não o passo da história."
+      "b": "Isso nomeia o lugar, não o passo da história."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Reconhecer a ligação entre João e Jesus.",
@@ -3049,11 +3242,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma só história que conduz a Jesus"
+        "text": "Textos antigos sem valor para hoje"
       },
       {
         "id": "b",
-        "text": "Textos antigos sem valor para hoje"
+        "text": "Cada livro inventa um deus diferente"
       },
       {
         "id": "c",
@@ -3061,17 +3254,17 @@
       },
       {
         "id": "d",
-        "text": "Cada livro inventa um deus diferente"
+        "text": "Uma só história que conduz a Jesus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "tudo o que a meu respeito está escrito",
     "feedbackCorrect": "Escrituras, promessa e reino se encontram em Jesus.",
     "feedbackWrong": {
-      "b": "Jesus os trata como vivos e a se cumprir nele.",
-      "c": "Jesus liga os textos antigos à sua própria história.",
-      "d": "Do começo ao fim é o mesmo Deus agindo."
+      "a": "Jesus os trata como vivos e a se cumprir nele.",
+      "b": "Do começo ao fim é o mesmo Deus agindo.",
+      "c": "Jesus liga os textos antigos à sua própria história."
     },
     "hint": "Junte Escrituras, promessa e reino em Jesus.",
     "learningObjective": "Escolher a leitura de unidade da história bíblica.",
@@ -3188,30 +3381,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus explica tudo sobre si"
-      },
-      {
-        "id": "b",
         "text": "Discípulos entendem sozinhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Moisés sem ligação com Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Jesus explica tudo sobre si"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "na Lei de Moisés, nos Profetas e nos Salmos",
     "feedbackCorrect": "No caminho e à mesa, Jesus se mostra nas Escrituras.",
     "feedbackWrong": {
-      "b": "Nos dois textos quem explica é o próprio Jesus.",
-      "c": "Jesus começa por Moisés falando de si mesmo."
+      "a": "Nos dois textos quem explica é o próprio Jesus.",
+      "b": "Jesus começa por Moisés falando de si mesmo."
     },
     "hint": "Veja quem explica e sobre quem fala.",
     "learningObjective": "Ligar as explicações de Jesus sobre si mesmo.",
     "evidence": [
       "Lucas 24:44",
       "Lucas 24:27"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Ponto de partida, que aponta adiante",
+        "ref": "Lucas 24:27"
+      },
+      {
+        "left": "Abraão",
+        "right": "Sua descendência é Cristo",
+        "ref": "Gálatas 3:16"
+      },
+      {
+        "left": "Glória de Deus",
+        "right": "Confirma tudo o que promete",
+        "ref": "2 Coríntios 1:20"
+      },
+      {
+        "left": "Tempo cumprido",
+        "right": "Chegou o momento certo",
+        "ref": "Marcos 1:15"
+      }
     ]
   },
   {

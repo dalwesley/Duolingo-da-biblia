@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus"
+          "text": "anjo"
         },
         {
           "id": "b",
@@ -217,7 +217,7 @@
         },
         {
           "id": "c",
-          "text": "anjo"
+          "text": "Jesus"
         }
       ],
       "correctOptionId": "b",
@@ -225,8 +225,8 @@
       "evidenceSpan": "dirigindo-se às mulheres",
       "feedbackCorrect": "O anjo se dirige às mulheres: são elas as primeiras a ouvir a notícia.",
       "feedbackWrong": {
-        "a": "Jesus é aquele que elas buscam; o anjo fala com quem foi ao túmulo.",
-        "c": "O anjo é quem fala, não quem ouve."
+        "a": "O anjo é quem fala, não quem ouve.",
+        "c": "Jesus é aquele que elas buscam; o anjo fala com quem foi ao túmulo."
       },
       "hint": "Veja a quem o anjo se dirige.",
       "learningObjective": "Identificar quem recebe o primeiro anúncio da ressurreição.",
@@ -253,25 +253,25 @@
         },
         {
           "id": "b",
-          "text": "Chamar os guardas do túmulo"
-        },
-        {
-          "id": "c",
           "text": "Ver o lugar onde ele estava"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Esperar ali até Jesus voltar"
+        },
+        {
+          "id": "d",
+          "text": "Chamar os guardas do túmulo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Venham ver onde ele estava",
       "feedbackCorrect": "O anjo as chama para ver com os próprios olhos o lugar vazio.",
       "feedbackWrong": {
         "a": "Não há corpo para preparar: Jesus já ressuscitou.",
-        "b": "Os guardas nem aparecem na fala do anjo; ele chama as mulheres para ver.",
-        "d": "O anjo não pede espera: ele diz que Jesus não está ali."
+        "c": "O anjo não pede espera: ele diz que Jesus não está ali.",
+        "d": "Os guardas nem aparecem na fala do anjo; ele chama as mulheres para ver."
       },
       "hint": "Leia a última frase do versículo.",
       "learningObjective": "Observar o convite do anjo diante do túmulo vazio.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
-        },
-        {
-          "id": "b",
           "text": "alegria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tristeza"
+        },
+        {
+          "id": "c",
+          "text": "dúvida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tomadas de medo e grande alegria",
       "feedbackCorrect": "Medo e grande alegria juntos: a notícia assusta e, ao mesmo tempo, enche de vida.",
       "feedbackWrong": {
-        "a": "Elas não ficam paradas em dúvida: correm para anunciar.",
-        "c": "Elas chegaram ao túmulo para um luto, mas saem com outra coisa no coração."
+        "b": "Elas chegaram ao túmulo para um luto, mas saem com outra coisa no coração.",
+        "c": "Elas não ficam paradas em dúvida: correm para anunciar."
       },
       "hint": "Ao lado do medo aparece um sentimento oposto.",
       "learningObjective": "Lembrar como as mulheres reagem ao anúncio.",
@@ -480,24 +480,24 @@
       "options": [
         {
           "id": "a",
-          "text": "como"
+          "text": "onde"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "como"
         },
         {
           "id": "c",
-          "text": "onde"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois já ressuscitou",
       "feedbackCorrect": "\"Pois\" abre a explicação: ele não está ali porque já ressuscitou.",
       "feedbackWrong": {
-        "a": "\"Como\" liga a ressurreição ao que Jesus tinha dito, não dá o motivo.",
-        "c": "\"Onde\" aponta o lugar em que ele estava, não a razão."
+        "a": "\"Onde\" aponta o lugar em que ele estava, não a razão.",
+        "b": "\"Como\" liga a ressurreição ao que Jesus tinha dito, não dá o motivo."
       },
       "hint": "Procure a palavra que vem logo após \"Não está aqui\".",
       "learningObjective": "Reconhecer o marcador de causa no anúncio do anjo.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela só vale para quem já acreditava antes"
-        },
-        {
-          "id": "b",
-          "text": "Ela pegou até Jesus de surpresa"
-        },
-        {
-          "id": "c",
           "text": "Ela foi uma ideia das mulheres no túmulo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ela cumpre o que o próprio Jesus tinha anunciado"
+        },
+        {
+          "id": "c",
+          "text": "Ela pegou até Jesus de surpresa"
+        },
+        {
+          "id": "d",
+          "text": "Ela só vale para quem já acreditava antes"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como ele havia dito",
       "feedbackCorrect": "A ressurreição não é improviso: Jesus tinha dito que ia acontecer, e aconteceu.",
       "feedbackWrong": {
-        "a": "A expressão fala da palavra de Jesus, não de quem acreditava.",
-        "b": "Jesus tinha anunciado isso antes; nada o pegou de surpresa.",
-        "c": "Quem anuncia é o anjo, lembrando a palavra de Jesus, não as mulheres."
+        "a": "Quem anuncia é o anjo, lembrando a palavra de Jesus, não as mulheres.",
+        "c": "Jesus tinha anunciado isso antes; nada o pegou de surpresa.",
+        "d": "A expressão fala da palavra de Jesus, não de quem acreditava."
       },
       "hint": "Pense em quem tinha dito e o que tinha dito.",
       "learningObjective": "Relacionar a ressurreição com a palavra anterior de Jesus.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "adiante"
-        },
-        {
-          "id": "b",
           "text": "atrás"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "longe"
+        },
+        {
+          "id": "c",
+          "text": "adiante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vai adiante de vocês para a Galileia",
       "feedbackCorrect": "Jesus vivo vai na frente: ele já está esperando os seus na Galileia.",
       "feedbackWrong": {
-        "b": "Jesus não vem depois; ele chega antes à Galileia.",
-        "c": "Ele não se afasta: marca um encontro com eles."
+        "a": "Jesus não vem depois; ele chega antes à Galileia.",
+        "b": "Ele não se afasta: marca um encontro com eles."
       },
       "hint": "Pense em quem chega primeiro à Galileia.",
       "learningObjective": "Compreender a ação de Jesus ressuscitado em relação aos seus.",
@@ -658,24 +658,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Os discípulos já esperavam isso"
+          "text": "Jesus anunciou que ressuscitaria"
         },
         {
           "id": "b",
-          "text": "Jesus escaparia da morte"
+          "text": "Os discípulos já esperavam isso"
         },
         {
           "id": "c",
-          "text": "Jesus anunciou que ressuscitaria"
+          "text": "Jesus escaparia da morte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como ele havia dito",
       "feedbackCorrect": "Em 16:21 Jesus diz que ia morrer e ressuscitar; em 28:6 o anjo lembra: como ele havia dito.",
       "feedbackWrong": {
-        "a": "Quem anuncia é Jesus; as mulheres vão ao túmulo esperando achar um corpo.",
-        "b": "Jesus não fala em escapar: diz que seria morto e ressuscitaria."
+        "b": "Quem anuncia é Jesus; as mulheres vão ao túmulo esperando achar um corpo.",
+        "c": "Jesus não fala em escapar: diz que seria morto e ressuscitaria."
       },
       "hint": "Compare o fim dos dois versículos.",
       "learningObjective": "Relacionar o túmulo vazio com o anúncio feito por Jesus.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "abraçando seus pés"
+          "text": "Saudações"
         },
         {
           "id": "b",
@@ -759,16 +759,16 @@
         },
         {
           "id": "c",
-          "text": "Saudações"
+          "text": "abraçando seus pés"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "adoraram-no abraçando seus pés",
       "feedbackCorrect": "Elas tocam nos pés dele: não é uma visão nem uma lembrança, é Jesus vivo, com corpo.",
       "feedbackWrong": {
-        "b": "Elas se aproximam, mas o gesto que mostra o corpo vem logo depois.",
-        "c": "É a fala de Jesus; mostra que ele fala, mas não que pode ser tocado."
+        "a": "É a fala de Jesus; mostra que ele fala, mas não que pode ser tocado.",
+        "b": "Elas se aproximam, mas o gesto que mostra o corpo vem logo depois."
       },
       "hint": "Procure o que as mulheres tocam.",
       "learningObjective": "Sustentar com o texto que a ressurreição é corporal.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus só desmaiou e depois se recuperou"
+          "text": "A memória de Jesus continuou viva entre os seus"
         },
         {
           "id": "b",
-          "text": "Jesus morreu de fato e voltou a viver, como disse"
+          "text": "Jesus só desmaiou e depois se recuperou"
         },
         {
           "id": "c",
-          "text": "É só um detalhe no fim da história de Jesus"
+          "text": "Jesus morreu de fato e voltou a viver, como disse"
         },
         {
           "id": "d",
-          "text": "A memória de Jesus continuou viva entre os seus"
+          "text": "É só um detalhe no fim da história de Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus, que foi crucificado",
       "feedbackCorrect": "O texto junta as duas pontas: o crucificado é o mesmo que ressuscitou, como tinha dito.",
       "feedbackWrong": {
-        "a": "O anjo fala de \"Jesus, que foi crucificado\": a morte foi real.",
-        "c": "Jesus já a tinha anunciado, e dela parte o envio das mulheres.",
-        "d": "O anjo não fala de memória: mostra o lugar vazio onde o corpo estava."
+        "a": "O anjo não fala de memória: mostra o lugar vazio onde o corpo estava.",
+        "b": "O anjo fala de \"Jesus, que foi crucificado\": a morte foi real.",
+        "d": "Jesus já a tinha anunciado, e dela parte o envio das mulheres."
       },
       "hint": "Compare cada opção com o que o anjo diz de Jesus nos dois versículos.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a ressurreição.",
@@ -887,20 +887,20 @@
         },
         {
           "id": "b",
-          "text": "ressuscitou"
+          "text": "fugiu"
         },
         {
           "id": "c",
-          "text": "fugiu"
+          "text": "ressuscitou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois já ressuscitou",
       "feedbackCorrect": "Ele não saiu do túmulo como alguém que vai embora: voltou da morte para a vida.",
       "feedbackWrong": {
         "a": "\"Partiu\" diria só que ele foi embora; o anjo diz que ele venceu a morte.",
-        "c": "Ninguém foge de um túmulo: o anjo anuncia vida nova, não escape."
+        "b": "Ninguém foge de um túmulo: o anjo anuncia vida nova, não escape."
       },
       "hint": "É a palavra que dá nome à cena.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -931,24 +931,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só Jesus volta a viver"
-        },
-        {
-          "id": "b",
           "text": "Em Adão morte, em Cristo vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma volta à vida de antes"
+        },
+        {
+          "id": "c",
+          "text": "Só Jesus volta a viver"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "já ressuscitou",
       "feedbackCorrect": "A morte veio por um homem; a ressurreição de Jesus abre a vida para todos que estão nele.",
       "feedbackWrong": {
-        "a": "Paulo diz mais: em Cristo, todos serão ressuscitados.",
-        "c": "Não é voltar à vida de antes: é a vitória sobre a morte que entrou com Adão."
+        "b": "Não é voltar à vida de antes: é a vitória sobre a morte que entrou com Adão.",
+        "c": "Paulo diz mais: em Cristo, todos serão ressuscitados."
       },
       "hint": "Veja quem Paulo coloca de cada lado: um traz a morte, o outro a vida.",
       "learningObjective": "Ligar a ressurreição de Jesus à morte que entrou na queda.",

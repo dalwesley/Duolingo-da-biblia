@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "por parábolas"
-        },
-        {
-          "id": "b",
           "text": "muitas coisas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o semeador"
+        },
+        {
+          "id": "c",
+          "text": "por parábolas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que o semeador saiu a semear",
       "feedbackCorrect": "A parábola começa com a ação de quem espalha a semente.",
       "feedbackWrong": {
-        "a": "Isso é o modo de ensinar, não a pessoa da história.",
-        "b": "Isso quantifica o ensino, não nomeia quem semeia."
+        "a": "Isso quantifica o ensino, não nomeia quem semeia.",
+        "c": "Isso é o modo de ensinar, não a pessoa da história."
       },
       "hint": "Procure o personagem que age na história.",
       "learningObjective": "Identificar o personagem inicial da parábola.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entre os espinhos"
-        },
-        {
-          "id": "b",
           "text": "À beira do caminho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Em boa terra"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Em solo rochoso"
+        },
+        {
+          "id": "d",
+          "text": "Entre os espinhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E outra caiu em boa terra e produziu fruto",
       "feedbackCorrect": "Só na boa terra a semente produz fruto em abundância.",
       "feedbackWrong": {
-        "a": "Ali os espinhos sufocaram a planta.",
-        "b": "Ali as aves comeram a semente.",
-        "d": "Ali a planta secou por falta de raiz."
+        "a": "Ali as aves comeram a semente.",
+        "c": "Ali a planta secou por falta de raiz.",
+        "d": "Ali os espinhos sufocaram a planta."
       },
       "hint": "Veja o solo ligado ao fruto no texto.",
       "learningObjective": "Observar onde a semente frutifica.",
@@ -380,20 +380,20 @@
         },
         {
           "id": "b",
-          "text": "Fruto: a mesma palavra nos dois versos"
+          "text": "Cem: a colheita de cem vezes"
         },
         {
           "id": "c",
-          "text": "Cem: a colheita de cem vezes"
+          "text": "Fruto: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "produziu fruto",
       "feedbackCorrect": "Fruto aparece nos dois versos: a vida boa produz fruto no tempo certo.",
       "feedbackWrong": {
         "a": "Terra está só em Mateus 13:8. Procure a palavra que está nos dois versos.",
-        "c": "Cem está só em Mateus 13:8. Procure a palavra que está nos dois versos."
+        "b": "Cem está só em Mateus 13:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o que a semente ou a árvore entrega.",
       "learningObjective": "Ligar o fruto da boa terra ao fruto da árvore junto às águas.",
@@ -469,7 +469,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ao sair"
+          "text": "porque"
         },
         {
           "id": "b",
@@ -477,16 +477,16 @@
         },
         {
           "id": "c",
-          "text": "porque"
+          "text": "ao sair"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque não tinha raiz",
       "feedbackCorrect": "A causa da seca é a ausência de raiz na planta.",
       "feedbackWrong": {
-        "a": "Isso marca o momento, não a causa.",
-        "b": "O sol é o agente, mas a causa é outra."
+        "b": "O sol é o agente, mas a causa é outra.",
+        "c": "Isso marca o momento, não a causa."
       },
       "hint": "Procure a explicação no fim do versículo.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -509,29 +509,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cuidados e sedução das riquezas"
-        },
-        {
-          "id": "b",
           "text": "Falta total de audição da palavra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Perseguição imediata dos inimigos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Alegria rápida sem nenhum interesse"
+        },
+        {
+          "id": "d",
+          "text": "Cuidados e sedução das riquezas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "os cuidados deste mundo e a sedução das riquezas sufocam a palavra",
       "feedbackCorrect": "Cuidados e riquezas disputam o coração e deixam a palavra sem fruto.",
       "feedbackWrong": {
-        "b": "Esse ouvinte ouve, mas a palavra é sufocada.",
-        "c": "Perseguição é o problema do solo rochoso.",
-        "d": "Alegria imediata também descreve o solo rochoso."
+        "a": "Esse ouvinte ouve, mas a palavra é sufocada.",
+        "b": "Perseguição é o problema do solo rochoso.",
+        "c": "Alegria imediata também descreve o solo rochoso."
       },
       "hint": "Veja os dois rivais citados por Jesus.",
       "learningObjective": "Compreender o que sufoca a palavra.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "queimada"
-        },
-        {
-          "id": "b",
           "text": "infrutífera"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "arrancada"
+        },
+        {
+          "id": "c",
+          "text": "queimada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e ela fica infrutífera",
       "feedbackCorrect": "Espinhos não arrancam a semente, mas impedem o fruto.",
       "feedbackWrong": {
-        "a": "Queimada pelo sol é o caso do solo rochoso.",
-        "c": "Arrancada é o que o maligno faz à beira do caminho."
+        "b": "Arrancada é o que o maligno faz à beira do caminho.",
+        "c": "Queimada pelo sol é o caso do solo rochoso."
       },
       "hint": "Veja o resultado final dessa planta.",
       "learningObjective": "Compreender o resultado dos espinhos.",
@@ -650,11 +650,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Fechar ouvidos salva"
+          "text": "Ouvir e sempre entender"
         },
         {
           "id": "b",
-          "text": "Ouvir e sempre entender"
+          "text": "Fechar ouvidos salva"
         },
         {
           "id": "c",
@@ -666,8 +666,8 @@
       "evidenceSpan": "Ouvindo, ouvireis, mas não compreendereis",
       "feedbackCorrect": "Jesus cita Isaías sobre ouvir sem compreender de coração duro.",
       "feedbackWrong": {
-        "a": "Fechar os ouvidos é o problema, não a solução.",
-        "b": "A profecia citada fala justamente do contrário."
+        "a": "A profecia citada fala justamente do contrário.",
+        "b": "Fechar os ouvidos é o problema, não a solução."
       },
       "hint": "Compare a frase citada nos dois textos.",
       "learningObjective": "Relacionar a citação de Isaías em Jesus.",
@@ -787,25 +787,25 @@
         },
         {
           "id": "b",
-          "text": "Solos mostram respostas à palavra"
-        },
-        {
-          "id": "c",
           "text": "Alegria inicial prova boa terra"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Solos são quatro mensagens diferentes"
+        },
+        {
+          "id": "d",
+          "text": "Solos mostram respostas à palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Quando alguém ouve a palavra do reino",
       "feedbackCorrect": "A mesma palavra encontra corações que a perdem, sufocam ou frutificam.",
       "feedbackWrong": {
         "a": "Quem semeia não troca a semente por solo.",
-        "c": "O rochoso recebe com alegria e mesmo assim cai.",
-        "d": "A semente é a mesma; mudam os solos."
+        "b": "O rochoso recebe com alegria e mesmo assim cai.",
+        "c": "A semente é a mesma; mudam os solos."
       },
       "hint": "Compare semente e solos na explicação.",
       "learningObjective": "Escolher a leitura sustentada dos solos.",
@@ -877,23 +877,23 @@
       "options": [
         {
           "id": "a",
-          "text": "semeador"
+          "text": "maligno"
         },
         {
           "id": "b",
-          "text": "maligno"
+          "text": "semeador"
         },
         {
           "id": "c",
           "text": "sol"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o maligno vem e arranca o que foi semeado em seu coração",
       "feedbackCorrect": "Quem não compreende perde a palavra pela ação do maligno.",
       "feedbackWrong": {
-        "a": "O semeador planta, não arranca a semente.",
+        "b": "O semeador planta, não arranca a semente.",
         "c": "O sol seca a planta do solo rochoso."
       },
       "hint": "Procure o agente na explicação do caminho.",
@@ -925,23 +925,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavra boa sem coração bom"
+          "text": "Coração bom retém e frutifica"
         },
         {
           "id": "b",
-          "text": "Coração bom retém e frutifica"
+          "text": "Palavra boa sem coração bom"
         },
         {
           "id": "c",
           "text": "Fruto sem reter a palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aquele que ouve a palavra e a compreende",
       "feedbackCorrect": "Lucas também liga fruto ao coração que ouve e retém a palavra.",
       "feedbackWrong": {
-        "a": "Os dois textos valorizam o coração que acolhe.",
+        "b": "Os dois textos valorizam o coração que acolhe.",
         "c": "Reter a palavra faz parte do fruto em Lucas."
       },
       "hint": "Compare o coração da boa terra.",

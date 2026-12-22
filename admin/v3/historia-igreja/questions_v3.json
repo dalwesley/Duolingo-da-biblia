@@ -53,20 +53,20 @@
       },
       {
         "id": "b",
-        "text": "respondeu"
+        "text": "Deus vivo"
       },
       {
         "id": "c",
-        "text": "Deus vivo"
+        "text": "respondeu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Filho do Deus vivo",
     "feedbackCorrect": "Pedro chama Jesus de Filho daquele que vive para sempre.",
     "feedbackWrong": {
       "a": "Esse é o nome de quem responde, não o nome dado na confissão.",
-      "b": "Esse verbo diz o que Pedro fez, não como ele nomeia o Pai."
+      "c": "Esse verbo diz o que Pedro fez, não como ele nomeia o Pai."
     },
     "hint": "Procure o fim da frase de Pedro.",
     "learningObjective": "Identificar como Pedro nomeia Deus na confissão.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um rei político de Israel"
-      },
-      {
-        "id": "b",
         "text": "Um mestre da lei de Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O Cristo, Filho de Deus"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Um profeta como os antigos"
+      },
+      {
+        "id": "d",
+        "text": "Um rei político de Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "A confissão de Pedro reconhece Jesus como o enviado prometido.",
     "feedbackWrong": {
-      "a": "Pedro não apresenta Jesus como líder político.",
-      "b": "A confissão fala da identidade de Jesus, não de um cargo de ensino.",
-      "d": "Pedro vai além de chamar Jesus apenas de profeta."
+      "a": "A confissão fala da identidade de Jesus, não de um cargo de ensino.",
+      "c": "Pedro vai além de chamar Jesus apenas de profeta.",
+      "d": "Pedro não apresenta Jesus como líder político."
     },
     "hint": "Leia toda a resposta de Pedro.",
     "learningObjective": "Observar a identidade de Jesus na confissão.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "prevalecerão"
+        "text": "conhecerão"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "conhecerão"
+        "text": "prevalecerão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as portas do inferno não prevalecerão contra ela",
     "feedbackCorrect": "A oposição não terá a vitória final sobre a igreja de Cristo.",
     "feedbackWrong": {
-      "b": "Quem edifica é Jesus; o versículo fala do que não vencerá a igreja.",
-      "c": "O versículo não fala de conhecer, mas de vencer a igreja."
+      "a": "O versículo não fala de conhecer, mas de vencer a igreja.",
+      "b": "Quem edifica é Jesus; o versículo fala do que não vencerá a igreja."
     },
     "hint": "Leia o fim do versículo 18.",
     "learningObjective": "Lembrar a promessa de permanência da igreja.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 16:18 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 16:18 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 16:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 16:18 a 1 Pedro 2:6?",
+    "prompt": "Que palavra liga Mateus 16:18 a 1 Pedro 2:6?",
+    "cue": "Que palavra liga Mateus 16:18 a 1 Pedro 2:6?",
     "verseRef": "Mateus 16:17–18",
     "passageText": "E Jesus afirmou: \"Bem-aventurado és, Simão Barjonas, porque isso não foi revelado por carne e sangue, mas pelo meu Pai que está nos céus.\" E também eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E também eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Cristo promete que a sua igreja permanecerá através das eras."
+      "ref": "1 Pedro 2:6",
+      "text": "Por isso, está escrito na Escritura: Eis que ponho em Sião a pedra angular, eleita e preciosa; e quem nela crer não será, de modo algum, decepcionado."
     },
     "options": [
       {
         "id": "a",
-        "text": "O inferno vence no fim"
+        "text": "Igreja: a igreja só aparece em Mateus"
       },
       {
         "id": "b",
-        "text": "A igreja se sustenta sozinha"
+        "text": "Pedra: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Cristo edifica e sustenta"
+        "text": "Preciosa: a pedra preciosa só em Pedro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "edificarei a minha igreja",
-    "feedbackCorrect": "A promessa liga a permanência da igreja à ação do próprio Cristo.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "sobre esta pedra edificarei a minha igreja",
+    "feedbackCorrect": "Pedra aparece nos dois versos: a igreja se firma sobre a pedra que Deus põe.",
     "feedbackWrong": {
-      "a": "O texto afirma justamente o contrário disso.",
-      "b": "Quem edifica é Cristo, não a igreja por si mesma."
+      "a": "Igreja está só em Mateus 16:18. Procure a palavra que está nos dois versos.",
+      "c": "Preciosa está só em 1 Pedro 2:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem age no versículo.",
-    "learningObjective": "Ligar a promessa de Cristo à permanência da igreja.",
+    "hint": "Veja sobre o que Cristo diz que edifica a igreja.",
+    "learningObjective": "Ligar a pedra da promessa de Cristo à pedra que Deus põe em Sião.",
     "evidence": [
-      "Mateus 16:18"
-    ]
+      "Mateus 16:18",
+      "1 Pedro 2:6"
+    ],
+    "link": {
+      "a": [
+        "pedra",
+        "igreja",
+        "portas do inferno"
+      ],
+      "b": [
+        "pedra",
+        "Sião",
+        "preciosa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A pedra de Mateus é a mesma pedra que Pedro diz estar posta em Sião."
+    }
   },
   {
     "id": "historia-igreja-cam-hi-01-eras-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
+        "text": "céus"
       },
       {
         "id": "b",
-        "text": "sangue"
+        "text": "porque"
       },
       {
         "id": "c",
-        "text": "céus"
+        "text": "sangue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porque isso não foi revelado",
     "feedbackCorrect": "Essa palavra liga a bem-aventurança à revelação recebida do Pai.",
     "feedbackWrong": {
-      "b": "Essa palavra faz parte do que não revelou a confissão.",
-      "c": "Essa palavra indica o lugar do Pai, não o motivo."
+      "a": "Essa palavra indica o lugar do Pai, não o motivo.",
+      "c": "Essa palavra faz parte do que não revelou a confissão."
     },
     "hint": "Procure uma palavra curta logo após o nome de Pedro.",
     "learningObjective": "Reconhecer o marcador de causa no texto.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque Pedro decorou bem as Escrituras"
+        "text": "Porque Pedro nunca cometeu erros"
       },
       {
         "id": "b",
-        "text": "Porque Pedro nunca cometeu erros"
+        "text": "Porque Pedro era o mais velho do grupo"
       },
       {
         "id": "c",
@@ -354,7 +372,7 @@
       },
       {
         "id": "d",
-        "text": "Porque Pedro era o mais velho do grupo"
+        "text": "Porque Pedro decorou bem as Escrituras"
       }
     ],
     "correctOptionId": "c",
@@ -362,9 +380,9 @@
     "evidenceSpan": "mas pelo meu Pai que está nos céus",
     "feedbackCorrect": "A bem-aventurança está ligada ao Pai ter revelado quem Jesus é.",
     "feedbackWrong": {
-      "a": "O texto aponta revelação do Pai, não memorização.",
-      "b": "Jesus não fala de uma vida sem erros de Pedro.",
-      "d": "A idade de Pedro não é mencionada no trecho."
+      "a": "Jesus não fala de uma vida sem erros de Pedro.",
+      "b": "A idade de Pedro não é mencionada no trecho.",
+      "d": "O texto aponta revelação do Pai, não memorização."
     },
     "hint": "Compare a confissão com a explicação de Jesus.",
     "learningObjective": "Relacionar a confissão de Pedro à revelação do Pai.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "escondido"
+        "text": "revelado"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "revelado"
+        "text": "escondido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "isso não foi revelado por carne e sangue",
     "feedbackCorrect": "A verdade sobre Jesus chegou a Pedro porque o Pai a mostrou.",
     "feedbackWrong": {
-      "a": "O Pai mostrou a verdade a Pedro, não a escondeu dele.",
-      "b": "Jesus não trata a confissão como invenção humana."
+      "b": "Jesus não trata a confissão como invenção humana.",
+      "c": "O Pai mostrou a verdade a Pedro, não a escondeu dele."
     },
     "hint": "Leia a explicação que Jesus dá no versículo 17.",
     "learningObjective": "Compreender que o Pai revela quem Jesus é.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confessar Cristo como Senhor"
+        "text": "Esconder a fé em Cristo"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "Esconder a fé em Cristo"
+        "text": "Confessar Cristo como Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "Pedro confessa Jesus, e Paulo fala de toda língua confessando o Senhor.",
     "feedbackWrong": {
-      "b": "Os dois textos afirmam quem Jesus é, não o negam.",
-      "c": "Os dois textos falam de confessar, não de esconder."
+      "a": "Os dois textos falam de confessar, não de esconder.",
+      "b": "Os dois textos afirmam quem Jesus é, não o negam."
     },
     "hint": "Veja o que Pedro e Paulo falam sobre Jesus.",
     "learningObjective": "Relacionar a confissão de Pedro à confissão da igreja.",
     "evidence": [
       "Mateus 16:16",
       "Filipenses 2:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "respondeu",
+        "Simão Pedro",
+        "Filho do Deus"
+      ],
+      "b": [
+        "toda língua",
+        "glória",
+        "confesse"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "why": "Pedro responde com uma confissão; Paulo diz que toda língua vai confessar."
+    }
   },
   {
     "id": "historia-igreja-pro-hi-01-eras-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "minha igreja"
+        "text": "do inferno"
       },
       {
         "id": "b",
-        "text": "esta pedra"
+        "text": "minha igreja"
       },
       {
         "id": "c",
-        "text": "do inferno"
+        "text": "esta pedra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "edificarei a minha igreja",
     "feedbackCorrect": "O pronome mostra que a igreja é do próprio Jesus.",
     "feedbackWrong": {
-      "b": "Esse trecho indica o fundamento, não a quem a igreja pertence.",
-      "c": "Esse trecho indica a oposição, não o dono da igreja."
+      "a": "Esse trecho indica a oposição, não o dono da igreja.",
+      "c": "Esse trecho indica o fundamento, não a quem a igreja pertence."
     },
     "hint": "Procure um pronome junto da palavra principal da cena.",
     "learningObjective": "Sustentar com o texto que a igreja pertence a Cristo.",
@@ -596,28 +631,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro sozinho sustenta a igreja para sempre"
-      },
-      {
-        "id": "b",
         "text": "A igreja nunca enfrentará oposição alguma"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cristo garante a permanência da sua igreja"
+      },
+      {
+        "id": "c",
+        "text": "Pedro sozinho sustenta a igreja para sempre"
       },
       {
         "id": "d",
         "text": "A promessa dispensa a confissão de Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "as portas do inferno não prevalecerão contra ela",
     "feedbackCorrect": "Quem edifica é Cristo, e por isso a oposição não vence no fim.",
     "feedbackWrong": {
-      "a": "Quem edifica é Jesus; Pedro recebe a promessa, não a sustenta sozinho.",
-      "b": "Haverá oposição; o texto promete que ela não vencerá.",
+      "a": "Haverá oposição; o texto promete que ela não vencerá.",
+      "c": "Quem edifica é Jesus; Pedro recebe a promessa, não a sustenta sozinho.",
       "d": "A promessa vem logo depois da confissão de quem Jesus é."
     },
     "hint": "Veja quem edifica e o que é prometido no fim.",
@@ -688,23 +723,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
+        "text": "mestre"
       },
       {
         "id": "b",
-        "text": "mestre"
+        "text": "Cristo"
       },
       {
         "id": "c",
         "text": "profeta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "Esse título reconhece Jesus como o ungido prometido por Deus.",
     "feedbackWrong": {
-      "b": "A confissão nomeia a missão de Jesus, não só o seu ensino.",
+      "a": "A confissão nomeia a missão de Jesus, não só o seu ensino.",
       "c": "Pedro reconhece mais do que um mensageiro de Deus."
     },
     "hint": "É o primeiro título da resposta de Pedro.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Igreja sem fundamento algum"
+        "text": "Edifício feito só por homens"
       },
       {
         "id": "b",
-        "text": "Igreja edificada sobre Cristo"
+        "text": "Igreja sem fundamento algum"
       },
       {
         "id": "c",
-        "text": "Edifício feito só por homens"
+        "text": "Igreja edificada sobre Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sobre esta pedra edificarei a minha igreja",
     "feedbackCorrect": "Paulo usa a mesma imagem de edifício para falar do povo de Deus.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de fundamento, não de ausência dele.",
-      "c": "Nos dois textos, quem constrói o povo é Deus."
+      "a": "Nos dois textos, quem constrói o povo é Deus.",
+      "b": "Os dois textos falam de fundamento, não de ausência dele."
     },
     "hint": "Compare a imagem de construção nos dois textos.",
     "learningObjective": "Ligar a promessa de Cristo à imagem do edifício em Paulo.",
     "evidence": [
       "Mateus 16:18",
       "Efésios 2:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "minha igreja",
+        "portas do inferno",
+        "não prevalecerão"
+      ],
+      "b": [
+        "pedra angular",
+        "profetas",
+        "edificados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A igreja de Cristo se ergue sobre a pedra angular, como diz Efésios.",
+      "ask": true
+    }
   },
   {
     "id": "historia-igreja-sem-hi-02-credos-01",
@@ -860,21 +913,21 @@
       },
       {
         "id": "c",
-        "text": "Paulo, servo de Cristo"
+        "text": "Judas, irmão de Tiago"
       },
       {
         "id": "d",
-        "text": "Judas, irmão de Tiago"
+        "text": "Paulo, servo de Cristo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Judas, servo de Jesus Cristo e irmão de Tiago",
     "feedbackCorrect": "O autor se nomeia logo na primeira linha da carta.",
     "feedbackWrong": {
       "a": "Pedro não é citado como autor desta carta.",
       "b": "Tiago é citado como irmão do autor, não como autor.",
-      "c": "Paulo escreveu outras cartas, não esta."
+      "d": "Paulo escreveu outras cartas, não esta."
     },
     "hint": "Leia o primeiro nome da carta.",
     "learningObjective": "Observar a autoria da carta de Judas.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Judas 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Judas 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Judas 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+    "prompt": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+    "cue": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
     "verseRef": "Judas 1:3",
     "passageText": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Ao longo dos séculos, a igreja resumiu e guardou a fé recebida diante de erros."
+      "ref": "Gálatas 1:23",
+      "text": "Mas apenas ouviam dizer: Aquele que antes nos perseguia, agora prega a fé que outrora procurava destruir."
     },
     "options": [
       {
         "id": "a",
-        "text": "Guardar a fé recebida"
+        "text": "Fé: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Inventar uma fé nova"
+        "text": "Santos: só aparece em Judas"
       },
       {
         "id": "c",
-        "text": "Abandonar a fé antiga"
+        "text": "Destruir: Paulo procurava destruir, só em Gálatas"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "batalhar diligentemente pela fé",
-    "feedbackCorrect": "Guardar a fé recebida é o chamado que atravessa os séculos.",
+    "evidenceSpan": "pela fé que foi entregue",
+    "feedbackCorrect": "Fé aparece nos dois versos: a fé recebida é guardada, não destruída.",
     "feedbackWrong": {
-      "b": "A fé foi entregue; não cabe à igreja inventar outra.",
-      "c": "O chamado é o contrário de abandonar a fé."
+      "b": "Santos está só em Judas 1:3. Procure a palavra que está nos dois versos.",
+      "c": "Destruir está só em Gálatas 1:23. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Judas pede aos leitores.",
-    "learningObjective": "Ligar Judas 1:3 ao cuidado da igreja com a fé.",
+    "hint": "Veja qual fé é entregue e qual é combatida.",
+    "learningObjective": "Ligar a fé entregue aos santos à fé que Gálatas diz ser anunciada.",
     "evidence": [
-      "Judas 1:3"
-    ]
+      "Judas 1:3",
+      "Gálatas 1:23"
+    ],
+    "link": {
+      "a": [
+        "fé",
+        "santos",
+        "salvação comum"
+      ],
+      "b": [
+        "fé",
+        "perseguia",
+        "destruir"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A fé que Judas manda guardar é a mesma fé que Paulo deixou de destruir."
+    }
   },
   {
     "id": "historia-igreja-cam-hi-02-credos-01",
@@ -1065,7 +1136,7 @@
     "options": [
       {
         "id": "a",
-        "text": "enquanto"
+        "text": "obrigado"
       },
       {
         "id": "b",
@@ -1073,16 +1144,16 @@
       },
       {
         "id": "c",
-        "text": "obrigado"
+        "text": "enquanto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "senti-me obrigado a exortá-los",
     "feedbackCorrect": "Essa palavra explica a urgência que muda o plano da carta.",
     "feedbackWrong": {
-      "a": "Essa palavra marca o tempo do plano inicial, não a urgência.",
-      "b": "Essa palavra descreve a salvação, não a urgência de Judas."
+      "b": "Essa palavra descreve a salvação, não a urgência de Judas.",
+      "c": "Essa palavra marca o tempo do plano inicial, não a urgência."
     },
     "hint": "Procure o que Judas sentiu no meio do versículo.",
     "learningObjective": "Reconhecer o marcador da urgência de Judas.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Surgiu a necessidade de guardar a fé recebida"
-      },
-      {
-        "id": "b",
         "text": "Os leitores pediram uma nova fé"
       },
       {
+        "id": "b",
+        "text": "Judas quis contar a história do Egito"
+      },
+      {
         "id": "c",
-        "text": "Judas quis abandonar o tema da salvação"
+        "text": "Surgiu a necessidade de guardar a fé recebida"
       },
       {
         "id": "d",
-        "text": "Judas quis contar a história do Egito"
+        "text": "Judas quis abandonar o tema da salvação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "senti-me obrigado a exortá-los a batalhar diligentemente pela fé",
     "feedbackCorrect": "A entrada de ensinos errados torna urgente cuidar da fé recebida.",
     "feedbackWrong": {
-      "b": "Nenhum pedido dos leitores é mencionado no trecho.",
-      "c": "A salvação comum continua sendo o assunto de fundo da carta.",
-      "d": "O Egito só aparece depois, como lembrança aos leitores."
+      "a": "Nenhum pedido dos leitores é mencionado no trecho.",
+      "b": "O Egito só aparece depois, como lembrança aos leitores.",
+      "d": "A salvação comum continua sendo o assunto de fundo da carta."
     },
     "hint": "Veja a urgência que Judas sente ao escrever.",
     "learningObjective": "Relacionar a mudança da carta à defesa da fé.",
@@ -1195,7 +1266,7 @@
     "options": [
       {
         "id": "a",
-        "text": "raramente"
+        "text": "silenciosamente"
       },
       {
         "id": "b",
@@ -1203,7 +1274,7 @@
       },
       {
         "id": "c",
-        "text": "silenciosamente"
+        "text": "raramente"
       }
     ],
     "correctOptionId": "b",
@@ -1211,8 +1282,8 @@
     "evidenceSpan": "a batalhar diligentemente pela fé",
     "feedbackCorrect": "Guardar a fé pede cuidado constante, e não descuido.",
     "feedbackWrong": {
-      "a": "Judas pede o contrário de um cuidado raro e ocasional.",
-      "c": "O chamado é a agir com zelo, não a ficar em silêncio."
+      "a": "O chamado é a agir com zelo, não a ficar em silêncio.",
+      "c": "Judas pede o contrário de um cuidado raro e ocasional."
     },
     "hint": "Leia o advérbio junto do verbo batalhar.",
     "learningObjective": "Compreender o zelo pedido por Judas.",
@@ -1243,23 +1314,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Trocar o ensino apostólico"
+        "text": "Perseverar no ensino recebido"
       },
       {
         "id": "b",
-        "text": "Perseverar no ensino recebido"
+        "text": "Trocar o ensino apostólico"
       },
       {
         "id": "c",
         "text": "Viver sem ensino algum"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fé que foi entregue uma vez por todas aos santos",
     "feedbackCorrect": "A primeira igreja perseverou no ensino que Judas manda guardar.",
     "feedbackWrong": {
-      "a": "Os dois textos valorizam o ensino recebido, não a troca dele.",
+      "b": "Os dois textos valorizam o ensino recebido, não a troca dele.",
       "c": "Os dois textos mostram uma fé ensinada e guardada."
     },
     "hint": "Veja o que a primeira igreja fazia com perseverança.",
@@ -1267,7 +1338,24 @@
     "evidence": [
       "Judas 1:3",
       "Atos 2:42"
-    ]
+    ],
+    "link": {
+      "a": [
+        "batalhar",
+        "escrever",
+        "vez por todas"
+      ],
+      "b": [
+        "perseveravam",
+        "doutrina dos apóstolos",
+        "comunhão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Batalhar pela fé recebida é perseverar no ensino dos apóstolos."
+    }
   },
   {
     "id": "historia-igreja-pro-hi-02-credos-01",
@@ -1319,23 +1407,23 @@
     "options": [
       {
         "id": "a",
-        "text": "chamados"
+        "text": "guardados"
       },
       {
         "id": "b",
-        "text": "guardados"
+        "text": "chamados"
       },
       {
         "id": "c",
         "text": "servo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "guardados em Jesus Cristo",
     "feedbackCorrect": "Antes de guardar a fé, os crentes já estão sob o cuidado de Cristo.",
     "feedbackWrong": {
-      "a": "Essa palavra fala do chamado de Deus, não do seu cuidado contínuo.",
+      "b": "Essa palavra fala do chamado de Deus, não do seu cuidado contínuo.",
       "c": "Essa palavra fala do amor do Pai, não do cuidado que sustenta."
     },
     "hint": "Procure a última descrição dos leitores.",
@@ -1359,15 +1447,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Usar a graça como permissão para pecar"
-      },
-      {
-        "id": "b",
         "text": "Negar o senhorio de Jesus Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Criar uma fé nova em cada época"
+      },
+      {
+        "id": "c",
+        "text": "Usar a graça como permissão para pecar"
       },
       {
         "id": "d",
@@ -1379,9 +1467,9 @@
     "evidenceSpan": "batalhar diligentemente pela fé que foi entregue",
     "feedbackCorrect": "O zelo de Judas protege a fé recebida dos ensinos que a distorcem.",
     "feedbackWrong": {
-      "a": "Judas denuncia justamente quem distorce a graça assim.",
-      "b": "Negar o Senhor é o erro denunciado, não o ensino de Judas.",
-      "c": "A fé foi entregue uma vez por todas, não reinventada."
+      "a": "Negar o Senhor é o erro denunciado, não o ensino de Judas.",
+      "b": "A fé foi entregue uma vez por todas, não reinventada.",
+      "c": "Judas denuncia justamente quem distorce a graça assim."
     },
     "hint": "Compare o chamado de Judas com o erro do versículo 4.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "santidade"
+        "text": "reverência"
       },
       {
         "id": "b",
-        "text": "libertinagem"
+        "text": "santidade"
       },
       {
         "id": "c",
-        "text": "reverência"
+        "text": "libertinagem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "transformam a graça de nosso Deus em libertinagem",
     "feedbackCorrect": "Judas denuncia o uso da graça como desculpa para viver sem limites.",
     "feedbackWrong": {
-      "a": "Transformar a graça nisso seria o contrário do erro denunciado.",
-      "c": "O erro denunciado é a falta de temor, não o excesso dele."
+      "a": "O erro denunciado é a falta de temor, não o excesso dele.",
+      "b": "Transformar a graça nisso seria o contrário do erro denunciado."
     },
     "hint": "Leia o que Judas denuncia no meio do versículo.",
     "learningObjective": "Lembrar o termo que nomeia a distorção da graça.",
@@ -1503,27 +1591,45 @@
       },
       {
         "id": "b",
-        "text": "Guardar a fé até o fim"
+        "text": "Guardar riquezas e honras"
       },
       {
         "id": "c",
-        "text": "Guardar riquezas e honras"
+        "text": "Guardar a fé até o fim"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "batalhar diligentemente pela fé",
     "feedbackCorrect": "Paulo termina a vida dizendo ter guardado a mesma fé recebida.",
     "feedbackWrong": {
       "a": "Paulo afirma o contrário, pois completou a carreira.",
-      "c": "Paulo fala de guardar a fé, não bens ou prestígio."
+      "b": "Paulo fala de guardar a fé, não bens ou prestígio."
     },
     "hint": "Veja o que Paulo diz ter guardado no fim da vida.",
     "learningObjective": "Ligar o chamado de Judas ao testemunho de Paulo.",
     "evidence": [
       "Judas 1:3",
       "2 Timóteo 4:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "batalhar",
+        "salvação comum",
+        "aos santos"
+      ],
+      "b": [
+        "bom combate",
+        "corrida",
+        "completei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo diz que travou o bom combate: o que Judas pediu, Paulo cumpriu.",
+      "ask": true
+    }
   },
   {
     "id": "historia-igreja-sem-hi-03-desafio-01",
@@ -1579,11 +1685,11 @@
       },
       {
         "id": "b",
-        "text": "do inferno"
+        "text": "esta pedra"
       },
       {
         "id": "c",
-        "text": "esta pedra"
+        "text": "do inferno"
       }
     ],
     "correctOptionId": "a",
@@ -1591,8 +1697,8 @@
     "evidenceSpan": "edificarei a minha igreja",
     "feedbackCorrect": "O pronome mostra que a igreja é do próprio Jesus.",
     "feedbackWrong": {
-      "b": "Esse trecho indica a oposição, não o dono da igreja.",
-      "c": "Esse trecho indica o fundamento, não a quem a igreja pertence."
+      "b": "Esse trecho indica o fundamento, não a quem a igreja pertence.",
+      "c": "Esse trecho indica a oposição, não o dono da igreja."
     },
     "hint": "Procure um pronome junto da palavra principal.",
     "learningObjective": "Identificar a quem a igreja pertence.",
@@ -1615,7 +1721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um rei político de Israel"
+        "text": "O Cristo, Filho de Deus"
       },
       {
         "id": "b",
@@ -1627,17 +1733,17 @@
       },
       {
         "id": "d",
-        "text": "O Cristo, Filho de Deus"
+        "text": "Um rei político de Israel"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "A confissão de Pedro reconhece Jesus como o enviado prometido.",
     "feedbackWrong": {
-      "a": "Pedro não apresenta Jesus como líder político.",
       "b": "Pedro vai além de chamar Jesus apenas de profeta.",
-      "c": "A confissão fala da identidade de Jesus, não de um cargo."
+      "c": "A confissão fala da identidade de Jesus, não de um cargo.",
+      "d": "Pedro não apresenta Jesus como líder político."
     },
     "hint": "Leia toda a resposta de Pedro.",
     "learningObjective": "Observar a confissão de Pedro sobre Jesus.",
@@ -1705,11 +1811,11 @@
     "options": [
       {
         "id": "a",
-        "text": "conhecerão"
+        "text": "edificarão"
       },
       {
         "id": "b",
-        "text": "edificarão"
+        "text": "conhecerão"
       },
       {
         "id": "c",
@@ -1721,8 +1827,8 @@
     "evidenceSpan": "as portas do inferno não prevalecerão contra ela",
     "feedbackCorrect": "A oposição não terá a vitória final sobre a igreja de Cristo.",
     "feedbackWrong": {
-      "a": "O versículo não fala de conhecer, mas de vencer a igreja.",
-      "b": "Quem edifica é Jesus; o versículo fala do que não vencerá."
+      "a": "Quem edifica é Jesus; o versículo fala do que não vencerá.",
+      "b": "O versículo não fala de conhecer, mas de vencer a igreja."
     },
     "hint": "Leia o fim do versículo 18.",
     "learningObjective": "Lembrar a promessa de permanência da igreja.",
@@ -1776,6 +1882,23 @@
     "learningObjective": "Ligar a promessa de Cristo à permanência da igreja.",
     "evidence": [
       "Mateus 16:18"
+    ],
+    "pairs": [
+      {
+        "left": "Pedro",
+        "right": "Filho do Deus vivo",
+        "ref": "Mateus 16:16"
+      },
+      {
+        "left": "Igreja",
+        "right": "Cristo edifica e sustenta",
+        "ref": "Mateus 16:18"
+      },
+      {
+        "left": "Judas",
+        "right": "Batalhar pela fé recebida",
+        "ref": "Judas 1:3"
+      }
     ]
   },
   {
@@ -1793,24 +1916,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vocês"
-      },
-      {
-        "id": "b",
         "text": "santos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Amados"
+      },
+      {
+        "id": "c",
+        "text": "vocês"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "entregue uma vez por todas aos santos",
     "feedbackCorrect": "A fé foi entregue ao povo separado para Deus.",
     "feedbackWrong": {
-      "a": "Essa palavra indica os leitores, não o nome dado no fim.",
-      "c": "Essa é a forma carinhosa de tratar os leitores no início."
+      "b": "Essa é a forma carinhosa de tratar os leitores no início.",
+      "c": "Essa palavra indica os leitores, não o nome dado no fim."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Identificar quem recebeu a fé entregue.",
@@ -1956,24 +2079,24 @@
       },
       {
         "id": "b",
-        "text": "Ela veio por revelação do Pai celeste"
+        "text": "Ela foi ensinada pelos outros discípulos"
       },
       {
         "id": "c",
-        "text": "Ela foi ensinada pelos outros discípulos"
+        "text": "Ela veio por revelação do Pai celeste"
       },
       {
         "id": "d",
         "text": "Ela repetiu a opinião das multidões"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas pelo meu Pai que está nos céus",
     "feedbackCorrect": "Jesus explica a confissão como dom revelado pelo Pai.",
     "feedbackWrong": {
       "a": "Jesus nega que a origem seja carne e sangue.",
-      "c": "Nenhum discípulo é citado como fonte da confissão.",
+      "b": "Nenhum discípulo é citado como fonte da confissão.",
       "d": "A pergunta de Jesus separa discípulos e multidão."
     },
     "hint": "Compare a confissão com a explicação de Jesus.",
@@ -2042,24 +2165,24 @@
     "options": [
       {
         "id": "a",
-        "text": "diligentemente"
-      },
-      {
-        "id": "b",
         "text": "raramente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "silenciosamente"
+      },
+      {
+        "id": "c",
+        "text": "diligentemente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a batalhar diligentemente pela fé",
     "feedbackCorrect": "Guardar a fé pede cuidado constante, e não descuido.",
     "feedbackWrong": {
-      "b": "Judas pede o contrário de um cuidado raro.",
-      "c": "O chamado é agir com zelo, não ficar em silêncio."
+      "a": "Judas pede o contrário de um cuidado raro.",
+      "b": "O chamado é agir com zelo, não ficar em silêncio."
     },
     "hint": "Leia o advérbio junto do verbo batalhar.",
     "learningObjective": "Compreender o zelo pedido por Judas.",
@@ -2090,23 +2213,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Esconder a fé em Cristo"
+        "text": "Confessar Cristo como Senhor"
       },
       {
         "id": "b",
-        "text": "Confessar Cristo como Senhor"
+        "text": "Esconder a fé em Cristo"
       },
       {
         "id": "c",
         "text": "Negar o Filho de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "Pedro confessa Jesus, e Paulo fala de toda língua confessando.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de confessar, não de esconder.",
+      "b": "Os dois textos falam de confessar, não de esconder.",
       "c": "Os dois textos afirmam quem Jesus é, não o negam."
     },
     "hint": "Veja o que Pedro e Paulo falam sobre Jesus.",
@@ -2114,6 +2237,23 @@
     "evidence": [
       "Mateus 16:16",
       "Filipenses 2:11"
+    ],
+    "pairs": [
+      {
+        "left": "Pedro",
+        "right": "Diz: Tu és o Cristo",
+        "ref": "Mateus 16:16"
+      },
+      {
+        "left": "Igreja",
+        "right": "Perseverar no ensino recebido",
+        "ref": "Atos 2:42"
+      },
+      {
+        "left": "Judas",
+        "right": "Batalhar pela fé entregue",
+        "ref": "Judas 1:3"
+      }
     ]
   },
   {
@@ -2131,7 +2271,7 @@
     "options": [
       {
         "id": "a",
-        "text": "comum"
+        "text": "obrigado"
       },
       {
         "id": "b",
@@ -2139,16 +2279,16 @@
       },
       {
         "id": "c",
-        "text": "obrigado"
+        "text": "comum"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "senti-me obrigado a exortá-los",
     "feedbackCorrect": "Essa palavra explica a urgência que muda o plano da carta.",
     "feedbackWrong": {
-      "a": "Essa palavra descreve a salvação, não a urgência.",
-      "b": "Essa palavra marca o tempo do plano inicial."
+      "b": "Essa palavra marca o tempo do plano inicial.",
+      "c": "Essa palavra descreve a salvação, não a urgência."
     },
     "hint": "Procure o que Judas sentiu no meio do versículo.",
     "learningObjective": "Reconhecer o marcador da urgência de Judas.",
@@ -2250,24 +2390,24 @@
     "options": [
       {
         "id": "a",
-        "text": "respondeu"
-      },
-      {
-        "id": "b",
         "text": "Simão Pedro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus vivo"
+      },
+      {
+        "id": "c",
+        "text": "respondeu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Filho do Deus vivo",
     "feedbackCorrect": "Pedro chama Jesus de Filho daquele que vive para sempre.",
     "feedbackWrong": {
-      "a": "Esse verbo diz o que Pedro fez, não como nomeia o Pai.",
-      "b": "Esse é o nome de quem responde à pergunta."
+      "a": "Esse é o nome de quem responde à pergunta.",
+      "c": "Esse verbo diz o que Pedro fez, não como nomeia o Pai."
     },
     "hint": "Procure o fim da frase de Pedro.",
     "learningObjective": "Sustentar a confissão com o texto de Pedro.",
@@ -2298,21 +2438,21 @@
       },
       {
         "id": "c",
-        "text": "Guardar a fé recebida diante de ensinos errados"
+        "text": "Criar uma fé nova em cada época"
       },
       {
         "id": "d",
-        "text": "Criar uma fé nova em cada época"
+        "text": "Guardar a fé recebida diante de ensinos errados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "batalhar diligentemente pela fé que foi entregue",
     "feedbackCorrect": "O zelo de Judas protege a fé recebida dos ensinos errados.",
     "feedbackWrong": {
       "a": "Negar o Senhor é o erro denunciado por Judas.",
       "b": "Judas denuncia justamente quem distorce a graça assim.",
-      "d": "A fé foi entregue uma vez, não reinventada."
+      "c": "A fé foi entregue uma vez, não reinventada."
     },
     "hint": "Compare o chamado de Judas com o erro seguinte.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2382,7 +2522,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mestre"
+        "text": "Cristo"
       },
       {
         "id": "b",
@@ -2390,16 +2530,16 @@
       },
       {
         "id": "c",
-        "text": "Cristo"
+        "text": "mestre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tu és o Cristo, o Filho do Deus vivo",
     "feedbackCorrect": "Esse título reconhece Jesus como o ungido prometido.",
     "feedbackWrong": {
-      "a": "A confissão nomeia a missão, não só o ensino.",
-      "b": "Pedro reconhece mais do que um mensageiro de Deus."
+      "b": "Pedro reconhece mais do que um mensageiro de Deus.",
+      "c": "A confissão nomeia a missão, não só o ensino."
     },
     "hint": "É o primeiro título da resposta de Pedro.",
     "learningObjective": "Lembrar o termo central da confissão.",
@@ -2434,26 +2574,48 @@
       },
       {
         "id": "b",
-        "text": "Igreja edificada sobre Cristo"
+        "text": "Igreja sem fundamento algum"
       },
       {
         "id": "c",
-        "text": "Igreja sem fundamento algum"
+        "text": "Igreja edificada sobre Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sobre esta pedra edificarei a minha igreja",
     "feedbackCorrect": "Paulo usa a mesma imagem de edifício para o povo de Deus.",
     "feedbackWrong": {
       "a": "Nos dois textos, quem constrói o povo é Deus.",
-      "c": "Os dois textos falam de fundamento, não de ausência."
+      "b": "Os dois textos falam de fundamento, não de ausência."
     },
     "hint": "Compare a imagem de construção nos dois textos.",
     "learningObjective": "Ligar a promessa de Cristo ao edifício em Paulo.",
     "evidence": [
       "Mateus 16:18",
       "Efésios 2:20"
+    ],
+    "pairs": [
+      {
+        "left": "Pedro",
+        "right": "Confessa o Filho do Deus vivo",
+        "ref": "Mateus 16:16"
+      },
+      {
+        "left": "Igreja",
+        "right": "Cristo edifica e sustenta",
+        "ref": "Mateus 16:18"
+      },
+      {
+        "left": "Judas",
+        "right": "Batalhar pela fé recebida",
+        "ref": "Judas 1:3"
+      },
+      {
+        "left": "Paulo",
+        "right": "Completei a corrida",
+        "ref": "2 Timóteo 4:7"
+      }
     ]
   },
   {

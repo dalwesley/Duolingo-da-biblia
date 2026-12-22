@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em amor"
-        },
-        {
-          "id": "b",
           "text": "diante dele"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "antes da fundação"
+        },
+        {
+          "id": "c",
+          "text": "em amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nos escolheu nele antes da fundação do mundo",
       "feedbackCorrect": "A escolha é apresentada como anterior ao próprio mundo.",
       "feedbackWrong": {
-        "a": "Isso diz o modo da vida santa, não o momento da escolha.",
-        "b": "Isso diz diante de quem seremos santos, não quando fomos escolhidos."
+        "a": "Isso diz diante de quem seremos santos, não quando fomos escolhidos.",
+        "c": "Isso diz o modo da vida santa, não o momento da escolha."
       },
       "hint": "Procure a expressão de tempo no versículo.",
       "learningObjective": "Identificar quando o texto situa a escolha em Cristo.",
@@ -244,7 +244,7 @@
         },
         {
           "id": "b",
-          "text": "Redenção e remissão dos pecados"
+          "text": "Libertação por nossas obras"
         },
         {
           "id": "c",
@@ -252,17 +252,17 @@
         },
         {
           "id": "d",
-          "text": "Libertação por nossas obras"
+          "text": "Redenção e remissão dos pecados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "temos a redenção, pelo seu sangue",
       "feedbackCorrect": "Nele temos redenção pelo sangue e remissão dos pecados.",
       "feedbackWrong": {
         "a": "O texto fala de redenção dos pecados, não de riquezas.",
-        "c": "O versículo não promete ausência de sofrimento.",
-        "d": "A redenção vem pelo sangue de Cristo, não por nossas obras."
+        "b": "A redenção vem pelo sangue de Cristo, não por nossas obras.",
+        "c": "O versículo não promete ausência de sofrimento."
       },
       "hint": "Leia o que recebemos pelo sangue dele.",
       "learningObjective": "Observar o que recebemos em Cristo segundo Efésios 1:7.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "separação"
+          "text": "condenação"
         },
         {
           "id": "b",
-          "text": "adoção"
+          "text": "separação"
         },
         {
           "id": "c",
-          "text": "condenação"
+          "text": "adoção"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nos predestinou para a adoção de filhos",
       "feedbackCorrect": "Deus nos predestinou para sermos seus filhos por meio de Cristo.",
       "feedbackWrong": {
-        "a": "Deus nos aproxima como filhos, não nos mantém separados.",
-        "c": "O destino citado é o contrário, sermos recebidos como filhos."
+        "a": "O destino citado é o contrário, sermos recebidos como filhos.",
+        "b": "Deus nos aproxima como filhos, não nos mantém separados."
       },
       "hint": "Veja o destino que Deus nos deu como família.",
       "learningObjective": "Lembrar que Deus nos predestinou para a adoção de filhos.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Celestiais: só aparece em Efésios 1:3"
-        },
-        {
-          "id": "b",
           "text": "Bênção: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nação: só aparece em Gênesis 12:2"
+        },
+        {
+          "id": "c",
+          "text": "Celestiais: só aparece em Efésios 1:3"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "bênção espiritual",
       "feedbackCorrect": "Bênção aparece nos dois versos: Deus abençoa em Cristo, e Abraão é feito bênção.",
       "feedbackWrong": {
-        "a": "Celestiais está só em Efésios 1:3. Procure a palavra que está nos dois versos.",
-        "c": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois versos."
+        "b": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois versos.",
+        "c": "Celestiais está só em Efésios 1:3. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus faz com quem ele abençoa.",
       "learningObjective": "Ligar a bênção espiritual de Efésios à bênção prometida a Abraão.",
@@ -511,7 +511,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela separa os filhos dos demais crentes"
+          "text": "Ela depende primeiro do esforço de cada pessoa"
         },
         {
           "id": "b",
@@ -519,11 +519,11 @@
         },
         {
           "id": "c",
-          "text": "Ela depende primeiro do esforço de cada pessoa"
+          "text": "Ela é prêmio para quem já vive sem falhas"
         },
         {
           "id": "d",
-          "text": "Ela é prêmio para quem já vive sem falhas"
+          "text": "Ela separa os filhos dos demais crentes"
         }
       ],
       "correctOptionId": "b",
@@ -531,9 +531,9 @@
       "evidenceSpan": "por meio de Jesus Cristo",
       "feedbackCorrect": "A adoção vem por meio de Jesus Cristo, segundo a vontade de Deus.",
       "feedbackWrong": {
-        "a": "O texto fala de sermos feitos filhos, não de separar crentes.",
-        "c": "O texto põe a iniciativa na vontade de Deus, não no esforço.",
-        "d": "A adoção vem antes, como presente, não como prêmio final."
+        "a": "O texto põe a iniciativa na vontade de Deus, não no esforço.",
+        "c": "A adoção vem antes, como presente, não como prêmio final.",
+        "d": "O texto fala de sermos feitos filhos, não de separar crentes."
       },
       "hint": "Veja por meio de quem e segundo quem ela acontece.",
       "learningObjective": "Relacionar a adoção à obra de Cristo e à vontade de Deus.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "parcialmente"
-        },
-        {
-          "id": "b",
           "text": "gratuitamente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "raramente"
+        },
+        {
+          "id": "c",
+          "text": "parcialmente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que nos concedeu gratuitamente no Amado",
       "feedbackCorrect": "A graça no Amado é presente, concedida sem cobrança.",
       "feedbackWrong": {
-        "a": "A graça é concedida de graça, não em partes medidas.",
-        "c": "O texto destaca a gratuidade, não a raridade da graça."
+        "b": "O texto destaca a gratuidade, não a raridade da graça.",
+        "c": "A graça é concedida de graça, não em partes medidas."
       },
       "hint": "Veja como a graça chegou até nós.",
       "learningObjective": "Compreender que a graça é concedida gratuitamente.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdão comprado por nós mesmos"
+          "text": "Fim de todo sofrimento agora"
         },
         {
           "id": "b",
-          "text": "Redenção e remissão em Cristo"
+          "text": "Perdão comprado por nós mesmos"
         },
         {
           "id": "c",
-          "text": "Fim de todo sofrimento agora"
+          "text": "Redenção e remissão em Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "temos a redenção, pelo seu sangue",
       "feedbackCorrect": "Nos dois textos, em Cristo há redenção e remissão dos pecados.",
       "feedbackWrong": {
-        "a": "A redenção é dele, pelo seu sangue, não compra nossa.",
-        "c": "Os dois textos falam de pecados perdoados, não de sofrimento."
+        "a": "Os dois textos falam de pecados perdoados, não de sofrimento.",
+        "b": "A redenção é dele, pelo seu sangue, não compra nossa."
       },
       "hint": "Compare o que recebemos nele nos dois textos.",
       "learningObjective": "Relacionar redenção e remissão em Efésios e Colossenses.",
@@ -786,15 +786,15 @@
         },
         {
           "id": "b",
-          "text": "A escolha é recompensa por uma vida perfeita"
+          "text": "A escolha vale só para líderes da igreja"
         },
         {
           "id": "c",
-          "text": "A escolha torna desnecessária uma vida santa"
+          "text": "A escolha é recompensa por uma vida perfeita"
         },
         {
           "id": "d",
-          "text": "A escolha vale só para líderes da igreja"
+          "text": "A escolha torna desnecessária uma vida santa"
         }
       ],
       "correctOptionId": "a",
@@ -802,9 +802,9 @@
       "evidenceSpan": "para que fôssemos santos e irrepreensíveis diante dele em amor",
       "feedbackCorrect": "O próprio versículo liga a escolha ao alvo de uma vida santa.",
       "feedbackWrong": {
-        "b": "A escolha vem antes do mundo, não como recompensa final.",
-        "c": "O alvo declarado é justamente sermos santos diante dele.",
-        "d": "Paulo escreve aos santos em Éfeso, não só a líderes."
+        "b": "Paulo escreve aos santos em Éfeso, não só a líderes.",
+        "c": "A escolha vem antes do mundo, não como recompensa final.",
+        "d": "O alvo declarado é justamente sermos santos diante dele."
       },
       "hint": "Leia até o fim do versículo e veja o alvo.",
       "learningObjective": "Escolher a interpretação que Efésios 1:4 sustenta.",
@@ -922,24 +922,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos por nascimento natural"
-        },
-        {
-          "id": "b",
           "text": "Adotados que clamam Pai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Filhos que vivem com medo"
+        },
+        {
+          "id": "c",
+          "text": "Filhos por nascimento natural"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nos predestinou para a adoção de filhos",
       "feedbackCorrect": "Feitos filhos, recebemos o Espírito pelo qual clamamos Pai.",
       "feedbackWrong": {
-        "a": "A filiação aqui é adoção por Deus, não nascimento natural.",
-        "c": "Romanos diz que não recebemos espírito de medo, mas de adoção."
+        "b": "Romanos diz que não recebemos espírito de medo, mas de adoção.",
+        "c": "A filiação aqui é adoção por Deus, não nascimento natural."
       },
       "hint": "Veja o que o Espírito nos leva a chamar Deus.",
       "learningObjective": "Ligar a adoção em Efésios ao clamor do Espírito em Romanos.",

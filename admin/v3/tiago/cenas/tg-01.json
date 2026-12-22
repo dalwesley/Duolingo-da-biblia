@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "alimento diário"
+          "text": "irmã"
         },
         {
           "id": "b",
@@ -204,7 +204,7 @@
         },
         {
           "id": "c",
-          "text": "irmã"
+          "text": "alimento diário"
         }
       ],
       "correctOptionId": "b",
@@ -212,8 +212,8 @@
       "evidenceSpan": "necessitando de roupa",
       "feedbackCorrect": "O irmão ou irmã pode estar necessitando de roupa e do alimento diário.",
       "feedbackWrong": {
-        "a": "O alimento diário é a outra necessidade; a peça de vestir vem antes.",
-        "c": "A irmã é quem passa necessidade, não a peça de vestir."
+        "a": "A irmã é quem passa necessidade, não a peça de vestir.",
+        "c": "O alimento diário é a outra necessidade; a peça de vestir vem antes."
       },
       "hint": "Procure o item de vestir citado no versículo.",
       "learningObjective": "Identificar a necessidade concreta citada por Tiago.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Dinheiro para comprar comida"
+          "text": "Uma promessa para o mês seguinte"
         },
         {
           "id": "b",
-          "text": "Roupa e alimento na hora"
+          "text": "Dinheiro para comprar comida"
         },
         {
           "id": "c",
@@ -248,7 +248,7 @@
         },
         {
           "id": "d",
-          "text": "Uma promessa para o mês seguinte"
+          "text": "Roupa e alimento na hora"
         }
       ],
       "correctOptionId": "c",
@@ -256,9 +256,9 @@
       "evidenceSpan": "Vão em paz, aqueçam-se e saciem-se",
       "feedbackCorrect": "Ele ouve palavras boas, mas não recebe o necessário para o corpo.",
       "feedbackWrong": {
-        "a": "Nenhum dinheiro é dado; só palavras são ditas ao necessitado.",
-        "b": "Roupa e alimento são a necessidade; quem só fala não os entrega.",
-        "d": "O texto não fala de promessa futura, e sim de palavras sem entrega."
+        "a": "O texto não fala de promessa futura, e sim de palavras sem entrega.",
+        "b": "Nenhum dinheiro é dado; só palavras são ditas ao necessitado.",
+        "d": "Roupa e alimento são a necessidade; quem só fala não os entrega."
       },
       "hint": "Veja o que é dado e o que é apenas dito.",
       "learningObjective": "Observar a diferença entre falar e dar o necessário.",
@@ -330,20 +330,20 @@
         },
         {
           "id": "b",
-          "text": "obras"
+          "text": "tempo"
         },
         {
           "id": "c",
-          "text": "tempo"
+          "text": "obras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se não tiver obras",
       "feedbackCorrect": "A pergunta de Tiago junta afirmar fé e ter esse fruto visível.",
       "feedbackWrong": {
         "a": "Quem só fala já tem palavras; falta-lhe o fruto em ações.",
-        "c": "O texto não fala de tempo, e sim do que acompanha a fé."
+        "b": "O texto não fala de tempo, e sim do que acompanha a fé."
       },
       "hint": "Releia a pergunta que abre o trecho.",
       "learningObjective": "Lembrar o que Tiago espera junto da fé afirmada.",
@@ -467,7 +467,7 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -475,16 +475,16 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "paz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas não lhes der",
       "feedbackCorrect": "Essa palavra vira a frase: fala-se de paz, porém nada se entrega.",
       "feedbackWrong": {
-        "a": "A paz faz parte das palavras ditas, não do contraste.",
-        "b": "O corpo é quem sofre a falta; o contraste vem antes dele."
+        "b": "O corpo é quem sofre a falta; o contraste vem antes dele.",
+        "c": "A paz faz parte das palavras ditas, não do contraste."
       },
       "hint": "Procure a conjunção que vira a frase.",
       "learningObjective": "Reconhecer o marcador de contraste em Tiago 2:16.",
@@ -507,7 +507,7 @@
       "options": [
         {
           "id": "a",
-          "text": "As obras tornam a fé desnecessária"
+          "text": "Cada um escolhe entre fé ou obras"
         },
         {
           "id": "b",
@@ -519,7 +519,7 @@
         },
         {
           "id": "d",
-          "text": "Cada um escolhe entre fé ou obras"
+          "text": "As obras tornam a fé desnecessária"
         }
       ],
       "correctOptionId": "c",
@@ -527,9 +527,9 @@
       "evidenceSpan": "eu, com as minhas obras, lhe mostrarei a minha fé",
       "feedbackCorrect": "Tiago não separa as duas; ele mostra a fé por meio do que faz.",
       "feedbackWrong": {
-        "a": "As ações evidenciam a fé, em vez de torná-la desnecessária.",
+        "a": "Não é uma escolha entre uma ou outra; as duas andam juntas.",
         "b": "Ele afirma que mostrará a fé; fé viva não fica escondida.",
-        "d": "Não é uma escolha entre uma ou outra; as duas andam juntas."
+        "d": "As ações evidenciam a fé, em vez de torná-la desnecessária."
       },
       "hint": "Veja o que o autor diz que fará com as suas ações.",
       "learningObjective": "Compreender que, para Tiago, as obras mostram a fé.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esconderei"
-        },
-        {
-          "id": "b",
           "text": "negarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mostrarei"
+        },
+        {
+          "id": "c",
+          "text": "esconderei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhe mostrarei a minha fé",
       "feedbackCorrect": "Ele não pede fé invisível; afirma que a mostrará pelo que faz.",
       "feedbackWrong": {
-        "a": "O autor quer evidenciar a fé, não escondê-la de ninguém.",
-        "b": "Ele não nega a fé; ele a demonstra com suas ações."
+        "a": "Ele não nega a fé; ele a demonstra com suas ações.",
+        "c": "O autor quer evidenciar a fé, não escondê-la de ninguém."
       },
       "hint": "Procure o verbo ligado às ações do autor.",
       "learningObjective": "Compreender que as obras tornam a fé visível.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé que se pratica"
-        },
-        {
-          "id": "b",
           "text": "Fé só de palavras"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Obras sem nenhuma fé"
+        },
+        {
+          "id": "c",
+          "text": "Fé que se pratica"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "está morta por si só",
       "feedbackCorrect": "Jesus e Tiago pedem mais que palavras: uma fé que se pratica.",
       "feedbackWrong": {
-        "b": "Chamar Jesus de Senhor sem praticar é justamente o alvo dos dois textos.",
-        "c": "Nos dois textos, praticar nasce da fé, não anda sem ela."
+        "a": "Chamar Jesus de Senhor sem praticar é justamente o alvo dos dois textos.",
+        "b": "Nos dois textos, praticar nasce da fé, não anda sem ela."
       },
       "hint": "Veja o que Jesus pede além de palavras.",
       "learningObjective": "Relacionar fé e prática em Tiago e nas palavras de Jesus.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fé"
+          "text": "morta"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "morta"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "está morta por si só",
       "feedbackCorrect": "É o veredito de Tiago sobre a fé que não produz nenhuma ação.",
       "feedbackWrong": {
-        "a": "A fé é o assunto da frase; o estado dela vem depois.",
-        "b": "As ações são o que falta; o estado da fé vem no fim."
+        "b": "As ações são o que falta; o estado da fé vem no fim.",
+        "c": "A fé é o assunto da frase; o estado dela vem depois."
       },
       "hint": "Procure o adjetivo no fim da frase.",
       "learningObjective": "Sustentar com o texto o veredito sobre a fé sem obras.",
@@ -778,11 +778,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé viva se mostra em obras de ajuda"
+          "text": "As obras tornam a fé inútil"
         },
         {
           "id": "b",
-          "text": "As obras tornam a fé inútil"
+          "text": "A fé viva se mostra em obras de ajuda"
         },
         {
           "id": "c",
@@ -793,12 +793,12 @@
           "text": "Dizer que crê basta, mesmo sem fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a fé, se não tiver obras, está morta por si só",
       "feedbackCorrect": "Tiago não vende salvação; ele mostra que a fé viva aparece ajudando.",
       "feedbackWrong": {
-        "b": "Sem fé, as ações perdem a raiz que o texto apresenta.",
+        "a": "Sem fé, as ações perdem a raiz que o texto apresenta.",
         "c": "O texto não trata ações como pagamento; elas mostram uma fé viva.",
         "d": "Palavras sem o necessário são justamente o que Tiago reprova."
       },
@@ -870,11 +870,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fogem"
+          "text": "riem"
         },
         {
           "id": "b",
-          "text": "riem"
+          "text": "fogem"
         },
         {
           "id": "c",
@@ -886,8 +886,8 @@
       "evidenceSpan": "demônios creem e tremem",
       "feedbackCorrect": "Eles creem e têm essa reação, sem que isso seja obediência a Deus.",
       "feedbackWrong": {
-        "a": "O texto não fala de fuga; fala da reação deles ao crer.",
-        "b": "A reação citada por Tiago é séria, não de deboche."
+        "a": "A reação citada por Tiago é séria, não de deboche.",
+        "b": "O texto não fala de fuga; fala da reação deles ao crer."
       },
       "hint": "Procure a reação deles no fim do versículo.",
       "learningObjective": "Lembrar a reação que mostra um crer sem obediência.",

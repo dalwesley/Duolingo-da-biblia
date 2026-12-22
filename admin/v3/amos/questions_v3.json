@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todas as gerações"
-      },
-      {
-        "id": "b",
         "text": "a vós"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "da terra"
+      },
+      {
+        "id": "c",
+        "text": "todas as gerações"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "somente a vós eu conheci",
     "feedbackCorrect": "É Israel, o povo que ouve a palavra: somente a vós.",
     "feedbackWrong": {
-      "a": "Todas as gerações são o contraste; uma só foi conhecida.",
-      "c": "Da terra são todas as gerações comparadas, não o conhecido."
+      "b": "Da terra são todas as gerações comparadas, não o conhecido.",
+      "c": "Todas as gerações são o contraste; uma só foi conhecida."
     },
     "hint": "Pense em quem Amós está falando.",
     "learningObjective": "Identificar Israel como o povo conhecido.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Contra os povos vizinhos"
+        "text": "Contra os reis do Egito"
       },
       {
         "id": "b",
-        "text": "Contra os reis do Egito"
+        "text": "Contra os pastores de Judá"
       },
       {
         "id": "c",
@@ -101,7 +101,7 @@
       },
       {
         "id": "d",
-        "text": "Contra os pastores de Judá"
+        "text": "Contra os povos vizinhos"
       }
     ],
     "correctOptionId": "c",
@@ -109,9 +109,9 @@
     "evidenceSpan": "fala contra vós, filhos de Israel",
     "feedbackCorrect": "A palavra é contra os filhos de Israel, o povo tirado do Egito.",
     "feedbackWrong": {
-      "a": "Os vizinhos não são o alvo nomeado neste versículo.",
-      "b": "O Egito é o passado de onde Deus tirou o povo.",
-      "d": "Pastores não são citados como alvo aqui."
+      "a": "O Egito é o passado de onde Deus tirou o povo.",
+      "b": "Pastores não são citados como alvo aqui.",
+      "d": "Os vizinhos não são o alvo nomeado neste versículo."
     },
     "hint": "Veja o nome dado ao povo no versículo.",
     "learningObjective": "Observar o destinatário da palavra em 3:1.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "laço"
-      },
-      {
-        "id": "b",
         "text": "covil"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "acordo"
+      },
+      {
+        "id": "c",
+        "text": "laço"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se não estiverem de acordo",
     "feedbackCorrect": "Andar junto pede estarem alinhados um com o outro.",
     "feedbackWrong": {
-      "a": "Laço é a armadilha da ave em 3:5, não o andar junto.",
-      "b": "Covil é o lugar do leão em 3:4, não a condição aqui."
+      "a": "Covil é o lugar do leão em 3:4, não a condição aqui.",
+      "c": "Laço é a armadilha da ave em 3:5, não o andar junto."
     },
     "hint": "É a condição para caminhar lado a lado.",
     "learningObjective": "Lembrar a imagem do andar juntos.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Amós 3:1 comunica que se liga a este contexto?",
-    "prompt": "O que Amós 3:1 comunica que se liga a este contexto?",
-    "cue": "O que Amós 3:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
+    "prompt": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
+    "cue": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
     "verseRef": "Amós 3:1",
     "passageText": "Ouvi a palavra que o Senhor fala contra vós, filhos de Israel, contra toda a família que Ele fez subir da terra do Egito, dizendo:",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Ouvi a palavra que o Senhor fala contra vós, filhos de Israel, contra toda a família que Ele fez subir da terra do Egito, dizendo:"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus fez Israel subir da terra do Egito e agora lhe fala."
+      "ref": "Êxodo 20:2",
+      "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo esquecido por Deus"
+        "text": "Servidão: o povo vivia como escravo"
       },
       {
         "id": "b",
-        "text": "Povo tirado do Egito"
+        "text": "Ouvir: o povo ouve a palavra de Deus"
       },
       {
         "id": "c",
-        "text": "Povo igual ao Egito"
+        "text": "Egito: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "que Ele fez subir da terra do Egito",
-    "feedbackCorrect": "A palavra chega ao povo que Deus tirou do Egito.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "da terra do Egito",
+    "feedbackCorrect": "Egito aparece nos dois versos: Deus tirou o povo da terra do Egito.",
     "feedbackWrong": {
-      "a": "Deus fala a ele justamente por conhecê-lo de perto.",
-      "c": "Israel foi tirado do Egito, não se tornou igual a ele."
+      "a": "Servidão está só em Êxodo 20:2. Procure a palavra que está nos dois versos.",
+      "b": "Ouvir está só em Amós 3:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde Deus fez o povo subir.",
-    "learningObjective": "Ligar 3:1 ao povo tirado do Egito.",
+    "hint": "Veja de onde Deus tirou o povo.",
+    "learningObjective": "Ligar o chamado de Amós à libertação do Egito contada em Êxodo.",
     "evidence": [
-      "Amós 3:1"
-    ]
+      "Amós 3:1",
+      "Êxodo 20:2"
+    ],
+    "link": {
+      "a": [
+        "Egito",
+        "Ouvi a palavra",
+        "filhos de Israel"
+      ],
+      "b": [
+        "Egito",
+        "Senhor, teu Deus",
+        "servidão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Egito aparece nos dois versos: Deus lembra o povo de que o tirou de lá."
+    }
   },
   {
     "id": "amos-cam-am-03-conhecido-01",
@@ -306,11 +324,11 @@
       },
       {
         "id": "b",
-        "text": "somente"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "somente"
       }
     ],
     "correctOptionId": "a",
@@ -318,8 +336,8 @@
     "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
     "feedbackCorrect": "Essa palavra mostra o resultado de ser conhecido por Deus.",
     "feedbackWrong": {
-      "b": "Somente destaca a eleição; a consequência vem depois.",
-      "c": "Sobre indica sobre quem cai a punição, não a ligação."
+      "b": "Sobre indica sobre quem cai a punição, não a ligação.",
+      "c": "Somente destaca a eleição; a consequência vem depois."
     },
     "hint": "Procure a palavra logo antes da punição.",
     "learningObjective": "Reconhecer o marcador de resultado em 3:2.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "presa"
+        "text": "armadilha"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "armadilha"
+        "text": "presa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sem que tenha presa",
     "feedbackCorrect": "A imagem diz que todo rugido tem uma causa real.",
     "feedbackWrong": {
-      "b": "Ave é a imagem do versículo seguinte, não desta.",
-      "c": "Armadilha é da ave em 3:5, não do leão aqui."
+      "a": "Armadilha é da ave em 3:5, não do leão aqui.",
+      "b": "Ave é a imagem do versículo seguinte, não desta."
     },
     "hint": "Pense no motivo do rugido do leão.",
     "learningObjective": "Compreender a lógica das imagens de 3:4.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo sem lei nem cobrança"
+        "text": "Povo escolhido do Senhor"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "Povo escolhido do Senhor"
+        "text": "Povo sem lei nem cobrança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "somente a vós eu conheci",
     "feedbackCorrect": "Os dois textos chamam Israel de povo separado para Deus.",
     "feedbackWrong": {
-      "a": "Escolhido, o povo recebe lei e cobrança, não dispensa.",
-      "b": "A escolha não vem de Israel ser maior que os outros."
+      "b": "A escolha não vem de Israel ser maior que os outros.",
+      "c": "Escolhido, o povo recebe lei e cobrança, não dispensa."
     },
     "hint": "Veja como Deuteronômio nomeia Israel para Deus.",
     "learningObjective": "Relacionar a eleição em Amós e Deuteronômio.",
     "evidence": [
       "Amós 3:2",
       "Deuteronômio 7:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "conheci",
+        "punirei",
+        "iniquidades"
+      ],
+      "b": [
+        "escolheu",
+        "santo",
+        "terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Conhecer em Amós é escolher: Deuteronômio diz que Deus escolheu Israel como povo seu."
+    }
   },
   {
     "id": "amos-pro-am-03-conhecido-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "alguma coisa"
+        "text": "da terra"
       },
       {
         "id": "b",
@@ -564,16 +599,16 @@
       },
       {
         "id": "c",
-        "text": "da terra"
+        "text": "alguma coisa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sem que tenha apanhado alguma coisa",
     "feedbackCorrect": "Nada é apanhado por acaso: a imagem liga causa e efeito.",
     "feedbackWrong": {
-      "b": "Isso indica lugar; a causa apanhada vem no fim.",
-      "c": "Isso indica lugar; o que foi apanhado vem depois."
+      "a": "Isso indica lugar; o que foi apanhado vem depois.",
+      "b": "Isso indica lugar; a causa apanhada vem no fim."
     },
     "hint": "Procure o fim da segunda pergunta do versículo.",
     "learningObjective": "Sustentar no texto a lógica de causa e efeito.",
@@ -596,11 +631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer é só Deus ter informações"
+        "text": "Punição prova que não houve eleição"
       },
       {
         "id": "b",
-        "text": "Punição prova que não houve eleição"
+        "text": "Conhecer é só Deus ter informações"
       },
       {
         "id": "c",
@@ -616,8 +651,8 @@
     "evidenceSpan": "somente a vós eu conheci",
     "feedbackCorrect": "Conhecido de perto, o povo responde mais, não menos.",
     "feedbackWrong": {
-      "a": "Conhecer aqui é relação única, não simples informação.",
-      "b": "A punição nasce da eleição, não a nega.",
+      "a": "A punição nasce da eleição, não a nega.",
+      "b": "Conhecer aqui é relação única, não simples informação.",
       "d": "Sem prestação contraria o portanto do versículo."
     },
     "hint": "Junte as duas metades ligadas pelo portanto.",
@@ -687,23 +722,23 @@
     "options": [
       {
         "id": "a",
-        "text": "presa"
+        "text": "armadilha"
       },
       {
         "id": "b",
-        "text": "armadilha"
+        "text": "presa"
       },
       {
         "id": "c",
         "text": "acordo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "se não houver armadilha para ela",
     "feedbackCorrect": "Sem causa preparada, não há queda: a imagem é lógica.",
     "feedbackWrong": {
-      "a": "Isso é do leão em 3:4, não da ave aqui.",
+      "b": "Isso é do leão em 3:4, não da ave aqui.",
       "c": "Isso é da caminhada em 3:3, não desta imagem."
     },
     "hint": "É o instrumento escondido para a ave.",
@@ -735,23 +770,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Eleição sem responsabilidade"
+        "text": "Muito dado, muito cobrado"
       },
       {
         "id": "b",
-        "text": "Muito dado, muito cobrado"
+        "text": "Eleição sem responsabilidade"
       },
       {
         "id": "c",
         "text": "Pouco dado, nada cobrado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
     "feedbackCorrect": "Jesus ensina o mesmo princípio: quem recebeu mais, responde mais.",
     "feedbackWrong": {
-      "a": "Os dois textos ligam receber e responder, não separam.",
+      "b": "Os dois textos ligam receber e responder, não separam.",
       "c": "Israel recebeu muito; a cobrança acompanha o recebido."
     },
     "hint": "Veja a regra de Jesus sobre quem recebeu muito.",
@@ -759,7 +794,25 @@
     "evidence": [
       "Amós 3:2",
       "Lucas 12:48"
-    ]
+    ],
+    "link": {
+      "a": [
+        "conheci",
+        "gerações",
+        "terra"
+      ],
+      "b": [
+        "dado",
+        "exigido",
+        "pedido"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ser conhecido por Deus é ter muito dado, e por isso Deus cobra muito.",
+      "ask": true
+    }
   },
   {
     "id": "amos-sem-am-04-bem-01",
@@ -811,7 +864,7 @@
     "options": [
       {
         "id": "a",
-        "text": "na porta"
+        "text": "do remanescente"
       },
       {
         "id": "b",
@@ -819,16 +872,16 @@
       },
       {
         "id": "c",
-        "text": "do remanescente"
+        "text": "na porta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Na porta da cidade, onde as causas do povo eram julgadas.",
     "feedbackWrong": {
-      "b": "O mal deve ser aborrecido, não é lugar de juízo.",
-      "c": "O remanescente recebe compaixão; o lugar é outro."
+      "a": "O remanescente recebe compaixão; o lugar é outro.",
+      "b": "O mal deve ser aborrecido, não é lugar de juízo."
     },
     "hint": "Procure um lugar da cidade no versículo.",
     "learningObjective": "Identificar a porta como lugar do juízo.",
@@ -851,7 +904,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Defende a causa deles"
+        "text": "Ouve o clamor deles"
       },
       {
         "id": "b",
@@ -863,7 +916,7 @@
       },
       {
         "id": "d",
-        "text": "Ouve o clamor deles"
+        "text": "Defende a causa deles"
       }
     ],
     "correctOptionId": "c",
@@ -871,9 +924,9 @@
     "evidenceSpan": "rejeitais os necessitados à porta",
     "feedbackCorrect": "Na porta, onde devia haver justiça, o necessitado é rejeitado.",
     "feedbackWrong": {
-      "a": "Defender seria o justo; o texto denuncia rejeição.",
+      "a": "Ouvir seria compaixão; o texto mostra descaso.",
       "b": "Em vez de repartir, exigem tributos dos pobres.",
-      "d": "Ouvir seria compaixão; o texto mostra descaso."
+      "d": "Defender seria o justo; o texto denuncia rejeição."
     },
     "hint": "Leia o fim do versículo 12.",
     "learningObjective": "Observar a injustiça na porta.",
@@ -941,23 +994,23 @@
     "options": [
       {
         "id": "a",
-        "text": "afirmam"
+        "text": "vivam"
       },
       {
         "id": "b",
-        "text": "vivam"
+        "text": "afirmam"
       },
       {
         "id": "c",
         "text": "oprimem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que vivam",
     "feedbackCorrect": "A vida diante de Deus passa por buscar o bem.",
     "feedbackWrong": {
-      "a": "Afirmar é o que o povo diz de si no fim do versículo.",
+      "b": "Afirmar é o que o povo diz de si no fim do versículo.",
       "c": "Oprimir é o pecado denunciado, não o alvo do bem."
     },
     "hint": "É o resultado prometido no versículo.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Amós 5:15 comunica que se liga a este contexto?",
-    "prompt": "O que Amós 5:15 comunica que se liga a este contexto?",
-    "cue": "O que Amós 5:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
+    "prompt": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
+    "cue": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
     "verseRef": "Amós 5:15",
     "passageText": "Aborreçam o mal, e amem o bem; estabeleçam o juízo na porta; talvez o Senhor, o Deus dos Exércitos, tenha compaixão do remanescente de José.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Aborreçam o mal, e amem o bem; estabeleçam o juízo na porta; talvez o Senhor, o Deus dos Exércitos, tenha compaixão do remanescente de José."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O pobre precisa encontrar justiça onde a cidade decide suas causas."
+      "ref": "Provérbios 22:22",
+      "text": "Não roubes do pobre, porque ele é pobre nem oprimas o aflito à porta."
     },
     "options": [
       {
         "id": "a",
-        "text": "Suborno na porta"
+        "text": "Compaixão: Deus olha para o remanescente"
       },
       {
         "id": "b",
-        "text": "Juízo na porta"
+        "text": "Juízo: a justiça decidida na cidade"
       },
       {
         "id": "c",
-        "text": "Silêncio na porta"
+        "text": "Porta: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estabeleçam o juízo na porta",
-    "feedbackCorrect": "A porta deve voltar a ser lugar de justiça para o pobre.",
+    "feedbackCorrect": "Porta aparece nos dois versos: era na porta da cidade que se decidiam as causas.",
     "feedbackWrong": {
-      "a": "Suborno é a injustiça denunciada em 5:12.",
-      "c": "Silêncio é fuga; Deus pede decisão justa."
+      "a": "Compaixão está só em Amós 5:15. Procure a palavra que está nos dois versos.",
+      "b": "Juízo está só em Amós 5:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que deve ser estabelecido no versículo.",
-    "learningObjective": "Ligar 5:15 à justiça onde a cidade decide.",
+    "hint": "Veja onde o juízo era feito na cidade.",
+    "learningObjective": "Ligar o juízo na porta à proteção do aflito na mesma porta.",
     "evidence": [
-      "Amós 5:15"
-    ]
+      "Amós 5:15",
+      "Provérbios 22:22"
+    ],
+    "link": {
+      "a": [
+        "porta",
+        "juízo",
+        "Exércitos"
+      ],
+      "b": [
+        "porta",
+        "aflito",
+        "Não roubes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Porta aparece nos dois versos: o juízo na porta deve proteger o aflito."
+    }
   },
   {
     "id": "amos-cam-am-04-bem-01",
@@ -1104,7 +1175,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem oprime o pobre perde o fruto do luxo"
+        "text": "O pobre deve pagar mais tributos ao rico"
       },
       {
         "id": "b",
@@ -1112,21 +1183,21 @@
       },
       {
         "id": "c",
-        "text": "O pobre deve pagar mais tributos ao rico"
+        "text": "Quem planta vinhas sempre beberá delas"
       },
       {
         "id": "d",
-        "text": "Quem planta vinhas sempre beberá delas"
+        "text": "Quem oprime o pobre perde o fruto do luxo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "vocês oprimem os pobres",
     "feedbackCorrect": "Casas e vinhas feitas sobre opressão não serão aproveitadas.",
     "feedbackWrong": {
+      "a": "Exigir tributo do pobre é o pecado, não a solução.",
       "b": "As casas nascem da opressão, não provam favor.",
-      "c": "Exigir tributo do pobre é o pecado, não a solução.",
-      "d": "O texto diz que não beberão do vinho plantado."
+      "c": "O texto diz que não beberão do vinho plantado."
     },
     "hint": "Veja o que não acontecerá com casas e vinhas.",
     "learningObjective": "Relacionar opressão e perda do luxo.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "compaixão"
+        "text": "tributos"
       },
       {
         "id": "b",
-        "text": "suborno"
+        "text": "compaixão"
       },
       {
         "id": "c",
-        "text": "tributos"
+        "text": "suborno"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tenha compaixão do remanescente de José",
     "feedbackCorrect": "Com juízo na porta, abre-se esperança de misericórdia.",
     "feedbackWrong": {
-      "b": "Suborno é o pecado de 5:12, não dom de Deus.",
-      "c": "Tributos são a cobrança opressora de 5:11."
+      "a": "Tributos são a cobrança opressora de 5:11.",
+      "c": "Suborno é o pecado de 5:12, não dom de Deus."
     },
     "hint": "É o que Deus pode ter pelo remanescente.",
     "learningObjective": "Compreender a esperança ligada ao juízo justo.",
@@ -1242,7 +1313,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Buscar justiça na prática"
+        "text": "Julgar sempre a favor do rico"
       },
       {
         "id": "b",
@@ -1250,23 +1321,40 @@
       },
       {
         "id": "c",
-        "text": "Julgar sempre a favor do rico"
+        "text": "Buscar justiça na prática"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Isaías e Amós chamam a praticar a justiça pelo oprimido.",
     "feedbackWrong": {
-      "b": "Os dois textos mandam abrir os olhos ao oprimido.",
-      "c": "A justiça pedida defende quem não tem força."
+      "a": "A justiça pedida defende quem não tem força.",
+      "b": "Os dois textos mandam abrir os olhos ao oprimido."
     },
     "hint": "Veja o verbo que Isaías usa para a justiça.",
     "learningObjective": "Relacionar Amós e Isaías sobre justiça prática.",
     "evidence": [
       "Amós 5:15",
       "Isaías 1:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "juízo",
+        "porta",
+        "Exércitos"
+      ],
+      "b": [
+        "justiça",
+        "órfão",
+        "opressor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Estabelecer juízo na porta é buscar a justiça, como manda Isaías."
+    }
   },
   {
     "id": "amos-pro-am-04-bem-01",
@@ -1362,15 +1450,15 @@
       },
       {
         "id": "b",
-        "text": "Desejar o Dia substitui buscar o bem"
+        "text": "O Dia será luz para todo Israel sempre"
       },
       {
         "id": "c",
-        "text": "O Dia premiará quem oprime o pobre"
+        "text": "Desejar o Dia substitui buscar o bem"
       },
       {
         "id": "d",
-        "text": "O Dia será luz para todo Israel sempre"
+        "text": "O Dia premiará quem oprime o pobre"
       }
     ],
     "correctOptionId": "a",
@@ -1378,9 +1466,9 @@
     "evidenceSpan": "Ai daqueles que desejam o Dia do Senhor",
     "feedbackCorrect": "Sem justiça, desejar o Dia é desejar o próprio juízo.",
     "feedbackWrong": {
-      "b": "O desejo não substitui a busca prática do bem.",
-      "c": "O opressor encontrará trevas, não prêmio algum.",
-      "d": "O texto limita: para esse povo, será trevas."
+      "b": "O texto limita: para esse povo, será trevas.",
+      "c": "O desejo não substitui a busca prática do bem.",
+      "d": "O opressor encontrará trevas, não prêmio algum."
     },
     "hint": "Compare o desejo do povo com o anúncio de Deus.",
     "learningObjective": "Escolher a leitura sustentada sobre o Dia.",
@@ -1454,11 +1542,11 @@
       },
       {
         "id": "b",
-        "text": "necessitados"
+        "text": "prudente"
       },
       {
         "id": "c",
-        "text": "prudente"
+        "text": "necessitados"
       }
     ],
     "correctOptionId": "a",
@@ -1466,8 +1554,8 @@
     "evidenceSpan": "tenha compaixão do remanescente de José",
     "feedbackCorrect": "Mesmo sob juízo, Deus deixa aberta a misericórdia.",
     "feedbackWrong": {
-      "b": "Necessitados são os defendidos na porta, não os que sobram.",
-      "c": "Prudente é quem se cala em 5:13, não o restante aqui."
+      "b": "Prudente é quem se cala em 5:13, não o restante aqui.",
+      "c": "Necessitados são os defendidos na porta, não os que sobram."
     },
     "hint": "É a palavra para quem sobra do povo.",
     "learningObjective": "Lembrar a esperança do restante poupado.",
@@ -1498,7 +1586,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Buscar fama e segurança"
+        "text": "Praticar justiça e misericórdia"
       },
       {
         "id": "b",
@@ -1506,23 +1594,41 @@
       },
       {
         "id": "c",
-        "text": "Praticar justiça e misericórdia"
+        "text": "Buscar fama e segurança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Busquem o bem e não o mal",
     "feedbackCorrect": "Buscar o bem, em Miquéias, é justiça com misericórdia.",
     "feedbackWrong": {
-      "a": "Nenhum dos textos promete fama a quem busca o bem.",
-      "b": "Os dois textos voltam o olhar para o próximo."
+      "b": "Os dois textos voltam o olhar para o próximo.",
+      "c": "Nenhum dos textos promete fama a quem busca o bem."
     },
     "hint": "Veja o que Miquéias diz que Deus exige.",
     "learningObjective": "Ligar buscar o bem à justiça com misericórdia.",
     "evidence": [
       "Amós 5:14",
       "Miquéias 6:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Busquem o bem",
+        "não o mal",
+        "Deus dos Exércitos"
+      ],
+      "b": [
+        "pratiques",
+        "exige",
+        "homem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Buscar o bem é praticar justiça e misericórdia, como Miqueias ensina.",
+      "ask": true
+    }
   },
   {
     "id": "amos-sem-am-05-pastor-01",
@@ -1574,23 +1680,23 @@
     "options": [
       {
         "id": "a",
-        "text": "boieiro"
+        "text": "profeta"
       },
       {
         "id": "b",
-        "text": "profeta"
+        "text": "boieiro"
       },
       {
         "id": "c",
         "text": "filho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sou apenas um boieiro",
     "feedbackCorrect": "Antes de profetizar, Amós cuidava de gado no campo.",
     "feedbackWrong": {
-      "b": "Esse é o título que Amós diz não ter de origem.",
+      "a": "Esse é o título que Amós diz não ter de origem.",
       "c": "Filho aparece no título negado, não no trabalho dele."
     },
     "hint": "Leia a parte da resposta que fala do campo.",
@@ -1614,29 +1720,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Jeroboão"
+        "text": "Amazias"
       },
       {
         "id": "b",
-        "text": "O próprio Amós"
-      },
-      {
-        "id": "c",
         "text": "Isaque"
       },
       {
+        "id": "c",
+        "text": "O próprio Amós"
+      },
+      {
         "id": "d",
-        "text": "Amazias"
+        "text": "Jeroboão"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, Amazias disse a Amós",
     "feedbackCorrect": "Amazias, ligado ao santuário, tenta expulsar o profeta.",
     "feedbackWrong": {
-      "a": "Jeroboão é citado na profecia, não quem expulsa aqui.",
-      "b": "Amós é quem recebe a ordem de fugir, não quem a dá.",
-      "c": "Isaque aparece depois, na casa citada em 7:16."
+      "b": "Isaque aparece depois, na casa citada em 7:16.",
+      "c": "Amós é quem recebe a ordem de fugir, não quem a dá.",
+      "d": "Jeroboão é citado na profecia, não quem expulsa aqui."
     },
     "hint": "Veja quem fala no início do versículo.",
     "learningObjective": "Observar quem expulsa Amós.",
@@ -1704,24 +1810,24 @@
     "options": [
       {
         "id": "a",
-        "text": "oliveiras"
-      },
-      {
-        "id": "b",
         "text": "sicômoros"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vinhas"
+      },
+      {
+        "id": "c",
+        "text": "oliveiras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "colhedor de sicômoros",
     "feedbackCorrect": "Trabalho simples no campo, antes do chamado de Deus.",
     "feedbackWrong": {
-      "a": "Oliveiras não são citadas na resposta de Amós.",
-      "c": "Vinhas aparecem em outras cenas de Amós, não aqui."
+      "b": "Vinhas aparecem em outras cenas de Amós, não aqui.",
+      "c": "Oliveiras não são citadas na resposta de Amós."
     },
     "hint": "É a última palavra da resposta dele.",
     "learningObjective": "Lembrar o segundo trabalho de Amós.",
@@ -1736,9 +1842,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Amós 7:15 comunica que se liga a este contexto?",
-    "prompt": "O que Amós 7:15 comunica que se liga a este contexto?",
-    "cue": "O que Amós 7:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Amós 7:15 a Amós 3:8?",
+    "prompt": "Que palavra liga Amós 7:15 a Amós 3:8?",
+    "cue": "Que palavra liga Amós 7:15 a Amós 3:8?",
     "verseRef": "Amós 7:15",
     "passageText": "Mas o Senhor me tirou de trás do gado e me disse: Vai, e profetiza ao meu povo de Israel.",
     "passageA": {
@@ -1746,36 +1852,54 @@
       "text": "Mas o Senhor me tirou de trás do gado e me disse: Vai, e profetiza ao meu povo de Israel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Amós não se ofereceu para profetizar; o Senhor o tirou do trabalho no campo."
+      "ref": "Amós 3:8",
+      "text": "Bradou o leão, quem não temerá? Falou o Senhor Deus, quem não profetizará?"
     },
     "options": [
       {
         "id": "a",
-        "text": "Fama buscada pelo profeta"
+        "text": "Leão: o leão que brada"
       },
       {
         "id": "b",
-        "text": "Chamado que vem de Deus"
+        "text": "Profetizar: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Título herdado do pai"
+        "text": "Gado: Amós estava com o gado no campo"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "o Senhor me tirou de trás do gado",
-    "feedbackCorrect": "A iniciativa é do Senhor: ele tira e ele envia.",
+    "evidenceSpan": "profetiza ao meu povo",
+    "feedbackCorrect": "Profetizar aparece nos dois versos: quando o Senhor fala, Amós não pode calar.",
     "feedbackWrong": {
-      "a": "Nada aqui é busca de fama: Amós é tirado do campo.",
-      "c": "Amós nega ter herdado título de profeta."
+      "a": "Leão está só em Amós 3:8. Procure a palavra que está nos dois versos.",
+      "c": "Gado está só em Amós 7:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem age primeiro no versículo.",
-    "learningObjective": "Ligar 7:15 ao chamado que vem de Deus.",
+    "hint": "Veja o que Amós faz quando o Senhor fala.",
+    "learningObjective": "Ligar o chamado de Amós ao seu dever de profetizar.",
     "evidence": [
-      "Amós 7:15"
-    ]
+      "Amós 7:15",
+      "Amós 3:8"
+    ],
+    "link": {
+      "a": [
+        "profetiza",
+        "tirou",
+        "gado"
+      ],
+      "b": [
+        "profetizará",
+        "leão",
+        "temerá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Profetizar aparece nos dois versos: Amós fala porque o Senhor falou com ele."
+    }
   },
   {
     "id": "amos-cam-am-05-pastor-01",
@@ -1827,23 +1951,23 @@
     "options": [
       {
         "id": "a",
-        "text": "meu"
+        "text": "Mas"
       },
       {
         "id": "b",
-        "text": "Mas"
+        "text": "meu"
       },
       {
         "id": "c",
         "text": "Vai"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas o Senhor me tirou de trás do gado",
     "feedbackCorrect": "Contra a expulsão humana, entra a ação do Senhor.",
     "feedbackWrong": {
-      "a": "Meu indica o povo de Deus, não marca a virada.",
+      "b": "Meu indica o povo de Deus, não marca a virada.",
       "c": "Vai é a ordem final de Deus, não a virada da cena."
     },
     "hint": "Procure a palavra que marca contraste.",
@@ -1867,29 +1991,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A origem simples torna o envio impossível"
-      },
-      {
-        "id": "b",
         "text": "O envio depende do santuário do rei"
       },
       {
+        "id": "b",
+        "text": "A origem simples torna o envio impossível"
+      },
+      {
         "id": "c",
-        "text": "O envio é prêmio pela fama de Amós"
+        "text": "A origem simples não impede o envio de Deus"
       },
       {
         "id": "d",
-        "text": "A origem simples não impede o envio de Deus"
+        "text": "O envio é prêmio pela fama de Amós"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas o Senhor me tirou de trás do gado",
     "feedbackCorrect": "Boieiro sem título, Amós é enviado pelo próprio Senhor.",
     "feedbackWrong": {
-      "a": "O texto mostra o contrário: Deus envia o simples.",
-      "b": "O santuário do rei expulsa; quem envia é o Senhor.",
-      "c": "Não há fama anterior: há gado e sicômoros."
+      "a": "O santuário do rei expulsa; quem envia é o Senhor.",
+      "b": "O texto mostra o contrário: Deus envia o simples.",
+      "d": "Não há fama anterior: há gado e sicômoros."
     },
     "hint": "Junte o trabalho de 7:14 com o envio de 7:15.",
     "learningObjective": "Relacionar origem simples e envio divino.",
@@ -1957,23 +2081,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tirou"
+        "text": "disse"
       },
       {
         "id": "b",
-        "text": "disse"
+        "text": "tirou"
       },
       {
         "id": "c",
         "text": "chamou"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor me tirou de trás do gado",
     "feedbackCorrect": "Deus interrompe a vida no campo e dá nova missão.",
     "feedbackWrong": {
-      "b": "Dizer vem depois; antes, Deus age tirando Amós.",
+      "a": "Dizer vem depois; antes, Deus age tirando Amós.",
       "c": "A palavra usada é outra, ligada a sair do lugar."
     },
     "hint": "É a ação de Deus antes da fala dele.",
@@ -2005,7 +2129,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor envia quem chama"
+        "text": "Profeta escolhe a si mesmo"
       },
       {
         "id": "b",
@@ -2013,23 +2137,40 @@
       },
       {
         "id": "c",
-        "text": "Profeta escolhe a si mesmo"
+        "text": "Senhor envia quem chama"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vai, e profetiza ao meu povo de Israel",
     "feedbackCorrect": "Como Jeremias, Amós fala porque o Senhor o envia.",
     "feedbackWrong": {
-      "b": "O rei, aqui, expulsa; quem nomeia é o Senhor.",
-      "c": "Nenhum dos dois se escolhe: Deus chama e manda."
+      "a": "Nenhum dos dois se escolhe: Deus chama e manda.",
+      "b": "O rei, aqui, expulsa; quem nomeia é o Senhor."
     },
     "hint": "Veja quem manda nos dois textos.",
     "learningObjective": "Relacionar o envio de Amós e Jeremias.",
     "evidence": [
       "Amós 7:15",
       "Jeremias 1:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Vai",
+        "gado",
+        "Israel"
+      ],
+      "b": [
+        "enviar",
+        "criança",
+        "Não digas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Vai, em Amós, e enviar, em Jeremias: o Senhor é quem manda o profeta."
+    }
   },
   {
     "id": "amos-pro-am-05-pastor-01",
@@ -2081,24 +2222,24 @@
     "options": [
       {
         "id": "a",
-        "text": "me tirou"
+        "text": "meu povo"
       },
       {
         "id": "b",
-        "text": "trás do gado"
+        "text": "me tirou"
       },
       {
         "id": "c",
-        "text": "meu povo"
+        "text": "trás do gado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor me tirou de trás do gado",
     "feedbackCorrect": "O Senhor age primeiro: ele é quem tira Amós do campo.",
     "feedbackWrong": {
-      "b": "Isso diz de onde ele saiu; a ação vem antes.",
-      "c": "Isso diz o destino do envio, não a ação sobre Amós."
+      "a": "Isso diz o destino do envio, não a ação sobre Amós.",
+      "c": "Isso diz de onde ele saiu; a ação vem antes."
     },
     "hint": "Procure o verbo ligado ao Senhor.",
     "learningObjective": "Sustentar no texto a iniciativa de Deus.",
@@ -2125,25 +2266,25 @@
       },
       {
         "id": "b",
-        "text": "Deus chama quem não se candidatou"
-      },
-      {
-        "id": "c",
         "text": "Só filhos de profetas podem falar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O santuário do rei manda em Deus"
+      },
+      {
+        "id": "d",
+        "text": "Deus chama quem não se candidatou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
     "feedbackCorrect": "Deus tira do campo quem nunca se candidatou a profeta.",
     "feedbackWrong": {
       "a": "A origem humilde é o ponto de partida, não anulação.",
-      "c": "Amós não é filho de profeta, e Deus o envia.",
-      "d": "Betel expulsa, mas o envio do Senhor permanece."
+      "b": "Amós não é filho de profeta, e Deus o envia.",
+      "c": "Betel expulsa, mas o envio do Senhor permanece."
     },
     "hint": "Junte a negação do título com o envio.",
     "learningObjective": "Escolher a leitura sustentada sobre o chamado.",
@@ -2216,20 +2357,20 @@
       },
       {
         "id": "b",
-        "text": "profetiza"
+        "text": "fuja"
       },
       {
         "id": "c",
-        "text": "fuja"
+        "text": "profetiza"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vai, e profetiza ao meu povo de Israel",
     "feedbackCorrect": "A missão dada por Deus é falar ao seu povo.",
     "feedbackWrong": {
       "a": "Comer o pão em Judá é a sugestão de Amazias.",
-      "c": "Fugir é a ordem de Amazias, não a do Senhor."
+      "b": "Fugir é a ordem de Amazias, não a do Senhor."
     },
     "hint": "É a palavra que define a missão dele.",
     "learningObjective": "Lembrar a ordem que define a missão.",
@@ -2264,27 +2405,45 @@
       },
       {
         "id": "b",
-        "text": "Deus escolhe os simples"
+        "text": "Deus busca os famosos"
       },
       {
         "id": "c",
-        "text": "Deus busca os famosos"
+        "text": "Deus escolhe os simples"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
     "feedbackCorrect": "Paulo e Amós mostram Deus agindo por quem é simples.",
     "feedbackWrong": {
       "a": "Amós não tem título herdado, e Deus o chama.",
-      "c": "Amós não tinha fama: tinha gado e sicômoros."
+      "b": "Amós não tinha fama: tinha gado e sicômoros."
     },
     "hint": "Veja quem Paulo diz que Deus escolhe.",
     "learningObjective": "Ligar Amós ao Deus que escolhe os simples.",
     "evidence": [
       "Amós 7:14",
       "1 Coríntios 1:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Não sou profeta",
+        "sicômoros",
+        "Amazias"
+      ],
+      "b": [
+        "escolheu",
+        "loucas",
+        "mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Amós nega ser profeta, mas Deus o escolheu: o Senhor chama os simples.",
+      "ask": true
+    }
   },
   {
     "id": "amos-sem-amos-amos-01-rugido-de-siao-01",
@@ -2380,7 +2539,7 @@
       },
       {
         "id": "b",
-        "text": "Ele nem percebe as festas"
+        "text": "Ele as aborrece e despreza"
       },
       {
         "id": "c",
@@ -2388,17 +2547,17 @@
       },
       {
         "id": "d",
-        "text": "Ele as aborrece e despreza"
+        "text": "Ele nem percebe as festas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eu aborreço, desprezo as suas festas",
     "feedbackCorrect": "Deus rejeita as festas de um povo que vive longe da justiça.",
     "feedbackWrong": {
       "a": "Deus não pede mais festa; ele a rejeita.",
-      "b": "Ele percebe e responde com rejeição clara.",
-      "c": "O texto diz o contrário: nenhum prazer nelas."
+      "c": "O texto diz o contrário: nenhum prazer nelas.",
+      "d": "Ele percebe e responde com rejeição clara."
     },
     "hint": "Leia os dois primeiros verbos do versículo.",
     "learningObjective": "Observar a rejeição de Deus às festas.",
@@ -2466,24 +2625,24 @@
     "options": [
       {
         "id": "a",
-        "text": "festas"
+        "text": "ofertas"
       },
       {
         "id": "b",
-        "text": "canções"
+        "text": "festas"
       },
       {
         "id": "c",
-        "text": "ofertas"
+        "text": "canções"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Afasta de mim o estrépito das suas canções",
     "feedbackCorrect": "Deus afasta o barulho das canções de um culto sem justiça.",
     "feedbackWrong": {
-      "a": "As festas estão em 5:21; aqui o foco é o som.",
-      "c": "As ofertas estão em 5:22; aqui Deus fala do canto."
+      "a": "As ofertas estão em 5:22; aqui Deus fala do canto.",
+      "b": "As festas estão em 5:21; aqui o foco é o som."
     },
     "hint": "Pense no som que Deus não quer ouvir.",
     "learningObjective": "Lembrar o que Deus afasta em 5:23.",
@@ -2498,9 +2657,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Amós 5:24 comunica que se liga a este contexto?",
-    "prompt": "O que Amós 5:24 comunica que se liga a este contexto?",
-    "cue": "O que Amós 5:24 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Amós 5:24 a Isaías 1:27?",
+    "prompt": "Que palavra liga Amós 5:24 a Isaías 1:27?",
+    "cue": "Que palavra liga Amós 5:24 a Isaías 1:27?",
     "verseRef": "Amós 5:24",
     "passageText": "Que o juízo flua como as águas; e a justiça, como um ribeiro perene.",
     "passageA": {
@@ -2508,36 +2667,54 @@
       "text": "Que o juízo flua como as águas; e a justiça, como um ribeiro perene."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus quer uma vida justa, e não só festa e canto no culto."
+      "ref": "Isaías 1:27",
+      "text": "Sião será redimida pela justiça, e os que se arrependem, pela retidão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Festa sem justiça"
+        "text": "Justiça: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Canto sem obediência"
+        "text": "Águas: o juízo corre como um rio"
       },
       {
         "id": "c",
-        "text": "Justiça que flui sempre"
+        "text": "Sião: a cidade que Deus guarda"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "e a justiça, como um ribeiro perene",
-    "feedbackCorrect": "Como rio que não seca, a justiça deve correr sempre.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "a justiça, como um ribeiro perene",
+    "feedbackCorrect": "Justiça aparece nos dois versos: é ela que redime e que deve correr.",
     "feedbackWrong": {
-      "a": "Festa sem justiça é o que Deus rejeita antes.",
-      "b": "Canto sem obediência é o barulho afastado em 5:23."
+      "b": "Águas está só em Amós 5:24. Procure a palavra que está nos dois versos.",
+      "c": "Sião está só em Isaías 1:27. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a imagem das águas no versículo.",
-    "learningObjective": "Ligar Amós 5:24 a uma justiça contínua.",
+    "hint": "Veja o que Deus quer que corra como um rio.",
+    "learningObjective": "Ligar a justiça que deve correr ao que Isaías diz sobre Sião.",
     "evidence": [
-      "Amós 5:24"
-    ]
+      "Amós 5:24",
+      "Isaías 1:27"
+    ],
+    "link": {
+      "a": [
+        "justiça",
+        "águas",
+        "ribeiro perene"
+      ],
+      "b": [
+        "justiça",
+        "Sião",
+        "arrependem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A justiça que corre em Amós é a que redime Sião em Isaías."
+    }
   },
   {
     "id": "amos-cam-amos-amos-01-rugido-de-siao-01",
@@ -2589,7 +2766,7 @@
     "options": [
       {
         "id": "a",
-        "text": "além"
+        "text": "Damasco"
       },
       {
         "id": "b",
@@ -2597,7 +2774,7 @@
       },
       {
         "id": "c",
-        "text": "Damasco"
+        "text": "além"
       }
     ],
     "correctOptionId": "b",
@@ -2605,8 +2782,8 @@
     "evidenceSpan": "Portanto, eu os desterrarei além de Damasco",
     "feedbackCorrect": "Essa palavra liga a denúncia anterior ao desterro anunciado.",
     "feedbackWrong": {
-      "a": "Essa palavra indica lugar, não a ligação com o antes.",
-      "c": "Damasco é o destino; a ligação vem na primeira palavra."
+      "a": "Damasco é o destino; a ligação vem na primeira palavra.",
+      "c": "Essa palavra indica lugar, não a ligação com o antes."
     },
     "hint": "Procure a palavra que tira a conclusão.",
     "learningObjective": "Reconhecer o marcador de resultado em 5:27.",
@@ -2629,29 +2806,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus aceita ofertas sem mudança de vida"
-      },
-      {
-        "id": "b",
         "text": "Deus troca o culto vazio por justiça viva"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus pede festas sem nenhum canto"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Deus dispensa o juízo entre o povo"
+      },
+      {
+        "id": "d",
+        "text": "Deus aceita ofertas sem mudança de vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que o juízo flua como as águas",
     "feedbackCorrect": "Depois de rejeitar o barulho, Deus pede justiça que flui.",
     "feedbackWrong": {
-      "a": "Ofertas sem vida justa são justamente o rejeitado.",
-      "c": "Deus não regula o canto; ele pede justiça.",
-      "d": "O juízo é o centro do pedido, não algo dispensado."
+      "b": "Deus não regula o canto; ele pede justiça.",
+      "c": "O juízo é o centro do pedido, não algo dispensado.",
+      "d": "Ofertas sem vida justa são justamente o rejeitado."
     },
     "hint": "Pense no contraste entre barulho e rio.",
     "learningObjective": "Relacionar o culto rejeitado ao pedido por justiça.",
@@ -2723,20 +2900,20 @@
       },
       {
         "id": "b",
-        "text": "agradarei"
+        "text": "rugirei"
       },
       {
         "id": "c",
-        "text": "rugirei"
+        "text": "agradarei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não me agradarei delas",
     "feedbackCorrect": "Nem holocaustos nem ofertas agradam a Deus sem justiça.",
     "feedbackWrong": {
       "a": "Ouvir aparece nas canções de 5:23, não nas ofertas.",
-      "c": "Rugir é a voz de Deus em 1:2, não a resposta às ofertas."
+      "b": "Rugir é a voz de Deus em 1:2, não a resposta às ofertas."
     },
     "hint": "Leia a reação de Deus no meio do versículo.",
     "learningObjective": "Compreender que ofertas não agradam sem justiça.",
@@ -2791,7 +2968,24 @@
     "evidence": [
       "Amós 5:24",
       "Provérbios 21:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "juízo",
+        "águas",
+        "ribeiro perene"
+      ],
+      "b": [
+        "justiça",
+        "aceitável",
+        "sacrifícios"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Juízo e justiça são o que Deus prefere a sacrifícios, como ensina Provérbios."
+    }
   },
   {
     "id": "amos-pro-amos-amos-01-rugido-de-siao-01",
@@ -2843,7 +3037,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ribeiro perene"
+        "text": "o juízo"
       },
       {
         "id": "b",
@@ -2851,16 +3045,16 @@
       },
       {
         "id": "c",
-        "text": "o juízo"
+        "text": "ribeiro perene"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como um ribeiro perene",
     "feedbackCorrect": "O ribeiro que nunca seca sustenta a ideia de constância.",
     "feedbackWrong": {
-      "b": "As águas mostram força; a constância está no fim.",
-      "c": "O juízo abre o pedido; a constância vem depois."
+      "a": "O juízo abre o pedido; a constância vem depois.",
+      "b": "As águas mostram força; a constância está no fim."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar no texto a justiça contínua.",
@@ -2883,15 +3077,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Festas apagam os pecados do povo"
-      },
-      {
-        "id": "b",
         "text": "Ofertas garantem o favor de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus rejeita todo culto para sempre"
+      },
+      {
+        "id": "c",
+        "text": "Festas apagam os pecados do povo"
       },
       {
         "id": "d",
@@ -2903,9 +3097,9 @@
     "evidenceSpan": "não me agradarei delas",
     "feedbackCorrect": "O problema não é o culto em si, mas o culto sem justiça.",
     "feedbackWrong": {
-      "a": "As festas são rejeitadas; não apagam pecado algum.",
-      "b": "As ofertas aqui não garantem nada: Deus não se agrada.",
-      "c": "Deus rejeita este culto vazio, não todo culto."
+      "a": "As ofertas aqui não garantem nada: Deus não se agrada.",
+      "b": "Deus rejeita este culto vazio, não todo culto.",
+      "c": "As festas são rejeitadas; não apagam pecado algum."
     },
     "hint": "Veja o que falta nas festas e ofertas.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2975,24 +3169,24 @@
     "options": [
       {
         "id": "a",
-        "text": "canção"
+        "text": "justiça"
       },
       {
         "id": "b",
-        "text": "festa"
+        "text": "canção"
       },
       {
         "id": "c",
-        "text": "justiça"
+        "text": "festa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e a justiça, como um ribeiro perene",
     "feedbackCorrect": "É a justiça que deve correr sem secar, como o rio.",
     "feedbackWrong": {
-      "a": "A canção é o barulho afastado; o rio pede outra coisa.",
-      "b": "A festa é o culto rejeitado; o rio pede outra coisa."
+      "b": "A canção é o barulho afastado; o rio pede outra coisa.",
+      "c": "A festa é o culto rejeitado; o rio pede outra coisa."
     },
     "hint": "É o tema central de toda a cena.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -3047,7 +3241,25 @@
     "evidence": [
       "Amós 5:26",
       "Atos 7:43"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tenda",
+        "imagem",
+        "estrela"
+      ],
+      "b": [
+        "tabernáculo",
+        "desterrarei",
+        "Babilônia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A tenda de Moloque de Amós aparece como tabernáculo em Atos: Estêvão cita o profeta.",
+      "ask": true
+    }
   },
   {
     "id": "amos-sem-amos-amos-02-deixai-correr-o-juiz-01",
@@ -3099,7 +3311,7 @@
     "options": [
       {
         "id": "a",
-        "text": "holocaustos"
+        "text": "ofertas pacíficas"
       },
       {
         "id": "b",
@@ -3107,16 +3319,16 @@
       },
       {
         "id": "c",
-        "text": "ofertas pacíficas"
+        "text": "holocaustos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nem atentarei para as ofertas pacíficas",
     "feedbackCorrect": "Nem as ofertas pacíficas dos animais cevados Deus olhará.",
     "feedbackWrong": {
-      "a": "Holocaustos abrem o versículo; o não atentar vem depois.",
-      "b": "Ofertas de grãos vêm antes; o não atentar é sobre outras."
+      "b": "Ofertas de grãos vêm antes; o não atentar é sobre outras.",
+      "c": "Holocaustos abrem o versículo; o não atentar vem depois."
     },
     "hint": "Leia a segunda metade do versículo.",
     "learningObjective": "Observar quais ofertas Deus não olhará.",
@@ -3139,28 +3351,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A justiça que continua"
+        "text": "O estrépito das canções"
       },
       {
         "id": "b",
-        "text": "O juízo entre o povo"
+        "text": "A justiça que continua"
       },
       {
         "id": "c",
-        "text": "O estrépito das canções"
+        "text": "O juízo entre o povo"
       },
       {
         "id": "d",
         "text": "As águas do ribeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Afasta de mim o estrépito das suas canções",
     "feedbackCorrect": "O barulho do culto sem justiça deve sair da frente de Deus.",
     "feedbackWrong": {
-      "a": "A justiça contínua é o pedido, não o que sai.",
-      "b": "O juízo é justamente o que Deus pede em 5:24.",
+      "b": "A justiça contínua é o pedido, não o que sai.",
+      "c": "O juízo é justamente o que Deus pede em 5:24.",
       "d": "As águas são imagem da justiça pedida, não do afastado."
     },
     "hint": "O versículo começa com um afastamento.",
@@ -3261,9 +3473,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Amós 5:23 comunica que se liga a este contexto?",
-    "prompt": "O que Amós 5:23 comunica que se liga a este contexto?",
-    "cue": "O que Amós 5:23 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
+    "prompt": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
+    "cue": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
     "verseRef": "Amós 5:23",
     "passageText": "Afasta de mim o estrépito das suas canções pois não ouvirei as melodias dos seus instrumentos",
     "passageA": {
@@ -3271,36 +3483,54 @@
       "text": "Afasta de mim o estrépito das suas canções pois não ouvirei as melodias dos seus instrumentos"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um culto com muito barulho, mas sem justiça na vida do povo."
+      "ref": "Zacarias 7:13",
+      "text": "E aconteceu que, quando eu clamei, eles não quiseram ouvir; assim, quando eles clamaram, eu não os ouvi, diz o Senhor dos Exércitos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Rio de justiça"
+        "text": "Canções: o louvor cantado pelo povo"
       },
       {
         "id": "b",
-        "text": "Festa aprovada por Deus"
+        "text": "Clamor: o povo clama por ajuda"
       },
       {
         "id": "c",
-        "text": "Canto sem justiça"
+        "text": "Ouvir: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "Afasta de mim o estrépito das suas canções",
-    "feedbackCorrect": "Canto sem justiça vira barulho que Deus manda afastar.",
+    "evidenceSpan": "não ouvirei",
+    "feedbackCorrect": "Ouvir aparece nos dois versos: Deus não ouve um culto sem justiça.",
     "feedbackWrong": {
-      "a": "O rio aparece em 5:24 como pedido, não neste barulho.",
-      "b": "Esta festa é rejeitada, não aprovada por Deus."
+      "a": "Canções está só em Amós 5:23. Procure a palavra que está nos dois versos.",
+      "b": "Clamor não está nos dois versos. Procure a palavra que está nos dois versos."
     },
-    "hint": "Junte o som do versículo com a falta do contexto.",
-    "learningObjective": "Ligar 5:23 ao culto barulhento sem justiça.",
+    "hint": "Veja o que Deus deixa de fazer quando o povo não obedece.",
+    "learningObjective": "Ligar a recusa de Deus em ouvir o culto ao que Zacarias diz do clamor sem resposta.",
     "evidence": [
-      "Amós 5:23"
-    ]
+      "Amós 5:23",
+      "Zacarias 7:13"
+    ],
+    "link": {
+      "a": [
+        "ouvirei",
+        "instrumentos",
+        "melodias"
+      ],
+      "b": [
+        "ouvi",
+        "clamei",
+        "Senhor dos Exércitos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ouvir aparece nos dois versos: Deus recusa ouvir um culto que não traz justiça."
+    }
   },
   {
     "id": "amos-cam-amos-amos-02-deixai-correr-o-juiz-01",
@@ -3352,7 +3582,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juízo"
+        "text": "perene"
       },
       {
         "id": "b",
@@ -3360,16 +3590,16 @@
       },
       {
         "id": "c",
-        "text": "perene"
+        "text": "juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como um ribeiro perene",
     "feedbackCorrect": "Essa palavra diz que o ribeiro não seca: justiça sempre.",
     "feedbackWrong": {
-      "a": "Juízo é o que flui; a duração vem no fim do versículo.",
-      "b": "Águas mostram o fluir; a duração está no adjetivo final."
+      "b": "Águas mostram o fluir; a duração está no adjetivo final.",
+      "c": "Juízo é o que flui; a duração vem no fim do versículo."
     },
     "hint": "Procure o adjetivo no fim do versículo.",
     "learningObjective": "Reconhecer o sinal de continuidade em 5:24.",
@@ -3392,29 +3622,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus quer mais volume nas próximas canções"
-      },
-      {
-        "id": "b",
-        "text": "Deus quer festas maiores no próximo ano"
-      },
-      {
-        "id": "c",
         "text": "Deus quer justiça viva no lugar do rito vazio"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Deus quer mais volume nas próximas canções"
+      },
+      {
+        "id": "c",
         "text": "Deus quer ofertas caras em vez de justiça"
+      },
+      {
+        "id": "d",
+        "text": "Deus quer festas maiores no próximo ano"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que o juízo flua como as águas",
     "feedbackCorrect": "No lugar do rito vazio, Deus pede justiça viva e contínua.",
     "feedbackWrong": {
-      "a": "Volume é o barulho que Deus acabou de afastar.",
-      "b": "Festas maiores repetiriam o culto já rejeitado.",
-      "d": "Ofertas caras sem justiça também foram rejeitadas."
+      "b": "Volume é o barulho que Deus acabou de afastar.",
+      "c": "Ofertas caras sem justiça também foram rejeitadas.",
+      "d": "Festas maiores repetiriam o culto já rejeitado."
     },
     "hint": "Contraste barulho afastado com rio pedido.",
     "learningObjective": "Relacionar o rio de justiça ao culto rejeitado.",
@@ -3482,23 +3712,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sete"
+        "text": "quarenta"
       },
       {
         "id": "b",
-        "text": "quarenta"
+        "text": "sete"
       },
       {
         "id": "c",
         "text": "doze"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "durante quarenta anos, ó casa de Israel",
     "feedbackCorrect": "São os anos do deserto, tempo longo de caminhada com Deus.",
     "feedbackWrong": {
-      "a": "O texto fala de um tempo bem maior no deserto.",
+      "b": "O texto fala de um tempo bem maior no deserto.",
       "c": "Doze lembra tribos; o tempo citado é outro."
     },
     "hint": "É o tempo clássico da caminhada no deserto.",
@@ -3530,7 +3760,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Multiplicar festas e ofertas"
+        "text": "Praticar justiça com misericórdia"
       },
       {
         "id": "b",
@@ -3538,23 +3768,40 @@
       },
       {
         "id": "c",
-        "text": "Praticar justiça com misericórdia"
+        "text": "Multiplicar festas e ofertas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que o juízo flua como as águas",
     "feedbackCorrect": "Miquéias resume o mesmo pedido: justiça praticada com misericórdia.",
     "feedbackWrong": {
-      "a": "Festas e ofertas sem justiça são o problema em Amós.",
-      "b": "Cantar mais alto é o barulho que Deus afasta."
+      "b": "Cantar mais alto é o barulho que Deus afasta.",
+      "c": "Festas e ofertas sem justiça são o problema em Amós."
     },
     "hint": "Veja o que Miquéias diz que o Senhor exige.",
     "learningObjective": "Relacionar Amós e Miquéias sobre o que Deus exige.",
     "evidence": [
       "Amós 5:24",
       "Miquéias 6:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "juízo",
+        "águas",
+        "ribeiro perene"
+      ],
+      "b": [
+        "justiça",
+        "misericórdia",
+        "humildemente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deixar o juízo fluir é fazer a justiça correr, com misericórdia."
+    }
   },
   {
     "id": "amos-pro-amos-amos-02-deixai-correr-o-juiz-01",
@@ -3606,7 +3853,7 @@
     "options": [
       {
         "id": "a",
-        "text": "seus ídolos"
+        "text": "para si mesmos"
       },
       {
         "id": "b",
@@ -3614,16 +3861,16 @@
       },
       {
         "id": "c",
-        "text": "para si mesmos"
+        "text": "seus ídolos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que fizeram para si mesmos",
     "feedbackCorrect": "O deus era invenção do próprio povo: feito por ele, para ele.",
     "feedbackWrong": {
-      "a": "Isso cita os ídolos; quem os fez aparece no fim.",
-      "b": "Isso nomeia o ídolo; a invenção está no fim do versículo."
+      "b": "Isso nomeia o ídolo; a invenção está no fim do versículo.",
+      "c": "Isso cita os ídolos; quem os fez aparece no fim."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar no texto a idolatria inventada.",
@@ -3650,25 +3897,25 @@
       },
       {
         "id": "b",
-        "text": "Israel misturou o culto com ídolos próprios"
+        "text": "Deus aprovou a estrela como seu sinal"
       },
       {
         "id": "c",
-        "text": "Ídolos feitos pelo povo protegem a nação"
+        "text": "Israel misturou o culto com ídolos próprios"
       },
       {
         "id": "d",
-        "text": "Deus aprovou a estrela como seu sinal"
+        "text": "Ídolos feitos pelo povo protegem a nação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a estrela do seu deus que fizeram para si mesmos",
     "feedbackCorrect": "A história antiga já misturava culto a Deus com ídolos.",
     "feedbackWrong": {
       "a": "O passado citado expõe pecado, não garante pureza.",
-      "c": "Os ídolos levam ao desterro, não protegem a nação.",
-      "d": "A estrela era de um deus inventado, não sinal de Deus."
+      "b": "A estrela era de um deus inventado, não sinal de Deus.",
+      "d": "Os ídolos levam ao desterro, não protegem a nação."
     },
     "hint": "Veja quem fez o deus da estrela.",
     "learningObjective": "Escolher a leitura sustentada sobre o deserto.",
@@ -3737,7 +3984,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "ribeiro"
       },
       {
         "id": "b",
@@ -3745,16 +3992,16 @@
       },
       {
         "id": "c",
-        "text": "ribeiro"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como um ribeiro perene",
     "feedbackCorrect": "Um curso contínuo de água: a justiça não pode secar.",
     "feedbackWrong": {
-      "a": "Templo é lugar de culto; a imagem é um curso de água.",
-      "b": "Deserto é lugar seco; a imagem aqui é de água viva."
+      "b": "Deserto é lugar seco; a imagem aqui é de água viva.",
+      "c": "Templo é lugar de culto; a imagem é um curso de água."
     },
     "hint": "Pense na água que não para de correr.",
     "learningObjective": "Lembrar a imagem central da justiça contínua.",
@@ -3785,31 +4032,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Oferta sem nenhuma obediência"
-      },
-      {
-        "id": "b",
         "text": "Obedecer acima de sacrifícios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sacrifício apaga desobediência"
+      },
+      {
+        "id": "c",
+        "text": "Oferta sem nenhuma obediência"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não me agradarei delas",
     "feedbackCorrect": "Samuel e Amós concordam: obedecer vale mais que sacrificar.",
     "feedbackWrong": {
-      "a": "Isso é o que os dois textos condenam, não a ponte.",
-      "c": "Samuel diz o contrário: sacrificar não apaga desobedecer."
+      "b": "Samuel diz o contrário: sacrificar não apaga desobedecer.",
+      "c": "Isso é o que os dois textos condenam, não a ponte."
     },
     "hint": "Veja o que Samuel põe acima do sacrifício.",
     "learningObjective": "Ligar Amós ao ensino de Samuel sobre obediência.",
     "evidence": [
       "Amós 5:22",
       "1 Samuel 15:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "holocaustos",
+        "não me agradarei",
+        "apresentem"
+      ],
+      "b": [
+        "obedecer",
+        "Samuel",
+        "palavra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus prefere a obediência aos holocaustos: obedecer é melhor do que sacrificar.",
+      "ask": true
+    }
   },
   {
     "id": "amos-sem-amos-amos-03-desafio-amos-01",
@@ -3861,24 +4126,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o bem"
-      },
-      {
-        "id": "b",
         "text": "de José"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "na porta"
+      },
+      {
+        "id": "c",
+        "text": "o bem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Na porta, onde a cidade decidia as causas do povo.",
     "feedbackWrong": {
-      "a": "O bem deve ser amado; o lugar do juízo é outro.",
-      "b": "José nomeia o remanescente; o lugar vem antes."
+      "a": "José nomeia o remanescente; o lugar vem antes.",
+      "c": "O bem deve ser amado; o lugar do juízo é outro."
     },
     "hint": "Procure um lugar da cidade no versículo.",
     "learningObjective": "Revisar a porta como lugar do juízo.",
@@ -3901,28 +4166,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Sacerdote em Betel"
+        "text": "Juiz na porta"
       },
       {
         "id": "b",
-        "text": "Boieiro e colhedor"
+        "text": "Sacerdote em Betel"
       },
       {
         "id": "c",
-        "text": "Juiz na porta"
+        "text": "Boieiro e colhedor"
       },
       {
         "id": "d",
         "text": "Escriba do rei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
     "feedbackCorrect": "Trabalho simples no campo, antes de Deus o enviar.",
     "feedbackWrong": {
-      "a": "Sacerdote em Betel é Amazias, não Amós.",
-      "c": "Juiz na porta é chamado ao povo, não o trabalho dele.",
+      "a": "Juiz na porta é chamado ao povo, não o trabalho dele.",
+      "b": "Sacerdote em Betel é Amazias, não Amós.",
       "d": "Escriba do rei não aparece na resposta de Amós."
     },
     "hint": "Pense em trabalhos do campo, não do templo.",
@@ -4039,29 +4304,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Eleição com responsabilidade"
-      },
-      {
-        "id": "b",
         "text": "Povo como qualquer outro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Honra sem nenhuma conta"
+      },
+      {
+        "id": "c",
+        "text": "Eleição com responsabilidade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "somente a vós eu conheci",
     "feedbackCorrect": "Conhecido de modo único, o povo responde por isso.",
     "feedbackWrong": {
-      "b": "O texto destaca justamente a diferença deste povo.",
-      "c": "O mesmo versículo anuncia punição, não conta zero."
+      "a": "O texto destaca justamente a diferença deste povo.",
+      "b": "O mesmo versículo anuncia punição, não conta zero."
     },
     "hint": "Junte o conhecer com o portanto do versículo.",
     "learningObjective": "Revisar eleição com responsabilidade.",
     "evidence": [
       "Amós 3:2"
+    ],
+    "pairs": [
+      {
+        "left": "Egito",
+        "right": "Casa da servidão",
+        "ref": "Êxodo 20:2"
+      },
+      {
+        "left": "Amós",
+        "right": "Boieiro e colhedor de sicômoros",
+        "ref": "Amós 7:14"
+      },
+      {
+        "left": "Moloque",
+        "right": "Figuras feitas para adorar",
+        "ref": "Atos 7:43"
+      }
     ]
   },
   {
@@ -4083,11 +4365,11 @@
       },
       {
         "id": "b",
-        "text": "meu povo"
+        "text": "do gado"
       },
       {
         "id": "c",
-        "text": "do gado"
+        "text": "meu povo"
       }
     ],
     "correctOptionId": "a",
@@ -4095,8 +4377,8 @@
     "evidenceSpan": "o Senhor me tirou de trás do gado",
     "feedbackCorrect": "Quem tira e envia é o Senhor, não Amazias nem o rei.",
     "feedbackWrong": {
-      "b": "Meu povo é o destino; quem envia é outro.",
-      "c": "Do gado é de onde ele sai; quem o tira vem antes."
+      "b": "Do gado é de onde ele sai; quem o tira vem antes.",
+      "c": "Meu povo é o destino; quem envia é outro."
     },
     "hint": "Procure quem age no início do versículo.",
     "learningObjective": "Revisar quem chamou Amós.",
@@ -4202,20 +4484,20 @@
       },
       {
         "id": "b",
-        "text": "portanto"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "portanto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
     "feedbackCorrect": "Essa palavra transforma eleição em cobrança anunciada.",
     "feedbackWrong": {
       "a": "Somente destaca quem foi conhecido, não a consequência.",
-      "c": "Sobre diz sobre quem cai a punição, não a ligação."
+      "b": "Sobre diz sobre quem cai a punição, não a ligação."
     },
     "hint": "Procure a palavra logo antes da punição.",
     "learningObjective": "Revisar o marcador de resultado em 3:2.",
@@ -4238,29 +4520,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O suborno protege o justo na porta da cidade"
-      },
-      {
-        "id": "b",
         "text": "A injustiça é só um erro de culto no templo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O necessitado é defendido com justiça plena"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "A injustiça aparece onde o necessitado é rejeitado"
+      },
+      {
+        "id": "d",
+        "text": "O suborno protege o justo na porta da cidade"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "rejeitais os necessitados à porta",
     "feedbackCorrect": "Suborno e rejeição na porta: a injustiça tem endereço.",
     "feedbackWrong": {
-      "a": "Suborno aflige o justo; não protege ninguém com justiça.",
-      "b": "O endereço aqui é a porta, não só o templo.",
-      "c": "O texto denuncia rejeição, não defesa do necessitado."
+      "a": "O endereço aqui é a porta, não só o templo.",
+      "b": "O texto denuncia rejeição, não defesa do necessitado.",
+      "d": "Suborno aflige o justo; não protege ninguém com justiça."
     },
     "hint": "Veja o que acontece com o necessitado.",
     "learningObjective": "Relacionar injustiça e rejeição na porta.",
@@ -4376,23 +4658,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Julgar a favor do mais forte"
+        "text": "Buscar justiça na prática"
       },
       {
         "id": "b",
-        "text": "Buscar justiça na prática"
+        "text": "Julgar a favor do mais forte"
       },
       {
         "id": "c",
         "text": "Ignorar o órfão e a viúva"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Amós e Isaías chamam a praticar justiça pelo fraco.",
     "feedbackWrong": {
-      "a": "A justiça pedida protege quem não tem força.",
+      "b": "A justiça pedida protege quem não tem força.",
       "c": "Isaías manda defender órfão e viúva, não ignorar."
     },
     "hint": "Veja o que Isaías manda aprender a fazer.",
@@ -4400,6 +4682,23 @@
     "evidence": [
       "Amós 5:15",
       "Isaías 1:17"
+    ],
+    "pairs": [
+      {
+        "left": "Juízo",
+        "right": "Mais aceitável que sacrifícios",
+        "ref": "Provérbios 21:3"
+      },
+      {
+        "left": "Porta",
+        "right": "Não oprimas o aflito",
+        "ref": "Provérbios 22:22"
+      },
+      {
+        "left": "Instrumentos",
+        "right": "Louvor com adufes e danças",
+        "ref": "Salmos 150:4"
+      }
     ]
   },
   {
@@ -4536,23 +4835,23 @@
     "options": [
       {
         "id": "a",
-        "text": "da terra"
+        "text": "vossas iniquidades"
       },
       {
         "id": "b",
-        "text": "vossas iniquidades"
+        "text": "da terra"
       },
       {
         "id": "c",
         "text": "eu conheci"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "punirei todas as vossas iniquidades",
     "feedbackCorrect": "A cobrança tem nome: os pecados concretos do povo.",
     "feedbackWrong": {
-      "a": "Isso fala das gerações comparadas, não da cobrança.",
+      "b": "Isso fala das gerações comparadas, não da cobrança.",
       "c": "Isso é a eleição; a cobrança nomeia outra coisa."
     },
     "hint": "Procure o objeto da punição de Deus.",
@@ -4576,7 +4875,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só profetas de família podem obedecer"
+        "text": "Eleição dispensa qualquer vida justa"
       },
       {
         "id": "b",
@@ -4584,21 +4883,21 @@
       },
       {
         "id": "c",
-        "text": "Eleição dispensa qualquer vida justa"
+        "text": "Eleição e culto cobram justiça vivida"
       },
       {
         "id": "d",
-        "text": "Eleição e culto cobram justiça vivida"
+        "text": "Só profetas de família podem obedecer"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Conhecido, o povo deve viver o bem com juízo justo.",
     "feedbackWrong": {
-      "a": "Amós, sem família profética, é quem obedece e fala.",
+      "a": "Ser conhecido aumenta a cobrança, não dispensa.",
       "b": "Culto sem justiça é rejeitado em todo o livro.",
-      "c": "Ser conhecido aumenta a cobrança, não dispensa."
+      "d": "Amós, sem família profética, é quem obedece e fala."
     },
     "hint": "Junte eleição, culto e chamado das três cenas.",
     "learningObjective": "Reunir a mensagem central do desafio.",
@@ -4668,7 +4967,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lavrador"
+        "text": "vidente"
       },
       {
         "id": "b",
@@ -4676,7 +4975,7 @@
       },
       {
         "id": "c",
-        "text": "vidente"
+        "text": "lavrador"
       }
     ],
     "correctOptionId": "b",
@@ -4684,8 +4983,8 @@
     "evidenceSpan": "colhedor de sicômoros",
     "feedbackCorrect": "Um trabalhador do campo, chamado sem se candidatar.",
     "feedbackWrong": {
-      "a": "Lavrador é citado no pranto de 5:16, não aqui.",
-      "c": "Vidente é como Amazias chama Amós, não seu trabalho."
+      "a": "Vidente é como Amazias chama Amós, não seu trabalho.",
+      "c": "Lavrador é citado no pranto de 5:16, não aqui."
     },
     "hint": "É o ofício ligado aos sicômoros.",
     "learningObjective": "Revisar o ofício simples de Amós.",
@@ -4716,30 +5015,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Receber sem responder nunca"
+        "text": "Muito dado, muito cobrado"
       },
       {
         "id": "b",
-        "text": "Nada dado, nada cobrado"
+        "text": "Receber sem responder nunca"
       },
       {
         "id": "c",
-        "text": "Muito dado, muito cobrado"
+        "text": "Nada dado, nada cobrado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
     "feedbackCorrect": "Jesus repete o princípio: quem recebeu mais, responde mais.",
     "feedbackWrong": {
-      "a": "Os dois textos ligam o receber ao responder.",
-      "b": "Israel recebeu muito de Deus desde o Egito."
+      "b": "Os dois textos ligam o receber ao responder.",
+      "c": "Israel recebeu muito de Deus desde o Egito."
     },
     "hint": "Veja a regra de Jesus para quem recebeu muito.",
     "learningObjective": "Ligar eleição em Amós ao princípio de Jesus.",
     "evidence": [
       "Amós 3:2",
       "Lucas 12:48"
+    ],
+    "pairs": [
+      {
+        "left": "Águas",
+        "right": "Justiça que corre sem parar",
+        "ref": "Amós 5:24"
+      },
+      {
+        "left": "Sacrifícios",
+        "right": "Obedecer é melhor",
+        "ref": "1 Samuel 15:22"
+      },
+      {
+        "left": "Porta",
+        "right": "Não oprimas o aflito",
+        "ref": "Provérbios 22:22"
+      },
+      {
+        "left": "Moloque",
+        "right": "Figuras feitas para adorar",
+        "ref": "Atos 7:43"
+      }
     ]
   },
   {
@@ -4757,24 +5078,24 @@
     "options": [
       {
         "id": "a",
-        "text": "os vossos pecados"
-      },
-      {
-        "id": "b",
         "text": "o justo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "à porta"
+      },
+      {
+        "id": "c",
+        "text": "os vossos pecados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "rejeitais os necessitados à porta",
     "feedbackCorrect": "É justamente no lugar da justiça que ele é rejeitado.",
     "feedbackWrong": {
-      "a": "Pecados descrevem o povo; o lugar da rejeição é outro.",
-      "b": "O justo é afligido; o lugar aparece no fim."
+      "a": "O justo é afligido; o lugar aparece no fim.",
+      "c": "Pecados descrevem o povo; o lugar da rejeição é outro."
     },
     "hint": "Procure o lugar no fim do versículo.",
     "learningObjective": "Sustentar onde acontece a injustiça.",

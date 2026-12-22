@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a congregação"
+          "text": "Serão santos"
         },
         {
           "id": "b",
-          "text": "Serão santos"
+          "text": "toda a congregação"
         },
         {
           "id": "c",
           "text": "seu Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Falem a toda a congregação dos filhos de Israel",
       "feedbackCorrect": "Moisés devia falar ao povo inteiro reunido como congregação.",
       "feedbackWrong": {
-        "b": "Isso é o que devia ser dito, não a quem falar.",
+        "a": "Isso é o que devia ser dito, não a quem falar.",
         "c": "Isso nomeia o Senhor, não o público da fala."
       },
       "hint": "Procure o público no começo do versículo.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sua mãe e seu pai"
-        },
-        {
-          "id": "b",
           "text": "Seus líderes e juízes"
         },
         {
+          "id": "b",
+          "text": "Sua mãe e seu pai"
+        },
+        {
           "id": "c",
-          "text": "Seus vizinhos e estrangeiros"
+          "text": "Seus filhos e netos"
         },
         {
           "id": "d",
-          "text": "Seus filhos e netos"
+          "text": "Seus vizinhos e estrangeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
       "feedbackCorrect": "A santidade começa também no respeito dentro de casa.",
       "feedbackWrong": {
-        "b": "Líderes não aparecem nesta ordem sobre respeito.",
-        "c": "Vizinhos não são os citados neste versículo.",
-        "d": "O respeito citado sobe uma geração, não desce."
+        "a": "Líderes não aparecem nesta ordem sobre respeito.",
+        "c": "O respeito citado sobe uma geração, não desce.",
+        "d": "Vizinhos não são os citados neste versículo."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Observar a santidade na família.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sábados"
+          "text": "ídolos"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "ídolos"
+          "text": "sábados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não se voltem para os ídolos",
       "feedbackCorrect": "Voltar-se para isso seria trocar o Senhor por outra coisa.",
       "feedbackWrong": {
-        "a": "Os sábados deviam ser guardados, não evitados.",
-        "b": "Pai e mãe deviam ser respeitados, não recusados."
+        "b": "Pai e mãe deviam ser respeitados, não recusados.",
+        "c": "Os sábados deviam ser guardados, não evitados."
       },
       "hint": "Leia a ordem que vem com a proibição.",
       "learningObjective": "Lembrar a recusa que acompanha a santidade.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Congregação: só aparece em Levítico 19:2"
+          "text": "Reino: só aparece em Êxodo 19:6"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Reino: só aparece em Êxodo 19:6"
+          "text": "Congregação: só aparece em Levítico 19:2"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "Santo aparece nos dois versos: o povo é chamado a ser santo, uma nação santa.",
       "feedbackWrong": {
-        "a": "Congregação está só em Levítico 19:2. Procure a palavra que está nos dois versos.",
-        "c": "Reino está só em Êxodo 19:6. Procure a palavra que está nos dois versos."
+        "a": "Reino está só em Êxodo 19:6. Procure a palavra que está nos dois versos.",
+        "c": "Congregação está só em Levítico 19:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus chama o povo a ser.",
       "learningObjective": "Ligar o povo que deve ser santo ao povo santo de Êxodo.",
@@ -471,20 +471,20 @@
         },
         {
           "id": "b",
-          "text": "sou santo"
+          "text": "porque"
         },
         {
           "id": "c",
-          "text": "porque"
+          "text": "sou santo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "Essa palavra mostra que o chamado nasce de quem Deus é.",
       "feedbackWrong": {
         "a": "Isso é o chamado dado, não o motivo dele.",
-        "b": "Isso afirma quem Deus é, não a palavra que liga."
+        "c": "Isso afirma quem Deus é, não a palavra que liga."
       },
       "hint": "Procure a ligação entre chamado e motivo.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele fica só no santuário, longe da vida diária"
+          "text": "Ele troca Deus por regras sem relação com ele"
         },
         {
           "id": "b",
-          "text": "Ele dispensa a família em nome do culto"
-        },
-        {
-          "id": "c",
           "text": "Ele toca família e tempo guardado para Deus"
         },
         {
+          "id": "c",
+          "text": "Ele fica só no santuário, longe da vida diária"
+        },
+        {
           "id": "d",
-          "text": "Ele troca Deus por regras sem relação com ele"
+          "text": "Ele dispensa a família em nome do culto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cada um respeitará sua mãe e seu pai",
       "feedbackCorrect": "A santidade aparece em casa e no tempo separado para Deus.",
       "feedbackWrong": {
-        "a": "Logo depois vêm pais respeitados e sábados guardados.",
-        "b": "Respeitar pai e mãe está dentro do mesmo chamado.",
-        "d": "Cada ordem é fechada com o Senhor se apresentando."
+        "a": "Cada ordem é fechada com o Senhor se apresentando.",
+        "c": "Logo depois vêm pais respeitados e sábados guardados.",
+        "d": "Respeitar pai e mãe está dentro do mesmo chamado."
       },
       "hint": "Veja os dois exemplos do versículo seguinte.",
       "learningObjective": "Compreender a santidade na vida comum.",
@@ -597,24 +597,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ídolos"
+          "text": "sábados"
         },
         {
           "id": "b",
-          "text": "sacrifícios"
+          "text": "ídolos"
         },
         {
           "id": "c",
-          "text": "sábados"
+          "text": "sacrifícios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e guardará os meus sábados",
       "feedbackCorrect": "Família respeitada e tempo guardado caminham juntos.",
       "feedbackWrong": {
-        "a": "Ídolos deviam ser recusados, não guardados.",
-        "b": "Neste versículo, o guardado junto aos pais recebe outro nome."
+        "b": "Ídolos deviam ser recusados, não guardados.",
+        "c": "Neste versículo, o guardado junto aos pais recebe outro nome."
       },
       "hint": "Pense no tempo separado para Deus.",
       "learningObjective": "Compreender santidade em casa e no tempo.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "metal fundido"
+          "text": "seu Deus"
         },
         {
           "id": "b",
-          "text": "Não se voltem"
+          "text": "metal fundido"
         },
         {
           "id": "c",
-          "text": "seu Deus"
+          "text": "Não se voltem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem se façam deuses de metal fundido",
       "feedbackCorrect": "Os deuses proibidos seriam feitos desse material pelo povo.",
       "feedbackWrong": {
-        "b": "Isso é a ordem dada, não o material dos deuses.",
-        "c": "Isso nomeia o Senhor, não o material proibido."
+        "a": "Isso nomeia o Senhor, não o material proibido.",
+        "c": "Isso é a ordem dada, não o material dos deuses."
       },
       "hint": "Procure o material no fim do versículo.",
       "learningObjective": "Sustentar a recusa de deuses fabricados.",
@@ -778,28 +778,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela alcança culto, família e vida comum do povo"
+          "text": "Ela pertence só aos sacerdotes no santuário"
         },
         {
           "id": "b",
-          "text": "Ela dispensa respeitar pai e mãe"
+          "text": "Ela alcança culto, família e vida comum do povo"
         },
         {
           "id": "c",
-          "text": "Ela pertence só aos sacerdotes no santuário"
+          "text": "Ela dispensa respeitar pai e mãe"
         },
         {
           "id": "d",
           "text": "Ela permite ídolos feitos dentro de casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Falem a toda a congregação dos filhos de Israel",
       "feedbackCorrect": "O chamado é para todo o povo e aparece na vida inteira.",
       "feedbackWrong": {
-        "b": "O respeito aos pais vem logo depois do chamado.",
-        "c": "A fala é a toda a congregação, não só a sacerdotes.",
+        "a": "A fala é a toda a congregação, não só a sacerdotes.",
+        "c": "O respeito aos pais vem logo depois do chamado.",
         "d": "O texto proíbe ídolos e deuses fundidos."
       },
       "hint": "Veja quem ouve e o que vem nos versículos seguintes.",
@@ -871,7 +871,7 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "fundidos"
         },
         {
           "id": "b",
@@ -879,16 +879,16 @@
         },
         {
           "id": "c",
-          "text": "fundidos"
+          "text": "santos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "Essa é a palavra que resume o chamado da cena inteira.",
       "feedbackWrong": {
-        "b": "Aceitos aparece no sacrifício, não no chamado principal.",
-        "c": "Fundidos descreve deuses proibidos, não o povo chamado."
+        "a": "Fundidos descreve deuses proibidos, não o povo chamado.",
+        "b": "Aceitos aparece no sacrifício, não no chamado principal."
       },
       "hint": "Veja o que o povo devia ser.",
       "learningObjective": "Lembrar o termo central da santidade.",
@@ -923,11 +923,11 @@
         },
         {
           "id": "b",
-          "text": "Santos por esforço próprio apenas"
+          "text": "Separados sem relação com Deus"
         },
         {
           "id": "c",
-          "text": "Separados sem relação com Deus"
+          "text": "Santos por esforço próprio apenas"
         }
       ],
       "correctOptionId": "a",
@@ -935,8 +935,8 @@
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
       "feedbackCorrect": "Paulo também liga o povo de Deus a ser santo diante dele.",
       "feedbackWrong": {
-        "b": "Efésios fala de escolha de Deus antes da fundação.",
-        "c": "Em Efésios, ser santo é diante dele."
+        "b": "Em Efésios, ser santo é diante dele.",
+        "c": "Efésios fala de escolha de Deus antes da fundação."
       },
       "hint": "Compare o chamado a ser santo nos dois trechos.",
       "learningObjective": "Ligar Levítico e Efésios no chamado à santidade.",

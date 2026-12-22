@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Em nome do Pai, do Filho e do Espírito Santo"
+          "text": "Só em nome do Pai"
         },
         {
           "id": "b",
-          "text": "Só em nome do Pai"
+          "text": "Em nome dos apóstolos reunidos"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Em nome dos apóstolos reunidos"
+          "text": "Em nome do Pai, do Filho e do Espírito Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "batizando-os em nome do Pai, do Filho e do Espírito Santo",
       "feedbackCorrect": "O batismo é em nome do Pai, do Filho e do Espírito Santo.",
       "feedbackWrong": {
-        "b": "O texto cita três nomes, não só o do Pai.",
-        "c": "Quem batiza não empresta o próprio nome ao batismo.",
-        "d": "Os apóstolos batizam, mas não em nome deles mesmos."
+        "a": "O texto cita três nomes, não só o do Pai.",
+        "b": "Os apóstolos batizam, mas não em nome deles mesmos.",
+        "c": "Quem batiza não empresta o próprio nome ao batismo."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar em nome de quem é o batismo ordenado.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "permissão"
+          "text": "vontade"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "vontade"
+          "text": "permissão"
         }
       ],
       "correctOptionId": "b",
@@ -342,8 +342,8 @@
       "evidenceSpan": "Toda a autoridade me foi dada",
       "feedbackCorrect": "Toda autoridade, no céu e na terra, foi dada a Jesus.",
       "feedbackWrong": {
-        "a": "Jesus não pede permissão: toda autoridade já lhe foi dada.",
-        "c": "O texto fala do poder que Jesus recebeu, não só de vontade."
+        "a": "O texto fala do poder que Jesus recebeu, não só de vontade.",
+        "c": "Jesus não pede permissão: toda autoridade já lhe foi dada."
       },
       "hint": "Leia o que Jesus diz que lhe foi dado.",
       "learningObjective": "Lembrar a palavra que resume o poder de Jesus.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ordenei: Jesus manda obedecer, só em Mateus"
+          "text": "Consolador: o Espírito, só em João"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Consolador: o Espírito, só em João"
+          "text": "Ordenei: Jesus manda obedecer, só em Mateus"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "eis que estou convosco todos os dias",
       "feedbackCorrect": "Convosco aparece nos dois versos: Jesus fica com os seus.",
       "feedbackWrong": {
-        "a": "Ordenei está só em Mateus 28:20. Procure a palavra que aparece nos dois versos.",
-        "c": "Consolador está só em João 14:16. Procure a palavra que aparece nos dois versos."
+        "a": "Consolador está só em João 14:16. Procure a palavra que aparece nos dois versos.",
+        "c": "Ordenei está só em Mateus 28:20. Procure a palavra que aparece nos dois versos."
       },
       "hint": "Veja com quem Jesus promete estar.",
       "learningObjective": "Ligar a promessa de presença de Jesus na missão ao Consolador de João.",
@@ -511,25 +511,25 @@
         },
         {
           "id": "b",
-          "text": "Batizar e ensinar fazem parte de formar discípulos"
+          "text": "Ensinar serve só para quem ainda não foi batizado"
         },
         {
           "id": "c",
-          "text": "Fazer discípulos dispensa batismo e ensino juntos"
+          "text": "Batizar e ensinar fazem parte de formar discípulos"
         },
         {
           "id": "d",
-          "text": "Ensinar serve só para quem ainda não foi batizado"
+          "text": "Fazer discípulos dispensa batismo e ensino juntos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Batizando e ensinando são o caminho pelo qual discípulos são formados.",
       "feedbackWrong": {
         "a": "O ensino continua depois do batismo, para observar tudo.",
-        "c": "Os dois aparecem dentro da própria ordem de Jesus.",
-        "d": "Quem é batizado é ensinado a observar o que Jesus ordenou."
+        "b": "Quem é batizado é ensinado a observar o que Jesus ordenou.",
+        "d": "Os dois aparecem dentro da própria ordem de Jesus."
       },
       "hint": "Veja os dois verbos ligados ao fazer discípulos.",
       "learningObjective": "Relacionar batismo e ensino na formação de discípulos.",
@@ -597,23 +597,23 @@
       "options": [
         {
           "id": "a",
-          "text": "convosco"
+          "text": "distante"
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "convosco"
         },
         {
           "id": "c",
           "text": "ausente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estou convosco todos os dias",
       "feedbackCorrect": "Jesus promete estar com os seus todos os dias, até o fim.",
       "feedbackWrong": {
-        "b": "Jesus promete presença próxima, não distância dos seus.",
+        "a": "Jesus promete presença próxima, não distância dos seus.",
         "c": "Ausente é o contrário da promessa de Jesus no texto."
       },
       "hint": "Leia a promessa no fim do trecho.",
@@ -645,7 +645,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar sem sair do lugar"
+          "text": "Testemunhar até os confins"
         },
         {
           "id": "b",
@@ -653,16 +653,16 @@
         },
         {
           "id": "c",
-          "text": "Testemunhar até os confins"
+          "text": "Esperar sem sair do lugar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Nos dois textos, o alcance é o mesmo: todas as nações, até os confins.",
       "feedbackWrong": {
-        "a": "Atos promete poder para sair e testemunhar, não para ficar parado.",
-        "b": "Jerusalém é o começo em Atos, não o limite do testemunho."
+        "b": "Jerusalém é o começo em Atos, não o limite do testemunho.",
+        "c": "Atos promete poder para sair e testemunhar, não para ficar parado."
       },
       "hint": "Compare o alcance dado nos dois textos.",
       "learningObjective": "Relacionar a comissão de Mateus com a promessa de Atos.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "todos os dias"
+          "text": "vos ordenei"
         },
         {
           "id": "b",
-          "text": "Ensinando-os"
+          "text": "todos os dias"
         },
         {
           "id": "c",
-          "text": "vos ordenei"
+          "text": "Ensinando-os"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estou convosco todos os dias",
       "feedbackCorrect": "A presença de Jesus não é por um tempo: é todos os dias.",
       "feedbackWrong": {
-        "b": "Ensinar é a tarefa dos discípulos, não a duração da promessa.",
-        "c": "Isso é o que os discípulos ensinam, não o tempo da promessa."
+        "a": "Isso é o que os discípulos ensinam, não o tempo da promessa.",
+        "c": "Ensinar é a tarefa dos discípulos, não a duração da promessa."
       },
       "hint": "Veja até quando dura a promessa.",
       "learningObjective": "Sustentar com o texto a presença contínua de Jesus.",
@@ -782,25 +782,25 @@
         },
         {
           "id": "b",
-          "text": "Missão é divulgar a igreja para crescer em número"
-        },
-        {
-          "id": "c",
           "text": "Ensinar é opcional depois que a pessoa é batizada"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jesus envia a formar discípulos, batizando e ensinando"
+        },
+        {
+          "id": "d",
+          "text": "Missão é divulgar a igreja para crescer em número"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Formar discípulos de Jesus, batizando e ensinando, é o centro da ordem.",
       "feedbackWrong": {
         "a": "A ordem é dada à igreja reunida, não a um grupo fechado.",
-        "b": "O alvo é formar discípulos de Jesus, não promover a igreja.",
-        "c": "O ensino vem logo depois do batismo, no próprio texto."
+        "b": "O ensino vem logo depois do batismo, no próprio texto.",
+        "d": "O alvo é formar discípulos de Jesus, não promover a igreja."
       },
       "hint": "Veja o que Jesus manda formar nas nações.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre missão.",
@@ -873,20 +873,20 @@
         },
         {
           "id": "b",
-          "text": "línguas"
+          "text": "nações"
         },
         {
           "id": "c",
-          "text": "nações"
+          "text": "línguas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "O alcance é todas as nações: nenhum povo fica fora do envio.",
       "feedbackWrong": {
         "a": "Cidades são lugares; o texto fala do alcance entre os povos.",
-        "b": "O texto não limita o envio por idioma: são todas elas."
+        "c": "O texto não limita o envio por idioma: são todas elas."
       },
       "hint": "Leia o alcance do envio.",
       "learningObjective": "Lembrar o termo que mostra o alcance universal do envio.",
@@ -917,24 +917,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nações fora do plano"
-        },
-        {
-          "id": "b",
           "text": "Bênção só para um povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bênção para todas as famílias"
+        },
+        {
+          "id": "c",
+          "text": "Nações fora do plano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "façam discípulos de todas as nações",
       "feedbackCorrect": "Desde Abraão, o plano de Deus alcança todas as famílias da terra.",
       "feedbackWrong": {
-        "a": "As nações estão no plano desde a promessa a Abraão.",
-        "b": "Gênesis fala de todas as famílias, não de um povo só."
+        "a": "Gênesis fala de todas as famílias, não de um povo só.",
+        "c": "As nações estão no plano desde a promessa a Abraão."
       },
       "hint": "Veja quem a promessa a Abraão alcança.",
       "learningObjective": "Ligar a comissão à promessa feita a Abraão.",

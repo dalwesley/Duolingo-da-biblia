@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Consola a cidade em pranto"
+          "text": "Reconstrói as suas portas"
         },
         {
           "id": "b",
-          "text": "Chora junto com os sacerdotes"
+          "text": "Consola a cidade em pranto"
         },
         {
           "id": "c",
@@ -261,7 +261,7 @@
         },
         {
           "id": "d",
-          "text": "Reconstrói as suas portas"
+          "text": "Chora junto com os sacerdotes"
         }
       ],
       "correctOptionId": "c",
@@ -269,9 +269,9 @@
       "evidenceSpan": "aplaudem, assobiam",
       "feedbackCorrect": "Quem passa aplaude e assobia: a cidade formosa virou motivo de zombaria.",
       "feedbackWrong": {
-        "a": "Não há consolo de quem passa; há aplauso e assobio de zombaria.",
-        "b": "Os sacerdotes suspiram em outro texto; aqui quem passa zomba.",
-        "d": "Ninguém reconstrói nada no versículo; só há zombaria."
+        "a": "Ninguém reconstrói nada no versículo; só há zombaria.",
+        "b": "Não há consolo de quem passa; há aplauso e assobio de zombaria.",
+        "d": "Os sacerdotes suspiram em outro texto; aqui quem passa zomba."
       },
       "hint": "Leia os verbos de quem passa.",
       "learningObjective": "Observar a zombaria contra a cidade.",
@@ -343,11 +343,11 @@
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "queixas"
         },
         {
           "id": "c",
-          "text": "queixas"
+          "text": "palavras"
         }
       ],
       "correctOptionId": "a",
@@ -355,8 +355,8 @@
       "evidenceSpan": "suas lágrimas lhe escorrem pelo rosto",
       "feedbackCorrect": "Lágrimas escorrem pelo rosto: a cidade chora sem quem a console.",
       "feedbackWrong": {
-        "b": "Palavras não escorrem; o texto fala do choro da cidade.",
-        "c": "Queixas não são citadas; são lágrimas no rosto dela."
+        "b": "Queixas não são citadas; são lágrimas no rosto dela.",
+        "c": "Palavras não escorrem; o texto fala do choro da cidade."
       },
       "hint": "Veja o choro à noite.",
       "learningObjective": "Lembrar o choro concreto da cidade.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A coroa continua firme"
-        },
-        {
-          "id": "b",
           "text": "Ninguém pecou na queda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Caiu a coroa, confessamos"
+        },
+        {
+          "id": "c",
+          "text": "A coroa continua firme"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque pecamos",
       "feedbackCorrect": "Caiu a coroa, e o povo confessa: ai de nós, porque pecamos.",
       "feedbackWrong": {
-        "a": "A coroa caiu da cabeça do povo, como ele mesmo diz.",
-        "b": "O povo confessa o pecado; ninguém é declarado inocente."
+        "a": "O povo confessa o pecado; ninguém é declarado inocente.",
+        "c": "A coroa caiu da cabeça do povo, como ele mesmo diz."
       },
       "hint": "Veja a confissão do versículo.",
       "learningObjective": "Ligar a queda da coroa à confissão do povo.",
@@ -567,20 +567,20 @@
         },
         {
           "id": "b",
-          "text": "noite"
+          "text": "descanso"
         },
         {
           "id": "c",
-          "text": "descanso"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não te dês descanso",
       "feedbackCorrect": "Sem descanso no clamor: lágrimas de dia e de noite diante de Deus.",
       "feedbackWrong": {
         "a": "Lágrimas devem correr sem parar; descanso é o que não se dá.",
-        "b": "A noite é tempo de clamar, não algo a recusar."
+        "c": "A noite é tempo de clamar, não algo a recusar."
       },
       "hint": "Veja a ordem negativa do versículo.",
       "learningObjective": "Reconhecer a persistência do clamor.",
@@ -603,11 +603,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os olhos escurecidos veem festa no monte"
+          "text": "O coração desfalecido olha Sião vazio e assolado"
         },
         {
           "id": "b",
-          "text": "Sião cheio consola o coração do povo"
+          "text": "Os olhos escurecidos veem festa no monte"
         },
         {
           "id": "c",
@@ -615,17 +615,17 @@
         },
         {
           "id": "d",
-          "text": "O coração desfalecido olha Sião vazio e assolado"
+          "text": "Sião cheio consola o coração do povo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o monte Sião, que está assolado",
       "feedbackCorrect": "O coração desfalece ao ver Sião assolado, percorrido por raposas.",
       "feedbackWrong": {
-        "a": "Não há festa: há monte assolado e olhos escurecidos.",
-        "b": "Sião está vazio e assolado; não consola ninguém assim.",
-        "c": "Raposas mostram abandono, não cuidado com o povo."
+        "b": "Não há festa: há monte assolado e olhos escurecidos.",
+        "c": "Raposas mostram abandono, não cuidado com o povo.",
+        "d": "Sião está vazio e assolado; não consola ninguém assim."
       },
       "hint": "Pense no que os olhos veem.",
       "learningObjective": "Relacionar o coração desfalecido com Sião assolado.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecerias"
-        },
-        {
-          "id": "b",
           "text": "abandonarias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "restaurarias"
+        },
+        {
+          "id": "c",
+          "text": "esquecerias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por que nos abandonarias por tanto tempo",
       "feedbackCorrect": "O temor é ser abandonado por tanto tempo; mesmo assim, o povo pede.",
       "feedbackWrong": {
-        "a": "Esquecer aparece na pergunta anterior; aqui o temor é outro verbo.",
-        "c": "Restaurar é o pedido de 5:21, não o temor de 5:20."
+        "b": "Restaurar é o pedido de 5:21, não o temor de 5:20.",
+        "c": "Esquecer aparece na pergunta anterior; aqui o temor é outro verbo."
       },
       "hint": "Veja a segunda pergunta do versículo.",
       "learningObjective": "Compreender o temor por trás do pedido.",
@@ -745,11 +745,11 @@
         },
         {
           "id": "b",
-          "text": "Sião esquecida sem lágrimas"
+          "text": "Descanso pleno entre as nações"
         },
         {
           "id": "c",
-          "text": "Descanso pleno entre as nações"
+          "text": "Sião esquecida sem lágrimas"
         }
       ],
       "correctOptionId": "a",
@@ -757,8 +757,8 @@
       "evidenceSpan": "sem encontrar descanso",
       "feedbackCorrect": "Longe de Sião, sem descanso: o exílio chora lembrando de casa.",
       "feedbackWrong": {
-        "b": "Eles choram justamente porque se lembram de Sião.",
-        "c": "O texto diz sem encontrar descanso entre as nações."
+        "b": "O texto diz sem encontrar descanso entre as nações.",
+        "c": "Eles choram justamente porque se lembram de Sião."
       },
       "hint": "Compare a vida longe de Sião.",
       "learningObjective": "Relacionar o exílio sem descanso com o choro do Salmo 137.",
@@ -803,11 +803,11 @@
         },
         {
           "id": "b",
-          "text": "escureceram"
+          "text": "desfaleceu"
         },
         {
           "id": "c",
-          "text": "desfaleceu"
+          "text": "escureceram"
         }
       ],
       "correctOptionId": "a",
@@ -815,8 +815,8 @@
       "evidenceSpan": "Por isso, o nosso coração desfaleceu",
       "feedbackCorrect": "Por causa da queda, o coração desfalece e os olhos se escurecem.",
       "feedbackWrong": {
-        "b": "Escurecer é o efeito nos olhos; a ligação vem no começo.",
-        "c": "Desfalecer é o efeito no coração; a marca de consequência vem antes."
+        "b": "Desfalecer é o efeito no coração; a marca de consequência vem antes.",
+        "c": "Escurecer é o efeito nos olhos; a ligação vem no começo."
       },
       "hint": "Procure a ligação de consequência.",
       "learningObjective": "Reconhecer o marcador de consequência em 5:17.",
@@ -958,29 +958,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O luto termina em pergunta diante de Deus"
-        },
-        {
-          "id": "b",
-          "text": "O livro termina sem nenhuma pergunta a Deus"
-        },
-        {
-          "id": "c",
           "text": "A rejeição total já é fato consumado"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O luto termina em pergunta diante de Deus"
+        },
+        {
+          "id": "c",
           "text": "Deus já respondeu renovando os dias"
+        },
+        {
+          "id": "d",
+          "text": "O livro termina sem nenhuma pergunta a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que nos rejeitarias totalmente",
       "feedbackCorrect": "O livro não fecha com resposta pronta: fecha perguntando a Deus.",
       "feedbackWrong": {
-        "b": "O último verso é justamente uma pergunta dirigida a Deus.",
-        "c": "A rejeição total é temida e perguntada, não afirmada como fato.",
-        "d": "Nenhuma renovação é narrada; o pedido continua de pé."
+        "a": "A rejeição total é temida e perguntada, não afirmada como fato.",
+        "c": "Nenhuma renovação é narrada; o pedido continua de pé.",
+        "d": "O último verso é justamente uma pergunta dirigida a Deus."
       },
       "hint": "Veja como o último versículo termina.",
       "learningObjective": "Escolher a interpretação que o fim do livro sustenta.",
@@ -1050,11 +1050,11 @@
       "options": [
         {
           "id": "a",
-          "text": "para sempre"
+          "text": "em silêncio"
         },
         {
           "id": "b",
-          "text": "em silêncio"
+          "text": "para sempre"
         },
         {
           "id": "c",
@@ -1066,8 +1066,8 @@
       "evidenceSpan": "nos rejeitarias totalmente",
       "feedbackCorrect": "O temor é de rejeição total; mesmo assim, a pergunta é feita a Deus.",
       "feedbackWrong": {
-        "a": "Para sempre aparece em outra pergunta; aqui o alcance é total.",
-        "b": "Silêncio não é citado no fim; o temor é de rejeição total."
+        "a": "Silêncio não é citado no fim; o temor é de rejeição total.",
+        "b": "Para sempre aparece em outra pergunta; aqui o alcance é total."
       },
       "hint": "Veja o alcance temido da rejeição.",
       "learningObjective": "Lembrar o temor que encerra o livro.",
@@ -1098,24 +1098,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus proíbe qualquer lágrima"
+          "text": "Lágrimas de noite e de dia"
         },
         {
           "id": "b",
-          "text": "Lágrimas só no passado distante"
+          "text": "Deus proíbe qualquer lágrima"
         },
         {
           "id": "c",
-          "text": "Lágrimas de noite e de dia"
+          "text": "Lágrimas só no passado distante"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "derrama, como água, teu coração",
       "feedbackCorrect": "Nos dois textos, as lágrimas correm de noite e de dia pelo povo ferido.",
       "feedbackWrong": {
-        "a": "Deus recebe o coração derramado; não proíbe o choro.",
-        "b": "As lágrimas são presentes e contínuas, não só passado."
+        "b": "Deus recebe o coração derramado; não proíbe o choro.",
+        "c": "As lágrimas são presentes e contínuas, não só passado."
       },
       "hint": "Compare o tempo das lágrimas.",
       "learningObjective": "Ligar o clamor de Lamentações ao pranto de Jeremias.",
@@ -1161,24 +1161,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estão tristes"
-        },
-        {
-          "id": "b",
           "text": "estão devastadas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "em amargura"
+        },
+        {
+          "id": "c",
+          "text": "estão tristes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas moças estão tristes",
       "feedbackCorrect": "As moças estão tristes e Sião em amargura: o luto alcança todos.",
       "feedbackWrong": {
-        "b": "Devastadas estão as portas; as moças estão tristes.",
-        "c": "Amargura descreve a própria cidade no fim do versículo."
+        "a": "Devastadas estão as portas; as moças estão tristes.",
+        "b": "Amargura descreve a própria cidade no fim do versículo."
       },
       "hint": "Procure as moças no versículo.",
       "learningObjective": "Sustentar com o texto o alcance do luto.",

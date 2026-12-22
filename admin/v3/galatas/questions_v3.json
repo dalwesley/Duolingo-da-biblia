@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "daquele"
+        "text": "outro evangelho"
       },
       {
         "id": "b",
-        "text": "outro evangelho"
+        "text": "daquele"
       },
       {
         "id": "c",
         "text": "graça de Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "daquele que os chamou na graça de Cristo",
     "feedbackCorrect": "Eles se afastaram daquele que os chamou, o próprio Deus em Cristo.",
     "feedbackWrong": {
-      "b": "O outro evangelho é para onde foram, não de quem saíram.",
+      "a": "O outro evangelho é para onde foram, não de quem saíram.",
       "c": "A graça de Cristo é o meio do chamado, não quem eles deixaram."
     },
     "hint": "Procure quem chamou os gálatas.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Anunciando o mesmo evangelho de Cristo"
+        "text": "Perturbando a igreja e torcendo o evangelho"
       },
       {
         "id": "b",
@@ -97,21 +97,21 @@
       },
       {
         "id": "c",
-        "text": "Perturbando a igreja e torcendo o evangelho"
+        "text": "Confirmando o evangelho já recebido"
       },
       {
         "id": "d",
-        "text": "Confirmando o evangelho já recebido"
+        "text": "Anunciando o mesmo evangelho de Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "há alguns que vos perturbam e querem perverter o evangelho de Cristo",
     "feedbackCorrect": "Alguns perturbavam a igreja querendo torcer o evangelho de Cristo.",
     "feedbackWrong": {
-      "a": "A mensagem deles era diferente, não a mesma de Cristo.",
       "b": "O texto não fala de um pedido de retorno a Paulo.",
-      "d": "Eles não confirmavam o evangelho; queriam torcê-lo."
+      "c": "Eles não confirmavam o evangelho; queriam torcê-lo.",
+      "d": "A mensagem deles era diferente, não a mesma de Cristo."
     },
     "hint": "Veja o que essas pessoas queriam com o evangelho.",
     "learningObjective": "Observar a ação de quem perturbava os gálatas.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pecados"
+        "text": "pedidos"
       },
       {
         "id": "b",
-        "text": "pedidos"
+        "text": "pecados"
       },
       {
         "id": "c",
         "text": "presentes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se entregou a si mesmo pelos nossos pecados",
     "feedbackCorrect": "Cristo se entregou pelos nossos pecados, por vontade do Pai.",
     "feedbackWrong": {
-      "b": "Cristo não se entregou por pedidos, mas por pecados.",
+      "a": "Cristo não se entregou por pedidos, mas por pecados.",
       "c": "O texto fala de pecados, não de presentes oferecidos."
     },
     "hint": "Veja o motivo da entrega de Cristo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 1:4 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 1:4 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 1:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
+    "prompt": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
+    "cue": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
     "verseRef": "Gálatas 1:4",
     "passageText": "O qual se entregou a si mesmo pelos nossos pecados, para nos desarraigar deste mundo perverso, conforme a vontade de Deus, nosso Pai.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "O qual se entregou a si mesmo pelos nossos pecados, para nos desarraigar deste mundo perverso, conforme a vontade de Deus, nosso Pai."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Cristo se entregou para nos libertar deste mundo perverso."
+      "ref": "Romanos 8:32",
+      "text": "Aquele que nem mesmo a seu próprio Filho poupou, mas o entregou por todos nós, não nos dará também, graciosamente, com ele, todas as coisas?"
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus abandona o mundo mau"
+        "text": "Pecados: os pecados aparecem só em Gálatas 1:4"
       },
       {
         "id": "b",
-        "text": "Cristo se entrega por nós"
+        "text": "Mundo: o mundo perverso aparece só em Gálatas 1:4"
       },
       {
         "id": "c",
-        "text": "Salvação depende do nosso esforço"
+        "text": "Entregou: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "se entregou a si mesmo pelos nossos pecados",
-    "feedbackCorrect": "Cristo se entregou por nós para nos tirar deste mundo perverso.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "se entregou a si mesmo",
+    "feedbackCorrect": "Entregou aparece nos dois versos: Cristo se entregou, e Deus entregou o Filho por nós.",
     "feedbackWrong": {
-      "a": "Deus não abandona; ele envia Cristo que se entrega.",
-      "c": "Quem age é Cristo, que se entrega; não o nosso esforço."
+      "a": "Pecados está só em Gálatas 1:4. Procure a palavra que está nos dois versos.",
+      "b": "Mundo está só em Gálatas 1:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem se entrega no versículo.",
-    "learningObjective": "Ligar Gálatas 1:4 à entrega de Cristo por nós.",
+    "hint": "Veja quem foi entregue por nós.",
+    "learningObjective": "Ligar a entrega de Cristo pelos nossos pecados à entrega do Filho em Romanos.",
     "evidence": [
-      "Gálatas 1:4"
-    ]
+      "Gálatas 1:4",
+      "Romanos 8:32"
+    ],
+    "link": {
+      "a": [
+        "entregou",
+        "pecados",
+        "mundo perverso"
+      ],
+      "b": [
+        "entregou",
+        "Filho",
+        "todas as coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Cristo se entregou, e Romanos diz que Deus entregou o Filho por todos nós."
+    }
   },
   {
     "id": "galatas-cam-gl-01-outro-evangelho-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alguns"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "outro"
+        "text": "alguns"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "outro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que não é outro, mas há alguns",
     "feedbackCorrect": "Não existe outro evangelho; o que existe são pessoas que perturbam.",
     "feedbackWrong": {
-      "a": "Esses são os que perturbam; a virada vem logo antes deles.",
-      "b": "Outro é o que o evangelho falso parece ser, não a correção."
+      "b": "Esses são os que perturbam; a virada vem logo antes deles.",
+      "c": "Outro é o que o evangelho falso parece ser, não a correção."
     },
     "hint": "Procure a palavra que muda o rumo da frase.",
     "learningObjective": "Reconhecer a correção que Paulo faz em 1:7.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele depende da aprovação dos líderes"
+        "text": "Ele evita conflito para manter amigos"
       },
       {
         "id": "b",
-        "text": "Ele prega para agradar a Deus, não a pessoas"
-      },
-      {
-        "id": "c",
         "text": "Ele ajusta a mensagem para ser aceito"
       },
       {
+        "id": "c",
+        "text": "Ele depende da aprovação dos líderes"
+      },
+      {
         "id": "d",
-        "text": "Ele evita conflito para manter amigos"
+        "text": "Ele prega para agradar a Deus, não a pessoas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não seria servo de Cristo",
     "feedbackCorrect": "Paulo busca a aprovação de Deus; agradar a homens o desqualificaria.",
     "feedbackWrong": {
-      "a": "A aprovação que ele busca é a de Deus, não a de líderes.",
-      "c": "Ajustar a mensagem para agradar é o contrário do que ele diz.",
-      "d": "Paulo não foge do conflito ao defender o evangelho."
+      "a": "Paulo não foge do conflito ao defender o evangelho.",
+      "b": "Ajustar a mensagem para agradar é o contrário do que ele diz.",
+      "c": "A aprovação que ele busca é a de Deus, não a de líderes."
     },
     "hint": "Veja de quem Paulo busca aprovação.",
     "learningObjective": "Compreender a motivação de Paulo ao pregar.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "servo"
-      },
-      {
-        "id": "b",
         "text": "amigo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "líder"
+      },
+      {
+        "id": "c",
+        "text": "servo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não seria servo de Cristo",
     "feedbackCorrect": "Agradar a homens e servir a Cristo não cabem juntos para Paulo.",
     "feedbackWrong": {
-      "b": "O contraste de Paulo é com servir a Cristo, não com amizade.",
-      "c": "Paulo não fala de cargo, mas de servir a Cristo."
+      "a": "O contraste de Paulo é com servir a Cristo, não com amizade.",
+      "b": "Paulo não fala de cargo, mas de servir a Cristo."
     },
     "hint": "Veja o fim da segunda pergunta do versículo.",
     "learningObjective": "Compreender o contraste entre agradar a homens e servir a Cristo.",
@@ -480,23 +498,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Anjos trouxeram um novo evangelho"
+        "text": "O evangelho não é invenção humana"
       },
       {
         "id": "b",
-        "text": "O evangelho não é invenção humana"
+        "text": "Anjos trouxeram um novo evangelho"
       },
       {
         "id": "c",
         "text": "Paulo criou a própria mensagem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não é de origem humana",
     "feedbackCorrect": "Paulo entregou o que recebeu: o evangelho não nasceu dele.",
     "feedbackWrong": {
-      "a": "Nenhum dos textos fala de anjos trazendo evangelho novo.",
+      "b": "Nenhum dos textos fala de anjos trazendo evangelho novo.",
       "c": "Paulo diz o contrário: o evangelho não é de origem humana."
     },
     "hint": "Compare a origem do evangelho nos dois textos.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Gálatas 1:11",
       "1 Coríntios 15:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "origem humana",
+        "anunciei",
+        "irmãos"
+      ],
+      "b": [
+        "recebi",
+        "por nossos pecados",
+        "Escrituras"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo não inventou o evangelho: ele recebeu a mensagem e a transmitiu aos coríntios."
+    }
   },
   {
     "id": "galatas-pro-gl-01-outro-evangelho-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "irmãos"
+        "text": "origem humana"
       },
       {
         "id": "b",
@@ -564,16 +599,16 @@
       },
       {
         "id": "c",
-        "text": "origem humana"
+        "text": "irmãos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não é de origem humana",
     "feedbackCorrect": "O evangelho de Paulo não nasceu de gente: ele o recebeu de Deus.",
     "feedbackWrong": {
-      "a": "Irmãos são os leitores da carta, não a origem do evangelho.",
-      "b": "Evangelho é a mensagem; a origem dela vem no fim do verso."
+      "b": "Evangelho é a mensagem; a origem dela vem no fim do verso.",
+      "c": "Irmãos são os leitores da carta, não a origem do evangelho."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar com o texto a origem do evangelho de Paulo.",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deve ser rejeitada mesmo vindo de um anjo"
+        "text": "Deve ser somada ao evangelho de Cristo"
       },
       {
         "id": "b",
@@ -604,21 +639,21 @@
       },
       {
         "id": "c",
-        "text": "Deve ser somada ao evangelho de Cristo"
+        "text": "Deve ser aceita se vier com sinais"
       },
       {
         "id": "d",
-        "text": "Deve ser aceita se vier com sinais"
+        "text": "Deve ser rejeitada mesmo vindo de um anjo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "seja anátema",
     "feedbackCorrect": "A medida é o evangelho já recebido, não quem traz a novidade.",
     "feedbackWrong": {
+      "a": "Somar outra mensagem é justamente perverter o evangelho.",
       "b": "Paulo inclui até a si mesmo e a um anjo na hipótese.",
-      "c": "Somar outra mensagem é justamente perverter o evangelho.",
-      "d": "Nem sinais nem origem impressionante validam a mensagem."
+      "c": "Nem sinais nem origem impressionante validam a mensagem."
     },
     "hint": "Veja quem Paulo inclui na hipótese do versículo.",
     "learningObjective": "Escolher a leitura que Gálatas 1:8 sustenta.",
@@ -687,24 +722,24 @@
     "options": [
       {
         "id": "a",
-        "text": "anátema"
-      },
-      {
-        "id": "b",
         "text": "aprovado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "abençoado"
+      },
+      {
+        "id": "c",
+        "text": "anátema"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seja anátema",
     "feedbackCorrect": "A palavra é forte de propósito: a mensagem diferente é rejeitada.",
     "feedbackWrong": {
-      "b": "Paulo não aprova; ele rejeita a mensagem diferente.",
-      "c": "Não há bênção para quem torce o evangelho de Cristo."
+      "a": "Paulo não aprova; ele rejeita a mensagem diferente.",
+      "b": "Não há bênção para quem torce o evangelho de Cristo."
     },
     "hint": "Veja o que Paulo declara sobre quem prega outra mensagem.",
     "learningObjective": "Lembrar o termo que mostra a rejeição da mensagem diferente.",
@@ -739,27 +774,45 @@
       },
       {
         "id": "b",
-        "text": "O pecado não afasta de Deus"
+        "text": "Cristo morreu em nosso lugar"
       },
       {
         "id": "c",
-        "text": "Cristo morreu em nosso lugar"
+        "text": "O pecado não afasta de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se entregou a si mesmo pelos nossos pecados",
     "feedbackCorrect": "Nos dois textos, Cristo se entrega por pecadores, por amor.",
     "feedbackWrong": {
       "a": "Cristo age primeiro, enquanto ainda éramos pecadores.",
-      "b": "É justamente pelo pecado que Cristo se entrega por nós."
+      "c": "É justamente pelo pecado que Cristo se entrega por nós."
     },
     "hint": "Compare o que Cristo faz pelos pecadores.",
     "learningObjective": "Ligar a entrega de Cristo em Gálatas e Romanos.",
     "evidence": [
       "Gálatas 1:4",
       "Romanos 5:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se entregou",
+        "desarraigar",
+        "nosso Pai"
+      ],
+      "b": [
+        "morrido por nós",
+        "demonstra",
+        "ainda pecadores"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Entregar-se por nós é o amor de Cristo, que morreu por nós, diz Romanos.",
+      "ask": true
+    }
   },
   {
     "id": "galatas-sem-gl-02-fe-01",
@@ -815,20 +868,20 @@
       },
       {
         "id": "b",
-        "text": "Escritura"
+        "text": "Abraão"
       },
       {
         "id": "c",
-        "text": "Abraão"
+        "text": "Escritura"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "proclamou primeiro o evangelho a Abraão",
     "feedbackCorrect": "Antes de tudo, o evangelho foi anunciado ao próprio Abraão.",
     "feedbackWrong": {
       "a": "Os gentios são os alcançados depois, pela promessa.",
-      "b": "A Escritura é quem proclama; o anúncio é feito a outra pessoa."
+      "c": "A Escritura é quem proclama; o anúncio é feito a outra pessoa."
     },
     "hint": "Procure o nome próprio perto do fim.",
     "learningObjective": "Identificar Abraão como primeiro ouvinte da promessa.",
@@ -851,7 +904,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Por pertencer ao povo de Abraão"
+        "text": "Por seus próprios méritos"
       },
       {
         "id": "b",
@@ -859,11 +912,11 @@
       },
       {
         "id": "c",
-        "text": "Por seus próprios méritos"
+        "text": "Pela observância completa da lei"
       },
       {
         "id": "d",
-        "text": "Pela observância completa da lei"
+        "text": "Por pertencer ao povo de Abraão"
       }
     ],
     "correctOptionId": "b",
@@ -871,9 +924,9 @@
     "evidenceSpan": "o justo viverá pela fé",
     "feedbackCorrect": "A frase resume a cena: o justo viverá pela fé.",
     "feedbackWrong": {
-      "a": "O que conta é a fé, como a de Abraão, e não só o sangue.",
-      "c": "Mérito próprio é depender de obras, caminho que Paulo descarta.",
-      "d": "O próprio versículo diz que pela lei ninguém é justificado."
+      "a": "Mérito próprio é depender de obras, caminho que Paulo descarta.",
+      "c": "O próprio versículo diz que pela lei ninguém é justificado.",
+      "d": "O que conta é a fé, como a de Abraão, e não só o sangue."
     },
     "hint": "Veja a frase citada no fim do versículo.",
     "learningObjective": "Observar como o justo vive segundo Gálatas 3:11.",
@@ -941,7 +994,7 @@
     "options": [
       {
         "id": "a",
-        "text": "velho"
+        "text": "rico"
       },
       {
         "id": "b",
@@ -949,7 +1002,7 @@
       },
       {
         "id": "c",
-        "text": "rico"
+        "text": "velho"
       }
     ],
     "correctOptionId": "b",
@@ -957,8 +1010,8 @@
     "evidenceSpan": "são abençoados com o crente Abraão",
     "feedbackCorrect": "Abraão é o crente: ele recebeu a promessa crendo em Deus.",
     "feedbackWrong": {
-      "a": "O texto não destaca idade, mas que Abraão creu.",
-      "c": "O texto não destaca riqueza, mas a fé de Abraão."
+      "a": "O texto não destaca riqueza, mas a fé de Abraão.",
+      "c": "O texto não destaca idade, mas que Abraão creu."
     },
     "hint": "Veja o adjetivo antes do nome dele.",
     "learningObjective": "Lembrar como o texto chama Abraão.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 3:9 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 3:9 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 3:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
+    "prompt": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
+    "cue": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
     "verseRef": "Gálatas 3:9",
     "passageText": "Assim, os que são da fé são abençoados com o crente Abraão.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Assim, os que são da fé são abençoados com o crente Abraão."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quem crê é abençoado junto com Abraão, que creu."
+      "ref": "Gênesis 18:18",
+      "text": "Visto que Abraão certamente se tornará uma grande e poderosa nação, e através dele serão benditas todas as nações da terra."
     },
     "options": [
       {
         "id": "a",
-        "text": "A bênção vem pelas obras"
+        "text": "Abraão: o mesmo nome nos dois versos"
       },
       {
         "id": "b",
-        "text": "A bênção vem pelo sangue"
+        "text": "Fé: aparece só em Gálatas 3:9"
       },
       {
         "id": "c",
-        "text": "A bênção vem pela fé"
+        "text": "Poderosa: aparece só em Gênesis 18:18"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "os que são da fé são abençoados",
-    "feedbackCorrect": "A ligação com Abraão é pela fé, como ele mesmo creu.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "com o crente Abraão",
+    "feedbackCorrect": "Abraão aparece nos dois versos: a bênção de Abraão alcança as nações.",
     "feedbackWrong": {
-      "a": "Depender das obras da lei é o caminho oposto ao da fé.",
-      "b": "Paulo não limita a bênção aos descendentes de sangue."
+      "b": "Fé está só em Gálatas 3:9. Procure o nome que está nos dois versos.",
+      "c": "Poderosa está só em Gênesis 18:18. Procure o nome que está nos dois versos."
     },
-    "hint": "Veja o que os abençoados têm em comum com Abraão.",
-    "learningObjective": "Ligar Gálatas 3:9 à bênção recebida pela fé.",
+    "hint": "Veja de quem vem a bênção.",
+    "learningObjective": "Ligar a bênção pela fé ao nome de Abraão na promessa.",
     "evidence": [
-      "Gálatas 3:9"
-    ]
+      "Gálatas 3:9",
+      "Gênesis 18:18"
+    ],
+    "link": {
+      "a": [
+        "fé",
+        "abençoados",
+        "Abraão"
+      ],
+      "b": [
+        "Abraão",
+        "poderosa",
+        "terra"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "A bênção de Abraão alcança as nações: quem crê recebe a promessa feita a Abraão."
+    }
   },
   {
     "id": "galatas-cam-gl-02-fe-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "preceitos"
-      },
-      {
-        "id": "b",
         "text": "fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ao contrário"
+      },
+      {
+        "id": "c",
+        "text": "preceitos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A lei não se fundamenta na fé; ao contrário",
     "feedbackCorrect": "A expressão vira o argumento: lei e fé não têm o mesmo fundamento.",
     "feedbackWrong": {
-      "a": "Preceitos descrevem a lei; a virada vem antes deles.",
-      "b": "Fé é um dos lados do contraste, não a marca da virada."
+      "a": "Fé é um dos lados do contraste, não a marca da virada.",
+      "c": "Preceitos descrevem a lei; a virada vem antes deles."
     },
     "hint": "Procure depois do ponto e vírgula.",
     "learningObjective": "Reconhecer a marca de contraste em 3:12.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cumprir parte da lei já justifica a pessoa"
-      },
-      {
-        "id": "b",
         "text": "Deus justifica por lei e fé somadas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A lei justifica quem tenta com sinceridade"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Depender da lei não justifica diante de Deus"
+      },
+      {
+        "id": "d",
+        "text": "Cumprir parte da lei já justifica a pessoa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pela lei, ninguém é justificado diante de Deus",
     "feedbackCorrect": "Paulo é direto: pela lei, ninguém é justificado diante de Deus.",
     "feedbackWrong": {
-      "a": "A exigência é permanecer em tudo; parte não basta no argumento.",
-      "b": "Paulo não soma os caminhos; ele os contrapõe em 3:12.",
-      "c": "Sinceridade não muda o veredito do texto sobre a lei."
+      "a": "Paulo não soma os caminhos; ele os contrapõe em 3:12.",
+      "b": "Sinceridade não muda o veredito do texto sobre a lei.",
+      "d": "A exigência é permanecer em tudo; parte não basta no argumento."
     },
     "hint": "Veja o veredito de Paulo em 3:11.",
     "learningObjective": "Relacionar lei e justificação em 3:10–11.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "merecêssemos"
+        "text": "comprássemos"
       },
       {
         "id": "b",
-        "text": "recebêssemos"
+        "text": "merecêssemos"
       },
       {
         "id": "c",
-        "text": "comprássemos"
+        "text": "recebêssemos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que recebêssemos, pela fé, o Espírito prometido",
     "feedbackCorrect": "O Espírito prometido é recebido pela fé, não comprado nem merecido.",
     "feedbackWrong": {
-      "a": "Merecer seria obra; o texto diz receber pela fé.",
-      "c": "Nada aqui é comprado; a promessa é recebida pela fé."
+      "a": "Nada aqui é comprado; a promessa é recebida pela fé.",
+      "b": "Merecer seria obra; o texto diz receber pela fé."
     },
     "hint": "Procure o verbo ligado ao Espírito no fim.",
     "learningObjective": "Compreender que o Espírito prometido é recebido pela fé.",
@@ -1242,7 +1313,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A lei traz vida plena"
+        "text": "A fé dispensa Deus"
       },
       {
         "id": "b",
@@ -1250,7 +1321,7 @@
       },
       {
         "id": "c",
-        "text": "A fé dispensa Deus"
+        "text": "A lei traz vida plena"
       }
     ],
     "correctOptionId": "b",
@@ -1258,15 +1329,32 @@
     "evidenceSpan": "o justo viverá pela fé",
     "feedbackCorrect": "Paulo cita Habacuque: a vida do justo é pela fé em Deus.",
     "feedbackWrong": {
-      "a": "A frase antiga fala de vida pela fé, não pela lei.",
-      "c": "Viver pela fé é confiar em Deus, não dispensá-lo."
+      "a": "Viver pela fé é confiar em Deus, não dispensá-lo.",
+      "c": "A frase antiga fala de vida pela fé, não pela lei."
     },
     "hint": "Compare a frase final dos dois textos.",
     "learningObjective": "Relacionar Gálatas 3:11 à sua fonte em Habacuque.",
     "evidence": [
       "Gálatas 3:11",
       "Habacuque 2:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ninguém é justificado",
+        "pela lei",
+        "diante de Deus"
+      ],
+      "b": [
+        "sua fé",
+        "alma",
+        "afastará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Pela lei ninguém é justificado; o justo vive pela fé, como diz Habacuque."
+    }
   },
   {
     "id": "galatas-pro-gl-02-fe-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "em nosso lugar"
+        "text": "madeiro"
       },
       {
         "id": "b",
-        "text": "maldição da lei"
+        "text": "em nosso lugar"
       },
       {
         "id": "c",
-        "text": "madeiro"
+        "text": "maldição da lei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tornando-se ele mesmo maldição em nosso lugar",
     "feedbackCorrect": "Ele se fez maldição no lugar de quem estava sob a maldição.",
     "feedbackWrong": {
-      "b": "Essa é a maldição da qual Cristo nos redimiu.",
-      "c": "O madeiro é o lugar da morte, não a troca por nós."
+      "a": "O madeiro é o lugar da morte, não a troca por nós.",
+      "c": "Essa é a maldição da qual Cristo nos redimiu."
     },
     "hint": "Procure a expressão que indica substituição.",
     "learningObjective": "Sustentar com o texto Cristo em nosso lugar.",
@@ -1358,29 +1446,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Precisam da lei antes de Cristo"
+        "text": "Recebem o Espírito por mérito próprio"
       },
       {
         "id": "b",
-        "text": "Ficam fora da promessa de Abraão"
-      },
-      {
-        "id": "c",
         "text": "Recebem a bênção em Cristo pela fé"
       },
       {
+        "id": "c",
+        "text": "Ficam fora da promessa de Abraão"
+      },
+      {
         "id": "d",
-        "text": "Recebem o Espírito por mérito próprio"
+        "text": "Precisam da lei antes de Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "recebêssemos, pela fé, o Espírito prometido",
     "feedbackCorrect": "A bênção chega aos gentios em Cristo e é recebida pela fé.",
     "feedbackWrong": {
-      "a": "A bênção chega em Cristo, sem passar antes pela lei.",
-      "b": "Paulo diz o contrário: a bênção chega também aos gentios.",
-      "d": "O Espírito é prometido e recebido pela fé, não por mérito."
+      "a": "O Espírito é prometido e recebido pela fé, não por mérito.",
+      "c": "Paulo diz o contrário: a bênção chega também aos gentios.",
+      "d": "A bênção chega em Cristo, sem passar antes pela lei."
     },
     "hint": "Veja o destino da bênção no versículo.",
     "learningObjective": "Escolher a leitura que 3:14 sustenta sobre os gentios.",
@@ -1450,7 +1538,7 @@
     "options": [
       {
         "id": "a",
-        "text": "justificado"
+        "text": "condenado"
       },
       {
         "id": "b",
@@ -1458,16 +1546,16 @@
       },
       {
         "id": "c",
-        "text": "condenado"
+        "text": "justificado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pela lei, ninguém é justificado diante de Deus",
     "feedbackCorrect": "O termo resume a cena: aceito por Deus, mas nunca pela lei.",
     "feedbackWrong": {
-      "b": "Deus não ignora; ele declara quem é justo, e não é pela lei.",
-      "c": "O versículo fala de não ser aceito pela lei, com outro termo."
+      "a": "O versículo fala de não ser aceito pela lei, com outro termo.",
+      "b": "Deus não ignora; ele declara quem é justo, e não é pela lei."
     },
     "hint": "Procure o termo central do versículo.",
     "learningObjective": "Lembrar o termo central da justificação pela fé.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Abraão creu e foi abençoado"
+        "text": "Abraão foi aceito pelas obras"
       },
       {
         "id": "b",
-        "text": "A promessa é só dos descendentes"
+        "text": "Abraão creu e foi aceito"
       },
       {
         "id": "c",
-        "text": "Abraão foi aceito pelas obras"
+        "text": "A promessa é só dos descendentes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "proclamou primeiro o evangelho a Abraão",
     "feedbackCorrect": "Nos dois textos, Abraão é o homem que creu e foi aceito.",
     "feedbackWrong": {
-      "b": "A promessa em Abraão alcança todos os povos, diz Gálatas.",
-      "c": "Romanos diz que ele creu, e isso lhe foi contado como justiça."
+      "a": "Romanos diz que ele creu, e isso lhe foi contado como justiça.",
+      "c": "A promessa em Abraão alcança todos os povos, diz Gálatas."
     },
     "hint": "Veja o que Abraão fez diante de Deus.",
     "learningObjective": "Ligar Abraão crente em Gálatas e Romanos.",
     "evidence": [
       "Gálatas 3:8",
       "Romanos 4:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "justificaria",
+        "gentios",
+        "todos os povos"
+      ],
+      "b": [
+        "foi imputado",
+        "Escritura",
+        "o que diz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus justificaria pela fé; Romanos mostra Abraão que creu e teve isso imputado como justiça.",
+      "ask": true
+    }
   },
   {
     "id": "galatas-sem-gl-03-espirito-01",
@@ -1574,7 +1680,7 @@
     "options": [
       {
         "id": "a",
-        "text": "alegria"
+        "text": "paz"
       },
       {
         "id": "b",
@@ -1582,7 +1688,7 @@
       },
       {
         "id": "c",
-        "text": "paz"
+        "text": "alegria"
       }
     ],
     "correctOptionId": "b",
@@ -1590,8 +1696,8 @@
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "A lista do fruto começa pelo amor, marca de quem serve.",
     "feedbackWrong": {
-      "a": "Alegria vem logo depois, na mesma lista do fruto.",
-      "c": "Paz é o terceiro item citado por Paulo."
+      "a": "Paz é o terceiro item citado por Paulo.",
+      "c": "Alegria vem logo depois, na mesma lista do fruto."
     },
     "hint": "Veja a primeira palavra da lista do fruto.",
     "learningObjective": "Identificar o primeiro fruto citado.",
@@ -1614,7 +1720,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fruto da liberdade"
+        "text": "Fruto do Espírito"
       },
       {
         "id": "b",
@@ -1622,21 +1728,21 @@
       },
       {
         "id": "c",
-        "text": "Fruto do Espírito"
+        "text": "Obras da carne"
       },
       {
         "id": "d",
-        "text": "Obras da carne"
+        "text": "Fruto da liberdade"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as obras da carne são manifestas",
     "feedbackCorrect": "Paulo chama essa lista de obras da carne, não de fruto.",
     "feedbackWrong": {
-      "a": "Liberdade em Cristo não produz obras da carne.",
+      "a": "Fruto do Espírito é a outra lista, a de Gálatas 5:22.",
       "b": "O texto não chama essa lista de dons para a igreja.",
-      "c": "Fruto do Espírito é a outra lista, a de Gálatas 5:22."
+      "d": "Liberdade em Cristo não produz obras da carne."
     },
     "hint": "Veja o nome que Paulo dá à lista.",
     "learningObjective": "Observar o nome da lista de Gálatas 5:19.",
@@ -1736,9 +1842,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gálatas 5:22 comunica que se liga a este contexto?",
-    "prompt": "O que Gálatas 5:22 comunica que se liga a este contexto?",
-    "cue": "O que Gálatas 5:22 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gálatas 5:22 a Mateus 7:17?",
+    "prompt": "Que palavra liga Gálatas 5:22 a Mateus 7:17?",
+    "cue": "Que palavra liga Gálatas 5:22 a Mateus 7:17?",
     "verseRef": "Gálatas 5:22",
     "passageText": "Mas o fruto do Espírito é amor, alegria, paz, longanimidade, benignidade, bondade, fidelidade, mansidão e autocontrole.",
     "passageA": {
@@ -1746,36 +1852,54 @@
       "text": "Mas o fruto do Espírito é amor, alegria, paz, longanimidade, benignidade, bondade, fidelidade, mansidão e autocontrole."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Espírito produz uma vida marcada por amor e domínio próprio."
+      "ref": "Mateus 7:17",
+      "text": "Assim, toda árvore boa produz bons frutos, porém uma árvore má produz frutos maus."
     },
     "options": [
       {
         "id": "a",
-        "text": "A lei produz o fruto"
+        "text": "Espírito: o Espírito aparece só em Gálatas 5:22"
       },
       {
         "id": "b",
-        "text": "A carne produz liberdade"
+        "text": "Amor: o amor aparece só em Gálatas 5:22"
       },
       {
         "id": "c",
-        "text": "O Espírito gera novo caráter"
+        "text": "Fruto: a mesma raiz nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "o fruto do Espírito é amor",
-    "feedbackCorrect": "O fruto mostra um caráter novo gerado pelo Espírito.",
+    "evidenceSpan": "o fruto do Espírito",
+    "feedbackCorrect": "Fruto aparece nos dois versos: a árvore boa produz bons frutos, e o Espírito produz o seu fruto.",
     "feedbackWrong": {
-      "a": "O fruto é do Espírito, não uma produção da lei.",
-      "b": "A carne produz obras contra Deus, não liberdade verdadeira."
+      "a": "Espírito está só em Gálatas 5:22. Procure a palavra que está nos dois versos.",
+      "b": "Amor está só em Gálatas 5:22. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de quem é o fruto no versículo.",
-    "learningObjective": "Ligar o fruto ao novo caráter gerado pelo Espírito.",
+    "hint": "Veja o que a árvore boa produz.",
+    "learningObjective": "Ligar o fruto do Espírito ao fruto da árvore boa.",
     "evidence": [
-      "Gálatas 5:22"
-    ]
+      "Gálatas 5:22",
+      "Mateus 7:17"
+    ],
+    "link": {
+      "a": [
+        "fruto",
+        "amor, alegria",
+        "autocontrole"
+      ],
+      "b": [
+        "frutos",
+        "árvore boa",
+        "produz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A árvore boa dá bons frutos, e o fruto do Espírito é o sinal de uma vida nova."
+    }
   },
   {
     "id": "galatas-cam-gl-03-espirito-01",
@@ -1827,7 +1951,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fruto"
+        "text": "Mas"
       },
       {
         "id": "b",
@@ -1835,16 +1959,16 @@
       },
       {
         "id": "c",
-        "text": "Mas"
+        "text": "fruto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas o fruto do Espírito é",
     "feedbackCorrect": "A palavrinha abre a lista oposta: agora é o Espírito quem age.",
     "feedbackWrong": {
-      "a": "Fruto nomeia a nova lista, não a virada do texto.",
-      "b": "Amor é o primeiro item da lista, não a marca da virada."
+      "b": "Amor é o primeiro item da lista, não a marca da virada.",
+      "c": "Fruto nomeia a nova lista, não a virada do texto."
     },
     "hint": "Procure a conjunção que abre a lista oposta.",
     "learningObjective": "Reconhecer a marca de contraste em 5:22.",
@@ -1875,11 +1999,11 @@
       },
       {
         "id": "c",
-        "text": "Repete as obras da carne com outros nomes"
+        "text": "Encerra o assunto sem mudar de tema"
       },
       {
         "id": "d",
-        "text": "Encerra o assunto sem mudar de tema"
+        "text": "Repete as obras da carne com outros nomes"
       }
     ],
     "correctOptionId": "b",
@@ -1888,8 +2012,8 @@
     "feedbackCorrect": "Depois da carne, o contraste: o que o Espírito produz é o oposto.",
     "feedbackWrong": {
       "a": "Quem produz o fruto é o Espírito, não o esforço da carne.",
-      "c": "A lista nova não repete a antiga; ela a contrasta.",
-      "d": "O tema muda da carne para o Espírito que frutifica."
+      "c": "O tema muda da carne para o Espírito que frutifica.",
+      "d": "A lista nova não repete a antiga; ela a contrasta."
     },
     "hint": "Compare o nome das duas listas de Paulo.",
     "learningObjective": "Relacionar as duas listas de Gálatas 5.",
@@ -1961,20 +2085,20 @@
       },
       {
         "id": "b",
-        "text": "andemos"
+        "text": "corramos"
       },
       {
         "id": "c",
-        "text": "corramos"
+        "text": "andemos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "andemos também pelo Espírito",
     "feedbackCorrect": "Viver no Espírito pede uma caminhada diária guiada por ele.",
     "feedbackWrong": {
       "a": "Parar é o contrário da caminhada que Paulo pede.",
-      "c": "Paulo não fala de correr, mas de andar pelo Espírito."
+      "b": "Paulo não fala de correr, mas de andar pelo Espírito."
     },
     "hint": "Veja o verbo depois de vivemos.",
     "learningObjective": "Compreender que viver no Espírito muda a caminhada.",
@@ -2009,11 +2133,11 @@
       },
       {
         "id": "b",
-        "text": "A carne deve ser seguida"
+        "text": "O corpo não importa para Deus"
       },
       {
         "id": "c",
-        "text": "O corpo não importa para Deus"
+        "text": "A carne deve ser seguida"
       }
     ],
     "correctOptionId": "a",
@@ -2021,15 +2145,32 @@
     "evidenceSpan": "crucificaram a carne",
     "feedbackCorrect": "Nos dois textos, a vida no Espírito vence os feitos da carne.",
     "feedbackWrong": {
-      "b": "Seguir a carne é o caminho que Paulo manda deixar.",
-      "c": "Paulo leva o corpo a sério: ele deve viver pelo Espírito."
+      "b": "Paulo leva o corpo a sério: ele deve viver pelo Espírito.",
+      "c": "Seguir a carne é o caminho que Paulo manda deixar."
     },
     "hint": "Compare o destino da carne nos dois textos.",
     "learningObjective": "Relacionar a vitória sobre a carne em Paulo.",
     "evidence": [
       "Gálatas 5:24",
       "Romanos 8:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "crucificaram a carne",
+        "paixões",
+        "Cristo Jesus"
+      ],
+      "b": [
+        "mortificardes",
+        "morrereis",
+        "vivereis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem pertence a Cristo crucifica a carne; Romanos manda mortificar as obras do corpo."
+    }
   },
   {
     "id": "galatas-pro-gl-03-espirito-01",
@@ -2081,24 +2222,24 @@
     "options": [
       {
         "id": "a",
-        "text": "uns aos outros"
+        "text": "inveja"
       },
       {
         "id": "b",
-        "text": "vaidade"
+        "text": "uns aos outros"
       },
       {
         "id": "c",
-        "text": "inveja"
+        "text": "vaidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não nos deixemos dominar pela vaidade",
     "feedbackCorrect": "A vaidade provoca e gera inveja; não combina com o Espírito.",
     "feedbackWrong": {
-      "a": "Essa expressão mostra as pessoas afetadas, não o domínio.",
-      "c": "A inveja é fruto da vaidade, não o domínio citado primeiro."
+      "a": "A inveja é fruto da vaidade, não o domínio citado primeiro.",
+      "b": "Essa expressão mostra as pessoas afetadas, não o domínio."
     },
     "hint": "Veja o começo do último versículo.",
     "learningObjective": "Sustentar com o texto a rejeição da vaidade.",
@@ -2121,7 +2262,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela libera a carne para fazer o que quer"
+        "text": "Ela torna desnecessário amar o próximo"
       },
       {
         "id": "b",
@@ -2133,7 +2274,7 @@
       },
       {
         "id": "d",
-        "text": "Ela torna desnecessário amar o próximo"
+        "text": "Ela libera a carne para fazer o que quer"
       }
     ],
     "correctOptionId": "c",
@@ -2141,9 +2282,9 @@
     "evidenceSpan": "Mas o fruto do Espírito é amor",
     "feedbackCorrect": "Liberdade de verdade frutifica em amor, não em licença da carne.",
     "feedbackWrong": {
-      "a": "Essa é a leitura da carne, que Paulo opõe ao fruto.",
+      "a": "O fruto começa justamente pelo amor ao próximo.",
       "b": "O fruto é obra do Espírito, não pagamento por listas.",
-      "d": "O fruto começa justamente pelo amor ao próximo."
+      "d": "Essa é a leitura da carne, que Paulo opõe ao fruto."
     },
     "hint": "Veja o que a liberdade produz na lista do fruto.",
     "learningObjective": "Escolher a leitura da liberdade que o texto sustenta.",
@@ -2212,24 +2353,24 @@
     "options": [
       {
         "id": "a",
-        "text": "autocontrole"
-      },
-      {
-        "id": "b",
         "text": "orgulho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "descontrole"
+      },
+      {
+        "id": "c",
+        "text": "autocontrole"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mansidão e autocontrole",
     "feedbackCorrect": "A lista fecha com domínio próprio, marca da liberdade guiada.",
     "feedbackWrong": {
-      "b": "Orgulho combina com vaidade, não com o fruto do Espírito.",
-      "c": "Descontrole é o oposto do fruto que fecha a lista."
+      "a": "Orgulho combina com vaidade, não com o fruto do Espírito.",
+      "b": "Descontrole é o oposto do fruto que fecha a lista."
     },
     "hint": "Veja a última palavra da lista.",
     "learningObjective": "Lembrar o termo que fecha a lista do fruto.",
@@ -2260,23 +2401,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Galhos vivem longe da videira"
+        "text": "Fruto vem de vida em Cristo"
       },
       {
         "id": "b",
-        "text": "Fruto vem de vida em Cristo"
+        "text": "Galhos vivem longe da videira"
       },
       {
         "id": "c",
         "text": "Fruto nasce do esforço isolado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "Fruto não é esforço isolado: vem de permanecer em Cristo.",
     "feedbackWrong": {
-      "a": "Longe da videira não há fruto, ensina João 15:5.",
+      "b": "Longe da videira não há fruto, ensina João 15:5.",
       "c": "Jesus diz que sem ele o galho nada pode fazer."
     },
     "hint": "Veja de onde vem o fruto em João 15:5.",
@@ -2284,7 +2425,25 @@
     "evidence": [
       "Gálatas 5:22",
       "João 15:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Espírito",
+        "amor, alegria",
+        "autocontrole"
+      ],
+      "b": [
+        "permanece em mim",
+        "sem mim",
+        "videira"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O fruto do Espírito vem de permanecer em Cristo, a videira, que dá muito fruto.",
+      "ask": true
+    }
   },
   {
     "id": "galatas-sem-gl-04-desafio-01",
@@ -2340,20 +2499,20 @@
       },
       {
         "id": "b",
-        "text": "Abraão"
+        "text": "os que são"
       },
       {
         "id": "c",
-        "text": "os que são"
+        "text": "Abraão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "são abençoados com o crente Abraão",
     "feedbackCorrect": "Quem é da fé é abençoado junto com o crente Abraão.",
     "feedbackWrong": {
       "a": "Fé é o caminho da bênção, não a pessoa junto de quem somos abençoados.",
-      "c": "Essa expressão são os próprios abençoados, não a companhia deles."
+      "b": "Essa expressão são os próprios abençoados, não a companhia deles."
     },
     "hint": "Procure o nome próprio no fim do versículo.",
     "learningObjective": "Revisar a bênção com Abraão pela fé.",
@@ -2376,29 +2535,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ira"
+        "text": "Inveja"
       },
       {
         "id": "b",
-        "text": "Amor"
-      },
-      {
-        "id": "c",
         "text": "Vaidade"
       },
       {
+        "id": "c",
+        "text": "Ira"
+      },
+      {
         "id": "d",
-        "text": "Inveja"
+        "text": "Amor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o fruto do Espírito é amor",
     "feedbackCorrect": "A lista do fruto começa pelo amor, e não pelas obras da carne.",
     "feedbackWrong": {
-      "a": "Ira está na lista da carne, em Gálatas 5:20.",
-      "c": "Vaidade é o que Paulo manda deixar em Gálatas 5:26.",
-      "d": "Inveja aparece nas listas da carne e em 5:26."
+      "a": "Inveja aparece nas listas da carne e em 5:26.",
+      "b": "Vaidade é o que Paulo manda deixar em Gálatas 5:26.",
+      "c": "Ira está na lista da carne, em Gálatas 5:20."
     },
     "hint": "Veja o primeiro item da lista do Espírito.",
     "learningObjective": "Revisar o primeiro fruto citado.",
@@ -2518,25 +2677,42 @@
       },
       {
         "id": "b",
-        "text": "A promessa alcança os gentios"
+        "text": "A promessa fica restrita"
       },
       {
         "id": "c",
-        "text": "A promessa fica restrita"
+        "text": "A promessa alcança os gentios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a bênção de Abraão chegasse aos gentios",
     "feedbackCorrect": "A promessa feita a Abraão chega, em Cristo, também aos gentios.",
     "feedbackWrong": {
       "a": "A lei não substitui a promessa; ela é recebida pela fé.",
-      "c": "Paulo diz que a bênção chega aos gentios, não que fica restrita."
+      "b": "Paulo diz que a bênção chega aos gentios, não que fica restrita."
     },
     "hint": "Veja o destino da bênção no versículo.",
     "learningObjective": "Ligar a bênção de Abraão aos gentios.",
     "evidence": [
       "Gálatas 3:14"
+    ],
+    "pairs": [
+      {
+        "left": "Abraão",
+        "right": "Creu em Deus e foi imputado",
+        "ref": "Romanos 4:3"
+      },
+      {
+        "left": "Cristo",
+        "right": "Entregou-se pelos nossos pecados",
+        "ref": "Gálatas 1:4"
+      },
+      {
+        "left": "Espírito",
+        "right": "Produz amor e alegria",
+        "ref": "Gálatas 5:22"
+      }
     ]
   },
   {
@@ -2558,11 +2734,11 @@
       },
       {
         "id": "b",
-        "text": "impureza"
+        "text": "lascívia"
       },
       {
         "id": "c",
-        "text": "lascívia"
+        "text": "impureza"
       }
     ],
     "correctOptionId": "a",
@@ -2570,8 +2746,8 @@
     "evidenceSpan": "as obras da carne são manifestas: adultério",
     "feedbackCorrect": "A lista da carne abre com adultério, antes de impureza e lascívia.",
     "feedbackWrong": {
-      "b": "Impureza é o terceiro item citado na lista da carne.",
-      "c": "Lascívia fecha a lista deste versículo, não abre."
+      "b": "Lascívia fecha a lista deste versículo, não abre.",
+      "c": "Impureza é o terceiro item citado na lista da carne."
     },
     "hint": "Veja o item logo depois dos dois-pontos.",
     "learningObjective": "Revisar o começo da lista da carne.",
@@ -2673,24 +2849,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alguns"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "outro"
+        "text": "alguns"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "outro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que não é outro, mas há alguns",
     "feedbackCorrect": "Não existe outro evangelho; o que existe são pessoas que perturbam.",
     "feedbackWrong": {
-      "a": "Esses são os que perturbam; a virada vem logo antes deles.",
-      "b": "Outro é o que a mensagem falsa parece ser."
+      "b": "Esses são os que perturbam; a virada vem logo antes deles.",
+      "c": "Outro é o que a mensagem falsa parece ser."
     },
     "hint": "Procure a palavra que muda o rumo da frase.",
     "learningObjective": "Reconhecer a correção de Paulo em 1:7.",
@@ -2713,29 +2889,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Basta viver, sem mudar a caminhada"
+        "text": "Andar pelo Espírito é algo opcional"
       },
       {
         "id": "b",
-        "text": "A caminhada depende só da carne"
+        "text": "Basta viver, sem mudar a caminhada"
       },
       {
         "id": "c",
-        "text": "Quem vive pelo Espírito deve andar por ele"
+        "text": "A caminhada depende só da carne"
       },
       {
         "id": "d",
-        "text": "Andar pelo Espírito é algo opcional"
+        "text": "Quem vive pelo Espírito deve andar por ele"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "andemos também pelo Espírito",
     "feedbackCorrect": "Viver no Espírito e andar por ele andam juntos no texto.",
     "feedbackWrong": {
-      "a": "Paulo não separa vida no Espírito de caminhada diária.",
-      "b": "A caminhada pedida é pelo Espírito, não pela carne.",
-      "d": "O pedido de Paulo é direto, não uma opção secundária."
+      "a": "O pedido de Paulo é direto, não uma opção secundária.",
+      "b": "Paulo não separa vida no Espírito de caminhada diária.",
+      "c": "A caminhada pedida é pelo Espírito, não pela carne."
     },
     "hint": "Veja o pedido que segue o viver no Espírito.",
     "learningObjective": "Relacionar viver e andar pelo Espírito.",
@@ -2809,20 +2985,20 @@
       },
       {
         "id": "b",
-        "text": "justificado"
+        "text": "ignorado"
       },
       {
         "id": "c",
-        "text": "ignorado"
+        "text": "justificado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pela lei, ninguém é justificado diante de Deus",
     "feedbackCorrect": "Aceito diante de Deus pela fé, nunca pela lei: é o centro da carta.",
     "feedbackWrong": {
       "a": "O versículo nega outro termo: ninguém é aceito pela lei assim.",
-      "c": "Deus não ignora ninguém; ele justifica, mas não é pela lei."
+      "b": "Deus não ignora ninguém; ele justifica, mas não é pela lei."
     },
     "hint": "Procure o termo central do versículo.",
     "learningObjective": "Compreender o termo central de 3:11.",
@@ -2853,23 +3029,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo inventou a própria mensagem"
+        "text": "O evangelho não é invenção humana"
       },
       {
         "id": "b",
-        "text": "O evangelho não é invenção humana"
+        "text": "Paulo inventou a própria mensagem"
       },
       {
         "id": "c",
         "text": "Anjos trouxeram outro evangelho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não é de origem humana",
     "feedbackCorrect": "Paulo entregou o que recebeu: o evangelho não nasceu dele.",
     "feedbackWrong": {
-      "a": "Paulo afirma o contrário sobre a origem do evangelho.",
+      "b": "Paulo afirma o contrário sobre a origem do evangelho.",
       "c": "Nenhum dos textos fala de anjos com evangelho novo."
     },
     "hint": "Compare a origem do evangelho nos dois textos.",
@@ -2877,6 +3053,23 @@
     "evidence": [
       "Gálatas 1:11",
       "1 Coríntios 15:3"
+    ],
+    "pairs": [
+      {
+        "left": "Evangelho",
+        "right": "Não é de origem humana",
+        "ref": "Gálatas 1:11"
+      },
+      {
+        "left": "Lei",
+        "right": "Não justifica ninguém diante de Deus",
+        "ref": "Gálatas 3:11"
+      },
+      {
+        "left": "Justo",
+        "right": "Viverá pela sua fé",
+        "ref": "Habacuque 2:4"
+      }
     ]
   },
   {
@@ -2894,24 +3087,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ao contrário"
+        "text": "preceitos"
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "ao contrário"
       },
       {
         "id": "c",
-        "text": "preceitos"
+        "text": "fé"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A lei não se fundamenta na fé; ao contrário",
     "feedbackCorrect": "A expressão marca a virada: lei e fé têm fundamentos diferentes.",
     "feedbackWrong": {
-      "b": "Fé é um lado do contraste, não a marca da virada.",
-      "c": "Preceitos descrevem a lei; a virada vem antes."
+      "a": "Preceitos descrevem a lei; a virada vem antes.",
+      "c": "Fé é um lado do contraste, não a marca da virada."
     },
     "hint": "Procure depois do ponto e vírgula.",
     "learningObjective": "Reconhecer a marca de contraste em 3:12.",
@@ -3013,7 +3206,7 @@
     "options": [
       {
         "id": "a",
-        "text": "maldição da lei"
+        "text": "madeiro"
       },
       {
         "id": "b",
@@ -3021,7 +3214,7 @@
       },
       {
         "id": "c",
-        "text": "madeiro"
+        "text": "maldição da lei"
       }
     ],
     "correctOptionId": "b",
@@ -3029,8 +3222,8 @@
     "evidenceSpan": "tornando-se ele mesmo maldição em nosso lugar",
     "feedbackCorrect": "Cristo se fez maldição no lugar de quem estava sob ela.",
     "feedbackWrong": {
-      "a": "Essa é a maldição da qual Cristo nos redimiu.",
-      "c": "O madeiro é o lugar da morte, não a troca por nós."
+      "a": "O madeiro é o lugar da morte, não a troca por nós.",
+      "c": "Essa é a maldição da qual Cristo nos redimiu."
     },
     "hint": "Procure a expressão que indica substituição.",
     "learningObjective": "Sustentar Cristo em nosso lugar com o texto.",
@@ -3057,25 +3250,25 @@
       },
       {
         "id": "b",
-        "text": "São justificados por Deus pela fé"
-      },
-      {
-        "id": "c",
         "text": "Só entram depois de abraçar a lei"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "São aceitos pelo próprio mérito"
+      },
+      {
+        "id": "d",
+        "text": "São justificados por Deus pela fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Deus justificaria os gentios pela fé",
     "feedbackCorrect": "Antes da lei, a Escritura já previa gentios justificados pela fé.",
     "feedbackWrong": {
       "a": "A promessa a Abraão abençoa todos os povos, diz o texto.",
-      "c": "A previsão é de justificação pela fé, sem passar pela lei.",
-      "d": "Mérito próprio é depender de obras, caminho oposto ao da fé."
+      "b": "A previsão é de justificação pela fé, sem passar pela lei.",
+      "c": "Mérito próprio é depender de obras, caminho oposto ao da fé."
     },
     "hint": "Veja o que a Escritura previu sobre os gentios.",
     "learningObjective": "Escolher a leitura de 3:8 sobre os gentios.",
@@ -3145,24 +3338,24 @@
     "options": [
       {
         "id": "a",
-        "text": "anátema"
+        "text": "aprovado"
       },
       {
         "id": "b",
-        "text": "abençoado"
+        "text": "anátema"
       },
       {
         "id": "c",
-        "text": "aprovado"
+        "text": "abençoado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "seja anátema",
     "feedbackCorrect": "A palavra forte mostra que a mensagem diferente é rejeitada.",
     "feedbackWrong": {
-      "b": "Não há bênção para quem torce o evangelho de Cristo.",
-      "c": "Paulo não aprova a novidade; ele a rejeita com força."
+      "a": "Paulo não aprova a novidade; ele a rejeita com força.",
+      "c": "Não há bênção para quem torce o evangelho de Cristo."
     },
     "hint": "Veja o que Paulo declara sobre quem prega outra mensagem.",
     "learningObjective": "Lembrar o termo da rejeição em 1:8.",
@@ -3217,6 +3410,28 @@
     "evidence": [
       "Gálatas 5:22",
       "João 15:5"
+    ],
+    "pairs": [
+      {
+        "left": "Videira",
+        "right": "Sem ela nada podem fazer",
+        "ref": "João 15:5"
+      },
+      {
+        "left": "Bênção",
+        "right": "Chega aos gentios em Jesus",
+        "ref": "Gálatas 3:14"
+      },
+      {
+        "left": "Cristo",
+        "right": "Nos arranca deste mundo perverso",
+        "ref": "Gálatas 1:4"
+      },
+      {
+        "left": "Espírito",
+        "right": "Produz amor e alegria",
+        "ref": "Gálatas 5:22"
+      }
     ]
   },
   {
@@ -3238,20 +3453,20 @@
       },
       {
         "id": "b",
-        "text": "vaidade"
+        "text": "inveja"
       },
       {
         "id": "c",
-        "text": "inveja"
+        "text": "vaidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não nos deixemos dominar pela vaidade",
     "feedbackCorrect": "A vaidade provoca o outro e alimenta inveja; Paulo a rejeita.",
     "feedbackWrong": {
       "a": "Essa expressão mostra quem é afetado, não o domínio.",
-      "c": "A inveja nasce da vaidade; o domínio citado vem antes."
+      "b": "A inveja nasce da vaidade; o domínio citado vem antes."
     },
     "hint": "Veja o começo do último versículo.",
     "learningObjective": "Sustentar a rejeição da vaidade com o texto.",

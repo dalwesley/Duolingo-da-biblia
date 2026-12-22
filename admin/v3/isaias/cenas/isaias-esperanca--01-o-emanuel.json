@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Emanuel"
-        },
-        {
-          "id": "b",
           "text": "um filho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "um sinal"
+        },
+        {
+          "id": "c",
+          "text": "Emanuel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhe porá o nome de Emanuel",
       "feedbackCorrect": "O nome anunciado para o filho é o que fecha o versículo.",
       "feedbackWrong": {
-        "b": "Filho diz quem nasce; o nome dele é a última palavra.",
-        "c": "Sinal é o que Deus dá; o nome do filho vem depois."
+        "a": "Filho diz quem nasce; o nome dele é a última palavra.",
+        "b": "Sinal é o que Deus dá; o nome do filho vem depois."
       },
       "hint": "Procure o nome próprio dado ao filho.",
       "learningObjective": "Identificar o nome do filho do sinal.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "As riquezas dos ímpios"
-        },
-        {
-          "id": "b",
-          "text": "Nossas enfermidades e dores"
-        },
-        {
-          "id": "c",
           "text": "O trono de Jerusalém"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "As riquezas dos ímpios"
+        },
+        {
+          "id": "c",
           "text": "As glórias do povo"
+        },
+        {
+          "id": "d",
+          "text": "Nossas enfermidades e dores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "ele tomou sobre si nossas enfermidades",
       "feedbackCorrect": "O texto diz que ele tomou enfermidades e carregou dores de outros.",
       "feedbackWrong": {
-        "a": "Riquezas não são o tema desse versículo.",
-        "c": "Nenhum trono é tomado em Isaías 53:4.",
-        "d": "Glórias não aparecem; ele carrega o que faz sofrer."
+        "a": "Nenhum trono é tomado em Isaías 53:4.",
+        "b": "Riquezas não são o tema desse versículo.",
+        "c": "Glórias não aparecem; ele carrega o que faz sofrer."
       },
       "hint": "Leia o começo do versículo com atenção.",
       "learningObjective": "Observar o que o Servo carrega segundo Isaías 53:4.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cabras"
+          "text": "ovelhas"
         },
         {
           "id": "b",
-          "text": "cordeiros"
+          "text": "cabras"
         },
         {
           "id": "c",
-          "text": "ovelhas"
+          "text": "cordeiros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Todos nós andávamos desgarrados como ovelhas",
       "feedbackCorrect": "A comparação mostra um povo perdido, cada um no seu caminho.",
       "feedbackWrong": {
-        "a": "O animal da comparação em 53:6 é outro, ligado ao rebanho.",
-        "b": "Cordeiro aparece em 53:7 para o Servo, não para o povo aqui."
+        "b": "O animal da comparação em 53:6 é outro, ligado ao rebanho.",
+        "c": "Cordeiro aparece em 53:7 para o Servo, não para o povo aqui."
       },
       "hint": "Pense num animal que se perde do rebanho.",
       "learningObjective": "Lembrar a comparação do povo em Isaías 53:6.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "Todos"
         },
         {
           "id": "b",
-          "text": "ovelhas"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "Todos"
+          "text": "ovelhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas o Senhor fez cair sobre ele",
       "feedbackCorrect": "Depois do desvio de todos, essa palavra apresenta o que Deus faz.",
       "feedbackWrong": {
-        "b": "Isso é a comparação do povo desgarrado, antes da virada.",
-        "c": "Isso abre a descrição do povo, não a virada da frase."
+        "a": "Isso abre a descrição do povo, não a virada da frase.",
+        "c": "Isso é a comparação do povo desgarrado, antes da virada."
       },
       "hint": "Procure a palavra curta que liga as duas metades.",
       "learningObjective": "Reconhecer o marcador de contraste em Isaías 53:6.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele sofre no lugar de outros"
-        },
-        {
-          "id": "b",
-          "text": "Outros sofrem para salvá-lo"
-        },
-        {
-          "id": "c",
           "text": "Ele sofre pelos próprios erros"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O sofrimento dele não traz bem algum"
+        },
+        {
+          "id": "c",
+          "text": "Outros sofrem para salvá-lo"
+        },
+        {
+          "id": "d",
+          "text": "Ele sofre no lugar de outros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o castigo que nos trouxe paz estava sobre ele",
       "feedbackCorrect": "A ferida dele está ligada à paz e à cura de outras pessoas.",
       "feedbackWrong": {
-        "b": "É o contrário: ele carrega o que era de outros.",
-        "c": "As transgressões citadas são nossas, não dele.",
-        "d": "O texto liga as feridas dele à nossa cura."
+        "a": "As transgressões citadas são nossas, não dele.",
+        "b": "O texto liga as feridas dele à nossa cura.",
+        "c": "É o contrário: ele carrega o que era de outros."
       },
       "hint": "Veja quem recebe paz e cura no versículo.",
       "learningObjective": "Relacionar o sofrimento do Servo com o bem de outros.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "castigados"
-        },
-        {
-          "id": "b",
           "text": "curados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "feridos"
+        },
+        {
+          "id": "c",
+          "text": "castigados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pelas suas feridas fomos curados",
       "feedbackCorrect": "As feridas estão nele, mas o resultado citado alcança outras pessoas.",
       "feedbackWrong": {
-        "a": "O castigo está sobre ele, não sobre os curados.",
-        "c": "Ferido é o Servo; o resultado para os outros é outro."
+        "b": "Ferido é o Servo; o resultado para os outros é outro.",
+        "c": "O castigo está sobre ele, não sobre os curados."
       },
       "hint": "Leia o resultado no fim do versículo.",
       "learningObjective": "Lembrar o resultado das feridas do Servo.",
@@ -782,11 +782,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele justifica apenas a si mesmo"
+          "text": "O labor dele termina sem fruto"
         },
         {
           "id": "b",
-          "text": "O labor dele termina sem fruto"
+          "text": "Muitos carregam as culpas dele"
         },
         {
           "id": "c",
@@ -794,7 +794,7 @@
         },
         {
           "id": "d",
-          "text": "Muitos carregam as culpas dele"
+          "text": "Ele justifica apenas a si mesmo"
         }
       ],
       "correctOptionId": "c",
@@ -802,9 +802,9 @@
       "evidenceSpan": "meu Servo o Justo justificará a muitos",
       "feedbackCorrect": "O Servo verá fruto do labor e justificará a muitos com seu conhecimento.",
       "feedbackWrong": {
-        "a": "O alcance citado é muitos, não só ele mesmo.",
-        "b": "O texto diz que ele verá o fruto e ficará satisfeito.",
-        "d": "É ele quem leva as iniquidades deles, não o contrário."
+        "a": "O texto diz que ele verá o fruto e ficará satisfeito.",
+        "b": "É ele quem leva as iniquidades deles, não o contrário.",
+        "d": "O alcance citado é muitos, não só ele mesmo."
       },
       "hint": "Veja quem é alcançado pelo que o Servo faz.",
       "learningObjective": "Escolher a interpretação sustentada sobre o fruto do Servo.",
@@ -873,24 +873,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justo"
-        },
-        {
-          "id": "b",
           "text": "Rejeitado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sofredor"
+        },
+        {
+          "id": "c",
+          "text": "Justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "meu Servo o Justo justificará a muitos",
       "feedbackCorrect": "Quem sofreu sem culpa é chamado assim ao justificar a muitos.",
       "feedbackWrong": {
-        "b": "Rejeitado descreve 53:3; aqui o título é ligado a justificar.",
-        "c": "Ele sofre de fato, mas o título dado nesse versículo é outro."
+        "a": "Rejeitado descreve 53:3; aqui o título é ligado a justificar.",
+        "b": "Ele sofre de fato, mas o título dado nesse versículo é outro."
       },
       "hint": "Veja como o Senhor chama o Servo que justifica.",
       "learningObjective": "Lembrar o título do Servo em Isaías 53:11.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus longe do seu povo"
-        },
-        {
-          "id": "b",
           "text": "Sinal sem nenhum cumprimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus conosco em Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Deus longe do seu povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhe porá o nome de Emanuel",
       "feedbackCorrect": "Mateus cita Isaías no nascimento de Jesus e explica o nome Emanuel.",
       "feedbackWrong": {
-        "a": "O nome explicado por Mateus anuncia presença, não distância.",
-        "b": "Mateus apresenta a palavra de Isaías se cumprindo."
+        "a": "Mateus apresenta a palavra de Isaías se cumprindo.",
+        "c": "O nome explicado por Mateus anuncia presença, não distância."
       },
       "hint": "Veja a explicação que Mateus dá ao nome.",
       "learningObjective": "Ligar o sinal de Isaías à aplicação que Mateus faz.",

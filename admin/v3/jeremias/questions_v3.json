@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "profeta às nações"
+        "text": "saísses da madre"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "saísses da madre"
+        "text": "profeta às nações"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "te constituí profeta às nações",
     "feedbackCorrect": "A tarefa dada alcança as nações, não apenas a família de Jeremias.",
     "feedbackWrong": {
-      "b": "Isso indica o tempo do chamado, não a tarefa recebida.",
-      "c": "Isso indica o nascimento, não a tarefa recebida."
+      "a": "Isso indica o nascimento, não a tarefa recebida.",
+      "b": "Isso indica o tempo do chamado, não a tarefa recebida."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Identificar a tarefa para a qual Jeremias foi constituído.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Que quer fugir para outra terra"
-      },
-      {
-        "id": "b",
         "text": "Que pede sinais antes de obedecer"
       },
       {
+        "id": "b",
+        "text": "Que quer fugir para outra terra"
+      },
+      {
         "id": "c",
-        "text": "Que já pregava aos reis de Judá"
+        "text": "Que não sabe falar e é criança"
       },
       {
         "id": "d",
-        "text": "Que não sabe falar e é criança"
+        "text": "Que já pregava aos reis de Judá"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que não sei falar, pois sou apenas uma criança",
     "feedbackCorrect": "Jeremias apresenta sua juventude e sua falta de fala como limite.",
     "feedbackWrong": {
-      "a": "Ele não fala de fuga, mas de não saber falar.",
-      "b": "Ele não pede sinal; apresenta sua limitação.",
-      "c": "Ele ainda nem começou a falar; diz justamente o contrário."
+      "a": "Ele não pede sinal; apresenta sua limitação.",
+      "b": "Ele não fala de fuga, mas de não saber falar.",
+      "d": "Ele ainda nem começou a falar; diz justamente o contrário."
     },
     "hint": "Leia a resposta de Jeremias à palavra de Deus.",
     "learningObjective": "Observar a objeção apresentada por Jeremias.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "conheci"
-      },
-      {
-        "id": "b",
         "text": "consagrei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "formasse"
+      },
+      {
+        "id": "c",
+        "text": "conheci"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Antes que eu te formasse no ventre, eu te conheci",
     "feedbackCorrect": "Antes de formar, Deus já conhecia Jeremias: o chamado não começa no nascimento.",
     "feedbackWrong": {
-      "b": "Consagrar vem depois, ligado à saída da madre.",
-      "c": "Formar é a ação no ventre; o verbo ligado a conhecer vem logo depois."
+      "a": "Consagrar vem depois, ligado à saída da madre.",
+      "b": "Formar é a ação no ventre; o verbo ligado a conhecer vem logo depois."
     },
     "hint": "Veja o que Deus fez antes mesmo de formá-lo.",
     "learningObjective": "Lembrar a palavra que mostra o conhecimento prévio de Deus.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jeremias 1:5 comunica que se liga a este contexto?",
-    "prompt": "O que Jeremias 1:5 comunica que se liga a este contexto?",
-    "cue": "O que Jeremias 1:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
+    "prompt": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
+    "cue": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
     "verseRef": "Jeremias 1:4–5",
     "passageText": "Veio a mim, portanto, a palavra do SENHOR, dizendo: Antes que eu te formasse no ventre, eu te conheci, e antes que saísses da madre, te consagrei e te constituí profeta às nações.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Antes que eu te formasse no ventre, eu te conheci, e antes que saísses da madre, te consagrei e te constituí profeta às nações."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O chamado de Jeremias começa antes do seu nascimento."
+      "ref": "Salmos 139:13",
+      "text": "Pois tu formaste o meu interior, teceste-me no ventre da minha mãe."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só adultos podem servir"
+        "text": "Profeta: Jeremias é chamado profeta"
       },
       {
         "id": "b",
-        "text": "Jeremias escolhe ser profeta"
+        "text": "Formasse: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Deus chama antes do nascimento"
+        "text": "Conheci: Deus conhece antes do nascimento"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Antes que eu te formasse no ventre, eu te conheci",
-    "feedbackCorrect": "Deus conhece e consagra Jeremias antes que ele nasça ou fale.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Antes que eu te formasse no ventre",
+    "feedbackCorrect": "Formasse e formaste têm a mesma raiz: Deus forma a pessoa antes do nascimento.",
     "feedbackWrong": {
-      "a": "O próprio Jeremias se diz criança, e mesmo assim é enviado.",
-      "b": "Quem constitui Jeremias é Deus, não ele mesmo."
+      "a": "Profeta está só em Jeremias 1:5. Procure a palavra que aparece nos dois versos.",
+      "c": "Conheci está só em Jeremias 1:5. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja quem age antes de Jeremias nascer.",
-    "learningObjective": "Ligar Jeremias 1:5 à iniciativa de Deus no chamado.",
+    "hint": "Veja quem formou a pessoa antes de nascer.",
+    "learningObjective": "Ligar a formação de Jeremias no ventre ao cuidado de Deus no salmo.",
     "evidence": [
-      "Jeremias 1:4–5"
-    ]
+      "Jeremias 1:5",
+      "Salmos 139:13"
+    ],
+    "link": {
+      "a": [
+        "formasse",
+        "conheci",
+        "profeta às nações"
+      ],
+      "b": [
+        "formaste",
+        "minha mãe",
+        "meu interior"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeremias foi formado antes do nascimento, e o salmo diz que Deus também o formou no ventre."
+    }
   },
   {
     "id": "jeremias-cam-jeremias-chamado-je-01-antes-que-te-formass-01",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus troca Jeremias por alguém mais velho"
-      },
-      {
-        "id": "b",
         "text": "Deus mantém o envio e define a fala dele"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus pede que ele treine a oratória"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Deus adia o chamado até ele crescer"
+      },
+      {
+        "id": "d",
+        "text": "Deus troca Jeremias por alguém mais velho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aonde eu te enviar, irás",
     "feedbackCorrect": "Deus não adia nem troca: mantém o envio e diz que Jeremias falará o que ele mandar.",
     "feedbackWrong": {
-      "a": "Deus não substitui Jeremias; fala diretamente com ele.",
-      "c": "A fala de Jeremias virá do que Deus mandar, não de treino.",
-      "d": "Não há prazo de espera; a ordem é ir aonde Deus enviar."
+      "b": "A fala de Jeremias virá do que Deus mandar, não de treino.",
+      "c": "Não há prazo de espera; a ordem é ir aonde Deus enviar.",
+      "d": "Deus não substitui Jeremias; fala diretamente com ele."
     },
     "hint": "Compare a desculpa de Jeremias com a ordem seguinte.",
     "learningObjective": "Relacionar a objeção de Jeremias com a resposta de Deus.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "temer"
+        "text": "esconder"
       },
       {
         "id": "b",
-        "text": "enviar"
+        "text": "temer"
       },
       {
         "id": "c",
-        "text": "esconder"
+        "text": "enviar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque aonde eu te enviar, irás",
     "feedbackCorrect": "Jeremias irá aonde Deus o mandar, mesmo sem se sentir capaz.",
     "feedbackWrong": {
-      "a": "Temer é o que ele não deve fazer diante deles, em outro versículo.",
-      "c": "Deus não manda esconder, manda ir e falar."
+      "a": "Deus não manda esconder, manda ir e falar.",
+      "b": "Temer é o que ele não deve fazer diante deles, em outro versículo."
     },
     "hint": "Veja o verbo ligado ao lugar para onde ele irá.",
     "learningObjective": "Compreender que o destino de Jeremias é definido por Deus.",
@@ -484,11 +502,11 @@
       },
       {
         "id": "b",
-        "text": "Ambos pedem outro mensageiro"
+        "text": "Ambos fogem do chamado"
       },
       {
         "id": "c",
-        "text": "Ambos fogem do chamado"
+        "text": "Ambos pedem outro mensageiro"
       }
     ],
     "correctOptionId": "a",
@@ -496,15 +514,32 @@
     "evidenceSpan": "Eis que não sei falar, pois sou apenas uma criança",
     "feedbackCorrect": "Jeremias e Moisés apresentam a mesma dificuldade diante da fala que Deus pede.",
     "feedbackWrong": {
-      "b": "A ligação está na alegação sobre a fala, não num pedido registrado aqui.",
-      "c": "Nos dois casos há objeção, mas o ponto citado é a dificuldade de falar."
+      "b": "Nos dois casos há objeção, mas o ponto citado é a dificuldade de falar.",
+      "c": "A ligação está na alegação sobre a fala, não num pedido registrado aqui."
     },
     "hint": "Compare a desculpa apresentada nos dois trechos.",
     "learningObjective": "Relacionar a objeção de Jeremias com a de Moisés.",
     "evidence": [
       "Jeremias 1:6",
       "Êxodo 4:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não sei falar",
+        "uma criança",
+        "Senhor Deus"
+      ],
+      "b": [
+        "lento de língua",
+        "Moisés",
+        "teu servo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeremias e Moisés alegam o mesmo: não sabem falar direito, e Deus os chama mesmo assim."
+    }
   },
   {
     "id": "jeremias-pro-jeremias-chamado-je-01-antes-que-te-formass-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não temas"
+        "text": "estou contigo"
       },
       {
         "id": "b",
@@ -564,16 +599,16 @@
       },
       {
         "id": "c",
-        "text": "estou contigo"
+        "text": "Não temas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois estou contigo para te livrar",
     "feedbackCorrect": "O que sustenta Jeremias não é coragem própria, mas a presença de Deus com ele.",
     "feedbackWrong": {
-      "a": "Isso é a ordem dada; o sustento vem na promessa seguinte.",
-      "b": "Isso indica diante de quem ele estaria, não o que o sustenta."
+      "b": "Isso indica diante de quem ele estaria, não o que o sustenta.",
+      "c": "Isso é a ordem dada; o sustento vem na promessa seguinte."
     },
     "hint": "Procure a promessa, não apenas a ordem.",
     "learningObjective": "Sustentar com o texto que a presença de Deus fundamenta a missão.",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jeremias conquista o chamado pela experiência"
+        "text": "Deus o conhece e separa antes do nascimento"
       },
       {
         "id": "b",
@@ -604,21 +639,21 @@
       },
       {
         "id": "c",
-        "text": "Deus o chama só depois de provar sua fala"
+        "text": "Jeremias conquista o chamado pela experiência"
       },
       {
         "id": "d",
-        "text": "Deus o conhece e separa antes do nascimento"
+        "text": "Deus o chama só depois de provar sua fala"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Antes que eu te formasse no ventre, eu te conheci",
     "feedbackCorrect": "O texto coloca conhecimento e consagração de Deus antes de qualquer feito de Jeremias.",
     "feedbackWrong": {
-      "a": "Jeremias se declara criança e sem fala; não há mérito citado.",
       "b": "As nações são o destino da missão, não quem aprova o chamado.",
-      "c": "Deus o constitui antes de ele sair da madre, não após provas."
+      "c": "Jeremias se declara criança e sem fala; não há mérito citado.",
+      "d": "Deus o constitui antes de ele sair da madre, não após provas."
     },
     "hint": "Veja o que Deus afirma sobre o tempo do chamado.",
     "learningObjective": "Escolher a interpretação sustentada sobre a origem do chamado.",
@@ -734,11 +769,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A missão dispensa obediência"
+        "text": "Enviados nunca enfrentam medo"
       },
       {
         "id": "b",
-        "text": "Enviados nunca enfrentam medo"
+        "text": "A missão dispensa obediência"
       },
       {
         "id": "c",
@@ -750,15 +785,33 @@
     "evidenceSpan": "pois estou contigo para te livrar",
     "feedbackCorrect": "Nos dois trechos, quem envia promete estar junto de quem é enviado.",
     "feedbackWrong": {
-      "a": "Jeremias deve falar o que Deus mandar; presença não dispensa obediência.",
-      "b": "Jeremias recebe justamente uma palavra contra o temor, porque haveria risco."
+      "a": "Jeremias recebe justamente uma palavra contra o temor, porque haveria risco.",
+      "b": "Jeremias deve falar o que Deus mandar; presença não dispensa obediência."
     },
     "hint": "Compare a promessa feita a quem é enviado.",
     "learningObjective": "Ligar a promessa de presença em Jeremias e no envio de Jesus.",
     "evidence": [
       "Jeremias 1:8",
       "Mateus 28:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Não temas",
+        "livrar",
+        "diz o Senhor"
+      ],
+      "b": [
+        "estou convosco",
+        "vos ordenei",
+        "consumação do século"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de Jeremias, Não temas, se cumpre no envio: Deus fica com quem envia.",
+      "ask": true
+    }
   },
   {
     "id": "jeremias-sem-jeremias-chamado-je-02-templo-nao-salva-01",
@@ -810,7 +863,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não confiem"
+        "text": "Templo do Senhor"
       },
       {
         "id": "b",
@@ -818,7 +871,7 @@
       },
       {
         "id": "c",
-        "text": "Templo do Senhor"
+        "text": "Não confiem"
       }
     ],
     "correctOptionId": "b",
@@ -826,8 +879,8 @@
     "evidenceSpan": "Não confiem em palavras enganosas dizendo",
     "feedbackCorrect": "A repetição piedosa recebe um nome duro, porque esconde confiança falsa.",
     "feedbackWrong": {
-      "a": "Isso é a ordem dada ao povo, não o nome das palavras.",
-      "c": "Isso é a frase repetida, não como Deus a avalia."
+      "a": "Isso é a frase repetida, não como Deus a avalia.",
+      "c": "Isso é a ordem dada ao povo, não o nome das palavras."
     },
     "hint": "Procure a avaliação antes da frase citada.",
     "learningObjective": "Identificar como o texto avalia a frase repetida.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque ninguém o ouvirá"
-      },
-      {
-        "id": "b",
-        "text": "Porque o Senhor está com ele"
-      },
-      {
-        "id": "c",
         "text": "Porque ele já é experiente"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Porque o templo o protegerá sozinho"
+      },
+      {
+        "id": "c",
+        "text": "Porque o Senhor está com ele"
+      },
+      {
+        "id": "d",
+        "text": "Porque ninguém o ouvirá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não temas diante deles, pois estou contigo para te livrar",
     "feedbackCorrect": "A segurança de Jeremias está na presença do Senhor, não numa frase repetida.",
     "feedbackWrong": {
-      "a": "Ele será ouvido; o medo é tratado pela presença de Deus.",
-      "c": "Ele se diz criança; sua segurança não vem de experiência.",
-      "d": "É justamente a confiança automática que Jeremias denuncia."
+      "a": "Ele se diz criança; sua segurança não vem de experiência.",
+      "b": "É justamente a confiança automática que Jeremias denuncia.",
+      "d": "Ele será ouvido; o medo é tratado pela presença de Deus."
     },
     "hint": "Leia o motivo depois de pois no versículo.",
     "learningObjective": "Observar onde está a segurança de Jeremias.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jeremias 1:8 comunica que se liga a este contexto?",
-    "prompt": "O que Jeremias 1:8 comunica que se liga a este contexto?",
-    "cue": "O que Jeremias 1:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
+    "prompt": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
+    "cue": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
     "verseRef": "Jeremias 1:8",
     "passageText": "Não temas diante deles, pois estou contigo para te livrar, diz o Senhor.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Não temas diante deles, pois estou contigo para te livrar, diz o Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A segurança verdadeira não está numa frase repetida sobre o templo."
+      "ref": "Isaías 41:10",
+      "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Repetir protege sempre"
+        "text": "Temas: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus presente é a segurança"
+        "text": "Fortaleço: Deus fortalece só em Isaías"
       },
       {
         "id": "c",
-        "text": "Temer é proibido sem motivo"
+        "text": "Livrar: Deus livra quem teme, só em Jeremias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois estou contigo para te livrar",
-    "feedbackCorrect": "Contra a frase-garantia, Deus promete sua presença com quem envia.",
+    "feedbackCorrect": "Temas aparece nos dois versos: a segurança vem da presença de Deus, não de uma frase repetida.",
     "feedbackWrong": {
-      "a": "O aviso de 7:4 manda não confiar na repetição enganosa.",
-      "c": "Há motivo para a ordem: a presença de Deus com Jeremias."
+      "b": "Fortaleço está só em Isaías 41:10. Procure a palavra que aparece nos dois versos.",
+      "c": "Livrar está só em Jeremias 1:8. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja a promessa que acompanha a ordem de não temer.",
-    "learningObjective": "Ligar Jeremias 1:8 à segurança na presença de Deus.",
+    "hint": "Veja quem está com quem o texto fala.",
+    "learningObjective": "Ligar a presença de Deus, e não uma frase repetida, à segurança do povo.",
     "evidence": [
-      "Jeremias 1:8"
-    ]
+      "Jeremias 1:8",
+      "Isaías 41:10"
+    ],
+    "link": {
+      "a": [
+        "temas",
+        "livrar",
+        "diante deles"
+      ],
+      "b": [
+        "temas",
+        "fortaleço",
+        "mão direita"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos começam com Não temas: a presença de Deus, não o templo, dá segurança."
+    }
   },
   {
     "id": "jeremias-cam-jeremias-chamado-je-02-templo-nao-salva-01",
@@ -1067,20 +1138,20 @@
       },
       {
         "id": "b",
-        "text": "enganosas"
+        "text": "Não confiem"
       },
       {
         "id": "c",
-        "text": "Não confiem"
+        "text": "enganosas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não confiem em palavras enganosas dizendo",
     "feedbackCorrect": "O aviso começa atingindo a confiança, antes de citar a frase repetida.",
     "feedbackWrong": {
       "a": "Essa palavra só introduz a citação da frase do povo.",
-      "b": "Esse adjetivo avalia as palavras, não é a ordem inicial."
+      "c": "Esse adjetivo avalia as palavras, não é a ordem inicial."
     },
     "hint": "Procure o início do versículo.",
     "learningObjective": "Reconhecer onde o aviso concentra sua força.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Afirma que palavras nunca têm importância"
-      },
-      {
-        "id": "b",
         "text": "Troca o templo por outro lugar de culto"
       },
       {
+        "id": "b",
+        "text": "Afirma que palavras nunca têm importância"
+      },
+      {
         "id": "c",
-        "text": "Proíbe qualquer menção ao nome de Deus"
+        "text": "Mostra que repetir o sagrado pode esconder engano"
       },
       {
         "id": "d",
-        "text": "Mostra que repetir o sagrado pode esconder engano"
+        "text": "Proíbe qualquer menção ao nome de Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não confiem em palavras enganosas dizendo",
     "feedbackCorrect": "O alvo é a confiança depositada na repetição, tratada pelo texto como engano.",
     "feedbackWrong": {
-      "a": "Palavras importam tanto que Deus manda Jeremias falar as dele.",
-      "b": "O texto não indica outro lugar; critica a falsa garantia.",
-      "c": "O nome de Deus não é proibido; proibida é a confiança enganosa."
+      "a": "O texto não indica outro lugar; critica a falsa garantia.",
+      "b": "Palavras importam tanto que Deus manda Jeremias falar as dele.",
+      "d": "O nome de Deus não é proibido; proibida é a confiança enganosa."
     },
     "hint": "Pense no que a repetição estava escondendo.",
     "learningObjective": "Compreender o engano por trás da frase religiosa.",
@@ -1197,11 +1268,11 @@
       },
       {
         "id": "b",
-        "text": "ouvir"
+        "text": "temer"
       },
       {
         "id": "c",
-        "text": "temer"
+        "text": "ouvir"
       }
     ],
     "correctOptionId": "a",
@@ -1209,8 +1280,8 @@
     "evidenceSpan": "tudo o que eu te mandar, falarás",
     "feedbackCorrect": "Contra a palavra enganosa, Jeremias só deve falar a palavra que Deus manda.",
     "feedbackWrong": {
-      "b": "Ouvir é necessário, mas o verbo ligado ao que ele falará é outro.",
-      "c": "Temer é justamente o que Deus manda não fazer."
+      "b": "Temer é justamente o que Deus manda não fazer.",
+      "c": "Ouvir é necessário, mas o verbo ligado ao que ele falará é outro."
     },
     "hint": "Veja o verbo ligado à fala futura de Jeremias.",
     "learningObjective": "Compreender que a fala de Jeremias vem do mandato de Deus.",
@@ -1241,7 +1312,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Culto sem palavra profética"
+        "text": "Confiança falsa na presença"
       },
       {
         "id": "b",
@@ -1249,23 +1320,40 @@
       },
       {
         "id": "c",
-        "text": "Confiança falsa na presença"
+        "text": "Culto sem palavra profética"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não confiem em palavras enganosas dizendo",
     "feedbackCorrect": "Nos dois textos, falar de Deus presente vira desculpa sem ouvir a Deus.",
     "feedbackWrong": {
-      "a": "Nos dois casos há palavra profética denunciando essa confiança.",
-      "b": "O problema não é ausência de Deus, mas confiança falsa sobre ele."
+      "b": "O problema não é ausência de Deus, mas confiança falsa sobre ele.",
+      "c": "Nos dois casos há palavra profética denunciando essa confiança."
     },
     "hint": "Compare a desculpa religiosa nos dois trechos.",
     "learningObjective": "Relacionar a falsa confiança em Jeremias e Miquéias.",
     "evidence": [
       "Jeremias 7:4",
       "Miquéias 3:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Templo do Senhor",
+        "Não confiem",
+        "palavras enganosas"
+      ],
+      "b": [
+        "meio de nós",
+        "líderes",
+        "sentenças"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo confia no Templo do Senhor e em dizer que o Senhor está no meio deles: falsa segurança."
+    }
   },
   {
     "id": "jeremias-pro-jeremias-chamado-je-02-templo-nao-salva-01",
@@ -1317,23 +1405,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Templo do Senhor"
+        "text": "Não confiem"
       },
       {
         "id": "b",
-        "text": "Não confiem"
+        "text": "Templo do Senhor"
       },
       {
         "id": "c",
         "text": "palavras enganosas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Este é o Templo do Senhor! O Templo do Senhor! O Templo do Senhor!",
     "feedbackCorrect": "A frase sobre o templo era o escudo verbal do povo, denunciado como engano.",
     "feedbackWrong": {
-      "b": "Isso é a ordem de Deus, não a garantia repetida pelo povo.",
+      "a": "Isso é a ordem de Deus, não a garantia repetida pelo povo.",
       "c": "Isso é a avaliação de Deus sobre a frase, não a frase do povo."
     },
     "hint": "Procure o conteúdo dentro das aspas.",
@@ -1365,21 +1453,21 @@
       },
       {
         "id": "c",
-        "text": "Na aprovação de quem ouve"
+        "text": "Na presença de Deus que livra"
       },
       {
         "id": "d",
-        "text": "Na presença de Deus que livra"
+        "text": "Na aprovação de quem ouve"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois estou contigo para te livrar",
     "feedbackCorrect": "Deus corrige a desculpa e ancora Jeremias na sua presença, não numa fórmula.",
     "feedbackWrong": {
       "a": "Frases repetidas como garantia são o engano denunciado em 7:4.",
       "b": "Jeremias se diz criança; experiência não é o fundamento citado.",
-      "c": "Ele falará diante de outros, mas a promessa é a presença de Deus."
+      "d": "Ele falará diante de outros, mas a promessa é a presença de Deus."
     },
     "hint": "Veja a promessa do versículo 8.",
     "learningObjective": "Escolher a interpretação sustentada sobre a segurança do enviado.",
@@ -1519,7 +1607,25 @@
     "evidence": [
       "Jeremias 7:4",
       "Mateus 21:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Templo do Senhor",
+        "palavras enganosas",
+        "Não confiem"
+      ],
+      "b": [
+        "covil de salteadores",
+        "transformais",
+        "Está escrito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O templo chamado do Senhor virou covil, como Jeremias denunciou e Jesus repetiu.",
+      "ask": true
+    }
   },
   {
     "id": "jeremias-sem-jeremias-nova-alian-01-lei-no-coracao-01",
@@ -1611,7 +1717,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente com a família de Jeremias"
+        "text": "Apenas com as nações vizinhas"
       },
       {
         "id": "b",
@@ -1619,7 +1725,7 @@
       },
       {
         "id": "c",
-        "text": "Apenas com as nações vizinhas"
+        "text": "Somente com a família de Jeremias"
       },
       {
         "id": "d",
@@ -1631,8 +1737,8 @@
     "evidenceSpan": "estabelecerei uma nova aliança com a casa de Israel e com a casa de Judá",
     "feedbackCorrect": "A promessa reúne as duas casas do povo de Deus, Israel e Judá.",
     "feedbackWrong": {
-      "a": "Jeremias anuncia, mas a promessa é para Israel e Judá.",
-      "c": "As nações não são as casas citadas neste anúncio.",
+      "a": "As nações não são as casas citadas neste anúncio.",
+      "c": "Jeremias anuncia, mas a promessa é para Israel e Judá.",
       "d": "O texto não limita a promessa a um grupo de culto."
     },
     "hint": "Leia os dois nomes de casas no versículo.",
@@ -1701,24 +1807,24 @@
     "options": [
       {
         "id": "a",
-        "text": "leis"
-      },
-      {
-        "id": "b",
         "text": "cartas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sinais"
+      },
+      {
+        "id": "c",
+        "text": "leis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "na mente, imprimirei as minhas leis",
     "feedbackCorrect": "Não é uma ideia solta, são as próprias leis de Deus por dentro.",
     "feedbackWrong": {
-      "b": "O texto fala de imprimir algo de Deus, não de correspondência.",
-      "c": "Sinais aparecem em outros contextos; aqui o foco é interior."
+      "a": "O texto fala de imprimir algo de Deus, não de correspondência.",
+      "b": "Sinais aparecem em outros contextos; aqui o foco é interior."
     },
     "hint": "Veja o objeto do verbo imprimir.",
     "learningObjective": "Lembrar o que Deus imprime na mente.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jeremias 31:33 comunica que se liga a este contexto?",
-    "prompt": "O que Jeremias 31:33 comunica que se liga a este contexto?",
-    "cue": "O que Jeremias 31:33 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
+    "prompt": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
+    "cue": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
     "verseRef": "Jeremias 31:33–34",
     "passageText": "Mas este é o pacto que firmarei com a casa de Israel depois daqueles dias, diz o Senhor: na mente, imprimirei as minhas leis e também as inscreverei no coração; serei o seu Deus, e eles serão o meu povo. E ninguém ensinará mais ao seu próximo, nem alguém ao seu irmão, dizendo: \"Conheça o Senhor\", porque todos me conhecerão, desde o menor até o maior deles, diz o Senhor; pois perdoarei suas iniquidades e não me lembrarei mais dos seus pecados.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Mas este é o pacto que firmarei com a casa de Israel depois daqueles dias, diz o Senhor: na mente, imprimirei as minhas leis e também as inscreverei no coração; serei o seu Deus, e eles serão o meu povo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A aliança nova de Deus é escrita por dentro do povo."
+      "ref": "Salmos 40:8",
+      "text": "Agradável é para mim fazer a tua vontade, ó Deus meu; de fato, a tua lei habita no meu coração."
     },
     "options": [
       {
         "id": "a",
-        "text": "A lei fica só fora"
+        "text": "Casa: a casa de Israel recebe a promessa"
       },
       {
         "id": "b",
-        "text": "Deus escreve por dentro"
+        "text": "Povo: Deus é o Deus do seu povo"
       },
       {
         "id": "c",
-        "text": "Cada um inventa sua lei"
+        "text": "Coração: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também as inscreverei no coração",
-    "feedbackCorrect": "Mente e coração mostram uma aliança que Deus grava por dentro.",
+    "feedbackCorrect": "Coração aparece nos dois versos: a lei de Deus fica por dentro do povo.",
     "feedbackWrong": {
-      "a": "O texto fala justamente de mente e de interior, não só de fora.",
-      "c": "São as leis de Deus, não regras inventadas por cada um."
+      "a": "Casa está só em Jeremias 31:33. Procure a palavra que aparece nos dois versos.",
+      "b": "Povo está só em Jeremias 31:33. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja os dois lugares interiores citados.",
-    "learningObjective": "Ligar Jeremias 31:33 à aliança escrita por dentro.",
+    "hint": "Onde a lei de Deus fica, segundo os dois textos?",
+    "learningObjective": "Ligar a lei escrita por dentro, em Jeremias, à lei no coração do salmista.",
     "evidence": [
-      "Jeremias 31:33–34"
-    ]
+      "Jeremias 31:33",
+      "Salmos 40:8"
+    ],
+    "link": {
+      "a": [
+        "coração",
+        "casa de Israel",
+        "povo"
+      ],
+      "b": [
+        "coração",
+        "vontade",
+        "Deus meu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos dizem que a lei de Deus fica no coração, e não só fora do povo."
+    }
   },
   {
     "id": "jeremias-cam-jeremias-nova-alian-01-lei-no-coracao-01",
@@ -1824,24 +1948,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
+        "text": "ninguém"
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "pois"
       },
       {
         "id": "c",
-        "text": "ninguém"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois perdoarei suas iniquidades",
     "feedbackCorrect": "Essa palavrinha apresenta o motivo: Deus perdoa e apaga a lembrança do pecado.",
     "feedbackWrong": {
-      "b": "Essa liga conhecer a Deus à abrangência, não diretamente ao perdão final.",
-      "c": "Isso fala de quem ensinará, não do motivo ligado ao perdão."
+      "a": "Isso fala de quem ensinará, não do motivo ligado ao perdão.",
+      "c": "Essa liga conhecer a Deus à abrangência, não diretamente ao perdão final."
     },
     "hint": "Procure perto do fim do versículo.",
     "learningObjective": "Reconhecer a palavra que liga conhecimento e perdão.",
@@ -1872,11 +1996,11 @@
       },
       {
         "id": "c",
-        "text": "Os pais pediram um contrato diferente"
+        "text": "Deus esqueceu o povo depois do êxodo"
       },
       {
         "id": "d",
-        "text": "Deus esqueceu o povo depois do êxodo"
+        "text": "Os pais pediram um contrato diferente"
       }
     ],
     "correctOptionId": "b",
@@ -1885,8 +2009,8 @@
     "feedbackCorrect": "A nova promessa responde a uma ruptura real do povo com Deus.",
     "feedbackWrong": {
       "a": "O texto cita a aliança feita com os pais, logo ela existiu.",
-      "c": "O pedido de mudança não vem dos pais, mas da promessa de Deus.",
-      "d": "Deus lembra que tomou o povo pela mão; quem rompe é o povo."
+      "c": "Deus lembra que tomou o povo pela mão; quem rompe é o povo.",
+      "d": "O pedido de mudança não vem dos pais, mas da promessa de Deus."
     },
     "hint": "Veja quem anula o vínculo no versículo 32.",
     "learningObjective": "Relacionar a nova aliança com a quebra da antiga.",
@@ -1954,23 +2078,23 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecerão"
+        "text": "conhecerão"
       },
       {
         "id": "b",
-        "text": "conhecerão"
+        "text": "esquecerão"
       },
       {
         "id": "c",
         "text": "ensinarão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todos me conhecerão, desde o menor até o maior deles",
     "feedbackCorrect": "Do menor ao maior, o conhecimento de Deus não fica restrito a poucos.",
     "feedbackWrong": {
-      "a": "Quem não se lembrará dos pecados é Deus, não o povo dele.",
+      "b": "Quem não se lembrará dos pecados é Deus, não o povo dele.",
       "c": "Ensinar dizendo isso é justamente o que não será mais necessário."
     },
     "hint": "Veja o verbo ligado a todos, do menor ao maior.",
@@ -2002,31 +2126,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma aliança sem perdão"
+        "text": "Hebreus cita a nova aliança"
       },
       {
         "id": "b",
-        "text": "Lei apenas em pedra"
+        "text": "Uma aliança sem perdão"
       },
       {
         "id": "c",
-        "text": "Hebreus cita a nova aliança"
+        "text": "Lei apenas em pedra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "na mente, imprimirei as minhas leis e também as inscreverei no coração",
     "feedbackCorrect": "Hebreus retoma Jeremias para falar da aliança de Deus com seu povo.",
     "feedbackWrong": {
-      "a": "Jeremias liga essa aliança ao perdão dos pecados.",
-      "b": "Os dois textos falam de escrita interior, não só externa."
+      "b": "Jeremias liga essa aliança ao perdão dos pecados.",
+      "c": "Os dois textos falam de escrita interior, não só externa."
     },
     "hint": "Veja como o segundo texto reutiliza o primeiro.",
     "learningObjective": "Relacionar Jeremias 31 com sua citação em Hebreus.",
     "evidence": [
       "Jeremias 31:33",
       "Hebreus 8:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pacto",
+        "leis",
+        "casa de Israel"
+      ],
+      "b": [
+        "aliança",
+        "corações",
+        "Deus deles"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeremias fala do pacto novo, e Hebreus chama o mesmo pacto de aliança: a mesma promessa."
+    }
   },
   {
     "id": "jeremias-pro-jeremias-nova-alian-01-lei-no-coracao-01",
@@ -2078,23 +2219,23 @@
     "options": [
       {
         "id": "a",
-        "text": "perdoarei suas iniquidades"
+        "text": "desde o menor"
       },
       {
         "id": "b",
-        "text": "desde o menor"
+        "text": "perdoarei suas iniquidades"
       },
       {
         "id": "c",
         "text": "seu próximo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois perdoarei suas iniquidades e não me lembrarei mais dos seus pecados",
     "feedbackCorrect": "O perdão aparece como ação de Deus que sustenta o novo começo do povo.",
     "feedbackWrong": {
-      "b": "Isso indica a abrangência, não a ação perdoadora de Deus.",
+      "a": "Isso indica a abrangência, não a ação perdoadora de Deus.",
       "c": "Isso indica quem ensinava o outro, não o perdão prometido."
     },
     "hint": "Procure uma ação de Deus no fim do versículo.",
@@ -2118,29 +2259,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cada pessoa cria sua própria lei"
-      },
-      {
-        "id": "b",
         "text": "Deus transforma o povo por dentro"
       },
       {
+        "id": "b",
+        "text": "A obediência deixa de importar"
+      },
+      {
         "id": "c",
-        "text": "Só a memória externa sustenta a fé"
+        "text": "Cada pessoa cria sua própria lei"
       },
       {
         "id": "d",
-        "text": "A obediência deixa de importar"
+        "text": "Só a memória externa sustenta a fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "na mente, imprimirei as minhas leis e também as inscreverei no coração",
     "feedbackCorrect": "Quem escreve é Deus, e o lugar da escrita é a mente e o interior do povo.",
     "feedbackWrong": {
-      "a": "As leis são de Deus, impressas por ele, não inventadas.",
-      "c": "O texto vai além do externo e fala de mente e de coração.",
-      "d": "Lei escrita por dentro aprofunda a obediência, não a cancela."
+      "b": "Lei escrita por dentro aprofunda a obediência, não a cancela.",
+      "c": "As leis são de Deus, impressas por ele, não inventadas.",
+      "d": "O texto vai além do externo e fala de mente e de coração."
     },
     "hint": "Veja quem escreve e onde escreve.",
     "learningObjective": "Escolher a interpretação sustentada sobre a escrita interior.",
@@ -2280,7 +2421,25 @@
     "evidence": [
       "Jeremias 31:33",
       "Ezequiel 36:26"
-    ]
+    ],
+    "link": {
+      "a": [
+        "minhas leis",
+        "casa de Israel",
+        "depois daqueles dias"
+      ],
+      "b": [
+        "espírito novo",
+        "tirarei deles",
+        "lhes darei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jeremias promete leis escritas por dentro; Ezequiel mostra Deus renovando o povo por dentro.",
+      "ask": true
+    }
   },
   {
     "id": "jeremias-sem-jeremias-nova-alian-02-desafio-jeremias-01",
@@ -2376,7 +2535,7 @@
       },
       {
         "id": "b",
-        "text": "O Senhor, Deus de Israel"
+        "text": "A lua, ao governar a noite"
       },
       {
         "id": "c",
@@ -2384,17 +2543,17 @@
       },
       {
         "id": "d",
-        "text": "A lua, ao governar a noite"
+        "text": "O Senhor, Deus de Israel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "que concede ao sol a luz do dia",
     "feedbackCorrect": "O mesmo Deus da aliança é apresentado como quem ordena céu e mar.",
     "feedbackWrong": {
       "a": "O mar é agitado por Deus; não concede luz ao sol.",
-      "c": "As estrelas também são ordenadas por Deus, não doadoras.",
-      "d": "A lua recebe ordens de Deus para a luz da noite."
+      "b": "A lua recebe ordens de Deus para a luz da noite.",
+      "c": "As estrelas também são ordenadas por Deus, não doadoras."
     },
     "hint": "Leia quem é sujeito no começo do versículo.",
     "learningObjective": "Observar Deus como quem ordena a criação em Jeremias 31.",
@@ -2514,25 +2673,42 @@
       },
       {
         "id": "b",
-        "text": "O povo se salva sozinho"
+        "text": "Deus promete aliança nova"
       },
       {
         "id": "c",
-        "text": "Deus promete aliança nova"
+        "text": "O povo se salva sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estabelecerei uma nova aliança com a casa de Israel e com a casa de Judá",
     "feedbackCorrect": "O futuro anunciado é iniciativa de Deus, que estabelece o novo vínculo.",
     "feedbackWrong": {
       "a": "A promessa aproxima o povo de Deus, não o afasta dele.",
-      "b": "Quem estabelece a aliança é Deus, não o povo por si."
+      "c": "Quem estabelece a aliança é Deus, não o povo por si."
     },
     "hint": "Veja quem estabelece o que vem nos dias futuros.",
     "learningObjective": "Ligar Jeremias 31:31 à iniciativa de Deus na nova aliança.",
     "evidence": [
       "Jeremias 31:31"
+    ],
+    "pairs": [
+      {
+        "left": "Jeremias",
+        "right": "Chamado antes do nascimento",
+        "ref": "Jeremias 1:5"
+      },
+      {
+        "left": "Templo do Senhor",
+        "right": "Confiança em palavras enganosas",
+        "ref": "Jeremias 7:4"
+      },
+      {
+        "left": "Nova aliança",
+        "right": "Deus firma com Israel e Judá",
+        "ref": "Jeremias 31:31"
+      }
     ]
   },
   {
@@ -2554,20 +2730,20 @@
       },
       {
         "id": "b",
-        "text": "vêm dias"
+        "text": "nova aliança"
       },
       {
         "id": "c",
-        "text": "nova aliança"
+        "text": "vêm dias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estabelecerei uma nova aliança com a casa de Israel e com a casa de Judá",
     "feedbackCorrect": "O centro do anúncio é um vínculo novo estabelecido por Deus.",
     "feedbackWrong": {
       "a": "Isso é um dos destinatários, não o que será estabelecido.",
-      "b": "Isso marca o tempo futuro, não o que Deus fará."
+      "c": "Isso marca o tempo futuro, não o que Deus fará."
     },
     "hint": "Procure o objeto do verbo estabelecer.",
     "learningObjective": "Identificar o centro do anúncio de Jeremias 31:31.",
@@ -2669,24 +2845,24 @@
     "options": [
       {
         "id": "a",
-        "text": "embora"
-      },
-      {
-        "id": "b",
         "text": "pela mão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Não"
+      },
+      {
+        "id": "c",
+        "text": "embora"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não como a aliança que fiz com seus pais",
     "feedbackCorrect": "O contraste começa negando que a nova seja cópia da antiga quebrada.",
     "feedbackWrong": {
-      "a": "Essa palavra suaviza um fato sobre Deus, não abre o contraste.",
-      "b": "Isso lembra o êxodo, não a palavra inicial do contraste."
+      "a": "Isso lembra o êxodo, não a palavra inicial do contraste.",
+      "c": "Essa palavra suaviza um fato sobre Deus, não abre o contraste."
     },
     "hint": "Procure a negação que separa a nova da antiga.",
     "learningObjective": "Reconhecer o marcador de contraste da nova aliança.",
@@ -2709,28 +2885,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Troca o povo por outro mais fiel"
+        "text": "Compara a promessa às ordens fixas do céu"
       },
       {
         "id": "b",
-        "text": "Promete ausência total de juízo"
+        "text": "Troca o povo por outro mais fiel"
       },
       {
         "id": "c",
-        "text": "Compara a promessa às ordens fixas do céu"
+        "text": "Promete ausência total de juízo"
       },
       {
         "id": "d",
         "text": "Diz que Israel nunca mais falhará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Se estas ordenanças se desviassem de diante de mim",
     "feedbackCorrect": "Sol, lua e estrelas funcionam como relógio firme da fidelidade de Deus.",
     "feedbackWrong": {
-      "a": "Deus reafirma Israel como nação diante dele, não o substitui.",
-      "b": "O livro mantém juízo e esperança juntos, sem apagar o juízo.",
+      "b": "Deus reafirma Israel como nação diante dele, não o substitui.",
+      "c": "O livro mantém juízo e esperança juntos, sem apagar o juízo.",
       "d": "A firmeza está em Deus, não numa garantia de perfeição do povo."
     },
     "hint": "Veja o que não se desvia no céu.",
@@ -2871,6 +3047,23 @@
     "evidence": [
       "Jeremias 31:33",
       "Hebreus 8:10"
+    ],
+    "pairs": [
+      {
+        "left": "Coração",
+        "right": "Lei escrita por dentro",
+        "ref": "Jeremias 31:33"
+      },
+      {
+        "left": "Jesus",
+        "right": "Repete a denúncia do templo",
+        "ref": "Mateus 21:13"
+      },
+      {
+        "left": "Criança",
+        "right": "Diz que não sabe falar",
+        "ref": "Jeremias 1:6"
+      }
     ]
   },
   {
@@ -3007,7 +3200,7 @@
     "options": [
       {
         "id": "a",
-        "text": "seu próximo"
+        "text": "desde o menor"
       },
       {
         "id": "b",
@@ -3015,7 +3208,7 @@
       },
       {
         "id": "c",
-        "text": "desde o menor"
+        "text": "seu próximo"
       }
     ],
     "correctOptionId": "b",
@@ -3023,8 +3216,8 @@
     "evidenceSpan": "pois perdoarei suas iniquidades e não me lembrarei mais dos seus pecados",
     "feedbackCorrect": "Sem perdão não há recomeço: Deus apaga a dívida que prendia o povo.",
     "feedbackWrong": {
-      "a": "Isso indica quem ensinava, não o fundamento do recomeço.",
-      "c": "Isso mostra abrangência, não o ato que possibilita recomeçar."
+      "a": "Isso mostra abrangência, não o ato que possibilita recomeçar.",
+      "c": "Isso indica quem ensinava, não o fundamento do recomeço."
     },
     "hint": "Procure uma ação de Deus no fim do versículo.",
     "learningObjective": "Sustentar com o texto o perdão como base do recomeço.",
@@ -3051,11 +3244,11 @@
       },
       {
         "id": "b",
-        "text": "A lei interior cancela o perdão"
+        "text": "Deus desiste de qualquer vínculo futuro"
       },
       {
         "id": "c",
-        "text": "Deus desiste de qualquer vínculo futuro"
+        "text": "A lei interior cancela o perdão"
       },
       {
         "id": "d",
@@ -3068,8 +3261,8 @@
     "feedbackCorrect": "Deus não desiste: ele mesmo refaz o vínculo, escrevendo e perdoando.",
     "feedbackWrong": {
       "a": "O povo anulou a antiga; o novo começo vem de Deus.",
-      "b": "Lei interior e perdão caminham juntos nos versículos 33 e 34.",
-      "c": "O anúncio é justamente de vínculo novo estabelecido por Deus."
+      "b": "O anúncio é justamente de vínculo novo estabelecido por Deus.",
+      "c": "Lei interior e perdão caminham juntos nos versículos 33 e 34."
     },
     "hint": "Junte anúncio, escrita interior e perdão.",
     "learningObjective": "Escolher a interpretação sustentada sobre a nova aliança.",
@@ -3137,23 +3330,23 @@
     "options": [
       {
         "id": "a",
-        "text": "muros"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "coração"
+        "text": "muros"
       },
       {
         "id": "c",
         "text": "pedra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "também as inscreverei no coração",
     "feedbackCorrect": "A nova aliança muda o lugar da lei: do externo para o interior do povo.",
     "feedbackWrong": {
-      "a": "Muros são da cidade, não do lugar interior citado.",
+      "b": "Muros são da cidade, não do lugar interior citado.",
       "c": "Pedra lembra tábuas antigas; aqui Deus fala do interior."
     },
     "hint": "Veja o segundo lugar interior do versículo.",
@@ -3185,7 +3378,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Aliança mantida só por esforço"
+        "text": "Povo sem necessidade de perdão"
       },
       {
         "id": "b",
@@ -3193,7 +3386,7 @@
       },
       {
         "id": "c",
-        "text": "Povo sem necessidade de perdão"
+        "text": "Aliança mantida só por esforço"
       }
     ],
     "correctOptionId": "b",
@@ -3201,14 +3394,36 @@
     "evidenceSpan": "perdoarei suas iniquidades e não me lembrarei mais dos seus pecados",
     "feedbackCorrect": "Nos dois textos, o pacto de Deus inclui tirar os pecados do seu povo.",
     "feedbackWrong": {
-      "a": "Quem perdoa e estabelece o pacto é Deus, não o esforço humano.",
-      "c": "Jeremias fala justamente de iniquidades perdoadas por Deus."
+      "a": "Jeremias fala justamente de iniquidades perdoadas por Deus.",
+      "c": "Quem perdoa e estabelece o pacto é Deus, não o esforço humano."
     },
     "hint": "Compare o que Deus faz com os pecados.",
     "learningObjective": "Ligar o perdão de Jeremias 31 ao pacto em Romanos.",
     "evidence": [
       "Jeremias 31:34",
       "Romanos 11:27"
+    ],
+    "pairs": [
+      {
+        "left": "Sol",
+        "right": "Concede a luz do dia",
+        "ref": "Jeremias 31:35"
+      },
+      {
+        "left": "Perdão",
+        "right": "Não se lembra mais dos pecados",
+        "ref": "Jeremias 31:34"
+      },
+      {
+        "left": "Casa de oração",
+        "right": "Transformada em covil de salteadores",
+        "ref": "Mateus 21:13"
+      },
+      {
+        "left": "Hebreus",
+        "right": "Cita a nova aliança",
+        "ref": "Hebreus 8:10"
+      }
     ]
   },
   {
@@ -3226,7 +3441,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para sempre"
+        "text": "se desviassem"
       },
       {
         "id": "b",
@@ -3234,16 +3449,16 @@
       },
       {
         "id": "c",
-        "text": "se desviassem"
+        "text": "para sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também deixaria de ser uma nação diante de mim para sempre",
     "feedbackCorrect": "A permanência é ancorada na firmeza das ordens que Deus mesmo sustenta.",
     "feedbackWrong": {
-      "b": "Isso é parte da hipótese, não o marcador de duração final.",
-      "c": "Isso é a hipótese sobre as ordenanças, não a duração citada."
+      "a": "Isso é a hipótese sobre as ordenanças, não a duração citada.",
+      "b": "Isso é parte da hipótese, não o marcador de duração final."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar com o texto a firmeza da promessa a Israel.",

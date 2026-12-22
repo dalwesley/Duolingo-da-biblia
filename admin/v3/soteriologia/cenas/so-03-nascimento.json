@@ -231,28 +231,28 @@
       "options": [
         {
           "id": "a",
-          "text": "De uma família religiosa"
-        },
-        {
-          "id": "b",
           "text": "Da carne e do esforço"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Da água e do Espírito"
+        },
+        {
+          "id": "c",
+          "text": "De uma família religiosa"
         },
         {
           "id": "d",
           "text": "De novo no ventre materno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem não nascer da água e do Espírito",
       "feedbackCorrect": "Jesus fala de nascer da água e do Espírito para entrar no reino.",
       "feedbackWrong": {
-        "a": "Família religiosa não é citada por Jesus aqui.",
-        "b": "A carne só gera carne, como diz 3:6.",
+        "a": "A carne só gera carne, como diz 3:6.",
+        "c": "Família religiosa não é citada por Jesus aqui.",
         "d": "Essa é a leitura literal de Nicodemos em 3:4."
       },
       "hint": "Leia a resposta de Jesus em 3:5.",
@@ -321,23 +321,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ventre"
+          "text": "Espírito"
         },
         {
           "id": "b",
-          "text": "Espírito"
+          "text": "ventre"
         },
         {
           "id": "c",
           "text": "esforço"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nascer da água e do Espírito",
       "feedbackCorrect": "É preciso nascer da água e do Espírito, diz Jesus.",
       "feedbackWrong": {
-        "a": "Voltar ao ventre foi a ideia literal de Nicodemos.",
+        "b": "Voltar ao ventre foi a ideia literal de Nicodemos.",
         "c": "Esforço humano não aparece nessa resposta de Jesus."
       },
       "hint": "Olhe o fim da condição em 3:5.",
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "novamente"
-        },
-        {
-          "id": "b",
           "text": "velho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mãe"
+        },
+        {
+          "id": "c",
+          "text": "novamente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entrar novamente no ventre de sua mãe",
       "feedbackCorrect": "Novamente revela a leitura física: nascer uma segunda vez igual.",
       "feedbackWrong": {
-        "b": "Isso descreve Nicodemos, não a repetição pensada.",
-        "c": "Isso é o lugar imaginado, não a ideia de repetir."
+        "a": "Isso descreve Nicodemos, não a repetição pensada.",
+        "b": "Isso é o lugar imaginado, não a ideia de repetir."
       },
       "hint": "Procure o advérbio da pergunta dele.",
       "learningObjective": "Reconhecer o sinal da leitura literal de Nicodemos.",
@@ -502,7 +502,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nicodemos pede outro sinal a Jesus"
+          "text": "Jesus diz que idade impede nascer"
         },
         {
           "id": "b",
@@ -510,7 +510,7 @@
         },
         {
           "id": "c",
-          "text": "Jesus diz que idade impede nascer"
+          "text": "Nicodemos pede outro sinal a Jesus"
         },
         {
           "id": "d",
@@ -522,9 +522,9 @@
       "evidenceSpan": "entrar novamente no ventre de sua mãe",
       "feedbackCorrect": "Nicodemos ouve ao pé da letra o que Jesus diz em sentido novo.",
       "feedbackWrong": {
-        "a": "Ele pergunta como pode nascer, não pede sinal.",
+        "a": "Jesus não fala de idade como impedimento.",
         "b": "A conversa continua no novo nascimento.",
-        "c": "Jesus não fala de idade como impedimento."
+        "c": "Ele pergunta como pode nascer, não pede sinal."
       },
       "hint": "Veja como ele imagina nascer outra vez.",
       "learningObjective": "Relacionar a afirmação de Jesus e a reação de Nicodemos.",
@@ -592,24 +592,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "água"
         },
         {
           "id": "b",
-          "text": "carne"
+          "text": "lei"
         },
         {
           "id": "c",
-          "text": "água"
+          "text": "carne"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O que é nascido da carne é carne",
       "feedbackCorrect": "O nascido da carne é carne: ela não gera vida do Espírito.",
       "feedbackWrong": {
-        "a": "A lei não é citada neste versículo.",
-        "c": "Água aparece em 3:5, não neste contraste final."
+        "a": "Água aparece em 3:5, não neste contraste final.",
+        "b": "A lei não é citada neste versículo."
       },
       "hint": "Olhe a primeira metade do contraste.",
       "learningObjective": "Compreender o limite da carne em João 3:6.",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Coração novo pelo Espírito"
+          "text": "Esforço humano se basta"
         },
         {
           "id": "b",
-          "text": "Carne gera vida espiritual"
+          "text": "Coração novo pelo Espírito"
         },
         {
           "id": "c",
-          "text": "Esforço humano se basta"
+          "text": "Carne gera vida espiritual"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nascer da água e do Espírito",
       "feedbackCorrect": "Ezequiel promete coração novo e o Espírito dentro do povo.",
       "feedbackWrong": {
-        "b": "João 3:6 nega que a carne gere o espiritual.",
-        "c": "Nos dois textos, a mudança vem de Deus."
+        "a": "Nos dois textos, a mudança vem de Deus.",
+        "c": "João 3:6 nega que a carne gere o espiritual."
       },
       "hint": "Compare quem Deus põe dentro do seu povo.",
       "learningObjective": "Relacionar novo nascimento e promessa do Espírito.",
@@ -773,29 +773,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Receber vida nova dada pelo Espírito"
-        },
-        {
-          "id": "b",
           "text": "Melhorar o comportamento por esforço"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nascer numa família religiosa basta"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Voltar ao ventre e nascer outra vez"
+        },
+        {
+          "id": "d",
+          "text": "Receber vida nova dada pelo Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se alguém não nascer de novo",
       "feedbackCorrect": "Jesus explica em 3:5–6: vida nova que nasce do Espírito.",
       "feedbackWrong": {
-        "b": "Melhorar por esforço continua sendo carne (3:6).",
-        "c": "Nicodemos era religioso e ouviu que precisava nascer.",
-        "d": "Essa é a leitura literal corrigida por Jesus."
+        "a": "Melhorar por esforço continua sendo carne (3:6).",
+        "b": "Nicodemos era religioso e ouviu que precisava nascer.",
+        "c": "Essa é a leitura literal corrigida por Jesus."
       },
       "hint": "Siga a explicação de Jesus até 3:6.",
       "learningObjective": "Escolher a interpretação sustentada por João 3:3–6.",
@@ -865,7 +865,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "reino"
         },
         {
           "id": "b",
@@ -873,16 +873,16 @@
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "templo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não pode ver o reino de Deus",
       "feedbackCorrect": "Sem nascer de novo, não se pode ver o reino de Deus.",
       "feedbackWrong": {
-        "a": "Jesus não fala do templo nesta resposta.",
-        "b": "O alvo da frase é maior que um grupo humano."
+        "b": "O alvo da frase é maior que um grupo humano.",
+        "c": "Jesus não fala do templo nesta resposta."
       },
       "hint": "Olhe o fim da fala de Jesus.",
       "learningObjective": "Lembrar o reino como alvo do novo nascimento.",

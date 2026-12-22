@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Está consumado"
+          "text": "a cabeça"
         },
         {
           "id": "b",
-          "text": "o vinagre"
+          "text": "Está consumado"
         },
         {
           "id": "c",
-          "text": "a cabeça"
+          "text": "o vinagre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Está consumado",
       "feedbackCorrect": "Jesus declara sua obra consumada antes de render o espírito.",
       "feedbackWrong": {
-        "b": "Vinagre é o que ele toma; a declaração vem logo depois.",
-        "c": "Cabeça é o que ele inclina; a declaração vem antes disso."
+        "a": "Cabeça é o que ele inclina; a declaração vem antes disso.",
+        "c": "Vinagre é o que ele toma; a declaração vem logo depois."
       },
       "hint": "Procure a fala entre aspas do versículo.",
       "learningObjective": "Identificar a declaração de Jesus em João 19:30.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Levou-a ao templo naquela hora"
+          "text": "Recebeu-a em sua própria casa"
         },
         {
           "id": "b",
-          "text": "Mandou-a voltar para Nazaré"
-        },
-        {
-          "id": "c",
           "text": "Deixou-a sozinha junto à cruz"
         },
         {
+          "id": "c",
+          "text": "Levou-a ao templo naquela hora"
+        },
+        {
           "id": "d",
-          "text": "Recebeu-a em sua própria casa"
+          "text": "Mandou-a voltar para Nazaré"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o discípulo a recebeu em sua casa",
       "feedbackCorrect": "Daquela hora em diante, o discípulo a recebeu em sua casa.",
       "feedbackWrong": {
-        "a": "O texto diz que ele a recebeu em casa, e não no templo.",
-        "b": "O texto diz que o discípulo a levou para a casa dele.",
-        "c": "Jesus a entrega ao discípulo; ela não fica sozinha."
+        "b": "Jesus a entrega ao discípulo; ela não fica sozinha.",
+        "c": "O texto diz que ele a recebeu em casa, e não no templo.",
+        "d": "O texto diz que o discípulo a levou para a casa dele."
       },
       "hint": "Leia o fim do versículo 27.",
       "learningObjective": "Observar o cuidado de Jesus com sua mãe.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "taça"
+          "text": "pano"
         },
         {
           "id": "c",
-          "text": "pano"
+          "text": "taça"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "embeberam uma esponja em vinagre",
       "feedbackCorrect": "Uma esponja embebida em vinagre é levada à boca de Jesus.",
       "feedbackWrong": {
-        "b": "O vinagre estava num vaso; o que molham nele é outro objeto.",
-        "c": "O texto nomeia o objeto molhado no vinagre e posto no hissopo."
+        "b": "O texto nomeia o objeto molhado no vinagre e posto no hissopo.",
+        "c": "O vinagre estava num vaso; o que molham nele é outro objeto."
       },
       "hint": "É um objeto que absorve o vinagre.",
       "learningObjective": "Lembrar como o vinagre foi levado a Jesus.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Consumado: a mesma raiz em consumador"
+          "text": "Direita: Jesus está à direita de Deus"
         },
         {
           "id": "c",
-          "text": "Direita: Jesus está à direita de Deus"
+          "text": "Consumado: a mesma raiz em consumador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Está consumado",
       "feedbackCorrect": "Consumado e consumador vêm da mesma raiz: Jesus completa a obra da fé.",
       "feedbackWrong": {
         "a": "Inclinando está só em João 19:30. Procure a palavra da mesma raiz nos dois versos.",
-        "c": "Direita está só em Hebreus 12:2. Procure a palavra da mesma raiz nos dois versos."
+        "b": "Direita está só em Hebreus 12:2. Procure a palavra da mesma raiz nos dois versos."
       },
       "hint": "Veja a palavra que mostra o fim da obra de Jesus.",
       "learningObjective": "Ligar a obra consumada na cruz à fé que Jesus completa.",
@@ -476,24 +476,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "Escritura"
         },
         {
           "id": "b",
-          "text": "Depois"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "Escritura"
+          "text": "Depois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que se cumprisse a Escritura",
       "feedbackCorrect": "Jesus fala para que a Escritura se cumprisse naquele momento.",
       "feedbackWrong": {
-        "b": "Depois marca o momento; a finalidade vem logo depois dele.",
-        "c": "Escritura é o que se cumpre; a finalidade vem antes dela."
+        "a": "Escritura é o que se cumpre; a finalidade vem antes dela.",
+        "c": "Depois marca o momento; a finalidade vem logo depois dele."
       },
       "hint": "Procure duas palavrinhas antes de se cumprisse.",
       "learningObjective": "Reconhecer o marcador de propósito em João 19:28.",
@@ -516,29 +516,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sua fala cumpre o que foi escrito"
-        },
-        {
-          "id": "b",
           "text": "O cumprimento depende dos soldados"
         },
         {
+          "id": "b",
+          "text": "Jesus cita a Escritura por acaso"
+        },
+        {
           "id": "c",
-          "text": "A Escritura explica só o vinagre"
+          "text": "Sua fala cumpre o que foi escrito"
         },
         {
           "id": "d",
-          "text": "Jesus cita a Escritura por acaso"
+          "text": "A Escritura explica só o vinagre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que se cumprisse a Escritura",
       "feedbackCorrect": "Ao dizer que tem sede, Jesus cumpre o que a Escritura anunciava.",
       "feedbackWrong": {
-        "b": "Quem cumpre a Escritura é Jesus ao falar, não os soldados.",
-        "c": "A Escritura está ligada à fala de Jesus, e não só ao vinagre.",
-        "d": "O texto dá uma finalidade clara, e não um acaso qualquer."
+        "a": "Quem cumpre a Escritura é Jesus ao falar, não os soldados.",
+        "b": "O texto dá uma finalidade clara, e não um acaso qualquer.",
+        "d": "A Escritura está ligada à fala de Jesus, e não só ao vinagre."
       },
       "hint": "Veja a finalidade que o versículo declara.",
       "learningObjective": "Relacionar a fala de Jesus ao cumprimento da Escritura.",
@@ -606,24 +606,24 @@
       "options": [
         {
           "id": "a",
-          "text": "voz"
-        },
-        {
-          "id": "b",
           "text": "mão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cabeça"
+        },
+        {
+          "id": "c",
+          "text": "voz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "inclinando a cabeça, rendeu o espírito",
       "feedbackCorrect": "Inclinando a cabeça, Jesus rende o espírito por vontade própria.",
       "feedbackWrong": {
-        "a": "A voz declara tudo consumado; o gesto final é outro.",
-        "b": "O texto não fala da mão; fala do gesto final de Jesus."
+        "a": "O texto não fala da mão; fala do gesto final de Jesus.",
+        "c": "A voz declara tudo consumado; o gesto final é outro."
       },
       "hint": "Leia o gesto final do versículo.",
       "learningObjective": "Compreender o gesto final de Jesus em João 19:30.",
@@ -654,7 +654,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A sede prova falta de fé"
+          "text": "Vinagre cura o sofrimento dele"
         },
         {
           "id": "b",
@@ -662,7 +662,7 @@
         },
         {
           "id": "c",
-          "text": "Vinagre cura o sofrimento dele"
+          "text": "A sede prova falta de fé"
         }
       ],
       "correctOptionId": "b",
@@ -670,8 +670,8 @@
       "evidenceSpan": "Tenho sede",
       "feedbackCorrect": "A sede e o vinagre na cruz ecoam o sofrimento anunciado no Salmo.",
       "feedbackWrong": {
-        "a": "A sede cumpre a Escritura; não é sinal de falta de fé.",
-        "c": "O vinagre não cura; ele faz parte do sofrimento de Jesus."
+        "a": "O vinagre não cura; ele faz parte do sofrimento de Jesus.",
+        "c": "A sede cumpre a Escritura; não é sinal de falta de fé."
       },
       "hint": "Compare a sede nos dois textos.",
       "learningObjective": "Relacionar a sede de Jesus ao Salmo 69.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "de Jesus"
-        },
-        {
-          "id": "b",
           "text": "já estava morto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "as pernas"
+        },
+        {
+          "id": "c",
+          "text": "de Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele já estava morto",
       "feedbackCorrect": "Jesus já estava morto, e por isso suas pernas não são quebradas.",
       "feedbackWrong": {
-        "a": "De Jesus diz de quem se fala; o estado dele vem depois.",
-        "c": "As pernas são o que não quebram; a morte vem antes disso."
+        "b": "As pernas são o que não quebram; a morte vem antes disso.",
+        "c": "De Jesus diz de quem se fala; o estado dele vem depois."
       },
       "hint": "Procure como os soldados encontram Jesus.",
       "learningObjective": "Sustentar com o texto que Jesus já estava morto.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele desiste antes de terminar"
-        },
-        {
-          "id": "b",
           "text": "Ele anuncia só o fim da dor"
         },
         {
+          "id": "b",
+          "text": "Ele desiste antes de terminar"
+        },
+        {
           "id": "c",
-          "text": "Ele aguarda os soldados terminarem"
+          "text": "Sua obra chegou ao cumprimento"
         },
         {
           "id": "d",
-          "text": "Sua obra chegou ao cumprimento"
+          "text": "Ele aguarda os soldados terminarem"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Está consumado",
       "feedbackCorrect": "Está consumado declara a obra cumprida, e Jesus rende o espírito.",
       "feedbackWrong": {
-        "a": "Ele não desiste; declara tudo consumado e se entrega.",
-        "b": "A declaração fala da obra cumprida, e não só da dor.",
-        "c": "Ele já está morto antes de os soldados chegarem, em 19:33."
+        "a": "A declaração fala da obra cumprida, e não só da dor.",
+        "b": "Ele não desiste; declara tudo consumado e se entrega.",
+        "d": "Ele já está morto antes de os soldados chegarem, em 19:33."
       },
       "hint": "Ligue a declaração ao gesto que vem depois.",
       "learningObjective": "Escolher a interpretação que João 19:30 sustenta.",
@@ -879,24 +879,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "tradição"
         },
         {
           "id": "b",
-          "text": "Escritura"
+          "text": "lei"
         },
         {
           "id": "c",
-          "text": "tradição"
+          "text": "Escritura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que se cumprisse a Escritura",
       "feedbackCorrect": "Até a sede de Jesus cumpre a Escritura, como João destaca.",
       "feedbackWrong": {
-        "a": "O texto não fala da lei aqui, e sim do escrito cumprido.",
-        "c": "A sede de Jesus não cumpre costume humano, e sim o que estava escrito."
+        "a": "A sede de Jesus não cumpre costume humano, e sim o que estava escrito.",
+        "b": "O texto não fala da lei aqui, e sim do escrito cumprido."
       },
       "hint": "É a palavra ligada a se cumprisse.",
       "learningObjective": "Lembrar o termo do cumprimento em João 19:28.",
@@ -927,24 +927,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pernas quebradas apressam tudo"
-        },
-        {
-          "id": "b",
           "text": "Nenhum osso dele é quebrado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O cordeiro dispensa a cruz"
+        },
+        {
+          "id": "c",
+          "text": "Pernas quebradas apressam tudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não lhe quebraram as pernas",
       "feedbackCorrect": "Como no cordeiro da Páscoa, nenhum osso de Jesus é quebrado.",
       "feedbackWrong": {
-        "a": "Com Jesus acontece o contrário, suas pernas não são quebradas.",
-        "c": "A cruz acontece; o ponto é o osso que não é quebrado."
+        "b": "A cruz acontece; o ponto é o osso que não é quebrado.",
+        "c": "Com Jesus acontece o contrário, suas pernas não são quebradas."
       },
       "hint": "Compare o que não acontece com os ossos.",
       "learningObjective": "Ligar as pernas não quebradas ao cordeiro pascal.",

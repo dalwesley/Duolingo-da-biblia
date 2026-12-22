@@ -200,23 +200,23 @@
       "options": [
         {
           "id": "a",
-          "text": "água"
+          "text": "João"
         },
         {
           "id": "b",
-          "text": "João"
+          "text": "água"
         },
         {
           "id": "c",
           "text": "Espírito Santo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "João batizou com água",
       "feedbackCorrect": "João batizou com água; o batismo com o Espírito ainda viria.",
       "feedbackWrong": {
-        "a": "Água é o meio do batismo de João, não quem batizava.",
+        "b": "Água é o meio do batismo de João, não quem batizava.",
         "c": "Com o Espírito, os discípulos ainda seriam batizados."
       },
       "hint": "Procure quem faz a ação no versículo.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente dentro de Jerusalém"
+          "text": "Somente entre o povo de Israel"
         },
         {
           "id": "b",
-          "text": "Somente entre o povo de Israel"
+          "text": "Apenas na Judéia e em Samaria"
         },
         {
           "id": "c",
@@ -252,7 +252,7 @@
         },
         {
           "id": "d",
-          "text": "Apenas na Judéia e em Samaria"
+          "text": "Somente dentro de Jerusalém"
         }
       ],
       "correctOptionId": "c",
@@ -260,9 +260,9 @@
       "evidenceSpan": "e sereis minhas testemunhas tanto em Jerusalém",
       "feedbackCorrect": "O testemunho começa em Jerusalém e chega aos confins da terra.",
       "feedbackWrong": {
-        "a": "Jerusalém é o ponto de partida, não o limite.",
-        "b": "O alcance final é os confins da terra, sem esse limite.",
-        "d": "Judéia e Samaria são etapas; o texto vai além delas."
+        "a": "O alcance final é os confins da terra, sem esse limite.",
+        "b": "Judéia e Samaria são etapas; o texto vai além delas.",
+        "d": "Jerusalém é o ponto de partida, não o limite."
       },
       "hint": "Siga os lugares citados até o fim.",
       "learningObjective": "Observar a progressão geográfica de Atos 1:8.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
-        },
-        {
-          "id": "b",
           "text": "água"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fogo"
+        },
+        {
+          "id": "c",
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "João batizou com água",
       "feedbackCorrect": "João batizou com água; com o Espírito, o batismo seria maior.",
       "feedbackWrong": {
-        "a": "Vinho não aparece neste versículo nem neste batismo.",
-        "c": "O texto não fala de fogo aqui: João batizou com água."
+        "b": "O texto não fala de fogo aqui: João batizou com água.",
+        "c": "Vinho não aparece neste versículo nem neste batismo."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Lembrar o meio do batismo de João.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "João: ele batiza, só em Atos 1:5"
+          "text": "Fogo: o batismo vem com fogo, só em Mateus"
         },
         {
           "id": "b",
-          "text": "Batizou: a mesma raiz nos dois versos"
+          "text": "João: ele batiza, só em Atos 1:5"
         },
         {
           "id": "c",
-          "text": "Fogo: o batismo vem com fogo, só em Mateus"
+          "text": "Batizou: a mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "João batizou com água",
       "feedbackCorrect": "Batizou e batizará têm a mesma raiz: um batismo maior vem depois de João.",
       "feedbackWrong": {
-        "a": "João está só em Atos 1:5. Procure a palavra que aparece nos dois versos.",
-        "c": "Fogo está só em Mateus 3:11. Procure a palavra que aparece nos dois versos."
+        "a": "Fogo está só em Mateus 3:11. Procure a palavra que aparece nos dois versos.",
+        "b": "João está só em Atos 1:5. Procure a palavra que aparece nos dois versos."
       },
       "hint": "Compare o batismo de João com o que vem depois dele.",
       "learningObjective": "Ligar o batismo de João ao batismo maior que Jesus anuncia.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus troca os discípulos por outros mensageiros"
-        },
-        {
-          "id": "b",
           "text": "Jesus revela a data e depois envia os discípulos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jesus não revela a data e os envia a testemunhar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jesus adia a missão até o reino ser restaurado"
+        },
+        {
+          "id": "d",
+          "text": "Jesus troca os discípulos por outros mensageiros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas recebereis poder, ao descer sobre vós o Espírito Santo",
       "feedbackCorrect": "A resposta não é uma data: é poder do Espírito para testemunhar.",
       "feedbackWrong": {
-        "a": "São os mesmos discípulos que recebem a promessa.",
-        "b": "Jesus diz que os tempos não cabem a eles conhecer.",
-        "d": "A missão começa com o Espírito, sem esperar essa restauração."
+        "a": "Jesus diz que os tempos não cabem a eles conhecer.",
+        "c": "A missão começa com o Espírito, sem esperar essa restauração.",
+        "d": "São os mesmos discípulos que recebem a promessa."
       },
       "hint": "Veja o que Jesus entrega em vez de uma data.",
       "learningObjective": "Relacionar a pergunta de Atos 1:6 com a resposta de Jesus.",
@@ -601,7 +601,7 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunhas"
+          "text": "autoridades"
         },
         {
           "id": "b",
@@ -609,16 +609,16 @@
         },
         {
           "id": "c",
-          "text": "autoridades"
+          "text": "testemunhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e sereis minhas testemunhas tanto em Jerusalém",
       "feedbackCorrect": "Eles serão testemunhas de Jesus, de Jerusalém aos confins da terra.",
       "feedbackWrong": {
-        "b": "O papel dado por Jesus aqui é outro, ligado a contar dele.",
-        "c": "A autoridade dos tempos é do Pai; a eles cabe testemunhar."
+        "a": "A autoridade dos tempos é do Pai; a eles cabe testemunhar.",
+        "b": "O papel dado por Jesus aqui é outro, ligado a contar dele."
       },
       "hint": "Leia o papel que Jesus lhes dá.",
       "learningObjective": "Compreender o papel dos discípulos capacitados pelo Espírito.",
@@ -649,23 +649,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficar só entre os seus"
+          "text": "Fazer discípulos em toda parte"
         },
         {
           "id": "b",
-          "text": "Fazer discípulos em toda parte"
+          "text": "Ficar só entre os seus"
         },
         {
           "id": "c",
           "text": "Guardar a fé em silêncio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "até os confins da terra",
       "feedbackCorrect": "Todas as nações e os confins da terra falam do mesmo alcance.",
       "feedbackWrong": {
-        "a": "Os dois textos empurram para fora, até os confins.",
+        "b": "Os dois textos empurram para fora, até os confins.",
         "c": "Testemunhar e fazer discípulos são falados, não escondidos."
       },
       "hint": "Compare o alcance dado nos dois textos.",
@@ -742,23 +742,23 @@
       "options": [
         {
           "id": "a",
-          "text": "voltará"
+          "text": "Galileia"
         },
         {
           "id": "b",
-          "text": "Galileia"
+          "text": "voltará"
         },
         {
           "id": "c",
           "text": "olhando"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Esse Jesus que foi elevado entre vocês voltará",
       "feedbackCorrect": "O mesmo Jesus que subiu voltará do mesmo modo, dizem os mensageiros.",
       "feedbackWrong": {
-        "b": "Galileia identifica os homens, não o que Jesus fará.",
+        "a": "Galileia identifica os homens, não o que Jesus fará.",
         "c": "Olhar para o céu é a atitude deles, não a promessa sobre Jesus."
       },
       "hint": "Procure o verbo sobre Jesus no fim.",
@@ -786,7 +786,7 @@
         },
         {
           "id": "b",
-          "text": "Ele serve para prever datas do fim"
+          "text": "Ele é dado só para um grupo fechado de líderes"
         },
         {
           "id": "c",
@@ -794,7 +794,7 @@
         },
         {
           "id": "d",
-          "text": "Ele é dado só para um grupo fechado de líderes"
+          "text": "Ele serve para prever datas do fim"
         }
       ],
       "correctOptionId": "c",
@@ -803,8 +803,8 @@
       "feedbackCorrect": "O poder do Espírito tem uma direção clara: testemunhar de Jesus.",
       "feedbackWrong": {
         "a": "O testemunho começa em Jerusalém, onde eles estavam.",
-        "b": "Conhecer os tempos é justamente o que Jesus não entrega.",
-        "d": "A promessa é feita aos discípulos reunidos, como igreja."
+        "b": "A promessa é feita aos discípulos reunidos, como igreja.",
+        "d": "Conhecer os tempos é justamente o que Jesus não entrega."
       },
       "hint": "Ligue o poder prometido à tarefa anunciada.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o Espírito.",
@@ -876,11 +876,11 @@
         },
         {
           "id": "b",
-          "text": "Belém"
+          "text": "Nazaré"
         },
         {
           "id": "c",
-          "text": "Nazaré"
+          "text": "Belém"
         }
       ],
       "correctOptionId": "a",
@@ -888,8 +888,8 @@
       "evidenceSpan": "tanto em Jerusalém como em toda a Judéia e Samaria",
       "feedbackCorrect": "O testemunho começa onde eles estão e avança até os confins.",
       "feedbackWrong": {
-        "b": "Belém é a cidade do nascimento, não o começo citado aqui.",
-        "c": "Nazaré não é citada neste versículo de envio."
+        "b": "Nazaré não é citada neste versículo de envio.",
+        "c": "Belém é a cidade do nascimento, não o começo citado aqui."
       },
       "hint": "Veja o primeiro lugar citado.",
       "learningObjective": "Lembrar onde o testemunho começa segundo Jesus.",
@@ -920,24 +920,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Testemunhar também onde se vive"
+          "text": "Só testemunhar longe de casa"
         },
         {
           "id": "b",
-          "text": "Esconder o que Jesus fez"
+          "text": "Testemunhar também onde se vive"
         },
         {
           "id": "c",
-          "text": "Só testemunhar longe de casa"
+          "text": "Esconder o que Jesus fez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tanto em Jerusalém como em toda a Judéia e Samaria",
       "feedbackCorrect": "Em Marcos, Jesus manda contar em casa; em Atos, começa onde se está.",
       "feedbackWrong": {
-        "b": "Nos dois textos, o que Jesus fez deve ser contado.",
-        "c": "Marcos mostra o testemunho começando justamente em casa."
+        "a": "Marcos mostra o testemunho começando justamente em casa.",
+        "c": "Nos dois textos, o que Jesus fez deve ser contado."
       },
       "hint": "Veja onde cada testemunho começa.",
       "learningObjective": "Ligar o testemunho local ao alcance de Atos 1:8.",

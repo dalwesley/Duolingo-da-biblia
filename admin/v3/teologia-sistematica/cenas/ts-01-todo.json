@@ -186,24 +186,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Escritura"
         },
         {
           "id": "b",
-          "text": "ensino"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "Escritura"
+          "text": "ensino"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "A Escritura é inspirada por ele, segundo o texto.",
       "feedbackWrong": {
-        "b": "O ensino é um dos usos dela, não sua fonte.",
-        "c": "Ela é o que recebe a inspiração, não quem inspira."
+        "a": "Ela é o que recebe a inspiração, não quem inspira.",
+        "c": "O ensino é um dos usos dela, não sua fonte."
       },
       "hint": "Procure a fonte dela no versículo.",
       "learningObjective": "Identificar Deus como fonte da Escritura.",
@@ -230,7 +230,7 @@
         },
         {
           "id": "b",
-          "text": "Para ensino, repreensão, correção e instrução"
+          "text": "Só para o ensino em público"
         },
         {
           "id": "c",
@@ -238,17 +238,17 @@
         },
         {
           "id": "d",
-          "text": "Só para o ensino em público"
+          "text": "Para ensino, repreensão, correção e instrução"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "útil para o ensino, para a repreensão, para a correção",
       "feedbackCorrect": "Paulo lista quatro usos ligados ao ensino e à correção.",
       "feedbackWrong": {
         "a": "O texto liga a Escritura à vida, não só à memória.",
-        "c": "Ela corrige justamente quem precisa mudar.",
-        "d": "O ensino é um uso entre outros citados por Paulo."
+        "b": "O ensino é um uso entre outros citados por Paulo.",
+        "c": "Ela corrige justamente quem precisa mudar."
       },
       "hint": "Conte os usos citados depois de útil.",
       "learningObjective": "Observar os usos da Escritura citados no texto.",
@@ -316,7 +316,7 @@
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "fé"
         },
         {
           "id": "b",
@@ -324,16 +324,16 @@
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "obra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "completamente preparado para toda boa obra",
       "feedbackCorrect": "Ele fica preparado para toda boa ação a serviço de Deus.",
       "feedbackWrong": {
-        "b": "O versículo fala do que ele fará, não de um tipo de vida.",
-        "c": "A fé aparece em 3:15; aqui o foco é a prática."
+        "a": "A fé aparece em 3:15; aqui o foco é a prática.",
+        "b": "O versículo fala do que ele fará, não de um tipo de vida."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Lembrar o alvo prático da Escritura.",
@@ -368,20 +368,20 @@
         },
         {
           "id": "b",
-          "text": "Escritura: a palavra aparece nos dois versos"
+          "text": "Santos: homens santos falam em Pedro"
         },
         {
           "id": "c",
-          "text": "Santos: homens santos falam em Pedro"
+          "text": "Escritura: a palavra aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "Escritura aparece nos dois versos: a Bíblia é palavra inspirada por Deus.",
       "feedbackWrong": {
         "a": "Ensino está só em 2 Timóteo 3:16. Procure a palavra que está nos dois versos.",
-        "c": "Santos está só em 2 Pedro 1:21. Procure a palavra que está nos dois versos."
+        "b": "Santos está só em 2 Pedro 1:21. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja de onde vem a profecia, segundo Pedro.",
       "learningObjective": "Ligar a Escritura inspirada por Deus à palavra que Pedro chama de profecia.",
@@ -457,24 +457,24 @@
       "options": [
         {
           "id": "a",
-          "text": "toda boa obra"
-        },
-        {
-          "id": "b",
           "text": "homem de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Para que"
+        },
+        {
+          "id": "c",
+          "text": "toda boa obra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que o homem de Deus seja perfeito",
       "feedbackCorrect": "Essa expressão abre a frase que declara o alvo da Escritura.",
       "feedbackWrong": {
-        "a": "Essa expressão diz o resultado final, não a marca de propósito.",
-        "b": "Essa expressão diz quem é preparado, não o propósito."
+        "a": "Essa expressão diz quem é preparado, não o propósito.",
+        "c": "Essa expressão diz o resultado final, não a marca de propósito."
       },
       "hint": "Procure o começo do versículo.",
       "learningObjective": "Reconhecer o marcador de propósito no texto.",
@@ -497,11 +497,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A pessoa se prepara sozinha, sem a Escritura"
+          "text": "A Escritura prepara a pessoa de Deus para servir bem"
         },
         {
           "id": "b",
-          "text": "A Escritura prepara a pessoa de Deus para servir bem"
+          "text": "A Escritura inspira, mas deixa a pessoa despreparada"
         },
         {
           "id": "c",
@@ -509,17 +509,17 @@
         },
         {
           "id": "d",
-          "text": "A Escritura inspira, mas deixa a pessoa despreparada"
+          "text": "A pessoa se prepara sozinha, sem a Escritura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "completamente preparado para toda boa obra",
       "feedbackCorrect": "O versículo 17 mostra o alvo do que o 16 afirma.",
       "feedbackWrong": {
-        "a": "Quem prepara é a Escritura recebida, não o esforço isolado.",
+        "b": "O texto diz o contrário, que ela prepara por completo.",
         "c": "O alvo citado é a prática do bem, não só o passado.",
-        "d": "O texto diz o contrário, que ela prepara por completo."
+        "d": "Quem prepara é a Escritura recebida, não o esforço isolado."
       },
       "hint": "Veja o alvo declarado no versículo 17.",
       "learningObjective": "Relacionar a inspiração da Escritura ao seu alvo prático.",
@@ -635,23 +635,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A palavra guia e ensina"
+          "text": "A palavra esconde o caminho"
         },
         {
           "id": "b",
-          "text": "A palavra esconde o caminho"
+          "text": "A palavra guia e ensina"
         },
         {
           "id": "c",
           "text": "Cada um inventa seu caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "Nos dois textos, a palavra de Deus orienta a vida.",
       "feedbackWrong": {
-        "b": "O Salmo diz que ela ilumina o caminho, não o esconde.",
+        "a": "O Salmo diz que ela ilumina o caminho, não o esconde.",
         "c": "Quem guia é a palavra recebida, não a invenção pessoal."
       },
       "hint": "Veja o que a palavra faz pelos pés no Salmo.",
@@ -728,7 +728,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desde a infância"
+          "text": "sagradas letras"
         },
         {
           "id": "b",
@@ -736,7 +736,7 @@
         },
         {
           "id": "c",
-          "text": "sagradas letras"
+          "text": "desde a infância"
         }
       ],
       "correctOptionId": "b",
@@ -744,8 +744,8 @@
       "evidenceSpan": "pela fé em Cristo Jesus",
       "feedbackCorrect": "A fé citada no texto tem nele o seu centro.",
       "feedbackWrong": {
-        "a": "Isso marca desde quando Timóteo conhece as Escrituras.",
-        "c": "Elas tornam sábio, mas a fé está nele."
+        "a": "Elas tornam sábio, mas a fé está nele.",
+        "c": "Isso marca desde quando Timóteo conhece as Escrituras."
       },
       "hint": "Procure um nome próprio no fim.",
       "learningObjective": "Sustentar com o texto o centro da fé que salva.",
@@ -768,29 +768,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela dispensa a fé em Cristo para salvar"
+          "text": "Ela inspira, mas não muda a vida de ninguém"
         },
         {
           "id": "b",
-          "text": "Ela vale só para líderes de igreja"
-        },
-        {
-          "id": "c",
           "text": "Ela vem de Deus e forma para boas obras"
         },
         {
+          "id": "c",
+          "text": "Ela vale só para líderes de igreja"
+        },
+        {
           "id": "d",
-          "text": "Ela inspira, mas não muda a vida de ninguém"
+          "text": "Ela dispensa a fé em Cristo para salvar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "Origem em Deus e formação para o bem andam juntas.",
       "feedbackWrong": {
-        "a": "O texto liga a salvação justamente à fé em Cristo.",
-        "b": "Timóteo a conhece desde a infância, não só como líder.",
-        "d": "Ela é útil para corrigir e preparar, logo muda a vida."
+        "a": "Ela é útil para corrigir e preparar, logo muda a vida.",
+        "c": "Timóteo a conhece desde a infância, não só como líder.",
+        "d": "O texto liga a salvação justamente à fé em Cristo."
       },
       "hint": "Junte origem e alvo nos dois versículos.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -858,11 +858,11 @@
       "options": [
         {
           "id": "a",
-          "text": "guardada"
+          "text": "ensinada"
         },
         {
           "id": "b",
-          "text": "ensinada"
+          "text": "guardada"
         },
         {
           "id": "c",
@@ -874,8 +874,8 @@
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "É a palavra que abre a afirmação de Paulo sobre ela.",
       "feedbackWrong": {
-        "a": "Guardar não é o que o versículo afirma sobre ela.",
-        "b": "Ensinar é um uso dela; sua origem é dita antes."
+        "a": "Ensinar é um uso dela; sua origem é dita antes.",
+        "b": "Guardar não é o que o versículo afirma sobre ela."
       },
       "hint": "É o adjetivo ligado a Deus no versículo.",
       "learningObjective": "Lembrar o termo que declara a origem da Escritura.",
@@ -910,11 +910,11 @@
         },
         {
           "id": "b",
-          "text": "Falar sem fazer nada"
+          "text": "Ouvir e esquecer a palavra"
         },
         {
           "id": "c",
-          "text": "Ouvir e esquecer a palavra"
+          "text": "Falar sem fazer nada"
         }
       ],
       "correctOptionId": "a",
@@ -922,8 +922,8 @@
       "evidenceSpan": "completamente preparado para toda boa obra",
       "feedbackCorrect": "Os dois textos unem palavra recebida e vida praticada.",
       "feedbackWrong": {
-        "b": "O preparo citado é para agir bem, não só falar.",
-        "c": "Tiago alerta justamente contra só ouvir e não praticar."
+        "b": "Tiago alerta justamente contra só ouvir e não praticar.",
+        "c": "O preparo citado é para agir bem, não só falar."
       },
       "hint": "Veja o que Tiago pede a quem ouve.",
       "learningObjective": "Ligar o preparo pela Escritura à prática da palavra.",

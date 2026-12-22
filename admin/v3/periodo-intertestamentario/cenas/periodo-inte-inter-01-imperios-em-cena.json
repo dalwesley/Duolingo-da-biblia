@@ -186,23 +186,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pérsia"
+          "text": "chifres"
         },
         {
           "id": "b",
-          "text": "chifres"
+          "text": "Pérsia"
         },
         {
           "id": "c",
           "text": "carneiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "da Média e da Pérsia",
       "feedbackCorrect": "Depois da Média, o texto nomeia a Pérsia como parte dessa explicação.",
       "feedbackWrong": {
-        "b": "Os chifres fazem parte da imagem, não nomeiam um povo.",
+        "a": "Os chifres fazem parte da imagem, não nomeiam um povo.",
         "c": "O carneiro é a imagem da visão, não um povo nomeado."
       },
       "hint": "Olhe o fim do versículo.",
@@ -226,7 +226,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei da Média"
+          "text": "O rei da Grécia"
         },
         {
           "id": "b",
@@ -234,21 +234,21 @@
         },
         {
           "id": "c",
-          "text": "O rei da Pérsia"
+          "text": "O rei da Média"
         },
         {
           "id": "d",
-          "text": "O rei da Grécia"
+          "text": "O rei da Pérsia"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o bode peludo é o rei da Grécia",
       "feedbackCorrect": "A explicação diz que o bode peludo é o rei da Grécia.",
       "feedbackWrong": {
-        "a": "A Média aparece na explicação do carneiro, em 8:20.",
         "b": "O texto dá uma nação ao bode, e não o deixa sem origem.",
-        "c": "A Pérsia também pertence à explicação do carneiro."
+        "c": "A Média aparece na explicação do carneiro, em 8:20.",
+        "d": "A Pérsia também pertence à explicação do carneiro."
       },
       "hint": "Leia a primeira explicação do versículo.",
       "learningObjective": "Observar o que o bode representa em Daniel 8.",
@@ -320,11 +320,11 @@
         },
         {
           "id": "b",
-          "text": "Média"
+          "text": "Pérsia"
         },
         {
           "id": "c",
-          "text": "Pérsia"
+          "text": "Média"
         }
       ],
       "correctOptionId": "a",
@@ -332,8 +332,8 @@
       "evidenceSpan": "o bode peludo é o rei da Grécia",
       "feedbackCorrect": "O bode aponta para o rei daquele povo que vem depois da Média e da Pérsia.",
       "feedbackWrong": {
-        "b": "Esse nome também pertence à explicação do carneiro.",
-        "c": "Esse nome pertence à explicação do carneiro, no versículo anterior."
+        "b": "Esse nome pertence à explicação do carneiro, no versículo anterior.",
+        "c": "Esse nome também pertence à explicação do carneiro."
       },
       "hint": "Veja a nação ligada ao bode neste versículo.",
       "learningObjective": "Lembrar a nação ligada ao bode de Daniel 8.",
@@ -364,24 +364,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Carneiro: o animal da visão de Daniel 8"
-        },
-        {
-          "id": "b",
           "text": "Reis: a palavra que aparece nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Chifres: símbolo de força nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Carneiro: o animal da visão de Daniel 8"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "reis da Média e da Pérsia",
       "feedbackCorrect": "Reis aparece nos dois versos: são reinos que se levantam e se sucedem.",
       "feedbackWrong": {
-        "a": "Carneiro está só em Daniel 8:20. Procure a palavra que está nos dois versos.",
-        "c": "Chifres está só em Daniel 8:20. Procure a palavra que está nos dois versos."
+        "b": "Chifres está só em Daniel 8:20. Procure a palavra que está nos dois versos.",
+        "c": "Carneiro está só em Daniel 8:20. Procure a palavra que está nos dois versos."
       },
       "hint": "Conte quantos reis aparecem em cada visão.",
       "learningObjective": "Ligar os reis de Daniel 8 aos reis de Daniel 7.",
@@ -505,11 +505,11 @@
         },
         {
           "id": "c",
-          "text": "Quatro reis governam juntos desde o começo"
+          "text": "O primeiro rei continua sem nunca ser quebrado"
         },
         {
           "id": "d",
-          "text": "O primeiro rei continua sem nunca ser quebrado"
+          "text": "Quatro reis governam juntos desde o começo"
         }
       ],
       "correctOptionId": "a",
@@ -518,8 +518,8 @@
       "feedbackCorrect": "Depois da quebra do primeiro rei, surgem quatro reinos mais fracos.",
       "feedbackWrong": {
         "b": "Os quatro vêm da mesma nação, e não de fora dela.",
-        "c": "Os quatro surgem só depois que o chifre é quebrado.",
-        "d": "O texto diz justamente que ele é quebrado."
+        "c": "O texto diz justamente que ele é quebrado.",
+        "d": "Os quatro surgem só depois que o chifre é quebrado."
       },
       "hint": "Veja o que acontece depois da quebra do chifre.",
       "learningObjective": "Relacionar a quebra do chifre aos quatro reinos.",
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "levantado"
+          "text": "quebrado"
         },
         {
           "id": "b",
-          "text": "quebrado"
+          "text": "levantado"
         },
         {
           "id": "c",
           "text": "lembrado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E quando for quebrado, surgirão quatro em seu lugar",
       "feedbackCorrect": "Só depois dessa quebra os quatro se levantam no lugar dele.",
       "feedbackWrong": {
-        "a": "O texto fala de queda do chifre, não de ele ser erguido.",
+        "b": "O texto fala de queda do chifre, não de ele ser erguido.",
         "c": "Lembrar não é o que abre caminho para os quatro reinos."
       },
       "hint": "Olhe a condição colocada no começo do versículo.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus levanta e remove reis"
+          "text": "A força decide a história"
         },
         {
           "id": "b",
-          "text": "Reis governam sem limite"
+          "text": "Deus levanta e remove reis"
         },
         {
           "id": "c",
-          "text": "A força decide a história"
+          "text": "Reis governam sem limite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o bode peludo é o rei da Grécia",
       "feedbackCorrect": "Nos dois textos, reis se levantam e caem sob o governo de Deus.",
       "feedbackWrong": {
-        "b": "Daniel 2:21 diz que Deus remove reis e estabelece reis.",
-        "c": "Quem muda tempos e reis, segundo Daniel 2, é Deus."
+        "a": "Quem muda tempos e reis, segundo Daniel 2, é Deus.",
+        "c": "Daniel 2:21 diz que Deus remove reis e estabelece reis."
       },
       "hint": "Compare quem está por trás da troca de reis.",
       "learningObjective": "Relacionar os reinos de Daniel 8 ao governo de Deus.",
@@ -728,24 +728,24 @@
       "options": [
         {
           "id": "a",
-          "text": "destruições assombrosas"
-        },
-        {
-          "id": "b",
           "text": "povo santo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sua força"
+        },
+        {
+          "id": "c",
+          "text": "destruições assombrosas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "destruirá os poderosos e o povo santo",
       "feedbackCorrect": "O alcance desse rei chega até o povo de Deus.",
       "feedbackWrong": {
-        "a": "Isso descreve o estrago que ele causa, não quem ele atinge.",
-        "c": "Isso descreve o poder dele, não quem ele destrói."
+        "b": "Isso descreve o poder dele, não quem ele destrói.",
+        "c": "Isso descreve o estrago que ele causa, não quem ele atinge."
       },
       "hint": "Leia o fim do versículo e procure um grupo de pessoas.",
       "learningObjective": "Sustentar com o texto quem o rei de Daniel 8 atinge.",
@@ -858,24 +858,24 @@
       "options": [
         {
           "id": "a",
-          "text": "alianças"
+          "text": "promessas"
         },
         {
           "id": "b",
-          "text": "intrigas"
+          "text": "alianças"
         },
         {
           "id": "c",
-          "text": "promessas"
+          "text": "intrigas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mestre em intrigas",
       "feedbackCorrect": "Esse termo mostra o jeito enganoso com que esse rei age.",
       "feedbackWrong": {
-        "a": "Ele não une povos em acordo; ele age por engano.",
-        "c": "O texto não o chama de mestre nisso; o foco é o engano."
+        "a": "O texto não o chama de mestre nisso; o foco é o engano.",
+        "b": "Ele não une povos em acordo; ele age por engano."
       },
       "hint": "Procure a palavra ligada ao engano no versículo.",
       "learningObjective": "Lembrar o termo que revela o caráter do rei.",
@@ -906,7 +906,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O reino humano dura para sempre"
+          "text": "A força humana vence Deus"
         },
         {
           "id": "b",
@@ -914,7 +914,7 @@
         },
         {
           "id": "c",
-          "text": "A força humana vence Deus"
+          "text": "O reino humano dura para sempre"
         }
       ],
       "correctOptionId": "b",
@@ -922,8 +922,8 @@
       "evidenceSpan": "o bode peludo é o rei da Grécia",
       "feedbackCorrect": "Reinos humanos se sucedem, mas Daniel anuncia um reino que permanece.",
       "feedbackWrong": {
-        "a": "Em Daniel, reinos humanos são quebrados e substituídos.",
-        "c": "É Deus quem levanta o reino que não será destruído."
+        "a": "É Deus quem levanta o reino que não será destruído.",
+        "c": "Em Daniel, reinos humanos são quebrados e substituídos."
       },
       "hint": "Compare o destino dos reinos nos dois textos.",
       "learningObjective": "Ligar os reinos que passam ao reino que Deus estabelece.",

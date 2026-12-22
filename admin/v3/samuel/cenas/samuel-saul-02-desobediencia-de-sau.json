@@ -209,23 +209,23 @@
       "options": [
         {
           "id": "a",
-          "text": "grande espanto"
+          "text": "a terra"
         },
         {
           "id": "b",
-          "text": "a terra"
+          "text": "grande espanto"
         },
         {
           "id": "c",
           "text": "todo o povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E houve grande espanto no acampamento",
       "feedbackCorrect": "Um grande espanto toma o acampamento, o campo e todo o povo inimigo.",
       "feedbackWrong": {
-        "b": "A terra se agita como parte do espanto, mas o texto começa pelo espanto.",
+        "a": "A terra se agita como parte do espanto, mas o texto começa pelo espanto.",
         "c": "O povo é quem sofre o espanto, não o nome do que aconteceu."
       },
       "hint": "Leia a primeira parte do versículo.",
@@ -249,7 +249,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo o povo"
+          "text": "Saul e Jônatas"
         },
         {
           "id": "b",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "Saul e Jônatas"
+          "text": "Todo o povo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "exceto Saul e Jônatas, seu filho, que tinham armas",
       "feedbackCorrect": "O texto diz que só Saul e Jônatas, seu filho, tinham armas entre o povo.",
       "feedbackWrong": {
-        "a": "O povo estava sem espada nem lança naquele dia.",
         "b": "Os filisteus tinham força, mas as armas citadas aqui são de Saul e Jônatas.",
-        "c": "Dois israelitas tinham armas, pai e filho."
+        "c": "Dois israelitas tinham armas, pai e filho.",
+        "d": "O povo estava sem espada nem lança naquele dia."
       },
       "hint": "Procure a exceção no fim do versículo.",
       "learningObjective": "Observar a fraqueza militar de Israel.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "crescerá"
+          "text": "subsistirá"
         },
         {
           "id": "c",
-          "text": "subsistirá"
+          "text": "crescerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o teu reino não subsistirá",
       "feedbackCorrect": "A desobediência faz o reino de Saul não permanecer de pé.",
       "feedbackWrong": {
         "a": "O reino já começou; o anúncio é que ele não vai permanecer.",
-        "b": "O texto anuncia interrupção, não crescimento do reino."
+        "c": "O texto anuncia interrupção, não crescimento do reino."
       },
       "hint": "Veja o que Samuel anuncia sobre o futuro do reino.",
       "learningObjective": "Lembrar o destino anunciado para o reino de Saul.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Acampamento: onde o povo se espanta"
-        },
-        {
-          "id": "b",
           "text": "Terror: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Calma: os filisteus se acalmam"
+        },
+        {
+          "id": "c",
+          "text": "Acampamento: onde o povo se espanta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "era um terror de Deus",
       "feedbackCorrect": "Terror aparece nos dois versos: é Deus quem espalha pavor sobre os inimigos.",
       "feedbackWrong": {
-        "a": "Acampamento está só em 1 Samuel 14:15. Procure a palavra que está nos dois versos.",
-        "c": "Calma não aparece nos dois versos. Procure a palavra que está nos dois versos."
+        "b": "Calma não aparece nos dois versos. Procure a palavra que está nos dois versos.",
+        "c": "Acampamento está só em 1 Samuel 14:15. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem causa o pavor no acampamento.",
       "learningObjective": "Ligar o terror de Deus no acampamento filisteu ao terror de Deus em Gênesis.",
@@ -524,25 +524,25 @@
         },
         {
           "id": "b",
-          "text": "Mostra pressão virando desculpa"
-        },
-        {
-          "id": "c",
           "text": "Mostra o povo pedindo o sacrifício"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Mostra Samuel aprovando a oferta"
+        },
+        {
+          "id": "d",
+          "text": "Mostra pressão virando desculpa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "impulsionado pelas circunstâncias, ofereci holocaustos",
       "feedbackCorrect": "A fala de Saul revela a pressão como desculpa para agir sem guardar a ordem.",
       "feedbackWrong": {
         "a": "Ele confessa que foi impulsionado, não calmo e obediente.",
-        "c": "O povo se espalhava; quem decide oferecer é Saul.",
-        "d": "Samuel chega depois e repreende a atitude."
+        "b": "O povo se espalhava; quem decide oferecer é Saul.",
+        "c": "Samuel chega depois e repreende a atitude."
       },
       "hint": "Veja o motivo que o próprio Saul confessa.",
       "learningObjective": "Compreender a ligação entre pressão e desobediência.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "alegria"
+          "text": "silêncio"
         },
         {
           "id": "b",
-          "text": "terror"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "silêncio"
+          "text": "terror"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois era um terror de Deus",
       "feedbackCorrect": "O pavor que toma os filisteus é chamado pelo texto de terror de Deus.",
       "feedbackWrong": {
-        "a": "O clima é de pavor e tremor, não de alegria.",
-        "c": "Há agitação e tremor, bem longe de silêncio."
+        "a": "Há agitação e tremor, bem longe de silêncio.",
+        "b": "O clima é de pavor e tremor, não de alegria."
       },
       "hint": "Veja como o texto nomeia o pavor do acampamento.",
       "learningObjective": "Lembrar como o texto nomeia o pavor dos filisteus.",
@@ -751,24 +751,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escudeiro"
+          "text": "guarnição"
         },
         {
           "id": "b",
-          "text": "o Senhor"
+          "text": "escudeiro"
         },
         {
           "id": "c",
-          "text": "guarnição"
+          "text": "o Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porventura, o Senhor nos ajudará",
       "feedbackCorrect": "A confiança de Jônatas está no Senhor, que livra com muitos ou com poucos.",
       "feedbackWrong": {
-        "a": "O escudeiro acompanha e apoia, mas quem livra é Deus.",
-        "c": "A guarnição é o grupo inimigo que eles vão enfrentar."
+        "a": "A guarnição é o grupo inimigo que eles vão enfrentar.",
+        "b": "O escudeiro acompanha e apoia, mas quem livra é Deus."
       },
       "hint": "Procure o sujeito da ajuda esperada.",
       "learningObjective": "Sustentar no texto a confiança de Jônatas em Deus.",
@@ -795,25 +795,25 @@
         },
         {
           "id": "b",
-          "text": "Pai e filho agem da mesma forma"
-        },
-        {
-          "id": "c",
           "text": "Saul confia mais do que o filho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jônatas confia onde Saul se desculpa"
+        },
+        {
+          "id": "d",
+          "text": "Pai e filho agem da mesma forma"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para o Senhor não há impedimento em livrar com muitos ou com poucos",
       "feedbackCorrect": "O contraste é claro, pois Saul se desculpa sob pressão e Jônatas confia em Deus.",
       "feedbackWrong": {
         "a": "Só pai e filho tinham armas, e a confiança é posta em Deus.",
-        "b": "As atitudes são opostas, medo com desculpa e confiança ativa.",
-        "c": "Quem declara confiança em Deus aqui é Jônatas."
+        "b": "Quem declara confiança em Deus aqui é Jônatas.",
+        "d": "As atitudes são opostas, medo com desculpa e confiança ativa."
       },
       "hint": "Compare as falas de pai e filho nos dois capítulos.",
       "learningObjective": "Escolher a leitura do contraste entre Saul e Jônatas.",
@@ -882,7 +882,7 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "sacrifício"
         },
         {
           "id": "b",
@@ -890,7 +890,7 @@
         },
         {
           "id": "c",
-          "text": "sacrifício"
+          "text": "exército"
         }
       ],
       "correctOptionId": "b",
@@ -898,8 +898,8 @@
       "evidenceSpan": "ao não observar o mandamento que o Senhor",
       "feedbackCorrect": "O centro da repreensão é a ordem de Deus que Saul deixou de guardar.",
       "feedbackWrong": {
-        "a": "O exército se espalhava, mas o que ele não guardou foi a ordem.",
-        "c": "Saul ofereceu sacrifício, mas sem guardar a ordem."
+        "a": "Saul ofereceu sacrifício, mas sem guardar a ordem.",
+        "c": "O exército se espalhava, mas o que ele não guardou foi a ordem."
       },
       "hint": "É a palavra de Deus dada ao rei.",
       "learningObjective": "Lembrar o termo central da desobediência de Saul.",
@@ -934,20 +934,20 @@
         },
         {
           "id": "b",
-          "text": "Confiar e andar com Deus"
+          "text": "Agir sem ouvir a Deus"
         },
         {
           "id": "c",
-          "text": "Agir sem ouvir a Deus"
+          "text": "Confiar e andar com Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porventura, o Senhor nos ajudará",
       "feedbackCorrect": "Jônatas anda com confiança humilde diante de Deus, como Miqueias ensina.",
       "feedbackWrong": {
         "a": "A confiança de Jônatas está no Senhor, não nas poucas armas.",
-        "c": "Ele age ouvindo e confiando, não à parte de Deus."
+        "b": "Ele age ouvindo e confiando, não à parte de Deus."
       },
       "hint": "Veja o andar humilde com Deus no segundo texto.",
       "learningObjective": "Ligar a confiança de Jônatas ao andar humilde com Deus.",

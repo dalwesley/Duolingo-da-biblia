@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "honrado"
+          "text": "humilhado"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "humilhado"
+          "text": "honrado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Sei o que é estar humilhado",
       "feedbackCorrect": "Ele conhece os dois extremos: rebaixado e honrado.",
       "feedbackWrong": {
-        "a": "Isso é o extremo oposto ao que a pergunta pede.",
-        "b": "Isso é abundância de comida, não rebaixamento."
+        "b": "Isso é abundância de comida, não rebaixamento.",
+        "c": "Isso é o extremo oposto ao que a pergunta pede."
       },
       "hint": "Procure o primeiro extremo citado no versículo.",
       "learningObjective": "Identificar os extremos que Paulo viveu.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Riqueza herdada desde o nascimento dele"
+          "text": "Fartura e fome, abundância e escassez"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Fartura e fome, abundância e escassez"
+          "text": "Só fartura, sem nunca passar necessidade"
         },
         {
           "id": "d",
-          "text": "Só fartura, sem nunca passar necessidade"
+          "text": "Riqueza herdada desde o nascimento dele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tanto de fartura quanto de fome, assim como de abundância e de escassez",
       "feedbackCorrect": "Os dois lados da vida entraram na experiência dele.",
       "feedbackWrong": {
-        "a": "Herança não é citada: ele fala de experiência.",
         "b": "Ele cita ser honrado e abundância também.",
-        "d": "Ele cita também fome e escassez, não só fartura."
+        "c": "Ele cita também fome e escassez, não só fartura.",
+        "d": "Herança não é citada: ele fala de experiência."
       },
       "hint": "Preste atenção nos pares de opostos.",
       "learningObjective": "Observar os opostos vividos por Paulo.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calado"
+          "text": "ansioso"
         },
         {
           "id": "b",
-          "text": "contente"
+          "text": "calado"
         },
         {
           "id": "c",
-          "text": "ansioso"
+          "text": "contente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aprendi a viver contente",
       "feedbackCorrect": "Nem fartura nem falta tiram esse estado dele.",
       "feedbackWrong": {
-        "a": "Ele fala e escreve sobre isso; não se calou.",
-        "c": "Ansiedade é o contrário do aprendizado dele."
+        "a": "Ansiedade é o contrário do aprendizado dele.",
+        "b": "Ele fala e escreve sobre isso; não se calou."
       },
       "hint": "É o estado de quem não depende das circunstâncias.",
       "learningObjective": "Lembrar a palavra central do contentamento.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Necessidade: a palavra só está em Filipenses"
+          "text": "Avareza: a palavra só está em Hebreus"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Avareza: a palavra só está em Hebreus"
+          "text": "Necessidade: a palavra só está em Filipenses"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "aprendi a viver contente",
       "feedbackCorrect": "Contente e contentando-se têm a mesma raiz: viver satisfeito com o que se tem.",
       "feedbackWrong": {
-        "a": "Necessidade está só em Filipenses 4:11. Procure a palavra que está nos dois versos.",
-        "c": "Avareza está só em Hebreus 13:5. Procure a palavra que está nos dois versos."
+        "a": "Avareza está só em Hebreus 13:5. Procure a palavra que está nos dois versos.",
+        "c": "Necessidade está só em Filipenses 4:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que faz alguém viver contente, com pouco ou com muito.",
       "learningObjective": "Ligar o contentamento de Paulo ao contentamento sem avareza de Hebreus.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tanto"
+          "text": "fome"
         },
         {
           "id": "b",
-          "text": "tudo"
+          "text": "tanto"
         },
         {
           "id": "c",
-          "text": "fome"
+          "text": "tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tanto de fartura quanto de fome",
       "feedbackCorrect": "A mesma vida comportou os dois extremos citados.",
       "feedbackWrong": {
-        "b": "Isso resume as circunstâncias, sem ligar os extremos.",
-        "c": "Isso é um dos extremos, não a palavra que os liga."
+        "a": "Isso é um dos extremos, não a palavra que os liga.",
+        "c": "Isso resume as circunstâncias, sem ligar os extremos."
       },
       "hint": "Procure a palavra que trabalha em par com quanto.",
       "learningObjective": "Reconhecer a ligação entre os extremos vividos.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É promessa de nunca mais passar necessidade"
-        },
-        {
-          "id": "b",
-          "text": "É poder para conseguir qualquer objeto desejado"
-        },
-        {
-          "id": "c",
           "text": "É força para viver contente na fartura e na falta"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "É capacidade de viver sem ajuda de ninguém"
+        },
+        {
+          "id": "c",
+          "text": "É promessa de nunca mais passar necessidade"
+        },
+        {
+          "id": "d",
+          "text": "É poder para conseguir qualquer objeto desejado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
       "feedbackCorrect": "O contexto manda: todas as coisas são fartura e escassez.",
       "feedbackWrong": {
-        "a": "Ele acabou de citar fome e escassez vividas.",
-        "b": "Desejos de consumo não aparecem no trecho.",
-        "d": "Ele recebe ajuda com gratidão, não com orgulho."
+        "b": "Ele recebe ajuda com gratidão, não com orgulho.",
+        "c": "Ele acabou de citar fome e escassez vividas.",
+        "d": "Desejos de consumo não aparecem no trecho."
       },
       "hint": "Olhe os versículos que cercam a frase famosa.",
       "learningObjective": "Relacionar Filipenses 4:13 ao seu contexto imediato.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esqueceram"
+          "text": "julgaram"
         },
         {
           "id": "b",
@@ -610,7 +610,7 @@
         },
         {
           "id": "c",
-          "text": "julgaram"
+          "text": "esqueceram"
         }
       ],
       "correctOptionId": "b",
@@ -618,8 +618,8 @@
       "evidenceSpan": "vocês se lembraram de mim",
       "feedbackCorrect": "A ajuda voltou porque eles se lembraram dele de novo.",
       "feedbackWrong": {
-        "a": "Eles já lembravam antes; faltava oportunidade.",
-        "c": "Nenhum julgamento aparece nesta carta de gratidão."
+        "a": "Nenhum julgamento aparece nesta carta de gratidão.",
+        "c": "Eles já lembravam antes; faltava oportunidade."
       },
       "hint": "É o motivo da alegria dele no versículo.",
       "learningObjective": "Compreender a retomada da ajuda dos filipenses.",
@@ -743,23 +743,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Posso todas"
+          "text": "me dá força"
         },
         {
           "id": "b",
-          "text": "me dá força"
+          "text": "Posso todas"
         },
         {
           "id": "c",
           "text": "todas as coisas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por meio daquele que me dá força",
       "feedbackCorrect": "A força é recebida de outro: daquele que o fortalece.",
       "feedbackWrong": {
-        "a": "Isso é a capacidade, não a fonte dela.",
+        "b": "Isso é a capacidade, não a fonte dela.",
         "c": "Isso é o alcance, não de onde vem a força."
       },
       "hint": "Procure quem dá, no fim do versículo.",
@@ -783,29 +783,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Contentamento torna qualquer ajuda desnecessária"
-        },
-        {
-          "id": "b",
-          "text": "Quem tem fé nunca passa por escassez real"
-        },
-        {
-          "id": "c",
           "text": "É possível estar inteiro na fartura e na falta, nele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Contentamento é não sentir nada diante da perda"
+        },
+        {
+          "id": "c",
+          "text": "Quem tem fé nunca passa por escassez real"
+        },
+        {
+          "id": "d",
+          "text": "Contentamento torna qualquer ajuda desnecessária"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
       "feedbackCorrect": "Aprendido em Cristo, ele atravessa os dois extremos.",
       "feedbackWrong": {
-        "a": "Ele recebe ajuda agradecido: as coisas convivem.",
-        "b": "Ele cita fome e escassez como experiência real dele.",
-        "d": "Ele sente e aprende; não é ausência de sentimento."
+        "b": "Ele sente e aprende; não é ausência de sentimento.",
+        "c": "Ele cita fome e escassez como experiência real dele.",
+        "d": "Ele recebe ajuda agradecido: as coisas convivem."
       },
       "hint": "Junte aprendizado, extremos e fonte da força.",
       "learningObjective": "Escolher a interpretação que o trecho sustenta.",
@@ -873,23 +873,23 @@
       "options": [
         {
           "id": "a",
-          "text": "escassez"
+          "text": "honra"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "escassez"
         },
         {
           "id": "c",
           "text": "abundância"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assim como de abundância e de escassez",
       "feedbackCorrect": "O contentamento dele foi provado justamente na falta.",
       "feedbackWrong": {
-        "b": "Isso é reconhecimento, não falta material.",
+        "a": "Isso é reconhecimento, não falta material.",
         "c": "Isso é o extremo de sobra, não o de falta."
       },
       "hint": "É o oposto de abundância no fim da lista.",
@@ -921,23 +921,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Força de Deus na fraqueza"
+          "text": "Força própria sem depender"
         },
         {
           "id": "b",
-          "text": "Força própria sem depender"
+          "text": "Força de Deus na fraqueza"
         },
         {
           "id": "c",
           "text": "Fraqueza como castigo final"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio daquele que me dá força",
       "feedbackCorrect": "Nos dois, o poder de Deus se mostra justamente na fraqueza.",
       "feedbackWrong": {
-        "b": "A força é dele em nós, não autossuficiência.",
+        "a": "A força é dele em nós, não autossuficiência.",
         "c": "A fraqueza vira lugar de graça, não de castigo."
       },
       "hint": "Veja onde o poder de Deus se aperfeiçoa.",

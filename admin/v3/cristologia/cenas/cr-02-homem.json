@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "carne e sangue"
+          "text": "mesmas coisas"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "mesmas coisas"
+          "text": "carne e sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos têm participação comum de carne e sangue",
       "feedbackCorrect": "É dessa condição humana que ele também participou.",
       "feedbackWrong": {
-        "b": "Isso pertence ao diabo no texto, não aos filhos.",
-        "c": "Isso é o que ele participou, não o nome da condição."
+        "a": "Isso é o que ele participou, não o nome da condição.",
+        "b": "Isso pertence ao diabo no texto, não aos filhos."
       },
       "hint": "Leia a primeira parte do versículo 14.",
       "learningObjective": "Identificar a condição humana em Hebreus 2:14.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A seus irmãos"
+          "text": "Somente aos sacerdotes"
         },
         {
           "id": "b",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Somente aos sacerdotes"
+          "text": "A seus irmãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se tornasse semelhante a seus irmãos em todas as coisas",
       "feedbackCorrect": "Ele se tornou como nós, seus irmãos, em todas as coisas.",
       "feedbackWrong": {
+        "a": "A semelhança é com seus irmãos, não só com um grupo.",
         "b": "O versículo anterior diz que ele não socorre anjos assim.",
-        "c": "O texto afirma semelhança real, em todas as coisas.",
-        "d": "A semelhança é com seus irmãos, não só com um grupo."
+        "c": "O texto afirma semelhança real, em todas as coisas."
       },
       "hint": "Procure os parentes citados no versículo.",
       "learningObjective": "Observar a semelhança de Jesus conosco.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
+          "text": "morte"
         },
         {
           "id": "b",
-          "text": "fome"
+          "text": "vida"
         },
         {
           "id": "c",
-          "text": "morte"
+          "text": "fome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pelo pavor da morte, estavam sujeitos à servidão",
       "feedbackCorrect": "Era o medo de morrer que prendia essas pessoas.",
       "feedbackWrong": {
-        "a": "O medo citado não é da vida, mas do seu fim.",
-        "b": "O texto não fala de comida neste versículo."
+        "b": "O medo citado não é da vida, mas do seu fim.",
+        "c": "O texto não fala de comida neste versículo."
       },
       "hint": "Olhe o que prendia as pessoas por toda a vida.",
       "learningObjective": "Lembrar do que Jesus livra em Hebreus 2:15.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Tentação: a palavra que está nos dois versos"
+          "text": "Carne: aparece só em Mateus 26:41"
         },
         {
           "id": "c",
-          "text": "Carne: aparece só em Mateus 26:41"
+          "text": "Tentação: a palavra que está nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi tentado",
       "feedbackCorrect": "Tentação aparece nos dois versos: quem foi tentado pode socorrer quem é tentado.",
       "feedbackWrong": {
         "a": "Socorrer está só em Hebreus 2:18. Procure a palavra que está nos dois versos.",
-        "c": "Carne está só em Mateus 26:41. Procure a palavra que está nos dois versos."
+        "b": "Carne está só em Mateus 26:41. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o que a pessoa enfrenta, nos dois versos.",
       "learningObjective": "Ligar Jesus tentado que socorre à oração contra a tentação.",
@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "todas as coisas"
+          "text": "seus irmãos"
         },
         {
           "id": "b",
@@ -480,7 +480,7 @@
         },
         {
           "id": "c",
-          "text": "seus irmãos"
+          "text": "todas as coisas"
         }
       ],
       "correctOptionId": "b",
@@ -488,8 +488,8 @@
       "evidenceSpan": "para ser um sumo sacerdote misericordioso e fiel",
       "feedbackCorrect": "A semelhança tinha um alvo: representar o povo diante de Deus.",
       "feedbackWrong": {
-        "a": "Isso diz a medida da semelhança, não o alvo.",
-        "c": "Isso diz a quem ele se tornou semelhante, não o alvo."
+        "a": "Isso diz a quem ele se tornou semelhante, não o alvo.",
+        "c": "Isso diz a medida da semelhança, não o alvo."
       },
       "hint": "Procure a expressão de alvo no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de propósito em Hebreus 2:17.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para evitar ele mesmo o sofrimento"
-        },
-        {
-          "id": "b",
-          "text": "Para socorrer anjos antes das pessoas"
-        },
-        {
-          "id": "c",
           "text": "Para livrar pessoas presas ao medo de morrer"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Para conhecer a vida humana de longe"
+        },
+        {
+          "id": "c",
+          "text": "Para evitar ele mesmo o sofrimento"
+        },
+        {
+          "id": "d",
+          "text": "Para socorrer anjos antes das pessoas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por meio da morte, destruísse aquele que tem o poder da morte",
       "feedbackCorrect": "Ele entrou na nossa condição para enfrentar a morte e livrar quem tinha medo.",
       "feedbackWrong": {
-        "a": "Ele não evitou: sofreu e morreu, diz o texto.",
-        "b": "O versículo 16 diz que ele socorre a descendência de Abraão.",
-        "d": "Ele participou das mesmas coisas, não observou de longe."
+        "b": "Ele participou das mesmas coisas, não observou de longe.",
+        "c": "Ele não evitou: sofreu e morreu, diz o texto.",
+        "d": "O versículo 16 diz que ele socorre a descendência de Abraão."
       },
       "hint": "Junte o meio do versículo 14 ao alvo do 15.",
       "learningObjective": "Relacionar participação, morte e libertação.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecido"
+          "text": "poupado"
         },
         {
           "id": "b",
-          "text": "tentado"
+          "text": "esquecido"
         },
         {
           "id": "c",
-          "text": "poupado"
+          "text": "tentado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele mesmo sofreu e foi tentado",
       "feedbackCorrect": "Ele sofreu e passou pela prova, como nós.",
       "feedbackWrong": {
-        "a": "O texto o apresenta presente para socorrer, não ausente.",
-        "c": "Ele não foi poupado da prova; passou por ela."
+        "a": "Ele não foi poupado da prova; passou por ela.",
+        "b": "O texto o apresenta presente para socorrer, não ausente."
       },
       "hint": "Repare a segunda parte do que ele viveu.",
       "learningObjective": "Compreender que Jesus também foi provado.",
@@ -650,23 +650,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele se fez semelhante a nós"
+          "text": "Ele socorre somente anjos"
         },
         {
           "id": "b",
-          "text": "Ele socorre somente anjos"
+          "text": "Ele se fez semelhante a nós"
         },
         {
           "id": "c",
           "text": "Ele evitou ser humano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se tornasse semelhante a seus irmãos em todas as coisas",
       "feedbackCorrect": "Os dois textos dizem que ele se tornou como nós, de verdade.",
       "feedbackWrong": {
-        "b": "Hebreus diz que ele socorre a descendência de Abraão.",
+        "a": "Hebreus diz que ele socorre a descendência de Abraão.",
         "c": "Filipenses diz que ele se tornou em semelhança de homens."
       },
       "hint": "Compare como os dois textos o apresentam.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em todas"
-        },
-        {
-          "id": "b",
           "text": "pecados do povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sumo sacerdote"
+        },
+        {
+          "id": "c",
+          "text": "em todas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para ser um sumo sacerdote misericordioso e fiel",
       "feedbackCorrect": "Ele representa o povo diante de Deus com misericórdia.",
       "feedbackWrong": {
-        "a": "Isso fala da medida da semelhança, não da função.",
-        "b": "Isso é o problema tratado, não a função dele."
+        "a": "Isso é o problema tratado, não a função dele.",
+        "c": "Isso fala da medida da semelhança, não da função."
       },
       "hint": "Procure o cargo citado no meio do versículo.",
       "learningObjective": "Sustentar com o texto a função de Jesus pelo povo.",
@@ -787,25 +787,25 @@
         },
         {
           "id": "b",
-          "text": "Ele entende e socorre quem é tentado"
-        },
-        {
-          "id": "c",
           "text": "Ele ajuda só quem nunca é tentado"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ele se afastou das pessoas ao sofrer"
+        },
+        {
+          "id": "d",
+          "text": "Ele entende e socorre quem é tentado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "é poderoso para socorrer os que estão sendo tentados",
       "feedbackCorrect": "Ele sofreu e foi provado; por isso entende e socorre quem passa pela prova.",
       "feedbackWrong": {
         "a": "Ele participou de carne e sangue e sofreu de verdade.",
-        "c": "O socorro é para os que estão sendo tentados agora.",
-        "d": "O sofrimento o aproxima de nós, não o afasta."
+        "b": "O socorro é para os que estão sendo tentados agora.",
+        "c": "O sofrimento o aproxima de nós, não o afasta."
       },
       "hint": "Junte a função do versículo 17 ao socorro do 18.",
       "learningObjective": "Escolher a interpretação sustentada por Hebreus 2.",
@@ -921,7 +921,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem sofrer, ele julga"
+          "text": "Tentado, ele pode socorrer"
         },
         {
           "id": "b",
@@ -929,16 +929,16 @@
         },
         {
           "id": "c",
-          "text": "Tentado, ele pode socorrer"
+          "text": "Sem sofrer, ele julga"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele mesmo sofreu e foi tentado",
       "feedbackCorrect": "Os dois textos o mostram provado como nós, mas sem pecado, pronto a socorrer.",
       "feedbackWrong": {
-        "a": "Ele socorre porque sofreu, não por estar longe da prova.",
-        "b": "Hebreus 4 diz que ele foi tentado em todas as coisas como nós."
+        "b": "Hebreus 4 diz que ele foi tentado em todas as coisas como nós.",
+        "c": "Ele socorre porque sofreu, não por estar longe da prova."
       },
       "hint": "Veja o que os dois textos dizem da prova dele.",
       "learningObjective": "Ligar o socorro de Jesus à sua própria prova.",

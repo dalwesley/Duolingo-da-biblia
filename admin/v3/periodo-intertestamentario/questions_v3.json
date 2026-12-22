@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Pérsia"
+        "text": "chifres"
       },
       {
         "id": "b",
-        "text": "chifres"
+        "text": "Pérsia"
       },
       {
         "id": "c",
         "text": "carneiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "da Média e da Pérsia",
     "feedbackCorrect": "Depois da Média, o texto nomeia a Pérsia como parte dessa explicação.",
     "feedbackWrong": {
-      "b": "Os chifres fazem parte da imagem, não nomeiam um povo.",
+      "a": "Os chifres fazem parte da imagem, não nomeiam um povo.",
       "c": "O carneiro é a imagem da visão, não um povo nomeado."
     },
     "hint": "Olhe o fim do versículo.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O rei da Média"
+        "text": "O rei da Grécia"
       },
       {
         "id": "b",
@@ -97,21 +97,21 @@
       },
       {
         "id": "c",
-        "text": "O rei da Pérsia"
+        "text": "O rei da Média"
       },
       {
         "id": "d",
-        "text": "O rei da Grécia"
+        "text": "O rei da Pérsia"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "A explicação diz que o bode peludo é o rei da Grécia.",
     "feedbackWrong": {
-      "a": "A Média aparece na explicação do carneiro, em 8:20.",
       "b": "O texto dá uma nação ao bode, e não o deixa sem origem.",
-      "c": "A Pérsia também pertence à explicação do carneiro."
+      "c": "A Média aparece na explicação do carneiro, em 8:20.",
+      "d": "A Pérsia também pertence à explicação do carneiro."
     },
     "hint": "Leia a primeira explicação do versículo.",
     "learningObjective": "Observar o que o bode representa em Daniel 8.",
@@ -183,11 +183,11 @@
       },
       {
         "id": "b",
-        "text": "Média"
+        "text": "Pérsia"
       },
       {
         "id": "c",
-        "text": "Pérsia"
+        "text": "Média"
       }
     ],
     "correctOptionId": "a",
@@ -195,8 +195,8 @@
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "O bode aponta para o rei daquele povo que vem depois da Média e da Pérsia.",
     "feedbackWrong": {
-      "b": "Esse nome também pertence à explicação do carneiro.",
-      "c": "Esse nome pertence à explicação do carneiro, no versículo anterior."
+      "b": "Esse nome pertence à explicação do carneiro, no versículo anterior.",
+      "c": "Esse nome também pertence à explicação do carneiro."
     },
     "hint": "Veja a nação ligada ao bode neste versículo.",
     "learningObjective": "Lembrar a nação ligada ao bode de Daniel 8.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Daniel 8:20 comunica que se liga a este contexto?",
-    "prompt": "O que Daniel 8:20 comunica que se liga a este contexto?",
-    "cue": "O que Daniel 8:20 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
+    "prompt": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
+    "cue": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
     "verseRef": "Daniel 8:20",
     "passageText": "O carneiro que você viu com dois chifres representa os reis da Média e da Pérsia.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "O carneiro que você viu com dois chifres representa os reis da Média e da Pérsia."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um império vem depois do outro na visão de Daniel."
+      "ref": "Daniel 7:17",
+      "text": "Esses grandes animais, que são quatro, são quatro reis que se levantarão da terra."
     },
     "options": [
       {
         "id": "a",
-        "text": "Daniel governa os impérios"
+        "text": "Reis: a palavra que aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "O tempo corre sem rumo"
+        "text": "Chifres: símbolo de força nos dois versos"
       },
       {
         "id": "c",
-        "text": "Reinos se sucedem na história"
+        "text": "Carneiro: o animal da visão de Daniel 8"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "representa os reis da Média e da Pérsia",
-    "feedbackCorrect": "Um carneiro e depois um bode mostram povos que se sucedem.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "reis da Média e da Pérsia",
+    "feedbackCorrect": "Reis aparece nos dois versos: são reinos que se levantam e se sucedem.",
     "feedbackWrong": {
-      "a": "Daniel recebe a visão; quem ele vê são reis e reinos.",
-      "b": "A visão dá uma sequência de reinos, e não um tempo sem rumo."
+      "b": "Chifres está só em Daniel 8:20. Procure a palavra que está nos dois versos.",
+      "c": "Carneiro está só em Daniel 8:20. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quantos povos a explicação nomeia em sequência.",
-    "learningObjective": "Ligar Daniel 8:20 à sucessão de reinos na visão.",
+    "hint": "Conte quantos reis aparecem em cada visão.",
+    "learningObjective": "Ligar os reis de Daniel 8 aos reis de Daniel 7.",
     "evidence": [
-      "Daniel 8:20"
-    ]
+      "Daniel 8:20",
+      "Daniel 7:17"
+    ],
+    "link": {
+      "a": [
+        "carneiro",
+        "dois chifres",
+        "reis"
+      ],
+      "b": [
+        "quatro reis",
+        "levantarão",
+        "terra"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "Os reis de Daniel 8 e os reis de Daniel 7 são reinos que se sucedem."
+    }
   },
   {
     "id": "periodo-intertestamentario-cam-periodo-inte-inter-01-imperios-em-cena-01",
@@ -350,11 +368,11 @@
       },
       {
         "id": "c",
-        "text": "Quatro reis governam juntos desde o começo"
+        "text": "O primeiro rei continua sem nunca ser quebrado"
       },
       {
         "id": "d",
-        "text": "O primeiro rei continua sem nunca ser quebrado"
+        "text": "Quatro reis governam juntos desde o começo"
       }
     ],
     "correctOptionId": "a",
@@ -363,8 +381,8 @@
     "feedbackCorrect": "Depois da quebra do primeiro rei, surgem quatro reinos mais fracos.",
     "feedbackWrong": {
       "b": "Os quatro vêm da mesma nação, e não de fora dela.",
-      "c": "Os quatro surgem só depois que o chifre é quebrado.",
-      "d": "O texto diz justamente que ele é quebrado."
+      "c": "O texto diz justamente que ele é quebrado.",
+      "d": "Os quatro surgem só depois que o chifre é quebrado."
     },
     "hint": "Veja o que acontece depois da quebra do chifre.",
     "learningObjective": "Relacionar a quebra do chifre aos quatro reinos.",
@@ -432,23 +450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "levantado"
+        "text": "quebrado"
       },
       {
         "id": "b",
-        "text": "quebrado"
+        "text": "levantado"
       },
       {
         "id": "c",
         "text": "lembrado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E quando for quebrado, surgirão quatro em seu lugar",
     "feedbackCorrect": "Só depois dessa quebra os quatro se levantam no lugar dele.",
     "feedbackWrong": {
-      "a": "O texto fala de queda do chifre, não de ele ser erguido.",
+      "b": "O texto fala de queda do chifre, não de ele ser erguido.",
       "c": "Lembrar não é o que abre caminho para os quatro reinos."
     },
     "hint": "Olhe a condição colocada no começo do versículo.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus levanta e remove reis"
+        "text": "A força decide a história"
       },
       {
         "id": "b",
-        "text": "Reis governam sem limite"
+        "text": "Deus levanta e remove reis"
       },
       {
         "id": "c",
-        "text": "A força decide a história"
+        "text": "Reis governam sem limite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "Nos dois textos, reis se levantam e caem sob o governo de Deus.",
     "feedbackWrong": {
-      "b": "Daniel 2:21 diz que Deus remove reis e estabelece reis.",
-      "c": "Quem muda tempos e reis, segundo Daniel 2, é Deus."
+      "a": "Quem muda tempos e reis, segundo Daniel 2, é Deus.",
+      "c": "Daniel 2:21 diz que Deus remove reis e estabelece reis."
     },
     "hint": "Compare quem está por trás da troca de reis.",
     "learningObjective": "Relacionar os reinos de Daniel 8 ao governo de Deus.",
     "evidence": [
       "Daniel 8:21",
       "Daniel 2:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "bode peludo",
+        "chifre grande",
+        "rei da Grécia"
+      ],
+      "b": [
+        "sábios",
+        "dá sabedoria",
+        "estabelece os reis"
+      ],
+      "answer": [
+        2,
+        2
+      ],
+      "why": "O rei da Grécia surge porque Deus estabelece reis, diz Daniel 2:21."
+    }
   },
   {
     "id": "periodo-intertestamentario-pro-periodo-inte-inter-01-imperios-em-cena-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "destruições assombrosas"
-      },
-      {
-        "id": "b",
         "text": "povo santo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sua força"
+      },
+      {
+        "id": "c",
+        "text": "destruições assombrosas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "destruirá os poderosos e o povo santo",
     "feedbackCorrect": "O alcance desse rei chega até o povo de Deus.",
     "feedbackWrong": {
-      "a": "Isso descreve o estrago que ele causa, não quem ele atinge.",
-      "c": "Isso descreve o poder dele, não quem ele destrói."
+      "b": "Isso descreve o poder dele, não quem ele destrói.",
+      "c": "Isso descreve o estrago que ele causa, não quem ele atinge."
     },
     "hint": "Leia o fim do versículo e procure um grupo de pessoas.",
     "learningObjective": "Sustentar com o texto quem o rei de Daniel 8 atinge.",
@@ -686,24 +721,24 @@
     "options": [
       {
         "id": "a",
-        "text": "alianças"
+        "text": "promessas"
       },
       {
         "id": "b",
-        "text": "intrigas"
+        "text": "alianças"
       },
       {
         "id": "c",
-        "text": "promessas"
+        "text": "intrigas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mestre em intrigas",
     "feedbackCorrect": "Esse termo mostra o jeito enganoso com que esse rei age.",
     "feedbackWrong": {
-      "a": "Ele não une povos em acordo; ele age por engano.",
-      "c": "O texto não o chama de mestre nisso; o foco é o engano."
+      "a": "O texto não o chama de mestre nisso; o foco é o engano.",
+      "b": "Ele não une povos em acordo; ele age por engano."
     },
     "hint": "Procure a palavra ligada ao engano no versículo.",
     "learningObjective": "Lembrar o termo que revela o caráter do rei.",
@@ -734,7 +769,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O reino humano dura para sempre"
+        "text": "A força humana vence Deus"
       },
       {
         "id": "b",
@@ -742,7 +777,7 @@
       },
       {
         "id": "c",
-        "text": "A força humana vence Deus"
+        "text": "O reino humano dura para sempre"
       }
     ],
     "correctOptionId": "b",
@@ -750,15 +785,33 @@
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "Reinos humanos se sucedem, mas Daniel anuncia um reino que permanece.",
     "feedbackWrong": {
-      "a": "Em Daniel, reinos humanos são quebrados e substituídos.",
-      "c": "É Deus quem levanta o reino que não será destruído."
+      "a": "É Deus quem levanta o reino que não será destruído.",
+      "c": "Em Daniel, reinos humanos são quebrados e substituídos."
     },
     "hint": "Compare o destino dos reinos nos dois textos.",
     "learningObjective": "Ligar os reinos que passam ao reino que Deus estabelece.",
     "evidence": [
       "Daniel 8:21",
       "Daniel 2:44"
-    ]
+    ],
+    "link": {
+      "a": [
+        "bode peludo",
+        "primeiro rei",
+        "chifre grande"
+      ],
+      "b": [
+        "subsistirá para sempre",
+        "Deus do céu",
+        "outro povo"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "O primeiro rei passa, mas o reino de Deus subsistirá para sempre.",
+      "ask": true
+    }
   },
   {
     "id": "periodo-intertestamentario-sem-periodo-inte-inter-02-esperanca-messianica-01",
@@ -810,23 +863,23 @@
     "options": [
       {
         "id": "a",
-        "text": "profeta Elias"
+        "text": "Dia do SENHOR"
       },
       {
         "id": "b",
-        "text": "Dia do SENHOR"
+        "text": "profeta Elias"
       },
       {
         "id": "c",
         "text": "eu vos envio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu vos envio o profeta Elias",
     "feedbackCorrect": "Deus anuncia o envio de alguém antes do seu grande Dia.",
     "feedbackWrong": {
-      "b": "Isso é o dia que virá, não a pessoa enviada antes dele.",
+      "a": "Isso é o dia que virá, não a pessoa enviada antes dele.",
       "c": "Isso diz o ato de Deus, não o nome de quem é enviado."
     },
     "hint": "Procure um nome próprio no versículo.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Da Lei dos pais de Israel"
+        "text": "Da Lei de Elias dada no monte"
       },
       {
         "id": "b",
-        "text": "Da Lei de Moisés dada em Horebe"
-      },
-      {
-        "id": "c",
         "text": "Da lei dos povos vizinhos"
       },
       {
+        "id": "c",
+        "text": "Da Lei dos pais de Israel"
+      },
+      {
         "id": "d",
-        "text": "Da Lei de Elias dada no monte"
+        "text": "Da Lei de Moisés dada em Horebe"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Lembrem-se da Lei de Moisés",
     "feedbackCorrect": "O povo é chamado a lembrar a Lei dada por meio de Moisés em Horebe.",
     "feedbackWrong": {
-      "a": "A Lei não é chamada de lei dos pais neste texto.",
-      "c": "O texto aponta para Horebe, e não para povos vizinhos.",
-      "d": "Elias é anunciado em 4:5; a Lei lembrada é a de Moisés."
+      "a": "Elias é anunciado em 4:5; a Lei lembrada é a de Moisés.",
+      "b": "O texto aponta para Horebe, e não para povos vizinhos.",
+      "c": "A Lei não é chamada de lei dos pais neste texto."
     },
     "hint": "Leia o nome ligado à Lei no versículo.",
     "learningObjective": "Observar qual Lei Malaquias manda lembrar.",
@@ -940,24 +993,24 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
-      },
-      {
-        "id": "b",
         "text": "terra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "manhã"
+      },
+      {
+        "id": "c",
+        "text": "justiça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nascerá o sol da justiça",
     "feedbackCorrect": "A imagem é de um sol que nasce trazendo salvação nas asas.",
     "feedbackWrong": {
-      "b": "A terra aparece no fim do capítulo, não nesta imagem do sol.",
-      "c": "O texto não usa essa palavra depois de sol da, neste trecho."
+      "a": "A terra aparece no fim do capítulo, não nesta imagem do sol.",
+      "b": "O texto não usa essa palavra depois de sol da, neste trecho."
     },
     "hint": "Complete a imagem do sol que nasce no versículo.",
     "learningObjective": "Lembrar a imagem central de Malaquias 4:2.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Malaquias 4:4 comunica que se liga a este contexto?",
-    "prompt": "O que Malaquias 4:4 comunica que se liga a este contexto?",
-    "cue": "O que Malaquias 4:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
+    "prompt": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
+    "cue": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
     "verseRef": "Malaquias 4:4",
     "passageText": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo guarda a palavra dada por Deus enquanto espera."
+      "ref": "Neemias 8:1",
+      "text": "E, quando chegou o sétimo mês, e os filhos de Israel estavam em suas cidades, todo o povo se ajuntou como um só homem na praça, diante da Porta das Águas, e disseram a Esdras, o escriba, que trouxesse o Livro da Lei de Moisés, que o SENHOR tinha prescrito a Israel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Trocar a Lei por outra"
+        "text": "Servo: quem recebeu a Lei de Deus"
       },
       {
         "id": "b",
-        "text": "Esquecer a Lei de Moisés"
+        "text": "Lei de Moisés: a mesma Lei nos dois versos"
       },
       {
         "id": "c",
-        "text": "Guardar a Lei enquanto espera"
+        "text": "Horebe: onde a Lei foi dada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Lembrem-se da Lei de Moisés",
-    "feedbackCorrect": "Enquanto o Dia não vem, o povo lembra e guarda a Lei.",
+    "feedbackCorrect": "Lei de Moisés aparece nos dois versos: o povo ouve a mesma Lei.",
     "feedbackWrong": {
-      "a": "Nenhuma outra lei é posta no lugar da de Moisés.",
-      "b": "O verbo do texto é lembrar, e não esquecer."
+      "a": "Servo está só em Malaquias 4:4. Procure a palavra que está nos dois versos.",
+      "c": "Horebe está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo que abre o versículo.",
-    "learningObjective": "Ligar Malaquias 4:4 à guarda da Lei na espera.",
+    "hint": "Veja o que o povo deve lembrar e o que ele ouve na praça.",
+    "learningObjective": "Ligar o chamado a lembrar a Lei ao povo que a ouve em Neemias.",
     "evidence": [
-      "Malaquias 4:4"
-    ]
+      "Malaquias 4:4",
+      "Neemias 8:1"
+    ],
+    "link": {
+      "a": [
+        "Lei de Moisés",
+        "Horebe",
+        "meu servo"
+      ],
+      "b": [
+        "Lei de Moisés",
+        "Porta das Águas",
+        "ajuntou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A Lei que Malaquias manda lembrar é a mesma que o povo ouve em Neemias."
+    }
   },
   {
     "id": "periodo-intertestamentario-cam-periodo-inte-inter-02-esperanca-messianica-01",
@@ -1063,24 +1134,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "converterá"
+        "text": "para que"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "converterá"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que eu não venha",
     "feedbackCorrect": "Esse trecho liga a conversão ao que Deus quer evitar.",
     "feedbackWrong": {
-      "b": "Isso diz a ação de Elias, não o propósito dela.",
-      "c": "Isso diz o que será convertido, não para que será."
+      "a": "Isso diz o que será convertido, não para que será.",
+      "c": "Isso diz a ação de Elias, não o propósito dela."
     },
     "hint": "Procure a ligação entre a ação e o seu fim.",
     "learningObjective": "Reconhecer a marca de propósito em Malaquias 4:6.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O enviado prepara o povo reconciliando gerações"
-      },
-      {
-        "id": "b",
         "text": "O enviado substitui a Lei de Moisés"
       },
       {
+        "id": "b",
+        "text": "O enviado prepara o povo reconciliando gerações"
+      },
+      {
         "id": "c",
-        "text": "O enviado anuncia um dia sem nenhum juízo"
+        "text": "O enviado separa pais e filhos de vez"
       },
       {
         "id": "d",
-        "text": "O enviado separa pais e filhos de vez"
+        "text": "O enviado anuncia um dia sem nenhum juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
     "feedbackCorrect": "Quem é enviado antes do Dia volta corações uns aos outros.",
     "feedbackWrong": {
-      "b": "A Lei de Moisés deve ser lembrada, segundo 4:4.",
-      "c": "O Dia é chamado grande e terrível em 4:5.",
-      "d": "O texto fala de corações convertidos, e não separados."
+      "a": "A Lei de Moisés deve ser lembrada, segundo 4:4.",
+      "c": "O texto fala de corações convertidos, e não separados.",
+      "d": "O Dia é chamado grande e terrível em 4:5."
     },
     "hint": "Veja o que o enviado faz quando chega.",
     "learningObjective": "Relacionar o envio de Elias à reconciliação anunciada.",
@@ -1193,24 +1264,24 @@
     "options": [
       {
         "id": "a",
-        "text": "separará"
+        "text": "converterá"
       },
       {
         "id": "b",
-        "text": "esquecerá"
+        "text": "separará"
       },
       {
         "id": "c",
-        "text": "converterá"
+        "text": "esquecerá"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
     "feedbackCorrect": "A ação anunciada volta corações uns na direção dos outros.",
     "feedbackWrong": {
-      "a": "O texto anuncia o contrário de uma separação definitiva.",
-      "b": "Esquecer é o oposto do que o enviado vem fazer."
+      "b": "O texto anuncia o contrário de uma separação definitiva.",
+      "c": "Esquecer é o oposto do que o enviado vem fazer."
     },
     "hint": "Olhe o verbo que abre o versículo.",
     "learningObjective": "Compreender a ação reconciliadora de Elias.",
@@ -1245,27 +1316,44 @@
       },
       {
         "id": "b",
-        "text": "Gerações separadas para sempre"
+        "text": "Corações voltados uns aos outros"
       },
       {
         "id": "c",
-        "text": "Corações voltados uns aos outros"
+        "text": "Gerações separadas para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu vos envio o profeta Elias",
     "feedbackCorrect": "Lucas anuncia João no espírito do Elias prometido em Malaquias.",
     "feedbackWrong": {
       "a": "Nos dois textos há uma missão clara de preparar o povo.",
-      "b": "Lucas anuncia corações que se voltam, e não separação."
+      "c": "Lucas anuncia corações que se voltam, e não separação."
     },
     "hint": "Veja quem Lucas diz que viria adiante do Senhor.",
     "learningObjective": "Relacionar a promessa de Elias ao anúncio sobre João.",
     "evidence": [
       "Malaquias 4:5",
       "Lucas 1:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "profeta Elias",
+        "grande e terrível",
+        "Dia do SENHOR"
+      ],
+      "b": [
+        "converter os corações",
+        "prudência dos justos",
+        "aos filhos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Elias, o profeta enviado, faz os corações voltarem uns aos outros."
+    }
   },
   {
     "id": "periodo-intertestamentario-pro-periodo-inte-inter-02-esperanca-messianica-01",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperar inclui corações reconciliados"
+        "text": "Esperar é aguardar só castigo para os outros"
       },
       {
         "id": "b",
-        "text": "Esperar é temer sem esperança de alegria"
+        "text": "Esperar inclui corações reconciliados"
       },
       {
         "id": "c",
-        "text": "Esperar é esquecer a Lei até o Dia chegar"
+        "text": "Esperar é temer sem esperança de alegria"
       },
       {
         "id": "d",
-        "text": "Esperar é aguardar só castigo para os outros"
+        "text": "Esperar é esquecer a Lei até o Dia chegar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
     "feedbackCorrect": "A espera anunciada inclui gerações com corações voltados uns aos outros.",
     "feedbackWrong": {
-      "b": "Malaquias 4:2 promete alegria a quem teme o Senhor.",
-      "c": "Malaquias 4:4 manda lembrar a Lei enquanto se espera.",
-      "d": "O texto também fala de corações convertidos, e não só de castigo."
+      "a": "O texto também fala de corações convertidos, e não só de castigo.",
+      "c": "Malaquias 4:2 promete alegria a quem teme o Senhor.",
+      "d": "Malaquias 4:4 manda lembrar a Lei enquanto se espera."
     },
     "hint": "Junte o envio de Elias ao que ele fará nos corações.",
     "learningObjective": "Escolher a interpretação da espera em Malaquias 4:5–6.",
@@ -1451,11 +1539,11 @@
       },
       {
         "id": "b",
-        "text": "pequeno"
+        "text": "comum"
       },
       {
         "id": "c",
-        "text": "comum"
+        "text": "pequeno"
       }
     ],
     "correctOptionId": "a",
@@ -1463,8 +1551,8 @@
     "evidenceSpan": "o grande e terrível Dia do SENHOR",
     "feedbackCorrect": "Esse termo mostra o peso do Dia para o qual Elias prepara o povo.",
     "feedbackWrong": {
-      "b": "O texto usa um termo de peso oposto a esse.",
-      "c": "O Dia é apresentado como único e solene, não comum."
+      "b": "O Dia é apresentado como único e solene, não comum.",
+      "c": "O texto usa um termo de peso oposto a esse."
     },
     "hint": "Olhe os dois adjetivos dados ao Dia.",
     "learningObjective": "Lembrar o termo que mostra o peso do Dia do SENHOR.",
@@ -1495,7 +1583,7 @@
     "options": [
       {
         "id": "a",
-        "text": "João recusa qualquer preparação"
+        "text": "Elias nunca seria esperado"
       },
       {
         "id": "b",
@@ -1503,7 +1591,7 @@
       },
       {
         "id": "c",
-        "text": "Elias nunca seria esperado"
+        "text": "João recusa qualquer preparação"
       }
     ],
     "correctOptionId": "b",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "eu vos envio o profeta Elias",
     "feedbackCorrect": "Jesus liga a promessa de Elias à vinda de João.",
     "feedbackWrong": {
-      "a": "Nos dois textos, a vinda prepara o povo para Deus.",
-      "c": "Malaquias anuncia que Elias seria enviado antes do Dia."
+      "a": "Malaquias anuncia que Elias seria enviado antes do Dia.",
+      "c": "Nos dois textos, a vinda prepara o povo para Deus."
     },
     "hint": "Veja como Jesus relê a promessa de Malaquias.",
     "learningObjective": "Ligar a promessa de Elias à palavra de Jesus sobre João.",
     "evidence": [
       "Malaquias 4:5",
       "Mateus 11:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "envio",
+        "grande e terrível",
+        "Dia do SENHOR"
+      ],
+      "b": [
+        "Elias",
+        "estiverem prontos",
+        "reconhecer"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus diz que envia Elias, e Jesus diz que João é esse Elias.",
+      "ask": true
+    }
   },
   {
     "id": "periodo-intertestamentario-sem-periodo-inte-inter-03-desafio-a-espera-01",
@@ -1575,20 +1681,20 @@
       },
       {
         "id": "b",
-        "text": "bezerros"
+        "text": "sol da justiça"
       },
       {
         "id": "c",
-        "text": "sol da justiça"
+        "text": "bezerros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "saltarão como bezerros soltos da estrebaria",
     "feedbackCorrect": "A alegria de quem teme é comparada a esse animal solto.",
     "feedbackWrong": {
       "a": "Isso é o lugar de onde o animal sai, não o animal.",
-      "c": "Isso é a imagem do que nasce, não o animal da comparação."
+      "b": "Isso é a imagem do que nasce, não o animal da comparação."
     },
     "hint": "Procure a comparação no fim do versículo.",
     "learningObjective": "Observar a comparação de Malaquias 4:2.",
@@ -1615,15 +1721,15 @@
       },
       {
         "id": "b",
-        "text": "Governam as nações para sempre"
-      },
-      {
-        "id": "c",
         "text": "Recebem o sol da justiça"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "São chamados de povo santo"
+      },
+      {
+        "id": "d",
+        "text": "Governam as nações para sempre"
       }
     ],
     "correctOptionId": "a",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "se tornarão cinzas sob as plantas dos vossos pés",
     "feedbackCorrect": "No dia em que Deus agir, os ímpios se tornarão como cinzas.",
     "feedbackWrong": {
-      "b": "O texto anuncia juízo sobre eles, e não governo eterno.",
-      "c": "Essa promessa é para quem teme o nome do Senhor, em 4:2.",
-      "d": "Esse nome aparece em Daniel 8, para o povo de Deus."
+      "b": "Essa promessa é para quem teme o nome do Senhor, em 4:2.",
+      "c": "Esse nome aparece em Daniel 8, para o povo de Deus.",
+      "d": "O texto anuncia juízo sobre eles, e não governo eterno."
     },
     "hint": "Leia o que o versículo diz sobre o fim dos ímpios.",
     "learningObjective": "Observar o destino dos ímpios em Malaquias 4:3.",
@@ -1705,20 +1811,20 @@
       },
       {
         "id": "b",
-        "text": "olhos"
+        "text": "chifres"
       },
       {
         "id": "c",
-        "text": "chifres"
+        "text": "olhos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o chifre grande que estava entre os olhos",
     "feedbackCorrect": "O chifre que aponta para o primeiro rei fica nesse lugar.",
     "feedbackWrong": {
       "a": "Reis são quem o chifre representa, não onde ele estava.",
-      "c": "A palavra pedida indica lugar, não outro chifre."
+      "b": "A palavra pedida indica lugar, não outro chifre."
     },
     "hint": "Complete a descrição do lugar do chifre grande.",
     "learningObjective": "Lembrar um detalhe da visão de Daniel 8:21.",
@@ -1753,11 +1859,11 @@
       },
       {
         "id": "b",
-        "text": "Daniel cria os reinos"
+        "text": "Um reino nunca é quebrado"
       },
       {
         "id": "c",
-        "text": "Um reino nunca é quebrado"
+        "text": "Daniel cria os reinos"
       }
     ],
     "correctOptionId": "a",
@@ -1765,13 +1871,30 @@
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "Um reino vem, é quebrado e dá lugar a outros reinos.",
     "feedbackWrong": {
-      "b": "Daniel recebe a visão; ele não cria reino algum.",
-      "c": "Daniel 8:22 diz que o chifre é quebrado."
+      "b": "Daniel 8:22 diz que o chifre é quebrado.",
+      "c": "Daniel recebe a visão; ele não cria reino algum."
     },
     "hint": "Veja o que acontece com os reinos depois do primeiro rei.",
     "learningObjective": "Ligar Daniel 8 à sucessão e divisão de reinos.",
     "evidence": [
       "Daniel 8:21"
+    ],
+    "pairs": [
+      {
+        "left": "Daniel",
+        "right": "Vê reis da Média e Pérsia",
+        "ref": "Daniel 8:20"
+      },
+      {
+        "left": "Elias",
+        "right": "Converterá o coração dos pais",
+        "ref": "Malaquias 4:6"
+      },
+      {
+        "left": "Moisés",
+        "right": "Lei dada em Horebe",
+        "ref": "Malaquias 4:4"
+      }
     ]
   },
   {
@@ -1793,20 +1916,20 @@
       },
       {
         "id": "b",
-        "text": "prevaricadores"
+        "text": "intrigas"
       },
       {
         "id": "c",
-        "text": "intrigas"
+        "text": "prevaricadores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mestre em intrigas",
     "feedbackCorrect": "Esse rei age pelo engano, e não só pela força aberta.",
     "feedbackWrong": {
       "a": "Isso descreve a aparência feroz dele, não o seu engano.",
-      "b": "Isso descreve outras pessoas no versículo, não o rei."
+      "c": "Isso descreve outras pessoas no versículo, não o rei."
     },
     "hint": "Procure em que esse rei é chamado de mestre.",
     "learningObjective": "Observar o engano do rei de Daniel 8:23.",
@@ -1908,23 +2031,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tocou"
+        "text": "falava"
       },
       {
         "id": "b",
-        "text": "falava"
+        "text": "tocou"
       },
       {
         "id": "c",
         "text": "estava"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele, porém, me tocou e me fez levantar",
     "feedbackCorrect": "Daniel cai, mas é tocado e feito levantar de onde estava.",
     "feedbackWrong": {
-      "b": "Essa palavra descreve a conversa, não o gesto que o levanta.",
+      "a": "Essa palavra descreve a conversa, não o gesto que o levanta.",
       "c": "Essa palavra descreve a posição dele, não a ação que o ergue."
     },
     "hint": "Procure o gesto de quem fala com Daniel.",
@@ -1948,29 +2071,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardar a Lei faz parte de esperar pelo Dia"
-      },
-      {
-        "id": "b",
-        "text": "A Lei é deixada de lado quando Elias vem"
-      },
-      {
-        "id": "c",
         "text": "A Lei pertence só ao passado de Moisés"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Lembrar a Lei impede qualquer esperança"
+      },
+      {
+        "id": "c",
+        "text": "Guardar a Lei faz parte de esperar pelo Dia"
+      },
+      {
+        "id": "d",
+        "text": "A Lei é deixada de lado quando Elias vem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Lembrem-se da Lei de Moisés",
     "feedbackCorrect": "Antes de anunciar Elias, o texto manda lembrar a Lei.",
     "feedbackWrong": {
-      "b": "O texto manda lembrar a Lei, e não deixá-la de lado.",
-      "c": "A Lei dada em Horebe continua sendo lembrada pelo povo.",
-      "d": "Lembrar a Lei anda junto com a promessa, e não contra ela."
+      "a": "A Lei dada em Horebe continua sendo lembrada pelo povo.",
+      "b": "Lembrar a Lei anda junto com a promessa, e não contra ela.",
+      "d": "O texto manda lembrar a Lei, e não deixá-la de lado."
     },
     "hint": "Veja a ordem entre lembrar a Lei e o envio anunciado.",
     "learningObjective": "Relacionar a guarda da Lei à espera pelo Dia.",
@@ -2038,23 +2161,23 @@
     "options": [
       {
         "id": "a",
-        "text": "ímpios"
+        "text": "filhos"
       },
       {
         "id": "b",
-        "text": "filhos"
+        "text": "ímpios"
       },
       {
         "id": "c",
         "text": "pais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
     "feedbackCorrect": "A conversão liga uma geração à outra, nos dois sentidos.",
     "feedbackWrong": {
-      "a": "Os ímpios aparecem em 4:3, não como destino dessa conversão.",
+      "b": "Os ímpios aparecem em 4:3, não como destino dessa conversão.",
       "c": "Essa palavra repete a origem, mas o destino é outra geração."
     },
     "hint": "Veja a geração para a qual o coração se volta.",
@@ -2086,30 +2209,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Gerações separadas para sempre"
-      },
-      {
-        "id": "b",
         "text": "Um profeta sem missão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Corações voltados uns aos outros"
+      },
+      {
+        "id": "c",
+        "text": "Gerações separadas para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
     "feedbackCorrect": "Lucas retoma Malaquias ao falar de corações voltados aos pais.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de corações que se voltam, não se separam.",
-      "b": "Nos dois textos há uma missão clara de preparar o povo."
+      "a": "Nos dois textos há uma missão clara de preparar o povo.",
+      "c": "Os dois textos falam de corações que se voltam, não se separam."
     },
     "hint": "Compare o que acontece com os corações nos dois textos.",
     "learningObjective": "Relacionar Malaquias 4:6 ao anúncio sobre João.",
     "evidence": [
       "Malaquias 4:6",
       "Lucas 1:17"
+    ],
+    "pairs": [
+      {
+        "left": "Esdras",
+        "right": "Pedem o Livro da Lei",
+        "ref": "Neemias 8:1"
+      },
+      {
+        "left": "Daniel",
+        "right": "Deus muda os tempos",
+        "ref": "Daniel 2:21"
+      },
+      {
+        "left": "Elias",
+        "right": "Irá adiante no espírito",
+        "ref": "Lucas 1:17"
+      }
     ]
   },
   {
@@ -2127,24 +2267,24 @@
     "options": [
       {
         "id": "a",
-        "text": "eu vos envio"
+        "text": "profeta Elias"
       },
       {
         "id": "b",
-        "text": "antes que venha"
+        "text": "eu vos envio"
       },
       {
         "id": "c",
-        "text": "profeta Elias"
+        "text": "antes que venha"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "antes que venha o grande e terrível Dia do SENHOR",
     "feedbackCorrect": "Esse trecho coloca o envio antes da chegada do Dia.",
     "feedbackWrong": {
-      "a": "Isso diz o ato de Deus, não a marca de tempo do envio.",
-      "c": "Isso nomeia quem é enviado, não quando ele vem."
+      "a": "Isso nomeia quem é enviado, não quando ele vem.",
+      "b": "Isso diz o ato de Deus, não a marca de tempo do envio."
     },
     "hint": "Procure a marca de tempo no versículo.",
     "learningObjective": "Reconhecer a sequência entre Elias e o Dia.",
@@ -2250,20 +2390,20 @@
       },
       {
         "id": "b",
-        "text": "destruições assombrosas"
+        "text": "povo santo"
       },
       {
         "id": "c",
-        "text": "povo santo"
+        "text": "destruições assombrosas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "destruirá os poderosos e o povo santo",
     "feedbackCorrect": "O alcance desse rei chega até o povo de Deus.",
     "feedbackWrong": {
       "a": "Isso descreve o poder dele, não quem ele destrói.",
-      "b": "Isso descreve o estrago que ele causa, não quem ele atinge."
+      "c": "Isso descreve o estrago que ele causa, não quem ele atinge."
     },
     "hint": "Leia o fim do versículo e procure um grupo de pessoas.",
     "learningObjective": "Sustentar com o texto quem o rei de Daniel 8 atinge.",
@@ -2286,7 +2426,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Reis opressores passam e Deus prepara seu Dia"
+        "text": "O Dia anunciado cancela a promessa de justiça"
       },
       {
         "id": "b",
@@ -2298,17 +2438,17 @@
       },
       {
         "id": "d",
-        "text": "O Dia anunciado cancela a promessa de justiça"
+        "text": "Reis opressores passam e Deus prepara seu Dia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nascerá o sol da justiça",
     "feedbackCorrect": "Reinos opressores não são o fim; Deus anuncia o seu Dia.",
     "feedbackWrong": {
+      "a": "Malaquias 4:2 promete justamente o sol da justiça.",
       "b": "Daniel mostra reinos sendo quebrados e substituídos.",
-      "c": "Malaquias 4:6 fala de corações de gerações convertidos.",
-      "d": "Malaquias 4:2 promete justamente o sol da justiça."
+      "c": "Malaquias 4:6 fala de corações de gerações convertidos."
     },
     "hint": "Junte os reinos que passam à promessa que permanece.",
     "learningObjective": "Escolher a leitura que Daniel e Malaquias juntos sustentam.",
@@ -2378,23 +2518,23 @@
     "options": [
       {
         "id": "a",
-        "text": "asas"
+        "text": "mãos"
       },
       {
         "id": "b",
-        "text": "mãos"
+        "text": "asas"
       },
       {
         "id": "c",
         "text": "palavras"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "trazendo salvação em suas asas",
     "feedbackCorrect": "A imagem mostra a salvação chegando com o nascer prometido.",
     "feedbackWrong": {
-      "b": "O texto usa outra parte da imagem para falar da salvação.",
+      "a": "O texto usa outra parte da imagem para falar da salvação.",
       "c": "Palavras não fazem parte dessa imagem do nascer do sol."
     },
     "hint": "Complete a imagem do sol que nasce no versículo.",
@@ -2426,11 +2566,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A força humana vence Deus"
+        "text": "Todo reino humano é eterno"
       },
       {
         "id": "b",
-        "text": "Todo reino humano é eterno"
+        "text": "A força humana vence Deus"
       },
       {
         "id": "c",
@@ -2442,14 +2582,36 @@
     "evidenceSpan": "representa os reis da Média e da Pérsia",
     "feedbackCorrect": "Reinos humanos se sucedem, mas Daniel anuncia um reino que permanece.",
     "feedbackWrong": {
-      "a": "É Deus quem levanta o reino que não será destruído.",
-      "b": "Em Daniel, reinos humanos são quebrados e substituídos."
+      "a": "Em Daniel, reinos humanos são quebrados e substituídos.",
+      "b": "É Deus quem levanta o reino que não será destruído."
     },
     "hint": "Compare o destino dos reinos nos dois textos.",
     "learningObjective": "Ligar os reinos que passam ao reino que Deus estabelece.",
     "evidence": [
       "Daniel 8:20",
       "Daniel 2:44"
+    ],
+    "pairs": [
+      {
+        "left": "Elias",
+        "right": "Estava para vir",
+        "ref": "Mateus 11:14"
+      },
+      {
+        "left": "Daniel",
+        "right": "Reino que nunca será destruído",
+        "ref": "Daniel 2:44"
+      },
+      {
+        "left": "Bode peludo",
+        "right": "Rei da Grécia",
+        "ref": "Daniel 8:21"
+      },
+      {
+        "left": "Moisés",
+        "right": "Lei que o SENHOR prescreveu",
+        "ref": "Neemias 8:1"
+      }
     ]
   },
   {
@@ -2467,24 +2629,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Horebe"
-      },
-      {
-        "id": "b",
         "text": "todo o Israel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Lei de Moisés"
+      },
+      {
+        "id": "c",
+        "text": "Horebe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que lhe prescrevi em Horebe",
     "feedbackCorrect": "A espera guarda a lembrança da Lei dada naquele lugar.",
     "feedbackWrong": {
-      "b": "Isso diz para quem a Lei foi dada, não onde foi dada.",
-      "c": "Isso nomeia a Lei lembrada, não o lugar onde foi dada."
+      "a": "Isso diz para quem a Lei foi dada, não onde foi dada.",
+      "b": "Isso nomeia a Lei lembrada, não o lugar onde foi dada."
     },
     "hint": "Procure o nome do lugar no versículo.",
     "learningObjective": "Sustentar com o texto onde a Lei foi dada.",

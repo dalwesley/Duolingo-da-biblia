@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "alegria"
+          "text": "paz"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "alegria"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "o fruto do Espírito é amor",
       "feedbackCorrect": "A lista do fruto começa pelo amor, marca de quem serve.",
       "feedbackWrong": {
-        "a": "Alegria vem logo depois, na mesma lista do fruto.",
-        "c": "Paz é o terceiro item citado por Paulo."
+        "a": "Paz é o terceiro item citado por Paulo.",
+        "c": "Alegria vem logo depois, na mesma lista do fruto."
       },
       "hint": "Veja a primeira palavra da lista do fruto.",
       "learningObjective": "Identificar o primeiro fruto citado.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fruto da liberdade"
+          "text": "Fruto do Espírito"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Fruto do Espírito"
+          "text": "Obras da carne"
         },
         {
           "id": "d",
-          "text": "Obras da carne"
+          "text": "Fruto da liberdade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as obras da carne são manifestas",
       "feedbackCorrect": "Paulo chama essa lista de obras da carne, não de fruto.",
       "feedbackWrong": {
-        "a": "Liberdade em Cristo não produz obras da carne.",
+        "a": "Fruto do Espírito é a outra lista, a de Gálatas 5:22.",
         "b": "O texto não chama essa lista de dons para a igreja.",
-        "c": "Fruto do Espírito é a outra lista, a de Gálatas 5:22."
+        "d": "Liberdade em Cristo não produz obras da carne."
       },
       "hint": "Veja o nome que Paulo dá à lista.",
       "learningObjective": "Observar o nome da lista de Gálatas 5:19.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor: o amor aparece só em Gálatas 5:22"
+          "text": "Espírito: o Espírito aparece só em Gálatas 5:22"
         },
         {
           "id": "b",
-          "text": "Fruto: a mesma raiz nos dois versos"
+          "text": "Amor: o amor aparece só em Gálatas 5:22"
         },
         {
           "id": "c",
-          "text": "Espírito: o Espírito aparece só em Gálatas 5:22"
+          "text": "Fruto: a mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o fruto do Espírito",
       "feedbackCorrect": "Fruto aparece nos dois versos: a árvore boa produz bons frutos, e o Espírito produz o seu fruto.",
       "feedbackWrong": {
-        "a": "Amor está só em Gálatas 5:22. Procure a palavra que está nos dois versos.",
-        "c": "Espírito está só em Gálatas 5:22. Procure a palavra que está nos dois versos."
+        "a": "Espírito está só em Gálatas 5:22. Procure a palavra que está nos dois versos.",
+        "b": "Amor está só em Gálatas 5:22. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a árvore boa produz.",
       "learningObjective": "Ligar o fruto do Espírito ao fruto da árvore boa.",
@@ -476,7 +476,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fruto"
+          "text": "Mas"
         },
         {
           "id": "b",
@@ -484,16 +484,16 @@
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "fruto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas o fruto do Espírito é",
       "feedbackCorrect": "A palavrinha abre a lista oposta: agora é o Espírito quem age.",
       "feedbackWrong": {
-        "a": "Fruto nomeia a nova lista, não a virada do texto.",
-        "b": "Amor é o primeiro item da lista, não a marca da virada."
+        "b": "Amor é o primeiro item da lista, não a marca da virada.",
+        "c": "Fruto nomeia a nova lista, não a virada do texto."
       },
       "hint": "Procure a conjunção que abre a lista oposta.",
       "learningObjective": "Reconhecer a marca de contraste em 5:22.",
@@ -524,11 +524,11 @@
         },
         {
           "id": "c",
-          "text": "Repete as obras da carne com outros nomes"
+          "text": "Encerra o assunto sem mudar de tema"
         },
         {
           "id": "d",
-          "text": "Encerra o assunto sem mudar de tema"
+          "text": "Repete as obras da carne com outros nomes"
         }
       ],
       "correctOptionId": "b",
@@ -537,8 +537,8 @@
       "feedbackCorrect": "Depois da carne, o contraste: o que o Espírito produz é o oposto.",
       "feedbackWrong": {
         "a": "Quem produz o fruto é o Espírito, não o esforço da carne.",
-        "c": "A lista nova não repete a antiga; ela a contrasta.",
-        "d": "O tema muda da carne para o Espírito que frutifica."
+        "c": "O tema muda da carne para o Espírito que frutifica.",
+        "d": "A lista nova não repete a antiga; ela a contrasta."
       },
       "hint": "Compare o nome das duas listas de Paulo.",
       "learningObjective": "Relacionar as duas listas de Gálatas 5.",
@@ -610,20 +610,20 @@
         },
         {
           "id": "b",
-          "text": "andemos"
+          "text": "corramos"
         },
         {
           "id": "c",
-          "text": "corramos"
+          "text": "andemos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andemos também pelo Espírito",
       "feedbackCorrect": "Viver no Espírito pede uma caminhada diária guiada por ele.",
       "feedbackWrong": {
         "a": "Parar é o contrário da caminhada que Paulo pede.",
-        "c": "Paulo não fala de correr, mas de andar pelo Espírito."
+        "b": "Paulo não fala de correr, mas de andar pelo Espírito."
       },
       "hint": "Veja o verbo depois de vivemos.",
       "learningObjective": "Compreender que viver no Espírito muda a caminhada.",
@@ -658,11 +658,11 @@
         },
         {
           "id": "b",
-          "text": "A carne deve ser seguida"
+          "text": "O corpo não importa para Deus"
         },
         {
           "id": "c",
-          "text": "O corpo não importa para Deus"
+          "text": "A carne deve ser seguida"
         }
       ],
       "correctOptionId": "a",
@@ -670,8 +670,8 @@
       "evidenceSpan": "crucificaram a carne",
       "feedbackCorrect": "Nos dois textos, a vida no Espírito vence os feitos da carne.",
       "feedbackWrong": {
-        "b": "Seguir a carne é o caminho que Paulo manda deixar.",
-        "c": "Paulo leva o corpo a sério: ele deve viver pelo Espírito."
+        "b": "Paulo leva o corpo a sério: ele deve viver pelo Espírito.",
+        "c": "Seguir a carne é o caminho que Paulo manda deixar."
       },
       "hint": "Compare o destino da carne nos dois textos.",
       "learningObjective": "Relacionar a vitória sobre a carne em Paulo.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "uns aos outros"
+          "text": "inveja"
         },
         {
           "id": "b",
-          "text": "vaidade"
+          "text": "uns aos outros"
         },
         {
           "id": "c",
-          "text": "inveja"
+          "text": "vaidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não nos deixemos dominar pela vaidade",
       "feedbackCorrect": "A vaidade provoca e gera inveja; não combina com o Espírito.",
       "feedbackWrong": {
-        "a": "Essa expressão mostra as pessoas afetadas, não o domínio.",
-        "c": "A inveja é fruto da vaidade, não o domínio citado primeiro."
+        "a": "A inveja é fruto da vaidade, não o domínio citado primeiro.",
+        "b": "Essa expressão mostra as pessoas afetadas, não o domínio."
       },
       "hint": "Veja o começo do último versículo.",
       "learningObjective": "Sustentar com o texto a rejeição da vaidade.",
@@ -787,7 +787,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela libera a carne para fazer o que quer"
+          "text": "Ela torna desnecessário amar o próximo"
         },
         {
           "id": "b",
@@ -799,7 +799,7 @@
         },
         {
           "id": "d",
-          "text": "Ela torna desnecessário amar o próximo"
+          "text": "Ela libera a carne para fazer o que quer"
         }
       ],
       "correctOptionId": "c",
@@ -807,9 +807,9 @@
       "evidenceSpan": "Mas o fruto do Espírito é amor",
       "feedbackCorrect": "Liberdade de verdade frutifica em amor, não em licença da carne.",
       "feedbackWrong": {
-        "a": "Essa é a leitura da carne, que Paulo opõe ao fruto.",
+        "a": "O fruto começa justamente pelo amor ao próximo.",
         "b": "O fruto é obra do Espírito, não pagamento por listas.",
-        "d": "O fruto começa justamente pelo amor ao próximo."
+        "d": "Essa é a leitura da carne, que Paulo opõe ao fruto."
       },
       "hint": "Veja o que a liberdade produz na lista do fruto.",
       "learningObjective": "Escolher a leitura da liberdade que o texto sustenta.",
@@ -878,24 +878,24 @@
       "options": [
         {
           "id": "a",
-          "text": "autocontrole"
-        },
-        {
-          "id": "b",
           "text": "orgulho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "descontrole"
+        },
+        {
+          "id": "c",
+          "text": "autocontrole"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mansidão e autocontrole",
       "feedbackCorrect": "A lista fecha com domínio próprio, marca da liberdade guiada.",
       "feedbackWrong": {
-        "b": "Orgulho combina com vaidade, não com o fruto do Espírito.",
-        "c": "Descontrole é o oposto do fruto que fecha a lista."
+        "a": "Orgulho combina com vaidade, não com o fruto do Espírito.",
+        "b": "Descontrole é o oposto do fruto que fecha a lista."
       },
       "hint": "Veja a última palavra da lista.",
       "learningObjective": "Lembrar o termo que fecha a lista do fruto.",
@@ -926,23 +926,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Galhos vivem longe da videira"
+          "text": "Fruto vem de vida em Cristo"
         },
         {
           "id": "b",
-          "text": "Fruto vem de vida em Cristo"
+          "text": "Galhos vivem longe da videira"
         },
         {
           "id": "c",
           "text": "Fruto nasce do esforço isolado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o fruto do Espírito é amor",
       "feedbackCorrect": "Fruto não é esforço isolado: vem de permanecer em Cristo.",
       "feedbackWrong": {
-        "a": "Longe da videira não há fruto, ensina João 15:5.",
+        "b": "Longe da videira não há fruto, ensina João 15:5.",
         "c": "Jesus diz que sem ele o galho nada pode fazer."
       },
       "hint": "Veja de onde vem o fruto em João 15:5.",

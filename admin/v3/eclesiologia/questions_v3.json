@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
+        "text": "o corpo"
       },
       {
         "id": "b",
-        "text": "o corpo"
+        "text": "Cristo"
       },
       {
         "id": "c",
         "text": "muitos membros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o corpo é um e tem muitos membros",
     "feedbackCorrect": "A comparação começa por uma realidade conhecida: um todo com muitas partes.",
     "feedbackWrong": {
-      "a": "Cristo é apresentado por meio dessa comparação, no fim do versículo.",
+      "b": "Cristo é apresentado por meio dessa comparação, no fim do versículo.",
       "c": "Isso é o que ele tem em grande número, não quem tem."
     },
     "hint": "Procure o sujeito da comparação.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só do membro mais forte"
-      },
-      {
-        "id": "b",
         "text": "De muitos membros"
       },
       {
+        "id": "b",
+        "text": "Só de membros iguais"
+      },
+      {
         "id": "c",
-        "text": "De um único membro repetido"
+        "text": "Só do membro mais forte"
       },
       {
         "id": "d",
-        "text": "Só de membros iguais"
+        "text": "De um único membro repetido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o corpo não é um único membro, mas sim muitos",
     "feedbackCorrect": "Paulo nega um corpo de peça única: ele é formado por muitos membros.",
     "feedbackWrong": {
-      "a": "Nenhum membro sozinho forma o corpo inteiro.",
-      "c": "O texto diz o contrário: não é um único membro.",
-      "d": "Muitos membros não quer dizer membros iguais uns aos outros."
+      "b": "Muitos membros não quer dizer membros iguais uns aos outros.",
+      "c": "Nenhum membro sozinho forma o corpo inteiro.",
+      "d": "O texto diz o contrário: não é um único membro."
     },
     "hint": "Leia a negação que o versículo faz.",
     "learningObjective": "Observar que o corpo é formado por muitos membros.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
-    "cue": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
+    "prompt": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
+    "cue": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
     "verseRef": "1 Coríntios 12:12",
     "passageText": "Pois assim como o corpo é um e tem muitos membros, e todos os membros, sendo muitos, constituem um só corpo, assim também é Cristo.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Pois assim como o corpo é um e tem muitos membros, e todos os membros, sendo muitos, constituem um só corpo, assim também é Cristo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Pessoas diferentes passam a pertencer umas às outras em Cristo."
+      "ref": "Colossenses 1:18",
+      "text": "Ele é a cabeça do corpo, que é a igreja; ele é o princípio, o primogênito dentre os mortos, para que tenha a primazia sobre todas as coisas."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só um membro importa"
+        "text": "Membros: só aparece em 1 Coríntios 12:12"
       },
       {
         "id": "b",
-        "text": "Um só corpo, muitos membros"
+        "text": "Mortos: só aparece em Colossenses 1:18"
       },
       {
         "id": "c",
-        "text": "Cada membro vive sozinho"
+        "text": "Corpo: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "constituem um só corpo",
-    "feedbackCorrect": "Muitos diferentes, um só todo: é a imagem que Paulo usa para Cristo e os seus.",
+    "feedbackCorrect": "Corpo aparece nos dois versos: a igreja é um só corpo, e Cristo é a cabeça.",
     "feedbackWrong": {
-      "a": "Todos os membros formam o corpo; nenhum é descartado.",
-      "c": "O texto liga os membros uns aos outros, em vez de isolá-los."
+      "a": "Membros está só em 1 Coríntios 12:12. Procure a palavra que está nos dois versos.",
+      "b": "Mortos está só em Colossenses 1:18. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o resultado dos muitos membros.",
-    "learningObjective": "Ligar a comparação do corpo à vida comum em Cristo.",
+    "hint": "Veja o que forma um só conjunto, nos dois versos.",
+    "learningObjective": "Ligar o corpo de 1 Coríntios 12 à igreja de Colossenses 1.",
     "evidence": [
-      "1 Coríntios 12:12"
-    ]
+      "1 Coríntios 12:12",
+      "Colossenses 1:18"
+    ],
+    "link": {
+      "a": [
+        "corpo",
+        "muitos",
+        "constituem"
+      ],
+      "b": [
+        "corpo",
+        "mortos",
+        "primazia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Corpo aparece nos dois versos: muitos membros formam um só corpo, com Cristo à frente."
+    }
   },
   {
     "id": "eclesiologia-cam-ec-01-corpo-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "um só Espírito"
-      },
-      {
-        "id": "b",
         "text": "todos nós"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "quer judeus"
+      },
+      {
+        "id": "c",
+        "text": "um só Espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
     "feedbackCorrect": "A unidade tem uma fonte só, comum a judeus e gregos, escravos e livres.",
     "feedbackWrong": {
-      "b": "Isso mostra quem é reunido, não a fonte da reunião.",
-      "c": "Isso começa a lista de origens, não mostra a fonte comum."
+      "a": "Isso mostra quem é reunido, não a fonte da reunião.",
+      "b": "Isso começa a lista de origens, não mostra a fonte comum."
     },
     "hint": "Procure quem age reunindo todos.",
     "learningObjective": "Reconhecer o Espírito como fonte da unidade do corpo.",
@@ -346,24 +364,24 @@
       },
       {
         "id": "b",
-        "text": "O mesmo Espírito reúne todos no mesmo corpo"
+        "text": "A unidade vem de todos fazerem a mesma tarefa"
       },
       {
         "id": "c",
-        "text": "A unidade vem de todos fazerem a mesma tarefa"
+        "text": "O mesmo Espírito reúne todos no mesmo corpo"
       },
       {
         "id": "d",
         "text": "A unidade depende de todos terem a mesma origem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
     "feedbackCorrect": "A comparação vira realidade: o mesmo Espírito coloca todos no mesmo corpo.",
     "feedbackWrong": {
       "a": "O texto fala de um corpo só, não de corpos por grupo.",
-      "c": "O texto não iguala as tarefas; ele reúne as pessoas.",
+      "b": "O texto não iguala as tarefas; ele reúne as pessoas.",
       "d": "As origens continuam diferentes; quem une é o Espírito."
     },
     "hint": "Veja quem age no começo de 12:13.",
@@ -436,20 +454,20 @@
       },
       {
         "id": "b",
-        "text": "distribuindo"
+        "text": "separando"
       },
       {
         "id": "c",
-        "text": "separando"
+        "text": "distribuindo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "distribuindo-as como lhe apraz a cada um individualmente",
     "feedbackCorrect": "Um só Espírito realiza e reparte: cada pessoa recebe dele, pessoalmente.",
     "feedbackWrong": {
       "a": "Reunir aparece em 12:13; aqui o verbo fala de repartir a cada um.",
-      "c": "O Espírito não separa as pessoas em grupos; ele reparte dons."
+      "b": "O Espírito não separa as pessoas em grupos; ele reparte dons."
     },
     "hint": "Veja o que ele faz a cada um, no fim.",
     "learningObjective": "Compreender que o Espírito reparte a cada pessoa.",
@@ -484,11 +502,11 @@
       },
       {
         "id": "b",
-        "text": "Um membro dispensa os outros"
+        "text": "Cada membro basta a si"
       },
       {
         "id": "c",
-        "text": "Cada membro basta a si"
+        "text": "Um membro dispensa os outros"
       }
     ],
     "correctOptionId": "a",
@@ -496,15 +514,32 @@
     "evidenceSpan": "todos os membros, sendo muitos, constituem um só corpo",
     "feedbackCorrect": "Nos dois textos, muitos diferentes formam um só corpo em Cristo.",
     "feedbackWrong": {
-      "b": "Se formam um só corpo, nenhum membro dispensa o outro.",
-      "c": "Membros de um corpo precisam uns dos outros; ninguém basta a si."
+      "b": "Membros de um corpo precisam uns dos outros; ninguém basta a si.",
+      "c": "Se formam um só corpo, nenhum membro dispensa o outro."
     },
     "hint": "Compare a imagem usada nos dois trechos.",
     "learningObjective": "Relacionar a imagem do corpo em dois textos de Paulo.",
     "evidence": [
       "1 Coríntios 12:12",
       "Romanos 12:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "constituem",
+        "Cristo",
+        "muitos"
+      ],
+      "b": [
+        "formamos",
+        "uns dos outros",
+        "somos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Constituir é formar: somos muitos, mas formamos um só corpo em Cristo."
+    }
   },
   {
     "id": "eclesiologia-pro-ec-01-corpo-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "parte do corpo"
+        "text": "não sou mão"
       },
       {
         "id": "b",
-        "text": "não sou mão"
+        "text": "parte do corpo"
       },
       {
         "id": "c",
         "text": "o pé"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nem por isso deixa de fazer parte do corpo",
     "feedbackCorrect": "Ser diferente da mão não exclui o pé: ele continua fazendo parte do todo.",
     "feedbackWrong": {
-      "b": "Isso é a comparação do pé com outro membro, não a conclusão.",
+      "a": "Isso é a comparação do pé com outro membro, não a conclusão.",
       "c": "Isso nomeia quem fala, não a afirmação sobre pertencer."
     },
     "hint": "Procure a conclusão no fim do versículo.",
@@ -600,25 +635,25 @@
       },
       {
         "id": "b",
-        "text": "Quem se sente menor deve afastar-se dos demais"
+        "text": "Só quem exerce função visível pertence de verdade"
       },
       {
         "id": "c",
-        "text": "Ser diferente dos outros não tira ninguém do corpo"
+        "text": "Quem se sente menor deve afastar-se dos demais"
       },
       {
         "id": "d",
-        "text": "Só quem exerce função visível pertence de verdade"
+        "text": "Ser diferente dos outros não tira ninguém do corpo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "nem por isso deixa de fazer parte do corpo",
     "feedbackCorrect": "Pé e orelha continuam do corpo, mesmo não sendo mão nem olho.",
     "feedbackWrong": {
       "a": "O texto não pede igualdade de função, mas reconhece cada membro.",
-      "b": "A conclusão do texto é pertencer, não se afastar.",
-      "d": "Funções menos visíveis também fazem parte do corpo."
+      "b": "Funções menos visíveis também fazem parte do corpo.",
+      "c": "A conclusão do texto é pertencer, não se afastar."
     },
     "hint": "Veja a conclusão repetida nos dois versículos.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre pertencer.",
@@ -734,31 +769,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Origens diferentes, corpos separados"
-      },
-      {
-        "id": "b",
         "text": "Um Espírito une o corpo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cada crente vive por si"
+      },
+      {
+        "id": "c",
+        "text": "Origens diferentes, corpos separados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
     "feedbackCorrect": "Um só corpo e um só Espírito: os dois textos ligam unidade e Espírito.",
     "feedbackWrong": {
-      "a": "Os dois textos unem, em vez de separar por origem.",
-      "c": "O corpo reúne as pessoas; ninguém é deixado por si."
+      "b": "O corpo reúne as pessoas; ninguém é deixado por si.",
+      "c": "Os dois textos unem, em vez de separar por origem."
     },
     "hint": "Compare o que os dois dizem sobre corpo e Espírito.",
     "learningObjective": "Ligar a unidade do corpo ao mesmo Espírito nos dois textos.",
     "evidence": [
       "1 Coríntios 12:13",
       "Efésios 4:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "judeus",
+        "escravos",
+        "gregos"
+      ],
+      "b": [
+        "um só Espírito",
+        "única esperança",
+        "vocação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Judeus e gregos são diferentes, mas um só Espírito os une no mesmo corpo.",
+      "ask": true
+    }
   },
   {
     "id": "eclesiologia-sem-ec-02-reuniao-01",
@@ -810,23 +863,23 @@
     "options": [
       {
         "id": "a",
-        "text": "doutrina dos apóstolos"
+        "text": "nas orações"
       },
       {
         "id": "b",
-        "text": "nas orações"
+        "text": "doutrina dos apóstolos"
       },
       {
         "id": "c",
         "text": "na comunhão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "perseveravam na doutrina dos apóstolos",
     "feedbackCorrect": "A perseverança começa ouvindo e guardando o ensino dos apóstolos.",
     "feedbackWrong": {
-      "b": "Isso fecha a lista; o ensino aparece no começo.",
+      "a": "Isso fecha a lista; o ensino aparece no começo.",
       "c": "Isso é a vida partilhada, não o ensino citado primeiro."
     },
     "hint": "É o primeiro item da lista.",
@@ -854,25 +907,25 @@
       },
       {
         "id": "b",
-        "text": "Só a venda de propriedades"
+        "text": "A escolha de novos líderes"
       },
       {
         "id": "c",
-        "text": "Muitos prodígios e sinais"
+        "text": "Só a venda de propriedades"
       },
       {
         "id": "d",
-        "text": "A escolha de novos líderes"
+        "text": "Muitos prodígios e sinais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "muitos prodígios e sinais eram feitos por intermédio dos apóstolos",
     "feedbackCorrect": "O temor vinha acompanhado de prodígios e sinais feitos pelos apóstolos.",
     "feedbackWrong": {
       "a": "Distribuir aparece em 2:45, ligado à necessidade de cada um.",
-      "b": "Vender propriedades aparece em 2:45, feita pelos próprios crentes.",
-      "d": "O versículo não fala de escolha de líderes."
+      "b": "O versículo não fala de escolha de líderes.",
+      "c": "Vender propriedades aparece em 2:45, feita pelos próprios crentes."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar os sinais feitos por meio dos apóstolos.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 2:42 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 2:42 comunica que se liga a este contexto?",
-    "cue": "O que Atos 2:42 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
+    "prompt": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
+    "cue": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
     "verseRef": "Atos 2:42–43",
     "passageText": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações. Em cada alma havia temor; e muitos prodígios e sinais eram feitos por intermédio dos apóstolos.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Crentes aprendem, partilham a mesa e oram juntos com perseverança."
+      "ref": "1 Timóteo 4:16",
+      "text": "Cuide de si mesmo e da doutrina; persista nesses deveres, pois, fazendo assim, salvará a si mesmo e aos que o ouvem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fé sem ensino nem oração"
+        "text": "Comunhão: só aparece em Atos 2:42"
       },
       {
         "id": "b",
-        "text": "Perseverança na vida comum"
+        "text": "Deveres: só aparece em 1 Timóteo 4:16"
       },
       {
         "id": "c",
-        "text": "Encontros raros e isolados"
+        "text": "Doutrina: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "E perseveravam na doutrina dos apóstolos e na comunhão",
-    "feedbackCorrect": "Perseverar é continuar: ensino, mesa e oração fazem parte da rotina comum.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "perseveravam na doutrina dos apóstolos",
+    "feedbackCorrect": "Doutrina aparece nos dois versos: guardar o ensino com perseverança.",
     "feedbackWrong": {
-      "a": "Ensino e oração estão no centro do versículo.",
-      "c": "Perseverar é o contrário de encontros raros e isolados."
+      "a": "Comunhão está só em Atos 2:42. Procure a palavra que está nos dois versos.",
+      "b": "Deveres está só em 1 Timóteo 4:16. Procure a palavra que está nos dois versos."
     },
-    "hint": "Repare no verbo que abre o versículo.",
-    "learningObjective": "Ligar Atos 2:42 à perseverança na vida comum.",
+    "hint": "Veja o que a igreja guarda com perseverança.",
+    "learningObjective": "Ligar a perseverança no ensino de Atos 2 ao cuidado com a doutrina em 1 Timóteo.",
     "evidence": [
-      "Atos 2:42"
-    ]
+      "Atos 2:42",
+      "1 Timóteo 4:16"
+    ],
+    "link": {
+      "a": [
+        "doutrina",
+        "comunhão",
+        "orações"
+      ],
+      "b": [
+        "doutrina",
+        "persista",
+        "deveres"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Doutrina aparece nos dois: o ensino é guardado com perseverança, na igreja."
+    }
   },
   {
     "id": "eclesiologia-cam-ec-02-reuniao-01",
@@ -1063,23 +1134,23 @@
     "options": [
       {
         "id": "a",
-        "text": "perseveravam"
+        "text": "doutrina"
       },
       {
         "id": "b",
-        "text": "doutrina"
+        "text": "perseveravam"
       },
       {
         "id": "c",
         "text": "comunhão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos",
     "feedbackCorrect": "Não foi um entusiasmo de um dia: eles continuavam naquela vida.",
     "feedbackWrong": {
-      "b": "Isso nomeia o ensino recebido, não a continuidade.",
+      "a": "Isso nomeia o ensino recebido, não a continuidade.",
       "c": "Isso nomeia a vida partilhada, não a continuidade dela."
     },
     "hint": "É o verbo que abre o versículo.",
@@ -1103,7 +1174,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A necessidade de cada um era ignorada"
+        "text": "Bens eram vendidos para suprir quem precisava"
       },
       {
         "id": "b",
@@ -1111,21 +1182,21 @@
       },
       {
         "id": "c",
-        "text": "Bens ficavam guardados só para os líderes"
+        "text": "A necessidade de cada um era ignorada"
       },
       {
         "id": "d",
-        "text": "Bens eram vendidos para suprir quem precisava"
+        "text": "Bens ficavam guardados só para os líderes"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "distribuindo o produto entre todos, à medida que alguém tinha necessidade",
     "feedbackCorrect": "Ter em comum vira prática: vender e repartir conforme a necessidade.",
     "feedbackWrong": {
-      "a": "A necessidade de cada um orientava a distribuição.",
       "b": "O texto liga a partilha à necessidade, não a uma festa.",
-      "c": "O produto era distribuído entre todos, não guardado para poucos."
+      "c": "A necessidade de cada um orientava a distribuição.",
+      "d": "O produto era distribuído entre todos, não guardado para poucos."
     },
     "hint": "Veja o destino do produto das vendas.",
     "learningObjective": "Relacionar a vida em comum com o cuidado de quem precisa.",
@@ -1193,7 +1264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sobra"
+        "text": "necessidade"
       },
       {
         "id": "b",
@@ -1201,16 +1272,16 @@
       },
       {
         "id": "c",
-        "text": "necessidade"
+        "text": "sobra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "à medida que alguém tinha necessidade",
     "feedbackCorrect": "A medida da partilha era a falta real de cada pessoa, atendida a tempo.",
     "feedbackWrong": {
-      "a": "Não era o que sobrava: era conforme a falta de quem recebia.",
-      "b": "Quem tinha vendia; quem recebia era medido pela sua falta."
+      "b": "Quem tinha vendia; quem recebia era medido pela sua falta.",
+      "c": "Não era o que sobrava: era conforme a falta de quem recebia."
     },
     "hint": "Veja o critério no fim do versículo.",
     "learningObjective": "Compreender o critério da distribuição entre os crentes.",
@@ -1241,31 +1312,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Viver a fé sempre sozinho"
-      },
-      {
-        "id": "b",
         "text": "Reunir-se só quando convém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Não abandonar a vida reunida"
+      },
+      {
+        "id": "c",
+        "text": "Viver a fé sempre sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos e na comunhão",
     "feedbackCorrect": "Perseverar junto e não abandonar a reunião dizem a mesma fidelidade.",
     "feedbackWrong": {
-      "a": "Os dois textos valorizam a vida reunida, não o isolamento.",
-      "b": "Perseverança é constância, não encontro só por conveniência."
+      "a": "Perseverança é constância, não encontro só por conveniência.",
+      "c": "Os dois textos valorizam a vida reunida, não o isolamento."
     },
     "hint": "Compare o conselho de Hebreus com a rotina de Atos.",
     "learningObjective": "Relacionar a perseverança de Atos ao reunir-se em Hebreus.",
     "evidence": [
       "Atos 2:42",
       "Hebreus 10:25"
-    ]
+    ],
+    "link": {
+      "a": [
+        "comunhão",
+        "apóstolos",
+        "orações"
+      ],
+      "b": [
+        "reunir",
+        "exortemo-nos",
+        "Dia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Comunhão e reunir-se são a mesma vida junta, que Hebreus pede não abandonar."
+    }
   },
   {
     "id": "eclesiologia-pro-ec-02-reuniao-01",
@@ -1317,24 +1405,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estavam juntos"
-      },
-      {
-        "id": "b",
         "text": "os que criam"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tudo em comum"
+      },
+      {
+        "id": "c",
+        "text": "estavam juntos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e tinham tudo em comum",
     "feedbackCorrect": "A fé partilhada aparece também nos bens: nada era tratado como só meu.",
     "feedbackWrong": {
-      "a": "Estar junto é presença; a partilha de bens vem na frase seguinte.",
-      "b": "Isso identifica as pessoas, não a partilha entre elas."
+      "a": "Isso identifica as pessoas, não a partilha entre elas.",
+      "c": "Estar junto é presença; a partilha de bens vem na frase seguinte."
     },
     "hint": "Procure o que eles tinham, no fim.",
     "learningObjective": "Sustentar com o texto a partilha de bens dos crentes.",
@@ -1357,11 +1445,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Perseverar é tarefa apenas dos apóstolos"
+        "text": "Quem acolhe a palavra se junta aos outros para perseverar"
       },
       {
         "id": "b",
-        "text": "Quem acolhe a palavra se junta aos outros para perseverar"
+        "text": "Perseverar é tarefa apenas dos apóstolos"
       },
       {
         "id": "c",
@@ -1372,12 +1460,12 @@
         "text": "A vida comum dispensa ensino e oração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "somaram-se à igreja quase três mil pessoas",
     "feedbackCorrect": "Quem acolhe a palavra é somado aos outros e persevera com eles.",
     "feedbackWrong": {
-      "a": "Quem persevera em 2:42 é todo o grupo, não só apóstolos.",
+      "b": "Quem persevera em 2:42 é todo o grupo, não só apóstolos.",
       "c": "Os novos crentes se somam ao grupo e continuam juntos.",
       "d": "Ensino e orações são justamente o centro da perseverança."
     },
@@ -1447,23 +1535,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pressa"
+        "text": "alegria"
       },
       {
         "id": "b",
-        "text": "alegria"
+        "text": "pressa"
       },
       {
         "id": "c",
         "text": "medo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "acolheram a sua Palavra com alegria",
     "feedbackCorrect": "A palavra foi acolhida com alegria, e essa alegria virou vida partilhada.",
     "feedbackWrong": {
-      "a": "O texto não fala de pressa, mas de acolhimento alegre.",
+      "b": "O texto não fala de pressa, mas de acolhimento alegre.",
       "c": "Temor aparece em 2:43, sobre todos; aqui o termo é outro."
     },
     "hint": "Veja o sentimento ligado ao acolher.",
@@ -1499,11 +1587,11 @@
       },
       {
         "id": "b",
-        "text": "Fé sem vida partilhada"
+        "text": "Cada um só por si"
       },
       {
         "id": "c",
-        "text": "Cada um só por si"
+        "text": "Fé sem vida partilhada"
       }
     ],
     "correctOptionId": "a",
@@ -1511,15 +1599,33 @@
     "evidenceSpan": "Todos os que criam estavam juntos e tinham tudo em comum",
     "feedbackCorrect": "Nos dois textos, crer junto se mostra em coração unido e bens partilhados.",
     "feedbackWrong": {
-      "b": "A fé aparece justamente em vida e bens partilhados.",
-      "c": "Os dois textos mostram o contrário do cada um por si."
+      "b": "Os dois textos mostram o contrário do cada um por si.",
+      "c": "A fé aparece justamente em vida e bens partilhados."
     },
     "hint": "Veja o que os dois trechos dizem do coração do grupo.",
     "learningObjective": "Ligar a partilha de Atos 2 ao coração unido de Atos 4.",
     "evidence": [
       "Atos 2:44",
       "Atos 4:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "em comum",
+        "criam",
+        "estavam juntos"
+      ],
+      "b": [
+        "exclusivamente sua",
+        "considerava",
+        "coisas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tudo em comum é o contrário de nada exclusivamente sua; a partilha une o grupo.",
+      "ask": true
+    }
   },
   {
     "id": "eclesiologia-sem-ec-03-missao-01",
@@ -1571,24 +1677,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vão e façam"
+        "text": "Espírito Santo"
       },
       {
         "id": "b",
-        "text": "todas as nações"
+        "text": "vão e façam"
       },
       {
         "id": "c",
-        "text": "Espírito Santo"
+        "text": "todas as nações"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "façam discípulos de todas as nações",
     "feedbackCorrect": "O alcance é o mundo inteiro: nenhum povo fica fora do envio.",
     "feedbackWrong": {
-      "a": "Isso é o movimento de ir e fazer, não o alcance citado.",
-      "c": "Isso nomeia em quem batizar, não até onde ir."
+      "a": "Isso nomeia em quem batizar, não até onde ir.",
+      "b": "Isso é o movimento de ir e fazer, não o alcance citado."
     },
     "hint": "Procure o destino do envio.",
     "learningObjective": "Identificar o alcance universal do envio de Jesus.",
@@ -1611,11 +1717,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Do Pai, do Filho e do Espírito Santo"
+        "text": "Só em nome do Pai"
       },
       {
         "id": "b",
-        "text": "Só em nome do Pai"
+        "text": "Do Pai, do Filho e do Espírito Santo"
       },
       {
         "id": "c",
@@ -1626,12 +1732,12 @@
         "text": "Em nome dos apóstolos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "batizando-os em nome do Pai, do Filho e do Espírito Santo",
     "feedbackCorrect": "O texto nomeia Pai, Filho e Espírito Santo juntos no batismo.",
     "feedbackWrong": {
-      "b": "O texto acrescenta o Filho e o Espírito Santo ao Pai.",
+      "a": "O texto acrescenta o Filho e o Espírito Santo ao Pai.",
       "c": "As nações são o destino, não o nome do batismo.",
       "d": "Os apóstolos são enviados; o nome citado é outro."
     },
@@ -1705,11 +1811,11 @@
       },
       {
         "id": "b",
-        "text": "permissão"
+        "text": "riqueza"
       },
       {
         "id": "c",
-        "text": "riqueza"
+        "text": "permissão"
       }
     ],
     "correctOptionId": "a",
@@ -1717,8 +1823,8 @@
     "evidenceSpan": "Toda a autoridade me foi dada no céu e na terra",
     "feedbackCorrect": "A autoridade de Jesus sobre céu e terra é a base de todo o envio.",
     "feedbackWrong": {
-      "b": "Jesus não pede licença: ele declara o que lhe foi dado.",
-      "c": "O texto não fala de riqueza recebida por Jesus aqui."
+      "b": "O texto não fala de riqueza recebida por Jesus aqui.",
+      "c": "Jesus não pede licença: ele declara o que lhe foi dado."
     },
     "hint": "É o que vem depois de Toda a, no texto.",
     "learningObjective": "Lembrar a base do envio de Jesus.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 28:19 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 28:19 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 28:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
+    "prompt": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
+    "cue": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
     "verseRef": "Mateus 28:19",
     "passageText": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus envia seus discípulos para além do próprio povo."
+      "ref": "Romanos 1:5",
+      "text": "Por meio dele, recebemos a graça e o apostolado por amor do seu nome, para a obediência da fé entre todas as nações"
     },
     "options": [
       {
         "id": "a",
-        "text": "Missão só para um povo"
+        "text": "Graça: só aparece em Romanos 1:5"
       },
       {
         "id": "b",
-        "text": "Ficar apenas na Galileia"
+        "text": "Nações: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Discípulos de todas as nações"
+        "text": "Discípulos: só aparece em Mateus 28:19"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "façam discípulos de todas as nações",
-    "feedbackCorrect": "O envio ultrapassa fronteiras: o alvo são todas as nações.",
+    "feedbackCorrect": "Nações aparecem nos dois versos: o envio alcança todas as nações, como diz Paulo.",
     "feedbackWrong": {
-      "a": "O texto alarga o alvo para todas as nações.",
-      "b": "A Galileia é o ponto de encontro, não o limite do envio."
+      "a": "Graça está só em Romanos 1:5. Procure a palavra que está nos dois versos.",
+      "c": "Discípulos está só em Mateus 28:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o destino citado por Jesus.",
-    "learningObjective": "Ligar o envio ao alcance de todas as nações.",
+    "hint": "Veja até onde o envio alcança.",
+    "learningObjective": "Ligar o envio de Mateus 28 ao alcance de todas as nações em Romanos 1.",
     "evidence": [
-      "Mateus 28:19"
-    ]
+      "Mateus 28:19",
+      "Romanos 1:5"
+    ],
+    "link": {
+      "a": [
+        "nações",
+        "discípulos",
+        "nome"
+      ],
+      "b": [
+        "nações",
+        "graça",
+        "obediência"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nações aparecem nos dois: o envio de Jesus e a fé de Paulo alcançam todas."
+    }
   },
   {
     "id": "eclesiologia-cam-ec-03-missao-01",
@@ -1824,24 +1948,24 @@
     "options": [
       {
         "id": "a",
-        "text": "façam"
-      },
-      {
-        "id": "b",
         "text": "Portanto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vão"
+      },
+      {
+        "id": "c",
+        "text": "façam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Portanto, vão e façam discípulos de todas as nações",
     "feedbackCorrect": "Essa palavrinha mostra que o envio nasce da autoridade de Jesus.",
     "feedbackWrong": {
-      "a": "Isso é a tarefa dada, não a ligação com a autoridade.",
-      "c": "Isso é o movimento do envio, não a ligação com o verso anterior."
+      "b": "Isso é o movimento do envio, não a ligação com o verso anterior.",
+      "c": "Isso é a tarefa dada, não a ligação com a autoridade."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Reconhecer a ligação entre autoridade e envio.",
@@ -1868,7 +1992,7 @@
       },
       {
         "id": "b",
-        "text": "O envio continua mesmo sem autoridade de Jesus"
+        "text": "Os discípulos enviam a si mesmos ao mundo"
       },
       {
         "id": "c",
@@ -1876,7 +2000,7 @@
       },
       {
         "id": "d",
-        "text": "Os discípulos enviam a si mesmos ao mundo"
+        "text": "O envio continua mesmo sem autoridade de Jesus"
       }
     ],
     "correctOptionId": "c",
@@ -1885,8 +2009,8 @@
     "feedbackCorrect": "Autoridade total primeiro, envio depois: um nasce do outro.",
     "feedbackWrong": {
       "a": "A autoridade citada alcança céu e terra juntos.",
-      "b": "O envio vem justamente depois da autoridade declarada.",
-      "d": "Quem envia é Jesus; os discípulos são os enviados."
+      "b": "Quem envia é Jesus; os discípulos são os enviados.",
+      "d": "O envio vem justamente depois da autoridade declarada."
     },
     "hint": "Repare na primeira palavra do versículo 19.",
     "learningObjective": "Relacionar a autoridade de Jesus ao envio dos discípulos.",
@@ -1954,24 +2078,24 @@
     "options": [
       {
         "id": "a",
-        "text": "discípulos"
+        "text": "ouvintes"
       },
       {
         "id": "b",
-        "text": "visitantes"
+        "text": "discípulos"
       },
       {
         "id": "c",
-        "text": "ouvintes"
+        "text": "visitantes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "façam discípulos de todas as nações",
     "feedbackCorrect": "O alvo não é só contato passageiro: é formar seguidores de Jesus.",
     "feedbackWrong": {
-      "b": "Visitar é pouco: o texto fala de formar seguidores.",
-      "c": "Ouvir é só o começo; o alvo é seguir e aprender."
+      "a": "Ouvir é só o começo; o alvo é seguir e aprender.",
+      "c": "Visitar é pouco: o texto fala de formar seguidores."
     },
     "hint": "É quem aprende de Jesus e o segue.",
     "learningObjective": "Compreender o alvo do envio de Jesus.",
@@ -2006,27 +2130,44 @@
       },
       {
         "id": "b",
-        "text": "Testemunhas até os confins"
+        "text": "Ficar só em Jerusalém"
       },
       {
         "id": "c",
-        "text": "Ficar só em Jerusalém"
+        "text": "Testemunhas até os confins"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "façam discípulos de todas as nações",
     "feedbackCorrect": "Todas as nações e até os confins da terra: o alcance é o mesmo.",
     "feedbackWrong": {
       "a": "Atos liga o envio justamente ao Espírito que vem sobre eles.",
-      "c": "Jerusalém é o começo em Atos, não o limite do envio."
+      "b": "Jerusalém é o começo em Atos, não o limite do envio."
     },
     "hint": "Compare o alcance citado nos dois trechos.",
     "learningObjective": "Relacionar o envio de Mateus ao de Atos.",
     "evidence": [
       "Mateus 28:19",
       "Atos 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todas as nações",
+        "discípulos",
+        "vão"
+      ],
+      "b": [
+        "confins da terra",
+        "poder",
+        "recebereis"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Todas as nações e os confins da terra: o mesmo alcance do envio dos discípulos."
+    }
   },
   {
     "id": "eclesiologia-pro-ec-03-missao-01",
@@ -2078,24 +2219,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todos os dias"
-      },
-      {
-        "id": "b",
         "text": "consumação do século"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "estou convosco"
+      },
+      {
+        "id": "c",
+        "text": "todos os dias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eis que estou convosco todos os dias até a consumação do século",
     "feedbackCorrect": "A promessa é pessoal: o próprio Jesus está com os que ele envia.",
     "feedbackWrong": {
-      "a": "Isso marca a duração da presença, não a presença em si.",
-      "b": "Isso marca até quando dura a promessa, não quem está presente."
+      "a": "Isso marca até quando dura a promessa, não quem está presente.",
+      "c": "Isso marca a duração da presença, não a presença em si."
     },
     "hint": "Procure Jesus falando de si mesmo.",
     "learningObjective": "Sustentar com o texto a presença de Jesus com os discípulos.",
@@ -2118,7 +2259,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensinar é etapa opcional depois do batismo"
+        "text": "O envio prova que Jesus ficará ausente dos seus"
       },
       {
         "id": "b",
@@ -2126,7 +2267,7 @@
       },
       {
         "id": "c",
-        "text": "O envio prova que Jesus ficará ausente dos seus"
+        "text": "Ensinar é etapa opcional depois do batismo"
       },
       {
         "id": "d",
@@ -2138,9 +2279,9 @@
     "evidenceSpan": "eis que estou convosco todos os dias até a consumação do século",
     "feedbackCorrect": "Envio, ensino e presença prometida caminham juntos na mesma fala.",
     "feedbackWrong": {
-      "a": "Ensinar a observar é parte do envio, não etapa opcional.",
+      "a": "A promessa final é de presença todos os dias, não ausência.",
       "b": "O texto pede discípulos ensinados, não só nomes reunidos.",
-      "c": "A promessa final é de presença todos os dias, não ausência."
+      "c": "Ensinar a observar é parte do envio, não etapa opcional."
     },
     "hint": "Junte o começo e o fim da fala de Jesus.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o envio.",
@@ -2208,23 +2349,23 @@
     "options": [
       {
         "id": "a",
-        "text": "ouviu"
+        "text": "ordenei"
       },
       {
         "id": "b",
-        "text": "ordenei"
+        "text": "ouviu"
       },
       {
         "id": "c",
         "text": "sugeriu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ensinando-os a observar tudo o que vos ordenei",
     "feedbackCorrect": "O ensino guarda as palavras do próprio Jesus, com a autoridade dele.",
     "feedbackWrong": {
-      "a": "Quem fala é Jesus; ele ordena, e os discípulos ensinam.",
+      "b": "Quem fala é Jesus; ele ordena, e os discípulos ensinam.",
       "c": "Sugestão é fraca demais para a fala de quem tem autoridade."
     },
     "hint": "É o verbo de Jesus sobre suas palavras.",
@@ -2280,7 +2421,25 @@
     "evidence": [
       "Mateus 28:20",
       "Mateus 1:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "estou convosco",
+        "observar",
+        "ordenei"
+      ],
+      "b": [
+        "Deus conosco",
+        "virgem",
+        "filho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus promete estar com os discípulos; em Mateus 1:23 o nome Emanuel é Deus conosco.",
+      "ask": true
+    }
   },
   {
     "id": "eclesiologia-sem-ec-boss-01",
@@ -2332,7 +2491,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo"
+        "text": "muitos membros"
       },
       {
         "id": "b",
@@ -2340,16 +2499,16 @@
       },
       {
         "id": "c",
-        "text": "muitos membros"
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o corpo é um e tem muitos membros",
     "feedbackCorrect": "Um corpo só, mas com grande número de partes diferentes.",
     "feedbackWrong": {
-      "a": "Cristo é o ponto de chegada da comparação, no fim.",
-      "b": "Isso é o resultado dos muitos, não o que há em grande número."
+      "b": "Isso é o resultado dos muitos, não o que há em grande número.",
+      "c": "Cristo é o ponto de chegada da comparação, no fim."
     },
     "hint": "Procure a quantidade citada no meio.",
     "learningObjective": "Revisar a imagem do corpo com seus membros.",
@@ -2380,21 +2539,21 @@
       },
       {
         "id": "c",
-        "text": "Só em nome do Filho"
+        "text": "Do Pai, do Filho e do Espírito Santo"
       },
       {
         "id": "d",
-        "text": "Do Pai, do Filho e do Espírito Santo"
+        "text": "Só em nome do Filho"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "batizando-os em nome do Pai, do Filho e do Espírito Santo",
     "feedbackCorrect": "Pai, Filho e Espírito Santo são nomeados juntos no batismo.",
     "feedbackWrong": {
       "a": "Cidades são destino do envio, não nome do batismo.",
       "b": "Os apóstolos são enviados; o nome citado é outro.",
-      "c": "O texto nomeia também o Pai e o Espírito Santo."
+      "d": "O texto nomeia também o Pai e o Espírito Santo."
     },
     "hint": "Leia os três nomes do versículo.",
     "learningObjective": "Revisar o nome em que o batismo acontece.",
@@ -2462,24 +2621,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vendas"
+        "text": "orações"
       },
       {
         "id": "b",
-        "text": "viagens"
+        "text": "vendas"
       },
       {
         "id": "c",
-        "text": "orações"
+        "text": "viagens"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e nas orações",
     "feedbackCorrect": "A lista perseverante se fecha falando com Deus juntos.",
     "feedbackWrong": {
-      "a": "Vendas de bens aparecem depois, em Atos 2:45.",
-      "b": "Viagens não aparecem nesta lista de Atos 2:42."
+      "b": "Vendas de bens aparecem depois, em Atos 2:45.",
+      "c": "Viagens não aparecem nesta lista de Atos 2:42."
     },
     "hint": "É a última prática da lista.",
     "learningObjective": "Revisar o fecho da lista de Atos 2:42.",
@@ -2510,29 +2669,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Só um membro importa"
-      },
-      {
-        "id": "b",
         "text": "Um só corpo, muitos membros"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cada membro vive sozinho"
+      },
+      {
+        "id": "c",
+        "text": "Só um membro importa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "constituem um só corpo",
     "feedbackCorrect": "Muitos diferentes formam um só todo em Cristo.",
     "feedbackWrong": {
-      "a": "Todos os membros formam o corpo; nenhum é descartado.",
-      "c": "O texto liga os membros uns aos outros, sem isolá-los."
+      "b": "O texto liga os membros uns aos outros, sem isolá-los.",
+      "c": "Todos os membros formam o corpo; nenhum é descartado."
     },
     "hint": "Veja o resultado dos muitos membros.",
     "learningObjective": "Revisar a ligação entre corpo e pertencimento.",
     "evidence": [
       "1 Coríntios 12:12"
+    ],
+    "pairs": [
+      {
+        "left": "Membros",
+        "right": "Somos uns dos outros",
+        "ref": "Romanos 12:5"
+      },
+      {
+        "left": "Igreja",
+        "right": "Tem Cristo como cabeça",
+        "ref": "Colossenses 1:18"
+      },
+      {
+        "left": "Testemunhas",
+        "right": "Até os confins da terra",
+        "ref": "Atos 1:8"
+      }
     ]
   },
   {
@@ -2554,20 +2730,20 @@
       },
       {
         "id": "b",
-        "text": "na comunhão"
+        "text": "partir do pão"
       },
       {
         "id": "c",
-        "text": "partir do pão"
+        "text": "na comunhão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "no partir do pão",
     "feedbackCorrect": "A mesa faz parte da rotina comum daquele povo perseverante.",
     "feedbackWrong": {
       "a": "Isso é falar com Deus juntos, não a mesa partilhada.",
-      "b": "Isso é a vida partilhada em geral, não a mesa citada."
+      "c": "Isso é a vida partilhada em geral, não a mesa citada."
     },
     "hint": "Procure o alimento citado na lista.",
     "learningObjective": "Revisar a mesa na vida comum dos crentes.",
@@ -2669,7 +2845,7 @@
     "options": [
       {
         "id": "a",
-        "text": "façam"
+        "text": "vão"
       },
       {
         "id": "b",
@@ -2677,7 +2853,7 @@
       },
       {
         "id": "c",
-        "text": "vão"
+        "text": "façam"
       }
     ],
     "correctOptionId": "b",
@@ -2685,8 +2861,8 @@
     "evidenceSpan": "Portanto, vão e façam discípulos de todas as nações",
     "feedbackCorrect": "O envio nasce da autoridade total que Jesus acabou de declarar.",
     "feedbackWrong": {
-      "a": "Isso é a tarefa dada, não a ligação com a autoridade.",
-      "c": "Isso é o movimento do envio, não a ligação anterior."
+      "a": "Isso é o movimento do envio, não a ligação anterior.",
+      "c": "Isso é a tarefa dada, não a ligação com a autoridade."
     },
     "hint": "É a primeira palavra do versículo.",
     "learningObjective": "Revisar a ligação entre autoridade e envio.",
@@ -2709,11 +2885,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O mesmo Espírito reúne todos no mesmo corpo"
+        "text": "A unidade vem de todos fazerem a mesma tarefa"
       },
       {
         "id": "b",
-        "text": "A unidade vem de todos fazerem a mesma tarefa"
+        "text": "O mesmo Espírito reúne todos no mesmo corpo"
       },
       {
         "id": "c",
@@ -2724,12 +2900,12 @@
         "text": "A unidade depende de todos terem a mesma origem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
     "feedbackCorrect": "Origens diferentes, mesmo Espírito e mesmo corpo para todos.",
     "feedbackWrong": {
-      "b": "O texto reúne pessoas, sem igualar as tarefas delas.",
+      "a": "O texto reúne pessoas, sem igualar as tarefas delas.",
       "c": "O texto fala de um corpo só, não de corpos por grupo.",
       "d": "As origens seguem diferentes; quem une é o Espírito."
     },
@@ -2799,23 +2975,23 @@
     "options": [
       {
         "id": "a",
-        "text": "nações"
+        "text": "famílias"
       },
       {
         "id": "b",
-        "text": "famílias"
+        "text": "nações"
       },
       {
         "id": "c",
         "text": "cidades"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "façam discípulos de todas as nações",
     "feedbackCorrect": "O alcance do envio é amplo: povos de toda a terra.",
     "feedbackWrong": {
-      "b": "Famílias são grupos menores; o texto mira povos inteiros.",
+      "a": "Famílias são grupos menores; o texto mira povos inteiros.",
       "c": "Cidades são lugares; o alcance citado é maior que elas."
     },
     "hint": "Pense em povos inteiros da terra.",
@@ -2851,26 +3027,43 @@
       },
       {
         "id": "b",
-        "text": "Viver a fé sempre sozinho"
+        "text": "Não abandonar a vida reunida"
       },
       {
         "id": "c",
-        "text": "Não abandonar a vida reunida"
+        "text": "Viver a fé sempre sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos e na comunhão",
     "feedbackCorrect": "Perseverar junto e não abandonar a reunião dizem a mesma coisa.",
     "feedbackWrong": {
       "a": "Perseverança é constância, não encontro ocasional.",
-      "b": "Os dois textos valorizam a vida reunida dos crentes."
+      "c": "Os dois textos valorizam a vida reunida dos crentes."
     },
     "hint": "Compare o conselho de Hebreus com Atos.",
     "learningObjective": "Revisar a perseverança reunida em dois textos.",
     "evidence": [
       "Atos 2:42",
       "Hebreus 10:25"
+    ],
+    "pairs": [
+      {
+        "left": "Doutrina",
+        "right": "Ensino dos apóstolos",
+        "ref": "Atos 2:42"
+      },
+      {
+        "left": "Corpo",
+        "right": "Muitos que formam um só",
+        "ref": "Romanos 12:5"
+      },
+      {
+        "left": "Discípulos",
+        "right": "Feitos em todas as nações",
+        "ref": "Mateus 28:19"
+      }
     ]
   },
   {
@@ -2888,24 +3081,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tudo em comum"
-      },
-      {
-        "id": "b",
         "text": "estavam juntos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "os que criam"
+      },
+      {
+        "id": "c",
+        "text": "tudo em comum"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Todos os que criam estavam juntos",
     "feedbackCorrect": "A vida daquele povo era vivida lado a lado, no dia a dia.",
     "feedbackWrong": {
-      "a": "Isso mostra a partilha de bens, não o estar reunido.",
-      "c": "Isso identifica as pessoas, não como elas viviam."
+      "b": "Isso identifica as pessoas, não como elas viviam.",
+      "c": "Isso mostra a partilha de bens, não o estar reunido."
     },
     "hint": "Procure como eles estavam, no meio.",
     "learningObjective": "Revisar a vida reunida dos primeiros crentes.",
@@ -3051,25 +3244,25 @@
       },
       {
         "id": "b",
-        "text": "O envio prova que Jesus ficará ausente dos seus"
-      },
-      {
-        "id": "c",
         "text": "Enviar não é abandonar, pois Jesus promete presença"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ensinar é etapa opcional depois do batismo"
+      },
+      {
+        "id": "d",
+        "text": "O envio prova que Jesus ficará ausente dos seus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eis que estou convosco todos os dias até a consumação do século",
     "feedbackCorrect": "O envio termina com promessa de presença todos os dias.",
     "feedbackWrong": {
       "a": "O texto pede discípulos ensinados, não só nomes reunidos.",
-      "b": "A promessa final é de presença, não de ausência de Jesus.",
-      "d": "Ensinar a observar faz parte do envio dado por Jesus."
+      "c": "Ensinar a observar faz parte do envio dado por Jesus.",
+      "d": "A promessa final é de presença, não de ausência de Jesus."
     },
     "hint": "Junte o envio do verso 19 ao fecho do 20.",
     "learningObjective": "Revisar envio e presença prometida como um só fio.",
@@ -3137,23 +3330,23 @@
     "options": [
       {
         "id": "a",
-        "text": "autoridade"
+        "text": "riqueza"
       },
       {
         "id": "b",
-        "text": "riqueza"
+        "text": "autoridade"
       },
       {
         "id": "c",
         "text": "permissão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Toda a autoridade me foi dada no céu e na terra",
     "feedbackCorrect": "A autoridade total de Jesus sustenta o envio a todas as nações.",
     "feedbackWrong": {
-      "b": "O texto não fala de riqueza recebida por Jesus aqui.",
+      "a": "O texto não fala de riqueza recebida por Jesus aqui.",
       "c": "Jesus não pede licença: ele declara o que lhe foi dado."
     },
     "hint": "É o que vem depois de Toda a.",
@@ -3189,26 +3382,48 @@
       },
       {
         "id": "b",
-        "text": "Origens diferentes, corpos separados"
+        "text": "Um Espírito une o corpo"
       },
       {
         "id": "c",
-        "text": "Um Espírito une o corpo"
+        "text": "Origens diferentes, corpos separados"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
     "feedbackCorrect": "Um só corpo e um só Espírito ligam os dois textos de Paulo.",
     "feedbackWrong": {
       "a": "O corpo reúne; ninguém é deixado vivendo por si.",
-      "b": "Os dois textos unem as pessoas, em vez de separá-las."
+      "c": "Os dois textos unem as pessoas, em vez de separá-las."
     },
     "hint": "Compare corpo e Espírito nos dois trechos.",
     "learningObjective": "Revisar a unidade do corpo pelo mesmo Espírito.",
     "evidence": [
       "1 Coríntios 12:13",
       "Efésios 4:4"
+    ],
+    "pairs": [
+      {
+        "left": "Espírito",
+        "right": "Batiza todos, judeus e gregos",
+        "ref": "1 Coríntios 12:13"
+      },
+      {
+        "left": "Esperança",
+        "right": "Chamados a uma só vocação",
+        "ref": "Efésios 4:4"
+      },
+      {
+        "left": "Comum",
+        "right": "Ninguém considerava exclusivamente sua",
+        "ref": "Atos 4:32"
+      },
+      {
+        "left": "Cabeça",
+        "right": "Quem tem a primazia sobre tudo",
+        "ref": "Colossenses 1:18"
+      }
     ]
   },
   {
@@ -3226,24 +3441,24 @@
     "options": [
       {
         "id": "a",
-        "text": "todos os dias"
+        "text": "vos ordenei"
       },
       {
         "id": "b",
-        "text": "estou convosco"
+        "text": "todos os dias"
       },
       {
         "id": "c",
-        "text": "vos ordenei"
+        "text": "estou convosco"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eis que estou convosco todos os dias até a consumação do século",
     "feedbackCorrect": "A presença prometida não é ocasional: é dia após dia, até o fim.",
     "feedbackWrong": {
-      "b": "Isso afirma a presença, não a duração dela no tempo.",
-      "c": "Isso é o que os discípulos ensinam, não o tempo da promessa."
+      "a": "Isso é o que os discípulos ensinam, não o tempo da promessa.",
+      "c": "Isso afirma a presença, não a duração dela no tempo."
     },
     "hint": "Procure a frequência da presença.",
     "learningObjective": "Revisar a duração da presença prometida por Jesus.",

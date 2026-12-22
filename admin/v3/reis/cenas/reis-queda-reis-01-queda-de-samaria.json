@@ -195,24 +195,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Assíria"
+          "text": "Samaria"
         },
         {
           "id": "b",
-          "text": "Halah"
+          "text": "Assíria"
         },
         {
           "id": "c",
-          "text": "Samaria"
+          "text": "Halah"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "transportou Israel para a Assíria",
       "feedbackCorrect": "O povo vencido é levado para a Assíria, terra do rei que tomou Samaria.",
       "feedbackWrong": {
-        "b": "Halah é uma das cidades de destino, o reino é citado antes dela.",
-        "c": "Samaria é a cidade tomada, não o reino de destino do povo levado."
+        "a": "Samaria é a cidade tomada, não o reino de destino do povo levado.",
+        "c": "Halah é uma das cidades de destino, o reino é citado antes dela."
       },
       "hint": "Veja quem tomou Samaria no começo.",
       "learningObjective": "Identificar o destino do povo do norte.",
@@ -235,7 +235,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Foge inteiro para o reino de Judá"
+          "text": "É transportado para a Assíria"
         },
         {
           "id": "b",
@@ -247,17 +247,17 @@
         },
         {
           "id": "d",
-          "text": "É transportado para a Assíria"
+          "text": "Foge inteiro para o reino de Judá"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "transportou Israel para a Assíria",
       "feedbackCorrect": "O povo do norte é deportado para a Assíria e espalhado por cidades distantes.",
       "feedbackWrong": {
-        "a": "O destino citado é a Assíria, com cidades como Halah e Habor.",
         "b": "O Egito é a terra de onde Deus tirou Israel, não o destino aqui.",
-        "c": "Nenhum rei davídico é dado ao norte, o povo é levado cativo."
+        "c": "Nenhum rei davídico é dado ao norte, o povo é levado cativo.",
+        "d": "O destino citado é a Assíria, com cidades como Halah e Habor."
       },
       "hint": "Leia o verbo principal do versículo.",
       "learningObjective": "Observar a deportação de Israel para a Assíria.",
@@ -329,11 +329,11 @@
         },
         {
           "id": "b",
-          "text": "Faraó"
+          "text": "Assíria"
         },
         {
           "id": "c",
-          "text": "Assíria"
+          "text": "Faraó"
         }
       ],
       "correctOptionId": "a",
@@ -341,8 +341,8 @@
       "evidenceSpan": "que os fizera sair da terra do Egito",
       "feedbackCorrect": "O Deus contra quem pecaram é o mesmo que os fizera sair da terra do Egito.",
       "feedbackWrong": {
-        "b": "Faraó era o rei do Egito, a terra citada no versículo é outra palavra.",
-        "c": "A Assíria é o destino do cativeiro, não a terra da libertação antiga."
+        "b": "A Assíria é o destino do cativeiro, não a terra da libertação antiga.",
+        "c": "Faraó era o rei do Egito, a terra citada no versículo é outra palavra."
       },
       "hint": "Veja a libertação lembrada pelo texto.",
       "learningObjective": "Lembrar a libertação que torna o pecado mais grave.",
@@ -466,24 +466,24 @@
       "options": [
         {
           "id": "a",
-          "text": "obstinados"
+          "text": "ouviram"
         },
         {
           "id": "b",
-          "text": "pais"
+          "text": "obstinados"
         },
         {
           "id": "c",
-          "text": "ouviram"
+          "text": "pais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se tornaram obstinados",
       "feedbackCorrect": "Em vez de ouvir, o povo se torna obstinado como os pais que não creram.",
       "feedbackWrong": {
-        "b": "Os pais são a comparação da dureza, a atitude é nomeada antes.",
-        "c": "Ouvir é justamente o que o texto nega, eles não ouviram a Deus."
+        "a": "Ouvir é justamente o que o texto nega, eles não ouviram a Deus.",
+        "c": "Os pais são a comparação da dureza, a atitude é nomeada antes."
       },
       "hint": "Procure como o povo ficou por dentro.",
       "learningObjective": "Reconhecer a dureza do povo diante dos profetas.",
@@ -514,21 +514,21 @@
         },
         {
           "id": "c",
-          "text": "O povo ouviu e voltou de imediato"
+          "text": "Deus advertiu antes, mas não foi ouvido"
         },
         {
           "id": "d",
-          "text": "Deus advertiu antes, mas não foi ouvido"
+          "text": "O povo ouviu e voltou de imediato"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Voltai-vos dos vossos maus caminhos",
       "feedbackCorrect": "A sequência é advertência e recusa, Deus chamou de volta e o povo endureceu.",
       "feedbackWrong": {
         "a": "Os profetas chamavam ao arrependimento, não aprovavam o mal.",
         "b": "Deus falou por todos os profetas e videntes, não houve silêncio.",
-        "c": "O texto diz o contrário, não ouviram e se tornaram obstinados."
+        "d": "O texto diz o contrário, não ouviram e se tornaram obstinados."
       },
       "hint": "Compare o chamado e a resposta nos versículos.",
       "learningObjective": "Relacionar advertência divina e recusa do povo.",
@@ -600,20 +600,20 @@
         },
         {
           "id": "b",
-          "text": "caminhos"
+          "text": "mandamentos"
         },
         {
           "id": "c",
-          "text": "mandamentos"
+          "text": "caminhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "guardai os meus mandamentos e os meus estatutos",
       "feedbackCorrect": "Voltar dos maus caminhos inclui guardar os mandamentos e estatutos do Senhor.",
       "feedbackWrong": {
         "a": "Profetas são os mensageiros do chamado, não o que se deve guardar aqui.",
-        "b": "Caminhos maus são o que o povo deve deixar, não guardar segundo o chamado."
+        "c": "Caminhos maus são o que o povo deve deixar, não guardar segundo o chamado."
       },
       "hint": "Veja o par de palavras do chamado de Deus.",
       "learningObjective": "Compreender o conteúdo do chamado ao arrependimento.",
@@ -644,23 +644,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Desobedecer traz juízo anunciado"
+          "text": "Ouvir profetas é algo opcional"
         },
         {
           "id": "b",
-          "text": "Ouvir profetas é algo opcional"
+          "text": "Desobedecer traz juízo anunciado"
         },
         {
           "id": "c",
           "text": "Deus nunca avisa antes do juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "guardai os meus mandamentos e os meus estatutos",
       "feedbackCorrect": "Desde Moisés o juízo pela desobediência estava anunciado, os profetas só o relembram.",
       "feedbackWrong": {
-        "b": "Não ouvir os profetas é justamente o caminho que leva à deportação.",
+        "a": "Não ouvir os profetas é justamente o caminho que leva à deportação.",
         "c": "Os dois textos são avisos claros dados muito antes da queda."
       },
       "hint": "Veja o que acontece com quem não ouve.",
@@ -737,24 +737,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Judá"
-        },
-        {
-          "id": "b",
           "text": "presença"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "afastou"
+        },
+        {
+          "id": "c",
+          "text": "Judá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o afastou da sua presença",
       "feedbackCorrect": "A consequência é ser afastado da presença do Senhor, restando apenas Judá.",
       "feedbackWrong": {
-        "a": "Judá é quem resta na terra, não a consequência sofrida por Israel.",
-        "b": "Presença é o lugar de onde Israel sai, a ação sofrida vem antes."
+        "a": "Presença é o lugar de onde Israel sai, a ação sofrida vem antes.",
+        "c": "Judá é quem resta na terra, não a consequência sofrida por Israel."
       },
       "hint": "Procure o verbo que Deus faz com Israel.",
       "learningObjective": "Sustentar com o texto a consequência da idolatria.",
@@ -777,11 +777,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeitar a aliança leva a seguir ídolos"
+          "text": "Ídolos tornam o povo firme em Deus"
         },
         {
           "id": "b",
-          "text": "Ídolos tornam o povo firme em Deus"
+          "text": "A aliança não pedia ouvir advertências"
         },
         {
           "id": "c",
@@ -789,17 +789,17 @@
         },
         {
           "id": "d",
-          "text": "A aliança não pedia ouvir advertências"
+          "text": "Rejeitar a aliança leva a seguir ídolos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Rejeitaram os seus estatutos e a aliança",
       "feedbackCorrect": "O caminho da ruína é descrito assim, aliança rejeitada e vida atrás de ídolos.",
       "feedbackWrong": {
-        "b": "Seguir ídolos torna o povo vão, o contrário de firme em Deus.",
-        "c": "Deus havia ordenado não imitar as nações ao redor de Israel.",
-        "d": "As advertências faziam parte da aliança e foram rejeitadas com ela."
+        "a": "Seguir ídolos torna o povo vão, o contrário de firme em Deus.",
+        "b": "As advertências faziam parte da aliança e foram rejeitadas com ela.",
+        "c": "Deus havia ordenado não imitar as nações ao redor de Israel."
       },
       "hint": "Veja a ordem entre rejeitar e seguir no versículo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a ruína.",
@@ -868,7 +868,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nações"
+          "text": "aliança"
         },
         {
           "id": "b",
@@ -876,16 +876,16 @@
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "nações"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Rejeitaram os seus estatutos e a aliança",
       "feedbackCorrect": "Estatutos e aliança foram rejeitados juntos, abrindo caminho para os ídolos.",
       "feedbackWrong": {
-        "a": "As nações são imitadas por Israel, a rejeição recai sobre Deus e sua palavra.",
-        "b": "Ídolos são seguidos pelo povo, não rejeitados por ele neste versículo."
+        "b": "Ídolos são seguidos pelo povo, não rejeitados por ele neste versículo.",
+        "c": "As nações são imitadas por Israel, a rejeição recai sobre Deus e sua palavra."
       },
       "hint": "Veja o que estava ligado aos pais de Israel.",
       "learningObjective": "Lembrar o termo que resume o pacto rejeitado.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonar Deus traz correção"
+          "text": "Deus nunca corrige seu povo"
         },
         {
           "id": "b",
-          "text": "Abandonar Deus traz liberdade"
+          "text": "Abandonar Deus traz correção"
         },
         {
           "id": "c",
-          "text": "Deus nunca corrige seu povo"
+          "text": "Abandonar Deus traz liberdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "restou apenas a tribo de Judá",
       "feedbackCorrect": "Jeremias diz a Judá o que o norte viveu, abandonar ao Senhor traz correção amarga.",
       "feedbackWrong": {
-        "b": "O abandono termina em afastamento e cativeiro, não em liberdade.",
-        "c": "A queda de Samaria é justamente Deus corrigindo um povo avisado."
+        "a": "A queda de Samaria é justamente Deus corrigindo um povo avisado.",
+        "c": "O abandono termina em afastamento e cativeiro, não em liberdade."
       },
       "hint": "Veja o que Jeremias diz do próprio abandono.",
       "learningObjective": "Ligar a queda do norte ao aviso dado também a Judá.",

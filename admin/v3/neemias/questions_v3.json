@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "portas"
+        "text": "muros"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "muros"
+        "text": "portas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os muros de Jerusalém estão derrubados",
     "feedbackCorrect": "A notícia diz que os muros estavam derrubados e as portas queimadas.",
     "feedbackWrong": {
-      "a": "As portas estavam queimadas, não derrubadas.",
-      "b": "A miséria descreve o povo, não o que foi derrubado."
+      "b": "A miséria descreve o povo, não o que foi derrubado.",
+      "c": "As portas estavam queimadas, não derrubadas."
     },
     "hint": "Procure o que caiu na cidade.",
     "learningObjective": "Identificar o dano relatado em Jerusalém.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um Deus que só ouve os sacerdotes"
+        "text": "Um Deus distante de quem o ama"
       },
       {
         "id": "b",
-        "text": "Deus grande e temível que guarda a aliança"
-      },
-      {
-        "id": "c",
         "text": "Um Deus que abandonou Jerusalém"
       },
       {
+        "id": "c",
+        "text": "Um Deus que só ouve os sacerdotes"
+      },
+      {
         "id": "d",
-        "text": "Um Deus distante de quem o ama"
+        "text": "Deus grande e temível que guarda a aliança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Deus grande e temível",
     "feedbackCorrect": "Neemias começa lembrando que Deus é grande, temível e fiel à aliança.",
     "feedbackWrong": {
-      "a": "Neemias, copeiro do rei, é quem está orando.",
-      "c": "A oração confia que Deus continua fiel ao seu povo.",
-      "d": "Ele guarda a aliança para com quem o ama, não está distante."
+      "a": "Ele guarda a aliança para com quem o ama, não está distante.",
+      "b": "A oração confia que Deus continua fiel ao seu povo.",
+      "c": "Neemias, copeiro do rei, é quem está orando."
     },
     "hint": "Leia os primeiros títulos dados a Deus.",
     "learningObjective": "Observar como Neemias descreve a Deus na oração.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "aliança"
-      },
-      {
-        "id": "b",
         "text": "palavra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "promessa"
+      },
+      {
+        "id": "c",
+        "text": "aliança"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que guardas a aliança e a misericórdia",
     "feedbackCorrect": "Deus guarda a aliança e a misericórdia para quem o ama.",
     "feedbackWrong": {
-      "b": "Releia o início da oração em Neemias 1:5.",
-      "c": "A palavra lembrada depois é promessa, mas aqui o texto nomeia outro compromisso."
+      "a": "Releia o início da oração em Neemias 1:5.",
+      "b": "A palavra lembrada depois é promessa, mas aqui o texto nomeia outro compromisso."
     },
     "hint": "Veja o que Deus guarda para quem o ama.",
     "learningObjective": "Lembrar o compromisso que Deus guarda.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Neemias 1:5 comunica que se liga a este contexto?",
-    "prompt": "O que Neemias 1:5 comunica que se liga a este contexto?",
-    "cue": "O que Neemias 1:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
+    "prompt": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
+    "cue": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
     "verseRef": "Neemias 1:5",
     "passageText": "E disse: Ah, Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te amam e guardam os teus mandamentos!",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E disse: Ah, Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te amam e guardam os teus mandamentos!"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Neemias ora lembrando quem Deus é antes de pedir ajuda."
+      "ref": "Êxodo 20:6",
+      "text": "E demonstrando amor e fidelidade a milhares de gerações daqueles que me amam e guardam os meus mandamentos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só sacerdotes podem orar"
+        "text": "Mandamentos: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus guarda a aliança"
+        "text": "Aliança: Deus guarda a aliança, só em Neemias"
       },
       {
         "id": "c",
-        "text": "Deus esqueceu Jerusalém"
+        "text": "Deus dos céus: só em Neemias 1:5"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "que guardas a aliança e a misericórdia",
-    "feedbackCorrect": "A oração começa na fidelidade de Deus à aliança.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "e guardam os teus mandamentos",
+    "feedbackCorrect": "Mandamentos aparece nos dois versos: quem ora pede a Deus com obediência aos mandamentos.",
     "feedbackWrong": {
-      "a": "Quem ora aqui é um copeiro, não um sacerdote.",
-      "c": "Neemias ora justamente porque Deus não esqueceu seu povo."
+      "b": "Aliança está só em Neemias 1:5. Procure a palavra que aparece nos dois versos.",
+      "c": "Deus dos céus está só em Neemias 1:5. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja o que Deus guarda.",
-    "learningObjective": "Ligar Neemias 1:5 à fidelidade de Deus.",
+    "hint": "Veja o que quem ama a Deus faz com os mandamentos.",
+    "learningObjective": "Ligar a oração de Neemias à promessa de Deus para quem guarda os mandamentos.",
     "evidence": [
-      "Neemias 1:5"
-    ]
+      "Neemias 1:5",
+      "Êxodo 20:6"
+    ],
+    "link": {
+      "a": [
+        "mandamentos",
+        "Deus dos céus",
+        "aliança"
+      ],
+      "b": [
+        "mandamentos",
+        "milhares",
+        "amam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Neemias ora a Deus que guarda a aliança para quem guarda os mandamentos, como em Êxodo."
+    }
   },
   {
     "id": "neemias-cam-neemias-muros-01-oracao-de-neemias-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "guardarem"
+        "text": "converterem"
       },
       {
         "id": "b",
-        "text": "cumprirem"
+        "text": "guardarem"
       },
       {
         "id": "c",
-        "text": "converterem"
+        "text": "cumprirem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "se vocês se converterem a mim",
     "feedbackCorrect": "Voltar para Deus vem antes de guardar e cumprir os mandamentos.",
     "feedbackWrong": {
-      "a": "Guardar vem depois de voltar para Deus.",
-      "b": "Cumprir é o passo seguinte à volta para Deus."
+      "b": "Guardar vem depois de voltar para Deus.",
+      "c": "Cumprir é o passo seguinte à volta para Deus."
     },
     "hint": "É a primeira ação do povo no versículo.",
     "learningObjective": "Reconhecer a volta para Deus como início da promessa.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O exílio nunca se ligou à desobediência"
+        "text": "Moisés prometeu retorno sem aliança"
       },
       {
         "id": "b",
-        "text": "Deus reunirá quem voltar para ele e obedecer"
+        "text": "O exílio nunca se ligou à desobediência"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "Moisés prometeu retorno sem aliança"
+        "text": "Deus reunirá quem voltar para ele e obedecer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se vocês se converterem a mim",
     "feedbackCorrect": "Espalhar veio com a transgressão; reunir vem com a volta para Deus.",
     "feedbackWrong": {
-      "a": "Neemias 1:8 liga o espalhar à transgressão do povo.",
-      "c": "A promessa fala de se converter e guardar os mandamentos.",
-      "d": "A palavra lembrada é a dada por meio de Moisés."
+      "a": "A palavra lembrada é a dada por meio de Moisés.",
+      "b": "Neemias 1:8 liga o espalhar à transgressão do povo.",
+      "c": "A promessa fala de se converter e guardar os mandamentos."
     },
     "hint": "Compare os dois versículos lado a lado.",
     "learningObjective": "Relacionar exílio, volta para Deus e reunião do povo.",
@@ -433,24 +451,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chorei"
-      },
-      {
-        "id": "b",
         "text": "falei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "orei"
+      },
+      {
+        "id": "c",
+        "text": "chorei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu orei ao Deus dos céus",
     "feedbackCorrect": "Mesmo diante do rei, Neemias primeiro ora ao Deus dos céus.",
     "feedbackWrong": {
-      "a": "O choro foi ao ouvir a notícia, meses antes.",
-      "b": "Ele fala só depois de buscar a Deus em silêncio."
+      "a": "Ele fala só depois de buscar a Deus em silêncio.",
+      "c": "O choro foi ao ouvir a notícia, meses antes."
     },
     "hint": "É uma ação breve e silenciosa.",
     "learningObjective": "Compreender que Neemias ora também no momento da decisão.",
@@ -481,31 +499,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Voltar para Deus e ser reunido"
+        "text": "Exílio sem volta possível"
       },
       {
         "id": "b",
-        "text": "Reunião sem arrependimento"
+        "text": "Voltar para Deus e ser reunido"
       },
       {
         "id": "c",
-        "text": "Exílio sem volta possível"
+        "text": "Reunião sem arrependimento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de lá os reunirei",
     "feedbackCorrect": "Nos dois textos, Deus reúne quem volta para ele de coração.",
     "feedbackWrong": {
-      "b": "A reunião vem ligada à conversão, não sem ela.",
-      "c": "Os dois textos anunciam reunião depois da volta para Deus."
+      "a": "Os dois textos anunciam reunião depois da volta para Deus.",
+      "c": "A reunião vem ligada à conversão, não sem ela."
     },
     "hint": "Compare a condição e a promessa dos dois textos.",
     "learningObjective": "Relacionar a promessa lembrada por Neemias à palavra de Moisés.",
     "evidence": [
       "Neemias 1:9",
       "Deuteronômio 30:2–3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os trarei",
+        "mandamentos",
+        "meu nome"
+      ],
+      "b": [
+        "reunirá novamente",
+        "tua alma",
+        "terá compaixão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus promete trazer de volta quem retorna, e Deuteronômio diz que ele o reunirá de novo."
+    }
   },
   {
     "id": "neemias-pro-neemias-muros-01-oracao-de-neemias-01",
@@ -557,24 +592,24 @@
     "options": [
       {
         "id": "a",
-        "text": "céus"
-      },
-      {
-        "id": "b",
         "text": "mandamentos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "misericórdia"
+      },
+      {
+        "id": "c",
+        "text": "céus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que guardas a aliança e a misericórdia",
     "feedbackCorrect": "Deus guarda aliança e misericórdia para quem o ama e obedece.",
     "feedbackWrong": {
-      "a": "Céus diz de onde Deus é, não o que ele guarda.",
-      "b": "Mandamentos são o que o povo deve guardar, não Deus."
+      "a": "Mandamentos são o que o povo deve guardar, não Deus.",
+      "c": "Céus diz de onde Deus é, não o que ele guarda."
     },
     "hint": "Procure o segundo bem guardado por Deus.",
     "learningObjective": "Sustentar com o texto a misericórdia fiel de Deus.",
@@ -597,7 +632,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Orar começa reconhecendo quem Deus é"
+        "text": "Promessas valem sem obediência"
       },
       {
         "id": "b",
@@ -605,21 +640,21 @@
       },
       {
         "id": "c",
-        "text": "Confessar é só pelos erros alheios"
+        "text": "Orar começa reconhecendo quem Deus é"
       },
       {
         "id": "d",
-        "text": "Promessas valem sem obediência"
+        "text": "Confessar é só pelos erros alheios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus grande e temível",
     "feedbackCorrect": "Antes de pedir, Neemias reconhece quem Deus é e como ele é fiel.",
     "feedbackWrong": {
+      "a": "A promessa lembrada liga reunião à obediência a Deus.",
       "b": "O jejum expressa busca a Deus, não controle sobre ele.",
-      "c": "Ele confessa também o próprio pecado e o de sua família.",
-      "d": "A promessa lembrada liga reunião à obediência a Deus."
+      "d": "Ele confessa também o próprio pecado e o de sua família."
     },
     "hint": "Veja por onde a oração dele começa.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a oração.",
@@ -692,20 +727,20 @@
       },
       {
         "id": "b",
-        "text": "ouvir"
+        "text": "temer"
       },
       {
         "id": "c",
-        "text": "temer"
+        "text": "ouvir"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que se alegram em temer o teu nome",
     "feedbackCorrect": "Os servos se alegram em temer o nome de Deus com reverência.",
     "feedbackWrong": {
       "a": "Releia o fim da oração em Neemias 1:11.",
-      "b": "O texto fala de uma atitude de reverência, não só de escuta."
+      "c": "O texto fala de uma atitude de reverência, não só de escuta."
     },
     "hint": "É uma atitude de reverência alegre.",
     "learningObjective": "Lembrar o termo que descreve a reverência dos servos.",
@@ -736,31 +771,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Oração sem confissão alguma"
+        "text": "Deus não guarda aliança"
       },
       {
         "id": "b",
-        "text": "Oração confessa e louva a Deus"
+        "text": "Oração sem confissão alguma"
       },
       {
         "id": "c",
-        "text": "Deus não guarda aliança"
+        "text": "Oração confessa e louva a Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus grande e temível",
     "feedbackCorrect": "Daniel e Neemias começam louvando o Deus que guarda a aliança.",
     "feedbackWrong": {
-      "a": "Os dois confessam o pecado do povo logo depois do louvor.",
-      "c": "Os dois textos afirmam que Deus guarda a aliança."
+      "a": "Os dois textos afirmam que Deus guarda a aliança.",
+      "b": "Os dois confessam o pecado do povo logo depois do louvor."
     },
     "hint": "Compare o começo das duas orações.",
     "learningObjective": "Ligar duas orações que louvam o Deus da aliança.",
     "evidence": [
       "Neemias 1:5",
       "Daniel 9:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "temível",
+        "aliança",
+        "mandamentos"
+      ],
+      "b": [
+        "confessei",
+        "Orei ao Senhor",
+        "meu Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Neemias louva a Deus grande e temível, e Daniel confessa o pecado: a oração junta os dois.",
+      "ask": true
+    }
   },
   {
     "id": "neemias-sem-neemias-muros-02-edificar-sob-oposica-01",
@@ -812,7 +865,7 @@
     "options": [
       {
         "id": "a",
-        "text": "arma"
+        "text": "cargas"
       },
       {
         "id": "b",
@@ -820,16 +873,16 @@
       },
       {
         "id": "c",
-        "text": "cargas"
+        "text": "arma"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "com a outra segurava a arma",
     "feedbackCorrect": "Uma mão trabalhava e a outra segurava a arma, sem parar a obra.",
     "feedbackWrong": {
-      "b": "O muro era o que estava sendo edificado.",
-      "c": "As cargas eram transportadas, não seguradas como defesa."
+      "a": "As cargas eram transportadas, não seguradas como defesa.",
+      "b": "O muro era o que estava sendo edificado."
     },
     "hint": "Procure o objeto de defesa.",
     "learningObjective": "Identificar o que o trabalhador segurava.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Escondam-se dentro das casas"
-      },
-      {
-        "id": "b",
         "text": "Peçam ajuda aos inimigos"
       },
       {
+        "id": "b",
+        "text": "Escondam-se dentro das casas"
+      },
+      {
         "id": "c",
-        "text": "Abandonem o muro e fujam"
+        "text": "Não temam e lembrem-se do Senhor"
       },
       {
         "id": "d",
-        "text": "Não temam e lembrem-se do Senhor"
+        "text": "Abandonem o muro e fujam"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Lembrai-vos do Senhor, grande e temível",
     "feedbackCorrect": "Neemias encoraja o povo a não temer e a lembrar-se do Senhor.",
     "feedbackWrong": {
-      "a": "O povo é posicionado atrás do muro, pronto, não escondido.",
-      "b": "Os inimigos queriam parar a obra, não ajudar.",
-      "c": "Ele chama o povo a lutar por suas famílias, não a fugir."
+      "a": "Os inimigos queriam parar a obra, não ajudar.",
+      "b": "O povo é posicionado atrás do muro, pronto, não escondido.",
+      "d": "Ele chama o povo a lutar por suas famílias, não a fugir."
     },
     "hint": "Veja a ordem dupla que ele dá.",
     "learningObjective": "Observar o encorajamento de Neemias ao povo.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lança"
-      },
-      {
-        "id": "b",
         "text": "trombeta"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "espada"
+      },
+      {
+        "id": "c",
+        "text": "lança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "trabalhavam com a espada cingida à cintura",
     "feedbackCorrect": "Eles edificavam com a espada na cintura, prontos sem largar o trabalho.",
     "feedbackWrong": {
-      "a": "Esse item aparece com os guardas, não na cintura de quem constrói.",
-      "b": "Quem toca esse instrumento fica junto de Neemias."
+      "a": "Quem toca esse instrumento fica junto de Neemias.",
+      "c": "Esse item aparece com os guardas, não na cintura de quem constrói."
     },
     "hint": "Fica preso ao corpo de quem constrói.",
     "learningObjective": "Lembrar como os construtores se mantinham prontos.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Neemias 4:9 comunica que se liga a este contexto?",
-    "prompt": "O que Neemias 4:9 comunica que se liga a este contexto?",
-    "cue": "O que Neemias 4:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
+    "prompt": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
+    "cue": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
     "verseRef": "Neemias 4:9",
     "passageText": "Contudo, nós oramos ao nosso Deus e, como proteção, estabelecemos uma vigilância contra eles, dia e noite.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Contudo, nós oramos ao nosso Deus e, como proteção, estabelecemos uma vigilância contra eles, dia e noite."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Inimigos se juntam para atacar Jerusalém e provocar confusão."
+      "ref": "Mateus 26:41",
+      "text": "Vigiem e orem para que não entrem em tentação; o espírito, de fato, está pronto, mas a carne é fraca."
     },
     "options": [
       {
         "id": "a",
-        "text": "Orar e vigiar juntos"
+        "text": "Vigilância: a mesma raiz de Vigiem nos dois versos"
       },
       {
         "id": "b",
-        "text": "Fugir da cidade"
+        "text": "Dia e noite: só em Neemias 4:9"
       },
       {
         "id": "c",
-        "text": "Parar a obra"
+        "text": "Carne: a fraqueza humana, só em Mateus"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "nós oramos ao nosso Deus",
-    "feedbackCorrect": "A resposta do povo une oração a Deus e vigilância prática.",
+    "evidenceSpan": "estabelecemos uma vigilância contra eles",
+    "feedbackCorrect": "Vigilância e Vigiem têm a mesma raiz: orar e vigiar andam juntos.",
     "feedbackWrong": {
-      "b": "O povo fica, vigia e continua edificando.",
-      "c": "A obra continua mesmo sob ameaça de ataque."
+      "b": "Dia e noite está só em Neemias 4:9. Procure a palavra que aparece nos dois versos.",
+      "c": "Carne está só em Mateus 26:41. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja as duas ações do povo.",
-    "learningObjective": "Ligar Neemias 4:9 à resposta do povo à ameaça.",
+    "hint": "Veja o que Jesus manda fazer junto com a oração.",
+    "learningObjective": "Ligar a vigilância do povo de Neemias ao vigiar e orar de Jesus.",
     "evidence": [
-      "Neemias 4:9"
-    ]
+      "Neemias 4:9",
+      "Mateus 26:41"
+    ],
+    "link": {
+      "a": [
+        "vigilância",
+        "oramos",
+        "dia e noite"
+      ],
+      "b": [
+        "Vigiem",
+        "carne é fraca",
+        "em tentação"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Neemias e Jesus pedem a mesma vigilância unida à oração contra a tentação."
+    }
   },
   {
     "id": "neemias-cam-neemias-muros-02-edificar-sob-oposica-01",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Convida os inimigos para ajudar na obra"
-      },
-      {
-        "id": "b",
         "text": "Troca a oração por apenas armas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ora a Deus e monta guarda sem parar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Abandona o muro e foge para o campo"
+      },
+      {
+        "id": "d",
+        "text": "Convida os inimigos para ajudar na obra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nós oramos ao nosso Deus",
     "feedbackCorrect": "A ameaça é respondida com oração, guarda e obra que continua.",
     "feedbackWrong": {
-      "a": "Os inimigos querem confusão, não participar da obra.",
-      "b": "As armas acompanham a oração, não a substituem.",
-      "d": "Ninguém foge; o povo se posiciona e continua."
+      "a": "As armas acompanham a oração, não a substituem.",
+      "c": "Ninguém foge; o povo se posiciona e continua.",
+      "d": "Os inimigos querem confusão, não participar da obra."
     },
     "hint": "Junte o fim do trecho com o começo.",
     "learningObjective": "Relacionar ameaça, oração e vigilância.",
@@ -1196,23 +1267,23 @@
     "options": [
       {
         "id": "a",
-        "text": "voz"
+        "text": "trombeta"
       },
       {
         "id": "b",
-        "text": "trombeta"
+        "text": "voz"
       },
       {
         "id": "c",
         "text": "espada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "onde ouvirdes o som da trombeta",
     "feedbackCorrect": "O som reúne o povo no ponto de perigo, confiando que Deus luta por eles.",
     "feedbackWrong": {
-      "a": "O texto nomeia um instrumento específico de sinal.",
+      "b": "O texto nomeia um instrumento específico de sinal.",
       "c": "Esse objeto não faz som de reunião."
     },
     "hint": "É um sinal sonoro de reunião.",
@@ -1228,9 +1299,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Neemias 4:20 a Êxodo 14:14?",
-    "prompt": "O que liga Neemias 4:20 a Êxodo 14:14?",
-    "cue": "O que liga Neemias 4:20 a Êxodo 14:14?",
+    "question": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
+    "prompt": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
+    "cue": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
     "verseRef": "Neemias 4:20",
     "passageText": "No lugar onde ouvirdes o som da trombeta, ali acorrei para estarmos juntos; o nosso Deus lutará por nós.",
     "passageA": {
@@ -1238,8 +1309,8 @@
       "text": "No lugar onde ouvirdes o som da trombeta, ali acorrei para estarmos juntos; o nosso Deus lutará por nós."
     },
     "passageB": {
-      "ref": "Êxodo 14:14",
-      "text": "O Senhor lutará por vocês, e vocês se calarão."
+      "ref": "2 Crônicas 20:15",
+      "text": "E disse: Ouçam, todos os habitantes de Judá e vocês, moradores de Jerusalém, e você, ó rei Josafá: assim diz o SENHOR: Não temam, nem se assustem por causa dessa grande multidão; pois a batalha não pertence a vocês, mas a Deus."
     },
     "options": [
       {
@@ -1258,17 +1329,34 @@
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "o nosso Deus lutará por nós",
-    "feedbackCorrect": "Nos dois momentos, o povo confia que Deus mesmo luta por ele.",
+    "feedbackCorrect": "Nos dois momentos, o povo ouve que a batalha é de Deus, e ele mesmo luta.",
     "feedbackWrong": {
-      "a": "Êxodo e Neemias mostram Deus presente na luta.",
-      "c": "Neemias afirma o contrário ao reunir o povo."
+      "a": "Neemias e 2 Crônicas mostram Deus presente na luta.",
+      "c": "Os dois textos dizem que a batalha pertence a Deus, não só ao povo."
     },
     "hint": "Compare quem luta nos dois textos.",
-    "learningObjective": "Relacionar a confiança de Neemias à do Êxodo.",
+    "learningObjective": "Relacionar a confiança de Neemias à de 2 Crônicas 20.",
     "evidence": [
       "Neemias 4:20",
-      "Êxodo 14:14"
-    ]
+      "2 Crônicas 20:15"
+    ],
+    "link": {
+      "a": [
+        "lutará por nós",
+        "ali acorrei",
+        "estarmos juntos"
+      ],
+      "b": [
+        "a batalha",
+        "Não temam",
+        "Josafá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Neemias diz que Deus luta por nós; 2 Crônicas diz que a batalha é de Deus, não do povo."
+    }
   },
   {
     "id": "neemias-pro-neemias-muros-02-edificar-sob-oposica-01",
@@ -1320,7 +1408,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nossos inimigos"
+        "text": "gentios"
       },
       {
         "id": "b",
@@ -1328,7 +1416,7 @@
       },
       {
         "id": "c",
-        "text": "gentios"
+        "text": "nossos inimigos"
       }
     ],
     "correctOptionId": "b",
@@ -1336,8 +1424,8 @@
     "evidenceSpan": "foi por intervenção de nosso Deus",
     "feedbackCorrect": "Até os inimigos reconhecem que a obra foi feita com Deus agindo.",
     "feedbackWrong": {
-      "a": "Eles são quem reconhece, não quem fez a obra.",
-      "c": "Eles observam a obra; o reconhecimento aponta mais alto."
+      "a": "Eles observam a obra; o reconhecimento aponta mais alto.",
+      "c": "Eles são quem reconhece, não quem fez a obra."
     },
     "hint": "Procure quem realizou a obra, segundo eles.",
     "learningObjective": "Sustentar com o texto a ação de Deus na conclusão.",
@@ -1360,29 +1448,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Inimigos reconhecem a mão de Deus na obra"
-      },
-      {
-        "id": "b",
         "text": "Deus age apenas sem trabalho humano"
       },
       {
+        "id": "b",
+        "text": "Inimigos reconhecem a mão de Deus na obra"
+      },
+      {
         "id": "c",
-        "text": "A rapidez prova só esforço humano"
+        "text": "Muro pronto torna a oração desnecessária"
       },
       {
         "id": "d",
-        "text": "Muro pronto torna a oração desnecessária"
+        "text": "A rapidez prova só esforço humano"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "reconheceram que foi por intervenção de nosso Deus",
     "feedbackCorrect": "A obra termina e até os adversários enxergam Deus nela.",
     "feedbackWrong": {
-      "b": "Deus age enquanto o povo trabalha e vigia.",
-      "c": "O próprio texto credita a conclusão à intervenção de Deus.",
-      "d": "A oração sustentou a obra do começo ao fim."
+      "a": "Deus age enquanto o povo trabalha e vigia.",
+      "c": "A oração sustentou a obra do começo ao fim.",
+      "d": "O próprio texto credita a conclusão à intervenção de Deus."
     },
     "hint": "Veja a conclusão que os próprios inimigos tiram.",
     "learningObjective": "Escolher a interpretação sustentada pela conclusão do muro.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "obras"
-      },
-      {
-        "id": "b",
         "text": "vozes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mãos"
+      },
+      {
+        "id": "c",
+        "text": "obras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fortalece as minhas mãos",
     "feedbackCorrect": "Ameaçado, Neemias pede forças para continuar, em vez de desistir.",
     "feedbackWrong": {
-      "a": "Ele pede força pessoal para não largar a tarefa.",
-      "b": "Releia o pedido breve de Neemias 6:9."
+      "a": "Releia o pedido breve de Neemias 6:9.",
+      "c": "Ele pede força pessoal para não largar a tarefa."
     },
     "hint": "É o que os inimigos queriam fazer desistir.",
     "learningObjective": "Lembrar o pedido de força para perseverar na obra.",
@@ -1499,11 +1587,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Vigiar torna Deus desnecessário"
+        "text": "Edificar dispensa confiar"
       },
       {
         "id": "b",
-        "text": "Edificar dispensa confiar"
+        "text": "Vigiar torna Deus desnecessário"
       },
       {
         "id": "c",
@@ -1515,15 +1603,33 @@
     "evidenceSpan": "nós oramos ao nosso Deus",
     "feedbackCorrect": "Vigiar só faz sentido porque é o Senhor quem guarda e sustenta.",
     "feedbackWrong": {
-      "a": "O salmo diz o contrário sobre vigiar sem o Senhor.",
-      "b": "Nos dois textos, trabalho e confiança andam juntos."
+      "a": "Nos dois textos, trabalho e confiança andam juntos.",
+      "b": "O salmo diz o contrário sobre vigiar sem o Senhor."
     },
     "hint": "Veja quem guarda, segundo o salmo.",
     "learningObjective": "Ligar vigilância humana e sustento de Deus.",
     "evidence": [
       "Neemias 4:9",
       "Salmos 127:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "vigilância",
+        "oramos",
+        "dia e noite"
+      ],
+      "b": [
+        "em vão",
+        "edificar a casa",
+        "trabalham"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Vigiar sem o Senhor é em vão, como diz o salmo: só o Senhor sustenta a obra.",
+      "ask": true
+    }
   },
   {
     "id": "neemias-sem-neemias-renovacao-01-leitura-da-lei-01",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Lendo depressa e sem explicar nada"
-      },
-      {
-        "id": "b",
         "text": "Lendo e explicando para todos compreenderem"
       },
       {
+        "id": "b",
+        "text": "Lendo depressa e sem explicar nada"
+      },
+      {
         "id": "c",
-        "text": "Lendo em segredo só para sacerdotes"
+        "text": "Cada pessoa lendo sozinha em casa"
       },
       {
         "id": "d",
-        "text": "Cada pessoa lendo sozinha em casa"
+        "text": "Lendo em segredo só para sacerdotes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "dando explicações e declarações",
     "feedbackCorrect": "Liam e davam explicações, fazendo todos compreenderem o texto.",
     "feedbackWrong": {
-      "a": "O texto destaca justamente as explicações dadas.",
-      "c": "A leitura é pública, diante de todo o povo reunido.",
-      "d": "O povo está junto na praça ouvindo a mesma leitura."
+      "b": "O texto destaca justamente as explicações dadas.",
+      "c": "O povo está junto na praça ouvindo a mesma leitura.",
+      "d": "A leitura é pública, diante de todo o povo reunido."
     },
     "hint": "Veja o que acompanhava a leitura.",
     "learningObjective": "Observar que a leitura era explicada ao povo.",
@@ -1705,7 +1811,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvissem"
+        "text": "decorassem"
       },
       {
         "id": "b",
@@ -1713,7 +1819,7 @@
       },
       {
         "id": "c",
-        "text": "decorassem"
+        "text": "ouvissem"
       }
     ],
     "correctOptionId": "b",
@@ -1721,8 +1827,8 @@
     "evidenceSpan": "faziam com que todos compreendessem",
     "feedbackCorrect": "As explicações faziam todos compreenderem o que estava sendo lido.",
     "feedbackWrong": {
-      "a": "Ouvir eles já ouviam; a explicação mira mais fundo.",
-      "c": "O alvo não é repetir de cor, e sim entender."
+      "a": "O alvo não é repetir de cor, e sim entender.",
+      "c": "Ouvir eles já ouviam; a explicação mira mais fundo."
     },
     "hint": "É o fruto das explicações no povo.",
     "learningObjective": "Lembrar o objetivo da explicação da Lei.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Neemias 8:10 comunica que se liga a este contexto?",
-    "prompt": "O que Neemias 8:10 comunica que se liga a este contexto?",
-    "cue": "O que Neemias 8:10 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
+    "prompt": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
+    "cue": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
     "verseRef": "Neemias 8:10",
     "passageText": "Disse-lhes ainda: Vão, comam carnes gordas e bebam bebidas doces, e enviem porções àqueles que não têm nada preparado; porque este dia é consagrado ao nosso Senhor. Portanto, não se entristeçam, pois a alegria do Senhor é a sua força.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Disse-lhes ainda: Vão, comam carnes gordas e bebam bebidas doces, e enviem porções àqueles que não têm nada preparado; porque este dia é consagrado ao nosso Senhor. Portanto, não se entristeçam, pois a alegria do Senhor é a sua força."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo chorava ao ouvir a Lei e é chamado a celebrar naquele dia."
+      "ref": "Gálatas 5:22",
+      "text": "Mas o fruto do Espírito é amor, alegria, paz, longanimidade, benignidade, bondade, fidelidade, mansidão e autocontrole."
     },
     "options": [
       {
         "id": "a",
-        "text": "A tristeza é o fim"
+        "text": "Entristeçam: a tristeza, só em Neemias"
       },
       {
         "id": "b",
-        "text": "Chorar dispensa obedecer"
+        "text": "Alegria: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "A alegria do Senhor é força"
+        "text": "Consagrado: dia dedicado, só em Neemias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a alegria do Senhor é a sua força",
-    "feedbackCorrect": "No dia consagrado, a alegria que vem do Senhor fortalece o povo.",
+    "feedbackCorrect": "Alegria aparece nos dois versos: a alegria do Senhor é força e também fruto do Espírito.",
     "feedbackWrong": {
-      "a": "Os líderes pedem que não se entristeçam naquele dia.",
-      "b": "Entender a Lei leva também a praticá-la, como nas cabanas."
+      "a": "Entristeçam está só em Neemias 8:10. Procure a palavra que aparece nos dois versos.",
+      "c": "Consagrado está só em Neemias 8:10. Procure a palavra que aparece nos dois versos."
     },
-    "hint": "Veja o que fortalece o povo.",
-    "learningObjective": "Ligar Neemias 8:10 à força que vem da alegria em Deus.",
+    "hint": "Veja o que o Senhor dá ao povo que ouve a Lei.",
+    "learningObjective": "Ligar a alegria do Senhor, que dá força, ao fruto do Espírito.",
     "evidence": [
-      "Neemias 8:10"
-    ]
+      "Neemias 8:10",
+      "Gálatas 5:22"
+    ],
+    "link": {
+      "a": [
+        "alegria",
+        "não se entristeçam",
+        "consagrado"
+      ],
+      "b": [
+        "alegria",
+        "mansidão",
+        "autocontrole"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A alegria que vem do Senhor é a mesma que Gálatas lista como fruto do Espírito."
+    }
   },
   {
     "id": "neemias-cam-neemias-renovacao-01-leitura-da-lei-01",
@@ -1868,28 +1992,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O choro dá lugar a celebração santa e partilha"
-      },
-      {
-        "id": "b",
         "text": "Os líderes mandam ignorar a Lei ouvida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O dia santo exige tristeza sem fim"
+      },
+      {
+        "id": "c",
+        "text": "O choro dá lugar a celebração santa e partilha"
       },
       {
         "id": "d",
         "text": "O povo celebra sem ter entendido nada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não se entristeçam, pois a alegria do Senhor é a sua força",
     "feedbackCorrect": "O dia é consagrado: comer, beber, partilhar e se alegrar no Senhor.",
     "feedbackWrong": {
-      "b": "Eles valorizam a Lei e chamam o povo a celebrar por ela.",
-      "c": "Os líderes dizem claramente para não se entristecerem.",
+      "a": "Eles valorizam a Lei e chamam o povo a celebrar por ela.",
+      "b": "Os líderes dizem claramente para não se entristecerem.",
       "d": "A alegria vem justamente de terem entendido as palavras."
     },
     "hint": "Compare o choro com o convite seguinte.",
@@ -1958,7 +2082,7 @@
     "options": [
       {
         "id": "a",
-        "text": "festa"
+        "text": "força"
       },
       {
         "id": "b",
@@ -1966,16 +2090,16 @@
       },
       {
         "id": "c",
-        "text": "força"
+        "text": "festa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a alegria do Senhor é a sua força",
     "feedbackCorrect": "A alegria que vem do Senhor sustenta e fortalece o povo.",
     "feedbackWrong": {
-      "a": "A celebração existe, mas o texto nomeia outro fruto dela.",
-      "b": "Releia o fim do convite em Neemias 8:10."
+      "b": "Releia o fim do convite em Neemias 8:10.",
+      "c": "A celebração existe, mas o texto nomeia outro fruto dela."
     },
     "hint": "É o que sustenta quem está fraco.",
     "learningObjective": "Compreender a alegria em Deus como sustento do povo.",
@@ -2006,7 +2130,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A palavra confunde o povo"
+        "text": "A palavra guia o caminho"
       },
       {
         "id": "b",
@@ -2014,23 +2138,40 @@
       },
       {
         "id": "c",
-        "text": "A palavra guia o caminho"
+        "text": "A palavra confunde o povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "faziam com que todos compreendessem",
     "feedbackCorrect": "Entendida, a palavra ilumina os passos de quem a ouve.",
     "feedbackWrong": {
-      "a": "A explicação torna a palavra clara, não confusa.",
-      "b": "Neemias 8 mostra o cuidado de explicar para entender."
+      "b": "Neemias 8 mostra o cuidado de explicar para entender.",
+      "c": "A explicação torna a palavra clara, não confusa."
     },
     "hint": "Veja o efeito da palavra nos dois textos.",
     "learningObjective": "Relacionar a palavra entendida à guia para a vida.",
     "evidence": [
       "Neemias 8:8",
       "Salmos 119:105"
-    ]
+    ],
+    "link": {
+      "a": [
+        "explicações",
+        "leram no Livro",
+        "Lei de Deus"
+      ],
+      "b": [
+        "lâmpada",
+        "meus pés",
+        "meu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esdras explica a Lei, e o salmo diz que a palavra de Deus é lâmpada para o caminho."
+    }
   },
   {
     "id": "neemias-pro-neemias-renovacao-01-leitura-da-lei-01",
@@ -2082,7 +2223,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cabanas"
+        "text": "mui grande alegria"
       },
       {
         "id": "b",
@@ -2090,16 +2231,16 @@
       },
       {
         "id": "c",
-        "text": "mui grande alegria"
+        "text": "cabanas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e houve uma mui grande alegria",
     "feedbackCorrect": "A obediência redescoberta termina em uma alegria muito grande.",
     "feedbackWrong": {
-      "a": "Isso é onde moraram na festa, não o sentimento dela.",
-      "b": "Isso descreve de onde o povo voltou, não a alegria."
+      "b": "Isso descreve de onde o povo voltou, não a alegria.",
+      "c": "Isso é onde moraram na festa, não o sentimento dela."
     },
     "hint": "Procure o sentimento no fim do versículo.",
     "learningObjective": "Sustentar com o texto a alegria da obediência.",
@@ -2122,29 +2263,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra entendida gera alegria e partilha"
-      },
-      {
-        "id": "b",
         "text": "Emoção basta mesmo sem entender"
       },
       {
+        "id": "b",
+        "text": "Palavra entendida gera alegria e partilha"
+      },
+      {
         "id": "c",
-        "text": "Celebrar substitui qualquer obediência"
+        "text": "Só líderes precisam compreender a Lei"
       },
       {
         "id": "d",
-        "text": "Só líderes precisam compreender a Lei"
+        "text": "Celebrar substitui qualquer obediência"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enviem porções àqueles que não têm nada preparado",
     "feedbackCorrect": "Quem entende celebra e reparte com quem nada tem preparado.",
     "feedbackWrong": {
-      "b": "O texto liga a alegria a terem entendido as palavras.",
-      "c": "Depois de celebrar, o povo obedece celebrando as cabanas.",
-      "d": "Todo o povo capaz de entender estava reunido para ouvir."
+      "a": "O texto liga a alegria a terem entendido as palavras.",
+      "c": "Todo o povo capaz de entender estava reunido para ouvir.",
+      "d": "Depois de celebrar, o povo obedece celebrando as cabanas."
     },
     "hint": "Junte entendimento, alegria e porções enviadas.",
     "learningObjective": "Escolher a interpretação sustentada pela cena da leitura.",
@@ -2265,11 +2406,11 @@
       },
       {
         "id": "b",
-        "text": "Lei só para escribas"
+        "text": "Ler uma vez basta"
       },
       {
         "id": "c",
-        "text": "Ler uma vez basta"
+        "text": "Lei só para escribas"
       }
     ],
     "correctOptionId": "a",
@@ -2277,15 +2418,33 @@
     "evidenceSpan": "Esdras leu no Livro da Lei de Deus",
     "feedbackCorrect": "Leitura dia após dia forma uma vida que pratica a Lei.",
     "feedbackWrong": {
-      "b": "Josué e Neemias mostram a Lei para todo o povo viver.",
-      "c": "Esdras lê dia após dia, do primeiro ao último dia."
+      "b": "Esdras lê dia após dia, do primeiro ao último dia.",
+      "c": "Josué e Neemias mostram a Lei para todo o povo viver."
     },
     "hint": "Veja a frequência da leitura nos dois textos.",
     "learningObjective": "Ligar leitura constante à prática da Lei.",
     "evidence": [
       "Neemias 8:18",
       "Josué 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "leu no Livro",
+        "assembleia solene",
+        "Esdras"
+      ],
+      "b": [
+        "medita nele",
+        "bem-sucedido",
+        "o teu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esdras lê a Lei, e Josué manda meditar nela: ler e meditar andam juntos.",
+      "ask": true
+    }
   },
   {
     "id": "neemias-sem-neemias-renovacao-02-desafio-reconstruir-01",
@@ -2337,24 +2496,24 @@
     "options": [
       {
         "id": "a",
-        "text": "livro"
-      },
-      {
-        "id": "b",
         "text": "lugar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "povo"
+      },
+      {
+        "id": "c",
+        "text": "livro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Esdras abriu o livro",
     "feedbackCorrect": "Ao abrir, todo o povo se levantou em respeito à leitura.",
     "feedbackWrong": {
-      "b": "Isso descreve onde Esdras estava, não o que ele abriu.",
-      "c": "Eles são quem vê a abertura, não o que é aberto."
+      "a": "Isso descreve onde Esdras estava, não o que ele abriu.",
+      "b": "Eles são quem vê a abertura, não o que é aberto."
     },
     "hint": "Procure o objeto aberto por ele.",
     "learningObjective": "Identificar o objeto central da reunião do povo.",
@@ -2377,29 +2536,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Celebrou de novo a festa das cabanas"
+        "text": "Escolheu um novo rei para Judá"
       },
       {
         "id": "b",
-        "text": "Reconstruiu outra porta da cidade"
-      },
-      {
-        "id": "c",
         "text": "Confessou seus pecados e os de seus pais"
       },
       {
+        "id": "c",
+        "text": "Celebrou de novo a festa das cabanas"
+      },
+      {
         "id": "d",
-        "text": "Escolheu um novo rei para Judá"
+        "text": "Reconstruiu outra porta da cidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "confessaram os seus pecados",
     "feedbackCorrect": "De pé, eles confessam os próprios pecados e os de seus pais.",
     "feedbackWrong": {
-      "a": "A festa das cabanas foi celebrada antes, em Neemias 8.",
-      "b": "Os muros já estavam levantados; agora é renovação do povo.",
-      "d": "Nenhum rei é escolhido nessa reunião de confissão."
+      "a": "Nenhum rei é escolhido nessa reunião de confissão.",
+      "c": "A festa das cabanas foi celebrada antes, em Neemias 8.",
+      "d": "Os muros já estavam levantados; agora é renovação do povo."
     },
     "hint": "Veja a ação ligada aos pecados.",
     "learningObjective": "Observar a confissão pública do povo.",
@@ -2467,23 +2626,23 @@
     "options": [
       {
         "id": "a",
-        "text": "cantava"
+        "text": "chorava"
       },
       {
         "id": "b",
-        "text": "chorava"
+        "text": "cantava"
       },
       {
         "id": "c",
         "text": "dormia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todo o povo chorava, ao ouvir as palavras da Lei",
     "feedbackCorrect": "A palavra tocou o coração do povo, que chorava ao ouvi-la.",
     "feedbackWrong": {
-      "a": "A celebração vem depois do chamado dos líderes.",
+      "b": "A celebração vem depois do chamado dos líderes.",
       "c": "O povo estava atento ouvindo, não distraído."
     },
     "hint": "É uma reação de emoção triste.",
@@ -2515,11 +2674,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Entender gera indiferença"
+        "text": "Ouvir dispensa praticar"
       },
       {
         "id": "b",
-        "text": "Ouvir dispensa praticar"
+        "text": "Entender gera indiferença"
       },
       {
         "id": "c",
@@ -2531,13 +2690,30 @@
     "evidenceSpan": "regozijar-se grandemente",
     "feedbackCorrect": "Eles se alegram grandemente porque entenderam as palavras.",
     "feedbackWrong": {
-      "a": "O entendimento produz celebração, não indiferença.",
-      "b": "Entender leva a celebrar e também a obedecer."
+      "a": "Entender leva a celebrar e também a obedecer.",
+      "b": "O entendimento produz celebração, não indiferença."
     },
     "hint": "Veja como o povo reage ao entender.",
     "learningObjective": "Ligar entendimento da Lei à alegria do povo.",
     "evidence": [
       "Neemias 8:12"
+    ],
+    "pairs": [
+      {
+        "left": "Neemias",
+        "right": "Ora lembrando quem Deus é",
+        "ref": "Neemias 1:5"
+      },
+      {
+        "left": "Esdras",
+        "right": "Lê a Lei dia após dia",
+        "ref": "Neemias 8:18"
+      },
+      {
+        "left": "Alegria",
+        "right": "É a força do povo",
+        "ref": "Neemias 8:10"
+      }
     ]
   },
   {
@@ -2555,24 +2731,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei"
-      },
-      {
-        "id": "b",
         "text": "festa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "cabanas"
+      },
+      {
+        "id": "c",
+        "text": "Lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "habitassem em cabanas durante a festa",
     "feedbackCorrect": "A Lei mandava habitar nelas durante a festa do sétimo mês.",
     "feedbackWrong": {
-      "a": "Isso é onde a ordem foi encontrada escrita.",
-      "b": "Isso é a ocasião, não o lugar de morar."
+      "a": "Isso é a ocasião, não o lugar de morar.",
+      "c": "Isso é onde a ordem foi encontrada escrita."
     },
     "hint": "Procure a morada simples da festa.",
     "learningObjective": "Identificar a prática redescoberta na Lei.",
@@ -2674,24 +2850,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cerviz"
+        "text": "Contudo"
       },
       {
         "id": "b",
-        "text": "Recusaram"
+        "text": "cerviz"
       },
       {
         "id": "c",
-        "text": "Contudo"
+        "text": "Recusaram"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Contudo, tu, ó Deus perdoador",
     "feedbackCorrect": "Apesar da rebelião descrita, Deus continua perdoador e presente.",
     "feedbackWrong": {
-      "a": "Isso descreve a dureza do povo, não a virada da frase.",
-      "b": "Essa palavra descreve a atitude rebelde dos pais."
+      "b": "Isso descreve a dureza do povo, não a virada da frase.",
+      "c": "Essa palavra descreve a atitude rebelde dos pais."
     },
     "hint": "Procure a virada depois da rebelião.",
     "learningObjective": "Reconhecer o marcador de contraste em Neemias 9.",
@@ -2714,28 +2890,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo endurece e Deus não desampara"
+        "text": "Os pais obedecem sempre sem falhar"
       },
       {
         "id": "b",
-        "text": "Deus desampara na primeira rebelião"
+        "text": "O povo endurece e Deus não desampara"
       },
       {
         "id": "c",
-        "text": "Os pais obedecem sempre sem falhar"
+        "text": "Deus desampara na primeira rebelião"
       },
       {
         "id": "d",
         "text": "A misericórdia exige um povo perfeito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não os desamparaste",
     "feedbackCorrect": "Eles endurecem a cerviz, mas Deus perdoador não os abandona.",
     "feedbackWrong": {
-      "b": "O texto afirma que Deus não os desamparou no deserto.",
-      "c": "Eles recusaram ouvir e endureceram a cerviz.",
+      "a": "Eles recusaram ouvir e endureceram a cerviz.",
+      "c": "O texto afirma que Deus não os desamparou no deserto.",
       "d": "A bondade de Deus aparece justamente com um povo rebelde."
     },
     "hint": "Junte a atitude dos pais e a de Deus.",
@@ -2808,11 +2984,11 @@
       },
       {
         "id": "b",
-        "text": "povos"
+        "text": "mares"
       },
       {
         "id": "c",
-        "text": "mares"
+        "text": "povos"
       }
     ],
     "correctOptionId": "a",
@@ -2820,8 +2996,8 @@
     "evidenceSpan": "Tu fizeste os céus",
     "feedbackCorrect": "A oração começa no Deus que fez céus, terra, mares e tudo.",
     "feedbackWrong": {
-      "b": "Releia o começo da oração de Neemias 9:6.",
-      "c": "Esses também foram feitos, mas vêm depois na frase."
+      "b": "Esses também foram feitos, mas vêm depois na frase.",
+      "c": "Releia o começo da oração de Neemias 9:6."
     },
     "hint": "Veja o começo da lista do que Deus fez.",
     "learningObjective": "Compreender Deus como Criador na confissão.",
@@ -2852,7 +3028,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo criou a si mesmo"
+        "text": "Deus criou céus e terra"
       },
       {
         "id": "b",
@@ -2860,22 +3036,39 @@
       },
       {
         "id": "c",
-        "text": "Deus criou céus e terra"
+        "text": "O povo criou a si mesmo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tu fizeste os céus",
     "feedbackCorrect": "A confissão de Neemias retoma o Deus Criador de Gênesis.",
     "feedbackWrong": {
-      "a": "O povo confessa Deus como quem fez todas as coisas.",
-      "b": "Os dois textos dão um Criador a céus e terra."
+      "b": "Os dois textos dão um Criador a céus e terra.",
+      "c": "O povo confessa Deus como quem fez todas as coisas."
     },
     "hint": "Compare quem fez todas as coisas.",
     "learningObjective": "Relacionar a confissão à criação em Gênesis.",
     "evidence": [
       "Neemias 9:6",
       "Gênesis 1:1"
+    ],
+    "pairs": [
+      {
+        "left": "Confins do céu",
+        "right": "Pode estar muito longe",
+        "ref": "Neemias 1:9"
+      },
+      {
+        "left": "Livro",
+        "right": "Lido e explicado ao povo",
+        "ref": "Neemias 8:8"
+      },
+      {
+        "left": "Céus e terra",
+        "right": "Deus os criou desde o início",
+        "ref": "Gênesis 1:1"
+      }
     ]
   },
   {
@@ -3143,23 +3336,23 @@
     "options": [
       {
         "id": "a",
-        "text": "silencioso"
+        "text": "perdoador"
       },
       {
         "id": "b",
-        "text": "perdoador"
+        "text": "silencioso"
       },
       {
         "id": "c",
         "text": "distante"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tu, ó Deus perdoador",
     "feedbackCorrect": "Deus é perdoador, clemente e grande em bondade com seu povo.",
     "feedbackWrong": {
-      "a": "Ele ouve o clamor e continua falando ao povo.",
+      "b": "Ele ouve o clamor e continua falando ao povo.",
       "c": "Ele permanece presente guiando de dia e de noite."
     },
     "hint": "É o título de misericórdia dado a Deus.",
@@ -3191,30 +3384,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Confessar e ser perdoado"
+        "text": "Confessar sem esperança alguma"
       },
       {
         "id": "b",
-        "text": "Deus recusa quem volta"
+        "text": "Confessar e ser perdoado"
       },
       {
         "id": "c",
-        "text": "Confessar sem esperança alguma"
+        "text": "Deus recusa quem volta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "confessaram os seus pecados",
     "feedbackCorrect": "Quem confessa encontra o Deus fiel e justo que perdoa.",
     "feedbackWrong": {
-      "b": "Os dois textos mostram Deus recebendo quem confessa.",
-      "c": "João liga a confissão ao perdão e à purificação."
+      "a": "João liga a confissão ao perdão e à purificação.",
+      "c": "Os dois textos mostram Deus recebendo quem confessa."
     },
     "hint": "Veja o fruto da confissão nos dois textos.",
     "learningObjective": "Ligar confissão do povo ao perdão prometido.",
     "evidence": [
       "Neemias 9:2",
       "1 João 1:9"
+    ],
+    "pairs": [
+      {
+        "left": "Livro da Lei",
+        "right": "Meditado dia e noite",
+        "ref": "Josué 1:8"
+      },
+      {
+        "left": "Aliança",
+        "right": "Deus guarda a quem o ama",
+        "ref": "Neemias 1:5"
+      },
+      {
+        "left": "Vigilância",
+        "right": "Sem o Senhor, é em vão",
+        "ref": "Salmos 127:1"
+      },
+      {
+        "left": "Festa",
+        "right": "Celebrada por sete dias",
+        "ref": "Neemias 8:18"
+      }
     ]
   },
   {

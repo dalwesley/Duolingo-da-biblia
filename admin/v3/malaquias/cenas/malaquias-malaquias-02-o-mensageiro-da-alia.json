@@ -200,11 +200,11 @@
         },
         {
           "id": "b",
-          "text": "caminho"
+          "text": "templo"
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "caminho"
         }
       ],
       "correctOptionId": "a",
@@ -212,8 +212,8 @@
       "evidenceSpan": "eu envio o meu mensageiro",
       "feedbackCorrect": "O enviado vai adiante, preparando tudo para a vinda do Senhor.",
       "feedbackWrong": {
-        "b": "Isso é o que será preparado, não quem é enviado.",
-        "c": "Isso é o lugar da vinda, não o enviado."
+        "b": "Isso é o lugar da vinda, não o enviado.",
+        "c": "Isso é o que será preparado, não quem é enviado."
       },
       "hint": "Procure o objeto direto do verbo enviar.",
       "learningObjective": "Identificar quem o Senhor envia em Malaquias 3:1.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um sacerdote de outro povo"
-        },
-        {
-          "id": "b",
-          "text": "O profeta que escreveu o livro"
-        },
-        {
-          "id": "c",
           "text": "O Senhor que vem ao templo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Um rei guerreiro de Judá"
+        },
+        {
+          "id": "c",
+          "text": "O profeta que escreveu o livro"
+        },
+        {
+          "id": "d",
+          "text": "Um sacerdote de outro povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "virá ao seu templo o Senhor, a quem vós buscais",
       "feedbackCorrect": "A expectativa do povo é pela vinda do próprio Senhor ao templo.",
       "feedbackWrong": {
-        "a": "Nenhum sacerdote estrangeiro é citado neste anúncio.",
-        "b": "O profeta anuncia a vinda; ele não é o esperado.",
-        "d": "O texto fala do Senhor vindo, não de um rei de Judá."
+        "b": "O texto fala do Senhor vindo, não de um rei de Judá.",
+        "c": "O profeta anuncia a vinda; ele não é o esperado.",
+        "d": "Nenhum sacerdote estrangeiro é citado neste anúncio."
       },
       "hint": "Leia os títulos dados a quem vem no versículo.",
       "learningObjective": "Observar quem o povo espera em Malaquias 3:1.",
@@ -507,28 +507,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Cancela a vinda anunciada antes"
-        },
-        {
-          "id": "b",
           "text": "Mostra que a vinda desejada também purifica"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Adia a vinda para outro povo"
+        },
+        {
+          "id": "c",
+          "text": "Cancela a vinda anunciada antes"
         },
         {
           "id": "d",
           "text": "Troca o templo por outro lugar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quem poderá suportar o dia da sua vinda?",
       "feedbackCorrect": "A vinda tão desejada chega com força para limpar o seu povo.",
       "feedbackWrong": {
-        "a": "A vinda continua anunciada; o tom é que fica mais sério.",
-        "c": "O povo continua sendo o alvo da vinda anunciada.",
+        "b": "O povo continua sendo o alvo da vinda anunciada.",
+        "c": "A vinda continua anunciada; o tom é que fica mais sério.",
         "d": "O templo segue no centro; nada muda de lugar aqui."
       },
       "hint": "Compare o desejo do verso 1 com a pergunta do verso 2.",
@@ -597,7 +597,7 @@
       "options": [
         {
           "id": "a",
-          "text": "purificará"
+          "text": "esquecerá"
         },
         {
           "id": "b",
@@ -605,16 +605,16 @@
         },
         {
           "id": "c",
-          "text": "esquecerá"
+          "text": "purificará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "purificará os filhos de Levi",
       "feedbackCorrect": "O alvo não é descartar essas pessoas, mas limpá-las por dentro.",
       "feedbackWrong": {
-        "b": "Depois disso eles oferecem; não são expulsos do serviço.",
-        "c": "O texto anuncia ação cuidadosa, não esquecimento."
+        "a": "O texto anuncia ação cuidadosa, não esquecimento.",
+        "b": "Depois disso eles oferecem; não são expulsos do serviço."
       },
       "hint": "Leia o verbo ligado aos levitas.",
       "learningObjective": "Compreender o que a vinda do Senhor faz com os levitas.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O caminho dispensa preparo"
-        },
-        {
-          "id": "b",
           "text": "Jesus descarta o profeta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jesus cita o mensageiro prometido"
+        },
+        {
+          "id": "c",
+          "text": "O caminho dispensa preparo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu envio o meu mensageiro",
       "feedbackCorrect": "Jesus usa as palavras de Malaquias ao falar de João Batista.",
       "feedbackWrong": {
-        "a": "Nos dois textos, alguém vai adiante preparando tudo.",
-        "b": "Jesus cita o texto com respeito, ao falar de João."
+        "a": "Jesus cita o texto com respeito, ao falar de João.",
+        "c": "Nos dois textos, alguém vai adiante preparando tudo."
       },
       "hint": "Veja quem Jesus está descrevendo em Mateus.",
       "learningObjective": "Relacionar a promessa de Malaquias com as palavras de Jesus.",
@@ -738,11 +738,11 @@
       "options": [
         {
           "id": "a",
-          "text": "dia"
+          "text": "ourives"
         },
         {
           "id": "b",
-          "text": "ourives"
+          "text": "dia"
         },
         {
           "id": "c",
@@ -754,8 +754,8 @@
       "evidenceSpan": "ele é como o fogo do ourives",
       "feedbackCorrect": "Essa imagem mostra uma presença que limpa por dentro, como calor no metal.",
       "feedbackWrong": {
-        "a": "Esse termo marca o tempo da vinda, não a imagem pedida.",
-        "b": "Esse é o artesão da comparação, não a imagem central."
+        "a": "Esse é o artesão da comparação, não a imagem central.",
+        "b": "Esse termo marca o tempo da vinda, não a imagem pedida."
       },
       "hint": "Procure o elemento comparado a quem vem.",
       "learningObjective": "Sustentar com o texto a imagem da purificação.",
@@ -782,25 +782,25 @@
         },
         {
           "id": "b",
-          "text": "A vinda purifica para restaurar o culto"
+          "text": "A vinda dispensa qualquer mudança"
         },
         {
           "id": "c",
-          "text": "Só importa o templo, não as pessoas"
+          "text": "A vinda purifica para restaurar o culto"
         },
         {
           "id": "d",
-          "text": "A vinda dispensa qualquer mudança"
+          "text": "Só importa o templo, não as pessoas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "purificará os filhos de Levi",
       "feedbackCorrect": "A limpeza das pessoas leva a ofertas justas e agradáveis.",
       "feedbackWrong": {
         "a": "O resultado é um culto renovado, não abandono do povo.",
-        "c": "O texto começa pelas pessoas que servem no templo.",
-        "d": "As imagens de limpeza mostram mudança real e profunda."
+        "b": "As imagens de limpeza mostram mudança real e profunda.",
+        "d": "O texto começa pelas pessoas que servem no templo."
       },
       "hint": "Siga até o resultado final do processo descrito.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a purificação.",
@@ -918,24 +918,24 @@
       "options": [
         {
           "id": "a",
-          "text": "João prepara o povo"
+          "text": "O povo se prepara sozinho"
         },
         {
           "id": "b",
-          "text": "Elias dispensa João"
+          "text": "João prepara o povo"
         },
         {
           "id": "c",
-          "text": "O povo se prepara sozinho"
+          "text": "Elias dispensa João"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que preparará o caminho diante de mim",
       "feedbackCorrect": "Lucas descreve João indo adiante para deixar um povo preparado.",
       "feedbackWrong": {
-        "b": "Lucas liga João ao espírito e poder de Elias.",
-        "c": "Nos dois textos, Deus envia quem prepara o povo."
+        "a": "Nos dois textos, Deus envia quem prepara o povo.",
+        "c": "Lucas liga João ao espírito e poder de Elias."
       },
       "hint": "Veja a missão dada a João em Lucas.",
       "learningObjective": "Ligar o mensageiro de Malaquias a João Batista em Lucas.",

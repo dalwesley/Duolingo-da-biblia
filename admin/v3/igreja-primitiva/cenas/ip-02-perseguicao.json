@@ -200,11 +200,11 @@
       "options": [
         {
           "id": "a",
-          "text": "reunidos"
+          "text": "orarem"
         },
         {
           "id": "b",
-          "text": "orarem"
+          "text": "reunidos"
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       "evidenceSpan": "o lugar onde estavam reunidos tremeu",
       "feedbackCorrect": "Após a oração, o lugar da reunião tremeu.",
       "feedbackWrong": {
-        "a": "Isso diz onde estavam, não o que aconteceu com o lugar.",
-        "b": "Isso é o que fizeram antes, não o que aconteceu ao lugar."
+        "a": "Isso é o que fizeram antes, não o que aconteceu ao lugar.",
+        "b": "Isso diz onde estavam, não o que aconteceu com o lugar."
       },
       "hint": "Procure o verbo ligado ao lugar.",
       "learningObjective": "Observar a resposta de Deus após a oração em Atos 4.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "riquezas"
-        },
-        {
-          "id": "b",
           "text": "casas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ameaças"
+        },
+        {
+          "id": "c",
+          "text": "riquezas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "olha para as suas ameaças",
       "feedbackCorrect": "A igreja apresenta a Deus justamente a pressão que enfrentava.",
       "feedbackWrong": {
-        "a": "O foco da oração é a ameaça, não a riqueza.",
-        "b": "O pedido olha para a pressão sofrida, não para bens."
+        "a": "O pedido olha para a pressão sofrida, não para bens.",
+        "c": "O foco da oração é a ameaça, não a riqueza."
       },
       "hint": "Veja o que vinha dos adversários.",
       "learningObjective": "Lembrar o que a igreja apresentou a Deus em oração.",
@@ -382,20 +382,20 @@
         },
         {
           "id": "b",
-          "text": "Palavra: a mesma palavra nos dois versos"
+          "text": "Intrepidez: aparece só em Atos 4:29"
         },
         {
           "id": "c",
-          "text": "Intrepidez: aparece só em Atos 4:29"
+          "text": "Palavra: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tua palavra",
       "feedbackCorrect": "Palavra aparece nos dois versos: a igreja pede ousadia para falar a palavra de Deus.",
       "feedbackWrong": {
         "a": "Ameaças estão só em Atos 4:29. Procure a palavra que está nos dois versos.",
-        "c": "Intrepidez está só em Atos 4:29. Procure a palavra que está nos dois versos."
+        "b": "Intrepidez está só em Atos 4:29. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a igreja pede a Deus.",
       "learningObjective": "Ligar o pedido de ousadia à palavra de Deus que opera em quem crê.",
@@ -471,23 +471,23 @@
       "options": [
         {
           "id": "a",
-          "text": "onde"
+          "text": "depois"
         },
         {
           "id": "b",
-          "text": "depois"
+          "text": "onde"
         },
         {
           "id": "c",
           "text": "todos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E, depois de orarem",
       "feedbackCorrect": "Essa palavra liga a oração ao que Deus faz em seguida.",
       "feedbackWrong": {
-        "a": "Isso indica o lugar, não o momento após a oração.",
+        "b": "Isso indica o lugar, não o momento após a oração.",
         "c": "Isso indica quem ficou cheio do Espírito, não o tempo."
       },
       "hint": "Procure a palavra de tempo no começo.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus fortalece os servos para falar com ousadia"
+          "text": "Os servos deixam de anunciar a palavra"
         },
         {
           "id": "b",
-          "text": "As ameaças desaparecem na mesma hora"
-        },
-        {
-          "id": "c",
           "text": "A oração muda os planos das autoridades"
         },
         {
+          "id": "c",
+          "text": "As ameaças desaparecem na mesma hora"
+        },
+        {
           "id": "d",
-          "text": "Os servos deixam de anunciar a palavra"
+          "text": "Deus fortalece os servos para falar com ousadia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "anunciavam com intrepidez a palavra de Deus",
       "feedbackCorrect": "O que pediram em ousadia, eles passam a viver após a oração.",
       "feedbackWrong": {
-        "b": "O texto não diz que a pressão acabou naquele momento.",
-        "c": "O foco da resposta está nos servos fortalecidos.",
-        "d": "Eles anunciam justamente com mais ousadia."
+        "a": "Eles anunciam justamente com mais ousadia.",
+        "b": "O foco da resposta está nos servos fortalecidos.",
+        "c": "O texto não diz que a pressão acabou naquele momento."
       },
       "hint": "Compare o pedido do verso 29 com o fim do 31.",
       "learningObjective": "Relacionar o pedido de ousadia com a resposta em Atos 4.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dispersos"
+          "text": "cheios"
         },
         {
           "id": "b",
-          "text": "vazios"
+          "text": "dispersos"
         },
         {
           "id": "c",
-          "text": "cheios"
+          "text": "vazios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "Todos foram fortalecidos pelo Espírito para anunciar.",
       "feedbackWrong": {
-        "a": "Eles estavam reunidos, e não espalhados naquele momento.",
-        "b": "O texto afirma o contrário sobre os crentes reunidos."
+        "b": "Eles estavam reunidos, e não espalhados naquele momento.",
+        "c": "O texto afirma o contrário sobre os crentes reunidos."
       },
       "hint": "Veja o estado deles antes de anunciarem.",
       "learningObjective": "Compreender a ação do Espírito após a oração coletiva.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oposição ao Ungido"
-        },
-        {
-          "id": "b",
           "text": "Vitória dos reis humanos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fim de toda oposição"
+        },
+        {
+          "id": "c",
+          "text": "Oposição ao Ungido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contra o Senhor e contra o seu Ungido",
       "feedbackCorrect": "A oração de Atos cita o salmo sobre autoridades contra o Ungido.",
       "feedbackWrong": {
-        "b": "Os reis se levantam, mas o salmo não celebra sua vitória.",
-        "c": "Os dois textos descrevem oposição presente, não seu fim."
+        "a": "Os reis se levantam, mas o salmo não celebra sua vitória.",
+        "b": "Os dois textos descrevem oposição presente, não seu fim."
       },
       "hint": "Veja contra quem as autoridades se reúnem.",
       "learningObjective": "Relacionar a oração de Atos 4 com Salmos 2.",
@@ -742,7 +742,7 @@
       "options": [
         {
           "id": "a",
-          "text": "estavam reunidos"
+          "text": "palavra de Deus"
         },
         {
           "id": "b",
@@ -750,7 +750,7 @@
         },
         {
           "id": "c",
-          "text": "palavra de Deus"
+          "text": "estavam reunidos"
         }
       ],
       "correctOptionId": "b",
@@ -758,8 +758,8 @@
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "É a presença do Espírito que enche a todos naquele momento.",
       "feedbackWrong": {
-        "a": "Isso descreve a reunião, não quem fortalecia por dentro.",
-        "c": "Isso é o que anunciavam, não quem os enchia."
+        "a": "Isso é o que anunciavam, não quem os enchia.",
+        "c": "Isso descreve a reunião, não quem fortalecia por dentro."
       },
       "hint": "Procure de quem eles ficaram cheios.",
       "learningObjective": "Sustentar com o texto a ação do Espírito após a oração.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar só na própria força humana"
-        },
-        {
-          "id": "b",
-          "text": "Desistir de anunciar por medo"
-        },
-        {
-          "id": "c",
           "text": "Pedir apenas livramento e silêncio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pedir ousadia para continuar anunciando"
+        },
+        {
+          "id": "c",
+          "text": "Confiar só na própria força humana"
+        },
+        {
+          "id": "d",
+          "text": "Desistir de anunciar por medo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que anunciem com toda a intrepidez a tua palavra",
       "feedbackCorrect": "A resposta do texto à ameaça é pedir coragem para falar.",
       "feedbackWrong": {
-        "a": "O pedido é dirigido ao Senhor, não à força própria.",
-        "b": "Medo não é a última palavra na oração deles.",
-        "c": "O pedido não é calar, mas anunciar com ousadia."
+        "a": "O pedido não é calar, mas anunciar com ousadia.",
+        "c": "O pedido é dirigido ao Senhor, não à força própria.",
+        "d": "Medo não é a última palavra na oração deles."
       },
       "hint": "Veja o que os servos suplicam ao Senhor.",
       "learningObjective": "Escolher a leitura sustentável sobre coragem em Atos 4.",
@@ -877,11 +877,11 @@
         },
         {
           "id": "b",
-          "text": "riqueza"
+          "text": "fama"
         },
         {
           "id": "c",
-          "text": "fama"
+          "text": "riqueza"
         }
       ],
       "correctOptionId": "a",
@@ -889,8 +889,8 @@
       "evidenceSpan": "anunciem com toda a intrepidez a tua palavra",
       "feedbackCorrect": "A palavra resume a coragem pedida para anunciar sob ameaça.",
       "feedbackWrong": {
-        "b": "O pedido não busca bens, mas coragem para falar.",
-        "c": "O foco é a palavra anunciada, não a reputação."
+        "b": "O foco é a palavra anunciada, não a reputação.",
+        "c": "O pedido não busca bens, mas coragem para falar."
       },
       "hint": "É a qualidade do anúncio sob ameaça.",
       "learningObjective": "Lembrar o termo que carrega o sentido de Atos 4:29.",

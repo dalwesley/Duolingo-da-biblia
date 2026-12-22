@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Partiu vazia e voltou cheia de bens"
-        },
-        {
-          "id": "b",
           "text": "Partiu cheia e voltou despojada"
         },
         {
+          "id": "b",
+          "text": "Partiu doente e voltou curada a Belém"
+        },
+        {
           "id": "c",
-          "text": "Partiu sozinha e voltou com os filhos"
+          "text": "Partiu vazia e voltou cheia de bens"
         },
         {
           "id": "d",
-          "text": "Partiu doente e voltou curada a Belém"
+          "text": "Partiu sozinha e voltou com os filhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cheia parti, mas o Senhor me trouxe de volta despojada",
       "feedbackCorrect": "Cheia ela partiu; despojada ela voltou para Belém.",
       "feedbackWrong": {
-        "a": "É o contrário: cheia na ida, vazia na volta.",
-        "c": "Os filhos morreram em Moabe; ela volta com Rute.",
-        "d": "Doença e cura não aparecem na fala dela."
+        "b": "Doença e cura não aparecem na fala dela.",
+        "c": "É o contrário: cheia na ida, vazia na volta.",
+        "d": "Os filhos morreram em Moabe; ela volta com Rute."
       },
       "hint": "Preste atenção nas duas palavras opostas.",
       "learningObjective": "Observar o contraste cheia e despojada.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Vazia"
+          "text": "Cheia"
         },
         {
           "id": "b",
-          "text": "Cheia"
+          "text": "Vazia"
         },
         {
           "id": "c",
           "text": "Sozinha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cheia parti",
       "feedbackCorrect": "Ela partiu com marido e filhos: partiu completa.",
       "feedbackWrong": {
-        "a": "Vazia é como ela voltou, não como partiu.",
+        "b": "Vazia é como ela voltou, não como partiu.",
         "c": "Ela partiu acompanhada da família, não só."
       },
       "hint": "É o oposto de como ela voltou.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mara: o nome que Noemi pede para si"
+          "text": "Todo-Poderoso: o Deus que a afligiu"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Todo-Poderoso: o Deus que a afligiu"
+          "text": "Mara: o nome que Noemi pede para si"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "grande amargura",
       "feedbackCorrect": "Amargura aparece nos dois versos: Noemi nomeia a própria dor, e o provérbio fala dela.",
       "feedbackWrong": {
-        "a": "Mara está só em Rute 1:20. Procure a palavra que está nos dois versos.",
-        "c": "Todo-Poderoso está só em Rute 1:20. Procure a palavra que está nos dois versos."
+        "a": "Todo-Poderoso está só em Rute 1:20. Procure a palavra que está nos dois versos.",
+        "c": "Mara está só em Rute 1:20. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Noemi chama de amargura.",
       "learningObjective": "Ligar a amargura de Noemi à amargura que o coração conhece.",
@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "contra"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -480,16 +480,16 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "contra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cheia parti, mas o Senhor me trouxe de volta despojada",
       "feedbackCorrect": "Cheia na ida, despojada na volta: a palavrinha opõe os tempos.",
       "feedbackWrong": {
-        "a": "Essa palavra fala de Deus, não opõe ida e volta.",
-        "b": "Essa palavra entra na pergunta das mulheres, sem opor."
+        "b": "Essa palavra entra na pergunta das mulheres, sem opor.",
+        "c": "Essa palavra fala de Deus, não opõe ida e volta."
       },
       "hint": "Procure a conjunção que opõe cheia e vazia.",
       "learningObjective": "Reconhecer o marcador de contraste em Rute 1:21.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque em Moabe nomes hebreus eram proibidos"
+          "text": "Porque Rute pediu que ela mudasse de nome"
         },
         {
           "id": "b",
-          "text": "Porque as mulheres já usavam outro nome"
-        },
-        {
-          "id": "c",
           "text": "Porque saiu completa e retornou sem nada"
         },
         {
+          "id": "c",
+          "text": "Porque em Moabe nomes hebreus eram proibidos"
+        },
+        {
           "id": "d",
-          "text": "Porque Rute pediu que ela mudasse de nome"
+          "text": "Porque as mulheres já usavam outro nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cheia parti, mas o Senhor me trouxe de volta despojada",
       "feedbackCorrect": "O nome antigo não cabe mais, na visão dela, em quem voltou vazia.",
       "feedbackWrong": {
-        "a": "Nenhuma proibição de nomes é citada no texto.",
-        "b": "As mulheres usam justamente o nome antigo dela.",
-        "d": "Rute nem fala nesta cena de boas-vindas."
+        "a": "Rute nem fala nesta cena de boas-vindas.",
+        "c": "Nenhuma proibição de nomes é citada no texto.",
+        "d": "As mulheres usam justamente o nome antigo dela."
       },
       "hint": "Compare a ida e a volta dela.",
       "learningObjective": "Relacionar a troca de nome à perda de Noemi.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecida"
-        },
-        {
-          "id": "b",
           "text": "despojada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "honrada"
+        },
+        {
+          "id": "c",
+          "text": "esquecida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "me trouxe de volta despojada",
       "feedbackCorrect": "Ela voltou sem marido, sem filhos e sem sustento.",
       "feedbackWrong": {
-        "a": "Ela não se diz esquecida; diz que voltou sem nada.",
-        "c": "Honra é o que ela sente que perdeu no caminho."
+        "b": "Honra é o que ela sente que perdeu no caminho.",
+        "c": "Ela não se diz esquecida; diz que voltou sem nada."
       },
       "hint": "É o oposto de ter partido cheia.",
       "learningObjective": "Compreender como Noemi descreve sua volta.",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dor dita sem esconder nada"
+          "text": "Festa pelo fim da dor"
         },
         {
           "id": "b",
@@ -658,16 +658,16 @@
         },
         {
           "id": "c",
-          "text": "Festa pelo fim da dor"
+          "text": "Dor dita sem esconder nada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Todo-Poderoso me causou grande amargura",
       "feedbackCorrect": "Nos dois textos, a dor é dita em voz alta e ligada a Deus, não calada.",
       "feedbackWrong": {
-        "b": "Nenhum dos dois se cala: ambos dizem a dor e a ligam a Deus.",
-        "c": "A dor ainda está presente nos dois textos."
+        "a": "A dor ainda está presente nos dois textos.",
+        "b": "Nenhum dos dois se cala: ambos dizem a dor e a ligam a Deus."
       },
       "hint": "Veja o que os dois fazem com a dor.",
       "learningObjective": "Relacionar a fala de Noemi aos salmos de lamento.",
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Não"
+          "text": "chamem-me"
         },
         {
           "id": "b",
-          "text": "chamem-me"
+          "text": "Não"
         },
         {
           "id": "c",
@@ -759,8 +759,8 @@
       "evidenceSpan": "me causou grande amargura",
       "feedbackCorrect": "É esse o sentimento que explica o nome novo dela.",
       "feedbackWrong": {
-        "a": "Isso abre a recusa do nome, sem nomear o sentimento.",
-        "b": "Isso é o pedido dela, não o que Deus lhe causou."
+        "a": "Isso é o pedido dela, não o que Deus lhe causou.",
+        "b": "Isso abre a recusa do nome, sem nomear o sentimento."
       },
       "hint": "Procure o sentimento no fim do versículo.",
       "learningObjective": "Sustentar no texto o motivo do nome Mara.",
@@ -783,7 +783,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela culpa Rute por tudo o que perdeu"
+          "text": "Ela ensina que lamentar é falta de fé"
         },
         {
           "id": "b",
@@ -791,7 +791,7 @@
         },
         {
           "id": "c",
-          "text": "Ela ensina que lamentar é falta de fé"
+          "text": "Ela culpa Rute por tudo o que perdeu"
         },
         {
           "id": "d",
@@ -803,8 +803,8 @@
       "evidenceSpan": "o Senhor se manifestou contra mim, e o Todo-Poderoso tem me afligido",
       "feedbackCorrect": "Ela diz o que sente sobre Deus, com nome e tudo: isso é lamento.",
       "feedbackWrong": {
-        "a": "Rute não é culpada em nenhuma palavra dela.",
-        "c": "O texto guarda o lamento dela sem condená-lo.",
+        "a": "O texto guarda o lamento dela sem condená-lo.",
+        "c": "Rute não é culpada em nenhuma palavra dela.",
         "d": "Ela fala do Senhor o tempo todo; não nega Deus."
       },
       "hint": "Veja diante de quem ela fala da dor.",
@@ -873,7 +873,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Noemi"
+          "text": "Mara"
         },
         {
           "id": "b",
@@ -881,16 +881,16 @@
         },
         {
           "id": "c",
-          "text": "Mara"
+          "text": "Noemi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vocês me chamam de Noemi?",
       "feedbackCorrect": "Para ela, o nome antigo já não combina com quem voltou.",
       "feedbackWrong": {
-        "b": "Isso descreve como ela partiu, não é nome.",
-        "c": "Esse é o nome novo que ela pede, não questiona."
+        "a": "Esse é o nome novo que ela pede, não questiona.",
+        "b": "Isso descreve como ela partiu, não é nome."
       },
       "hint": "É o nome que ela tinha antes da perda.",
       "learningObjective": "Lembrar o nome que carrega a identidade perdida.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Água transformada em vinho"
+          "text": "Uma viagem pelo deserto"
         },
         {
           "id": "b",
-          "text": "Mara nome das águas amargas"
+          "text": "Água transformada em vinho"
         },
         {
           "id": "c",
-          "text": "Uma viagem pelo deserto"
+          "text": "Mara nome das águas amargas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "chamem-me de Mara",
       "feedbackCorrect": "Em Êxodo, Mara é o lugar das águas amargas que não se podia beber.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois textos fala de vinho algum.",
-        "c": "A viagem existe nos dois, mas a ponte está no nome."
+        "a": "A viagem existe nos dois, mas a ponte está no nome.",
+        "b": "Nenhum dos dois textos fala de vinho algum."
       },
       "hint": "Compare o nome nos dois textos.",
       "learningObjective": "Ligar o nome Mara ao seu sentido de amargura.",

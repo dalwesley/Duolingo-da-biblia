@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "morte"
         },
         {
           "id": "b",
-          "text": "morte"
+          "text": "homem"
         },
         {
           "id": "c",
           "text": "cruz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "obediente até à morte",
       "feedbackCorrect": "A obediência dele não parou antes do fim mais duro.",
       "feedbackWrong": {
-        "a": "Homem é a forma que ele assumiu, não o limite da obediência.",
+        "b": "Homem é a forma que ele assumiu, não o limite da obediência.",
         "c": "Isso especifica o tipo de morte, depois do limite dito."
       },
       "hint": "Procure a palavra logo depois de até à.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Recusando qualquer tipo de sofrimento"
-        },
-        {
-          "id": "b",
           "text": "Fugindo das pessoas que o rejeitaram"
         },
         {
+          "id": "b",
+          "text": "Recusando qualquer tipo de sofrimento"
+        },
+        {
           "id": "c",
-          "text": "Escondendo quem ele era até à velhice"
+          "text": "Tornando-se obediente até à morte de cruz"
         },
         {
           "id": "d",
-          "text": "Tornando-se obediente até à morte de cruz"
+          "text": "Escondendo quem ele era até à velhice"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "humilhou-se a si mesmo, tornando-se obediente até à morte",
       "feedbackCorrect": "A descida dele vai até a obediência na cruz.",
       "feedbackWrong": {
-        "a": "Ele assumiu o sofrimento, não o recusou.",
-        "b": "Ele não fugiu: ele se entregou em obediência.",
-        "c": "A cruz expôs, não escondeu, a missão dele."
+        "a": "Ele não fugiu: ele se entregou em obediência.",
+        "b": "Ele assumiu o sofrimento, não o recusou.",
+        "d": "A cruz expôs, não escondeu, a missão dele."
       },
       "hint": "Veja o fim da trajetória de descida.",
       "learningObjective": "Observar a humilhação de Cristo em 2:8.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "juiz"
+          "text": "servo"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "servo"
+          "text": "juiz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "assumindo a forma de servo",
       "feedbackCorrect": "Quem era Deus assume o lugar de quem serve.",
       "feedbackWrong": {
-        "a": "O juízo não é a forma que ele assume ao descer.",
-        "b": "Ele será reconhecido Rei, mas aqui assume outro lugar."
+        "b": "Ele será reconhecido Rei, mas aqui assume outro lugar.",
+        "c": "O juízo não é a forma que ele assume ao descer."
       },
       "hint": "É o lugar de quem serve aos outros.",
       "learningObjective": "Lembrar a forma assumida por Cristo.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Existia: a palavra só está em Filipenses"
-        },
-        {
-          "id": "b",
           "text": "Sentimento: a mesma raiz nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Paciência: a palavra só está em Romanos"
+        },
+        {
+          "id": "c",
+          "text": "Existia: a palavra só está em Filipenses"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o mesmo sentimento que existia",
       "feedbackCorrect": "Sentimento e sentir têm a mesma raiz: a mesma mente que estava em Cristo Jesus.",
       "feedbackWrong": {
-        "a": "Existia está só em Filipenses 2:5. Procure a palavra que está nos dois versos.",
-        "c": "Paciência está só em Romanos 15:5. Procure a palavra que está nos dois versos."
+        "b": "Paciência está só em Romanos 15:5. Procure a palavra que está nos dois versos.",
+        "c": "Existia está só em Filipenses 2:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que a igreja deve ter em comum, segundo Cristo Jesus.",
       "learningObjective": "Ligar a mesma mente de Cristo ao sentir que Deus dá à igreja.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "vaidade"
         },
         {
           "id": "b",
-          "text": "Nada"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "vaidade"
+          "text": "Nada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas, com humildade",
       "feedbackCorrect": "Nada por rivalidade; com humildade, diz a virada.",
       "feedbackWrong": {
-        "b": "Isso abre a proibição, não faz a virada dela.",
-        "c": "Isso é um dos males proibidos, não a virada."
+        "a": "Isso é um dos males proibidos, não a virada.",
+        "c": "Isso abre a proibição, não faz a virada dela."
       },
       "hint": "Procure a conjunção curta antes de humildade.",
       "learningObjective": "Reconhecer o marcador de contraste em 2:3.",
@@ -512,11 +512,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Em vez de se apegar ao seu direito, ele se fez servo"
+          "text": "Ele venceu os rivais mostrando ser superior a todos"
         },
         {
           "id": "b",
-          "text": "Ele venceu os rivais mostrando ser superior a todos"
+          "text": "Ele abandonou as pessoas para viver sozinho no céu"
         },
         {
           "id": "c",
@@ -524,17 +524,17 @@
         },
         {
           "id": "d",
-          "text": "Ele abandonou as pessoas para viver sozinho no céu"
+          "text": "Em vez de se apegar ao seu direito, ele se fez servo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a si mesmo se esvaziou assumindo a forma de servo",
       "feedbackCorrect": "O oposto da rivalidade: abrir mão e servir até à cruz.",
       "feedbackWrong": {
-        "b": "Ele não disputa superioridade: ele desce a servo.",
-        "c": "Quem serve aqui é ele, não quem o cerca.",
-        "d": "Ele se fez como os homens, não se afastou deles."
+        "a": "Ele não disputa superioridade: ele desce a servo.",
+        "b": "Ele se fez como os homens, não se afastou deles.",
+        "c": "Quem serve aqui é ele, não quem o cerca."
       },
       "hint": "Compare apegar-se a direitos com esvaziar-se.",
       "learningObjective": "Relacionar o exemplo de Cristo à vida da igreja.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "debate"
+          "text": "sentimento"
         },
         {
           "id": "b",
@@ -610,16 +610,16 @@
         },
         {
           "id": "c",
-          "text": "sentimento"
+          "text": "debate"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tenham em vocês o mesmo sentimento",
       "feedbackCorrect": "Não é só admirar: é ter o mesmo modo de sentir.",
       "feedbackWrong": {
-        "a": "Debate por rivalidade é justamente o problema.",
-        "b": "Medo não é o que Paulo manda copiar de Cristo."
+        "b": "Medo não é o que Paulo manda copiar de Cristo.",
+        "c": "Debate por rivalidade é justamente o problema."
       },
       "hint": "É o modo interior de Cristo diante dos outros.",
       "learningObjective": "Compreender o que a igreja deve imitar em Cristo.",
@@ -650,11 +650,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Servo que foge do sofrimento"
+          "text": "Grandeza por dominar os outros"
         },
         {
           "id": "b",
-          "text": "Grandeza por dominar os outros"
+          "text": "Servo que foge do sofrimento"
         },
         {
           "id": "c",
@@ -666,8 +666,8 @@
       "evidenceSpan": "assumindo a forma de servo",
       "feedbackCorrect": "Jesus mesmo disse: ele veio não para ser servido, mas servir.",
       "feedbackWrong": {
-        "a": "Ele serve até dar a vida; não foge de nada.",
-        "b": "Os dois textos invertem a grandeza pelo domínio."
+        "a": "Os dois textos invertem a grandeza pelo domínio.",
+        "b": "Ele serve até dar a vida; não foge de nada."
       },
       "hint": "Veja para que o Filho do Homem veio.",
       "learningObjective": "Relacionar a forma de servo às palavras de Jesus.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "forma de Deus"
-        },
-        {
-          "id": "b",
           "text": "igual a Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "se apropriar"
+        },
+        {
+          "id": "c",
+          "text": "forma de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "existia na forma de Deus",
       "feedbackCorrect": "A descida parte do alto: ele já existia como Deus.",
       "feedbackWrong": {
-        "b": "Isso fala da igualdade que ele não usou para si.",
-        "c": "Isso é o que ele não considerou fazer, não o que era."
+        "a": "Isso fala da igualdade que ele não usou para si.",
+        "b": "Isso é o que ele não considerou fazer, não o que era."
       },
       "hint": "Procure a primeira descrição dele no versículo.",
       "learningObjective": "Sustentar no texto quem Cristo era antes da descida.",
@@ -787,7 +787,7 @@
         },
         {
           "id": "b",
-          "text": "Cristo é só um exemplo moral, sem ser Deus"
+          "text": "Humildade é pensar que você não vale nada"
         },
         {
           "id": "c",
@@ -795,7 +795,7 @@
         },
         {
           "id": "d",
-          "text": "Humildade é pensar que você não vale nada"
+          "text": "Cristo é só um exemplo moral, sem ser Deus"
         }
       ],
       "correctOptionId": "a",
@@ -803,9 +803,9 @@
       "evidenceSpan": "Por isso, Deus o exaltou sobremaneira",
       "feedbackCorrect": "A descida a servo termina em exaltação dada pelo Pai.",
       "feedbackWrong": {
-        "b": "O hino começa afirmando que ele existia como Deus.",
+        "b": "Humildade aqui é servir o outro, não se odiar.",
         "c": "A exaltação responde à obediência, não à sorte.",
-        "d": "Humildade aqui é servir o outro, não se odiar."
+        "d": "O hino começa afirmando que ele existia como Deus."
       },
       "hint": "Ligue o por isso à descida anterior.",
       "learningObjective": "Escolher a interpretação que o hino sustenta.",
@@ -873,7 +873,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "nome"
         },
         {
           "id": "b",
@@ -881,16 +881,16 @@
         },
         {
           "id": "c",
-          "text": "nome"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lhe concedeu o nome que está acima de todo nome",
       "feedbackCorrect": "Ao nome dele todo joelho se dobrará, diz o hino.",
       "feedbackWrong": {
-        "a": "Trono não é a palavra do hino nesta frase.",
-        "b": "Nenhum templo é concedido nesta exaltação."
+        "b": "Nenhum templo é concedido nesta exaltação.",
+        "c": "Trono não é a palavra do hino nesta frase."
       },
       "hint": "É diante dele que todo joelho se dobra.",
       "learningObjective": "Lembrar o centro da exaltação de Cristo.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Carne como prisão do espírito"
-        },
-        {
-          "id": "b",
           "text": "Deus desiste de ser Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O Verbo se fez carne"
+        },
+        {
+          "id": "c",
+          "text": "Carne como prisão do espírito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tornando-se em semelhança de homens",
       "feedbackCorrect": "João diz o mesmo mistério: o Verbo divino se fez carne.",
       "feedbackWrong": {
-        "a": "A carne é assumida por amor, não uma prisão.",
-        "b": "Ele continua Deus ao se fazer carne, nos dois textos."
+        "a": "Ele continua Deus ao se fazer carne, nos dois textos.",
+        "c": "A carne é assumida por amor, não uma prisão."
       },
       "hint": "Veja o que o Verbo se tornou em João.",
       "learningObjective": "Ligar a descida de Cristo à encarnação em João.",

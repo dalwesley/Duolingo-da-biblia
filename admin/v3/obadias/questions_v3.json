@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "alta morada"
+        "text": "fendas das rochas"
       },
       {
         "id": "b",
-        "text": "fendas das rochas"
+        "text": "alta morada"
       },
       {
         "id": "c",
         "text": "teu coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "habitas nas fendas das rochas",
     "feedbackCorrect": "Edom habita nas fendas das rochas, sua morada alta.",
     "feedbackWrong": {
-      "a": "Alta morada descreve a morada; o lugar nas rochas vem antes.",
+      "b": "Alta morada descreve a morada; o lugar nas rochas vem antes.",
       "c": "O coração é onde Edom fala consigo, não onde mora."
     },
     "hint": "Procure o lugar nas rochas.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Que ninguém o derrubará"
-      },
-      {
-        "id": "b",
         "text": "Que Deus o protegerá"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Que precisa se humilhar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Que descerá das rochas"
+      },
+      {
+        "id": "d",
+        "text": "Que ninguém o derrubará"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Quem me derrubará por terra?",
     "feedbackCorrect": "No coração, Edom pergunta quem poderia derrubá-lo por terra.",
     "feedbackWrong": {
-      "b": "Edom não fala de Deus aqui; fala de si mesmo.",
-      "c": "Não há humildade na fala; há soberba enganando o coração.",
-      "d": "Edom não planeja descer; julga-se intocável no alto."
+      "a": "Edom não fala de Deus aqui; fala de si mesmo.",
+      "b": "Não há humildade na fala; há soberba enganando o coração.",
+      "c": "Edom não planeja descer; julga-se intocável no alto."
     },
     "hint": "Leia a fala do coração de Edom.",
     "learningObjective": "Observar a fala soberba de Edom.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cordeiro"
-      },
-      {
-        "id": "b",
         "text": "leão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "águia"
+      },
+      {
+        "id": "c",
+        "text": "cordeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Se te remontares como águia",
     "feedbackCorrect": "A comparação é com a águia, ave que voa às alturas.",
     "feedbackWrong": {
-      "a": "Cordeiro não aparece no versículo.",
-      "b": "Leão não aparece; a ave das alturas é outra."
+      "a": "Leão não aparece; a ave das alturas é outra.",
+      "c": "Cordeiro não aparece no versículo."
     },
     "hint": "Veja a comparação do versículo.",
     "learningObjective": "Lembrar a imagem da águia.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Obadias 1:4 comunica que se liga a este contexto?",
-    "prompt": "O que Obadias 1:4 comunica que se liga a este contexto?",
-    "cue": "O que Obadias 1:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
+    "prompt": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
+    "cue": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
     "verseRef": "Obadias 1:4",
     "passageText": "Se te remontares como águia e puseres o teu ninho entre as estrelas, de lá eu te derribarei, diz o Senhor.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Se te remontares como águia e puseres o teu ninho entre as estrelas, de lá eu te derribarei, diz o Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Edom se esconde no alto achando que ninguém o alcança."
+      "ref": "Isaías 14:13",
+      "text": "E tu dizias no teu coração: Eu subirei ao céu; acima das estrelas de Deus exaltarei o meu trono e no monte da congregação me assentarei, nas extremidades do norte;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Altura que impede Deus"
+        "text": "Derribarei: só em Obadias 1:4"
       },
       {
         "id": "b",
-        "text": "Deus derruba do alto"
+        "text": "Águia: só em Obadias 1:4"
       },
       {
         "id": "c",
-        "text": "Ninho fora do alcance"
+        "text": "Estrelas: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
-    "feedbackCorrect": "Mesmo entre as estrelas, Deus derrubaria Edom de lá.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "entre as estrelas",
+    "feedbackCorrect": "Estrelas aparece nos dois versos: é o alto que Edom quer alcançar.",
     "feedbackWrong": {
-      "a": "A altura não impede Deus; ele alcança Edom lá.",
-      "c": "O ninho alto está justamente ao alcance de Deus."
+      "a": "Derribarei está só em Obadias 1:4. Procure a palavra que está nos dois versos.",
+      "b": "Águia está só em Obadias 1:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde Deus derruba.",
-    "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+    "hint": "Procure o lugar alto onde Edom põe o ninho.",
+    "learningObjective": "Ligar o orgulho de Edom ao de quem quis subir acima das estrelas.",
     "evidence": [
-      "Obadias 1:4"
-    ]
+      "Obadias 1:4",
+      "Isaías 14:13"
+    ],
+    "link": {
+      "a": [
+        "estrelas",
+        "derribarei",
+        "águia"
+      ],
+      "b": [
+        "estrelas",
+        "subirei ao céu",
+        "exaltarei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Edom põe o ninho entre as estrelas; o rei de Isaías quis subir acima delas."
+    }
   },
   {
     "id": "obadias-cam-ob-03-soberba-01",
@@ -306,11 +324,11 @@
       },
       {
         "id": "b",
-        "text": "dizes"
+        "text": "habitas"
       },
       {
         "id": "c",
-        "text": "habitas"
+        "text": "dizes"
       }
     ],
     "correctOptionId": "a",
@@ -318,8 +336,8 @@
     "evidenceSpan": "A soberba do teu coração te enganou",
     "feedbackCorrect": "A soberba enganou Edom; por isso ele se julgava intocável.",
     "feedbackWrong": {
-      "b": "Dizer é a fala soberba; o engano vem antes.",
-      "c": "Habitar é onde Edom mora, não o efeito da soberba."
+      "b": "Habitar é onde Edom mora, não o efeito da soberba.",
+      "c": "Dizer é a fala soberba; o engano vem antes."
     },
     "hint": "Procure o efeito da soberba.",
     "learningObjective": "Reconhecer o engano causado pela soberba.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus manda Edom voar mais alto"
-      },
-      {
-        "id": "b",
         "text": "Deus troca Edom de morada"
       },
       {
+        "id": "b",
+        "text": "Deus manda Edom voar mais alto"
+      },
+      {
         "id": "c",
-        "text": "Deus responde derrubando Edom"
+        "text": "Deus aprova a confiança de Edom"
       },
       {
         "id": "d",
-        "text": "Deus aprova a confiança de Edom"
+        "text": "Deus responde derrubando Edom"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
     "feedbackCorrect": "A fala soberba recebe resposta direta, Deus derrubará Edom.",
     "feedbackWrong": {
-      "a": "Voar mais alto não livra Edom, segundo o próprio texto.",
-      "b": "Não há troca de morada; há anúncio de queda.",
-      "d": "Deus não aprova; ele anuncia a queda do soberbo."
+      "a": "Não há troca de morada; há anúncio de queda.",
+      "b": "Voar mais alto não livra Edom, segundo o próprio texto.",
+      "c": "Deus não aprova; ele anuncia a queda do soberbo."
     },
     "hint": "Junte a pergunta de 1:3 à fala de 1:4.",
     "learningObjective": "Relacionar a pergunta soberba à resposta de Deus.",
@@ -436,20 +454,20 @@
       },
       {
         "id": "b",
-        "text": "estrelas"
+        "text": "nuvens"
       },
       {
         "id": "c",
-        "text": "nuvens"
+        "text": "estrelas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "puseres o teu ninho entre as estrelas",
     "feedbackCorrect": "O ninho entre as estrelas é o ponto mais alto da comparação.",
     "feedbackWrong": {
       "a": "Rochas aparecem em 1:3; aqui o ponto é mais alto.",
-      "c": "Nuvens não são citadas no versículo."
+      "b": "Nuvens não são citadas no versículo."
     },
     "hint": "Suba ao ponto mais alto citado.",
     "learningObjective": "Compreender a altura máxima da comparação.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Ninho alto derrubado por Deus"
+        "text": "Altura que salva Edom"
       },
       {
         "id": "b",
-        "text": "Águia acima de Deus"
+        "text": "Ninho alto derrubado por Deus"
       },
       {
         "id": "c",
-        "text": "Altura que salva Edom"
+        "text": "Águia acima de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
     "feedbackCorrect": "Nos dois textos, Deus derruba o ninho posto nas alturas.",
     "feedbackWrong": {
-      "b": "A águia é só comparação; quem derruba é Deus.",
-      "c": "A altura não salva; Deus derruba de lá nos dois textos."
+      "a": "A altura não salva; Deus derruba de lá nos dois textos.",
+      "c": "A águia é só comparação; quem derruba é Deus."
     },
     "hint": "Compare o ninho nos dois textos.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:4",
       "Jeremias 49:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "entre as estrelas",
+        "diz o Senhor",
+        "como águia"
+      ],
+      "b": [
+        "alturas dos montes",
+        "arrogância",
+        "o temor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As estrelas e as alturas dos montes são o alto onde Edom se acha seguro; dali Deus o derruba."
+    }
   },
   {
     "id": "obadias-pro-ob-03-soberba-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "puseres"
+        "text": "derribarei"
       },
       {
         "id": "b",
-        "text": "remontares"
+        "text": "puseres"
       },
       {
         "id": "c",
-        "text": "derribarei"
+        "text": "remontares"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de lá eu te derribarei",
     "feedbackCorrect": "Deus responde à subida de Edom prometendo derrubá-lo.",
     "feedbackWrong": {
-      "a": "Pôr o ninho é a ação de Edom, não a resposta de Deus.",
-      "b": "Remontar é a subida imaginada de Edom."
+      "b": "Pôr o ninho é a ação de Edom, não a resposta de Deus.",
+      "c": "Remontar é a subida imaginada de Edom."
     },
     "hint": "Procure a ação de Deus.",
     "learningObjective": "Sustentar a resposta de Deus com o texto.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "É sinal de fé verdadeira"
+        "text": "É direito de quem mora alto"
       },
       {
         "id": "b",
-        "text": "É engano que Deus derruba"
-      },
-      {
-        "id": "c",
         "text": "É proteção dada por Deus"
       },
       {
+        "id": "c",
+        "text": "É engano que Deus derruba"
+      },
+      {
         "id": "d",
-        "text": "É direito de quem mora alto"
+        "text": "É sinal de fé verdadeira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A soberba do teu coração te enganou",
     "feedbackCorrect": "Sentir-se intocável é o engano da soberba, que Deus derruba.",
     "feedbackWrong": {
-      "a": "A fé não aparece aqui; aparece um coração enganado.",
-      "c": "Deus não protege essa confiança; ele a derruba.",
-      "d": "Morar alto não dá direito nem proteção contra Deus."
+      "a": "Morar alto não dá direito nem proteção contra Deus.",
+      "b": "Deus não protege essa confiança; ele a derruba.",
+      "d": "A fé não aparece aqui; aparece um coração enganado."
     },
     "hint": "Junte o engano de 1:3 à queda de 1:4.",
     "learningObjective": "Escolher a interpretação sobre a falsa segurança.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "soberba"
+        "text": "morada"
       },
       {
         "id": "b",
@@ -694,16 +729,16 @@
       },
       {
         "id": "c",
-        "text": "morada"
+        "text": "soberba"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A soberba do teu coração te enganou",
     "feedbackCorrect": "Soberba é a palavra que nomeia o que enganou Edom.",
     "feedbackWrong": {
-      "b": "Terra é para onde Edom teme ser derrubado.",
-      "c": "Morada é o lugar alto onde Edom vive."
+      "a": "Morada é o lugar alto onde Edom vive.",
+      "b": "Terra é para onde Edom teme ser derrubado."
     },
     "hint": "Pense no nome do orgulho que engana.",
     "learningObjective": "Lembrar o termo central da cena.",
@@ -718,9 +753,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Obadias 1:3 a Provérbios 16:18?",
-    "prompt": "O que liga Obadias 1:3 a Provérbios 16:18?",
-    "cue": "O que liga Obadias 1:3 a Provérbios 16:18?",
+    "question": "O que liga Obadias 1:3 a Isaías 2:17?",
+    "prompt": "O que liga Obadias 1:3 a Isaías 2:17?",
+    "cue": "O que liga Obadias 1:3 a Isaías 2:17?",
     "verseRef": "Obadias 1:3",
     "passageText": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?",
     "passageA": {
@@ -728,37 +763,55 @@
       "text": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?"
     },
     "passageB": {
-      "ref": "Provérbios 16:18",
-      "text": "A soberba precede a ruína, e a altivez do espírito, a queda."
+      "ref": "Isaías 2:17",
+      "text": "E o orgulho do homem será humilhado, e a altivez dos seres humanos será derrubada; somente o Senhor será exaltado naquele dia."
     },
     "options": [
       {
         "id": "a",
-        "text": "Orgulho termina em queda"
+        "text": "Só o humilde é derrubado"
       },
       {
         "id": "b",
-        "text": "Altura protege o soberbo"
+        "text": "Deus abate o orgulho humano"
       },
       {
         "id": "c",
-        "text": "Queda sem soberba antes"
+        "text": "Altura protege o soberbo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A soberba do teu coração te enganou",
-    "feedbackCorrect": "Provérbios diz em frase o que Obadias mostra acontecendo com Edom.",
+    "feedbackCorrect": "Edom pergunta quem o derruba; Isaías responde que o orgulho do homem será humilhado.",
     "feedbackWrong": {
-      "b": "Obadias mostra a altura sem proteger o soberbo.",
-      "c": "Nos dois textos a soberba vem antes da queda."
+      "a": "Isaías fala do orgulho humilhado, não do humilde.",
+      "c": "Isaías diz que a altivez será derrubada, não protegida."
     },
-    "hint": "Veja o que antecede a ruína.",
+    "hint": "Veja o que acontece com o orgulho do homem.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:3",
-      "Provérbios 16:18"
-    ]
+      "Isaías 2:17"
+    ],
+    "link": {
+      "a": [
+        "Quem me derrubará",
+        "te enganou",
+        "fendas das rochas"
+      ],
+      "b": [
+        "será humilhado",
+        "seres humanos",
+        "naquele dia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Edom pergunta quem o derruba; Isaías responde que o orgulho do homem será humilhado.",
+      "ask": true
+    }
   },
   {
     "id": "obadias-sem-ob-04-irmao-01",
@@ -810,11 +863,11 @@
     "options": [
       {
         "id": "a",
-        "text": "violência"
+        "text": "vergonha"
       },
       {
         "id": "b",
-        "text": "vergonha"
+        "text": "violência"
       },
       {
         "id": "c",
@@ -826,8 +879,8 @@
     "evidenceSpan": "contra teu irmão Jacó",
     "feedbackCorrect": "Jacó é o irmão contra quem Edom cometeu violência.",
     "feedbackWrong": {
-      "a": "Violência é o ato; o irmão vem depois.",
-      "b": "Vergonha é a consequência, não o irmão."
+      "a": "Vergonha é a consequência, não o irmão.",
+      "b": "Violência é o ato; o irmão vem depois."
     },
     "hint": "Procure o nome do irmão.",
     "learningObjective": "Identificar Jacó como o irmão atingido.",
@@ -850,7 +903,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Defenderam as portas da cidade"
+        "text": "Lançaram sortes sobre Jerusalém"
       },
       {
         "id": "b",
@@ -858,21 +911,21 @@
       },
       {
         "id": "c",
-        "text": "Lançaram sortes sobre Jerusalém"
+        "text": "Devolveram os bens levados"
       },
       {
         "id": "d",
-        "text": "Devolveram os bens levados"
+        "text": "Defenderam as portas da cidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lançando sortes sobre Jerusalém",
     "feedbackCorrect": "Ao entrar pelas portas, eles lançaram sortes sobre Jerusalém.",
     "feedbackWrong": {
-      "a": "Eles entraram como invasores, não como defensores.",
       "b": "Os estranhos são aliados na invasão, não expulsos.",
-      "d": "Os bens foram levados, não devolvidos."
+      "c": "Os bens foram levados, não devolvidos.",
+      "d": "Eles entraram como invasores, não como defensores."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a partilha de Jerusalém pelos invasores.",
@@ -940,24 +993,24 @@
     "options": [
       {
         "id": "a",
-        "text": "glória"
+        "text": "vergonha"
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "glória"
       },
       {
         "id": "c",
-        "text": "vergonha"
+        "text": "força"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cobrir-te-ás de vergonha",
     "feedbackCorrect": "A violência contra o irmão cobre Edom de vergonha.",
     "feedbackWrong": {
-      "a": "Glória é o contrário do que o texto anuncia.",
-      "b": "Força não é citada como consequência aqui."
+      "b": "Glória é o contrário do que o texto anuncia.",
+      "c": "Força não é citada como consequência aqui."
     },
     "hint": "Veja a consequência em 1:10.",
     "learningObjective": "Lembrar a consequência para Edom.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Obadias 1:11 comunica que se liga a este contexto?",
-    "prompt": "O que Obadias 1:11 comunica que se liga a este contexto?",
-    "cue": "O que Obadias 1:11 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Obadias 1:11 a Joel 3:3?",
+    "prompt": "Que palavra liga Obadias 1:11 a Joel 3:3?",
+    "cue": "Que palavra liga Obadias 1:11 a Joel 3:3?",
     "verseRef": "Obadias 1:11",
     "passageText": "No dia em que o enfrentaste, quando os estranhos levaram os bens e os estrangeiros entraram pelas portas, lançando sortes sobre Jerusalém, tu também eras um deles.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "No dia em que o enfrentaste, quando os estranhos levaram os bens e os estrangeiros entraram pelas portas, lançando sortes sobre Jerusalém, tu também eras um deles."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "No dia do ataque, Edom ficou do lado oposto ao do irmão."
+      "ref": "Joel 3:3",
+      "text": "E lançaram sorte sobre o meu povo, deram um menino por uma meretriz, e venderam uma menina por vinho, para que se embriagassem."
     },
     "options": [
       {
         "id": "a",
-        "text": "Edom era como invasor"
+        "text": "Sortes: a mesma sorte nos dois versos"
       },
       {
         "id": "b",
-        "text": "Edom ficou longe da cidade"
+        "text": "Bens: só em Obadias 1:11"
       },
       {
         "id": "c",
-        "text": "Edom defendeu o irmão"
+        "text": "Estranhos: só em Obadias 1:11"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "tu também eras um deles",
-    "feedbackCorrect": "Edom não defendeu Jacó; foi contado como um dos invasores.",
+    "evidenceSpan": "lançando sortes sobre Jerusalém",
+    "feedbackCorrect": "Sorte aparece nos dois versos: lançar sortes sobre a cidade é o mesmo gesto.",
     "feedbackWrong": {
-      "b": "Edom estava presente e participando, não longe.",
-      "c": "Edom enfrentou o irmão, não o defendeu."
+      "b": "Bens está só em Obadias 1:11. Procure a palavra que está nos dois versos.",
+      "c": "Estranhos está só em Obadias 1:11. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja como Edom é contado.",
-    "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+    "hint": "Procure o gesto de lançar algo sobre a cidade.",
+    "learningObjective": "Ligar a partilha de Jerusalém pelos estrangeiros ao lançar de sortes em Joel.",
     "evidence": [
-      "Obadias 1:11"
-    ]
+      "Obadias 1:11",
+      "Joel 3:3"
+    ],
+    "link": {
+      "a": [
+        "sortes",
+        "estranhos",
+        "entraram pelas portas"
+      ],
+      "b": [
+        "sorte",
+        "meu povo",
+        "por vinho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Lançar sortes sobre Jerusalém é a mesma ação que Joel descreve contra o povo."
+    }
   },
   {
     "id": "obadias-cam-ob-04-irmao-01",
@@ -1063,24 +1134,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sortes"
-      },
-      {
-        "id": "b",
         "text": "quando"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "portas"
+      },
+      {
+        "id": "c",
+        "text": "sortes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quando os estranhos levaram os bens",
     "feedbackCorrect": "É quando os estranhos saqueiam que Edom aparece como um deles.",
     "feedbackWrong": {
-      "a": "Sortes é a partilha; a ligação com Edom vem na sequência.",
-      "c": "Portas é por onde entram; a ligação temporal vem antes."
+      "b": "Portas é por onde entram; a ligação temporal vem antes.",
+      "c": "Sortes é a partilha; a ligação com Edom vem na sequência."
     },
     "hint": "Procure a ligação de tempo.",
     "learningObjective": "Reconhecer o momento em que Edom se envolve.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra Jacó atacando Edom primeiro"
-      },
-      {
-        "id": "b",
-        "text": "Mostra Edom arrependido ajudando"
-      },
-      {
-        "id": "c",
         "text": "Mostra Edom fugindo dos invasores"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Mostra a causa da sua vergonha"
+      },
+      {
+        "id": "c",
+        "text": "Mostra Edom arrependido ajudando"
+      },
+      {
+        "id": "d",
+        "text": "Mostra Jacó atacando Edom primeiro"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó",
     "feedbackCorrect": "O versículo 10 dá a causa; o 11 mostra Edom agindo na invasão.",
     "feedbackWrong": {
-      "a": "Quem sofre o ataque é Jacó, não Edom.",
-      "b": "Não há arrependimento nem ajuda no texto.",
-      "c": "Edom não foge; ele é contado entre os invasores."
+      "a": "Edom não foge; ele é contado entre os invasores.",
+      "c": "Não há arrependimento nem ajuda no texto.",
+      "d": "Quem sofre o ataque é Jacó, não Edom."
     },
     "hint": "Ligue a causa de 1:10 à cena de 1:11.",
     "learningObjective": "Relacionar causa e cena da invasão.",
@@ -1197,20 +1268,20 @@
       },
       {
         "id": "b",
-        "text": "sortes"
+        "text": "redes"
       },
       {
         "id": "c",
-        "text": "redes"
+        "text": "sortes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lançando sortes sobre Jerusalém",
     "feedbackCorrect": "Sortes foram lançadas sobre Jerusalém na partilha dos invasores.",
     "feedbackWrong": {
       "a": "Pedras não são citadas no versículo.",
-      "c": "Redes não aparecem; a partilha é por sorteio."
+      "b": "Redes não aparecem; a partilha é por sorteio."
     },
     "hint": "Veja o que fazem ao entrar.",
     "learningObjective": "Compreender a partilha de Jerusalém.",
@@ -1241,31 +1312,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém sem nenhum inimigo"
-      },
-      {
-        "id": "b",
         "text": "Edom defendendo Jerusalém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Edom no dia de Jerusalém"
+      },
+      {
+        "id": "c",
+        "text": "Jerusalém sem nenhum inimigo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lançando sortes sobre Jerusalém",
     "feedbackCorrect": "Os dois textos lembram Edom agindo contra Jerusalém no dia dela.",
     "feedbackWrong": {
-      "a": "Jerusalém tinha inimigos, e Edom entre eles.",
-      "b": "Nos dois textos Edom está contra Jerusalém, não a favor."
+      "a": "Nos dois textos Edom está contra Jerusalém, não a favor.",
+      "c": "Jerusalém tinha inimigos, e Edom entre eles."
     },
     "hint": "Veja o papel de Edom nos dois.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:11",
       "Salmos 137:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tu também eras",
+        "levaram os bens",
+        "entraram pelas portas"
+      ],
+      "b": [
+        "filhos de Edom",
+        "Lembra-te, Senhor",
+        "dia de Jerusalém"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Edom estava entre os que saquearam; o salmo lembra os filhos de Edom naquele dia."
+    }
   },
   {
     "id": "obadias-pro-ob-04-irmao-01",
@@ -1361,25 +1449,25 @@
       },
       {
         "id": "b",
-        "text": "Foi vítima dos invasores"
-      },
-      {
-        "id": "c",
         "text": "Foi culpado como um invasor"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Foi defensor tardio do irmão"
+      },
+      {
+        "id": "d",
+        "text": "Foi vítima dos invasores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tu também eras um deles",
     "feedbackCorrect": "Edom foi contado como um dos invasores contra o irmão.",
     "feedbackWrong": {
       "a": "Neutro não é; ele enfrentou e participou.",
-      "b": "A vítima é Jacó; Edom está do outro lado.",
-      "d": "Não há defesa do irmão no texto; há enfrentamento."
+      "c": "Não há defesa do irmão no texto; há enfrentamento.",
+      "d": "A vítima é Jacó; Edom está do outro lado."
     },
     "hint": "Junte a causa de 1:10 com o fim de 1:11.",
     "learningObjective": "Escolher a interpretação sobre a culpa de Edom.",
@@ -1447,24 +1535,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vergonha"
+        "text": "sempre"
       },
       {
         "id": "b",
-        "text": "violência"
+        "text": "vergonha"
       },
       {
         "id": "c",
-        "text": "sempre"
+        "text": "violência"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó",
     "feedbackCorrect": "Violência nomeia o ato de Edom contra seu irmão Jacó.",
     "feedbackWrong": {
-      "a": "Vergonha é a consequência, não o ato.",
-      "c": "Sempre fala da duração do fim de Edom."
+      "a": "Sempre fala da duração do fim de Edom.",
+      "b": "Vergonha é a consequência, não o ato."
     },
     "hint": "É a palavra central do versículo.",
     "learningObjective": "Lembrar o termo central da cena.",
@@ -1495,31 +1583,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Judá atacou Edom primeiro"
-      },
-      {
-        "id": "b",
         "text": "Edom agiu contra Judá"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Edom defendeu Judá"
+      },
+      {
+        "id": "c",
+        "text": "Judá atacou Edom primeiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "violência cometida contra teu irmão Jacó",
     "feedbackCorrect": "Os dois textos apontam Edom agindo contra o povo de Jacó.",
     "feedbackWrong": {
-      "a": "Quem age contra o irmão aqui é Edom.",
-      "c": "Nos dois textos Edom age contra, não a favor."
+      "b": "Nos dois textos Edom age contra, não a favor.",
+      "c": "Quem age contra o irmão aqui é Edom."
     },
     "hint": "Veja contra quem Edom age.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:10",
       "Ezequiel 25:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "teu irmão Jacó",
+        "cobrir-te-ás de vergonha",
+        "serás exterminado"
+      ],
+      "b": [
+        "casa de Judá",
+        "Senhor Deus",
+        "se vingar dela"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O irmão Jacó de Obadias é a casa de Judá em Ezequiel: Edom agiu contra ele.",
+      "ask": true
+    }
   },
   {
     "id": "obadias-sem-ob-05-dia-01",
@@ -1571,24 +1677,24 @@
     "options": [
       {
         "id": "a",
-        "text": "maldade"
+        "text": "nações"
       },
       {
         "id": "b",
-        "text": "cabeça"
+        "text": "maldade"
       },
       {
         "id": "c",
-        "text": "nações"
+        "text": "cabeça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "sobre todas as nações",
     "feedbackCorrect": "O Dia virá sobre todas as nações, e não só sobre Edom.",
     "feedbackWrong": {
-      "a": "Maldade é o que retorna; o Dia vem sobre povos.",
-      "b": "Cabeça é onde a maldade retorna, não o alcance do Dia."
+      "b": "Maldade é o que retorna; o Dia vem sobre povos.",
+      "c": "Cabeça é onde a maldade retorna, não o alcance do Dia."
     },
     "hint": "Procure o alcance do Dia.",
     "learningObjective": "Identificar quem o Dia alcança.",
@@ -1611,29 +1717,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Menos do que ele fez"
-      },
-      {
-        "id": "b",
-        "text": "Nada do que ele fez"
-      },
-      {
-        "id": "c",
         "text": "O mesmo que ele fez"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Menos do que ele fez"
+      },
+      {
+        "id": "c",
         "text": "O dobro do que ele fez"
+      },
+      {
+        "id": "d",
+        "text": "Nada do que ele fez"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como tu fizeste, assim também será feito a ti",
     "feedbackCorrect": "Como Edom fez, assim será feito a ele, na mesma medida.",
     "feedbackWrong": {
-      "a": "Não é menos; é conforme o que ele fez.",
-      "b": "Algo será feito, sim; o próprio feito dele.",
-      "d": "O texto fala em medida igual, não em dobro."
+      "b": "Não é menos; é conforme o que ele fez.",
+      "c": "O texto fala em medida igual, não em dobro.",
+      "d": "Algo será feito, sim; o próprio feito dele."
     },
     "hint": "Compare o feito com o retorno.",
     "learningObjective": "Observar a medida do retorno.",
@@ -1701,24 +1807,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cabeça"
+        "text": "cidade"
       },
       {
         "id": "b",
-        "text": "nação"
+        "text": "cabeça"
       },
       {
         "id": "c",
-        "text": "cidade"
+        "text": "nação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
     "feedbackCorrect": "A maldade retorna sobre a cabeça de quem a praticou.",
     "feedbackWrong": {
-      "b": "Nação é alcançada pelo Dia; o retorno é pessoal aqui.",
-      "c": "Cidade não é citada no fim do versículo."
+      "a": "Cidade não é citada no fim do versículo.",
+      "c": "Nação é alcançada pelo Dia; o retorno é pessoal aqui."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Lembrar sobre quem o mal retorna.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Obadias 1:15 comunica que se liga a este contexto?",
-    "prompt": "O que Obadias 1:15 comunica que se liga a este contexto?",
-    "cue": "O que Obadias 1:15 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Obadias 1:15 a Joel 3:14?",
+    "prompt": "Que palavra liga Obadias 1:15 a Joel 3:14?",
+    "cue": "Que palavra liga Obadias 1:15 a Joel 3:14?",
     "verseRef": "Obadias 1:15",
     "passageText": "Porque o Dia do Senhor está prestes a vir sobre todas as nações; como tu fizeste, assim também será feito a ti; a tua maldade retornará sobre a tua cabeça.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "Porque o Dia do Senhor está prestes a vir sobre todas as nações; como tu fizeste, assim também será feito a ti; a tua maldade retornará sobre a tua cabeça."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O que Edom fez aos outros não fica sem resposta de Deus."
+      "ref": "Joel 3:14",
+      "text": "Multidões, multidões no vale da Decisão! Porque o Dia do Senhor se aproxima, neste vale da Decisão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Feito nunca retorna"
+        "text": "Maldade: só em Obadias 1:15"
       },
       {
         "id": "b",
-        "text": "Edom escapa do Dia"
+        "text": "Nações: só em Obadias 1:15"
       },
       {
         "id": "c",
-        "text": "O mal feito retorna"
+        "text": "Dia do Senhor: a mesma expressão nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
-    "feedbackCorrect": "O que Edom fez volta sobre a sua própria cabeça.",
+    "evidenceSpan": "o Dia do Senhor está prestes a vir",
+    "feedbackCorrect": "Dia do Senhor aparece nos dois versos: o juízo chega a todas as nações.",
     "feedbackWrong": {
-      "a": "O texto afirma justamente que retorna.",
-      "b": "Edom não escapa; o Dia também o alcança."
+      "a": "Maldade está só em Obadias 1:15. Procure a expressão que está nos dois versos.",
+      "b": "Nações está só em Obadias 1:15. Procure a expressão que está nos dois versos."
     },
-    "hint": "Veja o fim do versículo.",
-    "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+    "hint": "Procure o dia que Obadias e Joel anunciam.",
+    "learningObjective": "Ligar o Dia do Senhor de Obadias ao vale da decisão de Joel.",
     "evidence": [
-      "Obadias 1:15"
-    ]
+      "Obadias 1:15",
+      "Joel 3:14"
+    ],
+    "link": {
+      "a": [
+        "Dia do Senhor",
+        "nações",
+        "maldade"
+      ],
+      "b": [
+        "Dia do Senhor",
+        "se aproxima",
+        "vale da Decisão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mesmo Dia do Senhor que vem sobre as nações chega também ao vale da Decisão."
+    }
   },
   {
     "id": "obadias-cam-ob-05-dia-01",
@@ -1824,24 +1948,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fizeste"
+        "text": "retornará"
       },
       {
         "id": "b",
-        "text": "prestes"
+        "text": "fizeste"
       },
       {
         "id": "c",
-        "text": "retornará"
+        "text": "prestes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
     "feedbackCorrect": "Retornar mostra o mal voltando sobre quem o fez.",
     "feedbackWrong": {
-      "a": "Fizeste é o ato passado; o retorno vem depois.",
-      "b": "Prestes fala da proximidade do Dia, não do retorno."
+      "b": "Fizeste é o ato passado; o retorno vem depois.",
+      "c": "Prestes fala da proximidade do Dia, não do retorno."
     },
     "hint": "Procure o movimento de volta.",
     "learningObjective": "Reconhecer o retorno do feito.",
@@ -2026,7 +2150,24 @@
     "evidence": [
       "Obadias 1:15",
       "Lamentações 4:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "será feito",
+        "todas as nações",
+        "a tua cabeça"
+      ],
+      "b": [
+        "o cálice",
+        "terra de Uz",
+        "Alegra-te e exulta"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O que Edom fez volta a ele: o cálice que Lamentações anuncia também chega a Edom."
+    }
   },
   {
     "id": "obadias-pro-ob-05-dia-01",
@@ -2122,7 +2263,7 @@
       },
       {
         "id": "b",
-        "text": "Ele devolve a cada um seu feito"
+        "text": "Ele entrega a vingança ao leitor"
       },
       {
         "id": "c",
@@ -2130,17 +2271,17 @@
       },
       {
         "id": "d",
-        "text": "Ele entrega a vingança ao leitor"
+        "text": "Ele devolve a cada um seu feito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "como tu fizeste, assim também será feito a ti",
     "feedbackCorrect": "Deus devolve a cada nação conforme o que ela fez.",
     "feedbackWrong": {
       "a": "O Dia alcança todas as nações, grandes e pequenas.",
-      "c": "O juízo responde justamente ao que foi feito.",
-      "d": "A vingança não é do leitor; o Dia é do Senhor."
+      "b": "A vingança não é do leitor; o Dia é do Senhor.",
+      "c": "O juízo responde justamente ao que foi feito."
     },
     "hint": "Veja a medida do juízo no texto.",
     "learningObjective": "Escolher a interpretação sobre o juízo.",
@@ -2208,24 +2349,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nações"
-      },
-      {
-        "id": "b",
         "text": "Edom"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Senhor"
+      },
+      {
+        "id": "c",
+        "text": "nações"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Dia do Senhor está prestes a vir",
     "feedbackCorrect": "O Dia é do Senhor; é ele quem julga as nações.",
     "feedbackWrong": {
-      "a": "As nações são julgadas no Dia, não donas dele.",
-      "b": "Edom sofre o Dia; ele não pertence a Edom."
+      "a": "Edom sofre o Dia; ele não pertence a Edom.",
+      "c": "As nações são julgadas no Dia, não donas dele."
     },
     "hint": "Veja a quem o Dia pertence.",
     "learningObjective": "Lembrar a quem pertence o Dia.",
@@ -2260,27 +2401,45 @@
       },
       {
         "id": "b",
-        "text": "Deus julga todas as nações"
+        "text": "Nações julgam a Deus"
       },
       {
         "id": "c",
-        "text": "Nações julgam a Deus"
+        "text": "Deus julga todas as nações"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sobre todas as nações",
     "feedbackCorrect": "Nos dois textos, Deus é quem julga a terra e as nações.",
     "feedbackWrong": {
       "a": "Edom é julgado, não juiz das nações.",
-      "c": "Deus julga as nações; o contrário não aparece."
+      "b": "Deus julga as nações; o contrário não aparece."
     },
     "hint": "Veja quem julga nos dois textos.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:15",
       "Salmos 82:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Dia do Senhor",
+        "como tu fizeste",
+        "a tua cabeça"
+      ],
+      "b": [
+        "julga a terra",
+        "Levanta-te, ó Deus",
+        "a ti pertence"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Dia do Senhor vem, e Deus se levanta para julgar a terra, como o salmo diz.",
+      "ask": true
+    }
   },
   {
     "id": "obadias-sem-obadias-obadias-01-orgulho-abatido-01",
@@ -2332,24 +2491,24 @@
     "options": [
       {
         "id": "a",
-        "text": "águia"
+        "text": "Senhor"
       },
       {
         "id": "b",
-        "text": "ninho"
+        "text": "águia"
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "ninho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Se te remontares como águia",
     "feedbackCorrect": "A águia ilustra a altura a que Edom pensava subir.",
     "feedbackWrong": {
-      "b": "O ninho é onde a ave mora; o animal vem antes.",
-      "c": "O Senhor é quem fala no fim; o animal está no começo."
+      "a": "O Senhor é quem fala no fim; o animal está no começo.",
+      "c": "O ninho é onde a ave mora; o animal vem antes."
     },
     "hint": "Procure a comparação no começo.",
     "learningObjective": "Identificar a imagem da águia em Obadias 1:4.",
@@ -2372,29 +2531,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Forte e inabalável"
-      },
-      {
-        "id": "b",
-        "text": "Rico e respeitado"
-      },
-      {
-        "id": "c",
         "text": "Grande e temido"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Pequeno e desprezado"
+      },
+      {
+        "id": "c",
+        "text": "Forte e inabalável"
+      },
+      {
+        "id": "d",
+        "text": "Rico e respeitado"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eis que te fiz pequeno entre as nações",
     "feedbackCorrect": "Deus diz que fez Edom pequeno entre as nações, e desprezado.",
     "feedbackWrong": {
-      "a": "A força de Edom é justamente o que Deus vai abater.",
-      "b": "Nada de riqueza é dito aqui; o destaque é ser desprezado.",
-      "c": "O texto diz o contrário; Edom foi feito pequeno."
+      "a": "O texto diz o contrário; Edom foi feito pequeno.",
+      "c": "A força de Edom é justamente o que Deus vai abater.",
+      "d": "Nada de riqueza é dito aqui; o destaque é ser desprezado."
     },
     "hint": "Leia a fala de Deus no versículo.",
     "learningObjective": "Observar o juízo de Deus sobre a grandeza de Edom.",
@@ -2462,24 +2621,24 @@
     "options": [
       {
         "id": "a",
-        "text": "temido"
-      },
-      {
-        "id": "b",
         "text": "desprezado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "admirado"
+      },
+      {
+        "id": "c",
+        "text": "temido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tu és mui desprezado",
     "feedbackCorrect": "Edom, que se julgava grande, é chamado de mui desprezado.",
     "feedbackWrong": {
-      "a": "Quem teme aqui não são as nações diante de Edom.",
-      "c": "O texto não fala de admiração; fala de desprezo."
+      "b": "O texto não fala de admiração; fala de desprezo.",
+      "c": "Quem teme aqui não são as nações diante de Edom."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Lembrar como Deus descreve Edom.",
@@ -2494,9 +2653,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Obadias 1:3 comunica que se liga a este contexto?",
-    "prompt": "O que Obadias 1:3 comunica que se liga a este contexto?",
-    "cue": "O que Obadias 1:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
+    "prompt": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
+    "cue": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
     "verseRef": "Obadias 1:3",
     "passageText": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?",
     "passageA": {
@@ -2504,36 +2663,54 @@
       "text": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Edom mora no alto e pensa que ninguém pode derrubá-lo."
+      "ref": "Provérbios 29:23",
+      "text": "A soberba do homem o abaterá, mas o humilde de espírito obterá honra."
     },
     "options": [
       {
         "id": "a",
-        "text": "Humildade que busca Deus"
+        "text": "Rochas: só em Obadias 1:3"
       },
       {
         "id": "b",
-        "text": "Soberba que se julga segura"
+        "text": "Soberba: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Medo que busca abrigo em Deus"
+        "text": "Honra: só em Provérbios 29:23"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "dizes em teu coração",
-    "feedbackCorrect": "Edom diz no coração que ninguém o derrubará; sua segurança é soberba.",
+    "evidenceSpan": "A soberba do teu coração te enganou",
+    "feedbackCorrect": "Soberba aparece nos dois versos: o orgulho que enganou Edom é o que abate o homem.",
     "feedbackWrong": {
-      "a": "Não há humildade aqui; há um coração enganado pela soberba.",
-      "c": "Edom não tem medo; confia na própria altura."
+      "a": "Rochas está só em Obadias 1:3. Procure a palavra que está nos dois versos.",
+      "c": "Honra está só em Provérbios 29:23. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Edom diz no coração.",
-    "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+    "hint": "Procure o que enganou o coração de Edom.",
+    "learningObjective": "Ver que a soberba que enganou Edom é a que abate o homem.",
     "evidence": [
-      "Obadias 1:3"
-    ]
+      "Obadias 1:3",
+      "Provérbios 29:23"
+    ],
+    "link": {
+      "a": [
+        "soberba",
+        "rochas",
+        "alta morada"
+      ],
+      "b": [
+        "soberba",
+        "abaterá",
+        "humilde de espírito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A soberba que enganou Edom é a mesma que, segundo Provérbios, abate o homem."
+    }
   },
   {
     "id": "obadias-cam-obadias-obadias-01-orgulho-abatido-01",
@@ -2625,29 +2802,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus entrega Edom aos seus aliados"
-      },
-      {
-        "id": "b",
-        "text": "Deus confirma que Edom está seguro"
-      },
-      {
-        "id": "c",
         "text": "Deus promete derrubar Edom do alto"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Deus manda Edom subir ainda mais"
+      },
+      {
+        "id": "c",
+        "text": "Deus entrega Edom aos seus aliados"
+      },
+      {
+        "id": "d",
+        "text": "Deus confirma que Edom está seguro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
     "feedbackCorrect": "À pergunta soberba, Deus responde que derrubará Edom de qualquer altura.",
     "feedbackWrong": {
-      "a": "Os aliados enganam Edom, mas a resposta aqui é de Deus.",
-      "b": "Deus desmente a segurança que Edom imaginava.",
-      "d": "Subir mais alto não resolve; de lá Deus o derrubaria."
+      "b": "Subir mais alto não resolve; de lá Deus o derrubaria.",
+      "c": "Os aliados enganam Edom, mas a resposta aqui é de Deus.",
+      "d": "Deus desmente a segurança que Edom imaginava."
     },
     "hint": "Compare a pergunta de 1:3 com a fala de 1:4.",
     "learningObjective": "Relacionar a pergunta de Edom à resposta de Deus.",
@@ -2719,11 +2896,11 @@
       },
       {
         "id": "b",
-        "text": "exaltará"
+        "text": "protegerá"
       },
       {
         "id": "c",
-        "text": "protegerá"
+        "text": "exaltará"
       }
     ],
     "correctOptionId": "a",
@@ -2731,8 +2908,8 @@
     "evidenceSpan": "de lá eu te derribarei",
     "feedbackCorrect": "Deus promete derrubar Edom mesmo do lugar mais alto.",
     "feedbackWrong": {
-      "b": "Exaltar é o contrário do que Deus anuncia aqui.",
-      "c": "Deus não protege a soberba; ele a derruba."
+      "b": "Deus não protege a soberba; ele a derruba.",
+      "c": "Exaltar é o contrário do que Deus anuncia aqui."
     },
     "hint": "Veja a fala final de Deus.",
     "learningObjective": "Compreender a resposta de Deus à altura de Edom.",
@@ -2767,27 +2944,44 @@
       },
       {
         "id": "b",
-        "text": "Ninho alto sem juízo"
+        "text": "Altura não protege Edom"
       },
       {
         "id": "c",
-        "text": "Altura não protege Edom"
+        "text": "Ninho alto sem juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
     "feedbackCorrect": "Os dois textos dizem que nem o ninho alto livra Edom de Deus.",
     "feedbackWrong": {
       "a": "Nos dois textos a altura não protege; Deus derruba.",
-      "b": "Há juízo anunciado nos dois textos sobre Edom."
+      "c": "Há juízo anunciado nos dois textos sobre Edom."
     },
     "hint": "Compare o que Deus faz com o ninho alto.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:4",
       "Jeremias 49:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Se te remontares",
+        "diz o Senhor",
+        "como águia"
+      ],
+      "b": [
+        "mesmo que eleves",
+        "tu que habitas",
+        "o temor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Mesmo que Edom se eleve como águia, Deus o derruba de lá, como diz Jeremias."
+    }
   },
   {
     "id": "obadias-pro-obadias-obadias-01-orgulho-abatido-01",
@@ -2843,11 +3037,11 @@
       },
       {
         "id": "b",
-        "text": "Edom"
+        "text": "guerra"
       },
       {
         "id": "c",
-        "text": "guerra"
+        "text": "Edom"
       }
     ],
     "correctOptionId": "a",
@@ -2855,8 +3049,8 @@
     "evidenceSpan": "entre as nações foi enviado um mensageiro",
     "feedbackCorrect": "Um mensageiro é enviado entre as nações com o anúncio contra Edom.",
     "feedbackWrong": {
-      "b": "Edom é o alvo do anúncio, não o enviado.",
-      "c": "Guerra é o anúncio, não quem foi enviado."
+      "b": "Guerra é o anúncio, não quem foi enviado.",
+      "c": "Edom é o alvo do anúncio, não o enviado."
     },
     "hint": "Procure quem foi enviado.",
     "learningObjective": "Sustentar com o texto o envio do mensageiro.",
@@ -2879,29 +3073,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela engana e será derrubada por Deus"
-      },
-      {
-        "id": "b",
-        "text": "Ela é perdoada por causa da altura"
-      },
-      {
-        "id": "c",
         "text": "Ela protege quem confia em si"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela só importa para reis antigos"
+      },
+      {
+        "id": "c",
+        "text": "Ela é perdoada por causa da altura"
+      },
+      {
+        "id": "d",
+        "text": "Ela engana e será derrubada por Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "A soberba do teu coração te enganou",
     "feedbackCorrect": "A soberba engana o coração e Deus derruba quem se exalta.",
     "feedbackWrong": {
-      "b": "A altura não desculpa a soberba; Deus a derruba.",
-      "c": "A soberba não protege; ela engana Edom.",
-      "d": "O texto fala a qualquer coração soberbo, não só a reis."
+      "a": "A soberba não protege; ela engana Edom.",
+      "b": "O texto fala a qualquer coração soberbo, não só a reis.",
+      "c": "A altura não desculpa a soberba; Deus a derruba."
     },
     "hint": "Junte o engano de 1:3 com a resposta de 1:4.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a soberba.",
@@ -2969,24 +3163,24 @@
     "options": [
       {
         "id": "a",
-        "text": "soberba"
-      },
-      {
-        "id": "b",
         "text": "morada"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "rochas"
+      },
+      {
+        "id": "c",
+        "text": "soberba"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A soberba do teu coração te enganou",
     "feedbackCorrect": "É a soberba, e não o lugar, que engana o coração de Edom.",
     "feedbackWrong": {
-      "b": "A morada é o abrigo; quem engana é outra coisa.",
-      "c": "As rochas são o lugar onde Edom mora."
+      "a": "A morada é o abrigo; quem engana é outra coisa.",
+      "b": "As rochas são o lugar onde Edom mora."
     },
     "hint": "Pense no nome do orgulho que engana.",
     "learningObjective": "Lembrar o termo central da cena.",
@@ -3041,7 +3235,25 @@
     "evidence": [
       "Obadias 1:3",
       "Provérbios 16:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Quem me derrubará",
+        "te enganou",
+        "fendas das rochas"
+      ],
+      "b": [
+        "a queda",
+        "altivez do espírito",
+        "precede"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Edom desafia: quem me derruba? Provérbios responde: a soberba acaba em queda.",
+      "ask": true
+    }
   },
   {
     "id": "obadias-sem-obadias-obadias-02-o-reino-sera-do-senh-01",
@@ -3093,11 +3305,11 @@
     "options": [
       {
         "id": "a",
-        "text": "chama"
+        "text": "fogo"
       },
       {
         "id": "b",
-        "text": "fogo"
+        "text": "chama"
       },
       {
         "id": "c",
@@ -3109,8 +3321,8 @@
     "evidenceSpan": "a casa de Esaú será restolho",
     "feedbackCorrect": "A casa de Esaú é comparada a restolho, palha que o fogo consome.",
     "feedbackWrong": {
-      "a": "Chama é a casa de José; Esaú é o restolho.",
-      "b": "Fogo é o que a casa de Jacó será, não Esaú."
+      "a": "Fogo é o que a casa de Jacó será, não Esaú.",
+      "b": "Chama é a casa de José; Esaú é o restolho."
     },
     "hint": "Compare Jacó, José e Esaú no versículo.",
     "learningObjective": "Identificar a imagem do restolho.",
@@ -3255,9 +3467,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Obadias 1:21 comunica que se liga a este contexto?",
-    "prompt": "O que Obadias 1:21 comunica que se liga a este contexto?",
-    "cue": "O que Obadias 1:21 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
+    "prompt": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
+    "cue": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
     "verseRef": "Obadias 1:21",
     "passageText": "E surgirão salvadores ao monte Sião, para julgar a montanha de Esaú; e o reino será do Senhor.",
     "passageA": {
@@ -3265,36 +3477,54 @@
       "text": "E surgirão salvadores ao monte Sião, para julgar a montanha de Esaú; e o reino será do Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Depois do juízo, o livro termina afirmando quem reina."
+      "ref": "Salmos 2:6",
+      "text": "Eu, porém, estabeleci o meu Rei sobre o meu santo monte Sião."
     },
     "options": [
       {
         "id": "a",
-        "text": "Edom reina para sempre"
+        "text": "Esaú: só em Obadias 1:21"
       },
       {
         "id": "b",
-        "text": "Sião sem nenhum livramento"
+        "text": "Salvadores: só em Obadias 1:21"
       },
       {
         "id": "c",
-        "text": "O reino é do Senhor"
+        "text": "Sião: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "o reino será do Senhor",
-    "feedbackCorrect": "A última frase do livro entrega o reino ao Senhor.",
+    "evidenceSpan": "surgirão salvadores ao monte Sião",
+    "feedbackCorrect": "Sião aparece nos dois versos: dali vem o juízo e o reino do Senhor.",
     "feedbackWrong": {
-      "a": "Quem reina no fim é o Senhor, não Edom.",
-      "b": "Em Sião há salvadores e juízo; o reino é do Senhor."
+      "a": "Esaú está só em Obadias 1:21. Procure a palavra que está nos dois versos.",
+      "b": "Salvadores está só em Obadias 1:21. Procure a palavra que está nos dois versos."
     },
-    "hint": "Leia a última frase do livro.",
-    "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+    "hint": "Procure o monte de onde saem os salvadores.",
+    "learningObjective": "Ligar o monte Sião ao rei que Deus estabelece.",
     "evidence": [
-      "Obadias 1:21"
-    ]
+      "Obadias 1:21",
+      "Salmos 2:6"
+    ],
+    "link": {
+      "a": [
+        "Sião",
+        "salvadores",
+        "Esaú"
+      ],
+      "b": [
+        "Sião",
+        "estabeleci",
+        "o meu Rei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sião é o monte do Rei: dele sairão os salvadores que julgam Esaú."
+    }
   },
   {
     "id": "obadias-cam-obadias-obadias-02-o-reino-sera-do-senh-01",
@@ -3350,20 +3580,20 @@
       },
       {
         "id": "b",
-        "text": "planícies"
+        "text": "posse"
       },
       {
         "id": "c",
-        "text": "posse"
+        "text": "planícies"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estarão em posse da montanha de Esaú",
     "feedbackCorrect": "Estar em posse mostra a retomada anunciada no desfecho.",
     "feedbackWrong": {
       "a": "Campos são de Efraim e Samaria, não a montanha de Esaú.",
-      "b": "Planícies é onde mora outro grupo citado."
+      "c": "Planícies é onde mora outro grupo citado."
     },
     "hint": "Procure o verbo de retomada.",
     "learningObjective": "Reconhecer a retomada das terras.",
@@ -3394,21 +3624,21 @@
       },
       {
         "id": "c",
-        "text": "Entregando o reino ao Senhor"
+        "text": "Tirando Sião do centro da cena"
       },
       {
         "id": "d",
-        "text": "Tirando Sião do centro da cena"
+        "text": "Entregando o reino ao Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "Depois do juízo e das posses, tudo termina no reino do Senhor.",
     "feedbackWrong": {
       "a": "Os cativos voltam a possuir cidades; não há nova fuga.",
       "b": "Edom é consumido como restolho; não vence no fim.",
-      "d": "Sião é justamente onde surgem os salvadores."
+      "c": "Sião é justamente onde surgem os salvadores."
     },
     "hint": "Veja a última frase do livro.",
     "learningObjective": "Relacionar o desfecho com a frase final.",
@@ -3476,7 +3706,7 @@
     "options": [
       {
         "id": "a",
-        "text": "exilados"
+        "text": "filisteus"
       },
       {
         "id": "b",
@@ -3484,7 +3714,7 @@
       },
       {
         "id": "c",
-        "text": "filisteus"
+        "text": "exilados"
       }
     ],
     "correctOptionId": "b",
@@ -3492,8 +3722,8 @@
     "evidenceSpan": "surgirão salvadores ao monte Sião",
     "feedbackCorrect": "Salvadores surgem em Sião para julgar a montanha de Esaú.",
     "feedbackWrong": {
-      "a": "Exilados aparecem em 1:20 possuindo cidades.",
-      "c": "Filisteus são citados em 1:19, não em Sião."
+      "a": "Filisteus são citados em 1:19, não em Sião.",
+      "c": "Exilados aparecem em 1:20 possuindo cidades."
     },
     "hint": "Veja quem surge em Sião.",
     "learningObjective": "Compreender quem age em Sião no desfecho.",
@@ -3524,31 +3754,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus julga as nações"
-      },
-      {
-        "id": "b",
         "text": "Edom julga as nações"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sião foge do juízo"
+      },
+      {
+        "id": "c",
+        "text": "Deus julga as nações"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para julgar a montanha de Esaú",
     "feedbackCorrect": "Nos dois textos, quem julga a terra e as nações é Deus.",
     "feedbackWrong": {
-      "b": "Edom é julgado; quem julga é Deus.",
-      "c": "Sião é lugar de livramento, não de fuga do juízo de Deus."
+      "a": "Edom é julgado; quem julga é Deus.",
+      "b": "Sião é lugar de livramento, não de fuga do juízo de Deus."
     },
     "hint": "Veja quem julga nos dois textos.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:21",
       "Salmos 82:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "surgirão salvadores",
+        "monte Sião",
+        "Esaú"
+      ],
+      "b": [
+        "Levanta-te, ó Deus",
+        "a terra",
+        "pertence"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Salvadores surgem em Sião, e o salmo pede que Deus se levante para julgar."
+    }
   },
   {
     "id": "obadias-pro-obadias-obadias-02-o-reino-sera-do-senh-01",
@@ -3600,24 +3847,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Esaú"
-      },
-      {
-        "id": "b",
         "text": "Senhor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sião"
+      },
+      {
+        "id": "c",
+        "text": "Esaú"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "surgirão salvadores ao monte Sião",
     "feedbackCorrect": "É no monte Sião que surgem os salvadores do desfecho.",
     "feedbackWrong": {
-      "a": "Esaú é a montanha julgada, não onde eles surgem.",
-      "b": "O Senhor tem o reino; o monte citado é outro."
+      "a": "O Senhor tem o reino; o monte citado é outro.",
+      "c": "Esaú é a montanha julgada, não onde eles surgem."
     },
     "hint": "Procure o lugar dos salvadores.",
     "learningObjective": "Sustentar o lugar do livramento no texto.",
@@ -3640,15 +3887,15 @@
     "options": [
       {
         "id": "a",
-        "text": "O leitor deve se vingar de Edom hoje"
+        "text": "Sião nunca mais terá livramento"
       },
       {
         "id": "b",
-        "text": "Edom representa países atuais nomeados"
+        "text": "O leitor deve se vingar de Edom hoje"
       },
       {
         "id": "c",
-        "text": "Sião nunca mais terá livramento"
+        "text": "Edom representa países atuais nomeados"
       },
       {
         "id": "d",
@@ -3660,9 +3907,9 @@
     "evidenceSpan": "A casa de Jacó será fogo",
     "feedbackCorrect": "O desfecho é o juízo de Deus e o reino dele, não vingança humana.",
     "feedbackWrong": {
-      "a": "O juízo é de Deus; o livro não chama o leitor à vingança.",
-      "b": "Esaú é Edom no texto, não um código de países atuais.",
-      "c": "Sião é justamente o lugar dos salvadores em 1:21."
+      "a": "Sião é justamente o lugar dos salvadores em 1:21.",
+      "b": "O juízo é de Deus; o livro não chama o leitor à vingança.",
+      "c": "Esaú é Edom no texto, não um código de países atuais."
     },
     "hint": "Junte o juízo de 1:18 com a frase final.",
     "learningObjective": "Escolher a interpretação sustentada pelo desfecho.",
@@ -3730,24 +3977,24 @@
     "options": [
       {
         "id": "a",
-        "text": "monte"
+        "text": "reino"
       },
       {
         "id": "b",
-        "text": "juízo"
+        "text": "monte"
       },
       {
         "id": "c",
-        "text": "reino"
+        "text": "juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "A palavra final do livro é que o reino pertence ao Senhor.",
     "feedbackWrong": {
-      "a": "O monte é Sião; o que é do Senhor vem depois.",
-      "b": "Juízo é a tarefa em Sião; a posse final é outra palavra."
+      "b": "O monte é Sião; o que é do Senhor vem depois.",
+      "c": "Juízo é a tarefa em Sião; a posse final é outra palavra."
     },
     "hint": "Leia a última frase do livro.",
     "learningObjective": "Lembrar a palavra que fecha Obadias.",
@@ -3778,7 +4025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O reino é do Senhor"
+        "text": "Edom guarda o reino"
       },
       {
         "id": "b",
@@ -3786,23 +4033,41 @@
       },
       {
         "id": "c",
-        "text": "Edom guarda o reino"
+        "text": "O reino é do Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "Os dois textos afirmam a mesma verdade final, o reino é do Senhor.",
     "feedbackWrong": {
-      "b": "Sião é onde o reino do Senhor se mostra no desfecho.",
-      "c": "Quem tem o reino é o Senhor, nos dois textos."
+      "a": "Quem tem o reino é o Senhor, nos dois textos.",
+      "b": "Sião é onde o reino do Senhor se mostra no desfecho."
     },
     "hint": "Compare a última frase dos dois trechos.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:21",
       "Salmos 22:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "julgar a montanha",
+        "surgirão salvadores",
+        "Sião"
+      ],
+      "b": [
+        "governa sobre",
+        "pertence ao Senhor",
+        "as nações"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Julgar a montanha de Esaú é o modo como o Senhor governa; o reino é dele.",
+      "ask": true
+    }
   },
   {
     "id": "obadias-sem-obadias-obadias-03-desafio-obadias-01",
@@ -3894,28 +4159,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Pela violência contra Jacó"
-      },
-      {
-        "id": "b",
         "text": "Por lançar sortes em Jerusalém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Por confiar nos aliados"
+      },
+      {
+        "id": "c",
+        "text": "Pela violência contra Jacó"
       },
       {
         "id": "d",
         "text": "Por perder suas rochas altas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por causa da violência cometida contra teu irmão Jacó, cobrir-te-ás de vergonha",
     "feedbackCorrect": "A causa da vergonha é a violência contra o irmão Jacó.",
     "feedbackWrong": {
-      "b": "Lançar sortes é 1:11; a causa em 1:10 é a violência.",
-      "c": "Aliados enganam Edom, mas a causa aqui é a violência.",
+      "a": "Lançar sortes é 1:11; a causa em 1:10 é a violência.",
+      "b": "Aliados enganam Edom, mas a causa aqui é a violência.",
       "d": "Perder altura é consequência, não a causa citada aqui."
     },
     "hint": "Leia a causa em 1:10.",
@@ -4032,11 +4297,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sião perde sua herança"
+        "text": "Edom fica com o reino"
       },
       {
         "id": "b",
-        "text": "Edom fica com o reino"
+        "text": "Sião perde sua herança"
       },
       {
         "id": "c",
@@ -4048,13 +4313,30 @@
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "O livro inteiro termina entregando o reino ao Senhor.",
     "feedbackWrong": {
-      "a": "Sião é lugar de salvadores; a herança é retomada.",
-      "b": "Quem recebe o reino é o Senhor, não Edom."
+      "a": "Quem recebe o reino é o Senhor, não Edom.",
+      "b": "Sião é lugar de salvadores; a herança é retomada."
     },
     "hint": "Leia a última frase do livro.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:21"
+    ],
+    "pairs": [
+      {
+        "left": "Edom",
+        "right": "Derrubado do seu ninho alto",
+        "ref": "Obadias 1:4"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Lançaram sortes sobre ela",
+        "ref": "Obadias 1:11"
+      },
+      {
+        "left": "Dia do Senhor",
+        "right": "Está prestes a vir",
+        "ref": "Obadias 1:15"
+      }
     ]
   },
   {
@@ -4072,23 +4354,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sortes"
+        "text": "bens"
       },
       {
         "id": "b",
-        "text": "bens"
+        "text": "sortes"
       },
       {
         "id": "c",
         "text": "portas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lançando sortes sobre Jerusalém",
     "feedbackCorrect": "Sortes foram lançadas sobre Jerusalém pelos invasores.",
     "feedbackWrong": {
-      "b": "Bens foram levados pelos estranhos.",
+      "a": "Bens foram levados pelos estranhos.",
       "c": "Portas são por onde entram os estrangeiros."
     },
     "hint": "Veja o fim do versículo.",
@@ -4231,7 +4513,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mostra Edom perdoado sem juízo"
+        "text": "Mostra Jacó se vingando sozinho"
       },
       {
         "id": "b",
@@ -4239,7 +4521,7 @@
       },
       {
         "id": "c",
-        "text": "Mostra Jacó se vingando sozinho"
+        "text": "Mostra Edom perdoado sem juízo"
       },
       {
         "id": "d",
@@ -4251,8 +4533,8 @@
     "evidenceSpan": "como tu fizeste, assim também será feito a ti",
     "feedbackCorrect": "O feito contra o irmão volta sobre Edom no Dia do Senhor.",
     "feedbackWrong": {
-      "a": "Há juízo anunciado, não perdão sem resposta aqui.",
-      "c": "Quem devolve o feito é Deus, não Jacó por si.",
+      "a": "Quem devolve o feito é Deus, não Jacó por si.",
+      "c": "Há juízo anunciado, não perdão sem resposta aqui.",
       "d": "O Dia alcança todas as nações, diz o texto."
     },
     "hint": "Ligue o feito ao retorno.",
@@ -4321,23 +4603,23 @@
     "options": [
       {
         "id": "a",
-        "text": "fizeste"
+        "text": "retornará"
       },
       {
         "id": "b",
-        "text": "retornará"
+        "text": "fizeste"
       },
       {
         "id": "c",
         "text": "virá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
     "feedbackCorrect": "Retornar mostra o mal voltando sobre quem o fez.",
     "feedbackWrong": {
-      "a": "Fizeste é o ato passado de Edom.",
+      "b": "Fizeste é o ato passado de Edom.",
       "c": "Virá fala do Dia chegando, não do retorno."
     },
     "hint": "Procure o movimento de volta.",
@@ -4369,7 +4651,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Edom salvando Jerusalém"
+        "text": "Jerusalém sem inimigos"
       },
       {
         "id": "b",
@@ -4377,7 +4659,7 @@
       },
       {
         "id": "c",
-        "text": "Jerusalém sem inimigos"
+        "text": "Edom salvando Jerusalém"
       }
     ],
     "correctOptionId": "b",
@@ -4385,14 +4667,31 @@
     "evidenceSpan": "lançando sortes sobre Jerusalém",
     "feedbackCorrect": "Os dois textos lembram Edom contra Jerusalém no dia dela.",
     "feedbackWrong": {
-      "a": "Nos dois, Edom está contra Jerusalém.",
-      "c": "Havia inimigos, e Edom entre eles."
+      "a": "Havia inimigos, e Edom entre eles.",
+      "c": "Nos dois, Edom está contra Jerusalém."
     },
     "hint": "Compare o papel de Edom.",
     "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
     "evidence": [
       "Obadias 1:11",
       "Salmos 137:7"
+    ],
+    "pairs": [
+      {
+        "left": "Jacó",
+        "right": "Violência contra o irmão",
+        "ref": "Obadias 1:10"
+      },
+      {
+        "left": "Sião",
+        "right": "Salvadores surgem no monte",
+        "ref": "Obadias 1:21"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Lançaram sortes sobre ela",
+        "ref": "Obadias 1:11"
+      }
     ]
   },
   {
@@ -4410,7 +4709,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deles"
+        "text": "quando"
       },
       {
         "id": "b",
@@ -4418,16 +4717,16 @@
       },
       {
         "id": "c",
-        "text": "quando"
+        "text": "deles"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quando os estranhos levaram os bens",
     "feedbackCorrect": "Quando marca o momento em que Edom se junta à invasão.",
     "feedbackWrong": {
-      "a": "Deles fecha a cena; o momento vem antes.",
-      "b": "Portas é o lugar de entrada, não o momento."
+      "b": "Portas é o lugar de entrada, não o momento.",
+      "c": "Deles fecha a cena; o momento vem antes."
     },
     "hint": "Procure a marca de tempo.",
     "learningObjective": "Reconhecer o momento do envolvimento.",
@@ -4529,7 +4828,7 @@
     "options": [
       {
         "id": "a",
-        "text": "reino"
+        "text": "salvadores"
       },
       {
         "id": "b",
@@ -4537,16 +4836,16 @@
       },
       {
         "id": "c",
-        "text": "salvadores"
+        "text": "reino"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "surgirão salvadores ao monte Sião",
     "feedbackCorrect": "Salvadores surgem em Sião no desfecho do livro.",
     "feedbackWrong": {
-      "a": "Reino é do Senhor; quem surge é outra palavra.",
-      "b": "Montanha é a de Esaú, julgada no desfecho."
+      "b": "Montanha é a de Esaú, julgada no desfecho.",
+      "c": "Reino é do Senhor; quem surge é outra palavra."
     },
     "hint": "Procure quem surge em Sião.",
     "learningObjective": "Sustentar o desfecho em Sião.",
@@ -4569,11 +4868,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Edom aponta países atuais nomeados"
+        "text": "Altura e violência ficam sem resposta"
       },
       {
         "id": "b",
-        "text": "Altura e violência ficam sem resposta"
+        "text": "Edom aponta países atuais nomeados"
       },
       {
         "id": "c",
@@ -4589,8 +4888,8 @@
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "Deus derruba a soberba, julga a violência e fica com o reino.",
     "feedbackWrong": {
-      "a": "Esaú é Edom no texto, não código de países atuais.",
-      "b": "Deus responde à soberba e à violência no livro.",
+      "a": "Deus responde à soberba e à violência no livro.",
+      "b": "Esaú é Edom no texto, não código de países atuais.",
       "d": "A vingança não é do leitor; o Dia é do Senhor."
     },
     "hint": "Junte começo, meio e fim do livro.",
@@ -4659,24 +4958,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juízo"
-      },
-      {
-        "id": "b",
         "text": "monte"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "reino"
+      },
+      {
+        "id": "c",
+        "text": "juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o reino será do Senhor",
     "feedbackCorrect": "A última palavra do livro entrega o reino ao Senhor.",
     "feedbackWrong": {
-      "a": "Juízo é a tarefa; o que é do Senhor vem depois.",
-      "b": "Monte é Sião; a posse final é outra palavra."
+      "a": "Monte é Sião; a posse final é outra palavra.",
+      "c": "Juízo é a tarefa; o que é do Senhor vem depois."
     },
     "hint": "Leia a frase final do livro.",
     "learningObjective": "Lembrar a palavra final de Obadias.",
@@ -4731,6 +5030,28 @@
     "evidence": [
       "Obadias 1:3",
       "Provérbios 16:18"
+    ],
+    "pairs": [
+      {
+        "left": "Edom",
+        "right": "Derrubado do seu ninho alto",
+        "ref": "Obadias 1:4"
+      },
+      {
+        "left": "Jacó",
+        "right": "O irmão que sofreu violência",
+        "ref": "Obadias 1:10"
+      },
+      {
+        "left": "Sião",
+        "right": "Salvadores surgem no monte",
+        "ref": "Obadias 1:21"
+      },
+      {
+        "left": "Dia do Senhor",
+        "right": "Está prestes a vir",
+        "ref": "Obadias 1:15"
+      }
     ]
   },
   {
@@ -4748,24 +5069,24 @@
     "options": [
       {
         "id": "a",
-        "text": "maldade"
+        "text": "nações"
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "maldade"
       },
       {
         "id": "c",
-        "text": "nações"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
     "feedbackCorrect": "A própria maldade de Edom volta sobre sua cabeça.",
     "feedbackWrong": {
-      "b": "O Senhor traz o Dia; o que volta é outra coisa.",
-      "c": "Nações são o alcance do Dia, não o que volta."
+      "a": "Nações são o alcance do Dia, não o que volta.",
+      "c": "O Senhor traz o Dia; o que volta é outra coisa."
     },
     "hint": "Procure o sujeito do retorno.",
     "learningObjective": "Sustentar o retorno do mal.",

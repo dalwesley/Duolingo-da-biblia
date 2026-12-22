@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Altar de Abraão em Berseba"
+          "text": "Poço das águas de Harã"
         },
         {
           "id": "b",
-          "text": "Poço das águas de Harã"
+          "text": "Casa de Deus e portal dos céus"
         },
         {
           "id": "c",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "Casa de Deus e portal dos céus"
+          "text": "Altar de Abraão em Berseba"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este não é outro senão a Casa de Deus; este é o portal dos céus",
       "feedbackCorrect": "Jacó chama o lugar de Casa de Deus e portal dos céus ao acordar do sonho.",
       "feedbackWrong": {
-        "a": "Berseba é o lugar de onde Jacó partiu, não onde sonhou.",
-        "b": "O poço de Harã só aparece no capítulo seguinte da viagem.",
-        "c": "Esaú e Labão não nomeiam o lugar onde Jacó dormiu."
+        "a": "O poço de Harã só aparece no capítulo seguinte da viagem.",
+        "c": "Esaú e Labão não nomeiam o lugar onde Jacó dormiu.",
+        "d": "Berseba é o lugar de onde Jacó partiu, não onde sonhou."
       },
       "hint": "Leia os nomes que Jacó dá ao lugar.",
       "learningObjective": "Observar o nome dado a Betel.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Betel"
+          "text": "Harã"
         },
         {
           "id": "b",
-          "text": "Luz"
+          "text": "Betel"
         },
         {
           "id": "c",
-          "text": "Harã"
+          "text": "Luz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E chamou o nome daquele lugar de Betel",
       "feedbackCorrect": "Jacó chama de Betel o lugar antes chamado Luz, onde Deus lhe apareceu.",
       "feedbackWrong": {
-        "b": "Luz é o nome antigo da cidade, trocado por Jacó.",
-        "c": "Harã é o destino da viagem, não o lugar do sonho."
+        "a": "Harã é o destino da viagem, não o lugar do sonho.",
+        "c": "Luz é o nome antigo da cidade, trocado por Jacó."
       },
       "hint": "Veja o nome novo do lugar.",
       "learningObjective": "Lembrar o nome dado por Jacó.",
@@ -391,20 +391,20 @@
         },
         {
           "id": "b",
-          "text": "Guardar: Deus protege Jacó no caminho"
+          "text": "Prometer: Deus cumpre o que disse"
         },
         {
           "id": "c",
-          "text": "Prometer: Deus cumpre o que disse"
+          "text": "Guardar: Deus protege Jacó no caminho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "te guardarei por onde quer que fores",
       "feedbackCorrect": "Guardar aparece nos dois textos: Deus promete guardar quem vai pelo caminho.",
       "feedbackWrong": {
         "a": "Terra está só em Gênesis 28:15. Procure a palavra que está nos dois textos.",
-        "c": "Prometer está só em Gênesis 28:15. Procure a palavra que está nos dois textos."
+        "b": "Prometer está só em Gênesis 28:15. Procure a palavra que está nos dois textos."
       },
       "hint": "Veja o que Deus faz por quem está no caminho.",
       "learningObjective": "Ligar a promessa de guarda a Jacó ao cuidado de Deus no Salmo.",
@@ -480,24 +480,24 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
-        },
-        {
-          "id": "b",
           "text": "Eis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contigo"
+        },
+        {
+          "id": "c",
+          "text": "terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis que estou contigo e te guardarei",
       "feedbackCorrect": "Essa palavra abre a declaração de Deus de que estará com Jacó no caminho.",
       "feedbackWrong": {
-        "a": "Terra é o destino do retorno, não a abertura da promessa.",
-        "c": "Contigo expressa a presença, mas não abre a declaração."
+        "b": "Contigo expressa a presença, mas não abre a declaração.",
+        "c": "Terra é o destino do retorno, não a abertura da promessa."
       },
       "hint": "Procure a palavra que chama a atenção para a promessa.",
       "learningObjective": "Reconhecer a abertura da promessa de presença.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela cancela a promessa antiga de Deus"
+          "text": "Ela renova terra, descendência e bênção"
         },
         {
           "id": "b",
-          "text": "Ela troca a terra por riquezas em Harã"
-        },
-        {
-          "id": "c",
           "text": "Ela limita a promessa só a Jacó sozinho"
         },
         {
+          "id": "c",
+          "text": "Ela troca a terra por riquezas em Harã"
+        },
+        {
           "id": "d",
-          "text": "Ela renova terra, descendência e bênção"
+          "text": "Ela cancela a promessa antiga de Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a terra em que agora estás deitado, eu a darei a ti e à tua descendência",
       "feedbackCorrect": "Em Betel, Deus renova a Jacó a mesma terra, descendência e bênção de Abraão.",
       "feedbackWrong": {
-        "a": "A promessa é renovada a Jacó, não cancelada em Betel.",
-        "b": "Nenhuma riqueza em Harã substitui a terra prometida.",
-        "c": "A fala alcança a descendência e todas as famílias da terra."
+        "b": "A fala alcança a descendência e todas as famílias da terra.",
+        "c": "Nenhuma riqueza em Harã substitui a terra prometida.",
+        "d": "A promessa é renovada a Jacó, não cancelada em Betel."
       },
       "hint": "Compare os elementos com a promessa antiga.",
       "learningObjective": "Compreender Betel como renovação da promessa.",
@@ -614,20 +614,20 @@
         },
         {
           "id": "b",
-          "text": "vinho"
+          "text": "azeite"
         },
         {
           "id": "c",
-          "text": "azeite"
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "derramou azeite sobre o seu topo",
       "feedbackCorrect": "Pela manhã, Jacó ergue a pedra como coluna e derrama azeite sobre ela.",
       "feedbackWrong": {
         "a": "Água ele beberá no caminho; sobre a pedra vai outro líquido.",
-        "b": "Vinho não é citado no gesto de Jacó em Betel."
+        "c": "Vinho não é citado no gesto de Jacó em Betel."
       },
       "hint": "Veja o gesto da manhã seguinte.",
       "learningObjective": "Compreender o memorial levantado em Betel.",
@@ -755,20 +755,20 @@
         },
         {
           "id": "b",
-          "text": "neste lugar"
+          "text": "seu sono"
         },
         {
           "id": "c",
-          "text": "seu sono"
+          "text": "neste lugar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Na verdade, o Senhor está neste lugar, e eu não o sabia",
       "feedbackCorrect": "Jacó reconhece que o Senhor está neste lugar, onde ele apenas dormia no caminho.",
       "feedbackWrong": {
         "a": "Jacó é quem reconhece, não o conteúdo do reconhecimento.",
-        "c": "Sono é de onde ele desperta, não o que reconhece sobre o lugar."
+        "b": "Sono é de onde ele desperta, não o que reconhece sobre o lugar."
       },
       "hint": "Procure a conclusão de Jacó ao acordar.",
       "learningObjective": "Sustentar o reconhecimento da presença de Deus.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jacó santificou o lugar com a pedra"
-        },
-        {
-          "id": "b",
-          "text": "Só o sonho importava, não o lugar"
-        },
-        {
-          "id": "c",
           "text": "Era sagrado pelo voto que Jacó faria"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus estava ali sem Jacó saber"
+        },
+        {
+          "id": "c",
+          "text": "Só o sonho importava, não o lugar"
+        },
+        {
+          "id": "d",
+          "text": "Jacó santificou o lugar com a pedra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor está neste lugar, e eu não o sabia",
       "feedbackCorrect": "A surpresa de Jacó é descobrir que Deus já estava naquele lugar comum.",
       "feedbackWrong": {
-        "a": "A pedra é memorial do encontro, não a causa da presença.",
-        "b": "O lugar ganha nome justamente pelo encontro com Deus ali.",
-        "c": "O voto vem depois do reconhecimento de que Deus estava ali."
+        "a": "O voto vem depois do reconhecimento de que Deus estava ali.",
+        "c": "O lugar ganha nome justamente pelo encontro com Deus ali.",
+        "d": "A pedra é memorial do encontro, não a causa da presença."
       },
       "hint": "Veja a ordem entre presença e reação de Jacó.",
       "learningObjective": "Escolher a interpretação sustentada sobre Betel.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dízimo"
+          "text": "dobro"
         },
         {
           "id": "b",
-          "text": "restante"
+          "text": "dízimo"
         },
         {
           "id": "c",
-          "text": "dobro"
+          "text": "restante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de tudo o que me concederes, certamente te darei o dízimo",
       "feedbackCorrect": "No voto, Jacó promete dar a Deus o dízimo de tudo que ele lhe conceder.",
       "feedbackWrong": {
-        "b": "Ele promete uma parte definida, não todo o restante que tiver.",
-        "c": "Dobro não é a proporção que Jacó cita no voto."
+        "a": "Dobro não é a proporção que Jacó cita no voto.",
+        "c": "Ele promete uma parte definida, não todo o restante que tiver."
       },
       "hint": "Veja a proporção do voto de Jacó.",
       "learningObjective": "Lembrar o compromisso do voto em Betel.",
@@ -930,24 +930,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Anjos que abandonam a terra"
-        },
-        {
-          "id": "b",
           "text": "Escada literal permanente em Betel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Anjos subindo e descendo em Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Anjos que abandonam a terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os anjos de Deus subiam e desciam por ela",
       "feedbackCorrect": "Jesus retoma a imagem e fala dos anjos subindo e descendo sobre o Filho do Homem.",
       "feedbackWrong": {
-        "a": "Os anjos ligam céu e terra, em vez de abandonar um deles.",
-        "b": "Jesus usa a imagem do sonho, não uma escada física permanente."
+        "a": "Jesus usa a imagem do sonho, não uma escada física permanente.",
+        "c": "Os anjos ligam céu e terra, em vez de abandonar um deles."
       },
       "hint": "Veja como Jesus retoma a imagem do sonho.",
       "learningObjective": "Ligar a escada de Betel às palavras de Jesus.",

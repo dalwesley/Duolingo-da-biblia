@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vocês"
+        "text": "esta casa"
       },
       {
         "id": "b",
-        "text": "casas apaineladas"
+        "text": "vocês"
       },
       {
         "id": "c",
-        "text": "esta casa"
+        "text": "casas apaineladas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "habitar em casas apaineladas",
     "feedbackCorrect": "As casas do povo já estavam bem acabadas por dentro.",
     "feedbackWrong": {
-      "a": "Isso indica quem habitava, não como eram as casas.",
-      "c": "Isso aponta a casa do Senhor, não a casa do povo."
+      "a": "Isso aponta a casa do Senhor, não a casa do povo.",
+      "b": "Isso indica quem habitava, não como eram as casas."
     },
     "hint": "Procure o acabamento das casas do povo.",
     "learningObjective": "Identificar como o texto descreve as casas do povo.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Faltava madeira para começar"
+        "text": "A casa já estava terminada"
       },
       {
         "id": "b",
-        "text": "O rei tinha proibido a obra"
+        "text": "Faltava madeira para começar"
       },
       {
         "id": "c",
@@ -101,7 +101,7 @@
       },
       {
         "id": "d",
-        "text": "A casa já estava terminada"
+        "text": "O rei tinha proibido a obra"
       }
     ],
     "correctOptionId": "c",
@@ -109,9 +109,9 @@
     "evidenceSpan": "Não veio ainda o tempo, o tempo em que a Casa do Senhor deve ser edificada",
     "feedbackCorrect": "O povo adiava a obra dizendo que o tempo ainda não tinha chegado.",
     "feedbackWrong": {
-      "a": "A madeira só é citada no chamado de Ageu 1:8.",
-      "b": "O texto não fala de proibição do rei nesta fala.",
-      "d": "A casa estava em ruínas, como mostra Ageu 1:4."
+      "a": "A casa estava em ruínas, como mostra Ageu 1:4.",
+      "b": "A madeira só é citada no chamado de Ageu 1:8.",
+      "d": "O texto não fala de proibição do rei nesta fala."
     },
     "hint": "Leia a fala atribuída ao povo.",
     "learningObjective": "Observar a desculpa usada para adiar a obra.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "obras"
+        "text": "festa"
       },
       {
         "id": "b",
-        "text": "ruínas"
+        "text": "obras"
       },
       {
         "id": "c",
-        "text": "festa"
+        "text": "ruínas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "enquanto esta casa permanece em ruínas",
     "feedbackCorrect": "A casa do Senhor permanecia abandonada, sem reconstrução.",
     "feedbackWrong": {
-      "a": "A obra ainda não tinha começado; a casa seguia caída.",
-      "c": "Não há celebração citada; há abandono da casa."
+      "a": "Não há celebração citada; há abandono da casa.",
+      "b": "A obra ainda não tinha começado; a casa seguia caída."
     },
     "hint": "Veja o fim do versículo, sobre a casa do Senhor.",
     "learningObjective": "Lembrar o estado da casa do Senhor em Ageu 1:4.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ageu 1:4 comunica que se liga a este contexto?",
-    "prompt": "O que Ageu 1:4 comunica que se liga a este contexto?",
-    "cue": "O que Ageu 1:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
+    "prompt": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
+    "cue": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
     "verseRef": "Ageu 1:3–4",
     "passageText": "Veio, portanto, a palavra do Senhor por meio do profeta Ageu dizendo É tempo de vocês habitar em casas apaineladas, enquanto esta casa permanece em ruínas?",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "É tempo de vocês habitar em casas apaineladas, enquanto esta casa permanece em ruínas?"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo cuidava das próprias casas e adiava a casa do Senhor."
+      "ref": "Gênesis 28:17",
+      "text": "E, temendo, disse: Quão temível é este lugar! Este não é outro senão a Casa de Deus; este é o portal dos céus."
     },
     "options": [
       {
         "id": "a",
-        "text": "O templo já reconstruído"
+        "text": "Habitar: o povo queria morar em casas bonitas"
       },
       {
         "id": "b",
-        "text": "A casa de Deus primeiro"
+        "text": "Casa: a mesma palavra, a casa de Deus"
       },
       {
         "id": "c",
-        "text": "Prioridade dada à própria casa"
+        "text": "Ruínas: a casa de Deus estava destruída"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "habitar em casas apaineladas, enquanto esta casa permanece em ruínas",
-    "feedbackCorrect": "O povo já tinha cuidado de si, mas deixava a casa do Senhor para depois.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "enquanto esta casa permanece em ruínas",
+    "feedbackCorrect": "Casa aparece nos dois textos: a casa do Senhor em ruínas e a Casa de Deus.",
     "feedbackWrong": {
-      "a": "A casa do Senhor ainda estava em ruínas.",
-      "b": "Era o contrário: a própria casa vinha primeiro."
+      "a": "Habitar está só em Ageu 1:4. Procure a palavra que está nos dois textos.",
+      "c": "Ruínas está só em Ageu 1:4. Procure a palavra que está nos dois textos."
     },
-    "hint": "Compare quem já tinha casa pronta.",
-    "learningObjective": "Ligar Ageu 1:4 à prioridade dada à própria casa.",
+    "hint": "Veja de qual casa cada texto fala.",
+    "learningObjective": "Ligar a casa do Senhor em ruínas à Casa de Deus.",
     "evidence": [
-      "Ageu 1:4"
-    ]
+      "Ageu 1:4",
+      "Gênesis 28:17"
+    ],
+    "link": {
+      "a": [
+        "esta casa",
+        "ruínas",
+        "habitar"
+      ],
+      "b": [
+        "Casa de Deus",
+        "temível",
+        "portal dos céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ageu 1:4 fala da casa do Senhor em ruínas; Gênesis 28:17 chama o lugar de Casa de Deus."
+    }
   },
   {
     "id": "ageu-cam-ageu-ageu-01-casas-forradas-templ-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "para casa"
+        "text": "por causa"
       },
       {
         "id": "b",
-        "text": "por causa"
+        "text": "para casa"
       },
       {
         "id": "c",
         "text": "cada um"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
     "feedbackCorrect": "A expressão introduz o motivo explicado por Deus.",
     "feedbackWrong": {
-      "a": "Isso indica destino, não o motivo apresentado.",
+      "b": "Isso indica destino, não o motivo apresentado.",
       "c": "Isso indica quem corria para a própria casa."
     },
     "hint": "Procure a expressão que explica o porquê.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A casa do Senhor seguia deixada de lado"
-      },
-      {
-        "id": "b",
-        "text": "As sementes eram poucas naquele ano"
-      },
-      {
-        "id": "c",
         "text": "Faltavam trabalhadores para a colheita"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O povo plantava em terra de outro povo"
+      },
+      {
+        "id": "c",
+        "text": "A casa do Senhor seguia deixada de lado"
+      },
+      {
+        "id": "d",
+        "text": "As sementes eram poucas naquele ano"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
     "feedbackCorrect": "Cada um cuidava da própria casa enquanto a do Senhor seguia abandonada.",
     "feedbackWrong": {
-      "b": "O povo semeava muito, como diz Ageu 1:6.",
-      "c": "O texto não atribui o problema à falta de gente.",
-      "d": "Não há menção a plantar em terra alheia."
+      "a": "O texto não atribui o problema à falta de gente.",
+      "b": "Não há menção a plantar em terra alheia.",
+      "d": "O povo semeava muito, como diz Ageu 1:6."
     },
     "hint": "Ligue o rendimento ao estado da casa do Senhor.",
     "learningObjective": "Relacionar o pouco rendimento à casa deixada de lado.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
-      },
-      {
-        "id": "b",
         "text": "pedras"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "madeira"
+      },
+      {
+        "id": "c",
+        "text": "ouro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tragam madeira e construam a casa",
     "feedbackCorrect": "A ordem é prática: subir, trazer o material e construir.",
     "feedbackWrong": {
-      "a": "O ouro só aparece em Ageu 2:8, como posse de Deus.",
-      "b": "O material nomeado neste versículo é outro."
+      "a": "O material nomeado neste versículo é outro.",
+      "c": "O ouro só aparece em Ageu 2:8, como posse de Deus."
     },
     "hint": "Leia a ordem dada depois de subir ao monte.",
     "learningObjective": "Compreender a ação concreta pedida ao povo.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Parar todo trabalho humano"
-      },
-      {
-        "id": "b",
         "text": "A casa antes de Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus antes das próprias coisas"
+      },
+      {
+        "id": "c",
+        "text": "Parar todo trabalho humano"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "construam a casa; dela me agradarei e serei glorificado",
     "feedbackCorrect": "Nos dois textos, o que é de Deus vem antes das demais buscas.",
     "feedbackWrong": {
-      "a": "Os dois textos chamam a agir, com a ordem certa.",
-      "b": "Ageu confronta justamente pôr a casa própria antes."
+      "a": "Ageu confronta justamente pôr a casa própria antes.",
+      "c": "Os dois textos chamam a agir, com a ordem certa."
     },
     "hint": "Compare a ordem das buscas nos dois textos.",
     "learningObjective": "Relacionar Ageu 1:8 ao chamado de buscar Deus primeiro.",
     "evidence": [
       "Ageu 1:8",
       "Mateus 6:33"
-    ]
+    ],
+    "link": {
+      "a": [
+        "construam a casa",
+        "tragam madeira",
+        "dela me agradarei"
+      ],
+      "b": [
+        "reino de Deus",
+        "justiça",
+        "serão acrescentadas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Construir a casa de Deus é buscar primeiro o reino de Deus: a mesma prioridade."
+    }
   },
   {
     "id": "ageu-pro-ageu-ageu-01-casas-forradas-templ-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "não se saciam"
+        "text": "saquitel furado"
       },
       {
         "id": "b",
-        "text": "saquitel furado"
+        "text": "não se saciam"
       },
       {
         "id": "c",
         "text": "ninguém se aquece"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "recebe-o em um saquitel furado",
     "feedbackCorrect": "O salário cai em saco furado: entra, mas não fica nem sustenta.",
     "feedbackWrong": {
-      "a": "Isso fala da bebida que não sacia, não do salário.",
+      "b": "Isso fala da bebida que não sacia, não do salário.",
       "c": "Isso fala da roupa que não aquece, não do salário."
     },
     "hint": "Procure o fim do versículo, sobre quem recebe pagamento.",
@@ -604,11 +639,11 @@
       },
       {
         "id": "c",
-        "text": "Deus abandonou o povo para sempre"
+        "text": "Edificar garante riqueza ao povo"
       },
       {
         "id": "d",
-        "text": "Edificar garante riqueza ao povo"
+        "text": "Deus abandonou o povo para sempre"
       }
     ],
     "correctOptionId": "b",
@@ -617,8 +652,8 @@
     "feedbackCorrect": "Deus confronta a ordem das escolhas e chama o povo a reconsiderar o caminho.",
     "feedbackWrong": {
       "a": "O chamado é de volta a Deus, não compra do seu favor.",
-      "c": "Deus fala e chama; não anuncia abandono definitivo.",
-      "d": "O texto não promete riqueza em troca da reconstrução."
+      "c": "O texto não promete riqueza em troca da reconstrução.",
+      "d": "Deus fala e chama; não anuncia abandono definitivo."
     },
     "hint": "Veja o chamado de Ageu 1:5 sobre os caminhos.",
     "learningObjective": "Escolher a leitura sustentada pelo confronto de Ageu 1.",
@@ -687,11 +722,11 @@
     "options": [
       {
         "id": "a",
-        "text": "muito"
+        "text": "dobro"
       },
       {
         "id": "b",
-        "text": "dobro"
+        "text": "muito"
       },
       {
         "id": "c",
@@ -703,8 +738,8 @@
     "evidenceSpan": "Semeiam muito, mas colhem pouco",
     "feedbackCorrect": "Muito esforço e colheita pequena resumem o retrato do povo.",
     "feedbackWrong": {
-      "a": "Muito é o que semeiam, não o que colhem.",
-      "b": "O texto mostra escassez, não colheita dobrada."
+      "a": "O texto mostra escassez, não colheita dobrada.",
+      "b": "Muito é o que semeiam, não o que colhem."
     },
     "hint": "Compare o semear com o colher na primeira frase.",
     "learningObjective": "Lembrar o contraste central de Ageu 1:6.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "A casa humana basta"
-      },
-      {
-        "id": "b",
         "text": "Construir dispensa confiar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sem Deus a obra é vã"
+      },
+      {
+        "id": "c",
+        "text": "A casa humana basta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "construam a casa; dela me agradarei e serei glorificado",
     "feedbackCorrect": "Construir a casa só tem sentido porque é o Senhor quem está nela.",
     "feedbackWrong": {
-      "a": "Os dois textos apontam para Deus, não para a obra sozinha.",
-      "b": "O salmo mostra que edificar sem o Senhor é inútil."
+      "a": "O salmo mostra que edificar sem o Senhor é inútil.",
+      "c": "Os dois textos apontam para Deus, não para a obra sozinha."
     },
     "hint": "Veja quem o salmo põe no centro da construção.",
     "learningObjective": "Ligar a reconstrução à dependência do Senhor.",
     "evidence": [
       "Ageu 1:8",
       "Salmos 127:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "construam a casa",
+        "tragam madeira",
+        "dela me agradarei"
+      ],
+      "b": [
+        "Senhor não edificar",
+        "guardar a cidade",
+        "sentinela"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ageu manda construir; o Salmo diz que, sem o Senhor edificar, a obra é vã.",
+      "ask": true
+    }
   },
   {
     "id": "ageu-sem-ageu-ageu-02-eu-estou-convosco-01",
@@ -851,29 +904,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperar a casa ficar pronta"
-      },
-      {
-        "id": "b",
-        "text": "Esforçar-se e trabalhar"
-      },
-      {
-        "id": "c",
         "text": "Comparar as duas casas"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Parar por medo do futuro"
+      },
+      {
+        "id": "c",
+        "text": "Esforçar-se e trabalhar"
+      },
+      {
+        "id": "d",
+        "text": "Esperar a casa ficar pronta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e trabalhai; porque eu sou convosco",
     "feedbackCorrect": "O chamado é claro: esforçar-se e pôr as mãos no trabalho.",
     "feedbackWrong": {
-      "a": "Deus manda trabalhar, não esperar sem agir.",
-      "c": "A comparação aparece em 2:3 como desânimo, não como ordem.",
-      "d": "Em Ageu 2:5 a ordem é não ter medo."
+      "a": "A comparação aparece em 2:3 como desânimo, não como ordem.",
+      "b": "Em Ageu 2:5 a ordem é não ter medo.",
+      "d": "Deus manda trabalhar, não esperar sem agir."
     },
     "hint": "Procure o verbo de ação no fim da fala.",
     "learningObjective": "Observar o chamado ao trabalho em Ageu 2:4.",
@@ -941,23 +994,23 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "pressa"
       },
       {
         "id": "b",
-        "text": "pressa"
+        "text": "medo"
       },
       {
         "id": "c",
         "text": "dúvida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o meu Espírito permanece no meio de vocês; não tenham medo",
     "feedbackCorrect": "Com o Espírito no meio do povo, não há lugar para temer.",
     "feedbackWrong": {
-      "b": "O texto não fala de pressa neste versículo.",
+      "a": "O texto não fala de pressa neste versículo.",
       "c": "A palavra usada por Deus aqui é outra, ligada a temer."
     },
     "hint": "Leia a última ordem do versículo.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Ageu 2:4 comunica que se liga a este contexto?",
-    "prompt": "O que Ageu 2:4 comunica que se liga a este contexto?",
-    "cue": "O que Ageu 2:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Ageu 2:4 a Josué 1:9?",
+    "prompt": "Que palavra liga Ageu 2:4 a Josué 1:9?",
+    "cue": "Que palavra liga Ageu 2:4 a Josué 1:9?",
     "verseRef": "Ageu 2:4–5",
     "passageText": "Esforça-te, Zorobabel, diz o SENHOR; e sê forte, Josué, filho de Jozadaque, o sumo sacerdote; e esforçai-vos, todo o povo da terra, diz o SENHOR, e trabalhai; porque eu sou convosco, diz o SENHOR dos Exércitos. Segundo a palavra da aliança que fiz com vocês, quando saíram do Egito, o meu Espírito permanece no meio de vocês; não tenham medo.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Esforça-te, Zorobabel, diz o SENHOR; e sê forte, Josué, filho de Jozadaque, o sumo sacerdote; e esforçai-vos, todo o povo da terra, diz o SENHOR, e trabalhai; porque eu sou convosco, diz o SENHOR dos Exércitos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo desanimado é chamado a trabalhar porque Deus está com ele."
+      "ref": "Josué 1:9",
+      "text": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes; porque o Senhor, teu Deus, está contigo por onde quer que andares."
     },
     "options": [
       {
         "id": "a",
-        "text": "A obra já terminou"
+        "text": "Zorobabel: o líder do povo foi chamado"
       },
       {
         "id": "b",
-        "text": "Deus está com quem trabalha"
+        "text": "Trabalhai: o povo é chamado à obra"
       },
       {
         "id": "c",
-        "text": "O povo trabalha sozinho"
+        "text": "Forte: Deus manda ser forte, como a Josué"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "porque eu sou convosco, diz o SENHOR dos Exércitos",
-    "feedbackCorrect": "O motivo do esforço é a presença prometida de Deus.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "e sê forte, Josué",
+    "feedbackCorrect": "Sê forte aparece nos dois textos: Deus dá a mesma ordem a Josué.",
     "feedbackWrong": {
-      "a": "A obra ainda estava em andamento e pedia esforço.",
-      "c": "Deus promete estar junto, não deixar o povo só."
+      "a": "Zorobabel está só em Ageu 2:4. Procure a palavra que está nos dois textos.",
+      "b": "Trabalhai está só em Ageu 2:4. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja o motivo dado para trabalhar.",
-    "learningObjective": "Ligar Ageu 2:4 à presença de Deus com o povo.",
+    "hint": "Procure uma ordem que se repete.",
+    "learningObjective": "Ligar a ordem de Deus a Zorobabel e Josué à ordem dada a Josué.",
     "evidence": [
-      "Ageu 2:4"
-    ]
+      "Ageu 2:4",
+      "Josué 1:9"
+    ],
+    "link": {
+      "a": [
+        "sê forte",
+        "trabalhai",
+        "eu sou convosco"
+      ],
+      "b": [
+        "Sê forte",
+        "não temas",
+        "andares"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ageu 2:4 e Josué 1:9 trazem a mesma ordem: ser forte diante da obra."
+    }
   },
   {
     "id": "ageu-cam-ageu-ageu-02-eu-estou-convosco-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "convosco"
-      },
-      {
-        "id": "b",
         "text": "trabalhai"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "porque"
+      },
+      {
+        "id": "c",
+        "text": "convosco"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e trabalhai; porque eu sou convosco",
     "feedbackCorrect": "A palavrinha introduz o motivo: Deus está com o povo.",
     "feedbackWrong": {
-      "a": "Isso diz com quem Deus está, não introduz o motivo.",
-      "b": "Isso é a ordem dada, não a palavra que traz o motivo."
+      "a": "Isso é a ordem dada, não a palavra que traz o motivo.",
+      "c": "Isso diz com quem Deus está, não introduz o motivo."
     },
     "hint": "Procure a palavra que explica a ordem.",
     "learningObjective": "Reconhecer o marcador de motivo em Ageu 2:4.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Diz que a nova casa já superou a primeira"
-      },
-      {
-        "id": "b",
-        "text": "Afirma que o Senhor está com eles"
-      },
-      {
-        "id": "c",
         "text": "Garante que a obra não exigirá esforço"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Diz que a nova casa já superou a primeira"
+      },
+      {
+        "id": "c",
         "text": "Promete riqueza rápida a cada família"
+      },
+      {
+        "id": "d",
+        "text": "Afirma que o Senhor está com eles"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "porque eu sou convosco, diz o SENHOR dos Exércitos",
     "feedbackCorrect": "O ânimo não vem do tamanho da obra, mas da presença de Deus.",
     "feedbackWrong": {
-      "a": "A glória maior é promessa futura, em Ageu 2:9.",
-      "c": "O texto manda esforçar-se; o esforço continua necessário.",
-      "d": "A prata e o ouro são de Deus (2:8); não há promessa de riqueza rápida."
+      "a": "O texto manda esforçar-se; o esforço continua necessário.",
+      "b": "A glória maior é promessa futura, em Ageu 2:9.",
+      "c": "A prata e o ouro são de Deus (2:8); não há promessa de riqueza rápida."
     },
     "hint": "Veja o motivo ligado ao chamado para trabalhar.",
     "learningObjective": "Relacionar o trabalho à presença prometida de Deus.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "pedras"
+        "text": "ouro"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "pedras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "encherei esta casa de glória, diz o Senhor dos Exércitos",
     "feedbackCorrect": "A casa será cheia da presença gloriosa do próprio Deus.",
     "feedbackWrong": {
-      "a": "O ouro é citado em 2:8 como posse de Deus.",
-      "b": "O texto não fala de encher a casa de material."
+      "b": "O ouro é citado em 2:8 como posse de Deus.",
+      "c": "O texto não fala de encher a casa de material."
     },
     "hint": "Leia o fim do versículo sobre esta casa.",
     "learningObjective": "Compreender a promessa sobre o futuro da casa.",
@@ -1246,11 +1317,11 @@
       },
       {
         "id": "b",
-        "text": "O povo abala as nações"
+        "text": "Nada mais será abalado"
       },
       {
         "id": "c",
-        "text": "Nada mais será abalado"
+        "text": "O povo abala as nações"
       }
     ],
     "correctOptionId": "a",
@@ -1258,15 +1329,32 @@
     "evidenceSpan": "farei abalar os céus e a terra, o mar e a terra seca",
     "feedbackCorrect": "Hebreus cita a mesma promessa de Deus abalar céus e terra.",
     "feedbackWrong": {
-      "b": "Quem faz abalar é Deus, nos dois textos.",
-      "c": "Hebreus repete a promessa de um novo abalo."
+      "b": "Hebreus repete a promessa de um novo abalo.",
+      "c": "Quem faz abalar é Deus, nos dois textos."
     },
     "hint": "Compare quem age e o que é movido.",
     "learningObjective": "Relacionar a promessa de Ageu 2:6 à sua citação em Hebreus.",
     "evidence": [
       "Ageu 2:6",
       "Hebreus 12:26"
-    ]
+    ],
+    "link": {
+      "a": [
+        "farei abalar",
+        "o mar",
+        "em breve"
+      ],
+      "b": [
+        "estremecer",
+        "a voz",
+        "terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ageu diz que Deus vai abalar; Hebreus diz que ele fará estremecer."
+    }
   },
   {
     "id": "ageu-pro-ageu-ageu-02-eu-estou-convosco-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "paz"
       },
       {
         "id": "b",
-        "text": "prata"
+        "text": "ouro"
       },
       {
         "id": "c",
-        "text": "paz"
+        "text": "prata"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e neste lugar darei paz, diz o Senhor dos Exércitos",
     "feedbackCorrect": "Prata e ouro já são de Deus; o que ele promete dar ali é algo maior.",
     "feedbackWrong": {
-      "a": "O ouro também é posse de Deus em 2:8.",
-      "b": "A prata é citada como posse de Deus, não como dom prometido."
+      "b": "O ouro também é posse de Deus em 2:8.",
+      "c": "A prata é citada como posse de Deus, não como dom prometido."
     },
     "hint": "Leia o fim de Ageu 2:9.",
     "learningObjective": "Sustentar com o texto a promessa feita para este lugar.",
@@ -1358,7 +1446,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus encherá a casa de glória e dará paz"
+        "text": "O texto detalha datas do cumprimento final"
       },
       {
         "id": "b",
@@ -1370,17 +1458,17 @@
       },
       {
         "id": "d",
-        "text": "O texto detalha datas do cumprimento final"
+        "text": "Deus encherá a casa de glória e dará paz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "A glória desta última casa será maior do que a da primeira",
     "feedbackCorrect": "O texto afirma a ação de Deus: encher de glória e dar paz.",
     "feedbackWrong": {
+      "a": "Nenhuma data é dada; a promessa é de Deus agir.",
       "b": "Deus promete estar com o povo justamente nessa casa.",
-      "c": "Prata e ouro já são de Deus; a glória vem dele.",
-      "d": "Nenhuma data é dada; a promessa é de Deus agir."
+      "c": "Prata e ouro já são de Deus; a glória vem dele."
     },
     "hint": "Fique no que o próprio texto afirma.",
     "learningObjective": "Escolher a interpretação que Ageu 2:7-9 sustenta.",
@@ -1448,24 +1536,24 @@
     "options": [
       {
         "id": "a",
-        "text": "abalar"
+        "text": "medir"
       },
       {
         "id": "b",
-        "text": "guardar"
+        "text": "abalar"
       },
       {
         "id": "c",
-        "text": "medir"
+        "text": "guardar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "farei abalar os céus e a terra, o mar e a terra seca",
     "feedbackCorrect": "Deus anuncia um abalo que alcançará céus, terra e mar.",
     "feedbackWrong": {
-      "b": "O verbo usado aponta movimento forte, não guardar.",
-      "c": "Não há medida citada; há abalo prometido."
+      "a": "Não há medida citada; há abalo prometido.",
+      "c": "O verbo usado aponta movimento forte, não guardar."
     },
     "hint": "Pense num terremoto.",
     "learningObjective": "Lembrar o verbo central da promessa de Ageu 2:6.",
@@ -1496,31 +1584,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus dá a sua paz"
+        "text": "Paz feita só por reis"
       },
       {
         "id": "b",
-        "text": "Paz sem a presença divina"
+        "text": "Deus dá a sua paz"
       },
       {
         "id": "c",
-        "text": "Paz feita só por reis"
+        "text": "Paz sem a presença divina"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e neste lugar darei paz, diz o Senhor dos Exércitos",
     "feedbackCorrect": "Em Ageu Deus promete paz; em Jesus, essa paz é dada aos seus.",
     "feedbackWrong": {
-      "b": "Nos dois textos a paz vem de Deus, presente com os seus.",
-      "c": "Quem dá a paz é Deus, não governantes humanos."
+      "a": "Quem dá a paz é Deus, não governantes humanos.",
+      "c": "Nos dois textos a paz vem de Deus, presente com os seus."
     },
     "hint": "Veja quem dá o dom nos dois textos.",
     "learningObjective": "Ligar a paz prometida em Ageu à paz dada por Jesus.",
     "evidence": [
       "Ageu 2:9",
       "João 14:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "darei",
+        "glória",
+        "maior"
+      ],
+      "b": [
+        "lhes dou",
+        "turbe",
+        "mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ageu promete a paz de Deus neste lugar; João mostra a paz que Jesus dá.",
+      "ask": true
+    }
   },
   {
     "id": "ageu-sem-ageu-ageu-03-desafio-ageu-01",
@@ -1572,24 +1678,24 @@
     "options": [
       {
         "id": "a",
-        "text": "casas apaineladas"
+        "text": "vocês"
       },
       {
         "id": "b",
-        "text": "esta casa"
+        "text": "casas apaineladas"
       },
       {
         "id": "c",
-        "text": "vocês"
+        "text": "esta casa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "habitar em casas apaineladas",
     "feedbackCorrect": "As casas do povo já estavam bem acabadas por dentro.",
     "feedbackWrong": {
-      "b": "Isso aponta a casa do Senhor, não a do povo.",
-      "c": "Isso indica quem habitava, não como eram as casas."
+      "a": "Isso indica quem habitava, não como eram as casas.",
+      "c": "Isso aponta a casa do Senhor, não a do povo."
     },
     "hint": "Procure o acabamento das casas do povo.",
     "learningObjective": "Relembrar como o texto descreve as casas do povo.",
@@ -1612,29 +1718,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Abençoar o povo"
+        "text": "Trocar o governador de Judá"
       },
       {
         "id": "b",
-        "text": "Parar toda colheita futura"
+        "text": "Abençoar o povo"
       },
       {
         "id": "c",
-        "text": "Fechar o celeiro do povo"
+        "text": "Parar toda colheita futura"
       },
       {
         "id": "d",
-        "text": "Trocar o governador de Judá"
+        "text": "Fechar o celeiro do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas, desde este dia, Eu vos abençoarei",
     "feedbackCorrect": "Mesmo sem fruto visível ainda, Deus promete abençoar desde aquele dia.",
     "feedbackWrong": {
-      "b": "A promessa é de bênção futura, não de parar colheitas.",
-      "c": "O celeiro vazio é o ponto de partida, não a promessa.",
-      "d": "Zorobabel continua governador; 2:23 fala de escolha."
+      "a": "Zorobabel continua governador; 2:23 fala de escolha.",
+      "c": "A promessa é de bênção futura, não de parar colheitas.",
+      "d": "O celeiro vazio é o ponto de partida, não a promessa."
     },
     "hint": "Leia a última parte do versículo.",
     "learningObjective": "Relembrar a promessa de bênção em Ageu 2:19.",
@@ -1702,7 +1808,7 @@
     "options": [
       {
         "id": "a",
-        "text": "muito"
+        "text": "dobro"
       },
       {
         "id": "b",
@@ -1710,7 +1816,7 @@
       },
       {
         "id": "c",
-        "text": "dobro"
+        "text": "muito"
       }
     ],
     "correctOptionId": "b",
@@ -1718,8 +1824,8 @@
     "evidenceSpan": "Semeiam muito, mas colhem pouco",
     "feedbackCorrect": "Muito esforço e colheita pequena resumem o retrato inicial.",
     "feedbackWrong": {
-      "a": "Muito é o que semeiam, não o que colhem.",
-      "c": "O texto mostra escassez, não colheita dobrada."
+      "a": "O texto mostra escassez, não colheita dobrada.",
+      "c": "Muito é o que semeiam, não o que colhem."
     },
     "hint": "Compare semear e colher na primeira frase.",
     "learningObjective": "Lembrar o contraste central de Ageu 1:6.",
@@ -1750,29 +1856,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Servo rejeitado por Deus"
+        "text": "Servo escolhido por Deus"
       },
       {
         "id": "b",
-        "text": "Servo escolhido por Deus"
+        "text": "Servo rejeitado por Deus"
       },
       {
         "id": "c",
         "text": "Rei escolhido pelo povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "te farei como um anel de selar, porque te escolhi",
     "feedbackCorrect": "Deus mesmo escolhe Zorobabel e o guarda como seu anel.",
     "feedbackWrong": {
-      "a": "A imagem aqui é de escolha, não de rejeição.",
+      "b": "A imagem aqui é de escolha, não de rejeição.",
       "c": "Quem escolhe é Deus, como o texto afirma."
     },
     "hint": "Veja o motivo dado no fim do versículo.",
     "learningObjective": "Ligar Ageu 2:23 à escolha de Zorobabel por Deus.",
     "evidence": [
       "Ageu 2:23"
+    ],
+    "pairs": [
+      {
+        "left": "Zorobabel",
+        "right": "Escolhido como anel de selar",
+        "ref": "Ageu 2:23"
+      },
+      {
+        "left": "Josué",
+        "right": "Sumo sacerdote, filho de Jozadaque",
+        "ref": "Ageu 2:4"
+      },
+      {
+        "left": "Povo",
+        "right": "Morava em casas apaineladas",
+        "ref": "Ageu 1:4"
+      }
     ]
   },
   {
@@ -1790,24 +1913,24 @@
     "options": [
       {
         "id": "a",
-        "text": "filho de Salatiel"
-      },
-      {
-        "id": "b",
         "text": "servo meu"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "anel de selar"
+      },
+      {
+        "id": "c",
+        "text": "filho de Salatiel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "te farei como um anel de selar, porque te escolhi",
     "feedbackCorrect": "Deus fará de Zorobabel como seu anel pessoal de autoridade.",
     "feedbackWrong": {
-      "a": "Isso diz a família dele, não a imagem usada.",
-      "b": "Isso diz a função de Zorobabel, não a imagem usada."
+      "a": "Isso diz a função de Zorobabel, não a imagem usada.",
+      "c": "Isso diz a família dele, não a imagem usada."
     },
     "hint": "Procure a comparação com um objeto pessoal.",
     "learningObjective": "Identificar a imagem final de Ageu 2:23.",
@@ -1909,24 +2032,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para casa"
-      },
-      {
-        "id": "b",
         "text": "por causa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "cada um"
+      },
+      {
+        "id": "c",
+        "text": "para casa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
     "feedbackCorrect": "A expressão introduz o motivo explicado por Deus.",
     "feedbackWrong": {
-      "a": "Isso indica destino, não o motivo apresentado.",
-      "c": "Isso indica quem corria para a própria casa."
+      "b": "Isso indica quem corria para a própria casa.",
+      "c": "Isso indica destino, não o motivo apresentado."
     },
     "hint": "Procure a expressão que explica o porquê.",
     "learningObjective": "Reconhecer o marcador de causa em Ageu 1:9.",
@@ -1949,7 +2072,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só os líderes ouvem, sem o povo"
+        "text": "O povo adia a obra por mais um ano"
       },
       {
         "id": "b",
@@ -1957,11 +2080,11 @@
       },
       {
         "id": "c",
-        "text": "O povo adia a obra por mais um ano"
+        "text": "O povo pede outro profeta no lugar"
       },
       {
         "id": "d",
-        "text": "O povo pede outro profeta no lugar"
+        "text": "Só os líderes ouvem, sem o povo"
       }
     ],
     "correctOptionId": "b",
@@ -1969,9 +2092,9 @@
     "evidenceSpan": "e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus",
     "feedbackCorrect": "Ouvir e temer viram ação: todos se põem a trabalhar na casa.",
     "feedbackWrong": {
-      "a": "O restante do povo também atende à voz do Senhor.",
-      "c": "O povo começa a obra, não adia de novo.",
-      "d": "Não há pedido de outro profeta; há obediência."
+      "a": "O povo começa a obra, não adia de novo.",
+      "c": "Não há pedido de outro profeta; há obediência.",
+      "d": "O restante do povo também atende à voz do Senhor."
     },
     "hint": "Siga do ouvir até o fazer nos versículos.",
     "learningObjective": "Relacionar a escuta do povo ao começo da obra.",
@@ -2039,7 +2162,7 @@
     "options": [
       {
         "id": "a",
-        "text": "madeira"
+        "text": "ouro"
       },
       {
         "id": "b",
@@ -2047,16 +2170,16 @@
       },
       {
         "id": "c",
-        "text": "ouro"
+        "text": "madeira"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tragam madeira e construam a casa",
     "feedbackCorrect": "A ordem é prática: subir, trazer o material e construir.",
     "feedbackWrong": {
-      "b": "O material nomeado neste versículo é outro.",
-      "c": "O ouro só aparece em Ageu 2:8, como posse de Deus."
+      "a": "O ouro só aparece em Ageu 2:8, como posse de Deus.",
+      "b": "O material nomeado neste versículo é outro."
     },
     "hint": "Leia a ordem depois de subir ao monte.",
     "learningObjective": "Compreender a ação concreta pedida ao povo.",
@@ -2087,30 +2210,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus sempre com os seus"
+        "text": "Presença só no templo pronto"
       },
       {
         "id": "b",
-        "text": "Deus longe de quem trabalha"
+        "text": "Deus sempre com os seus"
       },
       {
         "id": "c",
-        "text": "Presença só no templo pronto"
+        "text": "Deus longe de quem trabalha"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eu sou convosco, diz o SENHOR",
     "feedbackCorrect": "A promessa de presença atravessa Ageu e chega às palavras de Jesus.",
     "feedbackWrong": {
-      "b": "Os dois textos prometem companhia, não distância.",
-      "c": "Em Ageu, Deus está com o povo durante a obra."
+      "a": "Em Ageu, Deus está com o povo durante a obra.",
+      "c": "Os dois textos prometem companhia, não distância."
     },
     "hint": "Compare a promessa feita nos dois textos.",
     "learningObjective": "Relacionar a presença prometida em Ageu e em Jesus.",
     "evidence": [
       "Ageu 1:13",
       "Mateus 28:20"
+    ],
+    "pairs": [
+      {
+        "left": "Ageu",
+        "right": "Falou a mensagem do Senhor",
+        "ref": "Ageu 1:13"
+      },
+      {
+        "left": "Monte",
+        "right": "Tragam madeira para construir",
+        "ref": "Ageu 1:8"
+      },
+      {
+        "left": "Zorobabel",
+        "right": "Servo meu, a quem escolhi",
+        "ref": "Ageu 2:23"
+      }
     ]
   },
   {
@@ -2291,24 +2431,24 @@
       },
       {
         "id": "b",
-        "text": "O tamanho da casa mede o amor de Deus"
+        "text": "Deus reordena, acompanha e abençoa o povo"
       },
       {
         "id": "c",
-        "text": "Deus reordena, acompanha e abençoa o povo"
+        "text": "O tamanho da casa mede o amor de Deus"
       },
       {
         "id": "d",
         "text": "Deus só age depois da casa terminada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus",
     "feedbackCorrect": "Ageu mostra Deus confrontando, estando junto e prometendo bênção.",
     "feedbackWrong": {
       "a": "Não há troca por riqueza; há chamado, presença e promessa.",
-      "b": "A casa parecia nada, e Deus mesmo promete sua glória.",
+      "c": "A casa parecia nada, e Deus mesmo promete sua glória.",
       "d": "Deus promete estar com o povo durante a obra."
     },
     "hint": "Junte confronto, presença e promessa do livro.",
@@ -2378,24 +2518,24 @@
     "options": [
       {
         "id": "a",
-        "text": "abençoarei"
+        "text": "exigir"
       },
       {
         "id": "b",
-        "text": "esquecer"
+        "text": "abençoarei"
       },
       {
         "id": "c",
-        "text": "exigir"
+        "text": "esquecer"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas, desde este dia, Eu vos abençoarei",
     "feedbackCorrect": "Antes de haver fruto visível, Deus já promete sua bênção.",
     "feedbackWrong": {
-      "b": "O texto promete o contrário: cuidado a partir daquele dia.",
-      "c": "A palavra final é promessa de dom, não de exigência."
+      "a": "A palavra final é promessa de dom, não de exigência.",
+      "c": "O texto promete o contrário: cuidado a partir daquele dia."
     },
     "hint": "Leia o verbo final, na primeira pessoa.",
     "learningObjective": "Lembrar o verbo da promessa final ao povo.",
@@ -2450,6 +2590,28 @@
     "evidence": [
       "Ageu 2:23",
       "Jeremias 22:24"
+    ],
+    "pairs": [
+      {
+        "left": "Povo",
+        "right": "Corre para a sua própria casa",
+        "ref": "Ageu 1:9"
+      },
+      {
+        "left": "Zorobabel",
+        "right": "Escolhido como anel de selar",
+        "ref": "Ageu 2:23"
+      },
+      {
+        "left": "Josué",
+        "right": "Sumo sacerdote, filho de Jozadaque",
+        "ref": "Ageu 2:4"
+      },
+      {
+        "left": "Deus",
+        "right": "Darei paz neste lugar",
+        "ref": "Ageu 2:9"
+      }
     ]
   },
   {
@@ -2471,11 +2633,11 @@
       },
       {
         "id": "b",
-        "text": "mensageiro do SENHOR"
+        "text": "falou ao povo"
       },
       {
         "id": "c",
-        "text": "falou ao povo"
+        "text": "mensageiro do SENHOR"
       }
     ],
     "correctOptionId": "a",
@@ -2483,8 +2645,8 @@
     "evidenceSpan": "Eu sou convosco, diz o SENHOR",
     "feedbackCorrect": "A promessa é curta e direta: Deus está com o povo.",
     "feedbackWrong": {
-      "b": "Isso apresenta quem fala, não a promessa feita.",
-      "c": "Isso descreve o ato de falar, não o conteúdo prometido."
+      "b": "Isso descreve o ato de falar, não o conteúdo prometido.",
+      "c": "Isso apresenta quem fala, não a promessa feita."
     },
     "hint": "Procure a fala atribuída ao Senhor.",
     "learningObjective": "Sustentar com o texto a promessa de presença.",

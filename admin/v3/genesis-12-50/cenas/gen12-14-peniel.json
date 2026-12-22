@@ -217,7 +217,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amanhecer"
+          "text": "homem"
         },
         {
           "id": "b",
@@ -225,16 +225,16 @@
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "amanhecer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "travou uma luta com um homem até o amanhecer",
       "feedbackCorrect": "Jacó luta com um homem a noite inteira, até o amanhecer junto ao Jaboque.",
       "feedbackWrong": {
-        "b": "Sozinho descreve como ele ficou, não até quando luta.",
-        "c": "Homem é com quem ele luta, não a duração da luta."
+        "a": "Homem é com quem ele luta, não a duração da luta.",
+        "b": "Sozinho descreve como ele ficou, não até quando luta."
       },
       "hint": "Procure o limite de tempo da luta.",
       "learningObjective": "Identificar a duração da luta em Peniel.",
@@ -261,11 +261,11 @@
         },
         {
           "id": "b",
-          "text": "Maanaim"
+          "text": "Jaboque"
         },
         {
           "id": "c",
-          "text": "Jaboque"
+          "text": "Maanaim"
         },
         {
           "id": "d",
@@ -278,8 +278,8 @@
       "feedbackCorrect": "Jacó chama o lugar de Peniel por ter visto Deus face a face e sua vida foi poupada.",
       "feedbackWrong": {
         "a": "Betel é o lugar do sonho da escada, anos antes.",
-        "b": "Maanaim é o acampamento de Deus citado no começo da jornada.",
-        "c": "Jaboque é o ribeiro atravessado antes da luta."
+        "b": "Jaboque é o ribeiro atravessado antes da luta.",
+        "c": "Maanaim é o acampamento de Deus citado no começo da jornada."
       },
       "hint": "Leia o nome dado após a bênção.",
       "learningObjective": "Observar o nome do lugar da luta.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abençoes: Jacó pede a bênção de Deus"
+          "text": "Nação: Deus promete fazer um povo"
         },
         {
           "id": "b",
-          "text": "Rompeu: o dia começa a clarear"
+          "text": "Abençoes: Jacó pede a bênção de Deus"
         },
         {
           "id": "c",
-          "text": "Nação: Deus promete fazer um povo"
+          "text": "Rompeu: o dia começa a clarear"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a menos que me abençoes",
       "feedbackCorrect": "Abençoar aparece nos dois textos: Jacó pede a bênção que Deus já prometeu.",
       "feedbackWrong": {
-        "b": "Rompeu está só em Gênesis 32:26. Procure a palavra que está nos dois textos.",
-        "c": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois textos."
+        "a": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois textos.",
+        "c": "Rompeu está só em Gênesis 32:26. Procure a palavra que está nos dois textos."
       },
       "hint": "Procure o que Jacó pede e o que Deus prometeu a Abrão.",
       "learningObjective": "Ligar o pedido de Jacó à promessa de bênção feita a Abrão.",
@@ -488,7 +488,7 @@
       "options": [
         {
           "id": "a",
-          "text": "entretanto"
+          "text": "sozinho"
         },
         {
           "id": "b",
@@ -496,16 +496,16 @@
         },
         {
           "id": "c",
-          "text": "sozinho"
+          "text": "entretanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jacó, entretanto, permaneceu sozinho",
       "feedbackCorrect": "Essa palavra vira a cena para Jacó sozinho, depois que todos atravessaram o ribeiro.",
       "feedbackWrong": {
-        "b": "Luta é o que acontece a seguir, não o marcador da virada.",
-        "c": "Sozinho descreve o estado dele, não a virada da cena."
+        "a": "Sozinho descreve o estado dele, não a virada da cena.",
+        "b": "Luta é o que acontece a seguir, não o marcador da virada."
       },
       "hint": "Procure a palavra de transição no versículo.",
       "learningObjective": "Reconhecer a virada para a luta solitária.",
@@ -528,7 +528,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele deixa de orar por causa dos bandos"
+          "text": "Ele ora lembrando a promessa apesar do medo"
         },
         {
           "id": "b",
@@ -536,21 +536,21 @@
         },
         {
           "id": "c",
-          "text": "Ele ora lembrando a promessa apesar do medo"
+          "text": "Ele ora só depois de ver Esaú chegar"
         },
         {
           "id": "d",
-          "text": "Ele ora só depois de ver Esaú chegar"
+          "text": "Ele deixa de orar por causa dos bandos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Livra-me, peço-te, da mão de meu irmão Esaú",
       "feedbackCorrect": "Com medo, Jacó ora pedindo livramento e lembra a promessa que Deus lhe fez.",
       "feedbackWrong": {
-        "a": "A divisão em bandos acompanha a oração, não a substitui.",
         "b": "Ele se prepara para o encontro, não pede uma rota de fuga.",
-        "d": "Ele ora durante a noite, antes de Esaú aparecer no horizonte."
+        "c": "Ele ora durante a noite, antes de Esaú aparecer no horizonte.",
+        "d": "A divisão em bandos acompanha a oração, não a substitui."
       },
       "hint": "Veja o pedido e a promessa lembrados.",
       "learningObjective": "Compreender a oração de Jacó no medo.",
@@ -618,7 +618,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cure"
+          "text": "acompanhe"
         },
         {
           "id": "b",
@@ -626,7 +626,7 @@
         },
         {
           "id": "c",
-          "text": "acompanhe"
+          "text": "cure"
         }
       ],
       "correctOptionId": "b",
@@ -634,8 +634,8 @@
       "evidenceSpan": "Não te deixarei ir, a menos que me abençoes",
       "feedbackCorrect": "Jacó se agarra ao homem e condiciona soltá-lo a receber a bênção dele.",
       "feedbackWrong": {
-        "a": "A cura da coxa não é pedida; ele pede a bênção.",
-        "c": "Acompanhar não é a condição que Jacó coloca na luta."
+        "a": "Acompanhar não é a condição que Jacó coloca na luta.",
+        "c": "A cura da coxa não é pedida; ele pede a bênção."
       },
       "hint": "Veja a condição que Jacó impõe.",
       "learningObjective": "Compreender o que Jacó busca na luta.",
@@ -670,20 +670,20 @@
         },
         {
           "id": "b",
-          "text": "O mesmo adversário: Deus, o anjo"
+          "text": "Uma luta vencida sem choro"
         },
         {
           "id": "c",
-          "text": "Uma luta vencida sem choro"
+          "text": "O mesmo adversário: Deus, o anjo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lutaste com Deus e com os homens",
       "feedbackCorrect": "Gênesis diz que Jacó lutou com Deus; Oseias diz que foi com o anjo: o mesmo adversário.",
       "feedbackWrong": {
         "a": "Esaú não aparece nos dois textos. Procure quem Jacó enfrenta na noite.",
-        "c": "Choro aparece só em Oseias. Procure quem Jacó enfrenta na noite."
+        "b": "Choro aparece só em Oseias. Procure quem Jacó enfrenta na noite."
       },
       "hint": "Quem é o adversário de Jacó nos dois textos?",
       "learningObjective": "Reconhecer o adversário da luta de Jacó nos dois textos.",
@@ -759,24 +759,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
           "text": "poupada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "face a face"
+        },
+        {
+          "id": "c",
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vi a Deus face a face, e minha vida foi poupada",
       "feedbackCorrect": "Jacó se admira de ver Deus face a face e sua vida ter sido poupada.",
       "feedbackWrong": {
-        "a": "Deus é quem ele viu, não o destino da sua vida.",
-        "c": "Isso é como ele viu Deus, não o que aconteceu à sua vida."
+        "b": "Isso é como ele viu Deus, não o que aconteceu à sua vida.",
+        "c": "Deus é quem ele viu, não o destino da sua vida."
       },
       "hint": "Procure o destino da vida de Jacó.",
       "learningObjective": "Sustentar a admiração de Jacó em Peniel.",
@@ -799,29 +799,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele sai marcado e com nome novo"
+          "text": "Ele sai sem precisar de Esaú"
         },
         {
           "id": "b",
-          "text": "Ele sai ileso e exatamente igual"
-        },
-        {
-          "id": "c",
           "text": "Ele sai livre de qualquer fraqueza"
         },
         {
+          "id": "c",
+          "text": "Ele sai marcado e com nome novo"
+        },
+        {
           "id": "d",
-          "text": "Ele sai sem precisar de Esaú"
+          "text": "Ele sai ileso e exatamente igual"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não te chamarás mais Jacó, mas sim Israel",
       "feedbackCorrect": "Jacó sai mancando da coxa, abençoado e com o nome novo de Israel.",
       "feedbackWrong": {
-        "b": "A coxa deslocada mostra que ele não sai ileso da luta.",
-        "c": "Ele segue mancando e ainda se prostra diante de Esaú.",
-        "d": "Ele busca o favor do irmão com presentes e reverências."
+        "a": "Ele busca o favor do irmão com presentes e reverências.",
+        "b": "Ele segue mancando e ainda se prostra diante de Esaú.",
+        "d": "A coxa deslocada mostra que ele não sai ileso da luta."
       },
       "hint": "Veja o corpo, o nome e o passo dele.",
       "learningObjective": "Escolher a interpretação sustentada sobre Peniel.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "Peniel"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "Peniel"
+          "text": "Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não te chamarás mais Jacó, mas sim Israel",
       "feedbackCorrect": "O nome novo de Jacó após a luta é Israel, pai do povo que levará esse nome.",
       "feedbackWrong": {
-        "b": "Esaú é o irmão que ele vai reencontrar no dia seguinte.",
-        "c": "Peniel é o nome do lugar, não da pessoa de Jacó."
+        "a": "Peniel é o nome do lugar, não da pessoa de Jacó.",
+        "b": "Esaú é o irmão que ele vai reencontrar no dia seguinte."
       },
       "hint": "Veja o nome que substitui Jacó.",
       "learningObjective": "Lembrar o nome central de Peniel.",
@@ -938,7 +938,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus confirma o nome Israel"
+          "text": "Israel é nome de um lugar"
         },
         {
           "id": "b",
@@ -946,16 +946,16 @@
         },
         {
           "id": "c",
-          "text": "Israel é nome de um lugar"
+          "text": "Deus confirma o nome Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não te chamarás mais Jacó, mas sim Israel",
       "feedbackCorrect": "Em Betel, Deus confirma a Jacó o nome Israel recebido na luta de Peniel.",
       "feedbackWrong": {
-        "b": "Deus repete que Israel será o nome dele, não o antigo.",
-        "c": "Israel nomeia a pessoa e seu povo, não um lugar."
+        "a": "Israel nomeia a pessoa e seu povo, não um lugar.",
+        "b": "Deus repete que Israel será o nome dele, não o antigo."
       },
       "hint": "Veja como Deus retoma o nome depois.",
       "learningObjective": "Ligar o nome de Peniel à sua confirmação.",

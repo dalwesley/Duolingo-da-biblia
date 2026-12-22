@@ -49,11 +49,11 @@
     "options": [
       {
         "id": "a",
-        "text": "estavam juntos"
+        "text": "em comum"
       },
       {
         "id": "b",
-        "text": "em comum"
+        "text": "estavam juntos"
       },
       {
         "id": "c",
@@ -65,8 +65,8 @@
     "evidenceSpan": "Todos os que criam estavam juntos",
     "feedbackCorrect": "Quem cria vivia junto, e não cada um por si só.",
     "feedbackWrong": {
-      "a": "Isso diz como eles estavam, não quem eles eram.",
-      "b": "Isso diz como tinham as coisas, não quem eles eram."
+      "a": "Isso diz como tinham as coisas, não quem eles eram.",
+      "b": "Isso diz como eles estavam, não quem eles eram."
     },
     "hint": "Procure quem o versículo apresenta primeiro.",
     "learningObjective": "Identificar quem vivia a vida em comum em Atos 2.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente no templo, nunca nas casas"
+        "text": "Sozinhos e em silêncio"
       },
       {
         "id": "b",
-        "text": "Com tristeza e com medo"
-      },
-      {
-        "id": "c",
         "text": "Com alegria e coração simples"
       },
       {
+        "id": "c",
+        "text": "Somente no templo, nunca nas casas"
+      },
+      {
         "id": "d",
-        "text": "Sozinhos e em silêncio"
+        "text": "Com tristeza e com medo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com alegria e singeleza de coração",
     "feedbackCorrect": "As refeições de casa em casa eram marcadas por alegria e simplicidade.",
     "feedbackWrong": {
-      "a": "Além do templo, havia refeições nas casas.",
-      "b": "O texto fala de alegria, e não de tristeza ou medo.",
-      "d": "Eles repartiam pão de casa em casa, juntos."
+      "a": "Eles repartiam pão de casa em casa, juntos.",
+      "c": "Além do templo, havia refeições nas casas.",
+      "d": "O texto fala de alegria, e não de tristeza ou medo."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o clima das refeições da primeira igreja.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "afastava"
-      },
-      {
-        "id": "b",
         "text": "esquecia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "acrescentava"
+      },
+      {
+        "id": "c",
+        "text": "afastava"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor acrescentava à igreja aqueles que iam sendo salvos",
     "feedbackCorrect": "Dia a dia, era o Senhor quem fazia a igreja crescer.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário sobre a ação do Senhor.",
-      "b": "O Senhor agia diariamente em favor da igreja."
+      "a": "O Senhor agia diariamente em favor da igreja.",
+      "c": "O texto diz o contrário sobre a ação do Senhor."
     },
     "hint": "Veja o verbo ligado a dia a dia.",
     "learningObjective": "Lembrar quem fazia a igreja crescer em Atos 2:47.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 2:42 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 2:42 comunica que se liga a este contexto?",
-    "cue": "O que Atos 2:42 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 2:42 a Colossenses 4:2?",
+    "prompt": "Que palavra liga Atos 2:42 a Colossenses 4:2?",
+    "cue": "Que palavra liga Atos 2:42 a Colossenses 4:2?",
     "verseRef": "Atos 2:42",
     "passageText": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os primeiros cristãos perseveravam juntos na fé recebida."
+      "ref": "Colossenses 4:2",
+      "text": "Perseverem na oração, vigiando com gratidão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Abandono do ensino apostólico"
+        "text": "Comunhão: aparece só em Atos 2:42"
       },
       {
         "id": "b",
-        "text": "Perseverança na vida comum"
+        "text": "Doutrina: aparece só em Atos 2:42"
       },
       {
         "id": "c",
-        "text": "Isolamento de cada crente"
+        "text": "Perseverar: a mesma raiz nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "E perseveravam na doutrina dos apóstolos",
-    "feedbackCorrect": "Eles continuavam firmes juntos, e não cada um isolado.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "perseveravam na doutrina dos apóstolos",
+    "feedbackCorrect": "Perseverar aparece nos dois versos: a igreja perseverava, e Colossenses manda perseverar na oração.",
     "feedbackWrong": {
-      "a": "Eles perseveravam justamente nesse ensino.",
-      "c": "O texto mostra vida juntos, e não isolamento."
+      "a": "Comunhão está só em Atos 2:42. Procure a palavra que está nos dois versos.",
+      "b": "Doutrina está só em Atos 2:42. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o verbo que abre o versículo.",
-    "learningObjective": "Ligar Atos 2:42 à perseverança comum da primeira igreja.",
+    "hint": "Veja o verbo que se repete.",
+    "learningObjective": "Ligar a perseverança da igreja primitiva ao chamado de Colossenses.",
     "evidence": [
-      "Atos 2:42"
-    ]
+      "Atos 2:42",
+      "Colossenses 4:2"
+    ],
+    "link": {
+      "a": [
+        "perseveravam",
+        "doutrina dos apóstolos",
+        "partir do pão"
+      ],
+      "b": [
+        "Perseverem",
+        "vigiando",
+        "gratidão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A igreja perseverava na doutrina e na oração; Colossenses manda perseverar na oração."
+    }
   },
   {
     "id": "igreja-primitiva-cam-ip-01-vida-comum-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "à medida"
-      },
-      {
-        "id": "b",
         "text": "suas propriedades"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "entre todos"
+      },
+      {
+        "id": "c",
+        "text": "à medida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "à medida que alguém tinha necessidade",
     "feedbackCorrect": "A necessidade de cada um era a medida da partilha.",
     "feedbackWrong": {
-      "b": "Isso é o que era vendido, não o critério da partilha.",
-      "c": "Isso diz entre quem se distribuía, não conforme o quê."
+      "a": "Isso é o que era vendido, não o critério da partilha.",
+      "b": "Isso diz entre quem se distribuía, não conforme o quê."
     },
     "hint": "Procure a expressão ligada à necessidade.",
     "learningObjective": "Reconhecer o critério da distribuição em Atos 2:45.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "unânimes"
+        "text": "apressados"
       },
       {
         "id": "b",
-        "text": "divididos"
+        "text": "unânimes"
       },
       {
         "id": "c",
-        "text": "apressados"
+        "text": "divididos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Perseverando todos os dias unânimes no templo",
     "feedbackCorrect": "Eles perseveravam juntos e de comum acordo, todos os dias.",
     "feedbackWrong": {
-      "b": "O texto destaca justamente que estavam de acordo.",
-      "c": "A constância diária não é pressa, mas perseverança."
+      "a": "A constância diária não é pressa, mas perseverança.",
+      "c": "O texto destaca justamente que estavam de acordo."
     },
     "hint": "Repare no modo como estavam no templo.",
     "learningObjective": "Compreender a unidade diária da primeira igreja.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Atos 2:46",
       "Hebreus 10:25"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Perseverando",
+        "alegria",
+        "singeleza"
+      ],
+      "b": [
+        "nos reunir",
+        "exortemo-nos",
+        "Dia se aproxima"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Perseverar junto é continuar reunidos na fé, como Hebreus manda não deixar."
+    }
   },
   {
     "id": "igreja-primitiva-pro-ip-01-vida-comum-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "o Senhor"
+        "text": "todo o povo"
       },
       {
         "id": "b",
-        "text": "todo o povo"
+        "text": "o Senhor"
       },
       {
         "id": "c",
         "text": "dia a dia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor acrescentava à igreja",
     "feedbackCorrect": "Quem acrescenta os salvos à igreja é o Senhor.",
     "feedbackWrong": {
-      "b": "O povo tinha simpatia pela igreja, mas não é quem a faz crescer.",
+      "a": "O povo tinha simpatia pela igreja, mas não é quem a faz crescer.",
       "c": "Isso diz com que frequência, não quem fazia crescer."
     },
     "hint": "Procure quem faz a ação no fim do versículo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Partilha feita apenas para aparecer"
+        "text": "Desprezo por quem tinha necessidade"
       },
       {
         "id": "b",
-        "text": "Generosidade voluntária diante da necessidade"
-      },
-      {
-        "id": "c",
         "text": "Regra que anulava qualquer escolha pessoal"
       },
       {
+        "id": "c",
+        "text": "Generosidade voluntária diante da necessidade"
+      },
+      {
         "id": "d",
-        "text": "Desprezo por quem tinha necessidade"
+        "text": "Partilha feita apenas para aparecer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "à medida que alguém tinha necessidade",
     "feedbackCorrect": "A partilha nasce da generosidade diante de necessidades concretas.",
     "feedbackWrong": {
-      "a": "O foco é suprir quem precisa, e não aparecer.",
-      "c": "O texto descreve o gesto e seu critério, sem anular escolhas.",
-      "d": "Quem tinha necessidade era justamente atendido."
+      "a": "Quem tinha necessidade era justamente atendido.",
+      "b": "O texto descreve o gesto e seu critério, sem anular escolhas.",
+      "d": "O foco é suprir quem precisa, e não aparecer."
     },
     "hint": "Veja o critério que guia a distribuição.",
     "learningObjective": "Escolher a leitura sustentável sobre a partilha em Atos 2.",
@@ -687,7 +722,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dispersão"
+        "text": "comunhão"
       },
       {
         "id": "b",
@@ -695,16 +730,16 @@
       },
       {
         "id": "c",
-        "text": "comunhão"
+        "text": "dispersão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e na comunhão, no partir do pão e nas orações",
     "feedbackCorrect": "A vida dos que criam era partilhada, e não isolada.",
     "feedbackWrong": {
-      "a": "Eles estavam juntos, e não dispersos uns dos outros.",
-      "b": "O texto fala de vida partilhada, e não de afastamento."
+      "b": "O texto fala de vida partilhada, e não de afastamento.",
+      "c": "Eles estavam juntos, e não dispersos uns dos outros."
     },
     "hint": "Veja a prática citada logo após o ensino.",
     "learningObjective": "Lembrar o termo que nomeia a vida partilhada da igreja.",
@@ -739,27 +774,45 @@
       },
       {
         "id": "b",
-        "text": "Dar para ser visto"
+        "text": "Generosidade com alegria"
       },
       {
         "id": "c",
-        "text": "Generosidade com alegria"
+        "text": "Dar para ser visto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "distribuindo o produto entre todos",
     "feedbackCorrect": "Nos dois textos, dar aparece ligado à alegria, e não à exibição.",
     "feedbackWrong": {
       "a": "Atos mostra distribuição a quem tinha necessidade.",
-      "b": "Paulo fala de dar com o coração, e não para aparecer."
+      "c": "Paulo fala de dar com o coração, e não para aparecer."
     },
     "hint": "Compare o coração de quem dá nos dois textos.",
     "learningObjective": "Ligar a partilha de Atos 2 ao ensino de Paulo sobre dar.",
     "evidence": [
       "Atos 2:45",
       "2 Coríntios 9:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "distribuindo",
+        "à medida",
+        "produto"
+      ],
+      "b": [
+        "quem dá",
+        "tiver decidido",
+        "tristeza"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Distribuir é dar: quem dá com alegria faz o que os primeiros cristãos fizeram.",
+      "ask": true
+    }
   },
   {
     "id": "igreja-primitiva-sem-ip-02-perseguicao-01",
@@ -811,11 +864,11 @@
     "options": [
       {
         "id": "a",
-        "text": "reunidos"
+        "text": "orarem"
       },
       {
         "id": "b",
-        "text": "orarem"
+        "text": "reunidos"
       },
       {
         "id": "c",
@@ -827,8 +880,8 @@
     "evidenceSpan": "o lugar onde estavam reunidos tremeu",
     "feedbackCorrect": "Após a oração, o lugar da reunião tremeu.",
     "feedbackWrong": {
-      "a": "Isso diz onde estavam, não o que aconteceu com o lugar.",
-      "b": "Isso é o que fizeram antes, não o que aconteceu ao lugar."
+      "a": "Isso é o que fizeram antes, não o que aconteceu ao lugar.",
+      "b": "Isso diz onde estavam, não o que aconteceu com o lugar."
     },
     "hint": "Procure o verbo ligado ao lugar.",
     "learningObjective": "Observar a resposta de Deus após a oração em Atos 4.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "riquezas"
-      },
-      {
-        "id": "b",
         "text": "casas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ameaças"
+      },
+      {
+        "id": "c",
+        "text": "riquezas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "olha para as suas ameaças",
     "feedbackCorrect": "A igreja apresenta a Deus justamente a pressão que enfrentava.",
     "feedbackWrong": {
-      "a": "O foco da oração é a ameaça, não a riqueza.",
-      "b": "O pedido olha para a pressão sofrida, não para bens."
+      "a": "O pedido olha para a pressão sofrida, não para bens.",
+      "c": "O foco da oração é a ameaça, não a riqueza."
     },
     "hint": "Veja o que vinha dos adversários.",
     "learningObjective": "Lembrar o que a igreja apresentou a Deus em oração.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 4:29 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 4:29 comunica que se liga a este contexto?",
-    "cue": "O que Atos 4:29 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
+    "prompt": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
+    "cue": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
     "verseRef": "Atos 4:29",
     "passageText": "Agora, Senhor, olha para as suas ameaças e concede aos teus servos que anunciem com toda a intrepidez a tua palavra.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Agora, Senhor, olha para as suas ameaças e concede aos teus servos que anunciem com toda a intrepidez a tua palavra."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A igreja enfrentava ameaças por anunciar Jesus."
+      "ref": "1 Tessalonicenses 2:13",
+      "text": "Por isso, sempre damos graças a Deus, pois, ao receberem de nós a palavra da pregação de Deus, vocês a acolheram não como palavra de homens, mas, como em verdade é, a palavra de Deus, que, com efeito, está operando eficazmente em vocês, os que credes."
     },
     "options": [
       {
         "id": "a",
-        "text": "Oração por ousadia"
+        "text": "Ameaças: aparecem só em Atos 4:29"
       },
       {
         "id": "b",
-        "text": "Fuga das ameaças"
+        "text": "Intrepidez: aparece só em Atos 4:29"
       },
       {
         "id": "c",
-        "text": "Silêncio diante do medo"
+        "text": "Palavra: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "concede aos teus servos que anunciem com toda a intrepidez",
-    "feedbackCorrect": "Diante da ameaça, o pedido é coragem para continuar anunciando.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "a tua palavra",
+    "feedbackCorrect": "Palavra aparece nos dois versos: a igreja pede ousadia para falar a palavra de Deus.",
     "feedbackWrong": {
-      "b": "Eles não pedem fuga, mas ousadia para falar.",
-      "c": "O pedido é anunciar, e não calar por medo."
+      "a": "Ameaças estão só em Atos 4:29. Procure a palavra que está nos dois versos.",
+      "b": "Intrepidez está só em Atos 4:29. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que os servos pedem para fazer.",
-    "learningObjective": "Ligar Atos 4:29 à oração por ousadia sob ameaça.",
+    "hint": "Veja o que a igreja pede a Deus.",
+    "learningObjective": "Ligar o pedido de ousadia à palavra de Deus que opera em quem crê.",
     "evidence": [
-      "Atos 4:29"
-    ]
+      "Atos 4:29",
+      "1 Tessalonicenses 2:13"
+    ],
+    "link": {
+      "a": [
+        "palavra",
+        "ameaças",
+        "intrepidez"
+      ],
+      "b": [
+        "palavra",
+        "operando",
+        "credes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra de Deus opera em quem crê; a igreja pede coragem para anunciá-la."
+    }
   },
   {
     "id": "igreja-primitiva-cam-ip-02-perseguicao-01",
@@ -1064,23 +1135,23 @@
     "options": [
       {
         "id": "a",
-        "text": "onde"
+        "text": "depois"
       },
       {
         "id": "b",
-        "text": "depois"
+        "text": "onde"
       },
       {
         "id": "c",
         "text": "todos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E, depois de orarem",
     "feedbackCorrect": "Essa palavra liga a oração ao que Deus faz em seguida.",
     "feedbackWrong": {
-      "a": "Isso indica o lugar, não o momento após a oração.",
+      "b": "Isso indica o lugar, não o momento após a oração.",
       "c": "Isso indica quem ficou cheio do Espírito, não o tempo."
     },
     "hint": "Procure a palavra de tempo no começo.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus fortalece os servos para falar com ousadia"
+        "text": "Os servos deixam de anunciar a palavra"
       },
       {
         "id": "b",
-        "text": "As ameaças desaparecem na mesma hora"
-      },
-      {
-        "id": "c",
         "text": "A oração muda os planos das autoridades"
       },
       {
+        "id": "c",
+        "text": "As ameaças desaparecem na mesma hora"
+      },
+      {
         "id": "d",
-        "text": "Os servos deixam de anunciar a palavra"
+        "text": "Deus fortalece os servos para falar com ousadia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "anunciavam com intrepidez a palavra de Deus",
     "feedbackCorrect": "O que pediram em ousadia, eles passam a viver após a oração.",
     "feedbackWrong": {
-      "b": "O texto não diz que a pressão acabou naquele momento.",
-      "c": "O foco da resposta está nos servos fortalecidos.",
-      "d": "Eles anunciam justamente com mais ousadia."
+      "a": "Eles anunciam justamente com mais ousadia.",
+      "b": "O foco da resposta está nos servos fortalecidos.",
+      "c": "O texto não diz que a pressão acabou naquele momento."
     },
     "hint": "Compare o pedido do verso 29 com o fim do 31.",
     "learningObjective": "Relacionar o pedido de ousadia com a resposta em Atos 4.",
@@ -1194,24 +1265,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dispersos"
+        "text": "cheios"
       },
       {
         "id": "b",
-        "text": "vazios"
+        "text": "dispersos"
       },
       {
         "id": "c",
-        "text": "cheios"
+        "text": "vazios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "todos ficaram cheios do Espírito Santo",
     "feedbackCorrect": "Todos foram fortalecidos pelo Espírito para anunciar.",
     "feedbackWrong": {
-      "a": "Eles estavam reunidos, e não espalhados naquele momento.",
-      "b": "O texto afirma o contrário sobre os crentes reunidos."
+      "b": "Eles estavam reunidos, e não espalhados naquele momento.",
+      "c": "O texto afirma o contrário sobre os crentes reunidos."
     },
     "hint": "Veja o estado deles antes de anunciarem.",
     "learningObjective": "Compreender a ação do Espírito após a oração coletiva.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Oposição ao Ungido"
-      },
-      {
-        "id": "b",
         "text": "Vitória dos reis humanos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Fim de toda oposição"
+      },
+      {
+        "id": "c",
+        "text": "Oposição ao Ungido"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "contra o Senhor e contra o seu Ungido",
     "feedbackCorrect": "A oração de Atos cita o salmo sobre autoridades contra o Ungido.",
     "feedbackWrong": {
-      "b": "Os reis se levantam, mas o salmo não celebra sua vitória.",
-      "c": "Os dois textos descrevem oposição presente, não seu fim."
+      "a": "Os reis se levantam, mas o salmo não celebra sua vitória.",
+      "b": "Os dois textos descrevem oposição presente, não seu fim."
     },
     "hint": "Veja contra quem as autoridades se reúnem.",
     "learningObjective": "Relacionar a oração de Atos 4 com Salmos 2.",
     "evidence": [
       "Atos 4:26",
       "Salmos 2:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se reuniram",
+        "seu Ungido",
+        "terra"
+      ],
+      "b": [
+        "conspiram",
+        "dizendo",
+        "príncipes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Reis e autoridades se reúnem para conspirar contra o Ungido, como o salmo diz."
+    }
   },
   {
     "id": "igreja-primitiva-pro-ip-02-perseguicao-01",
@@ -1318,7 +1406,7 @@
     "options": [
       {
         "id": "a",
-        "text": "estavam reunidos"
+        "text": "palavra de Deus"
       },
       {
         "id": "b",
@@ -1326,7 +1414,7 @@
       },
       {
         "id": "c",
-        "text": "palavra de Deus"
+        "text": "estavam reunidos"
       }
     ],
     "correctOptionId": "b",
@@ -1334,8 +1422,8 @@
     "evidenceSpan": "todos ficaram cheios do Espírito Santo",
     "feedbackCorrect": "É a presença do Espírito que enche a todos naquele momento.",
     "feedbackWrong": {
-      "a": "Isso descreve a reunião, não quem fortalecia por dentro.",
-      "c": "Isso é o que anunciavam, não quem os enchia."
+      "a": "Isso é o que anunciavam, não quem os enchia.",
+      "c": "Isso descreve a reunião, não quem fortalecia por dentro."
     },
     "hint": "Procure de quem eles ficaram cheios.",
     "learningObjective": "Sustentar com o texto a ação do Espírito após a oração.",
@@ -1358,29 +1446,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar só na própria força humana"
-      },
-      {
-        "id": "b",
-        "text": "Desistir de anunciar por medo"
-      },
-      {
-        "id": "c",
         "text": "Pedir apenas livramento e silêncio"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Pedir ousadia para continuar anunciando"
+      },
+      {
+        "id": "c",
+        "text": "Confiar só na própria força humana"
+      },
+      {
+        "id": "d",
+        "text": "Desistir de anunciar por medo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que anunciem com toda a intrepidez a tua palavra",
     "feedbackCorrect": "A resposta do texto à ameaça é pedir coragem para falar.",
     "feedbackWrong": {
-      "a": "O pedido é dirigido ao Senhor, não à força própria.",
-      "b": "Medo não é a última palavra na oração deles.",
-      "c": "O pedido não é calar, mas anunciar com ousadia."
+      "a": "O pedido não é calar, mas anunciar com ousadia.",
+      "c": "O pedido é dirigido ao Senhor, não à força própria.",
+      "d": "Medo não é a última palavra na oração deles."
     },
     "hint": "Veja o que os servos suplicam ao Senhor.",
     "learningObjective": "Escolher a leitura sustentável sobre coragem em Atos 4.",
@@ -1453,11 +1541,11 @@
       },
       {
         "id": "b",
-        "text": "riqueza"
+        "text": "fama"
       },
       {
         "id": "c",
-        "text": "fama"
+        "text": "riqueza"
       }
     ],
     "correctOptionId": "a",
@@ -1465,8 +1553,8 @@
     "evidenceSpan": "anunciem com toda a intrepidez a tua palavra",
     "feedbackCorrect": "A palavra resume a coragem pedida para anunciar sob ameaça.",
     "feedbackWrong": {
-      "b": "O pedido não busca bens, mas coragem para falar.",
-      "c": "O foco é a palavra anunciada, não a reputação."
+      "b": "O foco é a palavra anunciada, não a reputação.",
+      "c": "O pedido não busca bens, mas coragem para falar."
     },
     "hint": "É a qualidade do anúncio sob ameaça.",
     "learningObjective": "Lembrar o termo que carrega o sentido de Atos 4:29.",
@@ -1521,7 +1609,25 @@
     "evidence": [
       "Atos 4:29",
       "Efésios 6:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "concede",
+        "ameaças",
+        "servos"
+      ],
+      "b": [
+        "seja dada",
+        "minha boca",
+        "mistério do evangelho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Pedir que Deus conceda é pedir que a palavra seja dada, como Paulo pede em Efésios.",
+      "ask": true
+    }
   },
   {
     "id": "igreja-primitiva-sem-ip-03-expansao-01",
@@ -1573,24 +1679,24 @@
     "options": [
       {
         "id": "a",
-        "text": "a Cristo"
-      },
-      {
-        "id": "b",
         "text": "à cidade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "desceu"
+      },
+      {
+        "id": "c",
+        "text": "a Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lhes anunciou a Cristo",
     "feedbackCorrect": "Em Samaria, Filipe anunciava a pessoa de Cristo.",
     "feedbackWrong": {
-      "b": "Isso é o lugar para onde ele desceu, não quem anunciou.",
-      "c": "Isso é o movimento dele, não quem ele anunciou."
+      "a": "Isso é o lugar para onde ele desceu, não quem anunciou.",
+      "b": "Isso é o movimento dele, não quem ele anunciou."
     },
     "hint": "Procure o centro do anúncio dele.",
     "learningObjective": "Identificar o centro do anúncio de Filipe em Samaria.",
@@ -1613,29 +1719,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente para a cidade de Roma"
-      },
-      {
-        "id": "b",
         "text": "Somente para a ilha de Chipre"
       },
       {
+        "id": "b",
+        "text": "Somente para a cidade de Roma"
+      },
+      {
         "id": "c",
-        "text": "Regiões da Judeia e Samaria"
+        "text": "Apenas para a cidade de Antioquia"
       },
       {
         "id": "d",
-        "text": "Apenas para a cidade de Antioquia"
+        "text": "Regiões da Judeia e Samaria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "foram dispersos pelas regiões da Judeia e Samaria",
     "feedbackCorrect": "A dispersão alcançou primeiro a Judeia e Samaria.",
     "feedbackWrong": {
-      "a": "Roma aparece só no fim de Atos, não neste momento.",
-      "b": "Chipre aparece em Atos 11, junto de outras regiões.",
-      "d": "Antioquia aparece depois, em Atos 11:19-20."
+      "a": "Chipre aparece em Atos 11, junto de outras regiões.",
+      "b": "Roma aparece só no fim de Atos, não neste momento.",
+      "c": "Antioquia aparece depois, em Atos 11:19-20."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o destino inicial dos crentes dispersos.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Atos 8:4 comunica que se liga a este contexto?",
-    "prompt": "O que Atos 8:4 comunica que se liga a este contexto?",
-    "cue": "O que Atos 8:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Atos 8:4 a Atos 11:19?",
+    "prompt": "Que palavra liga Atos 8:4 a Atos 11:19?",
+    "cue": "Que palavra liga Atos 8:4 a Atos 11:19?",
     "verseRef": "Atos 8:4",
     "passageText": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Crentes dispersos pela perseguição chegaram a novas regiões."
+      "ref": "Atos 11:19",
+      "text": "Os que foram dispersos pela tribulação que sobreveio a Estêvão se espalharam pela Fenícia, Chipre e Antioquia, não anunciando a palavra a ninguém, senão somente aos judeus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Proclamação por onde passavam"
+        "text": "Proclamando: aparece só em Atos 8:4"
       },
       {
         "id": "b",
-        "text": "Silêncio em cada região"
+        "text": "Dispersos: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Volta imediata a Jerusalém"
+        "text": "Judeus: aparecem só em Atos 11:19"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "proclamando a palavra",
-    "feedbackCorrect": "Por onde passavam, os dispersos anunciavam a palavra.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Os que estavam dispersos",
+    "feedbackCorrect": "Dispersos aparece nos dois versos: a perseguição espalhou os crentes, e a palavra chegou a novos lugares.",
     "feedbackWrong": {
-      "b": "O texto destaca justamente que eles falavam.",
-      "c": "Eles percorriam regiões anunciando, e não voltando."
+      "a": "Proclamando está só em Atos 8:4. Procure a palavra que está nos dois versos.",
+      "c": "Judeus estão só em Atos 11:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que faziam ao percorrer as regiões.",
-    "learningObjective": "Ligar Atos 8:4 à proclamação durante a dispersão.",
+    "hint": "Veja o que a perseguição fez com os crentes.",
+    "learningObjective": "Ligar a dispersão dos crentes pela perseguição à expansão da palavra.",
     "evidence": [
-      "Atos 8:4"
-    ]
+      "Atos 8:4",
+      "Atos 11:19"
+    ],
+    "link": {
+      "a": [
+        "dispersos",
+        "proclamando",
+        "percorriam"
+      ],
+      "b": [
+        "dispersos",
+        "Antioquia",
+        "judeus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A dispersão levou a pregação de região em região, até Antioquia."
+    }
   },
   {
     "id": "igreja-primitiva-cam-ip-03-expansao-01",
@@ -1826,7 +1950,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nas casas"
+        "text": "entrando"
       },
       {
         "id": "b",
@@ -1834,7 +1958,7 @@
       },
       {
         "id": "c",
-        "text": "entrando"
+        "text": "nas casas"
       }
     ],
     "correctOptionId": "b",
@@ -1842,8 +1966,8 @@
     "evidenceSpan": "Saulo, porém, assolava a igreja",
     "feedbackCorrect": "Essa palavra vira a cena do sepultamento para a perseguição.",
     "feedbackWrong": {
-      "a": "Isso indica o lugar da ação, não a virada da cena.",
-      "c": "Isso descreve a ação dele nas casas, não o contraste."
+      "a": "Isso descreve a ação dele nas casas, não o contraste.",
+      "c": "Isso indica o lugar da ação, não a virada da cena."
     },
     "hint": "Procure uma palavra curta logo após o nome dele.",
     "learningObjective": "Reconhecer o marcador de contraste em Atos 8:3.",
@@ -1874,21 +1998,21 @@
       },
       {
         "id": "c",
-        "text": "A dispersão espalha também a proclamação"
+        "text": "A perseguição encerra a missão da igreja"
       },
       {
         "id": "d",
-        "text": "A perseguição encerra a missão da igreja"
+        "text": "A dispersão espalha também a proclamação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra",
     "feedbackCorrect": "Quem foi espalhado pela perseguição espalha também a palavra.",
     "feedbackWrong": {
       "a": "Eles proclamam justamente a palavra recebida.",
       "b": "Eles já estão fora de Jerusalém, em várias regiões.",
-      "d": "A proclamação continua por todas as regiões."
+      "c": "A proclamação continua por todas as regiões."
     },
     "hint": "Veja o que os dispersos fazem em seguida.",
     "learningObjective": "Relacionar perseguição, dispersão e proclamação.",
@@ -2004,7 +2128,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Samaria fora do plano"
+        "text": "Missão fica em Jerusalém"
       },
       {
         "id": "b",
@@ -2012,7 +2136,7 @@
       },
       {
         "id": "c",
-        "text": "Missão fica em Jerusalém"
+        "text": "Samaria fora do plano"
       }
     ],
     "correctOptionId": "b",
@@ -2020,15 +2144,32 @@
     "evidenceSpan": "desceu à cidade de Samaria, e lhes anunciou a Cristo",
     "feedbackCorrect": "Jesus havia anunciado testemunhas também em Samaria, e Filipe chega lá.",
     "feedbackWrong": {
-      "a": "Samaria está nomeada no plano de Atos 1:8.",
-      "c": "Atos 1:8 aponta para além de Jerusalém."
+      "a": "Atos 1:8 aponta para além de Jerusalém.",
+      "c": "Samaria está nomeada no plano de Atos 1:8."
     },
     "hint": "Compare o lugar citado nos dois textos.",
     "learningObjective": "Relacionar a ida a Samaria com a promessa de Atos 1:8.",
     "evidence": [
       "Atos 8:5",
       "Atos 1:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "anunciou a Cristo",
+        "desceu à cidade",
+        "Samaria"
+      ],
+      "b": [
+        "minhas testemunhas",
+        "poder",
+        "Espírito Santo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Anunciar a Cristo é ser testemunha: a missão de Atos 1:8 chega a Samaria."
+    }
   },
   {
     "id": "igreja-primitiva-pro-ip-03-expansao-01",
@@ -2120,28 +2261,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Perseguição prova abandono total de Deus"
+        "text": "A igreja só existe sem sofrimento algum"
       },
       {
         "id": "b",
-        "text": "Deus espalha a palavra mesmo na dispersão"
+        "text": "Perseguição prova abandono total de Deus"
       },
       {
         "id": "c",
-        "text": "A igreja só existe sem sofrimento algum"
+        "text": "Deus espalha a palavra mesmo na dispersão"
       },
       {
         "id": "d",
         "text": "Os dispersos deviam calar a fé recebida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "proclamando a palavra",
     "feedbackCorrect": "A perseguição dispersa pessoas, e essas pessoas anunciam a palavra.",
     "feedbackWrong": {
-      "a": "A proclamação continua justamente em meio à dispersão.",
-      "c": "A igreja aqui existe e age em meio ao sofrimento.",
+      "a": "A igreja aqui existe e age em meio ao sofrimento.",
+      "b": "A proclamação continua justamente em meio à dispersão.",
       "d": "O texto mostra o contrário, proclamação por onde iam."
     },
     "hint": "Veja o fruto imediato da dispersão no texto.",
@@ -2215,20 +2356,20 @@
       },
       {
         "id": "b",
-        "text": "ameaça"
+        "text": "evangelho"
       },
       {
         "id": "c",
-        "text": "evangelho"
+        "text": "ameaça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "anunciando-lhes o evangelho do Senhor Jesus",
     "feedbackCorrect": "Aos gregos era anunciada a boa notícia do Senhor Jesus.",
     "feedbackWrong": {
       "a": "Lucas nomeia o conteúdo com um termo preciso.",
-      "b": "O anúncio é boa notícia, e não ameaça aos ouvintes."
+      "c": "O anúncio é boa notícia, e não ameaça aos ouvintes."
     },
     "hint": "É o termo que nomeia a boa notícia.",
     "learningObjective": "Lembrar o termo central do anúncio aos gregos.",
@@ -2259,31 +2400,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Evangelho só a um povo"
-      },
-      {
-        "id": "b",
         "text": "Fronteiras fecham a missão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Evangelho a todos os povos"
+      },
+      {
+        "id": "c",
+        "text": "Evangelho só a um povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "também falavam aos gregos",
     "feedbackCorrect": "Em Antioquia, o envio a todos os povos começa a se desenhar.",
     "feedbackWrong": {
-      "a": "Os gregos também ouvem, além dos judeus.",
-      "b": "A fronteira entre povos é justamente atravessada."
+      "a": "A fronteira entre povos é justamente atravessada.",
+      "c": "Os gregos também ouvem, além dos judeus."
     },
     "hint": "Veja a quem Jesus envia em Mateus.",
     "learningObjective": "Ligar o anúncio aos gregos ao envio de Jesus.",
     "evidence": [
       "Atos 11:20",
       "Mateus 28:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "aos gregos",
+        "Chipre",
+        "Cirene"
+      ],
+      "b": [
+        "todas as nações",
+        "batizando-os",
+        "Pai"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O evangelho que chegou aos gregos é o mesmo enviado a todas as nações.",
+      "ask": true
+    }
   },
   {
     "id": "igreja-primitiva-sem-ip-04-desafio-01",
@@ -2379,25 +2538,25 @@
       },
       {
         "id": "b",
-        "text": "A Saulo"
+        "text": "A Estêvão"
       },
       {
         "id": "c",
-        "text": "A Cristo"
+        "text": "A Saulo"
       },
       {
         "id": "d",
-        "text": "A Estêvão"
+        "text": "A Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "lhes anunciou a Cristo",
     "feedbackCorrect": "O anúncio de Filipe em Samaria tinha Cristo no centro.",
     "feedbackWrong": {
       "a": "Os apóstolos ficaram em Jerusalém, segundo Atos 8:1.",
-      "b": "Saulo perseguia a igreja naquele momento de Atos 8.",
-      "d": "Estêvão havia sido sepultado em Atos 8:2."
+      "b": "Estêvão havia sido sepultado em Atos 8:2.",
+      "c": "Saulo perseguia a igreja naquele momento de Atos 8."
     },
     "hint": "Veja o centro do anúncio de Filipe.",
     "learningObjective": "Revisar o anúncio de Filipe em Samaria.",
@@ -2465,11 +2624,11 @@
     "options": [
       {
         "id": "a",
-        "text": "pressa"
+        "text": "tristeza"
       },
       {
         "id": "b",
-        "text": "tristeza"
+        "text": "pressa"
       },
       {
         "id": "c",
@@ -2481,8 +2640,8 @@
     "evidenceSpan": "tomavam suas refeições com alegria e singeleza de coração",
     "feedbackCorrect": "As refeições partilhadas eram marcadas por esse clima.",
     "feedbackWrong": {
-      "a": "A marca é simplicidade perseverante, e não pressa.",
-      "b": "O texto destaca o contrário nas refeições deles."
+      "a": "O texto destaca o contrário nas refeições deles.",
+      "b": "A marca é simplicidade perseverante, e não pressa."
     },
     "hint": "Veja o clima das refeições nas casas.",
     "learningObjective": "Revisar o clima das refeições da primeira igreja.",
@@ -2513,29 +2672,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Perseverança no ensino recebido"
+        "text": "Abandono da comunhão diária"
       },
       {
         "id": "b",
-        "text": "Abandono da comunhão diária"
+        "text": "Perseverança no ensino recebido"
       },
       {
         "id": "c",
         "text": "Cada um isolado em casa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos",
     "feedbackCorrect": "Eles continuavam firmes no ensino e na vida juntos.",
     "feedbackWrong": {
-      "b": "Eles perseveravam justamente na comunhão.",
+      "a": "Eles perseveravam justamente na comunhão.",
       "c": "O texto mostra vida reunida, e não isolamento."
     },
     "hint": "Veja o verbo que abre o versículo.",
     "learningObjective": "Ligar Atos 2:42 à perseverança no ensino recebido.",
     "evidence": [
       "Atos 2:42"
+    ],
+    "pairs": [
+      {
+        "left": "Apóstolos",
+        "right": "Seu ensino era seguido pela igreja",
+        "ref": "Atos 2:42"
+      },
+      {
+        "left": "Filipe",
+        "right": "Desceu a Samaria e anunciou Cristo",
+        "ref": "Atos 8:5"
+      },
+      {
+        "left": "Antioquia",
+        "right": "Onde os gregos ouviram o evangelho",
+        "ref": "Atos 11:20"
+      }
     ]
   },
   {
@@ -2712,29 +2888,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Antioquia rejeita todos os mensageiros"
+        "text": "Só Jerusalém recebe novos crentes"
       },
       {
         "id": "b",
-        "text": "A palavra deixa de ser anunciada"
-      },
-      {
-        "id": "c",
         "text": "Gregos também ouvem o evangelho anunciado"
       },
       {
+        "id": "c",
+        "text": "Antioquia rejeita todos os mensageiros"
+      },
+      {
         "id": "d",
-        "text": "Só Jerusalém recebe novos crentes"
+        "text": "A palavra deixa de ser anunciada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "também falavam aos gregos, anunciando-lhes o evangelho do Senhor Jesus",
     "feedbackCorrect": "Em Antioquia, o anúncio alcança um público novo, os gregos.",
     "feedbackWrong": {
-      "a": "Muitos em Antioquia creem, segundo o verso seguinte.",
-      "b": "O anúncio continua e se amplia em Antioquia.",
-      "d": "Antioquia está longe de Jerusalém e recebe o anúncio."
+      "a": "Antioquia está longe de Jerusalém e recebe o anúncio.",
+      "c": "Muitos em Antioquia creem, segundo o verso seguinte.",
+      "d": "O anúncio continua e se amplia em Antioquia."
     },
     "hint": "Veja quem mais passa a ouvir em Antioquia.",
     "learningObjective": "Compreender a abertura do anúncio aos gregos.",
@@ -2802,24 +2978,24 @@
     "options": [
       {
         "id": "a",
-        "text": "retornavam"
+        "text": "escondiam"
       },
       {
         "id": "b",
-        "text": "percorriam"
+        "text": "retornavam"
       },
       {
         "id": "c",
-        "text": "escondiam"
+        "text": "percorriam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os que estavam dispersos percorriam todas as regiões",
     "feedbackCorrect": "Eles atravessavam regiões anunciando, e não se escondendo.",
     "feedbackWrong": {
-      "a": "Eles seguiam por regiões, e não voltavam calados.",
-      "c": "O movimento deles era de avanço com a palavra."
+      "a": "O movimento deles era de avanço com a palavra.",
+      "b": "Eles seguiam por regiões, e não voltavam calados."
     },
     "hint": "Veja o movimento deles pelas regiões.",
     "learningObjective": "Compreender o avanço dos dispersos por novas regiões.",
@@ -2850,30 +3026,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Falar apenas sem perseguição"
+        "text": "Parar de anunciar a palavra"
       },
       {
         "id": "b",
-        "text": "Orar por ousadia na palavra"
+        "text": "Falar apenas sem perseguição"
       },
       {
         "id": "c",
-        "text": "Parar de anunciar a palavra"
+        "text": "Orar por ousadia na palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "anunciavam com intrepidez a palavra de Deus",
     "feedbackCorrect": "Paulo pede oração pelo mesmo fruto visto em Atos 4.",
     "feedbackWrong": {
-      "a": "A ousadia aparece justamente em contexto de pressão.",
-      "c": "Nos dois textos, o desejo é continuar anunciando."
+      "a": "Nos dois textos, o desejo é continuar anunciando.",
+      "b": "A ousadia aparece justamente em contexto de pressão."
     },
     "hint": "Compare o fruto da oração nos dois textos.",
     "learningObjective": "Relacionar a ousadia de Atos 4 com o pedido de Paulo.",
     "evidence": [
       "Atos 4:31",
       "Efésios 6:19"
+    ],
+    "pairs": [
+      {
+        "left": "Senhor",
+        "right": "Concede que anunciem com intrepidez",
+        "ref": "Atos 4:29"
+      },
+      {
+        "left": "Espírito Santo",
+        "right": "Enche todos os que oravam",
+        "ref": "Atos 4:31"
+      },
+      {
+        "left": "Jerusalém",
+        "right": "Onde o testemunho começa",
+        "ref": "Atos 1:8"
+      }
     ]
   },
   {
@@ -2891,24 +3084,24 @@
     "options": [
       {
         "id": "a",
-        "text": "falavam aos gregos"
+        "text": "homens de Chipre"
       },
       {
         "id": "b",
-        "text": "ao chegarem"
+        "text": "falavam aos gregos"
       },
       {
         "id": "c",
-        "text": "homens de Chipre"
+        "text": "ao chegarem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "também falavam aos gregos",
     "feedbackCorrect": "Falar aos gregos amplia o alcance do anúncio em Antioquia.",
     "feedbackWrong": {
-      "b": "Isso marca a chegada, não quem passa a ouvir.",
-      "c": "Isso diz de onde vinham alguns deles, não a ação nova."
+      "a": "Isso diz de onde vinham alguns deles, não a ação nova.",
+      "c": "Isso marca a chegada, não quem passa a ouvir."
     },
     "hint": "Procure quem passa a ser alcançado pela fala.",
     "learningObjective": "Reconhecer a ampliação do anúncio em Antioquia.",
@@ -3011,23 +3204,23 @@
     "options": [
       {
         "id": "a",
-        "text": "todo o povo"
+        "text": "o Senhor"
       },
       {
         "id": "b",
-        "text": "o Senhor"
+        "text": "todo o povo"
       },
       {
         "id": "c",
         "text": "dia a dia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Senhor acrescentava à igreja",
     "feedbackCorrect": "O crescimento da igreja é atribuído à ação do Senhor.",
     "feedbackWrong": {
-      "a": "O povo tinha simpatia, mas não é quem faz crescer.",
+      "b": "O povo tinha simpatia, mas não é quem faz crescer.",
       "c": "Isso diz a frequência, não quem fazia crescer."
     },
     "hint": "Procure quem faz a ação no fim do trecho.",
@@ -3051,29 +3244,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Grupo fechado aos de fora"
-      },
-      {
-        "id": "b",
         "text": "Igreja sustentada só por esforço humano"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Fé perseverante, corajosa e missionária"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Comunidade sem conflitos nem desafios"
+      },
+      {
+        "id": "d",
+        "text": "Grupo fechado aos de fora"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E perseveravam na doutrina dos apóstolos e na comunhão",
     "feedbackCorrect": "Perseverança, ousadia sob ameaça e anúncio sem fronteiras se somam.",
     "feedbackWrong": {
-      "a": "Gregos e samaritanos também ouvem o anúncio.",
-      "b": "O texto atribui crescimento e força ao Senhor.",
-      "d": "Atos mostra ameaças, perseguição e desafios reais."
+      "a": "O texto atribui crescimento e força ao Senhor.",
+      "c": "Atos mostra ameaças, perseguição e desafios reais.",
+      "d": "Gregos e samaritanos também ouvem o anúncio."
     },
     "hint": "Junte as marcas de Atos 2, 4 e 8 a 11.",
     "learningObjective": "Sintetizar as marcas da primeira igreja nos trechos revisados.",
@@ -3143,24 +3336,24 @@
     "options": [
       {
         "id": "a",
-        "text": "riqueza"
+        "text": "fama"
       },
       {
         "id": "b",
-        "text": "intrepidez"
+        "text": "riqueza"
       },
       {
         "id": "c",
-        "text": "fama"
+        "text": "intrepidez"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "anunciem com toda a intrepidez a tua palavra",
     "feedbackCorrect": "Esse termo resume a coragem pedida para anunciar sob ameaça.",
     "feedbackWrong": {
-      "a": "O pedido busca coragem para falar, e não bens.",
-      "c": "O foco é a palavra anunciada, e não a reputação."
+      "a": "O foco é a palavra anunciada, e não a reputação.",
+      "b": "O pedido busca coragem para falar, e não bens."
     },
     "hint": "É a qualidade do anúncio sob ameaça.",
     "learningObjective": "Revisar o termo central do pedido de Atos 4:29.",
@@ -3191,30 +3384,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Anúncio só aos judeus"
+        "text": "Missão restrita a Jerusalém"
       },
       {
         "id": "b",
-        "text": "Evangelho a todos os povos"
+        "text": "Anúncio só aos judeus"
       },
       {
         "id": "c",
-        "text": "Missão restrita a Jerusalém"
+        "text": "Evangelho a todos os povos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também falavam aos gregos",
     "feedbackCorrect": "Em Antioquia, o envio a todos os povos se torna visível.",
     "feedbackWrong": {
-      "a": "Os gregos também ouvem em Atos 11:20.",
-      "c": "O anúncio já alcançou Samaria e Antioquia."
+      "a": "O anúncio já alcançou Samaria e Antioquia.",
+      "b": "Os gregos também ouvem em Atos 11:20."
     },
     "hint": "Veja a quem Jesus envia em Mateus.",
     "learningObjective": "Ligar o anúncio aos gregos ao envio de Jesus.",
     "evidence": [
       "Atos 11:20",
       "Mateus 28:19"
+    ],
+    "pairs": [
+      {
+        "left": "Ungido",
+        "right": "Alvo da oposição",
+        "ref": "Atos 4:26"
+      },
+      {
+        "left": "Gregos",
+        "right": "Ouvem o evangelho do Senhor",
+        "ref": "Atos 11:20"
+      },
+      {
+        "left": "Filipe",
+        "right": "Anuncia Cristo em Samaria",
+        "ref": "Atos 8:5"
+      },
+      {
+        "left": "Poder",
+        "right": "Vem do Espírito Santo",
+        "ref": "Atos 1:8"
+      }
     ]
   },
   {
@@ -3232,7 +3447,7 @@
     "options": [
       {
         "id": "a",
-        "text": "palavra de Deus"
+        "text": "estavam reunidos"
       },
       {
         "id": "b",
@@ -3240,7 +3455,7 @@
       },
       {
         "id": "c",
-        "text": "estavam reunidos"
+        "text": "palavra de Deus"
       }
     ],
     "correctOptionId": "b",
@@ -3248,8 +3463,8 @@
     "evidenceSpan": "todos ficaram cheios do Espírito Santo",
     "feedbackCorrect": "É o Espírito quem enche a todos antes do anúncio ousado.",
     "feedbackWrong": {
-      "a": "Isso é o que anunciavam, não quem os enchia.",
-      "c": "Isso descreve a reunião, não quem fortalecia por dentro."
+      "a": "Isso descreve a reunião, não quem fortalecia por dentro.",
+      "c": "Isso é o que anunciavam, não quem os enchia."
     },
     "hint": "Procure de quem eles ficaram cheios.",
     "learningObjective": "Revisar a ação do Espírito após a oração coletiva.",

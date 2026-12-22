@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel"
+        "text": "cada um"
       },
       {
         "id": "b",
@@ -57,7 +57,7 @@
       },
       {
         "id": "c",
-        "text": "cada um"
+        "text": "Israel"
       }
     ],
     "correctOptionId": "b",
@@ -65,8 +65,8 @@
     "evidenceSpan": "não havia rei em Israel",
     "feedbackCorrect": "A frase diz que não havia rei; cada um seguia o próprio critério.",
     "feedbackWrong": {
-      "a": "Israel é o povo, não o que faltava nele.",
-      "c": "Cada um é quem agia sem direção, não o que faltava."
+      "a": "Cada um é quem agia sem direção, não o que faltava.",
+      "c": "Israel é o povo, não o que faltava nele."
     },
     "hint": "Olhe a primeira parte do versículo.",
     "learningObjective": "Identificar o que faltava em Israel.",
@@ -93,15 +93,15 @@
       },
       {
         "id": "b",
-        "text": "Uma casa de deuses"
-      },
-      {
-        "id": "c",
         "text": "Ídolos para o lar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Uma estola sacerdotal"
+      },
+      {
+        "id": "d",
+        "text": "Uma casa de deuses"
       }
     ],
     "correctOptionId": "a",
@@ -109,9 +109,9 @@
     "evidenceSpan": "fez delas uma imagem esculpida e fundida",
     "feedbackCorrect": "Com a prata, o ourives fez uma imagem que ficou na casa de Mica.",
     "feedbackWrong": {
-      "b": "A casa de deuses é de Mica em 17:5, não obra do ourives.",
-      "c": "Os ídolos do lar também aparecem em 17:5, nas mãos de Mica.",
-      "d": "A estola aparece em 17:5, feita por Mica, não pelo ourives."
+      "b": "Os ídolos do lar também aparecem em 17:5, nas mãos de Mica.",
+      "c": "A estola aparece em 17:5, feita por Mica, não pelo ourives.",
+      "d": "A casa de deuses é de Mica em 17:5, não obra do ourives."
     },
     "hint": "Veja o que foi feito com as duzentas moedas.",
     "learningObjective": "Observar o destino da prata entregue ao ourives.",
@@ -183,11 +183,11 @@
       },
       {
         "id": "b",
-        "text": "sacerdote"
+        "text": "levita"
       },
       {
         "id": "c",
-        "text": "levita"
+        "text": "sacerdote"
       }
     ],
     "correctOptionId": "a",
@@ -195,8 +195,8 @@
     "evidenceSpan": "as deu ao ourives",
     "feedbackCorrect": "As moedas foram ao profissional que fez a imagem com a prata.",
     "feedbackWrong": {
-      "b": "A função sacerdotal aparece em 17:5, ligada ao filho de Mica.",
-      "c": "O levita só aparece depois, a partir de 17:7."
+      "b": "O levita só aparece depois, a partir de 17:7.",
+      "c": "A função sacerdotal aparece em 17:5, ligada ao filho de Mica."
     },
     "hint": "Veja quem trabalhou a prata depois.",
     "learningObjective": "Lembrar quem recebeu a prata da mãe de Mica.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Juízes 17:6 comunica que se liga a este contexto?",
-    "prompt": "O que Juízes 17:6 comunica que se liga a este contexto?",
-    "cue": "O que Juízes 17:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
+    "prompt": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
+    "cue": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
     "verseRef": "Juízes 17:6",
     "passageText": "Naqueles dias, não havia rei em Israel; cada um fazia o que julgava ser certo.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Naqueles dias, não havia rei em Israel; cada um fazia o que julgava ser certo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Israel estava sem rei e cada pessoa seguia o próprio critério."
+      "ref": "Juízes 21:25",
+      "text": "Naqueles dias, não havia rei em Israel; cada um fazia o que lhe parecia mais reto."
     },
     "options": [
       {
         "id": "a",
-        "text": "Um sacerdote aprovado pelo Senhor"
+        "text": "Rei: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Um culto organizado pelo rei"
+        "text": "Julgava: só aparece em Juízes 17:6"
       },
       {
         "id": "c",
-        "text": "Cada um pelo próprio critério"
+        "text": "Ser certo: só aparece em Juízes 17:6"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "cada um fazia o que julgava ser certo",
-    "feedbackCorrect": "Sem rei, cada um fazia o que julgava ser certo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "não havia rei em Israel",
+    "feedbackCorrect": "Rei aparece nos dois versos: naqueles dias não havia rei em Israel.",
     "feedbackWrong": {
-      "a": "O sacerdote de Mica foi consagrado por ele, não aprovado no texto.",
-      "b": "O versículo diz justamente que não havia rei em Israel."
+      "b": "Julgava está só em Juízes 17:6. Procure a palavra que está nos dois versos.",
+      "c": "Certo está só em Juízes 17:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a segunda parte do versículo.",
-    "learningObjective": "Ligar Juízes 17:6 ao critério próprio de cada um.",
+    "hint": "Veja quem governava Israel naqueles dias.",
+    "learningObjective": "Ligar a falta de rei em Juízes 17:6 ao mesmo quadro em Juízes 21:25.",
     "evidence": [
-      "Juízes 17:6"
-    ]
+      "Juízes 17:6",
+      "Juízes 21:25"
+    ],
+    "link": {
+      "a": [
+        "rei",
+        "cada um",
+        "julgava ser certo"
+      ],
+      "b": [
+        "rei",
+        "em Israel",
+        "Naqueles dias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos repetem a mesma falta: não havia rei em Israel naqueles dias."
+    }
   },
   {
     "id": "juizes-cam-juizes-ciclo-01-cada-um-fazia-o-que--01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Porém"
+        "text": "duzentas"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "duzentas"
+        "text": "Porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porém ele restituiu",
     "feedbackCorrect": "A palavra inicial vira a cena: o dinheiro volta e segue para a imagem.",
     "feedbackWrong": {
-      "b": "Esse verbo diz a ação, não a palavra que abre a virada.",
-      "c": "Esse número diz a quantia, não a virada da cena."
+      "a": "Esse número diz a quantia, não a virada da cena.",
+      "b": "Esse verbo diz a ação, não a palavra que abre a virada."
     },
     "hint": "Procure a palavra que vira a cena.",
     "learningObjective": "Reconhecer a palavra que marca a virada em 17:4.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Mica transforma a imagem em culto doméstico próprio"
+        "text": "O filho de Mica recusa participar do culto da casa"
       },
       {
         "id": "b",
-        "text": "O filho de Mica recusa participar do culto da casa"
+        "text": "Mica transforma a imagem em culto doméstico próprio"
       },
       {
         "id": "c",
@@ -357,12 +375,12 @@
         "text": "A mãe de Mica destrói a imagem recebida de volta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tinha uma casa de deuses",
     "feedbackCorrect": "A imagem ganha casa, objetos e um filho consagrado: um culto montado por Mica.",
     "feedbackWrong": {
-      "b": "O filho é consagrado por Mica; o texto não fala de recusa.",
+      "a": "O filho é consagrado por Mica; o texto não fala de recusa.",
       "c": "Nenhum levita aprova a imagem; o levita só chega depois.",
       "d": "A mãe entrega a prata para a imagem ser feita, não a destrói."
     },
@@ -433,24 +451,24 @@
     "options": [
       {
         "id": "a",
-        "text": "levita"
+        "text": "sacerdote"
       },
       {
         "id": "b",
-        "text": "rei"
+        "text": "levita"
       },
       {
         "id": "c",
-        "text": "sacerdote"
+        "text": "rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "consagrou um de seus filhos para que lhe fosse por sacerdote",
     "feedbackCorrect": "Mica consagrou o próprio filho para atuar no culto de sua casa.",
     "feedbackWrong": {
-      "a": "O levita aparece em 17:7; aqui o filho recebe outra função.",
-      "b": "Rei é o que faltava em Israel, não a função dada ao filho."
+      "b": "O levita aparece em 17:7; aqui o filho recebe outra função.",
+      "c": "Rei é o que faltava em Israel, não a função dada ao filho."
     },
     "hint": "Olhe o fim do versículo, depois de consagrou.",
     "learningObjective": "Compreender a função criada por Mica em casa.",
@@ -481,7 +499,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Seguir um rei nomeado"
+        "text": "Agir pelo próprio critério"
       },
       {
         "id": "b",
@@ -489,23 +507,40 @@
       },
       {
         "id": "c",
-        "text": "Agir pelo próprio critério"
+        "text": "Seguir um rei nomeado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cada um fazia o que julgava ser certo",
     "feedbackCorrect": "Os dois textos falam de cada um fazendo o que bem lhe parece.",
     "feedbackWrong": {
-      "a": "Em Juízes não havia rei; Deuteronômio trata do critério de cada um.",
-      "b": "Nos dois trechos, o problema é agir pelo próprio parecer, não obedecer."
+      "b": "Nos dois trechos, o problema é agir pelo próprio parecer, não obedecer.",
+      "c": "Em Juízes não havia rei; Deuteronômio trata do critério de cada um."
     },
     "hint": "Compare o critério das ações nos dois trechos.",
     "learningObjective": "Relacionar o critério próprio em Juízes e Deuteronômio.",
     "evidence": [
       "Juízes 17:6",
       "Deuteronômio 12:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "julgava ser certo",
+        "não havia rei",
+        "naqueles dias"
+      ],
+      "b": [
+        "lhe parece bem",
+        "Não farão",
+        "estamos fazendo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Julgar o que é certo é o mesmo que fazer o que parece bem aos próprios olhos."
+    }
   },
   {
     "id": "juizes-pro-juizes-ciclo-01-cada-um-fazia-o-que--01",
@@ -558,24 +593,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Naqueles dias"
+        "text": "cada um"
       },
       {
         "id": "b",
-        "text": "não havia rei"
+        "text": "Naqueles dias"
       },
       {
         "id": "c",
-        "text": "cada um"
+        "text": "não havia rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cada um fazia o que lhe parecia mais reto",
     "feedbackCorrect": "No fim do livro, cada um fazia o que lhe parecia mais reto.",
     "feedbackWrong": {
-      "a": "Isso marca o tempo da cena, não quem seguia o critério.",
-      "b": "Isso diz o que faltava, não quem agia por conta própria."
+      "b": "Isso marca o tempo da cena, não quem seguia o critério.",
+      "c": "Isso diz o que faltava, não quem agia por conta própria."
     },
     "hint": "Procure quem fazia o que parecia reto.",
     "learningObjective": "Sustentar com o texto o critério de cada um.",
@@ -602,11 +637,11 @@
       },
       {
         "id": "b",
-        "text": "Consagrar o filho prova aprovação do Senhor"
+        "text": "A falta de rei torna qualquer culto aceitável"
       },
       {
         "id": "c",
-        "text": "A falta de rei torna qualquer culto aceitável"
+        "text": "Consagrar o filho prova aprovação do Senhor"
       },
       {
         "id": "d",
@@ -618,8 +653,8 @@
     "evidenceSpan": "tinha uma casa de deuses",
     "feedbackCorrect": "Casa, objetos e sacerdote são arranjos de Mica, num tempo sem direção comum.",
     "feedbackWrong": {
-      "b": "O texto descreve o ato de Mica, sem declarar aprovação do Senhor.",
-      "c": "A falta de rei é o problema apontado, não uma permissão.",
+      "b": "A falta de rei é o problema apontado, não uma permissão.",
+      "c": "O texto descreve o ato de Mica, sem declarar aprovação do Senhor.",
       "d": "O texto não mostra ordem do Senhor; mostra invenções de Mica."
     },
     "hint": "Compare quem decide cada parte desse culto.",
@@ -737,23 +772,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus sonda o coração"
+        "text": "Cada caminho é aprovado"
       },
       {
         "id": "b",
-        "text": "Cada caminho é aprovado"
+        "text": "Deus sonda o coração"
       },
       {
         "id": "c",
         "text": "O homem é sempre justo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cada um fazia o que lhe parecia mais reto",
     "feedbackCorrect": "O que parece reto ao homem ainda passa pelo Senhor, que sonda corações.",
     "feedbackWrong": {
-      "b": "Parecer reto aos próprios olhos não é o mesmo que ser aprovado.",
+      "a": "Parecer reto aos próprios olhos não é o mesmo que ser aprovado.",
       "c": "Provérbios não declara o homem justo; quem julga é o Senhor."
     },
     "hint": "Veja quem avalia o caminho no segundo trecho.",
@@ -761,7 +796,25 @@
     "evidence": [
       "Juízes 21:25",
       "Provérbios 21:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "parecia mais reto",
+        "Naqueles dias",
+        "não havia rei"
+      ],
+      "b": [
+        "sonda os corações",
+        "homem",
+        "caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Cada um acha reto o seu caminho, mas só o Senhor sonda o coração.",
+      "ask": true
+    }
   },
   {
     "id": "juizes-sem-juizes-ciclo-02-deus-levanta-juizes-01",
@@ -813,24 +866,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o Senhor"
-      },
-      {
-        "id": "b",
         "text": "juízes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "das mãos"
+      },
+      {
+        "id": "c",
+        "text": "o Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor levantou juízes",
     "feedbackCorrect": "É o Senhor quem levanta juízes para libertar o povo.",
     "feedbackWrong": {
-      "b": "Juízes são os levantados, não quem levanta.",
-      "c": "Isso indica de onde o povo é tirado, não quem age."
+      "a": "Juízes são os levantados, não quem levanta.",
+      "b": "Isso indica de onde o povo é tirado, não quem age."
     },
     "hint": "Procure quem faz a ação de levantar.",
     "learningObjective": "Identificar o Senhor como quem levanta juízes.",
@@ -853,7 +906,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Chamou um rei para governar o povo"
+        "text": "Partiu cada um para a sua tribo"
       },
       {
         "id": "b",
@@ -861,21 +914,21 @@
       },
       {
         "id": "c",
-        "text": "Reconstruiu as cidades e habitou nelas"
+        "text": "Chamou um rei para governar o povo"
       },
       {
         "id": "d",
-        "text": "Partiu cada um para a sua tribo"
+        "text": "Reconstruiu as cidades e habitou nelas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "reconstruíram as cidades e habitaram nelas",
     "feedbackCorrect": "Ao voltar às suas propriedades, Benjamim reconstruiu as cidades.",
     "feedbackWrong": {
-      "a": "O refrão de 21:25 diz que não havia rei em Israel.",
+      "a": "A partida para as tribos é descrita em 21:24, com Israel.",
       "b": "Quem levanta juízes é o Senhor, como mostra 2:16.",
-      "d": "A partida para as tribos é descrita em 21:24, com Israel."
+      "c": "O refrão de 21:25 diz que não havia rei em Israel."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o retorno de Benjamim às cidades.",
@@ -943,23 +996,23 @@
     "options": [
       {
         "id": "a",
-        "text": "levantou"
+        "text": "libertaram"
       },
       {
         "id": "b",
-        "text": "libertaram"
+        "text": "levantou"
       },
       {
         "id": "c",
         "text": "saqueavam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que os libertaram das mãos dos que os saqueavam",
     "feedbackCorrect": "Os juízes libertaram o povo das mãos dos saqueadores.",
     "feedbackWrong": {
-      "a": "Levantar foi a ação do Senhor em favor do povo.",
+      "b": "Levantar foi a ação do Senhor em favor do povo.",
       "c": "Saquear era a ação dos opressores, não dos juízes."
     },
     "hint": "Veja a ação dos juízes no meio do versículo.",
@@ -975,9 +1028,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Juízes 2:16 comunica que se liga a este contexto?",
-    "prompt": "O que Juízes 2:16 comunica que se liga a este contexto?",
-    "cue": "O que Juízes 2:16 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
+    "prompt": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
+    "cue": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
     "verseRef": "Juízes 2:16",
     "passageText": "Então o Senhor levantou juízes que os libertaram das mãos dos que os saqueavam.",
     "passageA": {
@@ -985,36 +1038,54 @@
       "text": "Então o Senhor levantou juízes que os libertaram das mãos dos que os saqueavam."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo era saqueado e precisava de libertação."
+      "ref": "Juízes 3:9",
+      "text": "E os filhos de Israel clamaram ao SENHOR e o SENHOR lhes levantou um libertador, Otniel, filho de Quenaz, que era irmão de Caleb e mais novo do que ele."
     },
     "options": [
       {
         "id": "a",
-        "text": "Reis governam Israel sempre"
+        "text": "Mãos: só aparece em Juízes 2:16"
       },
       {
         "id": "b",
-        "text": "O Senhor levanta libertadores"
+        "text": "Levantou: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "O povo se salva sozinho"
+        "text": "Clamaram: só aparece em Juízes 3:9"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "o Senhor levantou juízes",
-    "feedbackCorrect": "Diante do saque, o Senhor levanta juízes que libertam o povo.",
+    "feedbackCorrect": "Levantou aparece nos dois versos: o Senhor levanta libertadores para o povo.",
     "feedbackWrong": {
-      "a": "O fim do livro diz que não havia rei em Israel.",
-      "c": "O texto credita a iniciativa ao Senhor, não ao povo."
+      "a": "Mãos está só em Juízes 2:16. Procure a palavra que está nos dois versos.",
+      "c": "Clamaram está só em Juízes 3:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem toma a iniciativa no versículo.",
-    "learningObjective": "Ligar Juízes 2:16 à iniciativa do Senhor.",
+    "hint": "Veja quem o Senhor levanta para salvar o povo.",
+    "learningObjective": "Ligar os juízes de Juízes 2:16 ao primeiro libertador de Juízes 3:9.",
     "evidence": [
-      "Juízes 2:16"
-    ]
+      "Juízes 2:16",
+      "Juízes 3:9"
+    ],
+    "link": {
+      "a": [
+        "levantou",
+        "mãos",
+        "saqueavam"
+      ],
+      "b": [
+        "levantou",
+        "clamaram",
+        "Otniel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor levanta libertadores nos dois versos, e o primeiro deles é Otniel."
+    }
   },
   {
     "id": "juizes-cam-juizes-ciclo-02-deus-levanta-juizes-01",
@@ -1066,24 +1137,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
+        "text": "cada um"
       },
       {
         "id": "b",
-        "text": "sua tribo"
+        "text": "Então"
       },
       {
         "id": "c",
-        "text": "cada um"
+        "text": "sua tribo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Então, os filhos de Israel partiram dali",
     "feedbackCorrect": "A palavra inicial marca a passagem para a dispersão das tribos.",
     "feedbackWrong": {
-      "b": "Isso diz um dos destinos, não a ligação da narrativa.",
-      "c": "Isso mostra como o povo se divide, não o marcador inicial."
+      "a": "Isso mostra como o povo se divide, não o marcador inicial.",
+      "c": "Isso diz um dos destinos, não a ligação da narrativa."
     },
     "hint": "Procure a palavra que liga este passo ao anterior.",
     "learningObjective": "Reconhecer o marcador de sequência em 21:24.",
@@ -1106,29 +1177,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem rei, o povo recebe juízes levantados por Deus"
-      },
-      {
-        "id": "b",
-        "text": "Sem juízes, o povo se liberta por si mesmo"
-      },
-      {
-        "id": "c",
         "text": "Com saqueadores, o Senhor abandona o povo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Com um rei, o povo dispensa qualquer juiz"
+      },
+      {
+        "id": "c",
+        "text": "Sem rei, o povo recebe juízes levantados por Deus"
+      },
+      {
+        "id": "d",
+        "text": "Sem juízes, o povo se liberta por si mesmo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor levantou juízes",
     "feedbackCorrect": "Num povo sem rei, o Senhor levanta juízes que libertam dos saqueadores.",
     "feedbackWrong": {
-      "b": "O livramento vem por juízes levantados pelo Senhor, não por si.",
-      "c": "O Senhor age em favor do povo, mesmo no meio do saque.",
-      "d": "O refrão diz que não havia rei; juízes são levantados nesse cenário."
+      "a": "O Senhor age em favor do povo, mesmo no meio do saque.",
+      "b": "O refrão diz que não havia rei; juízes são levantados nesse cenário.",
+      "d": "O livramento vem por juízes levantados pelo Senhor, não por si."
     },
     "hint": "Junte a falta de rei com a iniciativa do Senhor.",
     "learningObjective": "Relacionar o refrão final ao padrão dos juízes.",
@@ -1197,24 +1268,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juiz"
-      },
-      {
-        "id": "b",
         "text": "rei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "povo"
+      },
+      {
+        "id": "c",
+        "text": "juiz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não havia rei em Israel",
     "feedbackCorrect": "O refrão afirma a ausência de rei em Israel naqueles dias.",
     "feedbackWrong": {
-      "a": "Juízes eram levantados pelo Senhor, como mostra 2:16.",
-      "c": "O povo está presente; o que falta é rei, diz o refrão."
+      "b": "O povo está presente; o que falta é rei, diz o refrão.",
+      "c": "Juízes eram levantados pelo Senhor, como mostra 2:16."
     },
     "hint": "Olhe a primeira parte do refrão.",
     "learningObjective": "Compreender a ausência apontada pelo refrão.",
@@ -1245,31 +1316,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel dispensa libertadores"
-      },
-      {
-        "id": "b",
         "text": "Juízes lembrados pela fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Juízes viram reis perpétuos"
+      },
+      {
+        "id": "c",
+        "text": "Israel dispensa libertadores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Senhor levantou juízes",
     "feedbackCorrect": "Hebreus cita nomes de juízes entre os que agiram pela fé.",
     "feedbackWrong": {
-      "a": "Hebreus os lembra com honra, não como dispensáveis.",
-      "c": "Os juízes não viram reis; o livro insiste que não havia rei."
+      "b": "Os juízes não viram reis; o livro insiste que não havia rei.",
+      "c": "Hebreus os lembra com honra, não como dispensáveis."
     },
     "hint": "Veja como Hebreus cita os nomes desse tempo.",
     "learningObjective": "Relacionar os juízes à lembrança de Hebreus 11.",
     "evidence": [
       "Juízes 2:16",
       "Hebreus 11:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "levantou juízes",
+        "mãos",
+        "saqueavam"
+      ],
+      "b": [
+        "Gideão",
+        "tempo suficiente",
+        "relatar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os juízes que Deus levantou são os que a fé lembra em Hebreus, como Gideão."
+    }
   },
   {
     "id": "juizes-pro-juizes-ciclo-02-deus-levanta-juizes-01",
@@ -1321,24 +1409,24 @@
     "options": [
       {
         "id": "a",
-        "text": "que os libertaram"
-      },
-      {
-        "id": "b",
         "text": "levantou juízes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "das mãos"
+      },
+      {
+        "id": "c",
+        "text": "que os libertaram"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Senhor levantou juízes",
     "feedbackCorrect": "A ação do Senhor é levantar juízes que libertam o povo.",
     "feedbackWrong": {
-      "a": "Isso descreve o efeito por meio dos juízes levantados.",
-      "c": "Isso indica de onde o povo sai, não a ação do Senhor."
+      "b": "Isso indica de onde o povo sai, não a ação do Senhor.",
+      "c": "Isso descreve o efeito por meio dos juízes levantados."
     },
     "hint": "Procure o verbo ligado ao Senhor.",
     "learningObjective": "Sustentar com o texto a ação do Senhor.",
@@ -1365,15 +1453,15 @@
       },
       {
         "id": "b",
-        "text": "A crise prova que Deus deixou o povo"
+        "text": "A força do povo torna Deus desnecessário"
       },
       {
         "id": "c",
-        "text": "Deus só age quando o povo merece ajuda"
+        "text": "A crise prova que Deus deixou o povo"
       },
       {
         "id": "d",
-        "text": "A força do povo torna Deus desnecessário"
+        "text": "Deus só age quando o povo merece ajuda"
       }
     ],
     "correctOptionId": "a",
@@ -1381,9 +1469,9 @@
     "evidenceSpan": "não havia rei em Israel",
     "feedbackCorrect": "Mesmo saqueado, o povo recebe juízes porque o Senhor os levanta.",
     "feedbackWrong": {
-      "b": "Levantar juízes é agir pelo povo, não abandoná-lo.",
-      "c": "O texto não põe merecimento como condição; põe a ação do Senhor.",
-      "d": "Quem levanta os libertadores é o Senhor, não a força do povo."
+      "b": "Quem levanta os libertadores é o Senhor, não a força do povo.",
+      "c": "Levantar juízes é agir pelo povo, não abandoná-lo.",
+      "d": "O texto não põe merecimento como condição; põe a ação do Senhor."
     },
     "hint": "Veja de quem parte a ajuda na crise.",
     "learningObjective": "Escolher a interpretação sustentada sobre a crise.",
@@ -1454,24 +1542,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tenda"
+        "text": "cidade"
       },
       {
         "id": "b",
-        "text": "herança"
+        "text": "tenda"
       },
       {
         "id": "c",
-        "text": "cidade"
+        "text": "herança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para a sua família e para a sua herança",
     "feedbackCorrect": "Tribo, família e herança: cada um volta ao seu lugar sem direção comum.",
     "feedbackWrong": {
-      "a": "Tendas não fecham a lista de 21:24; a herança fecha.",
-      "c": "Cidades reconstruídas aparecem em 21:23, com Benjamim."
+      "a": "Cidades reconstruídas aparecem em 21:23, com Benjamim.",
+      "b": "Tendas não fecham a lista de 21:24; a herança fecha."
     },
     "hint": "Veja o último destino citado no versículo.",
     "learningObjective": "Lembrar o termo que fecha a dispersão.",
@@ -1502,23 +1590,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus deu juízes a Israel"
+        "text": "Samuel encerra sem juízes antes"
       },
       {
         "id": "b",
-        "text": "Samuel encerra sem juízes antes"
+        "text": "Deus deu juízes a Israel"
       },
       {
         "id": "c",
         "text": "Israel sempre teve um rei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor levantou juízes",
     "feedbackCorrect": "Paulo resume: Deus deu juízes a Israel até o tempo de Samuel.",
     "feedbackWrong": {
-      "b": "Paulo diz que houve juízes até Samuel, não que faltaram antes.",
+      "a": "Paulo diz que houve juízes até Samuel, não que faltaram antes.",
       "c": "O refrão de Juízes diz que não havia rei naquele tempo."
     },
     "hint": "Veja o resumo que Paulo faz desse período.",
@@ -1526,7 +1614,25 @@
     "evidence": [
       "Juízes 2:16",
       "Atos 13:20"
-    ]
+    ],
+    "link": {
+      "a": [
+        "o Senhor levantou",
+        "mãos",
+        "saqueavam"
+      ],
+      "b": [
+        "deu-lhes juízes",
+        "cinquenta anos",
+        "depois disso"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor levantou juízes, e Atos diz que Deus lhes deu juízes por séculos.",
+      "ask": true
+    }
   },
   {
     "id": "juizes-sem-juizes-juizes-01-debora-e-baraque-01",
@@ -1578,24 +1684,24 @@
     "options": [
       {
         "id": "a",
-        "text": "filhos de Israel"
+        "text": "palmeira de Débora"
       },
       {
         "id": "b",
-        "text": "região montanhosa"
+        "text": "filhos de Israel"
       },
       {
         "id": "c",
-        "text": "palmeira de Débora"
+        "text": "região montanhosa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "habitava debaixo da palmeira de Débora",
     "feedbackCorrect": "Débora habitava debaixo da palmeira que levava seu nome.",
     "feedbackWrong": {
-      "a": "Eles são quem subia a ela, não o lugar onde ela estava.",
-      "b": "A região montanhosa situa o lugar, não onde ela habitava."
+      "b": "Eles são quem subia a ela, não o lugar onde ela estava.",
+      "c": "A região montanhosa situa o lugar, não onde ela habitava."
     },
     "hint": "Procure a árvore citada no versículo.",
     "learningObjective": "Identificar o lugar de Débora.",
@@ -1618,29 +1724,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Três mil de todas as tribos"
+        "text": "Dez mil de Naftali e Zebulom"
       },
       {
         "id": "b",
-        "text": "Dez mil somente de Judá"
-      },
-      {
-        "id": "c",
         "text": "Mil de Efraim e Benjamim"
       },
       {
+        "id": "c",
+        "text": "Dez mil somente de Judá"
+      },
+      {
         "id": "d",
-        "text": "Dez mil de Naftali e Zebulom"
+        "text": "Três mil de todas as tribos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "leve consigo dez mil homens dos filhos de Naftali e dos filhos de Zebulom",
     "feedbackCorrect": "A ordem fala de dez mil homens de Naftali e de Zebulom.",
     "feedbackWrong": {
-      "a": "O texto nomeia duas tribos, não todas, e fala dez mil.",
-      "b": "Judá não é citada; as tribos são Naftali e Zebulom.",
-      "c": "O número é dez mil, e as tribos são outras."
+      "b": "O número é dez mil, e as tribos são outras.",
+      "c": "Judá não é citada; as tribos são Naftali e Zebulom.",
+      "d": "O texto nomeia duas tribos, não todas, e fala dez mil."
     },
     "hint": "Conte os homens e veja as tribos citadas.",
     "learningObjective": "Observar a ordem dada a Baraque.",
@@ -1708,11 +1814,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Quisom"
+        "text": "Efraim"
       },
       {
         "id": "b",
-        "text": "Efraim"
+        "text": "Quisom"
       },
       {
         "id": "c",
@@ -1724,8 +1830,8 @@
     "evidenceSpan": "ajunte homens ao Monte Tabor",
     "feedbackCorrect": "O Monte Tabor é o lugar de ajuntamento indicado na ordem.",
     "feedbackWrong": {
-      "a": "Quisom é o ribeiro para onde Sísera será atraído.",
-      "b": "Efraim é a região da palmeira de Débora, em 4:5."
+      "a": "Efraim é a região da palmeira de Débora, em 4:5.",
+      "b": "Quisom é o ribeiro para onde Sísera será atraído."
     },
     "hint": "Veja o destino dos homens reunidos.",
     "learningObjective": "Lembrar o lugar do ajuntamento.",
@@ -1740,9 +1846,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Juízes 4:5 comunica que se liga a este contexto?",
-    "prompt": "O que Juízes 4:5 comunica que se liga a este contexto?",
-    "cue": "O que Juízes 4:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
+    "prompt": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
+    "cue": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
     "verseRef": "Juízes 4:5",
     "passageText": "Ela habitava debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel subiam a ela a juízo.",
     "passageA": {
@@ -1750,36 +1856,54 @@
       "text": "Ela habitava debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel subiam a ela a juízo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Israel buscava Débora para juízo debaixo da palmeira."
+      "ref": "1 Samuel 7:15",
+      "text": "Samuel exerceu juízo sobre Israel todos os dias de sua vida."
     },
     "options": [
       {
         "id": "a",
-        "text": "Israel subia a Débora a juízo"
+        "text": "Subiam: só aparece em Juízes 4:5"
       },
       {
         "id": "b",
-        "text": "Baraque liderava sem Débora"
+        "text": "Juízo: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Sísera julgava Israel"
+        "text": "Palmeira: só aparece em Juízes 4:5"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "os filhos de Israel subiam a ela a juízo",
-    "feedbackCorrect": "O povo procurava Débora para juízo antes da batalha ser anunciada.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "subiam a ela a juízo",
+    "feedbackCorrect": "Juízo aparece nos dois versos: Israel buscava juízo com Débora, e Samuel também exerceu juízo.",
     "feedbackWrong": {
-      "b": "Baraque só entra em cena quando Débora o chama.",
-      "c": "Sísera é o comandante inimigo, não quem julga Israel."
+      "a": "Subiam está só em Juízes 4:5. Procure a palavra que está nos dois versos.",
+      "c": "Palmeira está só em Juízes 4:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o povo fazia junto a Débora.",
-    "learningObjective": "Ligar Juízes 4:5 ao papel de Débora.",
+    "hint": "Veja a palavra que descreve o trabalho de quem julga.",
+    "learningObjective": "Ligar o juízo de Débora ao juízo exercido por Samuel.",
     "evidence": [
-      "Juízes 4:5"
-    ]
+      "Juízes 4:5",
+      "1 Samuel 7:15"
+    ],
+    "link": {
+      "a": [
+        "juízo",
+        "palmeira",
+        "subiam"
+      ],
+      "b": [
+        "juízo",
+        "exerceu",
+        "todos os dias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel buscava juízo em Débora, e Samuel exerceu juízo sobre Israel por toda a vida."
+    }
   },
   {
     "id": "juizes-cam-juizes-juizes-01-debora-e-baraque-01",
@@ -1831,24 +1955,24 @@
     "options": [
       {
         "id": "a",
-        "text": "irei"
+        "text": "Se"
       },
       {
         "id": "b",
-        "text": "mas"
+        "text": "irei"
       },
       {
         "id": "c",
-        "text": "Se"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas se não for comigo, não irei",
     "feedbackCorrect": "A palavra separa as duas condições: ir com ela ou não ir.",
     "feedbackWrong": {
-      "a": "Esse verbo diz a ação, não a virada entre condições.",
-      "c": "Essa palavra abre a primeira condição, não marca a oposição."
+      "a": "Essa palavra abre a primeira condição, não marca a oposição.",
+      "b": "Esse verbo diz a ação, não a virada entre condições."
     },
     "hint": "Procure a palavra curta entre as duas condições.",
     "learningObjective": "Reconhecer o marcador de contraste em 4:8.",
@@ -1871,28 +1995,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Débora recusa ir e manda outro em seu lugar"
-      },
-      {
-        "id": "b",
         "text": "Débora vai com ele, mas a honra muda de mãos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sísera é entregue antes de qualquer ajuntamento"
+      },
+      {
+        "id": "c",
+        "text": "Débora recusa ir e manda outro em seu lugar"
       },
       {
         "id": "d",
         "text": "Baraque desiste e volta sozinho para Quedes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Certamente irei com você, mas a honra não será sua",
     "feedbackCorrect": "Ela acompanha Baraque, mas anuncia que a honra não ficará com ele.",
     "feedbackWrong": {
-      "a": "Ela afirma que irá com ele e de fato o acompanha.",
-      "c": "A entrega de Sísera ainda é promessa, não fato consumado aqui.",
+      "b": "A entrega de Sísera ainda é promessa, não fato consumado aqui.",
+      "c": "Ela afirma que irá com ele e de fato o acompanha.",
       "d": "Baraque convoca as tribos e sobe; não há desistência."
     },
     "hint": "Separe o que ela concede do que ela anuncia.",
@@ -1961,7 +2085,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mulher"
+        "text": "cidade"
       },
       {
         "id": "b",
@@ -1969,16 +2093,16 @@
       },
       {
         "id": "c",
-        "text": "cidade"
+        "text": "mulher"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor entregará Sísera nas mãos de uma mulher",
     "feedbackCorrect": "A honra muda porque Sísera será entregue nas mãos de uma mulher.",
     "feedbackWrong": {
-      "b": "Tribos reúnem os homens; a entrega anunciada é a uma mulher.",
-      "c": "Quedes é lugar da convocação, não quem recebe Sísera."
+      "a": "Quedes é lugar da convocação, não quem recebe Sísera.",
+      "b": "Tribos reúnem os homens; a entrega anunciada é a uma mulher."
     },
     "hint": "Olhe o fim da fala de Débora.",
     "learningObjective": "Compreender para onde vai a honra anunciada.",
@@ -1993,9 +2117,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Juízes 4:8 a Hebreus 11:32?",
-    "prompt": "O que liga Juízes 4:8 a Hebreus 11:32?",
-    "cue": "O que liga Juízes 4:8 a Hebreus 11:32?",
+    "question": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
+    "prompt": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
+    "cue": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
     "verseRef": "Juízes 4:8",
     "passageText": "Então, Baraque respondeu: Se você for comigo, irei; mas se não for comigo, não irei.",
     "passageA": {
@@ -2003,37 +2127,54 @@
       "text": "Então, Baraque respondeu: Se você for comigo, irei; mas se não for comigo, não irei."
     },
     "passageB": {
-      "ref": "Hebreus 11:32",
-      "text": "E que mais posso dizer? Certamente, não teria tempo suficiente para relatar o que há a respeito de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e os profetas."
+      "ref": "Eclesiastes 4:9",
+      "text": "Melhor é serem dois do que um, pois têm melhor recompensa pelo seu trabalho."
     },
     "options": [
       {
         "id": "a",
-        "text": "Baraque lembrado pela fé"
+        "text": "Quem vai sozinho recebe a honra"
       },
       {
         "id": "b",
-        "text": "Sísera agiu pela fé"
+        "text": "Baraque dispensou a companhia"
       },
       {
         "id": "c",
-        "text": "Baraque dispensou Débora"
+        "text": "Dois valem mais do que um"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Se você for comigo, irei",
-    "feedbackCorrect": "Mesmo hesitante, Baraque é citado em Hebreus entre os da fé.",
+    "feedbackCorrect": "Baraque só vai com Débora, e Eclesiastes diz que ser dois é melhor do que um.",
     "feedbackWrong": {
-      "b": "Hebreus cita Baraque, não o comandante inimigo Sísera.",
-      "c": "Baraque pede justamente que Débora vá com ele."
+      "a": "Nenhum dos versos promete honra a quem vai só; Eclesiastes elogia a companhia.",
+      "b": "Baraque pede justamente que Débora vá com ele."
     },
-    "hint": "Veja qual nome de Juízes aparece em Hebreus.",
-    "learningObjective": "Relacionar Baraque à lembrança de Hebreus 11.",
+    "hint": "Veja o que Baraque exige antes de ir.",
+    "learningObjective": "Ligar o pedido de companhia de Baraque ao valor de ir junto em Eclesiastes 4:9.",
     "evidence": [
       "Juízes 4:8",
-      "Hebreus 11:32"
-    ]
+      "Eclesiastes 4:9"
+    ],
+    "link": {
+      "a": [
+        "for comigo",
+        "Baraque",
+        "não irei"
+      ],
+      "b": [
+        "serem dois",
+        "melhor recompensa",
+        "seu trabalho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Baraque só vai se Débora for com ele; Eclesiastes diz que ser dois é melhor do que um."
+    }
   },
   {
     "id": "juizes-pro-juizes-juizes-01-debora-e-baraque-01",
@@ -2085,23 +2226,23 @@
     "options": [
       {
         "id": "a",
-        "text": "a honra"
+        "text": "nas mãos"
       },
       {
         "id": "b",
-        "text": "nas mãos"
+        "text": "a honra"
       },
       {
         "id": "c",
         "text": "uma mulher"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas a honra não será sua",
     "feedbackCorrect": "O que muda de mãos é a honra da vitória sobre Sísera.",
     "feedbackWrong": {
-      "b": "Mãos aparecem na entrega de Sísera, não no que falta a Baraque.",
+      "a": "Mãos aparecem na entrega de Sísera, não no que falta a Baraque.",
       "c": "A mulher é quem recebe a entrega, não o que Baraque perde."
     },
     "hint": "Procure o substantivo ligado a não será sua.",
@@ -2125,29 +2266,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela dispensa ouvir qualquer ordem do Senhor"
-      },
-      {
-        "id": "b",
         "text": "Ela depende só da estratégia inventada por Baraque"
       },
       {
+        "id": "b",
+        "text": "Ela vem pela palavra do Senhor, não pelo prestígio do líder"
+      },
+      {
         "id": "c",
-        "text": "Ela serve para dar prestígio pessoal a Débora"
+        "text": "Ela dispensa ouvir qualquer ordem do Senhor"
       },
       {
         "id": "d",
-        "text": "Ela vem pela palavra do Senhor, não pelo prestígio do líder"
+        "text": "Ela serve para dar prestígio pessoal a Débora"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O Senhor, Deus de Israel, não deu ordem",
     "feedbackCorrect": "A ordem e a promessa vêm do Senhor; a honra nem fica com o líder esperado.",
     "feedbackWrong": {
-      "a": "Toda a cena nasce de uma ordem do Senhor transmitida a Baraque.",
-      "b": "Baraque recebe uma ordem; não cria a estratégia sozinho.",
-      "c": "Débora aponta para a ação do Senhor, não para seu prestígio."
+      "a": "Baraque recebe uma ordem; não cria a estratégia sozinho.",
+      "c": "Toda a cena nasce de uma ordem do Senhor transmitida a Baraque.",
+      "d": "Débora aponta para a ação do Senhor, não para seu prestígio."
     },
     "hint": "Veja de quem vêm a ordem e a promessa.",
     "learningObjective": "Escolher a interpretação sustentada sobre a vitória.",
@@ -2265,23 +2406,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A mulher recebe a honra"
+        "text": "Jael é esquecida no cântico"
       },
       {
         "id": "b",
-        "text": "Jael é esquecida no cântico"
+        "text": "A mulher recebe a honra"
       },
       {
         "id": "c",
         "text": "Baraque recebe toda a honra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor entregará Sísera nas mãos de uma mulher",
     "feedbackCorrect": "O anúncio de Débora encontra o cântico que bendiz Jael entre as mulheres.",
     "feedbackWrong": {
-      "b": "O cântico bendiz Jael; ela é lembrada, não esquecida.",
+      "a": "O cântico bendiz Jael; ela é lembrada, não esquecida.",
       "c": "Débora já avisou que a honra não seria de Baraque."
     },
     "hint": "Compare a mulher anunciada com a bendita do cântico.",
@@ -2289,7 +2430,25 @@
     "evidence": [
       "Juízes 4:9",
       "Juízes 5:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a honra",
+        "uma mulher",
+        "foi com Baraque"
+      ],
+      "b": [
+        "Jael",
+        "Héber",
+        "tendas"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Débora prometeu a honra a uma mulher, e Jael a recebe em Juízes 5:24.",
+      "ask": true
+    }
   },
   {
     "id": "juizes-sem-juizes-juizes-02-gideao-01",
@@ -2341,24 +2500,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o Senhor"
-      },
-      {
-        "id": "b",
         "text": "Gideão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "midianitas"
+      },
+      {
+        "id": "c",
+        "text": "o Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E o Senhor disse a Gideão",
     "feedbackCorrect": "Quem fala a Gideão sobre o povo demais é o Senhor.",
     "feedbackWrong": {
-      "b": "Gideão é quem ouve a palavra, não quem a diz aqui.",
-      "c": "Os midianitas são os inimigos a serem entregues, não quem fala."
+      "a": "Gideão é quem ouve a palavra, não quem a diz aqui.",
+      "b": "Os midianitas são os inimigos a serem entregues, não quem fala."
     },
     "hint": "Procure quem dá o aviso a Gideão.",
     "learningObjective": "Identificar quem fala a Gideão.",
@@ -2385,24 +2544,24 @@
       },
       {
         "id": "b",
-        "text": "Força apenas esta vez"
+        "text": "Fuga do cárcere"
       },
       {
         "id": "c",
-        "text": "Fuga do cárcere"
+        "text": "Força apenas esta vez"
       },
       {
         "id": "d",
         "text": "Um novo sepulcro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "me dês força apenas esta vez",
     "feedbackCorrect": "Preso, Sansão clama pedindo força apenas esta vez.",
     "feedbackWrong": {
       "a": "Nenhum exército é pedido; o clamor é por força.",
-      "c": "Ele não pede fuga; pede força naquele momento.",
+      "b": "Ele não pede fuga; pede força naquele momento.",
       "d": "Sepulcro aparece só depois, em 16:31, com a família."
     },
     "hint": "Leia o pedido depois de lembres de mim.",
@@ -2503,9 +2662,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Juízes 7:2 comunica que se liga a este contexto?",
-    "prompt": "O que Juízes 7:2 comunica que se liga a este contexto?",
-    "cue": "O que Juízes 7:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
+    "prompt": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
+    "cue": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
     "verseRef": "Juízes 7:2",
     "passageText": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou.",
     "passageA": {
@@ -2513,36 +2672,54 @@
       "text": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Gideão tinha gente demais para a batalha contra os midianitas."
+      "ref": "Jeremias 9:23",
+      "text": "Que o sábio não se glorie em sua sabedoria, nem o forte em sua força, nem o rico em suas riquezas;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Gideão livra a si mesmo"
+        "text": "Povo: só aparece em Juízes 7:2"
       },
       {
         "id": "b",
-        "text": "A força está no tamanho"
+        "text": "Gloriar-se: a mesma raiz nos dois versos"
       },
       {
         "id": "c",
-        "text": "Israel não se gloriará sozinho"
+        "text": "Mão: só aparece em Juízes 7:2"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Israel não se gloriará contra mim",
-    "feedbackCorrect": "Com povo demais, Israel poderia se gloriar; o Senhor impede esse crédito.",
+    "feedbackCorrect": "Gloriar-se aparece nos dois versos: Deus não quer que o povo se glorie na própria força.",
     "feedbackWrong": {
-      "a": "Quem entrega os midianitas é o Senhor, não Gideão sozinho.",
-      "b": "O tamanho do povo é justamente o problema apontado."
+      "a": "Povo está só em Juízes 7:2. Procure a palavra que está nos dois versos.",
+      "c": "Mão está só em Juízes 7:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o motivo dado pelo Senhor.",
-    "learningObjective": "Ligar Juízes 7:2 ao risco da glória própria.",
+    "hint": "Veja o que Deus quer evitar que Israel diga.",
+    "learningObjective": "Ligar o aviso de Deus a Gideão ao ensino de 1 Coríntios sobre a glória.",
     "evidence": [
-      "Juízes 7:2"
-    ]
+      "Juízes 7:2",
+      "Jeremias 9:23"
+    ],
+    "link": {
+      "a": [
+        "gloriará",
+        "povo demais",
+        "minha própria mão"
+      ],
+      "b": [
+        "glorie",
+        "sabedoria",
+        "riquezas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nos dois versos aparece o gloriar-se: Israel não deve se gloriar na mão, nem o forte na força."
+    }
   },
   {
     "id": "juizes-cam-juizes-juizes-02-gideao-01",
@@ -2594,7 +2771,7 @@
     "options": [
       {
         "id": "a",
-        "text": "assim"
+        "text": "dizendo"
       },
       {
         "id": "b",
@@ -2602,16 +2779,16 @@
       },
       {
         "id": "c",
-        "text": "dizendo"
+        "text": "assim"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim, Israel não se gloriará contra mim",
     "feedbackCorrect": "A palavra introduz o efeito buscado: Israel não se gloriará.",
     "feedbackWrong": {
-      "b": "Isso situa o povo com Gideão, não introduz a consequência.",
-      "c": "Isso introduz a fala imaginada de Israel, não a consequência."
+      "a": "Isso introduz a fala imaginada de Israel, não a consequência.",
+      "b": "Isso situa o povo com Gideão, não introduz a consequência."
     },
     "hint": "Procure a palavra antes de Israel não se gloriará.",
     "learningObjective": "Reconhecer o marcador de resultado em 7:2.",
@@ -2638,25 +2815,25 @@
       },
       {
         "id": "b",
-        "text": "Sansão depende do Senhor para ter força de novo"
-      },
-      {
-        "id": "c",
         "text": "O cárcere torna inútil qualquer clamor ao Senhor"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Gideão ensina Sansão a reunir mais gente"
+      },
+      {
+        "id": "d",
+        "text": "Sansão depende do Senhor para ter força de novo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "me dês força apenas esta vez",
     "feedbackCorrect": "Como em Gideão, a força decisiva é pedida ao Senhor, não possuída por si.",
     "feedbackWrong": {
       "a": "Ele clama ao Senhor pela força; não a trata como só sua.",
-      "c": "O clamor acontece justamente dentro do cárcere e da fraqueza.",
-      "d": "Não há encontro entre Gideão e Sansão nestes textos."
+      "b": "O clamor acontece justamente dentro do cárcere e da fraqueza.",
+      "c": "Não há encontro entre Gideão e Sansão nestes textos."
     },
     "hint": "Veja a quem Sansão dirige o pedido de força.",
     "learningObjective": "Relacionar o clamor de Sansão ao princípio de Gideão.",
@@ -2729,20 +2906,20 @@
       },
       {
         "id": "b",
-        "text": "vinte"
+        "text": "dez"
       },
       {
         "id": "c",
-        "text": "dez"
+        "text": "vinte"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ele julgou Israel durante vinte anos",
     "feedbackCorrect": "O registro fecha a história com vinte anos de juízo em Israel.",
     "feedbackWrong": {
       "a": "Quarenta não aparece aqui; o texto fala em vinte anos.",
-      "c": "Dez não é o número do texto; o registro fala em vinte."
+      "b": "Dez não é o número do texto; o registro fala em vinte."
     },
     "hint": "Veja o número que fecha o versículo.",
     "learningObjective": "Compreender o fecho do registro de Sansão.",
@@ -2773,31 +2950,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Ninguém se glorie diante de Deus"
-      },
-      {
-        "id": "b",
         "text": "O forte dispensa Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A glória é da própria mão"
+      },
+      {
+        "id": "c",
+        "text": "Ninguém se glorie diante de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Israel não se gloriará contra mim",
     "feedbackCorrect": "Nos dois textos, o livramento não vira glória humana diante de Deus.",
     "feedbackWrong": {
-      "b": "Paulo nega glória da carne diante de Deus, não independência.",
-      "c": "A própria mão glorificada é justamente o que 7:2 impede."
+      "a": "Paulo nega glória da carne diante de Deus, não independência.",
+      "b": "A própria mão glorificada é justamente o que 7:2 impede."
     },
     "hint": "Compare quem pode se gloriar nos dois trechos.",
     "learningObjective": "Relacionar a glória negada em Juízes e em Paulo.",
     "evidence": [
       "Juízes 7:2",
       "1 Coríntios 1:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "mão me livrou",
+        "midianitas",
+        "entregue"
+      ],
+      "b": [
+        "ninguém se glorie",
+        "diante d'Ele",
+        "presença de Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Dizer que a própria mão livrou é o que Paulo corta: ninguém se glorie diante de Deus."
+    }
   },
   {
     "id": "juizes-pro-juizes-juizes-02-gideao-01",
@@ -2849,23 +3043,23 @@
     "options": [
       {
         "id": "a",
-        "text": "em suas mãos"
+        "text": "minha própria mão"
       },
       {
         "id": "b",
-        "text": "minha própria mão"
+        "text": "em suas mãos"
       },
       {
         "id": "c",
         "text": "povo demais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "A minha própria mão me livrou",
     "feedbackCorrect": "A frase citada é o crédito que Israel daria à própria mão.",
     "feedbackWrong": {
-      "a": "Isso fala da entrega dos inimigos, não da glória de Israel.",
+      "b": "Isso fala da entrega dos inimigos, não da glória de Israel.",
       "c": "Isso descreve a quantidade de gente, não o crédito citado."
     },
     "hint": "Procure a fala entre aspas no fim do versículo.",
@@ -2893,7 +3087,7 @@
       },
       {
         "id": "b",
-        "text": "Tratar a prisão de Sansão como vitória completa"
+        "text": "Ler com cautela um clamor ligado também à vingança"
       },
       {
         "id": "c",
@@ -2901,17 +3095,17 @@
       },
       {
         "id": "d",
-        "text": "Ler com cautela um clamor ligado também à vingança"
+        "text": "Tratar a prisão de Sansão como vitória completa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que eu me vingue dos filisteus, ao menos por um dos meus olhos",
     "feedbackCorrect": "O texto mostra clamor e vingança juntos; a leitura honesta não esconde isso.",
     "feedbackWrong": {
       "a": "O texto descreve o pedido; não manda celebrar vingança pessoal.",
-      "b": "Ele está preso e cego de um modo humilhante, não em vitória.",
-      "c": "O motivo está escrito e precisa ser lido, não apagado."
+      "c": "O motivo está escrito e precisa ser lido, não apagado.",
+      "d": "Ele está preso e cego de um modo humilhante, não em vitória."
     },
     "hint": "Leia o pedido inteiro, sem cortar o motivo.",
     "learningObjective": "Escolher uma leitura cautelosa do clamor de Sansão.",
@@ -2985,20 +3179,20 @@
       },
       {
         "id": "b",
-        "text": "vista"
+        "text": "força"
       },
       {
         "id": "c",
-        "text": "força"
+        "text": "vista"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "me dês força apenas esta vez",
     "feedbackCorrect": "O pedido central é força, vinda do Senhor naquele momento final.",
     "feedbackWrong": {
       "a": "Ele não pede fuga do cárcere; pede força ali mesmo.",
-      "b": "Ele cita os olhos no motivo, mas o pedido feito é outro."
+      "c": "Ele cita os olhos no motivo, mas o pedido feito é outro."
     },
     "hint": "Veja o que Sansão pede para aquela última vez.",
     "learningObjective": "Lembrar o termo do clamor final de Sansão.",
@@ -3013,9 +3207,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
-    "prompt": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
-    "cue": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
+    "question": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
+    "prompt": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
+    "cue": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
     "verseRef": "Juízes 7:2",
     "passageText": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou.",
     "passageA": {
@@ -3023,8 +3217,8 @@
       "text": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou."
     },
     "passageB": {
-      "ref": "Deuteronômio 8:17",
-      "text": "Não digas em teu coração: A minha força e o poder do meu braço me trouxeram estas riquezas."
+      "ref": "Deuteronômio 8:18",
+      "text": "Mas te lembrarás do Senhor, teu Deus, porque é Ele quem te dá a força para adquirires riquezas, para confirmar a aliança que, sob juramento, prometeu a teus pais, como se vê hoje."
     },
     "options": [
       {
@@ -3033,27 +3227,45 @@
       },
       {
         "id": "b",
-        "text": "Juntar mais soldados para vencer"
+        "text": "Lembrar quem dá a força"
       },
       {
         "id": "c",
-        "text": "Lembrar quem dá a força"
+        "text": "Juntar mais soldados para vencer"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A minha própria mão me livrou",
-    "feedbackCorrect": "Moisés já avisava: não creditar a força a si; o Senhor é quem a dá.",
+    "feedbackCorrect": "Contra a mão que se gaba, Moisés manda lembrar do Senhor, que é quem dá a força.",
     "feedbackWrong": {
       "a": "Os dois textos chamam a lembrar do Senhor, não a esquecê-lo.",
-      "b": "Nenhum dos textos pede mais soldados; os dois avisam contra a glória própria."
+      "c": "Nenhum dos textos pede mais soldados; os dois afastam a glória própria."
     },
-    "hint": "Veja o aviso de Moisés sobre o coração.",
-    "learningObjective": "Ligar Gideão ao aviso de Deuteronômio.",
+    "hint": "Veja quem, segundo Moisés, dá a força.",
+    "learningObjective": "Ligar a mão que se gaba em Gideão à força dada pelo Senhor em Deuteronômio.",
     "evidence": [
       "Juízes 7:2",
-      "Deuteronômio 8:17"
-    ]
+      "Deuteronômio 8:18"
+    ],
+    "link": {
+      "a": [
+        "minha própria mão",
+        "povo demais",
+        "midianitas"
+      ],
+      "b": [
+        "dá a força",
+        "aliança",
+        "riquezas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel diria: minha mão me livrou; Deuteronômio diz que é o Senhor quem dá a força.",
+      "ask": true
+    }
   },
   {
     "id": "juizes-sem-juizes-juizes-03-sansao-01",
@@ -3105,24 +3317,24 @@
     "options": [
       {
         "id": "a",
-        "text": "diante deles"
+        "text": "entre as colunas"
       },
       {
         "id": "b",
-        "text": "do cárcere"
+        "text": "diante deles"
       },
       {
         "id": "c",
-        "text": "entre as colunas"
+        "text": "do cárcere"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Chamaram Sansão do cárcere",
     "feedbackCorrect": "Sansão estava preso e foi chamado do cárcere para a festa.",
     "feedbackWrong": {
-      "a": "Diante deles é onde ele se apresenta, não de onde sai.",
-      "c": "Entre as colunas é onde o põem depois de chamá-lo."
+      "a": "Entre as colunas é onde o põem depois de chamá-lo.",
+      "b": "Diante deles é onde ele se apresenta, não de onde sai."
     },
     "hint": "Procure o lugar de prisão citado.",
     "learningObjective": "Identificar a condição de Sansão na cena.",
@@ -3145,29 +3357,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cerca de mil pessoas"
-      },
-      {
-        "id": "b",
         "text": "Cerca de dez mil pessoas"
       },
       {
+        "id": "b",
+        "text": "Cerca de trezentas pessoas"
+      },
+      {
         "id": "c",
-        "text": "Cerca de três mil pessoas"
+        "text": "Cerca de mil pessoas"
       },
       {
         "id": "d",
-        "text": "Cerca de trezentas pessoas"
+        "text": "Cerca de três mil pessoas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "cerca de três mil homens e mulheres",
     "feedbackCorrect": "O teto tinha cerca de três mil homens e mulheres assistindo.",
     "feedbackWrong": {
-      "a": "O texto fala em três mil, não em cerca de mil.",
-      "b": "Dez mil não aparece aqui; são cerca de três mil.",
-      "d": "Trezentas é bem menos do que o número registrado."
+      "a": "Dez mil não aparece aqui; são cerca de três mil.",
+      "b": "Trezentas é bem menos do que o número registrado.",
+      "c": "O texto fala em três mil, não em cerca de mil."
     },
     "hint": "Leia o número no fim do versículo.",
     "learningObjective": "Observar o tamanho da multidão na casa.",
@@ -3235,24 +3447,24 @@
     "options": [
       {
         "id": "a",
-        "text": "três"
-      },
-      {
-        "id": "b",
         "text": "dois"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "cinco"
+      },
+      {
+        "id": "c",
+        "text": "três"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cerca de três mil homens e mulheres",
     "feedbackCorrect": "Eram cerca de três mil homens e mulheres sobre o teto.",
     "feedbackWrong": {
-      "b": "Dois mil não é o número registrado no texto.",
-      "c": "Cinco mil não aparece; o texto diz três mil."
+      "a": "Dois mil não é o número registrado no texto.",
+      "b": "Cinco mil não aparece; o texto diz três mil."
     },
     "hint": "Veja o número antes de mil.",
     "learningObjective": "Lembrar o número citado na cena.",
@@ -3267,9 +3479,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Juízes 16:25 comunica que se liga a este contexto?",
-    "prompt": "O que Juízes 16:25 comunica que se liga a este contexto?",
-    "cue": "O que Juízes 16:25 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
+    "prompt": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
+    "cue": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
     "verseRef": "Juízes 16:25",
     "passageText": "E aconteceu que, alegrando-se o coração deles, disseram: Mandem chamar Sansão para que nos entretenha. Chamaram Sansão do cárcere, e ele se divertiu diante deles, e o fizeram ficar em pé entre as colunas.",
     "passageA": {
@@ -3277,36 +3489,54 @@
       "text": "E aconteceu que, alegrando-se o coração deles, disseram: Mandem chamar Sansão para que nos entretenha. Chamaram Sansão do cárcere, e ele se divertiu diante deles, e o fizeram ficar em pé entre as colunas."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Sansão preso era exposto para divertir os filisteus."
+      "ref": "Gênesis 39:20",
+      "text": "E o senhor de José o prendeu e o lançou na cela do cárcere, no lugar onde os prisioneiros do rei estavam encarcerados; ali ele permaneceu na prisão."
     },
     "options": [
       {
         "id": "a",
-        "text": "Forte sem clamar a Deus"
+        "text": "Entreter: só aparece em Juízes 16:25"
       },
       {
         "id": "b",
-        "text": "Chamado do cárcere para entreter"
+        "text": "Cárcere: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Livre para julgar Israel"
+        "text": "Colunas: só aparece em Juízes 16:25"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "Mandem chamar Sansão para que nos entretenha",
-    "feedbackCorrect": "O juiz preso vira diversão dos filisteus entre as colunas.",
+    "evidenceSpan": "Chamaram Sansão do cárcere",
+    "feedbackCorrect": "Cárcere aparece nos dois versos: Sansão e José foram levados de uma prisão.",
     "feedbackWrong": {
-      "a": "A força será justamente pedida ao Senhor em 16:28.",
-      "c": "Ele está preso, não livre para julgar naquele momento."
+      "a": "Entreter está só em Juízes 16:25. Procure a palavra que está nos dois versos.",
+      "c": "Colunas está só em Juízes 16:25. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja para que chamam Sansão do cárcere.",
-    "learningObjective": "Ligar Juízes 16:25 à humilhação de Sansão.",
+    "hint": "Veja de onde Sansão foi tirado.",
+    "learningObjective": "Ligar a prisão de Sansão à prisão de José em Gênesis.",
     "evidence": [
-      "Juízes 16:25"
-    ]
+      "Juízes 16:25",
+      "Gênesis 39:20"
+    ],
+    "link": {
+      "a": [
+        "cárcere",
+        "entretenha",
+        "colunas"
+      ],
+      "b": [
+        "cárcere",
+        "senhor de José",
+        "permaneceu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos mostram um homem preso no cárcere, José e agora Sansão."
+    }
   },
   {
     "id": "juizes-cam-juizes-juizes-03-sansao-01",
@@ -3402,24 +3632,24 @@
       },
       {
         "id": "b",
-        "text": "O pedido de apalpar leva Sansão às colunas que abraçará"
+        "text": "O jovem entrega a Sansão a força que ele perdeu"
       },
       {
         "id": "c",
-        "text": "O jovem entrega a Sansão a força que ele perdeu"
+        "text": "O pedido de apalpar leva Sansão às colunas que abraçará"
       },
       {
         "id": "d",
         "text": "A multidão sai da casa antes do clamor final"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que eu possa apalpar as colunas sobre as quais a casa se sustenta",
     "feedbackCorrect": "Ao apalpar as colunas, Sansão chega ao ponto que abraçará no desfecho.",
     "feedbackWrong": {
       "a": "As colunas continuam sustentando a casa até a queda.",
-      "c": "O jovem só conduz; a força é pedida ao Senhor.",
+      "b": "O jovem só conduz; a força é pedida ao Senhor.",
       "d": "A casa segue cheia de gente até cair sobre a multidão."
     },
     "hint": "Ligue o pedido do jovem ao abraço final.",
@@ -3493,20 +3723,20 @@
       },
       {
         "id": "b",
-        "text": "direita"
+        "text": "esquerda"
       },
       {
         "id": "c",
-        "text": "esquerda"
+        "text": "direita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com a mão direita em uma e com a esquerda na outra",
     "feedbackCorrect": "Direita em uma coluna e esquerda na outra, abraçando as duas.",
     "feedbackWrong": {
       "a": "Segunda indica ordem, não o nome da mão no texto.",
-      "b": "A direita fica na primeira coluna citada, não na segunda."
+      "c": "A direita fica na primeira coluna citada, não na segunda."
     },
     "hint": "Leia o fim do versículo com atenção às mãos.",
     "learningObjective": "Compreender o gesto final de Sansão nas colunas.",
@@ -3521,9 +3751,9 @@
     "difficulty": "caminhada",
     "type": "connect",
     "skill": "understand",
-    "question": "O que liga Juízes 16:28 a Hebreus 11:32?",
-    "prompt": "O que liga Juízes 16:28 a Hebreus 11:32?",
-    "cue": "O que liga Juízes 16:28 a Hebreus 11:32?",
+    "question": "O que liga Juízes 16:28 a Salmos 50:15?",
+    "prompt": "O que liga Juízes 16:28 a Salmos 50:15?",
+    "cue": "O que liga Juízes 16:28 a Salmos 50:15?",
     "verseRef": "Juízes 16:28",
     "passageText": "Então Sansão clamou ao Senhor e disse: Senhor Deus, peço-te que te lembres de mim e me dês força apenas esta vez, ó Deus, para que eu me vingue dos filisteus, ao menos por um dos meus olhos.",
     "passageA": {
@@ -3531,37 +3761,54 @@
       "text": "Então Sansão clamou ao Senhor e disse: Senhor Deus, peço-te que te lembres de mim e me dês força apenas esta vez, ó Deus, para que eu me vingue dos filisteus, ao menos por um dos meus olhos."
     },
     "passageB": {
-      "ref": "Hebreus 11:32",
-      "text": "E que mais posso dizer? Certamente, não teria tempo suficiente para relatar o que há a respeito de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e os profetas."
+      "ref": "Salmos 50:15",
+      "text": "Invoca-me no dia da aflição; eu te libertarei, e tu me glorificarás."
     },
     "options": [
       {
         "id": "a",
-        "text": "Filisteus citados pela fé"
+        "text": "Clamar a Deus na aflição"
       },
       {
         "id": "b",
-        "text": "Sansão lembrado em Hebreus"
+        "text": "Pedir ajuda aos filisteus"
       },
       {
         "id": "c",
-        "text": "Sansão esquecido pelo Novo Testamento"
+        "text": "Só o forte é ouvido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então Sansão clamou ao Senhor",
-    "feedbackCorrect": "Hebreus cita Sansão pelo nome entre os lembrados no capítulo da fé.",
+    "feedbackCorrect": "Sansão clama ao Senhor na prisão, e o salmo manda invocá-lo no dia da aflição.",
     "feedbackWrong": {
-      "a": "Os filisteus são os adversários, não os citados pela fé.",
-      "c": "Hebreus cita Sansão; ele não é esquecido ali."
+      "b": "Sansão clama ao Senhor, não aos filisteus.",
+      "c": "O salmo convida quem está aflito a invocar a Deus, não só o forte."
     },
-    "hint": "Veja qual nome de Juízes aparece em Hebreus.",
-    "learningObjective": "Relacionar Sansão à lembrança de Hebreus 11.",
+    "hint": "Veja a quem Sansão se dirige e em que situação.",
+    "learningObjective": "Relacionar o clamor de Sansão ao convite de invocar a Deus na aflição.",
     "evidence": [
       "Juízes 16:28",
-      "Hebreus 11:32"
-    ]
+      "Salmos 50:15"
+    ],
+    "link": {
+      "a": [
+        "clamou ao Senhor",
+        "meus olhos",
+        "filisteus"
+      ],
+      "b": [
+        "Invoca-me",
+        "libertarei",
+        "glorificarás"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sansão clamou ao Senhor, e o Salmo 50 manda invocá-lo na aflição, com promessa de livramento."
+    }
   },
   {
     "id": "juizes-pro-juizes-juizes-03-sansao-01",
@@ -3613,11 +3860,11 @@
     "options": [
       {
         "id": "a",
-        "text": "meus olhos"
+        "text": "esta vez"
       },
       {
         "id": "b",
-        "text": "esta vez"
+        "text": "meus olhos"
       },
       {
         "id": "c",
@@ -3629,8 +3876,8 @@
     "evidenceSpan": "me dês força apenas esta vez",
     "feedbackCorrect": "Ele pede ao Senhor que lhe dê força: a dependência está no verbo dar.",
     "feedbackWrong": {
-      "a": "Os olhos entram no motivo pessoal, não no pedido de força.",
-      "b": "Isso marca a ocasião única, não o que é pedido ao Senhor."
+      "a": "Isso marca a ocasião única, não o que é pedido ao Senhor.",
+      "b": "Os olhos entram no motivo pessoal, não no pedido de força."
     },
     "hint": "Procure o que ele pede que Deus lhe dê.",
     "learningObjective": "Sustentar com o texto a dependência de Sansão.",
@@ -3661,11 +3908,11 @@
       },
       {
         "id": "c",
-        "text": "O texto celebra a vingança pessoal como ideal de fé"
+        "text": "A morte de Sansão não tem efeito sobre os filisteus"
       },
       {
         "id": "d",
-        "text": "A morte de Sansão não tem efeito sobre os filisteus"
+        "text": "O texto celebra a vingança pessoal como ideal de fé"
       }
     ],
     "correctOptionId": "b",
@@ -3674,8 +3921,8 @@
     "feedbackCorrect": "Há clamor atendido e, ao mesmo tempo, vingança e morte sem maquiagem.",
     "feedbackWrong": {
       "a": "Ele clama ao Senhor pela força justamente no fim.",
-      "c": "Descrever o pedido não é celebrar vingança como ideal.",
-      "d": "A casa cai sobre príncipes e multidão, segundo o narrador."
+      "c": "A casa cai sobre príncipes e multidão, segundo o narrador.",
+      "d": "Descrever o pedido não é celebrar vingança como ideal."
     },
     "hint": "Leia clamor, motivo e desfecho juntos.",
     "learningObjective": "Escolher uma leitura cautelosa do fim de Sansão.",
@@ -3745,11 +3992,11 @@
     "options": [
       {
         "id": "a",
-        "text": "israelitas"
+        "text": "príncipes"
       },
       {
         "id": "b",
-        "text": "príncipes"
+        "text": "israelitas"
       },
       {
         "id": "c",
@@ -3761,8 +4008,8 @@
     "evidenceSpan": "Que eu morra com os filisteus",
     "feedbackCorrect": "A exclamação nomeia os filisteus reunidos naquela casa.",
     "feedbackWrong": {
-      "a": "Israelitas não são o povo reunido contra Sansão ali.",
-      "b": "Príncipes estão entre os atingidos, mas a exclamação nomeia outro grupo."
+      "a": "Príncipes estão entre os atingidos, mas a exclamação nomeia outro grupo.",
+      "b": "Israelitas não são o povo reunido contra Sansão ali."
     },
     "hint": "Leia a exclamação entre aspas.",
     "learningObjective": "Lembrar o nome ligado ao desfecho de Sansão.",
@@ -3817,7 +4064,25 @@
     "evidence": [
       "Juízes 16:31",
       "Juízes 2:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "julgou Israel",
+        "sepultaram-no",
+        "seus irmãos"
+      ],
+      "b": [
+        "levantou juízes",
+        "saqueavam",
+        "mãos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sansão julga Israel como os juízes que Deus levantou para livrar o povo.",
+      "ask": true
+    }
   },
   {
     "id": "juizes-sem-juizes-juizes-04-desafio-o-ciclo-01",
@@ -3869,24 +4134,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dez mil homens"
-      },
-      {
-        "id": "b",
         "text": "filhos de Zebulom"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Monte Tabor"
+      },
+      {
+        "id": "c",
+        "text": "dez mil homens"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ajunte homens ao Monte Tabor",
     "feedbackCorrect": "O lugar do ajuntamento indicado a Baraque é o Monte Tabor.",
     "feedbackWrong": {
-      "a": "Isso é a quantidade de homens chamados, não o lugar do ajuntamento.",
-      "b": "Zebulom é uma das tribos chamadas, não o lugar."
+      "a": "Zebulom é uma das tribos chamadas, não o lugar.",
+      "c": "Isso é a quantidade de homens chamados, não o lugar do ajuntamento."
     },
     "hint": "Procure o monte citado na ordem.",
     "learningObjective": "Identificar o lugar do ajuntamento de Baraque.",
@@ -3909,29 +4174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Para o ribeiro Quisom"
+        "text": "Para a casa de Mica"
       },
       {
         "id": "b",
-        "text": "Para a palmeira de Débora"
-      },
-      {
-        "id": "c",
         "text": "Para o Monte Tabor"
       },
       {
+        "id": "c",
+        "text": "Para a palmeira de Débora"
+      },
+      {
         "id": "d",
-        "text": "Para a casa de Mica"
+        "text": "Para o ribeiro Quisom"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "atrairei você até o ribeiro Quisom",
     "feedbackCorrect": "Sísera, com carros e tropas, seria atraído ao ribeiro Quisom.",
     "feedbackWrong": {
-      "b": "A palmeira é o lugar de Débora em 4:5, não o destino de Sísera.",
-      "c": "Tabor é o lugar dos homens de Baraque, não de Sísera.",
-      "d": "A casa de Mica pertence a outra história, em Juízes 17."
+      "a": "A casa de Mica pertence a outra história, em Juízes 17.",
+      "b": "Tabor é o lugar dos homens de Baraque, não de Sísera.",
+      "c": "A palmeira é o lugar de Débora em 4:5, não o destino de Sísera."
     },
     "hint": "Veja o destino do comandante inimigo.",
     "learningObjective": "Observar o destino anunciado para Sísera.",
@@ -3999,7 +4264,7 @@
     "options": [
       {
         "id": "a",
-        "text": "três"
+        "text": "vinte"
       },
       {
         "id": "b",
@@ -4007,7 +4272,7 @@
       },
       {
         "id": "c",
-        "text": "vinte"
+        "text": "três"
       }
     ],
     "correctOptionId": "b",
@@ -4015,8 +4280,8 @@
     "evidenceSpan": "subiu com dez mil homens ao seu lado",
     "feedbackCorrect": "Baraque subiu com dez mil homens, e Débora o acompanhou.",
     "feedbackWrong": {
-      "a": "Três mil aparece no teto da casa de Sansão, não aqui.",
-      "c": "Vinte é o número de anos de Sansão, não dos homens aqui."
+      "a": "Vinte é o número de anos de Sansão, não dos homens aqui.",
+      "c": "Três mil aparece no teto da casa de Sansão, não aqui."
     },
     "hint": "Veja o número antes de mil homens.",
     "learningObjective": "Lembrar o número de homens com Baraque.",
@@ -4047,29 +4312,46 @@
     "options": [
       {
         "id": "a",
-        "text": "A força está no tamanho"
-      },
-      {
-        "id": "b",
         "text": "Gideão livra a si mesmo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Israel não se gloriará sozinho"
+      },
+      {
+        "id": "c",
+        "text": "A força está no tamanho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Israel não se gloriará contra mim",
     "feedbackCorrect": "O povo demais poderia virar glória própria; o Senhor impede isso.",
     "feedbackWrong": {
-      "a": "O tamanho do povo é justamente o problema apontado.",
-      "b": "Quem entregaria os midianitas é o Senhor, não Gideão sozinho."
+      "a": "Quem entregaria os midianitas é o Senhor, não Gideão sozinho.",
+      "c": "O tamanho do povo é justamente o problema apontado."
     },
     "hint": "Veja o motivo dado pelo Senhor a Gideão.",
     "learningObjective": "Ligar Juízes 7:2 ao risco da glória própria.",
     "evidence": [
       "Juízes 7:2"
+    ],
+    "pairs": [
+      {
+        "left": "Gideão",
+        "right": "Vence com menos gente",
+        "ref": "Juízes 7:2"
+      },
+      {
+        "left": "Débora",
+        "right": "Julgava Israel naquele tempo",
+        "ref": "Juízes 4:4"
+      },
+      {
+        "left": "Sansão",
+        "right": "Pede força a Deus uma vez",
+        "ref": "Juízes 16:28"
+      }
     ]
   },
   {
@@ -4246,29 +4528,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os dois líderes decidem tudo sem ouvir o Senhor"
-      },
-      {
-        "id": "b",
-        "text": "Baraque e Gideão são elogiados pela força própria"
-      },
-      {
-        "id": "c",
         "text": "Os dois líderes precisam depender da palavra do Senhor"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Débora e o Senhor atrapalham os dois líderes"
+      },
+      {
+        "id": "c",
+        "text": "Os dois líderes decidem tudo sem ouvir o Senhor"
+      },
+      {
+        "id": "d",
+        "text": "Baraque e Gideão são elogiados pela força própria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Certamente irei com você, mas a honra não será sua",
     "feedbackCorrect": "Baraque depende da presença anunciada e Gideão, de um povo limitado por Deus.",
     "feedbackWrong": {
-      "a": "Baraque recebe ordem do Senhor e Gideão ouve o Senhor falar.",
-      "b": "A honra e a glória própria são justamente retiradas dos líderes.",
-      "d": "A palavra do Senhor guia os dois, não os atrapalha."
+      "b": "A palavra do Senhor guia os dois, não os atrapalha.",
+      "c": "Baraque recebe ordem do Senhor e Gideão ouve o Senhor falar.",
+      "d": "A honra e a glória própria são justamente retiradas dos líderes."
     },
     "hint": "Junte a honra retirada com a glória impedida.",
     "learningObjective": "Relacionar a dependência de Baraque e Gideão.",
@@ -4339,7 +4621,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esquerda"
+        "text": "direita"
       },
       {
         "id": "b",
@@ -4347,16 +4629,16 @@
       },
       {
         "id": "c",
-        "text": "direita"
+        "text": "esquerda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "com a mão direita em uma e com a esquerda na outra",
     "feedbackCorrect": "Uma coluna na direita e a outra na esquerda, abraçando as duas.",
     "feedbackWrong": {
-      "b": "Segunda marca ordem no texto, não o nome da mão.",
-      "c": "A direita está na primeira coluna citada, não na segunda."
+      "a": "A direita está na primeira coluna citada, não na segunda.",
+      "b": "Segunda marca ordem no texto, não o nome da mão."
     },
     "hint": "Leia as duas mãos no fim do versículo.",
     "learningObjective": "Compreender o gesto de Sansão nas colunas.",
@@ -4387,30 +4669,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Baraque apagado de Hebreus"
-      },
-      {
-        "id": "b",
         "text": "Nomes lembrados pela fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sísera lembrado pela fé"
+      },
+      {
+        "id": "c",
+        "text": "Baraque apagado de Hebreus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Senhor entregará Sísera nas mãos de uma mulher",
     "feedbackCorrect": "Hebreus cita Baraque, Gideão e Sansão entre os nomes lembrados pela fé.",
     "feedbackWrong": {
-      "a": "Baraque é citado em Hebreus 11:32, não apagado.",
-      "c": "Sísera é o adversário entregue, não um nome da fé em Hebreus."
+      "b": "Sísera é o adversário entregue, não um nome da fé em Hebreus.",
+      "c": "Baraque é citado em Hebreus 11:32, não apagado."
     },
     "hint": "Veja quais nomes de Juízes Hebreus cita.",
     "learningObjective": "Relacionar os juízes à lembrança de Hebreus 11.",
     "evidence": [
       "Juízes 4:9",
       "Hebreus 11:32"
+    ],
+    "pairs": [
+      {
+        "left": "Baraque",
+        "right": "Só vai se Débora for",
+        "ref": "Juízes 4:8"
+      },
+      {
+        "left": "Jael",
+        "right": "Bendita entre as mulheres",
+        "ref": "Juízes 5:24"
+      },
+      {
+        "left": "Sansão",
+        "right": "Cego, gira o moinho na prisão",
+        "ref": "Juízes 16:21"
+      }
     ]
   },
   {
@@ -4428,24 +4727,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dizendo"
-      },
-      {
-        "id": "b",
         "text": "contigo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "assim"
+      },
+      {
+        "id": "c",
+        "text": "dizendo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assim, Israel não se gloriará contra mim",
     "feedbackCorrect": "A consequência buscada é Israel não se gloriar contra o Senhor.",
     "feedbackWrong": {
-      "a": "Isso abre a fala imaginada de Israel, não a consequência.",
-      "b": "Isso situa o povo com Gideão, não introduz a consequência."
+      "a": "Isso situa o povo com Gideão, não introduz a consequência.",
+      "c": "Isso abre a fala imaginada de Israel, não a consequência."
     },
     "hint": "Procure a palavra antes de Israel não se gloriará.",
     "learningObjective": "Reconhecer o marcador de resultado no desafio.",
@@ -4551,20 +4850,20 @@
       },
       {
         "id": "b",
-        "text": "nas mãos"
+        "text": "a honra"
       },
       {
         "id": "c",
-        "text": "a honra"
+        "text": "nas mãos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas a honra não será sua",
     "feedbackCorrect": "A honra da vitória é o que Débora diz que não será de Baraque.",
     "feedbackWrong": {
       "a": "A mulher recebe a entrega anunciada, não é o item negado a ele.",
-      "b": "Mãos aparecem na entrega de Sísera, não no que falta a Baraque."
+      "c": "Mãos aparecem na entrega de Sísera, não no que falta a Baraque."
     },
     "hint": "Procure o substantivo ligado a não será sua.",
     "learningObjective": "Sustentar com o texto o tema da honra.",
@@ -4587,29 +4886,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor age por pessoas limitadas sem glorificar a força humana"
-      },
-      {
-        "id": "b",
         "text": "A força humana maior sempre explica o livramento"
       },
       {
+        "id": "b",
+        "text": "O Senhor age por pessoas limitadas sem glorificar a força humana"
+      },
+      {
         "id": "c",
-        "text": "A honra pessoal é o alvo principal de cada história"
+        "text": "Líderes fortes nunca precisam ouvir o Senhor"
       },
       {
         "id": "d",
-        "text": "Líderes fortes nunca precisam ouvir o Senhor"
+        "text": "A honra pessoal é o alvo principal de cada história"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Israel não se gloriará contra mim",
     "feedbackCorrect": "Honra deslocada, povo limitado e força suplicada apontam para a ação do Senhor.",
     "feedbackWrong": {
-      "b": "Gideão tem gente demais e Sansão pede força: a explicação é o Senhor.",
-      "c": "A honra de Baraque é retirada e a glória de Israel é impedida.",
-      "d": "Baraque e Gideão ouvem o Senhor; Sansão clama a ele."
+      "a": "Gideão tem gente demais e Sansão pede força: a explicação é o Senhor.",
+      "c": "Baraque e Gideão ouvem o Senhor; Sansão clama a ele.",
+      "d": "A honra de Baraque é retirada e a glória de Israel é impedida."
     },
     "hint": "Junte honra, povo demais e clamor por força.",
     "learningObjective": "Escolher a interpretação que une as três histórias.",
@@ -4729,30 +5028,52 @@
     "options": [
       {
         "id": "a",
-        "text": "O forte dispensa Deus"
+        "text": "A glória é da própria mão"
       },
       {
         "id": "b",
-        "text": "Ninguém se glorie diante de Deus"
+        "text": "O forte dispensa Deus"
       },
       {
         "id": "c",
-        "text": "A glória é da própria mão"
+        "text": "Ninguém se glorie diante de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Israel não se gloriará contra mim",
     "feedbackCorrect": "Em Gideão e em Paulo, o livramento não vira glória humana diante de Deus.",
     "feedbackWrong": {
-      "a": "Paulo nega que alguém se glorie diante de Deus, não independência.",
-      "c": "A própria mão glorificada é justamente o que Juízes 7:2 impede."
+      "a": "A própria mão glorificada é justamente o que Juízes 7:2 impede.",
+      "b": "Paulo nega que alguém se glorie diante de Deus, não independência."
     },
     "hint": "Compare quem pode se gloriar nos dois trechos.",
     "learningObjective": "Ligar a glória negada em Juízes e em Paulo.",
     "evidence": [
       "Juízes 7:2",
       "1 Coríntios 1:29"
+    ],
+    "pairs": [
+      {
+        "left": "Israel",
+        "right": "Fazia o que parecia reto",
+        "ref": "Juízes 21:25"
+      },
+      {
+        "left": "Débora",
+        "right": "Chama Baraque para a batalha",
+        "ref": "Juízes 4:6"
+      },
+      {
+        "left": "Sísera",
+        "right": "Morre pela mão de Jael",
+        "ref": "Juízes 4:21"
+      },
+      {
+        "left": "Gideão",
+        "right": "Vence com trezentos homens",
+        "ref": "Juízes 7:7"
+      }
     ]
   },
   {
@@ -4774,11 +5095,11 @@
       },
       {
         "id": "b",
-        "text": "meus olhos"
+        "text": "esta vez"
       },
       {
         "id": "c",
-        "text": "esta vez"
+        "text": "meus olhos"
       }
     ],
     "correctOptionId": "a",
@@ -4786,8 +5107,8 @@
     "evidenceSpan": "me dês força apenas esta vez",
     "feedbackCorrect": "Sansão pede que o Senhor lhe dê força: ele depende de receber.",
     "feedbackWrong": {
-      "b": "Os olhos entram no motivo pessoal, não no pedido central.",
-      "c": "Isso marca a ocasião única, não o que ele suplica ao Senhor."
+      "b": "Isso marca a ocasião única, não o que ele suplica ao Senhor.",
+      "c": "Os olhos entram no motivo pessoal, não no pedido central."
     },
     "hint": "Procure o que ele pede que Deus lhe dê.",
     "learningObjective": "Sustentar com o texto a dependência de Sansão.",

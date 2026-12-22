@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mar em seco"
-        },
-        {
-          "id": "b",
           "text": "sua direita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "águas formando"
+        },
+        {
+          "id": "c",
+          "text": "mar em seco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos de Israel atravessaram o mar em seco",
       "feedbackCorrect": "O povo passa pelo meio do mar como quem pisa em terra seca.",
       "feedbackWrong": {
-        "b": "Isso indica um dos lados das águas, não por onde passam.",
-        "c": "Isso descreve as águas dos lados, não o caminho do povo."
+        "a": "Isso indica um dos lados das águas, não por onde passam.",
+        "b": "Isso descreve as águas dos lados, não o caminho do povo."
       },
       "hint": "Procure o caminho pisado pelo povo.",
       "learningObjective": "Identificar a travessia de Israel pelo mar.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Não temer e ver o livramento do Senhor"
+          "text": "Não falar com Moisés até o amanhecer"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Não falar com Moisés até o amanhecer"
+          "text": "Não temer e ver o livramento do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Não temais; aquietai-vos e vejam o livramento do Senhor",
       "feedbackCorrect": "Diante do medo, Moisés chama o povo a parar e ver Deus agir.",
       "feedbackWrong": {
         "a": "Nenhum prazo de sete dias é citado nessa fala de Moisés.",
-        "c": "A ordem aqui é sobre medo e confiança, não sobre voltar.",
-        "d": "Moisés fala justamente ao povo; não há silêncio até o amanhecer."
+        "b": "Moisés fala justamente ao povo; não há silêncio até o amanhecer.",
+        "c": "A ordem aqui é sobre medo e confiança, não sobre voltar."
       },
       "hint": "Leia a primeira ordem de Moisés ao povo.",
       "learningObjective": "Observar a resposta pedida ao povo encurralado.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Calarão: vocês ficam em silêncio"
+          "text": "Luta: a batalha não é de carne e sangue"
         },
         {
           "id": "b",
-          "text": "Luta: a batalha não é de carne e sangue"
+          "text": "Calarão: vocês ficam em silêncio"
         },
         {
           "id": "c",
           "text": "Principados: forças espirituais do mal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor lutará por vocês",
       "feedbackCorrect": "Luta, na mesma raiz de lutará, aparece nos dois versos: quem luta não é o povo.",
       "feedbackWrong": {
-        "a": "Calarão está só em Êxodo 14:14. Procure a palavra que está nos dois versos.",
+        "b": "Calarão está só em Êxodo 14:14. Procure a palavra que está nos dois versos.",
         "c": "Principados está só em Efésios 6:12. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja quem trava a batalha nos dois textos.",
@@ -476,24 +476,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mar"
+          "text": "para"
         },
         {
           "id": "b",
-          "text": "mão"
+          "text": "mar"
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "mão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que os filhos de Israel passem pelo meio do mar em seco",
       "feedbackCorrect": "O mar se divide com um alvo, o povo passar pelo meio em seco.",
       "feedbackWrong": {
-        "a": "Isso é o que será dividido, não o alvo da ação de Deus.",
-        "b": "Isso é o que Moisés estende, não o alvo de dividir o mar."
+        "b": "Isso é o que será dividido, não o alvo da ação de Deus.",
+        "c": "Isso é o que Moisés estende, não o alvo de dividir o mar."
       },
       "hint": "Olhe o alvo da ordem dada a Moisés.",
       "learningObjective": "Reconhecer o marcador de propósito na ordem de Deus.",
@@ -516,29 +516,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus se coloca entre Israel e os perseguidores"
-        },
-        {
-          "id": "b",
-          "text": "O faraó desiste de perseguir durante a noite toda"
-        },
-        {
-          "id": "c",
           "text": "Moisés negocia uma trégua com os cavaleiros"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Deus se coloca entre Israel e os perseguidores"
+        },
+        {
+          "id": "c",
           "text": "Israel se esconde sozinho atrás das águas do mar"
+        },
+        {
+          "id": "d",
+          "text": "O faraó desiste de perseguir durante a noite toda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "passou entre o acampamento dos egípcios e o acampamento de Israel",
       "feedbackCorrect": "Anjo e nuvem ficam entre os dois acampamentos durante a noite.",
       "feedbackWrong": {
-        "b": "Os egípcios continuam perto; só não podem se aproximar de Israel.",
-        "c": "Não há negociação; há separação feita pela presença de Deus.",
-        "d": "Quem se interpõe é Deus, não um esconderijo achado por Israel."
+        "a": "Não há negociação; há separação feita pela presença de Deus.",
+        "c": "Quem se interpõe é Deus, não um esconderijo achado por Israel.",
+        "d": "Os egípcios continuam perto; só não podem se aproximar de Israel."
       },
       "hint": "Veja onde a nuvem se posiciona naquela noite.",
       "learningObjective": "Relacionar a proteção de Deus com a travessia.",
@@ -654,11 +654,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel venceu pela espada"
+          "text": "Egípcios creram e se salvaram"
         },
         {
           "id": "b",
-          "text": "Egípcios creram e se salvaram"
+          "text": "Israel venceu pela espada"
         },
         {
           "id": "c",
@@ -670,8 +670,8 @@
       "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
       "feedbackCorrect": "Hebreus relê a travessia como passo de fé do povo de Deus.",
       "feedbackWrong": {
-        "a": "A travessia é livramento de Deus, não vitória pela espada.",
-        "b": "Os egípcios que tentaram passar foram vencidos nas águas."
+        "a": "Os egípcios que tentaram passar foram vencidos nas águas.",
+        "b": "A travessia é livramento de Deus, não vitória pela espada."
       },
       "hint": "Veja como Hebreus resume a travessia do povo.",
       "learningObjective": "Relacionar a confiança de Israel com a fé em Hebreus.",
@@ -751,20 +751,20 @@
         },
         {
           "id": "b",
-          "text": "confiou"
+          "text": "viu"
         },
         {
           "id": "c",
-          "text": "viu"
+          "text": "confiou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
       "feedbackCorrect": "Depois de ver o poder de Deus, o povo responde confiando nele.",
       "feedbackWrong": {
         "a": "Temer acompanha a resposta, mas a fé é nomeada pelo outro verbo.",
-        "c": "Ver vem antes; a resposta de fé aparece ligada ao Senhor no fim."
+        "b": "Ver vem antes; a resposta de fé aparece ligada ao Senhor no fim."
       },
       "hint": "Procure a resposta final do povo a Deus.",
       "learningObjective": "Sustentar com o texto a resposta de fé de Israel.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés obriga o povo a fingir confiança em Deus"
-        },
-        {
-          "id": "b",
           "text": "A confiança nasce de ver o livramento de Deus"
         },
         {
+          "id": "b",
+          "text": "Moisés obriga o povo a fingir confiança em Deus"
+        },
+        {
           "id": "c",
-          "text": "Confiar é desnecessário depois de sair do Egito"
+          "text": "O povo já confiava do mesmo jeito antes do mar"
         },
         {
           "id": "d",
-          "text": "O povo já confiava do mesmo jeito antes do mar"
+          "text": "Confiar é desnecessário depois de sair do Egito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o povo temeu ao Senhor e confiou no Senhor",
       "feedbackCorrect": "Israel vê o poder de Deus contra o Egito e responde com temor e fé.",
       "feedbackWrong": {
-        "a": "O texto descreve temor e fé do povo, não fingimento imposto.",
-        "c": "A confiança aparece justamente como fruto do livramento visto.",
-        "d": "Antes, o povo está com medo; a confiança é narrada depois de ver."
+        "b": "O texto descreve temor e fé do povo, não fingimento imposto.",
+        "c": "Antes, o povo está com medo; a confiança é narrada depois de ver.",
+        "d": "A confiança aparece justamente como fruto do livramento visto."
       },
       "hint": "Veja a ordem entre ver o poder e confiar.",
       "learningObjective": "Escolher a interpretação sustentada sobre a fé do povo.",
@@ -879,24 +879,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cananeus"
-        },
-        {
-          "id": "b",
           "text": "filisteus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "egípcios"
+        },
+        {
+          "id": "c",
+          "text": "cananeus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor livrou Israel naquele dia das mãos dos egípcios",
       "feedbackCorrect": "O livramento fecha o arco de quem escravizava e perseguia o povo.",
       "feedbackWrong": {
-        "a": "Esses povos aparecem depois na história, não na perseguição do mar.",
-        "b": "Quem persegue Israel até o mar é o exército do Egito."
+        "a": "Quem persegue Israel até o mar é o exército do Egito.",
+        "c": "Esses povos aparecem depois na história, não na perseguição do mar."
       },
       "hint": "Veja quem perseguia o povo até o mar.",
       "learningObjective": "Lembrar de quem Deus livrou Israel no mar.",
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O mar esconde o exército vivo"
+          "text": "Israel se afoga junto no mar"
         },
         {
           "id": "b",
@@ -935,7 +935,7 @@
         },
         {
           "id": "c",
-          "text": "Israel se afoga junto no mar"
+          "text": "O mar esconde o exército vivo"
         }
       ],
       "correctOptionId": "b",
@@ -943,8 +943,8 @@
       "evidenceSpan": "os filhos de Israel atravessaram o mar em seco",
       "feedbackCorrect": "O salmo relê o mar lembrando as águas sobre os adversários de Israel.",
       "feedbackWrong": {
-        "a": "O salmo fala de águas cobrindo, não de exército escondido vivo.",
-        "c": "Israel atravessa em seco; quem é vencido é o perseguidor."
+        "a": "Israel atravessa em seco; quem é vencido é o perseguidor.",
+        "c": "O salmo fala de águas cobrindo, não de exército escondido vivo."
       },
       "hint": "Compare o destino dos adversários nos dois trechos.",
       "learningObjective": "Ligar a travessia à memória cantada nos Salmos.",

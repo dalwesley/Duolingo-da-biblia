@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficou em silêncio"
+          "text": "Saiu do templo"
         },
         {
           "id": "b",
@@ -252,7 +252,7 @@
         },
         {
           "id": "c",
-          "text": "Saiu do templo"
+          "text": "Ficou em silêncio"
         },
         {
           "id": "d",
@@ -264,8 +264,8 @@
       "evidenceSpan": "E correu até Eli",
       "feedbackCorrect": "Samuel correu até Eli, pensando que o sacerdote o havia chamado.",
       "feedbackWrong": {
-        "a": "Ele respondeu e correu, não ficou em silêncio.",
-        "c": "Ele foi até Eli no templo, não saiu dele.",
+        "a": "Ele foi até Eli no templo, não saiu dele.",
+        "c": "Ele respondeu e correu, não ficou em silêncio.",
         "d": "Ele procurou Eli, não os filhos dele."
       },
       "hint": "Veja o primeiro movimento de Samuel no versículo.",
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fala: o servo fala antes de ouvir"
-        },
-        {
-          "id": "b",
           "text": "Ouve: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Respondeu: Samuel responde sem escutar"
+        },
+        {
+          "id": "c",
+          "text": "Fala: o servo fala antes de ouvir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Teu servo ouve",
       "feedbackCorrect": "Ouve aparece nos dois versos: Samuel responde com escuta pronta, e Israel é chamado a ouvir.",
       "feedbackWrong": {
-        "a": "Fala está só em 1 Samuel 3:10. Procure a palavra que está nos dois versos.",
-        "c": "Respondeu não aparece em Deuteronômio 6:4. Procure a palavra que está nos dois versos."
+        "b": "Respondeu não aparece em Deuteronômio 6:4. Procure a palavra que está nos dois versos.",
+        "c": "Fala está só em 1 Samuel 3:10. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Samuel faz quando Deus chama.",
       "learningObjective": "Ligar a escuta pronta de Samuel ao chamado de Israel para ouvir.",
@@ -475,24 +475,24 @@
       "options": [
         {
           "id": "a",
-          "text": "compreendeu"
+          "text": "jovem"
         },
         {
           "id": "b",
-          "text": "terceira"
+          "text": "compreendeu"
         },
         {
           "id": "c",
-          "text": "jovem"
+          "text": "terceira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então Eli compreendeu que era o SENHOR",
       "feedbackCorrect": "Na terceira vez, Eli entende que é o Senhor quem chama e orienta o menino.",
       "feedbackWrong": {
-        "b": "Essa palavra conta as vezes do chamado, não o entendimento de Eli.",
-        "c": "O jovem é Samuel; a virada está no que Eli percebe."
+        "a": "O jovem é Samuel; a virada está no que Eli percebe.",
+        "c": "Essa palavra conta as vezes do chamado, não o entendimento de Eli."
       },
       "hint": "Procure o verbo ligado a Eli no fim do versículo.",
       "learningObjective": "Reconhecer o momento em que Eli compreende o chamado.",
@@ -515,11 +515,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Eli ensina Samuel a responder a Deus"
+          "text": "A voz deixa de chamar Samuel"
         },
         {
           "id": "b",
-          "text": "Samuel decide nunca mais deitar-se"
+          "text": "Eli ensina Samuel a responder a Deus"
         },
         {
           "id": "c",
@@ -527,17 +527,17 @@
         },
         {
           "id": "d",
-          "text": "A voz deixa de chamar Samuel"
+          "text": "Samuel decide nunca mais deitar-se"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fala, Senhor, porque o teu servo está ouvindo",
       "feedbackCorrect": "Depois de entender quem chamava, Eli prepara Samuel para responder diretamente a Deus.",
       "feedbackWrong": {
-        "b": "Eli manda Samuel voltar a deitar-se e esperar a voz.",
+        "a": "A voz chama de novo em 1 Samuel 3:10.",
         "c": "Eli não manda ignorar; ele ensina a frase de resposta.",
-        "d": "A voz chama de novo em 1 Samuel 3:10."
+        "d": "Eli manda Samuel voltar a deitar-se e esperar a voz."
       },
       "hint": "Veja a frase que Eli coloca na boca de Samuel.",
       "learningObjective": "Relacionar a orientação de Eli com os chamados repetidos.",
@@ -605,7 +605,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fala"
+          "text": "Volta"
         },
         {
           "id": "b",
@@ -613,16 +613,16 @@
         },
         {
           "id": "c",
-          "text": "Volta"
+          "text": "Fala"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dirás: ‘Fala, Senhor",
       "feedbackCorrect": "A resposta começa pedindo que Deus fale, porque o servo está ouvindo.",
       "feedbackWrong": {
-        "b": "Correr foi o que Samuel fez antes, ao procurar Eli.",
-        "c": "Voltar a deitar-se é a instrução de Eli, não a resposta a Deus."
+        "a": "Voltar a deitar-se é a instrução de Eli, não a resposta a Deus.",
+        "b": "Correr foi o que Samuel fez antes, ao procurar Eli."
       },
       "hint": "Olhe a frase entre aspas no versículo.",
       "learningObjective": "Lembrar a palavra que abre a resposta de escuta.",
@@ -746,7 +746,7 @@
       "options": [
         {
           "id": "a",
-          "text": "permaneceu ali"
+          "text": "Teu servo"
         },
         {
           "id": "b",
@@ -754,16 +754,16 @@
         },
         {
           "id": "c",
-          "text": "Teu servo"
+          "text": "permaneceu ali"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Fala, pois o Teu servo ouve",
       "feedbackCorrect": "Samuel se apresenta como servo de Deus, pronto para ouvir a sua palavra.",
       "feedbackWrong": {
-        "a": "Esse trecho fala do Senhor que vem, não da postura de Samuel.",
-        "b": "Essa expressão compara o chamado com os anteriores, não descreve Samuel."
+        "b": "Essa expressão compara o chamado com os anteriores, não descreve Samuel.",
+        "c": "Esse trecho fala do Senhor que vem, não da postura de Samuel."
       },
       "hint": "Procure como Samuel se chama a si mesmo.",
       "learningObjective": "Sustentar no texto a postura de servo que ouve.",
@@ -786,28 +786,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir é pôr-se como servo diante de Deus"
+          "text": "Ouvir dispensa transmitir o que Deus disse"
         },
         {
           "id": "b",
-          "text": "Ouvir é só receber palavras de conforto"
+          "text": "Ouvir é pôr-se como servo diante de Deus"
         },
         {
           "id": "c",
-          "text": "Ouvir dispensa transmitir o que Deus disse"
+          "text": "Ouvir é só receber palavras de conforto"
         },
         {
           "id": "d",
           "text": "Ouvir é reconhecer a voz sem nenhuma ajuda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fala, pois o Teu servo ouve",
       "feedbackCorrect": "A resposta de Samuel une escuta e posição de servo diante do Senhor.",
       "feedbackWrong": {
-        "b": "A palavra que ele ouve anuncia juízo, não apenas conforto.",
-        "c": "Depois ele relata a Eli tudo o que Deus lhe disse.",
+        "a": "Depois ele relata a Eli tudo o que Deus lhe disse.",
+        "c": "A palavra que ele ouve anuncia juízo, não apenas conforto.",
         "d": "Ele precisou da orientação de Eli para entender quem chamava."
       },
       "hint": "Repare no título que Samuel dá a si mesmo.",
@@ -926,24 +926,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir a voz do pastor"
+          "text": "Ouvir apenas estranhos"
         },
         {
           "id": "b",
-          "text": "Ignorar a voz de Deus"
+          "text": "Ouvir a voz do pastor"
         },
         {
           "id": "c",
-          "text": "Ouvir apenas estranhos"
+          "text": "Ignorar a voz de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estabelecido como profeta do SENHOR",
       "feedbackCorrect": "Samuel ouve o Senhor e, em Jesus, as ovelhas ouvem a voz do seu pastor.",
       "feedbackWrong": {
-        "b": "Samuel é confirmado justamente por ouvir e transmitir a palavra.",
-        "c": "Jesus diz que suas ovelhas ouvem a voz dele, não a de estranhos."
+        "a": "Jesus diz que suas ovelhas ouvem a voz dele, não a de estranhos.",
+        "c": "Samuel é confirmado justamente por ouvir e transmitir a palavra."
       },
       "hint": "Veja o que as ovelhas fazem diante do pastor.",
       "learningObjective": "Ligar a escuta de Samuel à escuta das ovelhas de Jesus.",

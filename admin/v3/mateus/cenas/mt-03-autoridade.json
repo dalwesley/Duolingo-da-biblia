@@ -249,15 +249,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Remam de volta para a margem"
-        },
-        {
-          "id": "b",
           "text": "Dormem junto com Jesus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pulam do barco para nadar"
+        },
+        {
+          "id": "c",
+          "text": "Remam de volta para a margem"
         },
         {
           "id": "d",
@@ -269,9 +269,9 @@
       "evidenceSpan": "o acordaram, clamando",
       "feedbackCorrect": "Os discípulos se aproximam de Jesus e o acordam clamando.",
       "feedbackWrong": {
-        "a": "O texto não fala de remos; eles buscam Jesus.",
-        "b": "Quem dormia era Jesus; os discípulos o acordam.",
-        "c": "Ninguém pula do barco nesta cena."
+        "a": "Quem dormia era Jesus; os discípulos o acordam.",
+        "b": "Ninguém pula do barco nesta cena.",
+        "c": "O texto não fala de remos; eles buscam Jesus."
       },
       "hint": "Veja a quem os discípulos recorrem.",
       "learningObjective": "Observar a reação dos discípulos na tempestade.",
@@ -339,23 +339,23 @@
       "options": [
         {
           "id": "a",
-          "text": "salva-nos"
+          "text": "deixa-nos"
         },
         {
           "id": "b",
-          "text": "deixa-nos"
+          "text": "salva-nos"
         },
         {
           "id": "c",
           "text": "ouve-nos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Senhor, salva-nos",
       "feedbackCorrect": "O clamor dos discípulos é um pedido direto de socorro a Jesus.",
       "feedbackWrong": {
-        "b": "Eles pedem ajuda para não perecer, não para serem deixados.",
+        "a": "Eles pedem ajuda para não perecer, não para serem deixados.",
         "c": "O pedido é por salvação diante do perigo, não só por atenção."
       },
       "hint": "Veja o pedido feito a quem dormia.",
@@ -520,11 +520,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus corrige o medo e depois age sobre o mar"
+          "text": "A calmaria acontece antes de Jesus acordar"
         },
         {
           "id": "b",
-          "text": "A calmaria acontece antes de Jesus acordar"
+          "text": "Jesus promete acalmar o mar outro dia"
         },
         {
           "id": "c",
@@ -532,17 +532,17 @@
         },
         {
           "id": "d",
-          "text": "Jesus promete acalmar o mar outro dia"
+          "text": "Jesus corrige o medo e depois age sobre o mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "repreendeu os ventos e o mar",
       "feedbackCorrect": "Fala sobre fé e ação sobre o mar se encadeiam no mesmo versículo.",
       "feedbackWrong": {
-        "b": "Jesus já está acordado e falando antes da calmaria.",
-        "c": "Quem repreende ventos e mar é o próprio Jesus.",
-        "d": "A ação é imediata, não uma promessa para depois."
+        "a": "Jesus já está acordado e falando antes da calmaria.",
+        "b": "A ação é imediata, não uma promessa para depois.",
+        "c": "Quem repreende ventos e mar é o próprio Jesus."
       },
       "hint": "Siga as duas partes do versículo em ordem.",
       "learningObjective": "Relacionar fala e ação de Jesus em Mateus 8:26.",
@@ -610,23 +610,23 @@
       "options": [
         {
           "id": "a",
-          "text": "noite"
+          "text": "bonança"
         },
         {
           "id": "b",
-          "text": "bonança"
+          "text": "noite"
         },
         {
           "id": "c",
           "text": "tempestade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "houve uma grande bonança",
       "feedbackCorrect": "À repreensão de Jesus segue uma grande calmaria no mar.",
       "feedbackWrong": {
-        "a": "O texto fala de calmaria, não da chegada da noite.",
+        "b": "O texto fala de calmaria, não da chegada da noite.",
         "c": "A tempestade é o que existia antes da ordem de Jesus."
       },
       "hint": "Veja o resultado no fim do versículo.",
@@ -658,24 +658,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus acalma a tempestade"
-        },
-        {
-          "id": "b",
           "text": "Marinheiros governam o vento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O mar escapa do Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Deus acalma a tempestade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "até os ventos e o mar lhe obedecem",
       "feedbackCorrect": "O salmo e a cena mostram o Senhor trazendo calma ao mar.",
       "feedbackWrong": {
-        "b": "Quem acalma o mar é o Senhor, não os marinheiros.",
-        "c": "Nos dois textos o mar se aquieta diante do Senhor."
+        "a": "Quem acalma o mar é o Senhor, não os marinheiros.",
+        "b": "Nos dois textos o mar se aquieta diante do Senhor."
       },
       "hint": "Compare quem traz calma ao mar revolto.",
       "learningObjective": "Relacionar a ação de Jesus no mar ao salmo.",
@@ -791,28 +791,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele é apenas um mestre de palavras sábias"
+          "text": "Ele depende do tempo para agir no mar"
         },
         {
           "id": "b",
-          "text": "Ele tem autoridade até sobre ventos e mar"
+          "text": "Ele é apenas um mestre de palavras sábias"
         },
         {
           "id": "c",
-          "text": "Ele depende do tempo para agir no mar"
+          "text": "Ele tem autoridade até sobre ventos e mar"
         },
         {
           "id": "d",
           "text": "Ele teve sorte com a mudança do vento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem é este que até os ventos e o mar lhe obedecem",
       "feedbackCorrect": "A pergunta dos homens nasce da obediência de ventos e mar a Jesus.",
       "feedbackWrong": {
-        "a": "A cena mostra ação com autoridade, não só ensino.",
-        "c": "Ventos e mar obedecem a Jesus; ele não depende deles.",
+        "a": "Ventos e mar obedecem a Jesus; ele não depende deles.",
+        "b": "A cena mostra ação com autoridade, não só ensino.",
         "d": "O texto liga a calmaria à ordem de Jesus, não à sorte."
       },
       "hint": "Veja a conclusão que os próprios homens tiram.",
@@ -885,20 +885,20 @@
         },
         {
           "id": "b",
-          "text": "repreendeu"
+          "text": "temeu"
         },
         {
           "id": "c",
-          "text": "temeu"
+          "text": "repreendeu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantando-se, repreendeu os ventos e o mar",
       "feedbackCorrect": "Jesus age com autoridade direta sobre ventos e mar.",
       "feedbackWrong": {
         "a": "Ele não ignora a tempestade; age sobre ela.",
-        "c": "Quem tem medo são os discípulos, não Jesus."
+        "b": "Quem tem medo são os discípulos, não Jesus."
       },
       "hint": "Veja a ação de Jesus ao se levantar.",
       "learningObjective": "Lembrar o verbo que expressa a autoridade de Jesus.",

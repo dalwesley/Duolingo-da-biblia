@@ -194,11 +194,11 @@
       "options": [
         {
           "id": "a",
-          "text": "sua esmola"
+          "text": "permaneça"
         },
         {
           "id": "b",
-          "text": "permaneça"
+          "text": "sua esmola"
         },
         {
           "id": "c",
@@ -210,8 +210,8 @@
       "evidenceSpan": "o seu Pai, que vê em secreto",
       "feedbackCorrect": "Nada feito para o Pai passa invisível aos olhos dele, em nenhum segredo.",
       "feedbackWrong": {
-        "a": "Isso é o que a pessoa oferece, não a ação do Pai.",
-        "b": "Isso descreve como a esmola fica para as pessoas."
+        "a": "Isso descreve como a esmola fica para as pessoas.",
+        "b": "Isso é o que a pessoa oferece, não a ação do Pai."
       },
       "hint": "Procure o verbo ligado ao Pai no versículo.",
       "learningObjective": "Revisar o olhar do Pai no bloco.",
@@ -238,25 +238,25 @@
         },
         {
           "id": "b",
-          "text": "Quantas palavras vamos repetir orando"
+          "text": "Quem assistiu à nossa última oração"
         },
         {
           "id": "c",
-          "text": "Do que temos necessidade a cada dia"
+          "text": "Quantas palavras vamos repetir orando"
         },
         {
           "id": "d",
-          "text": "Quem assistiu à nossa última oração"
+          "text": "Do que temos necessidade a cada dia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o vosso Pai sabe do que tendes necessidade",
       "feedbackCorrect": "Por isso a oração do bloco é confiança simples, não relatório para informar Deus.",
       "feedbackWrong": {
         "a": "Tesouro revela o coração, não informa o Pai de nada.",
-        "b": "Repetições vazias são criticadas no versículo anterior.",
-        "d": "Plateia humana não é a preocupação do Pai que vê."
+        "b": "Plateia humana não é a preocupação do Pai que vê.",
+        "c": "Repetições vazias são criticadas no versículo anterior."
       },
       "hint": "Veja o conhecimento do Pai citado antes do pedido.",
       "learningObjective": "Revisar o Pai que sabe no bloco.",
@@ -324,7 +324,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esmola"
+          "text": "anúncio"
         },
         {
           "id": "b",
@@ -332,16 +332,16 @@
         },
         {
           "id": "c",
-          "text": "anúncio"
+          "text": "esmola"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quando, portanto, você der esmola",
       "feedbackCorrect": "A prática de abertura do capítulo é ajuda concreta, longe da trombeta hipócrita.",
       "feedbackWrong": {
-        "b": "Falar de si mesmo substitui a ajuda que o outro precisa.",
-        "c": "Anunciar a si é justamente o barulho negado por Jesus."
+        "a": "Anunciar a si é justamente o barulho negado por Jesus.",
+        "b": "Falar de si mesmo substitui a ajuda que o outro precisa."
       },
       "hint": "Pense na ajuda concreta a quem tem necessidade.",
       "learningObjective": "Revisar a esmola no bloco do Pai.",
@@ -433,20 +433,20 @@
         },
         {
           "id": "b",
-          "text": "Pai nosso"
+          "text": "nos céus"
         },
         {
           "id": "c",
-          "text": "nos céus"
+          "text": "Pai nosso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "No meio do bloco, a oração revela o relacionamento: filhos diante de um Pai.",
       "feedbackWrong": {
         "a": "Isso é o que se santifica, não como ele é chamado.",
-        "c": "Isso diz onde ele está, não o nome de família usado."
+        "b": "Isso diz onde ele está, não o nome de família usado."
       },
       "hint": "Procure as primeiras palavras do modelo de oração.",
       "learningObjective": "Revisar o tratamento de Pai no bloco.",
@@ -548,24 +548,24 @@
       "options": [
         {
           "id": "a",
-          "text": "muito falar"
-        },
-        {
-          "id": "b",
           "text": "os gentios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vãs repetições"
+        },
+        {
+          "id": "c",
+          "text": "muito falar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não empreguem vãs repetições",
       "feedbackCorrect": "O bloco inteiro troca quantidade de palavras por confiança no Pai que sabe.",
       "feedbackWrong": {
-        "a": "Isso é o meio em que eles confiam, não a prática nomeada.",
-        "b": "Eles são o mau exemplo citado, não o que se emprega."
+        "a": "Eles são o mau exemplo citado, não o que se emprega.",
+        "c": "Isso é o meio em que eles confiam, não a prática nomeada."
       },
       "hint": "Procure as duas palavras negadas logo no começo.",
       "learningObjective": "Reconhecer a prática negada na oração.",
@@ -592,25 +592,25 @@
         },
         {
           "id": "b",
-          "text": "São palcos para provar espiritualidade maior"
-        },
-        {
-          "id": "c",
           "text": "São práticas para o Pai que vê em segredo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "São segredos por vergonha de crer em Deus"
+        },
+        {
+          "id": "d",
+          "text": "São palcos para provar espiritualidade maior"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permaneça em segredo",
       "feedbackCorrect": "O mesmo refrão costura os três ensinos: Pai que vê em segredo e recompensa.",
       "feedbackWrong": {
         "a": "Coração diante do Pai é justamente o centro deles.",
-        "b": "Palco é o vício dos hipócritas nos três textos.",
-        "d": "Segredo é contra vaidade, não contra testemunho (5:16)."
+        "c": "Segredo é contra vaidade, não contra testemunho (5:16).",
+        "d": "Palco é o vício dos hipócritas nos três textos."
       },
       "hint": "Procure a frase que se repete em 6:4, 6:6 e 6:18.",
       "learningObjective": "Compreender a unidade da vida diante do Pai.",
@@ -682,20 +682,20 @@
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "vinho"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "pão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Dá-nos hoje o nosso pão de cada dia",
       "feedbackCorrect": "Confiar que o Pai sabe não cancela o pedido diário e humilde dos filhos.",
       "feedbackWrong": {
         "a": "O modelo pede o básico de hoje, não banquete acumulado.",
-        "c": "A bebida não é o pedido simples citado por Jesus aqui."
+        "b": "A bebida não é o pedido simples citado por Jesus aqui."
       },
       "hint": "É o alimento diário mais simples citado.",
       "learningObjective": "Revisar o pedido do pão no bloco.",
@@ -726,24 +726,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus ensina a orar"
+          "text": "Orar dispensa o pão diário"
         },
         {
           "id": "b",
-          "text": "Fórmula inventada pelos discípulos"
+          "text": "Jesus ensina a orar"
         },
         {
           "id": "c",
-          "text": "Orar dispensa o pão diário"
+          "text": "Fórmula inventada pelos discípulos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "Nos dois Evangelhos, a oração dos filhos é presente do próprio Jesus.",
       "feedbackWrong": {
-        "b": "Quem ensina é Jesus, a pedido e para os discípulos.",
-        "c": "O pão de cada dia está dentro do modelo ensinado."
+        "a": "O pão de cada dia está dentro do modelo ensinado.",
+        "c": "Quem ensina é Jesus, a pedido e para os discípulos."
       },
       "hint": "Veja quem é o professor de oração nos textos.",
       "learningObjective": "Relacionar o Pai Nosso nos Evangelhos do bloco.",
@@ -788,20 +788,20 @@
         },
         {
           "id": "b",
-          "text": "unja a cabeça"
+          "text": "lave o rosto"
         },
         {
           "id": "c",
-          "text": "lave o rosto"
+          "text": "unja a cabeça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "unja a cabeça e lave o rosto",
       "feedbackCorrect": "Rosto lavado em vez de rosto de anúncio: o jejum do bloco é normal por fora.",
       "feedbackWrong": {
         "a": "Isso marca a ocasião, não o cuidado com o rosto.",
-        "b": "Esse é o primeiro cuidado citado no versículo."
+        "c": "Esse é o primeiro cuidado citado no versículo."
       },
       "hint": "Procure o cuidado citado depois da cabeça.",
       "learningObjective": "Reconhecer o jejum sem encenação no bloco.",
@@ -903,24 +903,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o seu coração"
+          "text": "seu tesouro"
         },
         {
           "id": "b",
-          "text": "estiver"
+          "text": "o seu coração"
         },
         {
           "id": "c",
-          "text": "seu tesouro"
+          "text": "estiver"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ali estará também o seu coração",
       "feedbackCorrect": "O diagnóstico mais rápido do senhorio é seguir o rastro do tesouro guardado.",
       "feedbackWrong": {
-        "b": "Isso só liga a frase, sem nomear quem segue quem.",
-        "c": "Isso é o que atrai, não o que é atraído por ele."
+        "a": "Isso é o que atrai, não o que é atraído por ele.",
+        "c": "Isso só liga a frase, sem nomear quem segue quem."
       },
       "hint": "Procure quem aparece no fim da frase de Jesus.",
       "learningObjective": "Sustentar o coração que segue o tesouro.",
@@ -943,11 +943,11 @@
       "options": [
         {
           "id": "a",
-          "text": "É vida de palco para garantir aprovação humana"
+          "text": "É confiança secreta num Pai que vê e sabe"
         },
         {
           "id": "b",
-          "text": "É acúmulo ansioso disfarçado de espiritualidade"
+          "text": "É vida de palco para garantir aprovação humana"
         },
         {
           "id": "c",
@@ -955,17 +955,17 @@
         },
         {
           "id": "d",
-          "text": "É confiança secreta num Pai que vê e sabe"
+          "text": "É acúmulo ansioso disfarçado de espiritualidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o seu Pai celeste sabe que vocês necessitam",
       "feedbackCorrect": "Segredo sem vaidade e ansiedade sem domínio: um Pai só sustenta os dois lados.",
       "feedbackWrong": {
-        "a": "Aprovação humana é a recompensa vazia de 6:2.",
-        "b": "O bloco manda ajuntar no céu e largar a ansiedade.",
-        "c": "O Pai sabe antes; palavras não o obrigam a nada."
+        "b": "Aprovação humana é a recompensa vazia de 6:2.",
+        "c": "O Pai sabe antes; palavras não o obrigam a nada.",
+        "d": "O bloco manda ajuntar no céu e largar a ansiedade."
       },
       "hint": "Junte o Pai que vê com o Pai que sabe.",
       "learningObjective": "Interpretar o bloco completo da vida diante do Pai.",
@@ -1034,23 +1034,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aplauso"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "reino"
+          "text": "aplauso"
         },
         {
           "id": "c",
           "text": "tesouro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em primeiro lugar, o reino de Deus e a sua justiça",
       "feedbackCorrect": "A frase que fecha o bloco ordena todas as práticas e ansiedades dos filhos.",
       "feedbackWrong": {
-        "a": "Aplauso é a recompensa vazia dos hipócritas do capítulo.",
+        "b": "Aplauso é a recompensa vazia dos hipócritas do capítulo.",
         "c": "Tesouro na terra puxa o coração para o lugar errado."
       },
       "hint": "É o governo de Deus citado na conclusão.",
@@ -1082,24 +1082,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ansiedade entregue em oração"
+          "text": "Ansiedade guardada em silêncio"
         },
         {
           "id": "b",
-          "text": "Oração aumenta a preocupação"
+          "text": "Ansiedade entregue em oração"
         },
         {
           "id": "c",
-          "text": "Ansiedade guardada em silêncio"
+          "text": "Oração aumenta a preocupação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não fiquem ansiosos pela vida",
       "feedbackCorrect": "Jesus aponta ao Pai que sustenta; Paulo leva a ansiedade a ele em oração.",
       "feedbackWrong": {
-        "b": "A promessa é de paz guardando, não de peso maior.",
-        "c": "Os dois textos tiram a ansiedade do coração fechado."
+        "a": "Os dois textos tiram a ansiedade do coração fechado.",
+        "c": "A promessa é de paz guardando, não de peso maior."
       },
       "hint": "Veja o destino da ansiedade em Paulo.",
       "learningObjective": "Ligar o bloco à ansiedade entregue ao Pai.",
@@ -1145,23 +1145,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aves do céu"
+          "text": "em celeiros"
         },
         {
           "id": "b",
-          "text": "em celeiros"
+          "text": "aves do céu"
         },
         {
           "id": "c",
           "text": "muito mais valor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Observem as aves do céu",
       "feedbackCorrect": "O exemplo que fecha o bloco é pequeno por fora e enorme para o coração ansioso.",
       "feedbackWrong": {
-        "b": "Isso é o que elas não fazem, não quem é sustentado.",
+        "a": "Isso é o que elas não fazem, não quem é sustentado.",
         "c": "Isso compara o valor dos filhos no fim do versículo."
       },
       "hint": "Procure os seres observados no começo de 6:26.",

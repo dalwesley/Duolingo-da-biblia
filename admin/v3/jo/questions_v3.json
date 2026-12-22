@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "um redemoinho"
+        "text": "o Senhor"
       },
       {
         "id": "b",
-        "text": "a Jó"
+        "text": "um redemoinho"
       },
       {
         "id": "c",
-        "text": "o Senhor"
+        "text": "a Jó"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "do meio de um redemoinho",
     "feedbackCorrect": "A resposta de Deus chega do meio de um redemoinho, com grandeza e peso.",
     "feedbackWrong": {
-      "b": "Jó é quem ouve a resposta, não o lugar de onde ela vem.",
-      "c": "O Senhor é quem fala, não o lugar da fala."
+      "a": "O Senhor é quem fala, não o lugar da fala.",
+      "c": "Jó é quem ouve a resposta, não o lugar de onde ela vem."
     },
     "hint": "Procure o cenário da voz de Deus.",
     "learningObjective": "Identificar o cenário da resposta de Deus.",
@@ -89,28 +89,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Onde ele estava ao serem lançados os fundamentos"
+        "text": "Quem deu nome a cada estrela"
       },
       {
         "id": "b",
-        "text": "Quem mediu os rios da terra"
+        "text": "Onde ele estava ao serem lançados os fundamentos"
       },
       {
         "id": "c",
-        "text": "Quem deu nome a cada estrela"
+        "text": "Quem mediu os rios da terra"
       },
       {
         "id": "d",
         "text": "Onde ficam as portas da morte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Onde estavas tu quando eu lançava os fundamentos da terra",
     "feedbackCorrect": "A primeira grande pergunta coloca Jó diante de um tempo em que ele não existia.",
     "feedbackWrong": {
-      "b": "A pergunta aqui é sobre os fundamentos da terra, não sobre rios.",
-      "c": "As estrelas aparecem em outros versículos, com outra pergunta.",
+      "a": "As estrelas aparecem em outros versículos, com outra pergunta.",
+      "c": "A pergunta aqui é sobre os fundamentos da terra, não sobre rios.",
       "d": "As portas da morte são perguntadas mais adiante, em 38:17."
     },
     "hint": "Leia a primeira pergunta de Deus no capítulo.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "terra"
+        "text": "céu"
       },
       {
         "id": "b",
-        "text": "céu"
+        "text": "terra"
       },
       {
         "id": "c",
         "text": "mar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lançava os fundamentos da terra",
     "feedbackCorrect": "Deus pergunta por um momento anterior a Jó, o lançamento dos fundamentos da terra.",
     "feedbackWrong": {
-      "b": "O céu aparece em outras perguntas; aqui são os fundamentos da terra.",
+      "a": "O céu aparece em outras perguntas; aqui são os fundamentos da terra.",
       "c": "O mar é tratado depois, a partir de Jó 38:8."
     },
     "hint": "Veja o que Deus estava fundando na pergunta.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jó 38:2 comunica que se liga a este contexto?",
-    "prompt": "O que Jó 38:2 comunica que se liga a este contexto?",
-    "cue": "O que Jó 38:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jó 38:2 a Jó 35:16?",
+    "prompt": "Que palavra liga Jó 38:2 a Jó 35:16?",
+    "cue": "Que palavra liga Jó 38:2 a Jó 35:16?",
     "verseRef": "Jó 38:2",
     "passageText": "Quem é este que obscurece o meu propósito com palavras sem entendimento?",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Quem é este que obscurece o meu propósito com palavras sem entendimento?"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Muitas palavras sobre Deus e a dor foram ditas antes de Deus falar."
+      "ref": "Jó 35:16",
+      "text": "Portanto, Jó abre a boca com palavras vazias, acumulando frases de ignorante."
     },
     "options": [
       {
         "id": "a",
-        "text": "Falar sem entendimento obscurece"
+        "text": "Palavras: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus aprova cada discurso anterior"
+        "text": "Obscurece: Deus obscurece o propósito de Jó"
       },
       {
         "id": "c",
-        "text": "Toda fala humana acerta sempre"
+        "text": "Boca: Jó abre a boca nos dois versos"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "obscurece o meu propósito com palavras sem entendimento",
-    "feedbackCorrect": "Deus avalia que palavras sem entendimento tornam seu propósito mais escuro.",
+    "evidenceSpan": "palavras sem entendimento",
+    "feedbackCorrect": "Palavras aparece nos dois versos: falar muito sem entendimento não ilumina nada.",
     "feedbackWrong": {
-      "b": "A primeira fala de Deus é de correção, não de aprovação geral.",
-      "c": "Deus corrige justamente a falta de entendimento nas palavras."
+      "b": "Obscurece está só em Jó 38:2. Procure a palavra que está nos dois versos.",
+      "c": "Boca está só em Jó 35:16. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o efeito das palavras citado por Deus.",
-    "learningObjective": "Ligar Jó 38:2 ao risco de falar sem entender.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Reconhecer o discurso sem entendimento que Deus confronta.",
     "evidence": [
-      "Jó 38:2"
-    ]
+      "Jó 38:2",
+      "Jó 35:16"
+    ],
+    "link": {
+      "a": [
+        "palavras",
+        "obscurece",
+        "propósito"
+      ],
+      "b": [
+        "palavras",
+        "abre a boca",
+        "acumulando frases"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os discursos antes de Deus falar são palavras sem entendimento e palavras vazias."
+    }
   },
   {
     "id": "jo-cam-jo-dialogo-01-amigos-e-acusacoes-01",
@@ -302,11 +320,11 @@
     "options": [
       {
         "id": "a",
-        "text": "meu propósito"
+        "text": "Quem é este"
       },
       {
         "id": "b",
-        "text": "Quem é este"
+        "text": "meu propósito"
       },
       {
         "id": "c",
@@ -318,8 +336,8 @@
     "evidenceSpan": "com palavras sem entendimento",
     "feedbackCorrect": "O problema não é falar de Deus, mas falar sem entendimento do que ele faz.",
     "feedbackWrong": {
-      "a": "Isso é o que fica obscurecido, não como as palavras são descritas.",
-      "b": "Isso abre a pergunta de Deus, não descreve as palavras."
+      "a": "Isso abre a pergunta de Deus, não descreve as palavras.",
+      "b": "Isso é o que fica obscurecido, não como as palavras são descritas."
     },
     "hint": "Veja o que falta a essas palavras.",
     "learningObjective": "Reconhecer a qualificação das falas em Jó 38:2.",
@@ -346,24 +364,24 @@
       },
       {
         "id": "b",
-        "text": "O próprio Senhor responde e corrige falas vazias"
+        "text": "Um mensageiro traz notícias de novas perdas"
       },
       {
         "id": "c",
-        "text": "Um mensageiro traz notícias de novas perdas"
+        "text": "O próprio Senhor responde e corrige falas vazias"
       },
       {
         "id": "d",
         "text": "Jó encerra o assunto e fica em silêncio total"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor respondeu a Jó",
     "feedbackCorrect": "A virada é Deus mesmo falar, questionando palavras ditas sem entendimento.",
     "feedbackWrong": {
       "a": "Quem toma a palavra agora é o Senhor, não mais um dos homens.",
-      "c": "Não há mensageiro novo; há a chegada da voz do Senhor.",
+      "b": "Não há mensageiro novo; há a chegada da voz do Senhor.",
       "d": "Jó não encerra nada; Deus o chama a responder perguntas."
     },
     "hint": "Veja quem passa a falar no capítulo 38.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "aqui"
+        "text": "depois"
       },
       {
         "id": "b",
-        "text": "sempre"
+        "text": "aqui"
       },
       {
         "id": "c",
-        "text": "depois"
+        "text": "sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "aqui se quebrará a bravura das tuas ondas",
     "feedbackCorrect": "Deus fixa o ponto exato onde a força do mar deve se quebrar.",
     "feedbackWrong": {
-      "b": "A ordem de Deus aponta o aqui do limite das ondas.",
-      "c": "O texto marca um lugar preciso para o limite, não um tempo depois."
+      "a": "O texto marca um lugar preciso para o limite, não um tempo depois.",
+      "c": "A ordem de Deus aponta o aqui do limite das ondas."
     },
     "hint": "Veja onde a bravura das ondas se quebra.",
     "learningObjective": "Compreender o limite posto por Deus ao mar.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus cria desde o princípio"
-      },
-      {
-        "id": "b",
         "text": "A terra surgiu sem um autor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O homem ajudou Deus a criar"
+      },
+      {
+        "id": "c",
+        "text": "Deus cria desde o princípio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quando eu lançava os fundamentos da terra",
     "feedbackCorrect": "Nos dois textos, Deus é o autor da terra antes de qualquer presença humana.",
     "feedbackWrong": {
-      "b": "Os dois textos dão um autor à terra, e esse autor é Deus.",
-      "c": "Gênesis e Jó colocam Deus sozinho como Criador no princípio."
+      "a": "Os dois textos dão um autor à terra, e esse autor é Deus.",
+      "b": "Gênesis e Jó colocam Deus sozinho como Criador no princípio."
     },
     "hint": "Compare quem age no princípio nos dois textos.",
     "learningObjective": "Relacionar a pergunta de Deus ao Deus Criador.",
     "evidence": [
       "Jó 38:4",
       "Gênesis 1:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "lançava os fundamentos",
+        "Dize-mo",
+        "tens entendimento"
+      ],
+      "b": [
+        "criou",
+        "No princípio",
+        "céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus lançou os fundamentos e criou a terra: a mesma obra de Gênesis 1:1."
+    }
   },
   {
     "id": "jo-pro-jo-dialogo-01-amigos-e-acusacoes-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "lançava os fundamentos"
+        "text": "se tens entendimento"
       },
       {
         "id": "c",
-        "text": "se tens entendimento"
+        "text": "lançava os fundamentos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quando eu lançava os fundamentos da terra",
     "feedbackCorrect": "Só Deus aparece agindo no lançamento dos fundamentos da terra.",
     "feedbackWrong": {
       "a": "Isso pergunta pela ausência de Jó, não mostra a ação de Deus.",
-      "c": "Isso desafia o entendimento de Jó, não descreve Deus criando."
+      "b": "Isso desafia o entendimento de Jó, não descreve Deus criando."
     },
     "hint": "Procure o verbo que tem Deus como sujeito.",
     "learningObjective": "Sustentar que Deus age sozinho na criação.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Elas tornam desnecessário ouvir o próprio Deus"
-      },
-      {
-        "id": "b",
-        "text": "Elas alcançam tudo o que Deus está fazendo"
-      },
-      {
-        "id": "c",
         "text": "Elas devem acusar quem sofre para ajudar"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Elas têm limites e podem falar sem entendimento"
+      },
+      {
+        "id": "c",
+        "text": "Elas alcançam tudo o que Deus está fazendo"
+      },
+      {
+        "id": "d",
+        "text": "Elas tornam desnecessário ouvir o próprio Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com palavras sem entendimento",
     "feedbackCorrect": "Deus mesmo expõe o limite das falas humanas sobre seu propósito.",
     "feedbackWrong": {
-      "a": "É ouvindo Deus que Jó é colocado no seu devido lugar.",
-      "b": "Deus chama as palavras de sem entendimento, não de completas.",
-      "c": "Acusar quem sofre é justamente o tipo de fala que Deus corrige."
+      "a": "Acusar quem sofre é justamente o tipo de fala que Deus corrige.",
+      "c": "Deus chama as palavras de sem entendimento, não de completas.",
+      "d": "É ouvindo Deus que Jó é colocado no seu devido lugar."
     },
     "hint": "Veja a avaliação que o próprio Deus faz das falas.",
     "learningObjective": "Escolher a leitura sustentada sobre falas humanas.",
@@ -687,11 +722,11 @@
     "options": [
       {
         "id": "a",
-        "text": "lutavam"
+        "text": "dormiam"
       },
       {
         "id": "b",
-        "text": "dormiam"
+        "text": "lutavam"
       },
       {
         "id": "c",
@@ -703,8 +738,8 @@
     "evidenceSpan": "quando as estrelas da alva, juntas, alegremente cantavam",
     "feedbackCorrect": "A criação começa em clima de louvor, antes de Jó existir.",
     "feedbackWrong": {
-      "a": "Não há luta na cena; há canto e alegria na criação.",
-      "b": "O texto fala de canto alegre, não de sono das estrelas."
+      "a": "O texto fala de canto alegre, não de sono das estrelas.",
+      "b": "Não há luta na cena; há canto e alegria na criação."
     },
     "hint": "Veja a ação alegre das estrelas no versículo.",
     "learningObjective": "Lembrar a imagem de louvor na criação.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "As águas escapam do governo divino"
-      },
-      {
-        "id": "b",
         "text": "Deus põe limite às águas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O mar decide suas fronteiras"
+      },
+      {
+        "id": "c",
+        "text": "As águas escapam do governo divino"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Até aqui chegarás, e não mais além",
     "feedbackCorrect": "Nos dois textos, as águas têm fronteira marcada pela palavra de Deus.",
     "feedbackWrong": {
-      "a": "O salmo diz que as águas não ultrapassarão o limite posto.",
-      "c": "Quem decide a fronteira do mar é Deus, nos dois textos."
+      "b": "Quem decide a fronteira do mar é Deus, nos dois textos.",
+      "c": "O salmo diz que as águas não ultrapassarão o limite posto."
     },
     "hint": "Compare o limite citado nos dois trechos.",
     "learningObjective": "Ligar o limite do mar em Jó e nos Salmos.",
     "evidence": [
       "Jó 38:11",
       "Salmos 104:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não mais além",
+        "tuas ondas",
+        "aqui se quebrará"
+      ],
+      "b": [
+        "não ultrapassarão",
+        "tornem a cobrir",
+        "Puseste"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A ordem até aqui e não mais além se cumpre: as águas não ultrapassam o limite.",
+      "ask": true
+    }
   },
   {
     "id": "jo-sem-jo-dialogo-02-deus-responde-01",
@@ -815,11 +868,11 @@
       },
       {
         "id": "b",
-        "text": "um homem"
+        "text": "tu me ensinarás"
       },
       {
         "id": "c",
-        "text": "tu me ensinarás"
+        "text": "um homem"
       }
     ],
     "correctOptionId": "a",
@@ -827,8 +880,8 @@
     "evidenceSpan": "Cinge, portanto, os lombos como um homem",
     "feedbackCorrect": "Cingir os lombos é preparar-se para um encontro sério com Deus.",
     "feedbackWrong": {
-      "b": "Isso compara Jó a um homem pronto, não é o que ele cinge.",
-      "c": "Isso é o que Jó fará ao responder, não o que ele cinge."
+      "b": "Isso é o que Jó fará ao responder, não o que ele cinge.",
+      "c": "Isso compara Jó a um homem pronto, não é o que ele cinge."
     },
     "hint": "Procure a ordem de preparo que Deus dá.",
     "learningObjective": "Identificar o preparo pedido a Jó.",
@@ -851,29 +904,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem nomeou cada rio e cada vale"
-      },
-      {
-        "id": "b",
-        "text": "Quem contou as nuvens do céu"
-      },
-      {
-        "id": "c",
         "text": "Quem determinou as medidas dela"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Quem guardou as portas da morte"
+      },
+      {
+        "id": "c",
+        "text": "Quem contou as nuvens do céu"
+      },
+      {
+        "id": "d",
+        "text": "Quem nomeou cada rio e cada vale"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Quem determinou suas medidas, se é que o sabes",
     "feedbackCorrect": "Deus pergunta pelas medidas da terra e pelo cordel de medir estendido sobre ela.",
     "feedbackWrong": {
-      "a": "A pergunta aqui é sobre medidas, não sobre nomes de rios.",
-      "b": "Contar as nuvens é outra pergunta, em Jó 38:37.",
-      "d": "As portas da morte aparecem depois, em Jó 38:17."
+      "b": "As portas da morte aparecem depois, em Jó 38:17.",
+      "c": "Contar as nuvens é outra pergunta, em Jó 38:37.",
+      "d": "A pergunta aqui é sobre medidas, não sobre nomes de rios."
     },
     "hint": "Leia a primeira pergunta do versículo.",
     "learningObjective": "Observar a pergunta sobre as medidas da terra.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jó 38:3 comunica que se liga a este contexto?",
-    "prompt": "O que Jó 38:3 comunica que se liga a este contexto?",
-    "cue": "O que Jó 38:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jó 38:3 a Isaías 11:5?",
+    "prompt": "Que palavra liga Jó 38:3 a Isaías 11:5?",
+    "cue": "Que palavra liga Jó 38:3 a Isaías 11:5?",
     "verseRef": "Jó 38:3",
     "passageText": "Cinge, portanto, os lombos como um homem; eu te perguntarei, e tu me ensinarás.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "Cinge, portanto, os lombos como um homem; eu te perguntarei, e tu me ensinarás."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Depois de ouvir muitos discursos, Jó vai responder diante do próprio Deus."
+      "ref": "Isaías 11:5",
+      "text": "A justiça será o cinto dos seus lombos, e a fidelidade, o cinto dos seus rins."
     },
     "options": [
       {
         "id": "a",
-        "text": "Outro amigo fala primeiro"
+        "text": "Perguntarei: Deus faz perguntas a Jó"
       },
       {
         "id": "b",
-        "text": "Deus assume as perguntas"
+        "text": "Lombos: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Jó encerra o encontro"
+        "text": "Cinto: a justiça é um cinto"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "eu te perguntarei, e tu me ensinarás",
-    "feedbackCorrect": "A cena muda quando Deus deixa de ser assunto e passa a perguntar.",
+    "evidenceSpan": "os lombos como um homem",
+    "feedbackCorrect": "Lombos aparece nos dois versos: cingir os lombos é estar pronto para agir com justiça.",
     "feedbackWrong": {
-      "a": "Quem fala e pergunta agora é o próprio Deus.",
-      "c": "O encontro está começando, não se encerrando nesse versículo."
+      "a": "Perguntarei está só em Jó 38:3. Procure a palavra que está nos dois versos.",
+      "c": "Cinto está só em Isaías 11:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a inversão de papéis no versículo.",
-    "learningObjective": "Ligar Jó 38:3 à virada do encontro com Deus.",
+    "hint": "Veja o que se cinge ao corpo nos dois versos.",
+    "learningObjective": "Ligar o chamado a estar pronto para responder a Deus à imagem de Isaías.",
     "evidence": [
-      "Jó 38:3"
-    ]
+      "Jó 38:3",
+      "Isaías 11:5"
+    ],
+    "link": {
+      "a": [
+        "lombos",
+        "perguntarei",
+        "ensinarás"
+      ],
+      "b": [
+        "lombos",
+        "fidelidade",
+        "justiça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os lombos cingidos de Jó 38:3 lembram o cinto da justiça de Isaías 11:5."
+    }
   },
   {
     "id": "jo-cam-jo-dialogo-02-deus-responde-01",
@@ -1064,7 +1135,7 @@
     "options": [
       {
         "id": "a",
-        "text": "relâmpagos"
+        "text": "um caminho"
       },
       {
         "id": "b",
@@ -1072,16 +1143,16 @@
       },
       {
         "id": "c",
-        "text": "um caminho"
+        "text": "relâmpagos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e um caminho para os relâmpagos dos trovões",
     "feedbackCorrect": "Até o caminho dos relâmpagos foi aberto por Deus, não pelo homem.",
     "feedbackWrong": {
-      "a": "Os relâmpagos são quem usa o caminho; o que Deus abre é o caminho.",
-      "b": "O leito aberto é para o aguaceiro, na primeira parte do versículo."
+      "b": "O leito aberto é para o aguaceiro, na primeira parte do versículo.",
+      "c": "Os relâmpagos são quem usa o caminho; o que Deus abre é o caminho."
     },
     "hint": "Separe as duas obras citadas no versículo.",
     "learningObjective": "Reconhecer a ação de Deus sobre a tempestade.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Provam que Jó participou da criação do mundo"
+        "text": "Mostram obras de Deus anteriores e maiores que Jó"
       },
       {
         "id": "b",
-        "text": "Convidam Jó a medir a terra com as próprias mãos"
-      },
-      {
-        "id": "c",
         "text": "Pedem que Jó repita o que os amigos disseram"
       },
       {
+        "id": "c",
+        "text": "Convidam Jó a medir a terra com as próprias mãos"
+      },
+      {
         "id": "d",
-        "text": "Mostram obras de Deus anteriores e maiores que Jó"
+        "text": "Provam que Jó participou da criação do mundo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Onde estavas tu quando eu lançava os fundamentos da terra",
     "feedbackCorrect": "Cada pergunta coloca Jó diante de obras que só Deus fez e governa.",
     "feedbackWrong": {
-      "a": "A pergunta onde estavas tu mostra que Jó não participou.",
-      "b": "Medir a terra é justamente o que Jó nunca fez.",
-      "c": "Deus não pede repetição de discursos; ele faz perguntas novas a Jó."
+      "b": "Deus não pede repetição de discursos; ele faz perguntas novas a Jó.",
+      "c": "Medir a terra é justamente o que Jó nunca fez.",
+      "d": "A pergunta onde estavas tu mostra que Jó não participou."
     },
     "hint": "Pense em quem fez cada obra citada por Deus.",
     "learningObjective": "Relacionar as perguntas ao limite de Jó.",
@@ -1194,23 +1265,23 @@
     "options": [
       {
         "id": "a",
-        "text": "nuvens"
+        "text": "estrelas"
       },
       {
         "id": "b",
-        "text": "estrelas"
+        "text": "nuvens"
       },
       {
         "id": "c",
         "text": "águas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Podes levantar a tua voz até as nuvens",
     "feedbackCorrect": "Nem a chuva obedece à voz de Jó; as nuvens estão sob o governo de Deus.",
     "feedbackWrong": {
-      "b": "As estrelas são tratadas em outras perguntas, não nesta.",
+      "a": "As estrelas são tratadas em outras perguntas, não nesta.",
       "c": "As águas seriam o resultado, não o destino da voz de Jó."
     },
     "hint": "Veja o destino da voz citado no versículo.",
@@ -1246,11 +1317,11 @@
       },
       {
         "id": "b",
-        "text": "Deus se cansa de governar"
+        "text": "O homem governa os céus"
       },
       {
         "id": "c",
-        "text": "O homem governa os céus"
+        "text": "Deus se cansa de governar"
       }
     ],
     "correctOptionId": "a",
@@ -1258,15 +1329,32 @@
     "evidenceSpan": "Conheces as ordenanças dos céus",
     "feedbackCorrect": "Isaías afirma que o entendimento do Criador não pode ser esquadrinhado.",
     "feedbackWrong": {
-      "b": "Isaías diz o contrário, que o Criador nem se cansa nem se fatiga.",
-      "c": "A pergunta de Deus mostra que Jó não governa os céus."
+      "b": "A pergunta de Deus mostra que Jó não governa os céus.",
+      "c": "Isaías diz o contrário, que o Criador nem se cansa nem se fatiga."
     },
     "hint": "Veja o que Isaías diz do entendimento do Criador.",
     "learningObjective": "Relacionar as ordenanças dos céus ao Criador.",
     "evidence": [
       "Jó 38:33",
       "Isaías 40:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Conheces",
+        "estabelecer",
+        "influência"
+      ],
+      "b": [
+        "Não sabes",
+        "eterno",
+        "nem se cansa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus pergunta o que Jó conhece; Isaías diz que ninguém sabe o entendimento de Deus."
+    }
   },
   {
     "id": "jo-pro-jo-dialogo-02-deus-responde-01",
@@ -1318,7 +1406,7 @@
     "options": [
       {
         "id": "a",
-        "text": "os meus olhos"
+        "text": "apenas de ouvir"
       },
       {
         "id": "b",
@@ -1326,16 +1414,16 @@
       },
       {
         "id": "c",
-        "text": "apenas de ouvir"
+        "text": "os meus olhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "agora os meus olhos te veem",
     "feedbackCorrect": "Jó passa de ouvir falar de Deus a vê-lo por si mesmo.",
     "feedbackWrong": {
-      "b": "Isso é o conhecimento de antes, só de ouvir; o novo está nos olhos.",
-      "c": "Isso descreve o conhecimento antigo de Jó, não o novo."
+      "a": "Isso descreve o conhecimento antigo de Jó, não o novo.",
+      "b": "Isso é o conhecimento de antes, só de ouvir; o novo está nos olhos."
     },
     "hint": "Procure o que muda no agora de Jó.",
     "learningObjective": "Sustentar a virada do ouvir ao ver.",
@@ -1358,29 +1446,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O arrependimento de Jó prova que os amigos acertaram"
-      },
-      {
-        "id": "b",
         "text": "Ver Deus leva Jó a se arrepender de suas certezas"
       },
       {
+        "id": "b",
+        "text": "O arrependimento de Jó prova que os amigos acertaram"
+      },
+      {
         "id": "c",
-        "text": "Jó recebe todas as explicações e dispensa arrependimento"
+        "text": "Jó conclui que Deus lhe devia uma resposta completa"
       },
       {
         "id": "d",
-        "text": "Jó conclui que Deus lhe devia uma resposta completa"
+        "text": "Jó recebe todas as explicações e dispensa arrependimento"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "me arrependo no pó e na cinza",
     "feedbackCorrect": "Sem receber um relatório das perdas, Jó vê Deus e muda sua postura.",
     "feedbackWrong": {
-      "a": "O arrependimento de Jó não valida acusações feitas contra ele.",
-      "c": "O texto não traz explicações das perdas, mas arrependimento de Jó.",
-      "d": "Jó não cobra Deus; ele se abomina e se arrepende."
+      "b": "O arrependimento de Jó não valida acusações feitas contra ele.",
+      "c": "Jó não cobra Deus; ele se abomina e se arrepende.",
+      "d": "O texto não traz explicações das perdas, mas arrependimento de Jó."
     },
     "hint": "Compare o que Jó diz em 42:5 com o que faz em 42:6.",
     "learningObjective": "Escolher a leitura sustentada do fim do encontro.",
@@ -1448,11 +1536,11 @@
     "options": [
       {
         "id": "a",
-        "text": "acuso"
+        "text": "escondo"
       },
       {
         "id": "b",
-        "text": "escondo"
+        "text": "acuso"
       },
       {
         "id": "c",
@@ -1464,8 +1552,8 @@
     "evidenceSpan": "me arrependo no pó e na cinza",
     "feedbackCorrect": "A resposta final de Jó às perguntas de Deus é arrependimento humilde.",
     "feedbackWrong": {
-      "a": "Quem é acusado muda de figura; Jó se volta contra si mesmo.",
-      "b": "Jó não se esconde de Deus; ele fala com Deus e muda."
+      "a": "Jó não se esconde de Deus; ele fala com Deus e muda.",
+      "b": "Quem é acusado muda de figura; Jó se volta contra si mesmo."
     },
     "hint": "Veja o verbo de Jó sobre si mesmo.",
     "learningObjective": "Lembrar a resposta de Jó ao ver Deus.",
@@ -1500,27 +1588,45 @@
       },
       {
         "id": "b",
-        "text": "Ver Deus dispensa humildade"
+        "text": "Sabedoria de Deus insondável"
       },
       {
         "id": "c",
-        "text": "Sabedoria de Deus insondável"
+        "text": "Ver Deus dispensa humildade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "agora os meus olhos te veem",
     "feedbackCorrect": "Jó e Paulo se curvam diante de um Deus maior que suas explicações.",
     "feedbackWrong": {
       "a": "Paulo chama os caminhos de Deus de inescrutáveis, não explicados.",
-      "b": "Ver Deus produz em Jó arrependimento, não orgulho."
+      "c": "Ver Deus produz em Jó arrependimento, não orgulho."
     },
     "hint": "Veja como Paulo reage à sabedoria de Deus.",
     "learningObjective": "Ligar o ver de Jó à adoração de Paulo.",
     "evidence": [
       "Jó 42:5",
       "Romanos 11:33"
-    ]
+    ],
+    "link": {
+      "a": [
+        "os meus olhos",
+        "te conhecia",
+        "agora"
+      ],
+      "b": [
+        "inescrutáveis",
+        "profundidade das riquezas",
+        "juízos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jó vê Deus com os próprios olhos, mas os caminhos de Deus seguem inescrutáveis.",
+      "ask": true
+    }
   },
   {
     "id": "jo-sem-jo-dialogo-03-desafio-sofrimento-01",
@@ -1572,11 +1678,11 @@
     "options": [
       {
         "id": "a",
-        "text": "o seu lugar"
+        "text": "os teus dias"
       },
       {
         "id": "b",
-        "text": "os teus dias"
+        "text": "o seu lugar"
       },
       {
         "id": "c",
@@ -1588,8 +1694,8 @@
     "evidenceSpan": "deste ordem à madrugada",
     "feedbackCorrect": "Nem o nascer de um novo dia obedece a uma ordem de Jó.",
     "feedbackWrong": {
-      "a": "Isso fala do lugar da alva, não de quem recebe a ordem.",
-      "b": "Isso marca o tempo da vida de Jó, não quem é ordenado."
+      "a": "Isso marca o tempo da vida de Jó, não quem é ordenado.",
+      "b": "Isso fala do lugar da alva, não de quem recebe a ordem."
     },
     "hint": "Procure o destinatário da ordem citada.",
     "learningObjective": "Identificar o limite de Jó diante da madrugada.",
@@ -1612,29 +1718,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Se ele entrou nos mananciais do mar"
-      },
-      {
-        "id": "b",
         "text": "Se ele nomeou todas as estrelas do céu"
       },
       {
+        "id": "b",
+        "text": "Se ele entrou nos mananciais do mar"
+      },
+      {
         "id": "c",
-        "text": "Se ele alimentou os filhos da leoa"
+        "text": "Se ele contou os depósitos da neve"
       },
       {
         "id": "d",
-        "text": "Se ele contou os depósitos da neve"
+        "text": "Se ele alimentou os filhos da leoa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ou você entrou nos mananciais do mar",
     "feedbackCorrect": "Deus pergunta por lugares do mar profundo que Jó nunca percorreu.",
     "feedbackWrong": {
-      "b": "As estrelas aparecem em perguntas de Jó 38:31-32.",
-      "c": "A leoa e seus filhotes aparecem no fim do capítulo, em 38:39.",
-      "d": "Os depósitos da neve são perguntados em Jó 38:22."
+      "a": "As estrelas aparecem em perguntas de Jó 38:31-32.",
+      "c": "Os depósitos da neve são perguntados em Jó 38:22.",
+      "d": "A leoa e seus filhotes aparecem no fim do capítulo, em 38:39."
     },
     "hint": "Leia o lugar profundo citado no versículo.",
     "learningObjective": "Observar a pergunta sobre o fundo do mar.",
@@ -1702,24 +1808,24 @@
     "options": [
       {
         "id": "a",
-        "text": "gelo"
-      },
-      {
-        "id": "b",
         "text": "chuva"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "neve"
+      },
+      {
+        "id": "c",
+        "text": "gelo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "você entrou nos depósitos da neve",
     "feedbackCorrect": "Até os depósitos da neve e da saraiva estão fora do alcance de Jó.",
     "feedbackWrong": {
-      "a": "O gelo aparece em Jó 38:29, não nos depósitos de 38:22.",
-      "b": "A chuva é tratada em outras perguntas; aqui são os depósitos."
+      "a": "A chuva é tratada em outras perguntas; aqui são os depósitos.",
+      "c": "O gelo aparece em Jó 38:29, não nos depósitos de 38:22."
     },
     "hint": "Veja o que é guardado nos depósitos.",
     "learningObjective": "Lembrar a pergunta sobre os depósitos.",
@@ -1750,29 +1856,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus rega até o ermo vazio"
-      },
-      {
-        "id": "b",
         "text": "O deserto vive sem Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Chuva só cai onde há gente"
+      },
+      {
+        "id": "c",
+        "text": "Deus rega até o ermo vazio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Para fazer chover sobre a terra onde não há ninguém",
     "feedbackCorrect": "A chuva de Deus alcança terra sem ninguém e ermo sem gente.",
     "feedbackWrong": {
-      "b": "Quem faz chover no ermo é Deus, segundo a pergunta dele.",
-      "c": "O versículo afirma justamente chuva onde não há ninguém."
+      "a": "Quem faz chover no ermo é Deus, segundo a pergunta dele.",
+      "b": "O versículo afirma justamente chuva onde não há ninguém."
     },
     "hint": "Veja onde a chuva cai nesse versículo.",
     "learningObjective": "Ligar Jó 38:26 ao cuidado de Deus no ermo.",
     "evidence": [
       "Jó 38:26"
+    ],
+    "pairs": [
+      {
+        "left": "Ondas",
+        "right": "Até aqui, e não mais além",
+        "ref": "Jó 38:11"
+      },
+      {
+        "left": "Jó",
+        "right": "Não atribuiu falta a Deus",
+        "ref": "Jó 1:22"
+      },
+      {
+        "left": "Criador",
+        "right": "Nem se cansa nem se fatiga",
+        "ref": "Isaías 40:28"
+      }
     ]
   },
   {
@@ -1790,7 +1913,7 @@
     "options": [
       {
         "id": "a",
-        "text": "um pai"
+        "text": "gotas do orvalho"
       },
       {
         "id": "b",
@@ -1798,16 +1921,16 @@
       },
       {
         "id": "c",
-        "text": "gotas do orvalho"
+        "text": "um pai"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem é que gera as gotas do orvalho",
     "feedbackCorrect": "Nem as gotas do orvalho nascem sem o governo de Deus.",
     "feedbackWrong": {
-      "a": "Pai é o que a chuva talvez tenha, não o que é gerado.",
-      "b": "A chuva abre a pergunta; o gerado citado depois é o orvalho."
+      "b": "A chuva abre a pergunta; o gerado citado depois é o orvalho.",
+      "c": "Pai é o que a chuva talvez tenha, não o que é gerado."
     },
     "hint": "Leia a segunda metade do versículo.",
     "learningObjective": "Observar a pergunta sobre o orvalho.",
@@ -1909,23 +2032,23 @@
     "options": [
       {
         "id": "a",
-        "text": "relâmpagos"
+        "text": "um caminho"
       },
       {
         "id": "b",
-        "text": "um caminho"
+        "text": "relâmpagos"
       },
       {
         "id": "c",
         "text": "um leito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "e um caminho para os relâmpagos dos trovões",
     "feedbackCorrect": "Leito para o aguaceiro e caminho para os relâmpagos são obras de Deus.",
     "feedbackWrong": {
-      "a": "Os relâmpagos são quem usa o caminho; o que Deus abre é o caminho.",
+      "b": "Os relâmpagos são quem usa o caminho; o que Deus abre é o caminho.",
       "c": "O leito é aberto para o aguaceiro, na primeira parte."
     },
     "hint": "Separe aguaceiro e relâmpagos no versículo.",
@@ -1953,7 +2076,7 @@
       },
       {
         "id": "b",
-        "text": "Castigar viajantes que cruzam o deserto"
+        "text": "Regar uma terra que ninguém vê florescer"
       },
       {
         "id": "c",
@@ -1961,17 +2084,17 @@
       },
       {
         "id": "d",
-        "text": "Regar uma terra que ninguém vê florescer"
+        "text": "Castigar viajantes que cruzam o deserto"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para dessedentar a terra deserta e assolada",
     "feedbackCorrect": "Deus faz crescer renovos até onde nenhum olhar humano acompanha.",
     "feedbackWrong": {
       "a": "O texto fala de ermo sem gente, não de cidades recompensadas.",
-      "b": "A chuva aqui vivifica a terra, não castiga viajantes.",
-      "c": "A água chega a dessedentar a terra, não a se esconder dela."
+      "c": "A água chega a dessedentar a terra, não a se esconder dela.",
+      "d": "A chuva aqui vivifica a terra, não castiga viajantes."
     },
     "hint": "Veja o resultado da chuva na terra deserta.",
     "learningObjective": "Compreender o propósito da chuva no ermo.",
@@ -2039,7 +2162,7 @@
     "options": [
       {
         "id": "a",
-        "text": "voz"
+        "text": "olhos"
       },
       {
         "id": "b",
@@ -2047,16 +2170,16 @@
       },
       {
         "id": "c",
-        "text": "olhos"
+        "text": "voz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Podes levantar a tua voz até as nuvens",
     "feedbackCorrect": "A voz de Jó não comanda nuvens nem traz abundância de águas.",
     "feedbackWrong": {
-      "b": "A pergunta é sobre a voz que chegaria às nuvens, não a mão.",
-      "c": "Olhos não são citados aqui; Deus fala da voz de Jó."
+      "a": "Olhos não são citados aqui; Deus fala da voz de Jó.",
+      "b": "A pergunta é sobre a voz que chegaria às nuvens, não a mão."
     },
     "hint": "Veja o que Jó levantaria até as nuvens.",
     "learningObjective": "Compreender o limite da voz de Jó.",
@@ -2091,26 +2214,43 @@
       },
       {
         "id": "b",
-        "text": "Chuva nasce das nuvens sozinhas"
+        "text": "Deus prepara chuva para terra"
       },
       {
         "id": "c",
-        "text": "Deus prepara chuva para terra"
+        "text": "Chuva nasce das nuvens sozinhas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para fazer chover sobre a terra onde não há ninguém",
     "feedbackCorrect": "Nos dois textos, é Deus quem prepara e manda a chuva sobre a terra.",
     "feedbackWrong": {
       "a": "Deus faz brotar erva até nos montes, fora do cultivo humano.",
-      "b": "O salmo atribui as nuvens e a chuva ao agir de Deus."
+      "c": "O salmo atribui as nuvens e a chuva ao agir de Deus."
     },
     "hint": "Compare quem envia a chuva nos dois textos.",
     "learningObjective": "Relacionar a chuva de Jó ao louvor do salmo.",
     "evidence": [
       "Jó 38:26",
       "Salmos 147:8"
+    ],
+    "pairs": [
+      {
+        "left": "Ermo",
+        "right": "Chuva cai onde ninguém vive",
+        "ref": "Jó 38:26"
+      },
+      {
+        "left": "Leões",
+        "right": "Buscam de Deus o sustento",
+        "ref": "Salmos 104:21"
+      },
+      {
+        "left": "Uz",
+        "right": "Homem íntegro e reto",
+        "ref": "Jó 1:1"
+      }
     ]
   },
   {
@@ -2247,11 +2387,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sobre a terra"
+        "text": "Conheces"
       },
       {
         "id": "b",
-        "text": "Conheces"
+        "text": "sobre a terra"
       },
       {
         "id": "c",
@@ -2263,8 +2403,8 @@
     "evidenceSpan": "Conheces as ordenanças dos céus",
     "feedbackCorrect": "As ordenanças dos céus revelam uma ordem que Jó não estabeleceu.",
     "feedbackWrong": {
-      "a": "Isso indica onde a influência chega, não o que Deus conhece.",
-      "b": "Isso é só o verbo da pergunta, não o objeto conhecido."
+      "a": "Isso é só o verbo da pergunta, não o objeto conhecido.",
+      "b": "Isso indica onde a influência chega, não o que Deus conhece."
     },
     "hint": "Procure o objeto do verbo conhecer.",
     "learningObjective": "Sustentar o governo de Deus sobre os céus.",
@@ -2287,29 +2427,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Silenciar a dor é a única resposta de fé possível"
-      },
-      {
-        "id": "b",
         "text": "Nem toda explicação humana alcança o propósito de Deus"
       },
       {
+        "id": "b",
+        "text": "Quem sofre sempre esconde um pecado específico"
+      },
+      {
         "id": "c",
-        "text": "Deus deve um relatório completo a quem pergunta"
+        "text": "Silenciar a dor é a única resposta de fé possível"
       },
       {
         "id": "d",
-        "text": "Quem sofre sempre esconde um pecado específico"
+        "text": "Deus deve um relatório completo a quem pergunta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "obscurece o meu propósito com palavras sem entendimento",
     "feedbackCorrect": "Deus expõe explicações sem entendimento, sem entregar uma fórmula para a dor.",
     "feedbackWrong": {
-      "a": "Jó fala, pergunta e adora; fé não é só silêncio forçado.",
-      "c": "Deus responde com perguntas, não com um relatório das perdas.",
-      "d": "Jó 1 apresenta Jó como íntegro; a fórmula pecado e castigo não basta."
+      "b": "Jó 1 apresenta Jó como íntegro; a fórmula pecado e castigo não basta.",
+      "c": "Jó fala, pergunta e adora; fé não é só silêncio forçado.",
+      "d": "Deus responde com perguntas, não com um relatório das perdas."
     },
     "hint": "Veja como Deus avalia as palavras sobre seu propósito.",
     "learningObjective": "Escolher a leitura sustentada sobre sofrimento.",
@@ -2449,6 +2589,28 @@
     "evidence": [
       "Jó 38:39",
       "Salmos 104:21"
+    ],
+    "pairs": [
+      {
+        "left": "Senhor",
+        "right": "Pergunta pelo servo Jó",
+        "ref": "Jó 1:8"
+      },
+      {
+        "left": "Paciência",
+        "right": "Suportou com firmeza até o fim",
+        "ref": "Tiago 5:11"
+      },
+      {
+        "left": "Montes",
+        "right": "Faz brotar a erva",
+        "ref": "Salmos 147:8"
+      },
+      {
+        "left": "Juízos",
+        "right": "Insondáveis ao homem",
+        "ref": "Romanos 11:33"
+      }
     ]
   },
   {
@@ -2466,7 +2628,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para a leoa"
+        "text": "Acaso caças"
       },
       {
         "id": "b",
@@ -2474,16 +2636,16 @@
       },
       {
         "id": "c",
-        "text": "Acaso caças"
+        "text": "para a leoa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Acaso caças a presa para a leoa",
     "feedbackCorrect": "A pergunta aponta para um cuidado que não passa pelas mãos de Jó.",
     "feedbackWrong": {
-      "b": "Os leõezinhos têm sua fome saciada, mas a presa é para a leoa.",
-      "c": "Isso abre a pergunta a Jó, não mostra o cuidado em si."
+      "a": "Isso abre a pergunta a Jó, não mostra o cuidado em si.",
+      "b": "Os leõezinhos têm sua fome saciada, mas a presa é para a leoa."
     },
     "hint": "Procure quem recebe a presa na pergunta.",
     "learningObjective": "Sustentar o sustento divino das feras.",
@@ -2586,23 +2748,23 @@
     "options": [
       {
         "id": "a",
-        "text": "terra de Uz"
+        "text": "se desviava"
       },
       {
         "id": "b",
-        "text": "se desviava"
+        "text": "terra de Uz"
       },
       {
         "id": "c",
         "text": "nome era Jó"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que se desviava do mal",
     "feedbackCorrect": "Jó não só temia a Deus, mas se afastava ativamente do mal.",
     "feedbackWrong": {
-      "a": "Isso diz onde Jó morava, não o que ele fazia com o mal.",
+      "b": "Isso diz onde Jó morava, não o que ele fazia com o mal.",
       "c": "Isso apresenta o nome dele, não sua atitude diante do mal."
     },
     "hint": "Procure a atitude de Jó no fim do versículo.",
@@ -2626,7 +2788,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mudava-se da terra de Uz"
+        "text": "Vendia parte do seu gado"
       },
       {
         "id": "b",
@@ -2634,11 +2796,11 @@
       },
       {
         "id": "c",
-        "text": "Vendia parte do seu gado"
+        "text": "Proibia novos banquetes em casa"
       },
       {
         "id": "d",
-        "text": "Proibia novos banquetes em casa"
+        "text": "Mudava-se da terra de Uz"
       }
     ],
     "correctOptionId": "b",
@@ -2646,9 +2808,9 @@
     "evidenceSpan": "oferecia holocaustos conforme o número de todos eles",
     "feedbackCorrect": "Jó chamava os filhos, santificava-os e oferecia holocaustos por todos eles.",
     "feedbackWrong": {
-      "a": "Jó permanece em Uz; o versículo fala da oferta pelos filhos.",
-      "c": "O assunto aqui é o cuidado espiritual com os filhos, não o gado.",
-      "d": "Os banquetes continuavam; Jó agia depois deles, oferecendo pelos filhos."
+      "a": "O assunto aqui é o cuidado espiritual com os filhos, não o gado.",
+      "c": "Os banquetes continuavam; Jó agia depois deles, oferecendo pelos filhos.",
+      "d": "Jó permanece em Uz; o versículo fala da oferta pelos filhos."
     },
     "hint": "Veja o que Jó fazia de madrugada.",
     "learningObjective": "Observar o cuidado de Jó pelos filhos.",
@@ -2716,7 +2878,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sete"
+        "text": "cinco"
       },
       {
         "id": "b",
@@ -2724,16 +2886,16 @@
       },
       {
         "id": "c",
-        "text": "cinco"
+        "text": "sete"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Nasceram-lhe sete filhos e três filhas",
     "feedbackCorrect": "Foram sete filhos, além de três filhas, no começo da história.",
     "feedbackWrong": {
-      "b": "Três é o número das filhas, não dos filhos homens.",
-      "c": "O texto não fala de cinco; conta os filhos logo no início do livro."
+      "a": "O texto não fala de cinco; conta os filhos logo no início do livro.",
+      "b": "Três é o número das filhas, não dos filhos homens."
     },
     "hint": "Conte os filhos homens citados no versículo.",
     "learningObjective": "Lembrar a família inicial de Jó.",
@@ -2748,9 +2910,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jó 1:8 comunica que se liga a este contexto?",
-    "prompt": "O que Jó 1:8 comunica que se liga a este contexto?",
-    "cue": "O que Jó 1:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
+    "prompt": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
+    "cue": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
     "verseRef": "Jó 1:8",
     "passageText": "Então o Senhor perguntou a Satanás: Você notou o meu servo Jó? Pois não há ninguém na terra semelhante a ele, homem íntegro e reto, temente a Deus e que se desvia do mal.",
     "passageA": {
@@ -2758,36 +2920,54 @@
       "text": "Então o Senhor perguntou a Satanás: Você notou o meu servo Jó? Pois não há ninguém na terra semelhante a ele, homem íntegro e reto, temente a Deus e que se desvia do mal."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus mesmo apresenta Jó como servo diferente de todos na terra."
+      "ref": "Provérbios 11:3",
+      "text": "A integridade dos justos os guiará, mas a falsidade dos traiçoeiros os levará à destruição."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jó pede para ser provado"
+        "text": "Íntegro: a mesma raiz nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus confirma a integridade de Jó"
+        "text": "Guiará: Deus guia Jó pelo caminho"
       },
       {
         "id": "c",
-        "text": "Satanás elogia a fé de Jó"
+        "text": "Destruição: Jó é levado à destruição"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "não há ninguém na terra semelhante a ele",
-    "feedbackCorrect": "É o próprio Deus quem testemunha que não há ninguém como Jó na terra.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "homem íntegro e reto",
+    "feedbackCorrect": "Íntegro e integridade têm a mesma raiz: a retidão de Jó é a que guia os justos.",
     "feedbackWrong": {
-      "a": "Jó não pede prova alguma; Deus é quem o aponta a Satanás.",
-      "c": "Quem fala bem de Jó aqui é Deus, não Satanás."
+      "b": "Guiará está só em Provérbios 11:3. Procure a palavra que está nos dois versos.",
+      "c": "Destruição está só em Provérbios 11:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem está falando de Jó nesse versículo.",
-    "learningObjective": "Ligar Jó 1:8 ao testemunho de Deus sobre Jó.",
+    "hint": "Procure a qualidade que Deus vê em Jó.",
+    "learningObjective": "Ligar a integridade de Jó ao que guia os justos.",
     "evidence": [
-      "Jó 1:8"
-    ]
+      "Jó 1:8",
+      "Provérbios 11:3"
+    ],
+    "link": {
+      "a": [
+        "íntegro",
+        "perguntou a Satanás",
+        "desvia do mal"
+      ],
+      "b": [
+        "integridade",
+        "destruição",
+        "guiará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Íntegro e integridade têm a mesma raiz: a retidão de Jó guia os justos."
+    }
   },
   {
     "id": "jo-cam-jo-prova-01-jo-integro-01",
@@ -2839,24 +3019,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Assim"
+        "text": "pois"
       },
       {
         "id": "b",
-        "text": "conforme"
+        "text": "Assim"
       },
       {
         "id": "c",
-        "text": "pois"
+        "text": "conforme"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois pensava",
     "feedbackCorrect": "A palavra liga a oferta ao pensamento de Jó sobre os filhos.",
     "feedbackWrong": {
-      "a": "Isso fecha o costume de Jó, não introduz o motivo.",
-      "b": "Isso indica a medida das ofertas, não o motivo delas."
+      "b": "Isso fecha o costume de Jó, não introduz o motivo.",
+      "c": "Isso indica a medida das ofertas, não o motivo delas."
     },
     "hint": "Procure a palavrinha antes do pensamento de Jó.",
     "learningObjective": "Reconhecer a ligação de causa em Jó 1:5.",
@@ -2879,28 +3059,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele sabia com certeza que os filhos pecavam nos banquetes"
-      },
-      {
-        "id": "b",
         "text": "Ele tentava garantir proteção para os bens da família"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ele agia caso os filhos tivessem ofendido a Deus no coração"
+      },
+      {
+        "id": "c",
+        "text": "Ele sabia com certeza que os filhos pecavam nos banquetes"
       },
       {
         "id": "d",
         "text": "Ele cumpria uma festa anual obrigatória para pais ricos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois pensava",
     "feedbackCorrect": "Jó oferecia por precaução amorosa, pensando no coração dos filhos diante de Deus.",
     "feedbackWrong": {
-      "a": "Jó diz talvez; ele não afirma ter certeza do pecado dos filhos.",
-      "b": "A preocupação de Jó é o coração dos filhos, não os bens.",
+      "a": "A preocupação de Jó é o coração dos filhos, não os bens.",
+      "c": "Jó diz talvez; ele não afirma ter certeza do pecado dos filhos.",
       "d": "O texto liga as ofertas aos banquetes dos filhos, não a uma festa anual."
     },
     "hint": "Pense no pensamento que o texto atribui a Jó.",
@@ -2969,7 +3149,7 @@
     "options": [
       {
         "id": "a",
-        "text": "somente"
+        "text": "também"
       },
       {
         "id": "b",
@@ -2977,16 +3157,16 @@
       },
       {
         "id": "c",
-        "text": "também"
+        "text": "somente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "somente contra ele não estendas a mão",
     "feedbackCorrect": "Os bens são permitidos na prova, mas a pessoa de Jó fica fora do alcance.",
     "feedbackWrong": {
-      "b": "O limite é preciso sobre a pessoa de Jó, não uma proibição geral.",
-      "c": "A palavra do texto restringe, não acrescenta outra permissão."
+      "a": "A palavra do texto restringe, não acrescenta outra permissão.",
+      "b": "O limite é preciso sobre a pessoa de Jó, não uma proibição geral."
     },
     "hint": "Veja a restrição que o Senhor faz a Satanás.",
     "learningObjective": "Compreender o limite posto por Deus na prova.",
@@ -3017,31 +3197,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Perseverança sem acusar a Deus"
-      },
-      {
-        "id": "b",
         "text": "Riqueza como prova de fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Silêncio diante de qualquer dor"
+      },
+      {
+        "id": "c",
+        "text": "Perseverança sem acusar a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jó não pecou, nem atribuiu a Deus qualquer falta",
     "feedbackCorrect": "Tiago lembra a paciência de Jó, o mesmo que não acusou a Deus nas perdas.",
     "feedbackWrong": {
-      "b": "Tiago fala de perseverança, não de riqueza como sinal de fé.",
-      "c": "Jó fala e adora; o ponto é perseverar sem acusar a Deus."
+      "a": "Tiago fala de perseverança, não de riqueza como sinal de fé.",
+      "b": "Jó fala e adora; o ponto é perseverar sem acusar a Deus."
     },
     "hint": "Veja o que Tiago elogia em Jó.",
     "learningObjective": "Relacionar a reação de Jó à lembrança de Tiago.",
     "evidence": [
       "Jó 1:22",
       "Tiago 5:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "atribuiu a Deus",
+        "não pecou",
+        "todas essas coisas"
+      ],
+      "b": [
+        "paciência",
+        "terna misericórdia",
+        "felizes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jó não culpa Deus, e Tiago chama de paciência essa mesma firmeza."
+    }
   },
   {
     "id": "jo-pro-jo-prova-01-jo-integro-01",
@@ -3093,24 +3290,24 @@
     "options": [
       {
         "id": "a",
-        "text": "semelhante a ele"
-      },
-      {
-        "id": "b",
         "text": "meu servo Jó"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ninguém na terra"
+      },
+      {
+        "id": "c",
+        "text": "semelhante a ele"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Você notou o meu servo Jó",
     "feedbackCorrect": "Deus chama Jó de seu servo antes de qualquer prova começar.",
     "feedbackWrong": {
-      "a": "Isso completa a comparação, não o título que Deus dá a Jó.",
-      "c": "Isso fala da comparação com outros, não de como Deus o chama."
+      "b": "Isso fala da comparação com outros, não de como Deus o chama.",
+      "c": "Isso completa a comparação, não o título que Deus dá a Jó."
     },
     "hint": "Procure o título que Deus dá a Jó.",
     "learningObjective": "Sustentar que Jó é servo de Deus antes da prova.",
@@ -3224,24 +3421,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pecou"
+        "text": "adorou"
       },
       {
         "id": "b",
-        "text": "chorou"
+        "text": "pecou"
       },
       {
         "id": "c",
-        "text": "adorou"
+        "text": "chorou"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Jó não pecou",
     "feedbackCorrect": "Mesmo perdendo tudo, Jó não pecou nem acusou a Deus de falta alguma.",
     "feedbackWrong": {
-      "b": "O luto aparece nos gestos de Jó, mas o verbo negado é outro.",
-      "c": "Adorar é o que Jó faz em 1:20; aqui o texto nega outra coisa."
+      "a": "Adorar é o que Jó faz em 1:20; aqui o texto nega outra coisa.",
+      "c": "O luto aparece nos gestos de Jó, mas o verbo negado é outro."
     },
     "hint": "Veja o que o narrador garante que Jó não fez.",
     "learningObjective": "Lembrar a avaliação final de Jó no capítulo.",
@@ -3272,31 +3469,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Jó julga as nações vizinhas"
-      },
-      {
-        "id": "b",
         "text": "Jó lembrado entre os justos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Riqueza protege os justos"
+      },
+      {
+        "id": "c",
+        "text": "Jó julga as nações vizinhas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "era íntegro e reto, temente a Deus",
     "feedbackCorrect": "Séculos depois, Ezequiel ainda cita Jó ao lado de Noé e Daniel pela justiça.",
     "feedbackWrong": {
-      "a": "Ezequiel não põe Jó como juiz de nações, mas entre homens justos.",
-      "c": "O destaque de Ezequiel é a justiça de Jó, não sua riqueza."
+      "b": "O destaque de Ezequiel é a justiça de Jó, não sua riqueza.",
+      "c": "Ezequiel não põe Jó como juiz de nações, mas entre homens justos."
     },
     "hint": "Veja ao lado de quem Ezequiel coloca Jó.",
     "learningObjective": "Ligar a justiça de Jó à sua lembrança em Ezequiel.",
     "evidence": [
       "Jó 1:1",
       "Ezequiel 14:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "íntegro e reto",
+        "terra de Uz",
+        "desviava do mal"
+      ],
+      "b": [
+        "pela sua justiça",
+        "três homens",
+        "livrariam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jó é lembrado como justo: íntegro e reto em Uz, ao lado de Noé e Daniel.",
+      "ask": true
+    }
   },
   {
     "id": "jo-sem-jo-prova-02-perda-e-adoracao-01",
@@ -3348,23 +3563,23 @@
     "options": [
       {
         "id": "a",
-        "text": "lançou-se em terra"
+        "text": "rasgou seu manto"
       },
       {
         "id": "b",
-        "text": "rasgou seu manto"
+        "text": "lançou-se em terra"
       },
       {
         "id": "c",
         "text": "rapou a cabeça"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "rasgou seu manto, rapou a cabeça",
     "feedbackCorrect": "Antes de falar qualquer coisa, Jó rasga o manto em sinal de dor.",
     "feedbackWrong": {
-      "a": "Lançar-se em terra vem depois, já ligado à adoração.",
+      "b": "Lançar-se em terra vem depois, já ligado à adoração.",
       "c": "Rapou a cabeça é o gesto seguinte; o primeiro vem antes dele."
     },
     "hint": "Siga a ordem dos gestos no versículo.",
@@ -3388,11 +3603,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Um incêndio durante o banquete"
+        "text": "Uma doença que veio de repente"
       },
       {
         "id": "b",
-        "text": "Um grande vento derrubou a casa"
+        "text": "Um incêndio durante o banquete"
       },
       {
         "id": "c",
@@ -3400,17 +3615,17 @@
       },
       {
         "id": "d",
-        "text": "Uma doença que veio de repente"
+        "text": "Um grande vento derrubou a casa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se levantou um grande vento do deserto",
     "feedbackCorrect": "Um vento do deserto atingiu os quatro cantos da casa, que desabou sobre os jovens.",
     "feedbackWrong": {
-      "a": "O fogo aparece na perda das ovelhas, não na casa dos filhos.",
-      "c": "Ataques levaram bois e camelos; a casa cai por causa do vento.",
-      "d": "O texto não fala de doença; fala de vento e desabamento."
+      "a": "O texto não fala de doença; fala de vento e desabamento.",
+      "b": "O fogo aparece na perda das ovelhas, não na casa dos filhos.",
+      "c": "Ataques levaram bois e camelos; a casa cai por causa do vento."
     },
     "hint": "Leia o que atinge os quatro cantos da casa.",
     "learningObjective": "Observar a causa da última perda anunciada.",
@@ -3510,9 +3725,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Jó 1:21 comunica que se liga a este contexto?",
-    "prompt": "O que Jó 1:21 comunica que se liga a este contexto?",
-    "cue": "O que Jó 1:21 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
+    "prompt": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
+    "cue": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
     "verseRef": "Jó 1:21",
     "passageText": "E disse: Nu saí do ventre de minha mãe e nu voltarei para lá; o SENHOR deu e o SENHOR tomou; bendito seja o nome do SENHOR!",
     "passageA": {
@@ -3520,36 +3735,54 @@
       "text": "E disse: Nu saí do ventre de minha mãe e nu voltarei para lá; o SENHOR deu e o SENHOR tomou; bendito seja o nome do SENHOR!"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jó perdeu bens e filhos no mesmo dia e responde falando de Deus."
+      "ref": "Gênesis 14:19",
+      "text": "E abençoou-o dizendo: \"Bendito seja Abrão pelo Deus Altíssimo, que é o Criador dos céus e da terra.\""
     },
     "options": [
       {
         "id": "a",
-        "text": "Jó exige seus bens de volta"
+        "text": "Bendito: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Jó bendiz o nome do Senhor"
+        "text": "Nu: Jó volta nu à terra"
       },
       {
         "id": "c",
-        "text": "Jó amaldiçoa seu nascimento"
+        "text": "Altíssimo: Deus é chamado de Altíssimo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "bendito seja o nome do SENHOR",
-    "feedbackCorrect": "No dia da maior perda, a boca de Jó bendiz o nome do Senhor.",
+    "feedbackCorrect": "Bendito aparece nos dois versos: Jó bendiz a Deus em meio à perda.",
     "feedbackWrong": {
-      "a": "Não há exigência na fala de Jó, mas reconhecimento e louvor.",
-      "c": "Jó não amaldiçoa; ele bendiz o nome do Senhor."
+      "b": "Nu está só em Jó 1:21. Procure a palavra que está nos dois versos.",
+      "c": "Altíssimo está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a última frase da fala de Jó.",
-    "learningObjective": "Ligar Jó 1:21 à adoração em meio à perda.",
+    "hint": "Veja o que Jó diz depois de perder tudo.",
+    "learningObjective": "Ligar a bênção de Jó na perda à bênção dita a Abrão.",
     "evidence": [
-      "Jó 1:21"
-    ]
+      "Jó 1:21",
+      "Gênesis 14:19"
+    ],
+    "link": {
+      "a": [
+        "bendito seja",
+        "nu voltarei",
+        "o SENHOR tomou"
+      ],
+      "b": [
+        "Bendito seja",
+        "Criador",
+        "Altíssimo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jó diz \"bendito seja\" a Deus na perda; Gênesis 14:19 usa o mesmo \"bendito seja\"."
+    }
   },
   {
     "id": "jo-cam-jo-prova-02-perda-e-adoracao-01",
@@ -3601,7 +3834,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rasgou"
+        "text": "adorou"
       },
       {
         "id": "b",
@@ -3609,16 +3842,16 @@
       },
       {
         "id": "c",
-        "text": "adorou"
+        "text": "rasgou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lançou-se em terra e adorou",
     "feedbackCorrect": "Depois dos gestos de luto, o texto termina com Jó adorando a Deus.",
     "feedbackWrong": {
-      "a": "Rasgar o manto expressa dor, não ainda a adoração.",
-      "b": "Levantar-se abre a cena; a adoração vem no fim dela."
+      "b": "Levantar-se abre a cena; a adoração vem no fim dela.",
+      "c": "Rasgar o manto expressa dor, não ainda a adoração."
     },
     "hint": "Procure o último verbo do versículo.",
     "learningObjective": "Reconhecer a virada do luto à adoração.",
@@ -3641,28 +3874,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Jó chora em público, mas adora só dias depois"
-      },
-      {
-        "id": "b",
         "text": "Jó abandona o luto porque entende o motivo das perdas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Jó expressa a dor no corpo e se prostra diante de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Jó chora em público, mas adora só dias depois"
       },
       {
         "id": "d",
         "text": "Jó esconde a dor para parecer forte diante dos servos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lançou-se em terra e adorou",
     "feedbackCorrect": "No mesmo versículo, Jó rasga o manto em dor e se prostra adorando a Deus.",
     "feedbackWrong": {
-      "a": "A adoração acontece na mesma cena das notícias, não dias depois.",
-      "b": "Jó não recebe explicação alguma; mesmo assim ele adora.",
+      "a": "Jó não recebe explicação alguma; mesmo assim ele adora.",
+      "c": "A adoração acontece na mesma cena das notícias, não dias depois.",
       "d": "Os gestos de Jó são visíveis e intensos; nada é escondido."
     },
     "hint": "Observe o começo e o fim do mesmo versículo.",
@@ -3779,31 +4012,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Esconder a dor ao louvar"
+        "text": "Bendizer a Deus em todo tempo"
       },
       {
         "id": "b",
-        "text": "Louvar só depois da restauração"
+        "text": "Esconder a dor ao louvar"
       },
       {
         "id": "c",
-        "text": "Bendizer a Deus em todo tempo"
+        "text": "Louvar só depois da restauração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "bendito seja o nome do SENHOR",
     "feedbackCorrect": "Jó bendiz na perda, e o salmo fala de bendizer ao Senhor em todo tempo.",
     "feedbackWrong": {
-      "a": "O louvor de Jó vem junto com gestos públicos de luto.",
-      "b": "Jó bendiz antes de qualquer restauração, ainda no dia da perda."
+      "b": "O louvor de Jó vem junto com gestos públicos de luto.",
+      "c": "Jó bendiz antes de qualquer restauração, ainda no dia da perda."
     },
     "hint": "Compare o tempo em que cada um bendiz a Deus.",
     "learningObjective": "Relacionar a fala de Jó ao louvor em todo tempo.",
     "evidence": [
       "Jó 1:21",
       "Salmos 34:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "bendito seja",
+        "nu voltarei",
+        "o SENHOR tomou"
+      ],
+      "b": [
+        "o seu louvor",
+        "nos meus lábios",
+        "sempre"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Louvor e bênção são a mesma resposta de Jó: bendizer ao Senhor mesmo na perda."
+    }
   },
   {
     "id": "jo-pro-jo-prova-02-perda-e-adoracao-01",
@@ -3855,7 +4105,7 @@
     "options": [
       {
         "id": "a",
-        "text": "não pecou"
+        "text": "Em todas essas"
       },
       {
         "id": "b",
@@ -3863,7 +4113,7 @@
       },
       {
         "id": "c",
-        "text": "Em todas essas"
+        "text": "não pecou"
       }
     ],
     "correctOptionId": "b",
@@ -3871,8 +4121,8 @@
     "evidenceSpan": "nem atribuiu a Deus qualquer falta",
     "feedbackCorrect": "Jó sofreu e adorou sem transformar Deus em culpado pelas perdas.",
     "feedbackWrong": {
-      "a": "Isso fala do pecado de Jó em geral; a acusação a Deus vem depois.",
-      "c": "Isso marca o alcance das perdas, não a ausência de acusação."
+      "a": "Isso marca o alcance das perdas, não a ausência de acusação.",
+      "c": "Isso fala do pecado de Jó em geral; a acusação a Deus vem depois."
     },
     "hint": "Procure o fim da avaliação do narrador.",
     "learningObjective": "Sustentar que Jó não acusou a Deus na perda.",
@@ -3895,7 +4145,7 @@
     "options": [
       {
         "id": "a",
-        "text": "É possível sofrer em luto e ainda bendizer a Deus"
+        "text": "A adoração certa apaga a memória de quem se perdeu"
       },
       {
         "id": "b",
@@ -3903,20 +4153,20 @@
       },
       {
         "id": "c",
-        "text": "A adoração certa apaga a memória de quem se perdeu"
+        "text": "É possível sofrer em luto e ainda bendizer a Deus"
       },
       {
         "id": "d",
         "text": "Quem adora de verdade não demonstra tristeza alguma"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lançou-se em terra e adorou",
     "feedbackCorrect": "Luto visível e louvor sincero aparecem juntos, sem um anular o outro.",
     "feedbackWrong": {
+      "a": "Jó fala dos filhos e das perdas; nada é esquecido na adoração.",
       "b": "O texto não promete alívio imediato a quem bendiz a Deus.",
-      "c": "Jó fala dos filhos e das perdas; nada é esquecido na adoração.",
       "d": "Jó rasga o manto e rapa a cabeça antes de adorar; a dor é real."
     },
     "hint": "Veja se o texto separa dor e louvor ou os junta.",
@@ -3986,11 +4236,11 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecido"
+        "text": "ausente"
       },
       {
         "id": "b",
-        "text": "ausente"
+        "text": "esquecido"
       },
       {
         "id": "c",
@@ -4002,8 +4252,8 @@
     "evidenceSpan": "bendito seja o nome do SENHOR",
     "feedbackCorrect": "A última palavra de Jó sobre Deus na cena é de louvor, não de queixa.",
     "feedbackWrong": {
-      "a": "Jó não declara Deus esquecido; ele bendiz o seu nome.",
-      "b": "Para Jó, Deus não está ausente; é ele quem deu e tomou."
+      "a": "Para Jó, Deus não está ausente; é ele quem deu e tomou.",
+      "b": "Jó não declara Deus esquecido; ele bendiz o seu nome."
     },
     "hint": "Veja a palavra final da fala de Jó.",
     "learningObjective": "Lembrar a palavra de louvor de Jó na perda.",
@@ -4058,6 +4308,24 @@
     "evidence": [
       "Jó 1:22",
       "Tiago 5:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todas essas coisas",
+        "não pecou",
+        "nem atribuiu"
+      ],
+      "b": [
+        "o fim",
+        "terna misericórdia",
+        "felizes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em todas as perdas Jó não pecou; Tiago diz que o Senhor deu a ele um fim.",
+      "ask": true
+    }
   }
 ]

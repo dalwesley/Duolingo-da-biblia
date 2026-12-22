@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Cobriam o trono para escondê-lo de Isaías"
+        "text": "Cobriam rosto e pés, e com duas voavam"
       },
       {
         "id": "b",
-        "text": "Cobriam rosto e pés, e com duas voavam"
+        "text": "Ficavam fechadas enquanto eles cantavam"
       },
       {
         "id": "c",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Ficavam fechadas enquanto eles cantavam"
+        "text": "Cobriam o trono para escondê-lo de Isaías"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "com duas cobria o rosto, com duas cobria os pés e com duas voava",
     "feedbackCorrect": "Duas asas cobriam o rosto, duas os pés e duas serviam para voar.",
     "feedbackWrong": {
-      "a": "As asas cobriam os próprios serafins, não o trono.",
+      "b": "Com duas asas eles voavam; não estavam fechadas.",
       "c": "Só duas asas eram para voar; as outras cobriam rosto e pés.",
-      "d": "Com duas asas eles voavam; não estavam fechadas."
+      "d": "As asas cobriam os próprios serafins, não o trono."
     },
     "hint": "Conte o uso de cada par de asas.",
     "learningObjective": "Observar como o texto descreve os serafins.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "glória"
-      },
-      {
-        "id": "b",
         "text": "povo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fumaça"
+      },
+      {
+        "id": "c",
+        "text": "glória"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a casa se encheu de fumaça",
     "feedbackCorrect": "À voz que clamava, os umbrais se agitaram e a casa se encheu disso.",
     "feedbackWrong": {
-      "a": "A glória enche a terra em 6:3; a casa se enche de outra coisa em 6:4.",
-      "b": "Nenhum povo entra na casa nesse momento da visão."
+      "a": "Nenhum povo entra na casa nesse momento da visão.",
+      "c": "A glória enche a terra em 6:3; a casa se enche de outra coisa em 6:4."
     },
     "hint": "Leia o que acontece depois que os umbrais se agitam.",
     "learningObjective": "Lembrar o que enche a casa na visão.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 6:3 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 6:3 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 6:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
+    "prompt": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
+    "cue": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
     "verseRef": "Isaías 6:3",
     "passageText": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Isaías entra num templo cheio da presença do Rei santo."
+      "ref": "Salmos 72:19",
+      "text": "Bendito seja para sempre o seu nome glorioso, e que toda a terra se encha da sua glória! Amém e amém!"
     },
     "options": [
       {
         "id": "a",
-        "text": "O templo ficou vazio"
+        "text": "Glória: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "A glória enche a terra"
+        "text": "Exércitos: só aparece em Isaías 6:3"
       },
       {
         "id": "c",
-        "text": "Deus está longe da terra"
+        "text": "Proclamavam: só aparece em Isaías 6:3"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "toda a terra está repleta da sua glória",
-    "feedbackCorrect": "Os serafins dizem que a glória do Senhor enche toda a terra.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "repleta da sua glória",
+    "feedbackCorrect": "Glória aparece nos dois versos e liga os dois textos.",
     "feedbackWrong": {
-      "a": "O templo está cheio das vestes do Senhor e da sua presença.",
-      "c": "A glória está presente em toda a terra, não longe dela."
+      "b": "Exércitos está só em Isaías 6:3. Procure a palavra que está nos dois versos.",
+      "c": "Proclamavam está só em Isaías 6:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja até onde vai a glória proclamada.",
-    "learningObjective": "Ligar Isaías 6:3 à presença gloriosa do Senhor.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar Isaías 6:3 a Salmos 72:19 pela mesma palavra.",
     "evidence": [
-      "Isaías 6:3"
-    ]
+      "Isaías 6:3",
+      "Salmos 72:19"
+    ],
+    "link": {
+      "a": [
+        "glória",
+        "Exércitos",
+        "proclamavam"
+      ],
+      "b": [
+        "glória",
+        "toda a terra",
+        "Amém"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A glória de Deus enche a terra nos dois textos, e o louvor responde a ela."
+    }
   },
   {
     "id": "isaias-cam-isaias-chamado-is-01-visao-do-trono-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Depois"
+        "text": "voz"
       },
       {
         "id": "b",
-        "text": "voz"
+        "text": "Depois"
       },
       {
         "id": "c",
         "text": "ouvi"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Depois disso, ouvi a voz do Senhor",
     "feedbackCorrect": "A pergunta sobre quem será enviado vem depois da brasa e do perdão.",
     "feedbackWrong": {
-      "b": "A voz é do Senhor; a palavra de ligação abre o versículo.",
+      "a": "A voz é do Senhor; a palavra de ligação abre o versículo.",
       "c": "Ouvir é a ação de Isaías; a ligação com o perdão vem antes."
     },
     "hint": "Procure a palavra que liga 6:8 ao que veio antes.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Isaías promete nunca mais falar"
+        "text": "O serafim manda esconder a visão"
       },
       {
         "id": "b",
-        "text": "Deus apaga a culpa e perdoa o pecado"
+        "text": "Isaías promete nunca mais falar"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "O serafim manda esconder a visão"
+        "text": "Deus apaga a culpa e perdoa o pecado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o teu pecado foi perdoado",
     "feedbackCorrect": "A brasa toca os lábios confessados e Deus declara o pecado perdoado.",
     "feedbackWrong": {
-      "a": "Isaías voltará a falar; em 6:8 ele responde ao Senhor.",
-      "c": "Deus não troca Isaías; ele o perdoa e depois o envia.",
-      "d": "Nada é escondido; Isaías será enviado a falar ao povo."
+      "a": "Nada é escondido; Isaías será enviado a falar ao povo.",
+      "b": "Isaías voltará a falar; em 6:8 ele responde ao Senhor.",
+      "c": "Deus não troca Isaías; ele o perdoa e depois o envia."
     },
     "hint": "Veja o que a brasa faz com a culpa confessada.",
     "learningObjective": "Relacionar a confissão de Isaías com o perdão recebido.",
@@ -432,23 +450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "perdoado"
+        "text": "esquecido"
       },
       {
         "id": "b",
-        "text": "esquecido"
+        "text": "perdoado"
       },
       {
         "id": "c",
         "text": "escondido"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o teu pecado foi perdoado",
     "feedbackCorrect": "A declaração é de perdão: a culpa confessada é removida por Deus.",
     "feedbackWrong": {
-      "b": "Deus não apenas esquece; ele remove a iniquidade e perdoa.",
+      "a": "Deus não apenas esquece; ele remove a iniquidade e perdoa.",
       "c": "O pecado não é escondido; ele é removido e perdoado."
     },
     "hint": "Leia a segunda metade da fala do serafim.",
@@ -484,11 +502,11 @@
       },
       {
         "id": "b",
-        "text": "Ver e entender de imediato"
+        "text": "Ouvir e obedecer sem resistência"
       },
       {
         "id": "c",
-        "text": "Ouvir e obedecer sem resistência"
+        "text": "Ver e entender de imediato"
       }
     ],
     "correctOptionId": "a",
@@ -496,15 +514,32 @@
     "evidenceSpan": "Ouçam de fato, mas não compreendam",
     "feedbackCorrect": "Jesus cita Isaías para falar de quem ouve a palavra sem compreender.",
     "feedbackWrong": {
-      "b": "Nos dois textos, o problema é ver sem perceber.",
-      "c": "A resistência é justamente o que os textos descrevem."
+      "b": "A resistência é justamente o que os textos descrevem.",
+      "c": "Nos dois textos, o problema é ver sem perceber."
     },
     "hint": "Compare o que acontece com quem ouve nos dois textos.",
     "learningObjective": "Relacionar a mensagem dura de Isaías com a citação de Jesus.",
     "evidence": [
       "Isaías 6:9–10",
       "Mateus 13:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não compreendam",
+        "coração deste povo",
+        "não se converta"
+      ],
+      "b": [
+        "não percebereis",
+        "se cumpre",
+        "Isaías"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo ouve sem compreender; Mateus diz que não perceberão, e a profecia se cumpre."
+    }
   },
   {
     "id": "isaias-pro-isaias-chamado-is-01-visao-do-trono-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "meus olhos"
+        "text": "lábios impuros"
       },
       {
         "id": "c",
-        "text": "lábios impuros"
+        "text": "meus olhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sou homem de lábios impuros",
     "feedbackCorrect": "Isaías nomeia os lábios impuros, justamente o que a brasa tocará.",
     "feedbackWrong": {
       "a": "Isso é o grito de quem se vê perdido, não o problema nomeado.",
-      "b": "Os olhos viram o Rei; o problema confessado está na boca."
+      "c": "Os olhos viram o Rei; o problema confessado está na boca."
     },
     "hint": "Procure o que ele diz de si mesmo, não o que viu.",
     "learningObjective": "Sustentar com o texto a confissão de Isaías.",
@@ -600,25 +635,25 @@
       },
       {
         "id": "b",
-        "text": "A morte de Uzias deixa Deus sem trono"
+        "text": "Um rei morre, mas o Senhor continua reinando"
       },
       {
         "id": "c",
-        "text": "O templo limita a presença de Deus"
+        "text": "A morte de Uzias deixa Deus sem trono"
       },
       {
         "id": "d",
-        "text": "Um rei morre, mas o Senhor continua reinando"
+        "text": "O templo limita a presença de Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu vi o Senhor assentado sobre um alto e sublime trono",
     "feedbackCorrect": "Uzias morre, mas o Senhor segue no trono, cercado pelos serafins.",
     "feedbackWrong": {
       "a": "Os serafins estão acima do trono em serviço, não acima do Senhor em poder.",
-      "b": "No ano da morte de Uzias, o Senhor está assentado no trono.",
-      "c": "As vestes enchem o templo; a presença de Deus não cabe num limite humano."
+      "c": "No ano da morte de Uzias, o Senhor está assentado no trono.",
+      "d": "As vestes enchem o templo; a presença de Deus não cabe num limite humano."
     },
     "hint": "Compare a morte do rei com quem está no trono.",
     "learningObjective": "Escolher a interpretação sustentada sobre o reinado do Senhor.",
@@ -688,24 +723,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Santo"
-      },
-      {
-        "id": "b",
         "text": "Poderoso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Justo"
+      },
+      {
+        "id": "c",
+        "text": "Santo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
     "feedbackCorrect": "Repetida três vezes, a palavra marca a cena inteira da visão do trono.",
     "feedbackWrong": {
-      "b": "O poder aparece no título do Senhor, não na palavra repetida.",
-      "c": "Deus é justo, mas a palavra repetida pelos serafins é outra."
+      "a": "O poder aparece no título do Senhor, não na palavra repetida.",
+      "b": "Deus é justo, mas a palavra repetida pelos serafins é outra."
     },
     "hint": "É a palavra que os serafins repetem três vezes.",
     "learningObjective": "Lembrar o termo central da visão do trono.",
@@ -736,23 +771,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Silêncio diante do trono"
+        "text": "Adoração ao Senhor santo"
       },
       {
         "id": "b",
-        "text": "Adoração ao Senhor santo"
+        "text": "Silêncio diante do trono"
       },
       {
         "id": "c",
         "text": "Fim da adoração no céu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
     "feedbackCorrect": "Nos dois textos, seres junto ao trono proclamam o Senhor três vezes santo.",
     "feedbackWrong": {
-      "a": "Não há silêncio: há proclamação de dia e de noite.",
+      "b": "Não há silêncio: há proclamação de dia e de noite.",
       "c": "A adoração não termina; ela continua sem descanso."
     },
     "hint": "Veja o que os seres dos dois textos proclamam.",
@@ -760,7 +795,25 @@
     "evidence": [
       "Isaías 6:3",
       "Apocalipse 4:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "SENHOR dos Exércitos",
+        "glória",
+        "toda a terra"
+      ],
+      "b": [
+        "Todo-Poderoso",
+        "seis asas",
+        "não descansavam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor dos Exércitos de Isaías é o Todo-Poderoso que os seres viventes adoram.",
+      "ask": true
+    }
   },
   {
     "id": "isaias-sem-isaias-chamado-is-02-aqui-estou-eu-envia--01",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Verão e conhecerão tudo de imediato"
-      },
-      {
-        "id": "b",
-        "text": "Ouvirão e serão curados na hora"
-      },
-      {
-        "id": "c",
         "text": "Ouvirão, mas não compreenderão"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Deixarão de ouvir qualquer palavra"
+      },
+      {
+        "id": "c",
+        "text": "Verão e conhecerão tudo de imediato"
+      },
+      {
+        "id": "d",
+        "text": "Ouvirão e serão curados na hora"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ouçam de fato, mas não compreendam",
     "feedbackCorrect": "A mensagem anuncia ouvidos que ouvem sem chegar a compreender.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário sobre ver e conhecer.",
-      "b": "A cura não vem nesse anúncio; há resistência do povo.",
-      "d": "Eles continuarão ouvindo; o problema é não compreender."
+      "b": "Eles continuarão ouvindo; o problema é não compreender.",
+      "c": "O texto diz o contrário sobre ver e conhecer.",
+      "d": "A cura não vem nesse anúncio; há resistência do povo."
     },
     "hint": "Leia as duas partes da ordem dada ao povo.",
     "learningObjective": "Observar o conteúdo da mensagem entregue a Isaías.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "habitadas"
+        "text": "desertas"
       },
       {
         "id": "b",
-        "text": "reconstruídas"
+        "text": "habitadas"
       },
       {
         "id": "c",
-        "text": "desertas"
+        "text": "reconstruídas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Até que as cidades fiquem desertas",
     "feedbackCorrect": "O período dura até cidades e casas ficarem sem habitantes.",
     "feedbackWrong": {
-      "a": "O texto fala justamente de cidades sem habitantes.",
-      "b": "Nenhuma reconstrução é anunciada nesse versículo."
+      "b": "O texto fala justamente de cidades sem habitantes.",
+      "c": "Nenhuma reconstrução é anunciada nesse versículo."
     },
     "hint": "Veja a resposta à pergunta de Isaías sobre a duração.",
     "learningObjective": "Lembrar o alcance da desolação anunciada.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 6:13 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 6:13 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 6:13 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
+    "prompt": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
+    "cue": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
     "verseRef": "Isaías 6:13",
     "passageText": "Contudo, ainda restará um décimo dela, que será novamente destruído assim como o carvalho e o terebinto dos quais, depois de derrubados, ainda fica o toco; assim será a semente santa que é o seu toco.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Contudo, ainda restará um décimo dela, que será novamente destruído assim como o carvalho e o terebinto dos quais, depois de derrubados, ainda fica o toco; assim será a semente santa que é o seu toco."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Depois do juízo sobre a terra, Deus ainda guarda um restante."
+      "ref": "Mateus 13:24",
+      "text": "Propôs-lhes outra parábola, dizendo: O reino dos céus é semelhante a um homem que semeou boa semente no seu campo;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Resta uma semente santa"
+        "text": "Semente: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "O povo escapará sem perda"
+        "text": "Toco: só aparece em Isaías 6:13"
       },
       {
         "id": "c",
-        "text": "Nada restará depois do juízo"
+        "text": "Carvalho: só aparece em Isaías 6:13"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "assim será a semente santa que é o seu toco",
-    "feedbackCorrect": "Mesmo derrubada, a árvore deixa um toco chamado de semente santa.",
+    "evidenceSpan": "semente santa",
+    "feedbackCorrect": "Semente aparece nos dois versos e liga os dois textos.",
     "feedbackWrong": {
-      "b": "Há perda real e desolação antes de qualquer restante.",
-      "c": "Um décimo e um toco permanecem; nem tudo se perde."
+      "b": "Toco está só em Isaías 6:13. Procure a palavra que está nos dois versos.",
+      "c": "Carvalho está só em Isaías 6:13. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que fica depois que a árvore é derrubada.",
-    "learningObjective": "Ligar Isaías 6:13 à esperança de um restante.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar Isaías 6:13 a Mateus 13:24 pela mesma palavra.",
     "evidence": [
-      "Isaías 6:13"
-    ]
+      "Isaías 6:13",
+      "Mateus 13:24"
+    ],
+    "link": {
+      "a": [
+        "semente",
+        "carvalho",
+        "toco"
+      ],
+      "b": [
+        "semente",
+        "campo",
+        "reino dos céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra semente liga o resto santo de Isaías à boa semente da parábola de Jesus."
+    }
   },
   {
     "id": "isaias-cam-isaias-chamado-is-02-aqui-estou-eu-envia--01",
@@ -1065,23 +1136,23 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
+        "text": "para"
       },
       {
         "id": "b",
-        "text": "para"
+        "text": "olhos"
       },
       {
         "id": "c",
         "text": "ouvidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que não veja com os olhos",
     "feedbackCorrect": "A palavra abre a parte que mostra o efeito de olhos e ouvidos fechados.",
     "feedbackWrong": {
-      "a": "Os olhos são o que é fechado, não a palavra de ligação.",
+      "b": "Os olhos são o que é fechado, não a palavra de ligação.",
       "c": "Os ouvidos são endurecidos; a ligação vem depois deles."
     },
     "hint": "Procure uma palavra curta antes da explicação do efeito.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvirão palavras sem alcançar o sentido"
-      },
-      {
-        "id": "b",
-        "text": "Deixarão de ouvir qualquer palavra profética"
-      },
-      {
-        "id": "c",
         "text": "Pedirão sinais até finalmente entender"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Compreenderão tudo e mudarão de caminho"
+      },
+      {
+        "id": "c",
+        "text": "Ouvirão palavras sem alcançar o sentido"
+      },
+      {
+        "id": "d",
+        "text": "Deixarão de ouvir qualquer palavra profética"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vejam realmente, mas não conheçam",
     "feedbackCorrect": "O povo terá contato com a mensagem, mas sem compreensão real.",
     "feedbackWrong": {
-      "b": "Eles ouvem de fato; o problema não é falta de audição.",
-      "c": "Nenhum pedido de sinais aparece no versículo.",
-      "d": "O texto nega compreensão e conhecimento nesse momento."
+      "a": "Nenhum pedido de sinais aparece no versículo.",
+      "b": "O texto nega compreensão e conhecimento nesse momento.",
+      "d": "Eles ouvem de fato; o problema não é falta de audição."
     },
     "hint": "Separe o ato de ouvir do ato de compreender.",
     "learningObjective": "Relacionar audição e compreensão na mensagem de Isaías.",
@@ -1195,24 +1266,24 @@
     "options": [
       {
         "id": "a",
-        "text": "olho"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "ouvido"
+        "text": "olho"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "ouvido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não entenda com o coração",
     "feedbackCorrect": "Sem entender por dentro, o povo não se converteria nem seria salvo.",
     "feedbackWrong": {
-      "a": "Com os olhos o povo vê; entender é atribuído a outra parte.",
-      "b": "Com o ouvido o povo ouve; o entendimento citado é mais profundo."
+      "b": "Com os olhos o povo vê; entender é atribuído a outra parte.",
+      "c": "Com o ouvido o povo ouve; o entendimento citado é mais profundo."
     },
     "hint": "Procure o órgão ligado ao verbo entender.",
     "learningObjective": "Lembrar onde acontece o entendimento em Isaías 6:10.",
@@ -1243,31 +1314,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Conversão sem nenhum entendimento"
-      },
-      {
-        "id": "b",
         "text": "Olhos fechados e coração duro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cura antes de ouvir Deus"
+      },
+      {
+        "id": "c",
+        "text": "Conversão sem nenhum entendimento"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não entenda com o coração",
     "feedbackCorrect": "João cita Isaías: olhos e coração fechados impedem a conversão.",
     "feedbackWrong": {
-      "a": "Nos dois textos, entender com o coração faz parte da conversão.",
-      "c": "A cura viria com a conversão, que o coração duro impede."
+      "b": "A cura viria com a conversão, que o coração duro impede.",
+      "c": "Nos dois textos, entender com o coração faz parte da conversão."
     },
     "hint": "Compare olhos, coração e conversão nos dois textos.",
     "learningObjective": "Relacionar Isaías 6:10 com a citação de João.",
     "evidence": [
       "Isaías 6:10",
       "João 12:40"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Torna insensível",
+        "ouvidos",
+        "deste povo"
+      ],
+      "b": [
+        "endureceu",
+        "convertam",
+        "eu os cure"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tornar insensível e endurecer: o coração fica duro, como diz João 12:40."
+    }
   },
   {
     "id": "isaias-pro-isaias-chamado-is-02-aqui-estou-eu-envia--01",
@@ -1359,7 +1447,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus desiste de falar ao seu povo"
+        "text": "O povo se salvará pela própria força"
       },
       {
         "id": "b",
@@ -1367,11 +1455,11 @@
       },
       {
         "id": "c",
-        "text": "A árvore derrubada voltará sozinha"
+        "text": "Deus desiste de falar ao seu povo"
       },
       {
         "id": "d",
-        "text": "O povo se salvará pela própria força"
+        "text": "A árvore derrubada voltará sozinha"
       }
     ],
     "correctOptionId": "b",
@@ -1379,9 +1467,9 @@
     "evidenceSpan": "Contudo, ainda restará um décimo dela",
     "feedbackCorrect": "Há desolação, mas Deus guarda um restante chamado semente santa.",
     "feedbackWrong": {
-      "a": "A semente santa mostra que Deus não encerrou a história.",
-      "c": "A imagem aponta para Deus guardando vida, não para ação da árvore.",
-      "d": "Quem guarda o restante é Deus; não há força própria no texto."
+      "a": "Quem guarda o restante é Deus; não há força própria no texto.",
+      "c": "A semente santa mostra que Deus não encerrou a história.",
+      "d": "A imagem aponta para Deus guardando vida, não para ação da árvore."
     },
     "hint": "Veja o que permanece depois da derrubada.",
     "learningObjective": "Escolher a interpretação sustentada pela imagem do toco.",
@@ -1523,7 +1611,25 @@
     "evidence": [
       "Isaías 6:9",
       "Atos 28:26"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não compreendam",
+        "Vá e diga",
+        "este povo"
+      ],
+      "b": [
+        "não entenderão",
+        "vocês verão",
+        "vocês ouvirão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A ordem de Isaías se cumpre no povo: ouve sem entender, como Paulo cita em Atos.",
+      "ask": true
+    }
   },
   {
     "id": "isaias-sem-isaias-esperanca--01-o-emanuel-01",
@@ -1575,24 +1681,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Emanuel"
-      },
-      {
-        "id": "b",
         "text": "um filho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "um sinal"
+      },
+      {
+        "id": "c",
+        "text": "Emanuel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lhe porá o nome de Emanuel",
     "feedbackCorrect": "O nome anunciado para o filho é o que fecha o versículo.",
     "feedbackWrong": {
-      "b": "Filho diz quem nasce; o nome dele é a última palavra.",
-      "c": "Sinal é o que Deus dá; o nome do filho vem depois."
+      "a": "Filho diz quem nasce; o nome dele é a última palavra.",
+      "b": "Sinal é o que Deus dá; o nome do filho vem depois."
     },
     "hint": "Procure o nome próprio dado ao filho.",
     "learningObjective": "Identificar o nome do filho do sinal.",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "As riquezas dos ímpios"
-      },
-      {
-        "id": "b",
-        "text": "Nossas enfermidades e dores"
-      },
-      {
-        "id": "c",
         "text": "O trono de Jerusalém"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "As riquezas dos ímpios"
+      },
+      {
+        "id": "c",
         "text": "As glórias do povo"
+      },
+      {
+        "id": "d",
+        "text": "Nossas enfermidades e dores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "ele tomou sobre si nossas enfermidades",
     "feedbackCorrect": "O texto diz que ele tomou enfermidades e carregou dores de outros.",
     "feedbackWrong": {
-      "a": "Riquezas não são o tema desse versículo.",
-      "c": "Nenhum trono é tomado em Isaías 53:4.",
-      "d": "Glórias não aparecem; ele carrega o que faz sofrer."
+      "a": "Nenhum trono é tomado em Isaías 53:4.",
+      "b": "Riquezas não são o tema desse versículo.",
+      "c": "Glórias não aparecem; ele carrega o que faz sofrer."
     },
     "hint": "Leia o começo do versículo com atenção.",
     "learningObjective": "Observar o que o Servo carrega segundo Isaías 53:4.",
@@ -1705,24 +1811,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cabras"
+        "text": "ovelhas"
       },
       {
         "id": "b",
-        "text": "cordeiros"
+        "text": "cabras"
       },
       {
         "id": "c",
-        "text": "ovelhas"
+        "text": "cordeiros"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Todos nós andávamos desgarrados como ovelhas",
     "feedbackCorrect": "A comparação mostra um povo perdido, cada um no seu caminho.",
     "feedbackWrong": {
-      "a": "O animal da comparação em 53:6 é outro, ligado ao rebanho.",
-      "b": "Cordeiro aparece em 53:7 para o Servo, não para o povo aqui."
+      "b": "O animal da comparação em 53:6 é outro, ligado ao rebanho.",
+      "c": "Cordeiro aparece em 53:7 para o Servo, não para o povo aqui."
     },
     "hint": "Pense num animal que se perde do rebanho.",
     "learningObjective": "Lembrar a comparação do povo em Isaías 53:6.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 7:14 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 7:14 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 7:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 7:14 a Lucas 1:27?",
+    "prompt": "Que palavra liga Isaías 7:14 a Lucas 1:27?",
+    "cue": "Que palavra liga Isaías 7:14 a Lucas 1:27?",
     "verseRef": "Isaías 7:14",
     "passageText": "Portanto, o próprio Senhor vos dará um sinal: Eis que a virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Portanto, o próprio Senhor vos dará um sinal: Eis que a virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus anuncia um sinal ao seu povo em tempo de ameaça."
+      "ref": "Lucas 1:27",
+      "text": "A uma virgem desposada com um homem chamado José, da linhagem de Davi; e o nome da virgem era Maria."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo sem nenhum sinal"
+        "text": "Virgem: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus se afasta do povo"
+        "text": "Sinal: só aparece em Isaías 7:14"
       },
       {
         "id": "c",
-        "text": "Deus presente com seu povo"
+        "text": "Emanuel: só aparece em Isaías 7:14"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "lhe porá o nome de Emanuel",
-    "feedbackCorrect": "O nome do filho anuncia que Deus está com o seu povo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "a virgem",
+    "feedbackCorrect": "Virgem aparece nos dois versos e liga os dois textos.",
     "feedbackWrong": {
-      "a": "O próprio Senhor promete dar um sinal.",
-      "b": "O nome anunciado aponta presença, não afastamento."
+      "b": "Sinal está só em Isaías 7:14. Procure a palavra que está nos dois versos.",
+      "c": "Emanuel está só em Isaías 7:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Pense no sentido do nome dado ao filho.",
-    "learningObjective": "Ligar o nome Emanuel à presença de Deus.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar Isaías 7:14 a Lucas 1:27 pela mesma palavra.",
     "evidence": [
-      "Isaías 7:14"
-    ]
+      "Isaías 7:14",
+      "Lucas 1:27"
+    ],
+    "link": {
+      "a": [
+        "virgem",
+        "Emanuel",
+        "sinal"
+      ],
+      "b": [
+        "virgem",
+        "José",
+        "Davi"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A virgem de Isaías e a virgem de Lucas: a mesma promessa de um filho."
+    }
   },
   {
     "id": "isaias-cam-isaias-esperanca--01-o-emanuel-01",
@@ -1828,24 +1952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "Todos"
       },
       {
         "id": "b",
-        "text": "ovelhas"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "Todos"
+        "text": "ovelhas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas o Senhor fez cair sobre ele",
     "feedbackCorrect": "Depois do desvio de todos, essa palavra apresenta o que Deus faz.",
     "feedbackWrong": {
-      "b": "Isso é a comparação do povo desgarrado, antes da virada.",
-      "c": "Isso abre a descrição do povo, não a virada da frase."
+      "a": "Isso abre a descrição do povo, não a virada da frase.",
+      "c": "Isso é a comparação do povo desgarrado, antes da virada."
     },
     "hint": "Procure a palavra curta que liga as duas metades.",
     "learningObjective": "Reconhecer o marcador de contraste em Isaías 53:6.",
@@ -1868,29 +1992,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele sofre no lugar de outros"
-      },
-      {
-        "id": "b",
-        "text": "Outros sofrem para salvá-lo"
-      },
-      {
-        "id": "c",
         "text": "Ele sofre pelos próprios erros"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O sofrimento dele não traz bem algum"
+      },
+      {
+        "id": "c",
+        "text": "Outros sofrem para salvá-lo"
+      },
+      {
+        "id": "d",
+        "text": "Ele sofre no lugar de outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o castigo que nos trouxe paz estava sobre ele",
     "feedbackCorrect": "A ferida dele está ligada à paz e à cura de outras pessoas.",
     "feedbackWrong": {
-      "b": "É o contrário: ele carrega o que era de outros.",
-      "c": "As transgressões citadas são nossas, não dele.",
-      "d": "O texto liga as feridas dele à nossa cura."
+      "a": "As transgressões citadas são nossas, não dele.",
+      "b": "O texto liga as feridas dele à nossa cura.",
+      "c": "É o contrário: ele carrega o que era de outros."
     },
     "hint": "Veja quem recebe paz e cura no versículo.",
     "learningObjective": "Relacionar o sofrimento do Servo com o bem de outros.",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "castigados"
-      },
-      {
-        "id": "b",
         "text": "curados"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "feridos"
+      },
+      {
+        "id": "c",
+        "text": "castigados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pelas suas feridas fomos curados",
     "feedbackCorrect": "As feridas estão nele, mas o resultado citado alcança outras pessoas.",
     "feedbackWrong": {
-      "a": "O castigo está sobre ele, não sobre os curados.",
-      "c": "Ferido é o Servo; o resultado para os outros é outro."
+      "b": "Ferido é o Servo; o resultado para os outros é outro.",
+      "c": "O castigo está sobre ele, não sobre os curados."
     },
     "hint": "Leia o resultado no fim do versículo.",
     "learningObjective": "Lembrar o resultado das feridas do Servo.",
@@ -2030,7 +2154,24 @@
     "evidence": [
       "Isaías 53:4",
       "Mateus 8:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "enfermidades",
+        "considerávamos",
+        "oprimido"
+      ],
+      "b": [
+        "doenças",
+        "profeta",
+        "Isaías"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Enfermidades e doenças são a mesma carga que o servo carregou por nós."
+    }
   },
   {
     "id": "isaias-pro-isaias-esperanca--01-o-emanuel-01",
@@ -2122,11 +2263,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele justifica apenas a si mesmo"
+        "text": "O labor dele termina sem fruto"
       },
       {
         "id": "b",
-        "text": "O labor dele termina sem fruto"
+        "text": "Muitos carregam as culpas dele"
       },
       {
         "id": "c",
@@ -2134,7 +2275,7 @@
       },
       {
         "id": "d",
-        "text": "Muitos carregam as culpas dele"
+        "text": "Ele justifica apenas a si mesmo"
       }
     ],
     "correctOptionId": "c",
@@ -2142,9 +2283,9 @@
     "evidenceSpan": "meu Servo o Justo justificará a muitos",
     "feedbackCorrect": "O Servo verá fruto do labor e justificará a muitos com seu conhecimento.",
     "feedbackWrong": {
-      "a": "O alcance citado é muitos, não só ele mesmo.",
-      "b": "O texto diz que ele verá o fruto e ficará satisfeito.",
-      "d": "É ele quem leva as iniquidades deles, não o contrário."
+      "a": "O texto diz que ele verá o fruto e ficará satisfeito.",
+      "b": "É ele quem leva as iniquidades deles, não o contrário.",
+      "d": "O alcance citado é muitos, não só ele mesmo."
     },
     "hint": "Veja quem é alcançado pelo que o Servo faz.",
     "learningObjective": "Escolher a interpretação sustentada sobre o fruto do Servo.",
@@ -2213,24 +2354,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Justo"
-      },
-      {
-        "id": "b",
         "text": "Rejeitado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sofredor"
+      },
+      {
+        "id": "c",
+        "text": "Justo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "meu Servo o Justo justificará a muitos",
     "feedbackCorrect": "Quem sofreu sem culpa é chamado assim ao justificar a muitos.",
     "feedbackWrong": {
-      "b": "Rejeitado descreve 53:3; aqui o título é ligado a justificar.",
-      "c": "Ele sofre de fato, mas o título dado nesse versículo é outro."
+      "a": "Rejeitado descreve 53:3; aqui o título é ligado a justificar.",
+      "b": "Ele sofre de fato, mas o título dado nesse versículo é outro."
     },
     "hint": "Veja como o Senhor chama o Servo que justifica.",
     "learningObjective": "Lembrar o título do Servo em Isaías 53:11.",
@@ -2261,31 +2402,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus longe do seu povo"
-      },
-      {
-        "id": "b",
         "text": "Sinal sem nenhum cumprimento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus conosco em Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Deus longe do seu povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lhe porá o nome de Emanuel",
     "feedbackCorrect": "Mateus cita Isaías no nascimento de Jesus e explica o nome Emanuel.",
     "feedbackWrong": {
-      "a": "O nome explicado por Mateus anuncia presença, não distância.",
-      "b": "Mateus apresenta a palavra de Isaías se cumprindo."
+      "a": "Mateus apresenta a palavra de Isaías se cumprindo.",
+      "c": "O nome explicado por Mateus anuncia presença, não distância."
     },
     "hint": "Veja a explicação que Mateus dá ao nome.",
     "learningObjective": "Ligar o sinal de Isaías à aplicação que Mateus faz.",
     "evidence": [
       "Isaías 7:14",
       "Mateus 1:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Emanuel",
+        "vos dará",
+        "próprio Senhor"
+      ],
+      "b": [
+        "Deus conosco",
+        "filho",
+        "virgem"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O nome Emanuel promete Deus conosco, e Mateus mostra esse nome cumprido em Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "isaias-sem-isaias-esperanca--02-o-servo-sofredor-01",
@@ -2337,24 +2496,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ovelha"
+        "text": "cordeiro"
       },
       {
         "id": "b",
-        "text": "tosquiadores"
+        "text": "ovelha"
       },
       {
         "id": "c",
-        "text": "cordeiro"
+        "text": "tosquiadores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como cordeiro foi levado ao matadouro",
     "feedbackCorrect": "A comparação do matadouro mostra o Servo levado sem abrir a boca.",
     "feedbackWrong": {
-      "a": "A ovelha aparece na segunda comparação, diante de quem a tosquia.",
-      "b": "Esses são os que tosquiam, não o animal levado ao matadouro."
+      "b": "A ovelha aparece na segunda comparação, diante de quem a tosquia.",
+      "c": "Esses são os que tosquiam, não o animal levado ao matadouro."
     },
     "hint": "Procure o animal ligado à palavra matadouro.",
     "learningObjective": "Identificar a comparação do Servo em Isaías 53:7.",
@@ -2381,24 +2540,24 @@
       },
       {
         "id": "b",
-        "text": "Ele confessou pecados que havia cometido"
+        "text": "Ele nunca praticou injustiça nem enganou"
       },
       {
         "id": "c",
-        "text": "Ele nunca praticou injustiça nem enganou"
+        "text": "Ele confessou pecados que havia cometido"
       },
       {
         "id": "d",
         "text": "Ele praticou injustiça e falou com engano"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois nunca praticou injustiça, nem houve dolo em sua boca",
     "feedbackCorrect": "Mesmo tratado como ímpio, ele não tinha injustiça nem engano.",
     "feedbackWrong": {
       "a": "Ele não abriu a boca; não há acusações dele aqui.",
-      "b": "Ele não confessa pecados próprios; o texto o mostra sem culpa.",
+      "c": "Ele não confessa pecados próprios; o texto o mostra sem culpa.",
       "d": "O texto nega injustiça e engano na vida dele."
     },
     "hint": "Leia a explicação no fim do versículo.",
@@ -2467,24 +2626,24 @@
     "options": [
       {
         "id": "a",
-        "text": "viventes"
+        "text": "homens"
       },
       {
         "id": "b",
-        "text": "ímpios"
+        "text": "viventes"
       },
       {
         "id": "c",
-        "text": "homens"
+        "text": "ímpios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "foi cortado da terra dos viventes",
     "feedbackCorrect": "Ele foi tirado do meio dos que vivem pela transgressão de outro povo.",
     "feedbackWrong": {
-      "b": "Ímpios aparecem na sepultura de 53:9, não nessa expressão.",
-      "c": "A expressão do texto é mais específica e fala de quem vive."
+      "a": "A expressão do texto é mais específica e fala de quem vive.",
+      "c": "Ímpios aparecem na sepultura de 53:9, não nessa expressão."
     },
     "hint": "Leia a parte que fala de ser cortado da terra.",
     "learningObjective": "Lembrar a expressão sobre a morte do Servo.",
@@ -2499,9 +2658,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 53:12 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 53:12 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 53:12 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
+    "prompt": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
+    "cue": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
     "verseRef": "Isaías 53:12",
     "passageText": "Por isso, lhe darei a parte dos numerosos, e com os poderosos repartirá o despojo; pois entregou sua alma à morte e foi contado entre os transgressores; levou sobre si o pecado de muitos e intercedeu pelos transgressores.",
     "passageA": {
@@ -2509,36 +2668,54 @@
       "text": "Por isso, lhe darei a parte dos numerosos, e com os poderosos repartirá o despojo; pois entregou sua alma à morte e foi contado entre os transgressores; levou sobre si o pecado de muitos e intercedeu pelos transgressores."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Um inocente é contado entre culpados e intercede por eles."
+      "ref": "Mateus 26:28",
+      "text": "Porque este é o meu sangue, o sangue da nova aliança, derramado em favor de muitos, para a remissão de pecados."
     },
     "options": [
       {
         "id": "a",
-        "text": "Culpados intercedem por ele"
+        "text": "Intercedeu: só aparece em Isaías 53:12"
       },
       {
         "id": "b",
-        "text": "Ele intercede pelos transgressores"
+        "text": "Despojo: só aparece em Isaías 53:12"
       },
       {
         "id": "c",
-        "text": "Ele acusa todos sem piedade"
+        "text": "Muitos: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "intercedeu pelos transgressores",
-    "feedbackCorrect": "Contado entre transgressores, ele ainda intercede por eles.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "muitos",
+    "feedbackCorrect": "Muitos aparece nos dois versos e liga os dois textos.",
     "feedbackWrong": {
-      "a": "É o Servo quem intercede, não os culpados por ele.",
-      "c": "Ele não acusa; o texto diz que ele intercede por eles."
+      "a": "Intercedeu está só em Isaías 53:12. Procure a palavra que está nos dois versos.",
+      "b": "Despojo está só em Isaías 53:12. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que ele faz pelos transgressores no fim.",
-    "learningObjective": "Ligar Isaías 53:12 à intercessão do Servo.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar Isaías 53:12 a Mateus 26:28 pela mesma palavra.",
     "evidence": [
-      "Isaías 53:12"
-    ]
+      "Isaías 53:12",
+      "Mateus 26:28"
+    ],
+    "link": {
+      "a": [
+        "muitos",
+        "despojo",
+        "transgressores"
+      ],
+      "b": [
+        "muitos",
+        "nova aliança",
+        "sangue"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O servo leva o pecado de muitos, e Mateus mostra o sangue dado por muitos."
+    }
   },
   {
     "id": "isaias-cam-isaias-esperanca--02-o-servo-sofredor-01",
@@ -2590,24 +2767,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Por isso"
+        "text": "lhe darei"
       },
       {
         "id": "b",
-        "text": "despojo"
+        "text": "Por isso"
       },
       {
         "id": "c",
-        "text": "lhe darei"
+        "text": "despojo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por isso, lhe darei a parte dos numerosos",
     "feedbackCorrect": "Essas palavras ligam a entrega dele ao que Deus lhe dará.",
     "feedbackWrong": {
-      "b": "Isso é parte da recompensa, não a palavra de ligação.",
-      "c": "Isso é o que Deus fará; a ligação com a entrega vem antes."
+      "a": "Isso é o que Deus fará; a ligação com a entrega vem antes.",
+      "c": "Isso é parte da recompensa, não a palavra de ligação."
     },
     "hint": "Procure as palavras que ligam a entrega ao resultado.",
     "learningObjective": "Reconhecer a ligação de resultado em Isaías 53:12.",
@@ -2630,29 +2807,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele abandonará o labor pela metade"
-      },
-      {
-        "id": "b",
-        "text": "Outros ficarão satisfeitos em seu lugar"
-      },
-      {
-        "id": "c",
         "text": "O labor terminará sem nenhum fruto"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Ele abandonará o labor pela metade"
+      },
+      {
+        "id": "c",
         "text": "Ele verá fruto e ficará satisfeito"
+      },
+      {
+        "id": "d",
+        "text": "Outros ficarão satisfeitos em seu lugar"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele verá o fruto do seu labor e ficará satisfeito",
     "feedbackCorrect": "O sofrimento não é vazio: há fruto visto e satisfação.",
     "feedbackWrong": {
-      "a": "Não há abandono; há fruto depois do labor.",
-      "b": "Quem vê o fruto e fica satisfeito é o próprio Servo.",
-      "c": "O texto afirma fruto, não um labor sem resultado."
+      "a": "O texto afirma fruto, não um labor sem resultado.",
+      "b": "Não há abandono; há fruto depois do labor.",
+      "d": "Quem vê o fruto e fica satisfeito é o próprio Servo."
     },
     "hint": "Veja os dois verbos ligados ao Servo no começo.",
     "learningObjective": "Relacionar labor e fruto em Isaías 53:11.",
@@ -2720,7 +2897,7 @@
     "options": [
       {
         "id": "a",
-        "text": "castigo"
+        "text": "sinal"
       },
       {
         "id": "b",
@@ -2728,7 +2905,7 @@
       },
       {
         "id": "c",
-        "text": "sinal"
+        "text": "castigo"
       }
     ],
     "correctOptionId": "b",
@@ -2736,8 +2913,8 @@
     "evidenceSpan": "Quando a sua alma se entregar como oferta pelo pecado",
     "feedbackCorrect": "A entrega é apresentada como algo oferecido por causa do pecado.",
     "feedbackWrong": {
-      "a": "Castigo aparece em 53:5 sobre ele, não como nome da entrega aqui.",
-      "c": "Sinal é a palavra de Isaías 7:14, não da entrega em 53:10."
+      "a": "Sinal é a palavra de Isaías 7:14, não da entrega em 53:10.",
+      "c": "Castigo aparece em 53:5 sobre ele, não como nome da entrega aqui."
     },
     "hint": "Leia o que a alma dele se torna ao se entregar.",
     "learningObjective": "Lembrar como a entrega do Servo é descrita.",
@@ -2772,11 +2949,11 @@
       },
       {
         "id": "b",
-        "text": "Ele grita contra tosquiadores"
+        "text": "Ele foge para salvar a vida"
       },
       {
         "id": "c",
-        "text": "Ele foge para salvar a vida"
+        "text": "Ele grita contra tosquiadores"
       }
     ],
     "correctOptionId": "a",
@@ -2784,15 +2961,32 @@
     "evidenceSpan": "como cordeiro foi levado ao matadouro",
     "feedbackCorrect": "Atos cita o mesmo trecho que o oficial lia sobre o Servo calado.",
     "feedbackWrong": {
-      "b": "Nos dois textos, ele não abre a boca; não há grito.",
-      "c": "Ele é levado, não foge, nos textos citados."
+      "b": "Ele é levado, não foge, nos textos citados.",
+      "c": "Nos dois textos, ele não abre a boca; não há grito."
     },
     "hint": "Veja o trecho que estava sendo lido em Atos.",
     "learningObjective": "Relacionar Isaías 53:7 com a leitura em Atos 8.",
     "evidence": [
       "Isaías 53:7",
       "Atos 8:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ovelha",
+        "oprimido",
+        "humilhado"
+      ],
+      "b": [
+        "cordeiro",
+        "Escritura",
+        "lendo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ovelha e cordeiro são a mesma imagem: o servo levado calado ao matadouro."
+    }
   },
   {
     "id": "isaias-pro-isaias-esperanca--02-o-servo-sofredor-01",
@@ -2844,7 +3038,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rico"
+        "text": "dolo"
       },
       {
         "id": "b",
@@ -2852,16 +3046,16 @@
       },
       {
         "id": "c",
-        "text": "dolo"
+        "text": "rico"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nem houve dolo em sua boca",
     "feedbackCorrect": "A palavra confirma que não havia engano nas palavras dele.",
     "feedbackWrong": {
-      "a": "Rico aparece na sepultura, não na boca do Servo.",
-      "b": "Morte diz o que ele sofreu, não o engano negado."
+      "b": "Morte diz o que ele sofreu, não o engano negado.",
+      "c": "Rico aparece na sepultura, não na boca do Servo."
     },
     "hint": "Procure o que não houve na boca dele.",
     "learningObjective": "Sustentar com o texto a inocência do Servo.",
@@ -2884,11 +3078,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ninguém é alcançado pelo labor dele"
+        "text": "Muitos levam as iniquidades dele"
       },
       {
         "id": "b",
-        "text": "Ele justifica muitos ao levar iniquidades"
+        "text": "Ninguém é alcançado pelo labor dele"
       },
       {
         "id": "c",
@@ -2896,17 +3090,17 @@
       },
       {
         "id": "d",
-        "text": "Muitos levam as iniquidades dele"
+        "text": "Ele justifica muitos ao levar iniquidades"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois levará sobre si as iniquidades deles",
     "feedbackCorrect": "O alcance do Servo é muitos, porque ele leva iniquidades deles.",
     "feedbackWrong": {
-      "a": "Há fruto e justificação de muitos, não alcance vazio.",
-      "c": "O texto fala de muitos justificados, não só dele.",
-      "d": "É ele quem leva as iniquidades deles, não o contrário."
+      "a": "É ele quem leva as iniquidades deles, não o contrário.",
+      "b": "Há fruto e justificação de muitos, não alcance vazio.",
+      "c": "O texto fala de muitos justificados, não só dele."
     },
     "hint": "Veja quantos são justificados no versículo.",
     "learningObjective": "Escolher a interpretação sustentada sobre o alcance do Servo.",
@@ -2976,24 +3170,24 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressores"
+        "text": "poderosos"
       },
       {
         "id": "b",
-        "text": "numerosos"
+        "text": "transgressores"
       },
       {
         "id": "c",
-        "text": "poderosos"
+        "text": "numerosos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "foi contado entre os transgressores",
     "feedbackCorrect": "Sem culpa, ele foi colocado no meio de quem tinha culpa.",
     "feedbackWrong": {
-      "b": "Numerosos recebem parte; o grupo em que ele foi contado é outro.",
-      "c": "Poderosos repartem despojo; ele foi contado entre outro grupo."
+      "a": "Poderosos repartem despojo; ele foi contado entre outro grupo.",
+      "c": "Numerosos recebem parte; o grupo em que ele foi contado é outro."
     },
     "hint": "Leia a parte final, depois da entrega à morte.",
     "learningObjective": "Lembrar entre quem o Servo foi contado.",
@@ -3024,7 +3218,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Reconhecido como rei por todos"
+        "text": "Livre de qualquer acusação"
       },
       {
         "id": "b",
@@ -3032,7 +3226,7 @@
       },
       {
         "id": "c",
-        "text": "Livre de qualquer acusação"
+        "text": "Reconhecido como rei por todos"
       }
     ],
     "correctOptionId": "b",
@@ -3040,15 +3234,33 @@
     "evidenceSpan": "foi contado entre os transgressores",
     "feedbackCorrect": "Jesus cita essa palavra como algo que se cumpriria nele.",
     "feedbackWrong": {
-      "a": "O texto fala de rejeição e contagem entre culpados, não de honra geral.",
-      "c": "Jesus fala de ser contado com culpados, não de livramento imediato."
+      "a": "Jesus fala de ser contado com culpados, não de livramento imediato.",
+      "c": "O texto fala de rejeição e contagem entre culpados, não de honra geral."
     },
     "hint": "Veja o que Jesus diz que estava escrito sobre ele.",
     "learningObjective": "Ligar Isaías 53:12 à citação feita por Jesus.",
     "evidence": [
       "Isaías 53:12",
       "Lucas 22:37"
-    ]
+    ],
+    "link": {
+      "a": [
+        "foi contado entre",
+        "despojo",
+        "poderosos"
+      ],
+      "b": [
+        "cumpra em mim",
+        "necessário",
+        "vos digo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O servo foi contado entre os transgressores; Jesus diz que isso se cumpre nele.",
+      "ask": true
+    }
   },
   {
     "id": "isaias-sem-isaias-esperanca--03-desafio-isaias-01",
@@ -3100,24 +3312,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Emanuel"
-      },
-      {
-        "id": "b",
         "text": "um filho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "um sinal"
+      },
+      {
+        "id": "c",
+        "text": "Emanuel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lhe porá o nome de Emanuel",
     "feedbackCorrect": "O nome é a última palavra do anúncio de Isaías 7:14.",
     "feedbackWrong": {
-      "b": "Filho diz quem nasce; falta o nome dele.",
-      "c": "Sinal é o que Deus dá; o nome vem no fim."
+      "a": "Filho diz quem nasce; falta o nome dele.",
+      "b": "Sinal é o que Deus dá; o nome vem no fim."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Lembrar o nome do filho anunciado.",
@@ -3144,7 +3356,7 @@
       },
       {
         "id": "b",
-        "text": "Desprezavam-no e escondiam o rosto"
+        "text": "Honravam-no como homem de paz"
       },
       {
         "id": "c",
@@ -3152,17 +3364,17 @@
       },
       {
         "id": "d",
-        "text": "Honravam-no como homem de paz"
+        "text": "Desprezavam-no e escondiam o rosto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "era desprezado e não lhe demos atenção",
     "feedbackCorrect": "Ele era desprezado, rejeitado e deixado sem atenção.",
     "feedbackWrong": {
       "a": "Não há proteção dos homens nesse versículo.",
-      "c": "Ninguém o segue aqui; escondem o rosto dele.",
-      "d": "Não há honra; há desprezo e rejeição."
+      "b": "Não há honra; há desprezo e rejeição.",
+      "c": "Ninguém o segue aqui; escondem o rosto dele."
     },
     "hint": "Veja os verbos usados para os homens.",
     "learningObjective": "Revisar como o Servo era tratado.",
@@ -3230,7 +3442,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cordeiros"
+        "text": "cabras"
       },
       {
         "id": "b",
@@ -3238,7 +3450,7 @@
       },
       {
         "id": "c",
-        "text": "cabras"
+        "text": "cordeiros"
       }
     ],
     "correctOptionId": "b",
@@ -3246,8 +3458,8 @@
     "evidenceSpan": "Todos nós andávamos desgarrados como ovelhas",
     "feedbackCorrect": "A comparação mostra cada um desviado pelo próprio caminho.",
     "feedbackWrong": {
-      "a": "Cordeiro é a comparação do Servo em 53:7.",
-      "c": "O animal citado para o povo desgarrado é do rebanho de lã."
+      "a": "O animal citado para o povo desgarrado é do rebanho de lã.",
+      "c": "Cordeiro é a comparação do Servo em 53:7."
     },
     "hint": "Pense no animal que se perde do rebanho.",
     "learningObjective": "Lembrar a comparação do povo em Isaías 53:6.",
@@ -3278,29 +3490,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus ausente por muito tempo"
+        "text": "Deus presente com seu povo"
       },
       {
         "id": "b",
-        "text": "Povo deixado sem sinal"
+        "text": "Deus ausente por muito tempo"
       },
       {
         "id": "c",
-        "text": "Deus presente com seu povo"
+        "text": "Povo deixado sem sinal"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "lhe porá o nome de Emanuel",
     "feedbackCorrect": "O nome do filho anuncia Deus junto ao seu povo.",
     "feedbackWrong": {
-      "a": "O nome aponta presença, não ausência.",
-      "b": "O próprio Senhor promete dar o sinal."
+      "b": "O nome aponta presença, não ausência.",
+      "c": "O próprio Senhor promete dar o sinal."
     },
     "hint": "Pense no sentido do nome anunciado.",
     "learningObjective": "Ligar o Emanuel à presença de Deus.",
     "evidence": [
       "Isaías 7:14"
+    ],
+    "pairs": [
+      {
+        "left": "Emanuel",
+        "right": "Nome dado ao filho prometido",
+        "ref": "Isaías 7:14"
+      },
+      {
+        "left": "Servo",
+        "right": "Intercede pelos transgressores",
+        "ref": "Isaías 53:12"
+      },
+      {
+        "left": "Feridas",
+        "right": "Pelas quais fomos curados",
+        "ref": "Isaías 53:5"
+      }
     ]
   },
   {
@@ -3322,11 +3551,11 @@
       },
       {
         "id": "b",
-        "text": "tosquiadores"
+        "text": "ovelha"
       },
       {
         "id": "c",
-        "text": "ovelha"
+        "text": "tosquiadores"
       }
     ],
     "correctOptionId": "a",
@@ -3334,8 +3563,8 @@
     "evidenceSpan": "como cordeiro foi levado ao matadouro",
     "feedbackCorrect": "A comparação mostra o Servo levado sem abrir a boca.",
     "feedbackWrong": {
-      "b": "Esses tosquiam o animal; não são o animal levado.",
-      "c": "A ovelha é a segunda comparação, diante de quem tosquia."
+      "b": "A ovelha é a segunda comparação, diante de quem tosquia.",
+      "c": "Esses tosquiam o animal; não são o animal levado."
     },
     "hint": "Ligue o animal à palavra matadouro.",
     "learningObjective": "Identificar a comparação do matadouro.",
@@ -3437,24 +3666,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Todos"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ovelhas"
+      },
+      {
+        "id": "c",
+        "text": "Todos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas o Senhor fez cair sobre ele",
     "feedbackCorrect": "Depois do desvio de todos, a frase vira para o que o Senhor faz.",
     "feedbackWrong": {
-      "a": "Isso abre a parte do povo, não a virada.",
-      "c": "Isso compara o povo, antes da ação do Senhor."
+      "b": "Isso compara o povo, antes da ação do Senhor.",
+      "c": "Isso abre a parte do povo, não a virada."
     },
     "hint": "Procure a palavra curta entre as duas metades.",
     "learningObjective": "Reconhecer o contraste de Isaías 53:6.",
@@ -3477,7 +3706,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele sofre pelos próprios erros"
+        "text": "Outros sofrem para salvá-lo"
       },
       {
         "id": "b",
@@ -3485,7 +3714,7 @@
       },
       {
         "id": "c",
-        "text": "Outros sofrem para salvá-lo"
+        "text": "Ele sofre pelos próprios erros"
       },
       {
         "id": "d",
@@ -3497,9 +3726,9 @@
     "evidenceSpan": "o castigo que nos trouxe paz estava sobre ele",
     "feedbackCorrect": "A paz e a cura citadas alcançam outras pessoas por meio dele.",
     "feedbackWrong": {
-      "a": "As transgressões citadas são nossas, não dele.",
+      "a": "É ele quem carrega o que era de outros.",
       "b": "O texto liga feridas dele à cura de outros.",
-      "c": "É ele quem carrega o que era de outros."
+      "c": "As transgressões citadas são nossas, não dele."
     },
     "hint": "Veja quem recebe paz e cura.",
     "learningObjective": "Relacionar sofrimento do Servo e bem de outros.",
@@ -3567,7 +3796,7 @@
     "options": [
       {
         "id": "a",
-        "text": "feridos"
+        "text": "castigados"
       },
       {
         "id": "b",
@@ -3575,7 +3804,7 @@
       },
       {
         "id": "c",
-        "text": "castigados"
+        "text": "feridos"
       }
     ],
     "correctOptionId": "b",
@@ -3583,8 +3812,8 @@
     "evidenceSpan": "pelas suas feridas fomos curados",
     "feedbackCorrect": "As feridas estão nele; o resultado citado alcança outras pessoas.",
     "feedbackWrong": {
-      "a": "Ferido é o Servo; o resultado para outros é diferente.",
-      "c": "O castigo está sobre ele, não sobre os alcançados."
+      "a": "O castigo está sobre ele, não sobre os alcançados.",
+      "c": "Ferido é o Servo; o resultado para outros é diferente."
     },
     "hint": "Leia o resultado no fim do versículo.",
     "learningObjective": "Lembrar o resultado das feridas do Servo.",
@@ -3615,30 +3844,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Sofrimento sem ajuda divina"
-      },
-      {
-        "id": "b",
         "text": "Doentes carregam o Servo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ele carrega nossas dores"
+      },
+      {
+        "id": "c",
+        "text": "Sofrimento sem ajuda divina"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele tomou sobre si nossas enfermidades",
     "feedbackCorrect": "Mateus cita Isaías ao mostrar Jesus levando enfermidades.",
     "feedbackWrong": {
-      "a": "A ação dele pelos doentes mostra ajuda, não abandono.",
-      "b": "Nos dois textos, é ele quem carrega os outros."
+      "a": "Nos dois textos, é ele quem carrega os outros.",
+      "c": "A ação dele pelos doentes mostra ajuda, não abandono."
     },
     "hint": "Veja o que Mateus diz que se cumpriu.",
     "learningObjective": "Relacionar Isaías 53:4 com Mateus 8:17.",
     "evidence": [
       "Isaías 53:4",
       "Mateus 8:17"
+    ],
+    "pairs": [
+      {
+        "left": "Ovelha",
+        "right": "Não abriu a boca",
+        "ref": "Isaías 53:7"
+      },
+      {
+        "left": "Trono",
+        "right": "O Senhor assentado, alto e sublime",
+        "ref": "Isaías 6:1"
+      },
+      {
+        "left": "Virgem",
+        "right": "Dará à luz um filho",
+        "ref": "Isaías 7:14"
+      }
     ]
   },
   {
@@ -3656,24 +3902,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Por isso"
-      },
-      {
-        "id": "b",
         "text": "poderosos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "despojo"
+      },
+      {
+        "id": "c",
+        "text": "Por isso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por isso, lhe darei a parte dos numerosos",
     "feedbackCorrect": "O versículo abre ligando a entrega ao resultado dado por Deus.",
     "feedbackWrong": {
-      "b": "Poderosos repartem a recompensa; a ligação vem no começo.",
-      "c": "Despojo faz parte da recompensa, não da ligação inicial."
+      "a": "Poderosos repartem a recompensa; a ligação vem no começo.",
+      "b": "Despojo faz parte da recompensa, não da ligação inicial."
     },
     "hint": "Procure as primeiras palavras do versículo.",
     "learningObjective": "Reconhecer a ligação de resultado em Isaías 53:12.",
@@ -3775,24 +4021,24 @@
     "options": [
       {
         "id": "a",
-        "text": "suas feridas"
+        "text": "traspassado"
       },
       {
         "id": "b",
-        "text": "nossas transgressões"
+        "text": "suas feridas"
       },
       {
         "id": "c",
-        "text": "traspassado"
+        "text": "nossas transgressões"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "foi traspassado por nossas transgressões",
     "feedbackCorrect": "O motivo da ferida está nas transgressões de outras pessoas.",
     "feedbackWrong": {
-      "a": "Isso mostra o resultado, não o motivo da ferida.",
-      "c": "Isso diz como ele sofreu, não por quem."
+      "a": "Isso diz como ele sofreu, não por quem.",
+      "b": "Isso mostra o resultado, não o motivo da ferida."
     },
     "hint": "Pense em de quem eram as culpas.",
     "learningObjective": "Sustentar que o Servo sofre por outros.",
@@ -3815,29 +4061,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Muitos levam as iniquidades dele"
-      },
-      {
-        "id": "b",
         "text": "Ele justifica somente a si mesmo"
       },
       {
+        "id": "b",
+        "text": "Muitos levam as iniquidades dele"
+      },
+      {
         "id": "c",
-        "text": "Ele justifica muitos ao levar iniquidades"
+        "text": "Ninguém é alcançado pelo labor dele"
       },
       {
         "id": "d",
-        "text": "Ninguém é alcançado pelo labor dele"
+        "text": "Ele justifica muitos ao levar iniquidades"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois levará sobre si as iniquidades deles",
     "feedbackCorrect": "O alcance é muitos, porque ele leva as iniquidades deles.",
     "feedbackWrong": {
-      "a": "É ele quem leva as iniquidades deles.",
-      "b": "O texto fala de muitos, não só dele mesmo.",
-      "d": "Há fruto e justificação de muitos no texto."
+      "a": "O texto fala de muitos, não só dele mesmo.",
+      "b": "É ele quem leva as iniquidades deles.",
+      "c": "Há fruto e justificação de muitos no texto."
     },
     "hint": "Veja quantos ele justifica.",
     "learningObjective": "Escolher a interpretação sobre o alcance do Servo.",
@@ -3906,24 +4152,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dolo"
+        "text": "culpa"
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "dolo"
       },
       {
         "id": "c",
-        "text": "culpa"
+        "text": "medo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nem houve dolo em sua boca",
     "feedbackCorrect": "A palavra confirma palavras sem engano num Servo sem culpa.",
     "feedbackWrong": {
-      "b": "Medo não é a palavra ligada à boca nesse versículo.",
-      "c": "Culpa resume a ideia, mas a palavra do texto para engano é outra."
+      "a": "Culpa resume a ideia, mas a palavra do texto para engano é outra.",
+      "c": "Medo não é a palavra ligada à boca nesse versículo."
     },
     "hint": "É uma palavra curta e pouco comum hoje.",
     "learningObjective": "Lembrar o termo da inocência do Servo.",
@@ -3954,30 +4200,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus conosco em Jesus"
+        "text": "Deus longe do seu povo"
       },
       {
         "id": "b",
-        "text": "Sinal sem nenhum cumprimento"
+        "text": "Deus conosco em Jesus"
       },
       {
         "id": "c",
-        "text": "Deus longe do seu povo"
+        "text": "Sinal sem nenhum cumprimento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lhe porá o nome de Emanuel",
     "feedbackCorrect": "Mateus cita Isaías em Jesus e explica Emanuel como Deus conosco.",
     "feedbackWrong": {
-      "b": "Mateus apresenta a palavra de Isaías se cumprindo.",
-      "c": "O nome anuncia presença, não distância de Deus."
+      "a": "O nome anuncia presença, não distância de Deus.",
+      "c": "Mateus apresenta a palavra de Isaías se cumprindo."
     },
     "hint": "Veja a explicação de Mateus ao nome.",
     "learningObjective": "Ligar o sinal de Isaías à aplicação de Mateus.",
     "evidence": [
       "Isaías 7:14",
       "Mateus 1:23"
+    ],
+    "pairs": [
+      {
+        "left": "Dores",
+        "right": "Carregou nossas enfermidades",
+        "ref": "Isaías 53:4"
+      },
+      {
+        "left": "Terra",
+        "right": "Repleta da glória do Senhor",
+        "ref": "Isaías 6:3"
+      },
+      {
+        "left": "Ovelhas",
+        "right": "Desgarradas, cada uma no seu caminho",
+        "ref": "Isaías 53:6"
+      },
+      {
+        "left": "Toco",
+        "right": "A semente santa",
+        "ref": "Isaías 6:13"
+      }
     ]
   },
   {
@@ -3995,24 +4263,24 @@
     "options": [
       {
         "id": "a",
-        "text": "muitos"
+        "text": "Servo"
       },
       {
         "id": "b",
-        "text": "Justo"
+        "text": "muitos"
       },
       {
         "id": "c",
-        "text": "Servo"
+        "text": "Justo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "meu Servo o Justo justificará a muitos",
     "feedbackCorrect": "A palavra mostra um alcance amplo para o que o Servo faz.",
     "feedbackWrong": {
-      "b": "Isso é o título dele, não a quantidade alcançada.",
-      "c": "Isso nomeia quem justifica, não quantos são alcançados."
+      "a": "Isso nomeia quem justifica, não quantos são alcançados.",
+      "c": "Isso é o título dele, não a quantidade alcançada."
     },
     "hint": "Procure a quantidade depois do verbo justificar.",
     "learningObjective": "Sustentar o alcance amplo do Servo.",

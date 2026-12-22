@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "monte"
+          "text": "Moisés"
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "monte"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "aproximou-se de Arão e lhe disse",
       "feedbackCorrect": "Sem Moisés visível, o povo pressiona Arão a fazer deuses para ele.",
       "feedbackWrong": {
-        "b": "Isso é o lugar de onde Moisés demora a descer na cena.",
-        "c": "Ele está no monte, e é sua demora que dispara o pedido do povo."
+        "b": "Ele está no monte, e é sua demora que dispara o pedido do povo.",
+        "c": "Isso é o lugar de onde Moisés demora a descer na cena."
       },
       "hint": "Procure quem recebe o pedido do povo.",
       "learningObjective": "Identificar quem recebe a pressão do povo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Argolas de ouro das orelhas da família"
-        },
-        {
-          "id": "b",
           "text": "Roupas festivas guardadas desde o Egito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Madeira e bronze das ofertas do povo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Pedras preciosas das tendas do acampamento"
+        },
+        {
+          "id": "d",
+          "text": "Argolas de ouro das orelhas da família"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Retirem as argolas de ouro das orelhas de suas mulheres, filhos e filhas",
       "feedbackCorrect": "O ouro pessoal das famílias vira matéria do ídolo feito por Arão.",
       "feedbackWrong": {
-        "b": "Roupas não são o material que Arão solicita ao povo aqui.",
-        "c": "Madeira e bronze aparecem em outros contextos, não neste pedido.",
-        "d": "Nenhuma pedra de tenda é pedida por Arão neste momento."
+        "a": "Roupas não são o material que Arão solicita ao povo aqui.",
+        "b": "Madeira e bronze aparecem em outros contextos, não neste pedido.",
+        "c": "Nenhuma pedra de tenda é pedida por Arão neste momento."
       },
       "hint": "Leia o material que Arão solicita às famílias.",
       "learningObjective": "Observar a origem do ouro do bezerro.",
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "cordeiro"
+          "text": "bezerro"
         },
         {
           "id": "c",
-          "text": "bezerro"
+          "text": "cordeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fez um bezerro fundido",
       "feedbackCorrect": "Um animal de ouro, feito à mão, é tratado como deus pelo povo.",
       "feedbackWrong": {
         "a": "Cavalos ligam ao exército do faraó, não ao ídolo de Arão.",
-        "b": "Cordeiro lembra a Páscoa, não a imagem feita junto ao monte."
+        "c": "Cordeiro lembra a Páscoa, não a imagem feita junto ao monte."
       },
       "hint": "Leia o animal citado no fim da fabricação.",
       "learningObjective": "Lembrar a forma do ídolo feito no deserto.",
@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "demorava"
+          "text": "descer"
         },
         {
           "id": "b",
@@ -480,16 +480,16 @@
         },
         {
           "id": "c",
-          "text": "descer"
+          "text": "demorava"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Moisés se demorava a descer do monte",
       "feedbackCorrect": "A espera pela descida de Moisés é o gatilho do pedido a Arão.",
       "feedbackWrong": {
-        "b": "Isso é o lugar da espera, não o verbo da demora do líder.",
-        "c": "Isso é a ação esperada de Moisés, não a demora percebida."
+        "a": "Isso é a ação esperada de Moisés, não a demora percebida.",
+        "b": "Isso é o lugar da espera, não o verbo da demora do líder."
       },
       "hint": "Procure o verbo ligado ao tempo de espera.",
       "learningObjective": "Reconhecer o gatilho da impaciência do povo.",
@@ -516,25 +516,25 @@
         },
         {
           "id": "b",
-          "text": "Arão toma o ouro escondido, sem o povo saber"
-        },
-        {
-          "id": "c",
           "text": "O povo entrega o próprio ouro para Arão fazer"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O ouro vem de um tesouro achado no deserto"
+        },
+        {
+          "id": "d",
+          "text": "Arão toma o ouro escondido, sem o povo saber"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo o povo tirou os brincos de ouro que tinham nas orelhas",
       "feedbackCorrect": "Não é só Arão; todo o povo tira e entrega seu ouro a ele.",
       "feedbackWrong": {
         "a": "O texto diz que todo o povo tirou os brincos e os trouxe.",
-        "b": "A entrega é aberta e coletiva, não um roubo escondido de Arão.",
-        "d": "O ouro sai das orelhas das famílias, não de tesouro achado."
+        "c": "O ouro sai das orelhas das famílias, não de tesouro achado.",
+        "d": "A entrega é aberta e coletiva, não um roubo escondido de Arão."
       },
       "hint": "Veja de onde sai o ouro entregue a Arão.",
       "learningObjective": "Relacionar o pedido do povo com sua participação ativa.",
@@ -602,11 +602,11 @@
       "options": [
         {
           "id": "a",
-          "text": "bronze"
+          "text": "prata"
         },
         {
           "id": "b",
-          "text": "prata"
+          "text": "bronze"
         },
         {
           "id": "c",
@@ -618,8 +618,8 @@
       "evidenceSpan": "Retirem as argolas de ouro das orelhas",
       "feedbackCorrect": "O bem mais precioso das famílias alimenta a fabricação do ídolo.",
       "feedbackWrong": {
-        "a": "Bronze aparece em outros objetos, não nas argolas pedidas.",
-        "b": "O metal pedido por Arão aqui é mais precioso que esse."
+        "a": "O metal pedido por Arão aqui é mais precioso que esse.",
+        "b": "Bronze aparece em outros objetos, não nas argolas pedidas."
       },
       "hint": "Leia o material das argolas citadas por Arão.",
       "learningObjective": "Compreender o custo pessoal envolvido no ídolo.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ídolo quebra o primeiro mandamento"
-        },
-        {
-          "id": "b",
           "text": "Bezerro cumpre a lei do Sinai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus aprova deuses visíveis"
+        },
+        {
+          "id": "c",
+          "text": "Ídolo quebra o primeiro mandamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Estes são os teus deuses, ó Israel",
       "feedbackCorrect": "Pouco depois do Sinai, o povo faz justamente o que Deus proibiu.",
       "feedbackWrong": {
-        "b": "Chamar o bezerro de deus contradiz a ordem dada no Sinai.",
-        "c": "A ordem foi não ter outros deuses, não fabricar um visível."
+        "a": "Chamar o bezerro de deus contradiz a ordem dada no Sinai.",
+        "b": "A ordem foi não ter outros deuses, não fabricar um visível."
       },
       "hint": "Compare o bezerro com a ordem dada no monte.",
       "learningObjective": "Relacionar o bezerro com o mandamento quebrado.",
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "teus deuses"
+          "text": "terra do Egito"
         },
         {
           "id": "b",
@@ -751,16 +751,16 @@
         },
         {
           "id": "c",
-          "text": "terra do Egito"
+          "text": "teus deuses"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Estes são os teus deuses, ó Israel",
       "feedbackCorrect": "O povo chama a imagem de deus e lhe dá o crédito da libertação.",
       "feedbackWrong": {
-        "b": "Isso indica quem entregou o ouro, não a fala sobre o bezerro.",
-        "c": "Isso nomeia de onde Israel saiu, não quem recebe o crédito."
+        "a": "Isso nomeia de onde Israel saiu, não quem recebe o crédito.",
+        "b": "Isso indica quem entregou o ouro, não a fala sobre o bezerro."
       },
       "hint": "Procure como o povo nomeia a imagem feita.",
       "learningObjective": "Sustentar com o texto a troca do libertador.",
@@ -875,23 +875,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fundido"
+          "text": "vivo"
         },
         {
           "id": "b",
-          "text": "vivo"
+          "text": "fundido"
         },
         {
           "id": "c",
           "text": "dourado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fez um bezerro fundido",
       "feedbackCorrect": "Feito em forma por mãos humanas, o bezerro é proclamado deus.",
       "feedbackWrong": {
-        "b": "A imagem é proclamada deus sem ter vida alguma dada por Deus.",
+        "a": "A imagem é proclamada deus sem ter vida alguma dada por Deus.",
         "c": "O ouro é a matéria, mas o texto usa outro termo para o feitio."
       },
       "hint": "Leia o adjetivo ligado ao bezerro feito.",
@@ -923,23 +923,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Permissão para novos ídolos"
+          "text": "Aviso contra a idolatria atual"
         },
         {
           "id": "b",
-          "text": "Aviso contra a idolatria atual"
+          "text": "Permissão para novos ídolos"
         },
         {
           "id": "c",
           "text": "Bezerro como exemplo de fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estes são os teus deuses, ó Israel",
       "feedbackCorrect": "Paulo cita essa geração como aviso para a igreja não cair no mesmo erro.",
       "feedbackWrong": {
-        "a": "Paulo usa o episódio como alerta, nunca como permissão ao povo.",
+        "b": "Paulo usa o episódio como alerta, nunca como permissão ao povo.",
         "c": "O bezerro é exemplo de queda, não de fé a ser imitada hoje."
       },
       "hint": "Veja o uso que Paulo faz desse episódio antigo.",

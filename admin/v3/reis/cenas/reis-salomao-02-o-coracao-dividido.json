@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Betel"
+          "text": "Dã"
         },
         {
           "id": "b",
@@ -208,16 +208,16 @@
         },
         {
           "id": "c",
-          "text": "Dã"
+          "text": "Betel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Colocou um em Betel e o outro em Dã",
       "feedbackCorrect": "Betel é a primeira cidade citada, o outro bezerro foi colocado em Dã.",
       "feedbackWrong": {
-        "b": "Essa palavra conta os bezerros, não nomeia a cidade pedida.",
-        "c": "Dã é a segunda cidade citada, a primeira vem antes dela."
+        "a": "Dã é a segunda cidade citada, a primeira vem antes dela.",
+        "b": "Essa palavra conta os bezerros, não nomeia a cidade pedida."
       },
       "hint": "Leia a ordem das cidades no versículo.",
       "learningObjective": "Identificar os lugares do novo culto de Jeroboão.",
@@ -248,11 +248,11 @@
         },
         {
           "id": "c",
-          "text": "Dois bezerros de bronze"
+          "text": "Um bezerro de prata"
         },
         {
           "id": "d",
-          "text": "Um bezerro de prata"
+          "text": "Dois bezerros de bronze"
         }
       ],
       "correctOptionId": "b",
@@ -261,8 +261,8 @@
       "feedbackCorrect": "Jeroboão fez dois bezerros de ouro e os apresentou como deuses de Israel.",
       "feedbackWrong": {
         "a": "Altares aparecem depois, aqui o rei faz os dois bezerros.",
-        "c": "O texto fala de ouro, não de bronze, para os dois bezerros.",
-        "d": "O material citado é ouro, e são dois bezerros, não um."
+        "c": "O material citado é ouro, e são dois bezerros, não um.",
+        "d": "O texto fala de ouro, não de bronze, para os dois bezerros."
       },
       "hint": "Veja o número e o material citados.",
       "learningObjective": "Observar o objeto criado por Jeroboão.",
@@ -378,7 +378,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dã: a outra cidade do bezerro"
+          "text": "Luz: o nome antigo da cidade"
         },
         {
           "id": "b",
@@ -386,7 +386,7 @@
         },
         {
           "id": "c",
-          "text": "Luz: o nome antigo da cidade"
+          "text": "Dã: a outra cidade do bezerro"
         }
       ],
       "correctOptionId": "b",
@@ -394,8 +394,8 @@
       "evidenceSpan": "Colocou um em Betel",
       "feedbackCorrect": "Betel aparece nos dois versos: o mesmo lugar, nomeado por Jacó e usado por Jeroboão.",
       "feedbackWrong": {
-        "a": "Dã está só em 1 Reis 12:29. Procure a palavra que está nos dois versos.",
-        "c": "Luz está só em Gênesis 28:19. Procure a palavra que está nos dois versos."
+        "a": "Luz está só em Gênesis 28:19. Procure a palavra que está nos dois versos.",
+        "c": "Dã está só em 1 Reis 12:29. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o lugar onde Jeroboão colocou o primeiro bezerro.",
       "learningObjective": "Ligar o altar de Betel de Jeroboão ao lugar que Jacó nomeou.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dois"
-        },
-        {
-          "id": "b",
           "text": "conselho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pelo que"
+        },
+        {
+          "id": "c",
+          "text": "dois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pelo que o rei, tendo tomado conselho, fez dois bezerros de ouro",
       "feedbackCorrect": "A expressão mostra consequência, por causa do medo o rei faz os bezerros.",
       "feedbackWrong": {
-        "a": "Essa palavra conta os bezerros, não liga causa e efeito.",
-        "b": "Conselho é o meio usado pelo rei, não a ligação com o medo anterior."
+        "a": "Conselho é o meio usado pelo rei, não a ligação com o medo anterior.",
+        "c": "Essa palavra conta os bezerros, não liga causa e efeito."
       },
       "hint": "Procure o começo do versículo.",
       "learningObjective": "Reconhecer a ligação de causa em 1 Reis 12:28.",
@@ -601,23 +601,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pecado"
+          "text": "altar"
         },
         {
           "id": "b",
-          "text": "altar"
+          "text": "pecado"
         },
         {
           "id": "c",
           "text": "festa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esse ato se tornou um pecado",
       "feedbackCorrect": "O texto julga o ato sem rodeios, aquilo se tornou um pecado para o povo.",
       "feedbackWrong": {
-        "b": "Altar é objeto do culto, o texto dá outro nome ao ato do rei.",
+        "a": "Altar é objeto do culto, o texto dá outro nome ao ato do rei.",
         "c": "Festa é o que Jeroboão inventa depois, não o juízo sobre o ato."
       },
       "hint": "Veja o juízo que o texto faz do ato.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto fiel sem nenhum ídolo"
-        },
-        {
-          "id": "b",
           "text": "Bezerro feito à mão, chamado deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bezerro aprovado pelo Senhor Deus"
+        },
+        {
+          "id": "c",
+          "text": "Culto fiel sem nenhum ídolo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aqui estão os seus deuses, ó Israel",
       "feedbackCorrect": "Jeroboão repete Êxodo: um bezerro feito por mãos humanas, apresentado como o deus que tirou Israel do Egito.",
       "feedbackWrong": {
-        "a": "Há um ídolo no centro dos dois textos, feito para ser adorado.",
-        "c": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus."
+        "b": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus.",
+        "c": "Há um ídolo no centro dos dois textos, feito para ser adorado."
       },
       "hint": "Compare quem faz o bezerro nos dois textos.",
       "learningObjective": "Relacionar os bezerros de Jeroboão ao bezerro do deserto.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seu pai"
-        },
-        {
-          "id": "b",
           "text": "outros deuses"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "desviaram o coração"
+        },
+        {
+          "id": "c",
+          "text": "seu pai"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suas mulheres lhe desviaram o coração",
       "feedbackCorrect": "O verbo mostra a ação no coração, ele foi desviado para seguir outros deuses.",
       "feedbackWrong": {
-        "a": "O pai, Davi, é o contraste de fidelidade, não quem desvia Salomão.",
-        "b": "Outros deuses são o destino do desvio, não a ação sobre o coração."
+        "a": "Outros deuses são o destino do desvio, não a ação sobre o coração.",
+        "c": "O pai, Davi, é o contraste de fidelidade, não quem desvia Salomão."
       },
       "hint": "Procure o verbo ligado diretamente ao coração.",
       "learningObjective": "Sustentar com o texto o desvio do coração de Salomão.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi teve o mesmo coração dividido"
-        },
-        {
-          "id": "b",
           "text": "Um coração dividido deixa de ser fiel"
         },
         {
+          "id": "b",
+          "text": "Davi teve o mesmo coração dividido"
+        },
+        {
           "id": "c",
-          "text": "Deus não pede fidelidade completa do rei"
+          "text": "Seguir outros deuses mantém a fidelidade"
         },
         {
           "id": "d",
-          "text": "Seguir outros deuses mantém a fidelidade"
+          "text": "Deus não pede fidelidade completa do rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o seu coração não era completamente fiel ao Senhor",
       "feedbackCorrect": "O texto mede Salomão pela fidelidade completa e o contrapõe ao coração de Davi.",
       "feedbackWrong": {
-        "a": "Davi aparece como contraste fiel, não como coração dividido igual.",
-        "c": "A comparação com Davi mostra que fidelidade completa era o esperado.",
-        "d": "Seguir outros deuses é justamente o sinal da fidelidade perdida."
+        "b": "Davi aparece como contraste fiel, não como coração dividido igual.",
+        "c": "Seguir outros deuses é justamente o sinal da fidelidade perdida.",
+        "d": "A comparação com Davi mostra que fidelidade completa era o esperado."
       },
       "hint": "Compare Salomão com Davi no fim do versículo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre fidelidade.",
@@ -874,23 +874,23 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "altar"
         },
         {
           "id": "b",
-          "text": "altar"
+          "text": "coração"
         },
         {
           "id": "c",
           "text": "incenso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "conforme o que havia escolhido em seu coração",
       "feedbackCorrect": "A festa nasce da escolha do próprio coração do rei, não de uma ordem de Deus.",
       "feedbackWrong": {
-        "b": "O altar é o lugar do sacrifício, a escolha nasce em outro lugar segundo o texto.",
+        "a": "O altar é o lugar do sacrifício, a escolha nasce em outro lugar segundo o texto.",
         "c": "Incenso é queimado no fim, a decisão vem antes e de dentro do rei."
       },
       "hint": "Veja de onde nasce a invenção da festa.",
@@ -922,24 +922,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Riqueza garante coração fiel"
-        },
-        {
-          "id": "b",
           "text": "Coração não serve dois senhores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dois senhores fortalecem a fé"
+        },
+        {
+          "id": "c",
+          "text": "Riqueza garante coração fiel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não era completamente fiel ao Senhor",
       "feedbackCorrect": "Salomão dividido e o ensino de Jesus dizem o mesmo, não há coração fiel a dois senhores.",
       "feedbackWrong": {
-        "a": "Jesus contrapõe Deus e riquezas, riqueza não garante fidelidade alguma.",
-        "c": "Servir a dois senhores é justamente a divisão que destrói a fidelidade."
+        "b": "Servir a dois senhores é justamente a divisão que destrói a fidelidade.",
+        "c": "Jesus contrapõe Deus e riquezas, riqueza não garante fidelidade alguma."
       },
       "hint": "Veja o que Jesus diz sobre servir a dois senhores.",
       "learningObjective": "Ligar o coração dividido de Salomão ao ensino de Jesus.",

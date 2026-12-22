@@ -209,26 +209,26 @@
         },
         {
           "id": "b",
-          "text": "a torre"
+          "text": "filhos dos homens"
         },
         {
           "id": "c",
-          "text": "filhos dos homens"
+          "text": "a torre"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "os filhos dos homens estavam edificando",
       "feedbackCorrect": "Quem edifica são os \"filhos dos homens\": gente comum tentando alcançar os céus.",
       "feedbackWrong": {
         "a": "O Senhor não constrói; ele vem observar o que os outros estão edificando.",
-        "b": "A torre é o que estava sendo construído, não quem construía."
+        "c": "A torre é o que estava sendo construído, não quem construía."
       },
       "hint": "Procure quem faz a ação de edificar, no fim do versículo.",
       "learningObjective": "Identificar os construtores de Babel.",
       "evidence": [
         "Gênesis 11:5"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-10-babel-03",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "No jardim do Éden"
+          "text": "Numa planície em Sinar"
         },
         {
           "id": "b",
@@ -253,27 +253,27 @@
         },
         {
           "id": "c",
-          "text": "Na terra de Canaã"
+          "text": "No jardim do Éden"
         },
         {
           "id": "d",
-          "text": "Numa planície em Sinar"
+          "text": "Na terra de Canaã"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "a",
       "evidenceSpan": "chegaram a uma planície na terra de Sinar e habitaram ali",
       "feedbackCorrect": "O povo chega a uma planície em Sinar e se fixa ali, em vez de encher a terra.",
       "feedbackWrong": {
-        "a": "O Éden ficou para trás desde Gênesis 3; o povo se fixa em Sinar.",
         "b": "Ararat aparece no dilúvio (Gn 8:4); aqui o povo chega a uma planície.",
-        "c": "Canaã será o destino de Abrão (Gn 12:5); aqui o povo habita em Sinar."
+        "c": "O Éden ficou para trás desde Gênesis 3; o povo se fixa em Sinar.",
+        "d": "Canaã será o destino de Abrão (Gn 12:5); aqui o povo habita em Sinar."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar onde se passa a cena de Babel.",
       "evidence": [
         "Gênesis 11:2"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-sem-gen-10-babel-04",
@@ -387,19 +387,19 @@
         },
         {
           "id": "b",
-          "text": "Toda construção agrada a Deus"
+          "text": "O povo terminou a cidade"
         },
         {
           "id": "c",
-          "text": "O povo terminou a cidade"
+          "text": "Toda construção agrada a Deus"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "cessaram de edificar a cidade",
       "feedbackCorrect": "\"Edificar\" está nos dois: obra feita sem o Senhor fica pela metade.",
       "feedbackWrong": {
-        "b": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão.",
-        "c": "Gênesis 11:8 diz que eles pararam de edificar."
+        "b": "Gênesis 11:8 diz que eles pararam de edificar.",
+        "c": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão."
       },
       "hint": "Veja o que acontece com a obra feita sem o Senhor.",
       "learningObjective": "Ligar a cidade inacabada de Babel ao aviso do salmo.",
@@ -476,30 +476,30 @@
       "options": [
         {
           "id": "a",
-          "text": "toda"
+          "text": "dali"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "toda"
         },
         {
           "id": "c",
-          "text": "dali"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "pois ali o Senhor confundiu a língua de toda a terra",
       "feedbackCorrect": "\"Pois\" dá a razão: a cidade tem esse nome porque ali o Senhor confundiu a língua.",
       "feedbackWrong": {
-        "a": "\"Toda\" diz o alcance da confusão, não o motivo do nome.",
-        "c": "\"Dali\" indica de onde os povos saíram, não a razão do nome."
+        "a": "\"Dali\" indica de onde os povos saíram, não a razão do nome.",
+        "b": "\"Toda\" diz o alcance da confusão, não o motivo do nome."
       },
       "hint": "Leia 11:9 e procure onde o texto explica o nome.",
       "learningObjective": "Reconhecer o marcador de causa no texto.",
       "evidence": [
         "Gênesis 11:9"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-10-babel-03",
@@ -516,27 +516,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles se espalham por vontade própria"
-        },
-        {
-          "id": "b",
           "text": "O Senhor os reúne de vez numa só cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Acontece justamente o que eles queriam evitar"
+        },
+        {
+          "id": "c",
+          "text": "Eles se espalham por vontade própria"
         },
         {
           "id": "d",
           "text": "Eles terminam a torre e só depois se espalham"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "o Senhor os dispersou dali sobre a face da terra",
       "feedbackCorrect": "Construíram para não serem espalhados (11:4), e o Senhor os dispersou (11:8).",
       "feedbackWrong": {
-        "a": "Quem os dispersa é o Senhor; não foi escolha deles.",
-        "b": "O texto diz o contrário: o Senhor os dispersou sobre a face da terra.",
+        "a": "O texto diz o contrário: o Senhor os dispersou sobre a face da terra.",
+        "c": "Quem os dispersa é o Senhor; não foi escolha deles.",
         "d": "A obra não foi terminada: \"cessaram de edificar a cidade\"."
       },
       "hint": "Compare o medo de 11:4 com o que o Senhor faz em 11:8.",
@@ -544,7 +544,7 @@
       "evidence": [
         "Gênesis 11:8"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-10-babel-04",
@@ -610,26 +610,26 @@
         },
         {
           "id": "b",
-          "text": "guardemos"
+          "text": "confundamos"
         },
         {
           "id": "c",
-          "text": "confundamos"
+          "text": "guardemos"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "confundamos ali a sua língua",
       "feedbackCorrect": "Deus confunde a língua, e o projeto comum para: ninguém entende a linguagem do outro.",
       "feedbackWrong": {
         "a": "Ouvir não explicaria o resultado: \"para que ninguém entenda a linguagem de outro\".",
-        "b": "Guardar a língua manteria a unidade; o fim do versículo mostra o contrário."
+        "c": "Guardar a língua manteria a unidade; o fim do versículo mostra o contrário."
       },
       "hint": "Leia o resultado que vem no fim do versículo.",
       "learningObjective": "Compreender a ação de Deus que muda a cena.",
       "evidence": [
         "Gênesis 11:7"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-10-babel-06",
@@ -654,7 +654,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus premia quem se exalta"
+          "text": "O orgulho une os povos"
         },
         {
           "id": "b",
@@ -662,15 +662,15 @@
         },
         {
           "id": "c",
-          "text": "O orgulho une os povos"
+          "text": "Deus premia quem se exalta"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "dali o Senhor os dispersou por toda a superfície dela",
       "feedbackCorrect": "O cântico de Maria diz o que Babel já mostrava: Deus dispersa quem se exalta.",
       "feedbackWrong": {
-        "a": "Nos dois textos, quem se exalta é dispersado, não premiado.",
-        "c": "Em Babel, o orgulho termina em divisão, não em união."
+        "a": "Em Babel, o orgulho termina em divisão, não em união.",
+        "c": "Nos dois textos, quem se exalta é dispersado, não premiado."
       },
       "hint": "Compare o verbo que aparece nos dois textos.",
       "learningObjective": "Relacionar Babel com o modo como Deus trata os orgulhosos.",
@@ -747,22 +747,22 @@
       "options": [
         {
           "id": "a",
-          "text": "observar"
+          "text": "desceu"
         },
         {
           "id": "b",
-          "text": "desceu"
+          "text": "observar"
         },
         {
           "id": "c",
           "text": "edificando"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "o Senhor desceu para observar",
       "feedbackCorrect": "A torre devia chegar aos céus, mas o Senhor ainda precisa descer para vê-la.",
       "feedbackWrong": {
-        "a": "\"Observar\" diz o que o Senhor faz ao chegar; a ironia está no movimento dele.",
+        "b": "\"Observar\" diz o que o Senhor faz ao chegar; a ironia está no movimento dele.",
         "c": "\"Edificando\" é a ação do povo; a ironia está no que o Senhor faz."
       },
       "hint": "Veja o movimento do Senhor no começo do versículo.",
@@ -770,7 +770,7 @@
       "evidence": [
         "Gênesis 11:5"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-10-babel-03",
@@ -787,11 +787,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus freia o orgulho humano antes que ele avance mais"
+          "text": "Deus condena todo trabalho feito em conjunto"
         },
         {
           "id": "b",
-          "text": "Deus condena todo trabalho feito em conjunto"
+          "text": "Deus quer os povos isolados uns dos outros para sempre"
         },
         {
           "id": "c",
@@ -799,23 +799,23 @@
         },
         {
           "id": "d",
-          "text": "Deus quer os povos isolados uns dos outros para sempre"
+          "text": "Deus freia o orgulho humano antes que ele avance mais"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "d",
       "evidenceSpan": "Isso é apenas o início do que estão começando a fazer",
       "feedbackCorrect": "\"Isso é apenas o início\": Deus limita um projeto de orgulho antes que ele cresça.",
       "feedbackWrong": {
-        "b": "O problema não é trabalhar junto; é trabalhar para fazer um nome sem Deus.",
-        "c": "O Senhor precisou descer para ver a torre; o texto não mostra Deus ameaçado.",
-        "d": "A dispersão freia o orgulho; a Bíblia depois mostra povos reunidos diante de Deus."
+        "a": "O problema não é trabalhar junto; é trabalhar para fazer um nome sem Deus.",
+        "b": "A dispersão freia o orgulho; a Bíblia depois mostra povos reunidos diante de Deus.",
+        "c": "O Senhor precisou descer para ver a torre; o texto não mostra Deus ameaçado."
       },
       "hint": "Leia com atenção o que Deus diz sobre o \"início\".",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o juízo em Babel.",
       "evidence": [
         "Gênesis 11:6–7"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "d"
     },
     {
       "id": "genesis-1-11-pro-gen-10-babel-04",
@@ -879,7 +879,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "nome"
         },
         {
           "id": "b",
@@ -887,22 +887,22 @@
         },
         {
           "id": "c",
-          "text": "nome"
+          "text": "templo"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "façamos um nome para nós",
       "feedbackCorrect": "Querem um nome: fama e segurança construídas por eles mesmos, sem Deus.",
       "feedbackWrong": {
-        "a": "O texto fala em cidade e torre; o que buscavam era fama própria, não um lugar de culto.",
-        "b": "Eles já tinham onde morar (11:2); o que buscavam era fama."
+        "b": "Eles já tinham onde morar (11:2); o que buscavam era fama.",
+        "c": "O texto fala em cidade e torre; o que buscavam era fama própria, não um lugar de culto."
       },
       "hint": "Leia o plano inteiro do povo em 11:4.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
       "evidence": [
         "Gênesis 11:4"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-10-babel-06",
@@ -931,19 +931,19 @@
         },
         {
           "id": "b",
-          "text": "O nome vem do esforço humano"
+          "text": "Deus é quem engrandece o nome"
         },
         {
           "id": "c",
-          "text": "Deus é quem engrandece o nome"
+          "text": "O nome vem do esforço humano"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "façamos um nome para nós",
       "feedbackCorrect": "Em Babel, o povo quer fazer um nome; logo depois, Deus promete engrandecer o nome de Abrão.",
       "feedbackWrong": {
         "a": "Abrão não constrói torre; ele recebe uma promessa de Deus.",
-        "b": "Em 12:2, o nome grande vem de Deus: \"engrandecendo o seu nome\"."
+        "c": "Em 12:2, o nome grande vem de Deus: \"engrandecendo o seu nome\"."
       },
       "hint": "Veja quem faz o nome crescer em cada texto.",
       "learningObjective": "Ligar Babel ao chamado de Abrão pelo tema do nome.",
@@ -951,7 +951,7 @@
         "Gênesis 11:4",
         "Gênesis 12:2"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "b",
       "link": {
         "a": [
           "torre",

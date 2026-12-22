@@ -225,7 +225,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um dia calmo e silencioso"
+          "text": "Um dia de festa e colheita"
         },
         {
           "id": "b",
@@ -233,11 +233,11 @@
         },
         {
           "id": "c",
-          "text": "Um dia de festa e colheita"
+          "text": "Um dia comum como os outros"
         },
         {
           "id": "d",
-          "text": "Um dia comum como os outros"
+          "text": "Um dia calmo e silencioso"
         }
       ],
       "correctOptionId": "b",
@@ -245,9 +245,9 @@
       "evidenceSpan": "um dia de indignação",
       "feedbackCorrect": "O versículo acumula palavras solenes para mostrar a gravidade daquele dia.",
       "feedbackWrong": {
-        "a": "O texto fala de alvoroço e desolação, e não de calma.",
-        "c": "O texto fala de angústia e trevas, e não de festa.",
-        "d": "O texto o separa dos outros dias pela sua gravidade."
+        "a": "O texto fala de angústia e trevas, e não de festa.",
+        "c": "O texto o separa dos outros dias pela sua gravidade.",
+        "d": "O texto fala de alvoroço e desolação, e não de calma."
       },
       "hint": "Leia as primeiras descrições do versículo.",
       "learningObjective": "Observar as descrições do dia em Sofonias 1:15.",
@@ -315,7 +315,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amargo"
+          "text": "distante"
         },
         {
           "id": "b",
@@ -323,16 +323,16 @@
         },
         {
           "id": "c",
-          "text": "distante"
+          "text": "amargo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Dia do Senhor é amargo",
       "feedbackCorrect": "O dia é chamado assim para mostrar que trará dor, e não alívio fácil.",
       "feedbackWrong": {
-        "b": "O texto usa a palavra oposta para descrever esse dia.",
-        "c": "O texto diz que o dia está próximo, e não longe."
+        "a": "O texto diz que o dia está próximo, e não longe.",
+        "b": "O texto usa a palavra oposta para descrever esse dia."
       },
       "hint": "Pense no gosto ruim daquele dia.",
       "learningObjective": "Lembrar a descrição do Dia do Senhor.",
@@ -363,7 +363,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amargo: o dia é só sofrimento nos dois versos"
+          "text": "Rapidamente: o dia chega depressa nos dois versos"
         },
         {
           "id": "b",
@@ -371,7 +371,7 @@
         },
         {
           "id": "c",
-          "text": "Rapidamente: o dia chega depressa nos dois versos"
+          "text": "Amargo: o dia é só sofrimento nos dois versos"
         }
       ],
       "correctOptionId": "b",
@@ -379,8 +379,8 @@
       "evidenceSpan": "O Dia do Senhor é amargo",
       "feedbackCorrect": "Dia do Senhor aparece nos dois versos: é o mesmo dia de juízo.",
       "feedbackWrong": {
-        "a": "Amargo está só em Sofonias 1:14. Procure a expressão que está nos dois versos.",
-        "c": "Rapidamente está só em Sofonias 1:14. Procure a expressão que está nos dois versos."
+        "a": "Rapidamente está só em Sofonias 1:14. Procure a expressão que está nos dois versos.",
+        "c": "Amargo está só em Sofonias 1:14. Procure a expressão que está nos dois versos."
       },
       "hint": "Veja como Sofonias chama o dia que se aproxima.",
       "learningObjective": "Ligar o Dia do Senhor de Sofonias ao dia terrível de Joel.",
@@ -456,24 +456,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amargo"
-        },
-        {
-          "id": "b",
           "text": "rapidamente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Atenção"
+        },
+        {
+          "id": "c",
+          "text": "amargo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e se apressa rapidamente",
       "feedbackCorrect": "Essa palavra mostra que o dia não anda devagar, mas se apressa.",
       "feedbackWrong": {
-        "a": "Essa palavra descreve o sabor do dia, não a sua pressa.",
-        "c": "Essa palavra pede atenção, mas não indica a velocidade do dia."
+        "b": "Essa palavra pede atenção, mas não indica a velocidade do dia.",
+        "c": "Essa palavra descreve o sabor do dia, não a sua pressa."
       },
       "hint": "Procure como o dia se move.",
       "learningObjective": "Reconhecer a palavra que marca a urgência.",
@@ -496,11 +496,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Torna urgente ouvir antes que o dia chegue"
+          "text": "Adia o aviso para um futuro sem importância"
         },
         {
           "id": "b",
-          "text": "Adia o aviso para um futuro sem importância"
+          "text": "Transforma o dia em motivo de festa imediata"
         },
         {
           "id": "c",
@@ -508,17 +508,17 @@
         },
         {
           "id": "d",
-          "text": "Transforma o dia em motivo de festa imediata"
+          "text": "Torna urgente ouvir antes que o dia chegue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "está próximo, muito próximo",
       "feedbackCorrect": "Repetir a proximidade aperta o aviso sobre quem ouve agora.",
       "feedbackWrong": {
-        "b": "A repetição aproxima o dia, e não o empurra para longe.",
-        "c": "Até o homem poderoso clama, sem exceção pela força.",
-        "d": "O dia é chamado de amargo, e não de festa."
+        "a": "A repetição aproxima o dia, e não o empurra para longe.",
+        "b": "O dia é chamado de amargo, e não de festa.",
+        "c": "Até o homem poderoso clama, sem exceção pela força."
       },
       "hint": "Pense no efeito de repetir a mesma ideia.",
       "learningObjective": "Compreender o efeito da repetição em Sofonias 1:14.",
@@ -590,20 +590,20 @@
         },
         {
           "id": "b",
-          "text": "indignação"
+          "text": "demora"
         },
         {
           "id": "c",
-          "text": "demora"
+          "text": "indignação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um dia de indignação",
       "feedbackCorrect": "Essa palavra abre a lista e mostra a seriedade do juízo naquele dia.",
       "feedbackWrong": {
         "a": "O texto mostra Deus agindo com seriedade, e não sem se importar.",
-        "c": "O texto fala de pressa do dia, e não de demora de Deus."
+        "b": "O texto fala de pressa do dia, e não de demora de Deus."
       },
       "hint": "Pense na reação de quem foi ofendido.",
       "learningObjective": "Compreender o peso da primeira descrição do dia.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O dia do Senhor se aproxima"
-        },
-        {
-          "id": "b",
           "text": "Festa sem nenhum aviso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Um dia comum sem juízo"
+        },
+        {
+          "id": "c",
+          "text": "O dia do Senhor se aproxima"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O grande Dia do Senhor está próximo",
       "feedbackCorrect": "Os dois profetas anunciam a chegada próxima do dia do Senhor.",
       "feedbackWrong": {
-        "b": "Os dois textos soam um alerta, e não anunciam só festa.",
-        "c": "Os dois textos tratam esse dia com solenidade e aviso."
+        "a": "Os dois textos soam um alerta, e não anunciam só festa.",
+        "b": "Os dois textos tratam esse dia com solenidade e aviso."
       },
       "hint": "Compare o que os dois dizem sobre a chegada.",
       "learningObjective": "Relacionar o aviso de Sofonias ao de Joel.",
@@ -727,24 +727,24 @@
       "options": [
         {
           "id": "a",
-          "text": "densas trevas"
+          "text": "alvoroço e desolação"
         },
         {
           "id": "b",
-          "text": "angústia e aflição"
+          "text": "densas trevas"
         },
         {
           "id": "c",
-          "text": "alvoroço e desolação"
+          "text": "angústia e aflição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um dia de nuvens e densas trevas",
       "feedbackCorrect": "As palavras de escuridão fecham o retrato solene daquele dia.",
       "feedbackWrong": {
-        "b": "Isso nomeia a dor do dia, não a sua escuridão.",
-        "c": "Isso nomeia a confusão do dia, não a sua escuridão."
+        "a": "Isso nomeia a confusão do dia, não a sua escuridão.",
+        "c": "Isso nomeia a dor do dia, não a sua escuridão."
       },
       "hint": "Procure o fim da lista de descrições.",
       "learningObjective": "Sustentar com o texto a escuridão do dia.",
@@ -767,29 +767,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É um dia próximo e sério que pede atenção agora"
-        },
-        {
-          "id": "b",
-          "text": "É um dia que a força humana consegue evitar"
-        },
-        {
-          "id": "c",
           "text": "É um dia distante que permite adiar a resposta"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "É um dia próximo e sério que pede atenção agora"
+        },
+        {
+          "id": "c",
           "text": "É um dia leve que só assusta quem é fraco"
+        },
+        {
+          "id": "d",
+          "text": "É um dia que a força humana consegue evitar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O grande Dia do Senhor está próximo",
       "feedbackCorrect": "Proximidade, amargura e trevas pedem uma resposta de atenção agora.",
       "feedbackWrong": {
-        "b": "Nenhuma força é apresentada como escape naquele dia.",
-        "c": "O texto repete que o dia está muito próximo.",
-        "d": "Até o homem poderoso clama, sem exceção pela força."
+        "a": "O texto repete que o dia está muito próximo.",
+        "c": "Até o homem poderoso clama, sem exceção pela força.",
+        "d": "Nenhuma força é apresentada como escape naquele dia."
       },
       "hint": "Junte proximidade, amargura e trevas.",
       "learningObjective": "Escolher a interpretação sustentada por Sofonias 1.",
@@ -907,24 +907,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder garante escapar do dia"
+          "text": "O dia pode trazer trevas"
         },
         {
           "id": "b",
-          "text": "O dia é só alegria"
+          "text": "Poder garante escapar do dia"
         },
         {
           "id": "c",
-          "text": "O dia pode trazer trevas"
+          "text": "O dia é só alegria"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Dia do Senhor é amargo",
       "feedbackCorrect": "Amós corrige quem espera só luz, e Sofonias chama o dia de amargo.",
       "feedbackWrong": {
-        "a": "Sofonias diz que até o homem poderoso clama naquele dia.",
-        "b": "Os dois textos ligam esse dia a trevas, e não só a alegria."
+        "b": "Sofonias diz que até o homem poderoso clama naquele dia.",
+        "c": "Os dois textos ligam esse dia a trevas, e não só a alegria."
       },
       "hint": "Veja o que Amós diz a quem deseja esse dia.",
       "learningObjective": "Ligar Sofonias e Amós no aviso sobre o dia.",

@@ -191,24 +191,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tenda"
-        },
-        {
-          "id": "b",
           "text": "lugar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "casas"
+        },
+        {
+          "id": "c",
+          "text": "tenda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "montando uma tenda",
       "feedbackCorrect": "Antes do templo, Davi monta uma tenda para receber a arca.",
       "feedbackWrong": {
-        "b": "Lugar é onde a arca ficará; o que ele monta vem depois.",
-        "c": "Casas Davi construiu para si, não para a arca."
+        "a": "Lugar é onde a arca ficará; o que ele monta vem depois.",
+        "b": "Casas Davi construiu para si, não para a arca."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Identificar a tenda preparada para a arca.",
@@ -231,7 +231,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolher um novo rei para Israel"
+          "text": "Tocar trombetas diante do povo"
         },
         {
           "id": "b",
@@ -239,7 +239,7 @@
         },
         {
           "id": "c",
-          "text": "Tocar trombetas diante do povo"
+          "text": "Escolher um novo rei para Israel"
         },
         {
           "id": "d",
@@ -251,9 +251,9 @@
       "evidenceSpan": "santifiquem-se, vocês e seus irmãos, para que levem a arca do Senhor",
       "feedbackCorrect": "A preparação das pessoas é santificar-se para levar a arca ao lugar preparado.",
       "feedbackWrong": {
-        "a": "O rei já é Davi; o assunto é o serviço da arca.",
+        "a": "Instrumentos vêm depois; aqui o chamado é à santificação.",
         "b": "O templo será de Salomão; aqui a tarefa é levar a arca.",
-        "c": "Instrumentos vêm depois; aqui o chamado é à santificação."
+        "c": "O rei já é Davi; o assunto é o serviço da arca."
       },
       "hint": "Leia a ordem que Davi dá aos levitas.",
       "learningObjective": "Observar a santificação como parte da preparação.",
@@ -325,20 +325,20 @@
         },
         {
           "id": "b",
-          "text": "palácio"
+          "text": "lugar"
         },
         {
           "id": "c",
-          "text": "lugar"
+          "text": "palácio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao lugar que preparei para ela",
       "feedbackCorrect": "A arca vai para o lugar que Davi preparou, não para qualquer lugar.",
       "feedbackWrong": {
         "a": "A arca já saiu do deserto há muito tempo; o destino é Jerusalém.",
-        "b": "O palácio é de Davi; a arca vai para o lugar preparado para ela."
+        "c": "O palácio é de Davi; a arca vai para o lugar preparado para ela."
       },
       "hint": "Veja o destino citado no fim da fala de Davi.",
       "learningObjective": "Lembrar o lugar preparado para a arca.",
@@ -373,11 +373,11 @@
         },
         {
           "id": "b",
-          "text": "Lugar: aparece nos dois versos"
+          "text": "Cabeças: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cabeças: aparece nos dois versos"
+          "text": "Lugar: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
@@ -385,8 +385,8 @@
       "evidenceSpan": "santifiquem-se, vocês e seus irmãos",
       "feedbackCorrect": "Santifiquem-se aparece nos dois versos: o povo se consagra antes de se aproximar de Deus.",
       "feedbackWrong": {
-        "b": "Lugar está só em 1 Crônicas 15:12. Procure a palavra que está nos dois versos.",
-        "c": "Cabeças está só em 1 Crônicas 15:12. Procure a palavra que está nos dois versos."
+        "b": "Cabeças está só em 1 Crônicas 15:12. Procure a palavra que está nos dois versos.",
+        "c": "Lugar está só em 1 Crônicas 15:12. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que os levitas precisam fazer antes de levar a arca.",
       "learningObjective": "Ligar a consagração dos levitas ao chamado de Levítico.",
@@ -506,7 +506,7 @@
         },
         {
           "id": "b",
-          "text": "Davi chama à santificação e eles se santificam"
+          "text": "A santificação é trocada por ofertas de animais"
         },
         {
           "id": "c",
@@ -514,17 +514,17 @@
         },
         {
           "id": "d",
-          "text": "A santificação é trocada por ofertas de animais"
+          "text": "Davi chama à santificação e eles se santificam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "santifiquem-se, vocês e seus irmãos, para que levem a arca do Senhor",
       "feedbackCorrect": "O chamado de Davi é atendido: sacerdotes e levitas se santificam para levar.",
       "feedbackWrong": {
         "a": "São os próprios levitas que se preparam para levar.",
-        "c": "O texto diz que eles se santificaram, obedecendo.",
-        "d": "Nenhuma troca é citada; eles se santificam como ordenado."
+        "b": "Nenhuma troca é citada; eles se santificam como ordenado.",
+        "c": "O texto diz que eles se santificaram, obedecendo."
       },
       "hint": "Compare a ordem de Davi com a atitude seguinte.",
       "learningObjective": "Relacionar o chamado à santificação com a obediência dos levitas.",
@@ -593,24 +593,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ensaiaram"
-        },
-        {
-          "id": "b",
           "text": "organizaram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "santificaram"
+        },
+        {
+          "id": "c",
+          "text": "ensaiaram"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se santificaram para levar a arca do Senhor",
       "feedbackCorrect": "Eles se santificam antes de tocar no serviço santo da arca.",
       "feedbackWrong": {
-        "a": "Ensaio é do canto, em outro momento; aqui é santificação.",
-        "b": "Organizar é vago; o texto usa um verbo de consagração."
+        "a": "Organizar é vago; o texto usa um verbo de consagração.",
+        "c": "Ensaio é do canto, em outro momento; aqui é santificação."
       },
       "hint": "Veja o verbo ligado a levar a arca.",
       "learningObjective": "Compreender a santificação como preparo para o serviço.",
@@ -641,23 +641,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Construir antes de consagrar"
+          "text": "Santificar-se antes de aproximar"
         },
         {
           "id": "b",
-          "text": "Santificar-se antes de aproximar"
+          "text": "Construir antes de consagrar"
         },
         {
           "id": "c",
           "text": "Servir sem nenhuma preparação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "santifiquem-se, vocês e seus irmãos",
       "feedbackCorrect": "Nos dois textos, o povo de Deus se santifica antes de um encontro santo.",
       "feedbackWrong": {
-        "a": "A ordem aqui é consagrar-se para um serviço santo.",
+        "b": "A ordem aqui é consagrar-se para um serviço santo.",
         "c": "Os dois textos exigem preparação, e não improviso."
       },
       "hint": "Compare o verbo usado para o povo nos dois textos.",
@@ -774,11 +774,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Preparar inclui lugar e pessoas consagradas"
+          "text": "Preparação atrapalha a alegria do culto"
         },
         {
           "id": "b",
-          "text": "Basta um lugar bonito, sem consagração"
+          "text": "Preparar inclui lugar e pessoas consagradas"
         },
         {
           "id": "c",
@@ -786,17 +786,17 @@
         },
         {
           "id": "d",
-          "text": "Preparação atrapalha a alegria do culto"
+          "text": "Basta um lugar bonito, sem consagração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "preparou um lugar para a arca de Deus, montando uma tenda",
       "feedbackCorrect": "Há lugar preparado e levitas eleitos: Deus prepara espaço e servos.",
       "feedbackWrong": {
-        "b": "O texto também trata de quem leva a arca e como se prepara.",
+        "a": "A preparação ordenada leva justamente ao culto com alegria.",
         "c": "Só os levitas levam, pois o Senhor os elegeu para isso.",
-        "d": "A preparação ordenada leva justamente ao culto com alegria."
+        "d": "O texto também trata de quem leva a arca e como se prepara."
       },
       "hint": "Junte o lugar do verso 1 com as pessoas do verso 2.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre preparação.",
@@ -912,23 +912,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Santificar-se antes das maravilhas"
+          "text": "Arca levada sem consagração"
         },
         {
           "id": "b",
-          "text": "Arca levada sem consagração"
+          "text": "Santificar-se antes das maravilhas"
         },
         {
           "id": "c",
           "text": "Povo longe da presença de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se santificaram para levar a arca do Senhor, Deus de Israel",
       "feedbackCorrect": "Nos dois textos, consagrar-se vem antes de Deus agir com a arca.",
       "feedbackWrong": {
-        "b": "Os dois textos pedem santificação antes do avanço da arca.",
+        "a": "Os dois textos pedem santificação antes do avanço da arca.",
         "c": "A arca no meio do povo mostra Deus presente, não distante."
       },
       "hint": "Compare o que o povo faz antes da arca avançar.",

@@ -190,7 +190,7 @@
       "options": [
         {
           "id": "a",
-          "text": "acima dele"
+          "text": "inscrição"
         },
         {
           "id": "b",
@@ -198,16 +198,16 @@
         },
         {
           "id": "c",
-          "text": "inscrição"
+          "text": "acima dele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "acima dele havia uma inscrição",
       "feedbackCorrect": "Acima dele havia um texto exposto, escrito em três línguas.",
       "feedbackWrong": {
-        "a": "Isso diz o lugar, não o que havia ali.",
-        "b": "Isso descreve como o texto estava escrito."
+        "b": "Isso descreve como o texto estava escrito.",
+        "c": "Isso diz o lugar, não o que havia ali."
       },
       "hint": "Procure o objeto colocado sobre Jesus.",
       "learningObjective": "Identificar o que foi colocado acima de Jesus.",
@@ -230,7 +230,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque Pilatos leu em voz alta"
+          "text": "Porque o título foi lido no templo"
         },
         {
           "id": "b",
@@ -238,7 +238,7 @@
         },
         {
           "id": "c",
-          "text": "Porque o título foi lido no templo"
+          "text": "Porque Pilatos leu em voz alta"
         },
         {
           "id": "d",
@@ -250,9 +250,9 @@
       "evidenceSpan": "o lugar onde Jesus foi crucificado era próximo da cidade",
       "feedbackCorrect": "João explica que o lugar ficava perto da cidade, por isso muitos leram.",
       "feedbackWrong": {
-        "a": "Quem lê no texto são muitos judeus, não Pilatos.",
+        "a": "O texto não fala de leitura no templo.",
         "b": "João diz o contrário, que o lugar era próximo da cidade.",
-        "c": "O texto não fala de leitura no templo."
+        "c": "Quem lê no texto são muitos judeus, não Pilatos."
       },
       "hint": "Leia a explicação que vem depois da vírgula.",
       "learningObjective": "Observar por que muitos leram o título.",
@@ -320,23 +320,23 @@
       "options": [
         {
           "id": "a",
-          "text": "título"
+          "text": "aviso"
         },
         {
           "id": "b",
-          "text": "aviso"
+          "text": "título"
         },
         {
           "id": "c",
           "text": "carta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pilatos também escreveu um título",
       "feedbackCorrect": "João chama de título o texto que Pilatos colocou no alto da cruz.",
       "feedbackWrong": {
-        "b": "João usa outra palavra para o texto de Pilatos.",
+        "a": "João usa outra palavra para o texto de Pilatos.",
         "c": "Não é uma carta enviada, mas um texto exposto na cruz."
       },
       "hint": "Veja o nome que João dá ao texto exposto.",
@@ -465,20 +465,20 @@
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "cidade"
         },
         {
           "id": "c",
-          "text": "cidade"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o lugar onde Jesus foi crucificado era próximo da cidade",
       "feedbackCorrect": "Essa palavrinha introduz a explicação da leitura por muitos.",
       "feedbackWrong": {
         "a": "Isso diz quantos leram, não o motivo.",
-        "c": "Isso é parte do motivo, não a palavra que o introduz."
+        "b": "Isso é parte do motivo, não a palavra que o introduz."
       },
       "hint": "Procure a palavra curta que vem antes da explicação.",
       "learningObjective": "Reconhecer a palavra que marca a explicação no texto.",
@@ -501,29 +501,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra outro texto, escrito anos depois"
-        },
-        {
-          "id": "b",
           "text": "Mostra os judeus apagando o texto da cruz"
         },
         {
+          "id": "b",
+          "text": "Mostra Pilatos retirando o texto da cruz"
+        },
+        {
           "id": "c",
-          "text": "Mostra o alcance do texto que Pilatos escreveu"
+          "text": "Mostra outro texto, escrito anos depois"
         },
         {
           "id": "d",
-          "text": "Mostra Pilatos retirando o texto da cruz"
+          "text": "Mostra o alcance do texto que Pilatos escreveu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "muitos judeus leram este título",
       "feedbackCorrect": "Depois de Pilatos escrever, João mostra quanta gente leu o que foi escrito.",
       "feedbackWrong": {
-        "a": "É o mesmo texto do versículo anterior, agora sendo lido.",
-        "b": "Ninguém apaga o texto; muitos o leem.",
-        "d": "Nada é retirado; o texto é lido por muitos."
+        "a": "Ninguém apaga o texto; muitos o leem.",
+        "b": "Nada é retirado; o texto é lido por muitos.",
+        "c": "É o mesmo texto do versículo anterior, agora sendo lido."
       },
       "hint": "Pense em escrever primeiro e ler depois.",
       "learningObjective": "Relacionar a escrita de Pilatos com a leitura de muitos.",
@@ -591,7 +591,7 @@
       "options": [
         {
           "id": "a",
-          "text": "hebraicas"
+          "text": "persas"
         },
         {
           "id": "b",
@@ -599,16 +599,16 @@
         },
         {
           "id": "c",
-          "text": "persas"
+          "text": "hebraicas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escrita em letras gregas, romanas e hebraicas",
       "feedbackCorrect": "Lucas cita letras gregas, romanas e também as do povo judeu.",
       "feedbackWrong": {
-        "b": "O Egito não aparece entre as línguas citadas por Lucas.",
-        "c": "Os persas não aparecem entre as línguas citadas por Lucas."
+        "a": "Os persas não aparecem entre as línguas citadas por Lucas.",
+        "b": "O Egito não aparece entre as línguas citadas por Lucas."
       },
       "hint": "Veja a última língua citada por Lucas.",
       "learningObjective": "Lembrar uma das línguas da inscrição.",
@@ -772,29 +772,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela perdeu o sentido ao mudar de língua"
-        },
-        {
-          "id": "b",
           "text": "Ela foi exposta para leitores de várias línguas"
         },
         {
+          "id": "b",
+          "text": "Ela ficou restrita a um único povo"
+        },
+        {
           "id": "c",
-          "text": "Ela só vale para quem lê a língua original"
+          "text": "Ela perdeu o sentido ao mudar de língua"
         },
         {
           "id": "d",
-          "text": "Ela ficou restrita a um único povo"
+          "text": "Ela só vale para quem lê a língua original"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estava escrito em hebraico, latim e grego",
       "feedbackCorrect": "Três línguas mostram a mensagem exposta além de um só povo.",
       "feedbackWrong": {
-        "a": "A mesma mensagem permanece nas três línguas citadas.",
-        "c": "O texto valoriza a leitura em cada língua, não só na original.",
-        "d": "Três línguas ampliam os leitores, não restringem."
+        "b": "Três línguas ampliam os leitores, não restringem.",
+        "c": "A mesma mensagem permanece nas três línguas citadas.",
+        "d": "O texto valoriza a leitura em cada língua, não só na original."
       },
       "hint": "Pense no efeito de escrever em três línguas.",
       "learningObjective": "Interpretar as três línguas como abertura a muitos leitores.",
@@ -864,7 +864,7 @@
       "options": [
         {
           "id": "a",
-          "text": "grego"
+          "text": "aramaico"
         },
         {
           "id": "b",
@@ -872,16 +872,16 @@
         },
         {
           "id": "c",
-          "text": "aramaico"
+          "text": "grego"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estava escrito em hebraico, latim e grego",
       "feedbackCorrect": "A terceira língua citada por João era a mais falada da época.",
       "feedbackWrong": {
-        "b": "O Egito não entra na lista de João 19:20.",
-        "c": "João fecha a lista com outra língua bem conhecida."
+        "a": "João fecha a lista com outra língua bem conhecida.",
+        "b": "O Egito não entra na lista de João 19:20."
       },
       "hint": "É a língua que fecha a lista de João.",
       "learningObjective": "Lembrar a terceira língua do título da cruz.",

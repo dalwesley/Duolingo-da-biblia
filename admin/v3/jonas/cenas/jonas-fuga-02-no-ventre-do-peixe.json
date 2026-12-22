@@ -191,24 +191,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jonas"
+          "text": "três dias"
         },
         {
           "id": "b",
-          "text": "grande peixe"
+          "text": "Jonas"
         },
         {
           "id": "c",
-          "text": "três dias"
+          "text": "grande peixe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor designou um grande peixe",
       "feedbackCorrect": "O Senhor designou um grande peixe para engolir Jonas.",
       "feedbackWrong": {
-        "a": "Jonas é quem é engolido, não quem engole.",
-        "c": "Isso é o tempo que Jonas fica no ventre, não o designado."
+        "a": "Isso é o tempo que Jonas fica no ventre, não o designado.",
+        "b": "Jonas é quem é engolido, não quem engole."
       },
       "hint": "Procure o que o Senhor designou.",
       "learningObjective": "Identificar o grande peixe designado pelo Senhor.",
@@ -231,29 +231,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei de Nínive"
-        },
-        {
-          "id": "b",
           "text": "O Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O capitão do navio"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Os marinheiros apavorados"
+        },
+        {
+          "id": "d",
+          "text": "O rei de Nínive"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor designou um grande peixe",
       "feedbackCorrect": "É o Senhor quem designa o peixe, como antes lançou o vento.",
       "feedbackWrong": {
-        "a": "O rei de Nínive nem aparece neste capítulo.",
-        "c": "O capitão só acorda Jonas durante a tempestade.",
-        "d": "Os marinheiros clamam aos deuses deles, não designam peixe."
+        "b": "O capitão só acorda Jonas durante a tempestade.",
+        "c": "Os marinheiros clamam aos deuses deles, não designam peixe.",
+        "d": "O rei de Nínive nem aparece neste capítulo."
       },
       "hint": "Veja quem é o sujeito no início do versículo.",
       "learningObjective": "Observar que o Senhor designou o peixe.",
@@ -321,7 +321,7 @@
       "options": [
         {
           "id": "a",
-          "text": "convés"
+          "text": "ventre"
         },
         {
           "id": "b",
@@ -329,16 +329,16 @@
         },
         {
           "id": "c",
-          "text": "ventre"
+          "text": "convés"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no ventre do peixe",
       "feedbackCorrect": "Jonas ficou no ventre do peixe por três dias e três noites.",
       "feedbackWrong": {
-        "a": "O texto não coloca Jonas no convés durante a tempestade.",
-        "b": "O porão é onde ele dormiu no navio, antes do peixe."
+        "b": "O porão é onde ele dormiu no navio, antes do peixe.",
+        "c": "O texto não coloca Jonas no convés durante a tempestade."
       },
       "hint": "Leia o lugar nomeado no fim do versículo.",
       "learningObjective": "Lembrar onde Jonas permaneceu três dias.",
@@ -373,20 +373,20 @@
         },
         {
           "id": "b",
-          "text": "Peixe: o peixe aparece nos dois versos"
+          "text": "Vomitar: o peixe vomita Jonas"
         },
         {
           "id": "c",
-          "text": "Vomitar: o peixe vomita Jonas"
+          "text": "Peixe: o peixe aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ficou três dias e três noites no ventre do peixe",
       "feedbackCorrect": "Peixe aparece nos dois versos: o peixe engole Jonas e depois o vomita na terra.",
       "feedbackWrong": {
         "a": "Engolir está só em Jonas 1:17. Procure a palavra que está nos dois versos.",
-        "c": "Vomitar está só em Jonas 2:10. Procure a palavra que está nos dois versos."
+        "b": "Vomitar está só em Jonas 2:10. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o animal que guarda Jonas e depois o solta.",
       "learningObjective": "Ligar a estadia de Jonas no peixe à oração feita de lá.",
@@ -462,7 +462,7 @@
       "options": [
         {
           "id": "a",
-          "text": "noites"
+          "text": "ficou"
         },
         {
           "id": "b",
@@ -470,7 +470,7 @@
         },
         {
           "id": "c",
-          "text": "ficou"
+          "text": "noites"
         }
       ],
       "correctOptionId": "b",
@@ -478,8 +478,8 @@
       "evidenceSpan": "O Senhor designou um grande peixe",
       "feedbackCorrect": "Designou mostra escolha do Senhor, não encontro ao acaso.",
       "feedbackWrong": {
-        "a": "Noites mede o tempo no ventre, não a designação.",
-        "c": "Ficou fala do tempo de Jonas, não da escolha do Senhor."
+        "a": "Ficou fala do tempo de Jonas, não da escolha do Senhor.",
+        "c": "Noites mede o tempo no ventre, não a designação."
       },
       "hint": "Procure o verbo ligado ao Senhor.",
       "learningObjective": "Reconhecer a ação deliberada do Senhor no peixe.",
@@ -506,25 +506,25 @@
         },
         {
           "id": "b",
-          "text": "Mostra Jonas chegando a Társis em segurança"
-        },
-        {
-          "id": "c",
           "text": "Mostra o fim do interesse de Deus por Jonas"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Mostra o Senhor alcançando o fugitivo no mar"
+        },
+        {
+          "id": "d",
+          "text": "Mostra Jonas chegando a Társis em segurança"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jonas se dispôs a fugir da presença do Senhor",
       "feedbackCorrect": "Jonas foge pelo mar, mas o Senhor age ali e designa o peixe.",
       "feedbackWrong": {
         "a": "O peixe designado prova que ele não saiu do alcance de Deus.",
-        "b": "Jonas não chega a Társis; o peixe o detém no caminho.",
-        "c": "Designar o peixe é continuar tratando com Jonas, não desistir."
+        "b": "Designar o peixe é continuar tratando com Jonas, não desistir.",
+        "d": "Jonas não chega a Társis; o peixe o detém no caminho."
       },
       "hint": "Pense em quem continua agindo depois da fuga.",
       "learningObjective": "Relacionar a fuga pelo mar à ação do Senhor.",
@@ -596,20 +596,20 @@
         },
         {
           "id": "b",
-          "text": "tempestade"
+          "text": "passagem"
         },
         {
           "id": "c",
-          "text": "passagem"
+          "text": "tempestade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "houve uma tempestade tão intensa",
       "feedbackCorrect": "Ao vento do Senhor segue uma tempestade intensa sobre o mar.",
       "feedbackWrong": {
         "a": "Mercadorias são lançadas ao mar durante a crise do navio.",
-        "c": "Passagem é o que Jonas pagou em Jope para embarcar."
+        "b": "Passagem é o que Jonas pagou em Jope para embarcar."
       },
       "hint": "Leia o resultado do vento no versículo.",
       "learningObjective": "Compreender o resultado do vento lançado pelo Senhor.",
@@ -640,7 +640,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Três dias no ventre"
+          "text": "Um navio na tempestade"
         },
         {
           "id": "b",
@@ -648,16 +648,16 @@
         },
         {
           "id": "c",
-          "text": "Um navio na tempestade"
+          "text": "Três dias no ventre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "três dias e três noites no ventre do peixe",
       "feedbackCorrect": "Jesus liga os três dias de Jonas no peixe aos seus três dias.",
       "feedbackWrong": {
-        "b": "Társis é a fuga de Jonas, não o que Jesus cita aqui.",
-        "c": "Jesus cita o tempo no ventre, não a tempestade do navio."
+        "a": "Jesus cita o tempo no ventre, não a tempestade do navio.",
+        "b": "Társis é a fuga de Jonas, não o que Jesus cita aqui."
       },
       "hint": "Compare o tempo citado nos dois textos.",
       "learningObjective": "Relacionar os três dias de Jonas ao sinal citado por Jesus.",
@@ -733,7 +733,7 @@
       "options": [
         {
           "id": "a",
-          "text": "grande peixe"
+          "text": "engolisse Jonas"
         },
         {
           "id": "b",
@@ -741,7 +741,7 @@
         },
         {
           "id": "c",
-          "text": "engolisse Jonas"
+          "text": "grande peixe"
         }
       ],
       "correctOptionId": "b",
@@ -749,8 +749,8 @@
       "evidenceSpan": "ele ficou três dias e três noites",
       "feedbackCorrect": "Ele ficou três dias no ventre; permaneceu vivo ali dentro.",
       "feedbackWrong": {
-        "a": "Isso nomeia o peixe, não a permanência viva de Jonas.",
-        "c": "Isso diz a ação do peixe, não o tempo de Jonas vivo."
+        "a": "Isso diz a ação do peixe, não o tempo de Jonas vivo.",
+        "c": "Isso nomeia o peixe, não a permanência viva de Jonas."
       },
       "hint": "Procure o tempo de permanência de Jonas.",
       "learningObjective": "Sustentar com o texto a permanência de Jonas no peixe.",
@@ -773,29 +773,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Foi prova de que Deus abandonou Jonas"
+          "text": "Foi designado pelo Senhor para Jonas"
         },
         {
           "id": "b",
-          "text": "Foi enviado pelos deuses dos marinheiros"
-        },
-        {
-          "id": "c",
           "text": "Foi um encontro casual durante a viagem"
         },
         {
+          "id": "c",
+          "text": "Foi enviado pelos deuses dos marinheiros"
+        },
+        {
           "id": "d",
-          "text": "Foi designado pelo Senhor para Jonas"
+          "text": "Foi prova de que Deus abandonou Jonas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor designou um grande peixe",
       "feedbackCorrect": "O texto atribui o peixe à designação do Senhor, não ao acaso.",
       "feedbackWrong": {
-        "a": "Guardar Jonas vivo três dias não é abandono dele.",
-        "b": "Os deuses dos marinheiros não agem neste relato.",
-        "c": "O verbo do texto é designar, ligado ao Senhor."
+        "b": "O verbo do texto é designar, ligado ao Senhor.",
+        "c": "Os deuses dos marinheiros não agem neste relato.",
+        "d": "Guardar Jonas vivo três dias não é abandono dele."
       },
       "hint": "Volte ao sujeito e ao verbo do versículo.",
       "learningObjective": "Escolher a interpretação sustentada sobre o peixe.",
@@ -912,24 +912,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há fuga de Deus"
+          "text": "Deus só está no templo"
         },
         {
           "id": "b",
-          "text": "Fugir de Deus é possível"
+          "text": "Não há fuga de Deus"
         },
         {
           "id": "c",
-          "text": "Deus só está no templo"
+          "text": "Fugir de Deus é possível"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fugir da presença do Senhor",
       "feedbackCorrect": "O salmo pergunta para onde fugir do Senhor; Jonas tenta em vão.",
       "feedbackWrong": {
-        "b": "A história mostra Jonas alcançado no mar e no peixe.",
-        "c": "O salmo mostra o Senhor presente em todo lugar."
+        "a": "O salmo mostra o Senhor presente em todo lugar.",
+        "c": "A história mostra Jonas alcançado no mar e no peixe."
       },
       "hint": "Veja a pergunta do salmo sobre fugir.",
       "learningObjective": "Ligar a fuga de Jonas à presença de Deus em todo lugar.",

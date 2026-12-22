@@ -200,11 +200,11 @@
       "options": [
         {
           "id": "a",
-          "text": "já estava removida"
+          "text": "ao olharem"
         },
         {
           "id": "b",
-          "text": "ao olharem"
+          "text": "já estava removida"
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       "evidenceSpan": "pois era muito grande",
       "feedbackCorrect": "A pedra era muito grande, e mesmo assim já estava removida.",
       "feedbackWrong": {
-        "a": "Isso é o estado dela, não o seu tamanho.",
-        "b": "Isso é o que as mulheres fazem, não a pedra."
+        "a": "Isso é o que as mulheres fazem, não a pedra.",
+        "b": "Isso é o estado dela, não o seu tamanho."
       },
       "hint": "Procure o tamanho no fim do versículo.",
       "learningObjective": "Observar o tamanho da pedra em Marcos 16:4.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardas dormindo na entrada"
+          "text": "O corpo de Jesus no lugar"
         },
         {
           "id": "b",
-          "text": "Um jovem sentado, vestido de branco"
-        },
-        {
-          "id": "c",
           "text": "Os discípulos esperando dentro"
         },
         {
+          "id": "c",
+          "text": "Guardas dormindo na entrada"
+        },
+        {
           "id": "d",
-          "text": "O corpo de Jesus no lugar"
+          "text": "Um jovem sentado, vestido de branco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "viram um jovem sentado à direita, vestido de branco",
       "feedbackCorrect": "Elas veem um jovem de branco, sentado à direita.",
       "feedbackWrong": {
-        "a": "O texto não fala de guardas nessa cena.",
-        "c": "Quem está dentro é um jovem, não os discípulos.",
-        "d": "O corpo não está lá, como o jovem anuncia."
+        "a": "O corpo não está lá, como o jovem anuncia.",
+        "b": "Quem está dentro é um jovem, não os discípulos.",
+        "c": "O texto não fala de guardas nessa cena."
       },
       "hint": "Leia quem está dentro do sepulcro.",
       "learningObjective": "Observar o jovem encontrado no sepulcro.",
@@ -382,20 +382,20 @@
         },
         {
           "id": "b",
-          "text": "Ressuscitou: a mesma palavra nos dois versos"
+          "text": "Galileia: Jesus está na Galileia"
         },
         {
           "id": "c",
-          "text": "Galileia: Jesus está na Galileia"
+          "text": "Ressuscitou: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele ressuscitou, não está mais aqui",
       "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus não está mais no túmulo.",
       "feedbackWrong": {
         "a": "Crucificado está só em Marcos 16:6. Procure a palavra que está nos dois versos.",
-        "c": "Galileia está só em Lucas 24:6. Procure a palavra que está nos dois versos."
+        "b": "Galileia está só em Lucas 24:6. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Jesus fez depois da morte.",
       "learningObjective": "Ligar o anúncio da ressurreição nos dois evangelhos.",
@@ -471,23 +471,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "vocês"
         },
         {
           "id": "b",
-          "text": "vocês"
+          "text": "Mas"
         },
         {
           "id": "c",
           "text": "aqui"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas ele lhes disse: Não fiquem assustadas",
       "feedbackCorrect": "A palavra abre a fala que acalma e anuncia.",
       "feedbackWrong": {
-        "b": "Isso indica a quem ele fala, não a virada.",
+        "a": "Isso indica a quem ele fala, não a virada.",
         "c": "Isso indica o lugar vazio, não a virada."
       },
       "hint": "Procure a palavra que vira a cena.",
@@ -511,7 +511,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A pedra temida já não fecha o túmulo"
+          "text": "A pedra some diante dos olhos delas"
         },
         {
           "id": "b",
@@ -519,20 +519,20 @@
         },
         {
           "id": "c",
-          "text": "A pedra some diante dos olhos delas"
+          "text": "A pedra temida já não fecha o túmulo"
         },
         {
           "id": "d",
           "text": "Guardas abrem o túmulo a pedido delas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "viram que a pedra já estava removida",
       "feedbackCorrect": "O obstáculo temido já estava resolvido quando olharam.",
       "feedbackWrong": {
+        "a": "Elas veem a pedra já removida, não o momento da remoção.",
         "b": "Elas não removem: ao olhar, a pedra já estava fora.",
-        "c": "Elas veem a pedra já removida, não o momento da remoção.",
         "d": "O texto não menciona guardas nessa cena."
       },
       "hint": "Compare a pergunta do verso 3 com o verso 4.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Galileia"
         },
         {
           "id": "b",
-          "text": "Nazaré"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "Galileia"
+          "text": "Nazaré"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele está indo adiante de vocês para a Galileia",
       "feedbackCorrect": "Jesus vai adiante para a Galileia, como havia dito.",
       "feedbackWrong": {
-        "a": "O encontro marcado é na Galileia, não em Jerusalém.",
-        "b": "O destino dito pelo jovem é outro, ao norte."
+        "b": "O encontro marcado é na Galileia, não em Jerusalém.",
+        "c": "O destino dito pelo jovem é outro, ao norte."
       },
       "hint": "É o lugar do encontro prometido.",
       "learningObjective": "Compreender o destino do encontro com Jesus.",
@@ -649,7 +649,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus evitou falar da morte"
+          "text": "Jesus já havia anunciado isso"
         },
         {
           "id": "b",
@@ -657,16 +657,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus já havia anunciado isso"
+          "text": "Jesus evitou falar da morte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele ressuscitou, não está mais aqui",
       "feedbackCorrect": "Jesus já anunciara que morreria e ressuscitaria (8:31).",
       "feedbackWrong": {
-        "a": "Em 8:31 ele fala abertamente da morte e da ressurreição.",
-        "b": "Ele mesmo anunciou isso antes, em Marcos 8:31."
+        "b": "Ele mesmo anunciou isso antes, em Marcos 8:31.",
+        "c": "Em 8:31 ele fala abertamente da morte e da ressurreição."
       },
       "hint": "Veja o que Jesus ensinou em Marcos 8:31.",
       "learningObjective": "Relacionar a ressurreição ao anúncio prévio de Jesus.",
@@ -746,20 +746,20 @@
         },
         {
           "id": "b",
-          "text": "no sepulcro"
+          "text": "vestido de branco"
         },
         {
           "id": "c",
-          "text": "vestido de branco"
+          "text": "no sepulcro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "viram um jovem sentado à direita, vestido de branco",
       "feedbackCorrect": "O jovem está vestido de branco, sentado à direita.",
       "feedbackWrong": {
         "a": "Isso diz a posição dele, não a roupa.",
-        "b": "Isso diz o lugar, não como ele estava vestido."
+        "c": "Isso diz o lugar, não como ele estava vestido."
       },
       "hint": "Procure a roupa, no fim da descrição.",
       "learningObjective": "Sustentar com o texto a descrição do jovem.",
@@ -786,25 +786,25 @@
         },
         {
           "id": "b",
-          "text": "O crucificado ressuscitou e vai adiante deles"
+          "text": "A ressurreição é só um sentimento dos discípulos"
         },
         {
           "id": "c",
-          "text": "O corpo de Jesus foi escondido pelas mulheres"
+          "text": "O crucificado ressuscitou e vai adiante deles"
         },
         {
           "id": "d",
-          "text": "A ressurreição é só um sentimento dos discípulos"
+          "text": "O corpo de Jesus foi escondido pelas mulheres"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele ressuscitou, não está mais aqui",
       "feedbackCorrect": "O crucificado vive e vai adiante dos discípulos.",
       "feedbackWrong": {
         "a": "O jovem nomeia Pedro no recado, incluindo-o.",
-        "c": "O anúncio é de ressurreição, não de esconderijo.",
-        "d": "Há lugar vazio e encontro marcado, não só sentimento."
+        "b": "Há lugar vazio e encontro marcado, não só sentimento.",
+        "d": "O anúncio é de ressurreição, não de esconderijo."
       },
       "hint": "Junte o anúncio do verso 6 ao recado do 7.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -876,11 +876,11 @@
         },
         {
           "id": "b",
-          "text": "cruz"
+          "text": "porta"
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "cruz"
         }
       ],
       "correctOptionId": "a",
@@ -888,8 +888,8 @@
       "evidenceSpan": "Quem nos removerá a pedra da entrada do túmulo?",
       "feedbackCorrect": "A preocupação era a pedra enorme da entrada.",
       "feedbackWrong": {
-        "b": "A cruz ficou para trás; o obstáculo é na entrada do túmulo.",
-        "c": "O obstáculo nomeado no caminho é outro, bem pesado."
+        "b": "O obstáculo nomeado no caminho é outro, bem pesado.",
+        "c": "A cruz ficou para trás; o obstáculo é na entrada do túmulo."
       },
       "hint": "Lembre a preocupação delas no caminho.",
       "learningObjective": "Lembrar o obstáculo superado na manhã da ressurreição.",

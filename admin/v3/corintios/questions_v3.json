@@ -89,15 +89,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Para impressionar com eloquência"
+        "text": "Para batizar grandes multidões"
       },
       {
         "id": "b",
-        "text": "Para reunir discípulos em seu nome"
+        "text": "Para impressionar com eloquência"
       },
       {
         "id": "c",
-        "text": "Para batizar grandes multidões"
+        "text": "Para reunir discípulos em seu nome"
       },
       {
         "id": "d",
@@ -109,9 +109,9 @@
     "evidenceSpan": "não para batizar, mas para pregar o evangelho",
     "feedbackCorrect": "Cristo enviou Paulo para anunciar o evangelho, não para criar um grupo seu.",
     "feedbackWrong": {
-      "a": "Ele diz que não pregou com sabedoria de palavras.",
-      "b": "Ele recusa que digam que foram batizados em nome dele.",
-      "c": "Ele batizou poucos; sua missão principal era outra."
+      "a": "Ele batizou poucos; sua missão principal era outra.",
+      "b": "Ele diz que não pregou com sabedoria de palavras.",
+      "c": "Ele recusa que digam que foram batizados em nome dele."
     },
     "hint": "Compare as duas partes da missão no versículo.",
     "learningObjective": "Observar a missão recebida por Paulo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
-    "cue": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
+    "prompt": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
+    "cue": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
     "verseRef": "1 Coríntios 1:17",
     "passageText": "Porque Cristo me enviou, não para batizar, mas para pregar o evangelho; não com sabedoria de palavras, para que a cruz de Cristo não se anule.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Porque Cristo me enviou, não para batizar, mas para pregar o evangelho; não com sabedoria de palavras, para que a cruz de Cristo não se anule."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo não quer discípulos em torno do nome dele, mas da cruz."
+      "ref": "Filipenses 2:8",
+      "text": "E, reconhecendo-se como homem, humilhou-se a si mesmo, tornando-se obediente até à morte, e morte de cruz."
     },
     "options": [
       {
         "id": "a",
-        "text": "Um nome humano divide"
+        "text": "Cruz: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "A cruz une a igreja"
+        "text": "Sabedoria: só em 1 Coríntios 1:17"
       },
       {
         "id": "c",
-        "text": "O batismo apaga a cruz"
+        "text": "Batizar: só em 1 Coríntios 1:17"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a cruz de Cristo não se anule",
-    "feedbackCorrect": "Paulo prega de modo que ninguém se prenda a ele, e sim à cruz.",
+    "feedbackCorrect": "Cruz aparece nos dois versos: Cristo se humilhou até a morte de cruz, e Paulo prega essa cruz.",
     "feedbackWrong": {
-      "a": "O contexto mostra Paulo fugindo de virar nome de grupo.",
-      "c": "O batismo continua; o problema é usá-lo para fazer nome."
+      "b": "Sabedoria está só em 1 Coríntios 1:17. Procure a palavra que está nos dois versos.",
+      "c": "Batizar está só em 1 Coríntios 1:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que Paulo quer proteger ao pregar.",
-    "learningObjective": "Ligar a pregação de Paulo à unidade em torno da cruz.",
+    "hint": "Veja o que Cristo aceitou até o fim.",
+    "learningObjective": "Ligar a cruz que Paulo prega à morte de cruz de Filipenses 2.",
     "evidence": [
-      "1 Coríntios 1:17"
-    ]
+      "1 Coríntios 1:17",
+      "Filipenses 2:8"
+    ],
+    "link": {
+      "a": [
+        "cruz de Cristo",
+        "batizar",
+        "sabedoria de palavras"
+      ],
+      "b": [
+        "morte de cruz",
+        "humilhou-se",
+        "tornando-se obediente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A cruz aparece nos dois textos: a mensagem de Paulo é a mesma morte de Cristo."
+    }
   },
   {
     "id": "corintios-cam-co-01-cruz-01",
@@ -302,7 +320,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "Certamente"
       },
       {
         "id": "b",
@@ -310,16 +328,16 @@
       },
       {
         "id": "c",
-        "text": "Certamente"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas para nós, que somos salvos",
     "feedbackCorrect": "Essa palavrinha separa quem se perde de quem é salvo.",
     "feedbackWrong": {
-      "b": "Essa palavra indica destino, não a virada.",
-      "c": "Essa palavra abre o versículo, sem virar a frase."
+      "a": "Essa palavra abre o versículo, sem virar a frase.",
+      "b": "Essa palavra indica destino, não a virada."
     },
     "hint": "Procure uma conjunção curta no meio.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus espera o mundo ficar sábio sozinho"
-      },
-      {
-        "id": "b",
         "text": "Deus dispensa qualquer anúncio da fé"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus salva quem crê ao ouvir a mensagem"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Deus é achado pela inteligência humana"
+      },
+      {
+        "id": "d",
+        "text": "Deus espera o mundo ficar sábio sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "agradou a Deus salvar os que creem pela loucura da pregação",
     "feedbackCorrect": "Quem crê na mensagem anunciada é salvo, diz Paulo.",
     "feedbackWrong": {
-      "a": "O texto diz que o mundo não chegou a Deus sozinho.",
-      "b": "A salvação vem justamente pelo anúncio pregado.",
-      "d": "A inteligência humana não alcançou a Deus, afirma o verso."
+      "a": "A salvação vem justamente pelo anúncio pregado.",
+      "c": "A inteligência humana não alcançou a Deus, afirma o verso.",
+      "d": "O texto diz que o mundo não chegou a Deus sozinho."
     },
     "hint": "Veja o que agrada a Deus no fim do versículo.",
     "learningObjective": "Relacionar pregação e fé em 1 Coríntios 1:21.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sabedoria"
+        "text": "pregação"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "pregação"
+        "text": "sabedoria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pela loucura da pregação",
     "feedbackCorrect": "É pela mensagem anunciada que Deus salva os que creem.",
     "feedbackWrong": {
-      "a": "Por esse meio o mundo não conheceu a Deus.",
-      "b": "A inteligência dos instruídos é aniquilada, diz 1:19."
+      "b": "A inteligência dos instruídos é aniquilada, diz 1:19.",
+      "c": "Por esse meio o mundo não conheceu a Deus."
     },
     "hint": "Leia o fim do versículo 21.",
     "learningObjective": "Compreender o meio que Deus usa para salvar.",
@@ -484,27 +502,44 @@
       },
       {
         "id": "b",
-        "text": "O evangelho é poder salvador"
+        "text": "Sabedoria humana salva sozinha"
       },
       {
         "id": "c",
-        "text": "Sabedoria humana salva sozinha"
+        "text": "O evangelho é poder salvador"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ela é o poder de Deus",
     "feedbackCorrect": "Nos dois textos, a boa notícia de Deus age com poder para salvar.",
     "feedbackWrong": {
       "a": "Paulo chama essa mensagem justamente de poder de Deus.",
-      "c": "A sabedoria humana não conheceu a Deus, diz Coríntios."
+      "b": "A sabedoria humana não conheceu a Deus, diz Coríntios."
     },
     "hint": "Compare o que Paulo diz da mensagem nos dois textos.",
     "learningObjective": "Relacionar cruz e evangelho como poder de Deus.",
     "evidence": [
       "1 Coríntios 1:18",
       "Romanos 1:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "mensagem da cruz",
+        "loucura",
+        "que se perdem"
+      ],
+      "b": [
+        "do evangelho",
+        "do judeu",
+        "todo aquele"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A mensagem da cruz é o evangelho que Paulo não tem vergonha de anunciar."
+    }
   },
   {
     "id": "corintios-pro-co-01-cruz-01",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A cruz só importa a líderes religiosos"
-      },
-      {
-        "id": "b",
-        "text": "A cruz é um fracasso sem qualquer força"
-      },
-      {
-        "id": "c",
         "text": "Quem crê vê Deus agindo com poder nela"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A cruz dispensa a fé de quem ouve"
+      },
+      {
+        "id": "c",
+        "text": "A cruz só importa a líderes religiosos"
+      },
+      {
+        "id": "d",
+        "text": "A cruz é um fracasso sem qualquer força"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ela é o poder de Deus",
     "feedbackCorrect": "Paulo sustenta que, para quem é salvo, Deus age ali com poder.",
     "feedbackWrong": {
-      "a": "A frase fala de salvos em geral, não de um grupo de líderes.",
-      "b": "Paulo chama essa mensagem de poder, não de fracasso final.",
-      "d": "Deus salva os que creem, diz o versículo 21."
+      "b": "Deus salva os que creem, diz o versículo 21.",
+      "c": "A frase fala de salvos em geral, não de um grupo de líderes.",
+      "d": "Paulo chama essa mensagem de poder, não de fracasso final."
     },
     "hint": "Confronte cada frase com o fim do versículo 18.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -688,24 +723,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cruz"
+        "text": "pregação"
       },
       {
         "id": "b",
-        "text": "sabedoria"
+        "text": "cruz"
       },
       {
         "id": "c",
-        "text": "pregação"
+        "text": "sabedoria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Acaso Deus não tornou louca a sabedoria do mundo",
     "feedbackCorrect": "Paulo pergunta se Deus não tornou louca a sabedoria deste mundo.",
     "feedbackWrong": {
-      "a": "A cruz é poder de Deus para os salvos, não loucura vencida.",
-      "c": "A pregação é o meio que Deus usa para salvar quem crê."
+      "a": "A pregação é o meio que Deus usa para salvar quem crê.",
+      "b": "A cruz é poder de Deus para os salvos, não loucura vencida."
     },
     "hint": "Procure a pergunta retórica do versículo.",
     "learningObjective": "Lembrar o termo que Paulo põe em xeque.",
@@ -740,27 +775,45 @@
       },
       {
         "id": "b",
-        "text": "Gloriar-se na própria eloquência"
+        "text": "Gloriar-se somente na cruz"
       },
       {
         "id": "c",
-        "text": "Gloriar-se somente na cruz"
+        "text": "Gloriar-se na própria eloquência"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a cruz de Cristo não se anule",
     "feedbackCorrect": "Paulo não se gloria em si, mas somente na cruz de Cristo.",
     "feedbackWrong": {
       "a": "Toda a pregação dele gira em torno da cruz.",
-      "b": "Ele recusa pregar com brilho de palavras sábias."
+      "c": "Ele recusa pregar com brilho de palavras sábias."
     },
     "hint": "Veja em que Paulo diz que se gloria.",
     "learningObjective": "Ligar a cruz ao único motivo de glória do crente.",
     "evidence": [
       "1 Coríntios 1:17",
       "Gálatas 6:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sabedoria de palavras",
+        "batizar",
+        "pregar o evangelho"
+      ],
+      "b": [
+        "gloriar-me",
+        "crucificado",
+        "longe de mim"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sabedoria de palavras é gloriar-se em si; Paulo só se gloria na cruz, como em Gálatas.",
+      "ask": true
+    }
   },
   {
     "id": "corintios-sem-co-02-amor-01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ciúmes"
-      },
-      {
-        "id": "b",
         "text": "benigno"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "paciente"
+      },
+      {
+        "id": "c",
+        "text": "ciúmes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O amor é paciente, é benigno",
     "feedbackCorrect": "O primeiro traço citado é a paciência com as pessoas.",
     "feedbackWrong": {
-      "a": "Isso é o que o amor não faz, segundo o texto.",
-      "b": "Esse traço vem logo depois do primeiro."
+      "a": "Esse traço vem logo depois do primeiro.",
+      "c": "Isso é o que o amor não faz, segundo o texto."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Identificar o primeiro traço do amor.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Não suporta as pessoas"
-      },
-      {
-        "id": "b",
         "text": "Não busca a verdade"
       },
       {
+        "id": "b",
+        "text": "Não espera por nada"
+      },
+      {
         "id": "c",
-        "text": "Não guarda rancor"
+        "text": "Não suporta as pessoas"
       },
       {
         "id": "d",
-        "text": "Não espera por nada"
+        "text": "Não guarda rancor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não guarda rancor",
     "feedbackCorrect": "Entre os traços, Paulo diz que o amor não fica guardando mágoa.",
     "feedbackWrong": {
-      "a": "O versículo 7 diz que o amor tudo suporta.",
-      "b": "O versículo 6 diz que ele se alegra com a verdade.",
-      "d": "O versículo 7 diz que o amor tudo espera."
+      "a": "O versículo 6 diz que ele se alegra com a verdade.",
+      "b": "O versículo 7 diz que o amor tudo espera.",
+      "c": "O versículo 7 diz que o amor tudo suporta."
     },
     "hint": "Procure a mágoa na lista do versículo.",
     "learningObjective": "Observar as atitudes que o amor evita.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "crê"
+        "text": "suporta"
       },
       {
         "id": "b",
-        "text": "enfrenta"
+        "text": "crê"
       },
       {
         "id": "c",
-        "text": "suporta"
+        "text": "enfrenta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tudo enfrenta",
     "feedbackCorrect": "A lista fecha com uma atitude de resistência firme.",
     "feedbackWrong": {
-      "a": "Essa atitude vem em segundo lugar na lista.",
-      "c": "Essa atitude abre a lista do versículo."
+      "a": "Essa atitude abre a lista do versículo.",
+      "b": "Essa atitude vem em segundo lugar na lista."
     },
     "hint": "Veja o último item da lista curta.",
     "learningObjective": "Lembrar o fecho da lista do amor.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
-    "cue": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
+    "prompt": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
+    "cue": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
     "verseRef": "1 Coríntios 13:4",
     "passageText": "O amor é paciente, é benigno; o amor não arde em ciúmes, não se vangloria, não se ensoberbece;",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "O amor é paciente, é benigno; o amor não arde em ciúmes, não se vangloria, não se ensoberbece;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na igreja, os dons servem pessoas concretas no dia a dia."
+      "ref": "Gálatas 5:20",
+      "text": "Idolatria, feitiçarias, inimizades, porfias, ciúmes, iras, discórdias, dissensões, facções."
     },
     "options": [
       {
         "id": "a",
-        "text": "Amor paciente no convívio"
+        "text": "Ciúmes: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Amor só em palavras"
+        "text": "Facções: só em Gálatas 5:20"
       },
       {
         "id": "c",
-        "text": "Dom exibido sem cuidado"
+        "text": "Paciente: a paciência do amor, só em 1 Coríntios"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "O amor é paciente, é benigno",
-    "feedbackCorrect": "Servir pessoas reais pede paciência, que é o primeiro traço citado.",
+    "evidenceSpan": "não arde em ciúmes",
+    "feedbackCorrect": "Ciúmes aparece nos dois versos: o amor não arde em ciúmes, e Gálatas lista os ciúmes entre as obras da carne.",
     "feedbackWrong": {
-      "b": "O texto mostra atitudes, não só palavras bonitas.",
-      "c": "Exibir dom sem cuidar de pessoas foge do contexto."
+      "b": "Facções está só em Gálatas 5:20. Procure a palavra que está nos dois versos.",
+      "c": "Paciente está só em 1 Coríntios 13:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o primeiro traço citado no versículo.",
-    "learningObjective": "Ligar o amor à vida concreta da igreja.",
+    "hint": "Veja o que o amor não faz na comunidade.",
+    "learningObjective": "Ligar o amor que não arde em ciúmes à lista de obras de Gálatas.",
     "evidence": [
-      "1 Coríntios 13:4"
-    ]
+      "1 Coríntios 13:4",
+      "Gálatas 5:20"
+    ],
+    "link": {
+      "a": [
+        "ciúmes",
+        "paciente",
+        "não se vangloria"
+      ],
+      "b": [
+        "ciúmes",
+        "facções",
+        "feitiçarias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ciúmes aparece nos dois textos: o amor não arde neles, e Gálatas os põe na lista."
+    }
   },
   {
     "id": "corintios-cam-co-02-amor-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "verdade"
+        "text": "Não"
       },
       {
         "id": "b",
-        "text": "mas"
+        "text": "verdade"
       },
       {
         "id": "c",
-        "text": "Não"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas regozija-se com a verdade",
     "feedbackCorrect": "Essa palavra troca a injustiça pela verdade na frase.",
     "feedbackWrong": {
-      "a": "Esse é um dos lados; a ligação vem antes dela.",
-      "c": "Essa palavra nega a primeira parte, sem ligar os lados."
+      "a": "Essa palavra nega a primeira parte, sem ligar os lados.",
+      "b": "Esse é um dos lados; a ligação vem antes dela."
     },
     "hint": "Procure a conjunção entre as duas partes.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -1109,11 +1180,11 @@
       },
       {
         "id": "b",
-        "text": "Dons valem mais quando impressionam"
+        "text": "Amor dispensa qualquer dom na igreja"
       },
       {
         "id": "c",
-        "text": "Amor dispensa qualquer dom na igreja"
+        "text": "Dons valem mais quando impressionam"
       },
       {
         "id": "d",
@@ -1126,8 +1197,8 @@
     "feedbackCorrect": "Mesmo com profecia e fé grande, sem isso a pessoa nada é.",
     "feedbackWrong": {
       "a": "Paulo separa as coisas: pode haver dom e faltar o essencial.",
-      "b": "Impressionar é justamente o que não basta, diz o texto.",
-      "c": "Paulo não cancela os dons; ele mostra o que lhes dá valor."
+      "b": "Paulo não cancela os dons; ele mostra o que lhes dá valor.",
+      "c": "Impressionar é justamente o que não basta, diz o texto."
     },
     "hint": "Veja a condição repetida nos versículos 1 a 3.",
     "learningObjective": "Relacionar dons e amor no argumento de Paulo.",
@@ -1243,11 +1314,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Amor é só sentimento"
+        "text": "Amor dispensa o convívio"
       },
       {
         "id": "b",
-        "text": "Amor dispensa o convívio"
+        "text": "Amor é só sentimento"
       },
       {
         "id": "c",
@@ -1259,15 +1330,32 @@
     "evidenceSpan": "O amor é paciente, é benigno",
     "feedbackCorrect": "Nos dois textos, é ele que mantém as pessoas unidas.",
     "feedbackWrong": {
-      "a": "As atitudes listadas mostram prática, não só sentir.",
-      "b": "Os traços citados só existem no trato com pessoas."
+      "a": "Os traços citados só existem no trato com pessoas.",
+      "b": "As atitudes listadas mostram prática, não só sentir."
     },
     "hint": "Veja o que esse traço faz entre as pessoas.",
     "learningObjective": "Relacionar o amor como laço da comunidade.",
     "evidence": [
       "1 Coríntios 13:4",
       "Colossenses 3:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "é benigno",
+        "não se ensoberbece",
+        "paciente"
+      ],
+      "b": [
+        "vínculo da perfeição",
+        "revesti-vos",
+        "Acima de tudo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O amor benigno é o vínculo que une a comunidade, como diz Colossenses."
+    }
   },
   {
     "id": "corintios-pro-co-02-amor-01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "serão"
+        "text": "cessarão"
       },
       {
         "id": "b",
@@ -1327,7 +1415,7 @@
       },
       {
         "id": "c",
-        "text": "cessarão"
+        "text": "serão"
       }
     ],
     "correctOptionId": "b",
@@ -1335,8 +1423,8 @@
     "evidenceSpan": "O amor nunca acaba",
     "feedbackCorrect": "Uma palavrinha curta sustenta que ele não tem fim.",
     "feedbackWrong": {
-      "a": "Isso aponta para o fim das profecias, não para ele.",
-      "c": "Isso fala das línguas, que terão fim."
+      "a": "Isso fala das línguas, que terão fim.",
+      "c": "Isso aponta para o fim das profecias, não para ele."
     },
     "hint": "Procure um advérbio de tempo na abertura.",
     "learningObjective": "Sustentar com o texto a permanência do amor.",
@@ -1359,11 +1447,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Amor guarda mágoa até a revanche"
+        "text": "Amor é um texto só para casamentos"
       },
       {
         "id": "b",
-        "text": "Amor é um texto só para casamentos"
+        "text": "Amor guarda mágoa até a revanche"
       },
       {
         "id": "c",
@@ -1379,8 +1467,8 @@
     "evidenceSpan": "O amor é paciente, é benigno",
     "feedbackCorrect": "A lista mostra um jeito diário de tratar quem convive conosco.",
     "feedbackWrong": {
-      "a": "O versículo 5 diz justamente que ele não guarda rancor.",
-      "b": "Paulo escreve à igreja sobre dons e convívio no capítulo.",
+      "a": "Paulo escreve à igreja sobre dons e convívio no capítulo.",
+      "b": "O versículo 5 diz justamente que ele não guarda rancor.",
       "d": "A lista é de ações praticadas, não de um sentir apenas."
     },
     "hint": "Olhe os verbos da lista dos versículos 4 e 5.",
@@ -1450,7 +1538,7 @@
     "options": [
       {
         "id": "a",
-        "text": "abolido"
+        "text": "parcial"
       },
       {
         "id": "b",
@@ -1458,16 +1546,16 @@
       },
       {
         "id": "c",
-        "text": "parcial"
+        "text": "abolido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o que é parcial será abolido",
     "feedbackCorrect": "Quando o perfeito vier, o que hoje é só em parte acaba.",
     "feedbackWrong": {
-      "a": "Isso é o que acontece; o sujeito vem antes na frase.",
-      "b": "Isso é o que vem, não o que será abolido."
+      "b": "Isso é o que vem, não o que será abolido.",
+      "c": "Isso é o que acontece; o sujeito vem antes na frase."
     },
     "hint": "Leia o fim do versículo 10.",
     "learningObjective": "Lembrar o termo que resume o hoje incompleto.",
@@ -1482,9 +1570,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
-    "prompt": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
-    "cue": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
+    "question": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
+    "prompt": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
+    "cue": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
     "verseRef": "1 Coríntios 13:7",
     "passageText": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta.",
     "passageA": {
@@ -1492,8 +1580,8 @@
       "text": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta."
     },
     "passageB": {
-      "ref": "1 João 4:8",
-      "text": "Aquele que não ama não conhece a Deus, pois Deus é amor."
+      "ref": "Romanos 2:4",
+      "text": "Ou você despreza a riqueza da sua bondade, tolerância e longanimidade, ignorando que a bondade de Deus é que o conduz ao arrependimento?"
     },
     "options": [
       {
@@ -1512,17 +1600,35 @@
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta",
-    "feedbackCorrect": "Quem ama desse jeito reflete o próprio Deus, que é amor.",
+    "feedbackCorrect": "Quem ama desse jeito reflete a tolerância do próprio Deus.",
     "feedbackWrong": {
       "b": "O versículo 5 diz que ele não guarda rancor.",
-      "c": "João liga esse jeito diretamente a quem Deus é."
+      "c": "Paulo mostra que essa paciência vem do próprio Deus."
     },
-    "hint": "Veja como João define o próprio Deus.",
+    "hint": "Veja o que Paulo diz que Deus tem com você.",
     "learningObjective": "Ligar o amor praticado a quem Deus é.",
     "evidence": [
       "1 Coríntios 13:7",
-      "1 João 4:8"
-    ]
+      "Romanos 2:4"
+    ],
+    "link": {
+      "a": [
+        "suporta",
+        "crê",
+        "enfrenta"
+      ],
+      "b": [
+        "tolerância",
+        "riqueza",
+        "arrependimento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O amor tudo suporta; Paulo mostra que o próprio Deus é tolerante e paciente conosco.",
+      "ask": true
+    }
   },
   {
     "id": "corintios-sem-co-03-ressurreicao-01",
@@ -1614,28 +1720,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Cem irmãos apenas"
-      },
-      {
-        "id": "b",
         "text": "Mais de quinhentos irmãos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Somente Cefas e Tiago"
+      },
+      {
+        "id": "c",
+        "text": "Cem irmãos apenas"
       },
       {
         "id": "d",
         "text": "Doze irmãos apenas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "foi visto por mais de quinhentos irmãos de uma só vez",
     "feedbackCorrect": "Paulo cita uma multidão que viu Cristo vivo ao mesmo tempo.",
     "feedbackWrong": {
-      "a": "O número citado passa de quinhentos, diz o texto.",
-      "c": "Eles aparecem nos versículos 5 e 7, em outros momentos.",
+      "b": "Eles aparecem nos versículos 5 e 7, em outros momentos.",
+      "c": "O número citado passa de quinhentos, diz o texto.",
       "d": "Os doze aparecem no versículo 5, antes desta cena."
     },
     "hint": "Procure o número no versículo 6.",
@@ -1736,9 +1842,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
-    "cue": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
+    "prompt": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
+    "cue": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
     "verseRef": "1 Coríntios 15:4",
     "passageText": "e que foi sepultado, e que ressuscitou ao terceiro dia, conforme as Escrituras,",
     "passageA": {
@@ -1746,36 +1852,54 @@
       "text": "e que foi sepultado, e que ressuscitou ao terceiro dia, conforme as Escrituras,"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo entrega aos coríntios o que ele mesmo recebeu sobre Cristo."
+      "ref": "Lucas 24:46",
+      "text": "E lhes disse: Assim está escrito, que era necessário que o Cristo sofresse e ressuscitasse dos mortos no terceiro dia;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Mensagem inventada por Paulo"
+        "text": "Sepultado: foi sepultado, só em 1 Coríntios"
       },
       {
         "id": "b",
-        "text": "Morte e ressurreição anunciadas"
+        "text": "Escrituras: conforme as Escrituras, só em 1 Coríntios"
       },
       {
         "id": "c",
-        "text": "Um Cristo que ficou no túmulo"
+        "text": "Terceiro dia: a mesma expressão nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "e que ressuscitou ao terceiro dia, conforme as Escrituras",
-    "feedbackCorrect": "O que ele entrega é Cristo morto, sepultado e ressuscitado.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "ressuscitou ao terceiro dia",
+    "feedbackCorrect": "Terceiro dia aparece nos dois versos: Cristo ressuscita conforme o que estava escrito.",
     "feedbackWrong": {
-      "a": "Ele diz que entregou o que também havia recebido.",
-      "c": "O versículo afirma que ele ressuscitou ao terceiro dia."
+      "a": "Sepultado está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos.",
+      "b": "Escrituras está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos."
     },
-    "hint": "Veja os dois fatos do versículo 4.",
-    "learningObjective": "Ligar o versículo ao evangelho transmitido.",
+    "hint": "Veja quando, segundo os dois textos, Cristo ressuscita.",
+    "learningObjective": "Ligar o anúncio do terceiro dia em Coríntios ao que Jesus disse em Lucas.",
     "evidence": [
-      "1 Coríntios 15:4"
-    ]
+      "1 Coríntios 15:4",
+      "Lucas 24:46"
+    ],
+    "link": {
+      "a": [
+        "terceiro dia",
+        "sepultado",
+        "Escrituras"
+      ],
+      "b": [
+        "terceiro dia",
+        "sofresse",
+        "ressuscitasse"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Terceiro dia aparece nos dois textos: a ressurreição segue o que estava escrito."
+    }
   },
   {
     "id": "corintios-cam-co-03-ressurreicao-01",
@@ -1827,24 +1951,24 @@
     "options": [
       {
         "id": "a",
-        "text": "em seguida"
-      },
-      {
-        "id": "b",
         "text": "por Cefas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pelos doze"
+      },
+      {
+        "id": "c",
+        "text": "em seguida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e, em seguida, pelos doze",
     "feedbackCorrect": "Essa expressão costura a primeira aparição com a próxima.",
     "feedbackWrong": {
-      "b": "Esse é quem viu primeiro, não a ligação.",
-      "c": "Esse grupo vem depois da expressão que você procura."
+      "a": "Esse é quem viu primeiro, não a ligação.",
+      "b": "Esse grupo vem depois da expressão que você procura."
     },
     "hint": "Procure duas palavrinhas no meio da frase.",
     "learningObjective": "Reconhecer o marcador de sequência no texto.",
@@ -1867,29 +1991,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouviram, rejeitaram e esqueceram tudo"
-      },
-      {
-        "id": "b",
-        "text": "Receberam e ainda permanecem nele"
-      },
-      {
-        "id": "c",
         "text": "Nunca tinham ouvido essa mensagem"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Ouviram, rejeitaram e esqueceram tudo"
+      },
+      {
+        "id": "c",
         "text": "Inventaram uma versão só deles"
+      },
+      {
+        "id": "d",
+        "text": "Receberam e ainda permanecem nele"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o qual também recebestes e no qual ainda perseverais",
     "feedbackCorrect": "Eles receberam a mensagem e continuam firmes nela.",
     "feedbackWrong": {
-      "a": "O texto diz que eles receberam e perseveram nela.",
-      "c": "Paulo lembra justamente o que já tinha anunciado.",
-      "d": "Quem anunciou foi Paulo; eles receberam dele."
+      "a": "Paulo lembra justamente o que já tinha anunciado.",
+      "b": "O texto diz que eles receberam e perseveram nela.",
+      "c": "Quem anunciou foi Paulo; eles receberam dele."
     },
     "hint": "Veja os dois verbos sobre eles nos versos 1 e 2.",
     "learningObjective": "Relacionar anúncio, recepção e permanência.",
@@ -1957,24 +2081,24 @@
     "options": [
       {
         "id": "a",
-        "text": "perseverais"
-      },
-      {
-        "id": "b",
         "text": "anunciei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "recebestes"
+      },
+      {
+        "id": "c",
+        "text": "perseverais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o qual também recebestes",
     "feedbackCorrect": "Eles não só ouviram, eles acolheram a mensagem de Paulo.",
     "feedbackWrong": {
-      "a": "Isso é o que eles fazem ainda hoje, não o ato inicial.",
-      "b": "Quem anuncia é Paulo, no começo do versículo."
+      "a": "Quem anuncia é Paulo, no começo do versículo.",
+      "c": "Isso é o que eles fazem ainda hoje, não o ato inicial."
     },
     "hint": "Procure o verbo ligado a eles no verso 1.",
     "learningObjective": "Compreender a resposta inicial dos coríntios.",
@@ -2005,7 +2129,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ninguém viu Cristo vivo"
+        "text": "Testemunhas viram Cristo vivo"
       },
       {
         "id": "b",
@@ -2013,23 +2137,40 @@
       },
       {
         "id": "c",
-        "text": "Testemunhas viram Cristo vivo"
+        "text": "Ninguém viu Cristo vivo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E foi visto por Cefas e, em seguida, pelos doze",
     "feedbackCorrect": "Nos dois textos, gente real viu Jesus ressuscitado.",
     "feedbackWrong": {
-      "a": "Coríntios lista pessoas que viram Cristo vivo.",
-      "b": "Paulo nomeia testemunhas, uma a uma, no capítulo."
+      "b": "Paulo nomeia testemunhas, uma a uma, no capítulo.",
+      "c": "Coríntios lista pessoas que viram Cristo vivo."
     },
     "hint": "Veja quem viu Cristo nos dois textos.",
     "learningObjective": "Relacionar as testemunhas da ressurreição.",
     "evidence": [
       "1 Coríntios 15:5",
       "Atos 2:32"
-    ]
+    ],
+    "link": {
+      "a": [
+        "visto por Cefas",
+        "pelos doze",
+        "em seguida"
+      ],
+      "b": [
+        "somos testemunhas",
+        "Deus ressuscitou",
+        "Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem viu Cristo vivo, como Cefas, é testemunha; Atos diz o mesmo de todos os apóstolos."
+    }
   },
   {
     "id": "corintios-pro-co-03-ressurreicao-01",
@@ -2081,24 +2222,24 @@
     "options": [
       {
         "id": "a",
-        "text": "quinhentos"
-      },
-      {
-        "id": "b",
         "text": "maioria"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "alguns"
+      },
+      {
+        "id": "c",
+        "text": "quinhentos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "foi visto por mais de quinhentos irmãos de uma só vez",
     "feedbackCorrect": "Uma multidão viu Cristo vivo ao mesmo tempo.",
     "feedbackWrong": {
-      "b": "\"Maioria\" fala de quantos ainda vivem, não do total que viu.",
-      "c": "\"Alguns\" fala dos que já dormem, não do total citado."
+      "a": "\"Maioria\" fala de quantos ainda vivem, não do total que viu.",
+      "b": "\"Alguns\" fala dos que já dormem, não do total citado."
     },
     "hint": "Procure um número grande no versículo.",
     "learningObjective": "Sustentar a ressurreição com as testemunhas.",
@@ -2125,25 +2266,25 @@
       },
       {
         "id": "b",
-        "text": "É invenção recente sem base anterior"
-      },
-      {
-        "id": "c",
         "text": "A ressurreição foi só um sentimento interno"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Cristo morreu e ressuscitou como escrito"
+      },
+      {
+        "id": "d",
+        "text": "É invenção recente sem base anterior"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
     "feedbackCorrect": "Morte e ressurreição cumprem o que as Escrituras diziam.",
     "feedbackWrong": {
       "a": "Depois do sepultamento, o texto afirma a ressurreição.",
-      "b": "Paulo entregou o que recebeu, conforme as Escrituras.",
-      "c": "Houve sepultamento real e gente que viu Cristo vivo."
+      "b": "Houve sepultamento real e gente que viu Cristo vivo.",
+      "d": "Paulo entregou o que recebeu, conforme as Escrituras."
     },
     "hint": "Veja a expressão que fecha os versos 3 e 4.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2259,7 +2400,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo ficou no sepulcro"
+        "text": "Ressurreição ligada à justificação"
       },
       {
         "id": "b",
@@ -2267,23 +2408,41 @@
       },
       {
         "id": "c",
-        "text": "Ressurreição ligada à justificação"
+        "text": "Cristo ficou no sepulcro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cristo morreu por nossos pecados, conforme as Escrituras",
     "feedbackCorrect": "O Cristo entregue pelos pecados foi ressuscitado por nós.",
     "feedbackWrong": {
-      "a": "Coríntios afirma que ele ressuscitou ao terceiro dia.",
-      "b": "Romanos junta entrega e ressurreição com esperança."
+      "b": "Romanos junta entrega e ressurreição com esperança.",
+      "c": "Coríntios afirma que ele ressuscitou ao terceiro dia."
     },
     "hint": "Veja o par morte e ressurreição nos dois.",
     "learningObjective": "Ligar morte e ressurreição ao perdão.",
     "evidence": [
       "1 Coríntios 15:3",
       "Romanos 4:25"
-    ]
+    ],
+    "link": {
+      "a": [
+        "por nossos pecados",
+        "em primeiro lugar",
+        "conforme as Escrituras"
+      ],
+      "b": [
+        "a nossa justificação",
+        "ressuscitou",
+        "Foi entregue"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os pecados que Cristo levou são a razão da justificação que ele traz com a ressurreição.",
+      "ask": true
+    }
   },
   {
     "id": "corintios-sem-co-04-consolacao-01",
@@ -2335,24 +2494,24 @@
     "options": [
       {
         "id": "a",
-        "text": "poder"
-      },
-      {
-        "id": "b",
         "text": "fraqueza"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "graça"
+      },
+      {
+        "id": "c",
+        "text": "poder"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A minha graça te basta",
     "feedbackCorrect": "A resposta do Senhor começa pelo que ele oferece a Paulo.",
     "feedbackWrong": {
-      "a": "Isso se aperfeiçoa na fraqueza, na segunda parte.",
-      "b": "Esse é o cenário de Paulo, não o que basta."
+      "a": "Esse é o cenário de Paulo, não o que basta.",
+      "c": "Isso se aperfeiçoa na fraqueza, na segunda parte."
     },
     "hint": "Leia a primeira frase da resposta do Senhor.",
     "learningObjective": "Identificar a resposta de Deus a Paulo.",
@@ -2375,11 +2534,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Para ele se exaltar nas visões"
+        "text": "Para ele parar de pregar"
       },
       {
         "id": "b",
-        "text": "Para ele parar de pregar"
+        "text": "Para ele deixar Corinto"
       },
       {
         "id": "c",
@@ -2387,7 +2546,7 @@
       },
       {
         "id": "d",
-        "text": "Para ele deixar Corinto"
+        "text": "Para ele se exaltar nas visões"
       }
     ],
     "correctOptionId": "c",
@@ -2395,9 +2554,9 @@
     "evidenceSpan": "para que eu não me ensoberbecesse pela grandeza das revelações",
     "feedbackCorrect": "O espinho guardava Paulo do orgulho pelas revelações recebidas.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário, era para ele não se exaltar.",
-      "b": "Ele continua pregando; o espinho trata do orgulho dele.",
-      "d": "O motivo citado é o orgulho, não uma mudança de cidade."
+      "a": "Ele continua pregando; o espinho trata do orgulho dele.",
+      "b": "O motivo citado é o orgulho, não uma mudança de cidade.",
+      "d": "O texto diz o contrário, era para ele não se exaltar."
     },
     "hint": "Veja o motivo logo após o espinho ser citado.",
     "learningObjective": "Observar o propósito do espinho.",
@@ -2465,24 +2624,24 @@
     "options": [
       {
         "id": "a",
-        "text": "uma"
-      },
-      {
-        "id": "b",
         "text": "três"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sete"
+      },
+      {
+        "id": "c",
+        "text": "uma"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "três vezes pedi ao Senhor",
     "feedbackCorrect": "Ele insistiu em oração mais de uma vez pelo mesmo pedido.",
     "feedbackWrong": {
-      "a": "Ele pediu mais vezes, como o próprio número mostra.",
-      "c": "O número citado no texto é menor que esse."
+      "b": "O número citado no texto é menor que esse.",
+      "c": "Ele pediu mais vezes, como o próprio número mostra."
     },
     "hint": "Procure um número no versículo.",
     "learningObjective": "Lembrar a insistência de Paulo.",
@@ -2497,9 +2656,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
-    "prompt": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
-    "cue": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
+    "prompt": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
+    "cue": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
     "verseRef": "2 Coríntios 12:9",
     "passageText": "E ele me disse: A minha graça te basta, pois o meu poder se aperfeiçoa na fraqueza. Portanto, de bom grado me gloriarei nas minhas fraquezas, para que o poder de Cristo descanse sobre mim.",
     "passageA": {
@@ -2507,36 +2666,54 @@
       "text": "E ele me disse: A minha graça te basta, pois o meu poder se aperfeiçoa na fraqueza. Portanto, de bom grado me gloriarei nas minhas fraquezas, para que o poder de Cristo descanse sobre mim."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Paulo pediu três vezes que o espinho fosse afastado dele."
+      "ref": "Hebreus 4:16",
+      "text": "Cheguemos, pois, com confiança ao trono da graça, para receber misericórdia e encontrar graça como auxílio em tempo oportuno."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fraqueza prova pouca fé"
+        "text": "Confiança: confiança, só em Hebreus 4:16"
       },
       {
         "id": "b",
-        "text": "Espinho some na hora"
+        "text": "Poder: o poder de Cristo, só em 2 Coríntios"
       },
       {
         "id": "c",
-        "text": "Graça basta na fraqueza"
+        "text": "Graça: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "A minha graça te basta",
-    "feedbackCorrect": "A resposta ao pedido não foi tirar, foi sustentar com favor.",
+    "feedbackCorrect": "Graça aparece nos dois versos: a graça basta na fraqueza, e é nela que se pode chegar com confiança.",
     "feedbackWrong": {
-      "a": "Nela o poder de Deus se aperfeiçoa, diz o Senhor.",
-      "b": "O Senhor não promete tirar; ele promete o que basta."
+      "a": "Confiança está só em Hebreus 4:16. Procure a palavra que está nos dois versos.",
+      "b": "Poder está só em 2 Coríntios 12:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a primeira frase da resposta do Senhor.",
-    "learningObjective": "Ligar a resposta de Deus ao pedido de Paulo.",
+    "hint": "Veja o que basta para quem está fraco.",
+    "learningObjective": "Ligar a graça que basta na fraqueza à graça do trono em Hebreus.",
     "evidence": [
-      "2 Coríntios 12:9"
-    ]
+      "2 Coríntios 12:9",
+      "Hebreus 4:16"
+    ],
+    "link": {
+      "a": [
+        "graça",
+        "poder se aperfeiçoa",
+        "fraqueza"
+      ],
+      "b": [
+        "graça",
+        "Cheguemos",
+        "trono"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Graça aparece nos dois textos: é ela que basta, e por ela o crente se aproxima de Deus."
+    }
   },
   {
     "id": "corintios-cam-co-04-consolacao-01",
@@ -2588,23 +2765,23 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "um espinho"
       },
       {
         "id": "b",
-        "text": "um espinho"
+        "text": "para que"
       },
       {
         "id": "c",
         "text": "pela grandeza"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que eu não me ensoberbecesse",
     "feedbackCorrect": "Duas palavrinhas abrem a explicação do motivo.",
     "feedbackWrong": {
-      "b": "Isso é o que foi dado, não o motivo dele.",
+      "a": "Isso é o que foi dado, não o motivo dele.",
       "c": "Isso cita as revelações, não o propósito em si."
     },
     "hint": "Procure duas palavrinhas antes do motivo.",
@@ -2628,29 +2805,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O favor divino some quando há limitação"
+        "text": "A limitação prova abandono divino total"
       },
       {
         "id": "b",
-        "text": "O favor divino exige força própria antes"
-      },
-      {
-        "id": "c",
         "text": "O poder divino se completa na limitação"
       },
       {
+        "id": "c",
+        "text": "O favor divino exige força própria antes"
+      },
+      {
         "id": "d",
-        "text": "A limitação prova abandono divino total"
+        "text": "O favor divino some quando há limitação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o meu poder se aperfeiçoa na fraqueza",
     "feedbackCorrect": "É justamente no limite humano que o poder se completa.",
     "feedbackWrong": {
-      "a": "O Senhor diz que seu favor basta, mesmo com limite.",
-      "b": "Paulo não apresenta força; ele apresenta o seu limite.",
-      "d": "O Senhor responde e fica perto, não abandona Paulo."
+      "a": "O Senhor responde e fica perto, não abandona Paulo.",
+      "c": "Paulo não apresenta força; ele apresenta o seu limite.",
+      "d": "O Senhor diz que seu favor basta, mesmo com limite."
     },
     "hint": "Veja a explicação depois da primeira frase do Senhor.",
     "learningObjective": "Relacionar graça e fraqueza na resposta do Senhor.",
@@ -2718,24 +2895,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fraqueza"
+        "text": "graça"
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "fraqueza"
       },
       {
         "id": "c",
-        "text": "graça"
+        "text": "força"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o meu poder se aperfeiçoa na fraqueza",
     "feedbackCorrect": "O lugar citado é justamente onde Paulo se sente limitado.",
     "feedbackWrong": {
-      "b": "É o contrário do lugar citado pelo Senhor aqui.",
-      "c": "Isso é o que basta; o lugar vem logo depois."
+      "a": "Isso é o que basta; o lugar vem logo depois.",
+      "c": "É o contrário do lugar citado pelo Senhor aqui."
     },
     "hint": "Leia a explicação do Senhor no versículo.",
     "learningObjective": "Compreender onde o poder se aperfeiçoa.",
@@ -2766,23 +2943,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Consolo recebido vira consolo dado"
+        "text": "Sofrer é sempre sinal de abandono"
       },
       {
         "id": "b",
-        "text": "Sofrer é sempre sinal de abandono"
+        "text": "Consolo recebido vira consolo dado"
       },
       {
         "id": "c",
         "text": "Deus nunca consola ninguém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A minha graça te basta",
     "feedbackCorrect": "O Deus que sustenta Paulo é o Pai que consola e envia a consolar.",
     "feedbackWrong": {
-      "b": "Paulo é sustentado no sofrimento, não abandonado nele.",
+      "a": "Paulo é sustentado no sofrimento, não abandonado nele.",
       "c": "A abertura da carta chama Deus de Pai de consolações."
     },
     "hint": "Veja como a carta chama a Deus no capítulo 1.",
@@ -2790,7 +2967,24 @@
     "evidence": [
       "2 Coríntios 12:9",
       "2 Coríntios 1:3–4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "graça te basta",
+        "me gloriarei",
+        "poder de Cristo"
+      ],
+      "b": [
+        "Pai das misericórdias",
+        "nossa tribulação",
+        "qualquer angústia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A graça que basta é a misericórdia do Pai, que consola em toda tribulação."
+    }
   },
   {
     "id": "corintios-pro-co-04-consolacao-01",
@@ -2882,7 +3076,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela prova que Deus abandonou a pessoa"
+        "text": "Ela some sempre que há fé de verdade"
       },
       {
         "id": "b",
@@ -2890,11 +3084,11 @@
       },
       {
         "id": "c",
-        "text": "Ela some sempre que há fé de verdade"
+        "text": "Ela deve ser escondida a qualquer custo"
       },
       {
         "id": "d",
-        "text": "Ela deve ser escondida a qualquer custo"
+        "text": "Ela prova que Deus abandonou a pessoa"
       }
     ],
     "correctOptionId": "b",
@@ -2902,9 +3096,9 @@
     "evidenceSpan": "para que o poder de Cristo descanse sobre mim",
     "feedbackCorrect": "Paulo se gloria nela porque Cristo mostra força ali.",
     "feedbackWrong": {
-      "a": "O Senhor responde a Paulo e promete sustento perto dele.",
-      "c": "O espinho de Paulo ficou, mesmo com três pedidos feitos.",
-      "d": "Paulo fala abertamente dela e até se gloria nela."
+      "a": "O espinho de Paulo ficou, mesmo com três pedidos feitos.",
+      "c": "Paulo fala abertamente dela e até se gloria nela.",
+      "d": "O Senhor responde a Paulo e promete sustento perto dele."
     },
     "hint": "Veja o motivo de Paulo se gloriar nas suas limitações.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2976,20 +3170,20 @@
       },
       {
         "id": "b",
-        "text": "fraco"
+        "text": "forte"
       },
       {
         "id": "c",
-        "text": "forte"
+        "text": "fraco"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quando estou fraco, é então que sou forte",
     "feedbackCorrect": "A frase troca o esperado: é justamente aí que ele é sustentado.",
     "feedbackWrong": {
       "a": "Essa palavra não aparece nesta frase de Paulo.",
-      "c": "Essa é a segunda parte da frase, não a condição dela."
+      "b": "Essa é a segunda parte da frase, não a condição dela."
     },
     "hint": "Leia a última frase do versículo.",
     "learningObjective": "Lembrar o termo do paradoxo de Paulo.",
@@ -3020,31 +3214,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Força de Cristo na fraqueza"
-      },
-      {
-        "id": "b",
         "text": "Força própria sem Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Fraqueza vence no fim"
+      },
+      {
+        "id": "c",
+        "text": "Força de Cristo na fraqueza"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é então que sou forte",
     "feedbackCorrect": "Nos dois textos, quem sustenta Paulo é Cristo, não ele mesmo.",
     "feedbackWrong": {
-      "b": "Paulo aponta para Cristo como fonte da sua firmeza.",
-      "c": "A frase termina com Paulo firme, não vencido."
+      "a": "Paulo aponta para Cristo como fonte da sua firmeza.",
+      "b": "A frase termina com Paulo firme, não vencido."
     },
     "hint": "Veja de quem vem a firmeza nos dois textos.",
     "learningObjective": "Ligar a força do crente à pessoa de Cristo.",
     "evidence": [
       "2 Coríntios 12:10",
       "Filipenses 4:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "quando estou fraco",
+        "nas perseguições",
+        "nas injúrias"
+      ],
+      "b": [
+        "me dá força",
+        "Posso todas",
+        "por meio daquele"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quando Paulo está fraco, é então que é forte: a força vem daquele que o fortalece.",
+      "ask": true
+    }
   },
   {
     "id": "corintios-sem-co-05-desafio-01",
@@ -3096,24 +3308,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sepultado"
+        "text": "ressuscitou"
       },
       {
         "id": "b",
-        "text": "Escrituras"
+        "text": "sepultado"
       },
       {
         "id": "c",
-        "text": "ressuscitou"
+        "text": "Escrituras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
     "feedbackCorrect": "Ao terceiro dia, Cristo não ficou no túmulo.",
     "feedbackWrong": {
-      "a": "Isso aconteceu antes, na morte de Cristo.",
-      "b": "Isso mostra a base antiga, não o verbo central."
+      "b": "Isso aconteceu antes, na morte de Cristo.",
+      "c": "Isso mostra a base antiga, não o verbo central."
     },
     "hint": "Procure o verbo ligado ao terceiro dia.",
     "learningObjective": "Revisar o verbo da ressurreição.",
@@ -3136,29 +3348,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Não guarda rancor"
-      },
-      {
-        "id": "b",
         "text": "Não busca a verdade"
       },
       {
+        "id": "b",
+        "text": "Não espera nada"
+      },
+      {
         "id": "c",
-        "text": "Não suporta ninguém"
+        "text": "Não guarda rancor"
       },
       {
         "id": "d",
-        "text": "Não espera nada"
+        "text": "Não suporta ninguém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não guarda rancor",
     "feedbackCorrect": "Paulo diz que o amor não fica guardando mágoa das pessoas.",
     "feedbackWrong": {
-      "b": "O versículo 6 diz que ele se alegra com a verdade.",
-      "c": "O versículo 7 diz que ele tudo suporta.",
-      "d": "O versículo 7 diz que ele tudo espera."
+      "a": "O versículo 6 diz que ele se alegra com a verdade.",
+      "b": "O versículo 7 diz que ele tudo espera.",
+      "d": "O versículo 7 diz que ele tudo suporta."
     },
     "hint": "Procure a mágoa na lista do versículo.",
     "learningObjective": "Revisar as atitudes do amor.",
@@ -3226,11 +3438,11 @@
     "options": [
       {
         "id": "a",
-        "text": "irmãos"
+        "text": "apóstolos"
       },
       {
         "id": "b",
-        "text": "apóstolos"
+        "text": "irmãos"
       },
       {
         "id": "c",
@@ -3242,8 +3454,8 @@
     "evidenceSpan": "Cristo morreu por nossos pecados",
     "feedbackCorrect": "A morte de Cristo foi pelos nossos erros diante de Deus.",
     "feedbackWrong": {
-      "a": "Os irmãos veem Cristo vivo no versículo 6.",
-      "b": "Os apóstolos veem Cristo depois, nos versos seguintes."
+      "a": "Os apóstolos veem Cristo depois, nos versos seguintes.",
+      "b": "Os irmãos veem Cristo vivo no versículo 6."
     },
     "hint": "Leia a segunda parte do versículo 3.",
     "learningObjective": "Revisar por quem Cristo morreu.",
@@ -3274,11 +3486,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavras sábias unem tudo"
+        "text": "Um líder une a igreja"
       },
       {
         "id": "b",
-        "text": "Um líder une a igreja"
+        "text": "Palavras sábias unem tudo"
       },
       {
         "id": "c",
@@ -3290,13 +3502,30 @@
     "evidenceSpan": "ela é o poder de Deus",
     "feedbackCorrect": "O centro que reúne não é um nome humano, é a cruz.",
     "feedbackWrong": {
-      "a": "A sabedoria humana não conheceu a Deus, diz 1:21.",
-      "b": "Paulo recusa discípulos em torno do nome dele."
+      "a": "Paulo recusa discípulos em torno do nome dele.",
+      "b": "A sabedoria humana não conheceu a Deus, diz 1:21."
     },
     "hint": "Veja o que a mensagem é para os salvos.",
     "learningObjective": "Ligar a cruz à unidade da igreja.",
     "evidence": [
       "1 Coríntios 1:18"
+    ],
+    "pairs": [
+      {
+        "left": "Cruz de Cristo",
+        "right": "Não se anula com palavras sábias",
+        "ref": "1 Coríntios 1:17"
+      },
+      {
+        "left": "Cefas",
+        "right": "Recebeu a aparição de Cristo",
+        "ref": "1 Coríntios 15:5"
+      },
+      {
+        "left": "Graça",
+        "right": "Basta mesmo na fraqueza",
+        "ref": "2 Coríntios 12:9"
+      }
     ]
   },
   {
@@ -3314,7 +3543,7 @@
     "options": [
       {
         "id": "a",
-        "text": "paciente"
+        "text": "ciúmes"
       },
       {
         "id": "b",
@@ -3322,16 +3551,16 @@
       },
       {
         "id": "c",
-        "text": "ciúmes"
+        "text": "paciente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O amor é paciente, é benigno",
     "feedbackCorrect": "O primeiro traço citado é a paciência com as pessoas.",
     "feedbackWrong": {
-      "b": "Esse traço vem logo depois do primeiro.",
-      "c": "Isso é o que o amor não faz, segundo o texto."
+      "a": "Isso é o que o amor não faz, segundo o texto.",
+      "b": "Esse traço vem logo depois do primeiro."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Revisar o primeiro traço do amor.",
@@ -3433,7 +3662,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Certamente"
+        "text": "para"
       },
       {
         "id": "b",
@@ -3441,7 +3670,7 @@
       },
       {
         "id": "c",
-        "text": "para"
+        "text": "Certamente"
       }
     ],
     "correctOptionId": "b",
@@ -3449,8 +3678,8 @@
     "evidenceSpan": "mas para nós, que somos salvos",
     "feedbackCorrect": "Essa palavrinha separa quem se perde de quem é salvo.",
     "feedbackWrong": {
-      "a": "Essa palavra abre o versículo, sem virar a frase.",
-      "c": "Essa palavra indica destino, não a virada."
+      "a": "Essa palavra indica destino, não a virada.",
+      "c": "Essa palavra abre o versículo, sem virar a frase."
     },
     "hint": "Procure uma conjunção curta no meio.",
     "learningObjective": "Reconhecer o contraste no texto.",
@@ -3473,29 +3702,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Dons fortes provam que há amor"
-      },
-      {
-        "id": "b",
-        "text": "Sem amor, dons fortes perdem o valor"
-      },
-      {
-        "id": "c",
         "text": "Amor dispensa qualquer dom na igreja"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Dons fortes provam que há amor"
+      },
+      {
+        "id": "c",
         "text": "Dons valem mais quando impressionam"
+      },
+      {
+        "id": "d",
+        "text": "Sem amor, dons fortes perdem o valor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se eu não tiver amor, nada serei",
     "feedbackCorrect": "Mesmo com profecia e fé grande, sem isso a pessoa nada é.",
     "feedbackWrong": {
-      "a": "Paulo separa dom de valor: pode haver dom sem o essencial.",
-      "c": "Paulo não cancela os dons; mostra o que lhes dá valor.",
-      "d": "Impressionar é justamente o que não basta no texto."
+      "a": "Paulo não cancela os dons; mostra o que lhes dá valor.",
+      "b": "Paulo separa dom de valor: pode haver dom sem o essencial.",
+      "c": "Impressionar é justamente o que não basta no texto."
     },
     "hint": "Veja a condição repetida nos versos 1 a 3.",
     "learningObjective": "Relacionar dons e amor.",
@@ -3565,24 +3794,24 @@
     "options": [
       {
         "id": "a",
-        "text": "injustiça"
+        "text": "rancor"
       },
       {
         "id": "b",
-        "text": "verdade"
+        "text": "injustiça"
       },
       {
         "id": "c",
-        "text": "rancor"
+        "text": "verdade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "regozija-se com a verdade",
     "feedbackCorrect": "Ele se alegra com aquilo que é verdadeiro e justo.",
     "feedbackWrong": {
-      "a": "Com isso ele justamente não se alegra na frase.",
-      "c": "Guardar isso é negado no versículo anterior."
+      "a": "Guardar isso é negado no versículo anterior.",
+      "b": "Com isso ele justamente não se alegra na frase."
     },
     "hint": "Leia a segunda metade do versículo.",
     "learningObjective": "Revisar com o que o amor se alegra.",
@@ -3613,30 +3842,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Pregação sem qualquer poder"
-      },
-      {
-        "id": "b",
         "text": "O evangelho é poder salvador"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sabedoria humana salva sozinha"
+      },
+      {
+        "id": "c",
+        "text": "Pregação sem qualquer poder"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ela é o poder de Deus",
     "feedbackCorrect": "Nos dois textos, a boa notícia age com poder para salvar.",
     "feedbackWrong": {
-      "a": "Paulo chama essa mensagem justamente de poder de Deus.",
-      "c": "A sabedoria humana não conheceu a Deus, diz Coríntios."
+      "b": "A sabedoria humana não conheceu a Deus, diz Coríntios.",
+      "c": "Paulo chama essa mensagem justamente de poder de Deus."
     },
     "hint": "Compare o que Paulo diz da mensagem nos dois.",
     "learningObjective": "Relacionar cruz e evangelho como poder.",
     "evidence": [
       "1 Coríntios 1:18",
       "Romanos 1:16"
+    ],
+    "pairs": [
+      {
+        "left": "Cruz",
+        "right": "Loucura para os que se perdem",
+        "ref": "1 Coríntios 1:18"
+      },
+      {
+        "left": "Tribulação",
+        "right": "Ele nos consola em toda aflição",
+        "ref": "2 Coríntios 1:4"
+      },
+      {
+        "left": "Amor",
+        "right": "Paciente e benigno, não se ensoberbece",
+        "ref": "1 Coríntios 13:4"
+      }
     ]
   },
   {
@@ -3654,24 +3900,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pelos doze"
+        "text": "por Cefas"
       },
       {
         "id": "b",
-        "text": "em seguida"
+        "text": "pelos doze"
       },
       {
         "id": "c",
-        "text": "por Cefas"
+        "text": "em seguida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e, em seguida, pelos doze",
     "feedbackCorrect": "Essa expressão costura a primeira aparição com a próxima.",
     "feedbackWrong": {
-      "a": "Esse grupo vem depois da expressão procurada.",
-      "c": "Esse é quem viu primeiro, não a ligação."
+      "a": "Esse é quem viu primeiro, não a ligação.",
+      "b": "Esse grupo vem depois da expressão procurada."
     },
     "hint": "Procure duas palavrinhas no meio da frase.",
     "learningObjective": "Reconhecer a sequência das aparições.",
@@ -3773,24 +4019,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mensagem da cruz"
+        "text": "poder de Deus"
       },
       {
         "id": "b",
-        "text": "loucura"
+        "text": "mensagem da cruz"
       },
       {
         "id": "c",
-        "text": "poder de Deus"
+        "text": "loucura"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ela é o poder de Deus",
     "feedbackCorrect": "Para o salvo, a cruz não é vergonha, é Deus agindo.",
     "feedbackWrong": {
-      "a": "Esse é o assunto; o valor vem no fim.",
-      "b": "Isso é o que ela parece a quem se perde."
+      "b": "Esse é o assunto; o valor vem no fim.",
+      "c": "Isso é o que ela parece a quem se perde."
     },
     "hint": "Leia até o fim do versículo.",
     "learningObjective": "Sustentar o valor da cruz para o salvo.",
@@ -3813,29 +4059,29 @@
     "options": [
       {
         "id": "a",
-        "text": "É invenção recente sem base anterior"
-      },
-      {
-        "id": "b",
-        "text": "Cristo morreu e ressuscitou como escrito"
-      },
-      {
-        "id": "c",
         "text": "O sepultamento prova que tudo acabou"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "É invenção recente sem base anterior"
+      },
+      {
+        "id": "c",
         "text": "A ressurreição foi só sentimento interno"
+      },
+      {
+        "id": "d",
+        "text": "Cristo morreu e ressuscitou como escrito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
     "feedbackCorrect": "Morte e ressurreição cumprem o que já estava escrito.",
     "feedbackWrong": {
-      "a": "Paulo entregou o que recebeu, conforme as Escrituras.",
-      "c": "Depois do sepultamento, o texto afirma a ressurreição.",
-      "d": "Houve sepultamento real e gente que viu Cristo vivo."
+      "a": "Depois do sepultamento, o texto afirma a ressurreição.",
+      "b": "Paulo entregou o que recebeu, conforme as Escrituras.",
+      "c": "Houve sepultamento real e gente que viu Cristo vivo."
     },
     "hint": "Veja a expressão que fecha os versos 3 e 4.",
     "learningObjective": "Escolher a leitura sustentada pelo texto.",
@@ -3903,24 +4149,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fraqueza"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "força"
+        "text": "fraqueza"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "força"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o meu poder se aperfeiçoa na fraqueza",
     "feedbackCorrect": "O lugar citado é onde Paulo se sente limitado.",
     "feedbackWrong": {
-      "b": "É o contrário do lugar citado pelo Senhor aqui.",
-      "c": "Paulo evita gloriar-se de si ao longo do capítulo."
+      "a": "Paulo evita gloriar-se de si ao longo do capítulo.",
+      "c": "É o contrário do lugar citado pelo Senhor aqui."
     },
     "hint": "Leia a explicação do Senhor no versículo.",
     "learningObjective": "Lembrar onde o poder se aperfeiçoa.",
@@ -3951,30 +4197,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Amor cobra cada erro"
+        "text": "Amor humano sem Deus"
       },
       {
         "id": "b",
-        "text": "Amor reflete quem Deus é"
+        "text": "Amor cobra cada erro"
       },
       {
         "id": "c",
-        "text": "Amor humano sem Deus"
+        "text": "Amor reflete quem Deus é"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta",
     "feedbackCorrect": "Quem ama desse jeito reflete o próprio Deus, que é amor.",
     "feedbackWrong": {
-      "a": "O versículo 5 diz que ele não guarda rancor.",
-      "c": "João liga esse jeito a quem o próprio Deus é."
+      "a": "João liga esse jeito a quem o próprio Deus é.",
+      "b": "O versículo 5 diz que ele não guarda rancor."
     },
     "hint": "Veja como João define o próprio Deus.",
     "learningObjective": "Ligar o amor praticado a quem Deus é.",
     "evidence": [
       "1 Coríntios 13:7",
       "1 João 4:8"
+    ],
+    "pairs": [
+      {
+        "left": "Fraqueza",
+        "right": "O poder de Cristo descansa",
+        "ref": "2 Coríntios 12:9"
+      },
+      {
+        "left": "Terceiro dia",
+        "right": "Ressuscitou conforme as Escrituras",
+        "ref": "1 Coríntios 15:4"
+      },
+      {
+        "left": "Amor",
+        "right": "Tudo suporta, tudo crê, tudo espera",
+        "ref": "1 Coríntios 13:7"
+      },
+      {
+        "left": "Evangelho",
+        "right": "Salvação para todo aquele que crê",
+        "ref": "Romanos 1:16"
+      }
     ]
   },
   {
@@ -3996,20 +4264,20 @@
       },
       {
         "id": "b",
-        "text": "fraco"
+        "text": "forte"
       },
       {
         "id": "c",
-        "text": "forte"
+        "text": "fraco"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é então que sou forte",
     "feedbackCorrect": "A frase vira no fim: limitado, e aí sustentado por Cristo.",
     "feedbackWrong": {
       "a": "Esse nome dá o motivo, não o fecho da frase.",
-      "b": "Esse é o começo do paradoxo, não o seu fecho."
+      "c": "Esse é o começo do paradoxo, não o seu fecho."
     },
     "hint": "Leia a última frase do versículo.",
     "learningObjective": "Sustentar o paradoxo força na fraqueza.",

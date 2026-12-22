@@ -190,11 +190,11 @@
       "options": [
         {
           "id": "a",
-          "text": "estavam juntos"
+          "text": "em comum"
         },
         {
           "id": "b",
-          "text": "em comum"
+          "text": "estavam juntos"
         },
         {
           "id": "c",
@@ -206,8 +206,8 @@
       "evidenceSpan": "Todos os que criam estavam juntos",
       "feedbackCorrect": "Quem cria vivia junto, e não cada um por si só.",
       "feedbackWrong": {
-        "a": "Isso diz como eles estavam, não quem eles eram.",
-        "b": "Isso diz como tinham as coisas, não quem eles eram."
+        "a": "Isso diz como tinham as coisas, não quem eles eram.",
+        "b": "Isso diz como eles estavam, não quem eles eram."
       },
       "hint": "Procure quem o versículo apresenta primeiro.",
       "learningObjective": "Identificar quem vivia a vida em comum em Atos 2.",
@@ -230,29 +230,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente no templo, nunca nas casas"
+          "text": "Sozinhos e em silêncio"
         },
         {
           "id": "b",
-          "text": "Com tristeza e com medo"
-        },
-        {
-          "id": "c",
           "text": "Com alegria e coração simples"
         },
         {
+          "id": "c",
+          "text": "Somente no templo, nunca nas casas"
+        },
+        {
           "id": "d",
-          "text": "Sozinhos e em silêncio"
+          "text": "Com tristeza e com medo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com alegria e singeleza de coração",
       "feedbackCorrect": "As refeições de casa em casa eram marcadas por alegria e simplicidade.",
       "feedbackWrong": {
-        "a": "Além do templo, havia refeições nas casas.",
-        "b": "O texto fala de alegria, e não de tristeza ou medo.",
-        "d": "Eles repartiam pão de casa em casa, juntos."
+        "a": "Eles repartiam pão de casa em casa, juntos.",
+        "c": "Além do templo, havia refeições nas casas.",
+        "d": "O texto fala de alegria, e não de tristeza ou medo."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar o clima das refeições da primeira igreja.",
@@ -320,24 +320,24 @@
       "options": [
         {
           "id": "a",
-          "text": "afastava"
-        },
-        {
-          "id": "b",
           "text": "esquecia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "acrescentava"
+        },
+        {
+          "id": "c",
+          "text": "afastava"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor acrescentava à igreja aqueles que iam sendo salvos",
       "feedbackCorrect": "Dia a dia, era o Senhor quem fazia a igreja crescer.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário sobre a ação do Senhor.",
-        "b": "O Senhor agia diariamente em favor da igreja."
+        "a": "O Senhor agia diariamente em favor da igreja.",
+        "c": "O texto diz o contrário sobre a ação do Senhor."
       },
       "hint": "Veja o verbo ligado a dia a dia.",
       "learningObjective": "Lembrar quem fazia a igreja crescer em Atos 2:47.",
@@ -368,24 +368,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Doutrina: aparece só em Atos 2:42"
+          "text": "Comunhão: aparece só em Atos 2:42"
         },
         {
           "id": "b",
-          "text": "Perseverar: a mesma raiz nos dois versos"
+          "text": "Doutrina: aparece só em Atos 2:42"
         },
         {
           "id": "c",
-          "text": "Comunhão: aparece só em Atos 2:42"
+          "text": "Perseverar: a mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "perseveravam na doutrina dos apóstolos",
       "feedbackCorrect": "Perseverar aparece nos dois versos: a igreja perseverava, e Colossenses manda perseverar na oração.",
       "feedbackWrong": {
-        "a": "Doutrina está só em Atos 2:42. Procure a palavra que está nos dois versos.",
-        "c": "Comunhão está só em Atos 2:42. Procure a palavra que está nos dois versos."
+        "a": "Comunhão está só em Atos 2:42. Procure a palavra que está nos dois versos.",
+        "b": "Doutrina está só em Atos 2:42. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o verbo que se repete.",
       "learningObjective": "Ligar a perseverança da igreja primitiva ao chamado de Colossenses.",
@@ -461,24 +461,24 @@
       "options": [
         {
           "id": "a",
-          "text": "à medida"
-        },
-        {
-          "id": "b",
           "text": "suas propriedades"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "entre todos"
+        },
+        {
+          "id": "c",
+          "text": "à medida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à medida que alguém tinha necessidade",
       "feedbackCorrect": "A necessidade de cada um era a medida da partilha.",
       "feedbackWrong": {
-        "b": "Isso é o que era vendido, não o critério da partilha.",
-        "c": "Isso diz entre quem se distribuía, não conforme o quê."
+        "a": "Isso é o que era vendido, não o critério da partilha.",
+        "b": "Isso diz entre quem se distribuía, não conforme o quê."
       },
       "hint": "Procure a expressão ligada à necessidade.",
       "learningObjective": "Reconhecer o critério da distribuição em Atos 2:45.",
@@ -591,24 +591,24 @@
       "options": [
         {
           "id": "a",
-          "text": "unânimes"
+          "text": "apressados"
         },
         {
           "id": "b",
-          "text": "divididos"
+          "text": "unânimes"
         },
         {
           "id": "c",
-          "text": "apressados"
+          "text": "divididos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Perseverando todos os dias unânimes no templo",
       "feedbackCorrect": "Eles perseveravam juntos e de comum acordo, todos os dias.",
       "feedbackWrong": {
-        "b": "O texto destaca justamente que estavam de acordo.",
-        "c": "A constância diária não é pressa, mas perseverança."
+        "a": "A constância diária não é pressa, mas perseverança.",
+        "c": "O texto destaca justamente que estavam de acordo."
       },
       "hint": "Repare no modo como estavam no templo.",
       "learningObjective": "Compreender a unidade diária da primeira igreja.",
@@ -732,23 +732,23 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
+          "text": "todo o povo"
         },
         {
           "id": "b",
-          "text": "todo o povo"
+          "text": "o Senhor"
         },
         {
           "id": "c",
           "text": "dia a dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor acrescentava à igreja",
       "feedbackCorrect": "Quem acrescenta os salvos à igreja é o Senhor.",
       "feedbackWrong": {
-        "b": "O povo tinha simpatia pela igreja, mas não é quem a faz crescer.",
+        "a": "O povo tinha simpatia pela igreja, mas não é quem a faz crescer.",
         "c": "Isso diz com que frequência, não quem fazia crescer."
       },
       "hint": "Procure quem faz a ação no fim do versículo.",
@@ -772,29 +772,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Partilha feita apenas para aparecer"
+          "text": "Desprezo por quem tinha necessidade"
         },
         {
           "id": "b",
-          "text": "Generosidade voluntária diante da necessidade"
-        },
-        {
-          "id": "c",
           "text": "Regra que anulava qualquer escolha pessoal"
         },
         {
+          "id": "c",
+          "text": "Generosidade voluntária diante da necessidade"
+        },
+        {
           "id": "d",
-          "text": "Desprezo por quem tinha necessidade"
+          "text": "Partilha feita apenas para aparecer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à medida que alguém tinha necessidade",
       "feedbackCorrect": "A partilha nasce da generosidade diante de necessidades concretas.",
       "feedbackWrong": {
-        "a": "O foco é suprir quem precisa, e não aparecer.",
-        "c": "O texto descreve o gesto e seu critério, sem anular escolhas.",
-        "d": "Quem tinha necessidade era justamente atendido."
+        "a": "Quem tinha necessidade era justamente atendido.",
+        "b": "O texto descreve o gesto e seu critério, sem anular escolhas.",
+        "d": "O foco é suprir quem precisa, e não aparecer."
       },
       "hint": "Veja o critério que guia a distribuição.",
       "learningObjective": "Escolher a leitura sustentável sobre a partilha em Atos 2.",
@@ -863,7 +863,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dispersão"
+          "text": "comunhão"
         },
         {
           "id": "b",
@@ -871,16 +871,16 @@
         },
         {
           "id": "c",
-          "text": "comunhão"
+          "text": "dispersão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e na comunhão, no partir do pão e nas orações",
       "feedbackCorrect": "A vida dos que criam era partilhada, e não isolada.",
       "feedbackWrong": {
-        "a": "Eles estavam juntos, e não dispersos uns dos outros.",
-        "b": "O texto fala de vida partilhada, e não de afastamento."
+        "b": "O texto fala de vida partilhada, e não de afastamento.",
+        "c": "Eles estavam juntos, e não dispersos uns dos outros."
       },
       "hint": "Veja a prática citada logo após o ensino.",
       "learningObjective": "Lembrar o termo que nomeia a vida partilhada da igreja.",
@@ -915,20 +915,20 @@
         },
         {
           "id": "b",
-          "text": "Dar para ser visto"
+          "text": "Generosidade com alegria"
         },
         {
           "id": "c",
-          "text": "Generosidade com alegria"
+          "text": "Dar para ser visto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "distribuindo o produto entre todos",
       "feedbackCorrect": "Nos dois textos, dar aparece ligado à alegria, e não à exibição.",
       "feedbackWrong": {
         "a": "Atos mostra distribuição a quem tinha necessidade.",
-        "b": "Paulo fala de dar com o coração, e não para aparecer."
+        "c": "Paulo fala de dar com o coração, e não para aparecer."
       },
       "hint": "Compare o coração de quem dá nos dois textos.",
       "learningObjective": "Ligar a partilha de Atos 2 ao ensino de Paulo sobre dar.",

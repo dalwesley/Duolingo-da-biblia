@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "único Senhor"
+        "text": "nosso Deus"
       },
       {
         "id": "b",
-        "text": "Ouve, Israel"
+        "text": "único Senhor"
       },
       {
         "id": "c",
-        "text": "nosso Deus"
+        "text": "Ouve, Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é o único Senhor",
     "feedbackCorrect": "A confissão diz que não há outro Senhor igual para Israel.",
     "feedbackWrong": {
-      "b": "Isso é o chamado para escutar, não a descrição pedida.",
-      "c": "Isso diz a quem Deus pertence, não como ele é descrito no fim."
+      "a": "Isso diz a quem Deus pertence, não como ele é descrito no fim.",
+      "c": "Isso é o chamado para escutar, não a descrição pedida."
     },
     "hint": "Procure o fim da frase curta.",
     "learningObjective": "Identificar a confissão sobre o Senhor.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Apenas com palavras bonitas"
-      },
-      {
-        "id": "b",
-        "text": "Só quando estiver no santuário"
-      },
-      {
-        "id": "c",
         "text": "De todo o coração, alma e força"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Somente nos dias de festa"
+      },
+      {
+        "id": "c",
+        "text": "Só quando estiver no santuário"
+      },
+      {
+        "id": "d",
+        "text": "Apenas com palavras bonitas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de todo o teu coração, de toda a tua alma e de toda a tua força",
     "feedbackCorrect": "O amor pedido envolve a pessoa inteira, sem deixar parte de fora.",
     "feedbackWrong": {
-      "a": "O texto pede a pessoa inteira, não só palavras.",
-      "b": "O texto não limita esse amor a um lugar.",
-      "d": "O texto não limita esse amor a datas especiais."
+      "b": "O texto não limita esse amor a datas especiais.",
+      "c": "O texto não limita esse amor a um lugar.",
+      "d": "O texto pede a pessoa inteira, não só palavras."
     },
     "hint": "Veja tudo o que o versículo reúne.",
     "learningObjective": "Observar a extensão do amor a Deus.",
@@ -183,20 +183,20 @@
       },
       {
         "id": "b",
-        "text": "costume"
+        "text": "coração"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "costume"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de todo o teu coração",
     "feedbackCorrect": "O amor a Deus começa no centro da pessoa e alcança tudo.",
     "feedbackWrong": {
       "a": "O texto fala da pessoa por dentro, não de bens.",
-      "b": "O texto pede entrega pessoal, não um hábito vazio."
+      "c": "O texto pede entrega pessoal, não um hábito vazio."
     },
     "hint": "É a primeira parte da pessoa citada.",
     "learningObjective": "Lembrar onde o amor a Deus começa.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-    "prompt": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-    "cue": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Deuteronômio 6:4 a Isaías 44:6?",
+    "prompt": "Que palavra liga Deuteronômio 6:4 a Isaías 44:6?",
+    "cue": "Que palavra liga Deuteronômio 6:4 a Isaías 44:6?",
     "verseRef": "Deuteronômio 6:4",
     "passageText": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Senhor é um só e deve ser amado por inteiro."
+      "ref": "Isaías 44:6",
+      "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus é único"
+        "text": "Israel: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Um deus entre outros"
+        "text": "Único: o Senhor é único, só em Deuteronômio"
       },
       {
         "id": "c",
-        "text": "Muitos deuses para Israel"
+        "text": "Primeiro: o Primeiro e o Último, só em Isaías"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "é o único Senhor",
-    "feedbackCorrect": "A confissão apresenta um só Senhor para todo o povo.",
+    "evidenceSpan": "Ouve, Israel",
+    "feedbackCorrect": "Israel aparece nos dois versos: o Senhor é o Deus de Israel, o único.",
     "feedbackWrong": {
-      "b": "Ele não é um entre outros; é o único.",
-      "c": "A confissão fecha a porta para vários deuses."
+      "b": "Único está só em Deuteronômio 6:4. Procure a palavra que está nos dois versos.",
+      "c": "Primeiro está só em Isaías 44:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que a frase afirma sobre o Senhor.",
-    "learningObjective": "Ligar o versículo à unicidade de Deus.",
+    "hint": "Veja a quem o Senhor fala.",
+    "learningObjective": "Ligar a confissão de Deuteronômio ao Deus de Israel em Isaías.",
     "evidence": [
-      "Deuteronômio 6:4"
-    ]
+      "Deuteronômio 6:4",
+      "Isaías 44:6"
+    ],
+    "link": {
+      "a": [
+        "Israel",
+        "Ouve",
+        "único"
+      ],
+      "b": [
+        "Israel",
+        "Primeiro",
+        "Redentor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Deus que Israel deve ouvir é o mesmo Senhor que se diz o Redentor de Israel."
+    }
   },
   {
     "id": "hebraico-cam-hb-01-antigo-01",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensinar só vale fora de casa, no caminho"
-      },
-      {
-        "id": "b",
         "text": "Primeiro ensinar aos outros, sem guardar nada"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Primeiro guardar por dentro, depois ensinar em casa"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Guardar substitui qualquer ensino aos filhos"
+      },
+      {
+        "id": "d",
+        "text": "Ensinar só vale fora de casa, no caminho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estarão no teu coração",
     "feedbackCorrect": "O que está no coração transborda no ensino dentro de casa.",
     "feedbackWrong": {
-      "a": "O texto cita a casa antes do caminho.",
-      "b": "O ensino vem depois de guardar as palavras por dentro.",
-      "d": "Guardar não substitui ensinar; os dois aparecem juntos."
+      "a": "O ensino vem depois de guardar as palavras por dentro.",
+      "c": "Guardar não substitui ensinar; os dois aparecem juntos.",
+      "d": "O texto cita a casa antes do caminho."
     },
     "hint": "Siga a ordem dos dois versículos.",
     "learningObjective": "Relacionar guardar no coração e ensinar.",
@@ -432,23 +450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "planos"
+        "text": "palavras"
       },
       {
         "id": "b",
-        "text": "palavras"
+        "text": "planos"
       },
       {
         "id": "c",
         "text": "medos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E estas palavras, que hoje te ordeno",
     "feedbackCorrect": "São as palavras ordenadas por Deus que devem ficar guardadas.",
     "feedbackWrong": {
-      "a": "O versículo fala do que Deus ordena hoje.",
+      "b": "O versículo fala do que Deus ordena hoje.",
       "c": "O versículo fala do que Deus ordena, não de temores."
     },
     "hint": "Veja o sujeito da frase do versículo.",
@@ -480,23 +498,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus troca o Deus de Israel"
+        "text": "Jesus repete a confissão"
       },
       {
         "id": "b",
-        "text": "Jesus repete a confissão"
+        "text": "Jesus troca o Deus de Israel"
       },
       {
         "id": "c",
         "text": "Jesus cria outra confissão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ouve, Israel",
     "feedbackCorrect": "Jesus cita a mesma confissão ao responder sobre o mandamento.",
     "feedbackWrong": {
-      "a": "Jesus confirma o mesmo Deus de Israel.",
+      "b": "Jesus confirma o mesmo Deus de Israel.",
       "c": "Ele retoma a confissão antiga, não inventa outra."
     },
     "hint": "Compare o começo dos dois trechos.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Deuteronômio 6:4",
       "Marcos 12:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Ouve",
+        "nosso Deus",
+        "único"
+      ],
+      "b": [
+        "Escuta",
+        "principal",
+        "mandamentos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus repete Moisés: Ouve e Escuta são a mesma ordem, pois o Senhor é o único."
+    }
   },
   {
     "id": "hebraico-pro-hb-01-antigo-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "é o único"
+        "text": "nosso Deus"
       },
       {
         "id": "c",
-        "text": "nosso Deus"
+        "text": "é o único"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor, nosso Deus",
     "feedbackCorrect": "O Deus único não é distante: ele se liga ao seu povo.",
     "feedbackWrong": {
       "a": "Isso é o chamado para escutar, não a ligação com o povo.",
-      "b": "Isso afirma que ele é único, não a quem ele se liga."
+      "c": "Isso afirma que ele é único, não a quem ele se liga."
     },
     "hint": "Procure um pronome que liga Deus ao povo.",
     "learningObjective": "Sustentar que o Deus único se liga ao povo.",
@@ -596,15 +631,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir esconde um sentido secreto na tradução"
+        "text": "Ouvir vale só para líderes religiosos"
       },
       {
         "id": "b",
-        "text": "Ouvir é só conhecer uma informação antiga"
+        "text": "Ouvir esconde um sentido secreto na tradução"
       },
       {
         "id": "c",
-        "text": "Ouvir vale só para líderes religiosos"
+        "text": "Ouvir é só conhecer uma informação antiga"
       },
       {
         "id": "d",
@@ -616,9 +651,9 @@
     "evidenceSpan": "Ouve, Israel",
     "feedbackCorrect": "No trecho, ouvir desdobra-se em amar, guardar e ensinar.",
     "feedbackWrong": {
-      "a": "O sentido está aberto no texto, sem código secreto.",
-      "b": "Ouvir aqui move a vida inteira, não só informa.",
-      "c": "O chamado é a Israel, e o ensino acontece em casa."
+      "a": "O chamado é a Israel, e o ensino acontece em casa.",
+      "b": "O sentido está aberto no texto, sem código secreto.",
+      "c": "Ouvir aqui move a vida inteira, não só informa."
     },
     "hint": "Siga o que acontece depois do chamado inicial.",
     "learningObjective": "Escolher a interpretação que o trecho sustenta.",
@@ -735,11 +770,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Amar apenas em público"
+        "text": "Amar só com sentimentos"
       },
       {
         "id": "b",
-        "text": "Amar só com sentimentos"
+        "text": "Amar apenas em público"
       },
       {
         "id": "c",
@@ -751,15 +786,33 @@
     "evidenceSpan": "de todo o teu coração",
     "feedbackCorrect": "Jesus retoma o mesmo amor total pedido em Deuteronômio.",
     "feedbackWrong": {
-      "a": "Os dois trechos falam de entrega, não de aparência.",
-      "b": "Os dois trechos pedem a pessoa inteira."
+      "a": "Os dois trechos pedem a pessoa inteira.",
+      "b": "Os dois trechos falam de entrega, não de aparência."
     },
     "hint": "Compare a extensão do amor nos dois trechos.",
     "learningObjective": "Ligar o amor total em Deuteronômio e em Jesus.",
     "evidence": [
       "Deuteronômio 6:5",
       "Marcos 12:30"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Amarás",
+        "o Senhor",
+        "teu Deus"
+      ],
+      "b": [
+        "primeiro mandamento",
+        "entendimento",
+        "forças"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés manda amar a Deus, e Jesus diz que esse é o primeiro mandamento.",
+      "ask": true
+    }
   },
   {
     "id": "hebraico-sem-hb-02-nomes-01",
@@ -851,29 +904,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente em segredo pelos anciãos"
-      },
-      {
-        "id": "b",
         "text": "Só pela geração de Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Apenas pelos sacerdotes do Egito"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "De geração em geração"
+      },
+      {
+        "id": "d",
+        "text": "Somente em segredo pelos anciãos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim serei lembrado de geração em geração",
     "feedbackCorrect": "O nome de Deus deve atravessar as gerações do povo.",
     "feedbackWrong": {
-      "a": "O nome deve ser dito ao povo, não escondido.",
-      "b": "O texto estende a lembrança a todas as gerações.",
-      "c": "O anúncio é para os filhos de Israel."
+      "a": "O texto estende a lembrança a todas as gerações.",
+      "b": "O anúncio é para os filhos de Israel.",
+      "d": "O nome deve ser dito ao povo, não escondido."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a duração da lembrança do nome.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 3:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
+    "prompt": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
+    "cue": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
     "verseRef": "Êxodo 3:14",
     "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus se dá a conhecer a Moisés antes de enviar Moisés a Israel."
+      "ref": "Malaquias 4:4",
+      "text": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Moisés inventa um nome"
+        "text": "Moisés: o mesmo nome nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus se revela a Moisés"
+        "text": "EU SOU: Deus fala de si, só em Êxodo"
       },
       {
         "id": "c",
-        "text": "Deus se esconde de Moisés"
+        "text": "Lei: a lei dada em Horebe, só em Malaquias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "E Deus disse a Moisés",
-    "feedbackCorrect": "Antes da missão, Deus se apresenta pessoalmente a Moisés.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "me enviou a vocês",
+    "feedbackCorrect": "Moisés aparece nos dois versos: é o servo a quem Deus confiou a sua lei.",
     "feedbackWrong": {
-      "a": "Quem diz o nome é Deus, não Moisés.",
-      "c": "Deus fala e se apresenta, em vez de se esconder."
+      "b": "EU SOU está só em Êxodo 3:14. Procure a palavra que está nos dois versos.",
+      "c": "Lei está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem fala e quem escuta.",
-    "learningObjective": "Ligar o versículo à revelação de Deus.",
+    "hint": "Veja quem Deus envia ao povo.",
+    "learningObjective": "Ligar o envio de Moisés à lembrança da lei em Malaquias.",
     "evidence": [
-      "Êxodo 3:14"
-    ]
+      "Êxodo 3:14",
+      "Malaquias 4:4"
+    ],
+    "link": {
+      "a": [
+        "Moisés",
+        "EU SOU",
+        "me enviou"
+      ],
+      "b": [
+        "Moisés",
+        "servo",
+        "Lei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus envia Moisés, o seu servo, e o povo deve lembrar a lei que ele deixou."
+    }
   },
   {
     "id": "hebraico-cam-hb-02-nomes-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Farei vocês subir"
+        "text": "leite e mel"
       },
       {
         "id": "b",
-        "text": "Por isso"
+        "text": "Farei vocês subir"
       },
       {
         "id": "c",
-        "text": "leite e mel"
+        "text": "Por isso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por isso, eu disse",
     "feedbackCorrect": "Essa expressão liga a promessa à aflição que Deus viu.",
     "feedbackWrong": {
-      "a": "Isso já é a promessa, não a ligação com o que veio antes.",
-      "c": "Isso descreve a terra prometida, não a ligação."
+      "a": "Isso descreve a terra prometida, não a ligação.",
+      "b": "Isso já é a promessa, não a ligação com o que veio antes."
     },
     "hint": "Procure as duas primeiras palavras do versículo.",
     "learningObjective": "Reconhecer a ligação entre ver e prometer.",
@@ -1104,7 +1175,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus recusa dizer quem o enviou"
+        "text": "Deus revela o nome que Moisés deve anunciar"
       },
       {
         "id": "b",
@@ -1116,17 +1187,17 @@
       },
       {
         "id": "d",
-        "text": "Deus revela o nome que Moisés deve anunciar"
+        "text": "Deus recusa dizer quem o enviou"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Assim dirás aos filhos de Israel",
     "feedbackCorrect": "Moisés pergunta o que dizer, e Deus lhe dá o nome a anunciar.",
     "feedbackWrong": {
-      "a": "Deus se apresenta em vez de se recusar.",
       "b": "Deus responde na hora, antes da missão começar.",
-      "c": "A resposta vem de Deus, não da imaginação de Moisés."
+      "c": "A resposta vem de Deus, não da imaginação de Moisés.",
+      "d": "Deus se apresenta em vez de se recusar."
     },
     "hint": "Junte a pergunta de um versículo à resposta do outro.",
     "learningObjective": "Relacionar a pergunta de Moisés à resposta de Deus.",
@@ -1242,11 +1313,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Um nome só de Moisés"
+        "text": "Um nome esquecido depressa"
       },
       {
         "id": "b",
-        "text": "Um nome esquecido depressa"
+        "text": "Um nome só de Moisés"
       },
       {
         "id": "c",
@@ -1258,15 +1329,32 @@
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "Os dois textos ligam o nome de Deus à permanência.",
     "feedbackWrong": {
-      "a": "O nome é anunciado ao povo inteiro.",
-      "b": "Os dois textos falam de lembrança duradoura."
+      "a": "Os dois textos falam de lembrança duradoura.",
+      "b": "O nome é anunciado ao povo inteiro."
     },
     "hint": "Compare quanto tempo dura essa lembrança.",
     "learningObjective": "Relacionar a permanência do nome de Deus.",
     "evidence": [
       "Êxodo 3:15",
       "Salmos 135:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "serei lembrado",
+        "me enviou",
+        "filhos de Israel"
+      ],
+      "b": [
+        "tua memória",
+        "ó Senhor",
+        "Teu nome"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus será lembrado de geração em geração, e o salmo diz que a sua memória perdura."
+    }
   },
   {
     "id": "hebraico-pro-hb-02-nomes-01",
@@ -1358,29 +1446,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um enigma sem relação com a missão de Moisés"
-      },
-      {
-        "id": "b",
         "text": "Deus se apresenta presente para enviar e libertar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Uma fórmula para controlar o poder de Deus"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Um código secreto que a tradução esconde"
+      },
+      {
+        "id": "d",
+        "text": "Um enigma sem relação com a missão de Moisés"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "EU SOU me enviou a vocês",
     "feedbackCorrect": "O nome aparece ligado ao envio de Moisés e ao povo no Egito.",
     "feedbackWrong": {
-      "a": "O nome responde à missão que Moisés vai cumprir.",
-      "c": "O nome revela Deus; não é instrumento de controle.",
-      "d": "Deus manda dizer o nome abertamente a Israel."
+      "b": "O nome revela Deus; não é instrumento de controle.",
+      "c": "Deus manda dizer o nome abertamente a Israel.",
+      "d": "O nome responde à missão que Moisés vai cumprir."
     },
     "hint": "Veja o que Deus manda fazer com esse nome.",
     "learningObjective": "Escolher a interpretação sustentada pelo contexto.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus troca o nome de Deus"
-      },
-      {
-        "id": "b",
         "text": "Jesus declara EU SOU"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Jesus nega o Deus de Moisés"
+      },
+      {
+        "id": "c",
+        "text": "Jesus troca o nome de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "EU SOU O QUE SOU",
     "feedbackCorrect": "Jesus retoma a mesma declaração usada por Deus com Moisés.",
     "feedbackWrong": {
-      "a": "Ele retoma a declaração, não a substitui.",
-      "c": "Jesus se liga ao Deus de Moisés, não o nega."
+      "b": "Jesus se liga ao Deus de Moisés, não o nega.",
+      "c": "Ele retoma a declaração, não a substitui."
     },
     "hint": "Compare a declaração central dos dois trechos.",
     "learningObjective": "Ligar a declaração de Deus à de Jesus.",
     "evidence": [
       "Êxodo 3:14",
       "João 8:58"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Deus disse",
+        "Moisés",
+        "filhos de Israel"
+      ],
+      "b": [
+        "Jesus",
+        "Abraão",
+        "antes que"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus fala a Moisés com o nome EU SOU; Jesus fala de si com esse mesmo nome.",
+      "ask": true
+    }
   },
   {
     "id": "hebraico-sem-hb-boss-01",
@@ -1618,24 +1724,24 @@
       },
       {
         "id": "b",
-        "text": "De geração em geração"
+        "text": "Só pela geração de Moisés"
       },
       {
         "id": "c",
-        "text": "Só pela geração de Moisés"
+        "text": "De geração em geração"
       },
       {
         "id": "d",
         "text": "Somente pelos anciãos reunidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim serei lembrado de geração em geração",
     "feedbackCorrect": "A lembrança do nome atravessa as gerações.",
     "feedbackWrong": {
       "a": "O nome deve ser anunciado, não escondido.",
-      "c": "O texto estende a lembrança a todas as gerações.",
+      "b": "O texto estende a lembrança a todas as gerações.",
       "d": "O anúncio alcança todo o povo de Israel."
     },
     "hint": "Leia o fim do versículo.",
@@ -1704,24 +1810,24 @@
     "options": [
       {
         "id": "a",
-        "text": "bolso"
-      },
-      {
-        "id": "b",
         "text": "costume"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "coração"
+      },
+      {
+        "id": "c",
+        "text": "bolso"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de todo o teu coração",
     "feedbackCorrect": "O amor a Deus começa no centro da pessoa.",
     "feedbackWrong": {
-      "a": "O texto fala da pessoa por dentro.",
-      "b": "O texto pede entrega pessoal."
+      "a": "O texto pede entrega pessoal.",
+      "c": "O texto fala da pessoa por dentro."
     },
     "hint": "É a primeira parte citada da pessoa.",
     "learningObjective": "Revisar onde o amor começa.",
@@ -1752,29 +1858,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se esconde de Moisés"
+        "text": "Moisés inventa um nome"
       },
       {
         "id": "b",
-        "text": "Deus se revela a Moisés"
+        "text": "Deus se esconde de Moisés"
       },
       {
         "id": "c",
-        "text": "Moisés inventa um nome"
+        "text": "Deus se revela a Moisés"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E Deus disse a Moisés",
     "feedbackCorrect": "Deus se apresenta antes de enviar Moisés.",
     "feedbackWrong": {
-      "a": "Deus fala e se apresenta a Moisés.",
-      "c": "Quem diz o nome é Deus."
+      "a": "Quem diz o nome é Deus.",
+      "b": "Deus fala e se apresenta a Moisés."
     },
     "hint": "Veja quem fala com Moisés.",
     "learningObjective": "Revisar a revelação de Deus a Moisés.",
     "evidence": [
       "Êxodo 3:14"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Recebe o nome EU SOU",
+        "ref": "Êxodo 3:14"
+      },
+      {
+        "left": "Israel",
+        "right": "O Senhor é o único",
+        "ref": "Deuteronômio 6:4"
+      },
+      {
+        "left": "Jesus",
+        "right": "Antes que Abraão existisse",
+        "ref": "João 8:58"
+      }
     ]
   },
   {
@@ -1911,24 +2034,24 @@
     "options": [
       {
         "id": "a",
-        "text": "força"
-      },
-      {
-        "id": "b",
         "text": "portanto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Amarás"
+      },
+      {
+        "id": "c",
+        "text": "força"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Amarás, portanto, o Senhor",
     "feedbackCorrect": "Essa palavra liga o amor à confissão anterior.",
     "feedbackWrong": {
-      "a": "Isso é parte do alcance do amor.",
-      "c": "Isso é o mandamento, não a ligação."
+      "b": "Isso é o mandamento, não a ligação.",
+      "c": "Isso é parte do alcance do amor."
     },
     "hint": "Procure uma palavra curta entre vírgulas.",
     "learningObjective": "Revisar confessar e amar ligados.",
@@ -1951,11 +2074,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus recusa dizer quem envia"
+        "text": "Deus manda Moisés inventar algo"
       },
       {
         "id": "b",
-        "text": "Deus revela o nome a anunciar"
+        "text": "Deus recusa dizer quem envia"
       },
       {
         "id": "c",
@@ -1963,17 +2086,17 @@
       },
       {
         "id": "d",
-        "text": "Deus manda Moisés inventar algo"
+        "text": "Deus revela o nome a anunciar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Assim dirás aos filhos de Israel",
     "feedbackCorrect": "Moisés pergunta o que dizer e Deus responde.",
     "feedbackWrong": {
-      "a": "Deus se apresenta ao povo por Moisés.",
-      "c": "Deus responde antes da missão.",
-      "d": "A resposta vem de Deus."
+      "a": "A resposta vem de Deus.",
+      "b": "Deus se apresenta ao povo por Moisés.",
+      "c": "Deus responde antes da missão."
     },
     "hint": "Junte pergunta e resposta vizinhas.",
     "learningObjective": "Relacionar pergunta e resposta de Deus.",
@@ -2041,7 +2164,7 @@
     "options": [
       {
         "id": "a",
-        "text": "longe"
+        "text": "calado"
       },
       {
         "id": "b",
@@ -2049,7 +2172,7 @@
       },
       {
         "id": "c",
-        "text": "calado"
+        "text": "longe"
       }
     ],
     "correctOptionId": "b",
@@ -2057,8 +2180,8 @@
     "evidenceSpan": "Certamente estarei contigo",
     "feedbackCorrect": "A segurança de Moisés está na companhia de Deus.",
     "feedbackWrong": {
-      "a": "Deus promete presença, não distância.",
-      "c": "Deus responde falando com Moisés."
+      "a": "Deus responde falando com Moisés.",
+      "c": "Deus promete presença, não distância."
     },
     "hint": "Veja a promessa após o envio.",
     "learningObjective": "Revisar a promessa de companhia.",
@@ -2113,6 +2236,23 @@
     "evidence": [
       "Deuteronômio 6:4",
       "Marcos 12:29"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Enviado aos filhos de Israel",
+        "ref": "Êxodo 3:15"
+      },
+      {
+        "left": "Jesus",
+        "right": "Antes que Abraão existisse",
+        "ref": "João 8:58"
+      },
+      {
+        "left": "Nome",
+        "right": "Subsiste eternamente",
+        "ref": "Salmos 135:13"
+      }
     ]
   },
   {
@@ -2130,23 +2270,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Por isso"
+        "text": "leite e mel"
       },
       {
         "id": "b",
-        "text": "leite e mel"
+        "text": "Por isso"
       },
       {
         "id": "c",
         "text": "Farei vocês subir"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por isso, eu disse",
     "feedbackCorrect": "Essa expressão liga promessa e aflição vista.",
     "feedbackWrong": {
-      "b": "Isso descreve a terra prometida.",
+      "a": "Isso descreve a terra prometida.",
       "c": "Isso já é a promessa feita."
     },
     "hint": "Procure o começo do versículo.",
@@ -2253,20 +2393,20 @@
       },
       {
         "id": "b",
-        "text": "é o único"
+        "text": "nosso Deus"
       },
       {
         "id": "c",
-        "text": "nosso Deus"
+        "text": "é o único"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor, nosso Deus",
     "feedbackCorrect": "O Deus único se liga ao seu povo.",
     "feedbackWrong": {
       "a": "Isso é o chamado para escutar.",
-      "b": "Isso afirma que ele é único."
+      "c": "Isso afirma que ele é único."
     },
     "hint": "Procure um pronome de ligação.",
     "learningObjective": "Sustentar Deus ligado ao povo.",
@@ -2289,7 +2429,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer leva a amar e confiar nele"
+        "text": "Conhecer é guardar um código secreto"
       },
       {
         "id": "b",
@@ -2297,21 +2437,21 @@
       },
       {
         "id": "c",
-        "text": "Conhecer dispensa qualquer resposta de vida"
+        "text": "Conhecer leva a amar e confiar nele"
       },
       {
         "id": "d",
-        "text": "Conhecer é guardar um código secreto"
+        "text": "Conhecer dispensa qualquer resposta de vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ouve, Israel",
     "feedbackCorrect": "Os textos unem revelação, amor e confiança.",
     "feedbackWrong": {
+      "a": "Deus se anuncia abertamente ao povo.",
       "b": "O chamado alcança o povo e sua casa.",
-      "c": "Ouvir e conhecer pedem resposta de vida.",
-      "d": "Deus se anuncia abertamente ao povo."
+      "d": "Ouvir e conhecer pedem resposta de vida."
     },
     "hint": "Veja a resposta que os textos pedem.",
     "learningObjective": "Interpretar conhecer como amar e confiar.",
@@ -2380,24 +2520,24 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
-      },
-      {
-        "id": "b",
         "text": "plano"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "nome"
+      },
+      {
+        "id": "c",
+        "text": "medo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "A identidade de Deus permanece na memória do povo.",
     "feedbackWrong": {
-      "a": "O versículo fala da identidade de Deus.",
-      "b": "O versículo fala de como ele será lembrado."
+      "a": "O versículo fala de como ele será lembrado.",
+      "c": "O versículo fala da identidade de Deus."
     },
     "hint": "Veja o que é chamado de eterno.",
     "learningObjective": "Revisar a memória do nome de Deus.",
@@ -2428,30 +2568,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus troca o nome de Deus"
-      },
-      {
-        "id": "b",
         "text": "Jesus nega o Deus de Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Jesus declara EU SOU"
+      },
+      {
+        "id": "c",
+        "text": "Jesus troca o nome de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "EU SOU O QUE SOU",
     "feedbackCorrect": "Jesus retoma a declaração feita a Moisés.",
     "feedbackWrong": {
-      "a": "Ele retoma a declaração antiga.",
-      "b": "Jesus se liga ao Deus de Moisés."
+      "a": "Jesus se liga ao Deus de Moisés.",
+      "c": "Ele retoma a declaração antiga."
     },
     "hint": "Compare a declaração central.",
     "learningObjective": "Ligar Deus na sarça e Jesus.",
     "evidence": [
       "Êxodo 3:14",
       "João 8:58"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Recebe o nome EU SOU",
+        "ref": "Êxodo 3:14"
+      },
+      {
+        "left": "Israel",
+        "right": "O Senhor é o único",
+        "ref": "Deuteronômio 6:4"
+      },
+      {
+        "left": "Jesus",
+        "right": "Antes que Abraão existisse",
+        "ref": "João 8:58"
+      },
+      {
+        "left": "Mandamento",
+        "right": "Amar de todo o coração",
+        "ref": "Deuteronômio 6:5"
+      }
     ]
   },
   {
@@ -2473,11 +2635,11 @@
       },
       {
         "id": "b",
-        "text": "Abraão"
+        "text": "Jacó"
       },
       {
         "id": "c",
-        "text": "Jacó"
+        "text": "Abraão"
       }
     ],
     "correctOptionId": "a",
@@ -2485,8 +2647,8 @@
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "Esse nome não vale só para um momento.",
     "feedbackWrong": {
-      "b": "Esse nome liga Deus ao passado do povo.",
-      "c": "Esse nome também liga Deus aos pais."
+      "b": "Esse nome também liga Deus aos pais.",
+      "c": "Esse nome liga Deus ao passado do povo."
     },
     "hint": "Procure uma palavra de tempo longo.",
     "learningObjective": "Sustentar a duração desse nome.",

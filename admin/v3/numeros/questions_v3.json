@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Calebe"
-      },
-      {
-        "id": "b",
         "text": "Moisés"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "povo"
+      },
+      {
+        "id": "c",
+        "text": "Calebe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Calebe fez o povo silenciar diante de Moisés",
     "feedbackCorrect": "Calebe silencia o povo e chama todos a subirem confiantes.",
     "feedbackWrong": {
-      "b": "Moisés está presente, mas quem silencia o povo é outro.",
-      "c": "O povo é silenciado; procure quem age sobre ele."
+      "a": "Moisés está presente, mas quem silencia o povo é outro.",
+      "b": "O povo é silenciado; procure quem age sobre ele."
     },
     "hint": "Procure quem toma a palavra diante de Moisés.",
     "learningObjective": "Identificar Calebe na cena dos espias.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente os sacerdotes da tribo"
+        "text": "Um homem, príncipe entre eles"
       },
       {
         "id": "b",
@@ -97,21 +97,21 @@
       },
       {
         "id": "c",
-        "text": "Todas as crianças da tribo"
+        "text": "Somente os sacerdotes da tribo"
       },
       {
         "id": "d",
-        "text": "Um homem, príncipe entre eles"
+        "text": "Todas as crianças da tribo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vocês enviarão um homem, sendo cada um príncipe entre eles",
     "feedbackCorrect": "Cada tribo envia um homem, líder entre os seus.",
     "feedbackWrong": {
-      "a": "Os enviados são príncipes das tribos, não só sacerdotes.",
       "b": "Moisés envia homens de Israel, um de cada tribo.",
-      "c": "O envio é de um homem por tribo, não das crianças."
+      "c": "Os enviados são príncipes das tribos, não só sacerdotes.",
+      "d": "O envio é de um homem por tribo, não das crianças."
     },
     "hint": "Conte quantos vão por tribo.",
     "learningObjective": "Observar como os espias são escolhidos.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 13:30 comunica que se liga a este contexto?",
-    "prompt": "O que Números 13:30 comunica que se liga a este contexto?",
-    "cue": "O que Números 13:30 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
+    "prompt": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
+    "cue": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
     "verseRef": "Números 13:30",
     "passageText": "Então, Calebe fez o povo silenciar diante de Moisés e disse: Vamos subir e possuí-la, pois com certeza prevaleceremos contra ela.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Então, Calebe fez o povo silenciar diante de Moisés e disse: Vamos subir e possuí-la, pois com certeza prevaleceremos contra ela."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na porta da terra, fé e medo leem o mesmo relatório de modos opostos."
+      "ref": "Deuteronômio 1:21",
+      "text": "Eis que o SENHOR, teu Deus, te colocou esta terra diante de ti: sobe, possui-a, conforme te falou o SENHOR, Deus de teus pais: Não temas, nem te assustes."
     },
     "options": [
       {
         "id": "a",
-        "text": "O medo tem a palavra final"
+        "text": "Temer: só aparece em Deuteronômio 1:21"
       },
       {
         "id": "b",
-        "text": "Confiança na promessa de Deus"
+        "text": "Possuir: a mesma raiz nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Desistir antes de lutar"
+        "text": "Calebe: só aparece em Números 13:30"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "Vamos subir e possuí-la",
-    "feedbackCorrect": "Calebe responde ao relatório com confiança na promessa.",
+    "feedbackCorrect": "Possuir aparece nos dois versos: o povo é chamado a subir e possuir a terra que Deus deu.",
     "feedbackWrong": {
-      "a": "Calebe não deixa o medo fechar a conversa.",
-      "c": "Ele chama o povo a subir, não a desistir."
+      "a": "Temer está só em Deuteronômio 1:21. Procure a palavra que está nos dois versos.",
+      "c": "Calebe está só em Números 13:30. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a atitude de Calebe ao falar.",
-    "learningObjective": "Ligar a fala de Calebe à confiança em Deus.",
+    "hint": "Veja o que o povo deve fazer com a terra.",
+    "learningObjective": "Ligar o convite de Calebe a subir e possuir a terra ao mesmo convite em Deuteronômio.",
     "evidence": [
-      "Números 13:30"
-    ]
+      "Números 13:30",
+      "Deuteronômio 1:21"
+    ],
+    "link": {
+      "a": [
+        "possuí-la",
+        "prevaleceremos",
+        "Calebe"
+      ],
+      "b": [
+        "possui-a",
+        "teus pais",
+        "Não temas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Calebe chama o povo a possuir a terra, a mesma terra que Deus colocou diante deles."
+    }
   },
   {
     "id": "numeros-cam-numeros-murmuracao-01-espias-em-canaa-01",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confirma que o povo já subiu e venceu"
+        "text": "Contradiz Calebe olhando só a força inimiga"
       },
       {
         "id": "b",
@@ -350,21 +368,21 @@
       },
       {
         "id": "c",
-        "text": "Contradiz Calebe olhando só a força inimiga"
+        "text": "Repete a confiança de Calebe com outras palavras"
       },
       {
         "id": "d",
-        "text": "Repete a confiança de Calebe com outras palavras"
+        "text": "Confirma que o povo já subiu e venceu"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não conseguiremos subir contra aquele povo",
     "feedbackCorrect": "Os outros espias olham a força inimiga e contradizem Calebe.",
     "feedbackWrong": {
-      "a": "Ninguém subiu ainda; a decisão está diante do povo.",
       "b": "Não há novo envio; há discordância do relatório.",
-      "d": "Eles dizem o contrário: não conseguiremos subir."
+      "c": "Eles dizem o contrário: não conseguiremos subir.",
+      "d": "Ninguém subiu ainda; a decisão está diante do povo."
     },
     "hint": "Compare o verbo subir nos dois versículos.",
     "learningObjective": "Relacionar os dois relatórios opostos.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "voltar"
+        "text": "subir"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "subir"
+        "text": "voltar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Vamos subir e possuí-la",
     "feedbackCorrect": "Calebe propõe subir e possuir a terra, sem voltar atrás.",
     "feedbackWrong": {
-      "a": "Voltar é o contrário do chamado de Calebe.",
-      "b": "Ele não pede espera; chama a agir com confiança."
+      "b": "Ele não pede espera; chama a agir com confiança.",
+      "c": "Voltar é o contrário do chamado de Calebe."
     },
     "hint": "Pense no contrário de voltar atrás.",
     "learningObjective": "Compreender a resposta ativa de Calebe.",
@@ -480,11 +498,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés envia novos espias"
+        "text": "Calebe nega ter espiado"
       },
       {
         "id": "b",
-        "text": "Calebe nega ter espiado"
+        "text": "Moisés envia novos espias"
       },
       {
         "id": "c",
@@ -496,15 +514,32 @@
     "evidenceSpan": "Calebe fez o povo silenciar",
     "feedbackCorrect": "Anos depois, Calebe lembra quando Moisés o enviou a espiar a terra.",
     "feedbackWrong": {
-      "a": "Josué 14 olha para trás, para o envio já feito.",
-      "b": "Em Josué, Calebe conta justamente essa missão antiga."
+      "a": "Em Josué, Calebe conta justamente essa missão antiga.",
+      "b": "Josué 14 olha para trás, para o envio já feito."
     },
     "hint": "Veja quem conta a própria história em Josué.",
     "learningObjective": "Relacionar Calebe em Números e Josué.",
     "evidence": [
       "Números 13:30",
       "Josué 14:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Calebe",
+        "silenciar",
+        "prevaleceremos"
+      ],
+      "b": [
+        "espiar a terra",
+        "Cades-Barnéia",
+        "quarenta anos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Calebe, enviado a espiar a terra, lembra a mesma missão e o seu relato."
+    }
   },
   {
     "id": "numeros-pro-numeros-murmuracao-01-espias-em-canaa-01",
@@ -687,7 +722,7 @@
     "options": [
       {
         "id": "a",
-        "text": "perto"
+        "text": "forte"
       },
       {
         "id": "b",
@@ -695,16 +730,16 @@
       },
       {
         "id": "c",
-        "text": "forte"
+        "text": "perto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque é mais forte do que nós",
     "feedbackCorrect": "Os espias medem só a força inimiga e concluem que não dá.",
     "feedbackWrong": {
-      "a": "A comparação não é de distância, mas de força.",
-      "b": "O problema deles não é a distância da terra."
+      "b": "O problema deles não é a distância da terra.",
+      "c": "A comparação não é de distância, mas de força."
     },
     "hint": "Veja a comparação no fim do versículo.",
     "learningObjective": "Lembrar o argumento do medo dos espias.",
@@ -719,9 +754,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Números 13:31 a Hebreus 3:19?",
-    "prompt": "O que liga Números 13:31 a Hebreus 3:19?",
-    "cue": "O que liga Números 13:31 a Hebreus 3:19?",
+    "question": "O que liga Números 13:31 a Hebreus 3:18-19?",
+    "prompt": "O que liga Números 13:31 a Hebreus 3:18-19?",
+    "cue": "O que liga Números 13:31 a Hebreus 3:18-19?",
     "verseRef": "Números 13:31",
     "passageText": "Porém os homens que estavam com ele disseram: Não conseguiremos subir contra aquele povo, porque é mais forte do que nós.",
     "passageA": {
@@ -729,13 +764,13 @@
       "text": "Porém os homens que estavam com ele disseram: Não conseguiremos subir contra aquele povo, porque é mais forte do que nós."
     },
     "passageB": {
-      "ref": "Hebreus 3:19",
-      "text": "Vemos, pois, que não puderam entrar por causa de sua incredulidade."
+      "ref": "Hebreus 3:18-19",
+      "text": "E a quem ele jurou que não entrariam no seu descanso, senão aos que foram desobedientes? Vemos, pois, que não puderam entrar por causa de sua incredulidade."
     },
     "options": [
       {
         "id": "a",
-        "text": "Falta de fé fecha a entrada"
+        "text": "Espiar dispensa confiar"
       },
       {
         "id": "b",
@@ -743,23 +778,41 @@
       },
       {
         "id": "c",
-        "text": "Espiar dispensa confiar"
+        "text": "Falta de fé fecha a entrada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não conseguiremos subir contra aquele povo",
     "feedbackCorrect": "Hebreus lê essa geração como quem não entrou por falta de fé.",
     "feedbackWrong": {
-      "b": "A terra era promessa de Deus desde 13:2.",
-      "c": "O relatório sem fé é justamente o problema em Hebreus."
+      "a": "O relatório sem fé é justamente o problema em Hebreus.",
+      "b": "A terra era promessa de Deus desde 13:2."
     },
     "hint": "Veja o motivo que Hebreus dá para não entrarem.",
     "learningObjective": "Ligar o medo dos espias à leitura de Hebreus.",
     "evidence": [
       "Números 13:31",
-      "Hebreus 3:19"
-    ]
+      "Hebreus 3:18-19"
+    ],
+    "link": {
+      "a": [
+        "mais forte",
+        "homens",
+        "povo"
+      ],
+      "b": [
+        "incredulidade",
+        "descanso",
+        "jurou"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os espias temeram um povo mais forte; Hebreus diz que a incredulidade fechou a entrada.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-murmuracao-02-quarenta-anos-01",
@@ -811,23 +864,23 @@
     "options": [
       {
         "id": "a",
-        "text": "palavras"
+        "text": "terra"
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "palavras"
       },
       {
         "id": "c",
         "text": "eles"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a terra sob eles se fendeu",
     "feedbackCorrect": "Ao fim da fala de Moisés, a terra sob eles se fendeu.",
     "feedbackWrong": {
-      "a": "As palavras terminam; o que se abre vem depois delas.",
+      "b": "As palavras terminam; o que se abre vem depois delas.",
       "c": "Eles são os rebeldes; o que se fende está sob eles."
     },
     "hint": "Procure o que estava sob os rebeldes.",
@@ -851,11 +904,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fogo que saiu do Senhor"
+        "text": "Um exército inimigo vizinho"
       },
       {
         "id": "b",
-        "text": "Um exército inimigo vizinho"
+        "text": "Uma praga entre os animais"
       },
       {
         "id": "c",
@@ -863,17 +916,17 @@
       },
       {
         "id": "d",
-        "text": "Uma praga entre os animais"
+        "text": "Fogo que saiu do Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "saiu fogo do SENHOR e consumiu os duzentos e cinquenta homens",
     "feedbackCorrect": "Fogo do Senhor consumiu os que ofereciam o incenso.",
     "feedbackWrong": {
-      "b": "Nenhum exército inimigo aparece nesta cena.",
-      "c": "Não há enchente; o juízo vem de outro elemento.",
-      "d": "O alvo são os homens do incenso, não os animais."
+      "a": "Nenhum exército inimigo aparece nesta cena.",
+      "b": "O alvo são os homens do incenso, não os animais.",
+      "c": "Não há enchente; o juízo vem de outro elemento."
     },
     "hint": "Leia o que saiu do Senhor.",
     "learningObjective": "Observar o juízo sobre os do incenso.",
@@ -941,24 +994,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fogo"
+        "text": "vento"
       },
       {
         "id": "b",
-        "text": "voz"
+        "text": "fogo"
       },
       {
         "id": "c",
-        "text": "vento"
+        "text": "voz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "saiu fogo do SENHOR",
     "feedbackCorrect": "Saiu fogo do Senhor e consumiu os duzentos e cinquenta homens.",
     "feedbackWrong": {
-      "b": "Quem consome não é uma voz, mas o que saiu do Senhor.",
-      "c": "O texto não fala de vento nesta cena de juízo."
+      "a": "O texto não fala de vento nesta cena de juízo.",
+      "c": "Quem consome não é uma voz, mas o que saiu do Senhor."
     },
     "hint": "É o que consome os homens do incenso.",
     "learningObjective": "Lembrar o instrumento do juízo em 16:35.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 14:33 comunica que se liga a este contexto?",
-    "prompt": "O que Números 14:33 comunica que se liga a este contexto?",
-    "cue": "O que Números 14:33 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
+    "prompt": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
+    "cue": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
     "verseRef": "Números 14:33",
     "passageText": "E seus filhos serão pastores neste deserto por quarenta anos e levarão sobre si as consequências das suas infidelidades, até que os seus cadáveres se consumam neste deserto.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "E seus filhos serão pastores neste deserto por quarenta anos e levarão sobre si as consequências das suas infidelidades, até que os seus cadáveres se consumam neste deserto."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A geração que não entrou deixa os filhos por décadas no deserto."
+      "ref": "1 Coríntios 10:5",
+      "text": "Entretanto, Deus não se agradou da maioria deles, razão por que ficaram prostrados no deserto."
     },
     "options": [
       {
         "id": "a",
-        "text": "Décadas no deserto"
+        "text": "Prostrados: só aparece em 1 Coríntios 10:5"
       },
       {
         "id": "b",
-        "text": "Entrada imediata na terra"
+        "text": "Infidelidades: só aparece em Números 14:33"
       },
       {
         "id": "c",
-        "text": "Fim rápido da jornada"
+        "text": "Deserto: a mesma palavra nos dois versículos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "seus filhos serão pastores neste deserto por quarenta anos",
-    "feedbackCorrect": "Os filhos ficam quarenta anos como pastores neste deserto.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "neste deserto por quarenta anos",
+    "feedbackCorrect": "Deserto aparece nos dois versos: a geração que não entrou caiu e morreu no deserto.",
     "feedbackWrong": {
-      "b": "A entrada não é imediata: há quarenta anos de deserto.",
-      "c": "A jornada se alonga por uma geração inteira."
+      "a": "Prostrados está só em 1 Coríntios 10:5. Procure a palavra que está nos dois versos.",
+      "b": "Infidelidades está só em Números 14:33. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja por quanto tempo os filhos ficam.",
-    "learningObjective": "Ligar os quarenta anos ao tempo no deserto.",
+    "hint": "Pense onde o povo ficou por quarenta anos.",
+    "learningObjective": "Ligar a geração que caiu no deserto ao aviso de 1 Coríntios.",
     "evidence": [
-      "Números 14:33"
-    ]
+      "Números 14:33",
+      "1 Coríntios 10:5"
+    ],
+    "link": {
+      "a": [
+        "deserto",
+        "infidelidades",
+        "cadáveres"
+      ],
+      "b": [
+        "deserto",
+        "prostrados",
+        "maioria"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos mostram que a geração infiel ficou e caiu no deserto."
+    }
   },
   {
     "id": "numeros-cam-numeros-murmuracao-02-quarenta-anos-01",
@@ -1064,24 +1135,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Segundo"
+        "text": "quarenta dias"
       },
       {
         "id": "b",
-        "text": "iniquidades"
+        "text": "Segundo"
       },
       {
         "id": "c",
-        "text": "quarenta dias"
+        "text": "iniquidades"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Segundo o número de dias em que exploraram a terra",
     "feedbackCorrect": "É segundo o número de dias que os anos são contados.",
     "feedbackWrong": {
-      "b": "Isso é o que levariam nos anos, não a marca da conta.",
-      "c": "Isso é a medida antiga; a correspondência começa antes."
+      "a": "Isso é a medida antiga; a correspondência começa antes.",
+      "c": "Isso é o que levariam nos anos, não a marca da conta."
     },
     "hint": "Procure a palavra que introduz a conta de dias e anos.",
     "learningObjective": "Reconhecer a marca da correspondência.",
@@ -1104,29 +1175,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os anos apagam qualquer memória dos dias de espia"
+        "text": "Deus sorteia o tempo sem ligar uma coisa à outra"
       },
       {
         "id": "b",
-        "text": "Os dias foram quarenta anos de exploração da terra"
-      },
-      {
-        "id": "c",
         "text": "Cada dia de exploração vale um ano de consequência"
       },
       {
+        "id": "c",
+        "text": "Os dias foram quarenta anos de exploração da terra"
+      },
+      {
         "id": "d",
-        "text": "Deus sorteia o tempo sem ligar uma coisa à outra"
+        "text": "Os anos apagam qualquer memória dos dias de espia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cada dia representando um ano",
     "feedbackCorrect": "Quarenta dias viram quarenta anos, dia por ano.",
     "feedbackWrong": {
-      "a": "Os anos lembram os dias; não os apagam.",
-      "b": "A exploração durou dias; os anos são a consequência.",
-      "d": "O texto liga o tempo com precisão: segundo o número de dias."
+      "a": "O texto liga o tempo com precisão: segundo o número de dias.",
+      "c": "A exploração durou dias; os anos são a consequência.",
+      "d": "Os anos lembram os dias; não os apagam."
     },
     "hint": "Procure a equivalência entre dia e ano.",
     "learningObjective": "Relacionar dias de exploração e anos de deserto.",
@@ -1194,7 +1265,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pastores"
+        "text": "reis"
       },
       {
         "id": "b",
@@ -1202,16 +1273,16 @@
       },
       {
         "id": "c",
-        "text": "reis"
+        "text": "pastores"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seus filhos serão pastores neste deserto por quarenta anos",
     "feedbackCorrect": "Os filhos seriam pastores no deserto por quarenta anos.",
     "feedbackWrong": {
-      "b": "Espiar foi a missão dos pais; os filhos têm outra vida.",
-      "c": "Não há reinado prometido aqui; há vida simples no deserto."
+      "a": "Não há reinado prometido aqui; há vida simples no deserto.",
+      "b": "Espiar foi a missão dos pais; os filhos têm outra vida."
     },
     "hint": "Veja o ofício citado para os filhos.",
     "learningObjective": "Compreender a vida da nova geração no deserto.",
@@ -1242,31 +1313,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma jornada de poucos dias"
-      },
-      {
-        "id": "b",
         "text": "Quarenta anos que provam o coração"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Um deserto sem presença de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Uma jornada de poucos dias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "durante quarenta anos e sentireis o meu desagrado",
     "feedbackCorrect": "Deuteronômio relê os quarenta anos como caminho que prova o coração.",
     "feedbackWrong": {
-      "a": "Os dois textos falam de quarenta anos, não de dias.",
-      "c": "Deuteronômio fala de Deus guiando e provando, não ausente."
+      "b": "Deuteronômio fala de Deus guiando e provando, não ausente.",
+      "c": "Os dois textos falam de quarenta anos, não de dias."
     },
     "hint": "Compare o tempo e o propósito nos dois textos.",
     "learningObjective": "Relacionar os quarenta anos em Números e Deuteronômio.",
     "evidence": [
       "Números 14:34",
       "Deuteronômio 8:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "desagrado",
+        "terra",
+        "iniquidades"
+      ],
+      "b": [
+        "testar-te",
+        "caminho",
+        "coração"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os quarenta anos sob o desagrado de Deus servem para testar o povo no deserto."
+    }
   },
   {
     "id": "numeros-pro-numeros-murmuracao-02-quarenta-anos-01",
@@ -1318,24 +1406,24 @@
     "options": [
       {
         "id": "a",
-        "text": "abrir"
-      },
-      {
-        "id": "b",
         "text": "desprezaram"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "descerem"
+      },
+      {
+        "id": "c",
+        "text": "abrir"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "então saberão que estes homens desprezaram o Senhor",
     "feedbackCorrect": "O sinal revelaria que aqueles homens desprezaram o Senhor.",
     "feedbackWrong": {
-      "a": "Abrir é o que a terra faria; procure a atitude dos homens.",
-      "c": "Descer é o destino deles, não a atitude contra Deus."
+      "b": "Descer é o destino deles, não a atitude contra Deus.",
+      "c": "Abrir é o que a terra faria; procure a atitude dos homens."
     },
     "hint": "Procure o verbo ligado diretamente ao Senhor.",
     "learningObjective": "Sustentar a gravidade da rebelião com o texto.",
@@ -1362,7 +1450,7 @@
       },
       {
         "id": "b",
-        "text": "Prova de que Deus desistiu de vez do seu povo"
+        "text": "Um tempo sem relação com escolhas do povo"
       },
       {
         "id": "c",
@@ -1370,7 +1458,7 @@
       },
       {
         "id": "d",
-        "text": "Um tempo sem relação com escolhas do povo"
+        "text": "Prova de que Deus desistiu de vez do seu povo"
       }
     ],
     "correctOptionId": "c",
@@ -1379,8 +1467,8 @@
     "feedbackCorrect": "Os quarenta anos carregam as consequências da infidelidade.",
     "feedbackWrong": {
       "a": "Não é prêmio: o texto fala de iniquidades e desagrado.",
-      "b": "Os filhos seguem no caminho; Deus não some da história.",
-      "d": "O texto liga o tempo aos dias e às infidelidades."
+      "b": "O texto liga o tempo aos dias e às infidelidades.",
+      "d": "Os filhos seguem no caminho; Deus não some da história."
     },
     "hint": "Veja de quem são as consequências citadas.",
     "learningObjective": "Escolher a leitura sobre os quarenta anos.",
@@ -1453,20 +1541,20 @@
       },
       {
         "id": "b",
-        "text": "ano"
+        "text": "semana"
       },
       {
         "id": "c",
-        "text": "semana"
+        "text": "ano"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "cada dia representando um ano",
     "feedbackCorrect": "Cada dia dos espias representa um ano no deserto.",
     "feedbackWrong": {
       "a": "A conta não é por meses, mas pela unidade maior citada.",
-      "c": "Semana é curta demais para a correspondência do texto."
+      "b": "Semana é curta demais para a correspondência do texto."
     },
     "hint": "Pense na unidade que a conta de 14:34 usa para a consequência.",
     "learningObjective": "Lembrar a correspondência dia e ano.",
@@ -1497,11 +1585,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deserto como vitória fácil"
+        "text": "Uma geração sem nenhum aviso"
       },
       {
         "id": "b",
-        "text": "Uma geração sem nenhum aviso"
+        "text": "Deserto como vitória fácil"
       },
       {
         "id": "c",
@@ -1513,15 +1601,33 @@
     "evidenceSpan": "levareis sobre vós as vossas iniquidades durante quarenta anos",
     "feedbackCorrect": "Hebreus pergunta com quem Deus se indignou por quarenta anos.",
     "feedbackWrong": {
-      "a": "Os dois textos tratam o deserto com seriedade, não facilidade.",
-      "b": "Hebreus cita justamente o aviso dado a essa geração."
+      "a": "Hebreus cita justamente o aviso dado a essa geração.",
+      "b": "Os dois textos tratam o deserto com seriedade, não facilidade."
     },
     "hint": "Veja o tempo e as pessoas em Hebreus.",
     "learningObjective": "Ligar os quarenta anos à leitura de Hebreus.",
     "evidence": [
       "Números 14:34",
       "Hebreus 3:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "iniquidades",
+        "dias",
+        "exploraram"
+      ],
+      "b": [
+        "cadáveres",
+        "indignou",
+        "deserto"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem levou a iniquidade por quarenta anos é quem pecou: seus cadáveres caíram no deserto.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-murmuracao-03-a-serpente-de-bronze-01",
@@ -1613,28 +1719,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Que ele volte com o povo ao Egito"
+        "text": "Que ele ore para afastar as serpentes"
       },
       {
         "id": "b",
-        "text": "Que ele destrua a serpente de bronze"
+        "text": "Que ele volte com o povo ao Egito"
       },
       {
         "id": "c",
-        "text": "Que ele ore para afastar as serpentes"
+        "text": "Que ele destrua a serpente de bronze"
       },
       {
         "id": "d",
         "text": "Que ele escolha outro líder para Israel"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ore ao Senhor para que afaste de nós essas serpentes",
     "feedbackCorrect": "O povo pede a oração de Moisés para afastar as serpentes.",
     "feedbackWrong": {
-      "a": "Ninguém pede volta ao Egito nesta confissão.",
-      "b": "A serpente de bronze ainda nem foi feita neste ponto.",
+      "b": "Ninguém pede volta ao Egito nesta confissão.",
+      "c": "A serpente de bronze ainda nem foi feita neste ponto.",
       "d": "O pedido é de oração, não de troca de líder."
     },
     "hint": "Leia o pedido depois da confissão.",
@@ -1735,9 +1841,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 21:9 comunica que se liga a este contexto?",
-    "prompt": "O que Números 21:9 comunica que se liga a este contexto?",
-    "cue": "O que Números 21:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
+    "prompt": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
+    "cue": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
     "verseRef": "Números 21:9",
     "passageText": "E Moisés fez uma serpente de bronze e a colocou sobre uma haste; e quando alguém era mordido por uma serpente, se olhava para a serpente de bronze, sarava.",
     "passageA": {
@@ -1745,36 +1851,54 @@
       "text": "E Moisés fez uma serpente de bronze e a colocou sobre uma haste; e quando alguém era mordido por uma serpente, se olhava para a serpente de bronze, sarava."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Olhar e viver: Deus abre uma saída no meio do juízo."
+      "ref": "2 Reis 18:4",
+      "text": "Ele removeu os altos, quebrou as colunas, derrubou os bosques e destruiu a serpente de bronze que Moisés fizera, pois até aquele dia os filhos de Israel queimavam incenso a ela e a chamavam Neustã."
     },
     "options": [
       {
         "id": "a",
-        "text": "Olhar para viver"
+        "text": "Queimavam: só aparece em 2 Reis 18:4"
       },
       {
         "id": "b",
-        "text": "Fugir sem olhar"
+        "text": "Serpente: a mesma palavra nos dois versículos"
       },
       {
         "id": "c",
-        "text": "Esconder a serpente"
+        "text": "Sarava: só aparece em Números 21:9"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "se olhava para a serpente de bronze, sarava",
-    "feedbackCorrect": "Quem olhava para a serpente de bronze sarava e vivia.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "se olhava para a serpente de bronze",
+    "feedbackCorrect": "Serpente aparece nos dois versos: a serpente que Moisés fez virou objeto de culto e foi destruída.",
     "feedbackWrong": {
-      "b": "A saída não é fugir, mas olhar como Deus mandou.",
-      "c": "Ela é levantada justamente para ser vista por todos."
+      "a": "Queimavam está só em 2 Reis 18:4. Procure a palavra que está nos dois versos.",
+      "c": "Sarava está só em Números 21:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o gesto que traz cura no versículo.",
-    "learningObjective": "Ligar olhar e vida na cena.",
+    "hint": "Veja o que aconteceu com a serpente depois.",
+    "learningObjective": "Ligar a serpente que curava à serpente que o povo passou a adorar.",
     "evidence": [
-      "Números 21:9"
-    ]
+      "Números 21:9",
+      "2 Reis 18:4"
+    ],
+    "link": {
+      "a": [
+        "serpente",
+        "sarava",
+        "haste"
+      ],
+      "b": [
+        "serpente",
+        "queimavam incenso",
+        "Moisés"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A serpente que curava foi feita por Moisés, mas depois o povo lhe queimava incenso."
+    }
   },
   {
     "id": "numeros-cam-numeros-murmuracao-03-a-serpente-de-bronze-01",
@@ -1826,24 +1950,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ore"
-      },
-      {
-        "id": "b",
         "text": "falamos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Pecamos"
+      },
+      {
+        "id": "c",
+        "text": "ore"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pecamos, pois falamos contra o Senhor",
     "feedbackCorrect": "A virada começa na confissão: o povo diz que pecou.",
     "feedbackWrong": {
-      "a": "Orar é o pedido a Moisés, não a confissão do povo.",
-      "b": "Falar foi o pecado; a confissão vem numa palavra antes."
+      "a": "Falar foi o pecado; a confissão vem numa palavra antes.",
+      "c": "Orar é o pedido a Moisés, não a confissão do povo."
     },
     "hint": "Procure como o povo nomeia o que fez.",
     "learningObjective": "Reconhecer a confissão do povo.",
@@ -1870,11 +1994,11 @@
       },
       {
         "id": "b",
-        "text": "O povo repete a reclamação com mais força"
+        "text": "Deus manda o povo esquecer o que aconteceu"
       },
       {
         "id": "c",
-        "text": "Deus manda o povo esquecer o que aconteceu"
+        "text": "O povo repete a reclamação com mais força"
       },
       {
         "id": "d",
@@ -1887,8 +2011,8 @@
     "feedbackCorrect": "Quem murmurou agora nomeia a própria fala como pecado.",
     "feedbackWrong": {
       "a": "Moisés não nega; ele intercede pelo povo.",
-      "b": "Em 21:7 o tom muda: há confissão, não nova reclamação.",
-      "c": "O caminho é confissão e intercessão, não esquecimento."
+      "b": "O caminho é confissão e intercessão, não esquecimento.",
+      "c": "Em 21:7 o tom muda: há confissão, não nova reclamação."
     },
     "hint": "Compare a fala do povo nos dois momentos.",
     "learningObjective": "Relacionar murmuração e confissão.",
@@ -2004,7 +2128,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Serpentes lembradas como aviso"
+        "text": "Um povo que nunca murmurou"
       },
       {
         "id": "b",
@@ -2012,23 +2136,40 @@
       },
       {
         "id": "c",
-        "text": "Um povo que nunca murmurou"
+        "text": "Serpentes lembradas como aviso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quando alguém era mordido por uma serpente",
     "feedbackCorrect": "Paulo lembra os que foram destruídos pelas serpentes como aviso.",
     "feedbackWrong": {
-      "b": "Paulo leva as serpentes a sério: muitos pereceram.",
-      "c": "A murmuração é justamente o pano de fundo dos dois textos."
+      "a": "A murmuração é justamente o pano de fundo dos dois textos.",
+      "b": "Paulo leva as serpentes a sério: muitos pereceram."
     },
     "hint": "Veja por que Paulo conta essa história antiga.",
     "learningObjective": "Relacionar as serpentes ao aviso de Paulo.",
     "evidence": [
       "Números 21:9",
       "1 Coríntios 10:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "mordido",
+        "olhava",
+        "haste"
+      ],
+      "b": [
+        "pereceram",
+        "ponhamos à prova",
+        "Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em Números, quem era mordido corria perigo; Paulo lembra os que pereceram pelas serpentes."
+    }
   },
   {
     "id": "numeros-pro-numeros-murmuracao-03-a-serpente-de-bronze-01",
@@ -2084,20 +2225,20 @@
       },
       {
         "id": "b",
-        "text": "haste"
+        "text": "mirar"
       },
       {
         "id": "c",
-        "text": "mirar"
+        "text": "haste"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todo aquele que for mordido e a mirar viverá",
     "feedbackCorrect": "A ação pedida ao mordido é mirar a serpente levantada.",
     "feedbackWrong": {
       "a": "Viver é a promessa, não a ação pedida ao mordido.",
-      "b": "A haste é o suporte, não o gesto de quem foi mordido."
+      "c": "A haste é o suporte, não o gesto de quem foi mordido."
     },
     "hint": "Procure o verbo ligado a todo aquele que for mordido.",
     "learningObjective": "Sustentar o gesto de olhar com o texto.",
@@ -2120,28 +2261,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O bronze cura por poder próprio, sem Deus"
+        "text": "Moisés inventa a serpente por conta própria"
       },
       {
         "id": "b",
-        "text": "Deus dá vida a quem confia e olha como ele mandou"
+        "text": "O bronze cura por poder próprio, sem Deus"
       },
       {
         "id": "c",
-        "text": "Moisés inventa a serpente por conta própria"
+        "text": "Deus dá vida a quem confia e olha como ele mandou"
       },
       {
         "id": "d",
         "text": "Olhar dispensa qualquer confissão de pecado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E o Senhor disse a Moisés: Faze uma serpente abrasadora",
     "feedbackCorrect": "Confissão, ordem de Deus e olhar formam o caminho da vida aqui.",
     "feedbackWrong": {
-      "a": "A ordem e a promessa vêm do Senhor, não do metal.",
-      "c": "Quem manda fazer a serpente é o Senhor, não Moisés.",
+      "a": "Quem manda fazer a serpente é o Senhor, não Moisés.",
+      "b": "A ordem e a promessa vêm do Senhor, não do metal.",
       "d": "Antes de olhar, o povo confessa que pecou (21:7)."
     },
     "hint": "Junte confissão, ordem e olhar na cena.",
@@ -2211,23 +2352,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sarava"
+        "text": "fugia"
       },
       {
         "id": "b",
-        "text": "fugia"
+        "text": "sarava"
       },
       {
         "id": "c",
         "text": "morria"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se olhava para a serpente de bronze, sarava",
     "feedbackCorrect": "Quem olhava para a serpente de bronze sarava.",
     "feedbackWrong": {
-      "b": "A saída não é fugir, mas olhar como Deus ordenou.",
+      "a": "A saída não é fugir, mas olhar como Deus ordenou.",
       "c": "Morrer era o destino sem a saída que Deus levantou."
     },
     "hint": "É o verbo final da cena da serpente.",
@@ -2259,31 +2400,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Escondido do povo ferido"
-      },
-      {
-        "id": "b",
         "text": "Levantado para dar vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Um bronze adorado como deus"
+      },
+      {
+        "id": "c",
+        "text": "Escondido do povo ferido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a coloca sobre uma haste",
     "feedbackCorrect": "Jesus liga a serpente levantada por Moisés à sua própria elevação.",
     "feedbackWrong": {
-      "a": "A serpente é levantada para ser vista, não escondida.",
-      "c": "João fala de ser levantado para vida, não de adorar o bronze."
+      "b": "João fala de ser levantado para vida, não de adorar o bronze.",
+      "c": "A serpente é levantada para ser vista, não escondida."
     },
     "hint": "Veja o verbo que Jesus usa para si mesmo.",
     "learningObjective": "Ligar a serpente levantada à palavra de Jesus.",
     "evidence": [
       "Números 21:8",
       "João 3:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "haste",
+        "mordido",
+        "abrasadora"
+      ],
+      "b": [
+        "Filho do Homem",
+        "necessário",
+        "deserto"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A haste levantada no deserto aponta para o Filho do Homem levantado.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-murmuracao-04-desafio-no-deserto-01",
@@ -2335,24 +2494,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cada tribo"
-      },
-      {
-        "id": "b",
         "text": "Canaã"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "filhos de Israel"
+      },
+      {
+        "id": "c",
+        "text": "cada tribo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "espiar a terra de Canaã",
     "feedbackCorrect": "A terra espiada é Canaã, prometida aos filhos de Israel.",
     "feedbackWrong": {
-      "a": "Isso diz de onde sai cada enviado, não a terra.",
-      "c": "Eles são os destinatários da promessa, não a terra."
+      "b": "Eles são os destinatários da promessa, não a terra.",
+      "c": "Isso diz de onde sai cada enviado, não a terra."
     },
     "hint": "Procure o nome da terra prometida.",
     "learningObjective": "Identificar a terra dos espias no desafio.",
@@ -2375,29 +2534,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Todos os homens de Israel"
-      },
-      {
-        "id": "b",
-        "text": "Duzentos e cinquenta homens"
-      },
-      {
-        "id": "c",
         "text": "Doze homens, um por tribo"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Todos os homens de Israel"
+      },
+      {
+        "id": "c",
         "text": "Setenta homens dos anciãos"
+      },
+      {
+        "id": "d",
+        "text": "Duzentos e cinquenta homens"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "consumiu os duzentos e cinquenta homens que ofereciam o incenso",
     "feedbackCorrect": "O fogo consumiu os duzentos e cinquenta homens do incenso.",
     "feedbackWrong": {
-      "a": "O juízo alcança um grupo citado, não todo Israel.",
-      "c": "Doze lembra os espias, não os homens do incenso.",
-      "d": "Setenta são os anciãos de outra cena (11:16)."
+      "a": "Doze lembra os espias, não os homens do incenso.",
+      "b": "O juízo alcança um grupo citado, não todo Israel.",
+      "c": "Setenta são os anciãos de outra cena (11:16)."
     },
     "hint": "Procure o número junto aos homens do incenso.",
     "learningObjective": "Observar o número dos homens do incenso.",
@@ -2513,29 +2672,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar e subir à terra"
-      },
-      {
-        "id": "b",
         "text": "Desistir na porta da terra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Voltar para o Egito"
+      },
+      {
+        "id": "c",
+        "text": "Confiar e subir à terra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vamos subir e possuí-la",
     "feedbackCorrect": "Calebe responde ao medo chamando o povo a confiar e subir.",
     "feedbackWrong": {
-      "b": "Calebe chama a subir, não a desistir na porta.",
-      "c": "O chamado é para frente, à terra, não de volta."
+      "a": "Calebe chama a subir, não a desistir na porta.",
+      "b": "O chamado é para frente, à terra, não de volta."
     },
     "hint": "Veja o chamado de Calebe ao povo.",
     "learningObjective": "Ligar Calebe à confiança na promessa.",
     "evidence": [
       "Números 13:30"
+    ],
+    "pairs": [
+      {
+        "left": "nuvem",
+        "right": "Quando se erguia, o povo partia",
+        "ref": "Números 9:17"
+      },
+      {
+        "left": "Calebe",
+        "right": "Quer subir e possuir a terra",
+        "ref": "Números 13:30"
+      },
+      {
+        "left": "Balaão",
+        "right": "Espancou a própria jumenta",
+        "ref": "Números 22:28"
+      }
     ]
   },
   {
@@ -2553,24 +2729,24 @@
     "options": [
       {
         "id": "a",
-        "text": "serpente"
-      },
-      {
-        "id": "b",
         "text": "bronze"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "haste"
+      },
+      {
+        "id": "c",
+        "text": "serpente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Moisés fez uma serpente de bronze",
     "feedbackCorrect": "A serpente levantada por Moisés é de bronze.",
     "feedbackWrong": {
-      "a": "Serpente é a forma; o material vem em seguida.",
-      "c": "A haste é o suporte onde ela é colocada."
+      "b": "A haste é o suporte onde ela é colocada.",
+      "c": "Serpente é a forma; o material vem em seguida."
     },
     "hint": "Procure de que ela foi feita.",
     "learningObjective": "Identificar o material da serpente levantada.",
@@ -2672,24 +2848,24 @@
     "options": [
       {
         "id": "a",
-        "text": "homens"
-      },
-      {
-        "id": "b",
         "text": "Porém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mais forte"
+      },
+      {
+        "id": "c",
+        "text": "homens"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Porém os homens que estavam com ele disseram",
     "feedbackCorrect": "O porém marca a virada da confiança para o medo.",
     "feedbackWrong": {
-      "a": "Homens são quem discorda; a marca vem antes do nome.",
-      "c": "Isso é o argumento do medo, não a marca de oposição."
+      "b": "Isso é o argumento do medo, não a marca de oposição.",
+      "c": "Homens são quem discorda; a marca vem antes do nome."
     },
     "hint": "Procure a palavra que vira a cena contra Calebe.",
     "learningObjective": "Reconhecer o contraste entre os espias.",
@@ -2716,11 +2892,11 @@
       },
       {
         "id": "b",
-        "text": "O povo aumenta a reclamação contra Moisés"
+        "text": "Deus nega qualquer saída para os mordidos"
       },
       {
         "id": "c",
-        "text": "Deus nega qualquer saída para os mordidos"
+        "text": "O povo aumenta a reclamação contra Moisés"
       },
       {
         "id": "d",
@@ -2732,8 +2908,8 @@
     "evidenceSpan": "Pecamos, pois falamos contra o Senhor e contra você",
     "feedbackCorrect": "A murmuração vira confissão, e o povo pede a oração de Moisés.",
     "feedbackWrong": {
-      "b": "O tom de 21:7 é confissão, não nova reclamação.",
-      "c": "A saída vem na serpente levantada por ordem de Deus.",
+      "b": "A saída vem na serpente levantada por ordem de Deus.",
+      "c": "O tom de 21:7 é confissão, não nova reclamação.",
       "d": "Moisés intercede pelo povo logo em seguida."
     },
     "hint": "Veja a primeira palavra da fala do povo.",
@@ -2802,7 +2978,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mês"
+        "text": "semana"
       },
       {
         "id": "b",
@@ -2810,7 +2986,7 @@
       },
       {
         "id": "c",
-        "text": "semana"
+        "text": "mês"
       }
     ],
     "correctOptionId": "b",
@@ -2818,8 +2994,8 @@
     "evidenceSpan": "cada dia representando um ano",
     "feedbackCorrect": "Cada dia dos espias representa um ano no deserto.",
     "feedbackWrong": {
-      "a": "A conta passa de dias direto para a unidade maior citada.",
-      "c": "Semana não fecha os quarenta anos do anúncio."
+      "a": "Semana não fecha os quarenta anos do anúncio.",
+      "c": "A conta passa de dias direto para a unidade maior citada."
     },
     "hint": "É a palavra que dá o tamanho da consequência.",
     "learningObjective": "Compreender dia por ano nos quarenta anos.",
@@ -2874,6 +3050,23 @@
     "evidence": [
       "Números 14:34",
       "Deuteronômio 8:2"
+    ],
+    "pairs": [
+      {
+        "left": "nuvem",
+        "right": "Quando se erguia, o povo partia",
+        "ref": "Números 9:17"
+      },
+      {
+        "left": "Calebe",
+        "right": "Quer subir e possuir a terra",
+        "ref": "Números 13:30"
+      },
+      {
+        "left": "Balaão",
+        "right": "Espancou a própria jumenta",
+        "ref": "Números 22:28"
+      }
     ]
   },
   {
@@ -2895,20 +3088,20 @@
       },
       {
         "id": "b",
-        "text": "falamos"
+        "text": "Pecamos"
       },
       {
         "id": "c",
-        "text": "Pecamos"
+        "text": "falamos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pecamos, pois falamos contra o Senhor",
     "feedbackCorrect": "A confissão começa com o povo dizendo que pecou.",
     "feedbackWrong": {
       "a": "Orar é o pedido feito a Moisés depois de confessar.",
-      "b": "Falar foi o pecado; a confissão vem numa palavra antes."
+      "c": "Falar foi o pecado; a confissão vem numa palavra antes."
     },
     "hint": "Procure como o povo nomeia o que fez.",
     "learningObjective": "Reconhecer a confissão do povo no desafio.",
@@ -3010,24 +3203,24 @@
     "options": [
       {
         "id": "a",
-        "text": "descerem"
-      },
-      {
-        "id": "b",
         "text": "abrir"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "desprezaram"
+      },
+      {
+        "id": "c",
+        "text": "descerem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "então saberão que estes homens desprezaram o Senhor",
     "feedbackCorrect": "O sinal revelaria que os rebeldes desprezaram o Senhor.",
     "feedbackWrong": {
-      "a": "Descer é o destino deles ao abismo, não a atitude.",
-      "b": "Abrir é ação da terra, não a atitude dos rebeldes."
+      "a": "Abrir é ação da terra, não a atitude dos rebeldes.",
+      "c": "Descer é o destino deles ao abismo, não a atitude."
     },
     "hint": "Procure o verbo ligado diretamente ao Senhor.",
     "learningObjective": "Sustentar a gravidade da rebelião no desafio.",
@@ -3050,7 +3243,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A promessa de Deus falha quando há inimigos"
+        "text": "Olhar para a saída de Deus é gesto sem fé"
       },
       {
         "id": "b",
@@ -3058,21 +3251,21 @@
       },
       {
         "id": "c",
-        "text": "Medo e murmuração andam longe da promessa"
+        "text": "A promessa de Deus falha quando há inimigos"
       },
       {
         "id": "d",
-        "text": "Olhar para a saída de Deus é gesto sem fé"
+        "text": "Medo e murmuração andam longe da promessa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois com certeza prevaleceremos contra ela",
     "feedbackCorrect": "Medo nos espias e murmuração no deserto se afastam da promessa.",
     "feedbackWrong": {
-      "a": "A promessa não falha; o povo é que não entra por medo.",
+      "a": "Olhar é justamente confiar do modo que Deus mandou.",
       "b": "Em 21:7, a confissão abre caminho para intercessão e vida.",
-      "d": "Olhar é justamente confiar do modo que Deus mandou."
+      "c": "A promessa não falha; o povo é que não entra por medo."
     },
     "hint": "Compare Calebe com o povo que murmura.",
     "learningObjective": "Escolher a leitura do bloco das murmurações.",
@@ -3141,23 +3334,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sarava"
+        "text": "morria"
       },
       {
         "id": "b",
-        "text": "morria"
+        "text": "sarava"
       },
       {
         "id": "c",
         "text": "fugia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se olhava para a serpente de bronze, sarava",
     "feedbackCorrect": "Quem olhava para a serpente de bronze sarava.",
     "feedbackWrong": {
-      "b": "Morrer era o fim sem a saída levantada por Deus.",
+      "a": "Morrer era o fim sem a saída levantada por Deus.",
       "c": "A saída não é fugir, mas olhar como Deus mandou."
     },
     "hint": "É o verbo final da cena da serpente.",
@@ -3189,30 +3382,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Escondido do povo ferido"
+        "text": "Um bronze adorado como deus"
       },
       {
         "id": "b",
-        "text": "Levantado para dar vida"
+        "text": "Escondido do povo ferido"
       },
       {
         "id": "c",
-        "text": "Um bronze adorado como deus"
+        "text": "Levantado para dar vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a coloca sobre uma haste",
     "feedbackCorrect": "Jesus liga a serpente levantada por Moisés à sua elevação.",
     "feedbackWrong": {
-      "a": "Ela é levantada para ser vista pelos mordidos.",
-      "c": "João fala de vida ao ser levantado, não de adorar bronze."
+      "a": "João fala de vida ao ser levantado, não de adorar bronze.",
+      "b": "Ela é levantada para ser vista pelos mordidos."
     },
     "hint": "Veja o verbo que Jesus usa para si.",
     "learningObjective": "Ligar a serpente levantada à palavra de Jesus.",
     "evidence": [
       "Números 21:8",
       "João 3:14"
+    ],
+    "pairs": [
+      {
+        "left": "nuvem",
+        "right": "Quando se erguia, o povo partia",
+        "ref": "Números 9:17"
+      },
+      {
+        "left": "Calebe",
+        "right": "Quer subir e possuir a terra",
+        "ref": "Números 13:30"
+      },
+      {
+        "left": "Balaão",
+        "right": "Espancou a própria jumenta",
+        "ref": "Números 22:28"
+      },
+      {
+        "left": "Josué",
+        "right": "Homem em quem está o Espírito",
+        "ref": "Números 27:18"
+      }
     ]
   },
   {
@@ -3230,23 +3445,23 @@
     "options": [
       {
         "id": "a",
-        "text": "prevaleceremos"
+        "text": "silenciar"
       },
       {
         "id": "b",
-        "text": "silenciar"
+        "text": "prevaleceremos"
       },
       {
         "id": "c",
         "text": "possuí-la"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois com certeza prevaleceremos contra ela",
     "feedbackCorrect": "Calebe declara com certeza que o povo prevalecerá.",
     "feedbackWrong": {
-      "b": "Silenciar prepara a fala; a vitória vem declarada depois.",
+      "a": "Silenciar prepara a fala; a vitória vem declarada depois.",
       "c": "Possuir é o objetivo; vencer é declarado em outro verbo."
     },
     "hint": "Procure o verbo no fim da fala de Calebe.",
@@ -3349,7 +3564,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nuvem"
+        "text": "tabernáculo"
       },
       {
         "id": "b",
@@ -3357,16 +3572,16 @@
       },
       {
         "id": "c",
-        "text": "tabernáculo"
+        "text": "nuvem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a nuvem o cobriu, ou seja, a tenda do Testemunho",
     "feedbackCorrect": "A nuvem cobriu o tabernáculo, a tenda do Testemunho.",
     "feedbackWrong": {
-      "a": "A nuvem é quem cobre; procure o que ela cobre.",
-      "b": "A tenda do Testemunho explica o nome, mas o texto primeiro diz o que foi erguido e coberto."
+      "b": "A tenda do Testemunho explica o nome, mas o texto primeiro diz o que foi erguido e coberto.",
+      "c": "A nuvem é quem cobre; procure o que ela cobre."
     },
     "hint": "Procure o que foi erguido naquele dia.",
     "learningObjective": "Identificar o tabernáculo sob a nuvem.",
@@ -3389,29 +3604,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Todos, nominalmente, cabeça por cabeça"
+        "text": "Somente os sacerdotes e levitas"
       },
       {
         "id": "b",
-        "text": "Apenas as crianças de cada família"
-      },
-      {
-        "id": "c",
         "text": "Apenas os chefes de cada tribo"
       },
       {
+        "id": "c",
+        "text": "Todos, nominalmente, cabeça por cabeça"
+      },
+      {
         "id": "d",
-        "text": "Somente os sacerdotes e levitas"
+        "text": "Apenas as crianças de cada família"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "contando todos os homens, nominalmente, cabeça por cabeça",
     "feedbackCorrect": "A contagem alcança todos os homens, um por um, pelo nome.",
     "feedbackWrong": {
-      "b": "O censo conta os homens, cabeça por cabeça.",
-      "c": "Os chefes ajudam, mas a contagem é de todos os homens.",
-      "d": "O texto manda contar a congregação, não só sacerdotes."
+      "a": "O texto manda contar a congregação, não só sacerdotes.",
+      "b": "Os chefes ajudam, mas a contagem é de todos os homens.",
+      "d": "O censo conta os homens, cabeça por cabeça."
     },
     "hint": "Leia como a contagem é feita no fim do versículo.",
     "learningObjective": "Observar o alcance e o modo do censo.",
@@ -3511,9 +3726,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 9:17 comunica que se liga a este contexto?",
-    "prompt": "O que Números 9:17 comunica que se liga a este contexto?",
-    "cue": "O que Números 9:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 9:17 a Neemias 9:19?",
+    "prompt": "Que palavra liga Números 9:17 a Neemias 9:19?",
+    "cue": "Que palavra liga Números 9:17 a Neemias 9:19?",
     "verseRef": "Números 9:17",
     "passageText": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento.",
     "passageA": {
@@ -3521,36 +3736,54 @@
       "text": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus guia quando o povo deve partir ou parar."
+      "ref": "Neemias 9:19",
+      "text": "Contudo, pela grandeza das Tuas misericórdias, não os deixaste no deserto: a coluna de nuvem nunca se afastou deles durante o dia, para guiá-los pelo caminho, nem a coluna de fogo à noite, para lhes alumiar e mostrar o caminho que deviam seguir."
     },
     "options": [
       {
         "id": "a",
-        "text": "A tenda anda sozinha"
+        "text": "Nuvem: a mesma palavra nos dois versículos"
       },
       {
         "id": "b",
-        "text": "Deus guia o caminho"
+        "text": "Tenda: só aparece em Números 9:17"
       },
       {
         "id": "c",
-        "text": "O povo decide sozinho"
+        "text": "Caminho: só aparece em Neemias 9:19"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Sempre que a nuvem se erguia sobre a tenda",
-    "feedbackCorrect": "A nuvem marca partida e parada: Deus guia o caminho do povo.",
+    "feedbackCorrect": "Nuvem aparece nos dois versos: a coluna de nuvem guiava o povo pelo caminho.",
     "feedbackWrong": {
-      "a": "Quem se move é o povo, guiado pela nuvem de Deus.",
-      "c": "O povo se move conforme a nuvem, não por decisão própria."
+      "b": "Tenda está só em Números 9:17. Procure a palavra que está nos dois versos.",
+      "c": "Caminho está só em Neemias 9:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem marca a partida e a parada.",
-    "learningObjective": "Ligar a nuvem à direção de Deus no caminho.",
+    "hint": "Veja o que se move junto com o povo.",
+    "learningObjective": "Ligar a nuvem que marca a partida e a parada à nuvem que guia o povo.",
     "evidence": [
-      "Números 9:17"
-    ]
+      "Números 9:17",
+      "Neemias 9:19"
+    ],
+    "link": {
+      "a": [
+        "nuvem",
+        "tenda",
+        "acampamento"
+      ],
+      "b": [
+        "nuvem",
+        "guiá-los",
+        "caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A nuvem que marcava a partida também guiava o povo pelo caminho."
+    }
   },
   {
     "id": "numeros-cam-numeros-partida-01-o-censo-do-povo-01",
@@ -3602,7 +3835,7 @@
     "options": [
       {
         "id": "a",
-        "text": "acampamento"
+        "text": "partiam"
       },
       {
         "id": "b",
@@ -3610,7 +3843,7 @@
       },
       {
         "id": "c",
-        "text": "partiam"
+        "text": "acampamento"
       }
     ],
     "correctOptionId": "b",
@@ -3618,8 +3851,8 @@
     "evidenceSpan": "Conforme o mandado do Senhor",
     "feedbackCorrect": "Partir e acampar acontecem conforme o mandado do Senhor.",
     "feedbackWrong": {
-      "a": "Acampamento é um dos movimentos, não a ligação com o mandado.",
-      "c": "Partir é um dos movimentos; a ligação com Deus vem antes."
+      "a": "Partir é um dos movimentos; a ligação com Deus vem antes.",
+      "c": "Acampamento é um dos movimentos, não a ligação com o mandado."
     },
     "hint": "Procure a palavra que liga os dois movimentos à ordem do Senhor.",
     "learningObjective": "Reconhecer o que liga a marcha ao mandado de Deus.",
@@ -3642,11 +3875,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés decide o ritmo sem ouvir a Deus"
+        "text": "O povo parte por vontade própria e para por cansaço"
       },
       {
         "id": "b",
-        "text": "O povo parte por vontade própria e para por cansaço"
+        "text": "Moisés decide o ritmo sem ouvir a Deus"
       },
       {
         "id": "c",
@@ -3662,8 +3895,8 @@
     "evidenceSpan": "Conforme o mandado do Senhor, os filhos de Israel partiam",
     "feedbackCorrect": "Os dois movimentos, partir e acampar, obedecem à direção de Deus.",
     "feedbackWrong": {
-      "a": "A instrução vem do Senhor por meio de Moisés (9:23).",
-      "b": "O texto liga os dois movimentos ao mandado, não ao cansaço.",
+      "a": "O texto liga os dois movimentos ao mandado, não ao cansaço.",
+      "b": "A instrução vem do Senhor por meio de Moisés (9:23).",
       "d": "A nuvem parada também manda: o povo fica acampado."
     },
     "hint": "Veja a quem os dois movimentos obedecem.",
@@ -3736,11 +3969,11 @@
       },
       {
         "id": "b",
-        "text": "voltavam"
+        "text": "ficavam"
       },
       {
         "id": "c",
-        "text": "ficavam"
+        "text": "voltavam"
       }
     ],
     "correctOptionId": "a",
@@ -3748,8 +3981,8 @@
     "evidenceSpan": "os filhos de Israel partiam",
     "feedbackCorrect": "Conforme o mandado, o povo partia; conforme o mandado, acampava.",
     "feedbackWrong": {
-      "b": "O texto não fala de voltar, mas do movimento de saída.",
-      "c": "Ficar descreve a espera, não o movimento pareado com acampar."
+      "b": "Ficar descreve a espera, não o movimento pareado com acampar.",
+      "c": "O texto não fala de voltar, mas do movimento de saída."
     },
     "hint": "Veja o primeiro movimento citado no versículo.",
     "learningObjective": "Compreender que partir também é obediência.",
@@ -3780,7 +4013,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A nuvem esconde a tenda"
+        "text": "O povo foge do deserto"
       },
       {
         "id": "b",
@@ -3788,7 +4021,7 @@
       },
       {
         "id": "c",
-        "text": "O povo foge do deserto"
+        "text": "A nuvem esconde a tenda"
       }
     ],
     "correctOptionId": "b",
@@ -3796,15 +4029,32 @@
     "evidenceSpan": "a nuvem se erguia sobre a tenda",
     "feedbackCorrect": "Nos dois textos, quando a nuvem se levanta, Israel parte.",
     "feedbackWrong": {
-      "a": "A nuvem não esconde: ela sinaliza a hora de partir.",
-      "c": "Não é fuga; é marcha guiada por Deus."
+      "a": "Não é fuga; é marcha guiada por Deus.",
+      "c": "A nuvem não esconde: ela sinaliza a hora de partir."
     },
     "hint": "Compare o que acontece quando a nuvem se levanta.",
     "learningObjective": "Relacionar a nuvem guia em Êxodo e Números.",
     "evidence": [
       "Números 9:17",
       "Êxodo 40:36"
-    ]
+    ],
+    "link": {
+      "a": [
+        "partiam",
+        "erguia",
+        "acampamento"
+      ],
+      "b": [
+        "prosseguiam",
+        "tabernáculo",
+        "filhos de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Partir e prosseguir dizem a mesma coisa: o povo sai quando a nuvem se move."
+    }
   },
   {
     "id": "numeros-pro-numeros-partida-01-o-censo-do-povo-01",
@@ -3856,24 +4106,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cumpriam"
+        "text": "partiam"
       },
       {
         "id": "b",
-        "text": "alojavam"
+        "text": "cumpriam"
       },
       {
         "id": "c",
-        "text": "partiam"
+        "text": "alojavam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cumpriam seu dever em relação ao Senhor",
     "feedbackCorrect": "O povo cumpria seu dever para com o Senhor, ao partir e ao acampar.",
     "feedbackWrong": {
-      "b": "Alojar-se é um movimento; procure o verbo do dever.",
-      "c": "Partir é um movimento; a obediência aparece no verbo seguinte."
+      "a": "Partir é um movimento; a obediência aparece no verbo seguinte.",
+      "c": "Alojar-se é um movimento; procure o verbo do dever."
     },
     "hint": "Procure perto do fim do versículo.",
     "learningObjective": "Sustentar com o texto a obediência do povo.",
@@ -3896,7 +4146,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Contar o povo prova confiança só em números"
+        "text": "O censo apaga as famílias dentro da multidão"
       },
       {
         "id": "b",
@@ -3904,7 +4154,7 @@
       },
       {
         "id": "c",
-        "text": "O censo apaga as famílias dentro da multidão"
+        "text": "Contar o povo prova confiança só em números"
       },
       {
         "id": "d",
@@ -3916,8 +4166,8 @@
     "evidenceSpan": "Levantai o censo de toda a congregação dos filhos de Israel",
     "feedbackCorrect": "O censo conta nome por nome um povo que Deus reúne e organiza.",
     "feedbackWrong": {
-      "a": "A contagem é ordem de Deus, não substituto da confiança nele.",
-      "c": "A contagem é por famílias e casas, nome por nome.",
+      "a": "A contagem é por famílias e casas, nome por nome.",
+      "c": "A contagem é ordem de Deus, não substituto da confiança nele.",
       "d": "O censo mira os aptos para a guerra, sem excluir o povo de Deus."
     },
     "hint": "Repare que a contagem é nominal e por famílias.",
@@ -3991,20 +4241,20 @@
       },
       {
         "id": "b",
-        "text": "marcha"
+        "text": "guerra"
       },
       {
         "id": "c",
-        "text": "guerra"
+        "text": "marcha"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que são capazes de ir à guerra em Israel",
     "feedbackCorrect": "A contagem organiza homens capazes de ir à guerra por Israel.",
     "feedbackWrong": {
       "a": "A tenda é o centro do acampamento, não o destino dos contados.",
-      "b": "A marcha é o caminho; o texto nomeia o serviço dos contados."
+      "c": "A marcha é o caminho; o texto nomeia o serviço dos contados."
     },
     "hint": "Veja a finalidade da contagem no versículo.",
     "learningObjective": "Lembrar a finalidade do censo dos homens.",
@@ -4059,7 +4309,25 @@
     "evidence": [
       "Números 9:18",
       "1 Coríntios 10:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sobre o tabernáculo",
+        "mandado do Senhor",
+        "todos os dias"
+      ],
+      "b": [
+        "sob a nuvem",
+        "nossos pais",
+        "ignorantes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A nuvem sobre o tabernáculo cobria o povo; Paulo diz que os pais estiveram sob essa nuvem.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-partida-02-a-nuvem-e-a-trombeta-01",
@@ -4111,11 +4379,11 @@
     "options": [
       {
         "id": "a",
-        "text": "anciãos de Israel"
+        "text": "tenda da congregação"
       },
       {
         "id": "b",
-        "text": "tenda da congregação"
+        "text": "anciãos de Israel"
       },
       {
         "id": "c",
@@ -4127,8 +4395,8 @@
     "evidenceSpan": "Ajunta-me setenta homens dos anciãos de Israel",
     "feedbackCorrect": "Deus manda ajuntar setenta homens dos anciãos de Israel.",
     "feedbackWrong": {
-      "a": "Isso diz quem são; procure o número deles.",
-      "b": "Isso diz o lugar do encontro, não a quantidade."
+      "a": "Isso diz o lugar do encontro, não a quantidade.",
+      "b": "Isso diz quem são; procure o número deles."
     },
     "hint": "Procure um número no versículo.",
     "learningObjective": "Identificar quantos anciãos Deus reúne.",
@@ -4241,11 +4509,11 @@
     "options": [
       {
         "id": "a",
-        "text": "pão"
+        "text": "maná"
       },
       {
         "id": "b",
-        "text": "maná"
+        "text": "pão"
       },
       {
         "id": "c",
@@ -4257,8 +4525,8 @@
     "evidenceSpan": "o Senhor lhes dará carne, e vocês a comerão",
     "feedbackCorrect": "O Senhor promete carne ao povo que chorou pedindo carne.",
     "feedbackWrong": {
-      "a": "A promessa nomeia a comida que o povo pediu chorando.",
-      "b": "O povo reclama justamente querendo outra comida além do maná."
+      "a": "O povo reclama justamente querendo outra comida além do maná.",
+      "b": "A promessa nomeia a comida que o povo pediu chorando."
     },
     "hint": "Veja o que o povo chorou pedindo.",
     "learningObjective": "Lembrar a comida prometida ao povo.",
@@ -4273,9 +4541,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 9:17 comunica que se liga a este contexto?",
-    "prompt": "O que Números 9:17 comunica que se liga a este contexto?",
-    "cue": "O que Números 9:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 9:17 a Hebreus 11:9?",
+    "prompt": "Que palavra liga Números 9:17 a Hebreus 11:9?",
+    "cue": "Que palavra liga Números 9:17 a Hebreus 11:9?",
     "verseRef": "Números 9:17",
     "passageText": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento.",
     "passageA": {
@@ -4283,36 +4551,54 @@
       "text": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus marca partir e acampar pela sua presença sobre a tenda."
+      "ref": "Hebreus 11:9",
+      "text": "Pela fé, peregrinou na terra da promessa como em terra estranha, habitando em tendas com Isaque e Jacó, co-herdeiros da mesma promessa."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo anda sem sinal"
+        "text": "Peregrinou: só aparece em Hebreus 11:9"
       },
       {
         "id": "b",
-        "text": "A tenda guia Moisés"
+        "text": "Partiam: só aparece em Números 9:17"
       },
       {
         "id": "c",
-        "text": "Deus marca o caminho"
+        "text": "Tendas: a mesma palavra nos dois versículos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "Sempre que a nuvem se erguia sobre a tenda",
-    "feedbackCorrect": "A nuvem sobre a tenda marca o caminho de partir e acampar.",
+    "feedbackCorrect": "Tendas aparece nos dois versos: o povo vivia em tendas, sem casa fixa, até a promessa.",
     "feedbackWrong": {
-      "a": "Há um sinal claro: a nuvem que se ergue ou para.",
-      "b": "Quem guia é Deus pela nuvem, não a tenda."
+      "a": "Peregrinou está só em Hebreus 11:9. Procure a palavra que está nos dois versos.",
+      "b": "Partiam está só em Números 9:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que a nuvem faz nos dois movimentos.",
-    "learningObjective": "Ligar a nuvem à direção de Deus.",
+    "hint": "Pense no lugar onde o povo morava na jornada.",
+    "learningObjective": "Ligar a vida de tendas de Israel à vida de tendas dos patriarcas.",
     "evidence": [
-      "Números 9:17"
-    ]
+      "Números 9:17",
+      "Hebreus 11:9"
+    ],
+    "link": {
+      "a": [
+        "tenda",
+        "partiam",
+        "acampamento"
+      ],
+      "b": [
+        "tendas",
+        "Isaque",
+        "promessa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Israel morava em tendas durante a jornada, como também viveram os patriarcas."
+    }
   },
   {
     "id": "numeros-cam-numeros-partida-02-a-nuvem-e-a-trombeta-01",
@@ -4364,23 +4650,23 @@
     "options": [
       {
         "id": "a",
-        "text": "falarei"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "Então"
+        "text": "falarei"
       },
       {
         "id": "c",
         "text": "descerei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então eu descerei",
     "feedbackCorrect": "Com essa palavra, Deus responde ao peso que Moisés confessou.",
     "feedbackWrong": {
-      "a": "Falar é parte da promessa, não a palavra de abertura.",
+      "b": "Falar é parte da promessa, não a palavra de abertura.",
       "c": "Isso é o que Deus fará depois; procure a abertura."
     },
     "hint": "Procure a palavra que marca a virada da cena.",
@@ -4408,7 +4694,7 @@
       },
       {
         "id": "b",
-        "text": "A ajuda dispensa a presença de Deus no meio"
+        "text": "Os anciãos passam a mandar no lugar de Deus"
       },
       {
         "id": "c",
@@ -4416,7 +4702,7 @@
       },
       {
         "id": "d",
-        "text": "Os anciãos passam a mandar no lugar de Deus"
+        "text": "A ajuda dispensa a presença de Deus no meio"
       }
     ],
     "correctOptionId": "a",
@@ -4424,9 +4710,9 @@
     "evidenceSpan": "eles levarão a carga do povo, para que você não a suporte sozinho",
     "feedbackCorrect": "Com o Espírito, os anciãos levam a carga junto com Moisés.",
     "feedbackWrong": {
-      "b": "É Deus quem desce e fala; a ajuda vem dele.",
+      "b": "Os anciãos ajudam Moisés; quem manda é o Senhor.",
       "c": "O texto não diz que Moisés fica vazio; diz que outros ajudam.",
-      "d": "Os anciãos ajudam Moisés; quem manda é o Senhor."
+      "d": "É Deus quem desce e fala; a ajuda vem dele."
     },
     "hint": "Veja a finalidade de colocar o Espírito sobre eles.",
     "learningObjective": "Relacionar Espírito e carga partilhada.",
@@ -4494,7 +4780,7 @@
     "options": [
       {
         "id": "a",
-        "text": "levarão"
+        "text": "deixarão"
       },
       {
         "id": "b",
@@ -4502,16 +4788,16 @@
       },
       {
         "id": "c",
-        "text": "deixarão"
+        "text": "levarão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eles levarão a carga do povo",
     "feedbackCorrect": "Os anciãos levarão a carga junto com Moisés, e não no lugar dele.",
     "feedbackWrong": {
-      "b": "Eles não recusam a tarefa; recebem do Espírito para ela.",
-      "c": "O propósito é o contrário: Moisés não suportará sozinho."
+      "a": "O propósito é o contrário: Moisés não suportará sozinho.",
+      "b": "Eles não recusam a tarefa; recebem do Espírito para ela."
     },
     "hint": "Veja o verbo ligado à carga do povo.",
     "learningObjective": "Compreender a carga levada em conjunto.",
@@ -4566,7 +4852,24 @@
     "evidence": [
       "Números 11:17",
       "Êxodo 18:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "levarão a carga",
+        "tirarei do Espírito",
+        "descerei"
+      ],
+      "b": [
+        "suportarão",
+        "causas",
+        "todo o tempo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Levar a carga com o líder é suportá-la com ele: ajuda partilhada."
+    }
   },
   {
     "id": "numeros-pro-numeros-partida-02-a-nuvem-e-a-trombeta-01",
@@ -4618,11 +4921,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sozinho"
+        "text": "carga do povo"
       },
       {
         "id": "b",
-        "text": "carga do povo"
+        "text": "sozinho"
       },
       {
         "id": "c",
@@ -4634,8 +4937,8 @@
     "evidenceSpan": "tirarei do Espírito que está sobre você e o colocarei sobre eles",
     "feedbackCorrect": "Deus coloca sobre os anciãos do Espírito que está sobre Moisés.",
     "feedbackWrong": {
-      "a": "Sozinho descreve o que Moisés não precisará mais ser.",
-      "b": "A carga é o que eles ajudarão a levar, não o que recebem."
+      "a": "A carga é o que eles ajudarão a levar, não o que recebem.",
+      "b": "Sozinho descreve o que Moisés não precisará mais ser."
     },
     "hint": "Procure o que Deus tira de um e coloca sobre outros.",
     "learningObjective": "Sustentar que a capacitação vem de Deus.",
@@ -4658,15 +4961,15 @@
     "options": [
       {
         "id": "a",
-        "text": "A carga prova que Deus abandonou Moisés"
-      },
-      {
-        "id": "b",
         "text": "Um líder de Deus nunca se sente pesado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Os anciãos substituem Deus no meio do povo"
+      },
+      {
+        "id": "c",
+        "text": "A carga prova que Deus abandonou Moisés"
       },
       {
         "id": "d",
@@ -4678,9 +4981,9 @@
     "evidenceSpan": "Ajunta-me setenta homens dos anciãos de Israel",
     "feedbackCorrect": "A ajuda não nasce do orgulho: é Deus quem reúne e capacita ajudantes.",
     "feedbackWrong": {
-      "a": "Deus responde descendo e falando, não abandonando.",
-      "b": "Moisés confessa abertamente que o peso é demais.",
-      "c": "Quem reúne e capacita os anciãos é o próprio Senhor."
+      "a": "Moisés confessa abertamente que o peso é demais.",
+      "b": "Quem reúne e capacita os anciãos é o próprio Senhor.",
+      "c": "Deus responde descendo e falando, não abandonando."
     },
     "hint": "Veja quem toma a iniciativa de reunir ajudantes.",
     "learningObjective": "Escolher a leitura sobre liderança e ajuda.",
@@ -4753,20 +5056,20 @@
       },
       {
         "id": "b",
-        "text": "tenda"
+        "text": "carga"
       },
       {
         "id": "c",
-        "text": "carga"
+        "text": "tenda"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eles levarão a carga do povo",
     "feedbackCorrect": "A carga do povo passa a ser levada por Moisés com os anciãos.",
     "feedbackWrong": {
       "a": "A carne é o pedido do povo, não o peso do líder.",
-      "b": "A tenda é o lugar do encontro, não o peso partilhado."
+      "c": "A tenda é o lugar do encontro, não o peso partilhado."
     },
     "hint": "É o termo central da promessa aos anciãos.",
     "learningObjective": "Lembrar o termo que nomeia o peso partilhado.",
@@ -4797,31 +5100,49 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito dado por Deus"
+        "text": "O Espírito dispensa líderes"
       },
       {
         "id": "b",
-        "text": "O Espírito pertence a Moisés"
+        "text": "O Espírito dado por Deus"
       },
       {
         "id": "c",
-        "text": "O Espírito dispensa líderes"
+        "text": "O Espírito pertence a Moisés"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o colocarei sobre eles",
     "feedbackCorrect": "Em Joel, Deus promete derramar seu Espírito; aqui, ele o reparte com ajudantes.",
     "feedbackWrong": {
-      "b": "O Espírito é de Deus, que o coloca sobre quem escolhe.",
-      "c": "Em Números, o Espírito capacita líderes para servirem juntos."
+      "a": "Em Números, o Espírito capacita líderes para servirem juntos.",
+      "c": "O Espírito é de Deus, que o coloca sobre quem escolhe."
     },
     "hint": "Veja quem dá o Espírito nos dois textos.",
     "learningObjective": "Ligar o Espírito repartido à promessa de Joel.",
     "evidence": [
       "Números 11:17",
       "Joel 2:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "colocarei sobre eles",
+        "descerei",
+        "carga do povo"
+      ],
+      "b": [
+        "toda a carne",
+        "profetizarão",
+        "visões"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Moisés reparte o Espírito com poucos; Joel promete derramá-lo sobre toda carne.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-portas-01-balaao-01",
@@ -4913,29 +5234,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma trombeta de guerra santa"
+        "text": "Um cajado de pastor ferido"
       },
       {
         "id": "b",
-        "text": "Um pergaminho com a bênção"
-      },
-      {
-        "id": "c",
         "text": "A espada desembainhada"
       },
       {
+        "id": "c",
+        "text": "Um pergaminho com a bênção"
+      },
+      {
         "id": "d",
-        "text": "Um cajado de pastor ferido"
+        "text": "Uma trombeta de guerra santa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com a espada desembainhada na mão",
     "feedbackCorrect": "O anjo está no caminho com a espada desembainhada na mão.",
     "feedbackWrong": {
-      "a": "Nenhuma trombeta aparece nesta cena do caminho.",
-      "b": "O anjo não traz texto; traz juízo contra o caminho.",
-      "d": "Não há cajado; o objeto mostra perigo e juízo."
+      "a": "Não há cajado; o objeto mostra perigo e juízo.",
+      "c": "O anjo não traz texto; traz juízo contra o caminho.",
+      "d": "Nenhuma trombeta aparece nesta cena do caminho."
     },
     "hint": "Leia o que Balaão vê na mão do anjo.",
     "learningObjective": "Observar o anjo armado no caminho.",
@@ -5007,20 +5328,20 @@
       },
       {
         "id": "b",
-        "text": "espada"
+        "text": "lança"
       },
       {
         "id": "c",
-        "text": "lança"
+        "text": "espada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "com a espada desembainhada na mão",
     "feedbackCorrect": "O anjo está com a espada desembainhada, pronto contra Balaão.",
     "feedbackWrong": {
       "a": "Não há arco nesta cena; veja a mão do anjo.",
-      "c": "O texto nomeia outra arma, sinal de juízo no caminho."
+      "b": "O texto nomeia outra arma, sinal de juízo no caminho."
     },
     "hint": "É o objeto que mostra o perigo.",
     "learningObjective": "Lembrar a arma do anjo no caminho.",
@@ -5035,9 +5356,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 22:28 comunica que se liga a este contexto?",
-    "prompt": "O que Números 22:28 comunica que se liga a este contexto?",
-    "cue": "O que Números 22:28 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
+    "prompt": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
+    "cue": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
     "verseRef": "Números 22:28",
     "passageText": "Então, o Senhor fez a jumenta falar, e ela disse a Balaão: \"O que te fiz, que me espancaste já três vezes?\"",
     "passageA": {
@@ -5045,36 +5366,54 @@
       "text": "Então, o Senhor fez a jumenta falar, e ela disse a Balaão: \"O que te fiz, que me espancaste já três vezes?\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Bênção que não se compra e um profeta freado no caminho errado."
+      "ref": "2 Pedro 2:15",
+      "text": "Deixando o caminho reto, desviaram-se seguindo o caminho de Balaão, filho de Beor, que amou a recompensa da injustiça."
     },
     "options": [
       {
         "id": "a",
-        "text": "Balaão enxerga tudo sozinho"
+        "text": "Balaão: a mesma palavra nos dois versículos"
       },
       {
         "id": "b",
-        "text": "A jumenta decide a bênção"
+        "text": "Jumenta: só aparece em Números 22:28"
       },
       {
         "id": "c",
-        "text": "Deus freia o caminho errado"
+        "text": "Caminho: só aparece em 2 Pedro 2:15"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "o Senhor fez a jumenta falar",
-    "feedbackCorrect": "Pela jumenta, Deus freia Balaão no caminho que ele seguia.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "que me espancaste já três vezes",
+    "feedbackCorrect": "Balaão aparece nos dois versos: o profeta que quis o prêmio da injustiça.",
     "feedbackWrong": {
-      "a": "Balaão não enxerga o anjo até Deus lhe abrir os olhos.",
-      "b": "Quem age e fala por meio dela é o Senhor."
+      "b": "Jumenta está só em Números 22:28. Procure a palavra que está nos dois versos.",
+      "c": "Caminho está só em 2 Pedro 2:15. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem faz a jumenta falar.",
-    "learningObjective": "Ligar a jumenta à correção de Deus.",
+    "hint": "Veja quem é o profeta nos dois versos.",
+    "learningObjective": "Ligar a jumenta que freou Balaão ao caminho de Balaão em 2 Pedro.",
     "evidence": [
-      "Números 22:28"
-    ]
+      "Números 22:28",
+      "2 Pedro 2:15"
+    ],
+    "link": {
+      "a": [
+        "Balaão",
+        "jumenta",
+        "três vezes"
+      ],
+      "b": [
+        "Balaão",
+        "caminho",
+        "recompensa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Balaão aparece nos dois versos: o caminho dele foi condenado por amar a recompensa."
+    }
   },
   {
     "id": "numeros-cam-numeros-portas-01-balaao-01",
@@ -5130,20 +5469,20 @@
       },
       {
         "id": "b",
-        "text": "três vezes"
+        "text": "teu caminho"
       },
       {
         "id": "c",
-        "text": "teu caminho"
+        "text": "três vezes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Por que você espancou sua jumenta três vezes?",
     "feedbackCorrect": "O anjo repete o número: Balaão espancou a jumenta três vezes.",
     "feedbackWrong": {
       "a": "Isso diz como o anjo veio, não quantas vezes houve espancada.",
-      "c": "Isso é o problema de Balaão, não a contagem dos golpes."
+      "b": "Isso é o problema de Balaão, não a contagem dos golpes."
     },
     "hint": "Procure um número na pergunta do anjo.",
     "learningObjective": "Reconhecer a repetição dos três desvios.",
@@ -5170,25 +5509,25 @@
       },
       {
         "id": "b",
-        "text": "Mostra que a jumenta fugia sem nenhum motivo"
-      },
-      {
-        "id": "c",
         "text": "Revela quem a jumenta via e Balaão não via"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Prova que Balaão conhecia o anjo desde o início"
+      },
+      {
+        "id": "d",
+        "text": "Mostra que a jumenta fugia sem nenhum motivo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele viu o anjo do Senhor que estava no caminho",
     "feedbackCorrect": "Com os olhos abertos, Balaão vê o anjo que a jumenta já via.",
     "feedbackWrong": {
       "a": "O perigo estava justamente no caminho dele.",
-      "b": "Havia motivo: o anjo de espada estava no caminho.",
-      "d": "Ele só vê quando o Senhor lhe abre os olhos."
+      "c": "Ele só vê quando o Senhor lhe abre os olhos.",
+      "d": "Havia motivo: o anjo de espada estava no caminho."
     },
     "hint": "Veja o que muda nos olhos de Balaão.",
     "learningObjective": "Relacionar desvios e olhos abertos.",
@@ -5256,7 +5595,7 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
+        "text": "ouvidos"
       },
       {
         "id": "b",
@@ -5264,16 +5603,16 @@
       },
       {
         "id": "c",
-        "text": "ouvidos"
+        "text": "olhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor abriu os olhos de Balaão",
     "feedbackCorrect": "O Senhor abriu os olhos de Balaão, e ele viu o anjo.",
     "feedbackWrong": {
-      "b": "O caminho já existia; faltava enxergar quem estava nele.",
-      "c": "Ouvir a jumenta ele já ouvia; o que faltava era ver."
+      "a": "Ouvir a jumenta ele já ouvia; o que faltava era ver.",
+      "b": "O caminho já existia; faltava enxergar quem estava nele."
     },
     "hint": "É o sentido que a cena destaca em Balaão.",
     "learningObjective": "Compreender os olhos abertos de Balaão.",
@@ -5304,7 +5643,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Animais sempre falam com profetas"
+        "text": "Balaão foi elogiado sem reserva"
       },
       {
         "id": "b",
@@ -5312,7 +5651,7 @@
       },
       {
         "id": "c",
-        "text": "Balaão foi elogiado sem reserva"
+        "text": "Animais sempre falam com profetas"
       }
     ],
     "correctOptionId": "b",
@@ -5320,15 +5659,32 @@
     "evidenceSpan": "o Senhor fez a jumenta falar",
     "feedbackCorrect": "Pedro lembra a jumenta que falou e refreou a insensatez do profeta.",
     "feedbackWrong": {
-      "a": "Pedro trata este caso, não uma regra sobre animais.",
-      "c": "Pedro lembra o episódio como repreensão, não elogio."
+      "a": "Pedro lembra o episódio como repreensão, não elogio.",
+      "c": "Pedro trata este caso, não uma regra sobre animais."
     },
     "hint": "Veja o que Pedro diz que a jumenta fez.",
     "learningObjective": "Relacionar a jumenta à leitura de Pedro.",
     "evidence": [
       "Números 22:28",
       "2 Pedro 2:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "jumenta",
+        "espancaste",
+        "três vezes"
+      ],
+      "b": [
+        "refreou",
+        "insensatez",
+        "profeta"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A jumenta, muda, freia o profeta que seguia a insensatez."
+    }
   },
   {
     "id": "numeros-pro-numeros-portas-01-balaao-01",
@@ -5380,24 +5736,24 @@
     "options": [
       {
         "id": "a",
-        "text": "adversário"
-      },
-      {
-        "id": "b",
         "text": "perverso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "caminho"
+      },
+      {
+        "id": "c",
+        "text": "adversário"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que venho como teu adversário",
     "feedbackCorrect": "O anjo veio como adversário porque o caminho era perverso.",
     "feedbackWrong": {
-      "b": "Perverso descreve o caminho, não como o anjo veio.",
-      "c": "Caminho é o problema apontado, não como o anjo veio."
+      "a": "Perverso descreve o caminho, não como o anjo veio.",
+      "b": "Caminho é o problema apontado, não como o anjo veio."
     },
     "hint": "Procure como o anjo se apresenta a Balaão.",
     "learningObjective": "Sustentar a oposição do anjo com o texto.",
@@ -5420,29 +5776,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus freia um caminho perverso antes do fim"
-      },
-      {
-        "id": "b",
         "text": "Deus aprova o caminho e remove qualquer aviso"
       },
       {
+        "id": "b",
+        "text": "Deus freia um caminho perverso antes do fim"
+      },
+      {
         "id": "c",
-        "text": "Balaão enxerga o anjo por mérito próprio"
+        "text": "A jumenta atrapalha um profeta sempre lúcido"
       },
       {
         "id": "d",
-        "text": "A jumenta atrapalha um profeta sempre lúcido"
+        "text": "Balaão enxerga o anjo por mérito próprio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porque o teu caminho é perverso diante de mim",
     "feedbackCorrect": "Anjo adversário e olhos abertos mostram Deus freando o caminho.",
     "feedbackWrong": {
-      "b": "O anjo vem contra o caminho, não para aprová-lo.",
-      "c": "É o Senhor quem abre os olhos de Balaão (22:31).",
-      "d": "Ela vê o perigo que o profeta não enxergava."
+      "a": "O anjo vem contra o caminho, não para aprová-lo.",
+      "c": "Ela vê o perigo que o profeta não enxergava.",
+      "d": "É o Senhor quem abre os olhos de Balaão (22:31)."
     },
     "hint": "Junte adversário, caminho perverso e desvios.",
     "learningObjective": "Escolher a leitura sobre o caminho de Balaão.",
@@ -5510,7 +5866,7 @@
     "options": [
       {
         "id": "a",
-        "text": "matado"
+        "text": "escutado"
       },
       {
         "id": "b",
@@ -5518,16 +5874,16 @@
       },
       {
         "id": "c",
-        "text": "escutado"
+        "text": "matado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "com certeza eu já teria te matado",
     "feedbackCorrect": "Sem os desvios, o anjo já teria matado Balaão no caminho.",
     "feedbackWrong": {
-      "b": "O anjo veio como adversário, não para abençoar esse caminho.",
-      "c": "Escutar não é a ação de juízo que o anjo anuncia."
+      "a": "Escutar não é a ação de juízo que o anjo anuncia.",
+      "b": "O anjo veio como adversário, não para abençoar esse caminho."
     },
     "hint": "Veja o destino que os desvios evitaram.",
     "learningObjective": "Lembrar o juízo evitado pelos desvios.",
@@ -5542,9 +5898,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Números 22:32 a Judas 1:11?",
-    "prompt": "O que liga Números 22:32 a Judas 1:11?",
-    "cue": "O que liga Números 22:32 a Judas 1:11?",
+    "question": "O que liga Números 22:32 a Neemias 13:2?",
+    "prompt": "O que liga Números 22:32 a Neemias 13:2?",
+    "cue": "O que liga Números 22:32 a Neemias 13:2?",
     "verseRef": "Números 22:32",
     "passageText": "Então, o anjo do Senhor lhe disse: \"Por que você espancou sua jumenta três vezes? Eis que venho como teu adversário, porque o teu caminho é perverso diante de mim.\"",
     "passageA": {
@@ -5552,37 +5908,55 @@
       "text": "Então, o anjo do Senhor lhe disse: \"Por que você espancou sua jumenta três vezes? Eis que venho como teu adversário, porque o teu caminho é perverso diante de mim.\""
     },
     "passageB": {
-      "ref": "Judas 1:11",
-      "text": "Ai deles! Porque se deixaram levar pelo caminho de Caim, e, movidos de ganância, se precipitaram no erro de Balaão, e pereceram na revolta de Corá."
+      "ref": "Neemias 13:2",
+      "text": "Porque não vieram ao encontro dos filhos de Israel com pão e água; antes, assalariaram Balaão para os amaldiçoar; porém, nosso Deus converteu a maldição em bênção."
     },
     "options": [
       {
         "id": "a",
-        "text": "O erro de Balaão lembrado"
-      },
-      {
-        "id": "b",
         "text": "Balaão como modelo de caminho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A jumenta sem nenhuma função"
+      },
+      {
+        "id": "c",
+        "text": "Maldição desejada, bênção dada por Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque o teu caminho é perverso diante de mim",
-    "feedbackCorrect": "Judas cita Balaão como alerta contra correr para o erro.",
+    "feedbackCorrect": "Neemias lembra que Deus converteu em bênção a maldição que Balaão foi pago para lançar.",
     "feedbackWrong": {
-      "b": "Judas usa Balaão como aviso, não como modelo a seguir.",
-      "c": "Judas foca o erro dele; a jumenta cumpriu papel central aqui."
+      "a": "Neemias não faz de Balaão um modelo: Deus desfez a maldição dele.",
+      "b": "Neemias foca a maldição virada em bênção; a jumenta teve papel central em Números."
     },
-    "hint": "Veja como Judas avalia o caminho de Balaão.",
-    "learningObjective": "Ligar Balaão ao alerta de Judas.",
+    "hint": "Compare o caminho perverso de Balaão com o que Deus fez da maldição.",
+    "learningObjective": "Contrastar o caminho perverso de Balaão com a bênção dada por Deus.",
     "evidence": [
       "Números 22:32",
-      "Judas 1:11"
-    ]
+      "Neemias 13:2"
+    ],
+    "link": {
+      "a": [
+        "perverso",
+        "jumenta",
+        "três vezes"
+      ],
+      "b": [
+        "bênção",
+        "pão e água",
+        "filhos de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O caminho de Balaão era perverso, mas Deus converteu a maldição dele em bênção.",
+      "ask": true
+    }
   },
   {
     "id": "numeros-sem-numeros-portas-02-nova-geracao-01",
@@ -5682,21 +6056,21 @@
       },
       {
         "id": "c",
-        "text": "Diante de Eleazar e de toda a congregação"
+        "text": "Diante dos reis das nações vizinhas"
       },
       {
         "id": "d",
-        "text": "Diante dos reis das nações vizinhas"
+        "text": "Diante de Eleazar e de toda a congregação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Apresente-o diante de Eleazar, o sacerdote, e de toda a congregação",
     "feedbackCorrect": "Josué é apresentado ao sacerdote e a todo o povo reunido.",
     "feedbackWrong": {
       "a": "A apresentação é dentro de Israel, não diante de inimigos.",
       "b": "Toda a congregação participa; não é ato escondido.",
-      "d": "Nenhum rei vizinho aparece nesta transição interna."
+      "c": "Nenhum rei vizinho aparece nesta transição interna."
     },
     "hint": "Leia os dois públicos citados no versículo.",
     "learningObjective": "Observar a apresentação pública de Josué.",
@@ -5768,11 +6142,11 @@
       },
       {
         "id": "b",
-        "text": "riqueza"
+        "text": "fama"
       },
       {
         "id": "c",
-        "text": "fama"
+        "text": "riqueza"
       }
     ],
     "correctOptionId": "a",
@@ -5780,8 +6154,8 @@
     "evidenceSpan": "estabelece sobre ele a tua autoridade",
     "feedbackCorrect": "Moisés estabelece sua autoridade sobre Josué para o povo obedecer.",
     "feedbackWrong": {
-      "b": "Riqueza não entra nesta comissão de liderança.",
-      "c": "Não é busca de fama; é responsabilidade diante de Deus."
+      "b": "Não é busca de fama; é responsabilidade diante de Deus.",
+      "c": "Riqueza não entra nesta comissão de liderança."
     },
     "hint": "É o que liga Josué à obediência do povo.",
     "learningObjective": "Lembrar a autoridade dada a Josué.",
@@ -5796,9 +6170,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Números 27:18 comunica que se liga a este contexto?",
-    "prompt": "O que Números 27:18 comunica que se liga a este contexto?",
-    "cue": "O que Números 27:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Números 27:18 a Atos 6:6?",
+    "prompt": "Que palavra liga Números 27:18 a Atos 6:6?",
+    "cue": "Que palavra liga Números 27:18 a Atos 6:6?",
     "verseRef": "Números 27:18",
     "passageText": "Então o Senhor disse a Moisés: \"Escolha Josué, filho de Nun, um homem em quem está o Espírito, e imponha as mãos sobre ele.\"",
     "passageA": {
@@ -5806,36 +6180,54 @@
       "text": "Então o Senhor disse a Moisés: \"Escolha Josué, filho de Nun, um homem em quem está o Espírito, e imponha as mãos sobre ele.\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Preparação pública para a nova geração herdar a terra."
+      "ref": "Atos 6:6",
+      "text": "E foram apresentados aos apóstolos, que, orando, impuseram-lhes as mãos."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo fica sem líder"
+        "text": "Mãos: a mesma palavra nos dois versículos"
       },
       {
         "id": "b",
-        "text": "Um sucessor sem preparo"
+        "text": "Escolha: só aparece em Números 27:18"
       },
       {
         "id": "c",
-        "text": "Deus prepara quem guiará"
+        "text": "Apóstolos: só aparece em Atos 6:6"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "um homem em quem está o Espírito",
-    "feedbackCorrect": "Deus prepara Josué, homem capacitado, para guiar o povo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "e imponha as mãos sobre ele",
+    "feedbackCorrect": "Mãos aparece nos dois versos: impor as mãos é o gesto de preparar quem vai servir.",
     "feedbackWrong": {
-      "a": "A cena existe justamente para não deixar o povo sem guia.",
-      "b": "Josué é escolhido e apresentado com ordem clara de Deus."
+      "b": "Escolha está só em Números 27:18. Procure a palavra que está nos dois versos.",
+      "c": "Apóstolos está só em Atos 6:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja como Deus descreve o escolhido.",
-    "learningObjective": "Ligar Josué à preparação da nova geração.",
+    "hint": "Veja o gesto que aparece nos dois versos.",
+    "learningObjective": "Ligar a escolha de Josué pelo gesto de impor as mãos ao gesto usado na igreja.",
     "evidence": [
-      "Números 27:18"
-    ]
+      "Números 27:18",
+      "Atos 6:6"
+    ],
+    "link": {
+      "a": [
+        "mãos",
+        "Escolha",
+        "Espírito"
+      ],
+      "b": [
+        "mãos",
+        "apóstolos",
+        "orando"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Impor as mãos aparece nos dois versos como gesto de escolha para um serviço."
+    }
   },
   {
     "id": "numeros-cam-numeros-portas-02-nova-geracao-01",
@@ -5887,7 +6279,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "ordens"
       },
       {
         "id": "b",
@@ -5895,7 +6287,7 @@
       },
       {
         "id": "c",
-        "text": "ordens"
+        "text": "Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -5903,8 +6295,8 @@
     "evidenceSpan": "sobre ele impôs as mãos",
     "feedbackCorrect": "Moisés impõe as mãos sobre Josué ao transmitir as ordens.",
     "feedbackWrong": {
-      "a": "O Senhor ordenou a comissão; não é o que Moisés impõe.",
-      "c": "Ordens são dadas com as mãos, não impostas sobre ele."
+      "a": "Ordens são dadas com as mãos, não impostas sobre ele.",
+      "c": "O Senhor ordenou a comissão; não é o que Moisés impõe."
     },
     "hint": "Procure o gesto feito sobre Josué.",
     "learningObjective": "Reconhecer o gesto da comissão de Josué.",
@@ -5927,29 +6319,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés esconde a escolha até Josué agir sozinho"
-      },
-      {
-        "id": "b",
         "text": "A escolha de Deus é apresentada ao povo inteiro"
       },
       {
+        "id": "b",
+        "text": "O povo vota e revoga a escolha feita por Deus"
+      },
+      {
         "id": "c",
-        "text": "Eleazar escolhe outro nome diante da congregação"
+        "text": "Moisés esconde a escolha até Josué agir sozinho"
       },
       {
         "id": "d",
-        "text": "O povo vota e revoga a escolha feita por Deus"
+        "text": "Eleazar escolhe outro nome diante da congregação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Apresente-o diante de Eleazar, o sacerdote, e de toda a congregação",
     "feedbackCorrect": "O escolhido por Deus é apresentado publicamente ao povo.",
     "feedbackWrong": {
-      "a": "A ordem é apresentar diante de todos, não esconder.",
-      "c": "Eleazar recebe Josué apresentado; não troca o nome.",
-      "d": "Não há votação nem revogação nesta cena de comissão."
+      "b": "Não há votação nem revogação nesta cena de comissão.",
+      "c": "A ordem é apresentar diante de todos, não esconder.",
+      "d": "Eleazar recebe Josué apresentado; não troca o nome."
     },
     "hint": "Veja onde a escolha se torna pública.",
     "learningObjective": "Relacionar escolha divina e apresentação pública.",
@@ -6065,11 +6457,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Josué rejeitado pelo povo todo"
+        "text": "Moisés sem sucessor preparado"
       },
       {
         "id": "b",
-        "text": "Moisés sem sucessor preparado"
+        "text": "Josué rejeitado pelo povo todo"
       },
       {
         "id": "c",
@@ -6081,15 +6473,32 @@
     "evidenceSpan": "sobre ele impôs as mãos e lhe deu as suas ordens",
     "feedbackCorrect": "Deuteronômio liga as mãos de Moisés à sabedoria em Josué.",
     "feedbackWrong": {
-      "a": "O povo ouve Josué; Deuteronômio não fala de rejeição.",
-      "b": "Os dois textos mostram sucessor preparado por imposição de mãos."
+      "a": "Os dois textos mostram sucessor preparado por imposição de mãos.",
+      "b": "O povo ouve Josué; Deuteronômio não fala de rejeição."
     },
     "hint": "Compare o gesto de Moisés nos dois textos.",
     "learningObjective": "Relacionar comissão e sabedoria de Josué.",
     "evidence": [
       "Números 27:23",
       "Deuteronômio 34:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "impôs as mãos",
+        "ordens",
+        "falado"
+      ],
+      "b": [
+        "espírito de sabedoria",
+        "filhos de Israel",
+        "Moisés"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Impor as mãos dá a Josué o espírito de sabedoria, como o Senhor disse."
+    }
   },
   {
     "id": "numeros-pro-numeros-portas-02-nova-geracao-01",
@@ -6141,7 +6550,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mãos"
+        "text": "Nun"
       },
       {
         "id": "b",
@@ -6149,7 +6558,7 @@
       },
       {
         "id": "c",
-        "text": "Nun"
+        "text": "mãos"
       }
     ],
     "correctOptionId": "b",
@@ -6157,8 +6566,8 @@
     "evidenceSpan": "um homem em quem está o Espírito",
     "feedbackCorrect": "Josué é descrito como homem em quem está o Espírito.",
     "feedbackWrong": {
-      "a": "Mãos serão impostas depois, na apresentação pública.",
-      "c": "Nun é o pai de Josué; a capacitação vem descrita antes."
+      "a": "Nun é o pai de Josué; a capacitação vem descrita antes.",
+      "c": "Mãos serão impostas depois, na apresentação pública."
     },
     "hint": "Procure a descrição de Josué ao ser escolhido.",
     "learningObjective": "Sustentar a capacitação de Josué com o texto.",
@@ -6181,11 +6590,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A nova fase começa sem ninguém preparado por Deus"
+        "text": "O povo deve escolher sozinho sem ouvir a Deus"
       },
       {
         "id": "b",
-        "text": "O povo deve escolher sozinho sem ouvir a Deus"
+        "text": "Deus levanta e apresenta quem guiará o povo"
       },
       {
         "id": "c",
@@ -6193,17 +6602,17 @@
       },
       {
         "id": "d",
-        "text": "Deus levanta e apresenta quem guiará o povo"
+        "text": "A nova fase começa sem ninguém preparado por Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Moisés fez conforme o SENHOR lhe ordenara",
     "feedbackCorrect": "Deus escolhe, Moisés apresenta e o povo recebe o novo guia.",
     "feedbackWrong": {
-      "a": "Josué é preparado publicamente, com mãos e ordens.",
-      "b": "A escolha nasce da palavra de Deus a Moisés.",
-      "c": "Moisés faz conforme o Senhor ordenara, sem resistência."
+      "a": "A escolha nasce da palavra de Deus a Moisés.",
+      "c": "Moisés faz conforme o Senhor ordenara, sem resistência.",
+      "d": "Josué é preparado publicamente, com mãos e ordens."
     },
     "hint": "Veja quem escolhe e quem apresenta Josué.",
     "learningObjective": "Escolher a leitura sobre a nova geração.",
@@ -6275,11 +6684,11 @@
       },
       {
         "id": "b",
-        "text": "escolha"
+        "text": "observe"
       },
       {
         "id": "c",
-        "text": "observe"
+        "text": "escolha"
       }
     ],
     "correctOptionId": "a",
@@ -6287,8 +6696,8 @@
     "evidenceSpan": "para que toda a congregação dos filhos de Israel lhe obedeça",
     "feedbackCorrect": "A autoridade é posta para que a congregação obedeça a Josué.",
     "feedbackWrong": {
-      "b": "Escolher foi ato de Deus por Moisés, não votação do povo.",
-      "c": "Observar é pouco: o texto pede obediência ao novo guia."
+      "b": "Observar é pouco: o texto pede obediência ao novo guia.",
+      "c": "Escolher foi ato de Deus por Moisés, não votação do povo."
     },
     "hint": "É a finalidade da autoridade estabelecida.",
     "learningObjective": "Lembrar o propósito da autoridade de Josué.",
@@ -6319,23 +6728,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus estará com Josué"
+        "text": "Josué guiará sem Deus presente"
       },
       {
         "id": "b",
-        "text": "Josué guiará sem Deus presente"
+        "text": "Deus estará com Josué"
       },
       {
         "id": "c",
         "text": "Moisés nunca deixará o povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um homem em quem está o Espírito",
     "feedbackCorrect": "Em Josué, Deus promete estar com ele como esteve com Moisés.",
     "feedbackWrong": {
-      "b": "A promessa é justamente da presença de Deus com Josué.",
+      "a": "A promessa é justamente da presença de Deus com Josué.",
       "c": "A transição existe porque uma nova fase começa com Josué."
     },
     "hint": "Veja a promessa de companhia em Josué.",
@@ -6343,6 +6752,24 @@
     "evidence": [
       "Números 27:18",
       "Josué 1:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Escolha Josué",
+        "imponha as mãos",
+        "filho de Nun"
+      ],
+      "b": [
+        "serei contigo",
+        "resistir",
+        "todos os dias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus escolhe Josué e, em Josué 1, promete estar com ele como esteve com Moisés.",
+      "ask": true
+    }
   }
 ]

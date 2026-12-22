@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A quem guarda o ensinamento"
-        },
-        {
-          "id": "b",
-          "text": "A quem dissemina calúnias"
-        },
-        {
-          "id": "c",
           "text": "A quem oculta o ódio"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A quem guarda o ensinamento"
+        },
+        {
+          "id": "c",
           "text": "A quem abandona a correção"
+        },
+        {
+          "id": "d",
+          "text": "A quem dissemina calúnias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O caminho da vida pertence àquele que guarda o ensinamento",
       "feedbackCorrect": "Guardar o ensinamento, e não rejeitá-lo, é o caminho da vida.",
       "feedbackWrong": {
-        "b": "Caluniar é atitude do insensato, em 10:18.",
-        "c": "Ocultar o ódio marca lábios falsos, em 10:18.",
-        "d": "Quem abandona a correção anda em erro, diz o mesmo versículo."
+        "a": "Ocultar o ódio marca lábios falsos, em 10:18.",
+        "c": "Quem abandona a correção anda em erro, diz o mesmo versículo.",
+        "d": "Caluniar é atitude do insensato, em 10:18."
       },
       "hint": "Veja o que a pessoa faz com o ensinamento.",
       "learningObjective": "Observar o caminho da vida em Provérbios 10:17.",
@@ -339,23 +339,23 @@
       "options": [
         {
           "id": "a",
-          "text": "prata"
+          "text": "desgosto"
         },
         {
           "id": "b",
-          "text": "desgosto"
+          "text": "prata"
         },
         {
           "id": "c",
           "text": "vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A bênção do Senhor enriquece, e não traz desgosto",
       "feedbackCorrect": "O bem que vem do Senhor não vem misturado com desgosto.",
       "feedbackWrong": {
-        "a": "Prata é a imagem da língua do justo, em 10:20.",
+        "b": "Prata é a imagem da língua do justo, em 10:20.",
         "c": "Vida é o rumo da obra do justo, em 10:16; aqui falta outra palavra."
       },
       "hint": "Olhe o que é negado no fim do versículo.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fala justa tem valor"
+          "text": "Coração ímpio vale muito"
         },
         {
           "id": "b",
-          "text": "Fala falsa vale prata"
+          "text": "Fala justa tem valor"
         },
         {
           "id": "c",
-          "text": "Coração ímpio vale muito"
+          "text": "Fala falsa vale prata"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A língua do justo é como prata escolhida",
       "feedbackCorrect": "Como prata escolhida, a fala justa é valiosa e rara.",
       "feedbackWrong": {
-        "b": "Falsidade é denunciada em 10:18; não recebe esse valor.",
-        "c": "O texto diz que esse coração tem muito pouco valor."
+        "a": "O texto diz que esse coração tem muito pouco valor.",
+        "c": "Falsidade é denunciada em 10:18; não recebe esse valor."
       },
       "hint": "Veja a comparação da primeira parte.",
       "learningObjective": "Ligar Provérbios 10:20 ao valor da fala justa.",
@@ -444,24 +444,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
-        },
-        {
-          "id": "b",
           "text": "obra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pecado"
+        },
+        {
+          "id": "c",
+          "text": "vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A obra do justo conduz à vida",
       "feedbackCorrect": "O trabalho do justo tem um rumo: conduz à vida.",
       "feedbackWrong": {
-        "b": "Obra é o que o justo faz, não o destino dela.",
-        "c": "Pecado é o resultado do lado ímpio do versículo."
+        "a": "Obra é o que o justo faz, não o destino dela.",
+        "b": "Pecado é o resultado do lado ímpio do versículo."
       },
       "hint": "Procure o destino na primeira parte.",
       "learningObjective": "Observar o destino da obra do justo.",
@@ -563,7 +563,7 @@
       "options": [
         {
           "id": "a",
-          "text": "abandona"
+          "text": "guarda"
         },
         {
           "id": "b",
@@ -571,16 +571,16 @@
         },
         {
           "id": "c",
-          "text": "guarda"
+          "text": "abandona"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pertence àquele que guarda o ensinamento",
       "feedbackCorrect": "Estar na vida passa por guardar o que foi ensinado.",
       "feedbackWrong": {
-        "a": "Abandonar é o verbo de quem sai para o erro.",
-        "b": "Andar descreve o movimento de quem abandonou a correção."
+        "b": "Andar descreve o movimento de quem abandonou a correção.",
+        "c": "Abandonar é o verbo de quem sai para o erro."
       },
       "hint": "Veja a ação ligada ao ensinamento.",
       "learningObjective": "Reconhecer a ação de quem guarda o ensino.",
@@ -611,21 +611,21 @@
         },
         {
           "id": "c",
-          "text": "Os dois tratam do mau uso da boca"
+          "text": "Um condena e o outro libera a calúnia"
         },
         {
           "id": "d",
-          "text": "Um condena e o outro libera a calúnia"
+          "text": "Os dois tratam do mau uso da boca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quem dissemina calúnias é um insensato",
       "feedbackCorrect": "Calúnia e fala sem freio são faces do mesmo mau uso da boca.",
       "feedbackWrong": {
         "a": "Trabalho aparece em 10:16; aqui o assunto continua sendo a boca.",
         "b": "Nenhum dos dois elogia a fala impensada; ambos a reprovam.",
-        "d": "A calúnia é condenada, não liberada no versículo seguinte."
+        "c": "A calúnia é condenada, não liberada no versículo seguinte."
       },
       "hint": "Veja o órgão do corpo presente nos dois textos.",
       "learningObjective": "Relacionar os conselhos sobre a boca.",
@@ -697,11 +697,11 @@
         },
         {
           "id": "b",
-          "text": "falsa"
+          "text": "verde"
         },
         {
           "id": "c",
-          "text": "verde"
+          "text": "falsa"
         }
       ],
       "correctOptionId": "a",
@@ -709,8 +709,8 @@
       "evidenceSpan": "A língua do justo é como prata escolhida",
       "feedbackCorrect": "Não é prata qualquer: é escolhida, como a fala bem medida.",
       "feedbackWrong": {
-        "b": "Falsos são os lábios de quem oculta o ódio (10:18).",
-        "c": "Verde lembra a erva dada aos animais em outros textos, não aqui."
+        "b": "Verde lembra a erva dada aos animais em outros textos, não aqui.",
+        "c": "Falsos são os lábios de quem oculta o ódio (10:18)."
       },
       "hint": "Veja que tipo de prata o texto cita.",
       "learningObjective": "Compreender o valor da língua do justo.",
@@ -741,23 +741,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir vem antes de falar"
+          "text": "Caluniar ajuda quem ouve"
         },
         {
           "id": "b",
-          "text": "Caluniar ajuda quem ouve"
+          "text": "Ouvir vem antes de falar"
         },
         {
           "id": "c",
           "text": "Falar sem freio é sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem modera os lábios é prudente",
       "feedbackCorrect": "Nos dois, a sabedoria aparece em ouvir primeiro e falar com medida.",
       "feedbackWrong": {
-        "b": "Calúnia é atitude insensata em Provérbios 10:18.",
+        "a": "Calúnia é atitude insensata em Provérbios 10:18.",
         "c": "Os dois textos tratam a fala sem freio como perigo."
       },
       "hint": "Veja a ordem entre ouvir e falar em Tiago.",
@@ -799,24 +799,24 @@
       "options": [
         {
           "id": "a",
-          "text": "senso"
+          "text": "tolos"
         },
         {
           "id": "b",
-          "text": "muitos"
+          "text": "senso"
         },
         {
           "id": "c",
-          "text": "tolos"
+          "text": "muitos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os lábios do justo apascentam a muitos",
       "feedbackCorrect": "A boa palavra não serve só a quem fala: alcança muita gente.",
       "feedbackWrong": {
-        "a": "Senso é o que falta aos tolos, no fim do versículo.",
-        "c": "Os tolos são o outro lado do contraste, os que perecem."
+        "a": "Os tolos são o outro lado do contraste, os que perecem.",
+        "b": "Senso é o que falta aos tolos, no fim do versículo."
       },
       "hint": "Veja o alcance da fala do justo.",
       "learningObjective": "Observar o alcance da palavra do justo.",
@@ -918,23 +918,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lábios"
+          "text": "transgressões"
         },
         {
           "id": "b",
-          "text": "transgressões"
+          "text": "lábios"
         },
         {
           "id": "c",
           "text": "prudente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Quando há muita fala, não faltam transgressões",
       "feedbackCorrect": "A fala sem medida vem acompanhada de tropeços com a boca.",
       "feedbackWrong": {
-        "a": "Lábios são o lugar da fala, não o que abunda nela.",
+        "b": "Lábios são o lugar da fala, não o que abunda nela.",
         "c": "Prudente é quem modera, na segunda parte do versículo."
       },
       "hint": "Olhe a consequência na primeira parte.",
@@ -958,15 +958,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Riqueza sempre prova favor de Deus"
+          "text": "Quem crê nunca sentirá tristeza"
         },
         {
           "id": "b",
-          "text": "A bênção depende só do esforço humano"
+          "text": "Riqueza sempre prova favor de Deus"
         },
         {
           "id": "c",
-          "text": "Quem crê nunca sentirá tristeza"
+          "text": "A bênção depende só do esforço humano"
         },
         {
           "id": "d",
@@ -978,9 +978,9 @@
       "evidenceSpan": "A bênção do Senhor enriquece, e não traz desgosto",
       "feedbackCorrect": "O provérbio aponta a bênção de Deus como fonte de bem verdadeiro.",
       "feedbackWrong": {
-        "a": "O texto fala da bênção do Senhor, não usa riqueza como prova automática.",
-        "b": "A fonte nomeada é a bênção do Senhor, não o esforço sozinho.",
-        "c": "É um padrão de sabedoria, não garantia de vida sem tristeza."
+        "a": "É um padrão de sabedoria, não garantia de vida sem tristeza.",
+        "b": "O texto fala da bênção do Senhor, não usa riqueza como prova automática.",
+        "c": "A fonte nomeada é a bênção do Senhor, não o esforço sozinho."
       },
       "hint": "Veja de quem vem o bem neste versículo.",
       "learningObjective": "Interpretar a bênção como padrão, e não como fórmula.",
@@ -1050,23 +1050,23 @@
       "options": [
         {
           "id": "a",
-          "text": "falsos"
+          "text": "justos"
         },
         {
           "id": "b",
-          "text": "justos"
+          "text": "falsos"
         },
         {
           "id": "c",
           "text": "prudentes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Aquele que oculta o ódio tem lábios falsos",
       "feedbackCorrect": "Esconder ódio atrás de palavras bonitas é falsidade, diz o texto.",
       "feedbackWrong": {
-        "b": "Justo é quem fala para apascentar, em 10:21.",
+        "a": "Justo é quem fala para apascentar, em 10:21.",
         "c": "Prudente é quem modera os lábios, em 10:19."
       },
       "hint": "Veja o adjetivo dado a esses lábios.",
@@ -1102,20 +1102,20 @@
         },
         {
           "id": "b",
-          "text": "Palavra boa sustenta quem ouve"
+          "text": "Palavra falsa vale prata"
         },
         {
           "id": "c",
-          "text": "Palavra falsa vale prata"
+          "text": "Palavra boa sustenta quem ouve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os lábios do justo apascentam a muitos",
       "feedbackCorrect": "Apascentar e edificar descrevem o mesmo bem feito pela palavra.",
       "feedbackWrong": {
         "a": "Efésios manda falar o que é bom, não calar sempre.",
-        "c": "Falsidade é condenada em Provérbios 10:18, nunca valorizada."
+        "b": "Falsidade é condenada em Provérbios 10:18, nunca valorizada."
       },
       "hint": "Compare o bem que a palavra faz nos dois textos.",
       "learningObjective": "Ligar a palavra que apascenta à palavra que edifica.",
@@ -1161,24 +1161,24 @@
       "options": [
         {
           "id": "a",
-          "text": "desgosto"
+          "text": "bênção"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "desgosto"
         },
         {
           "id": "c",
-          "text": "bênção"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A bênção do Senhor enriquece",
       "feedbackCorrect": "É esse dom vindo de Deus que o versículo apresenta como fonte de bem.",
       "feedbackWrong": {
-        "a": "Isso é justamente o que esse bem não traz junto.",
-        "b": "Senhor nomeia quem dá; a palavra pedida nomeia o que ele dá."
+        "b": "Isso é justamente o que esse bem não traz junto.",
+        "c": "Senhor nomeia quem dá; a palavra pedida nomeia o que ele dá."
       },
       "hint": "Procure o que vem do Senhor no versículo.",
       "learningObjective": "Sustentar com o texto a origem do bem.",

@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "verdade"
+          "text": "pregador"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "pregador"
+          "text": "verdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Procurou o pregador encontrar palavras agradáveis",
       "feedbackCorrect": "O pregador procurou palavras agradáveis e escreveu a verdade.",
       "feedbackWrong": {
-        "a": "Verdade é o conteúdo escrito, não quem escreve.",
-        "b": "Palavras são o que ele procurou, não quem procurou."
+        "b": "Palavras são o que ele procurou, não quem procurou.",
+        "c": "Verdade é o conteúdo escrito, não quem escreve."
       },
       "hint": "Procure quem faz a ação no versículo.",
       "learningObjective": "Identificar o pregador em Eclesiastes 12:10.",
@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A livros sem fim"
+          "text": "A mandamentos guardados"
         },
         {
           "id": "b",
@@ -252,11 +252,11 @@
         },
         {
           "id": "c",
-          "text": "A mandamentos guardados"
+          "text": "A um fardo pesado"
         },
         {
           "id": "d",
-          "text": "A um fardo pesado"
+          "text": "A livros sem fim"
         }
       ],
       "correctOptionId": "b",
@@ -264,9 +264,9 @@
       "evidenceSpan": "As palavras dos sábios são como aguilhões",
       "feedbackCorrect": "Primeiro aguilhões, que despertam; depois pregos bem fixados.",
       "feedbackWrong": {
-        "a": "Livros sem fim aparecem em 12:12, não aqui.",
-        "c": "Mandamentos aparecem em 12:13, não nesta imagem.",
-        "d": "Fardo é o muito estudar de 12:12."
+        "a": "Mandamentos aparecem em 12:13, não nesta imagem.",
+        "c": "Fardo é o muito estudar de 12:12.",
+        "d": "Livros sem fim aparecem em 12:12, não aqui."
       },
       "hint": "Leia a primeira imagem do versículo.",
       "learningObjective": "Observar a primeira comparação de 12:11.",
@@ -334,23 +334,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mentira"
+          "text": "verdade"
         },
         {
           "id": "b",
-          "text": "verdade"
+          "text": "mentira"
         },
         {
           "id": "c",
           "text": "vaidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "escreveu com precisão palavras de verdade",
       "feedbackCorrect": "Ele escreveu com precisão palavras que dizem a verdade.",
       "feedbackWrong": {
-        "a": "O texto afirma o contrário do engano: escreveu a verdade.",
+        "b": "O texto afirma o contrário do engano: escreveu a verdade.",
         "c": "Vaidade resume a busca sob o sol, não estas palavras finais."
       },
       "hint": "Leia o fim do versículo.",
@@ -386,20 +386,20 @@
         },
         {
           "id": "b",
-          "text": "O escondido escapa de Deus"
+          "text": "Deus julga o escondido"
         },
         {
           "id": "c",
-          "text": "Deus julga o escondido"
+          "text": "O escondido escapa de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até as que estão escondidas",
       "feedbackCorrect": "Até obras escondidas Deus trará a juízo.",
       "feedbackWrong": {
         "a": "Todas as obras serão julgadas, não só as públicas.",
-        "b": "O texto diz que até o escondido será trazido a juízo."
+        "c": "O texto diz que até o escondido será trazido a juízo."
       },
       "hint": "Veja o alcance do juízo no versículo.",
       "learningObjective": "Ligar Eclesiastes 12:14 ao olhar de Deus sobre o escondido.",
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "como"
+          "text": "sentenças"
         },
         {
           "id": "b",
@@ -566,16 +566,16 @@
         },
         {
           "id": "c",
-          "text": "sentenças"
+          "text": "como"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "são como aguilhões",
       "feedbackCorrect": "Como liga palavras dos sábios a aguilhões e pregos.",
       "feedbackWrong": {
-        "b": "Aguilhões são a imagem, não a palavra que compara.",
-        "c": "Sentenças são o que é comparado, não a marca da comparação."
+        "a": "Sentenças são o que é comparado, não a marca da comparação.",
+        "b": "Aguilhões são a imagem, não a palavra que compara."
       },
       "hint": "Procure uma palavra curta antes das imagens.",
       "learningObjective": "Reconhecer o marcador de comparação em 12:11.",
@@ -688,24 +688,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dados"
+          "text": "fixados"
         },
         {
           "id": "b",
-          "text": "coligidos"
+          "text": "dados"
         },
         {
           "id": "c",
-          "text": "fixados"
+          "text": "coligidos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como pregos bem fixados são as sentenças coligidas",
       "feedbackCorrect": "Pregos bem fixados: palavras sábias firmam quem as recebe.",
       "feedbackWrong": {
-        "a": "Dadas descreve a origem das sentenças, não os pregos.",
-        "b": "Coligidas descreve as sentenças, não os pregos."
+        "b": "Dadas descreve a origem das sentenças, não os pregos.",
+        "c": "Coligidas descreve as sentenças, não os pregos."
       },
       "hint": "Leia o meio do versículo.",
       "learningObjective": "Compreender a imagem dos pregos em 12:11.",
@@ -740,20 +740,20 @@
         },
         {
           "id": "b",
-          "text": "Temer e obedecer ao Senhor"
+          "text": "Acumular livros e estudos"
         },
         {
           "id": "c",
-          "text": "Acumular livros e estudos"
+          "text": "Temer e obedecer ao Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tema a Deus e guarde os seus mandamentos",
       "feedbackCorrect": "Nos dois textos, Deus pede temor que anda em seus caminhos.",
       "feedbackWrong": {
         "a": "Deus trará o escondido a juízo, não pede escondê-lo.",
-        "c": "Livros sem fim são peso em Eclesiastes, não a ponte."
+        "b": "Livros sem fim são peso em Eclesiastes, não a ponte."
       },
       "hint": "Veja o que Deus requer nos dois textos.",
       "learningObjective": "Relacionar temer a Deus em Eclesiastes e Deuteronômio.",
@@ -794,7 +794,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mandamentos"
+          "text": "todo homem"
         },
         {
           "id": "b",
@@ -802,16 +802,16 @@
         },
         {
           "id": "c",
-          "text": "todo homem"
+          "text": "mandamentos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "este é o dever de todo homem",
       "feedbackCorrect": "O dever de temer a Deus alcança todo homem.",
       "feedbackWrong": {
-        "a": "Mandamentos são o que se guarda dentro desse dever.",
-        "b": "Deus é quem deve ser temido, não quem tem o dever."
+        "b": "Deus é quem deve ser temido, não quem tem o dever.",
+        "c": "Mandamentos são o que se guarda dentro desse dever."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Reconhecer o alcance universal do dever em 12:13.",
@@ -913,23 +913,23 @@
       "options": [
         {
           "id": "a",
-          "text": "todas as obras"
+          "text": "boas"
         },
         {
           "id": "b",
-          "text": "boas"
+          "text": "todas as obras"
         },
         {
           "id": "c",
           "text": "escondidas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus há de trazer a juízo todas as obras",
       "feedbackCorrect": "Todas as obras Deus trará a juízo, sem exceção.",
       "feedbackWrong": {
-        "b": "Boas descreve um tipo de obra, não o alcance total.",
+        "a": "Boas descreve um tipo de obra, não o alcance total.",
         "c": "Escondidas ampliam o alcance, mas o total vem antes."
       },
       "hint": "Procure o que Deus trará a juízo.",
@@ -953,29 +953,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Viver sem medo porque o escondido escapa"
+          "text": "Viver com temor, sabendo que Deus julgará tudo"
         },
         {
           "id": "b",
-          "text": "Obedecer só importa para quem é sábio"
-        },
-        {
-          "id": "c",
           "text": "Buscar livros é o dever final do homem"
         },
         {
+          "id": "c",
+          "text": "Obedecer só importa para quem é sábio"
+        },
+        {
           "id": "d",
-          "text": "Viver com temor, sabendo que Deus julgará tudo"
+          "text": "Viver sem medo porque o escondido escapa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois este é o dever de todo homem",
       "feedbackCorrect": "Temor e obediência ganham peso porque Deus julgará tudo.",
       "feedbackWrong": {
-        "a": "Até o escondido será julgado; nada escapa de Deus.",
-        "b": "O dever é de todo homem, não só de sábios.",
-        "c": "Livros sem fim são peso, não o dever final."
+        "b": "Livros sem fim são peso, não o dever final.",
+        "c": "O dever é de todo homem, não só de sábios.",
+        "d": "Até o escondido será julgado; nada escapa de Deus."
       },
       "hint": "Junte o dever de 12:13 com o juízo de 12:14.",
       "learningObjective": "Escolher a interpretação sustentada pelo fim do livro.",
@@ -1091,7 +1091,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Livros dão sabedoria sem fim"
+          "text": "Sabedoria dispensa temer a Deus"
         },
         {
           "id": "b",
@@ -1099,7 +1099,7 @@
         },
         {
           "id": "c",
-          "text": "Sabedoria dispensa temer a Deus"
+          "text": "Livros dão sabedoria sem fim"
         }
       ],
       "correctOptionId": "b",
@@ -1107,8 +1107,8 @@
       "evidenceSpan": "tema a Deus e guarde os seus mandamentos",
       "feedbackCorrect": "O salmo chama o temor do Senhor de princípio da sabedoria.",
       "feedbackWrong": {
-        "a": "Livros sem fim são peso, não sabedoria plena.",
-        "c": "O salmo une sabedoria ao temor, não o dispensa."
+        "a": "O salmo une sabedoria ao temor, não o dispensa.",
+        "c": "Livros sem fim são peso, não sabedoria plena."
       },
       "hint": "Veja como o salmo define o começo da sabedoria.",
       "learningObjective": "Ligar o temor final ao princípio da sabedoria.",

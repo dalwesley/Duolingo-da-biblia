@@ -217,30 +217,30 @@
       "options": [
         {
           "id": "a",
-          "text": "as águas"
-        },
-        {
-          "id": "b",
           "text": "separação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "firmamento"
+        },
+        {
+          "id": "c",
+          "text": "as águas"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Haja um firmamento no meio das águas",
       "feedbackCorrect": "Deus ordena um firmamento no meio das águas: um espaço aberto pela sua palavra.",
       "feedbackWrong": {
-        "a": "As águas já estão ali; Deus manda haver algo novo no meio delas.",
-        "b": "\"Separação\" é o efeito; o que Deus manda haver no meio das águas vem antes."
+        "a": "\"Separação\" é o efeito; o que Deus manda haver no meio das águas vem antes.",
+        "c": "As águas já estão ali; Deus manda haver algo novo no meio delas."
       },
       "hint": "Leia a ordem que Deus dá no começo do versículo.",
       "learningObjective": "Observar a ordem de Deus no segundo dia.",
       "evidence": [
         "Gênesis 1:6"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-01-03",
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "domésticos"
+          "text": "marinhos"
         },
         {
           "id": "b",
@@ -355,22 +355,22 @@
         },
         {
           "id": "c",
-          "text": "marinhos"
+          "text": "domésticos"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "E Deus criou os grandes animais marinhos",
       "feedbackCorrect": "Até os grandes animais do mar são criaturas: Deus os fez, e viu que era bom.",
       "feedbackWrong": {
-        "a": "Os animais domésticos só aparecem no sexto dia; 1:21 fala do mar e das aves.",
-        "b": "Os animais selvagens aparecem no sexto dia (1:24–25); aqui são os do mar."
+        "b": "Os animais selvagens aparecem no sexto dia (1:24–25); aqui são os do mar.",
+        "c": "Os animais domésticos só aparecem no sexto dia; 1:21 fala do mar e das aves."
       },
       "hint": "Pense nas águas do quinto dia.",
       "learningObjective": "Lembrar o que Deus cria no quinto dia.",
       "evidence": [
         "Gênesis 1:21"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-01-06",
@@ -387,18 +387,18 @@
       "options": [
         {
           "id": "a",
-          "text": "O tempo corre sem ordem"
-        },
-        {
-          "id": "b",
           "text": "Os astros decidem o destino"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus organiza o tempo"
+        },
+        {
+          "id": "c",
+          "text": "O tempo corre sem ordem"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "para sinais, para as estações, para dias e anos",
       "passageA": {
         "ref": "Gênesis 1:14",
@@ -410,15 +410,15 @@
       },
       "feedbackCorrect": "Os luzeiros marcam dias, estações e anos: o tempo também é obra de Deus.",
       "feedbackWrong": {
-        "a": "O texto dá ao tempo marcas fixas: dias, estações e anos.",
-        "b": "Os luzeiros são sinais do tempo, não do destino; quem os põe no céu é Deus."
+        "a": "Os luzeiros são sinais do tempo, não do destino; quem os põe no céu é Deus.",
+        "c": "O texto dá ao tempo marcas fixas: dias, estações e anos."
       },
       "hint": "Veja para que servem os luzeiros no fim do versículo.",
       "learningObjective": "Ligar Gênesis 1:14 ao cuidado de Deus com o tempo.",
       "evidence": [
         "Gênesis 1:14"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "b",
       "pairs": [
         {
           "left": "Primeiro dia",
@@ -452,30 +452,30 @@
       "options": [
         {
           "id": "a",
-          "text": "fôlego de vida"
+          "text": "ave dos céus"
         },
         {
           "id": "b",
-          "text": "erva verde"
+          "text": "fôlego de vida"
         },
         {
           "id": "c",
-          "text": "ave dos céus"
+          "text": "erva verde"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "toda erva verde será para alimento",
       "feedbackCorrect": "Aos animais, Deus dá toda erva verde: ele sustenta também o que não é humano.",
       "feedbackWrong": {
-        "a": "\"Fôlego de vida\" é o que os animais têm, não o que recebem para comer.",
-        "c": "A ave dos céus está entre os que recebem alimento; não é o alimento."
+        "a": "A ave dos céus está entre os que recebem alimento; não é o alimento.",
+        "b": "\"Fôlego de vida\" é o que os animais têm, não o que recebem para comer."
       },
       "hint": "Leia a parte final da fala de Deus.",
       "learningObjective": "Observar que Deus provê alimento também aos animais.",
       "evidence": [
         "Gênesis 1:30"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-sem-gen-boss-01-08",
@@ -575,19 +575,19 @@
         },
         {
           "id": "b",
-          "text": "Façamos"
+          "text": "sobre"
         },
         {
           "id": "c",
-          "text": "sobre"
+          "text": "Façamos"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Então Deus disse",
       "feedbackCorrect": "\"Então\" marca o passo seguinte: depois de fazer os animais, Deus fala do ser humano.",
       "feedbackWrong": {
-        "b": "\"Façamos\" é a própria fala de Deus, não a ligação com o que veio antes.",
-        "c": "\"Sobre\" indica o que o ser humano vai governar, não uma ligação."
+        "b": "\"Sobre\" indica o que o ser humano vai governar, não uma ligação.",
+        "c": "\"Façamos\" é a própria fala de Deus, não a ligação com o que veio antes."
       },
       "hint": "Procure a palavra que marca o passo seguinte da narrativa.",
       "learningObjective": "Reconhecer o marcador de sequência antes da criação do ser humano.",
@@ -611,27 +611,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Os animais passam a servir de alimento ao ser humano"
+          "text": "Deus também dá alimento aos animais, não só ao homem"
         },
         {
           "id": "b",
-          "text": "Os animais devem achar o próprio alimento, sem Deus"
+          "text": "Os animais passam a servir de alimento ao ser humano"
         },
         {
           "id": "c",
-          "text": "Deus também dá alimento aos animais, não só ao homem"
+          "text": "Os animais devem achar o próprio alimento, sem Deus"
         },
         {
           "id": "d",
           "text": "Deus tira dos animais o alimento dado ao ser humano"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "toda erva verde será para alimento",
       "feedbackCorrect": "Depois de dar alimento ao ser humano, Deus provê também para todo ser com fôlego de vida.",
       "feedbackWrong": {
-        "a": "Em 1:29–30 ninguém serve de alimento a ninguém; todos recebem plantas.",
-        "b": "É Deus quem fala e dá: \"toda erva verde será para alimento\".",
+        "b": "Em 1:29–30 ninguém serve de alimento a ninguém; todos recebem plantas.",
+        "c": "É Deus quem fala e dá: \"toda erva verde será para alimento\".",
         "d": "Nada é tirado: cada um recebe de Deus o seu alimento."
       },
       "hint": "Veja para quem é o alimento em cada versículo.",
@@ -639,7 +639,7 @@
       "evidence": [
         "Gênesis 1:29–30"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-01-04",
@@ -705,26 +705,26 @@
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "terminou"
         },
         {
           "id": "c",
-          "text": "terminou"
+          "text": "aconteceu"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "E assim aconteceu",
       "feedbackCorrect": "O que Deus manda em 1:6 se realiza em 1:7: a palavra dele se cumpre.",
       "feedbackWrong": {
         "a": "Não é um começo: é a confirmação de que a palavra de Deus se cumpriu.",
-        "c": "O texto não fala de fim; confirma que a ordem se realizou."
+        "b": "O texto não fala de fim; confirma que a ordem se realizou."
       },
       "hint": "Compare com o que Deus mandou no versículo anterior.",
       "learningObjective": "Compreender que a ordem de Deus se cumpre.",
       "evidence": [
         "Gênesis 1:7"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-01-06",
@@ -741,7 +741,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o espiritual é bom"
+          "text": "A bondade do que Deus criou"
         },
         {
           "id": "b",
@@ -749,10 +749,10 @@
         },
         {
           "id": "c",
-          "text": "A bondade do que Deus criou"
+          "text": "Só o espiritual é bom"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "e eis que era muito bom",
       "passageA": {
         "ref": "Gênesis 1:31",
@@ -764,8 +764,8 @@
       },
       "feedbackCorrect": "Paulo ecoa Gênesis: o que Deus criou é bom e pode ser recebido com gratidão.",
       "feedbackWrong": {
-        "a": "Gênesis chama de muito bom tudo o que Deus fez, inclusive o material.",
-        "b": "Os dois textos tratam a criação como real e boa, não como aparência."
+        "b": "Os dois textos tratam a criação como real e boa, não como aparência.",
+        "c": "Gênesis chama de muito bom tudo o que Deus fez, inclusive o material."
       },
       "hint": "Compare o que os dois textos dizem da obra de Deus.",
       "learningObjective": "Relacionar a bondade da criação em Gênesis e em Paulo.",
@@ -773,7 +773,7 @@
         "Gênesis 1:31",
         "1 Timóteo 4:4"
       ],
-      "correctAnswer": "c",
+      "correctAnswer": "a",
       "pairs": [
         {
           "left": "Palavra de Deus",
@@ -807,30 +807,30 @@
       "options": [
         {
           "id": "a",
-          "text": "governar"
-        },
-        {
-          "id": "b",
           "text": "isso era bom"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "separação"
+        },
+        {
+          "id": "c",
+          "text": "governar"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "para fazer a separação entre a luz e as trevas",
       "feedbackCorrect": "Em 1:4, Deus separou a luz das trevas; no quarto dia, os luminares fazem essa separação.",
       "feedbackWrong": {
-        "a": "\"Governar\" é uma função nova dada aos luminares; não aparece em 1:4.",
-        "b": "\"Isso era bom\" é a avaliação de Deus, não uma função dos luminares."
+        "a": "\"Isso era bom\" é a avaliação de Deus, não uma função dos luminares.",
+        "c": "\"Governar\" é uma função nova dada aos luminares; não aparece em 1:4."
       },
       "hint": "Releia Gênesis 1:4 e procure a mesma ideia aqui.",
       "learningObjective": "Relacionar o quarto dia com o primeiro.",
       "evidence": [
         "Gênesis 1:18"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-boss-01-08",
@@ -926,30 +926,30 @@
       "options": [
         {
           "id": "a",
-          "text": "semente"
-        },
-        {
-          "id": "b",
           "text": "alimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lhes dou"
+        },
+        {
+          "id": "c",
+          "text": "semente"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Eis que lhes dou todas as ervas que dão semente",
       "feedbackCorrect": "O alimento não é conquista humana: Deus diz que ele mesmo o dá.",
       "feedbackWrong": {
-        "a": "\"Semente\" descreve as plantas; o presente está no verbo de Deus.",
-        "b": "\"Alimento\" diz para que as plantas servem; o presente está no que Deus faz."
+        "a": "\"Alimento\" diz para que as plantas servem; o presente está no que Deus faz.",
+        "c": "\"Semente\" descreve as plantas; o presente está no verbo de Deus."
       },
       "hint": "Procure o verbo que Deus usa falando de si mesmo.",
       "learningObjective": "Sustentar com o texto que o sustento é dom de Deus.",
       "evidence": [
         "Gênesis 1:29"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-01-03",
@@ -966,35 +966,35 @@
       "options": [
         {
           "id": "a",
-          "text": "A natureza se multiplica por força própria"
+          "text": "Só o ser humano recebe a bênção de Deus"
         },
         {
           "id": "b",
-          "text": "A vida se multiplica como bênção dada por Deus"
+          "text": "A natureza se multiplica por força própria"
         },
         {
           "id": "c",
-          "text": "A fecundidade vem de deuses da natureza"
+          "text": "A vida se multiplica como bênção dada por Deus"
         },
         {
           "id": "d",
-          "text": "Só o ser humano recebe a bênção de Deus"
+          "text": "A fecundidade vem de deuses da natureza"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "E Deus os abençoou",
       "feedbackCorrect": "Deus abençoa peixes e aves para que se multipliquem: a fecundidade é dom dele.",
       "feedbackWrong": {
-        "a": "O texto liga a multiplicação à bênção: \"E Deus os abençoou, dizendo\".",
-        "c": "Só há um Deus no texto, e é ele quem abençoa e manda multiplicar.",
-        "d": "Em 1:22, os seres das águas e as aves já são abençoados, antes do ser humano."
+        "a": "Em 1:22, os seres das águas e as aves já são abençoados, antes do ser humano.",
+        "b": "O texto liga a multiplicação à bênção: \"E Deus os abençoou, dizendo\".",
+        "d": "Só há um Deus no texto, e é ele quem abençoa e manda multiplicar."
       },
       "hint": "Veja de onde vem a ordem de multiplicar.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a vida que se multiplica.",
       "evidence": [
         "Gênesis 1:22"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-01-04",
@@ -1058,30 +1058,30 @@
       "options": [
         {
           "id": "a",
-          "text": "deuses"
-        },
-        {
-          "id": "b",
           "text": "luminários"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reis"
+        },
+        {
+          "id": "c",
+          "text": "deuses"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "E Deus fez os dois grandes luminários",
       "feedbackCorrect": "Nem sol nem lua são nomeados: são luminários, objetos que iluminam, feitos por Deus.",
       "feedbackWrong": {
-        "a": "O texto não trata os astros como deuses: Deus os fez, como fez as estrelas.",
-        "c": "Eles governam o dia e a noite, mas como obra de Deus, não como reis."
+        "b": "Eles governam o dia e a noite, mas como obra de Deus, não como reis.",
+        "c": "O texto não trata os astros como deuses: Deus os fez, como fez as estrelas."
       },
       "hint": "Os astros são descritos pelo que fazem, e não pelo que são.",
       "learningObjective": "Lembrar o termo que mostra os astros como criaturas, e não deuses.",
       "evidence": [
         "Gênesis 1:16"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-boss-01-06",
@@ -1098,7 +1098,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Criador governa até as estrelas"
+          "text": "As estrelas guiam o destino humano"
         },
         {
           "id": "b",
@@ -1106,10 +1106,10 @@
         },
         {
           "id": "c",
-          "text": "As estrelas guiam o destino humano"
+          "text": "O Criador governa até as estrelas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "e também fez as estrelas",
       "passageA": {
         "ref": "Gênesis 1:16",
@@ -1121,8 +1121,8 @@
       },
       "feedbackCorrect": "Isaías olha as mesmas estrelas de Gênesis e vê o Criador que as chama pelo nome.",
       "feedbackWrong": {
-        "b": "Isaías diz que nenhuma delas falha, pela grandeza do poder de Deus.",
-        "c": "Nos dois textos as estrelas são criaturas; quem governa é Deus."
+        "a": "Nos dois textos as estrelas são criaturas; quem governa é Deus.",
+        "b": "Isaías diz que nenhuma delas falha, pela grandeza do poder de Deus."
       },
       "hint": "Veja quem, segundo Isaías, chama as estrelas pelo nome.",
       "learningObjective": "Ligar a criação dos astros ao Deus soberano que os governa.",
@@ -1130,7 +1130,7 @@
         "Gênesis 1:16",
         "Isaías 40:26"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "c",
       "pairs": [
         {
           "left": "No princípio",

@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Conforme sua riqueza na terra"
-        },
-        {
-          "id": "b",
           "text": "Conforme o nome da sua família"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Conforme o bem ou o mal praticado"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Conforme a opinião dos vizinhos"
+        },
+        {
+          "id": "d",
+          "text": "Conforme sua riqueza na terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cada um receba de acordo com o bem ou o mal que praticou por meio do corpo",
       "feedbackCorrect": "O recebimento está ligado ao bem ou ao mal praticado por meio do corpo.",
       "feedbackWrong": {
-        "a": "O texto não mede ninguém por bens ou dinheiro.",
-        "b": "O texto olha para a prática de cada um, não para a família.",
-        "d": "Quem está diante deles é Cristo, não os vizinhos."
+        "a": "O texto olha para a prática de cada um, não para a família.",
+        "c": "Quem está diante deles é Cristo, não os vizinhos.",
+        "d": "O texto não mede ninguém por bens ou dinheiro."
       },
       "hint": "Leia a segunda parte do versículo.",
       "learningObjective": "Observar a base do recebimento diante de Cristo.",
@@ -334,20 +334,20 @@
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "fé"
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "andamos por fé e não pelo que vemos",
       "feedbackCorrect": "Paulo descreve assim o andar de quem ainda não vê tudo.",
       "feedbackWrong": {
         "a": "O texto opõe justamente esse caminho ao que ele afirma.",
-        "b": "O texto não fala de esforço próprio nesse versículo."
+        "c": "O texto não fala de esforço próprio nesse versículo."
       },
       "hint": "Veja o contraste no fim do versículo.",
       "learningObjective": "Lembrar como Paulo descreve o andar do crente.",
@@ -471,23 +471,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sempre"
+          "text": "Por isso"
         },
         {
           "id": "b",
-          "text": "Por isso"
+          "text": "sempre"
         },
         {
           "id": "c",
           "text": "ausência"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, nos esforçamos sempre para agradá-lo",
       "feedbackCorrect": "A expressão abre o versículo ligando o esforço ao desejo anterior.",
       "feedbackWrong": {
-        "a": "Isso diz com que constância, não o que liga as ideias.",
+        "b": "Isso diz com que constância, não o que liga as ideias.",
         "c": "Isso é uma das situações citadas, não a ligação."
       },
       "hint": "Procure no começo do versículo.",
@@ -519,21 +519,21 @@
         },
         {
           "id": "c",
-          "text": "Viver para agradar combina com prestar contas"
+          "text": "Prestar contas anula a vida pela fé"
         },
         {
           "id": "d",
-          "text": "Prestar contas anula a vida pela fé"
+          "text": "Viver para agradar combina com prestar contas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nos esforçamos sempre para agradá-lo",
       "feedbackCorrect": "Buscar agradar ao Senhor combina com saber que todos comparecerão diante dele.",
       "feedbackWrong": {
         "a": "O comparecimento reforça, e não apaga, esse esforço.",
         "b": "O versículo 10 inclui todos nós, sem limitar a líderes.",
-        "d": "Paulo junta os dois temas na mesma sequência de ideias."
+        "c": "Paulo junta os dois temas na mesma sequência de ideias."
       },
       "hint": "Pense por que o esforço faz sentido aqui.",
       "learningObjective": "Relacionar o esforço para agradar com o comparecimento.",
@@ -605,20 +605,20 @@
         },
         {
           "id": "b",
-          "text": "agradá-lo"
+          "text": "evitá-lo"
         },
         {
           "id": "c",
-          "text": "evitá-lo"
+          "text": "agradá-lo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nos esforçamos sempre para agradá-lo",
       "feedbackCorrect": "O esforço de Paulo tem um alvo claro em relação ao Senhor.",
       "feedbackWrong": {
         "a": "Paulo busca justamente o contrário de ignorar o Senhor.",
-        "c": "Ele deseja habitar com o Senhor, não fugir dele."
+        "b": "Ele deseja habitar com o Senhor, não fugir dele."
       },
       "hint": "Veja o alvo do esforço constante.",
       "learningObjective": "Compreender o alvo do esforço de Paulo.",
@@ -649,11 +649,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só alguns serão julgados"
+          "text": "O corpo nunca importará"
         },
         {
           "id": "b",
-          "text": "O corpo nunca importará"
+          "text": "Só alguns serão julgados"
         },
         {
           "id": "c",
@@ -665,8 +665,8 @@
       "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
       "feedbackCorrect": "Jesus fala dos que sairão dos túmulos, e Paulo de todos diante de Cristo.",
       "feedbackWrong": {
-        "a": "João fala de todos nos túmulos, e Paulo de todos nós.",
-        "b": "Paulo liga o recebimento ao que foi praticado pelo corpo."
+        "a": "Paulo liga o recebimento ao que foi praticado pelo corpo.",
+        "b": "João fala de todos nos túmulos, e Paulo de todos nós."
       },
       "hint": "Compare quem está incluído nos dois textos.",
       "learningObjective": "Relacionar o comparecimento em Paulo e em Jesus.",
@@ -742,7 +742,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cada um"
+          "text": "por meio"
         },
         {
           "id": "b",
@@ -750,7 +750,7 @@
         },
         {
           "id": "c",
-          "text": "por meio"
+          "text": "cada um"
         }
       ],
       "correctOptionId": "b",
@@ -758,8 +758,8 @@
       "evidenceSpan": "todos nós devemos comparecer diante do tribunal de Cristo",
       "feedbackCorrect": "A abertura do versículo inclui todas as pessoas nesse comparecimento.",
       "feedbackWrong": {
-        "a": "Isso destaca cada pessoa no recebimento, não o alcance total.",
-        "c": "Isso introduz o meio das ações, não quem comparece."
+        "a": "Isso introduz o meio das ações, não quem comparece.",
+        "c": "Isso destaca cada pessoa no recebimento, não o alcance total."
       },
       "hint": "Procure logo no começo do versículo.",
       "learningObjective": "Sustentar com o texto que todos comparecerão.",
@@ -782,11 +782,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Viver por fé sem responsabilidade alguma"
+          "text": "Viver por fé buscando agradar a Deus"
         },
         {
           "id": "b",
-          "text": "Viver por fé buscando agradar a Deus"
+          "text": "Viver por fé sem responsabilidade alguma"
         },
         {
           "id": "c",
@@ -797,12 +797,12 @@
           "text": "Viver só pelo que os olhos enxergam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nos esforçamos sempre para agradá-lo",
       "feedbackCorrect": "Paulo junta andar por fé, buscar agradar e comparecer diante de Cristo.",
       "feedbackWrong": {
-        "a": "O esforço e o comparecimento mostram responsabilidade real.",
+        "b": "O esforço e o comparecimento mostram responsabilidade real.",
         "c": "O texto coloca esse encontro diante de todos nós.",
         "d": "Paulo diz o contrário ao opor fé ao que se vê."
       },
@@ -872,24 +872,24 @@
       "options": [
         {
           "id": "a",
-          "text": "corpo"
+          "text": "lugar"
         },
         {
           "id": "b",
-          "text": "nome"
+          "text": "corpo"
         },
         {
           "id": "c",
-          "text": "lugar"
+          "text": "nome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que praticou por meio do corpo",
       "feedbackCorrect": "Paulo liga as ações praticadas à vida vivida aqui.",
       "feedbackWrong": {
-        "b": "O texto não fala de reputação nesse ponto final.",
-        "c": "O texto não fala do lugar onde a pessoa estava."
+        "a": "O texto não fala do lugar onde a pessoa estava.",
+        "c": "O texto não fala de reputação nesse ponto final."
       },
       "hint": "Veja o meio citado no fim do versículo.",
       "learningObjective": "Lembrar o termo que liga ação e vida presente.",
@@ -924,20 +924,20 @@
         },
         {
           "id": "b",
-          "text": "Só líderes darão contas"
+          "text": "Cada um dará contas"
         },
         {
           "id": "c",
-          "text": "Cada um dará contas"
+          "text": "Só líderes darão contas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cada um receba de acordo com o bem ou o mal que praticou por meio do corpo",
       "feedbackCorrect": "Paulo afirma nos dois textos que cada pessoa estará diante de Deus.",
       "feedbackWrong": {
         "a": "Romanos afirma justamente que cada um dará conta de si.",
-        "b": "Os dois textos incluem cada pessoa, não só líderes."
+        "c": "Os dois textos incluem cada pessoa, não só líderes."
       },
       "hint": "Veja quem está incluído em Romanos.",
       "learningObjective": "Ligar o comparecimento à prestação de contas.",

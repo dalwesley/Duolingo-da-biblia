@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o bem"
-        },
-        {
-          "id": "b",
           "text": "de José"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "na porta"
+        },
+        {
+          "id": "c",
+          "text": "o bem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estabeleçam o juízo na porta",
       "feedbackCorrect": "Na porta, onde a cidade decidia as causas do povo.",
       "feedbackWrong": {
-        "a": "O bem deve ser amado; o lugar do juízo é outro.",
-        "b": "José nomeia o remanescente; o lugar vem antes."
+        "a": "José nomeia o remanescente; o lugar vem antes.",
+        "c": "O bem deve ser amado; o lugar do juízo é outro."
       },
       "hint": "Procure um lugar da cidade no versículo.",
       "learningObjective": "Revisar a porta como lugar do juízo.",
@@ -249,28 +249,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdote em Betel"
+          "text": "Juiz na porta"
         },
         {
           "id": "b",
-          "text": "Boieiro e colhedor"
+          "text": "Sacerdote em Betel"
         },
         {
           "id": "c",
-          "text": "Juiz na porta"
+          "text": "Boieiro e colhedor"
         },
         {
           "id": "d",
           "text": "Escriba do rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
       "feedbackCorrect": "Trabalho simples no campo, antes de Deus o enviar.",
       "feedbackWrong": {
-        "a": "Sacerdote em Betel é Amazias, não Amós.",
-        "c": "Juiz na porta é chamado ao povo, não o trabalho dele.",
+        "a": "Juiz na porta é chamado ao povo, não o trabalho dele.",
+        "b": "Sacerdote em Betel é Amazias, não Amós.",
         "d": "Escriba do rei não aparece na resposta de Amós."
       },
       "hint": "Pense em trabalhos do campo, não do templo.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Eleição com responsabilidade"
-        },
-        {
-          "id": "b",
           "text": "Povo como qualquer outro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Honra sem nenhuma conta"
+        },
+        {
+          "id": "c",
+          "text": "Eleição com responsabilidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somente a vós eu conheci",
       "feedbackCorrect": "Conhecido de modo único, o povo responde por isso.",
       "feedbackWrong": {
-        "b": "O texto destaca justamente a diferença deste povo.",
-        "c": "O mesmo versículo anuncia punição, não conta zero."
+        "a": "O texto destaca justamente a diferença deste povo.",
+        "b": "O mesmo versículo anuncia punição, não conta zero."
       },
       "hint": "Junte o conhecer com o portanto do versículo.",
       "learningObjective": "Revisar eleição com responsabilidade.",
@@ -448,11 +448,11 @@
         },
         {
           "id": "b",
-          "text": "meu povo"
+          "text": "do gado"
         },
         {
           "id": "c",
-          "text": "do gado"
+          "text": "meu povo"
         }
       ],
       "correctOptionId": "a",
@@ -460,8 +460,8 @@
       "evidenceSpan": "o Senhor me tirou de trás do gado",
       "feedbackCorrect": "Quem tira e envia é o Senhor, não Amazias nem o rei.",
       "feedbackWrong": {
-        "b": "Meu povo é o destino; quem envia é outro.",
-        "c": "Do gado é de onde ele sai; quem o tira vem antes."
+        "b": "Do gado é de onde ele sai; quem o tira vem antes.",
+        "c": "Meu povo é o destino; quem envia é outro."
       },
       "hint": "Procure quem age no início do versículo.",
       "learningObjective": "Revisar quem chamou Amós.",
@@ -567,20 +567,20 @@
         },
         {
           "id": "b",
-          "text": "portanto"
+          "text": "sobre"
         },
         {
           "id": "c",
-          "text": "sobre"
+          "text": "portanto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
       "feedbackCorrect": "Essa palavra transforma eleição em cobrança anunciada.",
       "feedbackWrong": {
         "a": "Somente destaca quem foi conhecido, não a consequência.",
-        "c": "Sobre diz sobre quem cai a punição, não a ligação."
+        "b": "Sobre diz sobre quem cai a punição, não a ligação."
       },
       "hint": "Procure a palavra logo antes da punição.",
       "learningObjective": "Revisar o marcador de resultado em 3:2.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O suborno protege o justo na porta da cidade"
-        },
-        {
-          "id": "b",
           "text": "A injustiça é só um erro de culto no templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O necessitado é defendido com justiça plena"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A injustiça aparece onde o necessitado é rejeitado"
+        },
+        {
+          "id": "d",
+          "text": "O suborno protege o justo na porta da cidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "rejeitais os necessitados à porta",
       "feedbackCorrect": "Suborno e rejeição na porta: a injustiça tem endereço.",
       "feedbackWrong": {
-        "a": "Suborno aflige o justo; não protege ninguém com justiça.",
-        "b": "O endereço aqui é a porta, não só o templo.",
-        "c": "O texto denuncia rejeição, não defesa do necessitado."
+        "a": "O endereço aqui é a porta, não só o templo.",
+        "b": "O texto denuncia rejeição, não defesa do necessitado.",
+        "d": "Suborno aflige o justo; não protege ninguém com justiça."
       },
       "hint": "Veja o que acontece com o necessitado.",
       "learningObjective": "Relacionar injustiça e rejeição na porta.",
@@ -741,23 +741,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Julgar a favor do mais forte"
+          "text": "Buscar justiça na prática"
         },
         {
           "id": "b",
-          "text": "Buscar justiça na prática"
+          "text": "Julgar a favor do mais forte"
         },
         {
           "id": "c",
           "text": "Ignorar o órfão e a viúva"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estabeleçam o juízo na porta",
       "feedbackCorrect": "Amós e Isaías chamam a praticar justiça pelo fraco.",
       "feedbackWrong": {
-        "a": "A justiça pedida protege quem não tem força.",
+        "b": "A justiça pedida protege quem não tem força.",
         "c": "Isaías manda defender órfão e viúva, não ignorar."
       },
       "hint": "Veja o que Isaías manda aprender a fazer.",
@@ -918,23 +918,23 @@
       "options": [
         {
           "id": "a",
-          "text": "da terra"
+          "text": "vossas iniquidades"
         },
         {
           "id": "b",
-          "text": "vossas iniquidades"
+          "text": "da terra"
         },
         {
           "id": "c",
           "text": "eu conheci"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "punirei todas as vossas iniquidades",
       "feedbackCorrect": "A cobrança tem nome: os pecados concretos do povo.",
       "feedbackWrong": {
-        "a": "Isso fala das gerações comparadas, não da cobrança.",
+        "b": "Isso fala das gerações comparadas, não da cobrança.",
         "c": "Isso é a eleição; a cobrança nomeia outra coisa."
       },
       "hint": "Procure o objeto da punição de Deus.",
@@ -958,7 +958,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só profetas de família podem obedecer"
+          "text": "Eleição dispensa qualquer vida justa"
         },
         {
           "id": "b",
@@ -966,21 +966,21 @@
         },
         {
           "id": "c",
-          "text": "Eleição dispensa qualquer vida justa"
+          "text": "Eleição e culto cobram justiça vivida"
         },
         {
           "id": "d",
-          "text": "Eleição e culto cobram justiça vivida"
+          "text": "Só profetas de família podem obedecer"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estabeleçam o juízo na porta",
       "feedbackCorrect": "Conhecido, o povo deve viver o bem com juízo justo.",
       "feedbackWrong": {
-        "a": "Amós, sem família profética, é quem obedece e fala.",
+        "a": "Ser conhecido aumenta a cobrança, não dispensa.",
         "b": "Culto sem justiça é rejeitado em todo o livro.",
-        "c": "Ser conhecido aumenta a cobrança, não dispensa."
+        "d": "Amós, sem família profética, é quem obedece e fala."
       },
       "hint": "Junte eleição, culto e chamado das três cenas.",
       "learningObjective": "Reunir a mensagem central do desafio.",
@@ -1050,7 +1050,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lavrador"
+          "text": "vidente"
         },
         {
           "id": "b",
@@ -1058,7 +1058,7 @@
         },
         {
           "id": "c",
-          "text": "vidente"
+          "text": "lavrador"
         }
       ],
       "correctOptionId": "b",
@@ -1066,8 +1066,8 @@
       "evidenceSpan": "colhedor de sicômoros",
       "feedbackCorrect": "Um trabalhador do campo, chamado sem se candidatar.",
       "feedbackWrong": {
-        "a": "Lavrador é citado no pranto de 5:16, não aqui.",
-        "c": "Vidente é como Amazias chama Amós, não seu trabalho."
+        "a": "Vidente é como Amazias chama Amós, não seu trabalho.",
+        "c": "Lavrador é citado no pranto de 5:16, não aqui."
       },
       "hint": "É o ofício ligado aos sicômoros.",
       "learningObjective": "Revisar o ofício simples de Amós.",
@@ -1098,24 +1098,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Receber sem responder nunca"
+          "text": "Muito dado, muito cobrado"
         },
         {
           "id": "b",
-          "text": "Nada dado, nada cobrado"
+          "text": "Receber sem responder nunca"
         },
         {
           "id": "c",
-          "text": "Muito dado, muito cobrado"
+          "text": "Nada dado, nada cobrado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "portanto, punirei todas as vossas iniquidades",
       "feedbackCorrect": "Jesus repete o princípio: quem recebeu mais, responde mais.",
       "feedbackWrong": {
-        "a": "Os dois textos ligam o receber ao responder.",
-        "b": "Israel recebeu muito de Deus desde o Egito."
+        "b": "Os dois textos ligam o receber ao responder.",
+        "c": "Israel recebeu muito de Deus desde o Egito."
       },
       "hint": "Veja a regra de Jesus para quem recebeu muito.",
       "learningObjective": "Ligar eleição em Amós ao princípio de Jesus.",
@@ -1161,24 +1161,24 @@
       "options": [
         {
           "id": "a",
-          "text": "os vossos pecados"
-        },
-        {
-          "id": "b",
           "text": "o justo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "à porta"
+        },
+        {
+          "id": "c",
+          "text": "os vossos pecados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "rejeitais os necessitados à porta",
       "feedbackCorrect": "É justamente no lugar da justiça que ele é rejeitado.",
       "feedbackWrong": {
-        "a": "Pecados descrevem o povo; o lugar da rejeição é outro.",
-        "b": "O justo é afligido; o lugar aparece no fim."
+        "a": "O justo é afligido; o lugar aparece no fim.",
+        "c": "Pecados descrevem o povo; o lugar da rejeição é outro."
       },
       "hint": "Procure o lugar no fim do versículo.",
       "learningObjective": "Sustentar onde acontece a injustiça.",

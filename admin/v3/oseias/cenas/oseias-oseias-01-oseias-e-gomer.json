@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "filhos"
+          "text": "mulher"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "filhos"
         },
         {
           "id": "c",
-          "text": "mulher"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desviando-se do Senhor",
       "feedbackCorrect": "A terra se desviou do Senhor, e o casamento de Oseias vira sinal disso.",
       "feedbackWrong": {
-        "a": "Os filhos são citados na ordem; o desvio é em relação a quem os chama.",
-        "c": "A mulher é quem Oseias deve tomar; o desvio é em relação a outra pessoa."
+        "a": "A mulher é quem Oseias deve tomar; o desvio é em relação a outra pessoa.",
+        "b": "Os filhos são citados na ordem; o desvio é em relação a quem os chama."
       },
       "hint": "Procure o fim da explicação do versículo.",
       "learningObjective": "Identificar de quem a terra se desviou.",
@@ -240,28 +240,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma mulher da casa de Jeú"
-        },
-        {
-          "id": "b",
           "text": "Uma filha de Beeri"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Gômer, filha de Diblaim"
+        },
+        {
+          "id": "c",
+          "text": "Uma mulher da casa de Jeú"
         },
         {
           "id": "d",
           "text": "Uma filha de Jeroboão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tomou Gômer, filha de Diblaim",
       "feedbackCorrect": "O texto nomeia a mulher de Oseias e o pai dela, sem deixar o sinal vago.",
       "feedbackWrong": {
-        "a": "A casa de Jeú aparece no anúncio sobre o filho, em 1:4.",
-        "b": "Beeri é o pai de Oseias, citado em Oseias 1:1.",
+        "a": "Beeri é o pai de Oseias, citado em Oseias 1:1.",
+        "c": "A casa de Jeú aparece no anúncio sobre o filho, em 1:4.",
         "d": "Jeroboão é rei de Israel citado em 1:1, e não pai da mulher."
       },
       "hint": "Leia o nome e a origem da mulher no versículo.",
@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Diblaim"
+          "text": "Jeú"
         },
         {
           "id": "b",
@@ -338,16 +338,16 @@
         },
         {
           "id": "c",
-          "text": "Jeú"
+          "text": "Diblaim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Gômer, filha de Diblaim",
       "feedbackCorrect": "O texto apresenta Gômer como filha de Diblaim logo ao ser tomada por Oseias.",
       "feedbackWrong": {
-        "b": "Beeri é o pai de Oseias, e não o pai de Gômer.",
-        "c": "Jeú é citado depois, no anúncio sobre Jezreel."
+        "a": "Jeú é citado depois, no anúncio sobre Jezreel.",
+        "b": "Beeri é o pai de Oseias, e não o pai de Gômer."
       },
       "hint": "Veja a apresentação de Gômer no versículo.",
       "learningObjective": "Lembrar a origem de Gômer citada no texto.",
@@ -471,11 +471,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vai"
+          "text": "toma"
         },
         {
           "id": "b",
-          "text": "toma"
+          "text": "Vai"
         },
         {
           "id": "c",
@@ -487,8 +487,8 @@
       "evidenceSpan": "pois a terra se prostituiu",
       "feedbackCorrect": "Depois dessa palavra, o texto explica por que a ordem foi dada.",
       "feedbackWrong": {
-        "a": "Essa palavra abre a ordem, mas não explica o motivo dela.",
-        "b": "Essa palavra faz parte da ordem, e não da explicação que vem depois."
+        "a": "Essa palavra faz parte da ordem, e não da explicação que vem depois.",
+        "b": "Essa palavra abre a ordem, mas não explica o motivo dela."
       },
       "hint": "Procure a palavrinha antes da explicação.",
       "learningObjective": "Reconhecer a palavra que liga a ordem ao motivo.",
@@ -511,7 +511,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus não percebe a inconstância do povo"
+          "text": "Efraim e Judá já voltaram por inteiro"
         },
         {
           "id": "b",
@@ -519,21 +519,21 @@
         },
         {
           "id": "c",
-          "text": "Efraim e Judá já voltaram por inteiro"
+          "text": "O amor do povo dura pouco e logo desaparece"
         },
         {
           "id": "d",
-          "text": "O amor do povo dura pouco e logo desaparece"
+          "text": "Deus não percebe a inconstância do povo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o amor de vocês é como a nuvem da manhã",
       "feedbackCorrect": "O amor do povo some depressa, como nuvem e orvalho que logo se esvaem.",
       "feedbackWrong": {
-        "a": "É Deus quem fala e mostra que percebeu essa falta de firmeza.",
+        "a": "A queixa existe justamente porque eles não voltaram por inteiro.",
         "b": "O texto compara esse amor ao que logo se esvai, e não ao que dura.",
-        "c": "A queixa existe justamente porque eles não voltaram por inteiro."
+        "d": "É Deus quem fala e mostra que percebeu essa falta de firmeza."
       },
       "hint": "Compare o amor deles com o começo do dia.",
       "learningObjective": "Compreender a queixa sobre o amor passageiro do povo.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "riqueza"
+          "text": "obediência"
         },
         {
           "id": "b",
-          "text": "misericórdia"
+          "text": "riqueza"
         },
         {
           "id": "c",
-          "text": "obediência"
+          "text": "misericórdia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que eu desejo é a misericórdia e não o sacrifício",
       "feedbackCorrect": "Deus põe o amor fiel acima da oferta feita sem coração.",
       "feedbackWrong": {
-        "a": "Riqueza não é o que Deus pede aqui ao povo infiel.",
-        "c": "A palavra pedida nomeia o amor fiel que Deus deseja do povo."
+        "a": "A palavra pedida nomeia o amor fiel que Deus deseja do povo.",
+        "b": "Riqueza não é o que Deus pede aqui ao povo infiel."
       },
       "hint": "Veja o que Deus põe antes do sacrifício.",
       "learningObjective": "Compreender o que Deus deseja do povo.",
@@ -649,7 +649,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ritual substitui o amor fiel"
+          "text": "Sacrifício basta sem fidelidade"
         },
         {
           "id": "b",
@@ -657,7 +657,7 @@
         },
         {
           "id": "c",
-          "text": "Sacrifício basta sem fidelidade"
+          "text": "Ritual substitui o amor fiel"
         }
       ],
       "correctOptionId": "b",
@@ -665,8 +665,8 @@
       "evidenceSpan": "eu desejo é a misericórdia",
       "feedbackCorrect": "Jesus cita Oseias para mostrar que Deus quer amor fiel, e não só ritual.",
       "feedbackWrong": {
-        "a": "Nos dois textos, o ritual sem coração não substitui o amor fiel.",
-        "c": "Oseias e Jesus põem o amor fiel acima da oferta vazia."
+        "a": "Oseias e Jesus põem o amor fiel acima da oferta vazia.",
+        "c": "Nos dois textos, o ritual sem coração não substitui o amor fiel."
       },
       "hint": "Veja o que Jesus cita de Oseias.",
       "learningObjective": "Relacionar Oseias 6:6 com o ensino de Jesus.",
@@ -742,24 +742,24 @@
       "options": [
         {
           "id": "a",
-          "text": "conhecimento de Deus"
-        },
-        {
-          "id": "b",
           "text": "sacrifício"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "holocaustos"
+        },
+        {
+          "id": "c",
+          "text": "conhecimento de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o conhecimento de Deus mais do que os holocaustos",
       "feedbackCorrect": "Conhecer a Deus vale mais, no texto, do que oferecer holocaustos.",
       "feedbackWrong": {
-        "b": "Isso é o que fica abaixo quando falta o coração fiel.",
-        "c": "Isso é o termo de comparação, e não o que Deus põe acima."
+        "a": "Isso é o que fica abaixo quando falta o coração fiel.",
+        "b": "Isso é o termo de comparação, e não o que Deus põe acima."
       },
       "hint": "Procure o que vem antes da comparação final.",
       "learningObjective": "Sustentar com o texto o valor de conhecer a Deus.",
@@ -782,29 +782,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Basta oferecer sacrifícios sem conhecer a Deus"
-        },
-        {
-          "id": "b",
-          "text": "Deus rejeita todo culto e toda oferta para sempre"
-        },
-        {
-          "id": "c",
           "text": "Deus quer fidelidade misericordiosa, não ritual vazio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Conhecer a Deus vale menos do que as ofertas"
+        },
+        {
+          "id": "c",
+          "text": "Basta oferecer sacrifícios sem conhecer a Deus"
+        },
+        {
+          "id": "d",
+          "text": "Deus rejeita todo culto e toda oferta para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu desejo é a misericórdia e não o sacrifício",
       "feedbackCorrect": "O texto não anula o culto; ele mostra que Deus quer coração fiel nele.",
       "feedbackWrong": {
-        "a": "O texto põe o conhecimento de Deus acima dos holocaustos.",
-        "b": "Deus compara valores, e não anuncia o fim de toda oferta.",
-        "d": "É o contrário, conhecer a Deus vale mais do que holocaustos."
+        "b": "É o contrário, conhecer a Deus vale mais do que holocaustos.",
+        "c": "O texto põe o conhecimento de Deus acima dos holocaustos.",
+        "d": "Deus compara valores, e não anuncia o fim de toda oferta."
       },
       "hint": "Compare o que Deus deseja com o que ele não deseja.",
       "learningObjective": "Escolher a interpretação que Oseias 6:6 sustenta.",
@@ -873,23 +873,23 @@
       "options": [
         {
           "id": "a",
-          "text": "orvalho"
+          "text": "chuva"
         },
         {
           "id": "b",
-          "text": "chuva"
+          "text": "orvalho"
         },
         {
           "id": "c",
           "text": "nuvem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como o orvalho da madrugada, que logo se esvai",
       "feedbackCorrect": "A segunda comparação mostra um amor que some logo no começo do dia.",
       "feedbackWrong": {
-        "b": "A chuva aparece em 6:3 como visita de Deus, e não aqui.",
+        "a": "A chuva aparece em 6:3 como visita de Deus, e não aqui.",
         "c": "Essa é a primeira comparação do versículo, e não a do fim."
       },
       "hint": "Veja a segunda comparação do versículo.",
@@ -921,7 +921,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ofertas substituem o coração fiel"
+          "text": "Fidelidade vale mais que ritual"
         },
         {
           "id": "b",
@@ -929,16 +929,16 @@
         },
         {
           "id": "c",
-          "text": "Fidelidade vale mais que ritual"
+          "text": "Ofertas substituem o coração fiel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu desejo é a misericórdia",
       "feedbackCorrect": "Os dois profetas pedem vida fiel diante de Deus, e não só oferta externa.",
       "feedbackWrong": {
-        "a": "Os dois textos colocam o coração fiel acima da oferta externa.",
-        "b": "Miqueias pede andar com Deus em fidelidade, e não dispensa isso."
+        "b": "Miqueias pede andar com Deus em fidelidade, e não dispensa isso.",
+        "c": "Os dois textos colocam o coração fiel acima da oferta externa."
       },
       "hint": "Veja o que os dois profetas pedem ao povo.",
       "learningObjective": "Ligar Oseias e Miqueias no pedido de fidelidade.",

@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pecadores"
+          "text": "ímpios"
         },
         {
           "id": "b",
@@ -208,16 +208,16 @@
         },
         {
           "id": "c",
-          "text": "ímpios"
+          "text": "pecadores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conselho dos ímpios",
       "feedbackCorrect": "O primeiro grupo citado é o dos ímpios, cujo conselho ele recusa.",
       "feedbackWrong": {
-        "a": "Os pecadores aparecem no caminho em que ele não se detém.",
-        "b": "Os escarnecedores aparecem na roda em que ele não se assenta."
+        "b": "Os escarnecedores aparecem na roda em que ele não se assenta.",
+        "c": "Os pecadores aparecem no caminho em que ele não se detém."
       },
       "hint": "Veja de quem é o conselho no versículo.",
       "learningObjective": "Identificar quem o bem-aventurado não ouve.",
@@ -240,28 +240,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Na roda dos escarnecedores"
+          "text": "Na casa do Senhor"
         },
         {
           "id": "b",
-          "text": "Junto às águas de descanso"
+          "text": "Na roda dos escarnecedores"
         },
         {
           "id": "c",
-          "text": "Na casa do Senhor"
+          "text": "Junto às águas de descanso"
         },
         {
           "id": "d",
           "text": "Nos pastos verdejantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem se assenta na roda dos escarnecedores",
       "feedbackCorrect": "O texto diz que ele não se assenta na roda dos escarnecedores.",
       "feedbackWrong": {
-        "b": "As águas de descanso estão em Salmos 23:2, não neste versículo.",
-        "c": "A casa do Senhor aparece em Salmos 23:6.",
+        "a": "A casa do Senhor aparece em Salmos 23:6.",
+        "c": "As águas de descanso estão em Salmos 23:2, não neste versículo.",
         "d": "Os pastos verdejantes estão em Salmos 23:2."
       },
       "hint": "Leia a última parte do versículo.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Noite: o salmista medita de dia e de noite"
-        },
-        {
-          "id": "b",
           "text": "Lei: a mesma palavra nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Amor: quem ama a palavra de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Noite: o salmista medita de dia e de noite"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "na lei do Senhor",
       "feedbackCorrect": "Lei aparece nos dois versos: o salmista ama a lei de Deus e medita nela.",
       "feedbackWrong": {
-        "a": "Noite está só em Salmos 1:2. Procure a palavra que está nos dois versos.",
-        "c": "Amor não está nos dois versos. Procure a palavra que está nos dois versos."
+        "b": "Amor não está nos dois versos. Procure a palavra que está nos dois versos.",
+        "c": "Noite está só em Salmos 1:2. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o salmista ama e medita.",
       "learningObjective": "Ligar o prazer na lei de Deus ao amor que o salmo 119 expressa.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra onde ele busca direção em vez de maus conselhos"
-        },
-        {
-          "id": "b",
           "text": "Explica que refletir dispensa obedecer à lei"
         },
         {
+          "id": "b",
+          "text": "Mostra que ele aceita qualquer conselho recebido"
+        },
+        {
           "id": "c",
-          "text": "Afirma que a lei serve apenas para a noite"
+          "text": "Mostra onde ele busca direção em vez de maus conselhos"
         },
         {
           "id": "d",
-          "text": "Mostra que ele aceita qualquer conselho recebido"
+          "text": "Afirma que a lei serve apenas para a noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Antes, o seu prazer está na lei do Senhor",
       "feedbackCorrect": "Ao mau conselho recusado, o texto opõe o prazer na lei do Senhor.",
       "feedbackWrong": {
-        "b": "Pensar na lei de forma contínua é caminho de obediência, não dispensa dela.",
-        "c": "A reflexão é de dia e de noite, não só em um período.",
-        "d": "Ele recusa o conselho dos ímpios; não aceita qualquer direção."
+        "a": "Pensar na lei de forma contínua é caminho de obediência, não dispensa dela.",
+        "b": "Ele recusa o conselho dos ímpios; não aceita qualquer direção.",
+        "d": "A reflexão é de dia e de noite, não só em um período."
       },
       "hint": "Pense no contraste entre os dois versículos.",
       "learningObjective": "Relacionar a recusa de Salmos 1:1 com o prazer de Salmos 1:2.",
@@ -601,7 +601,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ignora"
+          "text": "esquece"
         },
         {
           "id": "b",
@@ -609,7 +609,7 @@
         },
         {
           "id": "c",
-          "text": "esquece"
+          "text": "ignora"
         }
       ],
       "correctOptionId": "b",
@@ -617,8 +617,8 @@
       "evidenceSpan": "na sua lei medita de dia e de noite",
       "feedbackCorrect": "Ele não apenas lê: ele pensa na lei de forma contínua.",
       "feedbackWrong": {
-        "a": "O texto mostra atenção constante à lei, não descuido com ela.",
-        "c": "O hábito descrito é o oposto de esquecer a lei."
+        "a": "O hábito descrito é o oposto de esquecer a lei.",
+        "c": "O texto mostra atenção constante à lei, não descuido com ela."
       },
       "hint": "Veja a ação repetida no fim do versículo.",
       "learningObjective": "Compreender a meditação contínua na lei.",
@@ -649,7 +649,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir da lei"
+          "text": "Meditar dia e noite"
         },
         {
           "id": "b",
@@ -657,16 +657,16 @@
         },
         {
           "id": "c",
-          "text": "Meditar dia e noite"
+          "text": "Fugir da lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "medita de dia e de noite",
       "feedbackCorrect": "Nos dois textos, a palavra de Deus ocupa o pensamento dia e noite.",
       "feedbackWrong": {
-        "a": "Os dois textos aproximam o leitor da lei, não o afastam dela.",
-        "b": "Ouvir escarnecedores é o que Salmos 1:1 manda evitar."
+        "b": "Ouvir escarnecedores é o que Salmos 1:1 manda evitar.",
+        "c": "Os dois textos aproximam o leitor da lei, não o afastam dela."
       },
       "hint": "Compare o hábito citado nos dois textos.",
       "learningObjective": "Relacionar Salmos 1:2 com Josué 1:8.",
@@ -742,23 +742,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tu estás comigo"
+          "text": "sombra da morte"
         },
         {
           "id": "b",
-          "text": "sombra da morte"
+          "text": "tu estás comigo"
         },
         {
           "id": "c",
           "text": "mal nenhum"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tu estás comigo",
       "feedbackCorrect": "A presença do Senhor com ele é o centro da confiança no vale.",
       "feedbackWrong": {
-        "b": "Isso descreve o cenário difícil, não a presença do Senhor.",
+        "a": "Isso descreve o cenário difícil, não a presença do Senhor.",
         "c": "Isso diz o que ele não teme; a presença vem na explicação seguinte."
       },
       "hint": "Procure a frase que fala de companhia.",
@@ -782,11 +782,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A felicidade vem de ouvir todos os conselhos igualmente"
+          "text": "A felicidade dispensa qualquer direção para a vida"
         },
         {
           "id": "b",
-          "text": "A felicidade está em viver guiado pela palavra de Deus"
+          "text": "A felicidade vem de ouvir todos os conselhos igualmente"
         },
         {
           "id": "c",
@@ -794,17 +794,17 @@
         },
         {
           "id": "d",
-          "text": "A felicidade dispensa qualquer direção para a vida"
+          "text": "A felicidade está em viver guiado pela palavra de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Antes, o seu prazer está na lei do Senhor",
       "feedbackCorrect": "A felicidade é ligada a recusar maus conselhos e amar a lei de Deus.",
       "feedbackWrong": {
-        "a": "O texto manda não andar conforme o conselho dos ímpios.",
-        "c": "É justamente na lei do Senhor que está o prazer dele.",
-        "d": "O bem-aventurado tem uma direção clara: a lei do Senhor."
+        "a": "O bem-aventurado tem uma direção clara: a lei do Senhor.",
+        "b": "O texto manda não andar conforme o conselho dos ímpios.",
+        "c": "É justamente na lei do Senhor que está o prazer dele."
       },
       "hint": "Compare cada opção com os dois versículos.",
       "learningObjective": "Escolher a interpretação que Salmos 1 sustenta sobre a felicidade.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Felicidade de quem confia"
-        },
-        {
-          "id": "b",
           "text": "Medo de toda companhia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Prazer nos maus conselhos"
+        },
+        {
+          "id": "c",
+          "text": "Felicidade de quem confia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Bem-aventurado o homem",
       "feedbackCorrect": "Os dois textos chamam de feliz quem vive voltado para Deus.",
       "feedbackWrong": {
-        "b": "O texto recusa más companhias, não toda companhia.",
-        "c": "Salmos 1:1 recusa os maus conselhos, não tem prazer neles."
+        "a": "O texto recusa más companhias, não toda companhia.",
+        "b": "Salmos 1:1 recusa os maus conselhos, não tem prazer neles."
       },
       "hint": "Compare como os dois textos chamam esse homem.",
       "learningObjective": "Ligar Salmos 1:1 à felicidade de quem confia em Deus.",

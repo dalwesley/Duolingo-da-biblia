@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Barnabé"
+          "text": "Antioquia"
         },
         {
           "id": "b",
-          "text": "Cirene"
+          "text": "Barnabé"
         },
         {
           "id": "c",
-          "text": "Antioquia"
+          "text": "Cirene"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Na igreja que estava em Antioquia",
       "feedbackCorrect": "Antioquia é a base de onde os enviados partiriam.",
       "feedbackWrong": {
-        "a": "A forma simples do nome aparece no começo do versículo.",
-        "b": "Cirene é a origem de Lúcio, não a cidade da igreja."
+        "b": "A forma simples do nome aparece no começo do versículo.",
+        "c": "Cirene é a origem de Lúcio, não a cidade da igreja."
       },
       "hint": "Leia a primeira parte do versículo.",
       "learningObjective": "Identificar a cidade da igreja que envia.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Escreveram cartas às sinagogas"
+          "text": "Escolheram um novo apóstolo"
         },
         {
           "id": "b",
-          "text": "Escolheram um novo apóstolo"
+          "text": "Venderam bens da igreja"
         },
         {
           "id": "c",
@@ -248,7 +248,7 @@
         },
         {
           "id": "d",
-          "text": "Venderam bens da igreja"
+          "text": "Escreveram cartas às sinagogas"
         }
       ],
       "correctOptionId": "c",
@@ -256,9 +256,9 @@
       "evidenceSpan": "jejuando e orando, impuseram as mãos sobre eles",
       "feedbackCorrect": "Jejum, oração e imposição de mãos marcam a despedida.",
       "feedbackWrong": {
-        "a": "Cartas não aparecem neste envio de Antioquia.",
-        "b": "Nenhum substituto é escolhido nesta cena.",
-        "d": "Nenhuma venda é citada nesta despedida."
+        "a": "Nenhum substituto é escolhido nesta cena.",
+        "b": "Nenhuma venda é citada nesta despedida.",
+        "d": "Cartas não aparecem neste envio de Antioquia."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Observar como a igreja despede os enviados.",
@@ -330,20 +330,20 @@
         },
         {
           "id": "b",
-          "text": "Selêucia"
+          "text": "Chipre"
         },
         {
           "id": "c",
-          "text": "Chipre"
+          "text": "Selêucia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dali navegaram para Chipre",
       "feedbackCorrect": "De Selêucia navegaram para a ilha de Chipre.",
       "feedbackWrong": {
         "a": "Salamina é cidade já em Chipre, citada no versículo seguinte.",
-        "b": "Selêucia é o porto de saída, não o destino da navegação."
+        "c": "Selêucia é o porto de saída, não o destino da navegação."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Lembrar o destino da primeira navegação.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Barnabé: a palavra que está nos dois versos"
+          "text": "Separar: a palavra que está nos dois versos"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Separar: a palavra que está nos dois versos"
+          "text": "Barnabé: a palavra que está nos dois versos"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "a obra a que os tenho chamado",
       "feedbackCorrect": "Chamado e chamou vêm da mesma raiz: Deus chama para a obra.",
       "feedbackWrong": {
-        "a": "Barnabé está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos.",
-        "c": "Separar está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos."
+        "a": "Separar está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos.",
+        "c": "Barnabé está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos."
       },
       "hint": "Veja quem chama e quem é chamado.",
       "learningObjective": "Ligar o envio para a obra ao chamado de Deus em Romanos.",
@@ -507,28 +507,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A igreja volta atrás no chamado dos dois"
-        },
-        {
-          "id": "b",
           "text": "O Espírito que separou é quem os envia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Barnabé fica e só Saulo navega"
+        },
+        {
+          "id": "c",
+          "text": "A igreja volta atrás no chamado dos dois"
         },
         {
           "id": "d",
           "text": "O destino muda para Jerusalém no fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
       "feedbackCorrect": "Quem separou em Antioquia é quem envia na viagem.",
       "feedbackWrong": {
-        "a": "Eles partem e proclamam a palavra, sem retorno do chamado.",
-        "c": "Os dois são despedidos juntos e viajam juntos.",
+        "b": "Os dois são despedidos juntos e viajam juntos.",
+        "c": "Eles partem e proclamam a palavra, sem retorno do chamado.",
         "d": "Eles descem a Selêucia e navegam para Chipre."
       },
       "hint": "Compare o começo e o fim do trecho.",
@@ -597,7 +597,7 @@
       "options": [
         {
           "id": "a",
-          "text": "agora"
+          "text": "obra"
         },
         {
           "id": "b",
@@ -605,16 +605,16 @@
         },
         {
           "id": "c",
-          "text": "obra"
+          "text": "agora"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para a obra a que os tenho chamado",
       "feedbackCorrect": "A separação tinha um destino claro dado pelo Espírito.",
       "feedbackWrong": {
-        "a": "Agora marca urgência, não o destino da separação.",
-        "b": "Chamado descreve a origem; o destino usa outra palavra curta."
+        "b": "Chamado descreve a origem; o destino usa outra palavra curta.",
+        "c": "Agora marca urgência, não o destino da separação."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Compreender o propósito da separação.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Enviados a anunciar o evangelho"
+          "text": "Viagem sem nenhuma palavra"
         },
         {
           "id": "b",
-          "text": "Anúncio sem ninguém enviar"
+          "text": "Enviados a anunciar o evangelho"
         },
         {
           "id": "c",
-          "text": "Viagem sem nenhuma palavra"
+          "text": "Anúncio sem ninguém enviar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
       "feedbackCorrect": "Paulo celebra quem é enviado a anunciar; aqui eles são enviados.",
       "feedbackWrong": {
-        "b": "O texto destaca justamente que foram enviados.",
-        "c": "Em Salamina eles proclamam a palavra de Deus."
+        "a": "Em Salamina eles proclamam a palavra de Deus.",
+        "c": "O texto destaca justamente que foram enviados."
       },
       "hint": "Releia o versículo com atenção.",
       "learningObjective": "Relacionar envio e anúncio do evangelho.",
@@ -738,23 +738,23 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra de Deus"
+          "text": "colaborador"
         },
         {
           "id": "b",
-          "text": "colaborador"
+          "text": "palavra de Deus"
         },
         {
           "id": "c",
           "text": "sinagogas judaicas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "proclamavam a palavra de Deus nas sinagogas judaicas",
       "feedbackCorrect": "Enviados, eles proclamam a palavra de Deus em Salamina.",
       "feedbackWrong": {
-        "b": "Colaborador descreve João, não o anúncio.",
+        "a": "Colaborador descreve João, não o anúncio.",
         "c": "Sinagogas são o lugar, não o conteúdo proclamado."
       },
       "hint": "Releia o versículo com atenção.",
@@ -778,11 +778,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A igreja decide sozinha sem ouvir Deus"
+          "text": "Barnabé se oferece sem nenhum chamado"
         },
         {
           "id": "b",
-          "text": "Barnabé se oferece sem nenhum chamado"
+          "text": "O Espírito chama e a igreja despede em oração"
         },
         {
           "id": "c",
@@ -790,17 +790,17 @@
         },
         {
           "id": "d",
-          "text": "O Espírito chama e a igreja despede em oração"
+          "text": "A igreja decide sozinha sem ouvir Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviados pelo Espírito Santo, desceram a Selêucia",
       "feedbackCorrect": "O Espírito separa e envia; a igreja ora e impõe as mãos.",
       "feedbackWrong": {
-        "a": "O Espírito fala enquanto servem e jejuam em 13:2.",
-        "b": "Os dois são separados pelo Espírito, não por oferta própria.",
-        "c": "A igreja jejua, ora e impõe as mãos em 13:3."
+        "a": "Os dois são separados pelo Espírito, não por oferta própria.",
+        "c": "A igreja jejua, ora e impõe as mãos em 13:3.",
+        "d": "O Espírito fala enquanto servem e jejuam em 13:2."
       },
       "hint": "Compare o começo e o fim do trecho.",
       "learningObjective": "Escolher a interpretação sobre o envio.",
@@ -872,20 +872,20 @@
         },
         {
           "id": "b",
-          "text": "colaborador"
+          "text": "mestre"
         },
         {
           "id": "c",
-          "text": "mestre"
+          "text": "colaborador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tinham também João como colaborador",
       "feedbackCorrect": "João acompanha os enviados servindo na missão.",
       "feedbackWrong": {
         "a": "Profetas também estavam em Antioquia; João tem outro papel.",
-        "c": "Mestres estavam na igreja de Antioquia, outro papel aqui."
+        "b": "Mestres estavam na igreja de Antioquia, outro papel aqui."
       },
       "hint": "Olhe o fim do versículo.",
       "learningObjective": "Lembrar o papel de João na viagem.",
@@ -916,23 +916,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder sem nenhuma missão"
+          "text": "Testemunho até os confins"
         },
         {
           "id": "b",
-          "text": "Testemunho até os confins"
+          "text": "Poder sem nenhuma missão"
         },
         {
           "id": "c",
           "text": "Testemunho preso a Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para a obra a que os tenho chamado",
       "feedbackCorrect": "Antioquia envia quem levará o testemunho mais longe.",
       "feedbackWrong": {
-        "a": "O poder de Atos 1:8 serve justamente ao testemunho.",
+        "b": "O poder de Atos 1:8 serve justamente ao testemunho.",
         "c": "O mapa de Jesus ultrapassa Jerusalém até os confins."
       },
       "hint": "Releia o versículo com atenção.",

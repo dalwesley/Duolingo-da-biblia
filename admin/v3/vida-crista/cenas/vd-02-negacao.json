@@ -176,11 +176,11 @@
         },
         {
           "id": "b",
-          "text": "a si mesmo"
+          "text": "a todos"
         },
         {
           "id": "c",
-          "text": "a todos"
+          "text": "a si mesmo"
         }
       ],
       "correctOptionId": "a",
@@ -188,8 +188,8 @@
       "evidenceSpan": "tome a sua cruz todos os dias",
       "feedbackCorrect": "A cruz do discípulo não é de um dia só, ela é tomada todos os dias.",
       "feedbackWrong": {
-        "b": "Isso é quem a pessoa nega, não a frequência do chamado.",
-        "c": "Isso diz a quem Jesus falava, não com que frequência."
+        "b": "Isso diz a quem Jesus falava, não com que frequência.",
+        "c": "Isso é quem a pessoa nega, não a frequência do chamado."
       },
       "hint": "Procure a expressão de tempo.",
       "learningObjective": "Identificar a frequência diária do chamado.",
@@ -212,7 +212,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A todos"
+          "text": "Só a quem já seguia"
         },
         {
           "id": "b",
@@ -224,17 +224,17 @@
         },
         {
           "id": "d",
-          "text": "Só a quem já seguia"
+          "text": "A todos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "E dizia a todos",
       "feedbackCorrect": "O chamado não é para um grupo fechado, Jesus o dizia a todos.",
       "feedbackWrong": {
+        "a": "O chamado convida quem quiser vir após Jesus, dito a todos.",
         "b": "Os líderes não são o público desse chamado em Lucas 9:23.",
-        "c": "Pedro confessou Jesus antes, mas o chamado é dito a todos.",
-        "d": "O chamado convida quem quiser vir após Jesus, dito a todos."
+        "c": "Pedro confessou Jesus antes, mas o chamado é dito a todos."
       },
       "hint": "Leia as primeiras palavras do versículo.",
       "learningObjective": "Observar a quem Jesus dirige o chamado.",
@@ -306,20 +306,20 @@
         },
         {
           "id": "b",
-          "text": "negue-se"
+          "text": "perdê-la-á"
         },
         {
           "id": "c",
-          "text": "perdê-la-á"
+          "text": "negue-se"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "negue-se a si mesmo",
       "feedbackCorrect": "O primeiro passo do chamado é negar-se a si mesmo diante de Jesus.",
       "feedbackWrong": {
         "a": "Essa palavra fala do destino de quem entrega a vida por Jesus.",
-        "c": "Essa palavra fala do destino de quem guarda a vida para si."
+        "b": "Essa palavra fala do destino de quem guarda a vida para si."
       },
       "hint": "Volte ao primeiro verbo do chamado anterior.",
       "learningObjective": "Lembrar o primeiro passo do chamado de Jesus.",
@@ -443,11 +443,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pois"
+          "text": "quem"
         },
         {
           "id": "b",
-          "text": "quem"
+          "text": "Pois"
         },
         {
           "id": "c",
@@ -459,8 +459,8 @@
       "evidenceSpan": "mas quem perder a vida por minha causa, esse a salvará",
       "feedbackCorrect": "O contraste vira a frase, de guardar a vida para entregá-la por Jesus.",
       "feedbackWrong": {
-        "a": "Essa palavra abre o versículo e explica o chamado anterior.",
-        "b": "Essa palavra aponta a pessoa, não o contraste da frase."
+        "a": "Essa palavra aponta a pessoa, não o contraste da frase.",
+        "b": "Essa palavra abre o versículo e explica o chamado anterior."
       },
       "hint": "Procure uma palavra curta no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em Lucas 9:24.",
@@ -483,29 +483,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Negar-se é parte de ir após Jesus"
-        },
-        {
-          "id": "b",
-          "text": "Negar-se vale só no primeiro dia"
-        },
-        {
-          "id": "c",
           "text": "Seguir dispensa negar o próprio rumo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Negar-se substitui seguir Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Negar-se é parte de ir após Jesus"
+        },
+        {
+          "id": "d",
+          "text": "Negar-se vale só no primeiro dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "negue-se a si mesmo, tome a sua cruz todos os dias e siga-me",
       "feedbackCorrect": "Negar-se, tomar a cruz diária e seguir formam um só chamado.",
       "feedbackWrong": {
-        "b": "A marca diária mostra que negar-se não vale só no começo.",
-        "c": "O chamado junta negar o próprio rumo e seguir Jesus.",
-        "d": "Negar-se não substitui seguir; os dois estão no mesmo chamado."
+        "a": "O chamado junta negar o próprio rumo e seguir Jesus.",
+        "b": "Negar-se não substitui seguir; os dois estão no mesmo chamado.",
+        "d": "A marca diária mostra que negar-se não vale só no começo."
       },
       "hint": "Veja os verbos ligados no mesmo chamado.",
       "learningObjective": "Compreender a ligação entre negar-se e seguir.",
@@ -577,20 +577,20 @@
         },
         {
           "id": "b",
-          "text": "alma"
+          "text": "cruz"
         },
         {
           "id": "c",
-          "text": "cruz"
+          "text": "alma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tome a sua cruz todos os dias",
       "feedbackCorrect": "Todos os dias, quem segue Jesus toma de novo a entrega do próprio rumo.",
       "feedbackWrong": {
         "a": "Essa palavra aparece no versículo seguinte, sobre guardar ou entregar.",
-        "b": "Essa palavra não aparece neste chamado de Lucas 9:23."
+        "c": "Essa palavra não aparece neste chamado de Lucas 9:23."
       },
       "hint": "É o segundo passo do chamado.",
       "learningObjective": "Compreender a cruz como entrega diária.",
@@ -621,24 +621,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O chamado se repete nos Evangelhos"
+          "text": "A cruz fica fora do chamado"
         },
         {
           "id": "b",
-          "text": "Chamados sem nenhuma relação"
+          "text": "O chamado se repete nos Evangelhos"
         },
         {
           "id": "c",
-          "text": "A cruz fica fora do chamado"
+          "text": "Chamados sem nenhuma relação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tome a sua cruz todos os dias e siga-me",
       "feedbackCorrect": "Lucas e Marcos guardam o mesmo chamado, e Lucas marca a frequência diária.",
       "feedbackWrong": {
-        "b": "Os dois textos trazem negar-se, tomar a cruz e seguir Jesus.",
-        "c": "Nos dois textos, a cruz está no centro do chamado."
+        "a": "Nos dois textos, a cruz está no centro do chamado.",
+        "c": "Os dois textos trazem negar-se, tomar a cruz e seguir Jesus."
       },
       "hint": "Compare o que Jesus pede nos dois textos.",
       "learningObjective": "Relacionar o chamado em Lucas e Marcos.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esse a salvará"
+          "text": "por minha causa"
         },
         {
           "id": "b",
-          "text": "a sua vida"
+          "text": "esse a salvará"
         },
         {
           "id": "c",
-          "text": "por minha causa"
+          "text": "a sua vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas quem perder a vida por minha causa, esse a salvará",
       "feedbackCorrect": "A vida entregue por Jesus não termina em perda, ela será salva.",
       "feedbackWrong": {
-        "b": "Isso é o que é entregue, não o destino da entrega.",
-        "c": "Isso é o motivo da entrega, não o destino dela."
+        "a": "Isso é o motivo da entrega, não o destino dela.",
+        "c": "Isso é o que é entregue, não o destino da entrega."
       },
       "hint": "Procure o fim da segunda metade.",
       "learningObjective": "Sustentar com o texto o destino da vida entregue.",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mundo"
+          "text": "vida"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "vida"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aquele que quiser salvar a sua vida, perdê-la-á",
       "feedbackCorrect": "É a própria vida que, guardada só para si, acaba sendo perdida.",
       "feedbackWrong": {
-        "a": "Essa palavra aparece na pergunta do versículo seguinte, sobre ganho.",
-        "b": "Essa palavra não é a que Lucas usa neste versículo."
+        "b": "Essa palavra não é a que Lucas usa neste versículo.",
+        "c": "Essa palavra aparece na pergunta do versículo seguinte, sobre ganho."
       },
       "hint": "Veja o que está em jogo nas duas metades.",
       "learningObjective": "Lembrar o termo central do contraste de Lucas 9:24.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé sem entrega pessoal"
-        },
-        {
-          "id": "b",
           "text": "O eu no comando sempre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vida entregue a Cristo"
+        },
+        {
+          "id": "c",
+          "text": "Fé sem entrega pessoal"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "negue-se a si mesmo",
       "feedbackCorrect": "Paulo descreve a mesma entrega, uma vida que já não é comandada pelo eu.",
       "feedbackWrong": {
-        "a": "Nos dois, a fé aparece junto com entrega pessoal a Cristo.",
-        "b": "Os dois textos tiram o eu do comando da vida."
+        "a": "Os dois textos tiram o eu do comando da vida.",
+        "c": "Nos dois, a fé aparece junto com entrega pessoal a Cristo."
       },
       "hint": "Veja quem comanda a vida nos dois textos.",
       "learningObjective": "Ligar o chamado de Jesus à vida entregue em Paulo.",

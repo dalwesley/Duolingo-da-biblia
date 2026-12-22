@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
-      },
-      {
-        "id": "b",
         "text": "No princípio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "a terra"
+      },
+      {
+        "id": "c",
+        "text": "Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus criou",
     "feedbackCorrect": "Deus é o sujeito da primeira frase da Bíblia: é ele quem cria.",
     "feedbackWrong": {
-      "b": "\"No princípio\" diz quando, não quem.",
-      "c": "A terra é o que foi criado, não quem criou."
+      "a": "\"No princípio\" diz quando, não quem.",
+      "b": "A terra é o que foi criado, não quem criou."
     },
     "hint": "Procure quem faz a ação de criar.",
     "learningObjective": "Identificar Deus como autor da criação.",
@@ -97,11 +97,11 @@
       },
       {
         "id": "c",
-        "text": "Dia"
+        "text": "Tarde"
       },
       {
         "id": "d",
-        "text": "Tarde"
+        "text": "Dia"
       }
     ],
     "correctOptionId": "a",
@@ -110,8 +110,8 @@
     "feedbackCorrect": "Deus chama a luz de Dia e as trevas de Noite: ele dá nome até ao escuro.",
     "feedbackWrong": {
       "b": "O abismo aparece em Gênesis 1:2; aqui Deus dá nome às trevas.",
-      "c": "Dia é o nome que Deus deu à luz, não às trevas.",
-      "d": "Tarde e manhã marcam o primeiro dia; o nome das trevas é outro."
+      "c": "Tarde e manhã marcam o primeiro dia; o nome das trevas é outro.",
+      "d": "Dia é o nome que Deus deu à luz, não às trevas."
     },
     "hint": "Leia a primeira frase do versículo até o ponto.",
     "learningObjective": "Observar que Deus dá nome à luz e às trevas.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Disse"
+        "text": "Pensou"
       },
       {
         "id": "b",
-        "text": "Pediu"
+        "text": "Disse"
       },
       {
         "id": "c",
-        "text": "Pensou"
+        "text": "Pediu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Disse Deus",
     "feedbackCorrect": "Deus fala, e a luz passa a existir: a palavra dele cria.",
     "feedbackWrong": {
-      "b": "Deus não pede a ninguém: ele mesmo diz, e acontece.",
-      "c": "O texto mostra Deus falando em voz alta, não só pensando."
+      "a": "O texto mostra Deus falando em voz alta, não só pensando.",
+      "c": "Deus não pede a ninguém: ele mesmo diz, e acontece."
     },
     "hint": "Veja a primeira palavra do versículo.",
     "learningObjective": "Lembrar que Deus cria pela palavra.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-    "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-    "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+    "prompt": "Que palavra liga Gênesis 1:1 a João 1:1?",
+    "cue": "Que palavra liga Gênesis 1:1 a João 1:1?",
     "verseRef": "Gênesis 1:1",
     "passageText": "No princípio, Deus criou os céus e a terra.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "No princípio, Deus criou"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quando tudo começou, Deus já estava presente e agindo."
+      "ref": "João 1:1",
+      "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus já estava lá no começo"
+        "text": "Verbo: o Verbo, só em João 1:1"
       },
       {
         "id": "b",
-        "text": "O começo não teve autor"
+        "text": "Criou: Deus criou, só em Gênesis 1:1"
       },
       {
         "id": "c",
-        "text": "Deus surgiu junto com o mundo"
+        "text": "Princípio: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No princípio, Deus criou",
-    "feedbackCorrect": "\"No princípio, Deus\": quando tudo começa, ele já está lá, criando.",
+    "feedbackCorrect": "Princípio aparece nos dois versos: Deus já estava lá no começo de tudo.",
     "feedbackWrong": {
-      "b": "O texto dá um autor ao começo: Deus criou.",
-      "c": "O mundo tem começo; Deus já está lá quando ele começa."
+      "a": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos.",
+      "b": "Criou está só em Gênesis 1:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem já está presente na primeira frase.",
-    "learningObjective": "Ligar Gênesis 1:1 à ideia de que Deus vem antes de tudo.",
+    "hint": "Veja como os dois livros começam.",
+    "learningObjective": "Ligar o começo da criação ao começo do Evangelho de João.",
     "evidence": [
-      "Gênesis 1:1"
-    ]
+      "Gênesis 1:1",
+      "João 1:1"
+    ],
+    "link": {
+      "a": [
+        "No princípio",
+        "Deus",
+        "criou"
+      ],
+      "b": [
+        "princípio",
+        "o Verbo",
+        "estava com"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "No princípio aparece nos dois versos: Deus já existia quando tudo começou."
+    }
   },
   {
     "id": "conhecer-a-deus-cam-entrada-deus-01-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "haja"
+        "text": "Disse"
       },
       {
         "id": "b",
-        "text": "houve"
+        "text": "haja"
       },
       {
         "id": "c",
-        "text": "Disse"
+        "text": "houve"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e houve luz",
     "feedbackCorrect": "\"E houve luz\": o que Deus diz acontece na hora, sem demora.",
     "feedbackWrong": {
-      "a": "\"Haja\" é a própria ordem; o resultado vem depois do ponto e vírgula.",
-      "c": "\"Disse\" abre a cena com a fala de Deus; o resultado vem no fim."
+      "a": "\"Disse\" abre a cena com a fala de Deus; o resultado vem no fim.",
+      "b": "\"Haja\" é a própria ordem; o resultado vem depois do ponto e vírgula."
     },
     "hint": "Olhe depois do ponto e vírgula.",
     "learningObjective": "Reconhecer que a palavra de Deus produz o que diz.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A luz aparece sozinha, sem ação de Deus"
+        "text": "A palavra de Deus começa a dar forma ao vazio"
       },
       {
         "id": "b",
-        "text": "As trevas somem antes de Deus falar"
+        "text": "A luz aparece sozinha, sem ação de Deus"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "A palavra de Deus começa a dar forma ao vazio"
+        "text": "As trevas somem antes de Deus falar"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Disse Deus",
     "feedbackCorrect": "A terra estava vazia e escura; Deus fala, e a luz começa a mudar a cena.",
     "feedbackWrong": {
-      "a": "A luz vem depois de \"Disse Deus\": é a palavra dele que a faz existir.",
-      "b": "As trevas continuam até Deus falar; ele separa a luz das trevas depois.",
-      "c": "A cena continua na mesma terra; Deus age sobre ela."
+      "b": "A luz vem depois de \"Disse Deus\": é a palavra dele que a faz existir.",
+      "c": "A cena continua na mesma terra; Deus age sobre ela.",
+      "d": "As trevas continuam até Deus falar; ele separa a luz das trevas depois."
     },
     "hint": "Veja o que acontece logo depois da descrição da terra vazia.",
     "learningObjective": "Relacionar o vazio de 1:2 com a palavra criadora de 1:3.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pairava"
+        "text": "andava"
       },
       {
         "id": "b",
-        "text": "soprava"
+        "text": "pairava"
       },
       {
         "id": "c",
-        "text": "andava"
+        "text": "soprava"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Espírito de Deus pairava sobre as águas",
     "feedbackCorrect": "O Espírito pairava: Deus está presente sobre a terra vazia antes da primeira palavra.",
     "feedbackWrong": {
-      "b": "O texto não fala de sopro aqui; mostra o Espírito pairando, presente.",
-      "c": "O texto não diz que ele andava; usa a imagem de alguém que paira sobre as águas."
+      "a": "O texto não diz que ele andava; usa a imagem de alguém que paira sobre as águas.",
+      "c": "O texto não fala de sopro aqui; mostra o Espírito pairando, presente."
     },
     "hint": "É uma imagem de alguém que fica sobre algo, atento.",
     "learningObjective": "Compreender a presença de Deus antes da ordem.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus cria pela palavra"
+        "text": "O mundo nasce de uma luta"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "O mundo nasce de uma luta"
+        "text": "Deus cria pela palavra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Disse Deus",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus basta: ele fala, e as coisas existem.",
     "feedbackWrong": {
-      "b": "Não há esforço: pela palavra do Senhor os céus foram criados.",
-      "c": "Nenhum dos textos mostra luta; mostra Deus falando."
+      "a": "Nenhum dos textos mostra luta; mostra Deus falando.",
+      "b": "Não há esforço: pela palavra do Senhor os céus foram criados."
     },
     "hint": "Compare como cada texto diz que as coisas passaram a existir.",
     "learningObjective": "Relacionar a criação pela palavra em Gênesis e nos Salmos.",
     "evidence": [
       "Gênesis 1:3",
       "Salmos 33:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Disse Deus",
+        "Que haja",
+        "houve luz"
+      ],
+      "b": [
+        "Pela palavra",
+        "exército",
+        "os céus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus fala e tudo surge: a palavra que cria é a mesma que o salmo descreve."
+    }
   },
   {
     "id": "conhecer-a-deus-pro-entrada-deus-01-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "trevas"
+        "text": "Espírito de Deus"
       },
       {
         "id": "c",
-        "text": "Espírito de Deus"
+        "text": "trevas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Espírito de Deus pairava sobre as águas",
     "feedbackCorrect": "O Espírito de Deus já está ali, sobre as águas, antes de haver luz.",
     "feedbackWrong": {
       "a": "O abismo é o cenário, não a presença de Deus.",
-      "b": "As trevas descrevem o cenário; a presença de Deus vem no fim do versículo."
+      "c": "As trevas descrevem o cenário; a presença de Deus vem no fim do versículo."
     },
     "hint": "Procure alguém, não um lugar.",
     "learningObjective": "Sustentar com o texto que Deus está presente desde o início.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus criou o mundo e depois o deixou sozinho"
-      },
-      {
-        "id": "b",
         "text": "Antes de Deus já havia um caos sem dono"
       },
       {
+        "id": "b",
+        "text": "Deus criou o mundo e depois o deixou sozinho"
+      },
+      {
         "id": "c",
-        "text": "O texto começa provando, com argumentos, que Deus existe"
+        "text": "Deus vem antes de tudo e está presente desde o início"
       },
       {
         "id": "d",
-        "text": "Deus vem antes de tudo e está presente desde o início"
+        "text": "O texto começa provando, com argumentos, que Deus existe"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No princípio, Deus criou os céus e a terra",
     "feedbackCorrect": "Deus está no começo de tudo, e seu Espírito já paira sobre a terra vazia.",
     "feedbackWrong": {
-      "a": "O Espírito presente sobre as águas desmente um Deus distante.",
-      "b": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
-      "c": "O texto não argumenta: começa com Deus já agindo."
+      "a": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
+      "b": "O Espírito presente sobre as águas desmente um Deus distante.",
+      "d": "O texto não argumenta: começa com Deus já agindo."
     },
     "hint": "Compare cada opção com o começo e o fim do trecho.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre Deus e a origem do mundo.",
@@ -741,27 +776,45 @@
       },
       {
         "id": "b",
-        "text": "Deus existe antes do mundo"
+        "text": "O mundo é eterno como Deus"
       },
       {
         "id": "c",
-        "text": "O mundo é eterno como Deus"
+        "text": "Deus existe antes do mundo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No princípio, Deus criou",
     "feedbackCorrect": "Antes dos montes e da terra, Deus já é Deus: ele está antes de tudo o que criou.",
     "feedbackWrong": {
       "a": "O salmo não fala de ordem entre montes e terra; fala de Deus antes de ambos.",
-      "c": "Os dois textos dão começo ao mundo; só Deus é de eternidade a eternidade."
+      "b": "Os dois textos dão começo ao mundo; só Deus é de eternidade a eternidade."
     },
     "hint": "Veja o que o salmo diz que existia antes dos montes.",
     "learningObjective": "Ligar o começo de Gênesis ao Deus eterno dos Salmos.",
     "evidence": [
       "Gênesis 1:1",
       "Salmos 90:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "No princípio",
+        "criou os céus",
+        "Deus"
+      ],
+      "b": [
+        "de eternidade",
+        "os montes",
+        "o mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "No princípio e de eternidade a eternidade: Deus já existia antes de tudo começar.",
+      "ask": true
+    }
   },
   {
     "id": "conhecer-a-deus-sem-entrada-deus-02-01",
@@ -813,24 +866,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "Faraó"
       },
       {
         "id": "b",
-        "text": "Egito"
+        "text": "Deus"
       },
       {
         "id": "c",
-        "text": "Faraó"
+        "text": "Egito"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Quem sou eu para ir até Faraó",
     "feedbackCorrect": "Faraó era o rei do Egito, o homem mais poderoso que Moisés teria de enfrentar.",
     "feedbackWrong": {
-      "a": "Moisés fala com Deus; o rei que ele teria de enfrentar é outro.",
-      "b": "Egito é o país, não o rei."
+      "b": "Moisés fala com Deus; o rei que ele teria de enfrentar é outro.",
+      "c": "Egito é o país, não o rei."
     },
     "hint": "Procure um título de rei logo depois de \"ir até\".",
     "learningObjective": "Identificar diante de quem Moisés seria enviado.",
@@ -853,7 +906,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo, já livre, serviria a Deus naquele monte"
+        "text": "Moisés falaria sem medo diante do rei"
       },
       {
         "id": "b",
@@ -861,21 +914,21 @@
       },
       {
         "id": "c",
-        "text": "Moisés falaria sem medo diante do rei"
+        "text": "A sarça continuaria queimando por anos"
       },
       {
         "id": "d",
-        "text": "A sarça continuaria queimando por anos"
+        "text": "O povo, já livre, serviria a Deus naquele monte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "servireis a Deus neste monte",
     "feedbackCorrect": "O sinal viria depois: livre do Egito, o povo serviria a Deus naquele mesmo monte.",
     "feedbackWrong": {
+      "a": "O versículo não fala da coragem de Moisés; fala do povo servindo a Deus.",
       "b": "O texto não promete saída no mesmo dia; o sinal vem depois da saída.",
-      "c": "O versículo não fala da coragem de Moisés; fala do povo servindo a Deus.",
-      "d": "A sarça não é o sinal aqui; o sinal é o povo no monte."
+      "c": "A sarça não é o sinal aqui; o sinal é o povo no monte."
     },
     "hint": "Leia o que vem depois de \"este será o sinal\".",
     "learningObjective": "Observar o sinal que Deus dá a Moisés.",
@@ -943,11 +996,11 @@
     "options": [
       {
         "id": "a",
-        "text": "plano"
+        "text": "poder"
       },
       {
         "id": "b",
-        "text": "poder"
+        "text": "plano"
       },
       {
         "id": "c",
@@ -959,8 +1012,8 @@
     "evidenceSpan": "Qual é o seu nome?",
     "feedbackCorrect": "O povo ia querer saber o nome de quem enviou Moisés, para saber quem ele é.",
     "feedbackWrong": {
-      "a": "Moisés não imagina perguntas sobre planos; imagina perguntas sobre quem Deus é.",
-      "b": "A pergunta que Moisés imagina não é sobre força; é sobre como Deus se chama."
+      "a": "A pergunta que Moisés imagina não é sobre força; é sobre como Deus se chama.",
+      "b": "Moisés não imagina perguntas sobre planos; imagina perguntas sobre quem Deus é."
     },
     "hint": "Veja a pergunta que o povo faria, quase no fim do versículo.",
     "learningObjective": "Lembrar a pergunta que leva à revelação do nome.",
@@ -975,46 +1028,64 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 3:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 3:14 a João 8:58?",
+    "prompt": "Que palavra liga Êxodo 3:14 a João 8:58?",
+    "cue": "Que palavra liga Êxodo 3:14 a João 8:58?",
     "verseRef": "Êxodo 3:14",
     "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
     "passageA": {
       "ref": "Êxodo 3:14",
-      "text": "EU SOU me enviou a vocês"
+      "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Moisés precisava mostrar ao povo quem o tinha mandado."
+      "ref": "João 8:58",
+      "text": "Disse-lhes Jesus: \"Em verdade, em verdade lhes digo: antes que Abraão existisse, EU SOU.\""
     },
     "options": [
       {
         "id": "a",
-        "text": "Moisés vai em nome próprio"
+        "text": "EU SOU: a mesma expressão nos dois versos"
       },
       {
         "id": "b",
-        "text": "Deus nomeia quem o envia"
+        "text": "Enviou: Deus envia Moisés, só em Êxodo"
       },
       {
         "id": "c",
-        "text": "O Faraó autoriza a viagem"
+        "text": "Abraão: Abraão aparece só em João"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "EU SOU me enviou a vocês",
-    "feedbackCorrect": "Deus dá a Moisés o nome que ele vai levar: \"EU SOU me enviou a vocês\".",
+    "feedbackCorrect": "EU SOU aparece nos dois versos: Jesus fala com o mesmo nome que Deus deu a Moisés.",
     "feedbackWrong": {
-      "a": "Moisés não vai por conta própria; vai em nome de quem o envia.",
-      "c": "O Faraó não manda Moisés; quem envia é Deus."
+      "b": "Enviou está só em Êxodo 3:14. Procure a expressão que está nos dois versos.",
+      "c": "Abraão está só em João 8:58. Procure a expressão que está nos dois versos."
     },
-    "hint": "Veja o que Moisés deve dizer aos filhos de Israel.",
-    "learningObjective": "Ligar o nome revelado à missão de Moisés.",
+    "hint": "Veja o nome que Deus dá de si mesmo.",
+    "learningObjective": "Ligar o nome EU SOU, dado a Moisés, à fala de Jesus em João.",
     "evidence": [
-      "Êxodo 3:14"
-    ]
+      "Êxodo 3:14",
+      "João 8:58"
+    ],
+    "link": {
+      "a": [
+        "EU SOU",
+        "me enviou",
+        "Assim dirás"
+      ],
+      "b": [
+        "EU SOU",
+        "Abraão",
+        "antes que"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "EU SOU aparece nos dois versos: o nome que Deus deu a Moisés é o de Jesus."
+    }
   },
   {
     "id": "conhecer-a-deus-cam-entrada-deus-02-01",
@@ -1066,11 +1137,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Vem agora"
+        "text": "do Egito"
       },
       {
         "id": "b",
-        "text": "do Egito"
+        "text": "Vem agora"
       },
       {
         "id": "c",
@@ -1082,8 +1153,8 @@
     "evidenceSpan": "para que tires o meu povo",
     "feedbackCorrect": "\"Para que\" abre o objetivo: Moisés vai ao Faraó para tirar o povo de Deus do Egito.",
     "feedbackWrong": {
-      "a": "\"Vem agora\" é o chamado; o objetivo vem depois.",
-      "b": "\"Do Egito\" diz de onde o povo sairia; a ligação que marca o objetivo vem antes."
+      "a": "\"Do Egito\" diz de onde o povo sairia; a ligação que marca o objetivo vem antes.",
+      "b": "\"Vem agora\" é o chamado; o objetivo vem depois."
     },
     "hint": "Procure a ligação no meio do versículo, depois de \"Faraó\".",
     "learningObjective": "Reconhecer o marcador de propósito no chamado de Moisés.",
@@ -1106,28 +1177,28 @@
     "options": [
       {
         "id": "a",
-        "text": "É um título que vale só enquanto o povo estiver no Egito"
-      },
-      {
-        "id": "b",
         "text": "É o mesmo Deus que já cuidava dos pais de Israel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "É um Deus novo, que substitui o dos antepassados"
+      },
+      {
+        "id": "c",
+        "text": "É um título que vale só enquanto o povo estiver no Egito"
       },
       {
         "id": "d",
         "text": "É um nome secreto, só para Moisés saber"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Deus de Abraão, o Deus de Isaque e o Deus de Jacó",
     "feedbackCorrect": "Logo depois do EU SOU, Deus se apresenta como o Deus de Abraão, de Isaque e de Jacó.",
     "feedbackWrong": {
-      "a": "Deus diz que esse é o seu nome eternamente, de geração em geração.",
-      "c": "O versículo seguinte liga o nome aos pais de Israel: não é outro Deus.",
+      "b": "O versículo seguinte liga o nome aos pais de Israel: não é outro Deus.",
+      "c": "Deus diz que esse é o seu nome eternamente, de geração em geração.",
       "d": "Deus manda Moisés levar o nome aos filhos de Israel; não é segredo."
     },
     "hint": "Veja como Deus se apresenta logo depois de dizer o nome.",
@@ -1200,20 +1271,20 @@
       },
       {
         "id": "b",
-        "text": "falarei"
+        "text": "estarei"
       },
       {
         "id": "c",
-        "text": "estarei"
+        "text": "falarei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Certamente estarei contigo",
     "feedbackCorrect": "Deus promete estar junto: a presença dele responde ao \"quem sou eu?\" de Moisés.",
     "feedbackWrong": {
       "a": "O texto não diz que Deus iria no lugar dele; diz que estaria com ele.",
-      "b": "Deus não promete falar por Moisés aqui; promete estar com ele."
+      "c": "Deus não promete falar por Moisés aqui; promete estar com ele."
     },
     "hint": "É a primeira frase da resposta de Deus.",
     "learningObjective": "Compreender que a presença de Deus é a resposta à dúvida de Moisés.",
@@ -1235,7 +1306,7 @@
     "passageText": "E Deus disse ainda mais a Moisés: Assim dirás aos filhos de Israel: O SENHOR, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês; este é o meu nome eternamente, e assim serei lembrado de geração em geração.",
     "passageA": {
       "ref": "Êxodo 3:15",
-      "text": "este é o meu nome eternamente"
+      "text": "E Deus disse ainda mais a Moisés: Assim dirás aos filhos de Israel: O SENHOR, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês; este é o meu nome eternamente, e assim serei lembrado de geração em geração."
     },
     "passageB": {
       "ref": "Salmos 9:10",
@@ -1244,23 +1315,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem conhece o nome confia"
+        "text": "Cada geração tem outro deus"
       },
       {
         "id": "b",
-        "text": "Cada geração tem outro deus"
+        "text": "Quem conhece o nome confia"
       },
       {
         "id": "c",
         "text": "O nome de Deus é segredo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "Deus dá o seu nome para ser conhecido, e quem o conhece aprende a confiar nele.",
     "feedbackWrong": {
-      "b": "O nome vale de geração em geração: é o mesmo Deus para todas.",
+      "a": "O nome vale de geração em geração: é o mesmo Deus para todas.",
       "c": "Deus manda levar o nome ao povo, e o salmo fala dos que o conhecem."
     },
     "hint": "Veja o que o salmo diz de quem conhece o nome de Deus.",
@@ -1268,7 +1339,24 @@
     "evidence": [
       "Êxodo 3:15",
       "Salmos 9:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "serei lembrado",
+        "eternamente",
+        "geração em geração"
+      ],
+      "b": [
+        "os que conhecem",
+        "confiarão",
+        "te buscam"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem conhece o nome do Senhor se lembra dele e confia; é o que diz o salmo."
+    }
   },
   {
     "id": "conhecer-a-deus-pro-entrada-deus-02-01",
@@ -1324,20 +1412,20 @@
       },
       {
         "id": "b",
-        "text": "ainda mais"
+        "text": "eternamente"
       },
       {
         "id": "c",
-        "text": "eternamente"
+        "text": "ainda mais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "Deus não se apresenta só para aquele momento: o nome é para sempre.",
     "feedbackWrong": {
       "a": "\"Assim\" introduz o que Moisés deve dizer, não por quanto tempo vale o nome.",
-      "b": "\"Ainda mais\" só mostra que Deus continua falando."
+      "c": "\"Ainda mais\" só mostra que Deus continua falando."
     },
     "hint": "Procure logo depois de \"este é o meu nome\".",
     "learningObjective": "Sustentar com o texto que o nome de Deus vale para sempre.",
@@ -1360,7 +1448,7 @@
     "options": [
       {
         "id": "a",
-        "text": "EU SOU é um deus novo, diferente do Deus dos pais"
+        "text": "Deus se dá a conhecer e manda levar o seu nome ao povo"
       },
       {
         "id": "b",
@@ -1368,21 +1456,21 @@
       },
       {
         "id": "c",
-        "text": "A missão depende de Moisés ser forte e preparado"
+        "text": "EU SOU é um deus novo, diferente do Deus dos pais"
       },
       {
         "id": "d",
-        "text": "Deus se dá a conhecer e manda levar o seu nome ao povo"
+        "text": "A missão depende de Moisés ser forte e preparado"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Assim dirás aos filhos de Israel",
     "feedbackCorrect": "Deus responde à pergunta e ainda manda Moisés levar o nome aos filhos de Israel.",
     "feedbackWrong": {
-      "a": "Moisés fala do \"Deus de seus pais\": o EU SOU é esse mesmo Deus.",
       "b": "Deus responde \"EU SOU O QUE SOU\" e manda o nome ao povo: não há recusa.",
-      "c": "O peso não está em Moisés: \"EU SOU me enviou a vocês\"."
+      "c": "Moisés fala do \"Deus de seus pais\": o EU SOU é esse mesmo Deus.",
+      "d": "O peso não está em Moisés: \"EU SOU me enviou a vocês\"."
     },
     "hint": "Veja o que Deus manda Moisés fazer com o nome.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o nome de Deus.",
@@ -1456,11 +1544,11 @@
       },
       {
         "id": "b",
-        "text": "temido"
+        "text": "adorado"
       },
       {
         "id": "c",
-        "text": "adorado"
+        "text": "temido"
       }
     ],
     "correctOptionId": "a",
@@ -1468,8 +1556,8 @@
     "evidenceSpan": "assim serei lembrado de geração em geração",
     "feedbackCorrect": "O nome é para ser lembrado: cada geração conhece Deus por ele.",
     "feedbackWrong": {
-      "b": "O texto não fala de medo aqui; fala de memória passada adiante.",
-      "c": "Adorar a Deus é bom, mas o versículo fala de lembrar o nome."
+      "b": "Adorar a Deus é bom, mas o versículo fala de lembrar o nome.",
+      "c": "O texto não fala de medo aqui; fala de memória passada adiante."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Lembrar o termo que mostra o nome de Deus passado entre gerações.",
@@ -1484,47 +1572,65 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Êxodo 3:14 a João 8:58?",
-    "prompt": "O que liga Êxodo 3:14 a João 8:58?",
-    "cue": "O que liga Êxodo 3:14 a João 8:58?",
+    "question": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
+    "prompt": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
+    "cue": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
     "verseRef": "Êxodo 3:14",
     "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
     "passageA": {
       "ref": "Êxodo 3:14",
-      "text": "EU SOU O QUE SOU"
+      "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
     },
     "passageB": {
-      "ref": "João 8:58",
-      "text": "Disse-lhes Jesus: \"Em verdade, em verdade lhes digo: antes que Abraão existisse, EU SOU.\""
+      "ref": "Apocalipse 1:17",
+      "text": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus usa o mesmo \"EU SOU\""
+        "text": "Jesus fala como o Deus eterno"
       },
       {
         "id": "b",
-        "text": "Jesus fala só da sua idade"
+        "text": "O nome é só de Moisés"
       },
       {
         "id": "c",
-        "text": "Abraão já conhecia esse nome"
+        "text": "Jesus fala só como homem"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "EU SOU O QUE SOU",
-    "feedbackCorrect": "Jesus diz \"antes que Abraão existisse, EU SOU\": usa para si o nome da sarça.",
+    "feedbackCorrect": "Jesus diz \"eu sou o primeiro e o último\": fala como o Deus que se revelou a Moisés.",
     "feedbackWrong": {
-      "b": "Jesus não diz \"eu era\", mas \"EU SOU\": fala de quem ele é, antes de Abraão.",
-      "c": "Nenhum dos textos diz isso; o ponto é quem fala \"EU SOU\"."
+      "b": "Nenhum dos textos limita o nome a Moisés; o ponto é quem diz \"eu sou\".",
+      "c": "Ele diz ser o primeiro e o último: fala como Deus, não só como homem."
     },
-    "hint": "Compare as últimas palavras de Jesus com o nome dado a Moisés.",
-    "learningObjective": "Ligar o nome revelado na sarça à fala de Jesus, como o NT faz.",
+    "hint": "Veja o que aquele que aparece a João diz ser.",
+    "learningObjective": "Ligar o nome revelado na sarça à fala de Jesus em Apocalipse.",
     "evidence": [
       "Êxodo 3:14",
-      "João 8:58"
-    ]
+      "Apocalipse 1:17"
+    ],
+    "link": {
+      "a": [
+        "O QUE SOU",
+        "me enviou",
+        "filhos de Israel"
+      ],
+      "b": [
+        "o primeiro",
+        "Não temas",
+        "como morto"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem é o que é, como disse a Moisés, é o primeiro e o último: Jesus fala como esse Deus.",
+      "ask": true
+    }
   },
   {
     "id": "conhecer-a-deus-sem-entrada-deus-03-01",
@@ -1576,23 +1682,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "templo"
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "Senhor"
       },
       {
         "id": "c",
         "text": "rei Uzias"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu vi o Senhor assentado",
     "feedbackCorrect": "Isaías viu o Senhor no trono, no mesmo ano em que o rei da terra morreu.",
     "feedbackWrong": {
-      "b": "O templo é o lugar que as vestes enchiam, não quem estava no trono.",
+      "a": "O templo é o lugar que as vestes enchiam, não quem estava no trono.",
       "c": "O rei Uzias tinha morrido; quem está no trono da visão é outro."
     },
     "hint": "Procure quem aparece logo depois de \"eu vi\".",
@@ -1616,11 +1722,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficou em completo silêncio"
+        "text": "Encheu-se de uma luz forte"
       },
       {
         "id": "b",
-        "text": "Encheu-se de uma luz forte"
+        "text": "Ficou em completo silêncio"
       },
       {
         "id": "c",
@@ -1636,8 +1742,8 @@
     "evidenceSpan": "a casa se encheu de fumaça",
     "feedbackCorrect": "Os umbrais tremem com a voz, e a casa se enche de fumaça.",
     "feedbackWrong": {
-      "a": "Havia uma voz clamando, tão forte que os umbrais se moveram.",
-      "b": "O texto fala de fumaça, não de luz.",
+      "a": "O texto fala de fumaça, não de luz.",
+      "b": "Havia uma voz clamando, tão forte que os umbrais se moveram.",
       "c": "As portas tremem, mas o texto não diz que a casa caiu."
     },
     "hint": "Leia o fim do versículo.",
@@ -1706,7 +1812,7 @@
     "options": [
       {
         "id": "a",
-        "text": "doze"
+        "text": "quatro"
       },
       {
         "id": "b",
@@ -1714,7 +1820,7 @@
       },
       {
         "id": "c",
-        "text": "quatro"
+        "text": "doze"
       }
     ],
     "correctOptionId": "b",
@@ -1722,8 +1828,8 @@
     "evidenceSpan": "cada um tinha seis asas",
     "feedbackCorrect": "Seis asas: duas cobriam o rosto, duas os pés, e duas serviam para voar.",
     "feedbackWrong": {
-      "a": "É menos: o versículo descreve três pares de asas.",
-      "c": "Conte os pares do versículo: rosto, pés e voo. São três pares."
+      "a": "Conte os pares do versículo: rosto, pés e voo. São três pares.",
+      "c": "É menos: o versículo descreve três pares de asas."
     },
     "hint": "Conte os pares de asas descritos no resto do versículo.",
     "learningObjective": "Lembrar a descrição dos serafins.",
@@ -1738,46 +1844,64 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 6:1 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 6:1 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 6:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
+    "prompt": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
+    "cue": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
     "verseRef": "Isaías 6:1",
     "passageText": "No ano da morte do rei Uzias, eu vi o Senhor assentado sobre um alto e sublime trono; e as abas de suas vestes enchiam o templo.",
     "passageA": {
       "ref": "Isaías 6:1",
-      "text": "No ano da morte do rei Uzias, eu vi o Senhor assentado"
+      "text": "No ano da morte do rei Uzias, eu vi o Senhor assentado sobre um alto e sublime trono; e as abas de suas vestes enchiam o templo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O rei de Judá tinha acabado de morrer, e o povo vivia inseguro."
+      "ref": "Apocalipse 4:2",
+      "text": "Imediatamente, fui arrebatado em espírito, e eis que vi um trono posto no céu, e alguém estava sentado sobre o trono."
     },
     "options": [
       {
         "id": "a",
-        "text": "O trono ficou vazio"
+        "text": "Vestes: as vestes enchem o templo, só em Isaías"
       },
       {
         "id": "b",
-        "text": "Isaías vira o novo rei"
+        "text": "Uzias: o rei que morreu, só em Isaías"
       },
       {
         "id": "c",
-        "text": "O Senhor segue reinando"
+        "text": "Trono: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "eu vi o Senhor assentado sobre um alto e sublime trono",
-    "feedbackCorrect": "O rei da terra morre, mas Isaías vê o Senhor assentado no trono.",
+    "evidenceSpan": "o Senhor assentado sobre um alto e sublime trono",
+    "feedbackCorrect": "Trono aparece nos dois versos: o Senhor segue sentado no trono, acima de tudo.",
     "feedbackWrong": {
-      "a": "Na visão, o trono está ocupado: o Senhor está assentado nele.",
-      "b": "Isaías não sobe ao trono; ele vê quem já está lá."
+      "a": "Vestes está só em Isaías 6:1. Procure a palavra que está nos dois versos.",
+      "b": "Uzias está só em Isaías 6:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem está no trono no ano em que o rei morreu.",
-    "learningObjective": "Ligar a visão do trono ao momento de crise de Judá.",
+    "hint": "Veja onde o Senhor está sentado nos dois textos.",
+    "learningObjective": "Ligar a visão de Isaías ao trono que João vê no céu.",
     "evidence": [
-      "Isaías 6:1"
-    ]
+      "Isaías 6:1",
+      "Apocalipse 4:2"
+    ],
+    "link": {
+      "a": [
+        "trono",
+        "Uzias",
+        "suas vestes"
+      ],
+      "b": [
+        "trono",
+        "fui arrebatado",
+        "em espírito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Trono aparece nos dois textos: Deus é visto sentado, e reina sobre tudo."
+    }
   },
   {
     "id": "conhecer-a-deus-cam-entrada-deus-03-01",
@@ -1829,7 +1953,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
+        "text": "Pois"
       },
       {
         "id": "b",
@@ -1837,16 +1961,16 @@
       },
       {
         "id": "c",
-        "text": "Pois"
+        "text": "Então"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Pois sou homem de lábios impuros",
     "feedbackCorrect": "\"Pois\" abre a explicação: ele é impuro e viu o Rei.",
     "feedbackWrong": {
-      "a": "\"Então\" marca quando Isaías fala, não por que ele fala.",
-      "b": "\"Perdido\" é como ele se sente; o motivo vem logo depois."
+      "b": "\"Perdido\" é como ele se sente; o motivo vem logo depois.",
+      "c": "\"Então\" marca quando Isaías fala, não por que ele fala."
     },
     "hint": "Olhe o que vem logo após o grito de Isaías.",
     "learningObjective": "Reconhecer o marcador de causa na confissão de Isaías.",
@@ -1869,11 +1993,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles se escondem porque Deus está irado com eles"
+        "text": "Cobrem o rosto para não ver Isaías"
       },
       {
         "id": "b",
-        "text": "Cobrem o rosto para não ver Isaías"
+        "text": "Eles se escondem porque Deus está irado com eles"
       },
       {
         "id": "c",
@@ -1889,8 +2013,8 @@
     "evidenceSpan": "com duas cobria o rosto",
     "feedbackCorrect": "Os que estão mais perto do trono cobrem o rosto e proclamam: Deus é santo.",
     "feedbackWrong": {
-      "a": "O texto não fala de ira; eles louvam a santidade do Senhor.",
-      "b": "Eles estão diante do Senhor; Isaías não é o centro da cena.",
+      "a": "Eles estão diante do Senhor; Isaías não é o centro da cena.",
+      "b": "O texto não fala de ira; eles louvam a santidade do Senhor.",
       "d": "Eles voam acima do trono; o texto não diz que o carregam."
     },
     "hint": "Compare o que eles fazem com o que eles dizem.",
@@ -1963,20 +2087,20 @@
       },
       {
         "id": "b",
-        "text": "agitaram"
+        "text": "fecharam"
       },
       {
         "id": "c",
-        "text": "fecharam"
+        "text": "agitaram"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os umbrais das portas se agitaram",
     "feedbackCorrect": "A voz que proclama a santidade faz até a estrutura do templo tremer.",
     "feedbackWrong": {
       "a": "O texto não fala de portas se abrindo; fala dos umbrais tremendo.",
-      "c": "Nada se fecha no texto; os umbrais tremem com a voz."
+      "b": "Nada se fecha no texto; os umbrais tremem com a voz."
     },
     "hint": "Pense no efeito de uma voz muito forte sobre uma construção.",
     "learningObjective": "Compreender o efeito da santidade proclamada sobre o templo.",
@@ -1998,7 +2122,7 @@
     "passageText": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória.",
     "passageA": {
       "ref": "Isaías 6:3",
-      "text": "Santo, santo, santo é o SENHOR dos Exércitos"
+      "text": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória."
     },
     "passageB": {
       "ref": "Apocalipse 4:8",
@@ -2031,7 +2155,24 @@
     "evidence": [
       "Isaías 6:3",
       "Apocalipse 4:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "dos Exércitos",
+        "toda a terra",
+        "uns aos outros"
+      ],
+      "b": [
+        "o Todo-Poderoso",
+        "não descansavam",
+        "seis asas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos cantam o mesmo Santo, com outro título: Senhor dos Exércitos e Todo-Poderoso."
+    }
   },
   {
     "id": "conhecer-a-deus-pro-entrada-deus-03-01",
@@ -2083,23 +2224,23 @@
     "options": [
       {
         "id": "a",
-        "text": "toda a terra"
+        "text": "dos Exércitos"
       },
       {
         "id": "b",
-        "text": "dos Exércitos"
+        "text": "toda a terra"
       },
       {
         "id": "c",
         "text": "uns aos outros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "toda a terra está repleta da sua glória",
     "feedbackCorrect": "A visão acontece no templo, mas a glória do Deus santo enche o mundo inteiro.",
     "feedbackWrong": {
-      "b": "\"Dos Exércitos\" fala do poder do Senhor, não do alcance da glória.",
+      "a": "\"Dos Exércitos\" fala do poder do Senhor, não do alcance da glória.",
       "c": "\"Uns aos outros\" mostra como os serafins proclamam, não até onde vai a glória."
     },
     "hint": "Procure na segunda metade do versículo.",
@@ -2123,11 +2264,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus é diferente de tudo, e até os serafins se cobrem"
+        "text": "Deus só é santo no céu; a terra fica de fora"
       },
       {
         "id": "b",
-        "text": "Santo quer dizer só que Deus é muito bonzinho"
+        "text": "Deus é diferente de tudo, e até os serafins se cobrem"
       },
       {
         "id": "c",
@@ -2135,17 +2276,17 @@
       },
       {
         "id": "d",
-        "text": "Deus só é santo no céu; a terra fica de fora"
+        "text": "Santo quer dizer só que Deus é muito bonzinho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
     "feedbackCorrect": "Os serafins cobrem o rosto e repetem \"santo\" três vezes: Deus é diferente de tudo.",
     "feedbackWrong": {
-      "b": "Se fosse só bondade, os serafins não cobririam o rosto diante dele.",
+      "a": "O próprio clamor diz que toda a terra está repleta da sua glória.",
       "c": "Eles cobrem o rosto e proclamam a santidade de outro: só o Senhor é chamado santo.",
-      "d": "O próprio clamor diz que toda a terra está repleta da sua glória."
+      "d": "Se fosse só bondade, os serafins não cobririam o rosto diante dele."
     },
     "hint": "Compare cada opção com o que os serafins fazem e dizem.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a santidade de Deus.",
@@ -2215,23 +2356,23 @@
     "options": [
       {
         "id": "a",
-        "text": "trono"
+        "text": "altar"
       },
       {
         "id": "b",
-        "text": "altar"
+        "text": "trono"
       },
       {
         "id": "c",
         "text": "monte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assentado sobre um alto e sublime trono",
     "feedbackCorrect": "O rei da terra morreu, mas o Senhor segue reinando: ele está no seu lugar de Rei.",
     "feedbackWrong": {
-      "b": "O altar aparece em Isaías 6:6; aqui é o lugar de onde o Senhor reina.",
+      "a": "O altar aparece em Isaías 6:6; aqui é o lugar de onde o Senhor reina.",
       "c": "O texto não fala de monte; fala de onde o Rei se assenta."
     },
     "hint": "Pense no lugar de onde um rei governa.",
@@ -2263,31 +2404,49 @@
     "options": [
       {
         "id": "a",
-        "text": "O Santo chama a ser santo"
+        "text": "Só os anjos precisam ser santos"
       },
       {
         "id": "b",
-        "text": "Santidade é só para o templo"
+        "text": "O Santo chama a ser santo"
       },
       {
         "id": "c",
-        "text": "Só os anjos precisam ser santos"
+        "text": "Santidade é só para o templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
     "feedbackCorrect": "O Deus que os serafins chamam de santo chama o seu povo a ser santo também.",
     "feedbackWrong": {
-      "b": "Pedro pede santidade \"em toda a vossa maneira de viver\", não só no templo.",
-      "c": "Pedro fala a quem foi chamado por Deus, não a anjos."
+      "a": "Pedro fala a quem foi chamado por Deus, não a anjos.",
+      "c": "Pedro pede santidade \"em toda a vossa maneira de viver\", não só no templo."
     },
     "hint": "Veja por que Pedro diz que o povo deve ser santo.",
     "learningObjective": "Ligar a santidade de Deus em Isaías ao chamado do seu povo no NT.",
     "evidence": [
       "Isaías 6:3",
       "1 Pedro 1:15–16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Santo, santo, santo",
+        "toda a terra",
+        "uns aos outros"
+      ],
+      "b": [
+        "vos chamou",
+        "maneira de viver",
+        "tornai-vos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Deus três vezes santo chama o seu povo a viver em santidade.",
+      "ask": true
+    }
   },
   {
     "id": "conhecer-a-deus-sem-entrada-deus-04-01",
@@ -2339,11 +2498,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nada"
+        "text": "meu pastor"
       },
       {
         "id": "b",
-        "text": "meu pastor"
+        "text": "nada"
       },
       {
         "id": "c",
@@ -2355,8 +2514,8 @@
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "Davi começa pelo nome de Deus: é o Senhor quem cuida dele como pastor.",
     "feedbackWrong": {
-      "a": "\"Nada\" fala do que não vai faltar, não de quem cuida.",
-      "b": "\"Meu pastor\" é o título que Davi dá; toque quem recebe esse título."
+      "a": "\"Meu pastor\" é o título que Davi dá; toque quem recebe esse título.",
+      "b": "\"Nada\" fala do que não vai faltar, não de quem cuida."
     },
     "hint": "Procure quem vem antes do título no começo do versículo.",
     "learningObjective": "Identificar o Senhor como o pastor do salmo.",
@@ -2379,11 +2538,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A vara e o cajado do Senhor"
+        "text": "A companhia dos outros pastores"
       },
       {
         "id": "b",
-        "text": "A companhia dos outros pastores"
+        "text": "A luz de uma candeia no caminho"
       },
       {
         "id": "c",
@@ -2391,17 +2550,17 @@
       },
       {
         "id": "d",
-        "text": "A luz de uma candeia no caminho"
+        "text": "A vara e o cajado do Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a tua vara e o teu cajado me confortam",
     "feedbackCorrect": "Vara e cajado são ferramentas do pastor para guiar e proteger; é isso que conforta Davi.",
     "feedbackWrong": {
-      "b": "Não há outros pastores no salmo: \"tu estás comigo\".",
-      "c": "Davi não fala da própria força; o conforto vem do que é do Senhor.",
-      "d": "O texto não fala de candeia; fala da vara e do cajado."
+      "a": "Não há outros pastores no salmo: \"tu estás comigo\".",
+      "b": "O texto não fala de candeia; fala da vara e do cajado.",
+      "c": "Davi não fala da própria força; o conforto vem do que é do Senhor."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o que traz conforto a Davi no vale.",
@@ -2469,24 +2628,24 @@
     "options": [
       {
         "id": "a",
-        "text": "montes"
+        "text": "pastos"
       },
       {
         "id": "b",
-        "text": "campos"
+        "text": "montes"
       },
       {
         "id": "c",
-        "text": "pastos"
+        "text": "campos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele me faz repousar em pastos verdejantes",
     "feedbackCorrect": "Pastos verdejantes: lugar de comida e descanso, que o pastor escolhe para as ovelhas.",
     "feedbackWrong": {
-      "a": "O texto não leva a ovelha para o alto; fala de um lugar verde para repousar.",
-      "b": "Parece próximo, mas o texto fala do lugar onde as ovelhas comem."
+      "b": "O texto não leva a ovelha para o alto; fala de um lugar verde para repousar.",
+      "c": "Parece próximo, mas o texto fala do lugar onde as ovelhas comem."
     },
     "hint": "Pense no lugar onde as ovelhas comem.",
     "learningObjective": "Lembrar a imagem concreta do cuidado do pastor.",
@@ -2501,9 +2660,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Salmos 23:1 comunica que se liga a este contexto?",
-    "prompt": "O que Salmos 23:1 comunica que se liga a este contexto?",
-    "cue": "O que Salmos 23:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Salmos 23:1 a João 10:11?",
+    "prompt": "Que palavra liga Salmos 23:1 a João 10:11?",
+    "cue": "Que palavra liga Salmos 23:1 a João 10:11?",
     "verseRef": "Salmos 23:1",
     "passageText": "O Senhor é o meu pastor; nada me faltará.",
     "passageA": {
@@ -2511,36 +2670,54 @@
       "text": "O Senhor é o meu pastor; nada me faltará."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Davi cuidou de ovelhas antes de ser rei: sabia guiar, alimentar e defender o rebanho."
+      "ref": "João 10:11",
+      "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
     },
     "options": [
       {
         "id": "a",
-        "text": "Davi se vê como o pastor"
+        "text": "Pastor: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Davi vê no Senhor um pastor"
+        "text": "Entrega: Jesus entrega a vida, só em João"
       },
       {
         "id": "c",
-        "text": "Davi sente saudade das ovelhas"
+        "text": "Faltará: nada me faltará, só no salmo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor é o meu pastor",
-    "feedbackCorrect": "Quem foi pastor agora se vê como ovelha: o Senhor faz por ele o que ele fazia pelo rebanho.",
+    "feedbackCorrect": "Pastor aparece nos dois versos: o Senhor guia, e Jesus é o bom Pastor.",
     "feedbackWrong": {
-      "a": "Aqui o pastor é o Senhor; Davi se coloca como ovelha.",
-      "c": "O salmo não olha para o passado de Davi; fala de quem cuida dele agora."
+      "b": "Entrega está só em João 10:11. Procure a palavra que está nos dois versos.",
+      "c": "Faltará está só em Salmos 23:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem ocupa o lugar de pastor no versículo.",
-    "learningObjective": "Ligar a experiência de Davi com ovelhas à imagem do Senhor como pastor.",
+    "hint": "Veja quem cuida do rebanho nos dois textos.",
+    "learningObjective": "Ligar o Senhor pastor do salmo ao bom Pastor de João.",
     "evidence": [
-      "Salmos 23:1"
-    ]
+      "Salmos 23:1",
+      "João 10:11"
+    ],
+    "link": {
+      "a": [
+        "pastor",
+        "nada me faltará",
+        "O Senhor"
+      ],
+      "b": [
+        "bom Pastor",
+        "a sua vida",
+        "pelas ovelhas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor é o pastor que cuida; Jesus é o bom Pastor que dá a vida pelas ovelhas."
+    }
   },
   {
     "id": "conhecer-a-deus-cam-entrada-deus-04-01",
@@ -2592,24 +2769,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mal nenhum"
+        "text": "porque"
       },
       {
         "id": "b",
-        "text": "Ainda que"
+        "text": "mal nenhum"
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "Ainda que"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque tu estás comigo",
     "feedbackCorrect": "\"Porque\" abre a razão: o Senhor está com ele, e isso basta no vale.",
     "feedbackWrong": {
-      "a": "\"Mal nenhum\" diz o que Davi não teme, não por quê.",
-      "b": "\"Ainda que\" admite o perigo do vale; o motivo da coragem vem depois."
+      "b": "\"Mal nenhum\" diz o que Davi não teme, não por quê.",
+      "c": "\"Ainda que\" admite o perigo do vale; o motivo da coragem vem depois."
     },
     "hint": "Procure a palavra que liga a coragem à sua razão.",
     "learningObjective": "Reconhecer o marcador de causa no texto.",
@@ -2632,29 +2809,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nada faltar é a condição para o Senhor ser pastor"
-      },
-      {
-        "id": "b",
-        "text": "Davi descreve as riquezas que já conquistou"
-      },
-      {
-        "id": "c",
         "text": "Ter o Senhor como pastor é a razão de nada faltar"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Nada faltar é a condição para o Senhor ser pastor"
+      },
+      {
+        "id": "c",
         "text": "Davi promete nunca pedir nada ao Senhor"
+      },
+      {
+        "id": "d",
+        "text": "Davi descreve as riquezas que já conquistou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor é o meu pastor; nada me faltará",
     "feedbackCorrect": "A primeira frase sustenta a segunda: porque o Senhor é pastor, nada vai faltar.",
     "feedbackWrong": {
-      "a": "A ordem é a inversa: o pastor vem primeiro, e por isso nada falta.",
-      "b": "O salmo não fala de conquistas de Davi, e sim do cuidado do Senhor.",
-      "d": "Davi não faz promessa; ele confia no que o pastor vai dar."
+      "b": "A ordem é a inversa: o pastor vem primeiro, e por isso nada falta.",
+      "c": "Davi não faz promessa; ele confia no que o pastor vai dar.",
+      "d": "O salmo não fala de conquistas de Davi, e sim do cuidado do Senhor."
     },
     "hint": "Pense em qual frase depende da outra.",
     "learningObjective": "Relacionar o pastor com a falta de nada.",
@@ -2722,24 +2899,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Refrigera"
-      },
-      {
-        "id": "b",
         "text": "Guarda"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Examina"
+      },
+      {
+        "id": "c",
+        "text": "Refrigera"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Refrigera a minha alma",
     "feedbackCorrect": "Refrigerar é refazer as forças: o pastor devolve o fôlego a quem está cansado.",
     "feedbackWrong": {
-      "b": "Guardar aparece em outros salmos; aqui a ação é renovar a alma cansada.",
-      "c": "O salmo não fala de exame aqui; fala de renovar as forças."
+      "a": "Guardar aparece em outros salmos; aqui a ação é renovar a alma cansada.",
+      "b": "O salmo não fala de exame aqui; fala de renovar as forças."
     },
     "hint": "É a ação que vem no começo do versículo.",
     "learningObjective": "Lembrar a ação do pastor que renova a pessoa.",
@@ -2770,31 +2947,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor pastoreia o seu povo"
-      },
-      {
-        "id": "b",
         "text": "Deus cuida só dos fortes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Reis são os pastores do povo"
+      },
+      {
+        "id": "c",
+        "text": "O Senhor pastoreia o seu povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "Nos dois textos, o próprio Senhor é o pastor que guia e carrega o rebanho.",
     "feedbackWrong": {
-      "b": "Isaías mostra o contrário: ele carrega os cordeirinhos nos braços.",
-      "c": "Nos dois textos, o pastor é o Senhor, não um rei humano."
+      "a": "Isaías mostra o contrário: ele carrega os cordeirinhos nos braços.",
+      "b": "Nos dois textos, o pastor é o Senhor, não um rei humano."
     },
     "hint": "Compare quem cuida do rebanho nos dois trechos.",
     "learningObjective": "Relacionar a imagem do Senhor pastor em Salmos e Isaías.",
     "evidence": [
       "Salmos 23:1",
       "Isaías 40:11"
-    ]
+    ],
+    "link": {
+      "a": [
+        "meu pastor",
+        "nada me faltará",
+        "O Senhor"
+      ],
+      "b": [
+        "apascentará seu rebanho",
+        "em seus braços",
+        "guiará com mansidão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O pastor do salmo é o mesmo que apascenta o rebanho em Isaías: o Senhor cuida do seu povo."
+    }
   },
   {
     "id": "conhecer-a-deus-pro-entrada-deus-04-01",
@@ -2850,20 +3044,20 @@
       },
       {
         "id": "b",
-        "text": "tu estás comigo"
+        "text": "não temerei"
       },
       {
         "id": "c",
-        "text": "não temerei"
+        "text": "tu estás comigo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque tu estás comigo",
     "feedbackCorrect": "\"Tu estás comigo\": no lugar mais escuro, o Senhor não está longe, está ao lado de Davi.",
     "feedbackWrong": {
       "a": "O vale é o lugar do perigo, não a presença do Senhor.",
-      "c": "\"Não temerei\" é a reação de Davi; a razão está na presença do Senhor."
+      "b": "\"Não temerei\" é a reação de Davi; a razão está na presença do Senhor."
     },
     "hint": "Procure uma presença, não um lugar nem um sentimento.",
     "learningObjective": "Sustentar com o texto que o Deus santo cuida de perto.",
@@ -2886,29 +3080,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor cuida de Davi de perto, como pastor"
+        "text": "Deus é santo demais para cuidar de alguém de perto"
       },
       {
         "id": "b",
-        "text": "Com o Senhor por perto, não existem vales escuros"
-      },
-      {
-        "id": "c",
         "text": "Quem tem o Senhor recebe tudo o que deseja"
       },
       {
+        "id": "c",
+        "text": "Com o Senhor por perto, não existem vales escuros"
+      },
+      {
         "id": "d",
-        "text": "Deus é santo demais para cuidar de alguém de perto"
+        "text": "O Senhor cuida de Davi de perto, como pastor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "O Senhor é o meu pastor",
     "feedbackCorrect": "\"Meu pastor\": o Senhor não é só o Deus de todos, é quem cuida de Davi pessoalmente.",
     "feedbackWrong": {
-      "b": "O salmo fala do vale da sombra da morte (Sl 23:4); o Senhor está nele.",
-      "c": "O que não falta é o cuidado do pastor, não cada desejo de Davi.",
-      "d": "Davi chama o Senhor de \"meu pastor\": o santo não fica longe."
+      "a": "Davi chama o Senhor de \"meu pastor\": o santo não fica longe.",
+      "b": "O que não falta é o cuidado do pastor, não cada desejo de Davi.",
+      "c": "O salmo fala do vale da sombra da morte (Sl 23:4); o Senhor está nele."
     },
     "hint": "Repare na palavra \"meu\" antes de \"pastor\".",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o cuidado de Deus.",
@@ -2978,24 +3172,24 @@
     "options": [
       {
         "id": "a",
-        "text": "paz"
-      },
-      {
-        "id": "b",
         "text": "misericórdia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "justiça"
+      },
+      {
+        "id": "c",
+        "text": "paz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a bondade e a misericórdia me seguirão todos os dias da minha vida",
     "feedbackCorrect": "A misericórdia é o amor fiel de Deus: ela não fica para trás, segue Davi todos os dias.",
     "feedbackWrong": {
-      "a": "Paz combina com o salmo, mas não é a palavra do versículo.",
-      "c": "A justiça aparece em Salmos 23:3, nas veredas; aqui o par da bondade é outro."
+      "b": "A justiça aparece em Salmos 23:3, nas veredas; aqui o par da bondade é outro.",
+      "c": "Paz combina com o salmo, mas não é a palavra do versículo."
     },
     "hint": "É o amor fiel que acompanha Davi pela vida inteira.",
     "learningObjective": "Lembrar o termo que mostra o amor fiel do Senhor.",
@@ -3010,47 +3204,65 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Salmos 23:1 a João 10:11?",
-    "prompt": "O que liga Salmos 23:1 a João 10:11?",
-    "cue": "O que liga Salmos 23:1 a João 10:11?",
+    "question": "O que liga Salmos 23:1 a Ezequiel 34:23?",
+    "prompt": "O que liga Salmos 23:1 a Ezequiel 34:23?",
+    "cue": "O que liga Salmos 23:1 a Ezequiel 34:23?",
     "verseRef": "Salmos 23:1",
     "passageText": "O Senhor é o meu pastor; nada me faltará.",
     "passageA": {
-      "ref": "Salmos 23:1",
-      "text": "O Senhor é o meu pastor; nada me faltará."
+      "ref": "Salmos 23:1–2",
+      "text": "O Senhor é o meu pastor; nada me faltará. Ele me faz repousar em pastos verdejantes; leva-me para junto das águas de descanso."
     },
     "passageB": {
-      "ref": "João 10:11",
-      "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
+      "ref": "Ezequiel 34:23",
+      "text": "Levantarei sobre elas um só pastor, e ele as apascentará; meu servo Davi é quem as apascentará; ele lhes servirá de pastor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Davi é o bom pastor"
+        "text": "Só os reis são chamados pastores"
       },
       {
         "id": "b",
-        "text": "Jesus é o bom Pastor"
+        "text": "O Senhor dá um pastor"
       },
       {
         "id": "c",
-        "text": "Pastores lideram as igrejas"
+        "text": "Davi toma o lugar do Senhor"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
     "evidenceSpan": "O Senhor é o meu pastor",
-    "feedbackCorrect": "Jesus assume a imagem do Salmo 23: ele é o pastor, e dá a vida pelas ovelhas.",
+    "feedbackCorrect": "O Senhor é o pastor do salmo e promete levantar um só pastor para cuidar do povo.",
     "feedbackWrong": {
-      "a": "Davi se coloca como ovelha; em João, quem diz \"Eu sou o bom Pastor\" é Jesus.",
-      "c": "João 10 não fala de líderes de igreja; fala de Jesus e das suas ovelhas."
+      "a": "O texto não diz isso; fala do pastor que o Senhor levanta para o povo.",
+      "c": "Ezequiel chama Davi de servo do Senhor; ele não toma o lugar de Deus."
     },
-    "hint": "Veja quem fala em primeira pessoa em João 10:11.",
-    "learningObjective": "Ligar o pastor do Salmo 23 a Jesus, como o próprio Jesus faz.",
+    "hint": "Veja quem levanta o pastor em Ezequiel 34:23.",
+    "learningObjective": "Ligar o Senhor, pastor do salmo, ao pastor que ele promete levantar.",
     "evidence": [
       "Salmos 23:1",
-      "João 10:11"
-    ]
+      "Ezequiel 34:23"
+    ],
+    "link": {
+      "a": [
+        "O Senhor",
+        "nada me faltará",
+        "águas de descanso"
+      ],
+      "b": [
+        "um só pastor",
+        "Levantarei sobre elas",
+        "meu servo Davi"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor que é pastor promete levantar um só pastor para cuidar do povo.",
+      "ask": true
+    }
   },
   {
     "id": "conhecer-a-deus-sem-entrada-deus-05-01",
@@ -3102,24 +3314,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Verbo"
+        "text": "princípio"
       },
       {
         "id": "b",
-        "text": "era"
+        "text": "Verbo"
       },
       {
         "id": "c",
-        "text": "princípio"
+        "text": "era"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Verbo estava com Deus",
     "feedbackCorrect": "O Verbo já estava com Deus no princípio; João usa esse nome para Jesus.",
     "feedbackWrong": {
-      "b": "\"Era\" é o verbo da frase; toque quem estava com Deus.",
-      "c": "\"Princípio\" diz quando, não quem."
+      "a": "\"Princípio\" diz quando, não quem.",
+      "c": "\"Era\" é o verbo da frase; toque quem estava com Deus."
     },
     "hint": "Procure o nome que se repete três vezes no versículo.",
     "learningObjective": "Identificar o Verbo como quem estava com Deus no princípio.",
@@ -3142,7 +3354,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um lugar garantido no povo de Israel"
+        "text": "O direito de ser profetas como João"
       },
       {
         "id": "b",
@@ -3154,7 +3366,7 @@
       },
       {
         "id": "d",
-        "text": "O direito de ser profetas como João"
+        "text": "Um lugar garantido no povo de Israel"
       }
     ],
     "correctOptionId": "c",
@@ -3162,9 +3374,9 @@
     "evidenceSpan": "deu-lhes o poder de se tornarem filhos de Deus",
     "feedbackCorrect": "Quem recebe o Verbo e crê no seu nome ganha o poder de se tornar filho de Deus.",
     "feedbackWrong": {
-      "a": "O versículo 13 diz que esses filhos não nascem do sangue, mas de Deus.",
+      "a": "O texto não fala em virar profeta; fala em se tornar filho de Deus.",
       "b": "A luz aqui é Jesus; o que se recebe é tornar-se filho de Deus.",
-      "d": "O texto não fala em virar profeta; fala em se tornar filho de Deus."
+      "d": "O versículo 13 diz que esses filhos não nascem do sangue, mas de Deus."
     },
     "hint": "Leia o que vem depois de \"deu-lhes\".",
     "learningObjective": "Observar o que João promete a quem recebe o Verbo.",
@@ -3232,24 +3444,24 @@
     "options": [
       {
         "id": "a",
-        "text": "águas"
+        "text": "trevas"
       },
       {
         "id": "b",
-        "text": "alturas"
+        "text": "águas"
       },
       {
         "id": "c",
-        "text": "trevas"
+        "text": "alturas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E a luz resplandece nas trevas",
     "feedbackCorrect": "A luz brilha justamente no escuro, e as trevas não conseguem apagá-la.",
     "feedbackWrong": {
-      "a": "Águas lembram Gênesis 1, mas aqui a luz brilha no escuro.",
-      "b": "A luz não fica longe, nas alturas; ela brilha onde está escuro."
+      "b": "Águas lembram Gênesis 1, mas aqui a luz brilha no escuro.",
+      "c": "A luz não fica longe, nas alturas; ela brilha onde está escuro."
     },
     "hint": "Pense no contrário da luz.",
     "learningObjective": "Lembrar a imagem da luz que brilha no escuro.",
@@ -3264,9 +3476,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 1:14 comunica que se liga a este contexto?",
-    "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-    "cue": "O que João 1:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 1:14 a Lucas 24:39?",
+    "prompt": "Que palavra liga João 1:14 a Lucas 24:39?",
+    "cue": "Que palavra liga João 1:14 a Lucas 24:39?",
     "verseRef": "João 1:14",
     "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
     "passageA": {
@@ -3274,36 +3486,54 @@
       "text": "E o Verbo se fez carne e habitou entre nós"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus nasceu, cresceu e viveu entre as pessoas como gente de carne e osso."
+      "ref": "Lucas 24:39",
+      "text": "Vejam as minhas mãos e os meus pés, que sou eu mesmo; toquem-me e verifiquem, pois um espírito não tem carne nem ossos, como vocês veem que eu tenho."
     },
     "options": [
       {
         "id": "a",
-        "text": "O Verbo ficou longe, no céu"
+        "text": "Carne: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "O Verbo se tornou gente"
+        "text": "Glória: a glória de Jesus, só em João"
       },
       {
         "id": "c",
-        "text": "O Verbo apareceu só como visão"
+        "text": "Espírito: só em Lucas, um espírito não tem carne"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
-    "feedbackCorrect": "\"Se fez carne\": o Verbo, que era Deus, passou a viver como gente no meio de nós.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "E o Verbo se fez carne",
+    "feedbackCorrect": "Carne aparece nos dois versos: Jesus se tornou gente de carne e osso.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário: ele habitou entre nós.",
-      "c": "João diz \"se fez carne\": não foi aparência, foi vida humana de verdade."
+      "b": "Glória está só em João 1:14. Procure a palavra que está nos dois versos.",
+      "c": "Espírito está só em Lucas 24:39. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o Verbo se tornou e onde ele morou.",
-    "learningObjective": "Ligar João 1:14 à vida humana de Jesus.",
+    "hint": "Veja o que Jesus mostra aos discípulos no corpo dele.",
+    "learningObjective": "Ligar o Verbo que se fez carne ao Jesus ressuscitado que mostra as mãos.",
     "evidence": [
-      "João 1:14"
-    ]
+      "João 1:14",
+      "Lucas 24:39"
+    ],
+    "link": {
+      "a": [
+        "carne",
+        "habitou entre nós",
+        "o Verbo"
+      ],
+      "b": [
+        "carne",
+        "ossos",
+        "as minhas mãos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Carne aparece nos dois textos: o Verbo se fez gente, e Jesus tem carne e ossos."
+    }
   },
   {
     "id": "conhecer-a-deus-cam-entrada-deus-05-01",
@@ -3355,24 +3585,24 @@
     "options": [
       {
         "id": "a",
-        "text": "deu-lhes"
-      },
-      {
-        "id": "b",
         "text": "todos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Mas"
+      },
+      {
+        "id": "c",
+        "text": "deu-lhes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "\"Mas\" vira a página: os seus não o receberam, porém quem o recebe vira filho de Deus.",
     "feedbackWrong": {
-      "a": "\"Deu-lhes\" mostra o presente recebido, não a virada em si.",
-      "b": "\"Todos\" diz o alcance; a virada vem antes, na primeira palavra."
+      "a": "\"Todos\" diz o alcance; a virada vem antes, na primeira palavra.",
+      "c": "\"Deu-lhes\" mostra o presente recebido, não a virada em si."
     },
     "hint": "Procure uma palavra curta no começo do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste entre rejeição e acolhida.",
@@ -3395,7 +3625,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele aponta para a luz, para que outros creiam"
+        "text": "Ele é a luz, enviado antes do Verbo"
       },
       {
         "id": "b",
@@ -3403,21 +3633,21 @@
       },
       {
         "id": "c",
-        "text": "Ele é a luz, enviado antes do Verbo"
+        "text": "Ele guarda a luz só para os seus discípulos"
       },
       {
         "id": "d",
-        "text": "Ele guarda a luz só para os seus discípulos"
+        "text": "Ele aponta para a luz, para que outros creiam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "veio para que testificasse da luz",
     "feedbackCorrect": "João é testemunha: ele aponta para a luz a fim de que todos venham a crer.",
     "feedbackWrong": {
+      "a": "João 1:8 diz: \"Não era ele a luz\".",
       "b": "Não há disputa: ele veio para testificar a respeito da luz.",
-      "c": "João 1:8 diz: \"Não era ele a luz\".",
-      "d": "O propósito é amplo: \"a fim de que todos viessem a crer\"."
+      "c": "O propósito é amplo: \"a fim de que todos viessem a crer\"."
     },
     "hint": "Procure para que João veio.",
     "learningObjective": "Relacionar a missão de João Batista com a luz.",
@@ -3485,23 +3715,23 @@
     "options": [
       {
         "id": "a",
-        "text": "conheceram"
+        "text": "receberam"
       },
       {
         "id": "b",
-        "text": "receberam"
+        "text": "conheceram"
       },
       {
         "id": "c",
         "text": "seguiram"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os seus não o receberam",
     "feedbackCorrect": "Ele veio para os seus, e eles não o receberam: a rejeição prepara a virada do versículo 12.",
     "feedbackWrong": {
-      "a": "\"Conheceu\" aparece em João 1:10, sobre o mundo; aqui o verbo é outro.",
+      "b": "\"Conheceu\" aparece em João 1:10, sobre o mundo; aqui o verbo é outro.",
       "c": "O texto não fala em seguir; fala em acolher quem chegou."
     },
     "hint": "O versículo 12 repete o mesmo verbo, agora no positivo.",
@@ -3533,7 +3763,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Verbo criado no princípio"
+        "text": "Duas criações diferentes do mundo"
       },
       {
         "id": "b",
@@ -3541,7 +3771,7 @@
       },
       {
         "id": "c",
-        "text": "Duas criações diferentes do mundo"
+        "text": "O Verbo criado no princípio"
       }
     ],
     "correctOptionId": "b",
@@ -3549,15 +3779,32 @@
     "evidenceSpan": "No princípio, era o Verbo",
     "feedbackCorrect": "João começa como Gênesis para mostrar que o Verbo já estava lá quando tudo começou.",
     "feedbackWrong": {
-      "a": "No princípio, o Verbo já era; ele não foi criado.",
-      "c": "João fala da mesma criação; tudo foi feito por meio do Verbo."
+      "a": "João fala da mesma criação; tudo foi feito por meio do Verbo.",
+      "c": "No princípio, o Verbo já era; ele não foi criado."
     },
     "hint": "Compare as primeiras palavras dos dois versículos.",
     "learningObjective": "Relacionar o começo de João com o começo de Gênesis.",
     "evidence": [
       "João 1:1",
       "Gênesis 1:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "No princípio",
+        "estava com",
+        "era o Verbo"
+      ],
+      "b": [
+        "criou",
+        "os céus",
+        "a terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "No princípio, o Verbo já estava presente quando Deus criou os céus e a terra."
+    }
   },
   {
     "id": "conhecer-a-deus-pro-entrada-deus-05-01",
@@ -3613,20 +3860,20 @@
       },
       {
         "id": "b",
-        "text": "a luz"
+        "text": "não a dominaram"
       },
       {
         "id": "c",
-        "text": "não a dominaram"
+        "text": "a luz"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "as trevas não a dominaram",
     "feedbackCorrect": "As trevas existem, mas não venceram a luz: a última palavra é dela.",
     "feedbackWrong": {
       "a": "\"Nas trevas\" mostra onde ela brilha, não o resultado do confronto.",
-      "b": "\"A luz\" diz quem brilha; o que garante que ela resiste vem no fim."
+      "c": "\"A luz\" diz quem brilha; o que garante que ela resiste vem no fim."
     },
     "hint": "Olhe o que as trevas não conseguiram fazer.",
     "learningObjective": "Sustentar com o texto que a luz não é vencida.",
@@ -3649,29 +3896,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se mostra em Jesus, que viveu entre nós"
-      },
-      {
-        "id": "b",
-        "text": "Deus continua distante, e ninguém vê sua glória"
-      },
-      {
-        "id": "c",
         "text": "Jesus só parecia humano, como uma aparição"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O Verbo foi a primeira coisa criada por Deus"
+      },
+      {
+        "id": "c",
+        "text": "Deus se mostra em Jesus, que viveu entre nós"
+      },
+      {
+        "id": "d",
+        "text": "Deus continua distante, e ninguém vê sua glória"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "habitou entre nós, cheio de graça e de verdade, e vimos a sua glória",
     "feedbackCorrect": "O Verbo morou entre nós, e a sua glória foi vista: em Jesus, Deus se deixa conhecer.",
     "feedbackWrong": {
-      "b": "João diz \"vimos a sua glória\": Deus se deixou ver de perto.",
-      "c": "\"Se fez carne\" afirma humanidade de verdade, não aparência.",
-      "d": "No princípio, o Verbo já era e era Deus (Jo 1:1)."
+      "a": "\"Se fez carne\" afirma humanidade de verdade, não aparência.",
+      "b": "No princípio, o Verbo já era e era Deus (Jo 1:1).",
+      "d": "João diz \"vimos a sua glória\": Deus se deixou ver de perto."
     },
     "hint": "Compare cada opção com \"habitou entre nós\" e \"vimos\".",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre Deus se revelando em Jesus.",
@@ -3789,23 +4036,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O Filho foi feito primeiro"
+        "text": "Tudo foi feito pelo Filho"
       },
       {
         "id": "b",
-        "text": "Tudo foi feito pelo Filho"
+        "text": "O Filho foi feito primeiro"
       },
       {
         "id": "c",
         "text": "O Filho chegou depois da criação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Todas as coisas foram feitas por meio dele",
     "feedbackCorrect": "Os dois textos dizem o mesmo: foi por meio do Filho que Deus fez todas as coisas.",
     "feedbackWrong": {
-      "a": "Os textos não colocam o Filho entre as coisas feitas; tudo foi feito por meio dele.",
+      "b": "Os textos não colocam o Filho entre as coisas feitas; tudo foi feito por meio dele.",
       "c": "O Filho já agia na criação: \"por meio de quem também fez o universo\"."
     },
     "hint": "Veja por meio de quem as coisas foram feitas nos dois textos.",
@@ -3813,6 +4060,24 @@
     "evidence": [
       "João 1:3",
       "Hebreus 1:1–2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todas as coisas",
+        "sem ele",
+        "foram feitas"
+      ],
+      "b": [
+        "o universo",
+        "falou pelo Filho",
+        "nestes últimos dias"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Todas as coisas e o universo são tudo o que existe: tudo foi feito por meio do Filho.",
+      "ask": true
+    }
   }
 ]

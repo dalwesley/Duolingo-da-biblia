@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para sempre"
-        },
-        {
-          "id": "b",
           "text": "Teu rosto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "de mim"
+        },
+        {
+          "id": "c",
+          "text": "para sempre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ocultarás de mim o Teu rosto",
       "feedbackCorrect": "Ele sente o rosto de Deus oculto, imagem da falta de resposta visível.",
       "feedbackWrong": {
-        "a": "Isso fala da duração que ele teme, não do que está oculto.",
-        "c": "Isso diz de quem o rosto está oculto, não o que está oculto."
+        "b": "Isso diz de quem o rosto está oculto, não o que está oculto.",
+        "c": "Isso fala da duração que ele teme, não do que está oculto."
       },
       "hint": "Procure o que pertence a Deus na frase.",
       "learningObjective": "Identificar a imagem do rosto oculto.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Tristeza"
-        },
-        {
-          "id": "b",
-          "text": "Orgulho"
-        },
-        {
-          "id": "c",
           "text": "Alegria"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pressa"
+        },
+        {
+          "id": "c",
+          "text": "Orgulho"
+        },
+        {
+          "id": "d",
+          "text": "Tristeza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com tristeza no coração dia após dia",
       "feedbackCorrect": "O lamento nomeia a tristeza diária sem disfarçar a dor.",
       "feedbackWrong": {
-        "b": "O texto fala de tristeza, não de orgulho do coração.",
-        "c": "A alegria só é pedida em outros Salmos; aqui o sentimento é outro.",
-        "d": "O problema é a demora sentida, mas o sentimento nomeado é tristeza."
+        "a": "A alegria só é pedida em outros Salmos; aqui o sentimento é outro.",
+        "b": "O problema é a demora sentida, mas o sentimento nomeado é tristeza.",
+        "c": "O texto fala de tristeza, não de orgulho do coração."
       },
       "hint": "Leia o sentimento citado no meio do versículo.",
       "learningObjective": "Observar o sentimento nomeado no lamento.",
@@ -330,20 +330,20 @@
         },
         {
           "id": "b",
-          "text": "olhos"
+          "text": "inimigos"
         },
         {
           "id": "c",
-          "text": "inimigos"
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ilumina os meus olhos",
       "feedbackCorrect": "Ele pede olhos iluminados, imagem de vida e ajuda recebida de Deus.",
       "feedbackWrong": {
         "a": "Caminhos não são citados neste pedido de Salmos 13:3.",
-        "c": "Os inimigos aparecem no versículo seguinte, não neste pedido."
+        "b": "Os inimigos aparecem no versículo seguinte, não neste pedido."
       },
       "hint": "Veja o pedido feito a Deus.",
       "learningObjective": "Lembrar o pedido por luz em Salmos 13:3.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele agradece por uma resposta já recebida"
-        },
-        {
-          "id": "b",
           "text": "Ele transforma a dor em pedido dirigido a Deus"
         },
         {
+          "id": "b",
+          "text": "Ele agradece por uma resposta já recebida"
+        },
+        {
           "id": "c",
-          "text": "Ele encerra a oração e muda de assunto"
+          "text": "Ele acusa Deus e abandona a conversa"
         },
         {
           "id": "d",
-          "text": "Ele acusa Deus e abandona a conversa"
+          "text": "Ele encerra a oração e muda de assunto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Atenta para mim, ó Senhor, meu Deus",
       "feedbackCorrect": "As perguntas viram pedido: ele chama Deus a olhar para ele.",
       "feedbackWrong": {
-        "a": "O texto não conta resposta recebida; ele ainda está pedindo.",
-        "c": "A oração continua nos versículos seguintes, com o mesmo tema.",
-        "d": "Ele continua falando com Deus, não abandona a conversa."
+        "b": "O texto não conta resposta recebida; ele ainda está pedindo.",
+        "c": "Ele continua falando com Deus, não abandona a conversa.",
+        "d": "A oração continua nos versículos seguintes, com o mesmo tema."
       },
       "hint": "Veja o movimento das perguntas ao pedido.",
       "learningObjective": "Relacionar as perguntas do lamento com o pedido.",
@@ -597,7 +597,7 @@
       "options": [
         {
           "id": "a",
-          "text": "morte"
+          "text": "descanso"
         },
         {
           "id": "b",
@@ -605,16 +605,16 @@
         },
         {
           "id": "c",
-          "text": "descanso"
+          "text": "morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu não caia no sono da morte",
       "feedbackCorrect": "O pedido por luz está ligado a permanecer vivo diante de Deus.",
       "feedbackWrong": {
-        "b": "Noite não é citada neste pedido; o perigo nomeado é outro.",
-        "c": "Ele não pede descanso aqui, mas livramento da morte."
+        "a": "Ele não pede descanso aqui, mas livramento da morte.",
+        "b": "Noite não é citada neste pedido; o perigo nomeado é outro."
       },
       "hint": "Veja o perigo citado no fim do versículo.",
       "learningObjective": "Compreender o propósito do pedido por luz.",
@@ -645,24 +645,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esconder a dor de Deus"
-        },
-        {
-          "id": "b",
           "text": "Esperar em Deus na tristeza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Confiar apenas no inimigo"
+        },
+        {
+          "id": "c",
+          "text": "Esconder a dor de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas eu confio na tua graça",
       "feedbackCorrect": "Nos dois Salmos, a alma triste é chamada a esperar em Deus.",
       "feedbackWrong": {
-        "a": "Os dois Salmos expõem a dor a Deus, não a escondem dele.",
-        "c": "O inimigo é o problema nos Salmos, nunca o apoio da confiança."
+        "b": "O inimigo é o problema nos Salmos, nunca o apoio da confiança.",
+        "c": "Os dois Salmos expõem a dor a Deus, não a escondem dele."
       },
       "hint": "Compare a atitude final dos dois Salmos.",
       "learningObjective": "Relacionar a confiança de Salmos 13 com Salmos 42.",
@@ -738,23 +738,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tua graça"
+          "text": "meu coração"
         },
         {
           "id": "b",
-          "text": "meu coração"
+          "text": "tua graça"
         },
         {
           "id": "c",
           "text": "tua salvação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "confio na tua graça",
       "feedbackCorrect": "A confiança dele se apoia na graça de Deus, mesmo sem ver a resposta.",
       "feedbackWrong": {
-        "b": "O coração é quem se alegrará; a confiança tem outro apoio.",
+        "a": "O coração é quem se alegrará; a confiança tem outro apoio.",
         "c": "A salvação é motivo de alegria; a confiança é declarada na graça."
       },
       "hint": "Veja o verbo confiar e o que vem depois dele.",
@@ -778,7 +778,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Perguntar a Deus é sempre falta de fé"
+          "text": "Confiar exige fingir que não há sofrimento"
         },
         {
           "id": "b",
@@ -786,7 +786,7 @@
         },
         {
           "id": "c",
-          "text": "Confiar exige fingir que não há sofrimento"
+          "text": "Perguntar a Deus é sempre falta de fé"
         },
         {
           "id": "d",
@@ -798,8 +798,8 @@
       "evidenceSpan": "Mas eu confio na tua graça",
       "feedbackCorrect": "O Salmo inteiro mostra perguntas honestas chegando à confiança na graça.",
       "feedbackWrong": {
-        "a": "Quem pergunta aqui termina confiando, não sem fé.",
-        "c": "A confiança aparece sem negar a tristeza citada antes.",
+        "a": "A confiança aparece sem negar a tristeza citada antes.",
+        "c": "Quem pergunta aqui termina confiando, não sem fé.",
         "d": "A dor é exposta a Deus com palavras claras, não escondida."
       },
       "hint": "Veja o caminho inteiro do Salmo.",
@@ -868,7 +868,7 @@
       "options": [
         {
           "id": "a",
-          "text": "graça"
+          "text": "justiça"
         },
         {
           "id": "b",
@@ -876,7 +876,7 @@
         },
         {
           "id": "c",
-          "text": "justiça"
+          "text": "graça"
         }
       ],
       "correctOptionId": "b",
@@ -884,8 +884,8 @@
       "evidenceSpan": "se regozije na tua salvação",
       "feedbackCorrect": "A alegria esperada está na salvação que vem de Deus.",
       "feedbackWrong": {
-        "a": "Graça é onde ele confia; a alegria é ligada a outro termo.",
-        "c": "Justiça não é citada neste versículo final."
+        "a": "Justiça não é citada neste versículo final.",
+        "c": "Graça é onde ele confia; a alegria é ligada a outro termo."
       },
       "hint": "Veja o motivo da alegria no fim.",
       "learningObjective": "Lembrar o termo que carrega a esperança final.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio total diante de Deus"
-        },
-        {
-          "id": "b",
           "text": "Alegria apenas sem sofrimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Alegria em Deus apesar das perdas"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio total diante de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o meu coração se regozije na tua salvação",
       "feedbackCorrect": "Nos dois textos, a alegria em Deus aparece em meio à falta e à dor.",
       "feedbackWrong": {
-        "a": "Os dois textos falam com Deus e sobre ele, não calam diante dele.",
-        "b": "Nos dois casos há sofrimento presente, e ainda assim há alegria em Deus."
+        "a": "Nos dois casos há sofrimento presente, e ainda assim há alegria em Deus.",
+        "c": "Os dois textos falam com Deus e sobre ele, não calam diante dele."
       },
       "hint": "Compare a alegria citada nos dois textos.",
       "learningObjective": "Ligar a confiança de Salmos 13 à alegria de Habacuque.",

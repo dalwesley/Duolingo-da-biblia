@@ -53,20 +53,20 @@
       },
       {
         "id": "b",
-        "text": "prata escolhida"
+        "text": "coração dos ímpios"
       },
       {
         "id": "c",
-        "text": "coração dos ímpios"
+        "text": "prata escolhida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A língua do justo é como prata escolhida",
     "feedbackCorrect": "A fala reta tem valor raro, como prata escolhida.",
     "feedbackWrong": {
       "a": "Isso é o que está sendo comparado, não a comparação.",
-      "c": "Isso é o lado de pouco valor, na segunda parte do versículo."
+      "b": "Isso é o lado de pouco valor, na segunda parte do versículo."
     },
     "hint": "Procure a comparação na primeira parte.",
     "learningObjective": "Identificar a comparação da língua do justo.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Disseminam calúnias"
-      },
-      {
-        "id": "b",
         "text": "Apascentam a muitos"
       },
       {
+        "id": "b",
+        "text": "Ocultam o ódio"
+      },
+      {
         "id": "c",
-        "text": "Resultam em pecado"
+        "text": "Disseminam calúnias"
       },
       {
         "id": "d",
-        "text": "Ocultam o ódio"
+        "text": "Resultam em pecado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Os lábios do justo apascentam a muitos",
     "feedbackCorrect": "A palavra do justo alimenta e sustenta outras pessoas.",
     "feedbackWrong": {
-      "a": "Disseminar calúnias é atitude do insensato, em 10:18.",
-      "c": "Resultar em pecado é o fim dos rendimentos do ímpio (10:16).",
-      "d": "Ocultar o ódio marca lábios falsos, em 10:18."
+      "b": "Ocultar o ódio marca lábios falsos, em 10:18.",
+      "c": "Disseminar calúnias é atitude do insensato, em 10:18.",
+      "d": "Resultar em pecado é o fim dos rendimentos do ímpio (10:16)."
     },
     "hint": "Veja o efeito da fala do justo sobre os outros.",
     "learningObjective": "Observar o efeito da palavra do justo.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
+        "text": "erro"
       },
       {
         "id": "b",
-        "text": "erro"
+        "text": "vida"
       },
       {
         "id": "c",
         "text": "pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A obra do justo conduz à vida",
     "feedbackCorrect": "O trabalho do justo tem direção: conduz à vida.",
     "feedbackWrong": {
-      "b": "Erro é o rumo de quem abandona a correção (10:17).",
+      "a": "Erro é o rumo de quem abandona a correção (10:17).",
       "c": "Pecado é o resultado dos rendimentos do ímpio, neste versículo."
     },
     "hint": "Olhe a primeira parte do versículo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Provérbios 10:19 comunica que se liga a este contexto?",
-    "prompt": "O que Provérbios 10:19 comunica que se liga a este contexto?",
-    "cue": "O que Provérbios 10:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
+    "prompt": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
+    "cue": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
     "verseRef": "Provérbios 10:19",
     "passageText": "Quando há muita fala, não faltam transgressões, mas quem modera os lábios é prudente.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Quando há muita fala, não faltam transgressões, mas quem modera os lábios é prudente."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Falar sem freio abre espaço para pecar; medir as palavras protege a vida."
+      "ref": "Salmos 141:3",
+      "text": "Senhor, estabelece uma guarda à minha boca; vigia a porta dos meus lábios."
     },
     "options": [
       {
         "id": "a",
-        "text": "Calúnia alimenta quem ouve"
+        "text": "Lábios: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Falar muito evita pecar"
+        "text": "Transgressões: aparece só em Provérbios 10:19"
       },
       {
         "id": "c",
-        "text": "Moderar a boca é prudência"
+        "text": "Fala: aparece só em Provérbios 10:19"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem modera os lábios é prudente",
-    "feedbackCorrect": "A prudência aparece justamente em pôr freio na fala.",
+    "feedbackCorrect": "Lábios aparece nos dois versos: guardar a boca é guardar os lábios.",
     "feedbackWrong": {
-      "a": "Calúnia é marca do insensato, não alimento para ninguém (10:18).",
-      "b": "O texto diz o contrário: muita fala traz transgressões."
+      "b": "Transgressões está só em Provérbios 10:19. Procure a palavra que está nos dois versos.",
+      "c": "Fala está só em Provérbios 10:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o nome dado a quem mede a fala.",
-    "learningObjective": "Ligar Provérbios 10:19 à prudência na fala.",
+    "hint": "Veja a parte do corpo que modera as palavras.",
+    "learningObjective": "Ligar o cuidado com a fala à oração por uma guarda na boca.",
     "evidence": [
-      "Provérbios 10:19"
-    ]
+      "Provérbios 10:19",
+      "Salmos 141:3"
+    ],
+    "link": {
+      "a": [
+        "lábios",
+        "transgressões",
+        "não faltam"
+      ],
+      "b": [
+        "lábios",
+        "vigia a porta",
+        "estabelece uma guarda"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos pedem cuidado com os lábios, que guardam a boca contra o erro."
+    }
   },
   {
     "id": "proverbios-cam-proverbios-pratica-01-palavras-e-trabalho-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "modera"
+        "text": "prudente"
       },
       {
         "id": "b",
-        "text": "prudente"
+        "text": "modera"
       },
       {
         "id": "c",
         "text": "lábios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "quem modera os lábios é prudente",
     "feedbackCorrect": "Prudência, aqui, é um verbo em ação: pôr medida na fala.",
     "feedbackWrong": {
-      "b": "Prudente é o nome de quem freia, não o verbo da ação.",
+      "a": "Prudente é o nome de quem freia, não o verbo da ação.",
       "c": "Lábios nomeiam onde o freio age, não a ação de frear."
     },
     "hint": "Procure a ação de quem é prudente.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Muita fala impede qualquer transgressão"
+        "text": "Falar muito prova um coração puro"
       },
       {
         "id": "b",
-        "text": "Quem fala pouco nunca erra com a boca"
-      },
-      {
-        "id": "c",
         "text": "Falar sem freio multiplica os deslizes"
       },
       {
+        "id": "c",
+        "text": "Muita fala impede qualquer transgressão"
+      },
+      {
         "id": "d",
-        "text": "Falar muito prova um coração puro"
+        "text": "Quem fala pouco nunca erra com a boca"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Quando há muita fala, não faltam transgressões",
     "feedbackCorrect": "Quanto mais fala sem medida, mais espaço para transgredir.",
     "feedbackWrong": {
-      "a": "O texto afirma o contrário sobre a muita fala.",
-      "b": "O conselho é moderar, não uma garantia sobre quem fala pouco.",
-      "d": "O texto não mede o coração pela quantidade de palavras."
+      "a": "O texto não mede o coração pela quantidade de palavras.",
+      "c": "O texto afirma o contrário sobre a muita fala.",
+      "d": "O conselho é moderar, não uma garantia sobre quem fala pouco."
     },
     "hint": "Veja o que não falta quando a fala é muita.",
     "learningObjective": "Compreender a relação entre fala excessiva e erro.",
@@ -432,7 +450,7 @@
     "options": [
       {
         "id": "a",
-        "text": "prata"
+        "text": "correção"
       },
       {
         "id": "b",
@@ -440,16 +458,16 @@
       },
       {
         "id": "c",
-        "text": "correção"
+        "text": "prata"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem abandona a correção anda em erro",
     "feedbackCorrect": "Aceitar ser corrigido mantém a pessoa no caminho da vida.",
     "feedbackWrong": {
-      "a": "Prata é a imagem da língua do justo, em 10:20.",
-      "b": "Calúnia deve ser abandonada; ela é marca do insensato (10:18)."
+      "b": "Calúnia deve ser abandonada; ela é marca do insensato (10:18).",
+      "c": "Prata é a imagem da língua do justo, em 10:20."
     },
     "hint": "Veja o que é abandonado por quem anda em erro.",
     "learningObjective": "Compreender o valor de aceitar correção.",
@@ -480,23 +498,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Falar sem medir as palavras"
+        "text": "Ouvir antes de falar"
       },
       {
         "id": "b",
-        "text": "Ouvir antes de falar"
+        "text": "Falar sem medir as palavras"
       },
       {
         "id": "c",
         "text": "Falar antes de ouvir"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem modera os lábios é prudente",
     "feedbackCorrect": "Tiago resume a prudência: pronto para ouvir, tardio para falar.",
     "feedbackWrong": {
-      "a": "Palavra sem medida é justamente o perigo dos dois textos.",
+      "b": "Palavra sem medida é justamente o perigo dos dois textos.",
       "c": "Tiago manda o contrário: ouvir primeiro, falar depois."
     },
     "hint": "Veja a ordem que Tiago propõe para boca e ouvidos.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Provérbios 10:19",
       "Tiago 1:19"
-    ]
+    ],
+    "link": {
+      "a": [
+        "modera os lábios",
+        "transgressões",
+        "não faltam"
+      ],
+      "b": [
+        "tardio para falar",
+        "pronto para ouvir",
+        "para se irar"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem modera a boca é tardio para falar, como ensina Tiago: ouvir primeiro."
+    }
   },
   {
     "id": "proverbios-pro-proverbios-pratica-01-palavras-e-trabalho-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "perecem"
+        "text": "apascentam"
       },
       {
         "id": "b",
-        "text": "apascentam"
+        "text": "perecem"
       },
       {
         "id": "c",
         "text": "senso"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Os lábios do justo apascentam a muitos",
     "feedbackCorrect": "A fala do justo cuida de pessoas como pastor cuida do rebanho.",
     "feedbackWrong": {
-      "a": "Perecer é o fim dos tolos, na segunda parte do versículo.",
+      "b": "Perecer é o fim dos tolos, na segunda parte do versículo.",
       "c": "Senso é o que falta aos tolos; não é efeito da fala justa."
     },
     "hint": "Procure a ação dos lábios do justo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Seu valor depende de falar muito"
-      },
-      {
-        "id": "b",
-        "text": "Falar bonito dispensa um coração reto"
-      },
-      {
-        "id": "c",
         "text": "O coração ímpio vale tanto quanto ela"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Palavra reta tem valor que sustenta"
+      },
+      {
+        "id": "c",
+        "text": "Falar bonito dispensa um coração reto"
+      },
+      {
+        "id": "d",
+        "text": "Seu valor depende de falar muito"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A língua do justo é como prata escolhida",
     "feedbackCorrect": "Como prata escolhida, essa palavra é rara, pura e valiosa.",
     "feedbackWrong": {
-      "a": "Muita fala é perigo em 10:19, não fonte de valor.",
-      "b": "Língua e coração andam juntos neste capítulo; um revela o outro.",
-      "c": "O texto diz que o coração dos ímpios tem muito pouco valor."
+      "a": "O texto diz que o coração dos ímpios tem muito pouco valor.",
+      "c": "Língua e coração andam juntos neste capítulo; um revela o outro.",
+      "d": "Muita fala é perigo em 10:19, não fonte de valor."
     },
     "hint": "Pense no valor da comparação usada no texto.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a fala.",
@@ -688,11 +723,11 @@
     "options": [
       {
         "id": "a",
-        "text": "empobrece"
+        "text": "entristece"
       },
       {
         "id": "b",
-        "text": "entristece"
+        "text": "empobrece"
       },
       {
         "id": "c",
@@ -704,8 +739,8 @@
     "evidenceSpan": "A bênção do Senhor enriquece, e não traz desgosto",
     "feedbackCorrect": "A bênção de Deus é apresentada como fonte de bem, não de desgosto.",
     "feedbackWrong": {
-      "a": "O texto atribui à bênção o efeito contrário ao empobrecer.",
-      "b": "Entristecer combina com desgosto, que o texto nega dessa bênção."
+      "a": "Entristecer combina com desgosto, que o texto nega dessa bênção.",
+      "b": "O texto atribui à bênção o efeito contrário ao empobrecer."
     },
     "hint": "Veja o que a bênção faz logo no começo.",
     "learningObjective": "Lembrar o efeito da bênção em Provérbios 10:22.",
@@ -740,27 +775,45 @@
       },
       {
         "id": "b",
-        "text": "Palavra que alimenta quem ouve"
+        "text": "Palavra que espalha calúnia"
       },
       {
         "id": "c",
-        "text": "Palavra que espalha calúnia"
+        "text": "Palavra que alimenta quem ouve"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os lábios do justo apascentam a muitos",
     "feedbackCorrect": "Nos dois textos, a boa palavra serve para sustentar quem ouve.",
     "feedbackWrong": {
       "a": "Efésios não manda calar: manda falar o que edifica.",
-      "c": "Calúnia é a fala do insensato em Provérbios 10:18."
+      "b": "Calúnia é a fala do insensato em Provérbios 10:18."
     },
     "hint": "Compare o bem que a palavra faz a quem ouve.",
     "learningObjective": "Ligar a palavra que apascenta à palavra que edifica.",
     "evidence": [
       "Provérbios 10:21",
       "Efésios 4:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "apascentam",
+        "perecem",
+        "falta de senso"
+      ],
+      "b": [
+        "útil para edificação",
+        "transmita graça",
+        "palavra torpe"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os lábios do justo apascentam muitos; a palavra útil para edificação faz o mesmo.",
+      "ask": true
+    }
   },
   {
     "id": "proverbios-sem-proverbios-pratica-02-desafio-sabedoria-01",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A quem guarda o ensinamento"
-      },
-      {
-        "id": "b",
-        "text": "A quem dissemina calúnias"
-      },
-      {
-        "id": "c",
         "text": "A quem oculta o ódio"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "A quem guarda o ensinamento"
+      },
+      {
+        "id": "c",
         "text": "A quem abandona a correção"
+      },
+      {
+        "id": "d",
+        "text": "A quem dissemina calúnias"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O caminho da vida pertence àquele que guarda o ensinamento",
     "feedbackCorrect": "Guardar o ensinamento, e não rejeitá-lo, é o caminho da vida.",
     "feedbackWrong": {
-      "b": "Caluniar é atitude do insensato, em 10:18.",
-      "c": "Ocultar o ódio marca lábios falsos, em 10:18.",
-      "d": "Quem abandona a correção anda em erro, diz o mesmo versículo."
+      "a": "Ocultar o ódio marca lábios falsos, em 10:18.",
+      "c": "Quem abandona a correção anda em erro, diz o mesmo versículo.",
+      "d": "Caluniar é atitude do insensato, em 10:18."
     },
     "hint": "Veja o que a pessoa faz com o ensinamento.",
     "learningObjective": "Observar o caminho da vida em Provérbios 10:17.",
@@ -942,23 +995,23 @@
     "options": [
       {
         "id": "a",
-        "text": "prata"
+        "text": "desgosto"
       },
       {
         "id": "b",
-        "text": "desgosto"
+        "text": "prata"
       },
       {
         "id": "c",
         "text": "vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "A bênção do Senhor enriquece, e não traz desgosto",
     "feedbackCorrect": "O bem que vem do Senhor não vem misturado com desgosto.",
     "feedbackWrong": {
-      "a": "Prata é a imagem da língua do justo, em 10:20.",
+      "b": "Prata é a imagem da língua do justo, em 10:20.",
       "c": "Vida é o rumo da obra do justo, em 10:16; aqui falta outra palavra."
     },
     "hint": "Olhe o que é negado no fim do versículo.",
@@ -990,29 +1043,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Fala justa tem valor"
+        "text": "Coração ímpio vale muito"
       },
       {
         "id": "b",
-        "text": "Fala falsa vale prata"
+        "text": "Fala justa tem valor"
       },
       {
         "id": "c",
-        "text": "Coração ímpio vale muito"
+        "text": "Fala falsa vale prata"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A língua do justo é como prata escolhida",
     "feedbackCorrect": "Como prata escolhida, a fala justa é valiosa e rara.",
     "feedbackWrong": {
-      "b": "Falsidade é denunciada em 10:18; não recebe esse valor.",
-      "c": "O texto diz que esse coração tem muito pouco valor."
+      "a": "O texto diz que esse coração tem muito pouco valor.",
+      "c": "Falsidade é denunciada em 10:18; não recebe esse valor."
     },
     "hint": "Veja a comparação da primeira parte.",
     "learningObjective": "Ligar Provérbios 10:20 ao valor da fala justa.",
     "evidence": [
       "Provérbios 10:20"
+    ],
+    "pairs": [
+      {
+        "left": "Língua do justo",
+        "right": "É como prata escolhida",
+        "ref": "Provérbios 10:20"
+      },
+      {
+        "left": "Insensatos",
+        "right": "Desprezam a instrução",
+        "ref": "Provérbios 1:7"
+      },
+      {
+        "left": "Senda dos justos",
+        "right": "Brilha como a aurora",
+        "ref": "Provérbios 4:18"
+      }
     ]
   },
   {
@@ -1030,24 +1100,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
-      },
-      {
-        "id": "b",
         "text": "obra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pecado"
+      },
+      {
+        "id": "c",
+        "text": "vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "A obra do justo conduz à vida",
     "feedbackCorrect": "O trabalho do justo tem um rumo: conduz à vida.",
     "feedbackWrong": {
-      "b": "Obra é o que o justo faz, não o destino dela.",
-      "c": "Pecado é o resultado do lado ímpio do versículo."
+      "a": "Obra é o que o justo faz, não o destino dela.",
+      "b": "Pecado é o resultado do lado ímpio do versículo."
     },
     "hint": "Procure o destino na primeira parte.",
     "learningObjective": "Observar o destino da obra do justo.",
@@ -1149,7 +1219,7 @@
     "options": [
       {
         "id": "a",
-        "text": "abandona"
+        "text": "guarda"
       },
       {
         "id": "b",
@@ -1157,16 +1227,16 @@
       },
       {
         "id": "c",
-        "text": "guarda"
+        "text": "abandona"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pertence àquele que guarda o ensinamento",
     "feedbackCorrect": "Estar na vida passa por guardar o que foi ensinado.",
     "feedbackWrong": {
-      "a": "Abandonar é o verbo de quem sai para o erro.",
-      "b": "Andar descreve o movimento de quem abandonou a correção."
+      "b": "Andar descreve o movimento de quem abandonou a correção.",
+      "c": "Abandonar é o verbo de quem sai para o erro."
     },
     "hint": "Veja a ação ligada ao ensinamento.",
     "learningObjective": "Reconhecer a ação de quem guarda o ensino.",
@@ -1197,21 +1267,21 @@
       },
       {
         "id": "c",
-        "text": "Os dois tratam do mau uso da boca"
+        "text": "Um condena e o outro libera a calúnia"
       },
       {
         "id": "d",
-        "text": "Um condena e o outro libera a calúnia"
+        "text": "Os dois tratam do mau uso da boca"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quem dissemina calúnias é um insensato",
     "feedbackCorrect": "Calúnia e fala sem freio são faces do mesmo mau uso da boca.",
     "feedbackWrong": {
       "a": "Trabalho aparece em 10:16; aqui o assunto continua sendo a boca.",
       "b": "Nenhum dos dois elogia a fala impensada; ambos a reprovam.",
-      "d": "A calúnia é condenada, não liberada no versículo seguinte."
+      "c": "A calúnia é condenada, não liberada no versículo seguinte."
     },
     "hint": "Veja o órgão do corpo presente nos dois textos.",
     "learningObjective": "Relacionar os conselhos sobre a boca.",
@@ -1283,11 +1353,11 @@
       },
       {
         "id": "b",
-        "text": "falsa"
+        "text": "verde"
       },
       {
         "id": "c",
-        "text": "verde"
+        "text": "falsa"
       }
     ],
     "correctOptionId": "a",
@@ -1295,8 +1365,8 @@
     "evidenceSpan": "A língua do justo é como prata escolhida",
     "feedbackCorrect": "Não é prata qualquer: é escolhida, como a fala bem medida.",
     "feedbackWrong": {
-      "b": "Falsos são os lábios de quem oculta o ódio (10:18).",
-      "c": "Verde lembra a erva dada aos animais em outros textos, não aqui."
+      "b": "Verde lembra a erva dada aos animais em outros textos, não aqui.",
+      "c": "Falsos são os lábios de quem oculta o ódio (10:18)."
     },
     "hint": "Veja que tipo de prata o texto cita.",
     "learningObjective": "Compreender o valor da língua do justo.",
@@ -1327,23 +1397,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir vem antes de falar"
+        "text": "Caluniar ajuda quem ouve"
       },
       {
         "id": "b",
-        "text": "Caluniar ajuda quem ouve"
+        "text": "Ouvir vem antes de falar"
       },
       {
         "id": "c",
         "text": "Falar sem freio é sabedoria"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "quem modera os lábios é prudente",
     "feedbackCorrect": "Nos dois, a sabedoria aparece em ouvir primeiro e falar com medida.",
     "feedbackWrong": {
-      "b": "Calúnia é atitude insensata em Provérbios 10:18.",
+      "a": "Calúnia é atitude insensata em Provérbios 10:18.",
       "c": "Os dois textos tratam a fala sem freio como perigo."
     },
     "hint": "Veja a ordem entre ouvir e falar em Tiago.",
@@ -1351,6 +1421,23 @@
     "evidence": [
       "Provérbios 10:19",
       "Tiago 1:19"
+    ],
+    "pairs": [
+      {
+        "left": "Temor do Senhor",
+        "right": "Princípio do conhecimento",
+        "ref": "Provérbios 1:7"
+      },
+      {
+        "left": "Ímpios",
+        "right": "Não sabem em que vão tropeçar",
+        "ref": "Provérbios 4:19"
+      },
+      {
+        "left": "Caminho dos justos",
+        "right": "O Senhor o conhece",
+        "ref": "Salmos 1:6"
+      }
     ]
   },
   {
@@ -1368,24 +1455,24 @@
     "options": [
       {
         "id": "a",
-        "text": "senso"
+        "text": "tolos"
       },
       {
         "id": "b",
-        "text": "muitos"
+        "text": "senso"
       },
       {
         "id": "c",
-        "text": "tolos"
+        "text": "muitos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os lábios do justo apascentam a muitos",
     "feedbackCorrect": "A boa palavra não serve só a quem fala: alcança muita gente.",
     "feedbackWrong": {
-      "a": "Senso é o que falta aos tolos, no fim do versículo.",
-      "c": "Os tolos são o outro lado do contraste, os que perecem."
+      "a": "Os tolos são o outro lado do contraste, os que perecem.",
+      "b": "Senso é o que falta aos tolos, no fim do versículo."
     },
     "hint": "Veja o alcance da fala do justo.",
     "learningObjective": "Observar o alcance da palavra do justo.",
@@ -1487,23 +1574,23 @@
     "options": [
       {
         "id": "a",
-        "text": "lábios"
+        "text": "transgressões"
       },
       {
         "id": "b",
-        "text": "transgressões"
+        "text": "lábios"
       },
       {
         "id": "c",
         "text": "prudente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Quando há muita fala, não faltam transgressões",
     "feedbackCorrect": "A fala sem medida vem acompanhada de tropeços com a boca.",
     "feedbackWrong": {
-      "a": "Lábios são o lugar da fala, não o que abunda nela.",
+      "b": "Lábios são o lugar da fala, não o que abunda nela.",
       "c": "Prudente é quem modera, na segunda parte do versículo."
     },
     "hint": "Olhe a consequência na primeira parte.",
@@ -1527,15 +1614,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza sempre prova favor de Deus"
+        "text": "Quem crê nunca sentirá tristeza"
       },
       {
         "id": "b",
-        "text": "A bênção depende só do esforço humano"
+        "text": "Riqueza sempre prova favor de Deus"
       },
       {
         "id": "c",
-        "text": "Quem crê nunca sentirá tristeza"
+        "text": "A bênção depende só do esforço humano"
       },
       {
         "id": "d",
@@ -1547,9 +1634,9 @@
     "evidenceSpan": "A bênção do Senhor enriquece, e não traz desgosto",
     "feedbackCorrect": "O provérbio aponta a bênção de Deus como fonte de bem verdadeiro.",
     "feedbackWrong": {
-      "a": "O texto fala da bênção do Senhor, não usa riqueza como prova automática.",
-      "b": "A fonte nomeada é a bênção do Senhor, não o esforço sozinho.",
-      "c": "É um padrão de sabedoria, não garantia de vida sem tristeza."
+      "a": "É um padrão de sabedoria, não garantia de vida sem tristeza.",
+      "b": "O texto fala da bênção do Senhor, não usa riqueza como prova automática.",
+      "c": "A fonte nomeada é a bênção do Senhor, não o esforço sozinho."
     },
     "hint": "Veja de quem vem o bem neste versículo.",
     "learningObjective": "Interpretar a bênção como padrão, e não como fórmula.",
@@ -1619,23 +1706,23 @@
     "options": [
       {
         "id": "a",
-        "text": "falsos"
+        "text": "justos"
       },
       {
         "id": "b",
-        "text": "justos"
+        "text": "falsos"
       },
       {
         "id": "c",
         "text": "prudentes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Aquele que oculta o ódio tem lábios falsos",
     "feedbackCorrect": "Esconder ódio atrás de palavras bonitas é falsidade, diz o texto.",
     "feedbackWrong": {
-      "b": "Justo é quem fala para apascentar, em 10:21.",
+      "a": "Justo é quem fala para apascentar, em 10:21.",
       "c": "Prudente é quem modera os lábios, em 10:19."
     },
     "hint": "Veja o adjetivo dado a esses lábios.",
@@ -1671,26 +1758,48 @@
       },
       {
         "id": "b",
-        "text": "Palavra boa sustenta quem ouve"
+        "text": "Palavra falsa vale prata"
       },
       {
         "id": "c",
-        "text": "Palavra falsa vale prata"
+        "text": "Palavra boa sustenta quem ouve"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os lábios do justo apascentam a muitos",
     "feedbackCorrect": "Apascentar e edificar descrevem o mesmo bem feito pela palavra.",
     "feedbackWrong": {
       "a": "Efésios manda falar o que é bom, não calar sempre.",
-      "c": "Falsidade é condenada em Provérbios 10:18, nunca valorizada."
+      "b": "Falsidade é condenada em Provérbios 10:18, nunca valorizada."
     },
     "hint": "Compare o bem que a palavra faz nos dois textos.",
     "learningObjective": "Ligar a palavra que apascenta à palavra que edifica.",
     "evidence": [
       "Provérbios 10:21",
       "Efésios 4:29"
+    ],
+    "pairs": [
+      {
+        "left": "Palavra torpe",
+        "right": "Não deve sair da boca",
+        "ref": "Efésios 4:29"
+      },
+      {
+        "left": "Falta de sabedoria",
+        "right": "Pede a Deus, que dá livremente",
+        "ref": "Tiago 1:5"
+      },
+      {
+        "left": "Luz do mundo",
+        "right": "Quem segue não anda em trevas",
+        "ref": "João 8:12"
+      },
+      {
+        "left": "Tolos",
+        "right": "Perecem por falta de senso",
+        "ref": "Provérbios 10:21"
+      }
     ]
   },
   {
@@ -1708,24 +1817,24 @@
     "options": [
       {
         "id": "a",
-        "text": "desgosto"
+        "text": "bênção"
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "desgosto"
       },
       {
         "id": "c",
-        "text": "bênção"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "A bênção do Senhor enriquece",
     "feedbackCorrect": "É esse dom vindo de Deus que o versículo apresenta como fonte de bem.",
     "feedbackWrong": {
-      "a": "Isso é justamente o que esse bem não traz junto.",
-      "b": "Senhor nomeia quem dá; a palavra pedida nomeia o que ele dá."
+      "b": "Isso é justamente o que esse bem não traz junto.",
+      "c": "Senhor nomeia quem dá; a palavra pedida nomeia o que ele dá."
     },
     "hint": "Procure o que vem do Senhor no versículo.",
     "learningObjective": "Sustentar com o texto a origem do bem.",
@@ -1828,7 +1937,7 @@
     "options": [
       {
         "id": "a",
-        "text": "instrução"
+        "text": "sabedoria"
       },
       {
         "id": "b",
@@ -1836,7 +1945,7 @@
       },
       {
         "id": "c",
-        "text": "sabedoria"
+        "text": "instrução"
       }
     ],
     "correctOptionId": "b",
@@ -1844,8 +1953,8 @@
     "evidenceSpan": "é o princípio do conhecimento",
     "feedbackCorrect": "O texto chama esse temor de princípio: é o ponto de partida do saber.",
     "feedbackWrong": {
-      "a": "Instrução também é desprezada pelos insensatos; não é o ponto de partida.",
-      "c": "Sabedoria é o que os insensatos desprezam, no fim do versículo."
+      "a": "Sabedoria é o que os insensatos desprezam, no fim do versículo.",
+      "c": "Instrução também é desprezada pelos insensatos; não é o ponto de partida."
     },
     "hint": "Olhe a primeira metade do versículo.",
     "learningObjective": "Identificar o ponto de partida do conhecimento.",
@@ -1868,11 +1977,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Os enigmas dos sábios"
+        "text": "O ensino de estranhos"
       },
       {
         "id": "b",
-        "text": "O ensino de estranhos"
+        "text": "O conselho dos pecadores"
       },
       {
         "id": "c",
@@ -1880,7 +1989,7 @@
       },
       {
         "id": "d",
-        "text": "O conselho dos pecadores"
+        "text": "Os enigmas dos sábios"
       }
     ],
     "correctOptionId": "c",
@@ -1888,9 +1997,9 @@
     "evidenceSpan": "não abandone a instrução de sua mãe",
     "feedbackCorrect": "Pai e mãe aparecem como primeiros mestres do filho neste trecho.",
     "feedbackWrong": {
-      "a": "Os enigmas aparecem em 1:6, como algo a compreender, não a abandonar.",
-      "b": "O texto fala do ensino do pai e da instrução da mãe, em casa.",
-      "d": "Dos pecadores o filho deve fugir, não seguir o conselho (1:10)."
+      "a": "O texto fala do ensino do pai e da instrução da mãe, em casa.",
+      "b": "Dos pecadores o filho deve fugir, não seguir o conselho (1:10).",
+      "d": "Os enigmas aparecem em 1:6, como algo a compreender, não a abandonar."
     },
     "hint": "Leia quem ensina dentro de casa.",
     "learningObjective": "Observar o ensino dos pais no começo do livro.",
@@ -1962,20 +2071,20 @@
       },
       {
         "id": "b",
-        "text": "conselho"
+        "text": "ensino"
       },
       {
         "id": "c",
-        "text": "ensino"
+        "text": "conselho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ouça o ensino de seu pai",
     "feedbackCorrect": "Ouvir o pai é o primeiro passo prático depois do princípio anunciado.",
     "feedbackWrong": {
       "a": "O texto não fala de castigo aqui, e sim do que o pai ensina.",
-      "b": "Conselho é ideia próxima, mas a palavra do texto é outra."
+      "c": "Conselho é ideia próxima, mas a palavra do texto é outra."
     },
     "hint": "Veja o que o pai transmite ao filho.",
     "learningObjective": "Lembrar o ensino do pai em Provérbios 1:8.",
@@ -1990,9 +2099,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Provérbios 1:7 comunica que se liga a este contexto?",
-    "prompt": "O que Provérbios 1:7 comunica que se liga a este contexto?",
-    "cue": "O que Provérbios 1:7 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Provérbios 1:7 a Jó 28:28?",
+    "prompt": "Que palavra liga Provérbios 1:7 a Jó 28:28?",
+    "cue": "Que palavra liga Provérbios 1:7 a Jó 28:28?",
     "verseRef": "Provérbios 1:7",
     "passageText": "O temor do Senhor é o princípio do conhecimento, mas os insensatos desprezam a sabedoria e a instrução.",
     "passageA": {
@@ -2000,36 +2109,54 @@
       "text": "O temor do Senhor é o princípio do conhecimento, mas os insensatos desprezam a sabedoria e a instrução."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus deve vir primeiro, antes de qualquer saber ou escolha."
+      "ref": "Jó 28:28",
+      "text": "Eis que o temor do Senhor é a sabedoria, e o afastar-se do mal é o entendimento."
     },
     "options": [
       {
         "id": "a",
-        "text": "O saber começa em Deus"
+        "text": "Insensatos: aparece só em Provérbios 1:7"
       },
       {
         "id": "b",
-        "text": "O saber dispensa Deus"
+        "text": "Sabedoria: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "O medo substitui o saber"
+        "text": "Desprezam: aparece só em Provérbios 1:7"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "O temor do Senhor é o princípio do conhecimento",
-    "feedbackCorrect": "Se o temor do Senhor é o princípio, o saber começa nele.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "desprezam a sabedoria",
+    "feedbackCorrect": "Sabedoria aparece nos dois versos: o temor do Senhor é o seu caminho.",
     "feedbackWrong": {
-      "b": "O texto liga o saber justamente a Deus, não à distância dele.",
-      "c": "Temor aqui não é pânico: é o começo do conhecimento."
+      "a": "Insensatos está só em Provérbios 1:7. Procure a palavra que está nos dois versos.",
+      "c": "Desprezam está só em Provérbios 1:7. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem está no começo do versículo.",
-    "learningObjective": "Ligar Provérbios 1:7 à ideia de Deus no começo.",
+    "hint": "Veja o que o temor do Senhor é, segundo os dois textos.",
+    "learningObjective": "Ligar o temor do Senhor à sabedoria.",
     "evidence": [
-      "Provérbios 1:7"
-    ]
+      "Provérbios 1:7",
+      "Jó 28:28"
+    ],
+    "link": {
+      "a": [
+        "sabedoria",
+        "insensatos",
+        "desprezam"
+      ],
+      "b": [
+        "sabedoria",
+        "entendimento",
+        "afastar-se do mal"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos ligam a sabedoria ao temor do Senhor."
+    }
   },
   {
     "id": "proverbios-cam-proverbios-sabedoria-01-o-principio-da-sabed-01",
@@ -2081,7 +2208,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "temor"
       },
       {
         "id": "b",
@@ -2089,16 +2216,16 @@
       },
       {
         "id": "c",
-        "text": "temor"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas os insensatos desprezam",
     "feedbackCorrect": "Essa palavrinha vira o versículo: de um lado o temor, do outro o desprezo.",
     "feedbackWrong": {
-      "b": "Conhecimento é o tema da primeira parte, não a palavra de contraste.",
-      "c": "Temor nomeia o lado certo do contraste, não a virada."
+      "a": "Temor nomeia o lado certo do contraste, não a virada.",
+      "b": "Conhecimento é o tema da primeira parte, não a palavra de contraste."
     },
     "hint": "Procure a palavra curta no meio do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -2121,29 +2248,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque só os jovens precisam aprender"
-      },
-      {
-        "id": "b",
-        "text": "Porque ouvir dispensa obedecer"
-      },
-      {
-        "id": "c",
         "text": "Porque aprender é caminho que não se fecha"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Porque só os jovens precisam aprender"
+      },
+      {
+        "id": "c",
         "text": "Porque ele ainda não ouviu nada"
+      },
+      {
+        "id": "d",
+        "text": "Porque ouvir dispensa obedecer"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O sábio ouvirá e crescerá em prudência",
     "feedbackCorrect": "Quem já é sábio não para: ouvir faz o sábio crescer ainda mais.",
     "feedbackWrong": {
-      "a": "O texto fala do sábio e do instruído, não só dos jovens.",
-      "b": "Ouvir, neste livro, serve para viver melhor, não para fugir da prática.",
-      "d": "Ele é chamado sábio justamente porque já ouve; mesmo assim, continua."
+      "b": "O texto fala do sábio e do instruído, não só dos jovens.",
+      "c": "Ele é chamado sábio justamente porque já ouve; mesmo assim, continua.",
+      "d": "Ouvir, neste livro, serve para viver melhor, não para fugir da prática."
     },
     "hint": "Veja o que acontece com quem já é sábio.",
     "learningObjective": "Compreender que o sábio continua aprendendo.",
@@ -2211,24 +2338,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ensinará"
-      },
-      {
-        "id": "b",
         "text": "falará"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ouvirá"
+      },
+      {
+        "id": "c",
+        "text": "ensinará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O sábio ouvirá e crescerá em prudência",
     "feedbackCorrect": "Antes de ensinar ou falar, o sábio é marcado por escutar.",
     "feedbackWrong": {
-      "a": "Ensinar pode vir depois; a marca do sábio aqui é outra.",
-      "b": "Falar muito não é o sinal dado; o texto valoriza a escuta."
+      "a": "Falar muito não é o sinal dado; o texto valoriza a escuta.",
+      "c": "Ensinar pode vir depois; a marca do sábio aqui é outra."
     },
     "hint": "Veja a primeira ação do sábio no versículo.",
     "learningObjective": "Compreender a escuta como atitude do sábio.",
@@ -2259,11 +2386,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O saber nasce do orgulho"
+        "text": "O temor impede o saber"
       },
       {
         "id": "b",
-        "text": "O temor impede o saber"
+        "text": "O saber nasce do orgulho"
       },
       {
         "id": "c",
@@ -2275,15 +2402,32 @@
     "evidenceSpan": "O temor do Senhor é o princípio do conhecimento",
     "feedbackCorrect": "Os dois textos põem o temor do Senhor no começo da sabedoria.",
     "feedbackWrong": {
-      "a": "Orgulho é o contrário do temor que os textos ensinam.",
-      "b": "Nos dois, o temor abre o saber, não o fecha."
+      "a": "Nos dois, o temor abre o saber, não o fecha.",
+      "b": "Orgulho é o contrário do temor que os textos ensinam."
     },
     "hint": "Compare como os dois falam do começo.",
     "learningObjective": "Relacionar o princípio da sabedoria em Provérbios e Salmos.",
     "evidence": [
       "Provérbios 1:7",
       "Salmos 111:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "conhecimento",
+        "insensatos",
+        "desprezam"
+      ],
+      "b": [
+        "sabedoria",
+        "louvor",
+        "para sempre"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Conhecimento e sabedoria são o mesmo ponto de partida: o temor do Senhor."
+    }
   },
   {
     "id": "proverbios-pro-proverbios-sabedoria-01-o-principio-da-sabed-01",
@@ -2339,20 +2483,20 @@
       },
       {
         "id": "b",
-        "text": "seduzi-lo"
+        "text": "consinta"
       },
       {
         "id": "c",
-        "text": "consinta"
+        "text": "seduzi-lo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se os pecadores tentarem seduzi-lo, não consinta",
     "feedbackCorrect": "A sabedoria aparece na recusa: não consentir com quem seduz ao erro.",
     "feedbackWrong": {
       "a": "Tentar é a ação dos pecadores, não a resposta do filho.",
-      "b": "Seduzir é o plano dos pecadores; a resposta vem no fim."
+      "c": "Seduzir é o plano dos pecadores; a resposta vem no fim."
     },
     "hint": "Olhe a ordem final dada ao filho.",
     "learningObjective": "Sustentar com o texto a recusa à sedução.",
@@ -2379,25 +2523,25 @@
       },
       {
         "id": "b",
-        "text": "Ouvir é marca permanente do sábio"
+        "text": "Ouvir vale menos do que falar"
       },
       {
         "id": "c",
-        "text": "Ouvir é só para quem começa"
+        "text": "Ouvir é marca permanente do sábio"
       },
       {
         "id": "d",
-        "text": "Ouvir vale menos do que falar"
+        "text": "Ouvir é só para quem começa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O sábio ouvirá e crescerá em prudência",
     "feedbackCorrect": "O sábio não se aposenta de ouvir: continua crescendo.",
     "feedbackWrong": {
       "a": "Se já tivesse aprendido tudo, não cresceria ao ouvir.",
-      "c": "O texto fala justamente de quem já é sábio e instruído.",
-      "d": "Neste livro, ouvir vem antes e sustenta o falar."
+      "b": "Neste livro, ouvir vem antes e sustenta o falar.",
+      "d": "O texto fala justamente de quem já é sábio e instruído."
     },
     "hint": "Veja o que acontece com o sábio no texto.",
     "learningObjective": "Escolher a interpretação sobre o sábio que continua ouvindo.",
@@ -2467,24 +2611,24 @@
     "options": [
       {
         "id": "a",
-        "text": "instrução"
+        "text": "habilidade"
       },
       {
         "id": "b",
-        "text": "prudência"
+        "text": "instrução"
       },
       {
         "id": "c",
-        "text": "habilidade"
+        "text": "prudência"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O sábio ouvirá e crescerá em prudência",
     "feedbackCorrect": "Ouvir com atenção faz o sábio crescer justamente nisso.",
     "feedbackWrong": {
-      "a": "Instrução aparece em 1:7–8; o crescimento aqui tem outro nome.",
-      "c": "Habilidade é o ganho do instruído, na segunda parte de 1:5."
+      "a": "Habilidade é o ganho do instruído, na segunda parte de 1:5.",
+      "b": "Instrução aparece em 1:7–8; o crescimento aqui tem outro nome."
     },
     "hint": "Olhe o que aumenta em quem ouve.",
     "learningObjective": "Lembrar o fruto da escuta do sábio.",
@@ -2519,27 +2663,45 @@
       },
       {
         "id": "b",
-        "text": "Pedir sabedoria a Deus"
+        "text": "Sabedoria vem só do esforço"
       },
       {
         "id": "c",
-        "text": "Sabedoria vem só do esforço"
+        "text": "Pedir sabedoria a Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O temor do Senhor é o princípio do conhecimento",
     "feedbackCorrect": "Quem teme o Senhor pode pedir a ele a sabedoria que falta.",
     "feedbackWrong": {
       "a": "Tiago diz o contrário: Deus dá a quem pede, sem repreender.",
-      "c": "Tiago manda pedir a Deus; não é conquista solitária."
+      "b": "Tiago manda pedir a Deus; não é conquista solitária."
     },
     "hint": "Veja o que fazer quando falta sabedoria.",
     "learningObjective": "Ligar o princípio da sabedoria ao pedido a Deus.",
     "evidence": [
       "Provérbios 1:7",
       "Tiago 1:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "temor do Senhor",
+        "desprezam",
+        "insensatos"
+      ],
+      "b": [
+        "peça-a a Deus",
+        "não censura",
+        "a todos concede"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O temor do Senhor leva a pedir sabedoria a Deus, que a concede sem censura.",
+      "ask": true
+    }
   },
   {
     "id": "proverbios-sem-proverbios-sabedoria-02-dois-caminhos-01",
@@ -2595,20 +2757,20 @@
       },
       {
         "id": "b",
-        "text": "luz da aurora"
+        "text": "senda dos justos"
       },
       {
         "id": "c",
-        "text": "senda dos justos"
+        "text": "luz da aurora"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é como a luz da aurora",
     "feedbackCorrect": "A comparação é com a claridade que nasce e cresce pela manhã.",
     "feedbackWrong": {
       "a": "Dia perfeito é onde essa luz chega, não o ponto da comparação.",
-      "c": "Isso é quem anda no caminho, não aquilo a que ele é comparado."
+      "b": "Isso é quem anda no caminho, não aquilo a que ele é comparado."
     },
     "hint": "Procure depois da expressão de comparação.",
     "learningObjective": "Identificar a comparação de Provérbios 4:18.",
@@ -2635,25 +2797,25 @@
       },
       {
         "id": "b",
-        "text": "Fica igual do começo ao fim"
-      },
-      {
-        "id": "c",
         "text": "Brilha mais até o dia perfeito"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Brilha somente durante a noite"
+      },
+      {
+        "id": "d",
+        "text": "Fica igual do começo ao fim"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que vai brilhando mais até se tornar um dia perfeito",
     "feedbackCorrect": "A luz não nasce pronta: cresce até virar dia perfeito.",
     "feedbackWrong": {
       "a": "O texto diz o contrário: ela vai brilhando mais.",
-      "b": "Há crescimento claro, da aurora ao dia perfeito.",
-      "d": "A imagem é da manhã que avança, não da noite."
+      "c": "A imagem é da manhã que avança, não da noite.",
+      "d": "Há crescimento claro, da aurora ao dia perfeito."
     },
     "hint": "Siga a luz do começo ao fim do versículo.",
     "learningObjective": "Observar o crescimento da luz no caminho justo.",
@@ -2753,9 +2915,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Provérbios 4:18 comunica que se liga a este contexto?",
-    "prompt": "O que Provérbios 4:18 comunica que se liga a este contexto?",
-    "cue": "O que Provérbios 4:18 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
+    "prompt": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
+    "cue": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
     "verseRef": "Provérbios 4:18",
     "passageText": "Mas a senda dos justos é como a luz da aurora, que vai brilhando mais até se tornar um dia perfeito.",
     "passageA": {
@@ -2763,36 +2925,54 @@
       "text": "Mas a senda dos justos é como a luz da aurora, que vai brilhando mais até se tornar um dia perfeito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Quem anda com Deus vive com clareza crescente, e não no escuro."
+      "ref": "Salmos 119:105",
+      "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
     },
     "options": [
       {
         "id": "a",
-        "text": "O justo tropeça sem ver"
+        "text": "Senda: aparece só em Provérbios 4:18"
       },
       {
         "id": "b",
-        "text": "Andar justo ganha luz"
+        "text": "Luz: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Andar justo fica escuro"
+        "text": "Dia: aparece só em Provérbios 4:18"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "a senda dos justos é como a luz da aurora",
-    "feedbackCorrect": "A senda justa é descrita como luz que só aumenta.",
+    "evidenceSpan": "como a luz da aurora",
+    "feedbackCorrect": "Luz aparece nos dois versos: quem anda com Deus vê o caminho.",
     "feedbackWrong": {
-      "a": "Tropeçar sem ver acontece com quem anda na escuridão.",
-      "c": "Escuro é a marca do outro caminho, em 4:19."
+      "a": "Senda está só em Provérbios 4:18. Procure a palavra que está nos dois versos.",
+      "c": "Dia está só em Provérbios 4:18. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a imagem usada para a senda justa.",
-    "learningObjective": "Ligar Provérbios 4:18 à clareza de quem anda com Deus.",
+    "hint": "Veja o que ilumina o caminho de quem anda com Deus.",
+    "learningObjective": "Ligar a luz crescente do justo à palavra que ilumina o caminho.",
     "evidence": [
-      "Provérbios 4:18"
-    ]
+      "Provérbios 4:18",
+      "Salmos 119:105"
+    ],
+    "link": {
+      "a": [
+        "luz da aurora",
+        "dia perfeito",
+        "senda dos justos"
+      ],
+      "b": [
+        "luz",
+        "tua palavra",
+        "meus pés"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A luz do justo cresce, como a palavra de Deus que ilumina cada passo do caminho."
+    }
   },
   {
     "id": "proverbios-cam-proverbios-sabedoria-02-dois-caminhos-01",
@@ -2848,11 +3028,11 @@
       },
       {
         "id": "b",
-        "text": "vão"
+        "text": "sabem"
       },
       {
         "id": "c",
-        "text": "sabem"
+        "text": "vão"
       }
     ],
     "correctOptionId": "a",
@@ -2860,8 +3040,8 @@
     "evidenceSpan": "não sabem eles em que vão tropeçar",
     "feedbackCorrect": "Sem enxergar o caminho, a queda vem sem a pessoa perceber onde.",
     "feedbackWrong": {
-      "b": "Esse verbo só acompanha a consequência; não a nomeia.",
-      "c": "Saber é justamente o que falta a quem anda no escuro."
+      "b": "Saber é justamente o que falta a quem anda no escuro.",
+      "c": "Esse verbo só acompanha a consequência; não a nomeia."
     },
     "hint": "Olhe o fim do versículo, o que acontece no escuro.",
     "learningObjective": "Reconhecer a consequência de andar na escuridão.",
@@ -2884,29 +3064,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Diz que o justo também termina no escuro"
+        "text": "Troca a aurora pela escuridão no mesmo caminho"
       },
       {
         "id": "b",
-        "text": "Contrasta luz crescente com andar sem rumo"
-      },
-      {
-        "id": "c",
         "text": "Mostra os dois caminhos como iguais"
       },
       {
+        "id": "c",
+        "text": "Diz que o justo também termina no escuro"
+      },
+      {
         "id": "d",
-        "text": "Troca a aurora pela escuridão no mesmo caminho"
+        "text": "Contrasta luz crescente com andar sem rumo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "O caminho dos ímpios é como a escuridão",
     "feedbackCorrect": "Um versículo clareia; o outro escurece: são rumos opostos.",
     "feedbackWrong": {
-      "a": "O escuro é só do caminho ímpio; o justo chega ao dia perfeito.",
-      "c": "Luz e escuridão não são iguais: marcam destinos diferentes.",
-      "d": "Não há troca: cada caminho tem sua própria imagem."
+      "a": "Não há troca: cada caminho tem sua própria imagem.",
+      "b": "Luz e escuridão não são iguais: marcam destinos diferentes.",
+      "c": "O escuro é só do caminho ímpio; o justo chega ao dia perfeito."
     },
     "hint": "Compare a imagem de cada versículo.",
     "learningObjective": "Relacionar os dois caminhos de Provérbios 4.",
@@ -2978,20 +3158,20 @@
       },
       {
         "id": "b",
-        "text": "parando"
+        "text": "brilhando"
       },
       {
         "id": "c",
-        "text": "brilhando"
+        "text": "parando"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que vai brilhando mais até se tornar um dia perfeito",
     "feedbackCorrect": "A luz do caminho justo não fica parada: aumenta até o dia pleno.",
     "feedbackWrong": {
       "a": "Apagar é o contrário do movimento descrito no texto.",
-      "b": "O texto mostra avanço contínuo, não uma luz parada."
+      "c": "O texto mostra avanço contínuo, não uma luz parada."
     },
     "hint": "Veja o verbo ligado à luz no meio do versículo.",
     "learningObjective": "Compreender o crescimento gradual da luz.",
@@ -3046,7 +3226,24 @@
     "evidence": [
       "Provérbios 4:19",
       "Salmos 1:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "tropeçar",
+        "escuridão",
+        "não sabem"
+      ],
+      "b": [
+        "destruído",
+        "caminho dos justos",
+        "o Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tropeçar no escuro e ser destruído são o fim do caminho dos ímpios."
+    }
   },
   {
     "id": "proverbios-pro-proverbios-sabedoria-02-dois-caminhos-01",
@@ -3138,29 +3335,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Andar com Deus clareia o rumo da vida"
-      },
-      {
-        "id": "b",
-        "text": "O ímpio tropeça por azar, sem escolha"
-      },
-      {
-        "id": "c",
         "text": "Os dois caminhos levam ao mesmo fim"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A luz prova sucesso material do justo"
+      },
+      {
+        "id": "c",
+        "text": "O ímpio tropeça por azar, sem escolha"
+      },
+      {
+        "id": "d",
+        "text": "Andar com Deus clareia o rumo da vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a senda dos justos é como a luz da aurora",
     "feedbackCorrect": "A diferença está no rumo: clareza crescente ou escuridão cega.",
     "feedbackWrong": {
-      "b": "Tropeçar vem de andar no escuro: é fruto do caminho escolhido.",
-      "c": "Luz e escuridão apontam fins opostos, não o mesmo destino.",
-      "d": "A luz fala de enxergar o caminho, não de riqueza garantida."
+      "a": "Luz e escuridão apontam fins opostos, não o mesmo destino.",
+      "b": "A luz fala de enxergar o caminho, não de riqueza garantida.",
+      "c": "Tropeçar vem de andar no escuro: é fruto do caminho escolhido."
     },
     "hint": "Compare a direção de cada caminho.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre os caminhos.",
@@ -3230,23 +3427,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sábios"
+        "text": "ímpios"
       },
       {
         "id": "b",
-        "text": "ímpios"
+        "text": "sábios"
       },
       {
         "id": "c",
         "text": "justos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O caminho dos ímpios é como a escuridão",
     "feedbackCorrect": "Quem anda longe de Deus é quem caminha sem enxergar o rumo.",
     "feedbackWrong": {
-      "a": "O sábio ouve e cresce (1:5); não é quem anda no escuro.",
+      "b": "O sábio ouve e cresce (1:5); não é quem anda no escuro.",
       "c": "Os justos são os da senda clara, no versículo anterior."
     },
     "hint": "Veja de quem é o caminho logo no começo.",
@@ -3282,11 +3479,11 @@
       },
       {
         "id": "b",
-        "text": "A escuridão vence a luz"
+        "text": "A luz dispensa Jesus"
       },
       {
         "id": "c",
-        "text": "A luz dispensa Jesus"
+        "text": "A escuridão vence a luz"
       }
     ],
     "correctOptionId": "a",
@@ -3294,14 +3491,32 @@
     "evidenceSpan": "a senda dos justos é como a luz da aurora",
     "feedbackCorrect": "Jesus se diz a luz do mundo: quem o segue não anda na escuridão.",
     "feedbackWrong": {
-      "b": "Quem segue Jesus, diz ele, não andará na escuridão.",
-      "c": "Para João, a luz tem nome: é o próprio Jesus."
+      "b": "Para João, a luz tem nome: é o próprio Jesus.",
+      "c": "Quem segue Jesus, diz ele, não andará na escuridão."
     },
     "hint": "Veja como Jesus se apresenta nesse texto.",
     "learningObjective": "Ligar a luz do caminho justo a Jesus, a luz do mundo.",
     "evidence": [
       "Provérbios 4:18",
       "João 8:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "senda dos justos",
+        "dia perfeito",
+        "aurora"
+      ],
+      "b": [
+        "quem me segue",
+        "trevas",
+        "vida"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A senda dos justos leva a quem segue a Jesus, a luz que tira do escuro.",
+      "ask": true
+    }
   }
 ]

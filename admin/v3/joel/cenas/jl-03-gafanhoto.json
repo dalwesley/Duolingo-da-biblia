@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra do Senhor"
+          "text": "Petuel"
         },
         {
           "id": "b",
@@ -208,7 +208,7 @@
         },
         {
           "id": "c",
-          "text": "Petuel"
+          "text": "palavra do Senhor"
         }
       ],
       "correctOptionId": "b",
@@ -216,8 +216,8 @@
       "evidenceSpan": "dirigida a Joel, filho de Petuel",
       "feedbackCorrect": "Joel é quem recebe a palavra que abre o livro.",
       "feedbackWrong": {
-        "a": "Isso é o que foi dirigido, não a pessoa que recebeu.",
-        "c": "Petuel é o pai de quem recebe a palavra, não o destinatário."
+        "a": "Petuel é o pai de quem recebe a palavra, não o destinatário.",
+        "c": "Isso é o que foi dirigido, não a pessoa que recebeu."
       },
       "hint": "Procure um nome de pessoa no fim do versículo.",
       "learningObjective": "Identificar quem recebe a palavra em Joel 1:1.",
@@ -240,15 +240,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar somente aos anciãos da terra"
-        },
-        {
-          "id": "b",
           "text": "Esquecer antes da próxima colheita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Guardar em segredo dentro da família"
+        },
+        {
+          "id": "c",
+          "text": "Contar somente aos anciãos da terra"
         },
         {
           "id": "d",
@@ -260,9 +260,9 @@
       "evidenceSpan": "Contem isso a seus filhos",
       "feedbackCorrect": "A memória deve atravessar as gerações, sem se perder.",
       "feedbackWrong": {
-        "a": "Anciãos ouvem em 1:2, mas contar é para os filhos.",
-        "b": "O texto manda contar adiante, não esquecer o ocorrido.",
-        "c": "O texto manda transmitir adiante, não guardar segredo."
+        "a": "O texto manda contar adiante, não esquecer o ocorrido.",
+        "b": "O texto manda transmitir adiante, não guardar segredo.",
+        "c": "Anciãos ouvem em 1:2, mas contar é para os filhos."
       },
       "hint": "Veja a cadeia de pessoas citada no versículo.",
       "learningObjective": "Observar o dever de transmitir a memória em Joel 1:3.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "gafanhoto"
+          "text": "deixou"
         },
         {
           "id": "b",
-          "text": "comeu"
+          "text": "gafanhoto"
         },
         {
           "id": "c",
-          "text": "deixou"
+          "text": "comeu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O que a lagarta deixou",
       "feedbackCorrect": "Cada sobra deixada vira comida do devorador seguinte.",
       "feedbackWrong": {
-        "a": "Isso nomeia quem devora, não o que é passado adiante.",
-        "b": "Comer é a ação de todos, não o que passa de um a outro."
+        "b": "Isso nomeia quem devora, não o que é passado adiante.",
+        "c": "Comer é a ação de todos, não o que passa de um a outro."
       },
       "hint": "Procure o verbo que liga um devorador ao próximo.",
       "learningObjective": "Reconhecer o elo da cadeia em Joel 1:4.",
@@ -511,28 +511,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A perda para logo no primeiro inseto"
-        },
-        {
-          "id": "b",
           "text": "A colheita volta entre um inseto e outro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cada devorador come o resto do anterior"
+        },
+        {
+          "id": "c",
+          "text": "A perda para logo no primeiro inseto"
         },
         {
           "id": "d",
           "text": "Os devoradores disputam a mesma folha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "comeu o gafanhoto migrador",
       "feedbackCorrect": "A sobra de um vira o alimento do próximo, até esvaziar.",
       "feedbackWrong": {
-        "a": "A cadeia continua por vários devoradores seguidos.",
-        "b": "Nada volta a crescer entre um devorador e outro aqui.",
+        "a": "Nada volta a crescer entre um devorador e outro aqui.",
+        "c": "A cadeia continua por vários devoradores seguidos.",
         "d": "Não há disputa descrita, e sim sucessão de devoradores."
       },
       "hint": "Acompanhe o resto que sobra em cada etapa.",
@@ -654,20 +654,20 @@
         },
         {
           "id": "b",
-          "text": "Gafanhotos devoram a terra"
+          "text": "Colheita protegida da praga"
         },
         {
           "id": "c",
-          "text": "Colheita protegida da praga"
+          "text": "Gafanhotos devoram a terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "comeu o gafanhoto",
       "feedbackCorrect": "Nos dois textos, gafanhotos consomem o verde da terra.",
       "feedbackWrong": {
         "a": "Os insetos não poupam planta alguma nos dois textos.",
-        "c": "Nos dois relatos a terra é devorada, não protegida."
+        "b": "Nos dois relatos a terra é devorada, não protegida."
       },
       "hint": "Compare o efeito dos insetos sobre as plantas.",
       "learningObjective": "Relacionar a praga de Joel à do Êxodo.",
@@ -747,20 +747,20 @@
         },
         {
           "id": "b",
-          "text": "dentes de leão"
+          "text": "uma nação"
         },
         {
           "id": "c",
-          "text": "uma nação"
+          "text": "dentes de leão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seus dentes são como os dentes de leão",
       "feedbackCorrect": "Dentes de leão retratam uma força que devora sem piedade.",
       "feedbackWrong": {
         "a": "Isso nomeia o alvo atingido, não a força do invasor.",
-        "c": "Isso nomeia quem veio, não a força devoradora comparada."
+        "b": "Isso nomeia quem veio, não a força devoradora comparada."
       },
       "hint": "Procure a comparação com um animal forte.",
       "learningObjective": "Sustentar a força do invasor com Joel 1:6.",
@@ -783,7 +783,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele nomeia um país atual específico"
+          "text": "Ele chega como perda que se completa"
         },
         {
           "id": "b",
@@ -791,21 +791,21 @@
         },
         {
           "id": "c",
-          "text": "Ele chega como perda que se completa"
+          "text": "Ele prova o pecado de uma só pessoa"
         },
         {
           "id": "d",
-          "text": "Ele prova o pecado de uma só pessoa"
+          "text": "Ele nomeia um país atual específico"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "comeu o gafanhoto destruidor",
       "feedbackCorrect": "A perda avança em cadeia, chamando o povo a ouvir Deus.",
       "feedbackWrong": {
-        "a": "Nenhum povo de hoje é nomeado ou descrito no texto.",
         "b": "O livro abre com a palavra do Senhor dirigida a Joel.",
-        "d": "O texto chama o povo inteiro a ouvir, sem isolar um culpado."
+        "c": "O texto chama o povo inteiro a ouvir, sem isolar um culpado.",
+        "d": "Nenhum povo de hoje é nomeado ou descrito no texto."
       },
       "hint": "Veja o efeito acumulado da cadeia de devoradores.",
       "learningObjective": "Escolher a leitura que Joel 1:4 sustenta sobre o juízo.",

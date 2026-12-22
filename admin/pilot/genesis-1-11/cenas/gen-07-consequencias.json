@@ -241,35 +241,35 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugindo para longe do Éden"
+          "text": "Rastejando sobre o ventre"
         },
         {
           "id": "b",
-          "text": "Presa ao pé da árvore proibida"
-        },
-        {
-          "id": "c",
           "text": "Escondida entre as árvores do jardim"
         },
         {
+          "id": "c",
+          "text": "Presa ao pé da árvore proibida"
+        },
+        {
           "id": "d",
-          "text": "Rastejando sobre o ventre"
+          "text": "Fugindo para longe do Éden"
         }
       ],
-      "correctOptionId": "d",
+      "correctOptionId": "a",
       "evidenceSpan": "rastejarás sobre o teu ventre",
       "feedbackCorrect": "A sentença é concreta: a serpente rastejará sobre o ventre e comerá pó.",
       "feedbackWrong": {
-        "a": "Quem sai do Éden é o casal (3:23); à serpente Deus diz como ela vai se mover.",
-        "b": "O texto não fala em prender a serpente; diz que ela rastejará sobre o ventre.",
-        "c": "Quem se escondeu entre as árvores foram Adão e a mulher (3:8)."
+        "b": "Quem se escondeu entre as árvores foram Adão e a mulher (3:8).",
+        "c": "O texto não fala em prender a serpente; diz que ela rastejará sobre o ventre.",
+        "d": "Quem sai do Éden é o casal (3:23); à serpente Deus diz como ela vai se mover."
       },
       "hint": "Procure o verbo de movimento no versículo.",
       "learningObjective": "Observar a sentença dada à serpente.",
       "evidence": [
         "Gênesis 3:14"
       ],
-      "correctAnswer": "d"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-sem-gen-07-consequencias-04",
@@ -331,30 +331,30 @@
       "options": [
         {
           "id": "a",
-          "text": "frutos"
-        },
-        {
-          "id": "b",
           "text": "flores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "espinhos"
+        },
+        {
+          "id": "c",
+          "text": "frutos"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "Produzirá também espinhos e cardos",
       "feedbackCorrect": "Espinhos e cardos: a terra que dava fruto agora resiste a quem a cultiva.",
       "feedbackWrong": {
-        "a": "Antes a terra dava fruto livremente; aqui ela produz o que fere e atrapalha.",
-        "b": "O texto não fala de flores; fala de plantas que dificultam o trabalho."
+        "a": "O texto não fala de flores; fala de plantas que dificultam o trabalho.",
+        "c": "Antes a terra dava fruto livremente; aqui ela produz o que fere e atrapalha."
       },
       "hint": "Olhe o começo do versículo.",
       "learningObjective": "Lembrar como a terra passa a resistir ao trabalho humano.",
       "evidence": [
         "Gênesis 3:18"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-sem-gen-07-consequencias-06",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O corpo humano não tem valor"
+          "text": "Pó é só sinal de humildade"
         },
         {
           "id": "b",
-          "text": "A morte entra na vida humana"
+          "text": "O corpo humano não tem valor"
         },
         {
           "id": "c",
-          "text": "Pó é só sinal de humildade"
+          "text": "A morte entra na vida humana"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "porque tu és pó e ao pó tornarás",
       "feedbackCorrect": "\"Pó\" liga os dois: depois da queda, todo ser humano volta ao pó.",
       "feedbackWrong": {
-        "a": "Os textos falam da morte, não de desprezo pelo corpo.",
-        "c": "Aqui o pó fala da morte que chega a todos."
+        "a": "Aqui o pó fala da morte que chega a todos.",
+        "b": "Os textos falam da morte, não de desprezo pelo corpo."
       },
       "hint": "Veja para onde o ser humano volta nos dois textos.",
       "learningObjective": "Ligar a sentença do Éden à morte de todo ser humano.",
@@ -403,7 +403,7 @@
         "Gênesis 3:19",
         "Eclesiastes 3:20"
       ],
-      "correctAnswer": "b",
+      "correctAnswer": "c",
       "link": {
         "a": [
           "terra",
@@ -472,30 +472,30 @@
       "options": [
         {
           "id": "a",
-          "text": "sustento"
-        },
-        {
-          "id": "b",
           "text": "fadigas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "causa"
+        },
+        {
+          "id": "c",
+          "text": "sustento"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "maldita é a terra por sua causa",
       "feedbackCorrect": "\"Por sua causa\": a terra sofre por causa do que o homem fez.",
       "feedbackWrong": {
-        "a": "\"Sustento\" é o que ele vai tirar da terra, não o motivo da maldição.",
-        "b": "\"Fadigas\" é o resultado da maldição, não o que a liga ao homem."
+        "a": "\"Fadigas\" é o resultado da maldição, não o que a liga ao homem.",
+        "c": "\"Sustento\" é o que ele vai tirar da terra, não o motivo da maldição."
       },
       "hint": "Procure a expressão que diz por quem a terra sofre.",
       "learningObjective": "Reconhecer a relação de causa entre o pecado do homem e a terra amaldiçoada.",
       "evidence": [
         "Gênesis 3:17"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b"
     },
     {
       "id": "genesis-1-11-cam-gen-07-consequencias-03",
@@ -512,35 +512,35 @@
       "options": [
         {
           "id": "a",
-          "text": "O golpe no calcanhar é o mais grave dos dois"
+          "text": "Os dois lados saem igualmente vencidos da luta"
         },
         {
           "id": "b",
-          "text": "Ambos ferem, mas o golpe decisivo é na serpente"
-        },
-        {
-          "id": "c",
           "text": "A serpente vence, e a mulher fica sem defesa"
         },
         {
+          "id": "c",
+          "text": "Ambos ferem, mas o golpe decisivo é na serpente"
+        },
+        {
           "id": "d",
-          "text": "Os dois lados saem igualmente vencidos da luta"
+          "text": "O golpe no calcanhar é o mais grave dos dois"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "Cabeça contra calcanhar: há dor dos dois lados, mas o golpe fatal cai sobre a serpente.",
       "feedbackWrong": {
-        "a": "Um calcanhar ferido dói; uma cabeça ferida derrota. O peso está na cabeça.",
-        "c": "A serpente fere, mas não vence: o descendente da mulher lhe fere a cabeça.",
-        "d": "O texto não fala em empate: ferir a cabeça é mais grave que ferir o calcanhar."
+        "a": "O texto não fala em empate: ferir a cabeça é mais grave que ferir o calcanhar.",
+        "b": "A serpente fere, mas não vence: o descendente da mulher lhe fere a cabeça.",
+        "d": "Um calcanhar ferido dói; uma cabeça ferida derrota. O peso está na cabeça."
       },
       "hint": "Compare a parte do corpo ferida de cada lado.",
       "learningObjective": "Compreender o contraste entre os dois ferimentos anunciados em 3:15.",
       "evidence": [
         "Gênesis 3:15"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c"
     },
     {
       "id": "genesis-1-11-cam-gen-07-consequencias-04",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Verei"
+          "text": "Porei"
         },
         {
           "id": "b",
@@ -610,22 +610,22 @@
         },
         {
           "id": "c",
-          "text": "Porei"
+          "text": "Verei"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "Porei inimizade entre ti e a mulher",
       "feedbackCorrect": "É Deus quem põe a inimizade: ele mesmo toma posição contra a serpente.",
       "feedbackWrong": {
-        "a": "Deus não é só espectador da luta: é ele quem a estabelece.",
-        "b": "Deus não remove a hostilidade; ele mesmo a estabelece contra a serpente."
+        "b": "Deus não remove a hostilidade; ele mesmo a estabelece contra a serpente.",
+        "c": "Deus não é só espectador da luta: é ele quem a estabelece."
       },
       "hint": "É um verbo em primeira pessoa: quem fala é Deus.",
       "learningObjective": "Compreender que é Deus quem toma posição contra a serpente.",
       "evidence": [
         "Gênesis 3:15"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-cam-gen-07-consequencias-06",
@@ -650,23 +650,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A criação sofre com a queda"
+          "text": "A natureza castiga o homem"
         },
         {
           "id": "b",
-          "text": "A terra nasceu imperfeita"
+          "text": "A criação sofre com a queda"
         },
         {
           "id": "c",
-          "text": "A natureza castiga o homem"
+          "text": "A terra nasceu imperfeita"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "maldita é a terra por sua causa",
       "feedbackCorrect": "Paulo vê a criação presa à futilidade, sem culpa própria: eco da terra amaldiçoada.",
       "feedbackWrong": {
-        "b": "Deus fez tudo bom (Gn 1:31); a terra sofre depois, por causa do homem.",
-        "c": "Nos dois textos a criação sofre; ela não é quem aplica o castigo."
+        "a": "Nos dois textos a criação sofre; ela não é quem aplica o castigo.",
+        "c": "Deus fez tudo bom (Gn 1:31); a terra sofre depois, por causa do homem."
       },
       "hint": "Veja o que Paulo diz sobre a vontade da própria criação.",
       "learningObjective": "Relacionar a terra amaldiçoada com a criação que sofre, em Romanos 8.",
@@ -674,7 +674,7 @@
         "Gênesis 3:17",
         "Romanos 8:20"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "link": {
         "a": [
           "terra",
@@ -744,11 +744,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Porei inimizade"
+          "text": "ferirás o calcanhar"
         },
         {
           "id": "b",
-          "text": "ferirás o calcanhar"
+          "text": "Porei inimizade"
         },
         {
           "id": "c",
@@ -759,8 +759,8 @@
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "Ferir a cabeça é derrotar: a serpente fere, mas será vencida pelo descendente da mulher.",
       "feedbackWrong": {
-        "a": "A inimizade anuncia a luta; o desfecho vem no golpe contra a cabeça.",
-        "b": "O calcanhar ferido mostra que haverá dor, mas não é a derrota da serpente."
+        "a": "O calcanhar ferido mostra que haverá dor, mas não é a derrota da serpente.",
+        "b": "A inimizade anuncia a luta; o desfecho vem no golpe contra a cabeça."
       },
       "hint": "Procure o golpe que decide a luta.",
       "learningObjective": "Sustentar com o texto que 3:15 promete vitória sobre a serpente.",
@@ -788,7 +788,7 @@
         },
         {
           "id": "b",
-          "text": "Deus só pune e não deixa esperança para o ser humano"
+          "text": "A serpente e a humanidade vão acabar se reconciliando"
         },
         {
           "id": "c",
@@ -796,7 +796,7 @@
         },
         {
           "id": "d",
-          "text": "A serpente e a humanidade vão acabar se reconciliando"
+          "text": "Deus só pune e não deixa esperança para o ser humano"
         }
       ],
       "correctOptionId": "c",
@@ -804,8 +804,8 @@
       "feedbackCorrect": "Dentro da própria sentença há promessa: o descendente da mulher ferirá a serpente.",
       "feedbackWrong": {
         "a": "Há um vencedor: a cabeça ferida é a da serpente.",
-        "b": "A esperança aparece ali mesmo: o descendente da mulher ferirá a serpente.",
-        "d": "Deus põe inimizade, não paz, entre a serpente e a mulher."
+        "b": "Deus põe inimizade, não paz, entre a serpente e a mulher.",
+        "d": "A esperança aparece ali mesmo: o descendente da mulher ferirá a serpente."
       },
       "hint": "Procure o que Deus anuncia sobre o futuro da serpente.",
       "learningObjective": "Escolher a leitura que vê promessa dentro do juízo.",
@@ -876,30 +876,30 @@
       "options": [
         {
           "id": "a",
-          "text": "marido"
+          "text": "descendente"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "marido"
         },
         {
           "id": "c",
-          "text": "descendente"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "O texto passa de \"descendência\" para \"o descendente\": alguém da mulher vencerá a serpente.",
       "feedbackWrong": {
-        "a": "O marido já estava na cena; a promessa aponta para alguém que virá da mulher.",
-        "b": "O versículo vai do grupo (\"descendência\") para um só, que fere a cabeça."
+        "b": "O marido já estava na cena; a promessa aponta para alguém que virá da mulher.",
+        "c": "O versículo vai do grupo (\"descendência\") para um só, que fere a cabeça."
       },
       "hint": "Veja quem, vindo da mulher, fere a cabeça.",
       "learningObjective": "Lembrar o termo que carrega a promessa de 3:15.",
       "evidence": [
         "Gênesis 3:15"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a"
     },
     {
       "id": "genesis-1-11-pro-gen-07-consequencias-06",
@@ -924,7 +924,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A vitória prometida sobre o mal"
+          "text": "O mal empata com Deus"
         },
         {
           "id": "b",
@@ -932,15 +932,15 @@
         },
         {
           "id": "c",
-          "text": "O mal empata com Deus"
+          "text": "A vitória prometida sobre o mal"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "o descendente dela te ferirá a cabeça",
       "feedbackCorrect": "Paulo ecoa Gênesis: o inimigo será esmagado debaixo dos pés, como a serpente ferida.",
       "feedbackWrong": {
-        "b": "Paulo lê a vitória como derrota de Satanás, não só de um animal.",
-        "c": "Não há empate: a serpente tem a cabeça ferida, e Satanás é esmagado pelo Deus da paz."
+        "a": "Não há empate: a serpente tem a cabeça ferida, e Satanás é esmagado pelo Deus da paz.",
+        "b": "Paulo lê a vitória como derrota de Satanás, não só de um animal."
       },
       "hint": "Compare onde a serpente é ferida e onde Satanás é esmagado.",
       "learningObjective": "Ligar a promessa de 3:15 à vitória final sobre o mal anunciada no NT.",
@@ -948,7 +948,7 @@
         "Gênesis 3:15",
         "Romanos 16:20"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "c",
       "link": {
         "a": [
           "inimizade",

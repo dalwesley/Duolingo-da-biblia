@@ -185,7 +185,7 @@
       "options": [
         {
           "id": "a",
-          "text": "em cima"
+          "text": "à direita"
         },
         {
           "id": "b",
@@ -193,16 +193,16 @@
         },
         {
           "id": "c",
-          "text": "à direita"
+          "text": "em cima"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "buscai as coisas que estão em cima",
       "feedbackCorrect": "As coisas buscadas estão em cima, onde Cristo vive assentado com Deus.",
       "feedbackWrong": {
-        "b": "Isso acompanha ressuscitados, não o lugar das coisas buscadas.",
-        "c": "Isso diz onde Cristo está assentado, não onde buscar as coisas."
+        "a": "Isso diz onde Cristo está assentado, não onde buscar as coisas.",
+        "b": "Isso acompanha ressuscitados, não o lugar das coisas buscadas."
       },
       "hint": "Leia o lugar logo depois de buscai.",
       "learningObjective": "Identificar o rumo da busca da nova vida.",
@@ -225,11 +225,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Nas coisas que são do alto"
+          "text": "Só nas coisas da terra"
         },
         {
           "id": "b",
-          "text": "Só nas coisas da terra"
+          "text": "Em nada, só esperar passar"
         },
         {
           "id": "c",
@@ -237,17 +237,17 @@
         },
         {
           "id": "d",
-          "text": "Em nada, só esperar passar"
+          "text": "Nas coisas que são do alto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Pensem nas coisas que são do alto",
       "feedbackCorrect": "O pensar deve se voltar para as coisas do alto, não para as da terra.",
       "feedbackWrong": {
-        "b": "O texto opõe justamente alto e terra, e manda pensar no alto.",
-        "c": "As práticas antigas devem ser tratadas como mortas, não alimentadas.",
-        "d": "Paulo manda pensar ativamente nas coisas do alto."
+        "a": "O texto opõe justamente alto e terra, e manda pensar no alto.",
+        "b": "Paulo manda pensar ativamente nas coisas do alto.",
+        "c": "As práticas antigas devem ser tratadas como mortas, não alimentadas."
       },
       "hint": "Compare alto e terra no versículo.",
       "learningObjective": "Observar o rumo do pensar na nova vida.",
@@ -319,20 +319,20 @@
         },
         {
           "id": "b",
-          "text": "baixo"
+          "text": "alto"
         },
         {
           "id": "c",
-          "text": "alto"
+          "text": "baixo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pensem nas coisas que são do alto",
       "feedbackCorrect": "Pensem nas coisas do alto: o pensar segue Cristo, que está no alto.",
       "feedbackWrong": {
         "a": "A palavra do texto aponta direção para cima, não distância.",
-        "b": "O texto manda pensar no alto, não nas coisas da terra abaixo."
+        "c": "O texto manda pensar no alto, não nas coisas da terra abaixo."
       },
       "hint": "Compare com a terra na segunda parte.",
       "learningObjective": "Lembrar o rumo do pensar da nova vida.",
@@ -363,24 +363,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscai: aparece só em Colossenses 3:1"
-        },
-        {
-          "id": "b",
           "text": "Ressuscitados: o verbo de ressurreição nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Celestiais: aparece só em Efésios 2:6"
+        },
+        {
+          "id": "c",
+          "text": "Buscai: aparece só em Colossenses 3:1"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se já fostes ressuscitados com Cristo",
       "feedbackCorrect": "Ressuscitados aparece nos dois versos: quem foi levantado com Cristo vive voltado para o alto.",
       "feedbackWrong": {
-        "a": "Buscai está só em Colossenses 3:1. Procure a palavra que está nos dois versos.",
-        "c": "Celestiais está só em Efésios 2:6. Procure a palavra que está nos dois versos."
+        "b": "Celestiais está só em Efésios 2:6. Procure a palavra que está nos dois versos.",
+        "c": "Buscai está só em Colossenses 3:1. Procure a palavra que está nos dois versos."
       },
       "hint": "Procure o que aconteceu com quem está em Cristo.",
       "learningObjective": "Ligar a ressurreição com Cristo à vida voltada para o alto.",
@@ -456,24 +456,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em Deus"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "juntamente"
+          "text": "em Deus"
         },
         {
           "id": "c",
-          "text": "Porque"
+          "text": "juntamente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque já morrestes",
       "feedbackCorrect": "A razão abre o versículo: já morreram, por isso a vida está oculta com Cristo.",
       "feedbackWrong": {
-        "a": "Isso diz onde a vida está guardada, não a razão dela.",
-        "b": "Isso liga a vida a Cristo, não dá a razão inicial."
+        "b": "Isso diz onde a vida está guardada, não a razão dela.",
+        "c": "Isso liga a vida a Cristo, não dá a razão inicial."
       },
       "hint": "Procure a conjunção que introduz a razão.",
       "learningObjective": "Reconhecer a razão da vida oculta com Cristo.",
@@ -496,29 +496,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Práticas antigas levam ao alto sozinhas"
-        },
-        {
-          "id": "b",
           "text": "Buscar o alto dispensa mudar práticas"
         },
         {
+          "id": "b",
+          "text": "A nova vida no alto deixa práticas antigas"
+        },
+        {
           "id": "c",
-          "text": "O alto e a prática não se ligam"
+          "text": "Práticas antigas levam ao alto sozinhas"
         },
         {
           "id": "d",
-          "text": "A nova vida no alto deixa práticas antigas"
+          "text": "O alto e a prática não se ligam"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se já fostes ressuscitados com Cristo, buscai as coisas que estão em cima",
       "feedbackCorrect": "Quem busca o alto, em 3:5, considera mortas as práticas da vida antiga.",
       "feedbackWrong": {
-        "a": "As práticas antigas devem ser mortas, não levam ao alto.",
-        "b": "Buscar o alto vem junto de deixar as práticas antigas.",
-        "c": "O Portanto de 3:5 liga a prática ao que foi dito antes."
+        "a": "Buscar o alto vem junto de deixar as práticas antigas.",
+        "c": "As práticas antigas devem ser mortas, não levam ao alto.",
+        "d": "O Portanto de 3:5 liga a prática ao que foi dito antes."
       },
       "hint": "Veja o Portanto que abre 3:5.",
       "learningObjective": "Relacionar buscar o alto e deixar práticas antigas.",
@@ -587,24 +587,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fortes"
-        },
-        {
-          "id": "b",
           "text": "vivos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mortos"
+        },
+        {
+          "id": "c",
+          "text": "fortes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "considerem como mortos os seus membros que estão na terra",
       "feedbackCorrect": "Considerem como mortos: a prática antiga não deve mais comandar a vida nova.",
       "feedbackWrong": {
-        "a": "Não é fortalecer a prática antiga, mas tê-la como morta.",
-        "b": "O texto manda tratar como mortos, não manter vivos."
+        "a": "O texto manda tratar como mortos, não manter vivos.",
+        "c": "Não é fortalecer a prática antiga, mas tê-la como morta."
       },
       "hint": "Leia o começo da ordem em 3:5.",
       "learningObjective": "Compreender o rompimento com práticas antigas.",
@@ -635,23 +635,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Vivos para o pecado"
+          "text": "Morrer com Cristo, viver para Deus"
         },
         {
           "id": "b",
-          "text": "Morrer com Cristo, viver para Deus"
+          "text": "Vivos para o pecado"
         },
         {
           "id": "c",
           "text": "Longe de Deus em Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque já morrestes",
       "feedbackCorrect": "Nos dois textos, quem está em Cristo morreu para a vida antiga e vive para Deus.",
       "feedbackWrong": {
-        "a": "Romanos manda considerar-se morto para o pecado, não vivo para ele.",
+        "b": "Romanos manda considerar-se morto para o pecado, não vivo para ele.",
         "c": "A vida oculta é com Cristo em Deus, não longe dele."
       },
       "hint": "Veja como Romanos manda o crente viver.",
@@ -732,20 +732,20 @@
         },
         {
           "id": "b",
-          "text": "nossa vida"
+          "text": "manifestar"
         },
         {
           "id": "c",
-          "text": "manifestar"
+          "text": "nossa vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cristo, que é a nossa vida",
       "feedbackCorrect": "Cristo é a nossa vida: a vida do crente não se explica sem ele.",
       "feedbackWrong": {
         "a": "Isso diz como serão manifestados, não o que Cristo é.",
-        "c": "Isso é o verbo da manifestação futura, não o título dele."
+        "b": "Isso é o verbo da manifestação futura, não o título dele."
       },
       "hint": "Procure o que Cristo é, logo após o nome.",
       "learningObjective": "Sustentar com o texto que Cristo é a vida do crente.",
@@ -768,29 +768,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Olhar para Cristo muda a prática"
-        },
-        {
-          "id": "b",
           "text": "Olhar para Cristo dispensa a prática"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pensar no alto é só um sentimento"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Buscar o alto é fugir das pessoas"
+        },
+        {
+          "id": "d",
+          "text": "Olhar para Cristo muda a prática"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "buscai as coisas que estão em cima",
       "feedbackCorrect": "Buscar e pensar no alto anda junto de deixar as práticas da vida antiga.",
       "feedbackWrong": {
-        "b": "Em 3:5, a busca do alto leva a tratar práticas como mortas.",
-        "c": "É busca e pensar que geram prática nova, não só sentimento.",
-        "d": "O trecho muda a vida na terra, não manda fugir dela."
+        "a": "Em 3:5, a busca do alto leva a tratar práticas como mortas.",
+        "b": "É busca e pensar que geram prática nova, não só sentimento.",
+        "c": "O trecho muda a vida na terra, não manda fugir dela."
       },
       "hint": "Junte buscar e pensar com o Portanto de 3:5.",
       "learningObjective": "Escolher a leitura sustentada sobre a nova vida.",
@@ -859,11 +859,11 @@
       "options": [
         {
           "id": "a",
-          "text": "perdida"
+          "text": "sozinha"
         },
         {
           "id": "b",
-          "text": "sozinha"
+          "text": "perdida"
         },
         {
           "id": "c",
@@ -875,8 +875,8 @@
       "evidenceSpan": "a vossa vida está oculta juntamente com Cristo",
       "feedbackCorrect": "A vida está oculta com Cristo em Deus: guardada nele, até ser manifestada.",
       "feedbackWrong": {
-        "a": "Ela não está perdida; está guardada com Cristo em Deus.",
-        "b": "Ela está juntamente com Cristo, não sozinha."
+        "a": "Ela está juntamente com Cristo, não sozinha.",
+        "b": "Ela não está perdida; está guardada com Cristo em Deus."
       },
       "hint": "Leia como a vida está em Deus.",
       "learningObjective": "Lembrar a vida guardada com Cristo.",
@@ -907,11 +907,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vivo sem Cristo em mim"
+          "text": "Cristo longe de quem crê"
         },
         {
           "id": "b",
-          "text": "Cristo longe de quem crê"
+          "text": "Vivo sem Cristo em mim"
         },
         {
           "id": "c",
@@ -923,8 +923,8 @@
       "evidenceSpan": "Cristo, que é a nossa vida",
       "feedbackCorrect": "Se Cristo é a nossa vida, Paulo pode dizer que Cristo vive nele.",
       "feedbackWrong": {
-        "a": "Gálatas afirma o contrário: Cristo vive em mim.",
-        "b": "Cristo é a vida de quem crê, não está longe dele."
+        "a": "Cristo é a vida de quem crê, não está longe dele.",
+        "b": "Gálatas afirma o contrário: Cristo vive em mim."
       },
       "hint": "Veja quem Paulo diz viver nele.",
       "learningObjective": "Ligar Cristo como vida em Colossenses e Gálatas.",

@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Oferta de manjares"
+          "text": "Oferta pelo pecado"
         },
         {
           "id": "b",
-          "text": "Bode enviado vivo"
-        },
-        {
-          "id": "c",
           "text": "Holocausto ao Senhor"
         },
         {
+          "id": "c",
+          "text": "Oferta de manjares"
+        },
+        {
           "id": "d",
-          "text": "Oferta pelo pecado"
+          "text": "Bode enviado vivo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o oferecerá como oferta pelo pecado",
       "feedbackCorrect": "O bode da sorte para o Senhor era oferecido pelo pecado.",
       "feedbackWrong": {
-        "a": "Manjares não são o destino citado para esse bode.",
-        "b": "O bode vivo é o da outra sorte.",
-        "c": "Esse não é o nome dado ao bode da sorte para o Senhor."
+        "b": "Esse não é o nome dado ao bode da sorte para o Senhor.",
+        "c": "Manjares não são o destino citado para esse bode.",
+        "d": "O bode vivo é o da outra sorte."
       },
       "hint": "Veja o fim do versículo.",
       "learningObjective": "Revisar o destino do bode oferecido.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "defeito"
-        },
-        {
-          "id": "b",
           "text": "pressa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "medo"
+        },
+        {
+          "id": "c",
+          "text": "defeito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma cabra sem defeito",
       "feedbackCorrect": "A cabra trazida pelo pecado devia ser sem defeito.",
       "feedbackWrong": {
-        "b": "A frase pede uma qualidade do animal, não um sentimento.",
-        "c": "O texto não pede cabra sem medo e sim com outra qualidade."
+        "a": "A frase pede uma qualidade do animal, não um sentimento.",
+        "b": "O texto não pede cabra sem medo e sim com outra qualidade."
       },
       "hint": "Veja a qualidade exigida do animal.",
       "learningObjective": "Revisar a exigência para a oferta pelo pecado.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sangue dado para expiar"
+          "text": "Sangue servido como comida"
         },
         {
           "id": "b",
-          "text": "Sangue servido como comida"
+          "text": "Sangue dado para expiar"
         },
         {
           "id": "c",
           "text": "Altar sem sangue algum"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
       "feedbackCorrect": "No altar, o sangue dado por Deus servia para expiar.",
       "feedbackWrong": {
-        "b": "O sangue não foi dado ao povo como comida.",
+        "a": "O sangue não foi dado ao povo como comida.",
         "c": "O texto coloca o sangue justamente sobre o altar."
       },
       "hint": "Veja o que Deus faz com o sangue.",
@@ -444,7 +444,7 @@
       "options": [
         {
           "id": "a",
-          "text": "deserto"
+          "text": "vivo"
         },
         {
           "id": "b",
@@ -452,16 +452,16 @@
         },
         {
           "id": "c",
-          "text": "vivo"
+          "text": "deserto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será apresentado vivo diante do Senhor",
       "feedbackCorrect": "Esse bode era apresentado vivo, diferente do bode oferecido.",
       "feedbackWrong": {
-        "a": "Isso é o destino final, não como ele foi apresentado.",
-        "b": "Isso indica presença, não o estado do bode."
+        "b": "Isso indica presença, não o estado do bode.",
+        "c": "Isso é o destino final, não como ele foi apresentado."
       },
       "hint": "Procure o estado dele ao ser apresentado.",
       "learningObjective": "Revisar como o bode expiatório era apresentado.",
@@ -563,23 +563,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "Senhor"
         },
         {
           "id": "c",
           "text": "apresentará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então Arão apresentará o bode",
       "feedbackCorrect": "Essa palavra liga as sortes à apresentação do bode.",
       "feedbackWrong": {
-        "a": "Isso nomeia o dono da sorte, não a sequência.",
+        "b": "Isso nomeia o dono da sorte, não a sequência.",
         "c": "Isso é a ação, não a ligação com as sortes."
       },
       "hint": "Procure a palavra que liga as sortes ao passo seguinte.",
@@ -603,11 +603,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa de Arão fica fora da expiação"
+          "text": "O povo dispensa qualquer oferta de Arão"
         },
         {
           "id": "b",
-          "text": "Só o bode resolve sem novilho algum"
+          "text": "A casa de Arão fica fora da expiação"
         },
         {
           "id": "c",
@@ -615,7 +615,7 @@
         },
         {
           "id": "d",
-          "text": "O povo dispensa qualquer oferta de Arão"
+          "text": "Só o bode resolve sem novilho algum"
         }
       ],
       "correctOptionId": "c",
@@ -623,9 +623,9 @@
       "evidenceSpan": "fará expiação por si e pela sua casa",
       "feedbackCorrect": "Antes do povo em geral, o texto cita Arão e sua casa.",
       "feedbackWrong": {
-        "a": "O versículo cita Arão e sua casa juntos.",
-        "b": "Há também o novilho da oferta de Arão.",
-        "d": "O texto inclui Arão trazendo oferta por si e sua casa."
+        "a": "O texto inclui Arão trazendo oferta por si e sua casa.",
+        "b": "O versículo cita Arão e sua casa juntos.",
+        "d": "Há também o novilho da oferta de Arão."
       },
       "hint": "Veja por quem é o novilho neste versículo.",
       "learningObjective": "Relacionar a oferta de Arão aos bodes.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "propiciatório"
+          "text": "véu"
         },
         {
           "id": "b",
-          "text": "incensário"
+          "text": "propiciatório"
         },
         {
           "id": "c",
-          "text": "véu"
+          "text": "incensário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cubra o propiciatório que está sobre o Testemunho",
       "feedbackCorrect": "A nuvem cobriria aquilo que estava sobre o Testemunho.",
       "feedbackWrong": {
-        "b": "Isso Arão tomava com brasas, não o que a nuvem cobria.",
-        "c": "O véu é o limite atravessado, não o que era coberto."
+        "a": "O véu é o limite atravessado, não o que era coberto.",
+        "c": "Isso Arão tomava com brasas, não o que a nuvem cobria."
       },
       "hint": "Procure o que estava sobre o Testemunho.",
       "learningObjective": "Compreender o cuidado na entrada de Arão.",
@@ -741,7 +741,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Entrada anual com sangue"
+          "text": "Bode solto sem expiação"
         },
         {
           "id": "b",
@@ -749,16 +749,16 @@
         },
         {
           "id": "c",
-          "text": "Bode solto sem expiação"
+          "text": "Entrada anual com sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para fazer expiação por meio dele",
       "feedbackCorrect": "Hebreus retoma o dia anual em que o sacerdote entrava com sangue.",
       "feedbackWrong": {
-        "b": "Hebreus cita justamente o sumo sacerdote.",
-        "c": "Hebreus fala da entrada anual, não de bode solto."
+        "a": "Hebreus fala da entrada anual, não de bode solto.",
+        "b": "Hebreus cita justamente o sumo sacerdote."
       },
       "hint": "Compare o rito anual nos dois trechos.",
       "learningObjective": "Relacionar Levítico e Hebreus no Dia da Expiação.",
@@ -803,11 +803,11 @@
         },
         {
           "id": "b",
-          "text": "brasas do altar"
+          "text": "dois punhados"
         },
         {
           "id": "c",
-          "text": "dois punhados"
+          "text": "brasas do altar"
         }
       ],
       "correctOptionId": "a",
@@ -815,8 +815,8 @@
       "evidenceSpan": "dois punhados de incenso aromático bem moído",
       "feedbackCorrect": "Arão levaria brasas e esse material bem moído para dentro.",
       "feedbackWrong": {
-        "b": "As brasas estavam no incensário, não eram o que foi moído.",
-        "c": "Isso mede a quantidade, não o que era aromático."
+        "b": "Isso mede a quantidade, não o que era aromático.",
+        "c": "As brasas estavam no incensário, não eram o que foi moído."
       },
       "hint": "Procure o que recebe a descrição bem moído.",
       "learningObjective": "Identificar o material levado para dentro do véu.",
@@ -966,11 +966,11 @@
         },
         {
           "id": "c",
-          "text": "O sangue podia ser comido pelo povo"
+          "text": "O bode vivo era castigo sem expiação"
         },
         {
           "id": "d",
-          "text": "O bode vivo era castigo sem expiação"
+          "text": "O sangue podia ser comido pelo povo"
         }
       ],
       "correctOptionId": "a",
@@ -979,8 +979,8 @@
       "feedbackCorrect": "Nos dois textos, Deus provê o meio para tratar o pecado.",
       "feedbackWrong": {
         "b": "Tudo é apresentado como ordem do Senhor ao povo.",
-        "c": "O sangue era proibido como comida e dado no altar.",
-        "d": "O texto liga o bode vivo a fazer expiação."
+        "c": "O texto liga o bode vivo a fazer expiação.",
+        "d": "O sangue era proibido como comida e dado no altar."
       },
       "hint": "Compare quem provê o meio nos dois trechos.",
       "learningObjective": "Escolher a interpretação que reúne os textos.",
@@ -1050,23 +1050,23 @@
       "options": [
         {
           "id": "a",
-          "text": "acampamento"
+          "text": "deserto"
         },
         {
           "id": "b",
-          "text": "deserto"
+          "text": "acampamento"
         },
         {
           "id": "c",
           "text": "véu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enviado ao deserto como bode expiatório",
       "feedbackCorrect": "Apresentado vivo, esse bode era enviado para longe do povo.",
       "feedbackWrong": {
-        "a": "O bode vivo não ficava no acampamento e sim era enviado para fora.",
+        "b": "O bode vivo não ficava no acampamento e sim era enviado para fora.",
         "c": "Para dentro do véu Arão levava incenso, não esse bode."
       },
       "hint": "Veja o destino no fim do versículo.",
@@ -1161,23 +1161,23 @@
       "options": [
         {
           "id": "a",
-          "text": "o propiciatório"
+          "text": "não morra"
         },
         {
           "id": "b",
-          "text": "não morra"
+          "text": "o propiciatório"
         },
         {
           "id": "c",
           "text": "sobre o fogo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a fim de que não morra",
       "feedbackCorrect": "A nuvem cobriria o propiciatório para Arão não morrer.",
       "feedbackWrong": {
-        "a": "Isso é o que a nuvem cobriria, não o fim buscado.",
+        "b": "Isso é o que a nuvem cobriria, não o fim buscado.",
         "c": "Isso é onde o incenso seria posto, não a finalidade."
       },
       "hint": "Procure a finalidade no fim do versículo.",

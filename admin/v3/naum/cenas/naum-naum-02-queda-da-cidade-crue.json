@@ -189,11 +189,11 @@
         },
         {
           "id": "b",
-          "text": "roubo"
+          "text": "mentiras"
         },
         {
           "id": "c",
-          "text": "mentiras"
+          "text": "roubo"
         }
       ],
       "correctOptionId": "a",
@@ -201,8 +201,8 @@
       "evidenceSpan": "Ai da cidade sanguinária",
       "feedbackCorrect": "Logo de início, a cidade é chamada de sanguinária.",
       "feedbackWrong": {
-        "b": "Isso também a enche, mas vem depois do nome dela.",
-        "c": "Isso diz do que ela está cheia, depois do nome dela."
+        "b": "Isso diz do que ela está cheia, depois do nome dela.",
+        "c": "Isso também a enche, mas vem depois do nome dela."
       },
       "hint": "Pense na marca de violência da cidade.",
       "learningObjective": "Identificar o nome dado à cidade em 3:1.",
@@ -229,25 +229,25 @@
         },
         {
           "id": "b",
-          "text": "Mentiras e roubo"
-        },
-        {
-          "id": "c",
           "text": "Festas e cantos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Colheitas e rebanhos"
+        },
+        {
+          "id": "d",
+          "text": "Mentiras e roubo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cheia de mentiras e de roubo",
       "feedbackCorrect": "A cidade está cheia de mentiras e de roubo.",
       "feedbackWrong": {
         "a": "Templos não são o assunto deste versículo.",
-        "c": "Nada de festa é citado; o texto fala de engano e roubo.",
-        "d": "O campo não aparece; a cidade vive de mentira e roubo."
+        "b": "Nada de festa é citado; o texto fala de engano e roubo.",
+        "c": "O campo não aparece; a cidade vive de mentira e roubo."
       },
       "hint": "Leia o meio do versículo.",
       "learningObjective": "Observar do que a cidade está cheia.",
@@ -315,7 +315,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vezes"
+          "text": "semanas"
         },
         {
           "id": "b",
@@ -323,16 +323,16 @@
         },
         {
           "id": "c",
-          "text": "semanas"
+          "text": "vezes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a angústia não se levantará por duas vezes",
       "feedbackCorrect": "Por duas vezes ela não se levantará: o fim é definitivo.",
       "feedbackWrong": {
-        "b": "A palavra do texto é curta e conta repetições.",
-        "c": "A contagem do texto não é de tempo semanal."
+        "a": "A contagem do texto não é de tempo semanal.",
+        "b": "A palavra do texto é curta e conta repetições."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Lembrar a garantia de Naum 1:9.",
@@ -460,20 +460,20 @@
         },
         {
           "id": "b",
-          "text": "não"
+          "text": "angústia"
         },
         {
           "id": "c",
-          "text": "angústia"
+          "text": "não"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a angústia não se levantará por duas vezes",
       "feedbackCorrect": "A negação garante que a opressão não volta a se levantar.",
       "feedbackWrong": {
         "a": "Isso conta as vezes, e não a palavra que nega.",
-        "c": "Isso nomeia o sofrimento, e não o que o nega."
+        "b": "Isso nomeia o sofrimento, e não o que o nega."
       },
       "hint": "Procure uma palavra curta antes do verbo.",
       "learningObjective": "Reconhecer a negação que encerra a opressão.",
@@ -496,29 +496,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Seu povo pediu para cair"
-        },
-        {
-          "id": "b",
-          "text": "Sua violência nunca foi abandonada"
-        },
-        {
-          "id": "c",
           "text": "Seus muros já estavam velhos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Seu povo pediu para cair"
+        },
+        {
+          "id": "c",
           "text": "Sua riqueza atraiu inveja alheia"
+        },
+        {
+          "id": "d",
+          "text": "Sua violência nunca foi abandonada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não se libera de sua presa",
       "feedbackCorrect": "A cidade não larga a presa: a violência persiste.",
       "feedbackWrong": {
-        "a": "Nenhum pedido do povo aparece no texto.",
-        "c": "O motivo é moral, e não o estado dos muros.",
-        "d": "Inveja alheia não é citada como motivo algum."
+        "a": "O motivo é moral, e não o estado dos muros.",
+        "b": "Nenhum pedido do povo aparece no texto.",
+        "c": "Inveja alheia não é citada como motivo algum."
       },
       "hint": "Veja o que a cidade se recusa a soltar.",
       "learningObjective": "Relacionar o juízo à violência persistente.",
@@ -634,7 +634,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus esqueceu a cidade"
+          "text": "Nínive nunca se converteu"
         },
         {
           "id": "b",
@@ -642,7 +642,7 @@
         },
         {
           "id": "c",
-          "text": "Nínive nunca se converteu"
+          "text": "Deus esqueceu a cidade"
         }
       ],
       "correctOptionId": "b",
@@ -650,8 +650,8 @@
       "evidenceSpan": "Ai da cidade sanguinária",
       "feedbackCorrect": "A mesma cidade, poupada em Jonas, volta à violência.",
       "feedbackWrong": {
-        "a": "Ele a chama de novo pelo nome, gerações depois.",
-        "c": "Em Jonas ela se converte e é poupada por Deus."
+        "a": "Em Jonas ela se converte e é poupada por Deus.",
+        "c": "Ele a chama de novo pelo nome, gerações depois."
       },
       "hint": "Lembre o desfecho da cidade em Jonas.",
       "learningObjective": "Relacionar a Nínive de Naum à de Jonas.",
@@ -727,24 +727,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mentiras"
-        },
-        {
-          "id": "b",
           "text": "sua presa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "roubo"
+        },
+        {
+          "id": "c",
+          "text": "mentiras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se libera de sua presa",
       "feedbackCorrect": "A cidade não libera sua presa: não larga quem oprime.",
       "feedbackWrong": {
-        "a": "Isso enche a cidade, mas não é o que ela retém.",
-        "c": "Isso é prática dela, e não quem ela segura."
+        "b": "Isso é prática dela, e não quem ela segura.",
+        "c": "Isso enche a cidade, mas não é o que ela retém."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Sustentar a violência persistente com o texto.",
@@ -767,15 +767,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Motivo para comemorar vingança"
+          "text": "Prova de que Deus abandonou Judá"
         },
         {
           "id": "b",
-          "text": "Convite a odiar povos atuais"
+          "text": "Motivo para comemorar vingança"
         },
         {
           "id": "c",
-          "text": "Prova de que Deus abandonou Judá"
+          "text": "Convite a odiar povos atuais"
         },
         {
           "id": "d",
@@ -787,9 +787,9 @@
       "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
       "feedbackCorrect": "É juízo sobre violência antiga e persistente, e consolo a Judá.",
       "feedbackWrong": {
-        "a": "O texto consola os oprimidos, sem festa de ódio.",
-        "b": "A Assíria antiga não representa povo algum de hoje.",
-        "c": "A queda do opressor é justamente cuidado com Judá."
+        "a": "A queda do opressor é justamente cuidado com Judá.",
+        "b": "O texto consola os oprimidos, sem festa de ódio.",
+        "c": "A Assíria antiga não representa povo algum de hoje."
       },
       "hint": "Pense em quem sofria sob essa cidade.",
       "learningObjective": "Escolher a leitura fiel e cuidadosa da queda.",
@@ -858,24 +858,24 @@
       "options": [
         {
           "id": "a",
-          "text": "palha"
-        },
-        {
-          "id": "b",
           "text": "sombra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pedra"
+        },
+        {
+          "id": "c",
+          "text": "palha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serão inteiramente consumidos como palha seca",
       "feedbackCorrect": "Como palha seca, eles serão inteiramente consumidos.",
       "feedbackWrong": {
-        "b": "A imagem é de material seco que o fogo consome.",
-        "c": "Pedra não seca nem queima como a imagem do texto."
+        "a": "A imagem é de material seco que o fogo consome.",
+        "b": "Pedra não seca nem queima como a imagem do texto."
       },
       "hint": "Pense em algo seco que queima rápido.",
       "learningObjective": "Lembrar a imagem do fim dos inimigos.",
@@ -906,24 +906,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Arrependimento sempre recusado"
+          "text": "Violência aprovada por Deus"
         },
         {
           "id": "b",
-          "text": "Chamado antigo ao arrependimento"
+          "text": "Arrependimento sempre recusado"
         },
         {
           "id": "c",
-          "text": "Violência aprovada por Deus"
+          "text": "Chamado antigo ao arrependimento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
       "feedbackCorrect": "Em Jonas, até o rei chama a cidade a deixar a violência.",
       "feedbackWrong": {
-        "a": "Naquela geração, a cidade atendeu ao chamado.",
-        "c": "Em Jonas, a ordem é deixar a violência das mãos."
+        "a": "Em Jonas, a ordem é deixar a violência das mãos.",
+        "b": "Naquela geração, a cidade atendeu ao chamado."
       },
       "hint": "Veja o decreto do rei em Jonas.",
       "learningObjective": "Ligar a queda ao chamado antigo de Jonas.",

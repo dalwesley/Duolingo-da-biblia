@@ -190,23 +190,23 @@
       "options": [
         {
           "id": "a",
-          "text": "certeza"
+          "text": "realidades"
         },
         {
           "id": "b",
-          "text": "realidades"
+          "text": "certeza"
         },
         {
           "id": "c",
           "text": "convicção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A fé é a certeza das coisas que se esperam",
       "feedbackCorrect": "A fé é certeza das coisas que se esperam, antes de vê-las.",
       "feedbackWrong": {
-        "b": "Realidades são o objeto da convicção, não a primeira marca.",
+        "a": "Realidades são o objeto da convicção, não a primeira marca.",
         "c": "Essa é a segunda marca, ligada ao que não se vê."
       },
       "hint": "Leia a primeira metade do versículo.",
@@ -230,29 +230,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Riquezas e terras sem nenhum esforço"
-        },
-        {
-          "id": "b",
-          "text": "Isenção de qualquer sofrimento futuro"
-        },
-        {
-          "id": "c",
           "text": "Um nome famoso entre todos os povos"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Um bom testemunho diante de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Riquezas e terras sem nenhum esforço"
+        },
+        {
+          "id": "d",
+          "text": "Isenção de qualquer sofrimento futuro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pela fé, os antigos conquistaram um bom testemunho",
       "feedbackCorrect": "Pela fé, os antigos receberam a aprovação de Deus sobre sua vida.",
       "feedbackWrong": {
-        "a": "O texto não promete riqueza como fruto direto da fé aqui.",
-        "b": "O capítulo inclui sofrimento; fé não é isenção de dor.",
-        "c": "O testemunho é diante de Deus, não fama entre os povos."
+        "a": "O testemunho é diante de Deus, não fama entre os povos.",
+        "c": "O texto não promete riqueza como fruto direto da fé aqui.",
+        "d": "O capítulo inclui sofrimento; fé não é isenção de dor."
       },
       "hint": "Veja o que a fé conquistou para os antigos.",
       "learningObjective": "Observar o fruto da fé dos antigos.",
@@ -320,24 +320,24 @@
       "options": [
         {
           "id": "a",
-          "text": "veem"
+          "text": "esperam"
         },
         {
           "id": "b",
-          "text": "tocam"
+          "text": "veem"
         },
         {
           "id": "c",
-          "text": "esperam"
+          "text": "tocam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A fé é a certeza das coisas que se esperam",
       "feedbackCorrect": "A fé tem certeza justamente daquilo que ainda se espera.",
       "feedbackWrong": {
-        "a": "Ver é o contrário do ponto aqui: a fé alcança o que não se vê.",
-        "b": "Tocar não é a palavra do texto para essas coisas."
+        "b": "Ver é o contrário do ponto aqui: a fé alcança o que não se vê.",
+        "c": "Tocar não é a palavra do texto para essas coisas."
       },
       "hint": "Pense no que ainda está no futuro.",
       "learningObjective": "Lembrar a ligação da fé com o que se espera.",
@@ -461,7 +461,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pela fé"
+          "text": "visível"
         },
         {
           "id": "b",
@@ -469,16 +469,16 @@
         },
         {
           "id": "c",
-          "text": "visível"
+          "text": "Pela fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pela fé, entendemos que os mundos foram formados",
       "feedbackCorrect": "É pela fé que entendemos como os mundos foram formados.",
       "feedbackWrong": {
-        "b": "A palavra é o meio da criação, não a abertura da afirmação.",
-        "c": "Visível é o resultado, no fim do versículo."
+        "a": "Visível é o resultado, no fim do versículo.",
+        "b": "A palavra é o meio da criação, não a abertura da afirmação."
       },
       "hint": "É como o versículo começa.",
       "learningObjective": "Reconhecer a fé como caminho para entender a criação.",
@@ -505,25 +505,25 @@
         },
         {
           "id": "b",
-          "text": "Os antigos viam tudo antes de confiar em Deus"
+          "text": "Quem viveu assim recebeu aprovação de Deus"
         },
         {
           "id": "c",
-          "text": "A fé começou só depois dos tempos antigos"
+          "text": "Os antigos viam tudo antes de confiar em Deus"
         },
         {
           "id": "d",
-          "text": "Quem viveu assim recebeu aprovação de Deus"
+          "text": "A fé começou só depois dos tempos antigos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pela fé, os antigos conquistaram um bom testemunho",
       "feedbackCorrect": "A definição ganha rostos: os antigos viveram e foram aprovados.",
       "feedbackWrong": {
         "a": "Foi justamente pela fé que eles conquistaram bom testemunho.",
-        "b": "A fé é convicção do que não se vê, também para eles.",
-        "c": "Os antigos já viviam pela fé, antes de nós."
+        "c": "A fé é convicção do que não se vê, também para eles.",
+        "d": "Os antigos já viviam pela fé, antes de nós."
       },
       "hint": "Veja o que aconteceu com quem viveu a definição.",
       "learningObjective": "Relacionar a definição de fé aos antigos.",
@@ -591,7 +591,7 @@
       "options": [
         {
           "id": "a",
-          "text": "prêmio"
+          "text": "império"
         },
         {
           "id": "b",
@@ -599,7 +599,7 @@
         },
         {
           "id": "c",
-          "text": "império"
+          "text": "prêmio"
         }
       ],
       "correctOptionId": "b",
@@ -607,8 +607,8 @@
       "evidenceSpan": "conquistaram um bom testemunho",
       "feedbackCorrect": "O bom testemunho é a aprovação de Deus sobre a vida deles.",
       "feedbackWrong": {
-        "a": "O texto não fala de troféu, e sim da aprovação de Deus.",
-        "c": "Nenhum império é prometido aos antigos neste versículo."
+        "a": "Nenhum império é prometido aos antigos neste versículo.",
+        "c": "O texto não fala de troféu, e sim da aprovação de Deus."
       },
       "hint": "Veja o que Deus diz sobre a vida deles.",
       "learningObjective": "Compreender o bom testemunho dos antigos.",
@@ -639,24 +639,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus cria pela palavra"
+          "text": "A fé dispensa a palavra"
         },
         {
           "id": "b",
-          "text": "O visível cria Deus"
+          "text": "Deus cria pela palavra"
         },
         {
           "id": "c",
-          "text": "A fé dispensa a palavra"
+          "text": "O visível cria Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os mundos foram formados pela palavra de Deus",
       "feedbackCorrect": "Hebreus relê Gênesis: Deus forma os mundos pela sua palavra.",
       "feedbackWrong": {
-        "b": "Deus é o Criador; o visível é obra da palavra dele.",
-        "c": "É pela palavra de Deus que a fé entende a criação."
+        "a": "É pela palavra de Deus que a fé entende a criação.",
+        "c": "Deus é o Criador; o visível é obra da palavra dele."
       },
       "hint": "Veja o meio pelo qual os mundos foram formados.",
       "learningObjective": "Relacionar a fé na criação em Hebreus e Gênesis.",
@@ -732,24 +732,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "morto"
         },
         {
           "id": "b",
-          "text": "mais excelente"
+          "text": "justo"
         },
         {
           "id": "c",
-          "text": "morto"
+          "text": "mais excelente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um sacrifício mais excelente do que o de Caim",
       "feedbackCorrect": "O sacrifício de Abel foi mais excelente que o do irmão dele.",
       "feedbackWrong": {
-        "a": "Justo é o testemunho que Abel recebeu, não a oferta em si.",
-        "c": "Morto fala do fim dele, não de como foi o sacrifício."
+        "a": "Morto fala do fim dele, não de como foi o sacrifício.",
+        "b": "Justo é o testemunho que Abel recebeu, não a oferta em si."
       },
       "hint": "Compare a oferta dele com a do irmão.",
       "learningObjective": "Sustentar com o texto a oferta de Abel.",
@@ -772,15 +772,15 @@
       "options": [
         {
           "id": "a",
-          "text": "É só sentimento, sem mudar a prática"
+          "text": "Exige ver tudo antes de confiar em Deus"
         },
         {
           "id": "b",
-          "text": "Garante vencer toda luta ainda nesta vida"
+          "text": "É só sentimento, sem mudar a prática"
         },
         {
           "id": "c",
-          "text": "Exige ver tudo antes de confiar em Deus"
+          "text": "Garante vencer toda luta ainda nesta vida"
         },
         {
           "id": "d",
@@ -792,9 +792,9 @@
       "evidenceSpan": "A fé é a certeza das coisas que se esperam",
       "feedbackCorrect": "A fé tem certeza do que não vê e age, como Abel ao oferecer.",
       "feedbackWrong": {
-        "a": "Pela fé, Abel ofereceu: a confiança mudou a ação dele.",
-        "b": "Abel morreu sem ver tudo, e ainda assim o texto o aprova.",
-        "c": "A fé é convicção justamente de realidades que não se veem."
+        "a": "A fé é convicção justamente de realidades que não se veem.",
+        "b": "Pela fé, Abel ofereceu: a confiança mudou a ação dele.",
+        "c": "Abel morreu sem ver tudo, e ainda assim o texto o aprova."
       },
       "hint": "Junte a definição com o exemplo de Abel.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a fé.",
@@ -862,7 +862,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vistos"
+          "text": "tocados"
         },
         {
           "id": "b",
@@ -870,7 +870,7 @@
         },
         {
           "id": "c",
-          "text": "tocados"
+          "text": "vistos"
         }
       ],
       "correctOptionId": "b",
@@ -878,8 +878,8 @@
       "evidenceSpan": "os mundos foram formados pela palavra de Deus",
       "feedbackCorrect": "Pela fé entendemos que Deus formou os mundos pela palavra.",
       "feedbackWrong": {
-        "a": "Ver é o nosso limite; formar é o que Deus fez.",
-        "c": "O texto fala de formar os mundos, não de tocá-los."
+        "a": "O texto fala de formar os mundos, não de tocá-los.",
+        "c": "Ver é o nosso limite; formar é o que Deus fez."
       },
       "hint": "Veja o verbo ligado aos mundos no versículo.",
       "learningObjective": "Lembrar a ação de Deus na criação pela fé.",
@@ -910,24 +910,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abel crê e oferece a Deus"
-        },
-        {
-          "id": "b",
           "text": "Deus recusa quem oferece"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Caim oferece melhor que Abel"
+        },
+        {
+          "id": "c",
+          "text": "Abel crê e oferece a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Abel ofereceu a Deus um sacrifício mais excelente",
       "feedbackCorrect": "Gênesis conta a oferta; Hebreus mostra a fé por trás dela.",
       "feedbackWrong": {
-        "b": "Deus aprovou as ofertas de Abel, segundo o próprio texto.",
-        "c": "Hebreus diz que a oferta de Abel foi mais excelente."
+        "a": "Deus aprovou as ofertas de Abel, segundo o próprio texto.",
+        "b": "Hebreus diz que a oferta de Abel foi mais excelente."
       },
       "hint": "Veja quem oferece e como Deus recebe isso.",
       "learningObjective": "Ligar a fé de Abel ao relato de Gênesis.",

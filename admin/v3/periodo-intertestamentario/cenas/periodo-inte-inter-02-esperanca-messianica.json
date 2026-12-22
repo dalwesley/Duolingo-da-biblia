@@ -187,23 +187,23 @@
       "options": [
         {
           "id": "a",
-          "text": "profeta Elias"
+          "text": "Dia do SENHOR"
         },
         {
           "id": "b",
-          "text": "Dia do SENHOR"
+          "text": "profeta Elias"
         },
         {
           "id": "c",
           "text": "eu vos envio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu vos envio o profeta Elias",
       "feedbackCorrect": "Deus anuncia o envio de alguém antes do seu grande Dia.",
       "feedbackWrong": {
-        "b": "Isso é o dia que virá, não a pessoa enviada antes dele.",
+        "a": "Isso é o dia que virá, não a pessoa enviada antes dele.",
         "c": "Isso diz o ato de Deus, não o nome de quem é enviado."
       },
       "hint": "Procure um nome próprio no versículo.",
@@ -227,29 +227,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Da Lei dos pais de Israel"
+          "text": "Da Lei de Elias dada no monte"
         },
         {
           "id": "b",
-          "text": "Da Lei de Moisés dada em Horebe"
-        },
-        {
-          "id": "c",
           "text": "Da lei dos povos vizinhos"
         },
         {
+          "id": "c",
+          "text": "Da Lei dos pais de Israel"
+        },
+        {
           "id": "d",
-          "text": "Da Lei de Elias dada no monte"
+          "text": "Da Lei de Moisés dada em Horebe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Lembrem-se da Lei de Moisés",
       "feedbackCorrect": "O povo é chamado a lembrar a Lei dada por meio de Moisés em Horebe.",
       "feedbackWrong": {
-        "a": "A Lei não é chamada de lei dos pais neste texto.",
-        "c": "O texto aponta para Horebe, e não para povos vizinhos.",
-        "d": "Elias é anunciado em 4:5; a Lei lembrada é a de Moisés."
+        "a": "Elias é anunciado em 4:5; a Lei lembrada é a de Moisés.",
+        "b": "O texto aponta para Horebe, e não para povos vizinhos.",
+        "c": "A Lei não é chamada de lei dos pais neste texto."
       },
       "hint": "Leia o nome ligado à Lei no versículo.",
       "learningObjective": "Observar qual Lei Malaquias manda lembrar.",
@@ -317,24 +317,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
-        },
-        {
-          "id": "b",
           "text": "terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "manhã"
+        },
+        {
+          "id": "c",
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nascerá o sol da justiça",
       "feedbackCorrect": "A imagem é de um sol que nasce trazendo salvação nas asas.",
       "feedbackWrong": {
-        "b": "A terra aparece no fim do capítulo, não nesta imagem do sol.",
-        "c": "O texto não usa essa palavra depois de sol da, neste trecho."
+        "a": "A terra aparece no fim do capítulo, não nesta imagem do sol.",
+        "b": "O texto não usa essa palavra depois de sol da, neste trecho."
       },
       "hint": "Complete a imagem do sol que nasce no versículo.",
       "learningObjective": "Lembrar a imagem central de Malaquias 4:2.",
@@ -365,7 +365,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Horebe: onde a Lei foi dada"
+          "text": "Servo: quem recebeu a Lei de Deus"
         },
         {
           "id": "b",
@@ -373,7 +373,7 @@
         },
         {
           "id": "c",
-          "text": "Servo: quem recebeu a Lei de Deus"
+          "text": "Horebe: onde a Lei foi dada"
         }
       ],
       "correctOptionId": "b",
@@ -381,8 +381,8 @@
       "evidenceSpan": "Lembrem-se da Lei de Moisés",
       "feedbackCorrect": "Lei de Moisés aparece nos dois versos: o povo ouve a mesma Lei.",
       "feedbackWrong": {
-        "a": "Horebe está só em Malaquias 4:4. Procure a palavra que está nos dois versos.",
-        "c": "Servo está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
+        "a": "Servo está só em Malaquias 4:4. Procure a palavra que está nos dois versos.",
+        "c": "Horebe está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o povo deve lembrar e o que ele ouve na praça.",
       "learningObjective": "Ligar o chamado a lembrar a Lei ao povo que a ouve em Neemias.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "converterá"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "coração"
+          "text": "converterá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que eu não venha",
       "feedbackCorrect": "Esse trecho liga a conversão ao que Deus quer evitar.",
       "feedbackWrong": {
-        "b": "Isso diz a ação de Elias, não o propósito dela.",
-        "c": "Isso diz o que será convertido, não para que será."
+        "a": "Isso diz o que será convertido, não para que será.",
+        "c": "Isso diz a ação de Elias, não o propósito dela."
       },
       "hint": "Procure a ligação entre a ação e o seu fim.",
       "learningObjective": "Reconhecer a marca de propósito em Malaquias 4:6.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O enviado prepara o povo reconciliando gerações"
-        },
-        {
-          "id": "b",
           "text": "O enviado substitui a Lei de Moisés"
         },
         {
+          "id": "b",
+          "text": "O enviado prepara o povo reconciliando gerações"
+        },
+        {
           "id": "c",
-          "text": "O enviado anuncia um dia sem nenhum juízo"
+          "text": "O enviado separa pais e filhos de vez"
         },
         {
           "id": "d",
-          "text": "O enviado separa pais e filhos de vez"
+          "text": "O enviado anuncia um dia sem nenhum juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
       "feedbackCorrect": "Quem é enviado antes do Dia volta corações uns aos outros.",
       "feedbackWrong": {
-        "b": "A Lei de Moisés deve ser lembrada, segundo 4:4.",
-        "c": "O Dia é chamado grande e terrível em 4:5.",
-        "d": "O texto fala de corações convertidos, e não separados."
+        "a": "A Lei de Moisés deve ser lembrada, segundo 4:4.",
+        "c": "O texto fala de corações convertidos, e não separados.",
+        "d": "O Dia é chamado grande e terrível em 4:5."
       },
       "hint": "Veja o que o enviado faz quando chega.",
       "learningObjective": "Relacionar o envio de Elias à reconciliação anunciada.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "separará"
+          "text": "converterá"
         },
         {
           "id": "b",
-          "text": "esquecerá"
+          "text": "separará"
         },
         {
           "id": "c",
-          "text": "converterá"
+          "text": "esquecerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
       "feedbackCorrect": "A ação anunciada volta corações uns na direção dos outros.",
       "feedbackWrong": {
-        "a": "O texto anuncia o contrário de uma separação definitiva.",
-        "b": "Esquecer é o oposto do que o enviado vem fazer."
+        "b": "O texto anuncia o contrário de uma separação definitiva.",
+        "c": "Esquecer é o oposto do que o enviado vem fazer."
       },
       "hint": "Olhe o verbo que abre o versículo.",
       "learningObjective": "Compreender a ação reconciliadora de Elias.",
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Gerações separadas para sempre"
+          "text": "Corações voltados uns aos outros"
         },
         {
           "id": "c",
-          "text": "Corações voltados uns aos outros"
+          "text": "Gerações separadas para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu vos envio o profeta Elias",
       "feedbackCorrect": "Lucas anuncia João no espírito do Elias prometido em Malaquias.",
       "feedbackWrong": {
         "a": "Nos dois textos há uma missão clara de preparar o povo.",
-        "b": "Lucas anuncia corações que se voltam, e não separação."
+        "c": "Lucas anuncia corações que se voltam, e não separação."
       },
       "hint": "Veja quem Lucas diz que viria adiante do Senhor.",
       "learningObjective": "Relacionar a promessa de Elias ao anúncio sobre João.",
@@ -769,29 +769,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar inclui corações reconciliados"
+          "text": "Esperar é aguardar só castigo para os outros"
         },
         {
           "id": "b",
-          "text": "Esperar é temer sem esperança de alegria"
+          "text": "Esperar inclui corações reconciliados"
         },
         {
           "id": "c",
-          "text": "Esperar é esquecer a Lei até o Dia chegar"
+          "text": "Esperar é temer sem esperança de alegria"
         },
         {
           "id": "d",
-          "text": "Esperar é aguardar só castigo para os outros"
+          "text": "Esperar é esquecer a Lei até o Dia chegar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele converterá o coração dos pais aos filhos",
       "feedbackCorrect": "A espera anunciada inclui gerações com corações voltados uns aos outros.",
       "feedbackWrong": {
-        "b": "Malaquias 4:2 promete alegria a quem teme o Senhor.",
-        "c": "Malaquias 4:4 manda lembrar a Lei enquanto se espera.",
-        "d": "O texto também fala de corações convertidos, e não só de castigo."
+        "a": "O texto também fala de corações convertidos, e não só de castigo.",
+        "c": "Malaquias 4:2 promete alegria a quem teme o Senhor.",
+        "d": "Malaquias 4:4 manda lembrar a Lei enquanto se espera."
       },
       "hint": "Junte o envio de Elias ao que ele fará nos corações.",
       "learningObjective": "Escolher a interpretação da espera em Malaquias 4:5–6.",
@@ -863,11 +863,11 @@
         },
         {
           "id": "b",
-          "text": "pequeno"
+          "text": "comum"
         },
         {
           "id": "c",
-          "text": "comum"
+          "text": "pequeno"
         }
       ],
       "correctOptionId": "a",
@@ -875,8 +875,8 @@
       "evidenceSpan": "o grande e terrível Dia do SENHOR",
       "feedbackCorrect": "Esse termo mostra o peso do Dia para o qual Elias prepara o povo.",
       "feedbackWrong": {
-        "b": "O texto usa um termo de peso oposto a esse.",
-        "c": "O Dia é apresentado como único e solene, não comum."
+        "b": "O Dia é apresentado como único e solene, não comum.",
+        "c": "O texto usa um termo de peso oposto a esse."
       },
       "hint": "Olhe os dois adjetivos dados ao Dia.",
       "learningObjective": "Lembrar o termo que mostra o peso do Dia do SENHOR.",
@@ -907,7 +907,7 @@
       "options": [
         {
           "id": "a",
-          "text": "João recusa qualquer preparação"
+          "text": "Elias nunca seria esperado"
         },
         {
           "id": "b",
@@ -915,7 +915,7 @@
         },
         {
           "id": "c",
-          "text": "Elias nunca seria esperado"
+          "text": "João recusa qualquer preparação"
         }
       ],
       "correctOptionId": "b",
@@ -923,8 +923,8 @@
       "evidenceSpan": "eu vos envio o profeta Elias",
       "feedbackCorrect": "Jesus liga a promessa de Elias à vinda de João.",
       "feedbackWrong": {
-        "a": "Nos dois textos, a vinda prepara o povo para Deus.",
-        "c": "Malaquias anuncia que Elias seria enviado antes do Dia."
+        "a": "Malaquias anuncia que Elias seria enviado antes do Dia.",
+        "c": "Nos dois textos, a vinda prepara o povo para Deus."
       },
       "hint": "Veja como Jesus relê a promessa de Malaquias.",
       "learningObjective": "Ligar a promessa de Elias à palavra de Jesus sobre João.",

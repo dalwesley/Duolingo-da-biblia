@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "humildemente"
+        "text": "misericórdia"
       },
       {
         "id": "b",
@@ -57,7 +57,7 @@
       },
       {
         "id": "c",
-        "text": "misericórdia"
+        "text": "humildemente"
       }
     ],
     "correctOptionId": "b",
@@ -65,8 +65,8 @@
     "evidenceSpan": "pratiques a justiça",
     "feedbackCorrect": "A lista começa pelo trato reto com as pessoas.",
     "feedbackWrong": {
-      "a": "Isso descreve como andar com Deus, não o que praticar.",
-      "c": "Isso é o que ele deve amar, não o verbo praticar."
+      "a": "Isso é o que ele deve amar, não o verbo praticar.",
+      "c": "Isso descreve como andar com Deus, não o que praticar."
     },
     "hint": "Pense no que se faz no tribunal e no mercado.",
     "learningObjective": "Identificar a justiça como prática exigida por Deus.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pombas de todos os ninhos"
+        "text": "Milhares de carneiros e rios de azeite"
       },
       {
         "id": "b",
-        "text": "Incenso de todos os altares"
-      },
-      {
-        "id": "c",
         "text": "Dez sacos de azeitonas"
       },
       {
+        "id": "c",
+        "text": "Pombas de todos os ninhos"
+      },
+      {
         "id": "d",
-        "text": "Milhares de carneiros e rios de azeite"
+        "text": "Incenso de todos os altares"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "milhares de carneiros, de dez mil ribeiros de azeite",
     "feedbackCorrect": "O exagero fala de animais e azeite sem medida.",
     "feedbackWrong": {
-      "a": "Pombas não são citadas; o exagero é com carneiros e azeite.",
-      "b": "Incenso não aparece nesta pergunta de Miqueias 6:7.",
-      "c": "O versículo fala de azeite em ribeiros, não de azeitonas contadas."
+      "b": "O versículo fala de azeite em ribeiros, não de azeitonas contadas.",
+      "c": "Pombas não são citadas; o exagero é com carneiros e azeite.",
+      "d": "Incenso não aparece nesta pergunta de Miqueias 6:7."
     },
     "hint": "Leia os dois exageros do versículo.",
     "learningObjective": "Observar o exagero das ofertas imaginadas.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "apressadamente"
+        "text": "humildemente"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "humildemente"
+        "text": "apressadamente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "andes humildemente com o teu Deus",
     "feedbackCorrect": "Andar assim é viver sem orgulho diante de Deus.",
     "feedbackWrong": {
-      "a": "Pressa não é o modo de andar citado no versículo.",
-      "b": "Orgulho é o contrário do andar que o texto pede."
+      "b": "Orgulho é o contrário do andar que o texto pede.",
+      "c": "Pressa não é o modo de andar citado no versículo."
     },
     "hint": "Pense no fim da lista do versículo.",
     "learningObjective": "Lembrar como andar com Deus.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Miqueias 6:8 comunica que se liga a este contexto?",
-    "prompt": "O que Miqueias 6:8 comunica que se liga a este contexto?",
-    "cue": "O que Miqueias 6:8 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
+    "prompt": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
+    "cue": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
     "verseRef": "Miqueias 6:8",
     "passageText": "Já te foi declarado, ó homem, o que é bom; e o que o SENHOR exige de ti é que pratiques a justiça, ames a misericórdia e andes humildemente com o teu Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Já te foi declarado, ó homem, o que é bom; e o que o SENHOR exige de ti é que pratiques a justiça, ames a misericórdia e andes humildemente com o teu Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus já declarou ao homem o que é bom."
+      "ref": "Deuteronômio 10:12",
+      "text": "Agora, pois, ó Israel, o que o SENHOR, teu Deus, requer de ti é que o temas, andes em todos os seus caminhos, o ames e sirvas ao SENHOR, teu Deus, com todo o teu coração e com toda a tua alma."
     },
     "options": [
       {
         "id": "a",
-        "text": "Ofertas grandes pagam o perdão"
+        "text": "Andes: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Justiça com misericórdia e humildade"
+        "text": "Temas: só em Deuteronômio 10:12"
       },
       {
         "id": "c",
-        "text": "Deus nada declarou ao homem"
+        "text": "Justiça: só em Miqueias 6:8"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "pratiques a justiça, ames a misericórdia",
-    "feedbackCorrect": "Deus já declarou o caminho: vida justa, bondosa e humilde.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "andes humildemente com o teu Deus",
+    "feedbackCorrect": "Andes aparece nos dois versos: andar com Deus é andar nos seus caminhos.",
     "feedbackWrong": {
-      "a": "O texto não trata oferta grande como pagamento.",
-      "c": "Deus declara o que é bom; não fica em silêncio."
+      "b": "Temas está só em Deuteronômio 10:12. Procure a palavra que está nos dois versos.",
+      "c": "Justiça está só em Miqueias 6:8. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a lista que o versículo apresenta.",
-    "learningObjective": "Ligar Miqueias 6:8 ao que Deus já declarou.",
+    "hint": "Procure o verbo de caminho que aparece nos dois versos.",
+    "learningObjective": "Ligar o andar humilde com Deus ao andar nos caminhos do Senhor.",
     "evidence": [
-      "Miqueias 6:8"
-    ]
+      "Miqueias 6:8",
+      "Deuteronômio 10:12"
+    ],
+    "link": {
+      "a": [
+        "andes",
+        "justiça",
+        "misericórdia"
+      ],
+      "b": [
+        "andes",
+        "temas",
+        "sirvas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Andar com Deus em humildade é andar nos caminhos que ele pede."
+    }
   },
   {
     "id": "miqueias-cam-miqueias-miqueias-01-o-senhor-requer-de-t-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "bom"
-      },
-      {
-        "id": "b",
         "text": "declarado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "exige"
+      },
+      {
+        "id": "c",
+        "text": "bom"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o que o SENHOR exige de ti",
     "feedbackCorrect": "Esse verbo mostra que não é sugestão vaga.",
     "feedbackWrong": {
-      "a": "Bom descreve o caminho, não o verbo do pedido.",
-      "b": "Declarado fala do que já foi mostrado, não do pedido."
+      "a": "Declarado fala do que já foi mostrado, não do pedido.",
+      "c": "Bom descreve o caminho, não o verbo do pedido."
     },
     "hint": "Procure o verbo ligado ao Senhor no meio do versículo.",
     "learningObjective": "Reconhecer a força do pedido de Deus.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Aceita o filho como pagamento final"
+        "text": "Manda só melhorar o culto no templo"
       },
       {
         "id": "b",
-        "text": "Pede o dobro do que foi imaginado"
-      },
-      {
-        "id": "c",
         "text": "Mostra uma vida justa, não ofertas maiores"
       },
       {
+        "id": "c",
+        "text": "Pede o dobro do que foi imaginado"
+      },
+      {
         "id": "d",
-        "text": "Manda só melhorar o culto no templo"
+        "text": "Aceita o filho como pagamento final"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e o que o SENHOR exige de ti",
     "feedbackCorrect": "Deus troca a lista de ofertas por uma vida justa e humilde.",
     "feedbackWrong": {
-      "a": "O texto não aprova esse extremo; ele o deixa sem resposta positiva.",
-      "b": "A resposta não aumenta a quantidade; muda o foco para a vida.",
-      "d": "Culto sem justiça é justamente o que a resposta corrige."
+      "a": "Culto sem justiça é justamente o que a resposta corrige.",
+      "c": "A resposta não aumenta a quantidade; muda o foco para a vida.",
+      "d": "O texto não aprova esse extremo; ele o deixa sem resposta positiva."
     },
     "hint": "Compare a lista de ofertas com a lista final.",
     "learningObjective": "Relacionar perguntas sobre ofertas e resposta de Deus.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "jejuns"
-      },
-      {
-        "id": "b",
         "text": "cânticos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "holocaustos"
+      },
+      {
+        "id": "c",
+        "text": "jejuns"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Irei até Ele com holocaustos",
     "feedbackCorrect": "A pergunta começa pelas ofertas queimadas no altar.",
     "feedbackWrong": {
-      "a": "Jejuns não aparecem no versículo citado.",
-      "b": "Cânticos não são a oferta nomeada nesta pergunta."
+      "a": "Cânticos não são a oferta nomeada nesta pergunta.",
+      "c": "Jejuns não aparecem no versículo citado."
     },
     "hint": "Leia a segunda pergunta do versículo.",
     "learningObjective": "Lembrar a oferta citada na pergunta inicial.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Obedecer vale mais que sacrifícios"
-      },
-      {
-        "id": "b",
         "text": "Quantidade importa mais que vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Oferta grande cobre a desobediência"
+      },
+      {
+        "id": "c",
+        "text": "Obedecer vale mais que sacrifícios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pratiques a justiça, ames a misericórdia",
     "feedbackCorrect": "Nos dois textos, viver como Deus pede vale mais que ofertar.",
     "feedbackWrong": {
-      "b": "A quantidade não é o centro em nenhum dos dois.",
-      "c": "Nenhum dos textos aprova desobediência com ofertas."
+      "a": "A quantidade não é o centro em nenhum dos dois.",
+      "b": "Nenhum dos textos aprova desobediência com ofertas."
     },
     "hint": "Compare o que Deus valoriza nos dois trechos.",
     "learningObjective": "Relacionar exigência de Deus e obediência.",
     "evidence": [
       "Miqueias 6:8",
       "1 Samuel 15:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pratiques a justiça",
+        "ames a misericórdia",
+        "ó homem"
+      ],
+      "b": [
+        "obedecer é melhor",
+        "sacrificar",
+        "carneiros"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Praticar o que Deus pede vale mais que ofertar: obedecer é melhor que sacrificar."
+    }
   },
   {
     "id": "miqueias-pro-miqueias-miqueias-01-o-senhor-requer-de-t-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "justo"
+        "text": "balanças falsas"
       },
       {
         "id": "b",
-        "text": "balanças falsas"
+        "text": "justo"
       },
       {
         "id": "c",
         "text": "bolsas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "balanças falsas e bolsas de pesos enganadores",
     "feedbackCorrect": "O engano aparece nos instrumentos usados para pesar.",
     "feedbackWrong": {
-      "a": "Isso fala de quem pesa, não do instrumento enganoso.",
+      "b": "Isso fala de quem pesa, não do instrumento enganoso.",
       "c": "Bolsas sozinhas não mostram o engano; o conjunto citado começa antes."
     },
     "hint": "Procure os instrumentos citados no versículo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Separar culto da vida com pessoas"
-      },
-      {
-        "id": "b",
         "text": "Viver com justiça, bondade e humildade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Tratar a bondade como algo opcional"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Impressionar Deus com ofertas caras"
+      },
+      {
+        "id": "d",
+        "text": "Separar culto da vida com pessoas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pratiques a justiça, ames a misericórdia",
     "feedbackCorrect": "Agradar a Deus aparece como vida com pessoas e com ele.",
     "feedbackWrong": {
-      "a": "Humildade é parte do andar pedido, não detalhe menor.",
-      "c": "O texto manda amar esse valor, não tratá-lo como opcional.",
-      "d": "Impressionar com custo é a ideia que as perguntas levam ao extremo."
+      "b": "O texto manda amar esse valor, não tratá-lo como opcional.",
+      "c": "Impressionar com custo é a ideia que as perguntas levam ao extremo.",
+      "d": "Humildade é parte do andar pedido, não detalhe menor."
     },
     "hint": "Veja os três verbos da resposta final.",
     "learningObjective": "Escolher a interpretação sustentada por Miqueias 6:8.",
@@ -691,11 +726,11 @@
       },
       {
         "id": "b",
-        "text": "vantagem"
+        "text": "indiferença"
       },
       {
         "id": "c",
-        "text": "indiferença"
+        "text": "vantagem"
       }
     ],
     "correctOptionId": "a",
@@ -703,8 +738,8 @@
     "evidenceSpan": "ames a misericórdia",
     "feedbackCorrect": "O texto junta fazer o certo e amar o bem ao outro.",
     "feedbackWrong": {
-      "b": "Vantagem própria não é o valor que Deus manda amar.",
-      "c": "Indiferença é o contrário do amor pedido no versículo."
+      "b": "Indiferença é o contrário do amor pedido no versículo.",
+      "c": "Vantagem própria não é o valor que Deus manda amar."
     },
     "hint": "É o segundo item da lista final.",
     "learningObjective": "Lembrar o valor que Deus manda amar.",
@@ -735,31 +770,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus quer misericórdia, não só sacrifício"
+        "text": "Rito basta sem bondade fiel"
       },
       {
         "id": "b",
-        "text": "Deus dispensa andar com ele"
+        "text": "Deus quer misericórdia, não só sacrifício"
       },
       {
         "id": "c",
-        "text": "Rito basta sem bondade fiel"
+        "text": "Deus dispensa andar com ele"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ames a misericórdia",
     "feedbackCorrect": "Os dois textos colocam a bondade fiel acima do rito.",
     "feedbackWrong": {
-      "b": "Nenhum dos textos dispensa andar com Deus.",
-      "c": "Oseias não aprova sacrifício sem esse valor central."
+      "a": "Oseias não aprova sacrifício sem esse valor central.",
+      "c": "Nenhum dos textos dispensa andar com Deus."
     },
     "hint": "Procure o valor comum aos dois trechos.",
     "learningObjective": "Ligar a exigência de Miqueias ao desejo de Deus em Oseias.",
     "evidence": [
       "Miqueias 6:8",
       "Oseias 6:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ames a misericórdia",
+        "pratiques a justiça",
+        "andes humildemente"
+      ],
+      "b": [
+        "não o sacrifício",
+        "holocaustos",
+        "conhecimento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus quer misericórdia no lugar de sacrifício vazio, como diz Oseias.",
+      "ask": true
+    }
   },
   {
     "id": "miqueias-sem-miqueias-miqueias-02-belem-efrata-01",
@@ -811,11 +864,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Judá"
+        "text": "Israel"
       },
       {
         "id": "b",
-        "text": "Israel"
+        "text": "Judá"
       },
       {
         "id": "c",
@@ -827,8 +880,8 @@
     "evidenceSpan": "E você, Belém",
     "feedbackCorrect": "O reinante prometido sai desse lugar pequeno.",
     "feedbackWrong": {
-      "a": "Judá é a região maior; o lugar nomeado vem antes.",
-      "b": "Israel é o povo sobre quem ele reinará."
+      "a": "Israel é o povo sobre quem ele reinará.",
+      "b": "Judá é a região maior; o lugar nomeado vem antes."
     },
     "hint": "Pense na cidade de Davi.",
     "learningObjective": "Identificar Belém como lugar da promessa.",
@@ -855,25 +908,25 @@
       },
       {
         "id": "b",
-        "text": "Um exército de Judá"
-      },
-      {
-        "id": "c",
         "text": "Aquele que deve reinar em Israel"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Um grupo de sacerdotes"
+      },
+      {
+        "id": "d",
+        "text": "Um exército de Judá"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "O texto promete alguém para reinar em Israel.",
     "feedbackWrong": {
       "a": "Profetas em grupo não são a promessa deste trecho.",
-      "b": "Um exército não é quem sai de Belém aqui.",
-      "d": "Sacerdotes não são o sujeito prometido neste versículo."
+      "c": "Sacerdotes não são o sujeito prometido neste versículo.",
+      "d": "Um exército não é quem sai de Belém aqui."
     },
     "hint": "Leia a segunda metade do versículo.",
     "learningObjective": "Observar quem sai de Belém.",
@@ -945,20 +998,20 @@
       },
       {
         "id": "b",
-        "text": "eternidade"
+        "text": "história"
       },
       {
         "id": "c",
-        "text": "história"
+        "text": "eternidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "desde os dias da eternidade",
     "feedbackCorrect": "O fim do versículo aponta para uma origem muito antiga.",
     "feedbackWrong": {
       "a": "Juventude limitaria a origem a uma fase da vida.",
-      "c": "História comum não traduz o peso do fim do versículo."
+      "b": "História comum não traduz o peso do fim do versículo."
     },
     "hint": "Olhe as últimas palavras do versículo.",
     "learningObjective": "Lembrar a origem eterna do reinante.",
@@ -973,9 +1026,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-    "prompt": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-    "cue": "O que Miqueias 5:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
+    "prompt": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
+    "cue": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
     "verseRef": "Miqueias 5:2",
     "passageText": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade.",
     "passageA": {
@@ -983,36 +1036,54 @@
       "text": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus escolhe um lugar pequeno para o reinante prometido."
+      "ref": "Mateus 2:6",
+      "text": "E tu, Belém, terra de Judá, certamente não és a menor entre as principais cidades de Judá; pois de ti sairá o Guia que há de apascentar o meu povo, Israel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só cidades grandes recebem promessas"
+        "text": "Eternidade: só em Miqueias 5:2"
       },
       {
         "id": "b",
-        "text": "Israel sairá de si mesmo"
+        "text": "Pequena: só em Miqueias 5:2"
       },
       {
         "id": "c",
-        "text": "Pequena Belém, grande promessa"
+        "text": "Judá: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
-    "feedbackCorrect": "O lugar pequeno recebe uma promessa desproporcional.",
+    "evidenceSpan": "milhares de Judá",
+    "feedbackCorrect": "Judá aparece nos dois versos: Belém fica na terra de Judá.",
     "feedbackWrong": {
-      "a": "O texto não mede a promessa pelo tamanho da cidade.",
-      "b": "Quem sai de Belém reinará em Israel, não o contrário."
+      "a": "Eternidade está só em Miqueias 5:2. Procure a palavra que está nos dois versos.",
+      "b": "Pequena está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare o tamanho do lugar com a promessa.",
-    "learningObjective": "Ligar Belém pequena à promessa do reinante.",
+    "hint": "Procure o nome da terra onde fica Belém.",
+    "learningObjective": "Ligar a Belém pequena da promessa à Belém citada em Mateus.",
     "evidence": [
-      "Miqueias 5:2"
-    ]
+      "Miqueias 5:2",
+      "Mateus 2:6"
+    ],
+    "link": {
+      "a": [
+        "Judá",
+        "pequena demais",
+        "eternidade"
+      ],
+      "b": [
+        "Judá",
+        "apascentar",
+        "o Guia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Belém fica na terra de Judá: a cidade pequena da promessa é a mesma de Mateus."
+    }
   },
   {
     "id": "miqueias-cam-miqueias-miqueias-02-belem-efrata-01",
@@ -1068,11 +1139,11 @@
       },
       {
         "id": "b",
-        "text": "cujas"
+        "text": "desde"
       },
       {
         "id": "c",
-        "text": "desde"
+        "text": "cujas"
       }
     ],
     "correctOptionId": "a",
@@ -1080,8 +1151,8 @@
     "evidenceSpan": "embora sejas pequena demais",
     "feedbackCorrect": "Essa palavra abre a tensão entre tamanho e promessa.",
     "feedbackWrong": {
-      "b": "Cujas liga o reinante às suas origens.",
-      "c": "Desde marca origem no tempo, não contraste."
+      "b": "Desde marca origem no tempo, não contraste.",
+      "c": "Cujas liga o reinante às suas origens."
     },
     "hint": "Procure uma palavra curta logo depois do nome da cidade.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -1108,25 +1179,25 @@
       },
       {
         "id": "b",
-        "text": "Um lugar menor recebe uma missão maior"
+        "text": "Belém foi escolhida por ser a maior"
       },
       {
         "id": "c",
-        "text": "Judá inteira substitui a cidade nomeada"
+        "text": "Um lugar menor recebe uma missão maior"
       },
       {
         "id": "d",
-        "text": "Belém foi escolhida por ser a maior"
+        "text": "Judá inteira substitui a cidade nomeada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "embora sejas pequena demais",
     "feedbackCorrect": "A promessa não depende do tamanho do lugar escolhido.",
     "feedbackWrong": {
       "a": "O texto não diz que ela foi ignorada; ela é nomeada.",
-      "c": "A região maior não substitui o lugar nomeado.",
-      "d": "Se fosse grande, o contraste do versículo desapareceria."
+      "b": "Se fosse grande, o contraste do versículo desapareceria.",
+      "d": "A região maior não substitui o lugar nomeado."
     },
     "hint": "Pense no que Deus faz com um lugar pequeno.",
     "learningObjective": "Relacionar pequenez de Belém e promessa.",
@@ -1246,27 +1317,44 @@
       },
       {
         "id": "b",
-        "text": "Escribas apontam Belém prometida"
+        "text": "Mateus troca Belém por Nazaré"
       },
       {
         "id": "c",
-        "text": "Mateus troca Belém por Nazaré"
+        "text": "Escribas apontam Belém prometida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "Mateus mostra a promessa sendo citada séculos depois.",
     "feedbackWrong": {
       "a": "A promessa antiga é lembrada, não anulada.",
-      "c": "Mateus não troca o lugar; ele o confirma pela Escritura."
+      "b": "Mateus não troca o lugar; ele o confirma pela Escritura."
     },
     "hint": "Veja quem responde sobre o nascimento em Mateus.",
     "learningObjective": "Relacionar promessa de Belém e citação no Evangelho.",
     "evidence": [
       "Miqueias 5:2",
       "Mateus 2:5–6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "deve reinar",
+        "tempos antigos",
+        "dias da eternidade"
+      ],
+      "b": [
+        "o Guia",
+        "principais cidades",
+        "terra de Judá"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O governante prometido para Belém é o Guia que Mateus cita ao falar do reinar em Israel."
+    }
   },
   {
     "id": "miqueias-pro-miqueias-miqueias-02-belem-efrata-01",
@@ -1318,23 +1406,23 @@
     "options": [
       {
         "id": "a",
-        "text": "milhares de Judá"
+        "text": "tempos antigos"
       },
       {
         "id": "b",
-        "text": "tempos antigos"
+        "text": "milhares de Judá"
       },
       {
         "id": "c",
         "text": "pequena demais"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "desde os tempos antigos",
     "feedbackCorrect": "Esse trecho sustenta que a história dele começa muito antes.",
     "feedbackWrong": {
-      "a": "Isso mede o tamanho de Belém, não a origem dele.",
+      "b": "Isso mede o tamanho de Belém, não a origem dele.",
       "c": "Isso descreve a cidade entre as outras, não o tempo."
     },
     "hint": "Procure a parte final do versículo.",
@@ -1358,7 +1446,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Belém foi citada por engano"
+        "text": "Vem pequeno, com origem muito antiga"
       },
       {
         "id": "b",
@@ -1366,21 +1454,21 @@
       },
       {
         "id": "c",
-        "text": "É só um chefe local qualquer"
+        "text": "Belém foi citada por engano"
       },
       {
         "id": "d",
-        "text": "Vem pequeno, com origem muito antiga"
+        "text": "É só um chefe local qualquer"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cujas origens são desde os tempos antigos",
     "feedbackCorrect": "Ele vem de lugar pequeno, mas sua história é muito anterior.",
     "feedbackWrong": {
-      "a": "A cidade é pequena; a promessa não é apresentada como erro.",
       "b": "O texto não limita a promessa a um reinado passageiro sem raiz.",
-      "c": "Um chefe comum não combina com origens tão antigas."
+      "c": "A cidade é pequena; a promessa não é apresentada como erro.",
+      "d": "Um chefe comum não combina com origens tão antigas."
     },
     "hint": "Junte o começo e o fim do versículo.",
     "learningObjective": "Escolher a interpretação sustentada por Miqueias 5:2.",
@@ -1522,7 +1610,25 @@
     "evidence": [
       "Miqueias 5:2",
       "João 7:42"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sairá aquele",
+        "pequena demais",
+        "dias da eternidade"
+      ],
+      "b": [
+        "o Cristo vem",
+        "descendência de Davi",
+        "a Escritura"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de sair de Belém se cumpre quando o Cristo vem da linhagem de Davi.",
+      "ask": true
+    }
   },
   {
     "id": "miqueias-sem-miqueias-miqueias-03-desafio-miqueias-01",
@@ -1574,7 +1680,7 @@
     "options": [
       {
         "id": "a",
-        "text": "suas espadas"
+        "text": "suas lanças"
       },
       {
         "id": "b",
@@ -1582,7 +1688,7 @@
       },
       {
         "id": "c",
-        "text": "suas lanças"
+        "text": "suas espadas"
       }
     ],
     "correctOptionId": "b",
@@ -1590,8 +1696,8 @@
     "evidenceSpan": "converterão suas espadas em relhas de arados",
     "feedbackCorrect": "Arma de guerra vira instrumento de cultivo.",
     "feedbackWrong": {
-      "a": "Espadas são transformadas; não são o resultado final.",
-      "c": "Lanças viram outro instrumento citado depois."
+      "a": "Lanças viram outro instrumento citado depois.",
+      "c": "Espadas são transformadas; não são o resultado final."
     },
     "hint": "Procure o primeiro resultado da transformação.",
     "learningObjective": "Revisar a transformação das armas.",
@@ -1614,29 +1720,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Do Egito, terra antiga"
-      },
-      {
-        "id": "b",
-        "text": "De Belém, pequena em Judá"
-      },
-      {
-        "id": "c",
         "text": "De Jerusalém, a capital"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "De Samaria, no norte"
+      },
+      {
+        "id": "c",
+        "text": "De Belém, pequena em Judá"
+      },
+      {
+        "id": "d",
+        "text": "Do Egito, terra antiga"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "A promessa nomeia a cidade pequena de Judá.",
     "feedbackWrong": {
-      "a": "O Egito aparece em Miqueias 7 como passado, não origem.",
-      "c": "Jerusalém é citada em Miqueias 4, não como origem em 5:2.",
-      "d": "Samaria não é o lugar nomeado nesta promessa."
+      "a": "Jerusalém é citada em Miqueias 4, não como origem em 5:2.",
+      "b": "Samaria não é o lugar nomeado nesta promessa.",
+      "d": "O Egito aparece em Miqueias 7 como passado, não origem."
     },
     "hint": "Leia quem é chamado pelo nome no versículo.",
     "learningObjective": "Revisar a origem do reinante.",
@@ -1704,24 +1810,24 @@
     "options": [
       {
         "id": "a",
-        "text": "videira"
-      },
-      {
-        "id": "b",
         "text": "figueira"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "oliveira"
+      },
+      {
+        "id": "c",
+        "text": "videira"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "debaixo da sua videira e debaixo da sua figueira",
     "feedbackCorrect": "A primeira planta nomeada marca descanso seguro.",
     "feedbackWrong": {
-      "b": "A segunda planta aparece logo depois na mesma frase.",
-      "c": "Oliveira não é a primeira planta deste versículo."
+      "a": "A segunda planta aparece logo depois na mesma frase.",
+      "b": "Oliveira não é a primeira planta deste versículo."
     },
     "hint": "Leia o começo da promessa de descanso.",
     "learningObjective": "Revisar a imagem de descanso.",
@@ -1775,6 +1881,23 @@
     "learningObjective": "Ligar as cenas ao Deus que ensina.",
     "evidence": [
       "Miqueias 4:2"
+    ],
+    "pairs": [
+      {
+        "left": "Belém",
+        "right": "Pequena, mas dela vem o rei",
+        "ref": "Miqueias 5:2"
+      },
+      {
+        "left": "Sião",
+        "right": "De lá procederá a lei",
+        "ref": "Miqueias 4:2"
+      },
+      {
+        "left": "Mar",
+        "right": "Lança os pecados nas profundezas",
+        "ref": "Miqueias 7:19"
+      }
     ]
   },
   {
@@ -1915,20 +2038,20 @@
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "para que"
       },
       {
         "id": "c",
-        "text": "para que"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "A subida tem um alvo: ser ensinado por Deus.",
     "feedbackWrong": {
       "a": "Venham é o convite inicial, não o motivo.",
-      "b": "Porque explica a origem da lei no fim do versículo."
+      "c": "Porque explica a origem da lei no fim do versículo."
     },
     "hint": "Procure a expressão ligada ao verbo ensinar.",
     "learningObjective": "Revisar o propósito da subida.",
@@ -1951,29 +2074,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Governa só com força própria"
-      },
-      {
-        "id": "b",
         "text": "Cuida apoiado na força de Deus"
       },
       {
+        "id": "b",
+        "text": "Governa só com força própria"
+      },
+      {
         "id": "c",
-        "text": "Fica longe do povo cercado"
+        "text": "Traz medo a quem governa"
       },
       {
         "id": "d",
-        "text": "Traz medo a quem governa"
+        "text": "Fica longe do povo cercado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "cuidará do povo na força do Senhor",
     "feedbackCorrect": "Ele governa apoiado em Deus e o povo vive seguro.",
     "feedbackWrong": {
-      "a": "Força própria isolada não é o que o versículo destaca.",
-      "c": "Distância do povo contradiz o verbo cuidar usado aqui.",
-      "d": "Medo não é o resultado; o texto fala de habitar seguro."
+      "b": "Força própria isolada não é o que o versículo destaca.",
+      "c": "Medo não é o resultado; o texto fala de habitar seguro.",
+      "d": "Distância do povo contradiz o verbo cuidar usado aqui."
     },
     "hint": "Veja em quem o reinante se apoia para cuidar.",
     "learningObjective": "Relacionar origem de Belém e cuidado do reinante.",
@@ -2045,11 +2168,11 @@
       },
       {
         "id": "b",
-        "text": "guerra"
+        "text": "colheita"
       },
       {
         "id": "c",
-        "text": "colheita"
+        "text": "guerra"
       }
     ],
     "correctOptionId": "a",
@@ -2057,8 +2180,8 @@
     "evidenceSpan": "de Sião procederá a lei",
     "feedbackCorrect": "É a instrução que sai para os povos que subiram.",
     "feedbackWrong": {
-      "b": "Guerra é abandonada, não enviada como guia.",
-      "c": "Colheita não é o que procede de Sião aqui."
+      "b": "Colheita não é o que procede de Sião aqui.",
+      "c": "Guerra é abandonada, não enviada como guia."
     },
     "hint": "Olhe a explicação final do versículo.",
     "learningObjective": "Revisar o que sai de Sião.",
@@ -2089,23 +2212,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Nações sobem para aprender"
+        "text": "Povos sobem para combater"
       },
       {
         "id": "b",
-        "text": "Povos sobem para combater"
+        "text": "Nações sobem para aprender"
       },
       {
         "id": "c",
         "text": "Monte fechado só para Israel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "Os dois textos veem nações buscando instrução no monte.",
     "feedbackWrong": {
-      "b": "A subida procura ensino, não combate.",
+      "a": "A subida procura ensino, não combate.",
       "c": "O monte não é apresentado como lugar fechado."
     },
     "hint": "Compare quem sobe e o motivo nos dois textos.",
@@ -2113,6 +2236,23 @@
     "evidence": [
       "Miqueias 4:2",
       "Isaías 2:3"
+    ],
+    "pairs": [
+      {
+        "left": "Nações",
+        "right": "Sobem para aprender",
+        "ref": "Miqueias 4:2"
+      },
+      {
+        "left": "Belém",
+        "right": "Pequena, mas dela vem o rei",
+        "ref": "Miqueias 5:2"
+      },
+      {
+        "left": "Mar",
+        "right": "Lança os pecados nas profundezas",
+        "ref": "Miqueias 7:19"
+      }
     ]
   },
   {
@@ -2249,7 +2389,7 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressão"
+        "text": "herança"
       },
       {
         "id": "b",
@@ -2257,7 +2397,7 @@
       },
       {
         "id": "c",
-        "text": "herança"
+        "text": "transgressão"
       }
     ],
     "correctOptionId": "b",
@@ -2265,8 +2405,8 @@
     "evidenceSpan": "se alegra em demonstrar misericórdia",
     "feedbackCorrect": "É esse traço que explica a ira não durar para sempre.",
     "feedbackWrong": {
-      "a": "Transgressão é o erro esquecido, não o que ele demonstra com alegria.",
-      "c": "Herança é o povo dele, não o traço demonstrado."
+      "a": "Herança é o povo dele, não o traço demonstrado.",
+      "c": "Transgressão é o erro esquecido, não o que ele demonstra com alegria."
     },
     "hint": "Olhe o fim do versículo, depois da explicação.",
     "learningObjective": "Sustentar o caráter de Deus com o texto.",
@@ -2289,7 +2429,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus ensina, reina e perdoa"
+        "text": "Perdão guarda pecados por perto"
       },
       {
         "id": "b",
@@ -2297,20 +2437,20 @@
       },
       {
         "id": "c",
-        "text": "Perdão guarda pecados por perto"
+        "text": "Deus ensina, reina e perdoa"
       },
       {
         "id": "d",
         "text": "Lugares pequenos são descartados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "Deus ensina, levanta o reinante e perdoa no fim.",
     "feedbackWrong": {
+      "a": "Pecados lançados ao fundo não ficam para cobrança.",
       "b": "Força militar é transformada, não celebrada como caminho final.",
-      "c": "Pecados lançados ao fundo não ficam para cobrança.",
       "d": "Lugar pequeno é escolhido, não descartado pela promessa."
     },
     "hint": "Junte monte, Belém e fundo do mar.",
@@ -2383,24 +2523,24 @@
     "options": [
       {
         "id": "a",
-        "text": "história"
-      },
-      {
-        "id": "b",
         "text": "juventude"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "eternidade"
+      },
+      {
+        "id": "c",
+        "text": "história"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desde os dias da eternidade",
     "feedbackCorrect": "A origem dele ultrapassa a história da pequena cidade.",
     "feedbackWrong": {
-      "a": "História soa vago diante do peso do fim do versículo.",
-      "b": "Juventude reduziria a origem a uma fase curta."
+      "a": "Juventude reduziria a origem a uma fase curta.",
+      "c": "História soa vago diante do peso do fim do versículo."
     },
     "hint": "Olhe as últimas palavras do versículo.",
     "learningObjective": "Revisar a origem eterna do reinante.",
@@ -2455,6 +2595,28 @@
     "evidence": [
       "Miqueias 5:2",
       "Mateus 2:5–6"
+    ],
+    "pairs": [
+      {
+        "left": "Belém",
+        "right": "Pequena, mas dela vem o rei",
+        "ref": "Miqueias 5:2"
+      },
+      {
+        "left": "Sião",
+        "right": "De lá procederá a lei",
+        "ref": "Miqueias 4:2"
+      },
+      {
+        "left": "Mar",
+        "right": "Lança os pecados nas profundezas",
+        "ref": "Miqueias 7:19"
+      },
+      {
+        "left": "Homem",
+        "right": "Deve praticar justiça, amar misericórdia",
+        "ref": "Miqueias 6:8"
+      }
     ]
   },
   {
@@ -2472,23 +2634,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tempos antigos"
+        "text": "pequena demais"
       },
       {
         "id": "b",
-        "text": "pequena demais"
+        "text": "tempos antigos"
       },
       {
         "id": "c",
         "text": "milhares de Judá"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desde os tempos antigos",
     "feedbackCorrect": "Esse trecho sustenta uma história anterior ao nascimento.",
     "feedbackWrong": {
-      "b": "Isso descreve o tamanho do lugar, não o tempo dele.",
+      "a": "Isso descreve o tamanho do lugar, não o tempo dele.",
       "c": "Isso mede Belém entre as cidades, não a origem dele."
     },
     "hint": "Procure a parte do versículo ligada ao passado distante.",
@@ -2593,24 +2755,24 @@
     "options": [
       {
         "id": "a",
-        "text": "suas veredas"
-      },
-      {
-        "id": "b",
         "text": "monte do Senhor"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus de Jacó"
+      },
+      {
+        "id": "c",
+        "text": "suas veredas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "subamos ao monte do Senhor",
     "feedbackCorrect": "É para esse lugar que o convite aponta.",
     "feedbackWrong": {
-      "a": "Veredas são por onde andar depois de aprender.",
-      "c": "A casa é o destino seguinte; o primeiro nomeado é o anterior."
+      "b": "A casa é o destino seguinte; o primeiro nomeado é o anterior.",
+      "c": "Veredas são por onde andar depois de aprender."
     },
     "hint": "Procure o primeiro destino nomeado no convite.",
     "learningObjective": "Identificar o monte do Senhor como destino.",
@@ -2633,29 +2795,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugirão dele assustados"
-      },
-      {
-        "id": "b",
         "text": "Destruirão suas muralhas"
       },
       {
+        "id": "b",
+        "text": "Fugirão dele assustados"
+      },
+      {
         "id": "c",
-        "text": "Enviarão apenas seus reis"
+        "text": "Afluirão a ele em multidão"
       },
       {
         "id": "d",
-        "text": "Afluirão a ele em multidão"
+        "text": "Enviarão apenas seus reis"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os povos afluirão a ele",
     "feedbackCorrect": "O texto mostra uma multidão indo ao monte exaltado.",
     "feedbackWrong": {
-      "a": "Os povos não fogem; eles se dirigem ao monte.",
-      "b": "Nada é destruído neste versículo; o monte é exaltado.",
-      "c": "O movimento é de povos inteiros, não só de reis."
+      "a": "Nada é destruído neste versículo; o monte é exaltado.",
+      "b": "Os povos não fogem; eles se dirigem ao monte.",
+      "d": "O movimento é de povos inteiros, não só de reis."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o movimento dos povos.",
@@ -2723,24 +2885,24 @@
     "options": [
       {
         "id": "a",
-        "text": "guerras"
-      },
-      {
-        "id": "b",
         "text": "colheitas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "caminhos"
+      },
+      {
+        "id": "c",
+        "text": "guerras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "Aprender isso muda o jeito de viver dos povos.",
     "feedbackWrong": {
-      "a": "Guerras são o que será abandonado, não ensinado como caminho.",
-      "b": "Colheitas não são o conteúdo do ensino pedido."
+      "a": "Colheitas não são o conteúdo do ensino pedido.",
+      "c": "Guerras são o que será abandonado, não ensinado como caminho."
     },
     "hint": "Pense no que se aprende para depois andar.",
     "learningObjective": "Lembrar o que as nações pedem para aprender.",
@@ -2755,9 +2917,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Miqueias 4:2 comunica que se liga a este contexto?",
-    "prompt": "O que Miqueias 4:2 comunica que se liga a este contexto?",
-    "cue": "O que Miqueias 4:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
+    "prompt": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
+    "cue": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
     "verseRef": "Miqueias 4:2",
     "passageText": "E muitas nações irão e dirão: Venham, subamos ao monte do Senhor e à casa do Deus de Jacó, para que nos ensine os seus caminhos, e andemos pelas suas veredas; porque de Sião procederá a lei, e a palavra do Senhor, de Jerusalém.",
     "passageA": {
@@ -2765,36 +2927,54 @@
       "text": "E muitas nações irão e dirão: Venham, subamos ao monte do Senhor e à casa do Deus de Jacó, para que nos ensine os seus caminhos, e andemos pelas suas veredas; porque de Sião procederá a lei, e a palavra do Senhor, de Jerusalém."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Povos de muitos lugares buscam a instrução que sai de Sião."
+      "ref": "Salmos 2:6",
+      "text": "Eu, porém, estabeleci o meu Rei sobre o meu santo monte Sião."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povos sobem para guerrear"
+        "text": "Nações: só em Miqueias 4:2"
       },
       {
         "id": "b",
-        "text": "Nações sobem para ensinar Deus"
+        "text": "Veredas: só em Miqueias 4:2"
       },
       {
         "id": "c",
-        "text": "Nações buscam aprender de Deus"
+        "text": "Sião: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "para que nos ensine os seus caminhos",
-    "feedbackCorrect": "Os povos sobem porque querem ser ensinados por Deus.",
+    "evidenceSpan": "porque de Sião procederá a lei",
+    "feedbackCorrect": "Sião aparece nos dois versos: dali sai a lei do Senhor.",
     "feedbackWrong": {
-      "a": "A subida não é para travar guerra no monte.",
-      "b": "Eles pedem ensino a Deus, não o oferecem a ele."
+      "a": "Nações está só em Miqueias 4:2. Procure a palavra que está nos dois versos.",
+      "b": "Veredas está só em Miqueias 4:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o motivo da subida no versículo.",
-    "learningObjective": "Ligar a subida das nações ao desejo de aprender.",
+    "hint": "Procure o lugar de onde sai a lei.",
+    "learningObjective": "Ligar a lei que sai de Sião ao ensino que atrai as nações.",
     "evidence": [
-      "Miqueias 4:2"
-    ]
+      "Miqueias 4:2",
+      "Salmos 2:6"
+    ],
+    "link": {
+      "a": [
+        "Sião",
+        "nações",
+        "veredas"
+      ],
+      "b": [
+        "Sião",
+        "estabeleci",
+        "o meu Rei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Sião é o monte de onde sai a lei, e ali o Rei é estabelecido."
+    }
   },
   {
     "id": "miqueias-cam-mq-03-monte-01",
@@ -2846,7 +3026,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Venham"
+        "text": "para que"
       },
       {
         "id": "b",
@@ -2854,16 +3034,16 @@
       },
       {
         "id": "c",
-        "text": "para que"
+        "text": "Venham"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "Essas palavras ligam a subida ao ensino desejado.",
     "feedbackWrong": {
-      "a": "Venham é o convite, não o motivo da subida.",
-      "b": "Porque explica de onde procede a lei, não o motivo inicial."
+      "b": "Porque explica de onde procede a lei, não o motivo inicial.",
+      "c": "Venham é o convite, não o motivo da subida."
     },
     "hint": "Procure a expressão que vem antes do verbo ensinar.",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -2886,29 +3066,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O ensino leva ao fim da guerra"
+        "text": "As armas são guardadas para atacar"
       },
       {
         "id": "b",
-        "text": "As nações treinam melhor para lutar"
-      },
-      {
-        "id": "c",
         "text": "Só uma nação recebe a instrução"
       },
       {
+        "id": "c",
+        "text": "As nações treinam melhor para lutar"
+      },
+      {
         "id": "d",
-        "text": "As armas são guardadas para atacar"
+        "text": "O ensino leva ao fim da guerra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "E julgará entre muitos povos",
     "feedbackCorrect": "Depois do ensino, Deus julga e o clima de guerra muda.",
     "feedbackWrong": {
-      "b": "O treino de guerra é abandonado, não aperfeiçoado.",
-      "c": "A instrução alcança muitos povos, não fica restrita.",
-      "d": "As armas viram ferramentas; não são guardadas para atacar."
+      "a": "As armas viram ferramentas; não são guardadas para atacar.",
+      "b": "A instrução alcança muitos povos, não fica restrita.",
+      "c": "O treino de guerra é abandonado, não aperfeiçoado."
     },
     "hint": "Veja o que Deus faz logo depois da subida.",
     "learningObjective": "Relacionar ensino das nações e fim da guerra.",
@@ -2976,24 +3156,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lei"
-      },
-      {
-        "id": "b",
         "text": "colheita"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "guerra"
+      },
+      {
+        "id": "c",
+        "text": "lei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de Sião procederá a lei",
     "feedbackCorrect": "É essa palavra que guia os povos que sobem.",
     "feedbackWrong": {
-      "b": "Colheita não é o que sai de Sião no versículo.",
-      "c": "Guerra é o que fica para trás nesta cena."
+      "a": "Colheita não é o que sai de Sião no versículo.",
+      "b": "Guerra é o que fica para trás nesta cena."
     },
     "hint": "Olhe a explicação no fim do versículo.",
     "learningObjective": "Lembrar o que sai de Sião.",
@@ -3024,7 +3204,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Povos sobem para batalhar"
+        "text": "Monte fechado só para Israel"
       },
       {
         "id": "b",
@@ -3032,7 +3212,7 @@
       },
       {
         "id": "c",
-        "text": "Monte fechado só para Israel"
+        "text": "Povos sobem para batalhar"
       }
     ],
     "correctOptionId": "b",
@@ -3040,15 +3220,32 @@
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "Os dois profetas veem povos subindo para ser ensinados.",
     "feedbackWrong": {
-      "a": "A subida busca instrução, não batalha.",
-      "c": "Nenhum dos textos fecha o monte a Israel."
+      "a": "Nenhum dos textos fecha o monte a Israel.",
+      "c": "A subida busca instrução, não batalha."
     },
     "hint": "Compare quem sobe e para quê nos dois textos.",
     "learningObjective": "Relacionar Miqueias e Isaías sobre as nações.",
     "evidence": [
       "Miqueias 4:2",
       "Isaías 2:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "nações irão",
+        "procederá a lei",
+        "palavra do Senhor"
+      ],
+      "b": [
+        "povos virão",
+        "Deus de Jacó",
+        "em suas veredas"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Nações e povos vêm ao monte de Deus para ser ensinados nos seus caminhos."
+    }
   },
   {
     "id": "miqueias-pro-mq-03-monte-01",
@@ -3100,7 +3297,7 @@
     "options": [
       {
         "id": "a",
-        "text": "suas espadas"
+        "text": "nações poderosas"
       },
       {
         "id": "b",
@@ -3108,7 +3305,7 @@
       },
       {
         "id": "c",
-        "text": "nações poderosas"
+        "text": "suas espadas"
       }
     ],
     "correctOptionId": "b",
@@ -3116,8 +3313,8 @@
     "evidenceSpan": "converterão suas espadas em relhas de arados",
     "feedbackCorrect": "A imagem troca instrumento de morte por trabalho no campo.",
     "feedbackWrong": {
-      "a": "Espadas são o ponto de partida, não o resultado.",
-      "c": "Poderosas descreve nações corrigidas, não o novo uso do metal."
+      "a": "Poderosas descreve nações corrigidas, não o novo uso do metal.",
+      "c": "Espadas são o ponto de partida, não o resultado."
     },
     "hint": "Procure o destino dado ao metal das armas.",
     "learningObjective": "Sustentar a imagem de paz com o texto.",
@@ -3140,11 +3337,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus traz paz que muda a vida"
+        "text": "Cada povo cria paz sem Deus"
       },
       {
         "id": "b",
-        "text": "Só governantes terão descanso"
+        "text": "Deus traz paz que muda a vida"
       },
       {
         "id": "c",
@@ -3152,17 +3349,17 @@
       },
       {
         "id": "d",
-        "text": "Cada povo cria paz sem Deus"
+        "text": "Só governantes terão descanso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E julgará entre muitos povos",
     "feedbackCorrect": "A paz nasce da ação de Deus e muda armas e rotina.",
     "feedbackWrong": {
-      "b": "O descanso inclui gente comum sob sua planta, não só líderes.",
+      "a": "O texto não adia a paz para esforço humano sem Deus.",
       "c": "Força militar é justamente o que sai de cena.",
-      "d": "O texto não adia a paz para esforço humano sem Deus."
+      "d": "O descanso inclui gente comum sob sua planta, não só líderes."
     },
     "hint": "Junte armas transformadas e descanso sem medo.",
     "learningObjective": "Escolher a interpretação da paz de Miqueias 4.",
@@ -3232,7 +3429,7 @@
     "options": [
       {
         "id": "a",
-        "text": "caminhos"
+        "text": "trabalho"
       },
       {
         "id": "b",
@@ -3240,7 +3437,7 @@
       },
       {
         "id": "c",
-        "text": "trabalho"
+        "text": "caminhos"
       }
     ],
     "correctOptionId": "b",
@@ -3248,8 +3445,8 @@
     "evidenceSpan": "nem aprenderão mais a guerra",
     "feedbackCorrect": "O fim do treino para lutar marca a paz prometida.",
     "feedbackWrong": {
-      "a": "Caminhos de Deus são aprendidos, não abandonados.",
-      "c": "Trabalho no campo é o novo uso das ferramentas."
+      "a": "Trabalho no campo é o novo uso das ferramentas.",
+      "c": "Caminhos de Deus são aprendidos, não abandonados."
     },
     "hint": "Olhe a última afirmação do versículo.",
     "learningObjective": "Lembrar o que deixa de ser aprendido.",
@@ -3284,27 +3481,45 @@
       },
       {
         "id": "b",
-        "text": "A cidade final não tem nações"
+        "text": "Nações andam na luz de Deus"
       },
       {
         "id": "c",
-        "text": "Nações andam na luz de Deus"
+        "text": "A cidade final não tem nações"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que nos ensine os seus caminhos",
     "feedbackCorrect": "O começo e o fim da Bíblia mostram povos alcançados por Deus.",
     "feedbackWrong": {
       "a": "No fim, as nações não ficam fora da luz de Deus.",
-      "b": "A presença de Deus não é cenário vazio de povos."
+      "c": "A presença de Deus não é cenário vazio de povos."
     },
     "hint": "Compare o lugar dos povos nos dois trechos.",
     "learningObjective": "Ligar as nações de Miqueias ao desfecho bíblico.",
     "evidence": [
       "Miqueias 4:2",
       "Apocalipse 21:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pelas suas veredas",
+        "procederá a lei",
+        "subamos ao monte"
+      ],
+      "b": [
+        "à sua luz",
+        "reis da terra",
+        "a sua glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Andar pelas veredas de Deus é andar na sua luz, como a promessa mostra.",
+      "ask": true
+    }
   },
   {
     "id": "miqueias-sem-mq-04-belem-01",
@@ -3356,7 +3571,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dias da eternidade"
+        "text": "reinar em Israel"
       },
       {
         "id": "b",
@@ -3364,16 +3579,16 @@
       },
       {
         "id": "c",
-        "text": "reinar em Israel"
+        "text": "dias da eternidade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "desde os dias da eternidade",
     "feedbackCorrect": "Ele nasce em Belém, mas suas origens vêm de antes do tempo.",
     "feedbackWrong": {
-      "b": "Os milhares de Judá são com quem Belém é comparada.",
-      "c": "Reinar em Israel é o que ele fará, não de quando ele vem."
+      "a": "Reinar em Israel é o que ele fará, não de quando ele vem.",
+      "b": "Os milhares de Judá são com quem Belém é comparada."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Identificar que o Rei prometido vem desde a eternidade.",
@@ -3396,29 +3611,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ferreiros e construtores"
-      },
-      {
-        "id": "b",
         "text": "Sacerdotes do templo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Mensageiros de outras terras"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Sete pastores e oito príncipes"
+      },
+      {
+        "id": "d",
+        "text": "Ferreiros e construtores"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levantaremos contra ela sete pastores e oito príncipes dentre os homens",
     "feedbackCorrect": "O texto nomeia dois grupos levantados contra a invasão.",
     "feedbackWrong": {
-      "a": "Ferreiros não são citados na resposta à Assíria.",
-      "b": "Sacerdotes não aparecem neste versículo como defesa.",
-      "c": "Mensageiros não são levantados contra a Assíria aqui."
+      "a": "Sacerdotes não aparecem neste versículo como defesa.",
+      "b": "Mensageiros não são levantados contra a Assíria aqui.",
+      "d": "Ferreiros não são citados na resposta à Assíria."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a resposta à vinda da Assíria.",
@@ -3486,24 +3701,24 @@
     "options": [
       {
         "id": "a",
-        "text": "escondidos"
+        "text": "sozinhos"
       },
       {
         "id": "b",
-        "text": "seguros"
+        "text": "escondidos"
       },
       {
         "id": "c",
-        "text": "sozinhos"
+        "text": "seguros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e eles habitarão seguros",
     "feedbackCorrect": "A promessa inclui viver sem o medo do cerco.",
     "feedbackWrong": {
-      "a": "Escondidos lembra medo; o texto fala de segurança.",
-      "c": "Sozinhos não descreve o resultado do cuidado dele."
+      "a": "Sozinhos não descreve o resultado do cuidado dele.",
+      "b": "Escondidos lembra medo; o texto fala de segurança."
     },
     "hint": "Olhe o resultado depois do cuidado do reinante.",
     "learningObjective": "Lembrar a segurança do povo.",
@@ -3518,9 +3733,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-    "prompt": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-    "cue": "O que Miqueias 5:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
+    "prompt": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
+    "cue": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
     "verseRef": "Miqueias 5:2",
     "passageText": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade.",
     "passageA": {
@@ -3528,36 +3743,54 @@
       "text": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Séculos depois, José sobe com Maria à cidade de Davi, chamada Belém, e ali Jesus nasce."
+      "ref": "Lucas 2:4",
+      "text": "E também José subiu da Galileia, da cidade de Nazaré, para a Judeia, à cidade de Davi, chamada Belém, pois era da casa e da família de Davi."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus nasce na Belém prometida"
+        "text": "Galileia: só em Lucas 2:4"
       },
       {
         "id": "b",
-        "text": "José leva Maria para a capital"
+        "text": "Reinar: só em Miqueias 5:2"
       },
       {
         "id": "c",
-        "text": "O Evangelho esquece Belém"
+        "text": "Belém: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
-    "feedbackCorrect": "A cidade pequena da promessa é onde José e Maria chegam para o nascimento.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "E você, Belém",
+    "feedbackCorrect": "Belém aparece nos dois versos: a cidade pequena da promessa é onde Jesus nasce.",
     "feedbackWrong": {
-      "b": "Lucas leva José à cidade de Davi, Belém, não à capital.",
-      "c": "Lucas nomeia Belém de propósito: a cidade de Davi."
+      "a": "Galileia está só em Lucas 2:4. Procure a palavra que está nos dois versos.",
+      "b": "Reinar está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja para qual cidade José e Maria sobem.",
-    "learningObjective": "Ligar a promessa de Belém ao nascimento de Jesus.",
+    "hint": "Procure a cidade para onde José sobe.",
+    "learningObjective": "Ligar a Belém da promessa à cidade onde Jesus nasce.",
     "evidence": [
-      "Miqueias 5:2"
-    ]
+      "Miqueias 5:2",
+      "Lucas 2:4"
+    ],
+    "link": {
+      "a": [
+        "Belém",
+        "deve reinar",
+        "tempos antigos"
+      ],
+      "b": [
+        "Belém",
+        "José subiu",
+        "da Galileia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Belém, a cidade de Davi, é a pequena cidade da promessa que José alcança."
+    }
   },
   {
     "id": "miqueias-cam-mq-04-belem-01",
@@ -3613,11 +3846,11 @@
       },
       {
         "id": "b",
-        "text": "Por isso"
+        "text": "até"
       },
       {
         "id": "c",
-        "text": "até"
+        "text": "Por isso"
       }
     ],
     "correctOptionId": "a",
@@ -3625,8 +3858,8 @@
     "evidenceSpan": "então, o restante de seus irmãos voltará",
     "feedbackCorrect": "Essa palavra liga o nascimento ao retorno do restante.",
     "feedbackWrong": {
-      "b": "Isso abre o versículo explicando a entrega, não o passo seguinte.",
-      "c": "Até marca limite de tempo, não a virada para o retorno."
+      "b": "Até marca limite de tempo, não a virada para o retorno.",
+      "c": "Isso abre o versículo explicando a entrega, não o passo seguinte."
     },
     "hint": "Procure a palavra curta depois do ponto e vírgula.",
     "learningObjective": "Reconhecer o marcador de sequência.",
@@ -3653,7 +3886,7 @@
       },
       {
         "id": "b",
-        "text": "Ele será engrandecido até longe"
+        "text": "O povo venceu sozinho os inimigos"
       },
       {
         "id": "c",
@@ -3661,17 +3894,17 @@
       },
       {
         "id": "d",
-        "text": "O povo venceu sozinho os inimigos"
+        "text": "Ele será engrandecido até longe"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "eles habitarão seguros, porque agora ele será engrandecido",
     "feedbackCorrect": "A segurança está ligada ao alcance dado ao reinante.",
     "feedbackWrong": {
       "a": "Belém pequena não é apresentada como muralha protetora.",
-      "c": "A força citada apoia o reinante; não é força isolada do povo.",
-      "d": "O texto não diz que inimigos somem por esforço do povo."
+      "b": "O texto não diz que inimigos somem por esforço do povo.",
+      "c": "A força citada apoia o reinante; não é força isolada do povo."
     },
     "hint": "Procure a explicação depois da palavra seguro.",
     "learningObjective": "Relacionar cuidado do reinante e segurança.",
@@ -3739,24 +3972,24 @@
     "options": [
       {
         "id": "a",
-        "text": "partirá"
-      },
-      {
-        "id": "b",
         "text": "ficará"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "voltará"
+      },
+      {
+        "id": "c",
+        "text": "partirá"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o restante de seus irmãos voltará aos filhos de Israel",
     "feedbackCorrect": "O retorno reúne de novo os irmãos ao povo.",
     "feedbackWrong": {
-      "a": "Partir repete a dispersão, não o retorno anunciado.",
-      "b": "Ficar parado não é o movimento do fim do versículo."
+      "a": "Ficar parado não é o movimento do fim do versículo.",
+      "c": "Partir repete a dispersão, não o retorno anunciado."
     },
     "hint": "Olhe o verbo logo depois da palavra então.",
     "learningObjective": "Lembrar o retorno do restante.",
@@ -3787,23 +4020,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A Escritura não responde a Herodes"
+        "text": "Escribas citam Belém prometida"
       },
       {
         "id": "b",
-        "text": "Escribas citam Belém prometida"
+        "text": "A Escritura não responde a Herodes"
       },
       {
         "id": "c",
         "text": "Mateus aponta outra cidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "O Evangelho cita a promessa quando perguntam onde Cristo nasceria.",
     "feedbackWrong": {
-      "a": "A pergunta de Herodes recebe resposta da Escritura antiga.",
+      "b": "A pergunta de Herodes recebe resposta da Escritura antiga.",
       "c": "Mateus mantém o lugar citado pelos escribas."
     },
     "hint": "Veja a resposta dos conhecedores da Escritura.",
@@ -3811,7 +4044,24 @@
     "evidence": [
       "Miqueias 5:2",
       "Mateus 2:5–6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "deve reinar",
+        "tempos antigos",
+        "dias da eternidade"
+      ],
+      "b": [
+        "há de apascentar",
+        "principais cidades",
+        "Belém da Judeia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem deve reinar em Israel é quem há de apascentar o povo, como Mateus cita."
+    }
   },
   {
     "id": "miqueias-pro-mq-04-belem-01",
@@ -3863,7 +4113,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sete pastores"
+        "text": "nossa paz"
       },
       {
         "id": "b",
@@ -3871,16 +4121,16 @@
       },
       {
         "id": "c",
-        "text": "nossa paz"
+        "text": "sete pastores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E este será a nossa paz",
     "feedbackCorrect": "A paz está ligada à pessoa prometida, não só a uma tática.",
     "feedbackWrong": {
-      "a": "Pastores são levantados depois; não resumem a primeira afirmação.",
-      "b": "Príncipes aparecem na defesa, mas a abertura aponta outra coisa."
+      "b": "Príncipes aparecem na defesa, mas a abertura aponta outra coisa.",
+      "c": "Pastores são levantados depois; não resumem a primeira afirmação."
     },
     "hint": "Olhe a primeira afirmação do versículo.",
     "learningObjective": "Sustentar a ligação entre prometido e paz.",
@@ -3907,24 +4157,24 @@
       },
       {
         "id": "b",
-        "text": "Sua fama depende de propaganda"
+        "text": "Seu alcance chega aos confins"
       },
       {
         "id": "c",
-        "text": "Seu alcance chega aos confins"
+        "text": "Sua fama depende de propaganda"
       },
       {
         "id": "d",
         "text": "O povo fica seguro sem ele"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele será engrandecido até os confins da terra",
     "feedbackCorrect": "Quem nasce pequeno recebe alcance que vai muito além de Belém.",
     "feedbackWrong": {
       "a": "O texto amplia o alcance até os confins, não o limita.",
-      "b": "A grandeza vem ligada ao nome do Senhor, não a propaganda.",
+      "c": "A grandeza vem ligada ao nome do Senhor, não a propaganda.",
       "d": "A segurança do povo nasce dele, não apesar dele."
     },
     "hint": "Compare o lugar pequeno com o fim do versículo.",
@@ -3994,24 +4244,24 @@
     "options": [
       {
         "id": "a",
-        "text": "majestade"
-      },
-      {
-        "id": "b",
         "text": "presença"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "bondade"
+      },
+      {
+        "id": "c",
+        "text": "majestade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "na majestade do nome do Senhor",
     "feedbackCorrect": "O cuidado acontece sob a grandeza do nome de Deus.",
     "feedbackWrong": {
-      "b": "Presença é verdade vizinha, mas não é a palavra retirada.",
-      "c": "Bondade não é o substantivo usado nesta parte."
+      "a": "Presença é verdade vizinha, mas não é a palavra retirada.",
+      "b": "Bondade não é o substantivo usado nesta parte."
     },
     "hint": "Pense na grandeza de um rei.",
     "learningObjective": "Lembrar o termo ligado ao nome do Senhor.",
@@ -4042,23 +4292,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo vem de Belém de Davi"
+        "text": "Cristo viria sem ligação com Davi"
       },
       {
         "id": "b",
-        "text": "Cristo viria sem ligação com Davi"
+        "text": "Cristo vem de Belém de Davi"
       },
       {
         "id": "c",
         "text": "Belém some da expectativa do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
     "feedbackCorrect": "A expectativa sobre Cristo passa pela aldeia de Davi.",
     "feedbackWrong": {
-      "b": "João mostra gente debatendo, sem apagar a Escritura citada.",
+      "a": "João mostra gente debatendo, sem apagar a Escritura citada.",
       "c": "A origem pequena continua ligada à promessa."
     },
     "hint": "Compare o lugar esperado nos dois trechos.",
@@ -4066,7 +4316,25 @@
     "evidence": [
       "Miqueias 5:2",
       "João 7:42"
-    ]
+    ],
+    "link": {
+      "a": [
+        "deve reinar",
+        "pequena demais",
+        "dias da eternidade"
+      ],
+      "b": [
+        "descendência de Davi",
+        "donde era",
+        "a Escritura"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O rei prometido para Belém é o Cristo da descendência de Davi que o povo espera.",
+      "ask": true
+    }
   },
   {
     "id": "miqueias-sem-mq-05-mar-01",
@@ -4122,20 +4390,20 @@
       },
       {
         "id": "b",
-        "text": "iniquidade"
+        "text": "herança"
       },
       {
         "id": "c",
-        "text": "herança"
+        "text": "iniquidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que perdoa a iniquidade",
     "feedbackCorrect": "É isso que o Deus incomparável perdoa primeiro.",
     "feedbackWrong": {
       "a": "Transgressão também é esquecida, mas vem depois neste versículo.",
-      "c": "Herança é o povo de Deus, não o que ele perdoa."
+      "b": "Herança é o povo de Deus, não o que ele perdoa."
     },
     "hint": "Procure logo depois da pergunta inicial.",
     "learningObjective": "Identificar o que Deus perdoa.",
@@ -4158,11 +4426,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele se esqueceu do povo"
+        "text": "Ele teme a reação do povo"
       },
       {
         "id": "b",
-        "text": "Ele teme a reação do povo"
+        "text": "Ele se cansou de julgar"
       },
       {
         "id": "c",
@@ -4170,7 +4438,7 @@
       },
       {
         "id": "d",
-        "text": "Ele se cansou de julgar"
+        "text": "Ele se esqueceu do povo"
       }
     ],
     "correctOptionId": "c",
@@ -4178,9 +4446,9 @@
     "evidenceSpan": "se alegra em demonstrar misericórdia",
     "feedbackCorrect": "A razão dada é o prazer de Deus em ser misericordioso.",
     "feedbackWrong": {
-      "a": "O texto não diz que ele esqueceu o povo.",
-      "b": "Medo do povo não é a razão apresentada.",
-      "d": "Cansaço não aparece; a razão é alegria em perdoar."
+      "a": "Medo do povo não é a razão apresentada.",
+      "b": "Cansaço não aparece; a razão é alegria em perdoar.",
+      "d": "O texto não diz que ele esqueceu o povo."
     },
     "hint": "Leia a explicação no fim do versículo.",
     "learningObjective": "Observar a razão do perdão de Deus.",
@@ -4248,24 +4516,24 @@
     "options": [
       {
         "id": "a",
-        "text": "distância"
-      },
-      {
-        "id": "b",
         "text": "orgulho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "compaixão"
+      },
+      {
+        "id": "c",
+        "text": "distância"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Terá compaixão de nós",
     "feedbackCorrect": "A ternura de Deus abre o versículo do perdão.",
     "feedbackWrong": {
-      "a": "Distância é o contrário da aproximação misericordiosa.",
-      "b": "Orgulho não combina com o gesto de Deus aqui."
+      "a": "Orgulho não combina com o gesto de Deus aqui.",
+      "c": "Distância é o contrário da aproximação misericordiosa."
     },
     "hint": "Pense no sentimento de quem perdoa.",
     "learningObjective": "Lembrar a compaixão de Deus.",
@@ -4280,9 +4548,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Miqueias 7:19 comunica que se liga a este contexto?",
-    "prompt": "O que Miqueias 7:19 comunica que se liga a este contexto?",
-    "cue": "O que Miqueias 7:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
+    "prompt": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
+    "cue": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
     "verseRef": "Miqueias 7:19",
     "passageText": "Terá compaixão de nós; pisará aos pés as nossas iniquidades e lançará todos os nossos pecados nas profundezas do mar.",
     "passageA": {
@@ -4290,36 +4558,54 @@
       "text": "Terá compaixão de nós; pisará aos pés as nossas iniquidades e lançará todos os nossos pecados nas profundezas do mar."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus perdoa de um jeito que remove o pecado para longe."
+      "ref": "Salmos 32:1",
+      "text": "Bem-aventurado aquele cuja transgressão é perdoada, cuja iniquidade é encoberta."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo escondido no fundo do mar"
+        "text": "Iniquidade: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "Pecados guardados para cobrança"
+        "text": "Transgressão: só em Salmos 32:1"
       },
       {
         "id": "c",
-        "text": "Perdão que lança pecados longe"
+        "text": "Lançará: só em Miqueias 7:19"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "lançará todos os nossos pecados nas profundezas do mar",
-    "feedbackCorrect": "Perdoar, aqui, é remover o pecado para bem longe.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "pisará aos pés as nossas iniquidades",
+    "feedbackCorrect": "Iniquidade aparece nos dois versos: Deus tira o pecado da vista.",
     "feedbackWrong": {
-      "a": "O mar é destino dos pecados, não esconderijo do povo.",
-      "b": "A imagem não guarda pecados para cobrança fácil."
+      "b": "Transgressão está só em Salmos 32:1. Procure a palavra que está nos dois versos.",
+      "c": "Lançará está só em Miqueias 7:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja para onde vão os pecados no versículo.",
-    "learningObjective": "Ligar o perdão ao lançamento dos pecados.",
+    "hint": "Veja o que Deus pisa aos pés.",
+    "learningObjective": "Ligar a iniquidade lançada ao mar à iniquidade encoberta no salmo.",
     "evidence": [
-      "Miqueias 7:19"
-    ]
+      "Miqueias 7:19",
+      "Salmos 32:1"
+    ],
+    "link": {
+      "a": [
+        "iniquidades",
+        "pisará aos pés",
+        "lançará"
+      ],
+      "b": [
+        "iniquidade",
+        "perdoada",
+        "Bem-aventurado"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A iniquidade que Deus afasta é a mesma que o salmo diz ser encoberta."
+    }
   },
   {
     "id": "miqueias-cam-mq-05-mar-01",
@@ -4371,7 +4657,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sempre"
+        "text": "como"
       },
       {
         "id": "b",
@@ -4379,7 +4665,7 @@
       },
       {
         "id": "c",
-        "text": "como"
+        "text": "sempre"
       }
     ],
     "correctOptionId": "b",
@@ -4387,8 +4673,8 @@
     "evidenceSpan": "Não retém sua ira para sempre, porque se alegra",
     "feedbackCorrect": "Essa palavra introduz a explicação do versículo.",
     "feedbackWrong": {
-      "a": "Sempre marca duração, não a causa apresentada.",
-      "c": "Como abre uma comparação, não a explicação final."
+      "a": "Como abre uma comparação, não a explicação final.",
+      "c": "Sempre marca duração, não a causa apresentada."
     },
     "hint": "Procure a palavra antes da alegria de Deus.",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -4411,28 +4697,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A misericórdia remove os pecados"
+        "text": "O perdão deixa tudo no mesmo lugar"
       },
       {
         "id": "b",
-        "text": "Deus guarda pecados para depois"
+        "text": "A misericórdia remove os pecados"
       },
       {
         "id": "c",
-        "text": "O perdão deixa tudo no mesmo lugar"
+        "text": "Deus guarda pecados para depois"
       },
       {
         "id": "d",
         "text": "A compaixão afasta Deus do povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Terá compaixão de nós",
     "feedbackCorrect": "O Deus que não guarda ira age lançando pecados longe.",
     "feedbackWrong": {
-      "b": "Guardar pecados contradiz o lançamento ao fundo.",
-      "c": "O perdão não é parcial no destino final dos pecados.",
+      "a": "O perdão não é parcial no destino final dos pecados.",
+      "c": "Guardar pecados contradiz o lançamento ao fundo.",
       "d": "Distância de Deus não é o movimento de compaixão."
     },
     "hint": "Veja o gesto que vem depois da compaixão.",
@@ -4501,23 +4787,23 @@
     "options": [
       {
         "id": "a",
-        "text": "compaixão"
+        "text": "ira"
       },
       {
         "id": "b",
-        "text": "ira"
+        "text": "compaixão"
       },
       {
         "id": "c",
         "text": "misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não retém sua ira para sempre",
     "feedbackCorrect": "Isso dura menos que a alegria dele em perdoar.",
     "feedbackWrong": {
-      "a": "Isso abre o versículo seguinte como gesto de Deus.",
+      "b": "Isso abre o versículo seguinte como gesto de Deus.",
       "c": "Isso é justamente o que ele se alegra em demonstrar."
     },
     "hint": "Olhe o que vem antes da palavra sempre.",
@@ -4553,11 +4839,11 @@
       },
       {
         "id": "b",
-        "text": "Perdão mantém tudo ao alcance"
+        "text": "Pecados ficam perto para cobrança"
       },
       {
         "id": "c",
-        "text": "Pecados ficam perto para cobrança"
+        "text": "Perdão mantém tudo ao alcance"
       }
     ],
     "correctOptionId": "a",
@@ -4565,15 +4851,32 @@
     "evidenceSpan": "lançará todos os nossos pecados nas profundezas do mar",
     "feedbackCorrect": "Os dois textos medem o perdão pela distância dos pecados.",
     "feedbackWrong": {
-      "b": "A distância mostra remoção, não memória guardada.",
-      "c": "Nenhum dos textos aproxima pecados para nova cobrança."
+      "b": "Nenhum dos textos aproxima pecados para nova cobrança.",
+      "c": "A distância mostra remoção, não memória guardada."
     },
     "hint": "Compare a distância nos dois trechos.",
     "learningObjective": "Relacionar perdão como distância dos pecados.",
     "evidence": [
       "Miqueias 7:19",
       "Salmos 103:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "lançará",
+        "nossas iniquidades",
+        "Terá compaixão"
+      ],
+      "b": [
+        "afasta de nós",
+        "Oriente",
+        "Ocidente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus lança os pecados longe, como o salmo diz que os afasta de nós."
+    }
   },
   {
     "id": "miqueias-pro-mq-05-mar-01",
@@ -4629,20 +4932,20 @@
       },
       {
         "id": "b",
-        "text": "Jacó"
+        "text": "nossos pais"
       },
       {
         "id": "c",
-        "text": "nossos pais"
+        "text": "Jacó"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mostrarás a Jacó a fidelidade",
     "feedbackCorrect": "O nome abre a promessa final de fidelidade.",
     "feedbackWrong": {
       "a": "Abraão recebe misericórdia citada depois, não fidelidade aqui.",
-      "c": "Pais é referência geral no fim, não o primeiro nomeado."
+      "b": "Pais é referência geral no fim, não o primeiro nomeado."
     },
     "hint": "Procure o primeiro nome próprio do versículo.",
     "learningObjective": "Sustentar a fidelidade de Deus com o texto.",
@@ -4669,25 +4972,25 @@
       },
       {
         "id": "b",
-        "text": "São perdoados só pela metade"
-      },
-      {
-        "id": "c",
         "text": "Ficam guardados para cobrança"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "São removidos para bem longe"
+      },
+      {
+        "id": "d",
+        "text": "São perdoados só pela metade"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lançará todos os nossos pecados nas profundezas do mar",
     "feedbackCorrect": "Perdão remove os pecados para um fundo inacessível.",
     "feedbackWrong": {
       "a": "A imagem não é de arquivo acessível, mas de profundeza.",
-      "b": "Perdoar pela metade não combina com todos lançados.",
-      "c": "Guardar para cobrança contradiz o lançamento ao fundo."
+      "b": "Guardar para cobrança contradiz o lançamento ao fundo.",
+      "d": "Perdoar pela metade não combina com todos lançados."
     },
     "hint": "Pense no que acontece com algo lançado bem fundo.",
     "learningObjective": "Escolher a interpretação do perdão em Miqueias 7:19.",
@@ -4761,20 +5064,20 @@
       },
       {
         "id": "b",
-        "text": "misericórdia"
+        "text": "fidelidade"
       },
       {
         "id": "c",
-        "text": "fidelidade"
+        "text": "misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a Abraão a misericórdia",
     "feedbackCorrect": "O livro fecha ligando perdão presente e promessa antiga.",
     "feedbackWrong": {
       "a": "Compaixão aparece em 7:19, não neste nome final.",
-      "c": "Fidelidade é o que é mostrado a Jacó nesta frase."
+      "b": "Fidelidade é o que é mostrado a Jacó nesta frase."
     },
     "hint": "Olhe o segundo nome próprio do versículo.",
     "learningObjective": "Lembrar o dom ligado a Abraão.",
@@ -4805,30 +5108,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus apaga transgressões por amor"
+        "text": "O povo apaga o próprio erro"
       },
       {
         "id": "b",
-        "text": "Deus guarda tudo para lembrar"
+        "text": "Deus apaga transgressões por amor"
       },
       {
         "id": "c",
-        "text": "O povo apaga o próprio erro"
+        "text": "Deus guarda tudo para lembrar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que perdoa a iniquidade",
     "feedbackCorrect": "Nos dois textos, Deus mesmo toma a iniciativa de apagar o erro.",
     "feedbackWrong": {
-      "b": "Apagar não é guardar para lembrar depois.",
-      "c": "A iniciativa de perdoar está em Deus nos dois textos."
+      "a": "A iniciativa de perdoar está em Deus nos dois textos.",
+      "c": "Apagar não é guardar para lembrar depois."
     },
     "hint": "Veja quem age para apagar nos dois trechos.",
     "learningObjective": "Ligar o perdão de Miqueias ao Deus que apaga.",
     "evidence": [
       "Miqueias 7:18",
       "Isaías 43:25"
-    ]
+    ],
+    "link": {
+      "a": [
+        "esquece a transgressão",
+        "sua herança",
+        "para sempre"
+      ],
+      "b": [
+        "não me lembro",
+        "Eu sou aquele",
+        "por amor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus promete esquecer o pecado, e em Isaías diz que não se lembra mais.",
+      "ask": true
+    }
   }
 ]

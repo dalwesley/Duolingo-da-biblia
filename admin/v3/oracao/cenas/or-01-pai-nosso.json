@@ -201,11 +201,11 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "céus"
         },
         {
           "id": "b",
-          "text": "céus"
+          "text": "nome"
         },
         {
           "id": "c",
@@ -217,8 +217,8 @@
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "A oração não começa em nós: começa no Pai.",
       "feedbackWrong": {
-        "a": "Isso é o que se pede santificado, depois do Pai.",
-        "b": "Isso é onde ele está, não a quem se fala."
+        "a": "Isso é onde ele está, não a quem se fala.",
+        "b": "Isso é o que se pede santificado, depois do Pai."
       },
       "hint": "É a primeira palavra da oração.",
       "learningObjective": "Identificar a quem a oração se dirige.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que venha vingança e seja feita justiça humana"
-        },
-        {
-          "id": "b",
           "text": "Que venha riqueza e seja feita nossa vontade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Que venha silêncio e seja feita a vontade dos líderes"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Que venha o reino e seja feita a vontade de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Que venha vingança e seja feita justiça humana"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Venha o teu reino; que a tua vontade seja feita",
       "feedbackCorrect": "Reino e vontade dele vêm antes dos nossos pedidos.",
       "feedbackWrong": {
-        "a": "Vingança não aparece em nenhum pedido da oração.",
-        "b": "A vontade posta é a de Deus, não a nossa.",
-        "c": "Nenhum líder humano é posto no centro aqui."
+        "a": "A vontade posta é a de Deus, não a nossa.",
+        "b": "Nenhum líder humano é posto no centro aqui.",
+        "d": "Vingança não aparece em nenhum pedido da oração."
       },
       "hint": "Veja de quem é o reino e a vontade.",
       "learningObjective": "Observar os pedidos de Mateus 6:10.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "perdão"
+          "text": "pão"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "pão"
+          "text": "perdão"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "Venha o teu reino",
       "feedbackCorrect": "O governo de Deus é pedido antes do pão de cada dia.",
       "feedbackWrong": {
-        "a": "O perdão é pedido mais adiante na oração.",
-        "c": "O pão vem no versículo seguinte, depois do reino."
+        "a": "O pão vem no versículo seguinte, depois do reino.",
+        "c": "O perdão é pedido mais adiante na oração."
       },
       "hint": "É o governo de Deus chegando.",
       "learningObjective": "Lembrar a prioridade da oração ensinada.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vontade: a vontade de Deus, só em 6:10"
+          "text": "Primeiro: buscar em primeiro lugar, só em 6:33"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Primeiro: buscar em primeiro lugar, só em 6:33"
+          "text": "Vontade: a vontade de Deus, só em 6:10"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Venha o teu reino",
       "feedbackCorrect": "Reino aparece nos dois versos: a oração começa pelo reino de Deus.",
       "feedbackWrong": {
-        "a": "Vontade está só em Mateus 6:10. Procure a palavra que aparece nos dois versos.",
-        "c": "Primeiro está só em Mateus 6:33. Procure a palavra que aparece nos dois versos."
+        "a": "Primeiro está só em Mateus 6:33. Procure a palavra que aparece nos dois versos.",
+        "c": "Vontade está só em Mateus 6:10. Procure a palavra que aparece nos dois versos."
       },
       "hint": "Veja o que a oração coloca em primeiro lugar.",
       "learningObjective": "Ligar o pedido pelo reino de Deus, no Pai Nosso, à busca do reino em Mateus 6:33.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedimos na medida em que também perdoamos outros"
+          "text": "Perdoar outros é assunto separado desta oração"
         },
         {
           "id": "b",
-          "text": "Deus perdoa só quem nunca foi ofendido por ninguém"
+          "text": "Pedimos na medida em que também perdoamos outros"
         },
         {
           "id": "c",
-          "text": "Nosso perdão compra o perdão de Deus na hora"
+          "text": "Deus perdoa só quem nunca foi ofendido por ninguém"
         },
         {
           "id": "d",
-          "text": "Perdoar outros é assunto separado desta oração"
+          "text": "Nosso perdão compra o perdão de Deus na hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assim como nós temos perdoado aos nossos devedores",
       "feedbackCorrect": "Receber e dar perdão caminham amarrados na mesma frase.",
       "feedbackWrong": {
-        "b": "A oração é para devedores perdoados, não perfeitos.",
-        "c": "Não é compra: é o coração formado pelo perdão recebido.",
-        "d": "Estão na mesma frase, ligados, não separados."
+        "a": "Estão na mesma frase, ligados, não separados.",
+        "c": "A oração é para devedores perdoados, não perfeitos.",
+        "d": "Não é compra: é o coração formado pelo perdão recebido."
       },
       "hint": "Veja a ligação no meio do versículo.",
       "learningObjective": "Compreender a ligação entre receber e dar perdão.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "vinho"
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "carne"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "pão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Dá-nos hoje o nosso pão de cada dia",
       "feedbackCorrect": "O básico de cada dia, pedido hoje, sem acumular.",
       "feedbackWrong": {
-        "a": "O pedido é simples e diário, não um banquete.",
-        "c": "Nenhuma bebida é citada neste pedido diário."
+        "a": "Nenhuma bebida é citada neste pedido diário.",
+        "b": "O pedido é simples e diário, não um banquete."
       },
       "hint": "É o alimento básico de todos os dias.",
       "learningObjective": "Compreender o pedido diário e suficiente.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração sem chamar Deus Pai"
-        },
-        {
-          "id": "b",
           "text": "Deus como Pai compassivo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus distante dos filhos"
+        },
+        {
+          "id": "c",
+          "text": "Oração sem chamar Deus Pai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "O salmo já chamava Deus de Pai que se compadece dos filhos.",
       "feedbackWrong": {
-        "a": "Os dois textos chamam Deus justamente de Pai.",
-        "c": "O salmo mostra proximidade compassiva, não distância."
+        "b": "O salmo mostra proximidade compassiva, não distância.",
+        "c": "Os dois textos chamam Deus justamente de Pai."
       },
       "hint": "Compare o nome dado a Deus nos dois.",
       "learningObjective": "Relacionar o Pai do Pai Nosso ao dos Salmos.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nossos devedores"
+          "text": "perdoa-nos"
         },
         {
           "id": "b",
-          "text": "nossas dívidas"
+          "text": "nossos devedores"
         },
         {
           "id": "c",
-          "text": "perdoa-nos"
+          "text": "nossas dívidas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nós temos perdoado aos nossos devedores",
       "feedbackCorrect": "Quem pede perdão também é quem perdoa os que lhe devem.",
       "feedbackWrong": {
-        "b": "Isso é o que pedimos sobre nós, não quem perdoamos.",
-        "c": "Isso é o pedido feito a Deus, não o nosso ato."
+        "a": "Isso é o pedido feito a Deus, não o nosso ato.",
+        "c": "Isso é o que pedimos sobre nós, não quem perdoamos."
       },
       "hint": "Procure as pessoas no fim do versículo.",
       "learningObjective": "Sustentar no texto o perdão dado aos outros.",
@@ -783,15 +783,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar sozinho, sem nunca usar a palavra nós"
+          "text": "Repetir palavras até Deus ser obrigado a atender"
         },
         {
           "id": "b",
-          "text": "Pedir primeiro riqueza para depois louvar a Deus"
+          "text": "Orar sozinho, sem nunca usar a palavra nós"
         },
         {
           "id": "c",
-          "text": "Repetir palavras até Deus ser obrigado a atender"
+          "text": "Pedir primeiro riqueza para depois louvar a Deus"
         },
         {
           "id": "d",
@@ -803,9 +803,9 @@
       "evidenceSpan": "santificado seja o teu nome",
       "feedbackCorrect": "Nome, reino e vontade vêm antes de pão e perdão.",
       "feedbackWrong": {
-        "a": "A oração é toda no plural: Pai nosso, dá-nos.",
-        "b": "Nenhuma riqueza é pedida nesta oração de Jesus.",
-        "c": "Não é fórmula de pressão: é forma de um coração filho."
+        "a": "Não é fórmula de pressão: é forma de um coração filho.",
+        "b": "A oração é toda no plural: Pai nosso, dá-nos.",
+        "c": "Nenhuma riqueza é pedida nesta oração de Jesus."
       },
       "hint": "Observe a ordem das duas metades da oração.",
       "learningObjective": "Escolher a interpretação que a ordem da oração sustenta.",
@@ -873,23 +873,23 @@
       "options": [
         {
           "id": "a",
-          "text": "doença"
+          "text": "tentação"
         },
         {
           "id": "b",
-          "text": "tentação"
+          "text": "doença"
         },
         {
           "id": "c",
           "text": "tristeza"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não nos deixes cair em tentação",
       "feedbackCorrect": "A oração termina pedindo guarda na hora da prova.",
       "feedbackWrong": {
-        "a": "A guarda pedida é moral e espiritual, neste verso.",
+        "b": "A guarda pedida é moral e espiritual, neste verso.",
         "c": "Tristeza não é o nome dado a esse perigo aqui."
       },
       "hint": "É a prova que pode nos fazer cair.",
@@ -921,7 +921,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração sem o Espírito Santo"
+          "text": "Escravos com medo de Deus"
         },
         {
           "id": "b",
@@ -929,7 +929,7 @@
         },
         {
           "id": "c",
-          "text": "Escravos com medo de Deus"
+          "text": "Oração sem o Espírito Santo"
         }
       ],
       "correctOptionId": "b",
@@ -937,8 +937,8 @@
       "evidenceSpan": "Pai nosso, que estás nos céus",
       "feedbackCorrect": "Pelo Espírito de adoção, clamamos como Jesus ensinou: Pai.",
       "feedbackWrong": {
-        "a": "É justamente o Espírito que nos faz clamar assim.",
-        "c": "Romanos troca o espírito de escravidão pelo de adoção."
+        "a": "Romanos troca o espírito de escravidão pelo de adoção.",
+        "c": "É justamente o Espírito que nos faz clamar assim."
       },
       "hint": "Veja o clamor que o Espírito produz em nós.",
       "learningObjective": "Ligar o Pai Nosso à adoção no Espírito.",

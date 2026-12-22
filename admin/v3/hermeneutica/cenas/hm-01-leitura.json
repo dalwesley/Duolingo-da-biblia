@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "livro"
+          "text": "Esdras"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "Esdras"
+          "text": "livro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Esdras abriu o livro",
       "feedbackCorrect": "Foi Esdras quem abriu o livro à vista de todo o povo.",
       "feedbackWrong": {
-        "a": "O livro é o que foi aberto, não quem abriu.",
-        "b": "O povo ouvia a leitura; quem abriu o livro vem antes."
+        "b": "O povo ouvia a leitura; quem abriu o livro vem antes.",
+        "c": "O livro é o que foi aberto, não quem abriu."
       },
       "hint": "Procure quem faz a ação no começo do versículo.",
       "learningObjective": "Identificar quem conduz a leitura em Neemias 8:5.",
@@ -249,28 +249,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Explicavam o texto ao povo"
-        },
-        {
-          "id": "b",
           "text": "Liam apenas para os levitas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pulavam os trechos difíceis"
+        },
+        {
+          "id": "c",
+          "text": "Explicavam o texto ao povo"
         },
         {
           "id": "d",
           "text": "Liam depressa para terminar cedo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dando explicações e declarações",
       "feedbackCorrect": "Além de ler, davam explicações para o povo compreender a leitura.",
       "feedbackWrong": {
-        "b": "A leitura era para todo o povo compreender, não só levitas.",
-        "c": "Nada era pulado; o texto era explicado ao povo.",
+        "a": "A leitura era para todo o povo compreender, não só levitas.",
+        "b": "Nada era pulado; o texto era explicado ao povo.",
         "d": "O texto não fala de pressa; fala de explicar ao povo."
       },
       "hint": "Veja o que acompanhava a leitura no versículo.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Explicações: aparece só em Neemias 8:8"
+          "text": "Medita: o verbo aparece só em Josué 1:8"
         },
         {
           "id": "b",
-          "text": "Livro: a mesma palavra nos dois versos"
+          "text": "Explicações: aparece só em Neemias 8:8"
         },
         {
           "id": "c",
-          "text": "Medita: o verbo aparece só em Josué 1:8"
+          "text": "Livro: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "no Livro, na Lei de Deus",
       "feedbackCorrect": "Livro aparece nos dois versos: o povo ouve o Livro da Lei, e Josué manda meditar nele.",
       "feedbackWrong": {
-        "a": "Explicações está só em Neemias 8:8. Procure a palavra que está nos dois versos.",
-        "c": "Medita está só em Josué 1:8. Procure a palavra que está nos dois versos."
+        "a": "Medita está só em Josué 1:8. Procure a palavra que está nos dois versos.",
+        "b": "Explicações está só em Neemias 8:8. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja qual livro o povo ouve.",
       "learningObjective": "Ligar a leitura pública da Lei ao chamado a meditar nela.",
@@ -480,23 +480,23 @@
       "options": [
         {
           "id": "a",
-          "text": "explicações"
+          "text": "Lei"
         },
         {
           "id": "b",
-          "text": "Lei"
+          "text": "explicações"
         },
         {
           "id": "c",
           "text": "Livro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dando explicações e declarações",
       "feedbackCorrect": "Junto da leitura, davam o que ajudava o povo a entender o texto.",
       "feedbackWrong": {
-        "b": "A Lei é o conteúdo lido; o acompanhamento vem depois da leitura.",
+        "a": "A Lei é o conteúdo lido; o acompanhamento vem depois da leitura.",
         "c": "O Livro é o que era lido; o acompanhamento vem depois."
       },
       "hint": "Procure o que era dado junto com a leitura.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A explicação servia para o povo compreender a leitura"
-        },
-        {
-          "id": "b",
           "text": "A leitura servia só de abertura para um discurso"
         },
         {
+          "id": "b",
+          "text": "A explicação era reservada a poucos ouvintes"
+        },
+        {
           "id": "c",
-          "text": "A explicação substituía a leitura do Livro"
+          "text": "A explicação servia para o povo compreender a leitura"
         },
         {
           "id": "d",
-          "text": "A explicação era reservada a poucos ouvintes"
+          "text": "A explicação substituía a leitura do Livro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
       "feedbackCorrect": "Ler e explicar caminhavam juntos para que todos compreendessem.",
       "feedbackWrong": {
-        "b": "A leitura era o centro; explicar ajudava a compreendê-la.",
-        "c": "O Livro era lido de verdade; a explicação acompanhava a leitura.",
-        "d": "O alvo era que todos compreendessem, não poucos ouvintes."
+        "a": "A leitura era o centro; explicar ajudava a compreendê-la.",
+        "b": "O alvo era que todos compreendessem, não poucos ouvintes.",
+        "d": "O Livro era lido de verdade; a explicação acompanhava a leitura."
       },
       "hint": "Veja o resultado pretendido no fim do versículo.",
       "learningObjective": "Relacionar leitura e explicação em Neemias 8:8.",
@@ -658,24 +658,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir apenas por costume"
+          "text": "Entender o que se lê"
         },
         {
           "id": "b",
-          "text": "Ler sem buscar sentido"
+          "text": "Ouvir apenas por costume"
         },
         {
           "id": "c",
-          "text": "Entender o que se lê"
+          "text": "Ler sem buscar sentido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
       "feedbackCorrect": "Nos dois textos, a pergunta central é se quem lê entende o texto.",
       "feedbackWrong": {
-        "a": "Filipe pergunta pelo entendimento; Neemias mostra explicação.",
-        "b": "Nos dois textos, ler pede entendimento, não leitura vazia."
+        "b": "Filipe pergunta pelo entendimento; Neemias mostra explicação.",
+        "c": "Nos dois textos, ler pede entendimento, não leitura vazia."
       },
       "hint": "Compare a pergunta de Filipe com o alvo de Neemias 8:8.",
       "learningObjective": "Relacionar Neemias 8:8 à pergunta de Filipe em Atos 8.",
@@ -751,23 +751,23 @@
       "options": [
         {
           "id": "a",
-          "text": "compreendessem"
+          "text": "lido"
         },
         {
           "id": "b",
-          "text": "lido"
+          "text": "compreendessem"
         },
         {
           "id": "c",
           "text": "leram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
       "feedbackCorrect": "O alvo era que todos entendessem o que estava sendo lido.",
       "feedbackWrong": {
-        "b": "Esse termo fecha o versículo; o alvo vem logo antes dele.",
+        "a": "Esse termo fecha o versículo; o alvo vem logo antes dele.",
         "c": "Esse verbo mostra a leitura; o alvo aparece mais adiante."
       },
       "hint": "Procure o verbo ligado a todos no fim do versículo.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A compreensão leva à alegria que fortalece"
+          "text": "Chorar para sempre é a única resposta fiel"
         },
         {
           "id": "b",
-          "text": "A alegria vem de esquecer o que foi lido"
-        },
-        {
-          "id": "c",
           "text": "Quem compreendeu dispensa partilhar com outros"
         },
         {
+          "id": "c",
+          "text": "A alegria vem de esquecer o que foi lido"
+        },
+        {
           "id": "d",
-          "text": "Chorar para sempre é a única resposta fiel"
+          "text": "A compreensão leva à alegria que fortalece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a alegria do Senhor é a sua força",
       "feedbackCorrect": "Quem compreende a palavra responde com alegria e partilha, não com tristeza sem fim.",
       "feedbackWrong": {
-        "b": "A alegria nasce de ouvir a Lei, não de esquecê-la.",
-        "c": "O mesmo versículo manda enviar porções a quem não tem.",
-        "d": "O povo é chamado a não se entristecer naquele dia santo."
+        "a": "O povo é chamado a não se entristecer naquele dia santo.",
+        "b": "O mesmo versículo manda enviar porções a quem não tem.",
+        "c": "A alegria nasce de ouvir a Lei, não de esquecê-la."
       },
       "hint": "Veja o convite feito ao povo que chorava.",
       "learningObjective": "Interpretar a resposta de alegria após compreender a Lei.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "triste"
-        },
-        {
-          "id": "b",
           "text": "santo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "comum"
+        },
+        {
+          "id": "c",
+          "text": "triste"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque este dia é santo",
       "feedbackCorrect": "O dia da palavra ouvida é separado para o Senhor, dia de alegria e calma.",
       "feedbackWrong": {
-        "a": "Os levitas pedem calma e que não se entristeçam.",
-        "c": "O dia é consagrado ao Senhor, não um dia qualquer."
+        "b": "O dia é consagrado ao Senhor, não um dia qualquer.",
+        "c": "Os levitas pedem calma e que não se entristeçam."
       },
       "hint": "Veja como os levitas descrevem o dia.",
       "learningObjective": "Lembrar o caráter do dia da leitura em Neemias 8.",
@@ -930,24 +930,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardar o livro fechado"
-        },
-        {
-          "id": "b",
           "text": "Ler sem deixar-se guiar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Compreender para andar na luz"
+        },
+        {
+          "id": "c",
+          "text": "Guardar o livro fechado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
       "feedbackCorrect": "A palavra compreendida em Neemias é a mesma que guia os passos no Salmo.",
       "feedbackWrong": {
-        "a": "Nos dois textos o livro é aberto e ouvido, não guardado fechado.",
-        "b": "O Salmo mostra a palavra guiando; Neemias mostra compreendê-la."
+        "a": "O Salmo mostra a palavra guiando; Neemias mostra compreendê-la.",
+        "c": "Nos dois textos o livro é aberto e ouvido, não guardado fechado."
       },
       "hint": "Veja o que a palavra faz pelos passos no Salmo.",
       "learningObjective": "Ligar a compreensão da palavra à vida guiada por ela.",

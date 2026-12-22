@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Voz: o povo vai atender ao chamado dele"
+          "text": "Apareceu: o sinal responde ao medo"
         },
         {
           "id": "b",
-          "text": "Apareceu: o sinal responde ao medo"
+          "text": "Voz: o povo vai atender ao chamado dele"
         },
         {
           "id": "c",
           "text": "Pais: Moisés quer falar só dos antigos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "apareceu a ti",
       "feedbackCorrect": "Moisés temia ouvir \"o Senhor não te apareceu\"; o sinal existe para que creiam que apareceu.",
       "feedbackWrong": {
-        "a": "A voz aparece só em Êxodo 4:1, onde Moisés teme não ser ouvido.",
+        "b": "A voz aparece só em Êxodo 4:1, onde Moisés teme não ser ouvido.",
         "c": "Os pais aparecem só em Êxodo 4:5. Procure a palavra que volta nos dois versos."
       },
       "hint": "Veja o que Moisés temia que o povo dissesse.",

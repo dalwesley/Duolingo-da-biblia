@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "voz dos céus"
+        "text": "me comprazo"
       },
       {
         "id": "b",
-        "text": "Filho amado"
+        "text": "voz dos céus"
       },
       {
         "id": "c",
-        "text": "me comprazo"
+        "text": "Filho amado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tu és o meu Filho amado",
     "feedbackCorrect": "A voz chama Jesus de Filho amado, em quem Deus se compraz.",
     "feedbackWrong": {
-      "a": "A voz dos céus é quem fala, não como Jesus é chamado.",
-      "c": "Isso diz o prazer de Deus, não o nome dado a Jesus."
+      "a": "Isso diz o prazer de Deus, não o nome dado a Jesus.",
+      "b": "A voz dos céus é quem fala, não como Jesus é chamado."
     },
     "hint": "Procure o nome que a voz dá a Jesus.",
     "learningObjective": "Identificar Jesus como Filho amado em Marcos 1:11.",
@@ -93,15 +93,15 @@
       },
       {
         "id": "b",
-        "text": "Vendiam peixes no mercado"
+        "text": "Consertavam um barco em casa"
       },
       {
         "id": "c",
-        "text": "Plantavam junto à praia"
+        "text": "Vendiam peixes no mercado"
       },
       {
         "id": "d",
-        "text": "Consertavam um barco em casa"
+        "text": "Plantavam junto à praia"
       }
     ],
     "correctOptionId": "a",
@@ -109,9 +109,9 @@
     "evidenceSpan": "lançavam a rede ao mar, pois eram pescadores",
     "feedbackCorrect": "Eles lançavam a rede ao mar, pois eram pescadores.",
     "feedbackWrong": {
-      "b": "O texto os mostra pescando, não vendendo.",
-      "c": "O trabalho deles é a pesca, não o plantio.",
-      "d": "Eles estão junto ao mar, lançando a rede."
+      "b": "Eles estão junto ao mar, lançando a rede.",
+      "c": "O texto os mostra pescando, não vendendo.",
+      "d": "O trabalho deles é a pesca, não o plantio."
     },
     "hint": "Veja o trabalho deles no versículo.",
     "learningObjective": "Observar o trabalho de Simão e André ao serem chamados.",
@@ -183,11 +183,11 @@
       },
       {
         "id": "b",
-        "text": "distante"
+        "text": "escondido"
       },
       {
         "id": "c",
-        "text": "escondido"
+        "text": "distante"
       }
     ],
     "correctOptionId": "a",
@@ -195,8 +195,8 @@
     "evidenceSpan": "o reino de Deus está próximo",
     "feedbackCorrect": "O reino está próximo: Deus se aproximou das pessoas.",
     "feedbackWrong": {
-      "b": "Jesus diz o contrário: o reino se aproximou.",
-      "c": "Jesus anuncia o reino abertamente, não escondido."
+      "b": "Jesus anuncia o reino abertamente, não escondido.",
+      "c": "Jesus diz o contrário: o reino se aproximou."
     },
     "hint": "Leia o meio do versículo.",
     "learningObjective": "Lembrar que o reino de Deus está próximo.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 1:14 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 1:14 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 1:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
+    "prompt": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
+    "cue": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
     "verseRef": "Marcos 1:14",
     "passageText": "Depois que João foi preso, Jesus foi para a Galileia, pregando o evangelho de Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Depois que João foi preso, Jesus foi para a Galileia, pregando o evangelho de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus começa a anunciar depois que João é preso."
+      "ref": "Mateus 4:12",
+      "text": "Jesus, ao ouvir que João fora preso, retirou-se para a Galileia;"
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus começa seu anúncio público"
+        "text": "Evangelho: Jesus prega a boa notícia de Deus"
       },
       {
         "id": "b",
-        "text": "A Galileia dispensa o evangelho"
+        "text": "Pregando: Jesus começa a pregar"
       },
       {
         "id": "c",
-        "text": "João continua pregando livre"
+        "text": "Preso: João é preso nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "Jesus foi para a Galileia, pregando o evangelho de Deus",
-    "feedbackCorrect": "Depois da prisão de João, Jesus vai à Galileia pregar.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Depois que João foi preso",
+    "feedbackCorrect": "Preso aparece nos dois versos: João é preso, e Jesus começa a pregar.",
     "feedbackWrong": {
-      "b": "É justamente à Galileia que Jesus leva o evangelho.",
-      "c": "João foi preso; quem prega agora é Jesus."
+      "a": "Evangelho está só em Marcos 1:14. Procure a palavra que está nos dois versos.",
+      "b": "Pregando está só em Marcos 1:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem prega e onde, nesse versículo.",
-    "learningObjective": "Ligar Marcos 1:14 ao começo do anúncio de Jesus.",
+    "hint": "Veja o que acontece com João.",
+    "learningObjective": "Ligar a prisão de João ao início do ministério de Jesus.",
     "evidence": [
-      "Marcos 1:14"
-    ]
+      "Marcos 1:14",
+      "Mateus 4:12"
+    ],
+    "link": {
+      "a": [
+        "preso",
+        "pregando",
+        "evangelho de Deus"
+      ],
+      "b": [
+        "preso",
+        "retirou-se",
+        "ouvir"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "João é preso nos dois versos; a prisão dele abre o caminho de Jesus."
+    }
   },
   {
     "id": "marcos-cam-mc-01-servo-autoridade-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "Galileia"
+        "text": "Depois"
       },
       {
         "id": "c",
-        "text": "Depois"
+        "text": "Galileia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Depois que João foi preso",
     "feedbackCorrect": "A palavra abre o versículo e liga a prisão ao passo de Jesus.",
     "feedbackWrong": {
       "a": "Isso é o fato anterior, não a palavra de ligação.",
-      "b": "Isso é o lugar para onde Jesus vai."
+      "c": "Isso é o lugar para onde Jesus vai."
     },
     "hint": "Procure a palavra que marca o tempo.",
     "learningObjective": "Reconhecer o marcador de sequência em Marcos 1:14.",
@@ -342,7 +360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar apenas nos próprios méritos"
+        "text": "Mudar de rumo e confiar na notícia"
       },
       {
         "id": "b",
@@ -350,20 +368,20 @@
       },
       {
         "id": "c",
-        "text": "Mudar de rumo e confiar na notícia"
+        "text": "Confiar apenas nos próprios méritos"
       },
       {
         "id": "d",
         "text": "Esperar o reino sem mudar nada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "arrependam-se e creiam no evangelho",
     "feedbackCorrect": "O reino próximo pede mudança de rumo e fé na boa notícia.",
     "feedbackWrong": {
-      "a": "A confiança é na boa notícia de Deus, não em méritos.",
       "b": "O reino está próximo, não longe de Deus.",
+      "c": "A confiança é na boa notícia de Deus, não em méritos.",
       "d": "Jesus pede resposta, não espera passiva."
     },
     "hint": "Junte os dois pedidos do fim do versículo.",
@@ -436,20 +454,20 @@
       },
       {
         "id": "b",
-        "text": "pescadores"
+        "text": "mestres"
       },
       {
         "id": "c",
-        "text": "mestres"
+        "text": "pescadores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu os tornarei pescadores de homens",
     "feedbackCorrect": "De pescadores de peixes, eles reunirão pessoas para Deus.",
     "feedbackWrong": {
       "a": "Jesus usa a imagem do trabalho deles: o mar e as redes.",
-      "c": "O chamado usa o ofício deles, não um título de ensino."
+      "b": "O chamado usa o ofício deles, não um título de ensino."
     },
     "hint": "Jesus parte do ofício que eles já têm.",
     "learningObjective": "Compreender a nova tarefa dada aos discípulos.",
@@ -504,7 +522,24 @@
     "evidence": [
       "Marcos 1:15",
       "Mateus 4:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "de Deus",
+        "creiam",
+        "tempo está cumprido"
+      ],
+      "b": [
+        "dos céus",
+        "pregar",
+        "dizer"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Marcos diz reino de Deus e Mateus, reino dos céus: é o mesmo reino que se aproxima."
+    }
   },
   {
     "id": "marcos-pro-mc-01-servo-autoridade-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o seguiram"
+        "text": "suas redes"
       },
       {
         "id": "b",
-        "text": "imediatamente"
+        "text": "o seguiram"
       },
       {
         "id": "c",
-        "text": "suas redes"
+        "text": "imediatamente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deixando suas redes imediatamente eles o seguiram",
     "feedbackCorrect": "Eles deixam o instrumento do seu sustento para segui-lo.",
     "feedbackWrong": {
-      "a": "Isso é o que eles fazem depois de deixar.",
-      "b": "Isso diz a rapidez, não o que foi deixado."
+      "b": "Isso é o que eles fazem depois de deixar.",
+      "c": "Isso diz a rapidez, não o que foi deixado."
     },
     "hint": "Procure o objeto ligado ao trabalho deles.",
     "learningObjective": "Sustentar com o texto o custo do primeiro chamado.",
@@ -596,11 +631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus é Filho amado confirmado pelo céu"
+        "text": "Jesus precisa provar que é Filho"
       },
       {
         "id": "b",
-        "text": "Jesus precisa provar que é Filho"
+        "text": "O Espírito abandona Jesus no deserto"
       },
       {
         "id": "c",
@@ -608,17 +643,17 @@
       },
       {
         "id": "d",
-        "text": "O Espírito abandona Jesus no deserto"
+        "text": "Jesus é Filho amado confirmado pelo céu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Tu és o meu Filho amado, em ti me comprazo",
     "feedbackCorrect": "Antes de agir, Jesus é declarado Filho amado pelo céu.",
     "feedbackWrong": {
-      "b": "A voz confirma quem ele é; não é uma prova a passar.",
-      "c": "A voz fala de Filho amado, não de cargo político.",
-      "d": "O Espírito o impele ao deserto, não o abandona."
+      "a": "A voz confirma quem ele é; não é uma prova a passar.",
+      "b": "O Espírito o impele ao deserto, não o abandona.",
+      "c": "A voz fala de Filho amado, não de cargo político."
     },
     "hint": "Junte a voz dos céus e a ação do Espírito.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre Jesus.",
@@ -688,7 +723,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cumprido"
+        "text": "adiado"
       },
       {
         "id": "b",
@@ -696,16 +731,16 @@
       },
       {
         "id": "c",
-        "text": "adiado"
+        "text": "cumprido"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O tempo está cumprido",
     "feedbackCorrect": "O tempo se cumpriu: a espera acabou e o reino chegou.",
     "feedbackWrong": {
-      "b": "O tempo não se perdeu; ele se cumpriu em Jesus.",
-      "c": "Jesus não adia: ele anuncia que o tempo chegou."
+      "a": "Jesus não adia: ele anuncia que o tempo chegou.",
+      "b": "O tempo não se perdeu; ele se cumpriu em Jesus."
     },
     "hint": "É a primeira afirmação do anúncio.",
     "learningObjective": "Lembrar o termo que abre o anúncio de Jesus.",
@@ -740,27 +775,45 @@
       },
       {
         "id": "b",
-        "text": "Buscar o primeiro lugar"
+        "text": "Seguir o Servo que serve"
       },
       {
         "id": "c",
-        "text": "Seguir o Servo que serve"
+        "text": "Buscar o primeiro lugar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Venham após mim, e eu os tornarei pescadores de homens",
     "feedbackCorrect": "Quem segue Jesus entra no caminho do Servo que serve.",
     "feedbackWrong": {
       "a": "Os primeiros discípulos deixam as redes ao segui-lo.",
-      "b": "O Servo veio para servir, não buscar o primeiro lugar."
+      "c": "O Servo veio para servir, não buscar o primeiro lugar."
     },
     "hint": "Veja para que o Filho do Homem veio, no segundo texto.",
     "learningObjective": "Ligar o chamado dos discípulos ao Servo que serve.",
     "evidence": [
       "Marcos 1:17",
       "Marcos 10:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Venham após mim",
+        "tornarei",
+        "pescadores"
+      ],
+      "b": [
+        "para servir",
+        "muitos",
+        "não veio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Seguir a Jesus é servir, como o Filho do Homem, que veio para servir.",
+      "ask": true
+    }
   },
   {
     "id": "marcos-sem-mc-02-caminho-cruz-01",
@@ -812,7 +865,7 @@
     "options": [
       {
         "id": "a",
-        "text": "principais sacerdotes"
+        "text": "três dias"
       },
       {
         "id": "b",
@@ -820,16 +873,16 @@
       },
       {
         "id": "c",
-        "text": "três dias"
+        "text": "principais sacerdotes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "depois de três dias, ressuscitasse",
     "feedbackCorrect": "Jesus anuncia que ressuscitaria depois de três dias.",
     "feedbackWrong": {
-      "a": "Eles estão entre os que o rejeitariam.",
-      "b": "Isso é o que ele sofreria, não o prazo da ressurreição."
+      "b": "Isso é o que ele sofreria, não o prazo da ressurreição.",
+      "c": "Eles estão entre os que o rejeitariam."
     },
     "hint": "Procure o prazo no fim do versículo.",
     "learningObjective": "Observar o prazo anunciado da ressurreição.",
@@ -852,11 +905,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Somente a sua família"
+        "text": "A multidão e os seus discípulos"
       },
       {
         "id": "b",
-        "text": "A multidão e os seus discípulos"
+        "text": "Somente Pedro, em particular"
       },
       {
         "id": "c",
@@ -864,17 +917,17 @@
       },
       {
         "id": "d",
-        "text": "Somente Pedro, em particular"
+        "text": "Somente a sua família"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "convocando a multidão e os seus discípulos, disse-lhes",
     "feedbackCorrect": "O chamado é aberto: multidão e discípulos ouvem juntos.",
     "feedbackWrong": {
-      "a": "A convocação inclui a multidão, não só a família.",
+      "b": "Pedro é repreendido antes; o chamado é para todos ali.",
       "c": "Os sacerdotes estão entre os que rejeitam Jesus.",
-      "d": "Pedro é repreendido antes; o chamado é para todos ali."
+      "d": "A convocação inclui a multidão, não só a família."
     },
     "hint": "Veja quem Jesus reúne antes de falar.",
     "learningObjective": "Observar a quem Jesus dirige o chamado da cruz.",
@@ -942,24 +995,24 @@
     "options": [
       {
         "id": "a",
-        "text": "rede"
+        "text": "cruz"
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "rede"
       },
       {
         "id": "c",
-        "text": "cruz"
+        "text": "casa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tome a sua cruz e siga-me",
     "feedbackCorrect": "Seguir Jesus inclui tomar a própria cruz, como ele ensina.",
     "feedbackWrong": {
-      "a": "As redes ficaram para trás no chamado dos pescadores.",
-      "b": "O pedido é tomar algo ligado à entrega, não à casa."
+      "b": "As redes ficaram para trás no chamado dos pescadores.",
+      "c": "O pedido é tomar algo ligado à entrega, não à casa."
     },
     "hint": "É o segundo pedido de Jesus no versículo.",
     "learningObjective": "Lembrar o pedido de tomar a cruz.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 8:34 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 8:34 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 8:34 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
+    "prompt": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
+    "cue": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
     "verseRef": "Marcos 8:34",
     "passageText": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Seguir Jesus inclui negar a si mesmo."
+      "ref": "Lucas 14:27",
+      "text": "E aquele que não tomar a sua cruz e não me seguir não pode ser meu discípulo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Buscar a própria glória"
+        "text": "Negar: negue-se a si mesmo, em ambos"
       },
       {
         "id": "b",
-        "text": "Negar a si mesmo"
+        "text": "Cruz: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Evitar qualquer perda"
+        "text": "Multidão: Jesus fala à multidão em Lucas"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "negue-se a si mesmo, tome a sua cruz e siga-me",
-    "feedbackCorrect": "O primeiro passo do chamado é negar a si mesmo.",
+    "evidenceSpan": "tome a sua cruz e siga-me",
+    "feedbackCorrect": "A cruz aparece nos dois versos: seguir Jesus é tomar a própria cruz.",
     "feedbackWrong": {
-      "a": "Jesus pede o contrário de buscar a própria glória.",
-      "c": "O caminho inclui perda por causa de Jesus."
+      "a": "Negar está só em Marcos 8:34. Procure a palavra que está nos dois versos.",
+      "c": "Multidão está só em Marcos 8:34. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o primeiro pedido do versículo.",
-    "learningObjective": "Ligar Marcos 8:34 à renúncia de si mesmo.",
+    "hint": "Veja o que o discípulo precisa carregar.",
+    "learningObjective": "Ligar o chamado a tomar a cruz nos dois evangelhos.",
     "evidence": [
-      "Marcos 8:34"
-    ]
+      "Marcos 8:34",
+      "Lucas 14:27"
+    ],
+    "link": {
+      "a": [
+        "cruz",
+        "negue-se",
+        "convocando a multidão"
+      ],
+      "b": [
+        "cruz",
+        "não pode ser",
+        "meu discípulo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A cruz que o discípulo toma em Marcos é a mesma que Lucas diz carregar."
+    }
   },
   {
     "id": "marcos-cam-mc-02-caminho-cruz-01",
@@ -1105,11 +1176,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro julga pelo desejo humano, não pelo caminho de Deus"
+        "text": "Pedro defende os outros discípulos do sofrimento"
       },
       {
         "id": "b",
-        "text": "Pedro quer adiar a viagem a Jerusalém"
+        "text": "Pedro julga pelo desejo humano, não pelo caminho de Deus"
       },
       {
         "id": "c",
@@ -1117,17 +1188,17 @@
       },
       {
         "id": "d",
-        "text": "Pedro defende os outros discípulos do sofrimento"
+        "text": "Pedro quer adiar a viagem a Jerusalém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tu não cogitas das coisas de Deus, mas apenas das dos homens",
     "feedbackCorrect": "Pedro reprova a cruz porque pensa só do modo humano.",
     "feedbackWrong": {
-      "b": "O texto não fala de viagem nem de prazo.",
+      "a": "Pedro reprova o sofrimento de Jesus, não defende outros.",
       "c": "A conversa é à parte; o problema é o modo de pensar.",
-      "d": "Pedro reprova o sofrimento de Jesus, não defende outros."
+      "d": "O texto não fala de viagem nem de prazo."
     },
     "hint": "Veja o motivo que Jesus mesmo declara.",
     "learningObjective": "Compreender o motivo da repreensão a Pedro.",
@@ -1195,24 +1266,24 @@
     "options": [
       {
         "id": "a",
-        "text": "venderá"
+        "text": "guardará"
       },
       {
         "id": "b",
-        "text": "perderá"
+        "text": "venderá"
       },
       {
         "id": "c",
-        "text": "guardará"
+        "text": "perderá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quem quiser salvar a sua vida a perderá",
     "feedbackCorrect": "Agarrar a própria vida, no fim, é perdê-la.",
     "feedbackWrong": {
-      "a": "A troca da alma aparece nos versículos seguintes.",
-      "c": "Jesus afirma o contrário de guardar a vida assim."
+      "a": "Jesus afirma o contrário de guardar a vida assim.",
+      "b": "A troca da alma aparece nos versículos seguintes."
     },
     "hint": "Leia a primeira metade do versículo.",
     "learningObjective": "Compreender o aviso de Jesus sobre salvar a vida.",
@@ -1267,7 +1338,24 @@
     "evidence": [
       "Marcos 8:34",
       "Marcos 10:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "negue-se",
+        "convocando a multidão",
+        "vir após mim"
+      ],
+      "b": [
+        "para servir",
+        "Filho do Homem",
+        "muitos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Negar-se é viver para os outros, como o Filho do Homem, que veio para servir."
+    }
   },
   {
     "id": "marcos-pro-mc-02-caminho-cruz-01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sua alma"
+        "text": "ao homem"
       },
       {
         "id": "b",
@@ -1327,7 +1415,7 @@
       },
       {
         "id": "c",
-        "text": "ao homem"
+        "text": "sua alma"
       }
     ],
     "correctOptionId": "b",
@@ -1335,8 +1423,8 @@
     "evidenceSpan": "de que vale ao homem ganhar o mundo inteiro",
     "feedbackCorrect": "Nem o mundo inteiro compensa perder a própria alma.",
     "feedbackWrong": {
-      "a": "A alma é o que se perde, não o que se ganha.",
-      "c": "Isso é a quem a pergunta se dirige."
+      "a": "Isso é a quem a pergunta se dirige.",
+      "c": "A alma é o que se perde, não o que se ganha."
     },
     "hint": "Procure o ganho que Jesus compara à alma.",
     "learningObjective": "Sustentar com o texto o valor da alma.",
@@ -1359,28 +1447,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A alma vale menos que o sucesso"
+        "text": "Proteger a vida é o bem supremo"
       },
       {
         "id": "b",
-        "text": "Ganhar tudo e perder a alma é perda total"
+        "text": "A alma vale menos que o sucesso"
       },
       {
         "id": "c",
-        "text": "Proteger a vida é o bem supremo"
+        "text": "Ganhar tudo e perder a alma é perda total"
       },
       {
         "id": "d",
         "text": "Jesus promete glória sem cruz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de que vale ao homem ganhar o mundo inteiro e, entretanto, perder a sua alma?",
     "feedbackCorrect": "O maior ganho vira perda total se a alma se perde.",
     "feedbackWrong": {
-      "a": "Nada compensa a alma, nem o mundo inteiro.",
-      "c": "Quem agarra a vida a perde, diz Jesus.",
+      "a": "Quem agarra a vida a perde, diz Jesus.",
+      "b": "Nada compensa a alma, nem o mundo inteiro.",
       "d": "O caminho anunciado passa pela cruz, não a evita."
     },
     "hint": "Junte o aviso do verso 35 à pergunta do 36.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "proteja-se"
-      },
-      {
-        "id": "b",
         "text": "exalte-se"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "negue-se"
+      },
+      {
+        "id": "c",
+        "text": "proteja-se"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "negue-se a si mesmo",
     "feedbackCorrect": "Antes da cruz, o discípulo nega a si mesmo.",
     "feedbackWrong": {
-      "a": "Proteger-se é o caminho que perde a vida (8:35).",
-      "b": "O pedido é o contrário de exaltar a si mesmo."
+      "a": "O pedido é o contrário de exaltar a si mesmo.",
+      "c": "Proteger-se é o caminho que perde a vida (8:35)."
     },
     "hint": "É o primeiro pedido da lista de Jesus.",
     "learningObjective": "Lembrar o termo central do discipulado em Marcos 8.",
@@ -1499,7 +1587,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Perder a vida gera fruto"
+        "text": "A morte encerra o caminho"
       },
       {
         "id": "b",
@@ -1507,23 +1595,41 @@
       },
       {
         "id": "c",
-        "text": "A morte encerra o caminho"
+        "text": "Perder a vida gera fruto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quem perder a sua vida por minha causa e pelo evangelho, este a salvará",
     "feedbackCorrect": "Como o grão que morre, perder por Jesus gera vida.",
     "feedbackWrong": {
-      "b": "O grão guardado fica só; o que morre dá fruto.",
-      "c": "Nos dois textos, a entrega abre caminho para vida."
+      "a": "Nos dois textos, a entrega abre caminho para vida.",
+      "b": "O grão guardado fica só; o que morre dá fruto."
     },
     "hint": "Veja o que acontece com o grão no segundo texto.",
     "learningObjective": "Ligar perder a vida em Marcos ao grão em João.",
     "evidence": [
       "Marcos 8:35",
       "João 12:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "quem perder",
+        "minha causa",
+        "pelo evangelho"
+      ],
+      "b": [
+        "abundantes frutos",
+        "permanecerá só",
+        "em verdade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem perde a vida por Jesus dá fruto, como o grão que morre e produz muito.",
+      "ask": true
+    }
   },
   {
     "id": "marcos-sem-mc-03-cruz-ressurreicao-01",
@@ -1575,11 +1681,11 @@
     "options": [
       {
         "id": "a",
-        "text": "já estava removida"
+        "text": "ao olharem"
       },
       {
         "id": "b",
-        "text": "ao olharem"
+        "text": "já estava removida"
       },
       {
         "id": "c",
@@ -1591,8 +1697,8 @@
     "evidenceSpan": "pois era muito grande",
     "feedbackCorrect": "A pedra era muito grande, e mesmo assim já estava removida.",
     "feedbackWrong": {
-      "a": "Isso é o estado dela, não o seu tamanho.",
-      "b": "Isso é o que as mulheres fazem, não a pedra."
+      "a": "Isso é o que as mulheres fazem, não a pedra.",
+      "b": "Isso é o estado dela, não o seu tamanho."
     },
     "hint": "Procure o tamanho no fim do versículo.",
     "learningObjective": "Observar o tamanho da pedra em Marcos 16:4.",
@@ -1615,29 +1721,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardas dormindo na entrada"
+        "text": "O corpo de Jesus no lugar"
       },
       {
         "id": "b",
-        "text": "Um jovem sentado, vestido de branco"
-      },
-      {
-        "id": "c",
         "text": "Os discípulos esperando dentro"
       },
       {
+        "id": "c",
+        "text": "Guardas dormindo na entrada"
+      },
+      {
         "id": "d",
-        "text": "O corpo de Jesus no lugar"
+        "text": "Um jovem sentado, vestido de branco"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "viram um jovem sentado à direita, vestido de branco",
     "feedbackCorrect": "Elas veem um jovem de branco, sentado à direita.",
     "feedbackWrong": {
-      "a": "O texto não fala de guardas nessa cena.",
-      "c": "Quem está dentro é um jovem, não os discípulos.",
-      "d": "O corpo não está lá, como o jovem anuncia."
+      "a": "O corpo não está lá, como o jovem anuncia.",
+      "b": "Quem está dentro é um jovem, não os discípulos.",
+      "c": "O texto não fala de guardas nessa cena."
     },
     "hint": "Leia quem está dentro do sepulcro.",
     "learningObjective": "Observar o jovem encontrado no sepulcro.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Marcos 16:6 comunica que se liga a este contexto?",
-    "prompt": "O que Marcos 16:6 comunica que se liga a este contexto?",
-    "cue": "O que Marcos 16:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
+    "prompt": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
+    "cue": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
     "verseRef": "Marcos 16:6",
     "passageText": "Mas ele lhes disse: Não fiquem assustadas; vocês buscam a Jesus, o Nazareno, que foi crucificado; ele ressuscitou, não está mais aqui; vejam o lugar onde o haviam colocado.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Mas ele lhes disse: Não fiquem assustadas; vocês buscam a Jesus, o Nazareno, que foi crucificado; ele ressuscitou, não está mais aqui; vejam o lugar onde o haviam colocado."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A morte de Jesus não é o fim da história."
+      "ref": "Lucas 24:6",
+      "text": "Ele não está aqui; mas ressuscitou. Lembrai-vos de como vos preveniu, enquanto ainda estava na Galileia."
     },
     "options": [
       {
         "id": "a",
-        "text": "A cruz foi só ilusão"
+        "text": "Crucificado: Jesus foi morto na cruz"
       },
       {
         "id": "b",
-        "text": "Jesus continua no túmulo"
+        "text": "Galileia: Jesus está na Galileia"
       },
       {
         "id": "c",
-        "text": "A morte não venceu Jesus"
+        "text": "Ressuscitou: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "ele ressuscitou, não está mais aqui",
-    "feedbackCorrect": "O crucificado ressuscitou: a morte não o reteve.",
+    "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus não está mais no túmulo.",
     "feedbackWrong": {
-      "a": "A cruz foi real; a vitória vem depois dela.",
-      "b": "O jovem diz que ele não está mais ali."
+      "a": "Crucificado está só em Marcos 16:6. Procure a palavra que está nos dois versos.",
+      "b": "Galileia está só em Lucas 24:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o anúncio sobre onde Jesus está.",
-    "learningObjective": "Ligar Marcos 16:6 à vitória sobre a morte.",
+    "hint": "Veja o que Jesus fez depois da morte.",
+    "learningObjective": "Ligar o anúncio da ressurreição nos dois evangelhos.",
     "evidence": [
-      "Marcos 16:6"
-    ]
+      "Marcos 16:6",
+      "Lucas 24:6"
+    ],
+    "link": {
+      "a": [
+        "ressuscitou",
+        "crucificado",
+        "vejam o lugar"
+      ],
+      "b": [
+        "ressuscitou",
+        "Lembrai-vos",
+        "Galileia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A ressurreição é a palavra comum: o túmulo fica vazio nos dois relatos."
+    }
   },
   {
     "id": "marcos-cam-mc-03-cruz-ressurreicao-01",
@@ -1828,23 +1952,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "vocês"
       },
       {
         "id": "b",
-        "text": "vocês"
+        "text": "Mas"
       },
       {
         "id": "c",
         "text": "aqui"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas ele lhes disse: Não fiquem assustadas",
     "feedbackCorrect": "A palavra abre a fala que acalma e anuncia.",
     "feedbackWrong": {
-      "b": "Isso indica a quem ele fala, não a virada.",
+      "a": "Isso indica a quem ele fala, não a virada.",
       "c": "Isso indica o lugar vazio, não a virada."
     },
     "hint": "Procure a palavra que vira a cena.",
@@ -1868,7 +1992,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A pedra temida já não fecha o túmulo"
+        "text": "A pedra some diante dos olhos delas"
       },
       {
         "id": "b",
@@ -1876,20 +2000,20 @@
       },
       {
         "id": "c",
-        "text": "A pedra some diante dos olhos delas"
+        "text": "A pedra temida já não fecha o túmulo"
       },
       {
         "id": "d",
         "text": "Guardas abrem o túmulo a pedido delas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "viram que a pedra já estava removida",
     "feedbackCorrect": "O obstáculo temido já estava resolvido quando olharam.",
     "feedbackWrong": {
+      "a": "Elas veem a pedra já removida, não o momento da remoção.",
       "b": "Elas não removem: ao olhar, a pedra já estava fora.",
-      "c": "Elas veem a pedra já removida, não o momento da remoção.",
       "d": "O texto não menciona guardas nessa cena."
     },
     "hint": "Compare a pergunta do verso 3 com o verso 4.",
@@ -1958,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém"
+        "text": "Galileia"
       },
       {
         "id": "b",
-        "text": "Nazaré"
+        "text": "Jerusalém"
       },
       {
         "id": "c",
-        "text": "Galileia"
+        "text": "Nazaré"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele está indo adiante de vocês para a Galileia",
     "feedbackCorrect": "Jesus vai adiante para a Galileia, como havia dito.",
     "feedbackWrong": {
-      "a": "O encontro marcado é na Galileia, não em Jerusalém.",
-      "b": "O destino dito pelo jovem é outro, ao norte."
+      "b": "O encontro marcado é na Galileia, não em Jerusalém.",
+      "c": "O destino dito pelo jovem é outro, ao norte."
     },
     "hint": "É o lugar do encontro prometido.",
     "learningObjective": "Compreender o destino do encontro com Jesus.",
@@ -2006,7 +2130,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus evitou falar da morte"
+        "text": "Jesus já havia anunciado isso"
       },
       {
         "id": "b",
@@ -2014,23 +2138,40 @@
       },
       {
         "id": "c",
-        "text": "Jesus já havia anunciado isso"
+        "text": "Jesus evitou falar da morte"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele ressuscitou, não está mais aqui",
     "feedbackCorrect": "Jesus já anunciara que morreria e ressuscitaria (8:31).",
     "feedbackWrong": {
-      "a": "Em 8:31 ele fala abertamente da morte e da ressurreição.",
-      "b": "Ele mesmo anunciou isso antes, em Marcos 8:31."
+      "b": "Ele mesmo anunciou isso antes, em Marcos 8:31.",
+      "c": "Em 8:31 ele fala abertamente da morte e da ressurreição."
     },
     "hint": "Veja o que Jesus ensinou em Marcos 8:31.",
     "learningObjective": "Relacionar a ressurreição ao anúncio prévio de Jesus.",
     "evidence": [
       "Marcos 16:6",
       "Marcos 8:31"
-    ]
+    ],
+    "link": {
+      "a": [
+        "crucificado",
+        "vocês buscam",
+        "vejam o lugar"
+      ],
+      "b": [
+        "fosse morto",
+        "três dias",
+        "anciãos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Crucificado e morto são a mesma ideia: Jesus já tinha dito que morreria."
+    }
   },
   {
     "id": "marcos-pro-mc-03-cruz-ressurreicao-01",
@@ -2086,20 +2227,20 @@
       },
       {
         "id": "b",
-        "text": "no sepulcro"
+        "text": "vestido de branco"
       },
       {
         "id": "c",
-        "text": "vestido de branco"
+        "text": "no sepulcro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "viram um jovem sentado à direita, vestido de branco",
     "feedbackCorrect": "O jovem está vestido de branco, sentado à direita.",
     "feedbackWrong": {
       "a": "Isso diz a posição dele, não a roupa.",
-      "b": "Isso diz o lugar, não como ele estava vestido."
+      "c": "Isso diz o lugar, não como ele estava vestido."
     },
     "hint": "Procure a roupa, no fim da descrição.",
     "learningObjective": "Sustentar com o texto a descrição do jovem.",
@@ -2126,25 +2267,25 @@
       },
       {
         "id": "b",
-        "text": "O crucificado ressuscitou e vai adiante deles"
+        "text": "A ressurreição é só um sentimento dos discípulos"
       },
       {
         "id": "c",
-        "text": "O corpo de Jesus foi escondido pelas mulheres"
+        "text": "O crucificado ressuscitou e vai adiante deles"
       },
       {
         "id": "d",
-        "text": "A ressurreição é só um sentimento dos discípulos"
+        "text": "O corpo de Jesus foi escondido pelas mulheres"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ele ressuscitou, não está mais aqui",
     "feedbackCorrect": "O crucificado vive e vai adiante dos discípulos.",
     "feedbackWrong": {
       "a": "O jovem nomeia Pedro no recado, incluindo-o.",
-      "c": "O anúncio é de ressurreição, não de esconderijo.",
-      "d": "Há lugar vazio e encontro marcado, não só sentimento."
+      "b": "Há lugar vazio e encontro marcado, não só sentimento.",
+      "d": "O anúncio é de ressurreição, não de esconderijo."
     },
     "hint": "Junte o anúncio do verso 6 ao recado do 7.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2216,11 +2357,11 @@
       },
       {
         "id": "b",
-        "text": "cruz"
+        "text": "porta"
       },
       {
         "id": "c",
-        "text": "porta"
+        "text": "cruz"
       }
     ],
     "correctOptionId": "a",
@@ -2228,8 +2369,8 @@
     "evidenceSpan": "Quem nos removerá a pedra da entrada do túmulo?",
     "feedbackCorrect": "A preocupação era a pedra enorme da entrada.",
     "feedbackWrong": {
-      "b": "A cruz ficou para trás; o obstáculo é na entrada do túmulo.",
-      "c": "O obstáculo nomeado no caminho é outro, bem pesado."
+      "b": "O obstáculo nomeado no caminho é outro, bem pesado.",
+      "c": "A cruz ficou para trás; o obstáculo é na entrada do túmulo."
     },
     "hint": "Lembre a preocupação delas no caminho.",
     "learningObjective": "Lembrar o obstáculo superado na manhã da ressurreição.",
@@ -2284,7 +2425,25 @@
     "evidence": [
       "Marcos 16:7",
       "Marcos 14:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "lhes disse",
+        "digam",
+        "Pedro"
+      ],
+      "b": [
+        "irei à frente",
+        "ressurreição",
+        "Galileia"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O 'conforme ele lhes disse' de Marcos 16:7 aponta de volta à promessa de ir à frente.",
+      "ask": true
+    }
   },
   {
     "id": "marcos-sem-mc-boss-revisao-01",
@@ -2336,24 +2495,24 @@
     "options": [
       {
         "id": "a",
-        "text": "após mim"
+        "text": "pescadores de homens"
       },
       {
         "id": "b",
-        "text": "lhes disse"
+        "text": "após mim"
       },
       {
         "id": "c",
-        "text": "pescadores de homens"
+        "text": "lhes disse"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu os tornarei pescadores de homens",
     "feedbackCorrect": "De pescadores de peixes, eles reunirão pessoas para Deus.",
     "feedbackWrong": {
-      "a": "Isso é o chamado a vir, não a nova tarefa.",
-      "b": "Isso introduz a fala, não nomeia a tarefa."
+      "b": "Isso é o chamado a vir, não a nova tarefa.",
+      "c": "Isso introduz a fala, não nomeia a tarefa."
     },
     "hint": "Procure a nova tarefa no fim da fala.",
     "learningObjective": "Revisar a tarefa dada aos discípulos.",
@@ -2376,29 +2535,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Evitará qualquer rejeição dos líderes"
+        "text": "Sofrerá, morrerá e ressuscitará"
       },
       {
         "id": "b",
-        "text": "Será aclamado e poupado da morte"
-      },
-      {
-        "id": "c",
         "text": "Reunirá um exército em Jerusalém"
       },
       {
+        "id": "c",
+        "text": "Será aclamado e poupado da morte"
+      },
+      {
         "id": "d",
-        "text": "Sofrerá, morrerá e ressuscitará"
+        "text": "Evitará qualquer rejeição dos líderes"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fosse morto e, depois de três dias, ressuscitasse",
     "feedbackCorrect": "Jesus anuncia sofrimento, morte e ressurreição.",
     "feedbackWrong": {
-      "a": "Ele seria rejeitado pelos líderes, diz o texto.",
-      "b": "Ele anuncia rejeição e morte, não aclamação.",
-      "c": "O caminho anunciado é a cruz, não um exército."
+      "b": "O caminho anunciado é a cruz, não um exército.",
+      "c": "Ele anuncia rejeição e morte, não aclamação.",
+      "d": "Ele seria rejeitado pelos líderes, diz o texto."
     },
     "hint": "Leia o ensino completo do versículo.",
     "learningObjective": "Revisar o anúncio de sofrimento e ressurreição.",
@@ -2466,24 +2625,24 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "evangelho"
       },
       {
         "id": "b",
-        "text": "silêncio"
+        "text": "medo"
       },
       {
         "id": "c",
-        "text": "evangelho"
+        "text": "silêncio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "arrependam-se e creiam no evangelho",
     "feedbackCorrect": "A fé pedida por Jesus é na boa notícia de Deus.",
     "feedbackWrong": {
-      "a": "O pedido é crer na boa notícia, não viver com medo.",
-      "b": "Jesus chama à fé aberta na notícia, não ao silêncio."
+      "b": "O pedido é crer na boa notícia, não viver com medo.",
+      "c": "Jesus chama à fé aberta na notícia, não ao silêncio."
     },
     "hint": "É a boa notícia anunciada por Jesus.",
     "learningObjective": "Revisar o objeto da fé em Marcos 1:15.",
@@ -2537,6 +2696,23 @@
     "learningObjective": "Revisar o chamado a negar a si mesmo.",
     "evidence": [
       "Marcos 8:34"
+    ],
+    "pairs": [
+      {
+        "left": "João",
+        "right": "Foi preso antes do anúncio",
+        "ref": "Marcos 1:14"
+      },
+      {
+        "left": "Pedro",
+        "right": "Recebe o recado da ressurreição",
+        "ref": "Marcos 16:7"
+      },
+      {
+        "left": "Jesus",
+        "right": "Ensina a negar-se e seguir",
+        "ref": "Marcos 8:34"
+      }
     ]
   },
   {
@@ -2554,24 +2730,24 @@
     "options": [
       {
         "id": "a",
-        "text": "removida"
-      },
-      {
-        "id": "b",
         "text": "pedra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "grande"
+      },
+      {
+        "id": "c",
+        "text": "removida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a pedra já estava removida",
     "feedbackCorrect": "O obstáculo enorme já estava fora do lugar.",
     "feedbackWrong": {
-      "a": "Isso é o estado dela, não o objeto removido.",
-      "c": "Isso é o tamanho dela, não o objeto."
+      "b": "Isso é o tamanho dela, não o objeto.",
+      "c": "Isso é o estado dela, não o objeto removido."
     },
     "hint": "Procure o objeto antes do estado dele.",
     "learningObjective": "Revisar o obstáculo removido no túmulo.",
@@ -2673,7 +2849,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pois"
+        "text": "apenas"
       },
       {
         "id": "b",
@@ -2681,7 +2857,7 @@
       },
       {
         "id": "c",
-        "text": "apenas"
+        "text": "Pois"
       }
     ],
     "correctOptionId": "b",
@@ -2689,8 +2865,8 @@
     "evidenceSpan": "não cogitas das coisas de Deus, mas apenas das dos homens",
     "feedbackCorrect": "A palavra separa o pensar de Deus do pensar humano.",
     "feedbackWrong": {
-      "a": "Isso começa a explicação, não marca a oposição.",
-      "c": "Isso limita o pensar de Pedro, não opõe."
+      "a": "Isso limita o pensar de Pedro, não opõe.",
+      "c": "Isso começa a explicação, não marca a oposição."
     },
     "hint": "Procure uma palavra curta entre as ideias.",
     "learningObjective": "Revisar o contraste no ensino de Jesus.",
@@ -2713,29 +2889,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Buscar um reino distante"
-      },
-      {
-        "id": "b",
         "text": "Esperar sem mudar de rumo"
       },
       {
+        "id": "b",
+        "text": "Confiar nos próprios méritos"
+      },
+      {
         "id": "c",
-        "text": "Responder com arrependimento e fé"
+        "text": "Buscar um reino distante"
       },
       {
         "id": "d",
-        "text": "Confiar nos próprios méritos"
+        "text": "Responder com arrependimento e fé"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "arrependam-se e creiam no evangelho",
     "feedbackCorrect": "O reino próximo pede mudança de rumo e fé.",
     "feedbackWrong": {
-      "a": "O reino está próximo, não distante.",
-      "b": "Jesus pede resposta, não espera passiva.",
-      "d": "A confiança é na boa notícia de Deus."
+      "a": "Jesus pede resposta, não espera passiva.",
+      "b": "A confiança é na boa notícia de Deus.",
+      "c": "O reino está próximo, não distante."
     },
     "hint": "Junte os dois pedidos do anúncio.",
     "learningObjective": "Revisar a resposta pedida ao anúncio do reino.",
@@ -2803,7 +2979,7 @@
     "options": [
       {
         "id": "a",
-        "text": "perderá"
+        "text": "salvará"
       },
       {
         "id": "b",
@@ -2811,16 +2987,16 @@
       },
       {
         "id": "c",
-        "text": "salvará"
+        "text": "perderá"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem perder a sua vida por minha causa e pelo evangelho, este a salvará",
     "feedbackCorrect": "Perder por Jesus e pelo evangelho é salvar a vida.",
     "feedbackWrong": {
-      "a": "Perder é o caminho; o resultado dito é o outro verbo.",
-      "b": "Guardar-se é o caminho que Jesus diz perder a vida."
+      "b": "Guardar-se é o caminho que Jesus diz perder a vida.",
+      "c": "Perder é o caminho; o resultado dito é o outro verbo."
     },
     "hint": "Leia o resultado no fim do versículo.",
     "learningObjective": "Revisar o resultado de perder a vida por Jesus.",
@@ -2851,7 +3027,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O maior busca ser servido"
+        "text": "Seguir sem servir ninguém"
       },
       {
         "id": "b",
@@ -2859,7 +3035,7 @@
       },
       {
         "id": "c",
-        "text": "Seguir sem servir ninguém"
+        "text": "O maior busca ser servido"
       }
     ],
     "correctOptionId": "b",
@@ -2867,14 +3043,31 @@
     "evidenceSpan": "tome a sua cruz e siga-me",
     "feedbackCorrect": "Seguir Jesus é andar atrás do Filho que veio servir.",
     "feedbackWrong": {
-      "a": "O Filho veio para servir, não para ser servido.",
-      "c": "O caminho de Jesus é de serviço aos outros."
+      "a": "O caminho de Jesus é de serviço aos outros.",
+      "c": "O Filho veio para servir, não para ser servido."
     },
     "hint": "Veja para que o Filho veio.",
     "learningObjective": "Revisar a ligação entre cruz e serviço.",
     "evidence": [
       "Marcos 8:34",
       "Marcos 10:45"
+    ],
+    "pairs": [
+      {
+        "left": "Filho do Homem",
+        "right": "Veio para servir, não ser servido",
+        "ref": "Marcos 10:45"
+      },
+      {
+        "left": "Galileia",
+        "right": "Lugar do encontro prometido",
+        "ref": "Marcos 16:7"
+      },
+      {
+        "left": "Cruz",
+        "right": "Carregar e seguir a Jesus",
+        "ref": "Marcos 8:34"
+      }
     ]
   },
   {
@@ -3015,11 +3208,11 @@
       },
       {
         "id": "b",
-        "text": "Nazareno"
+        "text": "assustadas"
       },
       {
         "id": "c",
-        "text": "assustadas"
+        "text": "Nazareno"
       }
     ],
     "correctOptionId": "a",
@@ -3027,8 +3220,8 @@
     "evidenceSpan": "vocês buscam a Jesus, o Nazareno, que foi crucificado",
     "feedbackCorrect": "O ressuscitado é identificado como o crucificado.",
     "feedbackWrong": {
-      "b": "Isso é sua origem, não o que lhe aconteceu.",
-      "c": "Isso descreve as mulheres, não Jesus."
+      "b": "Isso descreve as mulheres, não Jesus.",
+      "c": "Isso é sua origem, não o que lhe aconteceu."
     },
     "hint": "Procure o que aconteceu com Jesus antes.",
     "learningObjective": "Revisar a identidade do ressuscitado como crucificado.",
@@ -3059,21 +3252,21 @@
       },
       {
         "id": "c",
-        "text": "Pedro também recebe o recado do jovem"
+        "text": "Pedro é excluído por ter falhado"
       },
       {
         "id": "d",
-        "text": "Pedro é excluído por ter falhado"
+        "text": "Pedro também recebe o recado do jovem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "digam aos discípulos e a Pedro",
     "feedbackCorrect": "Pedro é nomeado no recado: ele também é chamado.",
     "feedbackWrong": {
       "a": "Na Galileia eles o verão, como ele disse.",
       "b": "A ordem é ir e contar, não se calar.",
-      "d": "O jovem o nomeia justamente para incluí-lo."
+      "c": "O jovem o nomeia justamente para incluí-lo."
     },
     "hint": "Veja quem o jovem nomeia no recado.",
     "learningObjective": "Interpretar a inclusão de Pedro no anúncio.",
@@ -3143,23 +3336,23 @@
     "options": [
       {
         "id": "a",
-        "text": "discípulos"
+        "text": "sacerdotes"
       },
       {
         "id": "b",
-        "text": "sacerdotes"
+        "text": "discípulos"
       },
       {
         "id": "c",
         "text": "guardas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "digam aos discípulos e a Pedro",
     "feedbackCorrect": "O recado é para os discípulos, com Pedro nomeado.",
     "feedbackWrong": {
-      "b": "Os sacerdotes não recebem esse recado no texto.",
+      "a": "Os sacerdotes não recebem esse recado no texto.",
       "c": "O texto não manda avisar guardas do túmulo."
     },
     "hint": "Leia o começo da ordem do jovem.",
@@ -3191,30 +3384,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Perder a vida gera fruto"
+        "text": "Guardar a vida gera fruto"
       },
       {
         "id": "b",
-        "text": "A morte encerra o caminho"
+        "text": "Perder a vida gera fruto"
       },
       {
         "id": "c",
-        "text": "Guardar a vida gera fruto"
+        "text": "A morte encerra o caminho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "quem perder a sua vida por minha causa e pelo evangelho, este a salvará",
     "feedbackCorrect": "Como o grão que morre, perder por Jesus gera vida.",
     "feedbackWrong": {
-      "b": "Nos dois textos, a entrega abre caminho para vida.",
-      "c": "O grão guardado fica só; o que morre dá fruto."
+      "a": "O grão guardado fica só; o que morre dá fruto.",
+      "c": "Nos dois textos, a entrega abre caminho para vida."
     },
     "hint": "Veja o que acontece com o grão.",
     "learningObjective": "Revisar a ligação entre perder a vida e gerar fruto.",
     "evidence": [
       "Marcos 8:35",
       "João 12:24"
+    ],
+    "pairs": [
+      {
+        "left": "Galileia",
+        "right": "Lugar do encontro prometido",
+        "ref": "Marcos 16:7"
+      },
+      {
+        "left": "Pedro",
+        "right": "Citado pelo nome no recado",
+        "ref": "Marcos 16:7"
+      },
+      {
+        "left": "Ressurreição",
+        "right": "Anunciada, e depois cumprida",
+        "ref": "Marcos 8:31"
+      },
+      {
+        "left": "Filho do Homem",
+        "right": "Dá a vida em resgate",
+        "ref": "Marcos 10:45"
+      }
     ]
   },
   {
@@ -3236,20 +3451,20 @@
       },
       {
         "id": "b",
-        "text": "mundo inteiro"
+        "text": "ao homem"
       },
       {
         "id": "c",
-        "text": "ao homem"
+        "text": "mundo inteiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de que vale ao homem ganhar o mundo inteiro",
     "feedbackCorrect": "Nem o mundo inteiro compensa perder a alma.",
     "feedbackWrong": {
       "a": "A alma é o que se perde, não o que se ganha.",
-      "c": "Isso é a quem a pergunta se dirige."
+      "b": "Isso é a quem a pergunta se dirige."
     },
     "hint": "Procure o ganho comparado à alma.",
     "learningObjective": "Revisar o valor da alma em Marcos 8.",

@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "suas espadas"
+          "text": "suas lanças"
         },
         {
           "id": "b",
@@ -217,7 +217,7 @@
         },
         {
           "id": "c",
-          "text": "suas lanças"
+          "text": "suas espadas"
         }
       ],
       "correctOptionId": "b",
@@ -225,8 +225,8 @@
       "evidenceSpan": "converterão suas espadas em relhas de arados",
       "feedbackCorrect": "Arma de guerra vira instrumento de cultivo.",
       "feedbackWrong": {
-        "a": "Espadas são transformadas; não são o resultado final.",
-        "c": "Lanças viram outro instrumento citado depois."
+        "a": "Lanças viram outro instrumento citado depois.",
+        "c": "Espadas são transformadas; não são o resultado final."
       },
       "hint": "Procure o primeiro resultado da transformação.",
       "learningObjective": "Revisar a transformação das armas.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Do Egito, terra antiga"
-        },
-        {
-          "id": "b",
-          "text": "De Belém, pequena em Judá"
-        },
-        {
-          "id": "c",
           "text": "De Jerusalém, a capital"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "De Samaria, no norte"
+        },
+        {
+          "id": "c",
+          "text": "De Belém, pequena em Judá"
+        },
+        {
+          "id": "d",
+          "text": "Do Egito, terra antiga"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
       "feedbackCorrect": "A promessa nomeia a cidade pequena de Judá.",
       "feedbackWrong": {
-        "a": "O Egito aparece em Miqueias 7 como passado, não origem.",
-        "c": "Jerusalém é citada em Miqueias 4, não como origem em 5:2.",
-        "d": "Samaria não é o lugar nomeado nesta promessa."
+        "a": "Jerusalém é citada em Miqueias 4, não como origem em 5:2.",
+        "b": "Samaria não é o lugar nomeado nesta promessa.",
+        "d": "O Egito aparece em Miqueias 7 como passado, não origem."
       },
       "hint": "Leia quem é chamado pelo nome no versículo.",
       "learningObjective": "Revisar a origem do reinante.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "videira"
-        },
-        {
-          "id": "b",
           "text": "figueira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "oliveira"
+        },
+        {
+          "id": "c",
+          "text": "videira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "debaixo da sua videira e debaixo da sua figueira",
       "feedbackCorrect": "A primeira planta nomeada marca descanso seguro.",
       "feedbackWrong": {
-        "b": "A segunda planta aparece logo depois na mesma frase.",
-        "c": "Oliveira não é a primeira planta deste versículo."
+        "a": "A segunda planta aparece logo depois na mesma frase.",
+        "b": "Oliveira não é a primeira planta deste versículo."
       },
       "hint": "Leia o começo da promessa de descanso.",
       "learningObjective": "Revisar a imagem de descanso.",
@@ -567,20 +567,20 @@
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "para que"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que nos ensine os seus caminhos",
       "feedbackCorrect": "A subida tem um alvo: ser ensinado por Deus.",
       "feedbackWrong": {
         "a": "Venham é o convite inicial, não o motivo.",
-        "b": "Porque explica a origem da lei no fim do versículo."
+        "c": "Porque explica a origem da lei no fim do versículo."
       },
       "hint": "Procure a expressão ligada ao verbo ensinar.",
       "learningObjective": "Revisar o propósito da subida.",
@@ -603,29 +603,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Governa só com força própria"
-        },
-        {
-          "id": "b",
           "text": "Cuida apoiado na força de Deus"
         },
         {
+          "id": "b",
+          "text": "Governa só com força própria"
+        },
+        {
           "id": "c",
-          "text": "Fica longe do povo cercado"
+          "text": "Traz medo a quem governa"
         },
         {
           "id": "d",
-          "text": "Traz medo a quem governa"
+          "text": "Fica longe do povo cercado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cuidará do povo na força do Senhor",
       "feedbackCorrect": "Ele governa apoiado em Deus e o povo vive seguro.",
       "feedbackWrong": {
-        "a": "Força própria isolada não é o que o versículo destaca.",
-        "c": "Distância do povo contradiz o verbo cuidar usado aqui.",
-        "d": "Medo não é o resultado; o texto fala de habitar seguro."
+        "b": "Força própria isolada não é o que o versículo destaca.",
+        "c": "Medo não é o resultado; o texto fala de habitar seguro.",
+        "d": "Distância do povo contradiz o verbo cuidar usado aqui."
       },
       "hint": "Veja em quem o reinante se apoia para cuidar.",
       "learningObjective": "Relacionar origem de Belém e cuidado do reinante.",
@@ -697,11 +697,11 @@
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "colheita"
         },
         {
           "id": "c",
-          "text": "colheita"
+          "text": "guerra"
         }
       ],
       "correctOptionId": "a",
@@ -709,8 +709,8 @@
       "evidenceSpan": "de Sião procederá a lei",
       "feedbackCorrect": "É a instrução que sai para os povos que subiram.",
       "feedbackWrong": {
-        "b": "Guerra é abandonada, não enviada como guia.",
-        "c": "Colheita não é o que procede de Sião aqui."
+        "b": "Colheita não é o que procede de Sião aqui.",
+        "c": "Guerra é abandonada, não enviada como guia."
       },
       "hint": "Olhe a explicação final do versículo.",
       "learningObjective": "Revisar o que sai de Sião.",
@@ -741,23 +741,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Nações sobem para aprender"
+          "text": "Povos sobem para combater"
         },
         {
           "id": "b",
-          "text": "Povos sobem para combater"
+          "text": "Nações sobem para aprender"
         },
         {
           "id": "c",
           "text": "Monte fechado só para Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que nos ensine os seus caminhos",
       "feedbackCorrect": "Os dois textos veem nações buscando instrução no monte.",
       "feedbackWrong": {
-        "b": "A subida procura ensino, não combate.",
+        "a": "A subida procura ensino, não combate.",
         "c": "O monte não é apresentado como lugar fechado."
       },
       "hint": "Compare quem sobe e o motivo nos dois textos.",
@@ -918,7 +918,7 @@
       "options": [
         {
           "id": "a",
-          "text": "transgressão"
+          "text": "herança"
         },
         {
           "id": "b",
@@ -926,7 +926,7 @@
         },
         {
           "id": "c",
-          "text": "herança"
+          "text": "transgressão"
         }
       ],
       "correctOptionId": "b",
@@ -934,8 +934,8 @@
       "evidenceSpan": "se alegra em demonstrar misericórdia",
       "feedbackCorrect": "É esse traço que explica a ira não durar para sempre.",
       "feedbackWrong": {
-        "a": "Transgressão é o erro esquecido, não o que ele demonstra com alegria.",
-        "c": "Herança é o povo dele, não o traço demonstrado."
+        "a": "Herança é o povo dele, não o traço demonstrado.",
+        "c": "Transgressão é o erro esquecido, não o que ele demonstra com alegria."
       },
       "hint": "Olhe o fim do versículo, depois da explicação.",
       "learningObjective": "Sustentar o caráter de Deus com o texto.",
@@ -958,7 +958,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus ensina, reina e perdoa"
+          "text": "Perdão guarda pecados por perto"
         },
         {
           "id": "b",
@@ -966,20 +966,20 @@
         },
         {
           "id": "c",
-          "text": "Perdão guarda pecados por perto"
+          "text": "Deus ensina, reina e perdoa"
         },
         {
           "id": "d",
           "text": "Lugares pequenos são descartados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
       "feedbackCorrect": "Deus ensina, levanta o reinante e perdoa no fim.",
       "feedbackWrong": {
+        "a": "Pecados lançados ao fundo não ficam para cobrança.",
         "b": "Força militar é transformada, não celebrada como caminho final.",
-        "c": "Pecados lançados ao fundo não ficam para cobrança.",
         "d": "Lugar pequeno é escolhido, não descartado pela promessa."
       },
       "hint": "Junte monte, Belém e fundo do mar.",
@@ -1052,24 +1052,24 @@
       "options": [
         {
           "id": "a",
-          "text": "história"
-        },
-        {
-          "id": "b",
           "text": "juventude"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "eternidade"
+        },
+        {
+          "id": "c",
+          "text": "história"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde os dias da eternidade",
       "feedbackCorrect": "A origem dele ultrapassa a história da pequena cidade.",
       "feedbackWrong": {
-        "a": "História soa vago diante do peso do fim do versículo.",
-        "b": "Juventude reduziria a origem a uma fase curta."
+        "a": "Juventude reduziria a origem a uma fase curta.",
+        "c": "História soa vago diante do peso do fim do versículo."
       },
       "hint": "Olhe as últimas palavras do versículo.",
       "learningObjective": "Revisar a origem eterna do reinante.",
@@ -1163,23 +1163,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tempos antigos"
+          "text": "pequena demais"
         },
         {
           "id": "b",
-          "text": "pequena demais"
+          "text": "tempos antigos"
         },
         {
           "id": "c",
           "text": "milhares de Judá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde os tempos antigos",
       "feedbackCorrect": "Esse trecho sustenta uma história anterior ao nascimento.",
       "feedbackWrong": {
-        "b": "Isso descreve o tamanho do lugar, não o tempo dele.",
+        "a": "Isso descreve o tamanho do lugar, não o tempo dele.",
         "c": "Isso mede Belém entre as cidades, não a origem dele."
       },
       "hint": "Procure a parte do versículo ligada ao passado distante.",

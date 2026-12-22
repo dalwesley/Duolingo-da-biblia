@@ -207,24 +207,24 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a extensão"
-        },
-        {
-          "id": "b",
           "text": "completamente secos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "muitíssimos"
+        },
+        {
+          "id": "c",
+          "text": "toda a extensão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e estavam completamente secos",
       "feedbackCorrect": "Os ossos estavam completamente secos, sem sinal de vida.",
       "feedbackWrong": {
-        "a": "Isso é por onde Ezequiel percorreu, não o estado deles.",
-        "c": "Isso diz a quantidade, não como eles estavam."
+        "b": "Isso diz a quantidade, não como eles estavam.",
+        "c": "Isso é por onde Ezequiel percorreu, não o estado deles."
       },
       "hint": "Procure o estado final descrito no versículo.",
       "learningObjective": "Identificar o estado dos ossos no vale.",
@@ -247,28 +247,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Que escutem a palavra do Senhor"
+          "text": "Que voltem sozinhos para casa"
         },
         {
           "id": "b",
-          "text": "Que fiquem escondidos no vale"
+          "text": "Que escutem a palavra do Senhor"
         },
         {
           "id": "c",
-          "text": "Que voltem sozinhos para casa"
+          "text": "Que fiquem escondidos no vale"
         },
         {
           "id": "d",
           "text": "Que escolham um rei para Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ossos secos, escutem a palavra do Senhor",
       "feedbackCorrect": "A primeira ordem é que os ossos ouçam a palavra do Senhor.",
       "feedbackWrong": {
-        "b": "Eles são chamados a ouvir, não a se esconder.",
-        "c": "Quem age para vivificar é Deus, não os ossos sozinhos.",
+        "a": "Quem age para vivificar é Deus, não os ossos sozinhos.",
+        "c": "Eles são chamados a ouvir, não a se esconder.",
         "d": "Nenhum rei é mencionado nesta ordem aos ossos."
       },
       "hint": "Leia a fala que Deus manda Ezequiel anunciar.",
@@ -337,7 +337,7 @@
       "options": [
         {
           "id": "a",
-          "text": "morrereis"
+          "text": "vivereis"
         },
         {
           "id": "b",
@@ -345,16 +345,16 @@
         },
         {
           "id": "c",
-          "text": "vivereis"
+          "text": "morrereis"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis que farei entrar o espírito em vocês, e vivereis",
       "feedbackCorrect": "A promessa é direta, pois com o espírito eles viverão.",
       "feedbackWrong": {
-        "a": "O espírito vem justamente para trazer vida, não morte.",
-        "b": "Não é sono; é vida para quem estava morto."
+        "b": "Não é sono; é vida para quem estava morto.",
+        "c": "O espírito vem justamente para trazer vida, não morte."
       },
       "hint": "É o verbo ligado ao espírito que entra.",
       "learningObjective": "Lembrar a promessa de vida aos ossos.",
@@ -482,11 +482,11 @@
         },
         {
           "id": "b",
-          "text": "surgiram"
+          "text": "estendeu"
         },
         {
           "id": "c",
-          "text": "estendeu"
+          "text": "surgiram"
         }
       ],
       "correctOptionId": "a",
@@ -494,8 +494,8 @@
       "evidenceSpan": "porém não havia neles o espírito",
       "feedbackCorrect": "O porém separa o corpo pronto da vida que ainda falta.",
       "feedbackWrong": {
-        "b": "Isso descreve o surgimento dos tendões, não o contraste.",
-        "c": "Isso descreve a pele se estendendo sobre os corpos."
+        "b": "Isso descreve a pele se estendendo sobre os corpos.",
+        "c": "Isso descreve o surgimento dos tendões, não o contraste."
       },
       "hint": "Procure uma palavra curta antes da falta.",
       "learningObjective": "Reconhecer o marcador de contraste em 37:8.",
@@ -522,15 +522,15 @@
         },
         {
           "id": "b",
-          "text": "A vida vem da carne e da pele formadas"
+          "text": "Antes já vivos, depois apenas mais fortes"
         },
         {
           "id": "c",
-          "text": "Nos dois, nada muda no estado dos ossos"
+          "text": "A vida vem da carne e da pele formadas"
         },
         {
           "id": "d",
-          "text": "Antes já vivos, depois apenas mais fortes"
+          "text": "Nos dois, nada muda no estado dos ossos"
         }
       ],
       "correctOptionId": "a",
@@ -538,9 +538,9 @@
       "evidenceSpan": "porém não havia neles o espírito",
       "feedbackCorrect": "Entre um versículo e outro, o Espírito entra e os mortos vivem.",
       "feedbackWrong": {
-        "b": "Carne e pele formam o corpo, mas a vida vem depois.",
-        "c": "Há uma mudança decisiva quando o Espírito entra.",
-        "d": "Em 37:8 eles ainda não vivem; falta o espírito."
+        "b": "Em 37:8 eles ainda não vivem; falta o espírito.",
+        "c": "Carne e pele formam o corpo, mas a vida vem depois.",
+        "d": "Há uma mudança decisiva quando o Espírito entra."
       },
       "hint": "Compare o que falta em um e o que entra no outro.",
       "learningObjective": "Relacionar corpo formado e vida pelo Espírito.",
@@ -609,7 +609,7 @@
       "options": [
         {
           "id": "a",
-          "text": "perderam"
+          "text": "ajuntaram"
         },
         {
           "id": "b",
@@ -617,16 +617,16 @@
         },
         {
           "id": "c",
-          "text": "ajuntaram"
+          "text": "perderam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e se ajuntaram, cada osso ao seu osso",
       "feedbackCorrect": "Ao profetizar, Ezequiel ouve os ossos se ajuntando no vale.",
       "feedbackWrong": {
-        "a": "Nada se perde; cada osso acha o seu lugar.",
-        "b": "O movimento é de reunião, não de separação."
+        "b": "O movimento é de reunião, não de separação.",
+        "c": "Nada se perde; cada osso acha o seu lugar."
       },
       "hint": "É o movimento contrário de se espalhar.",
       "learningObjective": "Compreender a primeira resposta à palavra profetizada.",
@@ -661,20 +661,20 @@
         },
         {
           "id": "b",
-          "text": "A terra produz vida sozinha"
+          "text": "Sopro de Deus traz vida"
         },
         {
           "id": "c",
-          "text": "Sopro de Deus traz vida"
+          "text": "A terra produz vida sozinha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que farei entrar o espírito em vocês, e vivereis",
       "feedbackCorrect": "Como no começo, a vida vem do sopro que Deus mesmo dá.",
       "feedbackWrong": {
         "a": "Nos dois textos a vida é dom recebido de Deus.",
-        "b": "A terra forma o corpo; quem vivifica é Deus."
+        "c": "A terra forma o corpo; quem vivifica é Deus."
       },
       "hint": "Compare de onde vem a vida nos dois textos.",
       "learningObjective": "Relacionar o espírito que vivifica em Ezequiel e Gênesis.",
@@ -754,11 +754,11 @@
         },
         {
           "id": "b",
-          "text": "nossa esperança"
+          "text": "Nossos ossos"
         },
         {
           "id": "c",
-          "text": "Nossos ossos"
+          "text": "nossa esperança"
         }
       ],
       "correctOptionId": "a",
@@ -766,8 +766,8 @@
       "evidenceSpan": "estes ossos são toda a casa de Israel",
       "feedbackCorrect": "Deus mesmo nomeia o povo representado pelos ossos do vale.",
       "feedbackWrong": {
-        "b": "Isso é o que o povo diz ter perdido, não quem ele é.",
-        "c": "Isso é a fala de desespero do povo, não a identificação."
+        "b": "Isso é a fala de desespero do povo, não a identificação.",
+        "c": "Isso é o que o povo diz ter perdido, não quem ele é."
       },
       "hint": "Procure depois da afirmação são toda a.",
       "learningObjective": "Sustentar com o texto quem os ossos representam.",
@@ -790,7 +790,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus vivifica um povo que se dizia acabado"
+          "text": "Corpos formados já bastam sem o Espírito"
         },
         {
           "id": "b",
@@ -798,20 +798,20 @@
         },
         {
           "id": "c",
-          "text": "Corpos formados já bastam sem o Espírito"
+          "text": "Deus vivifica um povo que se dizia acabado"
         },
         {
           "id": "d",
           "text": "A visão apaga Israel e fala de outro povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estes ossos são toda a casa de Israel",
       "feedbackCorrect": "Israel se diz exterminado, e Deus promete vida pelo seu Espírito.",
       "feedbackWrong": {
+        "a": "Sem o espírito os corpos não vivem, como mostra 37:8.",
         "b": "Quem profetiza obedece, e quem vivifica é o Espírito de Deus.",
-        "c": "Sem o espírito os corpos não vivem, como mostra 37:8.",
         "d": "O texto nomeia expressamente a casa de Israel."
       },
       "hint": "Junte a explicação dos ossos com quem dá a vida.",
@@ -882,24 +882,24 @@
       "options": [
         {
           "id": "a",
-          "text": "levantaram"
-        },
-        {
-          "id": "b",
           "text": "caíram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esconderam"
+        },
+        {
+          "id": "c",
+          "text": "levantaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e viveram e se levantaram um exército muitíssimo numeroso",
       "feedbackCorrect": "Eles vivem e se levantam, um exército muitíssimo numeroso.",
       "feedbackWrong": {
-        "b": "O movimento é de se erguer para viver, não de cair.",
-        "c": "Nada se esconde; um exército inteiro se levanta."
+        "a": "O movimento é de se erguer para viver, não de cair.",
+        "b": "Nada se esconde; um exército inteiro se levanta."
       },
       "hint": "É o que um exército faz ao entrar em prontidão.",
       "learningObjective": "Lembrar o resultado visível da vida dada pelo Espírito.",
@@ -930,24 +930,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito dá vida aos mortos"
+          "text": "O corpo nunca mais vive"
         },
         {
           "id": "b",
-          "text": "A lei dispensa o Espírito"
+          "text": "O Espírito dá vida aos mortos"
         },
         {
           "id": "c",
-          "text": "O corpo nunca mais vive"
+          "text": "A lei dispensa o Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porei em vós o meu Espírito, e vivereis",
       "feedbackCorrect": "Paulo fala do mesmo Espírito que vivifica quem está morto.",
       "feedbackWrong": {
-        "b": "Nos dois textos a vida vem do Espírito, não sem ele.",
-        "c": "Paulo afirma justamente que Deus dará vida aos corpos."
+        "a": "Paulo afirma justamente que Deus dará vida aos corpos.",
+        "c": "Nos dois textos a vida vem do Espírito, não sem ele."
       },
       "hint": "Compare quem age e o que ele faz nos dois.",
       "learningObjective": "Ligar a vida pelo Espírito em Ezequiel e em Paulo.",

@@ -200,23 +200,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lançou-se em terra"
+          "text": "rasgou seu manto"
         },
         {
           "id": "b",
-          "text": "rasgou seu manto"
+          "text": "lançou-se em terra"
         },
         {
           "id": "c",
           "text": "rapou a cabeça"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "rasgou seu manto, rapou a cabeça",
       "feedbackCorrect": "Antes de falar qualquer coisa, Jó rasga o manto em sinal de dor.",
       "feedbackWrong": {
-        "a": "Lançar-se em terra vem depois, já ligado à adoração.",
+        "b": "Lançar-se em terra vem depois, já ligado à adoração.",
         "c": "Rapou a cabeça é o gesto seguinte; o primeiro vem antes dele."
       },
       "hint": "Siga a ordem dos gestos no versículo.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Um incêndio durante o banquete"
+          "text": "Uma doença que veio de repente"
         },
         {
           "id": "b",
-          "text": "Um grande vento derrubou a casa"
+          "text": "Um incêndio durante o banquete"
         },
         {
           "id": "c",
@@ -252,17 +252,17 @@
         },
         {
           "id": "d",
-          "text": "Uma doença que veio de repente"
+          "text": "Um grande vento derrubou a casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se levantou um grande vento do deserto",
       "feedbackCorrect": "Um vento do deserto atingiu os quatro cantos da casa, que desabou sobre os jovens.",
       "feedbackWrong": {
-        "a": "O fogo aparece na perda das ovelhas, não na casa dos filhos.",
-        "c": "Ataques levaram bois e camelos; a casa cai por causa do vento.",
-        "d": "O texto não fala de doença; fala de vento e desabamento."
+        "a": "O texto não fala de doença; fala de vento e desabamento.",
+        "b": "O fogo aparece na perda das ovelhas, não na casa dos filhos.",
+        "c": "Ataques levaram bois e camelos; a casa cai por causa do vento."
       },
       "hint": "Leia o que atinge os quatro cantos da casa.",
       "learningObjective": "Observar a causa da última perda anunciada.",
@@ -378,23 +378,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Nu: Jó volta nu à terra"
+          "text": "Bendito: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Bendito: a mesma palavra nos dois versos"
+          "text": "Nu: Jó volta nu à terra"
         },
         {
           "id": "c",
           "text": "Altíssimo: Deus é chamado de Altíssimo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "bendito seja o nome do SENHOR",
       "feedbackCorrect": "Bendito aparece nos dois versos: Jó bendiz a Deus em meio à perda.",
       "feedbackWrong": {
-        "a": "Nu está só em Jó 1:21. Procure a palavra que está nos dois versos.",
+        "b": "Nu está só em Jó 1:21. Procure a palavra que está nos dois versos.",
         "c": "Altíssimo está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Jó diz depois de perder tudo.",
@@ -471,7 +471,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rasgou"
+          "text": "adorou"
         },
         {
           "id": "b",
@@ -479,16 +479,16 @@
         },
         {
           "id": "c",
-          "text": "adorou"
+          "text": "rasgou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lançou-se em terra e adorou",
       "feedbackCorrect": "Depois dos gestos de luto, o texto termina com Jó adorando a Deus.",
       "feedbackWrong": {
-        "a": "Rasgar o manto expressa dor, não ainda a adoração.",
-        "b": "Levantar-se abre a cena; a adoração vem no fim dela."
+        "b": "Levantar-se abre a cena; a adoração vem no fim dela.",
+        "c": "Rasgar o manto expressa dor, não ainda a adoração."
       },
       "hint": "Procure o último verbo do versículo.",
       "learningObjective": "Reconhecer a virada do luto à adoração.",
@@ -511,28 +511,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Jó chora em público, mas adora só dias depois"
-        },
-        {
-          "id": "b",
           "text": "Jó abandona o luto porque entende o motivo das perdas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jó expressa a dor no corpo e se prostra diante de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Jó chora em público, mas adora só dias depois"
         },
         {
           "id": "d",
           "text": "Jó esconde a dor para parecer forte diante dos servos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lançou-se em terra e adorou",
       "feedbackCorrect": "No mesmo versículo, Jó rasga o manto em dor e se prostra adorando a Deus.",
       "feedbackWrong": {
-        "a": "A adoração acontece na mesma cena das notícias, não dias depois.",
-        "b": "Jó não recebe explicação alguma; mesmo assim ele adora.",
+        "a": "Jó não recebe explicação alguma; mesmo assim ele adora.",
+        "c": "A adoração acontece na mesma cena das notícias, não dias depois.",
         "d": "Os gestos de Jó são visíveis e intensos; nada é escondido."
       },
       "hint": "Observe o começo e o fim do mesmo versículo.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esconder a dor ao louvar"
+          "text": "Bendizer a Deus em todo tempo"
         },
         {
           "id": "b",
-          "text": "Louvar só depois da restauração"
+          "text": "Esconder a dor ao louvar"
         },
         {
           "id": "c",
-          "text": "Bendizer a Deus em todo tempo"
+          "text": "Louvar só depois da restauração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "bendito seja o nome do SENHOR",
       "feedbackCorrect": "Jó bendiz na perda, e o salmo fala de bendizer ao Senhor em todo tempo.",
       "feedbackWrong": {
-        "a": "O louvor de Jó vem junto com gestos públicos de luto.",
-        "b": "Jó bendiz antes de qualquer restauração, ainda no dia da perda."
+        "b": "O louvor de Jó vem junto com gestos públicos de luto.",
+        "c": "Jó bendiz antes de qualquer restauração, ainda no dia da perda."
       },
       "hint": "Compare o tempo em que cada um bendiz a Deus.",
       "learningObjective": "Relacionar a fala de Jó ao louvor em todo tempo.",
@@ -742,7 +742,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não pecou"
+          "text": "Em todas essas"
         },
         {
           "id": "b",
@@ -750,7 +750,7 @@
         },
         {
           "id": "c",
-          "text": "Em todas essas"
+          "text": "não pecou"
         }
       ],
       "correctOptionId": "b",
@@ -758,8 +758,8 @@
       "evidenceSpan": "nem atribuiu a Deus qualquer falta",
       "feedbackCorrect": "Jó sofreu e adorou sem transformar Deus em culpado pelas perdas.",
       "feedbackWrong": {
-        "a": "Isso fala do pecado de Jó em geral; a acusação a Deus vem depois.",
-        "c": "Isso marca o alcance das perdas, não a ausência de acusação."
+        "a": "Isso marca o alcance das perdas, não a ausência de acusação.",
+        "c": "Isso fala do pecado de Jó em geral; a acusação a Deus vem depois."
       },
       "hint": "Procure o fim da avaliação do narrador.",
       "learningObjective": "Sustentar que Jó não acusou a Deus na perda.",
@@ -782,7 +782,7 @@
       "options": [
         {
           "id": "a",
-          "text": "É possível sofrer em luto e ainda bendizer a Deus"
+          "text": "A adoração certa apaga a memória de quem se perdeu"
         },
         {
           "id": "b",
@@ -790,20 +790,20 @@
         },
         {
           "id": "c",
-          "text": "A adoração certa apaga a memória de quem se perdeu"
+          "text": "É possível sofrer em luto e ainda bendizer a Deus"
         },
         {
           "id": "d",
           "text": "Quem adora de verdade não demonstra tristeza alguma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lançou-se em terra e adorou",
       "feedbackCorrect": "Luto visível e louvor sincero aparecem juntos, sem um anular o outro.",
       "feedbackWrong": {
+        "a": "Jó fala dos filhos e das perdas; nada é esquecido na adoração.",
         "b": "O texto não promete alívio imediato a quem bendiz a Deus.",
-        "c": "Jó fala dos filhos e das perdas; nada é esquecido na adoração.",
         "d": "Jó rasga o manto e rapa a cabeça antes de adorar; a dor é real."
       },
       "hint": "Veja se o texto separa dor e louvor ou os junta.",
@@ -873,11 +873,11 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecido"
+          "text": "ausente"
         },
         {
           "id": "b",
-          "text": "ausente"
+          "text": "esquecido"
         },
         {
           "id": "c",
@@ -889,8 +889,8 @@
       "evidenceSpan": "bendito seja o nome do SENHOR",
       "feedbackCorrect": "A última palavra de Jó sobre Deus na cena é de louvor, não de queixa.",
       "feedbackWrong": {
-        "a": "Jó não declara Deus esquecido; ele bendiz o seu nome.",
-        "b": "Para Jó, Deus não está ausente; é ele quem deu e tomou."
+        "a": "Para Jó, Deus não está ausente; é ele quem deu e tomou.",
+        "b": "Jó não declara Deus esquecido; ele bendiz o seu nome."
       },
       "hint": "Veja a palavra final da fala de Jó.",
       "learningObjective": "Lembrar a palavra de louvor de Jó na perda.",

@@ -53,11 +53,11 @@
       },
       {
         "id": "b",
-        "text": "manhã"
+        "text": "fidelidade"
       },
       {
         "id": "c",
-        "text": "fidelidade"
+        "text": "manhã"
       }
     ],
     "correctOptionId": "a",
@@ -65,8 +65,8 @@
     "evidenceSpan": "Renovam-se a cada manhã",
     "feedbackCorrect": "As misericórdias se renovam a cada manhã: Deus recomeça com o seu povo.",
     "feedbackWrong": {
-      "b": "A manhã é quando acontece; o verbo vem antes.",
-      "c": "A fidelidade é declarada grande; não é o verbo do recomeço."
+      "b": "A fidelidade é declarada grande; não é o verbo do recomeço.",
+      "c": "A manhã é quando acontece; o verbo vem antes."
     },
     "hint": "Procure a ação ligada à manhã.",
     "learningObjective": "Identificar o que se renova a cada manhã.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque as muralhas resistiram"
-      },
-      {
-        "id": "b",
         "text": "Pelas misericórdias do Senhor"
       },
       {
+        "id": "b",
+        "text": "Porque as muralhas resistiram"
+      },
+      {
         "id": "c",
-        "text": "Porque há alimento guardado"
+        "text": "Porque o exército resistiu"
       },
       {
         "id": "d",
-        "text": "Porque o exército resistiu"
+        "text": "Porque há alimento guardado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não somos consumidos",
     "feedbackCorrect": "O povo permanece por causa das misericórdias do Senhor, que não têm fim.",
     "feedbackWrong": {
-      "a": "As muralhas caíram; quem sustenta o povo é a misericórdia de Deus.",
-      "c": "Nada de provisão humana é citado; a causa é a misericórdia do Senhor.",
-      "d": "O texto não fala de resistência militar; fala das misericórdias do Senhor."
+      "b": "As muralhas caíram; quem sustenta o povo é a misericórdia de Deus.",
+      "c": "O texto não fala de resistência militar; fala das misericórdias do Senhor.",
+      "d": "Nada de provisão humana é citado; a causa é a misericórdia do Senhor."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar a causa de o povo não ser consumido.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "consumidos"
+        "text": "esquecidos"
       },
       {
         "id": "b",
-        "text": "esquecidos"
+        "text": "consumidos"
       },
       {
         "id": "c",
         "text": "abandonados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não somos consumidos",
     "feedbackCorrect": "As misericórdias impedem que o povo seja consumido por completo.",
     "feedbackWrong": {
-      "b": "Deus não esquece; o texto diz que o povo não é consumido.",
+      "a": "Deus não esquece; o texto diz que o povo não é consumido.",
       "c": "O abandono não é afirmado; as misericórdias não têm fim."
     },
     "hint": "Pense no que as misericórdias evitam.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lamentações 3:21 comunica que se liga a este contexto?",
-    "prompt": "O que Lamentações 3:21 comunica que se liga a este contexto?",
-    "cue": "O que Lamentações 3:21 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
+    "prompt": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
+    "cue": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
     "verseRef": "Lamentações 3:21",
     "passageText": "Isso trarei à memória; é por isso que encontro esperança.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Isso trarei à memória; é por isso que encontro esperança."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Mesmo abatido, o poeta decide lembrar o que Deus fez."
+      "ref": "Salmos 71:5",
+      "text": "Pois tu és a minha esperança, Senhor Deus; minha confiança em ti vem desde a minha mocidade."
     },
     "options": [
       {
         "id": "a",
-        "text": "Esquecer o passado por completo"
+        "text": "Encontro: só aparece em Lamentações 3:21"
       },
       {
         "id": "b",
-        "text": "Lembrar e encontrar esperança"
+        "text": "Memória: só aparece em Lamentações 3:21"
       },
       {
         "id": "c",
-        "text": "Negar a dor que sente"
+        "text": "Esperança: a mesma palavra nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Isso trarei à memória",
-    "feedbackCorrect": "Trazer à memória o que Deus fez é o caminho para encontrar esperança.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "é por isso que encontro esperança",
+    "feedbackCorrect": "Esperança aparece nos dois versos: o poeta encontra em Deus a sua esperança.",
     "feedbackWrong": {
-      "a": "O poeta faz o contrário: decide lembrar, e não esquecer.",
-      "c": "Ele não nega a dor; lembra dela e, ainda assim, espera."
+      "a": "Encontro está só em Lamentações 3:21. Procure a palavra que está nos dois versos.",
+      "b": "Memória está só em Lamentações 3:21. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o poeta decide trazer à memória.",
-    "learningObjective": "Ligar a memória do poeta à esperança no Senhor.",
+    "hint": "Veja de onde vem a esperança do poeta.",
+    "learningObjective": "Ligar a esperança que nasce da lembrança à esperança que está no Senhor.",
     "evidence": [
-      "Lamentações 3:21"
-    ]
+      "Lamentações 3:21",
+      "Salmos 71:5"
+    ],
+    "link": {
+      "a": [
+        "esperança",
+        "trarei à memória",
+        "encontro"
+      ],
+      "b": [
+        "esperança",
+        "Senhor Deus",
+        "mocidade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos dizem que a esperança vem de Deus, não da força do próprio poeta."
+    }
   },
   {
     "id": "lamentacoes-cam-lamentacoes-luto-01-como-esta-sentada-so-01",
@@ -306,11 +324,11 @@
       },
       {
         "id": "b",
-        "text": "memória"
+        "text": "Isso"
       },
       {
         "id": "c",
-        "text": "Isso"
+        "text": "memória"
       }
     ],
     "correctOptionId": "a",
@@ -318,8 +336,8 @@
     "evidenceSpan": "é por isso que encontro esperança",
     "feedbackCorrect": "É por trazer à memória que o poeta encontra esperança no meio do luto.",
     "feedbackWrong": {
-      "b": "A memória é o meio; a palavra que liga memória e esperança é outra.",
-      "c": "\"Isso\" aponta o que será lembrado; a ligação com a esperança vem depois."
+      "b": "\"Isso\" aponta o que será lembrado; a ligação com a esperança vem depois.",
+      "c": "A memória é o meio; a palavra que liga memória e esperança é outra."
     },
     "hint": "Procure a ligação entre lembrar e esperar.",
     "learningObjective": "Reconhecer o marcador de causa em Lamentações 3:21.",
@@ -342,11 +360,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A esperança dispensa lembrar de Deus"
+        "text": "A lembrança apaga a dor do passado"
       },
       {
         "id": "b",
-        "text": "A lembrança apaga a dor do passado"
+        "text": "A memória abre caminho para confiar nas misericórdias"
       },
       {
         "id": "c",
@@ -354,17 +372,17 @@
       },
       {
         "id": "d",
-        "text": "A memória abre caminho para confiar nas misericórdias"
+        "text": "A esperança dispensa lembrar de Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é por isso que encontro esperança",
     "feedbackCorrect": "Lembrar o que Deus é conduz o poeta às misericórdias que não têm fim.",
     "feedbackWrong": {
-      "a": "A esperança nasce justamente de lembrar quem Deus é.",
-      "b": "A dor continua lembrada; a memória não a apaga, mas sustenta a esperança.",
-      "c": "As misericórdias sem fim desmentem um abandono definitivo."
+      "a": "A dor continua lembrada; a memória não a apaga, mas sustenta a esperança.",
+      "c": "As misericórdias sem fim desmentem um abandono definitivo.",
+      "d": "A esperança nasce justamente de lembrar quem Deus é."
     },
     "hint": "Pense no que o poeta lembra em 3:22.",
     "learningObjective": "Relacionar a memória de 3:21 com as misericórdias de 3:22.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "refúgio"
+        "text": "herança"
       },
       {
         "id": "b",
-        "text": "porção"
+        "text": "refúgio"
       },
       {
         "id": "c",
-        "text": "herança"
+        "text": "porção"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é a minha porção",
     "feedbackCorrect": "O Senhor é a porção do poeta: por isso, ele espera nele.",
     "feedbackWrong": {
-      "a": "Refúgio é imagem de outros salmos; aqui o poeta fala de porção.",
-      "c": "O texto usa outra palavra para dizer o que o Senhor é para ele."
+      "a": "O texto usa outra palavra para dizer o que o Senhor é para ele.",
+      "b": "Refúgio é imagem de outros salmos; aqui o poeta fala de porção."
     },
     "hint": "Veja como o poeta chama o Senhor.",
     "learningObjective": "Compreender o Senhor como porção de quem espera.",
@@ -484,27 +502,44 @@
       },
       {
         "id": "b",
-        "text": "O choro dura para sempre"
+        "text": "A manhã traz nova misericórdia"
       },
       {
         "id": "c",
-        "text": "A manhã traz nova misericórdia"
+        "text": "O choro dura para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Renovam-se a cada manhã",
     "feedbackCorrect": "Nos dois textos, a manhã marca um novo começo dado por Deus.",
     "feedbackWrong": {
       "a": "Deus renova as misericórdias justamente sobre quem chora.",
-      "b": "O salmo diz que o choro pode durar uma noite, não para sempre."
+      "c": "O salmo diz que o choro pode durar uma noite, não para sempre."
     },
     "hint": "Compare o que acontece a cada manhã.",
     "learningObjective": "Relacionar a manhã de Lamentações com a manhã do Salmo 30.",
     "evidence": [
       "Lamentações 3:23",
       "Salmos 30:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a cada manhã",
+        "fidelidade",
+        "grande"
+      ],
+      "b": [
+        "a alegria vem",
+        "o choro",
+        "a sua ira"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A fidelidade de Deus se renova a cada manhã, e a alegria depois do choro também vem com ela."
+    }
   },
   {
     "id": "lamentacoes-pro-lamentacoes-luto-01-como-esta-sentada-so-01",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A esperança exige negar o sofrimento"
-      },
-      {
-        "id": "b",
         "text": "A dor prova que Deus perdeu o controle"
       },
       {
+        "id": "b",
+        "text": "A esperança exige negar o sofrimento"
+      },
+      {
         "id": "c",
-        "text": "Deus abandonou o povo sem deixar esperança"
+        "text": "A fidelidade de Deus sustenta a esperança"
       },
       {
         "id": "d",
-        "text": "A fidelidade de Deus sustenta a esperança"
+        "text": "Deus abandonou o povo sem deixar esperança"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "grande é a tua fidelidade",
     "feedbackCorrect": "Grande é a fidelidade de Deus: é nela que a esperança se apoia no luto.",
     "feedbackWrong": {
-      "a": "O poeta lembra a dor com honestidade e, ainda assim, espera.",
-      "b": "As misericórdias renovadas mostram um Deus presente, não ausente.",
-      "c": "Misericórdias sem fim desmentem um abandono sem esperança."
+      "a": "As misericórdias renovadas mostram um Deus presente, não ausente.",
+      "b": "O poeta lembra a dor com honestidade e, ainda assim, espera.",
+      "d": "Misericórdias sem fim desmentem um abandono sem esperança."
     },
     "hint": "Compare cada opção com o fim de 3:23.",
     "learningObjective": "Escolher a interpretação que o texto sustenta no luto.",
@@ -688,23 +723,23 @@
     "options": [
       {
         "id": "a",
-        "text": "bondade"
+        "text": "fidelidade"
       },
       {
         "id": "b",
-        "text": "fidelidade"
+        "text": "bondade"
       },
       {
         "id": "c",
         "text": "paciência"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "grande é a tua fidelidade",
     "feedbackCorrect": "Grande é a fidelidade de Deus: ela sustenta quem espera no luto.",
     "feedbackWrong": {
-      "a": "A palavra do versículo nomeia o compromisso fiel de Deus.",
+      "b": "A palavra do versículo nomeia o compromisso fiel de Deus.",
       "c": "O texto celebra outra qualidade de Deus neste versículo."
     },
     "hint": "Veja a segunda parte do versículo.",
@@ -760,7 +795,25 @@
     "evidence": [
       "Lamentações 1:1",
       "Lucas 19:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "solitária",
+        "princesa",
+        "trabalhos forçados"
+      ],
+      "b": [
+        "chorou por ela",
+        "ao se aproximar",
+        "ver a cidade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A cidade solitária é a mesma por quem Jesus chorou em Lucas 19:41.",
+      "ask": true
+    }
   },
   {
     "id": "lamentacoes-sem-lamentacoes-luto-02-as-misericordias-do--01",
@@ -812,24 +865,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nele esperam"
-      },
-      {
-        "id": "b",
         "text": "Bom é"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "o busca"
+      },
+      {
+        "id": "c",
+        "text": "nele esperam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para os que nele esperam",
     "feedbackCorrect": "O Senhor é bom para os que nele esperam: esperar é confiar nele no luto.",
     "feedbackWrong": {
-      "b": "Isso abre o versículo; quem recebe a bondade vem em seguida.",
-      "c": "Quem busca aparece depois; a pergunta pede quem espera nele."
+      "a": "Isso abre o versículo; quem recebe a bondade vem em seguida.",
+      "b": "Quem busca aparece depois; a pergunta pede quem espera nele."
     },
     "hint": "Veja para quem o Senhor é bom.",
     "learningObjective": "Identificar quem espera no Senhor.",
@@ -856,24 +909,24 @@
       },
       {
         "id": "b",
-        "text": "Aguardar em silêncio a salvação"
+        "text": "Desistir de esperar"
       },
       {
         "id": "c",
-        "text": "Desistir de esperar"
+        "text": "Aguardar em silêncio a salvação"
       },
       {
         "id": "d",
         "text": "Exigir resposta imediata"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "aguardar em silêncio a salvação do Senhor",
     "feedbackCorrect": "É bom aguardar em silêncio: a salvação vem do Senhor, no tempo dele.",
     "feedbackWrong": {
       "a": "O texto não chama a reclamação sem fim de boa; chama bom o aguardar.",
-      "c": "Desistir é o contrário de aguardar em silêncio com esperança.",
+      "b": "Desistir é o contrário de aguardar em silêncio com esperança.",
       "d": "Nada é exigido; o poeta aguarda a salvação que vem do Senhor."
     },
     "hint": "Leia o versículo inteiro com calma.",
@@ -946,20 +999,20 @@
       },
       {
         "id": "b",
-        "text": "busca"
+        "text": "chora"
       },
       {
         "id": "c",
-        "text": "chora"
+        "text": "busca"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a alma que o busca",
     "feedbackCorrect": "A alma que busca o Senhor encontra um Deus bom para quem espera nele.",
     "feedbackWrong": {
       "a": "Esperar é dos que esperam no começo; a alma, no fim, busca.",
-      "c": "Chorar aparece no luto, mas aqui a alma é descrita buscando o Senhor."
+      "b": "Chorar aparece no luto, mas aqui a alma é descrita buscando o Senhor."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Lembrar a atitude da alma que busca o Senhor.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lamentações 3:24 comunica que se liga a este contexto?",
-    "prompt": "O que Lamentações 3:24 comunica que se liga a este contexto?",
-    "cue": "O que Lamentações 3:24 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
+    "prompt": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
+    "cue": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
     "verseRef": "Lamentações 3:24",
     "passageText": "O Senhor é a minha porção, declara a minha alma; por isso, esperarei nele.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "O Senhor é a minha porção, declara a minha alma; por isso, esperarei nele."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O poeta não tem terra nem segurança, mas tem o Senhor."
+      "ref": "Salmos 16:5",
+      "text": "O Senhor é a minha porção e o meu cálice; tu és o suporte da minha herança e do meu destino."
     },
     "options": [
       {
         "id": "a",
-        "text": "A herança é só terra"
+        "text": "Alma: só aparece em Lamentações 3:24"
       },
       {
         "id": "b",
-        "text": "Esperar não vale a pena"
+        "text": "Esperarei: só aparece em Lamentações 3:24"
       },
       {
         "id": "c",
-        "text": "O Senhor é a minha parte"
+        "text": "Porção: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "O Senhor é a minha porção",
-    "feedbackCorrect": "A parte do poeta é o próprio Senhor: por isso, ele pode esperar.",
+    "feedbackCorrect": "Porção aparece nos dois versos: o Senhor é a parte que basta a quem o busca.",
     "feedbackWrong": {
-      "a": "A porção aqui não é terra; é o próprio Senhor.",
-      "b": "Porque o Senhor é sua porção, esperar nele vale a pena."
+      "a": "Alma está só em Lamentações 3:24. Procure a palavra que está nos dois versos.",
+      "b": "Esperarei está só em Lamentações 3:24. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o Senhor é para o poeta.",
-    "learningObjective": "Ligar o Senhor como porção à esperança do poeta.",
+    "hint": "Veja o que o Senhor é para quem o escolhe.",
+    "learningObjective": "Ligar a porção do Senhor em Lamentações 3:24 ao salmo da herança.",
     "evidence": [
-      "Lamentações 3:24"
-    ]
+      "Lamentações 3:24",
+      "Salmos 16:5"
+    ],
+    "link": {
+      "a": [
+        "porção",
+        "a minha alma",
+        "esperarei"
+      ],
+      "b": [
+        "porção",
+        "Senhor",
+        "suporte"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Senhor é a porção dos dois textos, a herança que basta a quem espera."
+    }
   },
   {
     "id": "lamentacoes-cam-lamentacoes-luto-02-as-misericordias-do--01",
@@ -1065,7 +1136,7 @@
     "options": [
       {
         "id": "a",
-        "text": "salvação"
+        "text": "silêncio"
       },
       {
         "id": "b",
@@ -1073,16 +1144,16 @@
       },
       {
         "id": "c",
-        "text": "silêncio"
+        "text": "salvação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aguardar em silêncio",
     "feedbackCorrect": "Aguardar em silêncio é esperar sem desespero pela salvação do Senhor.",
     "feedbackWrong": {
-      "a": "A salvação é o que se aguarda; o modo de aguardar vem antes.",
-      "b": "\"Bom\" avalia o aguardar; o modo de aguardar é outra palavra."
+      "b": "\"Bom\" avalia o aguardar; o modo de aguardar é outra palavra.",
+      "c": "A salvação é o que se aguarda; o modo de aguardar vem antes."
     },
     "hint": "Procure o modo de aguardar.",
     "learningObjective": "Reconhecer o modo de aguardar a salvação.",
@@ -1109,15 +1180,15 @@
       },
       {
         "id": "b",
-        "text": "O silêncio prova abandono de Deus"
+        "text": "A salvação dispensa buscar o Senhor"
       },
       {
         "id": "c",
-        "text": "Buscar o Senhor exclui esperar nele"
+        "text": "O silêncio prova abandono de Deus"
       },
       {
         "id": "d",
-        "text": "A salvação dispensa buscar o Senhor"
+        "text": "Buscar o Senhor exclui esperar nele"
       }
     ],
     "correctOptionId": "a",
@@ -1125,9 +1196,9 @@
     "evidenceSpan": "É bom aguardar em silêncio",
     "feedbackCorrect": "Quem espera e busca o Senhor pode aguardar sem desespero a sua salvação.",
     "feedbackWrong": {
-      "b": "O silêncio é confiança de quem espera, não sinal de abandono.",
-      "c": "Nos dois versículos, buscar e esperar andam juntos.",
-      "d": "Buscar o Senhor faz parte do esperar; nada dispensa essa busca."
+      "b": "Buscar o Senhor faz parte do esperar; nada dispensa essa busca.",
+      "c": "O silêncio é confiança de quem espera, não sinal de abandono.",
+      "d": "Nos dois versículos, buscar e esperar andam juntos."
     },
     "hint": "Pense em quem espera em 3:25.",
     "learningObjective": "Relacionar a espera de 3:25 com o silêncio de 3:26.",
@@ -1195,23 +1266,23 @@
     "options": [
       {
         "id": "a",
-        "text": "esperança"
+        "text": "consolo"
       },
       {
         "id": "b",
-        "text": "consolo"
+        "text": "esperança"
       },
       {
         "id": "c",
         "text": "resposta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "encontro esperança",
     "feedbackCorrect": "Trazer à memória o que Deus é faz o poeta encontrar esperança.",
     "feedbackWrong": {
-      "b": "Consolo é próximo, mas a palavra do texto nomeia o que ele encontra.",
+      "a": "Consolo é próximo, mas a palavra do texto nomeia o que ele encontra.",
       "c": "Não é uma resposta imediata; é esperança para continuar esperando."
     },
     "hint": "Veja o fim do versículo.",
@@ -1243,7 +1314,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bem de Deus a cada manhã"
+        "text": "A noite apaga a bondade"
       },
       {
         "id": "b",
@@ -1251,23 +1322,40 @@
       },
       {
         "id": "c",
-        "text": "A noite apaga a bondade"
+        "text": "Bem de Deus a cada manhã"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Renovam-se a cada manhã",
     "feedbackCorrect": "Nos dois textos, a manhã é tempo de receber de novo o bem de Deus.",
     "feedbackWrong": {
-      "b": "Deus não atrasa: suas misericórdias se renovam de manhã.",
-      "c": "A bondade não é apagada; ela se renova a cada manhã."
+      "a": "A bondade não é apagada; ela se renova a cada manhã.",
+      "b": "Deus não atrasa: suas misericórdias se renovam de manhã."
     },
     "hint": "Compare o que acontece pela manhã.",
     "learningObjective": "Relacionar a manhã renovada em Lamentações e nos Salmos.",
     "evidence": [
       "Lamentações 3:23",
       "Salmos 90:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Renovam-se",
+        "grande",
+        "fidelidade"
+      ],
+      "b": [
+        "Sacia-nos",
+        "regozijemos",
+        "alegremos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Renovar cada manhã e saciar de manhã descrevem o mesmo bem de Deus."
+    }
   },
   {
     "id": "lamentacoes-pro-lamentacoes-luto-02-as-misericordias-do--01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "minha alma"
+        "text": "minha porção"
       },
       {
         "id": "b",
@@ -1327,16 +1415,16 @@
       },
       {
         "id": "c",
-        "text": "minha porção"
+        "text": "minha alma"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor é a minha porção",
     "feedbackCorrect": "O Senhor é a porção do poeta: ele não espera um bem, espera uma Pessoa.",
     "feedbackWrong": {
-      "a": "A alma é quem declara; o que o Senhor é vem antes.",
-      "b": "Esperar é a decisão; o que o Senhor é para ele vem no começo."
+      "b": "Esperar é a decisão; o que o Senhor é para ele vem no começo.",
+      "c": "A alma é quem declara; o que o Senhor é vem antes."
     },
     "hint": "Procure o que o Senhor é, não o que o poeta faz.",
     "learningObjective": "Sustentar com o texto o Senhor como porção.",
@@ -1363,25 +1451,25 @@
       },
       {
         "id": "b",
-        "text": "O Senhor basta, por isso se espera nele"
+        "text": "Esperar é sinal de pouca fé"
       },
       {
         "id": "c",
-        "text": "A porção é a terra prometida apenas"
+        "text": "O Senhor basta, por isso se espera nele"
       },
       {
         "id": "d",
-        "text": "Esperar é sinal de pouca fé"
+        "text": "A porção é a terra prometida apenas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é a minha porção",
     "feedbackCorrect": "Se o Senhor é a porção, ele basta; por isso o poeta espera nele.",
     "feedbackWrong": {
       "a": "O poeta espera justamente porque o Senhor é a sua porção.",
-      "c": "A porção aqui é o próprio Senhor, não só uma terra.",
-      "d": "Esperar nele é o modo de confiar, não falta de fé."
+      "b": "Esperar nele é o modo de confiar, não falta de fé.",
+      "d": "A porção aqui é o próprio Senhor, não só uma terra."
     },
     "hint": "Veja a decisão que nasce de ter o Senhor.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a porção.",
@@ -1451,11 +1539,11 @@
     "options": [
       {
         "id": "a",
-        "text": "começo"
+        "text": "pausa"
       },
       {
         "id": "b",
-        "text": "pausa"
+        "text": "começo"
       },
       {
         "id": "c",
@@ -1467,8 +1555,8 @@
     "evidenceSpan": "não têm fim",
     "feedbackCorrect": "As misericórdias não têm fim: Deus não se esgota no tempo do luto.",
     "feedbackWrong": {
-      "a": "Elas têm começo em Deus; o que não têm é fim.",
-      "b": "Não há pausa: elas se renovam a cada manhã."
+      "a": "Não há pausa: elas se renovam a cada manhã.",
+      "b": "Elas têm começo em Deus; o que não têm é fim."
     },
     "hint": "Leia a última parte com atenção.",
     "learningObjective": "Lembrar o termo que mostra misericórdias sem fim.",
@@ -1499,7 +1587,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus abandona para sempre"
+        "text": "Abandono breve, misericórdia eterna"
       },
       {
         "id": "b",
@@ -1507,23 +1595,41 @@
       },
       {
         "id": "c",
-        "text": "Abandono breve, misericórdia eterna"
+        "text": "Deus abandona para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Bom é o Senhor para os que nele esperam",
     "feedbackCorrect": "Isaías confirma: o abandono é breve, mas a misericórdia de Deus é eterna.",
     "feedbackWrong": {
-      "a": "Isaías fala de um breve momento, não de abandono para sempre.",
-      "b": "A misericórdia é eterna; não terminou para quem espera."
+      "b": "A misericórdia é eterna; não terminou para quem espera.",
+      "c": "Isaías fala de um breve momento, não de abandono para sempre."
     },
     "hint": "Compare a duração do abandono e da misericórdia.",
     "learningObjective": "Ligar a bondade para quem espera à misericórdia eterna.",
     "evidence": [
       "Lamentações 3:25",
       "Isaías 54:7–8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Bom",
+        "alma",
+        "busca"
+      ],
+      "b": [
+        "misericórdia eterna",
+        "breve momento",
+        "Redentor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A bondade de Deus para quem o busca dura: o abandono é breve, a misericórdia é eterna.",
+      "ask": true
+    }
   },
   {
     "id": "lamentacoes-sem-lamentacoes-luto-03-desafio-esperanca-no-01",
@@ -1615,11 +1721,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Consola a cidade em pranto"
+        "text": "Reconstrói as suas portas"
       },
       {
         "id": "b",
-        "text": "Chora junto com os sacerdotes"
+        "text": "Consola a cidade em pranto"
       },
       {
         "id": "c",
@@ -1627,7 +1733,7 @@
       },
       {
         "id": "d",
-        "text": "Reconstrói as suas portas"
+        "text": "Chora junto com os sacerdotes"
       }
     ],
     "correctOptionId": "c",
@@ -1635,9 +1741,9 @@
     "evidenceSpan": "aplaudem, assobiam",
     "feedbackCorrect": "Quem passa aplaude e assobia: a cidade formosa virou motivo de zombaria.",
     "feedbackWrong": {
-      "a": "Não há consolo de quem passa; há aplauso e assobio de zombaria.",
-      "b": "Os sacerdotes suspiram em outro texto; aqui quem passa zomba.",
-      "d": "Ninguém reconstrói nada no versículo; só há zombaria."
+      "a": "Ninguém reconstrói nada no versículo; só há zombaria.",
+      "b": "Não há consolo de quem passa; há aplauso e assobio de zombaria.",
+      "d": "Os sacerdotes suspiram em outro texto; aqui quem passa zomba."
     },
     "hint": "Leia os verbos de quem passa.",
     "learningObjective": "Observar a zombaria contra a cidade.",
@@ -1709,11 +1815,11 @@
       },
       {
         "id": "b",
-        "text": "palavras"
+        "text": "queixas"
       },
       {
         "id": "c",
-        "text": "queixas"
+        "text": "palavras"
       }
     ],
     "correctOptionId": "a",
@@ -1721,8 +1827,8 @@
     "evidenceSpan": "suas lágrimas lhe escorrem pelo rosto",
     "feedbackCorrect": "Lágrimas escorrem pelo rosto: a cidade chora sem quem a console.",
     "feedbackWrong": {
-      "b": "Palavras não escorrem; o texto fala do choro da cidade.",
-      "c": "Queixas não são citadas; são lágrimas no rosto dela."
+      "b": "Queixas não são citadas; são lágrimas no rosto dela.",
+      "c": "Palavras não escorrem; o texto fala do choro da cidade."
     },
     "hint": "Veja o choro à noite.",
     "learningObjective": "Lembrar o choro concreto da cidade.",
@@ -1753,29 +1859,46 @@
     "options": [
       {
         "id": "a",
-        "text": "A coroa continua firme"
-      },
-      {
-        "id": "b",
         "text": "Ninguém pecou na queda"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Caiu a coroa, confessamos"
+      },
+      {
+        "id": "c",
+        "text": "A coroa continua firme"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porque pecamos",
     "feedbackCorrect": "Caiu a coroa, e o povo confessa: ai de nós, porque pecamos.",
     "feedbackWrong": {
-      "a": "A coroa caiu da cabeça do povo, como ele mesmo diz.",
-      "b": "O povo confessa o pecado; ninguém é declarado inocente."
+      "a": "O povo confessa o pecado; ninguém é declarado inocente.",
+      "c": "A coroa caiu da cabeça do povo, como ele mesmo diz."
     },
     "hint": "Veja a confissão do versículo.",
     "learningObjective": "Ligar a queda da coroa à confissão do povo.",
     "evidence": [
       "Lamentações 5:16"
+    ],
+    "pairs": [
+      {
+        "left": "Judá",
+        "right": "Levado ao cativeiro",
+        "ref": "Lamentações 1:3"
+      },
+      {
+        "left": "Cidade",
+        "right": "Tornou-se como viúva",
+        "ref": "Lamentações 1:1"
+      },
+      {
+        "left": "Coroa",
+        "right": "Caiu porque pecamos",
+        "ref": "Lamentações 5:16"
+      }
     ]
   },
   {
@@ -1916,20 +2039,20 @@
       },
       {
         "id": "b",
-        "text": "noite"
+        "text": "descanso"
       },
       {
         "id": "c",
-        "text": "descanso"
+        "text": "noite"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não te dês descanso",
     "feedbackCorrect": "Sem descanso no clamor: lágrimas de dia e de noite diante de Deus.",
     "feedbackWrong": {
       "a": "Lágrimas devem correr sem parar; descanso é o que não se dá.",
-      "b": "A noite é tempo de clamar, não algo a recusar."
+      "c": "A noite é tempo de clamar, não algo a recusar."
     },
     "hint": "Veja a ordem negativa do versículo.",
     "learningObjective": "Reconhecer a persistência do clamor.",
@@ -1952,11 +2075,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Os olhos escurecidos veem festa no monte"
+        "text": "O coração desfalecido olha Sião vazio e assolado"
       },
       {
         "id": "b",
-        "text": "Sião cheio consola o coração do povo"
+        "text": "Os olhos escurecidos veem festa no monte"
       },
       {
         "id": "c",
@@ -1964,17 +2087,17 @@
       },
       {
         "id": "d",
-        "text": "O coração desfalecido olha Sião vazio e assolado"
+        "text": "Sião cheio consola o coração do povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o monte Sião, que está assolado",
     "feedbackCorrect": "O coração desfalece ao ver Sião assolado, percorrido por raposas.",
     "feedbackWrong": {
-      "a": "Não há festa: há monte assolado e olhos escurecidos.",
-      "b": "Sião está vazio e assolado; não consola ninguém assim.",
-      "c": "Raposas mostram abandono, não cuidado com o povo."
+      "b": "Não há festa: há monte assolado e olhos escurecidos.",
+      "c": "Raposas mostram abandono, não cuidado com o povo.",
+      "d": "Sião está vazio e assolado; não consola ninguém assim."
     },
     "hint": "Pense no que os olhos veem.",
     "learningObjective": "Relacionar o coração desfalecido com Sião assolado.",
@@ -2042,24 +2165,24 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecerias"
-      },
-      {
-        "id": "b",
         "text": "abandonarias"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "restaurarias"
+      },
+      {
+        "id": "c",
+        "text": "esquecerias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Por que nos abandonarias por tanto tempo",
     "feedbackCorrect": "O temor é ser abandonado por tanto tempo; mesmo assim, o povo pede.",
     "feedbackWrong": {
-      "a": "Esquecer aparece na pergunta anterior; aqui o temor é outro verbo.",
-      "c": "Restaurar é o pedido de 5:21, não o temor de 5:20."
+      "b": "Restaurar é o pedido de 5:21, não o temor de 5:20.",
+      "c": "Esquecer aparece na pergunta anterior; aqui o temor é outro verbo."
     },
     "hint": "Veja a segunda pergunta do versículo.",
     "learningObjective": "Compreender o temor por trás do pedido.",
@@ -2094,11 +2217,11 @@
       },
       {
         "id": "b",
-        "text": "Sião esquecida sem lágrimas"
+        "text": "Descanso pleno entre as nações"
       },
       {
         "id": "c",
-        "text": "Descanso pleno entre as nações"
+        "text": "Sião esquecida sem lágrimas"
       }
     ],
     "correctOptionId": "a",
@@ -2106,14 +2229,31 @@
     "evidenceSpan": "sem encontrar descanso",
     "feedbackCorrect": "Longe de Sião, sem descanso: o exílio chora lembrando de casa.",
     "feedbackWrong": {
-      "b": "Eles choram justamente porque se lembram de Sião.",
-      "c": "O texto diz sem encontrar descanso entre as nações."
+      "b": "O texto diz sem encontrar descanso entre as nações.",
+      "c": "Eles choram justamente porque se lembram de Sião."
     },
     "hint": "Compare a vida longe de Sião.",
     "learningObjective": "Relacionar o exílio sem descanso com o choro do Salmo 137.",
     "evidence": [
       "Lamentações 1:3",
       "Salmos 137:1"
+    ],
+    "pairs": [
+      {
+        "left": "Trono",
+        "right": "Permanece de geração em geração",
+        "ref": "Lamentações 5:19"
+      },
+      {
+        "left": "Sião",
+        "right": "Lembrada entre lágrimas",
+        "ref": "Salmos 137:1"
+      },
+      {
+        "left": "Filhinhos",
+        "right": "Desfalecem de fome",
+        "ref": "Lamentações 2:19"
+      }
     ]
   },
   {
@@ -2135,11 +2275,11 @@
       },
       {
         "id": "b",
-        "text": "escureceram"
+        "text": "desfaleceu"
       },
       {
         "id": "c",
-        "text": "desfaleceu"
+        "text": "escureceram"
       }
     ],
     "correctOptionId": "a",
@@ -2147,8 +2287,8 @@
     "evidenceSpan": "Por isso, o nosso coração desfaleceu",
     "feedbackCorrect": "Por causa da queda, o coração desfalece e os olhos se escurecem.",
     "feedbackWrong": {
-      "b": "Escurecer é o efeito nos olhos; a ligação vem no começo.",
-      "c": "Desfalecer é o efeito no coração; a marca de consequência vem antes."
+      "b": "Desfalecer é o efeito no coração; a marca de consequência vem antes.",
+      "c": "Escurecer é o efeito nos olhos; a ligação vem no começo."
     },
     "hint": "Procure a ligação de consequência.",
     "learningObjective": "Reconhecer o marcador de consequência em 5:17.",
@@ -2290,29 +2430,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O luto termina em pergunta diante de Deus"
-      },
-      {
-        "id": "b",
-        "text": "O livro termina sem nenhuma pergunta a Deus"
-      },
-      {
-        "id": "c",
         "text": "A rejeição total já é fato consumado"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "O luto termina em pergunta diante de Deus"
+      },
+      {
+        "id": "c",
         "text": "Deus já respondeu renovando os dias"
+      },
+      {
+        "id": "d",
+        "text": "O livro termina sem nenhuma pergunta a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por que nos rejeitarias totalmente",
     "feedbackCorrect": "O livro não fecha com resposta pronta: fecha perguntando a Deus.",
     "feedbackWrong": {
-      "b": "O último verso é justamente uma pergunta dirigida a Deus.",
-      "c": "A rejeição total é temida e perguntada, não afirmada como fato.",
-      "d": "Nenhuma renovação é narrada; o pedido continua de pé."
+      "a": "A rejeição total é temida e perguntada, não afirmada como fato.",
+      "c": "Nenhuma renovação é narrada; o pedido continua de pé.",
+      "d": "O último verso é justamente uma pergunta dirigida a Deus."
     },
     "hint": "Veja como o último versículo termina.",
     "learningObjective": "Escolher a interpretação que o fim do livro sustenta.",
@@ -2382,11 +2522,11 @@
     "options": [
       {
         "id": "a",
-        "text": "para sempre"
+        "text": "em silêncio"
       },
       {
         "id": "b",
-        "text": "em silêncio"
+        "text": "para sempre"
       },
       {
         "id": "c",
@@ -2398,8 +2538,8 @@
     "evidenceSpan": "nos rejeitarias totalmente",
     "feedbackCorrect": "O temor é de rejeição total; mesmo assim, a pergunta é feita a Deus.",
     "feedbackWrong": {
-      "a": "Para sempre aparece em outra pergunta; aqui o alcance é total.",
-      "b": "Silêncio não é citado no fim; o temor é de rejeição total."
+      "a": "Silêncio não é citado no fim; o temor é de rejeição total.",
+      "b": "Para sempre aparece em outra pergunta; aqui o alcance é total."
     },
     "hint": "Veja o alcance temido da rejeição.",
     "learningObjective": "Lembrar o temor que encerra o livro.",
@@ -2430,30 +2570,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus proíbe qualquer lágrima"
+        "text": "Lágrimas de noite e de dia"
       },
       {
         "id": "b",
-        "text": "Lágrimas só no passado distante"
+        "text": "Deus proíbe qualquer lágrima"
       },
       {
         "id": "c",
-        "text": "Lágrimas de noite e de dia"
+        "text": "Lágrimas só no passado distante"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "derrama, como água, teu coração",
     "feedbackCorrect": "Nos dois textos, as lágrimas correm de noite e de dia pelo povo ferido.",
     "feedbackWrong": {
-      "a": "Deus recebe o coração derramado; não proíbe o choro.",
-      "b": "As lágrimas são presentes e contínuas, não só passado."
+      "b": "Deus recebe o coração derramado; não proíbe o choro.",
+      "c": "As lágrimas são presentes e contínuas, não só passado."
     },
     "hint": "Compare o tempo das lágrimas.",
     "learningObjective": "Ligar o clamor de Lamentações ao pranto de Jeremias.",
     "evidence": [
       "Lamentações 2:19",
       "Jeremias 14:17"
+    ],
+    "pairs": [
+      {
+        "left": "Cidade",
+        "right": "Chorada por Jesus",
+        "ref": "Lucas 19:41"
+      },
+      {
+        "left": "Esperança",
+        "right": "Vem do que se lembra",
+        "ref": "Lamentações 3:21"
+      },
+      {
+        "left": "Porção",
+        "right": "O Senhor é a parte",
+        "ref": "Lamentações 3:24"
+      },
+      {
+        "left": "Misericórdias",
+        "right": "Não somos consumidos",
+        "ref": "Lamentações 3:22"
+      }
     ]
   },
   {
@@ -2471,24 +2633,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estão tristes"
-      },
-      {
-        "id": "b",
         "text": "estão devastadas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "em amargura"
+      },
+      {
+        "id": "c",
+        "text": "estão tristes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "suas moças estão tristes",
     "feedbackCorrect": "As moças estão tristes e Sião em amargura: o luto alcança todos.",
     "feedbackWrong": {
-      "b": "Devastadas estão as portas; as moças estão tristes.",
-      "c": "Amargura descreve a própria cidade no fim do versículo."
+      "a": "Devastadas estão as portas; as moças estão tristes.",
+      "b": "Amargura descreve a própria cidade no fim do versículo."
     },
     "hint": "Procure as moças no versículo.",
     "learningObjective": "Sustentar com o texto o alcance do luto.",
@@ -2592,24 +2754,24 @@
     "options": [
       {
         "id": "a",
-        "text": "populosa"
+        "text": "como princesa"
       },
       {
         "id": "b",
-        "text": "como viúva"
+        "text": "populosa"
       },
       {
         "id": "c",
-        "text": "como princesa"
+        "text": "como viúva"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tornou-se como viúva",
     "feedbackCorrect": "A grande entre as nações tornou-se como viúva: perdeu honra e proteção.",
     "feedbackWrong": {
-      "a": "Populosa era o passado; o presente é solidão e viuvez.",
-      "c": "Princesa era como ela era antes; agora ela se tornou como viúva."
+      "a": "Princesa era como ela era antes; agora ela se tornou como viúva.",
+      "b": "Populosa era o passado; o presente é solidão e viuvez."
     },
     "hint": "Veja o verbo tornou-se.",
     "learningObjective": "Identificar a imagem da viuvez da cidade.",
@@ -2632,11 +2794,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ao cativeiro"
+        "text": "À reunião solene"
       },
       {
         "id": "b",
-        "text": "De volta à sua terra"
+        "text": "Ao cativeiro"
       },
       {
         "id": "c",
@@ -2644,17 +2806,17 @@
       },
       {
         "id": "d",
-        "text": "À reunião solene"
+        "text": "De volta à sua terra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Judá foi levado ao cativeiro",
     "feedbackCorrect": "Judá foi levado ao cativeiro e habita entre as nações, sem descanso.",
     "feedbackWrong": {
-      "b": "Ele foi tirado da terra, não devolvido a ela.",
+      "a": "À reunião solene ninguém vem, como mostra o versículo seguinte.",
       "c": "O texto diz o contrário: sem encontrar descanso.",
-      "d": "À reunião solene ninguém vem, como mostra o versículo seguinte."
+      "d": "Ele foi tirado da terra, não devolvido a ela."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar o destino de Judá no exílio.",
@@ -2722,24 +2884,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fechadas"
+        "text": "guardadas"
       },
       {
         "id": "b",
-        "text": "devastadas"
+        "text": "fechadas"
       },
       {
         "id": "c",
-        "text": "guardadas"
+        "text": "devastadas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "todas as suas portas estão devastadas",
     "feedbackCorrect": "As portas estão devastadas: ninguém entra para a festa em Sião.",
     "feedbackWrong": {
-      "a": "Não é só fechamento; o texto fala de devastação.",
-      "c": "Não há guardas citados; as portas estão devastadas."
+      "a": "Não há guardas citados; as portas estão devastadas.",
+      "b": "Não é só fechamento; o texto fala de devastação."
     },
     "hint": "Veja como o texto descreve as portas.",
     "learningObjective": "Lembrar o estado das portas de Sião.",
@@ -2754,9 +2916,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lamentações 1:1 comunica que se liga a este contexto?",
-    "prompt": "O que Lamentações 1:1 comunica que se liga a este contexto?",
-    "cue": "O que Lamentações 1:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
+    "prompt": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
+    "cue": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
     "verseRef": "Lamentações 1:1",
     "passageText": "Como está solitária a cidade que outrora foi populosa! Tornou-se como viúva a que foi grande entre as nações; como princesa entre as províncias, agora está sujeita a trabalhos forçados!",
     "passageA": {
@@ -2764,36 +2926,54 @@
       "text": "Como está solitária a cidade que outrora foi populosa! Tornou-se como viúva a que foi grande entre as nações; como princesa entre as províncias, agora está sujeita a trabalhos forçados!"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jerusalém perdeu povo, honra e liberdade depois da queda."
+      "ref": "Isaías 27:10",
+      "text": "A cidade fortificada ficará solitária, e a habitação será desamparada e abandonada como um deserto; ali pastarão os bezerros, deitar-se-ão e devorarão seus ramos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Cidade livre e honrada"
+        "text": "Trabalhos: só aparece em Lamentações 1:1"
       },
       {
         "id": "b",
-        "text": "Cidade cheia e celebrada"
+        "text": "Viúva: só aparece em Lamentações 1:1"
       },
       {
         "id": "c",
-        "text": "Cidade só, viúva e serva"
+        "text": "Solitária: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "Como está solitária a cidade",
-    "feedbackCorrect": "Só, como viúva e sob trabalhos: assim está a cidade que foi grande.",
+    "feedbackCorrect": "Solitária aparece nos dois versos: a cidade fica só, sem povo que a habite.",
     "feedbackWrong": {
-      "a": "Ela está sujeita a trabalhos forçados, não livre e honrada.",
-      "b": "Cheia e celebrada era o passado; agora ela está solitária."
+      "a": "Trabalhos está só em Lamentações 1:1. Procure a palavra que está nos dois versos.",
+      "b": "Viúva está só em Lamentações 1:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja as três imagens do versículo.",
-    "learningObjective": "Ligar a solidão da cidade às suas perdas concretas.",
+    "hint": "Veja como a cidade está depois da queda.",
+    "learningObjective": "Ligar a cidade solitária de Lamentações 1:1 à profecia de Isaías sobre a cidade deserta.",
     "evidence": [
-      "Lamentações 1:1"
-    ]
+      "Lamentações 1:1",
+      "Isaías 27:10"
+    ],
+    "link": {
+      "a": [
+        "solitária",
+        "viúva",
+        "trabalhos forçados"
+      ],
+      "b": [
+        "solitária",
+        "cidade fortificada",
+        "pastarão os bezerros"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam de uma cidade deixada só, sem gente que a habite."
+    }
   },
   {
     "id": "lamentacoes-cam-lm-03-solitaria-01",
@@ -2845,24 +3025,24 @@
     "options": [
       {
         "id": "a",
-        "text": "descanso"
+        "text": "por causa"
       },
       {
         "id": "b",
-        "text": "cativeiro"
+        "text": "descanso"
       },
       {
         "id": "c",
-        "text": "por causa"
+        "text": "cativeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por causa da aflição",
     "feedbackCorrect": "Judá foi levado por causa da aflição e da grande servidão.",
     "feedbackWrong": {
-      "a": "Descanso é o que Judá não encontra entre as nações.",
-      "b": "Cativeiro é o destino; a causa vem logo depois dele."
+      "b": "Descanso é o que Judá não encontra entre as nações.",
+      "c": "Cativeiro é o destino; a causa vem logo depois dele."
     },
     "hint": "Procure a ligação de causa.",
     "learningObjective": "Reconhecer o marcador de causa em 1:3.",
@@ -2889,11 +3069,11 @@
       },
       {
         "id": "b",
-        "text": "Os amigos voltam para consolar a cidade"
+        "text": "A cidade recupera logo a sua honra"
       },
       {
         "id": "c",
-        "text": "A cidade recupera logo a sua honra"
+        "text": "Os amigos voltam para consolar a cidade"
       },
       {
         "id": "d",
@@ -2906,8 +3086,8 @@
     "feedbackCorrect": "A cidade solitária agora chora à noite, sem consolo e sem aliados fiéis.",
     "feedbackWrong": {
       "a": "Não há festa: há choro incessante à noite.",
-      "b": "Os amigos se tornaram traiçoeiros, não consoladores.",
-      "c": "Nenhuma honra volta; amigos viram inimigos e as lágrimas continuam."
+      "b": "Nenhuma honra volta; amigos viram inimigos e as lágrimas continuam.",
+      "c": "Os amigos se tornaram traiçoeiros, não consoladores."
     },
     "hint": "Pense no que falta à cidade em 1:2.",
     "learningObjective": "Relacionar a solidão de 1:1 com o choro de 1:2.",
@@ -2975,24 +3155,24 @@
     "options": [
       {
         "id": "a",
-        "text": "visite"
-      },
-      {
-        "id": "b",
         "text": "console"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "escute"
+      },
+      {
+        "id": "c",
+        "text": "visite"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não há quem a console",
     "feedbackCorrect": "Não há quem console: a dor da cidade não encontra resposta ao redor.",
     "feedbackWrong": {
-      "a": "Visitar não é a palavra do texto para o que falta à cidade.",
-      "c": "O texto não fala de escuta; fala da falta de consolo."
+      "b": "O texto não fala de escuta; fala da falta de consolo.",
+      "c": "Visitar não é a palavra do texto para o que falta à cidade."
     },
     "hint": "Veja o que falta entre os que a amavam.",
     "learningObjective": "Compreender a falta de consolo como parte do luto.",
@@ -3023,11 +3203,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sião celebra longe de casa"
+        "text": "Exilados esquecem Sião depressa"
       },
       {
         "id": "b",
-        "text": "Exilados esquecem Sião depressa"
+        "text": "Sião celebra longe de casa"
       },
       {
         "id": "c",
@@ -3039,15 +3219,32 @@
     "evidenceSpan": "suas lágrimas lhe escorrem pelo rosto",
     "feedbackCorrect": "Nos dois textos, o povo chora longe de casa, lembrando de Sião.",
     "feedbackWrong": {
-      "a": "Não há celebração; há lágrimas às margens dos rios.",
-      "b": "Eles choram justamente porque se lembram de Sião."
+      "a": "Eles choram justamente porque se lembram de Sião.",
+      "b": "Não há celebração; há lágrimas às margens dos rios."
     },
     "hint": "Compare o choro dos dois textos.",
     "learningObjective": "Relacionar o choro de Jerusalém com o choro do exílio.",
     "evidence": [
       "Lamentações 1:2",
       "Salmos 137:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "suas lágrimas",
+        "quem a console",
+        "seus amigos"
+      ],
+      "b": [
+        "choramos",
+        "Sião",
+        "margens dos rios"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "As lágrimas da cidade e o choro do exílio são o mesmo luto diante de Sião."
+    }
   },
   {
     "id": "lamentacoes-pro-lm-03-solitaria-01",
@@ -3099,11 +3296,11 @@
     "options": [
       {
         "id": "a",
-        "text": "reunião solene"
+        "text": "suas portas"
       },
       {
         "id": "b",
-        "text": "suas portas"
+        "text": "reunião solene"
       },
       {
         "id": "c",
@@ -3115,8 +3312,8 @@
     "evidenceSpan": "Os caminhos de Sião choram",
     "feedbackCorrect": "Até os caminhos choram: ninguém vem, e Sião está em amargura.",
     "feedbackWrong": {
-      "a": "A reunião solene é o que não acontece; quem chora são os caminhos.",
-      "b": "As portas estão devastadas; o choro é atribuído aos caminhos."
+      "a": "As portas estão devastadas; o choro é atribuído aos caminhos.",
+      "b": "A reunião solene é o que não acontece; quem chora são os caminhos."
     },
     "hint": "Procure quem chora no versículo.",
     "learningObjective": "Sustentar com o texto a dimensão do luto de Sião.",
@@ -3139,28 +3336,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A cidade só parece solitária por fora"
+        "text": "O trabalho forçado é sinal de liberdade"
       },
       {
         "id": "b",
-        "text": "A queda é perda concreta de povo e honra"
+        "text": "A cidade só parece solitária por fora"
       },
       {
         "id": "c",
-        "text": "O trabalho forçado é sinal de liberdade"
+        "text": "A queda é perda concreta de povo e honra"
       },
       {
         "id": "d",
         "text": "A viuvez mostra que Deus a esqueceu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tornou-se como viúva",
     "feedbackCorrect": "Solitária, como viúva e sob trabalhos: a queda tirou povo, honra e liberdade.",
     "feedbackWrong": {
-      "a": "A perda é real: povo, honra e liberdade foram tirados.",
-      "c": "Trabalho forçado é servidão imposta, não liberdade.",
+      "a": "Trabalho forçado é servidão imposta, não liberdade.",
+      "b": "A perda é real: povo, honra e liberdade foram tirados.",
       "d": "O texto descreve a queda sem afirmar um esquecimento final de Deus."
     },
     "hint": "Compare cada opção com as três imagens de 1:1.",
@@ -3231,7 +3428,7 @@
     "options": [
       {
         "id": "a",
-        "text": "silenciosa"
+        "text": "solitária"
       },
       {
         "id": "b",
@@ -3239,16 +3436,16 @@
       },
       {
         "id": "c",
-        "text": "solitária"
+        "text": "silenciosa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Como está solitária a cidade",
     "feedbackCorrect": "Solitária é a palavra que abre o livro e resume a queda da cidade.",
     "feedbackWrong": {
-      "a": "A cidade chora e suspira; a palavra de abertura é outra.",
-      "b": "Abandonada resume bem, mas o texto abre com outra palavra."
+      "b": "Abandonada resume bem, mas o texto abre com outra palavra.",
+      "c": "A cidade chora e suspira; a palavra de abertura é outra."
     },
     "hint": "É a primeira descrição da cidade.",
     "learningObjective": "Lembrar o termo que abre e resume o livro.",
@@ -3279,31 +3476,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus ignora a cidade caída"
+        "text": "A cidade dispensa consolo"
       },
       {
         "id": "b",
-        "text": "Jesus chora sobre Jerusalém"
+        "text": "Jesus ignora a cidade caída"
       },
       {
         "id": "c",
-        "text": "A cidade dispensa consolo"
+        "text": "Jesus chora sobre Jerusalém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Como está solitária a cidade",
     "feedbackCorrect": "Jesus chora ao ver Jerusalém: Deus não é indiferente ao luto da cidade.",
     "feedbackWrong": {
-      "a": "Jesus não ignora: ao ver a cidade, ele chora por ela.",
-      "c": "A cidade de Lamentações chora justamente sem consolo."
+      "a": "A cidade de Lamentações chora justamente sem consolo.",
+      "b": "Jesus não ignora: ao ver a cidade, ele chora por ela."
     },
     "hint": "Veja o que Jesus faz ao ver a cidade.",
     "learningObjective": "Ligar o luto de Jerusalém ao pranto de Jesus.",
     "evidence": [
       "Lamentações 1:1",
       "Lucas 19:41"
-    ]
+    ],
+    "link": {
+      "a": [
+        "solitária",
+        "princesa",
+        "trabalhos forçados"
+      ],
+      "b": [
+        "chorou por ela",
+        "ao se aproximar",
+        "ver a cidade"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus chora pela cidade que Lamentações lamenta, em Lucas 19:41.",
+      "ask": true
+    }
   },
   {
     "id": "lamentacoes-sem-lm-04-palavra-01",
@@ -3355,11 +3570,11 @@
     "options": [
       {
         "id": "a",
-        "text": "inimigo"
+        "text": "tempos antigos"
       },
       {
         "id": "b",
-        "text": "tempos antigos"
+        "text": "inimigo"
       },
       {
         "id": "c",
@@ -3371,8 +3586,8 @@
     "evidenceSpan": "cumpriu a Sua palavra",
     "feedbackCorrect": "O Senhor cumpriu a sua palavra: o juízo não foi um acidente sem aviso.",
     "feedbackWrong": {
-      "a": "O inimigo se alegra depois; o que se cumpre é a palavra.",
-      "b": "Os tempos antigos dizem quando a palavra foi proclamada."
+      "a": "Os tempos antigos dizem quando a palavra foi proclamada.",
+      "b": "O inimigo se alegra depois; o que se cumpre é a palavra."
     },
     "hint": "Veja o que o verbo cumpriu alcança.",
     "learningObjective": "Identificar a palavra cumprida no juízo.",
@@ -3395,28 +3610,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A sua riqueza"
-      },
-      {
-        "id": "b",
         "text": "O caminho do exílio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A sua maldade"
+      },
+      {
+        "id": "c",
+        "text": "A sua riqueza"
       },
       {
         "id": "d",
         "text": "Os nomes dos inimigos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não revelaram a tua maldade",
     "feedbackCorrect": "Os profetas esconderam a maldade da cidade com visões falsas e insensatas.",
     "feedbackWrong": {
-      "a": "O texto não fala de riqueza escondida; fala da maldade não revelada.",
-      "b": "O cativeiro foi resultado das visões falsas, não algo revelado.",
+      "a": "O cativeiro foi resultado das visões falsas, não algo revelado.",
+      "c": "O texto não fala de riqueza escondida; fala da maldade não revelada.",
       "d": "Nomes de inimigos não aparecem; o ponto é a maldade oculta."
     },
     "hint": "Leia a primeira parte do versículo.",
@@ -3489,11 +3704,11 @@
       },
       {
         "id": "b",
-        "text": "sede"
+        "text": "medo"
       },
       {
         "id": "c",
-        "text": "medo"
+        "text": "sede"
       }
     ],
     "correctOptionId": "a",
@@ -3501,8 +3716,8 @@
     "evidenceSpan": "desfalecem de fome",
     "feedbackCorrect": "As crianças desfalecem de fome: por elas, a cidade deve levantar as mãos.",
     "feedbackWrong": {
-      "b": "Sede não é citada aqui; as crianças desfalecem de fome.",
-      "c": "O texto nomeia a fome como causa do desfalecimento."
+      "b": "O texto nomeia a fome como causa do desfalecimento.",
+      "c": "Sede não é citada aqui; as crianças desfalecem de fome."
     },
     "hint": "Veja a causa no fim do versículo.",
     "learningObjective": "Lembrar a gravidade da fome na cidade.",
@@ -3517,9 +3732,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lamentações 2:17 comunica que se liga a este contexto?",
-    "prompt": "O que Lamentações 2:17 comunica que se liga a este contexto?",
-    "cue": "O que Lamentações 2:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
+    "prompt": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
+    "cue": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
     "verseRef": "Lamentações 2:17",
     "passageText": "O Senhor executou o que havia planejado, cumpriu a Sua palavra que proclamou desde os tempos antigos; derrubou e não teve compaixão; fez com que o inimigo se alegrasse por sua causa e exaltou o poder de seus adversários.",
     "passageA": {
@@ -3527,36 +3742,54 @@
       "text": "O Senhor executou o que havia planejado, cumpriu a Sua palavra que proclamou desde os tempos antigos; derrubou e não teve compaixão; fez com que o inimigo se alegrasse por sua causa e exaltou o poder de seus adversários."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A queda não foi acidente: Deus cumpriu o que havia falado."
+      "ref": "1 Reis 8:24",
+      "text": "Que cumpriste para com teu servo Davi, meu pai, o que lhe prometeste; pois com a tua boca falaste e com a tua mão o realizaste, como se vê hoje."
     },
     "options": [
       {
         "id": "a",
-        "text": "Os inimigos venceram sozinhos"
+        "text": "Derrubou: só aparece em Lamentações 2:17"
       },
       {
         "id": "b",
-        "text": "Deus improvisou a queda"
+        "text": "Tempos antigos: só aparece em Lamentações 2:17"
       },
       {
         "id": "c",
-        "text": "A palavra antiga se cumpriu"
+        "text": "Cumprir: a mesma raiz nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "desde os tempos antigos",
-    "feedbackCorrect": "A palavra proclamada desde os tempos antigos se cumpriu na queda.",
+    "evidenceSpan": "cumpriu a Sua palavra",
+    "feedbackCorrect": "Cumprir aparece nos dois versos: Deus cumpre o que disse ao seu povo.",
     "feedbackWrong": {
-      "a": "O inimigo se alegra, mas quem cumpre a palavra é o Senhor.",
-      "b": "Nada foi improviso: o plano era antigo e foi executado."
+      "a": "Derrubou está só em Lamentações 2:17. Procure a palavra que está nos dois versos.",
+      "b": "Tempos antigos está só em Lamentações 2:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de quando é a palavra cumprida.",
-    "learningObjective": "Ligar a queda ao cumprimento da palavra antiga.",
+    "hint": "Veja o que Deus fez com a promessa feita.",
+    "learningObjective": "Ligar o cumprimento da palavra de Deus em Lamentações 2:17 à oração de Salomão.",
     "evidence": [
-      "Lamentações 2:17"
-    ]
+      "Lamentações 2:17",
+      "1 Reis 8:24"
+    ],
+    "link": {
+      "a": [
+        "cumpriu",
+        "derrubou",
+        "tempos antigos"
+      ],
+      "b": [
+        "cumpriste",
+        "prometeste",
+        "Davi"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois textos mostram Deus cumprindo o que havia prometido ao seu povo."
+    }
   },
   {
     "id": "lamentacoes-cam-lm-04-palavra-01",
@@ -3648,29 +3881,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A formosura da cidade impede qualquer queda"
-      },
-      {
-        "id": "b",
         "text": "A zombaria prova que os profetas falaram verdade"
       },
       {
+        "id": "b",
+        "text": "A formosura da cidade impede qualquer queda"
+      },
+      {
         "id": "c",
-        "text": "Sem ouvir a verdade, a cidade vira motivo de zombaria"
+        "text": "Quem passa pelo caminho consola a cidade"
       },
       {
         "id": "d",
-        "text": "Quem passa pelo caminho consola a cidade"
+        "text": "Sem ouvir a verdade, a cidade vira motivo de zombaria"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a perfeição da formosura",
     "feedbackCorrect": "Sem a verdade dos profetas, a cidade formosa vira alvo de zombaria.",
     "feedbackWrong": {
-      "a": "A formosura passada não impediu a queda nem a zombaria.",
-      "b": "Os profetas falaram coisas vãs; a zombaria mostra a queda.",
-      "d": "Quem passa aplaude e assobia em zombaria, não em consolo."
+      "a": "Os profetas falaram coisas vãs; a zombaria mostra a queda.",
+      "b": "A formosura passada não impediu a queda nem a zombaria.",
+      "c": "Quem passa aplaude e assobia em zombaria, não em consolo."
     },
     "hint": "Pense no que a cidade deixou de ouvir.",
     "learningObjective": "Relacionar as visões falsas com a zombaria.",
@@ -3738,24 +3971,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fonte"
+        "text": "ribeiro"
       },
       {
         "id": "b",
-        "text": "mar"
+        "text": "fonte"
       },
       {
         "id": "c",
-        "text": "ribeiro"
+        "text": "mar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "corram as tuas lágrimas como um ribeiro",
     "feedbackCorrect": "Lágrimas como um ribeiro, sem descanso: o luto vira clamor contínuo.",
     "feedbackWrong": {
-      "a": "Fonte é imagem de outros textos; aqui as lágrimas correm como ribeiro.",
-      "b": "A imagem do texto compara as lágrimas a outra água corrente."
+      "b": "Fonte é imagem de outros textos; aqui as lágrimas correm como ribeiro.",
+      "c": "A imagem do texto compara as lágrimas a outra água corrente."
     },
     "hint": "Veja a comparação do versículo.",
     "learningObjective": "Compreender a intensidade do clamor pedido.",
@@ -3786,31 +4019,48 @@
     "options": [
       {
         "id": "a",
-        "text": "A aliança previa o juízo"
+        "text": "A aliança nunca avisou nada"
       },
       {
         "id": "b",
-        "text": "O juízo cancela a aliança"
+        "text": "A aliança previa o juízo"
       },
       {
         "id": "c",
-        "text": "A aliança nunca avisou nada"
+        "text": "O juízo cancela a aliança"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desde os tempos antigos",
     "feedbackCorrect": "A aliança já avisava as maldições para a desobediência: o juízo foi previsto.",
     "feedbackWrong": {
-      "b": "O juízo cumpre a aliança; não a cancela como se nunca existisse.",
-      "c": "Deuteronômio avisa com clareza o que viria sobre a desobediência."
+      "a": "Deuteronômio avisa com clareza o que viria sobre a desobediência.",
+      "c": "O juízo cumpre a aliança; não a cancela como se nunca existisse."
     },
     "hint": "Compare o aviso antigo com o cumprimento.",
     "learningObjective": "Relacionar o juízo de Lamentações com o aviso da aliança.",
     "evidence": [
       "Lamentações 2:17",
       "Deuteronômio 28:15"
-    ]
+    ],
+    "link": {
+      "a": [
+        "cumpriu",
+        "compaixão",
+        "tempos antigos"
+      ],
+      "b": [
+        "virão sobre você",
+        "maldições",
+        "não der ouvidos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A aliança avisava das maldições, e o juízo que veio foi o que ela previa."
+    }
   },
   {
     "id": "lamentacoes-pro-lm-04-palavra-01",
@@ -3862,24 +4112,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tempos antigos"
+        "text": "não teve compaixão"
       },
       {
         "id": "b",
-        "text": "Sua palavra"
+        "text": "tempos antigos"
       },
       {
         "id": "c",
-        "text": "não teve compaixão"
+        "text": "Sua palavra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desde os tempos antigos",
     "feedbackCorrect": "A palavra é dos tempos antigos: o juízo foi anunciado muito antes da queda.",
     "feedbackWrong": {
-      "b": "Isso é o que foi cumprido; o tempo da proclamação vem depois.",
-      "c": "Isso descreve a derrubada; o tempo antigo vem antes dela."
+      "a": "Isso descreve a derrubada; o tempo antigo vem antes dela.",
+      "c": "Isso é o que foi cumprido; o tempo da proclamação vem depois."
     },
     "hint": "Procure a marca de tempo.",
     "learningObjective": "Sustentar com o texto a antiguidade da palavra.",
@@ -3902,29 +4152,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O inimigo escreveu sozinho a história"
-      },
-      {
-        "id": "b",
-        "text": "O inimigo se alegra dentro do juízo anunciado"
-      },
-      {
-        "id": "c",
         "text": "A alegria do inimigo prova inocência da cidade"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Deus perdeu o controle para o inimigo"
+      },
+      {
+        "id": "c",
+        "text": "O inimigo escreveu sozinho a história"
+      },
+      {
+        "id": "d",
+        "text": "O inimigo se alegra dentro do juízo anunciado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "cumpriu a Sua palavra",
     "feedbackCorrect": "O inimigo se alegra, mas dentro do que o Senhor anunciou e cumpriu.",
     "feedbackWrong": {
-      "a": "Quem executa o plano e cumpre a palavra é o Senhor.",
-      "c": "A maldade não revelada mostra que a cidade não era inocente.",
-      "d": "O Senhor exalta o poder dos adversários; não perde o controle."
+      "a": "A maldade não revelada mostra que a cidade não era inocente.",
+      "b": "O Senhor exalta o poder dos adversários; não perde o controle.",
+      "c": "Quem executa o plano e cumpre a palavra é o Senhor."
     },
     "hint": "Veja quem cumpre a palavra no versículo.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o inimigo.",
@@ -3994,24 +4244,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pranto"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "silêncio"
+        "text": "pranto"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "silêncio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "derrama, como água, teu coração diante do Senhor",
     "feedbackCorrect": "Derramar o coração diante do Senhor é o clamor de quem ainda pede por vida.",
     "feedbackWrong": {
-      "a": "Pranto acompanha o clamor, mas o que se derrama é o coração.",
-      "b": "Não é silêncio: é clamar e derramar o coração diante dele."
+      "b": "Pranto acompanha o clamor, mas o que se derrama é o coração.",
+      "c": "Não é silêncio: é clamar e derramar o coração diante dele."
     },
     "hint": "Veja a comparação com água.",
     "learningObjective": "Lembrar o clamor do coração diante do Senhor.",
@@ -4066,7 +4316,25 @@
     "evidence": [
       "Lamentações 2:17",
       "Daniel 9:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "não teve compaixão",
+        "alegrasse",
+        "exaltou o poder"
+      ],
+      "b": [
+        "justo",
+        "não obedecemos",
+        "à sua voz"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus não teve compaixão porque o povo desobedeceu; o juízo é justo, diz Daniel.",
+      "ask": true
+    }
   },
   {
     "id": "lamentacoes-sem-lm-05-trono-01",
@@ -4122,20 +4390,20 @@
       },
       {
         "id": "b",
-        "text": "coroa"
+        "text": "cabeça"
       },
       {
         "id": "c",
-        "text": "cabeça"
+        "text": "coroa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Caiu a coroa da nossa cabeça",
     "feedbackCorrect": "Caiu a coroa: a honra do povo caiu, e ele confessa que pecou.",
     "feedbackWrong": {
       "a": "Pecamos é a confissão; o que caiu da cabeça é outra palavra.",
-      "c": "A cabeça é de onde caiu; o que caiu vem antes dela."
+      "b": "A cabeça é de onde caiu; o que caiu vem antes dela."
     },
     "hint": "Veja o que caiu no começo.",
     "learningObjective": "Identificar a queda da coroa do povo.",
@@ -4158,15 +4426,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Viajantes em romaria"
-      },
-      {
-        "id": "b",
         "text": "Guardas da cidade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sacerdotes em festa"
+      },
+      {
+        "id": "c",
+        "text": "Viajantes em romaria"
       },
       {
         "id": "d",
@@ -4178,9 +4446,9 @@
     "evidenceSpan": "as raposas percorrem suas áreas",
     "feedbackCorrect": "Sião está tão vazio que raposas percorrem o monte assolado.",
     "feedbackWrong": {
-      "a": "Ninguém sobe em romaria; quem anda por lá são raposas.",
-      "b": "Não há guardas citados; o monte foi deixado às raposas.",
-      "c": "Não há festa em Sião; o monte está assolado e vazio."
+      "a": "Não há guardas citados; o monte foi deixado às raposas.",
+      "b": "Não há festa em Sião; o monte está assolado e vazio.",
+      "c": "Ninguém sobe em romaria; quem anda por lá são raposas."
     },
     "hint": "Leia quem anda pelo monte vazio.",
     "learningObjective": "Observar o abandono do monte Sião.",
@@ -4248,24 +4516,24 @@
     "options": [
       {
         "id": "a",
-        "text": "totalmente"
+        "text": "fielmente"
       },
       {
         "id": "b",
-        "text": "eternamente"
+        "text": "totalmente"
       },
       {
         "id": "c",
-        "text": "fielmente"
+        "text": "eternamente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tu, Senhor, reinas eternamente",
     "feedbackCorrect": "O Senhor reina eternamente: seu trono não depende da coroa caída.",
     "feedbackWrong": {
-      "a": "Totalmente não é a palavra usada para o reinado eterno.",
-      "c": "A palavra do texto fala da duração sem fim do seu reinado."
+      "a": "A palavra do texto fala da duração sem fim do seu reinado.",
+      "b": "Totalmente não é a palavra usada para o reinado eterno."
     },
     "hint": "Veja a duração do reinado.",
     "learningObjective": "Lembrar a eternidade do reinado do Senhor.",
@@ -4280,9 +4548,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Lamentações 5:19 comunica que se liga a este contexto?",
-    "prompt": "O que Lamentações 5:19 comunica que se liga a este contexto?",
-    "cue": "O que Lamentações 5:19 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
+    "prompt": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
+    "cue": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
     "verseRef": "Lamentações 5:19",
     "passageText": "Tu, Senhor, reinas eternamente, e o teu trono permanece de geração em geração.",
     "passageA": {
@@ -4290,36 +4558,54 @@
       "text": "Tu, Senhor, reinas eternamente, e o teu trono permanece de geração em geração."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A coroa do povo caiu, mas o trono de Deus não cai."
+      "ref": "Salmos 45:6",
+      "text": "O teu trono, ó Deus, é para todo o sempre; o cetro do teu reino é um cetro de equidade e justiça."
     },
     "options": [
       {
         "id": "a",
-        "text": "A coroa do povo permanece"
+        "text": "Senhor: só aparece em Lamentações 5:19"
       },
       {
         "id": "b",
-        "text": "Todo trono caiu para sempre"
+        "text": "Geração: só aparece em Lamentações 5:19"
       },
       {
         "id": "c",
-        "text": "O trono de Deus permanece"
+        "text": "Trono: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "o teu trono permanece",
-    "feedbackCorrect": "Tudo caiu ao redor, mas o trono do Senhor permanece para sempre.",
+    "feedbackCorrect": "Trono aparece nos dois versos: o trono de Deus não passa, é para sempre.",
     "feedbackWrong": {
-      "a": "A coroa do povo caiu, como o próprio povo confessa.",
-      "b": "Um trono não caiu: o do Senhor, de geração em geração."
+      "a": "Senhor está só em Lamentações 5:19. Procure a palavra que está nos dois versos.",
+      "b": "Geração está só em Lamentações 5:19. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que permanece no versículo.",
-    "learningObjective": "Ligar a permanência do trono à esperança no luto.",
+    "hint": "Veja de quem é o trono que não cai.",
+    "learningObjective": "Ligar o trono de Deus que permanece em Lamentações 5:19 ao salmo do trono.",
     "evidence": [
-      "Lamentações 5:19"
-    ]
+      "Lamentações 5:19",
+      "Salmos 45:6"
+    ],
+    "link": {
+      "a": [
+        "trono",
+        "geração",
+        "Senhor"
+      ],
+      "b": [
+        "trono",
+        "cetro",
+        "justiça"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos dizem que o trono de Deus não passa: é para sempre e de justiça."
+    }
   },
   {
     "id": "lamentacoes-cam-lm-05-trono-01",
@@ -4371,24 +4657,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coração"
-      },
-      {
-        "id": "b",
         "text": "Por isso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "olhos"
+      },
+      {
+        "id": "c",
+        "text": "coração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Por isso, o nosso coração desfaleceu",
     "feedbackCorrect": "Por causa da queda, o coração desfalece e os olhos se escurecem.",
     "feedbackWrong": {
-      "a": "O coração é o que desfalece; a ligação de causa vem antes.",
-      "c": "Os olhos também sofrem; a palavra de causa abre o versículo."
+      "b": "Os olhos também sofrem; a palavra de causa abre o versículo.",
+      "c": "O coração é o que desfalece; a ligação de causa vem antes."
     },
     "hint": "Procure a ligação de causa.",
     "learningObjective": "Reconhecer o marcador de causa em 5:17.",
@@ -4553,27 +4839,44 @@
       },
       {
         "id": "b",
-        "text": "Deus já encerrou sua ira"
+        "text": "Restaura-nos, Deus da salvação"
       },
       {
         "id": "c",
-        "text": "Restaura-nos, Deus da salvação"
+        "text": "Deus já encerrou sua ira"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Restaura-nos, Senhor",
     "feedbackCorrect": "Nos dois textos, o povo pede ao próprio Deus que o restaure.",
     "feedbackWrong": {
       "a": "Quem restaura é Deus; o povo pede, não se restaura sozinho.",
-      "b": "O salmo ainda pede que Deus afaste a sua ira; não encerrou."
+      "c": "O salmo ainda pede que Deus afaste a sua ira; não encerrou."
     },
     "hint": "Compare o pedido dos dois textos.",
     "learningObjective": "Relacionar o pedido de restauração em Lamentações e nos Salmos.",
     "evidence": [
       "Lamentações 5:21",
       "Salmos 85:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "seremos restaurados",
+        "renova nossos dias",
+        "como eram antigamente"
+      ],
+      "b": [
+        "nossa salvação",
+        "afasta de nós",
+        "a tua ira"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ser restaurado vem de Deus, o Deus da nossa salvação, e não da própria força."
+    }
   },
   {
     "id": "lamentacoes-pro-lm-05-trono-01",
@@ -4625,24 +4928,24 @@
     "options": [
       {
         "id": "a",
-        "text": "indignarias"
+        "text": "totalmente"
       },
       {
         "id": "b",
-        "text": "rejeitarias"
+        "text": "indignarias"
       },
       {
         "id": "c",
-        "text": "totalmente"
+        "text": "rejeitarias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nos rejeitarias totalmente",
     "feedbackCorrect": "O temor é de uma rejeição total; mesmo assim, o povo continua pedindo.",
     "feedbackWrong": {
-      "a": "Indignar aparece na segunda pergunta; o total vem na primeira.",
-      "b": "Rejeitar é o ato temido; o alcance total vem na palavra seguinte."
+      "b": "Indignar aparece na segunda pergunta; o total vem na primeira.",
+      "c": "Rejeitar é o ato temido; o alcance total vem na palavra seguinte."
     },
     "hint": "Procure o alcance da rejeição.",
     "learningObjective": "Sustentar com o texto o temor da rejeição total.",
@@ -4665,7 +4968,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Renovar os dias depende só do povo"
+        "text": "O povo pede a Deus o que só Deus pode fazer"
       },
       {
         "id": "b",
@@ -4673,21 +4976,21 @@
       },
       {
         "id": "c",
-        "text": "O passado bom não deve ser lembrado"
+        "text": "Renovar os dias depende só do povo"
       },
       {
         "id": "d",
-        "text": "O povo pede a Deus o que só Deus pode fazer"
+        "text": "O passado bom não deve ser lembrado"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Restaura-nos, Senhor",
     "feedbackCorrect": "Restaurar e renovar é obra pedida a Deus: só ele pode fazê-lo.",
     "feedbackWrong": {
-      "a": "O povo pede porque não pode renovar os próprios dias sozinho.",
       "b": "A restauração é pedida; o livro não narra ela acontecendo.",
-      "c": "O pedido lembra os dias antigos como referência do que Deus pode renovar."
+      "c": "O povo pede porque não pode renovar os próprios dias sozinho.",
+      "d": "O pedido lembra os dias antigos como referência do que Deus pode renovar."
     },
     "hint": "Veja a quem o pedido é dirigido.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre restauração.",
@@ -4757,11 +5060,11 @@
     "options": [
       {
         "id": "a",
-        "text": "choramos"
+        "text": "sofremos"
       },
       {
         "id": "b",
-        "text": "sofremos"
+        "text": "choramos"
       },
       {
         "id": "c",
@@ -4773,8 +5076,8 @@
     "evidenceSpan": "porque pecamos",
     "feedbackCorrect": "Ai de nós, porque pecamos: a confissão acompanha o pedido de restauração.",
     "feedbackWrong": {
-      "a": "Chorar aparece em todo o livro; aqui o povo confessa o pecado.",
-      "b": "Sofrer é verdade no livro, mas a confissão nomeia o pecado."
+      "a": "Sofrer é verdade no livro, mas a confissão nomeia o pecado.",
+      "b": "Chorar aparece em todo o livro; aqui o povo confessa o pecado."
     },
     "hint": "Veja a causa confessada da queda.",
     "learningObjective": "Lembrar a confissão que acompanha o luto.",
@@ -4805,30 +5108,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Só Deus converte o coração"
+        "text": "Converter dispensa pedir a Deus"
       },
       {
         "id": "b",
-        "text": "O povo se converte sozinho"
+        "text": "Só Deus converte o coração"
       },
       {
         "id": "c",
-        "text": "Converter dispensa pedir a Deus"
+        "text": "O povo se converte sozinho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Restaura-nos, Senhor",
     "feedbackCorrect": "Nos dois textos, voltar para Deus é obra que se pede ao próprio Deus.",
     "feedbackWrong": {
-      "b": "Efraim pede para ser convertido; não se converte sozinho.",
-      "c": "O pedido é justamente o caminho: converte-me, diz Efraim."
+      "a": "O pedido é justamente o caminho: converte-me, diz Efraim.",
+      "c": "Efraim pede para ser convertido; não se converte sozinho."
     },
     "hint": "Veja quem deve fazer a conversão.",
     "learningObjective": "Ligar a restauração pedida à conversão feita por Deus.",
     "evidence": [
       "Lamentações 5:21",
       "Jeremias 31:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Restaura-nos",
+        "nossos dias",
+        "antigamente"
+      ],
+      "b": [
+        "converte-me",
+        "tu me castigaste",
+        "um novilho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Só Deus converte: pedir restauração é reconhecer que a mudança vem dele.",
+      "ask": true
+    }
   }
 ]

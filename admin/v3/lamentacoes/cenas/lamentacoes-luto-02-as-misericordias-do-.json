@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nele esperam"
-        },
-        {
-          "id": "b",
           "text": "Bom é"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o busca"
+        },
+        {
+          "id": "c",
+          "text": "nele esperam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para os que nele esperam",
       "feedbackCorrect": "O Senhor é bom para os que nele esperam: esperar é confiar nele no luto.",
       "feedbackWrong": {
-        "b": "Isso abre o versículo; quem recebe a bondade vem em seguida.",
-        "c": "Quem busca aparece depois; a pergunta pede quem espera nele."
+        "a": "Isso abre o versículo; quem recebe a bondade vem em seguida.",
+        "b": "Quem busca aparece depois; a pergunta pede quem espera nele."
       },
       "hint": "Veja para quem o Senhor é bom.",
       "learningObjective": "Identificar quem espera no Senhor.",
@@ -240,24 +240,24 @@
         },
         {
           "id": "b",
-          "text": "Aguardar em silêncio a salvação"
+          "text": "Desistir de esperar"
         },
         {
           "id": "c",
-          "text": "Desistir de esperar"
+          "text": "Aguardar em silêncio a salvação"
         },
         {
           "id": "d",
           "text": "Exigir resposta imediata"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aguardar em silêncio a salvação do Senhor",
       "feedbackCorrect": "É bom aguardar em silêncio: a salvação vem do Senhor, no tempo dele.",
       "feedbackWrong": {
         "a": "O texto não chama a reclamação sem fim de boa; chama bom o aguardar.",
-        "c": "Desistir é o contrário de aguardar em silêncio com esperança.",
+        "b": "Desistir é o contrário de aguardar em silêncio com esperança.",
         "d": "Nada é exigido; o poeta aguarda a salvação que vem do Senhor."
       },
       "hint": "Leia o versículo inteiro com calma.",
@@ -330,20 +330,20 @@
         },
         {
           "id": "b",
-          "text": "busca"
+          "text": "chora"
         },
         {
           "id": "c",
-          "text": "chora"
+          "text": "busca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a alma que o busca",
       "feedbackCorrect": "A alma que busca o Senhor encontra um Deus bom para quem espera nele.",
       "feedbackWrong": {
         "a": "Esperar é dos que esperam no começo; a alma, no fim, busca.",
-        "c": "Chorar aparece no luto, mas aqui a alma é descrita buscando o Senhor."
+        "b": "Chorar aparece no luto, mas aqui a alma é descrita buscando o Senhor."
       },
       "hint": "Veja o fim do versículo.",
       "learningObjective": "Lembrar a atitude da alma que busca o Senhor.",
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Porção: a mesma palavra nos dois versos"
+          "text": "Esperarei: só aparece em Lamentações 3:24"
         },
         {
           "id": "c",
-          "text": "Esperarei: só aparece em Lamentações 3:24"
+          "text": "Porção: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor é a minha porção",
       "feedbackCorrect": "Porção aparece nos dois versos: o Senhor é a parte que basta a quem o busca.",
       "feedbackWrong": {
         "a": "Alma está só em Lamentações 3:24. Procure a palavra que está nos dois versos.",
-        "c": "Esperarei está só em Lamentações 3:24. Procure a palavra que está nos dois versos."
+        "b": "Esperarei está só em Lamentações 3:24. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o Senhor é para quem o escolhe.",
       "learningObjective": "Ligar a porção do Senhor em Lamentações 3:24 ao salmo da herança.",
@@ -467,7 +467,7 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
+          "text": "silêncio"
         },
         {
           "id": "b",
@@ -475,16 +475,16 @@
         },
         {
           "id": "c",
-          "text": "silêncio"
+          "text": "salvação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aguardar em silêncio",
       "feedbackCorrect": "Aguardar em silêncio é esperar sem desespero pela salvação do Senhor.",
       "feedbackWrong": {
-        "a": "A salvação é o que se aguarda; o modo de aguardar vem antes.",
-        "b": "\"Bom\" avalia o aguardar; o modo de aguardar é outra palavra."
+        "b": "\"Bom\" avalia o aguardar; o modo de aguardar é outra palavra.",
+        "c": "A salvação é o que se aguarda; o modo de aguardar vem antes."
       },
       "hint": "Procure o modo de aguardar.",
       "learningObjective": "Reconhecer o modo de aguardar a salvação.",
@@ -511,15 +511,15 @@
         },
         {
           "id": "b",
-          "text": "O silêncio prova abandono de Deus"
+          "text": "A salvação dispensa buscar o Senhor"
         },
         {
           "id": "c",
-          "text": "Buscar o Senhor exclui esperar nele"
+          "text": "O silêncio prova abandono de Deus"
         },
         {
           "id": "d",
-          "text": "A salvação dispensa buscar o Senhor"
+          "text": "Buscar o Senhor exclui esperar nele"
         }
       ],
       "correctOptionId": "a",
@@ -527,9 +527,9 @@
       "evidenceSpan": "É bom aguardar em silêncio",
       "feedbackCorrect": "Quem espera e busca o Senhor pode aguardar sem desespero a sua salvação.",
       "feedbackWrong": {
-        "b": "O silêncio é confiança de quem espera, não sinal de abandono.",
-        "c": "Nos dois versículos, buscar e esperar andam juntos.",
-        "d": "Buscar o Senhor faz parte do esperar; nada dispensa essa busca."
+        "b": "Buscar o Senhor faz parte do esperar; nada dispensa essa busca.",
+        "c": "O silêncio é confiança de quem espera, não sinal de abandono.",
+        "d": "Nos dois versículos, buscar e esperar andam juntos."
       },
       "hint": "Pense em quem espera em 3:25.",
       "learningObjective": "Relacionar a espera de 3:25 com o silêncio de 3:26.",
@@ -597,23 +597,23 @@
       "options": [
         {
           "id": "a",
-          "text": "esperança"
+          "text": "consolo"
         },
         {
           "id": "b",
-          "text": "consolo"
+          "text": "esperança"
         },
         {
           "id": "c",
           "text": "resposta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "encontro esperança",
       "feedbackCorrect": "Trazer à memória o que Deus é faz o poeta encontrar esperança.",
       "feedbackWrong": {
-        "b": "Consolo é próximo, mas a palavra do texto nomeia o que ele encontra.",
+        "a": "Consolo é próximo, mas a palavra do texto nomeia o que ele encontra.",
         "c": "Não é uma resposta imediata; é esperança para continuar esperando."
       },
       "hint": "Veja o fim do versículo.",
@@ -645,7 +645,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bem de Deus a cada manhã"
+          "text": "A noite apaga a bondade"
         },
         {
           "id": "b",
@@ -653,16 +653,16 @@
         },
         {
           "id": "c",
-          "text": "A noite apaga a bondade"
+          "text": "Bem de Deus a cada manhã"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Renovam-se a cada manhã",
       "feedbackCorrect": "Nos dois textos, a manhã é tempo de receber de novo o bem de Deus.",
       "feedbackWrong": {
-        "b": "Deus não atrasa: suas misericórdias se renovam de manhã.",
-        "c": "A bondade não é apagada; ela se renova a cada manhã."
+        "a": "A bondade não é apagada; ela se renova a cada manhã.",
+        "b": "Deus não atrasa: suas misericórdias se renovam de manhã."
       },
       "hint": "Compare o que acontece pela manhã.",
       "learningObjective": "Relacionar a manhã renovada em Lamentações e nos Salmos.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "minha alma"
+          "text": "minha porção"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "minha porção"
+          "text": "minha alma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor é a minha porção",
       "feedbackCorrect": "O Senhor é a porção do poeta: ele não espera um bem, espera uma Pessoa.",
       "feedbackWrong": {
-        "a": "A alma é quem declara; o que o Senhor é vem antes.",
-        "b": "Esperar é a decisão; o que o Senhor é para ele vem no começo."
+        "b": "Esperar é a decisão; o que o Senhor é para ele vem no começo.",
+        "c": "A alma é quem declara; o que o Senhor é vem antes."
       },
       "hint": "Procure o que o Senhor é, não o que o poeta faz.",
       "learningObjective": "Sustentar com o texto o Senhor como porção.",
@@ -782,25 +782,25 @@
         },
         {
           "id": "b",
-          "text": "O Senhor basta, por isso se espera nele"
+          "text": "Esperar é sinal de pouca fé"
         },
         {
           "id": "c",
-          "text": "A porção é a terra prometida apenas"
+          "text": "O Senhor basta, por isso se espera nele"
         },
         {
           "id": "d",
-          "text": "Esperar é sinal de pouca fé"
+          "text": "A porção é a terra prometida apenas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor é a minha porção",
       "feedbackCorrect": "Se o Senhor é a porção, ele basta; por isso o poeta espera nele.",
       "feedbackWrong": {
         "a": "O poeta espera justamente porque o Senhor é a sua porção.",
-        "c": "A porção aqui é o próprio Senhor, não só uma terra.",
-        "d": "Esperar nele é o modo de confiar, não falta de fé."
+        "b": "Esperar nele é o modo de confiar, não falta de fé.",
+        "d": "A porção aqui é o próprio Senhor, não só uma terra."
       },
       "hint": "Veja a decisão que nasce de ter o Senhor.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a porção.",
@@ -870,11 +870,11 @@
       "options": [
         {
           "id": "a",
-          "text": "começo"
+          "text": "pausa"
         },
         {
           "id": "b",
-          "text": "pausa"
+          "text": "começo"
         },
         {
           "id": "c",
@@ -886,8 +886,8 @@
       "evidenceSpan": "não têm fim",
       "feedbackCorrect": "As misericórdias não têm fim: Deus não se esgota no tempo do luto.",
       "feedbackWrong": {
-        "a": "Elas têm começo em Deus; o que não têm é fim.",
-        "b": "Não há pausa: elas se renovam a cada manhã."
+        "a": "Não há pausa: elas se renovam a cada manhã.",
+        "b": "Elas têm começo em Deus; o que não têm é fim."
       },
       "hint": "Leia a última parte com atenção.",
       "learningObjective": "Lembrar o termo que mostra misericórdias sem fim.",
@@ -918,7 +918,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus abandona para sempre"
+          "text": "Abandono breve, misericórdia eterna"
         },
         {
           "id": "b",
@@ -926,16 +926,16 @@
         },
         {
           "id": "c",
-          "text": "Abandono breve, misericórdia eterna"
+          "text": "Deus abandona para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Bom é o Senhor para os que nele esperam",
       "feedbackCorrect": "Isaías confirma: o abandono é breve, mas a misericórdia de Deus é eterna.",
       "feedbackWrong": {
-        "a": "Isaías fala de um breve momento, não de abandono para sempre.",
-        "b": "A misericórdia é eterna; não terminou para quem espera."
+        "b": "A misericórdia é eterna; não terminou para quem espera.",
+        "c": "Isaías fala de um breve momento, não de abandono para sempre."
       },
       "hint": "Compare a duração do abandono e da misericórdia.",
       "learningObjective": "Ligar a bondade para quem espera à misericórdia eterna.",

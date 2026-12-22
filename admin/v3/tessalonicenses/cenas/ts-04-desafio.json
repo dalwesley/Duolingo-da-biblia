@@ -209,11 +209,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "verdadeiro"
         },
         {
           "id": "b",
-          "text": "verdadeiro"
+          "text": "Deus"
         },
         {
           "id": "c",
@@ -225,8 +225,8 @@
       "evidenceSpan": "abandonando os ídolos, vocês se converteram a Deus",
       "feedbackCorrect": "Ao se voltarem para Deus, eles deixaram os ídolos para trás.",
       "feedbackWrong": {
-        "a": "Deus é para quem eles se voltaram, não o que deixaram.",
-        "b": "Verdadeiro descreve Deus, não o que foi abandonado."
+        "a": "Verdadeiro descreve Deus, não o que foi abandonado.",
+        "b": "Deus é para quem eles se voltaram, não o que deixaram."
       },
       "hint": "Procure o que ficou para trás.",
       "learningObjective": "Revisar o abandono dos ídolos na conversão.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que sigam todo desejo do corpo"
-        },
-        {
-          "id": "b",
-          "text": "Que fiquem como estão, sem mudar"
-        },
-        {
-          "id": "c",
           "text": "Que cuidem só da própria imagem"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Que sigam todo desejo do corpo"
+        },
+        {
+          "id": "c",
           "text": "A santificação deles, longe da prostituição"
+        },
+        {
+          "id": "d",
+          "text": "Que fiquem como estão, sem mudar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta é a vontade de Deus: a santificação de vocês",
       "feedbackCorrect": "A vontade de Deus nomeada é a santificação do seu povo.",
       "feedbackWrong": {
-        "a": "O desejo sem freio é o caminho do qual se afastam.",
-        "b": "O chamado é progredir, não ficar parado como está.",
-        "c": "A santificação é vida para Deus, não cuidado de imagem."
+        "a": "A santificação é vida para Deus, não cuidado de imagem.",
+        "b": "O desejo sem freio é o caminho do qual se afastam.",
+        "d": "O chamado é progredir, não ficar parado como está."
       },
       "hint": "Leia a resposta dada logo no versículo.",
       "learningObjective": "Revisar a vontade de Deus como santificação.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "mortos"
+          "text": "justos"
         },
         {
           "id": "c",
-          "text": "justos"
+          "text": "mortos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a quem ele ressuscitou dentre os mortos",
       "feedbackCorrect": "Jesus foi ressuscitado dentre os mortos e é aguardado dos céus.",
       "feedbackWrong": {
         "a": "O texto fala de onde Jesus saiu vencedor pela ressurreição.",
-        "c": "A palavra aponta para quem estava sem vida."
+        "b": "A palavra aponta para quem estava sem vida."
       },
       "hint": "Pense no que a ressurreição venceu.",
       "learningObjective": "Revisar a ressurreição do Filho aguardado.",
@@ -387,11 +387,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Seguir todo desejo"
+          "text": "Viver sem nenhuma direção"
         },
         {
           "id": "b",
-          "text": "Viver sem nenhuma direção"
+          "text": "Seguir todo desejo"
         },
         {
           "id": "c",
@@ -403,8 +403,8 @@
       "evidenceSpan": "esta é a vontade de Deus: a santificação de vocês",
       "feedbackCorrect": "A santificação é a própria vontade de Deus para eles.",
       "feedbackWrong": {
-        "a": "O texto pede distância da prostituição, não entrega ao desejo.",
-        "b": "Há direção clara: a vontade de Deus nomeada no texto."
+        "a": "Há direção clara: a vontade de Deus nomeada no texto.",
+        "b": "O texto pede distância da prostituição, não entrega ao desejo."
       },
       "hint": "Veja o nome dado à vontade de Deus.",
       "learningObjective": "Revisar santificação como vontade de Deus.",
@@ -444,24 +444,24 @@
       "options": [
         {
           "id": "a",
-          "text": "santificação"
+          "text": "vontade"
         },
         {
           "id": "b",
-          "text": "prostituição"
+          "text": "santificação"
         },
         {
           "id": "c",
-          "text": "vontade"
+          "text": "prostituição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a santificação de vocês",
       "feedbackCorrect": "O conteúdo da vontade de Deus aqui é a santificação deles.",
       "feedbackWrong": {
-        "b": "Da prostituição eles devem se abster; não é a vontade de Deus.",
-        "c": "Vontade apresenta o assunto; o conteúdo vem em seguida."
+        "a": "Vontade apresenta o assunto; o conteúdo vem em seguida.",
+        "c": "Da prostituição eles devem se abster; não é a vontade de Deus."
       },
       "hint": "Procure o conteúdo depois dos dois-pontos.",
       "learningObjective": "Revisar a santificação como vontade de Deus.",
@@ -563,24 +563,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tribulação"
+          "text": "Palavra"
         },
         {
           "id": "b",
-          "text": "mesmo"
+          "text": "tribulação"
         },
         {
           "id": "c",
-          "text": "Palavra"
+          "text": "mesmo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mesmo em meio a muita tribulação",
       "feedbackCorrect": "Tribulação e alegria aparecem juntas na mesma frase.",
       "feedbackWrong": {
-        "a": "A tribulação é o cenário; falta a palavra de ligação.",
-        "c": "A Palavra é o que receberam; a ligação vem antes dela."
+        "a": "A Palavra é o que receberam; a ligação vem antes dela.",
+        "b": "A tribulação é o cenário; falta a palavra de ligação."
       },
       "hint": "Procure uma palavra curta antes da tribulação.",
       "learningObjective": "Revisar alegria em meio à tribulação.",
@@ -603,7 +603,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo precisou repetir tudo em cada cidade"
+          "text": "A fé deles ficou conhecida além da região"
         },
         {
           "id": "b",
@@ -611,20 +611,20 @@
         },
         {
           "id": "c",
-          "text": "A fé deles ficou conhecida além da região"
+          "text": "Paulo precisou repetir tudo em cada cidade"
         },
         {
           "id": "d",
           "text": "A fama deles cresceu sem a palavra do Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a fé que vocês têm em Deus se espalhou por toda parte",
       "feedbackCorrect": "A palavra repercutiu por meio deles e a fé chegou longe.",
       "feedbackWrong": {
-        "a": "Era o contrário: nem precisava acrescentar coisa alguma.",
         "b": "A fé não ficou guardada; ela se espalhou por toda parte.",
+        "c": "Era o contrário: nem precisava acrescentar coisa alguma.",
         "d": "Foi a palavra do Senhor que repercutiu por meio deles."
       },
       "hint": "Veja o alcance descrito no fim do versículo.",
@@ -693,24 +693,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calou"
+          "text": "parou"
         },
         {
           "id": "b",
-          "text": "repercutiu"
+          "text": "calou"
         },
         {
           "id": "c",
-          "text": "parou"
+          "text": "repercutiu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a palavra do Senhor repercutiu por meio de vocês",
       "feedbackCorrect": "A palavra não ficou parada: repercutiu por meio deles.",
       "feedbackWrong": {
-        "a": "O texto mostra a palavra avançando, não se calando.",
-        "c": "Ela não parou; chegou a toda parte por meio deles."
+        "a": "Ela não parou; chegou a toda parte por meio deles.",
+        "b": "O texto mostra a palavra avançando, não se calando."
       },
       "hint": "Pense num som que continua ecoando.",
       "learningObjective": "Revisar como a palavra se espalhou.",
@@ -741,24 +741,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé guardada em segredo"
-        },
-        {
-          "id": "b",
           "text": "Um modelo sem testemunho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A fé conhecida por toda parte"
+        },
+        {
+          "id": "c",
+          "text": "A fé guardada em segredo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vocês se tornaram o modelo para todos os crentes",
       "feedbackCorrect": "Nos dois textos, a fé de uma igreja é conhecida longe dela.",
       "feedbackWrong": {
-        "a": "A fé deles foi conhecida, não guardada em segredo.",
-        "b": "O modelo deles era o próprio testemunho visível."
+        "a": "O modelo deles era o próprio testemunho visível.",
+        "c": "A fé deles foi conhecida, não guardada em segredo."
       },
       "hint": "Compare o que os outros sabiam dessas igrejas.",
       "learningObjective": "Revisar o testemunho conhecido das igrejas.",
@@ -803,11 +803,11 @@
         },
         {
           "id": "b",
-          "text": "paixão"
+          "text": "gentios"
         },
         {
           "id": "c",
-          "text": "gentios"
+          "text": "paixão"
         }
       ],
       "correctOptionId": "a",
@@ -815,8 +815,8 @@
       "evidenceSpan": "não segundo a paixão da lascívia",
       "feedbackCorrect": "A vida deles toma outra direção, diferente de quem não conhece a Deus.",
       "feedbackWrong": {
-        "b": "A paixão desenfreada descreve o caminho rejeitado.",
-        "c": "Os gentios são o mau exemplo; a negação abre o versículo."
+        "b": "Os gentios são o mau exemplo; a negação abre o versículo.",
+        "c": "A paixão desenfreada descreve o caminho rejeitado."
       },
       "hint": "Procure a palavra curta no começo do versículo.",
       "learningObjective": "Revisar o contraste com quem não conhece a Deus.",
@@ -922,11 +922,11 @@
         },
         {
           "id": "b",
-          "text": "adoração"
+          "text": "santuário"
         },
         {
           "id": "c",
-          "text": "santuário"
+          "text": "adoração"
         }
       ],
       "correctOptionId": "a",
@@ -934,8 +934,8 @@
       "evidenceSpan": "se coloca acima de tudo o que se chama Deus",
       "feedbackCorrect": "Ele tenta ficar por cima até do que pertence só a Deus.",
       "feedbackWrong": {
-        "b": "Adoração é o que ele tenta tomar para si.",
-        "c": "O santuário é o lugar que ele tenta ocupar depois."
+        "b": "O santuário é o lugar que ele tenta ocupar depois.",
+        "c": "Adoração é o que ele tenta tomar para si."
       },
       "hint": "Procure a posição que ele busca ocupar.",
       "learningObjective": "Revisar a exaltação do rebelde no texto.",
@@ -958,15 +958,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Aguardar Jesus dispensa servir a Deus hoje"
-        },
-        {
-          "id": "b",
           "text": "A alegria cristã exige o fim do sofrimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Converter-se é só trocar de ideias religiosas"
+        },
+        {
+          "id": "c",
+          "text": "Aguardar Jesus dispensa servir a Deus hoje"
         },
         {
           "id": "d",
@@ -978,9 +978,9 @@
       "evidenceSpan": "vocês se converteram a Deus, para servir ao Deus vivo e verdadeiro",
       "feedbackCorrect": "Deixam ídolos, servem ao Deus vivo e aguardam o Filho.",
       "feedbackWrong": {
-        "a": "Servir a Deus faz parte da conversão descrita aqui.",
-        "b": "A alegria deles existia em meio à tribulação.",
-        "c": "A mudança alcança a vida: abandono, serviço e espera."
+        "a": "A alegria deles existia em meio à tribulação.",
+        "b": "A mudança alcança a vida: abandono, serviço e espera.",
+        "c": "Servir a Deus faz parte da conversão descrita aqui."
       },
       "hint": "Leia a conversão como um movimento completo.",
       "learningObjective": "Revisar a conversão como serviço e espera.",
@@ -1048,7 +1048,7 @@
       "options": [
         {
           "id": "a",
-          "text": "santificação"
+          "text": "lascívia"
         },
         {
           "id": "b",
@@ -1056,16 +1056,16 @@
         },
         {
           "id": "c",
-          "text": "lascívia"
+          "text": "santificação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não segundo a paixão da lascívia",
       "feedbackCorrect": "Esse é o caminho de quem não conhece a Deus, deixado para trás.",
       "feedbackWrong": {
-        "a": "Santificação é a vontade de Deus, oposta a esse desejo.",
-        "b": "Honra descreve o caminho novo, não o desejo sem freio."
+        "b": "Honra descreve o caminho novo, não o desejo sem freio.",
+        "c": "Santificação é a vontade de Deus, oposta a esse desejo."
       },
       "hint": "É o desejo ligado à paixão no versículo.",
       "learningObjective": "Revisar o termo do desejo rejeitado.",
@@ -1096,23 +1096,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo é só por dentro"
+          "text": "Santos porque Deus é santo"
         },
         {
           "id": "b",
-          "text": "Santos porque Deus é santo"
+          "text": "Santo é só por dentro"
         },
         {
           "id": "c",
           "text": "Santos por esforço isolado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esta é a vontade de Deus: a santificação de vocês",
       "feedbackCorrect": "A santidade do povo responde à santidade do próprio Deus.",
       "feedbackWrong": {
-        "a": "A santidade aparece na vida concreta, corpo e irmão.",
+        "b": "A santidade aparece na vida concreta, corpo e irmão.",
         "c": "A fonte é Deus e sua vontade, não esforço isolado."
       },
       "hint": "Veja de quem vem o padrão de santidade.",
@@ -1159,23 +1159,23 @@
       "options": [
         {
           "id": "a",
-          "text": "os mortos"
+          "text": "seu Filho"
         },
         {
           "id": "b",
-          "text": "seu Filho"
+          "text": "os mortos"
         },
         {
           "id": "c",
           "text": "ira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aguardarem dos céus o seu Filho",
       "feedbackCorrect": "A espera tem um rosto: o Filho ressuscitado por Deus.",
       "feedbackWrong": {
-        "a": "Os mortos são de onde Jesus foi ressuscitado.",
+        "b": "Os mortos são de onde Jesus foi ressuscitado.",
         "c": "A ira é da qual Jesus livra; quem esperam vem antes."
       },
       "hint": "Procure quem vem dos céus.",

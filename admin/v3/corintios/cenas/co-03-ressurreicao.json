@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Cem irmãos apenas"
-        },
-        {
-          "id": "b",
           "text": "Mais de quinhentos irmãos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Somente Cefas e Tiago"
+        },
+        {
+          "id": "c",
+          "text": "Cem irmãos apenas"
         },
         {
           "id": "d",
           "text": "Doze irmãos apenas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi visto por mais de quinhentos irmãos de uma só vez",
       "feedbackCorrect": "Paulo cita uma multidão que viu Cristo vivo ao mesmo tempo.",
       "feedbackWrong": {
-        "a": "O número citado passa de quinhentos, diz o texto.",
-        "c": "Eles aparecem nos versículos 5 e 7, em outros momentos.",
+        "b": "Eles aparecem nos versículos 5 e 7, em outros momentos.",
+        "c": "O número citado passa de quinhentos, diz o texto.",
         "d": "Os doze aparecem no versículo 5, antes desta cena."
       },
       "hint": "Procure o número no versículo 6.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Terceiro dia: a mesma expressão nos dois versos"
+          "text": "Escrituras: conforme as Escrituras, só em 1 Coríntios"
         },
         {
           "id": "c",
-          "text": "Escrituras: conforme as Escrituras, só em 1 Coríntios"
+          "text": "Terceiro dia: a mesma expressão nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ressuscitou ao terceiro dia",
       "feedbackCorrect": "Terceiro dia aparece nos dois versos: Cristo ressuscita conforme o que estava escrito.",
       "feedbackWrong": {
         "a": "Sepultado está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos.",
-        "c": "Escrituras está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos."
+        "b": "Escrituras está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos."
       },
       "hint": "Veja quando, segundo os dois textos, Cristo ressuscita.",
       "learningObjective": "Ligar o anúncio do terceiro dia em Coríntios ao que Jesus disse em Lucas.",
@@ -472,24 +472,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em seguida"
-        },
-        {
-          "id": "b",
           "text": "por Cefas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pelos doze"
+        },
+        {
+          "id": "c",
+          "text": "em seguida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e, em seguida, pelos doze",
       "feedbackCorrect": "Essa expressão costura a primeira aparição com a próxima.",
       "feedbackWrong": {
-        "b": "Esse é quem viu primeiro, não a ligação.",
-        "c": "Esse grupo vem depois da expressão que você procura."
+        "a": "Esse é quem viu primeiro, não a ligação.",
+        "b": "Esse grupo vem depois da expressão que você procura."
       },
       "hint": "Procure duas palavrinhas no meio da frase.",
       "learningObjective": "Reconhecer o marcador de sequência no texto.",
@@ -512,29 +512,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouviram, rejeitaram e esqueceram tudo"
-        },
-        {
-          "id": "b",
-          "text": "Receberam e ainda permanecem nele"
-        },
-        {
-          "id": "c",
           "text": "Nunca tinham ouvido essa mensagem"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ouviram, rejeitaram e esqueceram tudo"
+        },
+        {
+          "id": "c",
           "text": "Inventaram uma versão só deles"
+        },
+        {
+          "id": "d",
+          "text": "Receberam e ainda permanecem nele"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o qual também recebestes e no qual ainda perseverais",
       "feedbackCorrect": "Eles receberam a mensagem e continuam firmes nela.",
       "feedbackWrong": {
-        "a": "O texto diz que eles receberam e perseveram nela.",
-        "c": "Paulo lembra justamente o que já tinha anunciado.",
-        "d": "Quem anunciou foi Paulo; eles receberam dele."
+        "a": "Paulo lembra justamente o que já tinha anunciado.",
+        "b": "O texto diz que eles receberam e perseveram nela.",
+        "c": "Quem anunciou foi Paulo; eles receberam dele."
       },
       "hint": "Veja os dois verbos sobre eles nos versos 1 e 2.",
       "learningObjective": "Relacionar anúncio, recepção e permanência.",
@@ -602,24 +602,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perseverais"
-        },
-        {
-          "id": "b",
           "text": "anunciei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "recebestes"
+        },
+        {
+          "id": "c",
+          "text": "perseverais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o qual também recebestes",
       "feedbackCorrect": "Eles não só ouviram, eles acolheram a mensagem de Paulo.",
       "feedbackWrong": {
-        "a": "Isso é o que eles fazem ainda hoje, não o ato inicial.",
-        "b": "Quem anuncia é Paulo, no começo do versículo."
+        "a": "Quem anuncia é Paulo, no começo do versículo.",
+        "c": "Isso é o que eles fazem ainda hoje, não o ato inicial."
       },
       "hint": "Procure o verbo ligado a eles no verso 1.",
       "learningObjective": "Compreender a resposta inicial dos coríntios.",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém viu Cristo vivo"
+          "text": "Testemunhas viram Cristo vivo"
         },
         {
           "id": "b",
@@ -658,16 +658,16 @@
         },
         {
           "id": "c",
-          "text": "Testemunhas viram Cristo vivo"
+          "text": "Ninguém viu Cristo vivo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E foi visto por Cefas e, em seguida, pelos doze",
       "feedbackCorrect": "Nos dois textos, gente real viu Jesus ressuscitado.",
       "feedbackWrong": {
-        "a": "Coríntios lista pessoas que viram Cristo vivo.",
-        "b": "Paulo nomeia testemunhas, uma a uma, no capítulo."
+        "b": "Paulo nomeia testemunhas, uma a uma, no capítulo.",
+        "c": "Coríntios lista pessoas que viram Cristo vivo."
       },
       "hint": "Veja quem viu Cristo nos dois textos.",
       "learningObjective": "Relacionar as testemunhas da ressurreição.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "quinhentos"
-        },
-        {
-          "id": "b",
           "text": "maioria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "alguns"
+        },
+        {
+          "id": "c",
+          "text": "quinhentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi visto por mais de quinhentos irmãos de uma só vez",
       "feedbackCorrect": "Uma multidão viu Cristo vivo ao mesmo tempo.",
       "feedbackWrong": {
-        "b": "\"Maioria\" fala de quantos ainda vivem, não do total que viu.",
-        "c": "\"Alguns\" fala dos que já dormem, não do total citado."
+        "a": "\"Maioria\" fala de quantos ainda vivem, não do total que viu.",
+        "b": "\"Alguns\" fala dos que já dormem, não do total citado."
       },
       "hint": "Procure um número grande no versículo.",
       "learningObjective": "Sustentar a ressurreição com as testemunhas.",
@@ -787,25 +787,25 @@
         },
         {
           "id": "b",
-          "text": "É invenção recente sem base anterior"
-        },
-        {
-          "id": "c",
           "text": "A ressurreição foi só um sentimento interno"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Cristo morreu e ressuscitou como escrito"
+        },
+        {
+          "id": "d",
+          "text": "É invenção recente sem base anterior"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ressuscitou ao terceiro dia, conforme as Escrituras",
       "feedbackCorrect": "Morte e ressurreição cumprem o que as Escrituras diziam.",
       "feedbackWrong": {
         "a": "Depois do sepultamento, o texto afirma a ressurreição.",
-        "b": "Paulo entregou o que recebeu, conforme as Escrituras.",
-        "c": "Houve sepultamento real e gente que viu Cristo vivo."
+        "b": "Houve sepultamento real e gente que viu Cristo vivo.",
+        "d": "Paulo entregou o que recebeu, conforme as Escrituras."
       },
       "hint": "Veja a expressão que fecha os versos 3 e 4.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -921,7 +921,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo ficou no sepulcro"
+          "text": "Ressurreição ligada à justificação"
         },
         {
           "id": "b",
@@ -929,16 +929,16 @@
         },
         {
           "id": "c",
-          "text": "Ressurreição ligada à justificação"
+          "text": "Cristo ficou no sepulcro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cristo morreu por nossos pecados, conforme as Escrituras",
       "feedbackCorrect": "O Cristo entregue pelos pecados foi ressuscitado por nós.",
       "feedbackWrong": {
-        "a": "Coríntios afirma que ele ressuscitou ao terceiro dia.",
-        "b": "Romanos junta entrega e ressurreição com esperança."
+        "b": "Romanos junta entrega e ressurreição com esperança.",
+        "c": "Coríntios afirma que ele ressuscitou ao terceiro dia."
       },
       "hint": "Veja o par morte e ressurreição nos dois.",
       "learningObjective": "Ligar morte e ressurreição ao perdão.",

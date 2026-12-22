@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ser dado ao vinho em público"
-        },
-        {
-          "id": "b",
-          "text": "Ser apto para ensinar"
-        },
-        {
-          "id": "c",
           "text": "Ser conhecido por muitas brigas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ser violento com quem discorda"
+        },
+        {
+          "id": "c",
+          "text": "Ser dado ao vinho em público"
+        },
+        {
+          "id": "d",
+          "text": "Ser apto para ensinar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "hospitaleiro e apto para ensinar",
       "feedbackCorrect": "A lista fecha com hospitalidade e capacidade de ensinar.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário em 3:3: não dado ao vinho.",
-        "c": "Brigas combinam com violência, que o texto rejeita em quem lidera.",
-        "d": "Em 3:3 Paulo pede o oposto: não violento, mas pacífico."
+        "a": "Brigas combinam com violência, que o texto rejeita em quem lidera.",
+        "b": "Em 3:3 Paulo pede o oposto: não violento, mas pacífico.",
+        "c": "O texto diz o contrário em 3:3: não dado ao vinho."
       },
       "hint": "Leia o fim da lista em 3:2.",
       "learningObjective": "Observar as qualidades esperadas de quem lidera.",
@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "violento"
         },
         {
           "id": "b",
@@ -480,16 +480,16 @@
         },
         {
           "id": "c",
-          "text": "violento"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não violento, mas moderado, pacífico e gentil",
       "feedbackCorrect": "A virada troca violência por moderação, paz e gentileza em quem lidera.",
       "feedbackWrong": {
-        "b": "Vinho aparece no começo; a virada está no meio do versículo.",
-        "c": "Violento é o que deve ser evitado; a virada vem logo depois."
+        "a": "Violento é o que deve ser evitado; a virada vem logo depois.",
+        "b": "Vinho aparece no começo; a virada está no meio do versículo."
       },
       "hint": "Repare na virada no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 1 Timóteo 3:3.",
@@ -606,20 +606,20 @@
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que governe bem a sua própria casa",
       "feedbackCorrect": "A liderança se prova primeiro no lugar mais próximo: a própria casa.",
       "feedbackWrong": {
         "a": "A igreja é o passo seguinte; a prova começa em casa, em 3:4.",
-        "b": "Paulo não fala da cidade, mas da casa de quem lidera."
+        "c": "Paulo não fala da cidade, mas da casa de quem lidera."
       },
       "hint": "Veja o lugar citado antes da igreja.",
       "learningObjective": "Compreender onde a liderança se prova primeiro.",
@@ -650,23 +650,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cargo acima do caráter"
+          "text": "Caráter de quem lidera"
         },
         {
           "id": "b",
-          "text": "Caráter de quem lidera"
+          "text": "Cargo acima do caráter"
         },
         {
           "id": "c",
           "text": "Liderança sem vida exemplar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que o bispo seja irrepreensível",
       "feedbackCorrect": "Nas duas cartas, Paulo começa pelo caráter íntegro de quem lidera.",
       "feedbackWrong": {
-        "a": "Os dois textos colocam o caráter antes de qualquer cargo.",
+        "b": "Os dois textos colocam o caráter antes de qualquer cargo.",
         "c": "A vida exemplar é justamente o centro dos dois trechos."
       },
       "hint": "Compare a primeira exigência nos dois trechos.",
@@ -743,23 +743,23 @@
       "options": [
         {
           "id": "a",
-          "text": "alguém"
+          "text": "igreja de Deus"
         },
         {
           "id": "b",
-          "text": "igreja de Deus"
+          "text": "alguém"
         },
         {
           "id": "c",
           "text": "própria casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como poderá cuidar da igreja de Deus",
       "feedbackCorrect": "O cuidado provado em casa se volta, depois, para a igreja de Deus.",
       "feedbackWrong": {
-        "a": "Alguém é quem não sabe governar; o cuidado citado vem depois.",
+        "b": "Alguém é quem não sabe governar; o cuidado citado vem depois.",
         "c": "A própria casa é o ponto de partida, não o cuidado final citado."
       },
       "hint": "Procure o destino do cuidado no fim da pergunta.",
@@ -783,7 +783,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ensinar bem dispensa conduta pacífica"
+          "text": "Liderar é buscar posição e prestígio"
         },
         {
           "id": "b",
@@ -795,7 +795,7 @@
         },
         {
           "id": "d",
-          "text": "Liderar é buscar posição e prestígio"
+          "text": "Ensinar bem dispensa conduta pacífica"
         }
       ],
       "correctOptionId": "b",
@@ -803,9 +803,9 @@
       "evidenceSpan": "como poderá cuidar da igreja de Deus",
       "feedbackCorrect": "Para Paulo, o cuidado com a igreja se apoia num caráter provado em casa.",
       "feedbackWrong": {
-        "a": "A conduta pacífica está na lista junto com o ensino (3:2–3).",
+        "a": "O texto fala de obra e caráter, e não de busca de prestígio.",
         "c": "Paulo valoriza a obra, mas a prova está na vida em casa.",
-        "d": "O texto fala de obra e caráter, e não de busca de prestígio."
+        "d": "A conduta pacífica está na lista junto com o ensino (3:2–3)."
       },
       "hint": "Junte o valor da obra com a prova em casa.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre liderar.",
@@ -873,24 +873,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ensinar"
+          "text": "aparecer"
         },
         {
           "id": "b",
-          "text": "mandar"
+          "text": "ensinar"
         },
         {
           "id": "c",
-          "text": "aparecer"
+          "text": "mandar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "hospitaleiro e apto para ensinar",
       "feedbackCorrect": "Quem lidera também precisa saber transmitir o ensino com aptidão.",
       "feedbackWrong": {
-        "b": "O texto não destaca mandar, mas ser apto no ensino.",
-        "c": "Aparecer não está na lista; a capacidade citada é outra."
+        "a": "Aparecer não está na lista; a capacidade citada é outra.",
+        "c": "O texto não destaca mandar, mas ser apto no ensino."
       },
       "hint": "Veja a última capacidade da lista.",
       "learningObjective": "Lembrar o termo que une caráter e ensino.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Liderar longe da vida real"
-        },
-        {
-          "id": "b",
           "text": "Cuidar bem do rebanho de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Governar sem dar exemplo"
+        },
+        {
+          "id": "c",
+          "text": "Liderar longe da vida real"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como poderá cuidar da igreja de Deus",
       "feedbackCorrect": "Paulo e Pedro falam do mesmo cuidado: pastorear bem o povo de Deus.",
       "feedbackWrong": {
-        "a": "Os dois textos ligam a liderança à vida real e próxima.",
-        "c": "Pedro pede cuidado de boa vontade, e Paulo, caráter provado."
+        "b": "Pedro pede cuidado de boa vontade, e Paulo, caráter provado.",
+        "c": "Os dois textos ligam a liderança à vida real e próxima."
       },
       "hint": "Compare o cuidado citado nos dois trechos.",
       "learningObjective": "Ligar o cuidado da igreja ao pastoreio do rebanho.",

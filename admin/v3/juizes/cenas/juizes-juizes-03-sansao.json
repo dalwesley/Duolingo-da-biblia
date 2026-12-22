@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "diante deles"
+          "text": "entre as colunas"
         },
         {
           "id": "b",
-          "text": "do cárcere"
+          "text": "diante deles"
         },
         {
           "id": "c",
-          "text": "entre as colunas"
+          "text": "do cárcere"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Chamaram Sansão do cárcere",
       "feedbackCorrect": "Sansão estava preso e foi chamado do cárcere para a festa.",
       "feedbackWrong": {
-        "a": "Diante deles é onde ele se apresenta, não de onde sai.",
-        "c": "Entre as colunas é onde o põem depois de chamá-lo."
+        "a": "Entre as colunas é onde o põem depois de chamá-lo.",
+        "b": "Diante deles é onde ele se apresenta, não de onde sai."
       },
       "hint": "Procure o lugar de prisão citado.",
       "learningObjective": "Identificar a condição de Sansão na cena.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cerca de mil pessoas"
-        },
-        {
-          "id": "b",
           "text": "Cerca de dez mil pessoas"
         },
         {
+          "id": "b",
+          "text": "Cerca de trezentas pessoas"
+        },
+        {
           "id": "c",
-          "text": "Cerca de três mil pessoas"
+          "text": "Cerca de mil pessoas"
         },
         {
           "id": "d",
-          "text": "Cerca de trezentas pessoas"
+          "text": "Cerca de três mil pessoas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cerca de três mil homens e mulheres",
       "feedbackCorrect": "O teto tinha cerca de três mil homens e mulheres assistindo.",
       "feedbackWrong": {
-        "a": "O texto fala em três mil, não em cerca de mil.",
-        "b": "Dez mil não aparece aqui; são cerca de três mil.",
-        "d": "Trezentas é bem menos do que o número registrado."
+        "a": "Dez mil não aparece aqui; são cerca de três mil.",
+        "b": "Trezentas é bem menos do que o número registrado.",
+        "c": "O texto fala em três mil, não em cerca de mil."
       },
       "hint": "Leia o número no fim do versículo.",
       "learningObjective": "Observar o tamanho da multidão na casa.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "três"
-        },
-        {
-          "id": "b",
           "text": "dois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cinco"
+        },
+        {
+          "id": "c",
+          "text": "três"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cerca de três mil homens e mulheres",
       "feedbackCorrect": "Eram cerca de três mil homens e mulheres sobre o teto.",
       "feedbackWrong": {
-        "b": "Dois mil não é o número registrado no texto.",
-        "c": "Cinco mil não aparece; o texto diz três mil."
+        "a": "Dois mil não é o número registrado no texto.",
+        "b": "Cinco mil não aparece; o texto diz três mil."
       },
       "hint": "Veja o número antes de mil.",
       "learningObjective": "Lembrar o número citado na cena.",
@@ -511,24 +511,24 @@
         },
         {
           "id": "b",
-          "text": "O pedido de apalpar leva Sansão às colunas que abraçará"
+          "text": "O jovem entrega a Sansão a força que ele perdeu"
         },
         {
           "id": "c",
-          "text": "O jovem entrega a Sansão a força que ele perdeu"
+          "text": "O pedido de apalpar leva Sansão às colunas que abraçará"
         },
         {
           "id": "d",
           "text": "A multidão sai da casa antes do clamor final"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu possa apalpar as colunas sobre as quais a casa se sustenta",
       "feedbackCorrect": "Ao apalpar as colunas, Sansão chega ao ponto que abraçará no desfecho.",
       "feedbackWrong": {
         "a": "As colunas continuam sustentando a casa até a queda.",
-        "c": "O jovem só conduz; a força é pedida ao Senhor.",
+        "b": "O jovem só conduz; a força é pedida ao Senhor.",
         "d": "A casa segue cheia de gente até cair sobre a multidão."
       },
       "hint": "Ligue o pedido do jovem ao abraço final.",
@@ -602,20 +602,20 @@
         },
         {
           "id": "b",
-          "text": "direita"
+          "text": "esquerda"
         },
         {
           "id": "c",
-          "text": "esquerda"
+          "text": "direita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com a mão direita em uma e com a esquerda na outra",
       "feedbackCorrect": "Direita em uma coluna e esquerda na outra, abraçando as duas.",
       "feedbackWrong": {
         "a": "Segunda indica ordem, não o nome da mão no texto.",
-        "b": "A direita fica na primeira coluna citada, não na segunda."
+        "c": "A direita fica na primeira coluna citada, não na segunda."
       },
       "hint": "Leia o fim do versículo com atenção às mãos.",
       "learningObjective": "Compreender o gesto final de Sansão nas colunas.",
@@ -650,11 +650,11 @@
         },
         {
           "id": "b",
-          "text": "Só o forte é ouvido"
+          "text": "Pedir ajuda aos filisteus"
         },
         {
           "id": "c",
-          "text": "Pedir ajuda aos filisteus"
+          "text": "Só o forte é ouvido"
         }
       ],
       "correctOptionId": "a",
@@ -662,8 +662,8 @@
       "evidenceSpan": "Então Sansão clamou ao Senhor",
       "feedbackCorrect": "Sansão clama ao Senhor na prisão, e o salmo manda invocá-lo no dia da aflição.",
       "feedbackWrong": {
-        "b": "O salmo convida quem está aflito a invocar a Deus, não só o forte.",
-        "c": "Sansão clama ao Senhor, não aos filisteus."
+        "b": "Sansão clama ao Senhor, não aos filisteus.",
+        "c": "O salmo convida quem está aflito a invocar a Deus, não só o forte."
       },
       "hint": "Veja a quem Sansão se dirige e em que situação.",
       "learningObjective": "Relacionar o clamor de Sansão ao convite de invocar a Deus na aflição.",
@@ -739,11 +739,11 @@
       "options": [
         {
           "id": "a",
-          "text": "meus olhos"
+          "text": "esta vez"
         },
         {
           "id": "b",
-          "text": "esta vez"
+          "text": "meus olhos"
         },
         {
           "id": "c",
@@ -755,8 +755,8 @@
       "evidenceSpan": "me dês força apenas esta vez",
       "feedbackCorrect": "Ele pede ao Senhor que lhe dê força: a dependência está no verbo dar.",
       "feedbackWrong": {
-        "a": "Os olhos entram no motivo pessoal, não no pedido de força.",
-        "b": "Isso marca a ocasião única, não o que é pedido ao Senhor."
+        "a": "Isso marca a ocasião única, não o que é pedido ao Senhor.",
+        "b": "Os olhos entram no motivo pessoal, não no pedido de força."
       },
       "hint": "Procure o que ele pede que Deus lhe dê.",
       "learningObjective": "Sustentar com o texto a dependência de Sansão.",
@@ -787,11 +787,11 @@
         },
         {
           "id": "c",
-          "text": "O texto celebra a vingança pessoal como ideal de fé"
+          "text": "A morte de Sansão não tem efeito sobre os filisteus"
         },
         {
           "id": "d",
-          "text": "A morte de Sansão não tem efeito sobre os filisteus"
+          "text": "O texto celebra a vingança pessoal como ideal de fé"
         }
       ],
       "correctOptionId": "b",
@@ -800,8 +800,8 @@
       "feedbackCorrect": "Há clamor atendido e, ao mesmo tempo, vingança e morte sem maquiagem.",
       "feedbackWrong": {
         "a": "Ele clama ao Senhor pela força justamente no fim.",
-        "c": "Descrever o pedido não é celebrar vingança como ideal.",
-        "d": "A casa cai sobre príncipes e multidão, segundo o narrador."
+        "c": "A casa cai sobre príncipes e multidão, segundo o narrador.",
+        "d": "Descrever o pedido não é celebrar vingança como ideal."
       },
       "hint": "Leia clamor, motivo e desfecho juntos.",
       "learningObjective": "Escolher uma leitura cautelosa do fim de Sansão.",
@@ -871,11 +871,11 @@
       "options": [
         {
           "id": "a",
-          "text": "israelitas"
+          "text": "príncipes"
         },
         {
           "id": "b",
-          "text": "príncipes"
+          "text": "israelitas"
         },
         {
           "id": "c",
@@ -887,8 +887,8 @@
       "evidenceSpan": "Que eu morra com os filisteus",
       "feedbackCorrect": "A exclamação nomeia os filisteus reunidos naquela casa.",
       "feedbackWrong": {
-        "a": "Israelitas não são o povo reunido contra Sansão ali.",
-        "b": "Príncipes estão entre os atingidos, mas a exclamação nomeia outro grupo."
+        "a": "Príncipes estão entre os atingidos, mas a exclamação nomeia outro grupo.",
+        "b": "Israelitas não são o povo reunido contra Sansão ali."
       },
       "hint": "Leia a exclamação entre aspas.",
       "learningObjective": "Lembrar o nome ligado ao desfecho de Sansão.",

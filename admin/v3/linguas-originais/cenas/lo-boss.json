@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras"
-        },
-        {
-          "id": "b",
           "text": "língua"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ar"
+        },
+        {
+          "id": "c",
+          "text": "palavras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se, com a língua, não disserdes palavras compreensíveis",
       "feedbackCorrect": "Paulo fala do instrumento da fala que deve produzir entendimento.",
       "feedbackWrong": {
-        "a": "Isso é o que se diz, não o meio de dizer.",
-        "c": "Isso é a comparação final, não o meio da fala."
+        "b": "Isso é a comparação final, não o meio da fala.",
+        "c": "Isso é o que se diz, não o meio de dizer."
       },
       "hint": "Procure o meio usado para falar no versículo.",
       "learningObjective": "Observar o meio da fala em 1 Coríntios 14:9.",
@@ -562,20 +562,20 @@
         },
         {
           "id": "b",
-          "text": "entender"
+          "text": "estrangeiro"
         },
         {
           "id": "c",
-          "text": "estrangeiro"
+          "text": "entender"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se eu não entender o significado da voz",
       "feedbackCorrect": "Quando o ouvinte compreende, a distância de estrangeiro não aparece.",
       "feedbackWrong": {
         "a": "Isso é o objeto a ser captado, não a ação em si.",
-        "c": "Isso é o resultado da falta, não a ação que a evita."
+        "b": "Isso é o resultado da falta, não a ação que a evita."
       },
       "hint": "Procure o verbo ligado a captar o sentido.",
       "learningObjective": "Reconhecer a ação que aproxima quem ouve.",
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "João diz que ninguém conseguiu ler o texto"
-        },
-        {
-          "id": "b",
-          "text": "João apresenta um texto diferente do de Lucas"
-        },
-        {
-          "id": "c",
           "text": "João reduz o texto a uma só língua"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "João diz que ninguém conseguiu ler o texto"
+        },
+        {
+          "id": "c",
           "text": "João mostra leitores do texto citado por Lucas"
+        },
+        {
+          "id": "d",
+          "text": "João apresenta um texto diferente do de Lucas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escrita em letras gregas, romanas e hebraicas",
       "feedbackCorrect": "Lucas cita as línguas e João mostra muita gente lendo o título.",
       "feedbackWrong": {
-        "a": "João afirma que muitos judeus leram o título.",
-        "b": "É o mesmo título da cruz nos dois relatos.",
-        "c": "João também cita três línguas no título."
+        "a": "João também cita três línguas no título.",
+        "b": "João afirma que muitos judeus leram o título.",
+        "d": "É o mesmo título da cruz nos dois relatos."
       },
       "hint": "Pense em texto escrito e depois lido.",
       "learningObjective": "Relacionar a inscrição em Lucas com os leitores em João.",
@@ -737,7 +737,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavra guardada de poucos"
+          "text": "Palavra tornada compreensível ao povo"
         },
         {
           "id": "b",
@@ -745,16 +745,16 @@
         },
         {
           "id": "c",
-          "text": "Palavra tornada compreensível ao povo"
+          "text": "Palavra guardada de poucos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não disserdes palavras compreensíveis",
       "feedbackCorrect": "Em Neemias o sentido é dado ao povo, como Paulo deseja em Corinto.",
       "feedbackWrong": {
-        "a": "Em Neemias o povo ouve e entende; nada fica guardado.",
-        "b": "Neemias dá o sentido, e Paulo pede palavras que se entendam."
+        "b": "Neemias dá o sentido, e Paulo pede palavras que se entendam.",
+        "c": "Em Neemias o povo ouve e entende; nada fica guardado."
       },
       "hint": "Compare para quem cada texto foi apresentado.",
       "learningObjective": "Relacionar a palavra compreensível em Paulo e Neemias.",
@@ -795,7 +795,7 @@
       "options": [
         {
           "id": "a",
-          "text": "latim"
+          "text": "grego"
         },
         {
           "id": "b",
@@ -803,7 +803,7 @@
         },
         {
           "id": "c",
-          "text": "grego"
+          "text": "latim"
         }
       ],
       "correctOptionId": "b",
@@ -811,8 +811,8 @@
       "evidenceSpan": "estava escrito em hebraico, latim e grego",
       "feedbackCorrect": "A primeira língua citada é a do povo judeu da época.",
       "feedbackWrong": {
-        "a": "Essa era a língua de Roma, não a do povo judeu.",
-        "c": "Essa era muito falada, mas não é a do povo judeu."
+        "a": "Essa era muito falada, mas não é a do povo judeu.",
+        "c": "Essa era a língua de Roma, não a do povo judeu."
       },
       "hint": "É a primeira língua da lista de João.",
       "learningObjective": "Identificar a língua do povo judeu no título.",
@@ -914,7 +914,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mundo"
+          "text": "sentido"
         },
         {
           "id": "b",
@@ -922,16 +922,16 @@
         },
         {
           "id": "c",
-          "text": "sentido"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nenhuma delas, contudo, é sem sentido",
       "feedbackCorrect": "Para Paulo, toda forma de falar carrega algo a ser compreendido.",
       "feedbackWrong": {
-        "a": "Isso é onde as vozes estão, não o que elas têm.",
-        "b": "Isso é o que existe em muitos tipos, não o que lhe falta."
+        "b": "Isso é o que existe em muitos tipos, não o que lhe falta.",
+        "c": "Isso é onde as vozes estão, não o que elas têm."
       },
       "hint": "Leia o fim do versículo com atenção.",
       "learningObjective": "Sustentar que toda voz carrega sentido a entender.",
@@ -954,7 +954,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Traduzir só vale na língua original"
+          "text": "O som bonito basta sem entendimento"
         },
         {
           "id": "b",
@@ -962,11 +962,11 @@
         },
         {
           "id": "c",
-          "text": "Entender é opcional para quem ouve"
+          "text": "Traduzir só vale na língua original"
         },
         {
           "id": "d",
-          "text": "O som bonito basta sem entendimento"
+          "text": "Entender é opcional para quem ouve"
         }
       ],
       "correctOptionId": "b",
@@ -974,9 +974,9 @@
       "evidenceSpan": "não disserdes palavras compreensíveis",
       "feedbackCorrect": "Paulo sustenta que a palavra precisa ser entendida por quem ouve.",
       "feedbackWrong": {
-        "a": "Paulo valoriza ser entendido, fruto de boa tradução.",
-        "c": "A pergunta de Paulo mostra que entender é essencial.",
-        "d": "Sem entendimento, Paulo compara a fala a falar ao ar."
+        "a": "Sem entendimento, Paulo compara a fala a falar ao ar.",
+        "c": "Paulo valoriza ser entendido, fruto de boa tradução.",
+        "d": "A pergunta de Paulo mostra que entender é essencial."
       },
       "hint": "Veja o que Paulo exige das palavras ditas.",
       "learningObjective": "Interpretar a tradução como serviço ao entendimento.",
@@ -1046,24 +1046,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
-        },
-        {
-          "id": "b",
           "text": "templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mar"
+        },
+        {
+          "id": "c",
+          "text": "cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o lugar onde Jesus foi crucificado era próximo da cidade",
       "feedbackCorrect": "A proximidade explica por que tantos puderam ler o título.",
       "feedbackWrong": {
-        "b": "João cita outro lugar de passagem de muita gente.",
-        "c": "O mar não é citado como referência neste versículo."
+        "a": "João cita outro lugar de passagem de muita gente.",
+        "b": "O mar não é citado como referência neste versículo."
       },
       "hint": "Veja o lugar citado no fim do versículo.",
       "learningObjective": "Lembrar o lugar próximo à crucificação.",
@@ -1098,20 +1098,20 @@
         },
         {
           "id": "b",
-          "text": "Deus fala a cada povo"
+          "text": "Palavra longe das pessoas"
         },
         {
           "id": "c",
-          "text": "Palavra longe das pessoas"
+          "text": "Deus fala a cada povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escrita em letras gregas, romanas e hebraicas",
       "feedbackCorrect": "Na cruz e no Pentecostes, a mensagem alcança pessoas em sua língua.",
       "feedbackWrong": {
         "a": "Nos dois textos há várias línguas, não uma só.",
-        "c": "Nos dois textos a mensagem se aproxima das pessoas."
+        "b": "Nos dois textos a mensagem se aproxima das pessoas."
       },
       "hint": "Compare como cada povo recebe a mensagem.",
       "learningObjective": "Ligar a inscrição da cruz com o Pentecostes.",

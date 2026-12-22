@@ -217,23 +217,23 @@
       "options": [
         {
           "id": "a",
-          "text": "teus camelos"
+          "text": "todos"
         },
         {
           "id": "b",
-          "text": "todos"
+          "text": "teus camelos"
         },
         {
           "id": "c",
           "text": "de beber"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Também buscarei água para os teus camelos",
       "feedbackCorrect": "Rebeca serve além do pedido e dá água também a todos os camelos.",
       "feedbackWrong": {
-        "b": "Isso indica todos os animais, não quem eles são.",
+        "a": "Isso indica todos os animais, não quem eles são.",
         "c": "Isso é a ação dela, não quem recebe a água."
       },
       "hint": "Procure quem mais recebe água dela.",
@@ -257,11 +257,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele o passou ao pai Isaque"
+          "text": "Ele o escondeu de Jacó"
         },
         {
           "id": "b",
-          "text": "Ele o guardou com cuidado"
+          "text": "Ele o passou ao pai Isaque"
         },
         {
           "id": "c",
@@ -269,7 +269,7 @@
         },
         {
           "id": "d",
-          "text": "Ele o escondeu de Jacó"
+          "text": "Ele o guardou com cuidado"
         }
       ],
       "correctOptionId": "c",
@@ -277,9 +277,9 @@
       "evidenceSpan": "Assim, Esaú desprezou seu direito de primogenitura",
       "feedbackCorrect": "O narrador conclui que Esaú desprezou seu direito ao trocá-lo por comida.",
       "feedbackWrong": {
-        "a": "Quem recebe o direito na troca é Jacó, não Isaque.",
-        "b": "Ele vende o direito, em vez de guardá-lo com cuidado.",
-        "d": "Ele vende abertamente com juramento, sem esconder nada."
+        "a": "Ele vende abertamente com juramento, sem esconder nada.",
+        "b": "Quem recebe o direito na troca é Jacó, não Isaque.",
+        "d": "Ele vende o direito, em vez de guardá-lo com cuidado."
       },
       "hint": "Leia a conclusão do narrador.",
       "learningObjective": "Revisar a avaliação sobre Esaú.",
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
-        },
-        {
-          "id": "b",
           "text": "bênção"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "primogenitura"
+        },
+        {
+          "id": "c",
+          "text": "herança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vende-me primeiro a tua primogenitura",
       "feedbackCorrect": "Jacó pede a primogenitura de Esaú em troca do alimento que ele deseja.",
       "feedbackWrong": {
-        "a": "Herança é ideia próxima, mas o texto nomeia outro direito aqui.",
-        "b": "Bênção paterna vem depois na história, não nesta troca."
+        "a": "Bênção paterna vem depois na história, não nesta troca.",
+        "c": "Herança é ideia próxima, mas o texto nomeia outro direito aqui."
       },
       "hint": "Veja o direito nomeado por Jacó.",
       "learningObjective": "Revisar a troca entre os irmãos.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Serviço sem nenhum propósito"
+          "text": "Espera vivida com ódio"
         },
         {
           "id": "b",
-          "text": "Amor que faz a espera leve"
+          "text": "Serviço sem nenhum propósito"
         },
         {
           "id": "c",
-          "text": "Espera vivida com ódio"
+          "text": "Amor que faz a espera leve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso lhe pareceu como poucos dias, tão grande era o seu amor",
       "feedbackCorrect": "De tão grande o amor por Raquel, sete anos parecem a Jacó como poucos dias.",
       "feedbackWrong": {
-        "a": "O serviço tem o propósito claro de casar com Raquel.",
-        "c": "O texto liga a leveza justamente ao amor dele."
+        "a": "O texto liga a leveza justamente ao amor dele.",
+        "b": "O serviço tem o propósito claro de casar com Raquel."
       },
       "hint": "Veja por que o tempo parece curto.",
       "learningObjective": "Ligar a espera de Jacó ao seu amor.",
@@ -571,24 +571,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Eis"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "contigo"
+          "text": "Eis"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "contigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou contigo e te guardarei",
       "feedbackCorrect": "Essa palavra abre a declaração de que Deus estará com Jacó por onde ele for.",
       "feedbackWrong": {
-        "b": "Contigo expressa a presença, não a abertura da promessa.",
-        "c": "Terra é o destino do retorno, não a abertura."
+        "a": "Terra é o destino do retorno, não a abertura.",
+        "c": "Contigo expressa a presença, não a abertura da promessa."
       },
       "hint": "Procure a palavra que chama a atenção para a promessa.",
       "learningObjective": "Revisar a promessa de presença em Betel.",
@@ -611,28 +611,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele a torna a preferida de Jacó"
+          "text": "Ele a vê desprezada e lhe dá filhos"
         },
         {
           "id": "b",
-          "text": "Ele a ignora até Raquel conceber"
+          "text": "Ele a torna a preferida de Jacó"
         },
         {
           "id": "c",
-          "text": "Ele a vê desprezada e lhe dá filhos"
+          "text": "Ele a ignora até Raquel conceber"
         },
         {
           "id": "d",
           "text": "Ele a manda voltar para Labão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vendo, pois, o Senhor que Lia era desprezada, fez com que ela concebesse",
       "feedbackCorrect": "Deus vê Lia desprezada e a faz conceber, enquanto Raquel permanece estéril.",
       "feedbackWrong": {
-        "a": "Jacó segue amando mais a Raquel neste trecho.",
-        "b": "O olhar de Deus para Lia é justamente o centro do versículo.",
+        "b": "Jacó segue amando mais a Raquel neste trecho.",
+        "c": "O olhar de Deus para Lia é justamente o centro do versículo.",
         "d": "Lia fica na casa e ali recebe filhos de Deus."
       },
       "hint": "Veja o que o Senhor faz ao ver Lia.",
@@ -701,7 +701,7 @@
       "options": [
         {
           "id": "a",
-          "text": "acompanhe"
+          "text": "abençoes"
         },
         {
           "id": "b",
@@ -709,16 +709,16 @@
         },
         {
           "id": "c",
-          "text": "abençoes"
+          "text": "acompanhe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não te deixarei ir, a menos que me abençoes",
       "feedbackCorrect": "Jacó se agarra ao homem e só o deixará ir se receber a bênção dele.",
       "feedbackWrong": {
-        "a": "Acompanhar não é a condição colocada por Jacó na luta.",
-        "b": "Ele não pede cura da coxa, mas a bênção ao amanhecer."
+        "b": "Ele não pede cura da coxa, mas a bênção ao amanhecer.",
+        "c": "Acompanhar não é a condição colocada por Jacó na luta."
       },
       "hint": "Veja a condição que Jacó impõe.",
       "learningObjective": "Revisar o que Jacó busca em Peniel.",
@@ -749,23 +749,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus presente que não abandona"
+          "text": "Deus só fala em sonhos"
         },
         {
           "id": "b",
-          "text": "Deus só fala em sonhos"
+          "text": "Deus presente que não abandona"
         },
         {
           "id": "c",
           "text": "Presença presa a um lugar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não te deixarei até que eu tenha cumprido o que te prometi",
       "feedbackCorrect": "Nos dois textos, a promessa é a mesma: o Senhor estará com o seu servo e não o deixará.",
       "feedbackWrong": {
-        "b": "Em Deuteronômio, a promessa chega a Josué pela boca de Moisés, sem sonho.",
+        "a": "Em Deuteronômio, a promessa chega a Josué pela boca de Moisés, sem sonho.",
         "c": "A promessa acompanha Jacó por onde for, não só Betel."
       },
       "hint": "Compare a promessa de presença nos textos.",
@@ -807,24 +807,24 @@
       "options": [
         {
           "id": "a",
-          "text": "concebesse"
+          "text": "estéril"
         },
         {
           "id": "b",
-          "text": "desprezada"
+          "text": "concebesse"
         },
         {
           "id": "c",
-          "text": "estéril"
+          "text": "desprezada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vendo, pois, o Senhor que Lia era desprezada",
       "feedbackCorrect": "O Senhor vê Lia desprezada em sua casa e a faz conceber filhos.",
       "feedbackWrong": {
-        "a": "Conceber é a ação de Deus por ela, não o tratamento.",
-        "c": "Estéril descreve Raquel aqui, não a condição de Lia."
+        "a": "Estéril descreve Raquel aqui, não a condição de Lia.",
+        "b": "Conceber é a ação de Deus por ela, não o tratamento."
       },
       "hint": "Procure a condição vista por Deus.",
       "learningObjective": "Revisar a condição de Lia.",
@@ -926,24 +926,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
           "text": "face a face"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "poupada"
+        },
+        {
+          "id": "c",
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vi a Deus face a face, e minha vida foi poupada",
       "feedbackCorrect": "Jacó se admira de ver Deus face a face e ter sua vida poupada em Peniel.",
       "feedbackWrong": {
-        "a": "Deus é quem ele viu, não o que sua vida foi.",
-        "b": "Isso é como ele viu Deus, não o destino da sua vida."
+        "a": "Isso é como ele viu Deus, não o destino da sua vida.",
+        "c": "Deus é quem ele viu, não o que sua vida foi."
       },
       "hint": "Procure o destino da vida de Jacó.",
       "learningObjective": "Revisar a admiração de Jacó em Peniel.",
@@ -966,29 +966,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus só aparece a quem não foge"
-        },
-        {
-          "id": "b",
           "text": "Deus abandona Jacó em Harã"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A presença depende do voto de Jacó"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Deus acompanha o fugitivo no caminho"
+        },
+        {
+          "id": "d",
+          "text": "Deus só aparece a quem não foge"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que estou contigo e te guardarei por onde quer que fores",
       "feedbackCorrect": "Deus promete estar com Jacó fugitivo e guardá-lo até fazê-lo retornar à terra.",
       "feedbackWrong": {
-        "a": "Jacó é encontrado por Deus justamente no meio da fuga.",
-        "b": "A promessa cobre todo o caminho, incluindo Harã.",
-        "c": "O voto de Jacó responde à promessa, não a cria."
+        "a": "A promessa cobre todo o caminho, incluindo Harã.",
+        "b": "O voto de Jacó responde à promessa, não a cria.",
+        "d": "Jacó é encontrado por Deus justamente no meio da fuga."
       },
       "hint": "Veja a promessa feita ao fugitivo.",
       "learningObjective": "Escolher a leitura sustentada da jornada.",
@@ -1057,24 +1057,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Luz"
-        },
-        {
-          "id": "b",
           "text": "Peniel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Betel"
+        },
+        {
+          "id": "c",
+          "text": "Luz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E chamou o nome daquele lugar de Betel",
       "feedbackCorrect": "Jacó chama de Betel, Casa de Deus, o lugar antes conhecido como Luz.",
       "feedbackWrong": {
-        "a": "Luz é o nome antigo que Jacó substitui após o sonho.",
-        "b": "Peniel é o nome de outro lugar, o da luta com Deus."
+        "a": "Peniel é o nome de outro lugar, o da luta com Deus.",
+        "c": "Luz é o nome antigo que Jacó substitui após o sonho."
       },
       "hint": "Veja o nome novo do lugar do sonho.",
       "learningObjective": "Revisar o nome de Betel.",
@@ -1105,7 +1105,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Anjos subindo e descendo em Jesus"
+          "text": "Anjos que abandonam a terra"
         },
         {
           "id": "b",
@@ -1113,16 +1113,16 @@
         },
         {
           "id": "c",
-          "text": "Anjos que abandonam a terra"
+          "text": "Anjos subindo e descendo em Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os anjos de Deus subiam e desciam por ela",
       "feedbackCorrect": "Jesus retoma a escada e fala dos anjos subindo e descendo sobre o Filho do Homem.",
       "feedbackWrong": {
-        "b": "Jesus usa a imagem do sonho, não uma escada física permanente.",
-        "c": "Os anjos ligam céu e terra, em vez de abandonar um deles."
+        "a": "Os anjos ligam céu e terra, em vez de abandonar um deles.",
+        "b": "Jesus usa a imagem do sonho, não uma escada física permanente."
       },
       "hint": "Veja como Jesus retoma o sonho.",
       "learningObjective": "Ligar Betel às palavras de Jesus.",
@@ -1168,24 +1168,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dois povos"
-        },
-        {
-          "id": "b",
           "text": "o mais velho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "suas entranhas"
+        },
+        {
+          "id": "c",
+          "text": "dois povos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o mais velho servirá ao mais jovem",
       "feedbackCorrect": "Deus anuncia ainda no ventre que o mais velho servirá ao mais jovem.",
       "feedbackWrong": {
-        "a": "Dois povos é o quadro geral, não quem serve a quem.",
-        "c": "Entranhas é de onde se dividirão, não quem serve."
+        "b": "Entranhas é de onde se dividirão, não quem serve.",
+        "c": "Dois povos é o quadro geral, não quem serve a quem."
       },
       "hint": "Procure a relação entre os irmãos.",
       "learningObjective": "Revisar o anúncio sobre os gêmeos.",

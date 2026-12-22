@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
+        "text": "Verbo"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "Verbo"
+        "text": "graça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E o Verbo se fez carne",
     "feedbackCorrect": "João chama Jesus de o Verbo que se fez carne entre nós.",
     "feedbackWrong": {
-      "a": "Graça descreve como ele é, e não o nome dele.",
-      "b": "Carne é o que o Verbo se tornou, e não o nome dele."
+      "b": "Carne é o que o Verbo se tornou, e não o nome dele.",
+      "c": "Graça descreve como ele é, e não o nome dele."
     },
     "hint": "Procure o nome no começo do versículo.",
     "learningObjective": "Identificar Jesus como o Verbo em João 1:14.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O direito de julgar os outros"
-      },
-      {
-        "id": "b",
         "text": "Uma posição entre os líderes"
       },
       {
+        "id": "b",
+        "text": "O poder de se tornarem filhos de Deus"
+      },
+      {
         "id": "c",
-        "text": "O nome de uma família humana"
+        "text": "O direito de julgar os outros"
       },
       {
         "id": "d",
-        "text": "O poder de se tornarem filhos de Deus"
+        "text": "O nome de uma família humana"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "deu-lhes o poder de se tornarem filhos de Deus",
     "feedbackCorrect": "Quem recebe Jesus e crê no seu nome recebe o poder de ser filho de Deus.",
     "feedbackWrong": {
-      "a": "O texto fala de se tornar filho de Deus, e não de julgar.",
-      "b": "O presente é filiação a Deus, e não uma posição de honra.",
-      "c": "O novo nascimento vem de Deus, e não de uma linhagem."
+      "a": "O presente é filiação a Deus, e não uma posição de honra.",
+      "c": "O texto fala de se tornar filho de Deus, e não de julgar.",
+      "d": "O novo nascimento vem de Deus, e não de uma linhagem."
     },
     "hint": "Veja o que Deus dá a quem o recebe.",
     "learningObjective": "Observar o presente dado a quem crê em Jesus.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouviram"
+        "text": "seguiram"
       },
       {
         "id": "b",
-        "text": "receberam"
+        "text": "ouviram"
       },
       {
         "id": "c",
-        "text": "seguiram"
+        "text": "receberam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os seus não o receberam",
     "feedbackCorrect": "Jesus veio para o que era seu, mas os seus não o receberam.",
     "feedbackWrong": {
-      "a": "O texto fala de não receber Jesus, e não apenas de ouvir.",
-      "c": "O texto fala de não receber Jesus quando ele veio."
+      "a": "O texto fala de não receber Jesus quando ele veio.",
+      "b": "O texto fala de não receber Jesus, e não apenas de ouvir."
     },
     "hint": "Leia o fim do versículo 11.",
     "learningObjective": "Lembrar que os seus não receberam Jesus.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 1:14 comunica que se liga a este contexto?",
-    "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-    "cue": "O que João 1:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 1:14 a João 1:1?",
+    "prompt": "Que palavra liga João 1:14 a João 1:1?",
+    "cue": "Que palavra liga João 1:14 a João 1:1?",
     "verseRef": "João 1:14",
     "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus se faz presente entre os seres humanos em Jesus."
+      "ref": "João 1:1",
+      "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "O Verbo se fez carne"
+        "text": "Verbo: a mesma palavra nos dois versos"
       },
       {
         "id": "b",
-        "text": "A lei basta por si"
+        "text": "Glória: vimos a glória do Pai"
       },
       {
         "id": "c",
-        "text": "Deus se afasta dos humanos"
+        "text": "Graça: cheio de graça nos dois versos"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
-    "feedbackCorrect": "O Verbo se fez carne e habitou entre nós, presente no meio humano.",
+    "evidenceSpan": "E o Verbo se fez carne",
+    "feedbackCorrect": "Verbo aparece nos dois versos: o mesmo que estava com Deus se fez carne.",
     "feedbackWrong": {
-      "b": "O centro aqui é o Verbo presente, e não a lei sozinha.",
-      "c": "O texto mostra Deus presente entre nós, e não afastado."
+      "b": "Glória está só em João 1:14. Procure a palavra que está nos dois versos.",
+      "c": "Graça está só em João 1:14. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que o Verbo se tornou.",
-    "learningObjective": "Ligar João 1:14 à presença de Deus em Jesus.",
+    "hint": "Veja quem é o Verbo no princípio.",
+    "learningObjective": "Ligar o Verbo de João 1:1 ao Verbo que se fez carne.",
     "evidence": [
-      "João 1:14"
-    ]
+      "João 1:14",
+      "João 1:1"
+    ],
+    "link": {
+      "a": [
+        "Verbo",
+        "cheio de graça",
+        "sua glória"
+      ],
+      "b": [
+        "Verbo",
+        "princípio",
+        "estava com Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Verbo do princípio é o mesmo que se fez carne, e João diz que ele era Deus."
+    }
   },
   {
     "id": "joao-cam-jo-01-verbo-sinais-01",
@@ -306,20 +324,20 @@
       },
       {
         "id": "b",
-        "text": "Mas"
+        "text": "todos"
       },
       {
         "id": "c",
-        "text": "todos"
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "Depois da rejeição, o texto vira a página para quem o recebe.",
     "feedbackWrong": {
       "a": "Nome diz em quem creem; o contraste está no início.",
-      "c": "Todos diz quantos recebem; o contraste está na primeira palavra."
+      "b": "Todos diz quantos recebem; o contraste está na primeira palavra."
     },
     "hint": "Procure a palavra que vira a rejeição em acolhida.",
     "learningObjective": "Reconhecer o marcador de contraste em João 1:12.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O nascimento humano garante a fé"
-      },
-      {
-        "id": "b",
-        "text": "Quem rejeita Jesus torna-se seu filho"
-      },
-      {
-        "id": "c",
         "text": "Crer é desnecessário para ser filho"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Quem recebe Jesus torna-se filho de Deus"
+      },
+      {
+        "id": "c",
+        "text": "O nascimento humano garante a fé"
+      },
+      {
+        "id": "d",
+        "text": "Quem rejeita Jesus torna-se seu filho"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "Ao lado da rejeição, o texto mostra quem recebe Jesus como filho de Deus.",
     "feedbackWrong": {
-      "a": "O nascimento como filho de Deus vem de Deus, em 1:13.",
-      "b": "Filho de Deus é quem recebe Jesus, e não quem o rejeita.",
-      "c": "O texto liga a filiação a receber Jesus e crer nele."
+      "a": "O texto liga a filiação a receber Jesus e crer nele.",
+      "c": "O nascimento como filho de Deus vem de Deus, em 1:13.",
+      "d": "Filho de Deus é quem recebe Jesus, e não quem o rejeita."
     },
     "hint": "Pense no contraste entre os dois versículos.",
     "learningObjective": "Relacionar rejeição e recepção em João 1:11–12.",
@@ -436,11 +454,11 @@
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "verdade"
       },
       {
         "id": "c",
-        "text": "verdade"
+        "text": "glória"
       }
     ],
     "correctOptionId": "a",
@@ -448,8 +466,8 @@
     "evidenceSpan": "temos recebido da sua plenitude",
     "feedbackCorrect": "Todos receberam da plenitude de Jesus, graça sobre graça sem medida.",
     "feedbackWrong": {
-      "b": "A glória é vista em 1:14; aqui todos recebem de sua fonte cheia.",
-      "c": "A verdade aparece em 1:14 e 1:17; aqui a fonte é outra palavra."
+      "b": "A verdade aparece em 1:14 e 1:17; aqui a fonte é outra palavra.",
+      "c": "A glória é vista em 1:14; aqui todos recebem de sua fonte cheia."
     },
     "hint": "Procure a palavra ligada a receber.",
     "learningObjective": "Relacionar a graça recebida à plenitude de Jesus.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Crer no nome de Jesus"
-      },
-      {
-        "id": "b",
         "text": "Rejeitar o Verbo enviado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Nascer de linhagem humana"
+      },
+      {
+        "id": "c",
+        "text": "Crer no nome de Jesus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "aos que creem no seu nome",
     "feedbackCorrect": "Nos dois textos, crer em Jesus está no centro do que João anuncia.",
     "feedbackWrong": {
-      "b": "Rejeitar é o oposto do crer que os dois textos destacam.",
-      "c": "João 1:13 nega que a filiação venha da linhagem humana."
+      "a": "Rejeitar é o oposto do crer que os dois textos destacam.",
+      "b": "João 1:13 nega que a filiação venha da linhagem humana."
     },
     "hint": "Veja o alvo que João dá ao seu livro.",
     "learningObjective": "Relacionar crer em Jesus no começo e no fim de João.",
     "evidence": [
       "João 1:12",
       "João 20:31"
-    ]
+    ],
+    "link": {
+      "a": [
+        "receberam",
+        "poder",
+        "a todos quantos"
+      ],
+      "b": [
+        "creiam",
+        "Estes foram escritos",
+        "tenham vida"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Receber Jesus é crer nele: João 1:12 e 20:31 chamam de dois modos o mesmo ato."
+    }
   },
   {
     "id": "joao-pro-jo-01-verbo-sinais-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "habitou entre nós"
+        "text": "se fez carne"
       },
       {
         "id": "b",
-        "text": "cheio de graça"
+        "text": "habitou entre nós"
       },
       {
         "id": "c",
-        "text": "se fez carne"
+        "text": "cheio de graça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
     "feedbackCorrect": "O Verbo se fez carne, tornando-se humano sem deixar de ser quem é.",
     "feedbackWrong": {
-      "a": "Habitar entre nós diz onde ele viveu; tornar-se humano vem antes.",
-      "b": "Cheio de graça descreve como ele é; tornar-se humano vem antes."
+      "b": "Habitar entre nós diz onde ele viveu; tornar-se humano vem antes.",
+      "c": "Cheio de graça descreve como ele é; tornar-se humano vem antes."
     },
     "hint": "Procure o verbo que fala de tornar-se.",
     "learningObjective": "Sustentar com o texto que o Verbo se fez humano.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ser filho de Deus vem da linhagem"
-      },
-      {
-        "id": "b",
-        "text": "O Verbo é só uma ideia abstrata"
-      },
-      {
-        "id": "c",
         "text": "Jesus é apenas um mestre humano comum"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Ser filho de Deus vem da linhagem"
+      },
+      {
+        "id": "c",
         "text": "O Filho eterno se tornou humano"
+      },
+      {
+        "id": "d",
+        "text": "O Verbo é só uma ideia abstrata"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
     "feedbackCorrect": "O Verbo que estava com Deus se fez carne e habitou entre nós.",
     "feedbackWrong": {
-      "a": "João 1:13 diz que esse nascimento vem de Deus.",
-      "b": "Uma ideia não se faz carne nem habita entre pessoas.",
-      "c": "O texto mostra sua glória como do unigênito do Pai."
+      "a": "O texto mostra sua glória como do unigênito do Pai.",
+      "b": "João 1:13 diz que esse nascimento vem de Deus.",
+      "d": "Uma ideia não se faz carne nem habita entre pessoas."
     },
     "hint": "Compare cada opção com João 1:13–14.",
     "learningObjective": "Escolher a interpretação que João 1:11–14 sustenta.",
@@ -688,7 +723,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
+        "text": "graça"
       },
       {
         "id": "b",
@@ -696,16 +731,16 @@
       },
       {
         "id": "c",
-        "text": "graça"
+        "text": "vida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a graça e a verdade chegaram por meio de Jesus Cristo",
     "feedbackCorrect": "Por meio de Jesus Cristo chegaram a graça e a verdade juntas.",
     "feedbackWrong": {
-      "a": "Vida é tema de João, mas aqui o par é com a verdade.",
-      "b": "A glória é vista em 1:14; aqui o par é com a verdade."
+      "b": "A glória é vista em 1:14; aqui o par é com a verdade.",
+      "c": "Vida é tema de João, mas aqui o par é com a verdade."
     },
     "hint": "É a palavra que vem antes de verdade.",
     "learningObjective": "Lembrar o termo que chega com a verdade em Jesus.",
@@ -740,27 +775,45 @@
       },
       {
         "id": "b",
-        "text": "Deus presente desde o princípio"
+        "text": "A matéria existe desde sempre"
       },
       {
         "id": "c",
-        "text": "A matéria existe desde sempre"
+        "text": "Deus presente desde o princípio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E o Verbo se fez carne",
     "feedbackCorrect": "O Verbo que se fez carne já estava com Deus no princípio de tudo.",
     "feedbackWrong": {
       "a": "O Verbo já existia antes de se fazer carne em João 1:14.",
-      "c": "Gênesis começa com Deus criando; a matéria não é eterna."
+      "b": "Gênesis começa com Deus criando; a matéria não é eterna."
     },
     "hint": "Veja quem já está presente no princípio.",
     "learningObjective": "Ligar o Verbo de João ao Deus do princípio.",
     "evidence": [
       "João 1:14",
       "Gênesis 1:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "o Verbo",
+        "glória",
+        "cheio de graça"
+      ],
+      "b": [
+        "princípio",
+        "os céus",
+        "terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Verbo que se fez carne já existia no princípio, quando Deus criou os céus e a terra.",
+      "ask": true
+    }
   },
   {
     "id": "joao-sem-jo-02-eu-sou-01",
@@ -812,11 +865,11 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
+        "text": "verdade"
       },
       {
         "id": "b",
-        "text": "verdade"
+        "text": "vida"
       },
       {
         "id": "c",
@@ -828,8 +881,8 @@
     "evidenceSpan": "Eu sou o caminho, a verdade e a vida",
     "feedbackCorrect": "Jesus se apresenta primeiro como o caminho até o Pai.",
     "feedbackWrong": {
-      "a": "Vida é a terceira palavra; a primeira vem logo após Eu sou.",
-      "b": "Verdade é a segunda palavra; a primeira vem logo após Eu sou."
+      "a": "Verdade é a segunda palavra; a primeira vem logo após Eu sou.",
+      "b": "Vida é a terceira palavra; a primeira vem logo após Eu sou."
     },
     "hint": "Leia logo depois de Eu sou.",
     "learningObjective": "Identificar Jesus como o caminho em João 14:6.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Que adie a sua partida"
+        "text": "Que os leve ao templo"
       },
       {
         "id": "b",
-        "text": "Que mostre o Pai a eles"
+        "text": "Que adie a sua partida"
       },
       {
         "id": "c",
-        "text": "Que explique uma parábola difícil"
+        "text": "Que mostre o Pai a eles"
       },
       {
         "id": "d",
-        "text": "Que os leve ao templo"
+        "text": "Que explique uma parábola difícil"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mostra-nos o Pai",
     "feedbackCorrect": "Filipe pede que Jesus lhes mostre o Pai, e diz que isso basta.",
     "feedbackWrong": {
-      "a": "Filipe não pede adiamento; pede para ver o Pai.",
-      "c": "Filipe não pede explicação; pede para ver o Pai.",
-      "d": "O pedido de Filipe é ver o Pai, e não ir ao templo."
+      "a": "O pedido de Filipe é ver o Pai, e não ir ao templo.",
+      "b": "Filipe não pede adiamento; pede para ver o Pai.",
+      "d": "Filipe não pede explicação; pede para ver o Pai."
     },
     "hint": "Leia o pedido curto de Filipe.",
     "learningObjective": "Observar o pedido de Filipe em João 14:8.",
@@ -942,23 +995,23 @@
     "options": [
       {
         "id": "a",
-        "text": "lugar"
+        "text": "reino"
       },
       {
         "id": "b",
-        "text": "reino"
+        "text": "lugar"
       },
       {
         "id": "c",
         "text": "templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vos preparar um lugar",
     "feedbackCorrect": "Jesus vai preparar um lugar e voltará para receber os seus.",
     "feedbackWrong": {
-      "b": "O texto fala de preparar um lugar, e de voltar por eles.",
+      "a": "O texto fala de preparar um lugar, e de voltar por eles.",
       "c": "O texto fala de preparar um lugar para os discípulos."
     },
     "hint": "Leia a promessa do versículo 3.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 14:6 comunica que se liga a este contexto?",
-    "prompt": "O que João 14:6 comunica que se liga a este contexto?",
-    "cue": "O que João 14:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 14:6 a Salmos 1:6?",
+    "prompt": "Que palavra liga João 14:6 a Salmos 1:6?",
+    "cue": "Que palavra liga João 14:6 a Salmos 1:6?",
     "verseRef": "João 14:6",
     "passageText": "Disse-lhe Jesus: Eu sou o caminho, a verdade e a vida; ninguém vem ao Pai, senão por mim.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Disse-lhe Jesus: Eu sou o caminho, a verdade e a vida; ninguém vem ao Pai, senão por mim."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus consola os discípulos antes de partir para o Pai."
+      "ref": "Salmos 1:6",
+      "text": "Pois o Senhor conhece o caminho dos justos, mas o caminho dos ímpios será destruído."
     },
     "options": [
       {
         "id": "a",
-        "text": "O Pai está longe de Jesus"
+        "text": "Verdade: Jesus fala da verdade nos dois versos"
       },
       {
         "id": "b",
-        "text": "Muitos caminhos levam ao Pai"
+        "text": "Conhece: o Senhor conhece os justos"
       },
       {
         "id": "c",
-        "text": "Jesus é o caminho ao Pai"
+        "text": "Caminho: a mesma palavra nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "ninguém vem ao Pai, senão por mim",
-    "feedbackCorrect": "Antes de partir, Jesus mostra que ele mesmo é o caminho ao Pai.",
+    "evidenceSpan": "Eu sou o caminho, a verdade e a vida",
+    "feedbackCorrect": "Caminho aparece nos dois versos: Jesus é o caminho ao Pai, e o salmo fala do caminho dos justos.",
     "feedbackWrong": {
-      "a": "Quem vê Jesus vê o Pai; ele não está longe de Deus.",
-      "b": "Jesus diz que ninguém vem ao Pai senão por ele."
+      "a": "Verdade está só em João 14:6. Procure a palavra que está nos dois versos.",
+      "b": "Conhece está só em Salmos 1:6. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja aonde o caminho leva.",
-    "learningObjective": "Ligar João 14:6 ao consolo de Jesus aos discípulos.",
+    "hint": "Veja por onde se chega ao Pai.",
+    "learningObjective": "Ligar Jesus, caminho ao Pai, ao caminho dos justos no salmo.",
     "evidence": [
-      "João 14:6"
-    ]
+      "João 14:6",
+      "Salmos 1:6"
+    ],
+    "link": {
+      "a": [
+        "caminho",
+        "verdade",
+        "ninguém vem"
+      ],
+      "b": [
+        "caminho",
+        "conhece",
+        "destruído"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A palavra caminho liga Jesus, o caminho ao Pai, ao caminho dos justos."
+    }
   },
   {
     "id": "joao-cam-jo-02-eu-sou-01",
@@ -1069,20 +1140,20 @@
       },
       {
         "id": "b",
-        "text": "tanto tempo"
+        "text": "Pai"
       },
       {
         "id": "c",
-        "text": "Pai"
+        "text": "tanto tempo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "há tanto tempo estou convosco",
     "feedbackCorrect": "Jesus lembra que está com os discípulos há tanto tempo.",
     "feedbackWrong": {
       "a": "Filipe é quem pergunta; o tempo de convivência vem depois.",
-      "c": "Pai é quem Filipe quer ver; o tempo vem antes disso."
+      "b": "Pai é quem Filipe quer ver; o tempo vem antes disso."
     },
     "hint": "Procure uma expressão de tempo.",
     "learningObjective": "Reconhecer o tempo de convivência em João 14:9.",
@@ -1105,7 +1176,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela abre espaço para Jesus se revelar"
+        "text": "Ela encerra a conversa dos discípulos"
       },
       {
         "id": "b",
@@ -1113,20 +1184,20 @@
       },
       {
         "id": "c",
-        "text": "Ela encerra a conversa dos discípulos"
+        "text": "Ela abre espaço para Jesus se revelar"
       },
       {
         "id": "d",
         "text": "Ela muda o assunto para o templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como podemos saber o caminho?",
     "feedbackCorrect": "A dúvida de Tomé abre espaço para Jesus se declarar o caminho.",
     "feedbackWrong": {
+      "a": "A pergunta não encerra; ela recebe a grande resposta de Jesus.",
       "b": "Tomé confessa que não sabe; ainda não compreendeu.",
-      "c": "A pergunta não encerra; ela recebe a grande resposta de Jesus.",
       "d": "O assunto continua sendo o caminho até o Pai."
     },
     "hint": "Veja o que Jesus declara logo em seguida.",
@@ -1195,7 +1266,7 @@
     "options": [
       {
         "id": "a",
-        "text": "falando"
+        "text": "voltando"
       },
       {
         "id": "b",
@@ -1203,7 +1274,7 @@
       },
       {
         "id": "c",
-        "text": "voltando"
+        "text": "falando"
       }
     ],
     "correctOptionId": "b",
@@ -1211,8 +1282,8 @@
     "evidenceSpan": "para onde estás indo",
     "feedbackCorrect": "Tomé não sabe para onde Jesus está indo, e por isso pergunta.",
     "feedbackWrong": {
-      "a": "A dúvida de Tomé é sobre o destino de Jesus, não sua fala.",
-      "c": "Tomé fala da ida de Jesus, e não de uma volta naquele momento."
+      "a": "Tomé fala da ida de Jesus, e não de uma volta naquele momento.",
+      "c": "A dúvida de Tomé é sobre o destino de Jesus, não sua fala."
     },
     "hint": "Leia o verbo da pergunta de Tomé.",
     "learningObjective": "Compreender a dúvida de Tomé sobre o destino de Jesus.",
@@ -1243,23 +1314,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus se revela como Eu Sou"
+        "text": "Um nome humano para Deus"
       },
       {
         "id": "b",
-        "text": "Um nome humano para Deus"
+        "text": "Deus se revela como Eu Sou"
       },
       {
         "id": "c",
         "text": "Jesus nega o Deus antigo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eu sou o caminho, a verdade e a vida",
     "feedbackCorrect": "O Eu sou de Jesus ecoa o nome com que Deus se revelou a Moisés.",
     "feedbackWrong": {
-      "b": "Nos dois textos, quem se apresenta é o próprio Deus.",
+      "a": "Nos dois textos, quem se apresenta é o próprio Deus.",
       "c": "Jesus não nega Deus; ele se apresenta nas palavras dele."
     },
     "hint": "Compare como Deus e Jesus se apresentam.",
@@ -1267,7 +1338,24 @@
     "evidence": [
       "João 14:6",
       "Êxodo 3:14"
-    ]
+    ],
+    "link": {
+      "a": [
+        "a vida",
+        "ninguém vem",
+        "senão por mim"
+      ],
+      "b": [
+        "O QUE SOU",
+        "Moisés",
+        "filhos de Israel"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus se apresenta como 'a vida', ecoando o 'EU SOU O QUE SOU' com que Deus se revela."
+    }
   },
   {
     "id": "joao-pro-jo-02-eu-sou-01",
@@ -1319,7 +1407,7 @@
     "options": [
       {
         "id": "a",
-        "text": "a vida"
+        "text": "senão por mim"
       },
       {
         "id": "b",
@@ -1327,16 +1415,16 @@
       },
       {
         "id": "c",
-        "text": "senão por mim"
+        "text": "a vida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ninguém vem ao Pai, senão por mim",
     "feedbackCorrect": "Jesus afirma que ninguém vem ao Pai senão por meio dele.",
     "feedbackWrong": {
-      "a": "Vida diz quem Jesus é; a passagem ao Pai vem no fim.",
-      "b": "Verdade diz quem Jesus é; a passagem ao Pai vem no fim."
+      "b": "Verdade diz quem Jesus é; a passagem ao Pai vem no fim.",
+      "c": "Vida diz quem Jesus é; a passagem ao Pai vem no fim."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Sustentar com o texto que o Pai é alcançado por Jesus.",
@@ -1359,7 +1447,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Há caminhos ao Pai sem Jesus"
+        "text": "Tomé já conhecia todo o caminho"
       },
       {
         "id": "b",
@@ -1367,7 +1455,7 @@
       },
       {
         "id": "c",
-        "text": "Tomé já conhecia todo o caminho"
+        "text": "Há caminhos ao Pai sem Jesus"
       },
       {
         "id": "d",
@@ -1379,8 +1467,8 @@
     "evidenceSpan": "ninguém vem ao Pai, senão por mim",
     "feedbackCorrect": "Jesus se apresenta como o caminho, e ninguém vai ao Pai sem ele.",
     "feedbackWrong": {
-      "a": "Jesus diz que ninguém vem ao Pai senão por ele.",
-      "c": "Tomé acaba de dizer que não sabe o caminho.",
+      "a": "Tomé acaba de dizer que não sabe o caminho.",
+      "c": "Jesus diz que ninguém vem ao Pai senão por ele.",
       "d": "O texto aponta uma pessoa, Jesus, e não só ideias."
     },
     "hint": "Veja a frase final de João 14:6.",
@@ -1498,31 +1586,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Filipe não precisava de Jesus"
-      },
-      {
-        "id": "b",
         "text": "Jesus revela o Pai invisível"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O Pai pode ser visto sozinho"
+      },
+      {
+        "id": "c",
+        "text": "Filipe não precisava de Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Quem me vê vê o Pai",
     "feedbackCorrect": "Ninguém viu Deus, mas Jesus o revela; por isso ver Jesus é ver o Pai.",
     "feedbackWrong": {
-      "a": "É justamente em Jesus que Filipe vê o Pai, em 14:9.",
-      "c": "João 1:18 diz que ninguém jamais viu a Deus diretamente."
+      "b": "João 1:18 diz que ninguém jamais viu a Deus diretamente.",
+      "c": "É justamente em Jesus que Filipe vê o Pai, em 14:9."
     },
     "hint": "Veja quem, segundo João, revela Deus.",
     "learningObjective": "Ligar ver o Pai em Jesus ao começo do evangelho.",
     "evidence": [
       "João 14:9",
       "João 1:18"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Quem me vê",
+        "há tanto tempo",
+        "Filipe"
+      ],
+      "b": [
+        "ninguém jamais viu",
+        "seio do Pai",
+        "unigênito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem vê Jesus vê o Pai, enquanto a Deus ninguém jamais viu; a diferença é Jesus.",
+      "ask": true
+    }
   },
   {
     "id": "joao-sem-jo-03-adeus-espirito-01",
@@ -1614,29 +1720,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela é cortada"
-      },
-      {
-        "id": "b",
-        "text": "Ela é deixada sem limpeza"
-      },
-      {
-        "id": "c",
         "text": "Ela produz mais sozinha"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela é plantada de novo"
+      },
+      {
+        "id": "c",
+        "text": "Ela é cortada"
+      },
+      {
+        "id": "d",
+        "text": "Ela é deixada sem limpeza"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não dá frutos, ele a corta",
     "feedbackCorrect": "A ramagem que está em Jesus e não dá frutos é cortada.",
     "feedbackWrong": {
-      "b": "A limpeza é para quem dá fruto, para produzir mais.",
-      "c": "Sem fruto, a ramagem é cortada; não produz sozinha.",
-      "d": "O texto não fala de replantar, e sim de cortar."
+      "a": "Sem fruto, a ramagem é cortada; não produz sozinha.",
+      "b": "O texto não fala de replantar, e sim de cortar.",
+      "d": "A limpeza é para quem dá fruto, para produzir mais."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar o destino da ramagem sem frutos.",
@@ -1736,9 +1842,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 15:5 comunica que se liga a este contexto?",
-    "prompt": "O que João 15:5 comunica que se liga a este contexto?",
-    "cue": "O que João 15:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 15:5 a Jeremias 17:8?",
+    "prompt": "Que palavra liga João 15:5 a Jeremias 17:8?",
+    "cue": "Que palavra liga João 15:5 a Jeremias 17:8?",
     "verseRef": "João 15:4–5",
     "passageText": "Permaneçam em mim, e eu permanecerei em vocês. Assim como o ramo não pode produzir fruto por si mesmo, se não permanecer na videira, também vocês não podem dar fruto, se não permanecerem em mim. Eu sou a videira, vocês são os ramos. Aquele que permanece em mim, e eu nele, esse dá muito fruto; pois sem mim nada podem fazer.",
     "passageA": {
@@ -1746,36 +1852,54 @@
       "text": "Eu sou a videira, vocês são os ramos. Aquele que permanece em mim, e eu nele, esse dá muito fruto; pois sem mim nada podem fazer."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O discípulo só frutifica ligado a Jesus."
+      "ref": "Jeremias 17:8",
+      "text": "Será como a árvore plantada junto às águas, que estende suas raízes para o ribeiro e não teme quando vem o calor; sua folha permanece verde, e no ano da seca não se perturba, nem deixa de produzir frutos."
     },
     "options": [
       {
         "id": "a",
-        "text": "Ligados a Jesus, frutificamos"
+        "text": "Seca: a seca é o tempo ruim"
       },
       {
         "id": "b",
-        "text": "Fruto sem permanecer em Jesus"
+        "text": "Fruto: a mesma palavra nos dois versos"
       },
       {
         "id": "c",
-        "text": "Sozinhos, produzimos tudo"
+        "text": "Ramos: os ramos do texto dão o fruto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esse dá muito fruto",
-    "feedbackCorrect": "Ligado a Jesus como ramo à videira, o discípulo dá muito fruto.",
+    "feedbackCorrect": "Fruto aparece nos dois versos: a árvore junto às águas e o ramo ligado a Jesus dão fruto.",
     "feedbackWrong": {
-      "b": "O fruto vem de permanecer em Jesus, em João 15:4–5.",
-      "c": "Jesus diz que sem ele nada podemos fazer."
+      "a": "Seca está só em Jeremias 17:8. Procure a palavra que está nos dois versos.",
+      "c": "Ramos está só em João 15:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde o ramo recebe vida.",
-    "learningObjective": "Ligar João 15:5 à necessidade de permanecer em Jesus.",
+    "hint": "Veja o que a videira e a árvore produzem.",
+    "learningObjective": "Ligar o ramo que dá fruto à árvore junto às águas.",
     "evidence": [
-      "João 15:5"
-    ]
+      "João 15:5",
+      "Jeremias 17:8"
+    ],
+    "link": {
+      "a": [
+        "fruto",
+        "sem mim",
+        "nada podem fazer"
+      ],
+      "b": [
+        "frutos",
+        "ribeiro",
+        "seca"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A árvore que dá fruto junto às águas e o ramo ligado à videira dão fruto."
+    }
   },
   {
     "id": "joao-cam-jo-03-adeus-espirito-01",
@@ -1827,24 +1951,24 @@
     "options": [
       {
         "id": "a",
-        "text": "limpa"
-      },
-      {
-        "id": "b",
         "text": "para que"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "frutos"
+      },
+      {
+        "id": "c",
+        "text": "limpa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele a limpa, para que produza mais frutos ainda",
     "feedbackCorrect": "O ramo é limpo com uma finalidade, produzir mais frutos ainda.",
     "feedbackWrong": {
-      "a": "Limpa é a ação feita; a finalidade vem logo depois.",
-      "c": "Frutos é o resultado buscado; a finalidade vem logo antes."
+      "b": "Frutos é o resultado buscado; a finalidade vem logo antes.",
+      "c": "Limpa é a ação feita; a finalidade vem logo depois."
     },
     "hint": "Procure duas palavrinhas antes de produza.",
     "learningObjective": "Reconhecer o marcador de propósito em João 15:2.",
@@ -1867,29 +1991,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A limpeza prepara ramos para frutificar"
+        "text": "Ramos cortados dão mais fruto"
       },
       {
         "id": "b",
-        "text": "A limpeza substitui permanecer em Jesus"
+        "text": "A limpeza prepara ramos para frutificar"
       },
       {
         "id": "c",
-        "text": "Frutificar dispensa qualquer limpeza"
+        "text": "A limpeza substitui permanecer em Jesus"
       },
       {
         "id": "d",
-        "text": "Ramos cortados dão mais fruto"
+        "text": "Frutificar dispensa qualquer limpeza"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele a limpa, para que produza mais frutos ainda",
     "feedbackCorrect": "A limpeza prepara o ramo que permanece em Jesus para mais fruto.",
     "feedbackWrong": {
-      "b": "A limpeza não substitui o permanecer; ela prepara para frutificar.",
-      "c": "O ramo frutífero é justamente o que é limpo, em 15:2.",
-      "d": "Ramos cortados são os sem fruto; os limpos produzem mais."
+      "a": "Ramos cortados são os sem fruto; os limpos produzem mais.",
+      "c": "A limpeza não substitui o permanecer; ela prepara para frutificar.",
+      "d": "O ramo frutífero é justamente o que é limpo, em 15:2."
     },
     "hint": "Veja para que o ramo é limpo.",
     "learningObjective": "Relacionar limpeza e fruto em João 15:2–5.",
@@ -1957,24 +2081,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chamado"
+        "text": "glorificado"
       },
       {
         "id": "b",
-        "text": "lembrado"
+        "text": "chamado"
       },
       {
         "id": "c",
-        "text": "glorificado"
+        "text": "lembrado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Nisto é glorificado meu Pai, quando derem muito fruto",
     "feedbackCorrect": "Quando os discípulos dão muito fruto, o Pai é glorificado nisso.",
     "feedbackWrong": {
-      "a": "O texto não fala de chamar o Pai, e sim de glorificá-lo.",
-      "b": "O texto fala do Pai recebendo glória pelo fruto dos discípulos."
+      "b": "O texto não fala de chamar o Pai, e sim de glorificá-lo.",
+      "c": "O texto fala do Pai recebendo glória pelo fruto dos discípulos."
     },
     "hint": "Veja o que o fruto produz em relação ao Pai.",
     "learningObjective": "Relacionar o fruto dos discípulos à glória do Pai.",
@@ -2005,7 +2129,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Espírito dispensa Jesus Cristo"
+        "text": "Fruto nasce de vida ligada"
       },
       {
         "id": "b",
@@ -2013,23 +2137,40 @@
       },
       {
         "id": "c",
-        "text": "Fruto nasce de vida ligada"
+        "text": "O Espírito dispensa Jesus Cristo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "esse dá muito fruto",
     "feedbackCorrect": "Em João o fruto vem de permanecer em Jesus; em Paulo, do Espírito.",
     "feedbackWrong": {
-      "a": "O fruto do Espírito anda junto com permanecer em Jesus.",
-      "b": "Jesus diz que sem ele o ramo nada pode fazer."
+      "b": "Jesus diz que sem ele o ramo nada pode fazer.",
+      "c": "O fruto do Espírito anda junto com permanecer em Jesus."
     },
     "hint": "Compare de onde o fruto nasce nos dois textos.",
     "learningObjective": "Relacionar o fruto em João e em Paulo.",
     "evidence": [
       "João 15:5",
       "Gálatas 5:22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "permanece em mim",
+        "ramos",
+        "videira"
+      ],
+      "b": [
+        "do Espírito",
+        "longanimidade",
+        "mansidão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem permanece em Jesus dá fruto, e Paulo diz que esse fruto é obra do Espírito."
+    }
   },
   {
     "id": "joao-pro-jo-03-adeus-espirito-01",
@@ -2081,24 +2222,24 @@
     "options": [
       {
         "id": "a",
-        "text": "muito fruto"
-      },
-      {
-        "id": "b",
         "text": "sem mim"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "os ramos"
+      },
+      {
+        "id": "c",
+        "text": "muito fruto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois sem mim nada podem fazer",
     "feedbackCorrect": "Sem Jesus nada podem fazer; toda a vida do ramo vem dele.",
     "feedbackWrong": {
-      "a": "Muito fruto é o resultado; a dependência aparece no fim.",
-      "c": "Os ramos são os discípulos; a dependência vem depois."
+      "b": "Os ramos são os discípulos; a dependência vem depois.",
+      "c": "Muito fruto é o resultado; a dependência aparece no fim."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Sustentar com o texto a dependência de Jesus.",
@@ -2121,11 +2262,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Basta um contato passageiro inicial"
+        "text": "A vida frutífera depende de Jesus"
       },
       {
         "id": "b",
-        "text": "A vida frutífera depende de Jesus"
+        "text": "O fruto prova autonomia do ramo"
       },
       {
         "id": "c",
@@ -2133,17 +2274,17 @@
       },
       {
         "id": "d",
-        "text": "O fruto prova autonomia do ramo"
+        "text": "Basta um contato passageiro inicial"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "se não permanecerem em mim",
     "feedbackCorrect": "Sem permanecer em Jesus não há fruto; a vida depende dele.",
     "feedbackWrong": {
-      "a": "Jesus chama a permanecer de modo contínuo, e não passageiro.",
+      "b": "O ramo não é autônomo; por si mesmo não produz fruto.",
       "c": "Em 15:7, as palavras de Jesus também permanecem nos discípulos.",
-      "d": "O ramo não é autônomo; por si mesmo não produz fruto."
+      "d": "Jesus chama a permanecer de modo contínuo, e não passageiro."
     },
     "hint": "Veja o que acontece sem permanecer nele.",
     "learningObjective": "Escolher a interpretação que João 15:4–5 sustenta.",
@@ -2212,24 +2353,24 @@
     "options": [
       {
         "id": "a",
-        "text": "obras"
-      },
-      {
-        "id": "b",
         "text": "palavras"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "promessas"
+      },
+      {
+        "id": "c",
+        "text": "obras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "as minhas palavras permanecerem em vocês",
     "feedbackCorrect": "As palavras de Jesus permanecem em quem permanece nele.",
     "feedbackWrong": {
-      "a": "O texto fala do que Jesus disse permanecendo nos discípulos.",
-      "c": "O texto liga a oração às palavras dele permanecendo neles."
+      "b": "O texto liga a oração às palavras dele permanecendo neles.",
+      "c": "O texto fala do que Jesus disse permanecendo nos discípulos."
     },
     "hint": "É o que Jesus disse aos discípulos.",
     "learningObjective": "Lembrar o termo que permanece nos discípulos.",
@@ -2260,31 +2401,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem está plantado frutifica"
+        "text": "Fruto sem raiz nem água"
       },
       {
         "id": "b",
-        "text": "Folhas bastam sem fruto algum"
+        "text": "Quem está plantado frutifica"
       },
       {
         "id": "c",
-        "text": "Fruto sem raiz nem água"
+        "text": "Folhas bastam sem fruto algum"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "quando derem muito fruto",
     "feedbackCorrect": "Plantado junto às águas ou ligado à videira, o fiel frutifica.",
     "feedbackWrong": {
-      "b": "Os dois textos valorizam o fruto, e não só folhas.",
-      "c": "Nos dois textos o fruto nasce de estar bem plantado e ligado."
+      "a": "Nos dois textos o fruto nasce de estar bem plantado e ligado.",
+      "c": "Os dois textos valorizam o fruto, e não só folhas."
     },
     "hint": "Compare a árvore do Salmo com a videira de João.",
     "learningObjective": "Ligar o frutificar em João ao Salmo 1.",
     "evidence": [
       "João 15:8",
       "Salmos 1:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "meus discípulos",
+        "é glorificado",
+        "meu Pai"
+      ],
+      "b": [
+        "árvore plantada",
+        "ribeiros de águas",
+        "prosperará"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A árvore plantada do salmo é a figura; os discípulos são a realidade que dá fruto.",
+      "ask": true
+    }
   },
   {
     "id": "joao-sem-jo-04-cruz-tome-01",
@@ -2336,24 +2495,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Está consumado"
+        "text": "a cabeça"
       },
       {
         "id": "b",
-        "text": "o vinagre"
+        "text": "Está consumado"
       },
       {
         "id": "c",
-        "text": "a cabeça"
+        "text": "o vinagre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Está consumado",
     "feedbackCorrect": "Jesus declara sua obra consumada antes de render o espírito.",
     "feedbackWrong": {
-      "b": "Vinagre é o que ele toma; a declaração vem logo depois.",
-      "c": "Cabeça é o que ele inclina; a declaração vem antes disso."
+      "a": "Cabeça é o que ele inclina; a declaração vem antes disso.",
+      "c": "Vinagre é o que ele toma; a declaração vem logo depois."
     },
     "hint": "Procure a fala entre aspas do versículo.",
     "learningObjective": "Identificar a declaração de Jesus em João 19:30.",
@@ -2376,29 +2535,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Levou-a ao templo naquela hora"
+        "text": "Recebeu-a em sua própria casa"
       },
       {
         "id": "b",
-        "text": "Mandou-a voltar para Nazaré"
-      },
-      {
-        "id": "c",
         "text": "Deixou-a sozinha junto à cruz"
       },
       {
+        "id": "c",
+        "text": "Levou-a ao templo naquela hora"
+      },
+      {
         "id": "d",
-        "text": "Recebeu-a em sua própria casa"
+        "text": "Mandou-a voltar para Nazaré"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o discípulo a recebeu em sua casa",
     "feedbackCorrect": "Daquela hora em diante, o discípulo a recebeu em sua casa.",
     "feedbackWrong": {
-      "a": "O texto diz que ele a recebeu em casa, e não no templo.",
-      "b": "O texto diz que o discípulo a levou para a casa dele.",
-      "c": "Jesus a entrega ao discípulo; ela não fica sozinha."
+      "b": "Jesus a entrega ao discípulo; ela não fica sozinha.",
+      "c": "O texto diz que ele a recebeu em casa, e não no templo.",
+      "d": "O texto diz que o discípulo a levou para a casa dele."
     },
     "hint": "Leia o fim do versículo 27.",
     "learningObjective": "Observar o cuidado de Jesus com sua mãe.",
@@ -2470,11 +2629,11 @@
       },
       {
         "id": "b",
-        "text": "taça"
+        "text": "pano"
       },
       {
         "id": "c",
-        "text": "pano"
+        "text": "taça"
       }
     ],
     "correctOptionId": "a",
@@ -2482,8 +2641,8 @@
     "evidenceSpan": "embeberam uma esponja em vinagre",
     "feedbackCorrect": "Uma esponja embebida em vinagre é levada à boca de Jesus.",
     "feedbackWrong": {
-      "b": "O vinagre estava num vaso; o que molham nele é outro objeto.",
-      "c": "O texto nomeia o objeto molhado no vinagre e posto no hissopo."
+      "b": "O texto nomeia o objeto molhado no vinagre e posto no hissopo.",
+      "c": "O vinagre estava num vaso; o que molham nele é outro objeto."
     },
     "hint": "É um objeto que absorve o vinagre.",
     "learningObjective": "Lembrar como o vinagre foi levado a Jesus.",
@@ -2498,9 +2657,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que João 19:30 comunica que se liga a este contexto?",
-    "prompt": "O que João 19:30 comunica que se liga a este contexto?",
-    "cue": "O que João 19:30 comunica que se liga a este contexto?",
+    "question": "Que palavra liga João 19:30 a Hebreus 12:2?",
+    "prompt": "Que palavra liga João 19:30 a Hebreus 12:2?",
+    "cue": "Que palavra liga João 19:30 a Hebreus 12:2?",
     "verseRef": "João 19:30",
     "passageText": "E, quando Jesus tomou o vinagre, disse: \"Está consumado!\" E, inclinando a cabeça, rendeu o espírito.",
     "passageA": {
@@ -2508,36 +2667,54 @@
       "text": "E, quando Jesus tomou o vinagre, disse: \"Está consumado!\" E, inclinando a cabeça, rendeu o espírito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na cruz, Jesus completa o que veio fazer e entrega a vida."
+      "ref": "Hebreus 12:2",
+      "text": "Olhando firmemente para Jesus, o autor e consumador da fé, que, pela alegria que lhe estava proposta, suportou a cruz, não fazendo caso da ignomínia, e está assentado à direita do trono de Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "A obra de Jesus se completa"
+        "text": "Inclinando: Jesus inclina a cabeça nos dois"
       },
       {
         "id": "b",
-        "text": "Jesus desiste de sua missão"
+        "text": "Direita: Jesus está à direita de Deus"
       },
       {
         "id": "c",
-        "text": "A cruz interrompe o plano"
+        "text": "Consumado: a mesma raiz em consumador"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Está consumado",
-    "feedbackCorrect": "Na cruz Jesus completa sua obra e então rende o espírito.",
+    "feedbackCorrect": "Consumado e consumador vêm da mesma raiz: Jesus completa a obra da fé.",
     "feedbackWrong": {
-      "b": "Ele não desiste; declara a obra consumada e se entrega.",
-      "c": "A cruz não interrompe; nela a obra chega ao cumprimento."
+      "a": "Inclinando está só em João 19:30. Procure a palavra da mesma raiz nos dois versos.",
+      "b": "Direita está só em Hebreus 12:2. Procure a palavra da mesma raiz nos dois versos."
     },
-    "hint": "Ouça a declaração de Jesus na cruz.",
-    "learningObjective": "Ligar João 19:30 à obra completa de Jesus.",
+    "hint": "Veja a palavra que mostra o fim da obra de Jesus.",
+    "learningObjective": "Ligar a obra consumada na cruz à fé que Jesus completa.",
     "evidence": [
-      "João 19:30"
-    ]
+      "João 19:30",
+      "Hebreus 12:2"
+    ],
+    "link": {
+      "a": [
+        "consumado",
+        "inclinando a cabeça",
+        "rendeu o espírito"
+      ],
+      "b": [
+        "consumador",
+        "direita do trono",
+        "alegria"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Consumado e consumador vêm da mesma raiz: Jesus termina a obra que começou."
+    }
   },
   {
     "id": "joao-cam-jo-04-cruz-tome-01",
@@ -2589,24 +2766,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "Escritura"
       },
       {
         "id": "b",
-        "text": "Depois"
+        "text": "para que"
       },
       {
         "id": "c",
-        "text": "Escritura"
+        "text": "Depois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que se cumprisse a Escritura",
     "feedbackCorrect": "Jesus fala para que a Escritura se cumprisse naquele momento.",
     "feedbackWrong": {
-      "b": "Depois marca o momento; a finalidade vem logo depois dele.",
-      "c": "Escritura é o que se cumpre; a finalidade vem antes dela."
+      "a": "Escritura é o que se cumpre; a finalidade vem antes dela.",
+      "c": "Depois marca o momento; a finalidade vem logo depois dele."
     },
     "hint": "Procure duas palavrinhas antes de se cumprisse.",
     "learningObjective": "Reconhecer o marcador de propósito em João 19:28.",
@@ -2629,29 +2806,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sua fala cumpre o que foi escrito"
-      },
-      {
-        "id": "b",
         "text": "O cumprimento depende dos soldados"
       },
       {
+        "id": "b",
+        "text": "Jesus cita a Escritura por acaso"
+      },
+      {
         "id": "c",
-        "text": "A Escritura explica só o vinagre"
+        "text": "Sua fala cumpre o que foi escrito"
       },
       {
         "id": "d",
-        "text": "Jesus cita a Escritura por acaso"
+        "text": "A Escritura explica só o vinagre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que se cumprisse a Escritura",
     "feedbackCorrect": "Ao dizer que tem sede, Jesus cumpre o que a Escritura anunciava.",
     "feedbackWrong": {
-      "b": "Quem cumpre a Escritura é Jesus ao falar, não os soldados.",
-      "c": "A Escritura está ligada à fala de Jesus, e não só ao vinagre.",
-      "d": "O texto dá uma finalidade clara, e não um acaso qualquer."
+      "a": "Quem cumpre a Escritura é Jesus ao falar, não os soldados.",
+      "b": "O texto dá uma finalidade clara, e não um acaso qualquer.",
+      "d": "A Escritura está ligada à fala de Jesus, e não só ao vinagre."
     },
     "hint": "Veja a finalidade que o versículo declara.",
     "learningObjective": "Relacionar a fala de Jesus ao cumprimento da Escritura.",
@@ -2719,24 +2896,24 @@
     "options": [
       {
         "id": "a",
-        "text": "voz"
-      },
-      {
-        "id": "b",
         "text": "mão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "cabeça"
+      },
+      {
+        "id": "c",
+        "text": "voz"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "inclinando a cabeça, rendeu o espírito",
     "feedbackCorrect": "Inclinando a cabeça, Jesus rende o espírito por vontade própria.",
     "feedbackWrong": {
-      "a": "A voz declara tudo consumado; o gesto final é outro.",
-      "b": "O texto não fala da mão; fala do gesto final de Jesus."
+      "a": "O texto não fala da mão; fala do gesto final de Jesus.",
+      "c": "A voz declara tudo consumado; o gesto final é outro."
     },
     "hint": "Leia o gesto final do versículo.",
     "learningObjective": "Compreender o gesto final de Jesus em João 19:30.",
@@ -2767,7 +2944,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A sede prova falta de fé"
+        "text": "Vinagre cura o sofrimento dele"
       },
       {
         "id": "b",
@@ -2775,7 +2952,7 @@
       },
       {
         "id": "c",
-        "text": "Vinagre cura o sofrimento dele"
+        "text": "A sede prova falta de fé"
       }
     ],
     "correctOptionId": "b",
@@ -2783,15 +2960,32 @@
     "evidenceSpan": "Tenho sede",
     "feedbackCorrect": "A sede e o vinagre na cruz ecoam o sofrimento anunciado no Salmo.",
     "feedbackWrong": {
-      "a": "A sede cumpre a Escritura; não é sinal de falta de fé.",
-      "c": "O vinagre não cura; ele faz parte do sofrimento de Jesus."
+      "a": "O vinagre não cura; ele faz parte do sofrimento de Jesus.",
+      "c": "A sede cumpre a Escritura; não é sinal de falta de fé."
     },
     "hint": "Compare a sede nos dois textos.",
     "learningObjective": "Relacionar a sede de Jesus ao Salmo 69.",
     "evidence": [
       "João 19:28",
       "Salmos 69:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Tenho sede",
+        "cumprisse a Escritura",
+        "tudo estava consumado"
+      ],
+      "b": [
+        "para beber",
+        "Deram-me",
+        "como alimento"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ter sede e pedir de beber é a mesma necessidade, dita de outro jeito nos dois versos."
+    }
   },
   {
     "id": "joao-pro-jo-04-cruz-tome-01",
@@ -2843,24 +3037,24 @@
     "options": [
       {
         "id": "a",
-        "text": "de Jesus"
-      },
-      {
-        "id": "b",
         "text": "já estava morto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "as pernas"
+      },
+      {
+        "id": "c",
+        "text": "de Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele já estava morto",
     "feedbackCorrect": "Jesus já estava morto, e por isso suas pernas não são quebradas.",
     "feedbackWrong": {
-      "a": "De Jesus diz de quem se fala; o estado dele vem depois.",
-      "c": "As pernas são o que não quebram; a morte vem antes disso."
+      "b": "As pernas são o que não quebram; a morte vem antes disso.",
+      "c": "De Jesus diz de quem se fala; o estado dele vem depois."
     },
     "hint": "Procure como os soldados encontram Jesus.",
     "learningObjective": "Sustentar com o texto que Jesus já estava morto.",
@@ -2883,29 +3077,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele desiste antes de terminar"
-      },
-      {
-        "id": "b",
         "text": "Ele anuncia só o fim da dor"
       },
       {
+        "id": "b",
+        "text": "Ele desiste antes de terminar"
+      },
+      {
         "id": "c",
-        "text": "Ele aguarda os soldados terminarem"
+        "text": "Sua obra chegou ao cumprimento"
       },
       {
         "id": "d",
-        "text": "Sua obra chegou ao cumprimento"
+        "text": "Ele aguarda os soldados terminarem"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Está consumado",
     "feedbackCorrect": "Está consumado declara a obra cumprida, e Jesus rende o espírito.",
     "feedbackWrong": {
-      "a": "Ele não desiste; declara tudo consumado e se entrega.",
-      "b": "A declaração fala da obra cumprida, e não só da dor.",
-      "c": "Ele já está morto antes de os soldados chegarem, em 19:33."
+      "a": "A declaração fala da obra cumprida, e não só da dor.",
+      "b": "Ele não desiste; declara tudo consumado e se entrega.",
+      "d": "Ele já está morto antes de os soldados chegarem, em 19:33."
     },
     "hint": "Ligue a declaração ao gesto que vem depois.",
     "learningObjective": "Escolher a interpretação que João 19:30 sustenta.",
@@ -2975,24 +3169,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lei"
+        "text": "tradição"
       },
       {
         "id": "b",
-        "text": "Escritura"
+        "text": "lei"
       },
       {
         "id": "c",
-        "text": "tradição"
+        "text": "Escritura"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que se cumprisse a Escritura",
     "feedbackCorrect": "Até a sede de Jesus cumpre a Escritura, como João destaca.",
     "feedbackWrong": {
-      "a": "O texto não fala da lei aqui, e sim do escrito cumprido.",
-      "c": "A sede de Jesus não cumpre costume humano, e sim o que estava escrito."
+      "a": "A sede de Jesus não cumpre costume humano, e sim o que estava escrito.",
+      "b": "O texto não fala da lei aqui, e sim do escrito cumprido."
     },
     "hint": "É a palavra ligada a se cumprisse.",
     "learningObjective": "Lembrar o termo do cumprimento em João 19:28.",
@@ -3023,31 +3217,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Pernas quebradas apressam tudo"
-      },
-      {
-        "id": "b",
         "text": "Nenhum osso dele é quebrado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O cordeiro dispensa a cruz"
+      },
+      {
+        "id": "c",
+        "text": "Pernas quebradas apressam tudo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não lhe quebraram as pernas",
     "feedbackCorrect": "Como no cordeiro da Páscoa, nenhum osso de Jesus é quebrado.",
     "feedbackWrong": {
-      "a": "Com Jesus acontece o contrário, suas pernas não são quebradas.",
-      "c": "A cruz acontece; o ponto é o osso que não é quebrado."
+      "b": "A cruz acontece; o ponto é o osso que não é quebrado.",
+      "c": "Com Jesus acontece o contrário, suas pernas não são quebradas."
     },
     "hint": "Compare o que não acontece com os ossos.",
     "learningObjective": "Ligar as pernas não quebradas ao cordeiro pascal.",
     "evidence": [
       "João 19:33",
       "Êxodo 12:46"
-    ]
+    ],
+    "link": {
+      "a": [
+        "quebraram as pernas",
+        "estava morto",
+        "perceberem"
+      ],
+      "b": [
+        "nenhum osso",
+        "uma só casa",
+        "carne para fora"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A regra de não quebrar osso do cordeiro se cumpre: as pernas de Jesus ficam inteiras.",
+      "ask": true
+    }
   },
   {
     "id": "joao-sem-jo-boss-revisao-01",
@@ -3099,24 +3311,24 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
-      },
-      {
-        "id": "b",
         "text": "carne"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Verbo"
+      },
+      {
+        "id": "c",
+        "text": "graça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "E o Verbo se fez carne",
     "feedbackCorrect": "João chama Jesus de o Verbo que se fez carne entre nós.",
     "feedbackWrong": {
-      "a": "Graça descreve como ele é, e não o nome dele.",
-      "b": "Carne é o que o Verbo se tornou, e não o nome dele."
+      "a": "Carne é o que o Verbo se tornou, e não o nome dele.",
+      "c": "Graça descreve como ele é, e não o nome dele."
     },
     "hint": "Procure o nome no começo do versículo.",
     "learningObjective": "Revisar Jesus como o Verbo em João 1:14.",
@@ -3139,7 +3351,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O lugar preparado no céu"
+        "text": "Um sinal novo no céu"
       },
       {
         "id": "b",
@@ -3151,7 +3363,7 @@
       },
       {
         "id": "d",
-        "text": "Um sinal novo no céu"
+        "text": "O lugar preparado no céu"
       }
     ],
     "correctOptionId": "b",
@@ -3159,9 +3371,9 @@
     "evidenceSpan": "mostra-nos o Pai",
     "feedbackCorrect": "Filipe pede que Jesus lhes mostre o Pai, e diz que isso basta.",
     "feedbackWrong": {
-      "a": "O lugar é promessa de 14:3; o pedido aqui é ver o Pai.",
+      "a": "Filipe não pede um sinal; pede para ver o Pai.",
       "c": "O pedido de Filipe é ver o Pai, e não voltar para casa.",
-      "d": "Filipe não pede um sinal; pede para ver o Pai."
+      "d": "O lugar é promessa de 14:3; o pedido aqui é ver o Pai."
     },
     "hint": "Leia o pedido curto de Filipe.",
     "learningObjective": "Revisar o pedido de Filipe em João 14:8.",
@@ -3281,11 +3493,11 @@
       },
       {
         "id": "b",
-        "text": "Deus se afasta dos humanos"
+        "text": "A lei basta por si"
       },
       {
         "id": "c",
-        "text": "A lei basta por si"
+        "text": "Deus se afasta dos humanos"
       }
     ],
     "correctOptionId": "a",
@@ -3293,13 +3505,30 @@
     "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
     "feedbackCorrect": "O Verbo se fez carne e habitou entre nós, presente no meio humano.",
     "feedbackWrong": {
-      "b": "O texto mostra Deus presente entre nós, e não afastado.",
-      "c": "O centro aqui é o Verbo presente, e não a lei sozinha."
+      "b": "O centro aqui é o Verbo presente, e não a lei sozinha.",
+      "c": "O texto mostra Deus presente entre nós, e não afastado."
     },
     "hint": "Veja o que o Verbo se tornou.",
     "learningObjective": "Revisar a presença de Deus em Jesus.",
     "evidence": [
       "João 1:14"
+    ],
+    "pairs": [
+      {
+        "left": "Verbo",
+        "right": "Tornou-se carne e habitou",
+        "ref": "João 1:14"
+      },
+      {
+        "left": "Filipe",
+        "right": "Pede que lhe mostre o Pai",
+        "ref": "João 14:8"
+      },
+      {
+        "left": "Videira",
+        "right": "Ligados a ela dão fruto",
+        "ref": "João 15:5"
+      }
     ]
   },
   {
@@ -3440,20 +3669,20 @@
       },
       {
         "id": "b",
-        "text": "Mas"
+        "text": "todos"
       },
       {
         "id": "c",
-        "text": "todos"
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "Depois da rejeição, o texto vira a página para quem o recebe.",
     "feedbackWrong": {
       "a": "Nome diz em quem creem; o contraste está no início.",
-      "c": "Todos diz quantos recebem; o contraste está na primeira palavra."
+      "b": "Todos diz quantos recebem; o contraste está na primeira palavra."
     },
     "hint": "Procure a palavra que vira a rejeição em acolhida.",
     "learningObjective": "Revisar o contraste em João 1:12.",
@@ -3480,25 +3709,25 @@
       },
       {
         "id": "b",
-        "text": "Quem rejeita Jesus torna-se seu filho"
-      },
-      {
-        "id": "c",
         "text": "Quem recebe Jesus torna-se filho de Deus"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Crer é desnecessário para ser filho"
+      },
+      {
+        "id": "d",
+        "text": "Quem rejeita Jesus torna-se seu filho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas a todos quantos o receberam",
     "feedbackCorrect": "Ao lado da rejeição, o texto mostra quem recebe Jesus como filho.",
     "feedbackWrong": {
       "a": "O nascimento como filho de Deus vem de Deus, em 1:13.",
-      "b": "Filho de Deus é quem recebe Jesus, e não quem o rejeita.",
-      "d": "O texto liga a filiação a receber Jesus e crer nele."
+      "c": "O texto liga a filiação a receber Jesus e crer nele.",
+      "d": "Filho de Deus é quem recebe Jesus, e não quem o rejeita."
     },
     "hint": "Pense no contraste entre os dois versículos.",
     "learningObjective": "Revisar rejeição e recepção em João 1:11–12.",
@@ -3566,23 +3795,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vinho"
+        "text": "vinagre"
       },
       {
         "id": "b",
-        "text": "vinagre"
+        "text": "vinho"
       },
       {
         "id": "c",
         "text": "água"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quando Jesus tomou o vinagre",
     "feedbackCorrect": "Jesus toma o vinagre e então declara que está consumado.",
     "feedbackWrong": {
-      "a": "Não é vinho comum; o texto nomeia o líquido da esponja.",
+      "b": "Não é vinho comum; o texto nomeia o líquido da esponja.",
       "c": "O texto diz que ele tomou o que estava na esponja embebida."
     },
     "hint": "Lembre o que a esponja continha.",
@@ -3618,26 +3847,43 @@
       },
       {
         "id": "b",
-        "text": "Deus se revela como Eu Sou"
+        "text": "Jesus nega o Deus antigo"
       },
       {
         "id": "c",
-        "text": "Jesus nega o Deus antigo"
+        "text": "Deus se revela como Eu Sou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eu sou o caminho, a verdade e a vida",
     "feedbackCorrect": "O Eu sou de Jesus ecoa o nome com que Deus se revelou a Moisés.",
     "feedbackWrong": {
       "a": "Nos dois textos, quem se apresenta é o próprio Deus.",
-      "c": "Jesus não nega Deus; ele se apresenta nas palavras dele."
+      "b": "Jesus não nega Deus; ele se apresenta nas palavras dele."
     },
     "hint": "Compare como Deus e Jesus se apresentam.",
     "learningObjective": "Revisar o Eu sou de Jesus e o nome de Deus.",
     "evidence": [
       "João 14:6",
       "Êxodo 3:14"
+    ],
+    "pairs": [
+      {
+        "left": "Caminho",
+        "right": "Ninguém vai ao Pai sem ele",
+        "ref": "João 14:6"
+      },
+      {
+        "left": "Sede",
+        "right": "Ofereceram vinagre para beber",
+        "ref": "Salmos 69:21"
+      },
+      {
+        "left": "Cordeiro",
+        "right": "Nenhum osso dele é quebrado",
+        "ref": "João 19:36"
+      }
     ]
   },
   {
@@ -3655,7 +3901,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Filipe"
+        "text": "tanto tempo"
       },
       {
         "id": "b",
@@ -3663,16 +3909,16 @@
       },
       {
         "id": "c",
-        "text": "tanto tempo"
+        "text": "Filipe"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "há tanto tempo estou convosco",
     "feedbackCorrect": "Jesus lembra que está com os discípulos há tanto tempo.",
     "feedbackWrong": {
-      "a": "Filipe é quem pergunta; o tempo de convivência vem depois.",
-      "b": "Pai é quem Filipe quer ver; o tempo vem antes disso."
+      "b": "Pai é quem Filipe quer ver; o tempo vem antes disso.",
+      "c": "Filipe é quem pergunta; o tempo de convivência vem depois."
     },
     "hint": "Procure uma expressão de tempo.",
     "learningObjective": "Revisar o tempo de convivência em João 14:9.",
@@ -3774,24 +4020,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sem mim"
-      },
-      {
-        "id": "b",
         "text": "muito fruto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "os ramos"
+      },
+      {
+        "id": "c",
+        "text": "sem mim"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois sem mim nada podem fazer",
     "feedbackCorrect": "Sem Jesus nada podem fazer; toda a vida do ramo vem dele.",
     "feedbackWrong": {
-      "b": "Muito fruto é o resultado; a dependência aparece no fim.",
-      "c": "Os ramos são os discípulos; a dependência vem depois."
+      "a": "Muito fruto é o resultado; a dependência aparece no fim.",
+      "b": "Os ramos são os discípulos; a dependência vem depois."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Revisar a dependência de Jesus em João 15:5.",
@@ -3814,11 +4060,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O fruto prova autonomia do ramo"
+        "text": "Basta um contato passageiro inicial"
       },
       {
         "id": "b",
-        "text": "Basta um contato passageiro inicial"
+        "text": "Permanecer não exige suas palavras"
       },
       {
         "id": "c",
@@ -3826,7 +4072,7 @@
       },
       {
         "id": "d",
-        "text": "Permanecer não exige suas palavras"
+        "text": "O fruto prova autonomia do ramo"
       }
     ],
     "correctOptionId": "c",
@@ -3834,9 +4080,9 @@
     "evidenceSpan": "se não permanecerem em mim",
     "feedbackCorrect": "Sem permanecer em Jesus não há fruto; a vida depende dele.",
     "feedbackWrong": {
-      "a": "O ramo não é autônomo; por si mesmo não produz fruto.",
-      "b": "Jesus chama a permanecer de modo contínuo, e não passageiro.",
-      "d": "Em 15:7, as palavras de Jesus também permanecem neles."
+      "a": "Jesus chama a permanecer de modo contínuo, e não passageiro.",
+      "b": "Em 15:7, as palavras de Jesus também permanecem neles.",
+      "d": "O ramo não é autônomo; por si mesmo não produz fruto."
     },
     "hint": "Veja o que acontece sem permanecer nele.",
     "learningObjective": "Revisar a interpretação de João 15:4–5.",
@@ -3905,23 +4151,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Moisés"
+        "text": "Pai"
       },
       {
         "id": "b",
-        "text": "Pai"
+        "text": "Moisés"
       },
       {
         "id": "c",
         "text": "João"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a lei foi dada por intermédio de Moisés",
     "feedbackCorrect": "A lei foi dada por intermédio de Moisés, como João afirma.",
     "feedbackWrong": {
-      "b": "O Pai é citado em 1:14; a lei veio por outro nome aqui.",
+      "a": "O Pai é citado em 1:14; a lei veio por outro nome aqui.",
       "c": "João testemunha de Jesus; a lei veio por outro nome aqui."
     },
     "hint": "É um nome do Antigo Testamento.",
@@ -3953,30 +4199,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Nenhum osso dele é quebrado"
-      },
-      {
-        "id": "b",
         "text": "Pernas quebradas apressam tudo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O cordeiro dispensa a cruz"
+      },
+      {
+        "id": "c",
+        "text": "Nenhum osso dele é quebrado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não lhe quebraram as pernas",
     "feedbackCorrect": "Como no cordeiro da Páscoa, nenhum osso de Jesus é quebrado.",
     "feedbackWrong": {
-      "b": "Com Jesus acontece o contrário, suas pernas não são quebradas.",
-      "c": "A cruz acontece; o ponto é o osso que não é quebrado."
+      "a": "Com Jesus acontece o contrário, suas pernas não são quebradas.",
+      "b": "A cruz acontece; o ponto é o osso que não é quebrado."
     },
     "hint": "Compare o que não acontece com os ossos.",
     "learningObjective": "Revisar as pernas não quebradas e o cordeiro pascal.",
     "evidence": [
       "João 19:33",
       "Êxodo 12:46"
+    ],
+    "pairs": [
+      {
+        "left": "Cordeiro",
+        "right": "Comido numa só casa",
+        "ref": "Êxodo 12:46"
+      },
+      {
+        "left": "Videira",
+        "right": "Ramos que ficam dão fruto",
+        "ref": "João 15:5"
+      },
+      {
+        "left": "Verbo",
+        "right": "Estava com Deus no princípio",
+        "ref": "João 1:1"
+      },
+      {
+        "left": "Filipe",
+        "right": "Pede: mostra-nos o Pai",
+        "ref": "João 14:8"
+      }
     ]
   },
   {
@@ -3994,24 +4262,24 @@
     "options": [
       {
         "id": "a",
-        "text": "de Jesus"
+        "text": "já estava morto"
       },
       {
         "id": "b",
-        "text": "as pernas"
+        "text": "de Jesus"
       },
       {
         "id": "c",
-        "text": "já estava morto"
+        "text": "as pernas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele já estava morto",
     "feedbackCorrect": "Jesus já estava morto, e por isso suas pernas não são quebradas.",
     "feedbackWrong": {
-      "a": "De Jesus diz de quem se fala; o estado dele vem depois.",
-      "b": "As pernas são o que não quebram; a morte vem antes disso."
+      "b": "De Jesus diz de quem se fala; o estado dele vem depois.",
+      "c": "As pernas são o que não quebram; a morte vem antes disso."
     },
     "hint": "Procure como os soldados encontram Jesus.",
     "learningObjective": "Revisar que Jesus já estava morto em João 19:33.",

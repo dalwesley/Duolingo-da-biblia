@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chifre de azeite"
+          "text": "daquele dia"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "daquele dia"
+          "text": "chifre de azeite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Samuel tomou o chifre de azeite",
       "feedbackCorrect": "Samuel toma o chifre de azeite e unge Davi diante dos irmãos.",
       "feedbackWrong": {
-        "b": "Os irmãos estão presentes, mas não são o instrumento da unção.",
-        "c": "Essa expressão marca o tempo da vinda do Espírito, não o objeto usado."
+        "a": "Essa expressão marca o tempo da vinda do Espírito, não o objeto usado.",
+        "b": "Os irmãos estão presentes, mas não são o instrumento da unção."
       },
       "hint": "Procure o objeto que Samuel toma na mão.",
       "learningObjective": "Identificar o instrumento da unção de Davi.",
@@ -253,24 +253,24 @@
         },
         {
           "id": "b",
-          "text": "O Senhor não escolheu estes"
+          "text": "Todos foram escolhidos"
         },
         {
           "id": "c",
-          "text": "Todos foram escolhidos"
+          "text": "O Senhor não escolheu estes"
         },
         {
           "id": "d",
           "text": "Um deles já era rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor não escolheu estes",
       "feedbackCorrect": "Apesar de passarem diante de Samuel, nenhum dos sete é o escolhido.",
       "feedbackWrong": {
         "a": "Eles são filhos de Jessé, mas não os escolhidos.",
-        "c": "Nenhum dos sete é escolhido pelo Senhor.",
+        "b": "Nenhum dos sete é escolhido pelo Senhor.",
         "d": "Nenhum deles é apresentado como rei neste texto."
       },
       "hint": "Leia a fala de Samuel a Jessé.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "ovelhas"
+          "text": "bois"
         },
         {
           "id": "c",
-          "text": "bois"
+          "text": "ovelhas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que está apascentando as ovelhas",
       "feedbackCorrect": "O escolhido de Deus estava no campo, cuidando das ovelhas do pai.",
       "feedbackWrong": {
         "a": "O texto fala de rebanho de ovelhas, não de cavalos.",
-        "c": "A tarefa citada é apascentar as ovelhas."
+        "b": "A tarefa citada é apascentar as ovelhas."
       },
       "hint": "Pense no trabalho de um pastor no campo.",
       "learningObjective": "Lembrar a ocupação de Davi antes da unção.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ruivo: a cor do cabelo de Davi"
+          "text": "Aparência: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Aparência: a mesma palavra nos dois versos"
+          "text": "Ruivo: a cor do cabelo de Davi"
         },
         {
           "id": "c",
           "text": "Formosos: os olhos bonitos de Davi"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "boa aparência",
       "feedbackCorrect": "Aparência aparece nos dois versos: Davi é belo por fora, mas o Senhor olha o coração.",
       "feedbackWrong": {
-        "a": "Ruivo está só em 1 Samuel 16:12. Procure a palavra que está nos dois versos.",
+        "b": "Ruivo está só em 1 Samuel 16:12. Procure a palavra que está nos dois versos.",
         "c": "Formosos está só em 1 Samuel 16:12. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que o homem observa e o que Deus observa.",
@@ -484,11 +484,11 @@
         },
         {
           "id": "b",
-          "text": "estes"
+          "text": "diante"
         },
         {
           "id": "c",
-          "text": "diante"
+          "text": "estes"
         }
       ],
       "correctOptionId": "a",
@@ -496,8 +496,8 @@
       "evidenceSpan": "porém Samuel disse a Jessé",
       "feedbackCorrect": "A palavra vira a expectativa, pois os sete passam e Deus não escolhe nenhum.",
       "feedbackWrong": {
-        "b": "Estes aponta os filhos, mas a virada vem antes.",
-        "c": "Diante indica presença, não a virada da frase."
+        "b": "Diante indica presença, não a virada da frase.",
+        "c": "Estes aponta os filhos, mas a virada vem antes."
       },
       "hint": "Procure a palavra curta depois da primeira parte.",
       "learningObjective": "Reconhecer a marca de contraste na rejeição dos sete.",
@@ -520,29 +520,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Revela que ainda falta um filho"
+          "text": "Mostra Jessé escondendo Davi"
         },
         {
           "id": "b",
-          "text": "Troca Samuel por outro profeta"
-        },
-        {
-          "id": "c",
           "text": "Encerra a busca sem escolhido"
         },
         {
+          "id": "c",
+          "text": "Troca Samuel por outro profeta"
+        },
+        {
           "id": "d",
-          "text": "Mostra Jessé escondendo Davi"
+          "text": "Revela que ainda falta um filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ainda falta o mais moço",
       "feedbackCorrect": "Depois dos sete não escolhidos, surge a notícia de que ainda falta o mais moço.",
       "feedbackWrong": {
-        "b": "Samuel continua guiando toda a cena.",
-        "c": "A busca continua justamente porque falta alguém.",
-        "d": "Jessé responde onde o filho está; não há esconderijo citado."
+        "a": "Jessé responde onde o filho está; não há esconderijo citado.",
+        "b": "A busca continua justamente porque falta alguém.",
+        "c": "Samuel continua guiando toda a cena."
       },
       "hint": "Veja a resposta de Jessé sobre seus filhos.",
       "learningObjective": "Relacionar a rejeição dos sete com a chegada de Davi.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chama-o"
+          "text": "esconde-o"
         },
         {
           "id": "b",
-          "text": "unge-o"
+          "text": "chama-o"
         },
         {
           "id": "c",
-          "text": "esconde-o"
+          "text": "unge-o"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levanta-te e unge-o, pois este é ele",
       "feedbackCorrect": "A ordem de Deus não deixa dúvida, pois Davi é o escolhido para a unção.",
       "feedbackWrong": {
-        "a": "Chamar Davi foi o passo anterior, feito por ordem de Samuel.",
-        "c": "Deus manda ungir Davi diante dos irmãos, não escondê-lo."
+        "a": "Deus manda ungir Davi diante dos irmãos, não escondê-lo.",
+        "b": "Chamar Davi foi o passo anterior, feito por ordem de Samuel."
       },
       "hint": "Olhe o segundo verbo da fala de Deus.",
       "learningObjective": "Lembrar a ordem de Deus sobre Davi.",
@@ -658,7 +658,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus escolhe só guerreiros"
+          "text": "O pastor se escolhe sozinho"
         },
         {
           "id": "b",
@@ -666,7 +666,7 @@
         },
         {
           "id": "c",
-          "text": "O pastor se escolhe sozinho"
+          "text": "Deus escolhe só guerreiros"
         }
       ],
       "correctOptionId": "b",
@@ -674,8 +674,8 @@
       "evidenceSpan": "que está apascentando as ovelhas",
       "feedbackCorrect": "O salmo relê a cena e mostra Deus escolhendo Davi dentre os pastores.",
       "feedbackWrong": {
-        "a": "Davi é encontrado com as ovelhas, não num campo de guerra.",
-        "c": "Quem chama e escolhe Davi é Deus, por meio de Samuel."
+        "a": "Quem chama e escolhe Davi é Deus, por meio de Samuel.",
+        "c": "Davi é encontrado com as ovelhas, não num campo de guerra."
       },
       "hint": "Veja de onde Deus tira Davi no salmo.",
       "learningObjective": "Relacionar a escolha de Davi com a memória dos Salmos.",
@@ -791,28 +791,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus escolhe sempre o mais velho"
+          "text": "Deus escolhe quem estava esquecido"
         },
         {
           "id": "b",
-          "text": "Jessé conhece o escolhido sem Deus falar"
+          "text": "Deus escolhe sempre o mais velho"
         },
         {
           "id": "c",
-          "text": "Deus escolhe quem estava esquecido"
+          "text": "Jessé conhece o escolhido sem Deus falar"
         },
         {
           "id": "d",
           "text": "A aparência pública decide a escolha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Levanta-te e unge-o, pois este é ele",
       "feedbackCorrect": "O filho deixado com as ovelhas é justamente quem Deus manda ungir.",
       "feedbackWrong": {
-        "a": "Os mais velhos passam e não são escolhidos.",
-        "b": "É Deus quem diz a Samuel quem é o escolhido.",
+        "b": "Os mais velhos passam e não são escolhidos.",
+        "c": "É Deus quem diz a Samuel quem é o escolhido.",
         "d": "A presença diante de Samuel não bastou para os sete serem escolhidos."
       },
       "hint": "Veja onde estava o escolhido quando os outros passaram.",
@@ -881,24 +881,24 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "Espírito"
         },
         {
           "id": "b",
-          "text": "exército"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "Espírito"
+          "text": "exército"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Espírito do Senhor se apossou de Davi",
       "feedbackCorrect": "A marca da nova fase de Davi é a presença do Espírito do Senhor sobre ele.",
       "feedbackWrong": {
-        "a": "O povo não aparece aqui; a ação é do Espírito do Senhor.",
-        "b": "Nenhum exército toma Davi neste momento da história."
+        "b": "O povo não aparece aqui; a ação é do Espírito do Senhor.",
+        "c": "Nenhum exército toma Davi neste momento da história."
       },
       "hint": "É o sujeito ligado ao Senhor no fim da frase.",
       "learningObjective": "Lembrar quem vem sobre Davi após a unção.",
@@ -933,20 +933,20 @@
         },
         {
           "id": "b",
-          "text": "Profeta sem ligação com Davi"
+          "text": "Homem segundo o coração de Deus"
         },
         {
           "id": "c",
-          "text": "Homem segundo o coração de Deus"
+          "text": "Profeta sem ligação com Davi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ungiu Davi na presença de seus irmãos",
       "feedbackCorrect": "Atos relê Davi como o homem segundo o coração de Deus, levantado por ele.",
       "feedbackWrong": {
         "a": "A escolha passa pelo coração, não apenas por força ou aparência.",
-        "b": "Atos fala justamente de Davi como rei levantado por Deus."
+        "c": "Atos fala justamente de Davi como rei levantado por Deus."
       },
       "hint": "Veja como Paulo descreve Davi em Atos.",
       "learningObjective": "Ligar a unção de Davi à releitura do Novo Testamento.",

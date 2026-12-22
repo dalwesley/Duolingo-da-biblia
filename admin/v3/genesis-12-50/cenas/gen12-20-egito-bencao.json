@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "morrer"
+          "text": "teu rosto"
         },
         {
           "id": "b",
-          "text": "ainda vives"
+          "text": "morrer"
         },
         {
           "id": "c",
-          "text": "teu rosto"
+          "text": "ainda vives"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois já vi o teu rosto e sei que ainda vives",
       "feedbackCorrect": "Jacó diz que já pode morrer, pois viu o rosto de José e sabe que ele vive.",
       "feedbackWrong": {
-        "a": "Morrer é o que ele já se sente pronto a fazer.",
-        "b": "Isso é o conhecimento que ele tem, não o que ele viu."
+        "b": "Morrer é o que ele já se sente pronto a fazer.",
+        "c": "Isso é o conhecimento que ele tem, não o que ele viu."
       },
       "hint": "Procure o que os olhos dele viram.",
       "learningObjective": "Identificar a alegria do reencontro.",
@@ -257,25 +257,25 @@
         },
         {
           "id": "b",
-          "text": "Ele oferece sacrifícios ali"
+          "text": "Ele pede terras a Faraó"
         },
         {
           "id": "c",
-          "text": "Ele abençoa a Faraó"
+          "text": "Ele oferece sacrifícios ali"
         },
         {
           "id": "d",
-          "text": "Ele pede terras a Faraó"
+          "text": "Ele abençoa a Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Jacó abençoou a Faraó",
       "feedbackCorrect": "O velho peregrino Jacó abençoa Faraó ao entrar e ao sair de sua presença.",
       "feedbackWrong": {
         "a": "O choro acontece no reencontro com José em Gósen.",
-        "b": "Nenhum sacrifício é oferecido na audiência com Faraó.",
-        "d": "Quem concede a terra é Faraó; Jacó não faz esse pedido aqui."
+        "b": "Quem concede a terra é Faraó; Jacó não faz esse pedido aqui.",
+        "c": "Nenhum sacrifício é oferecido na audiência com Faraó."
       },
       "hint": "Leia o gesto de Jacó diante do rei.",
       "learningObjective": "Observar a bênção de Jacó a Faraó.",
@@ -347,20 +347,20 @@
         },
         {
           "id": "b",
-          "text": "Gósen"
+          "text": "Canaã"
         },
         {
           "id": "c",
-          "text": "Canaã"
+          "text": "Gósen"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para se encontrar com Israel, seu pai, em Gósen",
       "feedbackCorrect": "José prepara o carro e sobe a Gósen para se encontrar com seu pai Israel.",
       "feedbackWrong": {
         "a": "Berseba é a parada anterior, onde Deus falou a Jacó.",
-        "c": "Canaã é de onde a família está vindo para o Egito."
+        "b": "Canaã é de onde a família está vindo para o Egito."
       },
       "hint": "Veja o lugar do abraço entre pai e filho.",
       "learningObjective": "Lembrar o lugar do reencontro final.",
@@ -488,11 +488,11 @@
         },
         {
           "id": "b",
-          "text": "intentaram"
+          "text": "transformou"
         },
         {
           "id": "c",
-          "text": "transformou"
+          "text": "intentaram"
         }
       ],
       "correctOptionId": "a",
@@ -500,8 +500,8 @@
       "evidenceSpan": "Vocês, na verdade, intentaram o mal contra mim; contudo, Deus o transformou em bem",
       "feedbackCorrect": "Essa palavra introduz a virada de Deus sobre o mal que os irmãos intentaram.",
       "feedbackWrong": {
-        "b": "Isso é o que os irmãos fizeram, não a palavra de virada.",
-        "c": "Isso é a ação de Deus depois da virada, não o marcador."
+        "b": "Isso é a ação de Deus depois da virada, não o marcador.",
+        "c": "Isso é o que os irmãos fizeram, não a palavra de virada."
       },
       "hint": "Procure a palavra de contraste na frase.",
       "learningObjective": "Reconhecer a virada de Deus na história.",
@@ -524,29 +524,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele vê vivo o filho que julgava morto"
-        },
-        {
-          "id": "b",
           "text": "Ele descobre que José morreu no Egito"
         },
         {
+          "id": "b",
+          "text": "Ele vê vivo o filho que julgava morto"
+        },
+        {
           "id": "c",
-          "text": "Ele chora sem saber quem é José"
+          "text": "Ele reencontra só os netos do Egito"
         },
         {
           "id": "d",
-          "text": "Ele reencontra só os netos do Egito"
+          "text": "Ele chora sem saber quem é José"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois já vi o teu rosto e sei que ainda vives",
       "feedbackCorrect": "Jacó vê o rosto de José e sabe que o filho que chorou como morto ainda vive.",
       "feedbackWrong": {
-        "b": "O filho está vivo diante dele chorando em seu pescoço.",
-        "c": "Ele chama José pelo nome e reconhece seu rosto.",
-        "d": "Quem ele abraça é o próprio José, antes dos netos."
+        "a": "O filho está vivo diante dele chorando em seu pescoço.",
+        "c": "Quem ele abraça é o próprio José, antes dos netos.",
+        "d": "Ele chama José pelo nome e reconhece seu rosto."
       },
       "hint": "Veja o que Jacó sabe ao ver o rosto.",
       "learningObjective": "Compreender o fim do luto de Jacó.",
@@ -662,24 +662,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo some durante o Egito"
+          "text": "Um povo numeroso formado no Egito"
         },
         {
           "id": "b",
-          "text": "A promessa falha na geração seguinte"
+          "text": "O povo some durante o Egito"
         },
         {
           "id": "c",
-          "text": "Um povo numeroso formado no Egito"
+          "text": "A promessa falha na geração seguinte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lá farei de você uma grande nação",
       "feedbackCorrect": "Êxodo abre mostrando o povo de Jacó frutificando e se multiplicando no Egito.",
       "feedbackWrong": {
-        "a": "O povo cresce tanto que enche a terra do Egito.",
-        "b": "A multiplicação é justamente o cumprimento iniciado."
+        "b": "O povo cresce tanto que enche a terra do Egito.",
+        "c": "A multiplicação é justamente o cumprimento iniciado."
       },
       "hint": "Compare a promessa com o começo de Êxodo.",
       "learningObjective": "Relacionar a promessa a Jacó ao povo em Êxodo.",
@@ -755,24 +755,24 @@
       "options": [
         {
           "id": "a",
-          "text": "intentaram"
+          "text": "transformou"
         },
         {
           "id": "b",
-          "text": "conservem"
+          "text": "intentaram"
         },
         {
           "id": "c",
-          "text": "transformou"
+          "text": "conservem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "contudo, Deus o transformou em bem",
       "feedbackCorrect": "Deus transforma em bem o mal que os irmãos intentaram, conservando muitos em vida.",
       "feedbackWrong": {
-        "a": "Isso é o ato dos irmãos, não o que Deus faz com ele.",
-        "b": "Isso é o resultado final, não a ação de Deus sobre o mal."
+        "b": "Isso é o ato dos irmãos, não o que Deus faz com ele.",
+        "c": "Isso é o resultado final, não a ação de Deus sobre o mal."
       },
       "hint": "Procure o verbo de Deus sobre o mal.",
       "learningObjective": "Sustentar a transformação feita por Deus.",
@@ -795,29 +795,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele amaldiçoa o Egito por sua fome"
-        },
-        {
-          "id": "b",
-          "text": "Ele termina sem abençoar ninguém"
-        },
-        {
-          "id": "c",
           "text": "O peregrino abençoado abençoa até Faraó"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ele amaldiçoa o Egito por sua fome"
+        },
+        {
+          "id": "c",
           "text": "Jacó só recebe sem nada oferecer"
+        },
+        {
+          "id": "d",
+          "text": "Ele termina sem abençoar ninguém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jacó abençoou a Faraó",
       "feedbackCorrect": "Jacó entra e sai da presença de Faraó abençoando o rei mais poderoso da terra.",
       "feedbackWrong": {
-        "a": "A bênção, e não maldição, marca sua presença no Egito.",
-        "b": "Ele abençoa Faraó e depois os filhos e netos.",
-        "d": "Ele abençoa Faraó duas vezes no encontro registrado."
+        "b": "A bênção, e não maldição, marca sua presença no Egito.",
+        "c": "Ele abençoa Faraó duas vezes no encontro registrado.",
+        "d": "Ele abençoa Faraó e depois os filhos e netos."
       },
       "hint": "Veja o gesto repetido de Jacó ao rei.",
       "learningObjective": "Escolher a interpretação sustentada sobre Jacó.",
@@ -934,24 +934,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé que enxerga o êxodo futuro"
+          "text": "Ossos esquecidos no Egito"
         },
         {
           "id": "b",
-          "text": "Morte sem nenhuma esperança"
+          "text": "Fé que enxerga o êxodo futuro"
         },
         {
           "id": "c",
-          "text": "Ossos esquecidos no Egito"
+          "text": "Morte sem nenhuma esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus certamente os visitará e os fará subir desta terra",
       "feedbackCorrect": "Hebreus lê a morte de José como fé que já enxergava o êxodo do povo.",
       "feedbackWrong": {
-        "b": "Ele morre justamente anunciando a visita futura de Deus.",
-        "c": "Ele dá ordem expressa sobre seus ossos ao povo."
+        "a": "Ele dá ordem expressa sobre seus ossos ao povo.",
+        "c": "Ele morre justamente anunciando a visita futura de Deus."
       },
       "hint": "Veja como Hebreus lê a morte de José.",
       "learningObjective": "Ligar a esperança final à fé de José.",

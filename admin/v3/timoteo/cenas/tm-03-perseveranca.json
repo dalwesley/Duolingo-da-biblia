@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Riqueza e segurança terrena"
+          "text": "A morte e o sofrimento"
         },
         {
           "id": "b",
-          "text": "A morte e o sofrimento"
+          "text": "Leis e cerimônias novas"
         },
         {
           "id": "c",
@@ -261,7 +261,7 @@
         },
         {
           "id": "d",
-          "text": "Leis e cerimônias novas"
+          "text": "Riqueza e segurança terrena"
         }
       ],
       "correctOptionId": "c",
@@ -269,9 +269,9 @@
       "evidenceSpan": "trouxe à luz a vida e a imortalidade",
       "feedbackCorrect": "Pelo evangelho, Cristo revelou a vida e a imortalidade aos que creem.",
       "feedbackWrong": {
-        "a": "Nada aqui promete riqueza; o dom revelado é a vida.",
-        "b": "A morte é destruída por Cristo, e não trazida à luz como dom.",
-        "d": "O texto fala de vida e imortalidade, não de novas cerimônias."
+        "a": "A morte é destruída por Cristo, e não trazida à luz como dom.",
+        "b": "O texto fala de vida e imortalidade, não de novas cerimônias.",
+        "d": "Nada aqui promete riqueza; o dom revelado é a vida."
       },
       "hint": "Leia o fim do versículo 10.",
       "learningObjective": "Observar o que o evangelho revelou.",
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
-        },
-        {
-          "id": "b",
           "text": "noite"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "morte"
+        },
+        {
+          "id": "c",
+          "text": "vida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "destruiu a morte",
       "feedbackCorrect": "A manifestação de Cristo marca a derrota daquilo que parecia final.",
       "feedbackWrong": {
-        "a": "A vida é trazida à luz por Cristo, e não destruída por ele.",
-        "b": "O texto nomeia outro inimigo vencido, ligado ao fim da vida."
+        "a": "O texto nomeia outro inimigo vencido, ligado ao fim da vida.",
+        "c": "A vida é trazida à luz por Cristo, e não destruída por ele."
       },
       "hint": "Veja o primeiro verbo sobre Cristo.",
       "learningObjective": "Lembrar o que Cristo venceu no evangelho.",
@@ -391,20 +391,20 @@
         },
         {
           "id": "b",
-          "text": "Habita: a palavra que aparece nos dois versos"
+          "text": "Vivificará: Deus dá vida ao corpo"
         },
         {
           "id": "c",
-          "text": "Vivificará: Deus dá vida ao corpo"
+          "text": "Habita: a palavra que aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que habita em nós",
       "feedbackCorrect": "Habita aparece nos dois versos: o Espírito que habita em nós também dá vida.",
       "feedbackWrong": {
         "a": "Depósito está só em 2 Timóteo 1:14. Procure a palavra que está nos dois versos.",
-        "c": "Vivificará está só em Romanos 8:11. Procure a palavra que está nos dois versos."
+        "b": "Vivificará está só em Romanos 8:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Quem mora em nós?",
       "learningObjective": "Ligar a guarda do depósito ao Espírito que habita em quem crê.",
@@ -480,11 +480,11 @@
       "options": [
         {
           "id": "a",
-          "text": "sofrendo"
+          "text": "poderoso"
         },
         {
           "id": "b",
-          "text": "poderoso"
+          "text": "sofrendo"
         },
         {
           "id": "c",
@@ -496,8 +496,8 @@
       "evidenceSpan": "contudo, não me envergonho",
       "feedbackCorrect": "Mesmo sofrendo, Paulo vira a frase para a confiança: não se envergonha.",
       "feedbackWrong": {
-        "a": "Sofrendo descreve a situação; a virada vem depois dela.",
-        "b": "Poderoso descreve Deus mais adiante; a virada está no meio."
+        "a": "Poderoso descreve Deus mais adiante; a virada está no meio.",
+        "b": "Sofrendo descreve a situação; a virada vem depois dela."
       },
       "hint": "Repare na virada depois do sofrimento.",
       "learningObjective": "Reconhecer o marcador de contraste em 1:12.",
@@ -524,7 +524,7 @@
         },
         {
           "id": "b",
-          "text": "Paulo sofre sem vergonha por confiar em Cristo"
+          "text": "A confiança de Paulo elimina todo sofrimento"
         },
         {
           "id": "c",
@@ -532,17 +532,17 @@
         },
         {
           "id": "d",
-          "text": "A confiança de Paulo elimina todo sofrimento"
+          "text": "Paulo sofre sem vergonha por confiar em Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não me envergonho",
       "feedbackCorrect": "O sofrimento é real, mas a confiança em Cristo tira dele a vergonha.",
       "feedbackWrong": {
         "a": "Paulo assume que está sofrendo estas coisas, sem negar.",
-        "c": "Paulo declara abertamente que não se envergonha.",
-        "d": "A confiança não elimina a dor; ela sustenta Paulo dentro dela."
+        "b": "A confiança não elimina a dor; ela sustenta Paulo dentro dela.",
+        "c": "Paulo declara abertamente que não se envergonha."
       },
       "hint": "Junte a primeira metade do verso com a segunda.",
       "learningObjective": "Relacionar sofrimento e confiança em Paulo.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rumo"
-        },
-        {
-          "id": "b",
           "text": "costume"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "padrão"
+        },
+        {
+          "id": "c",
+          "text": "rumo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Conserva o padrão das sãs palavras",
       "feedbackCorrect": "O ensino ouvido de Paulo forma uma medida a manter com fé e amor.",
       "feedbackWrong": {
-        "a": "O texto usa uma palavra de medida e forma, não de direção.",
-        "b": "Não é hábito qualquer: é a forma do ensino recebido."
+        "a": "Não é hábito qualquer: é a forma do ensino recebido.",
+        "c": "O texto usa uma palavra de medida e forma, não de direção."
       },
       "hint": "Pense num modelo que serve de medida.",
       "learningObjective": "Compreender o ensino como padrão a conservar.",
@@ -751,24 +751,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito Santo"
+          "text": "nós"
         },
         {
           "id": "b",
-          "text": "bom depósito"
+          "text": "Espírito Santo"
         },
         {
           "id": "c",
-          "text": "nós"
+          "text": "bom depósito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio do Espírito Santo que habita em nós",
       "feedbackCorrect": "Quem habita em nós é o meio pelo qual o depósito é guardado.",
       "feedbackWrong": {
-        "b": "O depósito é o que se guarda; o meio vem depois dele.",
-        "c": "Nós somos onde ele habita, não o meio da guarda em si."
+        "a": "Nós somos onde ele habita, não o meio da guarda em si.",
+        "c": "O depósito é o que se guarda; o meio vem depois dele."
       },
       "hint": "Procure uma pessoa, não uma coisa.",
       "learningObjective": "Sustentar com o texto a ação do Espírito na guarda.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A guarda depende só da força humana"
+          "text": "O ensino recebido pode ser trocado"
         },
         {
           "id": "b",
-          "text": "Guardar o ensino com fé e amor em Cristo"
-        },
-        {
-          "id": "c",
           "text": "Guardar é esconder e nunca anunciar"
         },
         {
+          "id": "c",
+          "text": "A guarda depende só da força humana"
+        },
+        {
           "id": "d",
-          "text": "O ensino recebido pode ser trocado"
+          "text": "Guardar o ensino com fé e amor em Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com a fé e o amor que estão em Cristo Jesus",
       "feedbackCorrect": "Conservar o padrão anda junto com fé e amor, e a guarda é pelo Espírito.",
       "feedbackWrong": {
-        "a": "O texto aponta o Espírito Santo como meio da guarda.",
-        "c": "O ensino ouvido de um pregador é para conservar, não esconder.",
-        "d": "O padrão deve ser conservado como foi ouvido de Paulo."
+        "a": "O padrão deve ser conservado como foi ouvido de Paulo.",
+        "b": "O ensino ouvido de um pregador é para conservar, não esconder.",
+        "c": "O texto aponta o Espírito Santo como meio da guarda."
       },
       "hint": "Junte o modo de conservar com o meio de guardar.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre guardar.",
@@ -881,23 +881,23 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
+          "text": "depósito"
         },
         {
           "id": "b",
-          "text": "depósito"
+          "text": "silêncio"
         },
         {
           "id": "c",
           "text": "costume"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Guarda o bom depósito",
       "feedbackCorrect": "O evangelho confiado é tratado como algo precioso entregue a Timóteo.",
       "feedbackWrong": {
-        "a": "Guardar aqui não é calar, mas conservar o que foi confiado.",
+        "b": "Guardar aqui não é calar, mas conservar o que foi confiado.",
         "c": "O texto usa uma imagem de valor confiado, não de hábito."
       },
       "hint": "Pense em algo confiado a alguém para guardar.",
@@ -929,23 +929,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A morte vence no fim"
+          "text": "Cristo traz vida verdadeira"
         },
         {
           "id": "b",
-          "text": "Cristo traz vida verdadeira"
+          "text": "A morte vence no fim"
         },
         {
           "id": "c",
           "text": "Vida sem passar por Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trouxe à luz a vida e a imortalidade",
       "feedbackCorrect": "Paulo e João apontam o mesmo: em Cristo, a vida vence a morte.",
       "feedbackWrong": {
-        "a": "Os dois textos anunciam a derrota da morte, e não sua vitória.",
+        "b": "Os dois textos anunciam a derrota da morte, e não sua vitória.",
         "c": "Nos dois trechos, a vida está ligada à pessoa de Cristo."
       },
       "hint": "Veja quem Jesus diz ser em João 11.",

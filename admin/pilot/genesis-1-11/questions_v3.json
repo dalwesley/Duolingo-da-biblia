@@ -89,35 +89,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Já habitada pelo ser humano"
+        "text": "Sem forma e vazia"
       },
       {
         "id": "b",
-        "text": "Iluminada pelo sol"
+        "text": "Já habitada pelo ser humano"
       },
       {
         "id": "c",
-        "text": "Cheia de plantas e animais"
+        "text": "Iluminada pelo sol"
       },
       {
         "id": "d",
-        "text": "Sem forma e vazia"
+        "text": "Cheia de plantas e animais"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "a",
     "evidenceSpan": "estava sem forma e vazia",
     "feedbackCorrect": "O texto descreve a terra ainda sem forma e vazia, à espera da ação de Deus.",
     "feedbackWrong": {
-      "a": "O ser humano só é criado em Gênesis 1:27.",
-      "b": "Havia trevas; a luz só vem em Gênesis 1:3.",
-      "c": "Plantas e animais só aparecem nos dias seguintes (Gn 1:11–25)."
+      "b": "O ser humano só é criado em Gênesis 1:27.",
+      "c": "Havia trevas; a luz só vem em Gênesis 1:3.",
+      "d": "Plantas e animais só aparecem nos dias seguintes (Gn 1:11–25)."
     },
     "hint": "Leia a primeira parte do versículo.",
     "learningObjective": "Observar o estado inicial da terra.",
     "evidence": [
       "Gênesis 1:2"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-sem-gen-01-criador-04",
@@ -183,26 +183,26 @@
       },
       {
         "id": "b",
-        "text": "luz"
+        "text": "trevas"
       },
       {
         "id": "c",
-        "text": "trevas"
+        "text": "luz"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "havia trevas sobre a face do abismo",
     "feedbackCorrect": "Antes da luz havia trevas sobre o abismo: o ponto de partida que Deus vai transformar.",
     "feedbackWrong": {
       "a": "As águas aparecem no fim do versículo; sobre o abismo havia trevas.",
-      "b": "A luz só surge em Gênesis 1:3, quando Deus fala."
+      "c": "A luz só surge em Gênesis 1:3, quando Deus fala."
     },
     "hint": "O que existia antes de Deus fazer a luz?",
     "learningObjective": "Lembrar o cenário inicial da criação.",
     "evidence": [
       "Gênesis 1:1–2"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-01-criador-06",
@@ -364,7 +364,7 @@
       },
       {
         "id": "b",
-        "text": "Mostra a terra surgindo sem a ação de Deus"
+        "text": "Explica de que material Deus fez os céus"
       },
       {
         "id": "c",
@@ -372,16 +372,16 @@
       },
       {
         "id": "d",
-        "text": "Explica de que material Deus fez os céus"
+        "text": "Mostra a terra surgindo sem a ação de Deus"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "A terra, porém, estava sem forma e vazia",
     "feedbackCorrect": "Depois de dizer que Deus criou tudo, o texto mostra a terra ainda sem forma, à espera dele.",
     "feedbackWrong": {
-      "b": "A terra está dentro do que Deus criou em 1:1.",
+      "b": "O texto não fala de material; fala de como a terra estava.",
       "c": "O texto não conta duas criações; continua a mesma cena.",
-      "d": "O texto não fala de material; fala de como a terra estava."
+      "d": "A terra está dentro do que Deus criou em 1:1."
     },
     "hint": "Pense no que o \"porém\" faz entre os dois versículos.",
     "learningObjective": "Relacionar a afirmação de 1:1 com a descrição de 1:2.",
@@ -591,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "trevas"
+        "text": "face do abismo"
       },
       {
         "id": "b",
@@ -599,15 +599,15 @@
       },
       {
         "id": "c",
-        "text": "face do abismo"
+        "text": "trevas"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "o Espírito de Deus pairava sobre as águas",
     "feedbackCorrect": "O Espírito de Deus já está ali, sobre as águas, antes da primeira palavra.",
     "feedbackWrong": {
-      "a": "As trevas descrevem a terra antes da luz; a presença de Deus vem no fim do versículo.",
-      "c": "O abismo descreve o cenário, não a presença de Deus."
+      "a": "O abismo descreve o cenário, não a presença de Deus.",
+      "c": "As trevas descrevem a terra antes da luz; a presença de Deus vem no fim do versículo."
     },
     "hint": "Procure alguém, não um lugar.",
     "learningObjective": "Sustentar com o texto que Deus está presente desde o início.",
@@ -635,11 +635,11 @@
       },
       {
         "id": "b",
-        "text": "Deus fez o mundo e depois se afastou dele"
+        "text": "O caos existia antes de Deus, como matéria sem dono"
       },
       {
         "id": "c",
-        "text": "O caos existia antes de Deus, como matéria sem dono"
+        "text": "Deus fez o mundo e depois se afastou dele"
       },
       {
         "id": "d",
@@ -650,8 +650,8 @@
     "evidenceSpan": "No princípio, Deus criou os céus e a terra",
     "feedbackCorrect": "O texto começa com Deus criando, e seu Espírito já paira sobre a terra vazia.",
     "feedbackWrong": {
-      "b": "O Espírito presente sobre as águas desmente um Deus distante.",
-      "c": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
+      "b": "Nada aparece antes de Deus: \"No princípio, Deus criou\".",
+      "c": "O Espírito presente sobre as águas desmente um Deus distante.",
       "d": "Não há batalha: o Espírito paira em paz sobre as águas."
     },
     "hint": "Compare cada opção com o começo e o fim do trecho.",
@@ -727,26 +727,26 @@
       },
       {
         "id": "b",
-        "text": "criou"
+        "text": "encontrou"
       },
       {
         "id": "c",
-        "text": "encontrou"
+        "text": "criou"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "Deus criou os céus e a terra",
     "feedbackCorrect": "No texto, só Deus é sujeito desse verbo: ele faz existir, não só arruma.",
     "feedbackWrong": {
       "a": "Organizar supõe algo antes; o texto diz que Deus fez os céus e a terra.",
-      "c": "Deus não acha o mundo pronto; ele o faz existir."
+      "b": "Deus não acha o mundo pronto; ele o faz existir."
     },
     "hint": "É o verbo que dá nome à cena.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
     "evidence": [
       "Gênesis 1:1"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-01-criador-06",
@@ -771,18 +771,18 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma segunda criação do mundo"
-      },
-      {
-        "id": "b",
         "text": "Cristo presente na criação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Anjos ajudando Deus a criar"
+      },
+      {
+        "id": "c",
+        "text": "Uma segunda criação do mundo"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "No princípio, Deus criou",
     "evidence": [
       "Gênesis 1:1",
@@ -790,12 +790,12 @@
     ],
     "feedbackCorrect": "João relê Gênesis: o Verbo, Jesus, estava no princípio e tudo foi feito por meio dele.",
     "feedbackWrong": {
-      "a": "João fala da mesma criação de Gênesis, não de outra.",
-      "c": "Nenhum dos textos fala de anjos; tudo foi feito por meio do Verbo."
+      "b": "Nenhum dos textos fala de anjos; tudo foi feito por meio do Verbo.",
+      "c": "João fala da mesma criação de Gênesis, não de outra."
     },
     "hint": "Veja o que João diz sobre por meio de quem tudo foi feito.",
     "learningObjective": "Ligar a criação de Gênesis à pessoa de Cristo, como o NT faz.",
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "princípio",
@@ -865,11 +865,11 @@
     "options": [
       {
         "id": "a",
-        "text": "as estrelas"
+        "text": "o maior"
       },
       {
         "id": "b",
-        "text": "o maior"
+        "text": "as estrelas"
       },
       {
         "id": "c",
@@ -880,8 +880,8 @@
     "evidenceSpan": "o menor para governar a noite",
     "feedbackCorrect": "O menor luminar governa a noite; o maior, o dia. Deus dá a cada um a sua função.",
     "feedbackWrong": {
-      "a": "Em 1:16 as estrelas aparecem no fim, sem função nomeada; ali a noite cabe ao menor.",
-      "b": "O maior governa o dia, não a noite."
+      "a": "O maior governa o dia, não a noite.",
+      "b": "Em 1:16 as estrelas aparecem no fim, sem função nomeada; ali a noite cabe ao menor."
     },
     "hint": "Leia a parte do versículo que fala da noite.",
     "learningObjective": "Identificar a função de cada luminar em Gênesis 1:16.",
@@ -905,35 +905,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Dá um nome a cada um deles"
-      },
-      {
-        "id": "b",
-        "text": "Manda que fiquem em um só lugar"
-      },
-      {
-        "id": "c",
         "text": "Coloca-os sob o domínio do ser humano"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Dá um nome a cada um deles"
+      },
+      {
+        "id": "c",
         "text": "Abençoa e manda que se multipliquem"
+      },
+      {
+        "id": "d",
+        "text": "Manda que fiquem em um só lugar"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "c",
     "evidenceSpan": "E Deus os abençoou",
     "feedbackCorrect": "Deus os abençoa e manda que se multipliquem: a vida nova vem com bênção.",
     "feedbackWrong": {
-      "a": "Dar nome aos animais aparece mais tarde, com Adão (Gn 2:19).",
-      "b": "Ajuntar-se em um só lugar é ordem às águas (1:9); aqui Deus manda encher os mares.",
-      "c": "O domínio humano só aparece em 1:26–28, no sexto dia."
+      "a": "O domínio humano só aparece em 1:26–28, no sexto dia.",
+      "b": "Dar nome aos animais aparece mais tarde, com Adão (Gn 2:19).",
+      "d": "Ajuntar-se em um só lugar é ordem às águas (1:9); aqui Deus manda encher os mares."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar que Deus abençoa os seres vivos do quinto dia.",
     "evidence": [
       "Gênesis 1:22"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-02-dias-04",
@@ -995,30 +995,30 @@
     "options": [
       {
         "id": "a",
-        "text": "aves"
+        "text": "peixes"
       },
       {
         "id": "b",
-        "text": "gado"
+        "text": "aves"
       },
       {
         "id": "c",
-        "text": "peixes"
+        "text": "gado"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "gado, répteis e animais selvagens",
     "feedbackCorrect": "No sexto dia a terra produz gado, répteis e animais selvagens: os seres da terra firme.",
     "feedbackWrong": {
-      "a": "As aves também são do quinto dia (1:20–21).",
-      "c": "Os peixes vêm das águas, no quinto dia (1:20–21)."
+      "a": "Os peixes vêm das águas, no quinto dia (1:20–21).",
+      "b": "As aves também são do quinto dia (1:20–21)."
     },
     "hint": "Pense nos animais que vivem na terra firme.",
     "learningObjective": "Lembrar os seres que a terra produz no sexto dia.",
     "evidence": [
       "Gênesis 1:24"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-02-dias-06",
@@ -1043,7 +1043,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O medo diante dos animais"
+        "text": "Deus bom, obra boa"
       },
       {
         "id": "b",
@@ -1051,15 +1051,15 @@
       },
       {
         "id": "c",
-        "text": "Deus bom, obra boa"
+        "text": "O medo diante dos animais"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "e Deus viu que isso era bom",
     "feedbackCorrect": "\"Bom\" aparece nos dois: Deus é bom, e a obra dele também é.",
     "feedbackWrong": {
-      "a": "Nenhum dos textos fala de medo; os dois falam do que é bom.",
-      "b": "Deus olha para a obra e a aprova; não a abandona."
+      "b": "Deus olha para a obra e a aprova; não a abandona.",
+      "c": "Nenhum dos textos fala de medo; os dois falam do que é bom."
     },
     "hint": "Veja o parecer de Deus no fim de Gênesis 1:25.",
     "learningObjective": "Ver que o \"bom\" de Gênesis ecoa no louvor dos salmos.",
@@ -1067,7 +1067,7 @@
       "Gênesis 1:25",
       "Salmos 145:9"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "répteis",
@@ -1136,7 +1136,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Haja"
+        "text": "expansão"
       },
       {
         "id": "b",
@@ -1144,15 +1144,15 @@
       },
       {
         "id": "c",
-        "text": "expansão"
+        "text": "Haja"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "para fazer a separação entre o dia e a noite",
     "feedbackCorrect": "\"Para\" introduz a finalidade: os luzeiros existem para servir, separando e marcando o tempo.",
     "feedbackWrong": {
-      "a": "\"Haja\" é a ordem que traz os luzeiros; a função vem depois.",
-      "c": "\"Expansão\" diz onde ficam os luzeiros, não para que servem."
+      "a": "\"Expansão\" diz onde ficam os luzeiros, não para que servem.",
+      "c": "\"Haja\" é a ordem que traz os luzeiros; a função vem depois."
     },
     "hint": "Procure a palavra que se repete antes de cada função.",
     "learningObjective": "Reconhecer a relação de propósito em Gênesis 1:14.",
@@ -1176,35 +1176,35 @@
     "options": [
       {
         "id": "a",
-        "text": "As águas geram a vida sozinhas, sem Deus agir"
-      },
-      {
-        "id": "b",
-        "text": "Deus ordena, mas deixa a obra para depois"
-      },
-      {
-        "id": "c",
         "text": "Deus mesmo realiza o que acabou de anunciar"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "As águas geram a vida sozinhas, sem Deus agir"
+      },
+      {
+        "id": "c",
         "text": "Deus anuncia uma coisa e faz outra diferente"
+      },
+      {
+        "id": "d",
+        "text": "Deus ordena, mas deixa a obra para depois"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "E Deus criou os grandes animais marinhos",
     "feedbackCorrect": "Em 1:20 Deus manda as águas se encherem; em 1:21 ele mesmo cria os seres das águas e as aves.",
     "feedbackWrong": {
-      "a": "Em 1:21 o sujeito é Deus: \"E Deus criou\".",
-      "b": "A obra vem logo em seguida, no versículo seguinte.",
-      "d": "O que Deus faz corresponde ao que disse: seres das águas e aves."
+      "b": "Em 1:21 o sujeito é Deus: \"E Deus criou\".",
+      "c": "O que Deus faz corresponde ao que disse: seres das águas e aves.",
+      "d": "A obra vem logo em seguida, no versículo seguinte."
     },
     "hint": "Compare o sujeito dos verbos em 1:20 e em 1:21.",
     "learningObjective": "Relacionar a palavra de Deus com a sua ação criadora.",
     "evidence": [
       "Gênesis 1:20–21"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-02-dias-04",
@@ -1318,19 +1318,19 @@
       },
       {
         "id": "b",
-        "text": "A noite pertence às trevas"
+        "text": "O sol é dono do dia"
       },
       {
         "id": "c",
-        "text": "O sol é dono do dia"
+        "text": "A noite pertence às trevas"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Deus chamou a luz de Dia",
     "feedbackCorrect": "Quem dá nome ao dia e à noite é o dono deles, e o salmo confirma: são de Deus.",
     "feedbackWrong": {
-      "b": "O salmo diz o contrário: \"tua é a noite\".",
-      "c": "Nenhum dos textos dá o dia ao sol; o salmista diz \"Teu é o dia\"."
+      "b": "Nenhum dos textos dá o dia ao sol; o salmista diz \"Teu é o dia\".",
+      "c": "O salmo diz o contrário: \"tua é a noite\"."
     },
     "hint": "Compare quem dá os nomes em Gênesis com a quem o salmo entrega o dia.",
     "learningObjective": "Relacionar o nomear de Deus com o seu domínio sobre o tempo.",
@@ -1447,35 +1447,35 @@
     "options": [
       {
         "id": "a",
-        "text": "A terra gera vida por conta própria; Deus só observa"
+        "text": "A matéria vale pouco; só o espiritual tem valor"
       },
       {
         "id": "b",
-        "text": "O mundo criado é bom porque Deus o fez e o aprova"
+        "text": "A terra gera vida por conta própria; Deus só observa"
       },
       {
         "id": "c",
-        "text": "Os animais só são bons porque servem ao ser humano"
+        "text": "O mundo criado é bom porque Deus o fez e o aprova"
       },
       {
         "id": "d",
-        "text": "A matéria vale pouco; só o espiritual tem valor"
+        "text": "Os animais só são bons porque servem ao ser humano"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "e Deus viu que isso era bom",
     "feedbackCorrect": "Deus avalia a obra e a chama de boa, antes mesmo de o ser humano existir.",
     "feedbackWrong": {
-      "a": "A terra produz porque Deus manda (1:24), e é Deus quem faz os animais (1:25).",
-      "c": "O parecer de Deus vem antes da criação do ser humano (1:26).",
-      "d": "Deus olha para terra, plantas e animais e diz que é bom."
+      "a": "Deus olha para terra, plantas e animais e diz que é bom.",
+      "b": "A terra produz porque Deus manda (1:24), e é Deus quem faz os animais (1:25).",
+      "d": "O parecer de Deus vem antes da criação do ser humano (1:26)."
     },
     "hint": "Veja quem avalia a obra e em que momento isso acontece.",
     "learningObjective": "Interpretar o refrão \"era bom\" como aprovação de Deus sobre a criação material.",
     "evidence": [
       "Gênesis 1:24–25"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-02-dias-04",
@@ -1591,19 +1591,19 @@
       },
       {
         "id": "b",
-        "text": "Deus deixa o caos como está"
+        "text": "A vida surge do caos"
       },
       {
         "id": "c",
-        "text": "A vida surge do caos"
+        "text": "Deus deixa o caos como está"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Que as águas se encham de enxames abundantes de seres vivos",
     "feedbackCorrect": "Deus enche águas, céu e terra de vida; Isaías explica: ele não fez o mundo para ficar vazio.",
     "feedbackWrong": {
-      "b": "Os dois textos mostram o contrário: Deus não deixa a terra vazia.",
-      "c": "Em Gênesis quem enche as águas é a palavra de Deus, não o caos."
+      "b": "Em Gênesis quem enche as águas é a palavra de Deus, não o caos.",
+      "c": "Os dois textos mostram o contrário: Deus não deixa a terra vazia."
     },
     "hint": "Compare o que Deus quer para as águas e o que Isaías diz sobre a terra.",
     "learningObjective": "Ligar o encher da criação ao propósito de Deus de uma terra habitada.",
@@ -1721,11 +1721,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Outros seres humanos, como servos"
+        "text": "O sol, a lua e as estrelas do céu"
       },
       {
         "id": "b",
-        "text": "O sol, a lua e as estrelas do céu"
+        "text": "Peixes, aves, animais e toda a terra"
       },
       {
         "id": "c",
@@ -1733,23 +1733,23 @@
       },
       {
         "id": "d",
-        "text": "Peixes, aves, animais e toda a terra"
+        "text": "Outros seres humanos, como servos"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "b",
     "evidenceSpan": "que ele tenha domínio sobre os peixes do mar",
     "feedbackCorrect": "A lista vai dos peixes aos répteis e inclui toda a terra; não inclui outras pessoas.",
     "feedbackWrong": {
-      "a": "A lista traz só criaturas; ninguém recebe domínio sobre outro ser humano.",
-      "b": "Os astros não estão na lista; eles governam o dia e a noite (1:16).",
-      "c": "Os domésticos estão na lista, mas ela inclui peixes, aves, répteis e toda a terra."
+      "a": "Os astros não estão na lista; eles governam o dia e a noite (1:16).",
+      "c": "Os domésticos estão na lista, mas ela inclui peixes, aves, répteis e toda a terra.",
+      "d": "A lista traz só criaturas; ninguém recebe domínio sobre outro ser humano."
     },
     "hint": "Leia a lista que vem depois de \"domínio\".",
     "learningObjective": "Observar o alcance do domínio dado ao ser humano.",
     "evidence": [
       "Gênesis 1:26"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-03-imagem-04",
@@ -1811,7 +1811,7 @@
     "options": [
       {
         "id": "a",
-        "text": "selvagens"
+        "text": "marinhos"
       },
       {
         "id": "b",
@@ -1819,15 +1819,15 @@
       },
       {
         "id": "c",
-        "text": "marinhos"
+        "text": "selvagens"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "sobre os animais domésticos",
     "feedbackCorrect": "\"Animais domésticos\" completam a lista: o domínio alcança todo tipo de criatura.",
     "feedbackWrong": {
-      "a": "Os selvagens aparecem em 1:24–25; nesta lista, o texto cita outros.",
-      "c": "Os seres do mar já estão no começo da lista, como \"peixes do mar\"."
+      "a": "Os seres do mar já estão no começo da lista, como \"peixes do mar\".",
+      "c": "Os selvagens aparecem em 1:24–25; nesta lista, o texto cita outros."
     },
     "hint": "Pense nos animais que vivem perto das pessoas.",
     "learningObjective": "Lembrar a lista das criaturas sob o domínio humano.",
@@ -1859,22 +1859,22 @@
     "options": [
       {
         "id": "a",
-        "text": "A imagem de Deus continua no homem"
+        "text": "O homem é mais um animal"
       },
       {
         "id": "b",
-        "text": "O homem é mais um animal"
+        "text": "A imagem de Deus continua no homem"
       },
       {
         "id": "c",
         "text": "A imagem se perde no dilúvio"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "à sua imagem",
     "feedbackCorrect": "\"Imagem\" liga os dois: mesmo depois do dilúvio, o homem segue feito à imagem de Deus.",
     "feedbackWrong": {
-      "b": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
+      "a": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
       "c": "Depois do dilúvio, Deus ainda diz que fez o homem à sua imagem."
     },
     "hint": "Veja por que Gênesis 9:6 protege a vida humana.",
@@ -1883,7 +1883,7 @@
       "Gênesis 1:27",
       "Gênesis 9:6"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "criou",
@@ -1956,26 +1956,26 @@
       },
       {
         "id": "b",
-        "text": "encham"
+        "text": "abençoou"
       },
       {
         "id": "c",
-        "text": "abençoou"
+        "text": "encham"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "E Deus os abençoou",
     "feedbackCorrect": "Primeiro vem a bênção; só depois a tarefa. O que Deus pede nasce do que ele dá.",
     "feedbackWrong": {
       "a": "\"Dominem\" é a última ordem do versículo, não a primeira ação de Deus.",
-      "b": "\"Encham\" já é parte da tarefa, dita depois da bênção."
+      "c": "\"Encham\" já é parte da tarefa, dita depois da bênção."
     },
     "hint": "Olhe o começo do versículo, antes das aspas.",
     "learningObjective": "Reconhecer que a bênção vem antes da tarefa.",
     "evidence": [
       "Gênesis 1:28"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-03-imagem-03",
@@ -1992,11 +1992,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O domínio vem porque o ser humano é mais forte que os animais"
+        "text": "O domínio é o que torna o ser humano imagem de Deus"
       },
       {
         "id": "b",
-        "text": "O domínio é o que torna o ser humano imagem de Deus"
+        "text": "O domínio vem porque o ser humano é mais forte que os animais"
       },
       {
         "id": "c",
@@ -2011,8 +2011,8 @@
     "evidenceSpan": "Façamos o homem à nossa imagem",
     "feedbackCorrect": "Deus faz o ser humano à sua imagem e, na mesma fala, lhe dá uma tarefa: governar em nome dele.",
     "feedbackWrong": {
-      "a": "O texto não fala de força; o domínio é dado por Deus.",
-      "b": "A ordem é inversa: primeiro a imagem, depois o domínio como tarefa.",
+      "a": "A ordem é inversa: primeiro a imagem, depois o domínio como tarefa.",
+      "b": "O texto não fala de força; o domínio é dado por Deus.",
       "d": "Quem dá o domínio continua sendo Deus; o ser humano governa sob ele."
     },
     "hint": "Veja o que vem primeiro na fala de Deus em 1:26.",
@@ -2082,30 +2082,30 @@
     "options": [
       {
         "id": "a",
-        "text": "temam"
+        "text": "deixem"
       },
       {
         "id": "b",
-        "text": "sujeitem"
+        "text": "temam"
       },
       {
         "id": "c",
-        "text": "deixem"
+        "text": "sujeitem"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "encham a terra e a sujeitem",
     "feedbackCorrect": "Sujeitar é pôr a terra em ordem sob o governo de Deus, como quem administra o que é dele.",
     "feedbackWrong": {
-      "a": "O texto não manda temer a terra; o ser humano é chamado a governá-la.",
-      "c": "Deus não manda largar a terra; manda encher e cuidar dela."
+      "a": "Deus não manda largar a terra; manda encher e cuidar dela.",
+      "b": "O texto não manda temer a terra; o ser humano é chamado a governá-la."
     },
     "hint": "Leia a lista de ordens que Deus dá em 1:28.",
     "learningObjective": "Compreender a tarefa que acompanha a bênção.",
     "evidence": [
       "Gênesis 1:28"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-03-imagem-06",
@@ -2223,30 +2223,30 @@
     "options": [
       {
         "id": "a",
-        "text": "homem e mulher"
-      },
-      {
-        "id": "b",
         "text": "o homem"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sua imagem"
+      },
+      {
+        "id": "c",
+        "text": "homem e mulher"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "homem e mulher os criou",
     "feedbackCorrect": "\"Homem e mulher os criou\" fecha a frase sobre a imagem: os dois a carregam juntos.",
     "feedbackWrong": {
-      "b": "\"O homem\" aqui é o ser humano; o versículo explica logo depois quem são.",
-      "c": "Esse trecho fala da imagem, mas não diz quem a recebe."
+      "a": "\"O homem\" aqui é o ser humano; o versículo explica logo depois quem são.",
+      "b": "Esse trecho fala da imagem, mas não diz quem a recebe."
     },
     "hint": "Olhe para o fim do versículo.",
     "learningObjective": "Sustentar com o texto que homem e mulher são igualmente imagem de Deus.",
     "evidence": [
       "Gênesis 1:27"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-03-imagem-03",
@@ -2271,27 +2271,27 @@
       },
       {
         "id": "c",
-        "text": "Toda pessoa tem dignidade porque foi feita à imagem de Deus"
+        "text": "Só o homem reflete Deus; a mulher vem em segundo plano"
       },
       {
         "id": "d",
-        "text": "Só o homem reflete Deus; a mulher vem em segundo plano"
+        "text": "Toda pessoa tem dignidade porque foi feita à imagem de Deus"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "d",
     "evidenceSpan": "à imagem de Deus o criou",
     "feedbackCorrect": "A dignidade vem do ato de Deus, não de feitos humanos, e vale para homem e mulher.",
     "feedbackWrong": {
       "a": "O ser humano ainda não fez nada: a imagem é dada antes de qualquer tarefa.",
       "b": "Refletir Deus não é ser Deus: o texto repete que o ser humano foi criado.",
-      "d": "O texto diz \"homem e mulher os criou\", logo depois de falar da imagem."
+      "c": "O texto diz \"homem e mulher os criou\", logo depois de falar da imagem."
     },
     "hint": "Pense em quem age no versículo e em quem recebe a imagem.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a dignidade humana.",
     "evidence": [
       "Gênesis 1:27"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-03-imagem-04",
@@ -2359,26 +2359,26 @@
       },
       {
         "id": "b",
-        "text": "vontade"
+        "text": "imagem"
       },
       {
         "id": "c",
-        "text": "imagem"
+        "text": "vontade"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Façamos o homem à nossa imagem",
     "feedbackCorrect": "\"Imagem\": o ser humano foi feito para refletir quem Deus é, como um retrato vivo.",
     "feedbackWrong": {
       "a": "O texto não fala de medida; fala de algo que reflete Deus.",
-      "b": "Deus age por sua vontade, mas o texto diz outra coisa sobre como o ser humano é feito."
+      "c": "Deus age por sua vontade, mas o texto diz outra coisa sobre como o ser humano é feito."
     },
     "hint": "É a palavra que o versículo seguinte repete duas vezes.",
     "learningObjective": "Lembrar o termo que carrega o sentido teológico da cena.",
     "evidence": [
       "Gênesis 1:26"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-03-imagem-06",
@@ -2403,23 +2403,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A semelhança é só aparência"
+        "text": "Só os crentes refletem Deus"
       },
       {
         "id": "b",
-        "text": "Respeito por quem reflete Deus"
+        "text": "A semelhança é só aparência"
       },
       {
         "id": "c",
-        "text": "Só os crentes refletem Deus"
+        "text": "Respeito por quem reflete Deus"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "conforme a nossa semelhança",
     "feedbackCorrect": "Tiago tira a consequência: quem foi feito à semelhança de Deus não deve ser amaldiçoado.",
     "feedbackWrong": {
-      "a": "Tiago não fala de aparência, e sim do valor de quem Deus fez.",
-      "c": "Tiago fala dos \"homens\" em geral, não só dos que creem."
+      "a": "Tiago fala dos \"homens\" em geral, não só dos que creem.",
+      "b": "Tiago não fala de aparência, e sim do valor de quem Deus fez."
     },
     "hint": "Veja por que Tiago acha grave amaldiçoar alguém.",
     "learningObjective": "Ligar a imagem de Deus ao respeito por toda pessoa.",
@@ -2427,7 +2427,7 @@
       "Gênesis 1:26",
       "Tiago 3:9"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "link": {
       "a": [
         "Façamos",
@@ -2501,19 +2501,19 @@
       },
       {
         "id": "b",
-        "text": "havia realizado"
+        "text": "toda a obra"
       },
       {
         "id": "c",
-        "text": "toda a obra"
+        "text": "havia realizado"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "E Deus abençoou o sétimo dia",
     "feedbackCorrect": "Deus abençoa um dia: o próprio tempo recebe a bênção dele.",
     "feedbackWrong": {
-      "b": "Esse trecho fala do que Deus fez, não do que ele abençoou.",
-      "c": "A obra é aquilo de que Deus descansou; o que ele abençoa é outra coisa."
+      "b": "A obra é aquilo de que Deus descansou; o que ele abençoa é outra coisa.",
+      "c": "Esse trecho fala do que Deus fez, não do que ele abençoou."
     },
     "hint": "Leia a primeira frase de 2:3.",
     "learningObjective": "Identificar o que Deus abençoa em Gênesis 2:3.",
@@ -2537,11 +2537,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A primeira parte da criação"
+        "text": "Só a terra, preparada para o ser humano"
       },
       {
         "id": "b",
-        "text": "O jardim do Éden e seus rios"
+        "text": "A primeira parte da criação"
       },
       {
         "id": "c",
@@ -2549,16 +2549,16 @@
       },
       {
         "id": "d",
-        "text": "Só a terra, preparada para o ser humano"
+        "text": "O jardim do Éden e seus rios"
       }
     ],
     "correctOptionId": "c",
     "evidenceSpan": "os céus e a terra e todo o seu exército foram completados",
     "feedbackCorrect": "Céus, terra e \"todo o seu exército\", tudo o que os enche, chegam ao fim da obra.",
     "feedbackWrong": {
-      "a": "Não há segunda parte: tudo foi completado.",
-      "b": "O Éden só aparece em Gênesis 2:8; aqui é a criação inteira.",
-      "d": "O texto fala dos céus e da terra, e de tudo o que os enche."
+      "a": "O texto fala dos céus e da terra, e de tudo o que os enche.",
+      "b": "Não há segunda parte: tudo foi completado.",
+      "d": "O Éden só aparece em Gênesis 2:8; aqui é a criação inteira."
     },
     "hint": "Leia a lista antes de \"foram completados\".",
     "learningObjective": "Observar que a criação inteira foi completada.",
@@ -2627,11 +2627,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "Rei"
       },
       {
         "id": "b",
-        "text": "Rei"
+        "text": "Senhor"
       },
       {
         "id": "c",
@@ -2642,8 +2642,8 @@
     "evidenceSpan": "como Criador",
     "feedbackCorrect": "\"Como Criador\": o texto lembra que toda a obra da qual Deus descansa é dele.",
     "feedbackWrong": {
-      "a": "\"Senhor Deus\" aparece em 2:4; em 2:3 o título é outro.",
-      "b": "O texto não chama Deus de Rei aqui; destaca quem fez a obra."
+      "a": "O texto não chama Deus de Rei aqui; destaca quem fez a obra.",
+      "b": "\"Senhor Deus\" aparece em 2:4; em 2:3 o título é outro."
     },
     "hint": "O título tem a ver com a obra que Deus acabou de realizar.",
     "learningObjective": "Lembrar como o texto se refere a Deus no sétimo dia.",
@@ -2675,23 +2675,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma obra que ficou pela metade"
-      },
-      {
-        "id": "b",
         "text": "Uma obra levada até o fim"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Uma obra feita sem ordem"
+      },
+      {
+        "id": "c",
+        "text": "Uma obra que ficou pela metade"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "tendo Deus terminado no dia sétimo a sua obra",
     "feedbackCorrect": "\"Obra\" liga os dois: a criação e o tabernáculo chegam ao fim, completos.",
     "feedbackWrong": {
-      "a": "Os dois textos dizem que a obra foi terminada.",
-      "c": "As duas obras seguem o que Deus quis, até o fim."
+      "b": "As duas obras seguem o que Deus quis, até o fim.",
+      "c": "Os dois textos dizem que a obra foi terminada."
     },
     "hint": "Veja o que acontece com a obra nos dois textos.",
     "learningObjective": "Ligar o fim da criação ao fim da obra do tabernáculo.",
@@ -2699,7 +2699,7 @@
       "Gênesis 2:2",
       "Êxodo 39:32"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "Deus",
@@ -2768,11 +2768,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nele"
+        "text": "como"
       },
       {
         "id": "b",
-        "text": "como"
+        "text": "nele"
       },
       {
         "id": "c",
@@ -2783,8 +2783,8 @@
     "evidenceSpan": "pois nele descansou",
     "feedbackCorrect": "\"Pois\" dá o motivo: o dia é abençoado porque nele Deus descansou.",
     "feedbackWrong": {
-      "a": "\"Nele\" aponta para o dia, mas quem introduz o motivo é outra palavra.",
-      "b": "\"Como\" introduz o título de Deus, Criador, não o motivo da bênção."
+      "a": "\"Como\" introduz o título de Deus, Criador, não o motivo da bênção.",
+      "b": "\"Nele\" aponta para o dia, mas quem introduz o motivo é outra palavra."
     },
     "hint": "Leia a segunda metade de 2:3: ali está o motivo.",
     "learningObjective": "Reconhecer a relação de causa em Gênesis 2:3.",
@@ -2808,27 +2808,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus cria o ser humano nesse dia"
+        "text": "Deus corrige o que tinha saído errado"
       },
       {
         "id": "b",
-        "text": "Deus para de criar e abençoa o dia"
+        "text": "Deus cria o ser humano nesse dia"
       },
       {
         "id": "c",
-        "text": "Deus corrige o que tinha saído errado"
+        "text": "Deus para de criar e abençoa o dia"
       },
       {
         "id": "d",
         "text": "Deus abençoa os animais e as aves"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "descansou nesse dia de toda a sua obra que fizera",
     "feedbackCorrect": "Nos seis dias Deus fala e faz; no sétimo ele para, abençoa e santifica o próprio dia.",
     "feedbackWrong": {
-      "a": "O ser humano foi criado no sexto dia (1:27–31).",
-      "c": "Não havia o que corrigir: tudo era muito bom (1:31).",
+      "a": "Não havia o que corrigir: tudo era muito bom (1:31).",
+      "b": "O ser humano foi criado no sexto dia (1:27–31).",
       "d": "Essa bênção é do quinto dia (1:22); aqui Deus abençoa um dia."
     },
     "hint": "Compare o que Deus faz no sétimo dia com o que fez nos anteriores.",
@@ -2836,7 +2836,7 @@
     "evidence": [
       "Gênesis 2:2–3"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-04-descanso-04",
@@ -2898,7 +2898,7 @@
     "options": [
       {
         "id": "a",
-        "text": "terminado"
+        "text": "começado"
       },
       {
         "id": "b",
@@ -2906,22 +2906,22 @@
       },
       {
         "id": "c",
-        "text": "começado"
+        "text": "terminado"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "tendo Deus terminado",
     "feedbackCorrect": "\"Tendo Deus terminado\": o descanso vem depois da obra acabada, não no meio dela.",
     "feedbackWrong": {
-      "b": "Nada foi interrompido; o texto diz que a obra estava completa (2:1).",
-      "c": "A obra não estava começando: ocupou os seis dias anteriores."
+      "a": "A obra não estava começando: ocupou os seis dias anteriores.",
+      "b": "Nada foi interrompido; o texto diz que a obra estava completa (2:1)."
     },
     "hint": "Veja o que 2:1 diz sobre os céus e a terra.",
     "learningObjective": "Compreender a sequência entre terminar e descansar.",
     "evidence": [
       "Gênesis 2:2"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-04-descanso-06",
@@ -2946,7 +2946,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Regra sem ligação com a criação"
+        "text": "Ritmo de trabalho e descanso"
       },
       {
         "id": "b",
@@ -2954,15 +2954,15 @@
       },
       {
         "id": "c",
-        "text": "Ritmo de trabalho e descanso"
+        "text": "Regra sem ligação com a criação"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "E Deus abençoou o sétimo dia e o santificou",
     "feedbackCorrect": "Êxodo apoia o sábado em Gênesis: o povo trabalha seis dias e descansa, como Deus.",
     "feedbackWrong": {
-      "a": "Êxodo liga o sábado à criação: \"em seis dias, o Senhor fez\".",
-      "b": "O sábado não é prêmio: Êxodo o apoia no que Deus fez."
+      "b": "O sábado não é prêmio: Êxodo o apoia no que Deus fez.",
+      "c": "Êxodo liga o sábado à criação: \"em seis dias, o Senhor fez\"."
     },
     "hint": "Veja o motivo que Êxodo dá para o sábado.",
     "learningObjective": "Relacionar o sétimo dia da criação com o sábado de Israel.",
@@ -2970,7 +2970,7 @@
       "Gênesis 2:3",
       "Êxodo 20:11"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "abençoou",
@@ -3043,26 +3043,26 @@
       },
       {
         "id": "b",
-        "text": "completados"
+        "text": "os céus"
       },
       {
         "id": "c",
-        "text": "os céus"
+        "text": "completados"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "foram completados",
     "feedbackCorrect": "\"Completados\": o descanso de 2:2 se apoia numa obra que chegou ao fim.",
     "feedbackWrong": {
       "a": "\"Exército\" diz o que enche céus e terra, não o estado da obra.",
-      "c": "\"Os céus\" dizem o que foi feito, não se a obra terminou."
+      "b": "\"Os céus\" dizem o que foi feito, não se a obra terminou."
     },
     "hint": "Procure a palavra que diz em que estado a obra ficou.",
     "learningObjective": "Sustentar com o texto que o descanso vem da obra concluída.",
     "evidence": [
       "Gênesis 2:1"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-04-descanso-03",
@@ -3083,7 +3083,7 @@
       },
       {
         "id": "b",
-        "text": "Deus parou por cansaço, como nós paramos no fim do dia"
+        "text": "Deus para porque a obra está completa, e abençoa o dia"
       },
       {
         "id": "c",
@@ -3091,23 +3091,23 @@
       },
       {
         "id": "d",
-        "text": "Deus para porque a obra está completa, e abençoa o dia"
+        "text": "Deus parou por cansaço, como nós paramos no fim do dia"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "b",
     "evidenceSpan": "E Deus abençoou o sétimo dia e o santificou",
     "feedbackCorrect": "Deus para diante da obra acabada e ainda abençoa o dia: é o descanso de quem completou.",
     "feedbackWrong": {
       "a": "Deus abençoa e santifica o dia; não é uma despedida do mundo.",
-      "b": "O texto dá o motivo: a obra terminada, não a fadiga (Is 40:28).",
-      "c": "É justamente o único dia que Deus abençoa e santifica."
+      "c": "É justamente o único dia que Deus abençoa e santifica.",
+      "d": "O texto dá o motivo: a obra terminada, não a fadiga (Is 40:28)."
     },
     "hint": "Compare cada opção com o que Deus faz depois de descansar.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o descanso de Deus.",
     "evidence": [
       "Gênesis 2:2–3"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-04-descanso-04",
@@ -3171,22 +3171,22 @@
     "options": [
       {
         "id": "a",
-        "text": "encerrou"
+        "text": "santificou"
       },
       {
         "id": "b",
-        "text": "santificou"
+        "text": "encerrou"
       },
       {
         "id": "c",
         "text": "nomeou"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "e o santificou",
     "feedbackCorrect": "Santificar é separar para Deus: o sétimo dia passa a pertencer a ele de modo especial.",
     "feedbackWrong": {
-      "a": "O dia não é encerrado; é abençoado e separado.",
+      "b": "O dia não é encerrado; é abençoado e separado.",
       "c": "Deus deu nome ao dia e à noite em 1:5; aqui o verbo é outro."
     },
     "hint": "É o verbo que vem junto com abençoar.",
@@ -3194,7 +3194,7 @@
     "evidence": [
       "Gênesis 2:3"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-04-descanso-06",
@@ -3219,22 +3219,22 @@
     "options": [
       {
         "id": "a",
-        "text": "Descanso que ficou no passado"
+        "text": "Convite ao descanso de Deus"
       },
       {
         "id": "b",
-        "text": "Convite ao descanso de Deus"
+        "text": "Descanso que ficou no passado"
       },
       {
         "id": "c",
         "text": "Descanso ganho por esforço próprio"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "descansou nesse dia de toda a sua obra que fizera",
     "feedbackCorrect": "Hebreus mostra que o descanso de Deus não ficou no sétimo dia: ele é oferecido ao seu povo.",
     "feedbackWrong": {
-      "a": "Hebreus diz que ainda há descanso reservado para o povo de Deus (4:9).",
+      "b": "Hebreus diz que ainda há descanso reservado para o povo de Deus (4:9).",
       "c": "Hebreus fala de descansar das próprias obras, não de ganhar descanso com elas."
     },
     "hint": "Veja quem, em Hebreus, entra no descanso de Deus.",
@@ -3243,7 +3243,7 @@
       "Gênesis 2:2",
       "Hebreus 4:9–10"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "descansou",
@@ -3317,26 +3317,26 @@
       },
       {
         "id": "b",
-        "text": "um rio"
+        "text": "o jardim"
       },
       {
         "id": "c",
-        "text": "o jardim"
+        "text": "um rio"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "um rio saía do Éden",
     "feedbackCorrect": "Um rio sai do Éden: a água do jardim vem do próprio lugar que Deus preparou.",
     "feedbackWrong": {
       "a": "Os quatro braços vêm depois, quando o rio se divide.",
-      "c": "O jardim é o que recebe a água, não o que sai do Éden."
+      "b": "O jardim é o que recebe a água, não o que sai do Éden."
     },
     "hint": "Procure quem faz a ação de \"saía\".",
     "learningObjective": "Observar que o jardim é regado por um rio.",
     "evidence": [
       "Gênesis 2:10"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-05-eden-03",
@@ -3353,7 +3353,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Todas proibidas ao homem"
+        "text": "Altas, mas sem fruto para comer"
       },
       {
         "id": "b",
@@ -3361,20 +3361,20 @@
       },
       {
         "id": "c",
-        "text": "Plantadas pelo homem perto do rio"
+        "text": "Todas proibidas ao homem"
       },
       {
         "id": "d",
-        "text": "Altas, mas sem fruto para comer"
+        "text": "Plantadas pelo homem perto do rio"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "agradável à vista e boa para a alimentação",
     "feedbackCorrect": "Beleza e alimento: o jardim é bom para os olhos e para a vida.",
     "feedbackWrong": {
-      "a": "Só uma árvore será proibida (2:17); as demais eram boas para comer.",
-      "c": "Quem faz as árvores surgirem é o Senhor Deus, não o homem.",
-      "d": "O texto diz que as árvores eram boas para a alimentação."
+      "a": "O texto diz que as árvores eram boas para a alimentação.",
+      "c": "Só uma árvore será proibida (2:17); as demais eram boas para comer.",
+      "d": "Quem faz as árvores surgirem é o Senhor Deus, não o homem."
     },
     "hint": "Leia a primeira metade de 2:9.",
     "learningObjective": "Observar a bondade e a beleza do jardim.",
@@ -3443,11 +3443,11 @@
     "options": [
       {
         "id": "a",
-        "text": "achou"
+        "text": "cercou"
       },
       {
         "id": "b",
-        "text": "cercou"
+        "text": "achou"
       },
       {
         "id": "c",
@@ -3458,8 +3458,8 @@
     "evidenceSpan": "o Senhor Deus plantou um jardim no Éden",
     "feedbackCorrect": "Deus planta o jardim: o lugar do homem é preparado por Deus, como presente.",
     "feedbackWrong": {
-      "a": "O jardim não é achado pronto: o próprio Senhor Deus o planta.",
-      "b": "O texto não fala de cerca; fala de Deus fazendo um jardim."
+      "a": "O texto não fala de cerca; fala de Deus fazendo um jardim.",
+      "b": "O jardim não é achado pronto: o próprio Senhor Deus o planta."
     },
     "hint": "Pense no que um jardineiro faz.",
     "learningObjective": "Lembrar que o jardim é obra de Deus.",
@@ -3487,14 +3487,14 @@
       },
       {
         "id": "b",
-        "text": "O homem inventa o próprio ofício"
+        "text": "O trabalho segue antes e depois da queda"
       },
       {
         "id": "c",
-        "text": "O trabalho segue antes e depois da queda"
+        "text": "O homem inventa o próprio ofício"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "para cultivá-lo e mantê-lo",
     "passageA": {
       "ref": "Gênesis 2:15",
@@ -3507,7 +3507,7 @@
     "feedbackCorrect": "\"Cultivar\" está nos dois: dentro do jardim e fora dele, o trabalho vem de Deus.",
     "feedbackWrong": {
       "a": "Gênesis 2:15 põe o homem no jardim para cultivá-lo.",
-      "b": "Nos dois textos, quem dá a tarefa é o Senhor Deus."
+      "c": "Nos dois textos, quem dá a tarefa é o Senhor Deus."
     },
     "hint": "Compare a tarefa do homem dentro e fora do jardim.",
     "learningObjective": "Ver que o trabalho é tarefa de Deus antes e depois da queda.",
@@ -3515,7 +3515,7 @@
       "Gênesis 2:15",
       "Gênesis 3:23"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "colocou",
@@ -3588,26 +3588,26 @@
       },
       {
         "id": "b",
-        "text": "para"
+        "text": "tomou"
       },
       {
         "id": "c",
-        "text": "tomou"
+        "text": "para"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "para cultivá-lo e mantê-lo",
     "feedbackCorrect": "\"Para\" abre a finalidade: o homem está no jardim para cultivá-lo e mantê-lo.",
     "feedbackWrong": {
       "a": "\"Colocou\" diz onde Deus pôs o homem; a finalidade vem logo depois.",
-      "c": "\"Tomou\" é a primeira ação de Deus; a finalidade vem no fim do versículo."
+      "b": "\"Tomou\" é a primeira ação de Deus; a finalidade vem no fim do versículo."
     },
     "hint": "Procure a palavra que responde \"com que objetivo?\".",
     "learningObjective": "Reconhecer o marcador de propósito em Gênesis 2:15.",
     "evidence": [
       "Gênesis 2:15"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-05-eden-03",
@@ -3624,7 +3624,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O rio isola o Éden do restante da terra"
+        "text": "O rio serve só para marcar a divisa do jardim"
       },
       {
         "id": "b",
@@ -3636,16 +3636,16 @@
       },
       {
         "id": "d",
-        "text": "O rio serve só para marcar a divisa do jardim"
+        "text": "O rio isola o Éden do restante da terra"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "depois, se dividia e se repartia em quatro braços",
     "feedbackCorrect": "O rio nasce no Éden, rega o jardim e se reparte: a água dali chega a outras terras.",
     "feedbackWrong": {
-      "a": "O rio não isola: ele se reparte e circunda outras terras, como Havilá.",
+      "a": "O texto mostra o rio saindo do Éden e seguindo para outras terras, não marcando divisa.",
       "c": "É o contrário: o rio sai do Éden e depois se divide.",
-      "d": "O texto mostra o rio saindo do Éden e seguindo para outras terras, não marcando divisa."
+      "d": "O rio não isola: ele se reparte e circunda outras terras, como Havilá."
     },
     "hint": "Siga o rio: de onde sai e para onde vai.",
     "learningObjective": "Relacionar o rio do Éden com as terras ao redor.",
@@ -3714,7 +3714,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dividir"
+        "text": "cercar"
       },
       {
         "id": "b",
@@ -3722,15 +3722,15 @@
       },
       {
         "id": "c",
-        "text": "cercar"
+        "text": "dividir"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "para regar o jardim",
     "feedbackCorrect": "O rio existe para dar água ao jardim: Deus provê o que mantém a vida ali.",
     "feedbackWrong": {
-      "a": "O rio se divide depois, fora do jardim; a finalidade dele no jardim é outra.",
-      "c": "O rio não é cerca; ele sai do Éden para dar água ao jardim."
+      "a": "O rio não é cerca; ele sai do Éden para dar água ao jardim.",
+      "c": "O rio se divide depois, fora do jardim; a finalidade dele no jardim é outra."
     },
     "hint": "Pense no que um jardim precisa receber de um rio.",
     "learningObjective": "Compreender a finalidade do rio no jardim.",
@@ -3754,18 +3754,18 @@
     "options": [
       {
         "id": "a",
-        "text": "Trabalho feito para o Senhor"
+        "text": "Descanso sem nenhuma tarefa"
       },
       {
         "id": "b",
-        "text": "Trabalho para merecer o jardim"
+        "text": "Trabalho feito para o Senhor"
       },
       {
         "id": "c",
-        "text": "Descanso sem nenhuma tarefa"
+        "text": "Trabalho para merecer o jardim"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "para cultivá-lo e mantê-lo",
     "passageA": {
       "ref": "Gênesis 2:15",
@@ -3777,8 +3777,8 @@
     },
     "feedbackCorrect": "Desde o Éden o trabalho é serviço a Deus; Paulo pede que seja feito para o Senhor.",
     "feedbackWrong": {
-      "b": "O jardim é presente antes do trabalho; e Paulo fala de servir, não de merecer.",
-      "c": "Os dois textos falam de trabalho e o valorizam como serviço."
+      "a": "Os dois textos falam de trabalho e o valorizam como serviço.",
+      "c": "O jardim é presente antes do trabalho; e Paulo fala de servir, não de merecer."
     },
     "hint": "Pense em quem é servido pelo trabalho nos dois textos.",
     "learningObjective": "Relacionar a vocação do Éden com o trabalho feito para o Senhor.",
@@ -3786,7 +3786,7 @@
       "Gênesis 2:15",
       "Colossenses 3:23"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "tomou",
@@ -3855,22 +3855,22 @@
     "options": [
       {
         "id": "a",
-        "text": "agradável à vista"
+        "text": "árvore da vida"
       },
       {
         "id": "b",
-        "text": "árvore da vida"
+        "text": "agradável à vista"
       },
       {
         "id": "c",
         "text": "conhecimento"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "a árvore da vida no meio do jardim",
     "feedbackCorrect": "No meio do jardim, Deus põe a árvore da vida: a vida é dom que vem dele.",
     "feedbackWrong": {
-      "a": "\"Agradável à vista\" fala de beleza; o texto aponta a vida em outro ponto.",
+      "b": "\"Agradável à vista\" fala de beleza; o texto aponta a vida em outro ponto.",
       "c": "A árvore do conhecimento é a do limite (2:17), não a da vida."
     },
     "hint": "Leia com atenção os nomes das duas árvores do meio.",
@@ -3878,7 +3878,7 @@
     "evidence": [
       "Gênesis 2:9"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-05-eden-03",
@@ -3895,27 +3895,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Trabalhar serve apenas para sobreviver"
+        "text": "O trabalho é castigo que veio com a desobediência"
       },
       {
         "id": "b",
-        "text": "Cuidar do jardim é vocação de Deus antes do pecado"
+        "text": "Trabalhar serve apenas para sobreviver"
       },
       {
         "id": "c",
-        "text": "O trabalho é castigo que veio com a desobediência"
+        "text": "Cuidar do jardim é vocação de Deus antes do pecado"
       },
       {
         "id": "d",
         "text": "Só o serviço religioso agrada a Deus; o resto não"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "o colocou no Jardim do Éden para cultivá-lo",
     "feedbackCorrect": "Sem pecado ainda, Deus põe o homem para cultivar e manter: o trabalho é chamado dele.",
     "feedbackWrong": {
-      "a": "O jardim já tinha alimento (2:9); o trabalho é cuidado, não só sobrevivência.",
-      "c": "A desobediência só vem em Gênesis 3; aqui o trabalho já é dado por Deus.",
+      "a": "A desobediência só vem em Gênesis 3; aqui o trabalho já é dado por Deus.",
+      "b": "O jardim já tinha alimento (2:9); o trabalho é cuidado, não só sobrevivência.",
       "d": "Cultivar a terra é tarefa dada pelo próprio Deus; também é serviço a ele."
     },
     "hint": "Veja quando e por quem o trabalho é dado.",
@@ -3923,7 +3923,7 @@
     "evidence": [
       "Gênesis 2:15"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-05-eden-04",
@@ -3993,7 +3993,7 @@
     "options": [
       {
         "id": "a",
-        "text": "possuí-lo"
+        "text": "mantê-lo"
       },
       {
         "id": "b",
@@ -4001,22 +4001,22 @@
       },
       {
         "id": "c",
-        "text": "mantê-lo"
+        "text": "possuí-lo"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "para cultivá-lo e mantê-lo",
     "feedbackCorrect": "Manter é guardar: o homem cuida para que o jardim continue bom, e não o explora.",
     "feedbackWrong": {
-      "a": "O jardim não é posse do homem; ele o recebe para cuidar.",
-      "b": "O versículo não fala em dominar o jardim; fala em cultivá-lo e protegê-lo."
+      "b": "O versículo não fala em dominar o jardim; fala em cultivá-lo e protegê-lo.",
+      "c": "O jardim não é posse do homem; ele o recebe para cuidar."
     },
     "hint": "É o segundo verbo da tarefa, ao lado de cultivar.",
     "learningObjective": "Lembrar o termo que carrega o sentido de cuidado.",
     "evidence": [
       "Gênesis 2:15"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-05-eden-06",
@@ -4033,18 +4033,18 @@
     "options": [
       {
         "id": "a",
-        "text": "A fronteira entre céu e terra"
+        "text": "Uma nova enchente sobre a terra"
       },
       {
         "id": "b",
-        "text": "O rio da vida restaurado"
+        "text": "A fronteira entre céu e terra"
       },
       {
         "id": "c",
-        "text": "Uma nova enchente sobre a terra"
+        "text": "O rio da vida restaurado"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "um rio saía do Éden",
     "passageA": {
       "ref": "Gênesis 2:10",
@@ -4056,8 +4056,8 @@
     },
     "feedbackCorrect": "O rio que regava o Éden reaparece no fim, brotando do trono de Deus.",
     "feedbackWrong": {
-      "a": "O rio não separa: ele rega o jardim e, no fim, brota do trono de Deus.",
-      "c": "Nenhum dos textos fala de juízo pela água; os dois falam de vida."
+      "a": "Nenhum dos textos fala de juízo pela água; os dois falam de vida.",
+      "b": "O rio não separa: ele rega o jardim e, no fim, brota do trono de Deus."
     },
     "hint": "Compare de onde sai o rio em cada texto.",
     "learningObjective": "Ligar o rio do Éden ao rio da vida na nova criação.",
@@ -4065,7 +4065,7 @@
       "Gênesis 2:10",
       "Apocalipse 22:1"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "link": {
       "a": [
         "rio",
@@ -4135,30 +4135,30 @@
     "options": [
       {
         "id": "a",
-        "text": "no dia"
+        "text": "o bem"
       },
       {
         "id": "b",
-        "text": "seus olhos"
+        "text": "no dia"
       },
       {
         "id": "c",
-        "text": "o bem"
+        "text": "seus olhos"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "seus olhos se abrirão",
     "feedbackCorrect": "A serpente promete olhos abertos, como se Deus escondesse algo deles.",
     "feedbackWrong": {
-      "a": "\"No dia\" marca quando, não o que se abriria.",
-      "c": "\"O bem\" é o que ela diz que conheceriam, não o que se abriria."
+      "a": "\"O bem\" é o que ela diz que conheceriam, não o que se abriria.",
+      "b": "\"No dia\" marca quando, não o que se abriria."
     },
     "hint": "Veja o que a serpente promete que mudaria neles.",
     "learningObjective": "Observar a promessa que a serpente faz.",
     "evidence": [
       "Gênesis 3:5"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-06-queda-03",
@@ -4179,7 +4179,7 @@
       },
       {
         "id": "b",
-        "text": "Podem comer de todas, sem nenhuma exceção"
+        "text": "Podem comer de todas, menos da do meio do jardim"
       },
       {
         "id": "c",
@@ -4187,23 +4187,23 @@
       },
       {
         "id": "d",
-        "text": "Podem comer de todas, menos da do meio do jardim"
+        "text": "Podem comer de todas, sem nenhuma exceção"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "b",
     "evidenceSpan": "Do fruto das árvores do jardim podemos comer",
     "feedbackCorrect": "Ela corrige a serpente: podem comer das árvores; só a do meio é proibida.",
     "feedbackWrong": {
       "a": "É o contrário: justamente a árvore do meio é a que não podem comer.",
-      "b": "Ela mesma cita uma exceção: a árvore que está no meio do jardim.",
-      "c": "Essa é a insinuação da serpente; a mulher responde que podem comer das árvores."
+      "c": "Essa é a insinuação da serpente; a mulher responde que podem comer das árvores.",
+      "d": "Ela mesma cita uma exceção: a árvore que está no meio do jardim."
     },
     "hint": "Leia os dois versículos: o que é permitido e o que não é.",
     "learningObjective": "Observar a resposta da mulher à serpente.",
     "evidence": [
       "Gênesis 3:2–3"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-06-queda-04",
@@ -4265,30 +4265,30 @@
     "options": [
       {
         "id": "a",
-        "text": "pecarão"
-      },
-      {
-        "id": "b",
         "text": "sofrerão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "morrerão"
+      },
+      {
+        "id": "c",
+        "text": "pecarão"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "É certo que vocês não morrerão",
     "feedbackCorrect": "A serpente nega exatamente o aviso de Deus: \"certamente morrerás\" (2:17).",
     "feedbackWrong": {
-      "a": "A serpente não fala de pecado; ela nega a morte que Deus anunciou.",
-      "b": "O aviso que ela contradiz é sobre morte (2:17), não sobre sofrimento."
+      "a": "O aviso que ela contradiz é sobre morte (2:17), não sobre sofrimento.",
+      "c": "A serpente não fala de pecado; ela nega a morte que Deus anunciou."
     },
     "hint": "Compare com o aviso de Deus em 2:17.",
     "learningObjective": "Lembrar a mentira central da serpente.",
     "evidence": [
       "Gênesis 3:4"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-06-queda-06",
@@ -4309,11 +4309,11 @@
       },
       {
         "id": "b",
-        "text": "A serpente repete Deus com exatidão"
+        "text": "Deus tinha proibido todas as árvores"
       },
       {
         "id": "c",
-        "text": "Deus tinha proibido todas as árvores"
+        "text": "A serpente repete Deus com exatidão"
       }
     ],
     "correctOptionId": "a",
@@ -4328,8 +4328,8 @@
     },
     "feedbackCorrect": "Deus disse \"comerás livremente\"; a serpente fala como se Deus tivesse proibido tudo.",
     "feedbackWrong": {
-      "b": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu.",
-      "c": "Gênesis 2:16 libera toda árvore do jardim, menos uma."
+      "b": "Gênesis 2:16 libera toda árvore do jardim, menos uma.",
+      "c": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu."
     },
     "hint": "Compare o que Deus disse com a pergunta da serpente.",
     "learningObjective": "Notar como a serpente distorce a palavra de Deus.",
@@ -4406,22 +4406,22 @@
     "options": [
       {
         "id": "a",
-        "text": "tomou"
+        "text": "viu"
       },
       {
         "id": "b",
-        "text": "viu"
+        "text": "tomou"
       },
       {
         "id": "c",
         "text": "desejável"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "tomou do seu fruto",
     "feedbackCorrect": "Ela viu, desejou e tomou: o olhar se transforma em ação.",
     "feedbackWrong": {
-      "b": "\"Viu\" é o começo: ainda é olhar, não ato.",
+      "a": "\"Viu\" é o começo: ainda é olhar, não ato.",
       "c": "\"Desejável\" descreve o que ela sentia; o ato vem depois."
     },
     "hint": "Procure onde o olhar vira movimento das mãos.",
@@ -4429,7 +4429,7 @@
     "evidence": [
       "Gênesis 3:6"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-06-queda-03",
@@ -4446,11 +4446,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Nega o aviso de Deus, invertendo as palavras dele"
+        "text": "Explica o aviso de Deus com mais detalhes"
       },
       {
         "id": "b",
-        "text": "Explica o aviso de Deus com mais detalhes"
+        "text": "Nega o aviso de Deus, invertendo as palavras dele"
       },
       {
         "id": "c",
@@ -4461,11 +4461,11 @@
         "text": "Confirma o aviso para ganhar a confiança dela"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "É certo que vocês não morrerão",
     "feedbackCorrect": "Deus disse \"certamente morrerás\"; a serpente diz \"É certo que vocês não morrerão\".",
     "feedbackWrong": {
-      "b": "Ela não explica: contradiz, dizendo o oposto do que Deus falou.",
+      "a": "Ela não explica: contradiz, dizendo o oposto do que Deus falou.",
       "c": "Não há meio-termo: ela afirma que não morrerão.",
       "d": "Ela não confirma nada; diz o contrário do aviso de Deus."
     },
@@ -4474,7 +4474,7 @@
     "evidence": [
       "Gênesis 3:4"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-06-queda-04",
@@ -4540,26 +4540,26 @@
       },
       {
         "id": "b",
-        "text": "livremente"
+        "text": "raramente"
       },
       {
         "id": "c",
-        "text": "raramente"
+        "text": "livremente"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "De toda árvore do jardim comerás livremente",
     "feedbackCorrect": "A ordem de Deus começa pela generosidade, e não pela proibição.",
     "feedbackWrong": {
       "a": "Não há nada escondido: Deus fala abertamente e dá toda árvore.",
-      "c": "Deus não limita a frequência: dá toda árvore, com uma só exceção."
+      "b": "Deus não limita a frequência: dá toda árvore, com uma só exceção."
     },
     "hint": "Compare com a pergunta da serpente em 3:1.",
     "learningObjective": "Compreender a generosidade da ordem que a serpente distorce.",
     "evidence": [
       "Gênesis 2:16"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-06-queda-06",
@@ -4681,26 +4681,26 @@
       },
       {
         "id": "b",
-        "text": "como Deus"
+        "text": "no dia"
       },
       {
         "id": "c",
-        "text": "no dia"
+        "text": "como Deus"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "como Deus, conhecerão o bem e o mal",
     "feedbackCorrect": "A tentação é querer o lugar de Deus, em vez de confiar nele.",
     "feedbackWrong": {
       "a": "\"Se abrirão\" promete olhos abertos; a ambição maior vem no fim do versículo.",
-      "c": "\"No dia\" marca o tempo, não a oferta."
+      "b": "\"No dia\" marca o tempo, não a oferta."
     },
     "hint": "Procure a comparação no fim do versículo.",
     "learningObjective": "Sustentar com o texto que a tentação oferece o lugar de Deus.",
     "evidence": [
       "Gênesis 3:5"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-06-queda-03",
@@ -4717,35 +4717,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Só a mulher é responsável; o homem nem estava lá"
+        "text": "O homem é forçado pela mulher a comer"
       },
       {
         "id": "b",
-        "text": "Os dois desobedecem: ela come, e o marido também"
-      },
-      {
-        "id": "c",
         "text": "A culpa é só da serpente, e não dos dois"
       },
       {
+        "id": "c",
+        "text": "Só a mulher é responsável; o homem nem estava lá"
+      },
+      {
         "id": "d",
-        "text": "O homem é forçado pela mulher a comer"
+        "text": "Os dois desobedecem: ela come, e o marido também"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "d",
     "evidenceSpan": "deu também ao marido que estava com ela, e ele comeu",
     "feedbackCorrect": "Ela come e dá ao marido, que estava com ela; ele também come. Os dois desobedecem.",
     "feedbackWrong": {
-      "a": "O texto diz que o marido estava com ela e também comeu.",
-      "c": "A serpente engana, mas quem toma e come são a mulher e o marido.",
-      "d": "O texto não fala de força: ela deu, e ele comeu."
+      "a": "O texto não fala de força: ela deu, e ele comeu.",
+      "b": "A serpente engana, mas quem toma e come são a mulher e o marido.",
+      "c": "O texto diz que o marido estava com ela e também comeu."
     },
     "hint": "Leia até o fim do versículo e veja quem come.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a responsabilidade dos dois.",
     "evidence": [
       "Gênesis 3:6"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-06-queda-04",
@@ -4809,7 +4809,7 @@
     "options": [
       {
         "id": "a",
-        "text": "certamente"
+        "text": "talvez"
       },
       {
         "id": "b",
@@ -4817,22 +4817,22 @@
       },
       {
         "id": "c",
-        "text": "talvez"
+        "text": "certamente"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "certamente morrerás",
     "feedbackCorrect": "Deus fala com firmeza; a serpente copia a fórmula para negá-la: \"É certo que não\".",
     "feedbackWrong": {
-      "b": "O texto marca a certeza do aviso, não a velocidade da morte.",
-      "c": "O aviso de Deus não deixa dúvida; o \"talvez\" é o tom que a serpente gostaria."
+      "a": "O aviso de Deus não deixa dúvida; o \"talvez\" é o tom que a serpente gostaria.",
+      "b": "O texto marca a certeza do aviso, não a velocidade da morte."
     },
     "hint": "Compare com o \"É certo\" da serpente em 3:4.",
     "learningObjective": "Lembrar o termo que mostra a firmeza da palavra de Deus.",
     "evidence": [
       "Gênesis 2:17"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-06-queda-06",
@@ -4849,18 +4849,18 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiar no que Deus disse"
+        "text": "Discutir com quem tenta"
       },
       {
         "id": "b",
-        "text": "Discutir com quem tenta"
+        "text": "Confiar no que Deus disse"
       },
       {
         "id": "c",
         "text": "Evitar todo tipo de alimento"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "É certo que vocês não morrerão",
     "passageA": {
       "ref": "Gênesis 3:4",
@@ -4872,7 +4872,7 @@
     },
     "feedbackCorrect": "No jardim, a palavra de Deus é contestada; no deserto, Jesus se firma nela.",
     "feedbackWrong": {
-      "b": "Jesus não entra na discussão: responde com o que Deus disse.",
+      "a": "Jesus não entra na discussão: responde com o que Deus disse.",
       "c": "O ponto não é o alimento, mas em que palavra se confia."
     },
     "hint": "Veja em que Jesus se apoia diante do tentador.",
@@ -4881,7 +4881,7 @@
       "Gênesis 3:4",
       "Mateus 4:1–4"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "serpente",
@@ -4991,35 +4991,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugindo para longe do Éden"
+        "text": "Rastejando sobre o ventre"
       },
       {
         "id": "b",
-        "text": "Presa ao pé da árvore proibida"
-      },
-      {
-        "id": "c",
         "text": "Escondida entre as árvores do jardim"
       },
       {
+        "id": "c",
+        "text": "Presa ao pé da árvore proibida"
+      },
+      {
         "id": "d",
-        "text": "Rastejando sobre o ventre"
+        "text": "Fugindo para longe do Éden"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "a",
     "evidenceSpan": "rastejarás sobre o teu ventre",
     "feedbackCorrect": "A sentença é concreta: a serpente rastejará sobre o ventre e comerá pó.",
     "feedbackWrong": {
-      "a": "Quem sai do Éden é o casal (3:23); à serpente Deus diz como ela vai se mover.",
-      "b": "O texto não fala em prender a serpente; diz que ela rastejará sobre o ventre.",
-      "c": "Quem se escondeu entre as árvores foram Adão e a mulher (3:8)."
+      "b": "Quem se escondeu entre as árvores foram Adão e a mulher (3:8).",
+      "c": "O texto não fala em prender a serpente; diz que ela rastejará sobre o ventre.",
+      "d": "Quem sai do Éden é o casal (3:23); à serpente Deus diz como ela vai se mover."
     },
     "hint": "Procure o verbo de movimento no versículo.",
     "learningObjective": "Observar a sentença dada à serpente.",
     "evidence": [
       "Gênesis 3:14"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-sem-gen-07-consequencias-04",
@@ -5081,30 +5081,30 @@
     "options": [
       {
         "id": "a",
-        "text": "frutos"
-      },
-      {
-        "id": "b",
         "text": "flores"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "espinhos"
+      },
+      {
+        "id": "c",
+        "text": "frutos"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Produzirá também espinhos e cardos",
     "feedbackCorrect": "Espinhos e cardos: a terra que dava fruto agora resiste a quem a cultiva.",
     "feedbackWrong": {
-      "a": "Antes a terra dava fruto livremente; aqui ela produz o que fere e atrapalha.",
-      "b": "O texto não fala de flores; fala de plantas que dificultam o trabalho."
+      "a": "O texto não fala de flores; fala de plantas que dificultam o trabalho.",
+      "c": "Antes a terra dava fruto livremente; aqui ela produz o que fere e atrapalha."
     },
     "hint": "Olhe o começo do versículo.",
     "learningObjective": "Lembrar como a terra passa a resistir ao trabalho humano.",
     "evidence": [
       "Gênesis 3:18"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-07-consequencias-06",
@@ -5129,23 +5129,23 @@
     "options": [
       {
         "id": "a",
-        "text": "O corpo humano não tem valor"
+        "text": "Pó é só sinal de humildade"
       },
       {
         "id": "b",
-        "text": "A morte entra na vida humana"
+        "text": "O corpo humano não tem valor"
       },
       {
         "id": "c",
-        "text": "Pó é só sinal de humildade"
+        "text": "A morte entra na vida humana"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "porque tu és pó e ao pó tornarás",
     "feedbackCorrect": "\"Pó\" liga os dois: depois da queda, todo ser humano volta ao pó.",
     "feedbackWrong": {
-      "a": "Os textos falam da morte, não de desprezo pelo corpo.",
-      "c": "Aqui o pó fala da morte que chega a todos."
+      "a": "Aqui o pó fala da morte que chega a todos.",
+      "b": "Os textos falam da morte, não de desprezo pelo corpo."
     },
     "hint": "Veja para onde o ser humano volta nos dois textos.",
     "learningObjective": "Ligar a sentença do Éden à morte de todo ser humano.",
@@ -5153,7 +5153,7 @@
       "Gênesis 3:19",
       "Eclesiastes 3:20"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "link": {
       "a": [
         "terra",
@@ -5222,30 +5222,30 @@
     "options": [
       {
         "id": "a",
-        "text": "sustento"
-      },
-      {
-        "id": "b",
         "text": "fadigas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "causa"
+      },
+      {
+        "id": "c",
+        "text": "sustento"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "maldita é a terra por sua causa",
     "feedbackCorrect": "\"Por sua causa\": a terra sofre por causa do que o homem fez.",
     "feedbackWrong": {
-      "a": "\"Sustento\" é o que ele vai tirar da terra, não o motivo da maldição.",
-      "b": "\"Fadigas\" é o resultado da maldição, não o que a liga ao homem."
+      "a": "\"Fadigas\" é o resultado da maldição, não o que a liga ao homem.",
+      "c": "\"Sustento\" é o que ele vai tirar da terra, não o motivo da maldição."
     },
     "hint": "Procure a expressão que diz por quem a terra sofre.",
     "learningObjective": "Reconhecer a relação de causa entre o pecado do homem e a terra amaldiçoada.",
     "evidence": [
       "Gênesis 3:17"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-07-consequencias-03",
@@ -5262,35 +5262,35 @@
     "options": [
       {
         "id": "a",
-        "text": "O golpe no calcanhar é o mais grave dos dois"
+        "text": "Os dois lados saem igualmente vencidos da luta"
       },
       {
         "id": "b",
-        "text": "Ambos ferem, mas o golpe decisivo é na serpente"
-      },
-      {
-        "id": "c",
         "text": "A serpente vence, e a mulher fica sem defesa"
       },
       {
+        "id": "c",
+        "text": "Ambos ferem, mas o golpe decisivo é na serpente"
+      },
+      {
         "id": "d",
-        "text": "Os dois lados saem igualmente vencidos da luta"
+        "text": "O golpe no calcanhar é o mais grave dos dois"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "Cabeça contra calcanhar: há dor dos dois lados, mas o golpe fatal cai sobre a serpente.",
     "feedbackWrong": {
-      "a": "Um calcanhar ferido dói; uma cabeça ferida derrota. O peso está na cabeça.",
-      "c": "A serpente fere, mas não vence: o descendente da mulher lhe fere a cabeça.",
-      "d": "O texto não fala em empate: ferir a cabeça é mais grave que ferir o calcanhar."
+      "a": "O texto não fala em empate: ferir a cabeça é mais grave que ferir o calcanhar.",
+      "b": "A serpente fere, mas não vence: o descendente da mulher lhe fere a cabeça.",
+      "d": "Um calcanhar ferido dói; uma cabeça ferida derrota. O peso está na cabeça."
     },
     "hint": "Compare a parte do corpo ferida de cada lado.",
     "learningObjective": "Compreender o contraste entre os dois ferimentos anunciados em 3:15.",
     "evidence": [
       "Gênesis 3:15"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-07-consequencias-04",
@@ -5352,7 +5352,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Verei"
+        "text": "Porei"
       },
       {
         "id": "b",
@@ -5360,22 +5360,22 @@
       },
       {
         "id": "c",
-        "text": "Porei"
+        "text": "Verei"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "Porei inimizade entre ti e a mulher",
     "feedbackCorrect": "É Deus quem põe a inimizade: ele mesmo toma posição contra a serpente.",
     "feedbackWrong": {
-      "a": "Deus não é só espectador da luta: é ele quem a estabelece.",
-      "b": "Deus não remove a hostilidade; ele mesmo a estabelece contra a serpente."
+      "b": "Deus não remove a hostilidade; ele mesmo a estabelece contra a serpente.",
+      "c": "Deus não é só espectador da luta: é ele quem a estabelece."
     },
     "hint": "É um verbo em primeira pessoa: quem fala é Deus.",
     "learningObjective": "Compreender que é Deus quem toma posição contra a serpente.",
     "evidence": [
       "Gênesis 3:15"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-07-consequencias-06",
@@ -5400,23 +5400,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A criação sofre com a queda"
+        "text": "A natureza castiga o homem"
       },
       {
         "id": "b",
-        "text": "A terra nasceu imperfeita"
+        "text": "A criação sofre com a queda"
       },
       {
         "id": "c",
-        "text": "A natureza castiga o homem"
+        "text": "A terra nasceu imperfeita"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "maldita é a terra por sua causa",
     "feedbackCorrect": "Paulo vê a criação presa à futilidade, sem culpa própria: eco da terra amaldiçoada.",
     "feedbackWrong": {
-      "b": "Deus fez tudo bom (Gn 1:31); a terra sofre depois, por causa do homem.",
-      "c": "Nos dois textos a criação sofre; ela não é quem aplica o castigo."
+      "a": "Nos dois textos a criação sofre; ela não é quem aplica o castigo.",
+      "c": "Deus fez tudo bom (Gn 1:31); a terra sofre depois, por causa do homem."
     },
     "hint": "Veja o que Paulo diz sobre a vontade da própria criação.",
     "learningObjective": "Relacionar a terra amaldiçoada com a criação que sofre, em Romanos 8.",
@@ -5424,7 +5424,7 @@
       "Gênesis 3:17",
       "Romanos 8:20"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "terra",
@@ -5494,11 +5494,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Porei inimizade"
+        "text": "ferirás o calcanhar"
       },
       {
         "id": "b",
-        "text": "ferirás o calcanhar"
+        "text": "Porei inimizade"
       },
       {
         "id": "c",
@@ -5509,8 +5509,8 @@
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "Ferir a cabeça é derrotar: a serpente fere, mas será vencida pelo descendente da mulher.",
     "feedbackWrong": {
-      "a": "A inimizade anuncia a luta; o desfecho vem no golpe contra a cabeça.",
-      "b": "O calcanhar ferido mostra que haverá dor, mas não é a derrota da serpente."
+      "a": "O calcanhar ferido mostra que haverá dor, mas não é a derrota da serpente.",
+      "b": "A inimizade anuncia a luta; o desfecho vem no golpe contra a cabeça."
     },
     "hint": "Procure o golpe que decide a luta.",
     "learningObjective": "Sustentar com o texto que 3:15 promete vitória sobre a serpente.",
@@ -5538,7 +5538,7 @@
       },
       {
         "id": "b",
-        "text": "Deus só pune e não deixa esperança para o ser humano"
+        "text": "A serpente e a humanidade vão acabar se reconciliando"
       },
       {
         "id": "c",
@@ -5546,7 +5546,7 @@
       },
       {
         "id": "d",
-        "text": "A serpente e a humanidade vão acabar se reconciliando"
+        "text": "Deus só pune e não deixa esperança para o ser humano"
       }
     ],
     "correctOptionId": "c",
@@ -5554,8 +5554,8 @@
     "feedbackCorrect": "Dentro da própria sentença há promessa: o descendente da mulher ferirá a serpente.",
     "feedbackWrong": {
       "a": "Há um vencedor: a cabeça ferida é a da serpente.",
-      "b": "A esperança aparece ali mesmo: o descendente da mulher ferirá a serpente.",
-      "d": "Deus põe inimizade, não paz, entre a serpente e a mulher."
+      "b": "Deus põe inimizade, não paz, entre a serpente e a mulher.",
+      "d": "A esperança aparece ali mesmo: o descendente da mulher ferirá a serpente."
     },
     "hint": "Procure o que Deus anuncia sobre o futuro da serpente.",
     "learningObjective": "Escolher a leitura que vê promessa dentro do juízo.",
@@ -5626,30 +5626,30 @@
     "options": [
       {
         "id": "a",
-        "text": "marido"
+        "text": "descendente"
       },
       {
         "id": "b",
-        "text": "povo"
+        "text": "marido"
       },
       {
         "id": "c",
-        "text": "descendente"
+        "text": "povo"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "O texto passa de \"descendência\" para \"o descendente\": alguém da mulher vencerá a serpente.",
     "feedbackWrong": {
-      "a": "O marido já estava na cena; a promessa aponta para alguém que virá da mulher.",
-      "b": "O versículo vai do grupo (\"descendência\") para um só, que fere a cabeça."
+      "b": "O marido já estava na cena; a promessa aponta para alguém que virá da mulher.",
+      "c": "O versículo vai do grupo (\"descendência\") para um só, que fere a cabeça."
     },
     "hint": "Veja quem, vindo da mulher, fere a cabeça.",
     "learningObjective": "Lembrar o termo que carrega a promessa de 3:15.",
     "evidence": [
       "Gênesis 3:15"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-07-consequencias-06",
@@ -5674,7 +5674,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A vitória prometida sobre o mal"
+        "text": "O mal empata com Deus"
       },
       {
         "id": "b",
@@ -5682,15 +5682,15 @@
       },
       {
         "id": "c",
-        "text": "O mal empata com Deus"
+        "text": "A vitória prometida sobre o mal"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "Paulo ecoa Gênesis: o inimigo será esmagado debaixo dos pés, como a serpente ferida.",
     "feedbackWrong": {
-      "b": "Paulo lê a vitória como derrota de Satanás, não só de um animal.",
-      "c": "Não há empate: a serpente tem a cabeça ferida, e Satanás é esmagado pelo Deus da paz."
+      "a": "Não há empate: a serpente tem a cabeça ferida, e Satanás é esmagado pelo Deus da paz.",
+      "b": "Paulo lê a vitória como derrota de Satanás, não só de um animal."
     },
     "hint": "Compare onde a serpente é ferida e onde Satanás é esmagado.",
     "learningObjective": "Ligar a promessa de 3:15 à vitória final sobre o mal anunciada no NT.",
@@ -5698,7 +5698,7 @@
       "Gênesis 3:15",
       "Romanos 16:20"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "c",
     "link": {
       "a": [
         "inimizade",
@@ -5768,11 +5768,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Abel"
+        "text": "irmão"
       },
       {
         "id": "b",
-        "text": "irmão"
+        "text": "Abel"
       },
       {
         "id": "c",
@@ -5783,8 +5783,8 @@
     "evidenceSpan": "Vamos ao campo.",
     "feedbackCorrect": "Caim chama Abel ao campo, e é lá que ele se levanta contra o irmão.",
     "feedbackWrong": {
-      "a": "Abel é quem foi chamado; a pergunta é para onde.",
-      "b": "\"Irmão\" diz quem Abel era para Caim, não o lugar."
+      "a": "\"Irmão\" diz quem Abel era para Caim, não o lugar.",
+      "b": "Abel é quem foi chamado; a pergunta é para onde."
     },
     "hint": "Procure um lugar dentro da fala de Caim.",
     "learningObjective": "Observar onde acontece o primeiro assassinato.",
@@ -5808,11 +5808,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pediu perdão e trouxe outra oferta"
+        "text": "Irou-se muito, e seu semblante se alterou"
       },
       {
         "id": "b",
-        "text": "Irou-se muito, e seu semblante se alterou"
+        "text": "Pediu perdão e trouxe outra oferta"
       },
       {
         "id": "c",
@@ -5823,11 +5823,11 @@
         "text": "Foi embora na hora para a terra de Node"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "E Caim se irou sobremaneira, e seu semblante se alterou.",
     "feedbackCorrect": "O texto registra a ira de Caim e o rosto alterado: o que ele sente aparece por fora.",
     "feedbackWrong": {
-      "a": "O texto não mostra arrependimento; mostra ira.",
+      "b": "O texto não mostra arrependimento; mostra ira.",
       "c": "Caim não acusa Abel aqui; o texto fala da sua ira e do seu semblante.",
       "d": "A ida para Node só vem depois do crime (4:16)."
     },
@@ -5836,7 +5836,7 @@
     "evidence": [
       "Gênesis 4:5"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-sem-gen-08-caim-04",
@@ -5902,26 +5902,26 @@
       },
       {
         "id": "b",
-        "text": "túmulo"
+        "text": "sangue"
       },
       {
         "id": "c",
-        "text": "sangue"
+        "text": "túmulo"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "A voz do sangue do teu irmão clama a mim desde a terra.",
     "feedbackCorrect": "O sangue de Abel \"tem voz\": a violência feita no campo chega até Deus.",
     "feedbackWrong": {
       "a": "O texto não fala do corpo, e sim do que foi derramado na terra.",
-      "b": "Não há túmulo na cena; o que clama vem da própria terra onde Abel caiu."
+      "c": "Não há túmulo na cena; o que clama vem da própria terra onde Abel caiu."
     },
     "hint": "Veja o que tem voz na segunda frase do versículo.",
     "learningObjective": "Lembrar que Deus ouve o clamor da vítima.",
     "evidence": [
       "Gênesis 4:10"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-08-caim-06",
@@ -5950,19 +5950,19 @@
       },
       {
         "id": "b",
-        "text": "Deus não sabia onde Abel estava"
+        "text": "Abel tinha fugido de Caim"
       },
       {
         "id": "c",
-        "text": "Abel tinha fugido de Caim"
+        "text": "Deus não sabia onde Abel estava"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Onde está Abel, teu irmão?",
     "feedbackCorrect": "\"Irmão\" está nos dois: Caim esconde o irmão, mas o sangue dele fala com Deus.",
     "feedbackWrong": {
-      "b": "Deus pergunta, mas logo mostra que já sabe: o sangue clama.",
-      "c": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu."
+      "b": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu.",
+      "c": "Deus pergunta, mas logo mostra que já sabe: o sangue clama."
     },
     "hint": "Veja o que Deus responde depois do \"não sei\" de Caim.",
     "learningObjective": "Ver que o crime de Caim não fica escondido de Deus.",
@@ -6079,35 +6079,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus aprova a ira de Caim como justa"
+        "text": "Deus o adverte a tempo de fazer o certo"
       },
       {
         "id": "b",
-        "text": "Deus explica que a oferta de Abel valia mais"
-      },
-      {
-        "id": "c",
         "text": "Deus o condena sem lhe dar nenhuma saída"
       },
       {
+        "id": "c",
+        "text": "Deus explica que a oferta de Abel valia mais"
+      },
+      {
         "id": "d",
-        "text": "Deus o adverte a tempo de fazer o certo"
+        "text": "Deus aprova a ira de Caim como justa"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "a",
     "evidenceSpan": "Por que estás irado",
     "feedbackCorrect": "Antes do crime, Deus pergunta e adverte: ainda há tempo de agir corretamente.",
     "feedbackWrong": {
-      "a": "Deus pergunta \"Por que estás irado?\": ele questiona a ira, não a aprova.",
-      "b": "Deus não compara o valor das ofertas; fala do que Caim deve fazer agora.",
-      "c": "Há saída: \"Se você agir corretamente, não será aceito?\""
+      "b": "Há saída: \"Se você agir corretamente, não será aceito?\"",
+      "c": "Deus não compara o valor das ofertas; fala do que Caim deve fazer agora.",
+      "d": "Deus pergunta \"Por que estás irado?\": ele questiona a ira, não a aprova."
     },
     "hint": "Veja se Deus fala antes ou depois de Caim agir.",
     "learningObjective": "Compreender que Deus confronta Caim antes do crime, oferecendo um caminho.",
     "evidence": [
       "Gênesis 4:6–7"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-08-caim-04",
@@ -6169,30 +6169,30 @@
     "options": [
       {
         "id": "a",
-        "text": "queixou"
-      },
-      {
-        "id": "b",
         "text": "irou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "levantou"
+      },
+      {
+        "id": "c",
+        "text": "queixou"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Caim se levantou contra seu irmão Abel e o matou",
     "feedbackCorrect": "A ira que Deus mandou dominar vira ataque: Caim se ergue contra o irmão.",
     "feedbackWrong": {
-      "a": "Caim não só reclama: ele ataca e mata o irmão.",
-      "b": "A ira veio antes (4:5); aqui ela já virou ação contra Abel."
+      "a": "A ira veio antes (4:5); aqui ela já virou ação contra Abel.",
+      "c": "Caim não só reclama: ele ataca e mata o irmão."
     },
     "hint": "Leia o que Caim faz no campo, na segunda metade de 4:8.",
     "learningObjective": "Compreender a passagem da ira para a violência.",
     "evidence": [
       "Gênesis 4:8"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-08-caim-06",
@@ -6217,23 +6217,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A ira nunca tem consequências"
+        "text": "Do ódio ao assassinato"
       },
       {
         "id": "b",
-        "text": "O que se sente não importa"
+        "text": "A ira nunca tem consequências"
       },
       {
         "id": "c",
-        "text": "Do ódio ao assassinato"
+        "text": "O que se sente não importa"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "E Caim se irou sobremaneira",
     "feedbackCorrect": "João mostra o que Caim revela: o ódio ao irmão já carrega a semente do assassinato.",
     "feedbackWrong": {
-      "a": "Em Caim, a ira não dominada terminou em morte (4:8).",
-      "b": "João diz o contrário: odiar o irmão já é ser assassino, antes de qualquer ato."
+      "b": "Em Caim, a ira não dominada terminou em morte (4:8).",
+      "c": "João diz o contrário: odiar o irmão já é ser assassino, antes de qualquer ato."
     },
     "hint": "Compare o que Caim sente com o que João diz de quem odeia.",
     "learningObjective": "Relacionar a ira de Caim com o ensino de João sobre o ódio.",
@@ -6241,7 +6241,7 @@
       "Gênesis 4:5",
       "1 João 3:15"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "oferta",
@@ -6312,30 +6312,30 @@
     "options": [
       {
         "id": "a",
-        "text": "será aceito"
+        "text": "está à porta"
       },
       {
         "id": "b",
-        "text": "agir corretamente"
+        "text": "será aceito"
       },
       {
         "id": "c",
-        "text": "está à porta"
+        "text": "agir corretamente"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "o pecado está à porta",
     "feedbackCorrect": "O pecado espreita na entrada, pronto para dominar quem não o domina.",
     "feedbackWrong": {
-      "a": "\"Será aceito\" é a promessa para quem age bem, não a ameaça.",
-      "b": "\"Agir corretamente\" é o caminho oposto; a ameaça vem na segunda parte."
+      "b": "\"Será aceito\" é a promessa para quem age bem, não a ameaça.",
+      "c": "\"Agir corretamente\" é o caminho oposto; a ameaça vem na segunda parte."
     },
     "hint": "Procure onde o pecado se encontra, na segunda metade do versículo.",
     "learningObjective": "Sustentar com o texto a imagem do pecado como ameaça próxima.",
     "evidence": [
       "Gênesis 4:7"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-08-caim-03",
@@ -6360,27 +6360,27 @@
       },
       {
         "id": "c",
-        "text": "Deus já sabe o que houve e chama Caim a responder"
+        "text": "Deus só registra o fato, sem pedir contas a ninguém"
       },
       {
         "id": "d",
-        "text": "Deus só registra o fato, sem pedir contas a ninguém"
+        "text": "Deus já sabe o que houve e chama Caim a responder"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "d",
     "evidenceSpan": "A voz do sangue do teu irmão clama a mim desde a terra.",
     "feedbackCorrect": "Deus ouve o sangue que clama: ele sabe, e pergunta para que Caim responda.",
     "feedbackWrong": {
       "a": "Deus mesmo diz que o sangue de Abel clama a ele: nada lhe escapou.",
       "b": "A pergunta \"Onde está Abel, teu irmão?\" mostra que Caim respondia pelo irmão.",
-      "d": "\"O que fizeste?\" pede contas; logo vem a sentença (4:11–12)."
+      "c": "\"O que fizeste?\" pede contas; logo vem a sentença (4:11–12)."
     },
     "hint": "Veja o que Deus diz que chega até ele.",
     "learningObjective": "Escolher a leitura que vê na pergunta de Deus um chamado à responsabilidade.",
     "evidence": [
       "Gênesis 4:10"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-08-caim-04",
@@ -6444,30 +6444,30 @@
     "options": [
       {
         "id": "a",
-        "text": "senhor"
-      },
-      {
-        "id": "b",
         "text": "juiz"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "guardião"
+      },
+      {
+        "id": "c",
+        "text": "senhor"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "sou eu o guardião do meu irmão?",
     "feedbackCorrect": "Caim nega ser guardião, mas a pergunta de Deus mostra que ele respondia pelo irmão.",
     "feedbackWrong": {
-      "a": "Caim não fala de mandar no irmão; fala de cuidar dele, e nega esse papel.",
-      "b": "Caim não fala de julgar; ele nega o papel de cuidar do irmão."
+      "a": "Caim não fala de julgar; ele nega o papel de cuidar do irmão.",
+      "c": "Caim não fala de mandar no irmão; fala de cuidar dele, e nega esse papel."
     },
     "hint": "Olhe a resposta de Caim no fim do versículo.",
     "learningObjective": "Lembrar o termo que carrega a responsabilidade pelo outro.",
     "evidence": [
       "Gênesis 4:9"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-08-caim-06",
@@ -6492,7 +6492,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O preço maior da oferta"
+        "text": "A preferência pelo irmão mais novo"
       },
       {
         "id": "b",
@@ -6500,15 +6500,15 @@
       },
       {
         "id": "c",
-        "text": "A preferência pelo irmão mais novo"
+        "text": "O preço maior da oferta"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "o Senhor se agradou de Abel e de sua oferta",
     "feedbackCorrect": "Hebreus diz o que Gênesis não explica: Abel ofereceu pela fé, e Deus se agradou.",
     "feedbackWrong": {
-      "a": "Hebreus não fala de preço, mas de fé: \"Pela fé, Abel ofereceu\".",
-      "c": "O texto não liga a aprovação à idade; Hebreus aponta a fé de Abel."
+      "a": "O texto não liga a aprovação à idade; Hebreus aponta a fé de Abel.",
+      "c": "Hebreus não fala de preço, mas de fé: \"Pela fé, Abel ofereceu\"."
     },
     "hint": "Veja a expressão que abre Hebreus 11:4.",
     "learningObjective": "Ligar a aprovação de Abel à fé, como Hebreus faz.",
@@ -6590,26 +6590,26 @@
       },
       {
         "id": "b",
-        "text": "graça"
+        "text": "gerações"
       },
       {
         "id": "c",
-        "text": "gerações"
+        "text": "graça"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "encontrou graça diante do Senhor",
     "feedbackCorrect": "Noé encontrou graça: o favor vem do Senhor, no meio de uma geração corrompida.",
     "feedbackWrong": {
       "a": "\"Justo\" descreve Noé em 6:9; o que ele encontrou diante do Senhor vem antes.",
-      "c": "\"Gerações\" abre a história da família de Noé, não o que ele encontrou."
+      "b": "\"Gerações\" abre a história da família de Noé, não o que ele encontrou."
     },
     "hint": "Leia 6:8, antes da descrição de Noé em 6:9.",
     "learningObjective": "Identificar a graça que Noé recebe do Senhor.",
     "evidence": [
       "Gênesis 6:8–9"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-09-diluvio-03",
@@ -6626,7 +6626,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Com Noé e os seus, e com todos os seres vivos"
+        "text": "Apenas com as gerações futuras"
       },
       {
         "id": "b",
@@ -6634,27 +6634,27 @@
       },
       {
         "id": "c",
-        "text": "Somente com os animais que estavam na arca"
+        "text": "Com Noé e os seus, e com todos os seres vivos"
       },
       {
         "id": "d",
-        "text": "Apenas com as gerações futuras"
+        "text": "Somente com os animais que estavam na arca"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "entre mim e vocês, e entre todos os seres vivos que estão com vocês",
     "feedbackCorrect": "A aliança é \"entre mim e vocês, e entre todos os seres vivos\": alcança homens e animais.",
     "feedbackWrong": {
+      "a": "\"Para gerações eternas\" diz quanto dura, não que exclui os presentes.",
       "b": "Deus fala a \"vocês\" e inclui todos os seres vivos; não é só Noé.",
-      "c": "Os animais estão incluídos, mas a aliança é também com Noé e os seus.",
-      "d": "\"Para gerações eternas\" diz quanto dura, não que exclui os presentes."
+      "d": "Os animais estão incluídos, mas a aliança é também com Noé e os seus."
     },
     "hint": "Veja todos os \"entre\" do versículo.",
     "learningObjective": "Observar o alcance da aliança feita depois do dilúvio.",
     "evidence": [
       "Gênesis 9:12"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-09-diluvio-04",
@@ -6720,19 +6720,19 @@
       },
       {
         "id": "b",
-        "text": "nome"
+        "text": "selo"
       },
       {
         "id": "c",
-        "text": "selo"
+        "text": "nome"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Coloquei o meu arco nas nuvens",
     "feedbackCorrect": "Deus põe o arco nas nuvens: um sinal que qualquer pessoa pode ver depois da chuva.",
     "feedbackWrong": {
-      "b": "Deus não escreve um nome no céu; ele põe ali um sinal visível.",
-      "c": "O texto não fala de selo; fala de algo que aparece nas nuvens."
+      "b": "O texto não fala de selo; fala de algo que aparece nas nuvens.",
+      "c": "Deus não escreve um nome no céu; ele põe ali um sinal visível."
     },
     "hint": "Pense no que aparece no céu depois da chuva.",
     "learningObjective": "Lembrar o sinal visível da aliança.",
@@ -6764,23 +6764,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus age sem sentir nada"
-      },
-      {
-        "id": "b",
         "text": "Deus esquece o que criou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus sente dor diante do mal"
+      },
+      {
+        "id": "c",
+        "text": "Deus age sem sentir nada"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "pois me arrependo de tê-los criado",
     "feedbackCorrect": "\"Arrepender\" está nos dois: o juízo vem de um Deus que sofre com o mal.",
     "feedbackWrong": {
-      "a": "Gênesis 6:6 diz que isso pesou no coração de Deus.",
-      "b": "Deus lembra do que criou; é por isso que sofre."
+      "a": "Deus lembra do que criou; é por isso que sofre.",
+      "c": "Gênesis 6:6 diz que isso pesou no coração de Deus."
     },
     "hint": "Veja o que Gênesis 6:6 diz sobre o coração de Deus.",
     "learningObjective": "Ver que o juízo do dilúvio vem de um Deus que sofre com o mal.",
@@ -6788,7 +6788,7 @@
       "Gênesis 6:7",
       "Gênesis 6:6"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "desaparecer",
@@ -6857,7 +6857,7 @@
     "options": [
       {
         "id": "a",
-        "text": "encontrou"
+        "text": "diante"
       },
       {
         "id": "b",
@@ -6865,15 +6865,15 @@
       },
       {
         "id": "c",
-        "text": "diante"
+        "text": "encontrou"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "Noé, porém,",
     "feedbackCorrect": "\"Porém\" vira a cena: Deus anuncia o juízo, mas Noé encontra graça.",
     "feedbackWrong": {
-      "a": "\"Encontrou\" diz o que Noé recebeu; a virada vem antes, logo depois do nome dele.",
-      "c": "\"Diante\" indica onde Noé está, não o contraste com 6:7."
+      "a": "\"Diante\" indica onde Noé está, não o contraste com 6:7.",
+      "c": "\"Encontrou\" diz o que Noé recebeu; a virada vem antes, logo depois do nome dele."
     },
     "hint": "Compare 6:8 com o juízo anunciado em 6:7.",
     "learningObjective": "Reconhecer o marcador de contraste entre juízo e graça.",
@@ -6901,31 +6901,31 @@
       },
       {
         "id": "b",
-        "text": "Mostra que Noé convenceu Deus a mudar de ideia"
-      },
-      {
-        "id": "c",
         "text": "Abre uma exceção de graça dentro do juízo anunciado"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Repete o anúncio de juízo com outras palavras"
+      },
+      {
+        "id": "d",
+        "text": "Mostra que Noé convenceu Deus a mudar de ideia"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Noé, porém, encontrou graça diante do Senhor",
     "feedbackCorrect": "O juízo continua de pé, mas Noé encontra graça: há uma saída dentro da sentença.",
     "feedbackWrong": {
       "a": "O juízo não é cancelado; o dilúvio vem. A graça alcança Noé no meio dele.",
-      "b": "Noé não fala nada aqui; a graça vem do Senhor, não de um pedido dele.",
-      "d": "O versículo 8 não repete o juízo; ele muda o rumo com o \"porém\"."
+      "c": "O versículo 8 não repete o juízo; ele muda o rumo com o \"porém\".",
+      "d": "Noé não fala nada aqui; a graça vem do Senhor, não de um pedido dele."
     },
     "hint": "Pense no que o \"porém\" faz entre os dois versículos.",
     "learningObjective": "Relacionar o anúncio do juízo com a graça dada a Noé.",
     "evidence": [
       "Gênesis 6:7–8"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-09-diluvio-04",
@@ -6987,30 +6987,30 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "quando"
+        "text": "pois"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "quando"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "pois me arrependo de tê-los criado",
     "feedbackCorrect": "\"Pois\" introduz o motivo: Deus fala da dor de ter criado quem se entregou ao mal.",
     "feedbackWrong": {
-      "b": "\"Quando\" falaria de tempo; o texto está dando uma razão.",
-      "c": "\"Mas\" faria um contraste; aqui o fim do versículo explica a decisão."
+      "a": "\"Mas\" faria um contraste; aqui o fim do versículo explica a decisão.",
+      "c": "\"Quando\" falaria de tempo; o texto está dando uma razão."
     },
     "hint": "A palavra liga o anúncio ao motivo, no fim do versículo.",
     "learningObjective": "Compreender a ligação entre a decisão de Deus e o seu motivo.",
     "evidence": [
       "Gênesis 6:7"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-09-diluvio-06",
@@ -7039,19 +7039,19 @@
       },
       {
         "id": "b",
-        "text": "Salvar-se pelo próprio esforço"
+        "text": "Prever o futuro sem Deus"
       },
       {
         "id": "c",
-        "text": "Prever o futuro sem Deus"
+        "text": "Salvar-se pelo próprio esforço"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Noé andava com Deus",
     "feedbackCorrect": "Hebreus mostra como era esse andar com Deus: Noé confiou no que Deus disse e agiu.",
     "feedbackWrong": {
-      "b": "Hebreus diz \"pela fé\" e fala de Noé \"divinamente instruído\": não é esforço próprio.",
-      "c": "Noé não previu nada sozinho; foi instruído por Deus sobre o que não se via."
+      "b": "Noé não previu nada sozinho; foi instruído por Deus sobre o que não se via.",
+      "c": "Hebreus diz \"pela fé\" e fala de Noé \"divinamente instruído\": não é esforço próprio."
     },
     "hint": "Veja como Hebreus começa a frase sobre Noé.",
     "learningObjective": "Relacionar a vida de Noé com a fé descrita em Hebreus.",
@@ -7168,27 +7168,27 @@
     "options": [
       {
         "id": "a",
-        "text": "A justiça de Noé mostra que ele não precisava de graça"
-      },
-      {
-        "id": "b",
         "text": "Noé ganhou a graça como pagamento por sua justiça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A graça vem do Senhor, e Noé responde andando com Deus"
+      },
+      {
+        "id": "c",
+        "text": "A justiça de Noé mostra que ele não precisava de graça"
       },
       {
         "id": "d",
         "text": "Deus desistiu da criação e salvou Noé por acaso"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Noé, porém, encontrou graça diante do Senhor",
     "feedbackCorrect": "O texto nomeia primeiro a graça (6:8); depois mostra Noé vivendo com Deus (6:9).",
     "feedbackWrong": {
-      "a": "Antes de chamar Noé de justo, o texto diz que ele encontrou graça.",
-      "b": "O texto não fala em pagamento: Noé encontra graça diante do Senhor.",
+      "a": "O texto não fala em pagamento: Noé encontra graça diante do Senhor.",
+      "c": "Antes de chamar Noé de justo, o texto diz que ele encontrou graça.",
       "d": "Não há acaso: Noé encontra graça \"diante do Senhor\", e Deus segue com a criação."
     },
     "hint": "Repare no que vem primeiro: a graça ou a descrição de Noé.",
@@ -7196,7 +7196,7 @@
     "evidence": [
       "Gênesis 6:8–9"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-09-diluvio-04",
@@ -7260,22 +7260,22 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
+        "text": "aliança"
       },
       {
         "id": "b",
-        "text": "aliança"
+        "text": "justiça"
       },
       {
         "id": "c",
         "text": "vitória"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "Este é o sinal da minha aliança",
     "feedbackCorrect": "É a aliança: Deus se compromete com Noé, com os seres vivos e com as gerações futuras.",
     "feedbackWrong": {
-      "a": "O juízo já passou; o sinal aponta para o compromisso que Deus assume.",
+      "b": "O juízo já passou; o sinal aponta para o compromisso que Deus assume.",
       "c": "O sinal não celebra uma vitória; aponta para um compromisso de Deus."
     },
     "hint": "Veja o que o sinal representa, segundo o próprio Deus.",
@@ -7283,7 +7283,7 @@
     "evidence": [
       "Gênesis 9:12"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-09-diluvio-06",
@@ -7308,11 +7308,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A aliança depende de Noé"
+        "text": "O arco anuncia outro dilúvio"
       },
       {
         "id": "b",
-        "text": "O arco anuncia outro dilúvio"
+        "text": "A aliança depende de Noé"
       },
       {
         "id": "c",
@@ -7323,8 +7323,8 @@
     "evidenceSpan": "ele será o sinal da aliança entre mim e a terra",
     "feedbackCorrect": "Séculos depois, Isaías usa a promessa feita a Noé como garantia da fidelidade de Deus.",
     "feedbackWrong": {
-      "a": "Isaías fala do que Deus jurou; a firmeza da aliança está nele, não em Noé.",
-      "b": "O arco aponta para o contrário: as águas de Noé não voltariam a inundar a terra."
+      "a": "O arco aponta para o contrário: as águas de Noé não voltariam a inundar a terra.",
+      "b": "Isaías fala do que Deus jurou; a firmeza da aliança está nele, não em Noé."
     },
     "hint": "Veja o que Isaías diz que Deus fez sobre as águas de Noé.",
     "learningObjective": "Ligar a aliança do arco à fidelidade de Deus anunciada pelos profetas.",
@@ -7406,26 +7406,26 @@
       },
       {
         "id": "b",
-        "text": "a torre"
+        "text": "filhos dos homens"
       },
       {
         "id": "c",
-        "text": "filhos dos homens"
+        "text": "a torre"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "os filhos dos homens estavam edificando",
     "feedbackCorrect": "Quem edifica são os \"filhos dos homens\": gente comum tentando alcançar os céus.",
     "feedbackWrong": {
       "a": "O Senhor não constrói; ele vem observar o que os outros estão edificando.",
-      "b": "A torre é o que estava sendo construído, não quem construía."
+      "c": "A torre é o que estava sendo construído, não quem construía."
     },
     "hint": "Procure quem faz a ação de edificar, no fim do versículo.",
     "learningObjective": "Identificar os construtores de Babel.",
     "evidence": [
       "Gênesis 11:5"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-10-babel-03",
@@ -7442,7 +7442,7 @@
     "options": [
       {
         "id": "a",
-        "text": "No jardim do Éden"
+        "text": "Numa planície em Sinar"
       },
       {
         "id": "b",
@@ -7450,27 +7450,27 @@
       },
       {
         "id": "c",
-        "text": "Na terra de Canaã"
+        "text": "No jardim do Éden"
       },
       {
         "id": "d",
-        "text": "Numa planície em Sinar"
+        "text": "Na terra de Canaã"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "a",
     "evidenceSpan": "chegaram a uma planície na terra de Sinar e habitaram ali",
     "feedbackCorrect": "O povo chega a uma planície em Sinar e se fixa ali, em vez de encher a terra.",
     "feedbackWrong": {
-      "a": "O Éden ficou para trás desde Gênesis 3; o povo se fixa em Sinar.",
       "b": "Ararat aparece no dilúvio (Gn 8:4); aqui o povo chega a uma planície.",
-      "c": "Canaã será o destino de Abrão (Gn 12:5); aqui o povo habita em Sinar."
+      "c": "O Éden ficou para trás desde Gênesis 3; o povo se fixa em Sinar.",
+      "d": "Canaã será o destino de Abrão (Gn 12:5); aqui o povo habita em Sinar."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar onde se passa a cena de Babel.",
     "evidence": [
       "Gênesis 11:2"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-sem-gen-10-babel-04",
@@ -7584,19 +7584,19 @@
       },
       {
         "id": "b",
-        "text": "Toda construção agrada a Deus"
+        "text": "O povo terminou a cidade"
       },
       {
         "id": "c",
-        "text": "O povo terminou a cidade"
+        "text": "Toda construção agrada a Deus"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "cessaram de edificar a cidade",
     "feedbackCorrect": "\"Edificar\" está nos dois: obra feita sem o Senhor fica pela metade.",
     "feedbackWrong": {
-      "b": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão.",
-      "c": "Gênesis 11:8 diz que eles pararam de edificar."
+      "b": "Gênesis 11:8 diz que eles pararam de edificar.",
+      "c": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão."
     },
     "hint": "Veja o que acontece com a obra feita sem o Senhor.",
     "learningObjective": "Ligar a cidade inacabada de Babel ao aviso do salmo.",
@@ -7673,30 +7673,30 @@
     "options": [
       {
         "id": "a",
-        "text": "toda"
+        "text": "dali"
       },
       {
         "id": "b",
-        "text": "pois"
+        "text": "toda"
       },
       {
         "id": "c",
-        "text": "dali"
+        "text": "pois"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "pois ali o Senhor confundiu a língua de toda a terra",
     "feedbackCorrect": "\"Pois\" dá a razão: a cidade tem esse nome porque ali o Senhor confundiu a língua.",
     "feedbackWrong": {
-      "a": "\"Toda\" diz o alcance da confusão, não o motivo do nome.",
-      "c": "\"Dali\" indica de onde os povos saíram, não a razão do nome."
+      "a": "\"Dali\" indica de onde os povos saíram, não a razão do nome.",
+      "b": "\"Toda\" diz o alcance da confusão, não o motivo do nome."
     },
     "hint": "Leia 11:9 e procure onde o texto explica o nome.",
     "learningObjective": "Reconhecer o marcador de causa no texto.",
     "evidence": [
       "Gênesis 11:9"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-10-babel-03",
@@ -7713,27 +7713,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles se espalham por vontade própria"
-      },
-      {
-        "id": "b",
         "text": "O Senhor os reúne de vez numa só cidade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Acontece justamente o que eles queriam evitar"
+      },
+      {
+        "id": "c",
+        "text": "Eles se espalham por vontade própria"
       },
       {
         "id": "d",
         "text": "Eles terminam a torre e só depois se espalham"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "o Senhor os dispersou dali sobre a face da terra",
     "feedbackCorrect": "Construíram para não serem espalhados (11:4), e o Senhor os dispersou (11:8).",
     "feedbackWrong": {
-      "a": "Quem os dispersa é o Senhor; não foi escolha deles.",
-      "b": "O texto diz o contrário: o Senhor os dispersou sobre a face da terra.",
+      "a": "O texto diz o contrário: o Senhor os dispersou sobre a face da terra.",
+      "c": "Quem os dispersa é o Senhor; não foi escolha deles.",
       "d": "A obra não foi terminada: \"cessaram de edificar a cidade\"."
     },
     "hint": "Compare o medo de 11:4 com o que o Senhor faz em 11:8.",
@@ -7741,7 +7741,7 @@
     "evidence": [
       "Gênesis 11:8"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-10-babel-04",
@@ -7807,26 +7807,26 @@
       },
       {
         "id": "b",
-        "text": "guardemos"
+        "text": "confundamos"
       },
       {
         "id": "c",
-        "text": "confundamos"
+        "text": "guardemos"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "confundamos ali a sua língua",
     "feedbackCorrect": "Deus confunde a língua, e o projeto comum para: ninguém entende a linguagem do outro.",
     "feedbackWrong": {
       "a": "Ouvir não explicaria o resultado: \"para que ninguém entenda a linguagem de outro\".",
-      "b": "Guardar a língua manteria a unidade; o fim do versículo mostra o contrário."
+      "c": "Guardar a língua manteria a unidade; o fim do versículo mostra o contrário."
     },
     "hint": "Leia o resultado que vem no fim do versículo.",
     "learningObjective": "Compreender a ação de Deus que muda a cena.",
     "evidence": [
       "Gênesis 11:7"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-10-babel-06",
@@ -7851,7 +7851,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus premia quem se exalta"
+        "text": "O orgulho une os povos"
       },
       {
         "id": "b",
@@ -7859,15 +7859,15 @@
       },
       {
         "id": "c",
-        "text": "O orgulho une os povos"
+        "text": "Deus premia quem se exalta"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "dali o Senhor os dispersou por toda a superfície dela",
     "feedbackCorrect": "O cântico de Maria diz o que Babel já mostrava: Deus dispersa quem se exalta.",
     "feedbackWrong": {
-      "a": "Nos dois textos, quem se exalta é dispersado, não premiado.",
-      "c": "Em Babel, o orgulho termina em divisão, não em união."
+      "a": "Em Babel, o orgulho termina em divisão, não em união.",
+      "c": "Nos dois textos, quem se exalta é dispersado, não premiado."
     },
     "hint": "Compare o verbo que aparece nos dois textos.",
     "learningObjective": "Relacionar Babel com o modo como Deus trata os orgulhosos.",
@@ -7878,20 +7878,20 @@
     "correctAnswer": "b",
     "link": {
       "a": [
-        "nome",
-        "confundiu",
-        "dispersou"
+        "Babel",
+        "língua",
+        "toda a terra"
       ],
       "b": [
         "braço",
-        "dispersou",
+        "orgulhosos",
         "corações"
       ],
       "answer": [
-        2,
+        0,
         1
       ],
-      "why": "Em Babel e no cântico de Maria, Deus faz o mesmo: dispersa quem se exalta."
+      "why": "Babel é a cidade dos que quiseram subir até o céu; Maria canta que Deus dispersa os orgulhosos."
     }
   },
   {
@@ -7944,22 +7944,22 @@
     "options": [
       {
         "id": "a",
-        "text": "observar"
+        "text": "desceu"
       },
       {
         "id": "b",
-        "text": "desceu"
+        "text": "observar"
       },
       {
         "id": "c",
         "text": "edificando"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "o Senhor desceu para observar",
     "feedbackCorrect": "A torre devia chegar aos céus, mas o Senhor ainda precisa descer para vê-la.",
     "feedbackWrong": {
-      "a": "\"Observar\" diz o que o Senhor faz ao chegar; a ironia está no movimento dele.",
+      "b": "\"Observar\" diz o que o Senhor faz ao chegar; a ironia está no movimento dele.",
       "c": "\"Edificando\" é a ação do povo; a ironia está no que o Senhor faz."
     },
     "hint": "Veja o movimento do Senhor no começo do versículo.",
@@ -7967,7 +7967,7 @@
     "evidence": [
       "Gênesis 11:5"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-10-babel-03",
@@ -7984,11 +7984,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus freia o orgulho humano antes que ele avance mais"
+        "text": "Deus condena todo trabalho feito em conjunto"
       },
       {
         "id": "b",
-        "text": "Deus condena todo trabalho feito em conjunto"
+        "text": "Deus quer os povos isolados uns dos outros para sempre"
       },
       {
         "id": "c",
@@ -7996,23 +7996,23 @@
       },
       {
         "id": "d",
-        "text": "Deus quer os povos isolados uns dos outros para sempre"
+        "text": "Deus freia o orgulho humano antes que ele avance mais"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "d",
     "evidenceSpan": "Isso é apenas o início do que estão começando a fazer",
     "feedbackCorrect": "\"Isso é apenas o início\": Deus limita um projeto de orgulho antes que ele cresça.",
     "feedbackWrong": {
-      "b": "O problema não é trabalhar junto; é trabalhar para fazer um nome sem Deus.",
-      "c": "O Senhor precisou descer para ver a torre; o texto não mostra Deus ameaçado.",
-      "d": "A dispersão freia o orgulho; a Bíblia depois mostra povos reunidos diante de Deus."
+      "a": "O problema não é trabalhar junto; é trabalhar para fazer um nome sem Deus.",
+      "b": "A dispersão freia o orgulho; a Bíblia depois mostra povos reunidos diante de Deus.",
+      "c": "O Senhor precisou descer para ver a torre; o texto não mostra Deus ameaçado."
     },
     "hint": "Leia com atenção o que Deus diz sobre o \"início\".",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o juízo em Babel.",
     "evidence": [
       "Gênesis 11:6–7"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-10-babel-04",
@@ -8076,7 +8076,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "nome"
       },
       {
         "id": "b",
@@ -8084,22 +8084,22 @@
       },
       {
         "id": "c",
-        "text": "nome"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "façamos um nome para nós",
     "feedbackCorrect": "Querem um nome: fama e segurança construídas por eles mesmos, sem Deus.",
     "feedbackWrong": {
-      "a": "O texto fala em cidade e torre; o que buscavam era fama própria, não um lugar de culto.",
-      "b": "Eles já tinham onde morar (11:2); o que buscavam era fama."
+      "b": "Eles já tinham onde morar (11:2); o que buscavam era fama.",
+      "c": "O texto fala em cidade e torre; o que buscavam era fama própria, não um lugar de culto."
     },
     "hint": "Leia o plano inteiro do povo em 11:4.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
     "evidence": [
       "Gênesis 11:4"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-10-babel-06",
@@ -8128,19 +8128,19 @@
       },
       {
         "id": "b",
-        "text": "O nome vem do esforço humano"
+        "text": "Deus é quem engrandece o nome"
       },
       {
         "id": "c",
-        "text": "Deus é quem engrandece o nome"
+        "text": "O nome vem do esforço humano"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "façamos um nome para nós",
     "feedbackCorrect": "Em Babel, o povo quer fazer um nome; logo depois, Deus promete engrandecer o nome de Abrão.",
     "feedbackWrong": {
       "a": "Abrão não constrói torre; ele recebe uma promessa de Deus.",
-      "b": "Em 12:2, o nome grande vem de Deus: \"engrandecendo o seu nome\"."
+      "c": "Em 12:2, o nome grande vem de Deus: \"engrandecendo o seu nome\"."
     },
     "hint": "Veja quem faz o nome crescer em cada texto.",
     "learningObjective": "Ligar Babel ao chamado de Abrão pelo tema do nome.",
@@ -8148,7 +8148,7 @@
       "Gênesis 11:4",
       "Gênesis 12:2"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "b",
     "link": {
       "a": [
         "torre",
@@ -8258,7 +8258,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um rei poderoso"
+        "text": "Um sacerdote do templo"
       },
       {
         "id": "b",
@@ -8266,27 +8266,27 @@
       },
       {
         "id": "c",
-        "text": "Um sacerdote do templo"
+        "text": "Uma grande nação"
       },
       {
         "id": "d",
-        "text": "Uma grande nação"
+        "text": "Um rei poderoso"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "c",
     "evidenceSpan": "Farei de você uma grande nação",
     "feedbackCorrect": "A primeira promessa é \"Farei de você uma grande nação\", dita a um homem sem filhos.",
     "feedbackWrong": {
-      "a": "O texto não fala de rei aqui; fala de uma grande nação.",
+      "a": "Não há templo nem sacerdócio em 12:2; a promessa é uma grande nação.",
       "b": "Construir cidade foi o plano de Babel; aqui Deus promete fazer uma nação.",
-      "c": "Não há templo nem sacerdócio em 12:2; a promessa é uma grande nação."
+      "d": "O texto não fala de rei aqui; fala de uma grande nação."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar a primeira promessa feita a Abrão.",
     "evidence": [
       "Gênesis 12:2"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-11-abraao-04",
@@ -8396,7 +8396,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Abrão volta para Ur"
+        "text": "Abrão fica em Harã"
       },
       {
         "id": "b",
@@ -8404,15 +8404,15 @@
       },
       {
         "id": "c",
-        "text": "Abrão fica em Harã"
+        "text": "Abrão volta para Ur"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "Partiram em direção à terra de Canaã",
     "feedbackCorrect": "\"Canaã\" está nos dois: Abrão chega à terra que Deus promete dar a ele.",
     "feedbackWrong": {
-      "a": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur.",
-      "c": "Eles partiram de Harã e chegaram a Canaã."
+      "a": "Eles partiram de Harã e chegaram a Canaã.",
+      "c": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur."
     },
     "hint": "Veja o nome da terra nos dois textos.",
     "learningObjective": "Ligar a chegada de Abrão a Canaã à promessa da terra.",
@@ -8489,30 +8489,30 @@
     "options": [
       {
         "id": "a",
-        "text": "Saia"
+        "text": "mostrarei"
       },
       {
         "id": "b",
-        "text": "vá"
+        "text": "Saia"
       },
       {
         "id": "c",
-        "text": "mostrarei"
+        "text": "vá"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "Saia da sua terra",
     "feedbackCorrect": "\"Saia\" abre o chamado: antes de qualquer promessa, Deus pede que Abrão deixe algo.",
     "feedbackWrong": {
-      "b": "\"Vá\" vem depois: primeiro Abrão precisa sair.",
-      "c": "\"Mostrarei\" é o que Deus fará, não uma ordem a Abrão."
+      "a": "\"Mostrarei\" é o que Deus fará, não uma ordem a Abrão.",
+      "c": "\"Vá\" vem depois: primeiro Abrão precisa sair."
     },
     "hint": "Procure o primeiro verbo dirigido a Abrão.",
     "learningObjective": "Reconhecer a ação que muda a cena.",
     "evidence": [
       "Gênesis 12:1"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-11-abraao-03",
@@ -8529,7 +8529,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Abrão faz o que o Senhor tinha mandado"
+        "text": "Abrão sai sozinho, sem ninguém da família"
       },
       {
         "id": "b",
@@ -8537,19 +8537,19 @@
       },
       {
         "id": "c",
-        "text": "Abrão sai sozinho, sem ninguém da família"
+        "text": "Abrão faz o que o Senhor tinha mandado"
       },
       {
         "id": "d",
         "text": "Abrão parte só depois de ver a terra"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara",
     "feedbackCorrect": "\"Partiu, portanto\": a partida é a resposta direta à ordem de 12:1.",
     "feedbackWrong": {
+      "a": "Ló o acompanhou, e logo o texto cita Sarai (12:5).",
       "b": "Não há negociação: ele parte \"conforme o que o SENHOR lhe ordenara\".",
-      "c": "Ló o acompanhou, e logo o texto cita Sarai (12:5).",
       "d": "A terra ainda seria mostrada; Abrão parte antes, confiando."
     },
     "hint": "Compare o que Deus manda em 12:1 com o que Abrão faz em 12:4.",
@@ -8557,7 +8557,7 @@
     "evidence": [
       "Gênesis 12:4"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-11-abraao-04",
@@ -8619,7 +8619,7 @@
     "options": [
       {
         "id": "a",
-        "text": "apagando"
+        "text": "engrandecendo"
       },
       {
         "id": "b",
@@ -8627,22 +8627,22 @@
       },
       {
         "id": "c",
-        "text": "engrandecendo"
+        "text": "apagando"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "engrandecendo o seu nome",
     "feedbackCorrect": "Deus mesmo engrandece o nome de Abrão, aquilo que Babel quis conquistar sozinha.",
     "feedbackWrong": {
-      "a": "Deus não apaga o nome de Abrão; ele o torna grande.",
-      "b": "O texto não fala em guardar: Deus faz o nome crescer."
+      "b": "O texto não fala em guardar: Deus faz o nome crescer.",
+      "c": "Deus não apaga o nome de Abrão; ele o torna grande."
     },
     "hint": "Compare com o que o povo de Babel tentou fazer sozinho.",
     "learningObjective": "Compreender a ação de Deus sobre o nome de Abrão.",
     "evidence": [
       "Gênesis 12:2"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-11-abraao-06",
@@ -8667,7 +8667,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Partir por ambição"
+        "text": "Obedecer pela fé"
       },
       {
         "id": "b",
@@ -8675,15 +8675,15 @@
       },
       {
         "id": "c",
-        "text": "Obedecer pela fé"
+        "text": "Partir por ambição"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara",
     "feedbackCorrect": "Hebreus explica a partida: Abraão obedeceu pela fé e saiu sem saber aonde ia.",
     "feedbackWrong": {
-      "a": "Hebreus fala de fé e obediência, não de ambição.",
-      "b": "Hebreus diz o contrário: ele \"saiu sem saber aonde ia\"."
+      "b": "Hebreus diz o contrário: ele \"saiu sem saber aonde ia\".",
+      "c": "Hebreus fala de fé e obediência, não de ambição."
     },
     "hint": "Veja como Hebreus descreve a partida de Abraão.",
     "learningObjective": "Relacionar a partida de Abrão com a fé descrita em Hebreus.",
@@ -8691,7 +8691,7 @@
       "Gênesis 12:4",
       "Hebreus 11:8"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "link": {
       "a": [
         "ordenara",
@@ -8804,31 +8804,31 @@
       },
       {
         "id": "b",
-        "text": "O que Deus promete se resume a riqueza e fama"
+        "text": "Deus recompensa Abrão pela sua bondade"
       },
       {
         "id": "c",
-        "text": "Abrão é abençoado para que outros povos também sejam"
+        "text": "O que Deus promete se resume a riqueza e fama"
       },
       {
         "id": "d",
-        "text": "Deus recompensa Abrão pela sua bondade"
+        "text": "Abrão é abençoado para que outros povos também sejam"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "d",
     "evidenceSpan": "em você todas as famílias da terra serão benditas",
     "feedbackCorrect": "Abrão recebe para passar adiante: por meio dele, todas as famílias da terra serão benditas.",
     "feedbackWrong": {
       "a": "O texto abre o favor a todas as famílias da terra, não só à de Abrão.",
-      "b": "O nome grande existe, mas o alvo é abençoar todas as famílias da terra.",
-      "d": "O texto não fala de recompensa; tudo parte da palavra de Deus."
+      "b": "O texto não fala de recompensa; tudo parte da palavra de Deus.",
+      "c": "O nome grande existe, mas o alvo é abençoar todas as famílias da terra."
     },
     "hint": "Leia o fim de 12:3 antes de escolher.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o propósito da bênção.",
     "evidence": [
       "Gênesis 12:2–3"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-11-abraao-04",
@@ -8892,22 +8892,22 @@
     "options": [
       {
         "id": "a",
-        "text": "bênção"
+        "text": "lição"
       },
       {
         "id": "b",
-        "text": "lição"
+        "text": "bênção"
       },
       {
         "id": "c",
         "text": "glória"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "b",
     "evidenceSpan": "você será uma bênção",
     "feedbackCorrect": "Abrão não só recebe o favor de Deus: ele se torna canal desse favor para outros.",
     "feedbackWrong": {
-      "b": "Abrão não é só um exemplo a observar; ele leva o favor de Deus a outros.",
+      "a": "Abrão não é só um exemplo a observar; ele leva o favor de Deus a outros.",
       "c": "A glória não é o foco: Abrão recebe para passar adiante o que Deus dá."
     },
     "hint": "Olhe o que Deus acabou de prometer fazer a Abrão no mesmo versículo.",
@@ -8915,7 +8915,7 @@
     "evidence": [
       "Gênesis 12:2"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-11-abraao-06",
@@ -8940,7 +8940,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma bênção só para Israel"
+        "text": "Uma promessa já esquecida"
       },
       {
         "id": "b",
@@ -8948,15 +8948,15 @@
       },
       {
         "id": "c",
-        "text": "Uma promessa já esquecida"
+        "text": "Uma bênção só para Israel"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "em você todas as famílias da terra serão benditas",
     "feedbackCorrect": "Paulo diz que a Escritura anunciou o evangelho a Abraão com esta promessa.",
     "feedbackWrong": {
-      "a": "Paulo lê a promessa como boa notícia para os gentios, não só para Israel.",
-      "c": "Paulo mostra a promessa viva, cumprida em quem crê."
+      "a": "Paulo mostra a promessa viva, cumprida em quem crê.",
+      "c": "Paulo lê a promessa como boa notícia para os gentios, não só para Israel."
     },
     "hint": "Veja o que Paulo diz que a Escritura anunciou primeiro.",
     "learningObjective": "Ligar a promessa a Abrão ao evangelho, como o próprio Paulo faz.",
@@ -9034,30 +9034,30 @@
     "options": [
       {
         "id": "a",
-        "text": "as águas"
-      },
-      {
-        "id": "b",
         "text": "separação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "firmamento"
+      },
+      {
+        "id": "c",
+        "text": "as águas"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Haja um firmamento no meio das águas",
     "feedbackCorrect": "Deus ordena um firmamento no meio das águas: um espaço aberto pela sua palavra.",
     "feedbackWrong": {
-      "a": "As águas já estão ali; Deus manda haver algo novo no meio delas.",
-      "b": "\"Separação\" é o efeito; o que Deus manda haver no meio das águas vem antes."
+      "a": "\"Separação\" é o efeito; o que Deus manda haver no meio das águas vem antes.",
+      "c": "As águas já estão ali; Deus manda haver algo novo no meio delas."
     },
     "hint": "Leia a ordem que Deus dá no começo do versículo.",
     "learningObjective": "Observar a ordem de Deus no segundo dia.",
     "evidence": [
       "Gênesis 1:6"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-01-03",
@@ -9164,7 +9164,7 @@
     "options": [
       {
         "id": "a",
-        "text": "domésticos"
+        "text": "marinhos"
       },
       {
         "id": "b",
@@ -9172,22 +9172,22 @@
       },
       {
         "id": "c",
-        "text": "marinhos"
+        "text": "domésticos"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "E Deus criou os grandes animais marinhos",
     "feedbackCorrect": "Até os grandes animais do mar são criaturas: Deus os fez, e viu que era bom.",
     "feedbackWrong": {
-      "a": "Os animais domésticos só aparecem no sexto dia; 1:21 fala do mar e das aves.",
-      "b": "Os animais selvagens aparecem no sexto dia (1:24–25); aqui são os do mar."
+      "b": "Os animais selvagens aparecem no sexto dia (1:24–25); aqui são os do mar.",
+      "c": "Os animais domésticos só aparecem no sexto dia; 1:21 fala do mar e das aves."
     },
     "hint": "Pense nas águas do quinto dia.",
     "learningObjective": "Lembrar o que Deus cria no quinto dia.",
     "evidence": [
       "Gênesis 1:21"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-01-06",
@@ -9204,18 +9204,18 @@
     "options": [
       {
         "id": "a",
-        "text": "O tempo corre sem ordem"
-      },
-      {
-        "id": "b",
         "text": "Os astros decidem o destino"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus organiza o tempo"
+      },
+      {
+        "id": "c",
+        "text": "O tempo corre sem ordem"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "para sinais, para as estações, para dias e anos",
     "passageA": {
       "ref": "Gênesis 1:14",
@@ -9227,15 +9227,15 @@
     },
     "feedbackCorrect": "Os luzeiros marcam dias, estações e anos: o tempo também é obra de Deus.",
     "feedbackWrong": {
-      "a": "O texto dá ao tempo marcas fixas: dias, estações e anos.",
-      "b": "Os luzeiros são sinais do tempo, não do destino; quem os põe no céu é Deus."
+      "a": "Os luzeiros são sinais do tempo, não do destino; quem os põe no céu é Deus.",
+      "c": "O texto dá ao tempo marcas fixas: dias, estações e anos."
     },
     "hint": "Veja para que servem os luzeiros no fim do versículo.",
     "learningObjective": "Ligar Gênesis 1:14 ao cuidado de Deus com o tempo.",
     "evidence": [
       "Gênesis 1:14"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "b",
     "pairs": [
       {
         "left": "Primeiro dia",
@@ -9269,30 +9269,30 @@
     "options": [
       {
         "id": "a",
-        "text": "fôlego de vida"
+        "text": "ave dos céus"
       },
       {
         "id": "b",
-        "text": "erva verde"
+        "text": "fôlego de vida"
       },
       {
         "id": "c",
-        "text": "ave dos céus"
+        "text": "erva verde"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "toda erva verde será para alimento",
     "feedbackCorrect": "Aos animais, Deus dá toda erva verde: ele sustenta também o que não é humano.",
     "feedbackWrong": {
-      "a": "\"Fôlego de vida\" é o que os animais têm, não o que recebem para comer.",
-      "c": "A ave dos céus está entre os que recebem alimento; não é o alimento."
+      "a": "A ave dos céus está entre os que recebem alimento; não é o alimento.",
+      "b": "\"Fôlego de vida\" é o que os animais têm, não o que recebem para comer."
     },
     "hint": "Leia a parte final da fala de Deus.",
     "learningObjective": "Observar que Deus provê alimento também aos animais.",
     "evidence": [
       "Gênesis 1:30"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-01-08",
@@ -9392,19 +9392,19 @@
       },
       {
         "id": "b",
-        "text": "Façamos"
+        "text": "sobre"
       },
       {
         "id": "c",
-        "text": "sobre"
+        "text": "Façamos"
       }
     ],
     "correctOptionId": "a",
     "evidenceSpan": "Então Deus disse",
     "feedbackCorrect": "\"Então\" marca o passo seguinte: depois de fazer os animais, Deus fala do ser humano.",
     "feedbackWrong": {
-      "b": "\"Façamos\" é a própria fala de Deus, não a ligação com o que veio antes.",
-      "c": "\"Sobre\" indica o que o ser humano vai governar, não uma ligação."
+      "b": "\"Sobre\" indica o que o ser humano vai governar, não uma ligação.",
+      "c": "\"Façamos\" é a própria fala de Deus, não a ligação com o que veio antes."
     },
     "hint": "Procure a palavra que marca o passo seguinte da narrativa.",
     "learningObjective": "Reconhecer o marcador de sequência antes da criação do ser humano.",
@@ -9428,27 +9428,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Os animais passam a servir de alimento ao ser humano"
+        "text": "Deus também dá alimento aos animais, não só ao homem"
       },
       {
         "id": "b",
-        "text": "Os animais devem achar o próprio alimento, sem Deus"
+        "text": "Os animais passam a servir de alimento ao ser humano"
       },
       {
         "id": "c",
-        "text": "Deus também dá alimento aos animais, não só ao homem"
+        "text": "Os animais devem achar o próprio alimento, sem Deus"
       },
       {
         "id": "d",
         "text": "Deus tira dos animais o alimento dado ao ser humano"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "toda erva verde será para alimento",
     "feedbackCorrect": "Depois de dar alimento ao ser humano, Deus provê também para todo ser com fôlego de vida.",
     "feedbackWrong": {
-      "a": "Em 1:29–30 ninguém serve de alimento a ninguém; todos recebem plantas.",
-      "b": "É Deus quem fala e dá: \"toda erva verde será para alimento\".",
+      "b": "Em 1:29–30 ninguém serve de alimento a ninguém; todos recebem plantas.",
+      "c": "É Deus quem fala e dá: \"toda erva verde será para alimento\".",
       "d": "Nada é tirado: cada um recebe de Deus o seu alimento."
     },
     "hint": "Veja para quem é o alimento em cada versículo.",
@@ -9456,7 +9456,7 @@
     "evidence": [
       "Gênesis 1:29–30"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-01-04",
@@ -9522,26 +9522,26 @@
       },
       {
         "id": "b",
-        "text": "aconteceu"
+        "text": "terminou"
       },
       {
         "id": "c",
-        "text": "terminou"
+        "text": "aconteceu"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "E assim aconteceu",
     "feedbackCorrect": "O que Deus manda em 1:6 se realiza em 1:7: a palavra dele se cumpre.",
     "feedbackWrong": {
       "a": "Não é um começo: é a confirmação de que a palavra de Deus se cumpriu.",
-      "c": "O texto não fala de fim; confirma que a ordem se realizou."
+      "b": "O texto não fala de fim; confirma que a ordem se realizou."
     },
     "hint": "Compare com o que Deus mandou no versículo anterior.",
     "learningObjective": "Compreender que a ordem de Deus se cumpre.",
     "evidence": [
       "Gênesis 1:7"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-01-06",
@@ -9558,7 +9558,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o espiritual é bom"
+        "text": "A bondade do que Deus criou"
       },
       {
         "id": "b",
@@ -9566,10 +9566,10 @@
       },
       {
         "id": "c",
-        "text": "A bondade do que Deus criou"
+        "text": "Só o espiritual é bom"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "e eis que era muito bom",
     "passageA": {
       "ref": "Gênesis 1:31",
@@ -9581,8 +9581,8 @@
     },
     "feedbackCorrect": "Paulo ecoa Gênesis: o que Deus criou é bom e pode ser recebido com gratidão.",
     "feedbackWrong": {
-      "a": "Gênesis chama de muito bom tudo o que Deus fez, inclusive o material.",
-      "b": "Os dois textos tratam a criação como real e boa, não como aparência."
+      "b": "Os dois textos tratam a criação como real e boa, não como aparência.",
+      "c": "Gênesis chama de muito bom tudo o que Deus fez, inclusive o material."
     },
     "hint": "Compare o que os dois textos dizem da obra de Deus.",
     "learningObjective": "Relacionar a bondade da criação em Gênesis e em Paulo.",
@@ -9590,7 +9590,7 @@
       "Gênesis 1:31",
       "1 Timóteo 4:4"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "pairs": [
       {
         "left": "Palavra de Deus",
@@ -9624,30 +9624,30 @@
     "options": [
       {
         "id": "a",
-        "text": "governar"
-      },
-      {
-        "id": "b",
         "text": "isso era bom"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "separação"
+      },
+      {
+        "id": "c",
+        "text": "governar"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "para fazer a separação entre a luz e as trevas",
     "feedbackCorrect": "Em 1:4, Deus separou a luz das trevas; no quarto dia, os luminares fazem essa separação.",
     "feedbackWrong": {
-      "a": "\"Governar\" é uma função nova dada aos luminares; não aparece em 1:4.",
-      "b": "\"Isso era bom\" é a avaliação de Deus, não uma função dos luminares."
+      "a": "\"Isso era bom\" é a avaliação de Deus, não uma função dos luminares.",
+      "c": "\"Governar\" é uma função nova dada aos luminares; não aparece em 1:4."
     },
     "hint": "Releia Gênesis 1:4 e procure a mesma ideia aqui.",
     "learningObjective": "Relacionar o quarto dia com o primeiro.",
     "evidence": [
       "Gênesis 1:18"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-01-08",
@@ -9743,30 +9743,30 @@
     "options": [
       {
         "id": "a",
-        "text": "semente"
-      },
-      {
-        "id": "b",
         "text": "alimento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "lhes dou"
+      },
+      {
+        "id": "c",
+        "text": "semente"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Eis que lhes dou todas as ervas que dão semente",
     "feedbackCorrect": "O alimento não é conquista humana: Deus diz que ele mesmo o dá.",
     "feedbackWrong": {
-      "a": "\"Semente\" descreve as plantas; o presente está no verbo de Deus.",
-      "b": "\"Alimento\" diz para que as plantas servem; o presente está no que Deus faz."
+      "a": "\"Alimento\" diz para que as plantas servem; o presente está no que Deus faz.",
+      "c": "\"Semente\" descreve as plantas; o presente está no verbo de Deus."
     },
     "hint": "Procure o verbo que Deus usa falando de si mesmo.",
     "learningObjective": "Sustentar com o texto que o sustento é dom de Deus.",
     "evidence": [
       "Gênesis 1:29"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-01-03",
@@ -9783,35 +9783,35 @@
     "options": [
       {
         "id": "a",
-        "text": "A natureza se multiplica por força própria"
+        "text": "Só o ser humano recebe a bênção de Deus"
       },
       {
         "id": "b",
-        "text": "A vida se multiplica como bênção dada por Deus"
+        "text": "A natureza se multiplica por força própria"
       },
       {
         "id": "c",
-        "text": "A fecundidade vem de deuses da natureza"
+        "text": "A vida se multiplica como bênção dada por Deus"
       },
       {
         "id": "d",
-        "text": "Só o ser humano recebe a bênção de Deus"
+        "text": "A fecundidade vem de deuses da natureza"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "E Deus os abençoou",
     "feedbackCorrect": "Deus abençoa peixes e aves para que se multipliquem: a fecundidade é dom dele.",
     "feedbackWrong": {
-      "a": "O texto liga a multiplicação à bênção: \"E Deus os abençoou, dizendo\".",
-      "c": "Só há um Deus no texto, e é ele quem abençoa e manda multiplicar.",
-      "d": "Em 1:22, os seres das águas e as aves já são abençoados, antes do ser humano."
+      "a": "Em 1:22, os seres das águas e as aves já são abençoados, antes do ser humano.",
+      "b": "O texto liga a multiplicação à bênção: \"E Deus os abençoou, dizendo\".",
+      "d": "Só há um Deus no texto, e é ele quem abençoa e manda multiplicar."
     },
     "hint": "Veja de onde vem a ordem de multiplicar.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a vida que se multiplica.",
     "evidence": [
       "Gênesis 1:22"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-01-04",
@@ -9875,30 +9875,30 @@
     "options": [
       {
         "id": "a",
-        "text": "deuses"
-      },
-      {
-        "id": "b",
         "text": "luminários"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "reis"
+      },
+      {
+        "id": "c",
+        "text": "deuses"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "E Deus fez os dois grandes luminários",
     "feedbackCorrect": "Nem sol nem lua são nomeados: são luminários, objetos que iluminam, feitos por Deus.",
     "feedbackWrong": {
-      "a": "O texto não trata os astros como deuses: Deus os fez, como fez as estrelas.",
-      "c": "Eles governam o dia e a noite, mas como obra de Deus, não como reis."
+      "b": "Eles governam o dia e a noite, mas como obra de Deus, não como reis.",
+      "c": "O texto não trata os astros como deuses: Deus os fez, como fez as estrelas."
     },
     "hint": "Os astros são descritos pelo que fazem, e não pelo que são.",
     "learningObjective": "Lembrar o termo que mostra os astros como criaturas, e não deuses.",
     "evidence": [
       "Gênesis 1:16"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-01-06",
@@ -9915,7 +9915,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Criador governa até as estrelas"
+        "text": "As estrelas guiam o destino humano"
       },
       {
         "id": "b",
@@ -9923,10 +9923,10 @@
       },
       {
         "id": "c",
-        "text": "As estrelas guiam o destino humano"
+        "text": "O Criador governa até as estrelas"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "e também fez as estrelas",
     "passageA": {
       "ref": "Gênesis 1:16",
@@ -9938,8 +9938,8 @@
     },
     "feedbackCorrect": "Isaías olha as mesmas estrelas de Gênesis e vê o Criador que as chama pelo nome.",
     "feedbackWrong": {
-      "b": "Isaías diz que nenhuma delas falha, pela grandeza do poder de Deus.",
-      "c": "Nos dois textos as estrelas são criaturas; quem governa é Deus."
+      "a": "Nos dois textos as estrelas são criaturas; quem governa é Deus.",
+      "b": "Isaías diz que nenhuma delas falha, pela grandeza do poder de Deus."
     },
     "hint": "Veja quem, segundo Isaías, chama as estrelas pelo nome.",
     "learningObjective": "Ligar a criação dos astros ao Deus soberano que os governa.",
@@ -9947,7 +9947,7 @@
       "Gênesis 1:16",
       "Isaías 40:26"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "c",
     "pairs": [
       {
         "left": "No princípio",
@@ -10147,35 +10147,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Teriam de comer o pão com suor"
+        "text": "Seriam expulsos do jardim"
       },
       {
         "id": "b",
-        "text": "Seus olhos se abririam"
+        "text": "Teriam de comer o pão com suor"
       },
       {
         "id": "c",
-        "text": "Certamente morreriam"
+        "text": "Seus olhos se abririam"
       },
       {
         "id": "d",
-        "text": "Seriam expulsos do jardim"
+        "text": "Certamente morreriam"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "d",
     "evidenceSpan": "certamente morrerás",
     "feedbackCorrect": "A advertência de Deus é clara: no dia em que dela comeres, certamente morrerás.",
     "feedbackWrong": {
-      "a": "O suor aparece na sentença (3:19), não na ordem de 2:17.",
-      "b": "Quem promete olhos abertos é a serpente (3:5), não Deus.",
-      "d": "A saída do jardim vem depois (3:23); a advertência de Deus fala de morte."
+      "a": "A saída do jardim vem depois (3:23); a advertência de Deus fala de morte.",
+      "b": "O suor aparece na sentença (3:19), não na ordem de 2:17.",
+      "c": "Quem promete olhos abertos é a serpente (3:5), não Deus."
     },
     "hint": "Leia o fim de 2:17.",
     "learningObjective": "Observar a advertência que Deus deu sobre a árvore.",
     "evidence": [
       "Gênesis 2:16–17"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-02-04",
@@ -10237,7 +10237,7 @@
     "options": [
       {
         "id": "a",
-        "text": "figueira"
+        "text": "videira"
       },
       {
         "id": "b",
@@ -10245,22 +10245,22 @@
       },
       {
         "id": "c",
-        "text": "videira"
+        "text": "figueira"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "costuraram folhas de figueira e fizeram cintas para si",
     "feedbackCorrect": "Folhas de figueira: o casal tenta cobrir a própria vergonha com o que tem à mão.",
     "feedbackWrong": {
-      "b": "A folha de oliveira aparece no dilúvio (Gn 8:11); aqui são folhas de outra árvore.",
-      "c": "O texto não fala de videira; as folhas eram de outra árvore."
+      "a": "O texto não fala de videira; as folhas eram de outra árvore.",
+      "b": "A folha de oliveira aparece no dilúvio (Gn 8:11); aqui são folhas de outra árvore."
     },
     "hint": "Olhe o que eles costuraram para fazer cintas.",
     "learningObjective": "Lembrar como o casal tentou se cobrir depois de comer.",
     "evidence": [
       "Gênesis 3:7"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-02-06",
@@ -10285,23 +10285,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles já se escondiam de Deus"
+        "text": "Antes havia inocência sem vergonha"
       },
       {
         "id": "b",
-        "text": "A nudez sempre foi vergonhosa"
+        "text": "Eles já se escondiam de Deus"
       },
       {
         "id": "c",
-        "text": "Antes havia inocência sem vergonha"
+        "text": "A nudez sempre foi vergonhosa"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "e não sentiam vergonha",
     "feedbackCorrect": "Antes da queda, estavam nus e sem vergonha; o que muda depois é a relação, não o corpo.",
     "feedbackWrong": {
-      "a": "Esconder-se de Deus só acontece depois de comer (3:8).",
-      "b": "2:25 diz o contrário: estavam nus e não sentiam vergonha."
+      "b": "Esconder-se de Deus só acontece depois de comer (3:8).",
+      "c": "2:25 diz o contrário: estavam nus e não sentiam vergonha."
     },
     "hint": "Compare o que sentiam antes e depois de comer.",
     "learningObjective": "Ligar a inocência de 2:25 à vergonha que surge em 3:7.",
@@ -10309,7 +10309,7 @@
       "Gênesis 2:25",
       "Gênesis 3:7"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "pairs": [
       {
         "left": "Jardim do Éden",
@@ -10343,7 +10343,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Eva"
+        "text": "seres humanos"
       },
       {
         "id": "b",
@@ -10351,22 +10351,22 @@
       },
       {
         "id": "c",
-        "text": "seres humanos"
+        "text": "Eva"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "deu à sua mulher o nome de Eva",
     "feedbackCorrect": "Adão a chama de Eva, pois ela seria a mãe de todos os seres humanos.",
     "feedbackWrong": {
-      "b": "Adão é quem dá o nome; o nome dado é outro.",
-      "c": "\"Seres humanos\" explica o nome: ela é a mãe de todos."
+      "a": "\"Seres humanos\" explica o nome: ela é a mãe de todos.",
+      "b": "Adão é quem dá o nome; o nome dado é outro."
     },
     "hint": "Leia 3:20 e veja o motivo que Adão dá para o nome.",
     "learningObjective": "Identificar o nome que Adão dá à mulher depois da queda.",
     "evidence": [
       "Gênesis 3:20"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-02-08",
@@ -10466,26 +10466,26 @@
       },
       {
         "id": "b",
-        "text": "por isso"
+        "text": "enviou"
       },
       {
         "id": "c",
-        "text": "enviou"
+        "text": "por isso"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "c",
     "evidenceSpan": "O Senhor Deus, por isso, o enviou",
     "feedbackCorrect": "\"Por isso\" liga a saída do Éden à decisão de 3:22 sobre a árvore da vida.",
     "feedbackWrong": {
       "a": "\"A fim de\" diz para quê o homem sai, cultivar a terra; não liga ao que veio antes.",
-      "c": "\"Enviou\" é a ação; a ligação com 3:22 vem na expressão entre vírgulas."
+      "b": "\"Enviou\" é a ação; a ligação com 3:22 vem na expressão entre vírgulas."
     },
     "hint": "Leia 3:22 e veja como 3:23 se apoia nele.",
     "learningObjective": "Reconhecer a ligação entre a decisão de Deus e a saída do jardim.",
     "evidence": [
       "Gênesis 3:23"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-02-03",
@@ -10502,35 +10502,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Os dois confessam e pedem perdão"
-      },
-      {
-        "id": "b",
-        "text": "Os dois negam que comeram"
-      },
-      {
-        "id": "c",
         "text": "Cada um passa a culpa para outro"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Os dois confessam e pedem perdão"
+      },
+      {
+        "id": "c",
         "text": "Os dois acusam a serpente"
+      },
+      {
+        "id": "d",
+        "text": "Os dois negam que comeram"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "A mulher que me deste por esposa, ela me deu da árvore",
     "feedbackCorrect": "Adão aponta para a mulher; a mulher aponta para a serpente. Ninguém assume a culpa.",
     "feedbackWrong": {
-      "a": "Nenhum dos dois pede perdão; cada um aponta para outro.",
-      "b": "Os dois admitem \"e eu comi\", mas só depois de pôr a culpa em outro.",
-      "d": "Só a mulher acusa a serpente; Adão aponta para a mulher."
+      "b": "Nenhum dos dois pede perdão; cada um aponta para outro.",
+      "c": "Só a mulher acusa a serpente; Adão aponta para a mulher.",
+      "d": "Os dois admitem \"e eu comi\", mas só depois de pôr a culpa em outro."
     },
     "hint": "Veja para quem cada um aponta antes de dizer \"e eu comi\".",
     "learningObjective": "Compreender como o pecado leva cada um a transferir a culpa.",
     "evidence": [
       "Gênesis 3:12–13"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-02-04",
@@ -10698,30 +10698,30 @@
     "options": [
       {
         "id": "a",
-        "text": "certamente"
+        "text": "Mas"
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "certamente"
       },
       {
         "id": "c",
-        "text": "Mas"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "Mas da árvore do conhecimento do bem e do mal",
     "feedbackCorrect": "\"Mas\" abre a exceção: de toda árvore podiam comer, menos de uma.",
     "feedbackWrong": {
-      "a": "\"Certamente\" reforça a advertência; não marca a exceção.",
-      "b": "\"Porque\" dá o motivo da proibição; a exceção começa antes."
+      "b": "\"Certamente\" reforça a advertência; não marca a exceção.",
+      "c": "\"Porque\" dá o motivo da proibição; a exceção começa antes."
     },
     "hint": "Veja como o versículo se liga ao anterior.",
     "learningObjective": "Reconhecer o contraste entre a liberdade ampla e a única proibição.",
     "evidence": [
       "Gênesis 2:17"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-02-08",
@@ -10817,30 +10817,30 @@
     "options": [
       {
         "id": "a",
-        "text": "um de Nós"
-      },
-      {
-        "id": "b",
         "text": "conhecedor do bem"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "viva eternamente"
+      },
+      {
+        "id": "c",
+        "text": "um de Nós"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "e coma, e viva eternamente",
     "feedbackCorrect": "Deus impede que o homem viva para sempre no estado de queda: a saída também protege.",
     "feedbackWrong": {
-      "a": "\"Um de Nós\" descreve a situação; o que Deus quer evitar vem no fim.",
-      "b": "Conhecer o bem e o mal já aconteceu; o que Deus quer evitar vem depois."
+      "a": "Conhecer o bem e o mal já aconteceu; o que Deus quer evitar vem depois.",
+      "c": "\"Um de Nós\" descreve a situação; o que Deus quer evitar vem no fim."
     },
     "hint": "Procure o que viria depois de comer da árvore da vida.",
     "learningObjective": "Sustentar com o texto que a saída do Éden também impede viver para sempre na queda.",
     "evidence": [
       "Gênesis 3:22"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-02-03",
@@ -10857,35 +10857,35 @@
     "options": [
       {
         "id": "a",
-        "text": "O homem deixa o jardim por decisão própria"
+        "text": "A árvore da vida é destruída depois da queda"
       },
       {
         "id": "b",
-        "text": "Há juízo, mas a árvore da vida fica guardada"
-      },
-      {
-        "id": "c",
         "text": "Deus abandona o homem para sempre, sem cuidado algum"
       },
       {
+        "id": "c",
+        "text": "O homem deixa o jardim por decisão própria"
+      },
+      {
         "id": "d",
-        "text": "A árvore da vida é destruída depois da queda"
+        "text": "Há juízo, mas a árvore da vida fica guardada"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "d",
     "evidenceSpan": "para guardar o caminho da árvore da vida",
     "feedbackCorrect": "A saída é juízo, mas a árvore é guardada, não destruída: o caminho à vida ainda existe.",
     "feedbackWrong": {
-      "a": "O texto diz que Deus o enviou e o expeliu; não foi escolha do homem.",
-      "c": "Deus veste o casal antes da saída (3:21) e dá ao homem trabalho na terra: não há abandono.",
-      "d": "Os querubins guardam o caminho da árvore; ela continua lá."
+      "a": "Os querubins guardam o caminho da árvore; ela continua lá.",
+      "b": "Deus veste o casal antes da saída (3:21) e dá ao homem trabalho na terra: não há abandono.",
+      "c": "O texto diz que Deus o enviou e o expeliu; não foi escolha do homem."
     },
     "hint": "Veja o que os querubins e a espada fazem.",
     "learningObjective": "Escolher a leitura que vê juízo e esperança na saída do Éden.",
     "evidence": [
       "Gênesis 3:23–24"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "d"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-02-04",
@@ -10949,7 +10949,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vestimentas"
+        "text": "tendas"
       },
       {
         "id": "b",
@@ -10957,22 +10957,22 @@
       },
       {
         "id": "c",
-        "text": "tendas"
+        "text": "vestimentas"
       }
     ],
-    "correctOptionId": "a",
+    "correctOptionId": "c",
     "evidenceSpan": "fez vestimentas de peles para Adão e sua mulher",
     "feedbackCorrect": "Depois do juízo, Deus mesmo veste o casal: a graça aparece antes da saída do jardim.",
     "feedbackWrong": {
-      "b": "Cintas foi o que o casal fez com folhas (3:7); Deus faz algo melhor, de peles.",
-      "c": "Deus não dá abrigo, mas roupas: ele mesmo os veste."
+      "a": "Deus não dá abrigo, mas roupas: ele mesmo os veste.",
+      "b": "Cintas foi o que o casal fez com folhas (3:7); Deus faz algo melhor, de peles."
     },
     "hint": "Veja o que Deus faz no fim do versículo.",
     "learningObjective": "Lembrar o gesto de cuidado de Deus no meio do juízo.",
     "evidence": [
       "Gênesis 3:21"
     ],
-    "correctAnswer": "a"
+    "correctAnswer": "c"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-02-06",
@@ -10997,23 +10997,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Só os justos são procurados"
+        "text": "Deus busca quem está perdido"
       },
       {
         "id": "b",
-        "text": "Deus espera o homem voltar sozinho"
+        "text": "Só os justos são procurados"
       },
       {
         "id": "c",
-        "text": "Deus busca quem está perdido"
+        "text": "Deus espera o homem voltar sozinho"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "E o Senhor Deus chamou o homem",
     "feedbackCorrect": "Deus chama quem se escondeu no Éden; em Jesus, ele vem buscar e salvar os perdidos.",
     "feedbackWrong": {
-      "a": "Quem se escondeu no Éden tinha pecado; Jesus veio justamente pelos perdidos.",
-      "b": "Nos dois textos a iniciativa é de Deus: ele chama e vem buscar."
+      "b": "Quem se escondeu no Éden tinha pecado; Jesus veio justamente pelos perdidos.",
+      "c": "Nos dois textos a iniciativa é de Deus: ele chama e vem buscar."
     },
     "hint": "Compare quem toma a iniciativa nos dois textos.",
     "learningObjective": "Ligar o chamado de Deus no Éden à missão de Jesus de buscar os perdidos.",
@@ -11021,7 +11021,7 @@
       "Gênesis 3:9",
       "Lucas 19:10"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "pairs": [
       {
         "left": "Roupas de pele",
@@ -11060,7 +11060,7 @@
     "options": [
       {
         "id": "a",
-        "text": "tua voz"
+        "text": "no jardim"
       },
       {
         "id": "b",
@@ -11068,15 +11068,15 @@
       },
       {
         "id": "c",
-        "text": "no jardim"
+        "text": "tua voz"
       }
     ],
     "correctOptionId": "b",
     "evidenceSpan": "tive medo",
     "feedbackCorrect": "Antes havia comunhão; agora a voz de Deus provoca medo. O pecado mudou a relação.",
     "feedbackWrong": {
-      "a": "A voz de Deus não é o problema; o problema é o que ela agora provoca no homem.",
-      "c": "\"No jardim\" diz onde; a reação do homem vem depois."
+      "a": "\"No jardim\" diz onde; a reação do homem vem depois.",
+      "c": "A voz de Deus não é o problema; o problema é o que ela agora provoca no homem."
     },
     "hint": "Procure o sentimento que o homem confessa.",
     "learningObjective": "Sustentar com o texto que o pecado transforma a presença de Deus em ameaça.",
@@ -11225,31 +11225,31 @@
       },
       {
         "id": "b",
-        "text": "Belo, mas perigoso"
+        "text": "Muito bom"
       },
       {
         "id": "c",
-        "text": "Bom, mas ainda incompleto"
+        "text": "Belo, mas perigoso"
       },
       {
         "id": "d",
-        "text": "Muito bom"
+        "text": "Bom, mas ainda incompleto"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "b",
     "evidenceSpan": "eis que era muito bom",
     "feedbackCorrect": "Deus olha a obra inteira e diz que era muito bom: o mundo começa bom, não quebrado.",
     "feedbackWrong": {
       "a": "Nada precisava de conserto antes da desobediência de Gênesis 3.",
-      "b": "O texto não vê perigo na criação; a avaliação é \"muito bom\".",
-      "c": "O texto não fala de obra incompleta; a avaliação é \"muito bom\"."
+      "c": "O texto não vê perigo na criação; a avaliação é \"muito bom\".",
+      "d": "O texto não fala de obra incompleta; a avaliação é \"muito bom\"."
     },
     "hint": "Leia a avaliação no meio do versículo.",
     "learningObjective": "Observar a avaliação de Deus sobre a criação.",
     "evidence": [
       "Gênesis 1:31"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-final-04",
@@ -11311,11 +11311,11 @@
     "options": [
       {
         "id": "a",
-        "text": "casa"
+        "text": "muralha"
       },
       {
         "id": "b",
-        "text": "muralha"
+        "text": "casa"
       },
       {
         "id": "c",
@@ -11326,8 +11326,8 @@
     "evidenceSpan": "uma torre cujo topo chegue até os céus",
     "feedbackCorrect": "Uma torre com o topo nos céus: o símbolo de um povo que queria subir sem Deus.",
     "feedbackWrong": {
-      "a": "Não era uma casa; era uma construção cujo topo chegasse aos céus.",
-      "b": "O texto não fala de muralha; fala de algo alto, com topo nos céus."
+      "a": "O texto não fala de muralha; fala de algo alto, com topo nos céus.",
+      "b": "Não era uma casa; era uma construção cujo topo chegasse aos céus."
     },
     "hint": "Veja o que tinha um topo que chegaria aos céus.",
     "learningObjective": "Lembrar o projeto de Babel.",
@@ -11416,30 +11416,30 @@
     "options": [
       {
         "id": "a",
-        "text": "gerações"
-      },
-      {
-        "id": "b",
         "text": "contemporâneos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus"
+      },
+      {
+        "id": "c",
+        "text": "gerações"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "b",
     "evidenceSpan": "Noé andava com Deus",
     "feedbackCorrect": "No meio de uma geração violenta, Noé andava com Deus.",
     "feedbackWrong": {
-      "a": "\"Gerações\" abre a história da família de Noé, não diz com quem ele andava.",
-      "b": "Noé vivia entre os contemporâneos, mas o texto diz com quem ele andava."
+      "a": "Noé vivia entre os contemporâneos, mas o texto diz com quem ele andava.",
+      "c": "\"Gerações\" abre a história da família de Noé, não diz com quem ele andava."
     },
     "hint": "Olhe o fim do versículo.",
     "learningObjective": "Identificar a relação de Noé com Deus.",
     "evidence": [
       "Gênesis 6:9"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-sem-gen-boss-final-08",
@@ -11575,35 +11575,35 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus declara que a serpente venceu de vez"
-      },
-      {
-        "id": "b",
         "text": "Deus desfaz o pecado como se nada tivesse acontecido"
       },
       {
+        "id": "b",
+        "text": "Em meio ao juízo, Deus anuncia a derrota da serpente"
+      },
+      {
         "id": "c",
-        "text": "Deus promete que a mulher nunca mais sofrerá"
+        "text": "Deus declara que a serpente venceu de vez"
       },
       {
         "id": "d",
-        "text": "Em meio ao juízo, Deus anuncia a derrota da serpente"
+        "text": "Deus promete que a mulher nunca mais sofrerá"
       }
     ],
-    "correctOptionId": "d",
+    "correctOptionId": "b",
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "O juízo sobre a serpente já traz esperança: um descendente da mulher lhe ferirá a cabeça.",
     "feedbackWrong": {
-      "a": "A serpente fere o calcanhar, mas tem a cabeça ferida: ela não vence.",
-      "b": "O pecado tem consequências reais; a promessa vem dentro do juízo.",
-      "c": "O texto fala de conflito e ferida, não de uma vida sem sofrimento."
+      "a": "O pecado tem consequências reais; a promessa vem dentro do juízo.",
+      "c": "A serpente fere o calcanhar, mas tem a cabeça ferida: ela não vence.",
+      "d": "O texto fala de conflito e ferida, não de uma vida sem sofrimento."
     },
     "hint": "Compare o que acontece com a cabeça e com o calcanhar.",
     "learningObjective": "Relacionar a queda com a promessa dada no juízo.",
     "evidence": [
       "Gênesis 3:15"
     ],
-    "correctAnswer": "d"
+    "correctAnswer": "b"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-final-04",
@@ -11667,7 +11667,7 @@
     "options": [
       {
         "id": "a",
-        "text": "guardou"
+        "text": "tomou"
       },
       {
         "id": "b",
@@ -11675,22 +11675,22 @@
       },
       {
         "id": "c",
-        "text": "tomou"
+        "text": "guardou"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "tomou do seu fruto, comeu",
     "feedbackCorrect": "O olhar vira desejo, e o desejo vira ação: ela estende a mão e pega o fruto.",
     "feedbackWrong": {
-      "a": "O texto não diz que ela guardou o fruto; mostra a mão que pega o que era proibido.",
-      "b": "Comer vem em seguida; antes, o texto mostra a mão que pega o fruto."
+      "b": "Comer vem em seguida; antes, o texto mostra a mão que pega o fruto.",
+      "c": "O texto não diz que ela guardou o fruto; mostra a mão que pega o que era proibido."
     },
     "hint": "Veja o que a mulher faz logo após desejar o fruto.",
     "learningObjective": "Compreender a passagem do desejo à ação na queda.",
     "evidence": [
       "Gênesis 3:6"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-cam-gen-boss-final-06",
@@ -11715,22 +11715,22 @@
     "options": [
       {
         "id": "a",
-        "text": "Só a mulher pecou"
+        "text": "O pecado entra no mundo"
       },
       {
         "id": "b",
-        "text": "O pecado entra no mundo"
+        "text": "Só a mulher pecou"
       },
       {
         "id": "c",
         "text": "O pecado some com o tempo"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "deu também ao marido que estava com ela, e ele comeu",
     "feedbackCorrect": "Paulo relê Gênesis 3: por um só homem o pecado entrou no mundo, e pelo pecado a morte.",
     "feedbackWrong": {
-      "a": "Paulo fala de \"um só homem\"; o homem também comeu (Gn 3:6).",
+      "b": "Paulo fala de \"um só homem\"; o homem também comeu (Gn 3:6).",
       "c": "Paulo diz o contrário: pelo pecado, a morte passou a todos."
     },
     "hint": "Veja o que Paulo diz que entrou no mundo.",
@@ -11739,7 +11739,7 @@
       "Gênesis 3:6",
       "Romanos 5:12"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "pairs": [
       {
         "left": "Noé",
@@ -11894,11 +11894,11 @@
     "options": [
       {
         "id": "a",
-        "text": "tua descendência"
+        "text": "inimizade"
       },
       {
         "id": "b",
-        "text": "inimizade"
+        "text": "tua descendência"
       },
       {
         "id": "c",
@@ -11909,8 +11909,8 @@
     "evidenceSpan": "o descendente dela te ferirá a cabeça",
     "feedbackCorrect": "O descendente da mulher fere a cabeça da serpente: a vitória vem da linhagem dela.",
     "feedbackWrong": {
-      "a": "\"Tua descendência\" é a da serpente, que fere só o calcanhar.",
-      "b": "\"Inimizade\" descreve o conflito, não quem vence."
+      "a": "\"Inimizade\" descreve o conflito, não quem vence.",
+      "b": "\"Tua descendência\" é a da serpente, que fere só o calcanhar."
     },
     "hint": "Veja quem fere a cabeça, e não o calcanhar.",
     "learningObjective": "Sustentar com o texto a esperança anunciada em Gênesis 3:15.",
@@ -11934,7 +11934,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Gênesis 1–11 é só uma coleção de fracassos"
+        "text": "Deus não desiste e abre um caminho de bênção"
       },
       {
         "id": "b",
@@ -11942,27 +11942,27 @@
       },
       {
         "id": "c",
-        "text": "Deus não desiste e abre um caminho de bênção"
+        "text": "Depois do pecado, Deus abandonou o mundo"
       },
       {
         "id": "d",
-        "text": "Depois do pecado, Deus abandonou o mundo"
+        "text": "Gênesis 1–11 é só uma coleção de fracassos"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "em você todas as famílias da terra serão benditas",
     "feedbackCorrect": "Depois da queda, do dilúvio e de Babel, Deus promete abençoar todas as famílias da terra.",
     "feedbackWrong": {
-      "a": "Em cada queda Deus age: veste, protege, preserva e, aqui, promete bênção.",
       "b": "A promessa alcança todas as famílias da terra por meio de Abrão.",
-      "d": "Deus fala, chama e promete: não é um Deus que abandonou o mundo."
+      "c": "Deus fala, chama e promete: não é um Deus que abandonou o mundo.",
+      "d": "Em cada queda Deus age: veste, protege, preserva e, aqui, promete bênção."
     },
     "hint": "Compare cada opção com o fim de 12:3.",
     "learningObjective": "Escolher a leitura que liga Gênesis 1–11 à promessa a Abrão.",
     "evidence": [
       "Gênesis 12:2–3"
     ],
-    "correctAnswer": "c"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-final-04",
@@ -12074,23 +12074,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A terra nunca foi amaldiçoada"
+        "text": "O fim da maldição"
       },
       {
         "id": "b",
-        "text": "A maldição dura para sempre"
+        "text": "A terra nunca foi amaldiçoada"
       },
       {
         "id": "c",
-        "text": "O fim da maldição"
+        "text": "A maldição dura para sempre"
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "evidenceSpan": "maldita é a terra por sua causa",
     "feedbackCorrect": "A maldição que começa em Gênesis 3 termina no fim da Bíblia: nunca mais haverá maldição.",
     "feedbackWrong": {
-      "a": "Gênesis 3:17 afirma a maldição; Apocalipse anuncia o seu fim.",
-      "b": "Apocalipse diz o contrário: \"nunca mais haverá qualquer maldição\"."
+      "b": "Gênesis 3:17 afirma a maldição; Apocalipse anuncia o seu fim.",
+      "c": "Apocalipse diz o contrário: \"nunca mais haverá qualquer maldição\"."
     },
     "hint": "Compare o começo e o fim da Bíblia sobre a maldição.",
     "learningObjective": "Ligar a maldição da queda ao seu fim na nova criação.",
@@ -12098,7 +12098,7 @@
       "Gênesis 3:17",
       "Apocalipse 22:3"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "pairs": [
       {
         "left": "Sangue de Abel",
@@ -12137,22 +12137,22 @@
     "options": [
       {
         "id": "a",
-        "text": "à porta"
+        "text": "dominá-lo"
       },
       {
         "id": "b",
-        "text": "dominá-lo"
+        "text": "à porta"
       },
       {
         "id": "c",
         "text": "deseja você"
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "evidenceSpan": "mas você deve dominá-lo",
     "feedbackCorrect": "\"Você deve dominá-lo\": o pecado ronda, mas Caim ainda é responsável e pode resistir.",
     "feedbackWrong": {
-      "a": "\"À porta\" mostra o pecado perto, não a chance de resistir.",
+      "b": "\"À porta\" mostra o pecado perto, não a chance de resistir.",
       "c": "\"Deseja você\" mostra a força do pecado, não a resposta de Caim."
     },
     "hint": "Veja o que Deus diz que Caim deve fazer.",
@@ -12160,7 +12160,7 @@
     "evidence": [
       "Gênesis 4:7"
     ],
-    "correctAnswer": "b"
+    "correctAnswer": "a"
   },
   {
     "id": "genesis-1-11-pro-gen-boss-final-08",

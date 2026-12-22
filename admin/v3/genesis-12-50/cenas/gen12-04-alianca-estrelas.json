@@ -209,23 +209,23 @@
       "options": [
         {
           "id": "a",
-          "text": "creu"
+          "text": "justiça"
         },
         {
           "id": "b",
-          "text": "justiça"
+          "text": "creu"
         },
         {
           "id": "c",
           "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E ele creu no Senhor",
       "feedbackCorrect": "Abrão crê no Senhor, e isso lhe é imputado como justiça.",
       "feedbackWrong": {
-        "b": "Justiça é o resultado de crer, não a ação de Abrão.",
+        "a": "Justiça é o resultado de crer, não a ação de Abrão.",
         "c": "Senhor é em quem Abrão crê, não o que ele faz."
       },
       "hint": "Procure o verbo que descreve a resposta de Abrão.",
@@ -249,7 +249,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O servo Eliézer, nascido na casa"
+          "text": "Um rei da terra de Canaã"
         },
         {
           "id": "b",
@@ -257,21 +257,21 @@
         },
         {
           "id": "c",
-          "text": "Um rei da terra de Canaã"
+          "text": "Um filho que nascerá de Abrão"
         },
         {
           "id": "d",
-          "text": "Um filho que nascerá de Abrão"
+          "text": "O servo Eliézer, nascido na casa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aquele que nascer de tuas entranhas será o teu herdeiro",
       "feedbackCorrect": "Deus diz que o herdeiro não será o servo, mas quem nascer do próprio Abrão.",
       "feedbackWrong": {
-        "a": "Deus diz justamente que este não será o herdeiro.",
+        "a": "Nenhum rei cananeu é apontado como herdeiro da promessa.",
         "b": "Ló já se separou de Abrão e não é citado como herdeiro aqui.",
-        "c": "Nenhum rei cananeu é apontado como herdeiro da promessa."
+        "d": "Deus diz justamente que este não será o herdeiro."
       },
       "hint": "Leia quem Deus exclui e quem ele promete.",
       "learningObjective": "Observar quem Deus promete como herdeiro.",
@@ -339,23 +339,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aves"
+          "text": "estrelas"
         },
         {
           "id": "b",
-          "text": "estrelas"
+          "text": "aves"
         },
         {
           "id": "c",
           "text": "nuvens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conte as estrelas",
       "feedbackCorrect": "Deus manda contar as estrelas como imagem da descendência que virá.",
       "feedbackWrong": {
-        "a": "Aves aparecem no sacrifício depois, não nesta imagem do céu.",
+        "b": "Aves aparecem no sacrifício depois, não nesta imagem do céu.",
         "c": "As nuvens não são a imagem usada para a descendência aqui."
       },
       "hint": "Veja a imagem ligada à posteridade.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Imputado: Deus conta a fé como justiça"
-        },
-        {
-          "id": "b",
           "text": "Senhor: o mesmo nome nos dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Justiça: a fé contada como justiça"
+        },
+        {
+          "id": "c",
+          "text": "Imputado: Deus conta a fé como justiça"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele creu no Senhor",
       "feedbackCorrect": "Senhor aparece nos dois versos: Abrão e quem ouve Atos são chamados a confiar nele.",
       "feedbackWrong": {
-        "a": "Imputado está só em Gênesis 15:6. Procure a palavra que está nos dois versos.",
-        "c": "Justiça está só em Gênesis 15:6. Procure a palavra que está nos dois versos."
+        "b": "Justiça está só em Gênesis 15:6. Procure a palavra que está nos dois versos.",
+        "c": "Imputado está só em Gênesis 15:6. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja a quem a fé se dirige nos dois versos.",
       "learningObjective": "Ligar a fé de Abrão ao Senhor em quem se crê.",
@@ -520,11 +520,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele volta a propor o servo como herdeiro"
+          "text": "Ele exige ver o filho antes de crer"
         },
         {
           "id": "b",
-          "text": "Ele pede um prazo para pensar"
+          "text": "Ele volta a propor o servo como herdeiro"
         },
         {
           "id": "c",
@@ -532,7 +532,7 @@
         },
         {
           "id": "d",
-          "text": "Ele exige ver o filho antes de crer"
+          "text": "Ele pede um prazo para pensar"
         }
       ],
       "correctOptionId": "c",
@@ -540,9 +540,9 @@
       "evidenceSpan": "Assim será a sua posteridade",
       "feedbackCorrect": "Depois da promessa das estrelas, Abrão crê no Senhor que a fez.",
       "feedbackWrong": {
-        "a": "A proposta do servo já foi corrigida por Deus antes.",
-        "b": "Não há prazo nem negociação após a imagem das estrelas.",
-        "d": "Ele crê justamente antes de ver qualquer filho nascer."
+        "a": "Ele crê justamente antes de ver qualquer filho nascer.",
+        "b": "A proposta do servo já foi corrigida por Deus antes.",
+        "d": "Não há prazo nem negociação após a imagem das estrelas."
       },
       "hint": "Veja a resposta de Abrão à imagem das estrelas.",
       "learningObjective": "Compreender a resposta de fé de Abrão.",
@@ -610,24 +610,24 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "aliança"
         },
         {
           "id": "b",
-          "text": "justiça"
+          "text": "herança"
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso lhe foi imputado como justiça",
       "feedbackCorrect": "Crer no Senhor é o que o texto diz ter sido imputado a Abrão como justiça.",
       "feedbackWrong": {
-        "a": "Herança é a terra prometida, não o que o crer lhe imputa aqui.",
-        "c": "A aliança vem depois no capítulo; aqui o tema é outro."
+        "a": "A aliança vem depois no capítulo; aqui o tema é outro.",
+        "b": "Herança é a terra prometida, não o que o crer lhe imputa aqui."
       },
       "hint": "Veja o resultado de crer neste versículo.",
       "learningObjective": "Compreender o que a fé de Abrão lhe imputa.",
@@ -658,7 +658,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Crer imputado como justiça"
+          "text": "Justiça pelas obras da lei"
         },
         {
           "id": "b",
@@ -666,16 +666,16 @@
         },
         {
           "id": "c",
-          "text": "Justiça pelas obras da lei"
+          "text": "Crer imputado como justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso lhe foi imputado como justiça",
       "feedbackCorrect": "Paulo repete a ideia de Gênesis: a fé é contada como justiça, sem depender de obras.",
       "feedbackWrong": {
-        "b": "O herdeiro prometido nasce de Abrão, não é o servo da casa.",
-        "c": "Romanos fala de quem não trabalha: a justiça vem de crer, não de obras."
+        "a": "Romanos fala de quem não trabalha: a justiça vem de crer, não de obras.",
+        "b": "O herdeiro prometido nasce de Abrão, não é o servo da casa."
       },
       "hint": "Compare o que é contado como justiça nos dois textos.",
       "learningObjective": "Relacionar a fé de Abrão à justificação em Paulo.",
@@ -755,20 +755,20 @@
         },
         {
           "id": "b",
-          "text": "teu escudo"
+          "text": "Não temas"
         },
         {
           "id": "c",
-          "text": "Não temas"
+          "text": "teu escudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu sou o teu escudo",
       "feedbackCorrect": "Deus se apresenta como escudo de Abrão antes de renovar a promessa.",
       "feedbackWrong": {
         "a": "Galardão é o que Deus promete dar, não quem ele é para Abrão.",
-        "c": "Isso é o convite a não temer, não como Deus se apresenta."
+        "b": "Isso é o convite a não temer, não como Deus se apresenta."
       },
       "hint": "Procure a imagem de proteção que Deus usa.",
       "learningObjective": "Sustentar como Deus se apresenta a Abrão.",
@@ -791,29 +791,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrão confia em Deus antes de ver a saída"
+          "text": "A justiça de Abrão vem do seu esforço"
         },
         {
           "id": "b",
-          "text": "Deus desiste de lhe dar descendência"
-        },
-        {
-          "id": "c",
           "text": "Abrão resolve a falta de filhos sozinho"
         },
         {
+          "id": "c",
+          "text": "Deus desiste de lhe dar descendência"
+        },
+        {
           "id": "d",
-          "text": "A justiça de Abrão vem do seu esforço"
+          "text": "Abrão confia em Deus antes de ver a saída"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "E ele creu no Senhor",
       "feedbackCorrect": "Sem filhos à vista, Abrão crê na promessa e isso lhe é imputado como justiça.",
       "feedbackWrong": {
-        "b": "Deus renova a promessa em vez de desistir dela.",
-        "c": "Quem age na promessa é Deus; Abrão responde crendo.",
-        "d": "O texto imputa justiça ao crer, não a um esforço de Abrão."
+        "a": "O texto imputa justiça ao crer, não a um esforço de Abrão.",
+        "b": "Quem age na promessa é Deus; Abrão responde crendo.",
+        "c": "Deus renova a promessa em vez de desistir dela."
       },
       "hint": "Compare a situação de Abrão com sua resposta.",
       "learningObjective": "Escolher a interpretação sustentada sobre a fé de Abrão.",
@@ -886,20 +886,20 @@
         },
         {
           "id": "b",
-          "text": "grande"
+          "text": "oculto"
         },
         {
           "id": "c",
-          "text": "oculto"
+          "text": "grande"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o teu galardão será sobremodo grande",
       "feedbackCorrect": "Deus promete a Abrão um galardão sobremodo grande, junto de ser seu escudo.",
       "feedbackWrong": {
         "a": "O texto não trata a recompensa como tardia, mas como muito grande.",
-        "c": "A promessa é anunciada abertamente a Abrão, não escondida dele."
+        "b": "A promessa é anunciada abertamente a Abrão, não escondida dele."
       },
       "hint": "Veja o tamanho da recompensa anunciada.",
       "learningObjective": "Lembrar o termo que descreve a recompensa prometida.",
@@ -930,24 +930,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Um pacto com animais partidos"
+          "text": "A mesma fé, agora a nossa"
         },
         {
           "id": "b",
-          "text": "Descendência contada nas estrelas"
+          "text": "Um pacto com animais partidos"
         },
         {
           "id": "c",
-          "text": "A mesma fé, agora a nossa"
+          "text": "Descendência contada nas estrelas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isso lhe foi imputado como justiça",
       "feedbackCorrect": "Paulo diz que o que foi contado a Abrão também será contado a nós que cremos.",
       "feedbackWrong": {
-        "a": "O pacto das metades é de Gênesis, não o ponto de Romanos aqui.",
-        "b": "As estrelas são a imagem da promessa, não o tema de Romanos aqui."
+        "b": "O pacto das metades é de Gênesis, não o ponto de Romanos aqui.",
+        "c": "As estrelas são a imagem da promessa, não o tema de Romanos aqui."
       },
       "hint": "Veja a quem mais Paulo diz que a fé é contada.",
       "learningObjective": "Ligar a fé de Abrão à fé dos que creem hoje.",

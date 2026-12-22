@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "da carne"
+          "text": "sobre o altar"
         },
         {
           "id": "b",
-          "text": "no sangue"
+          "text": "da carne"
         },
         {
           "id": "c",
-          "text": "sobre o altar"
+          "text": "no sangue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a vida da carne está no sangue",
       "feedbackCorrect": "A vida da carne está ligada ao sangue, por isso ele tem destino santo.",
       "feedbackWrong": {
-        "a": "A carne é de quem a vida é descrita, não onde ela está.",
-        "c": "O altar é o destino dado por Deus, não onde a vida está."
+        "a": "O altar é o destino dado por Deus, não onde a vida está.",
+        "b": "A carne é de quem a vida é descrita, não onde ela está."
       },
       "hint": "Procure onde o texto diz que a vida está.",
       "learningObjective": "Identificar onde o texto coloca a vida da carne.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deverá caçar e cobrir o sangue"
+          "text": "Será eliminado do seu povo"
         },
         {
           "id": "b",
-          "text": "Será apenas avisado por Moisés"
-        },
-        {
-          "id": "c",
           "text": "Será afastado somente por sete dias"
         },
         {
+          "id": "c",
+          "text": "Deverá caçar e cobrir o sangue"
+        },
+        {
           "id": "d",
-          "text": "Será eliminado do seu povo"
+          "text": "Será apenas avisado por Moisés"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que comer sangue",
       "feedbackCorrect": "Quem comesse sangue seria eliminado do povo, diz o texto.",
       "feedbackWrong": {
-        "a": "Cobrir com pó é ordem para quem caça, não para quem come sangue.",
-        "b": "O texto não fala de aviso simples para quem come sangue.",
-        "c": "O texto não limita a pena a sete dias."
+        "b": "O texto não limita a pena a sete dias.",
+        "c": "Cobrir com pó é ordem para quem caça, não para quem come sangue.",
+        "d": "O texto não fala de aviso simples para quem come sangue."
       },
       "hint": "Leia o fim do versículo.",
       "learningObjective": "Observar a consequência de comer sangue.",
@@ -334,20 +334,20 @@
         },
         {
           "id": "b",
-          "text": "pó"
+          "text": "areia"
         },
         {
           "id": "c",
-          "text": "areia"
+          "text": "pó"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cobri-lo com pó",
       "feedbackCorrect": "O caçador devia derramar o sangue e cobri-lo com pó.",
       "feedbackWrong": {
         "a": "A água não é citada para cobrir o sangue da caça.",
-        "c": "O texto usa outra palavra para o que cobre o sangue."
+        "b": "O texto usa outra palavra para o que cobre o sangue."
       },
       "hint": "Veja o material citado no fim do versículo.",
       "learningObjective": "Lembrar como tratar o sangue da caça.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Altar: só aparece em Levítico 17:11"
-        },
-        {
-          "id": "b",
           "text": "Sangue: a mesma palavra nos dois versículos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comer: só aparece em Gênesis 9:4"
+        },
+        {
+          "id": "c",
+          "text": "Altar: só aparece em Levítico 17:11"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a vida da carne está no sangue",
       "feedbackCorrect": "Sangue aparece nos dois versos: a vida está no sangue, e ele não deve ser comido.",
       "feedbackWrong": {
-        "a": "Altar está só em Levítico 17:11. Procure a palavra que está nos dois versos.",
-        "c": "Comer está só em Gênesis 9:4. Procure a palavra que está nos dois versos."
+        "b": "Comer está só em Gênesis 9:4. Procure a palavra que está nos dois versos.",
+        "c": "Altar está só em Levítico 17:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus deu sobre o altar.",
       "learningObjective": "Ligar a vida no sangue à proibição de comer sangue.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "comerá sangue"
-        },
-        {
-          "id": "b",
           "text": "Por isso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tenho dito"
+        },
+        {
+          "id": "c",
+          "text": "comerá sangue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, tenho dito",
       "feedbackCorrect": "Essa expressão mostra que a ordem nasce do motivo dado antes.",
       "feedbackWrong": {
-        "a": "Isso é a ordem dada, não a palavra que a liga ao motivo.",
-        "c": "Essa expressão introduz a fala, não a ligação com o motivo."
+        "b": "Essa expressão introduz a fala, não a ligação com o motivo.",
+        "c": "Isso é a ordem dada, não a palavra que a liga ao motivo."
       },
       "hint": "Procure a expressão que retoma o motivo dito antes.",
       "learningObjective": "Reconhecer o marcador que liga motivo e ordem.",
@@ -511,29 +511,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo podia usá-lo como alimento sagrado"
+          "text": "Moisés o escolheu como sinal da caça"
         },
         {
           "id": "b",
-          "text": "Ele servia só para marcar o altar por fora"
-        },
-        {
-          "id": "c",
           "text": "Deus o reservou para expiar pelo povo"
         },
         {
+          "id": "c",
+          "text": "Ele servia só para marcar o altar por fora"
+        },
+        {
           "id": "d",
-          "text": "Moisés o escolheu como sinal da caça"
+          "text": "O povo podia usá-lo como alimento sagrado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu o dei sobre o altar para expiar por vocês",
       "feedbackCorrect": "Deus mesmo deu o sangue no altar com um propósito em favor do povo.",
       "feedbackWrong": {
-        "a": "O texto proíbe comer sangue e o destina ao altar.",
-        "b": "O texto diz que Deus o deu no altar para expiar.",
-        "d": "Quem dá o sangue no altar é Deus, diz o versículo."
+        "a": "Quem dá o sangue no altar é Deus, diz o versículo.",
+        "c": "O texto diz que Deus o deu no altar para expiar.",
+        "d": "O texto proíbe comer sangue e o destina ao altar."
       },
       "hint": "Veja quem dá o sangue e com que fim.",
       "learningObjective": "Compreender o propósito do sangue no altar.",
@@ -653,20 +653,20 @@
         },
         {
           "id": "b",
-          "text": "Sangue derramado traz perdão"
+          "text": "Sangue proibido como comida apenas"
         },
         {
           "id": "c",
-          "text": "Sangue proibido como comida apenas"
+          "text": "Sangue derramado traz perdão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fará expiação em virtude da vida",
       "feedbackCorrect": "Nos dois textos, o sangue está ligado ao perdão dado por Deus.",
       "feedbackWrong": {
         "a": "Hebreus afirma quase tudo purificado com sangue.",
-        "c": "Hebreus fala do papel do sangue no perdão, não só de comida."
+        "b": "Hebreus fala do papel do sangue no perdão, não só de comida."
       },
       "hint": "Compare o papel do sangue nos dois trechos.",
       "learningObjective": "Relacionar expiação no altar e perdão em Hebreus.",
@@ -782,11 +782,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um podia ofertar onde achasse melhor"
+          "text": "Só os estrangeiros deviam ir à Tenda"
         },
         {
           "id": "b",
-          "text": "Só os estrangeiros deviam ir à Tenda"
+          "text": "Cada um podia ofertar onde achasse melhor"
         },
         {
           "id": "c",
@@ -802,8 +802,8 @@
       "evidenceSpan": "para oferecê-lo ao Senhor",
       "feedbackCorrect": "Oferecer ao Senhor acontecia no lugar que ele mesmo indicou.",
       "feedbackWrong": {
-        "a": "O texto condena quem não traz a oferta ao lugar indicado.",
-        "b": "A ordem alcança Israel e o estrangeiro.",
+        "a": "A ordem alcança Israel e o estrangeiro.",
+        "b": "O texto condena quem não traz a oferta ao lugar indicado.",
         "d": "O texto não separa intenção e obediência ao lugar."
       },
       "hint": "Veja o lugar citado e a consequência ligada a ele.",
@@ -874,24 +874,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
+          "text": "força"
         },
         {
           "id": "b",
-          "text": "fome"
+          "text": "vida"
         },
         {
           "id": "c",
-          "text": "força"
+          "text": "fome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fará expiação em virtude da vida",
       "feedbackCorrect": "A expiação acontece em virtude daquilo que o sangue carrega.",
       "feedbackWrong": {
-        "b": "A fome não explica o papel do sangue no texto.",
-        "c": "O texto usa outra palavra para explicar a expiação."
+        "a": "O texto usa outra palavra para explicar a expiação.",
+        "c": "A fome não explica o papel do sangue no texto."
       },
       "hint": "Veja a última parte do versículo.",
       "learningObjective": "Lembrar o termo que carrega o sentido da expiação.",

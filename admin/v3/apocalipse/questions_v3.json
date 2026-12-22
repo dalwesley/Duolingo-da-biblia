@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro amor"
+        "text": "contra você"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "contra você"
+        "text": "primeiro amor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "deixou o seu primeiro amor",
     "feedbackCorrect": "A igreja deixou o amor do começo, e Jesus a chama de volta.",
     "feedbackWrong": {
-      "b": "Isso é o começo da fala, não o que foi deixado.",
-      "c": "Isso introduz a repreensão, não diz o que foi deixado."
+      "a": "Isso introduz a repreensão, não diz o que foi deixado.",
+      "b": "Isso é o começo da fala, não o que foi deixado."
     },
     "hint": "Procure o fim do versículo.",
     "learningObjective": "Identificar o que Éfeso perdeu.",
@@ -93,7 +93,7 @@
       },
       {
         "id": "b",
-        "text": "Um lugar entre os reis"
+        "text": "Uma vida sem sofrimento"
       },
       {
         "id": "c",
@@ -101,7 +101,7 @@
       },
       {
         "id": "d",
-        "text": "Uma vida sem sofrimento"
+        "text": "Um lugar entre os reis"
       }
     ],
     "correctOptionId": "c",
@@ -110,8 +110,8 @@
     "feedbackCorrect": "A promessa ao fiel que sofre é a coroa da vida dada por Jesus.",
     "feedbackWrong": {
       "a": "Esmirna é pobre por fora; a riqueza prometida é outra.",
-      "b": "A promessa citada é a coroa da vida, não um trono terreno.",
-      "d": "O texto fala de tribulação e prisão, não de ausência de sofrimento."
+      "b": "O texto fala de tribulação e prisão, não de ausência de sofrimento.",
+      "d": "A promessa citada é a coroa da vida, não um trono terreno."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar a promessa a Esmirna.",
@@ -183,11 +183,11 @@
       },
       {
         "id": "b",
-        "text": "prisão"
+        "text": "morte"
       },
       {
         "id": "c",
-        "text": "morte"
+        "text": "prisão"
       }
     ],
     "correctOptionId": "a",
@@ -195,8 +195,8 @@
     "evidenceSpan": "eu lhe darei a coroa da vida",
     "feedbackCorrect": "Ao fiel até a morte, Jesus promete a coroa da vida.",
     "feedbackWrong": {
-      "b": "A prisão é a provação citada antes, não o presente de Jesus.",
-      "c": "A morte é o limite da fidelidade, não o que Jesus dá."
+      "b": "A morte é o limite da fidelidade, não o que Jesus dá.",
+      "c": "A prisão é a provação citada antes, não o presente de Jesus."
     },
     "hint": "Veja o presente prometido no fim.",
     "learningObjective": "Lembrar a promessa a Esmirna.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
+    "prompt": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
+    "cue": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
     "verseRef": "Apocalipse 2:7",
     "passageText": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer, dar-lhe-ei que se alimente da árvore da vida, que se encontra no paraíso de Deus.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer, dar-lhe-ei que se alimente da árvore da vida, que se encontra no paraíso de Deus."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus promete vida a quem ouve e vence."
+      "ref": "Gênesis 2:9",
+      "text": "E o Senhor Deus fez surgir da terra toda árvore que era agradável à vista e boa para a alimentação; e também a árvore da vida no meio do jardim, bem como a árvore do conhecimento do bem e do mal."
     },
     "options": [
       {
         "id": "a",
-        "text": "Riqueza sem perseverança"
+        "text": "Paraíso: o lugar da promessa em Apocalipse"
       },
       {
         "id": "b",
-        "text": "Fuga de toda provação"
+        "text": "Árvore: a árvore da vida nos dois versos"
       },
       {
         "id": "c",
-        "text": "Vida ao que vence"
+        "text": "Vencer: a promessa é para quem vence"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Ao que vencer, dar-lhe-ei que se alimente da árvore da vida",
-    "feedbackCorrect": "Quem ouve e vence recebe da árvore da vida no paraíso de Deus.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "árvore da vida",
+    "feedbackCorrect": "Árvore aparece nos dois versos: a árvore da vida volta ao jardim da promessa.",
     "feedbackWrong": {
-      "a": "A promessa é vida no paraíso, não riqueza imediata.",
-      "b": "Esmirna ainda sofreria; a promessa não é fuga da provação."
+      "a": "Paraíso aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos.",
+      "c": "Vencer aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que é dado ao vencedor.",
-    "learningObjective": "Ligar Apocalipse 2:7 à promessa de vida.",
+    "hint": "Veja qual árvore Deus promete e onde ela estava.",
+    "learningObjective": "Ligar a árvore da vida de Apocalipse ao jardim do começo.",
     "evidence": [
-      "Apocalipse 2:7"
-    ]
+      "Apocalipse 2:7",
+      "Gênesis 2:9"
+    ],
+    "link": {
+      "a": [
+        "árvore",
+        "vencer",
+        "paraíso de Deus"
+      ],
+      "b": [
+        "árvore",
+        "agradável à vista",
+        "surgir da terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A árvore do jardim do começo é a mesma que o vencedor come em Apocalipse."
+    }
   },
   {
     "id": "apocalipse-cam-apo-01-cartas-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "quais"
-      },
-      {
-        "id": "b",
         "text": "também"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "porém"
+      },
+      {
+        "id": "c",
+        "text": "quais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Você, porém, tem isso",
     "feedbackCorrect": "Depois da repreensão, Jesus reconhece também um ponto bom em Éfeso.",
     "feedbackWrong": {
-      "a": "Essa palavra apenas retoma as obras citadas.",
-      "b": "Essa palavra liga Jesus à igreja, mas não abre o contraste."
+      "a": "Essa palavra liga Jesus à igreja, mas não abre o contraste.",
+      "c": "Essa palavra apenas retoma as obras citadas."
     },
     "hint": "Procure a palavra curta após a vírgula inicial.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Troca a igreja por outra mais fiel"
-      },
-      {
-        "id": "b",
-        "text": "Adia a correção para o fim dos tempos"
-      },
-      {
-        "id": "c",
         "text": "Chama a lembrar, se arrepender e voltar a agir com amor"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Troca a igreja por outra mais fiel"
+      },
+      {
+        "id": "c",
         "text": "Manda esquecer o passado e seguir sem mudar"
+      },
+      {
+        "id": "d",
+        "text": "Adia a correção para o fim dos tempos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Lembre-se, portanto, de onde você caiu, arrependa-se",
     "feedbackCorrect": "A resposta à perda do amor é lembrar, se arrepender e voltar às primeiras obras.",
     "feedbackWrong": {
-      "a": "Jesus corrige a mesma igreja, não a substitui ali.",
-      "b": "A vinda anunciada é em breve se não houver arrependimento.",
-      "d": "Jesus manda lembrar de onde caiu, não esquecer."
+      "b": "Jesus corrige a mesma igreja, não a substitui ali.",
+      "c": "Jesus manda lembrar de onde caiu, não esquecer.",
+      "d": "A vinda anunciada é em breve se não houver arrependimento."
     },
     "hint": "Compare o problema de 2:4 com os verbos de 2:5.",
     "learningObjective": "Relacionar repreensão e chamado ao arrependimento.",
@@ -432,23 +450,23 @@
     "options": [
       {
         "id": "a",
-        "text": "acomode-se"
+        "text": "arrependa-se"
       },
       {
         "id": "b",
-        "text": "arrependa-se"
+        "text": "acomode-se"
       },
       {
         "id": "c",
         "text": "esqueça-se"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "arrependa-se e volte a praticar as primeiras obras",
     "feedbackCorrect": "Lembrar leva a se arrepender, e só então a voltar às primeiras obras.",
     "feedbackWrong": {
-      "a": "A acomodação é o contrário do arrependimento pedido.",
+      "b": "A acomodação é o contrário do arrependimento pedido.",
       "c": "Jesus manda lembrar, não esquecer de onde caiu."
     },
     "hint": "É o verbo central do versículo.",
@@ -480,7 +498,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Prisão sem propósito algum"
+        "text": "Coroa da vida ao fiel"
       },
       {
         "id": "b",
@@ -488,23 +506,40 @@
       },
       {
         "id": "c",
-        "text": "Coroa da vida ao fiel"
+        "text": "Prisão sem propósito algum"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu lhe darei a coroa da vida",
     "feedbackCorrect": "Nos dois textos, quem persevera aprovado recebe a coroa da vida.",
     "feedbackWrong": {
-      "a": "Tiago chama de bem-aventurado quem suporta a provação.",
-      "b": "Nos dois textos a promessa vem após a provação suportada."
+      "b": "Nos dois textos a promessa vem após a provação suportada.",
+      "c": "Tiago chama de bem-aventurado quem suporta a provação."
     },
     "hint": "Compare a promessa final dos dois trechos.",
     "learningObjective": "Relacionar a promessa de Apocalipse e de Tiago.",
     "evidence": [
       "Apocalipse 2:10",
       "Tiago 1:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Seja fiel",
+        "prisão",
+        "dez dias"
+      ],
+      "b": [
+        "perseverança",
+        "receberá",
+        "prometeu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Ser fiel e perseverar na prova leva à coroa, como diz Tiago."
+    }
   },
   {
     "id": "apocalipse-pro-apo-01-cartas-01",
@@ -556,24 +591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "diz às igrejas"
-      },
-      {
-        "id": "b",
         "text": "tem ouvidos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "árvore da vida"
+      },
+      {
+        "id": "c",
+        "text": "diz às igrejas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que se alimente da árvore da vida",
     "feedbackCorrect": "A promessa ao vencedor é comer da árvore da vida no paraíso de Deus.",
     "feedbackWrong": {
-      "a": "Isso diz a quem o Espírito fala, não o que é prometido.",
-      "b": "Isso é o chamado a ouvir, não a promessa."
+      "a": "Isso é o chamado a ouvir, não a promessa.",
+      "c": "Isso diz a quem o Espírito fala, não o que é prometido."
     },
     "hint": "Procure o que o vencedor recebe.",
     "learningObjective": "Sustentar a promessa ao vencedor com o texto.",
@@ -596,11 +631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus ignora a falta de amor se há obras"
+        "text": "Perder o primeiro amor exige arrependimento e retorno"
       },
       {
         "id": "b",
-        "text": "Atividade basta, mesmo sem amor no coração"
+        "text": "Jesus ignora a falta de amor se há obras"
       },
       {
         "id": "c",
@@ -608,17 +643,17 @@
       },
       {
         "id": "d",
-        "text": "Perder o primeiro amor exige arrependimento e retorno"
+        "text": "Atividade basta, mesmo sem amor no coração"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "arrependa-se e volte a praticar as primeiras obras",
     "feedbackCorrect": "Jesus une as duas coisas: voltar ao amor e às primeiras obras, com arrependimento.",
     "feedbackWrong": {
-      "a": "Ele diz ter algo contra a igreja por essa perda.",
-      "b": "Jesus repreende justamente a perda do primeiro amor.",
-      "c": "Ele manda voltar às primeiras obras, não abandoná-las."
+      "b": "Ele diz ter algo contra a igreja por essa perda.",
+      "c": "Ele manda voltar às primeiras obras, não abandoná-las.",
+      "d": "Jesus repreende justamente a perda do primeiro amor."
     },
     "hint": "Veja o remédio que Jesus dá ao problema.",
     "learningObjective": "Escolher a interpretação sustentada pela carta.",
@@ -686,7 +721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ouvidos"
+        "text": "igrejas"
       },
       {
         "id": "b",
@@ -694,7 +729,7 @@
       },
       {
         "id": "c",
-        "text": "igrejas"
+        "text": "ouvidos"
       }
     ],
     "correctOptionId": "b",
@@ -702,8 +737,8 @@
     "evidenceSpan": "ouça o que o Espírito diz às igrejas",
     "feedbackCorrect": "O chamado é ouvir o que o Espírito diz às igrejas.",
     "feedbackWrong": {
-      "a": "Ouvidos são quem deve ouvir, não quem fala.",
-      "c": "As igrejas são quem ouve; quem fala é outro."
+      "a": "As igrejas são quem ouve; quem fala é outro.",
+      "c": "Ouvidos são quem deve ouvir, não quem fala."
     },
     "hint": "Veja quem diz algo às igrejas.",
     "learningObjective": "Lembrar quem fala às igrejas.",
@@ -734,7 +769,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vida longe do paraíso"
+        "text": "Árvore da vida restaurada"
       },
       {
         "id": "b",
@@ -742,23 +777,41 @@
       },
       {
         "id": "c",
-        "text": "Árvore da vida restaurada"
+        "text": "Vida longe do paraíso"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que se alimente da árvore da vida",
     "feedbackCorrect": "A árvore prometida ao vencedor reaparece na nova criação, curando as nações.",
     "feedbackWrong": {
-      "a": "Nos dois textos a árvore está onde Deus habita com o seu povo.",
-      "b": "A promessa de 2:7 se cumpre no fim do livro, em 22:2."
+      "b": "A promessa de 2:7 se cumpre no fim do livro, em 22:2.",
+      "c": "Nos dois textos a árvore está onde Deus habita com o seu povo."
     },
     "hint": "Compare a árvore citada nos dois trechos.",
     "learningObjective": "Ligar a promessa ao vencedor ao fim do livro.",
     "evidence": [
       "Apocalipse 2:7",
       "Apocalipse 22:2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "se alimente",
+        "ouvidos",
+        "Espírito"
+      ],
+      "b": [
+        "doze frutos",
+        "sua praça",
+        "cura das nações"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de se alimentar da árvore se cumpre: ela dá fruto todo mês na cidade.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-02-cordeiro-01",
@@ -810,7 +863,7 @@
     "options": [
       {
         "id": "a",
-        "text": "anciãos"
+        "text": "seres viventes"
       },
       {
         "id": "b",
@@ -818,7 +871,7 @@
       },
       {
         "id": "c",
-        "text": "seres viventes"
+        "text": "anciãos"
       }
     ],
     "correctOptionId": "b",
@@ -826,8 +879,8 @@
     "evidenceSpan": "um Cordeiro de pé, como se tivesse sido morto",
     "feedbackCorrect": "No centro do trono está o Cordeiro de pé, como morto.",
     "feedbackWrong": {
-      "a": "Os anciãos estão ao redor; no meio está outro.",
-      "c": "Os seres viventes cercam o trono; o centro é de outro."
+      "a": "Os seres viventes cercam o trono; o centro é de outro.",
+      "c": "Os anciãos estão ao redor; no meio está outro."
     },
     "hint": "Procure o centro da cena.",
     "learningObjective": "Identificar o Cordeiro no trono.",
@@ -854,7 +907,7 @@
       },
       {
         "id": "b",
-        "text": "As lágrimas dos mártires"
+        "text": "As ofertas das igrejas"
       },
       {
         "id": "c",
@@ -862,7 +915,7 @@
       },
       {
         "id": "d",
-        "text": "As ofertas das igrejas"
+        "text": "As lágrimas dos mártires"
       }
     ],
     "correctOptionId": "c",
@@ -871,8 +924,8 @@
     "feedbackCorrect": "O próprio texto explica que o incenso são as orações dos santos.",
     "feedbackWrong": {
       "a": "Os cânticos vêm com harpas; as taças são outra coisa.",
-      "b": "O texto não liga as taças a lágrimas, mas a orações.",
-      "d": "O texto chama as taças de orações dos santos."
+      "b": "O texto chama as taças de orações dos santos.",
+      "d": "O texto não liga as taças a lágrimas, mas a orações."
     },
     "hint": "Leia a explicação no fim do versículo.",
     "learningObjective": "Observar o sentido do incenso.",
@@ -944,11 +997,11 @@
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "poder"
       },
       {
         "id": "c",
-        "text": "poder"
+        "text": "glória"
       }
     ],
     "correctOptionId": "a",
@@ -956,8 +1009,8 @@
     "evidenceSpan": "e força, e honra, e glória, e louvor",
     "feedbackCorrect": "A lista de louvor ao Cordeiro termina com a palavra final do versículo.",
     "feedbackWrong": {
-      "b": "Essa palavra vem antes da última da lista.",
-      "c": "Essa palavra abre a lista, não a fecha."
+      "b": "Essa palavra abre a lista, não a fecha.",
+      "c": "Essa palavra vem antes da última da lista."
     },
     "hint": "Veja a última palavra da lista.",
     "learningObjective": "Lembrar o louvor ao Cordeiro.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
+    "prompt": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
+    "cue": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
     "verseRef": "Apocalipse 5:9",
     "passageText": "E cantavam um novo cântico, dizendo: Digno és de tomar o livro e de abrir-lhe os selos, pois foste morto e, com o teu sangue, compraste para Deus os que procedem de toda tribo, língua, povo e nação.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "E cantavam um novo cântico, dizendo: Digno és de tomar o livro e de abrir-lhe os selos, pois foste morto e, com o teu sangue, compraste para Deus os que procedem de toda tribo, língua, povo e nação."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O Cordeiro comprou gente de todas as nações."
+      "ref": "Daniel 7:14",
+      "text": "Foi-lhe dado domínio, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído."
     },
     "options": [
       {
         "id": "a",
-        "text": "Salvação para um só povo"
+        "text": "Compraste: o Cordeiro comprou para Deus"
       },
       {
         "id": "b",
-        "text": "Salvação para todas as nações"
+        "text": "Tribo: só aparece em Apocalipse 5:9"
       },
       {
         "id": "c",
-        "text": "Louvor só dos anjos"
+        "text": "Língua: todas as línguas nos dois versos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "compraste para Deus os que procedem de toda tribo, língua, povo e nação",
-    "feedbackCorrect": "Os comprados pelo sangue vêm de toda tribo, língua, povo e nação.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "de toda tribo, língua, povo e nação",
+    "feedbackCorrect": "Língua aparece nos dois versos: Deus reúne gente de todos os povos e línguas.",
     "feedbackWrong": {
-      "a": "O texto abre a compra para todas as nações.",
-      "c": "Em 5:13, toda criatura se une ao louvor."
+      "a": "Compraste aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos.",
+      "b": "Tribo aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja a origem dos comprados.",
-    "learningObjective": "Ligar Apocalipse 5:9 à salvação das nações.",
+    "hint": "Veja de quais povos vêm os que foram comprados.",
+    "learningObjective": "Ligar a salvação das nações em Apocalipse à visão de Daniel.",
     "evidence": [
-      "Apocalipse 5:9"
-    ]
+      "Apocalipse 5:9",
+      "Daniel 7:14"
+    ],
+    "link": {
+      "a": [
+        "língua",
+        "compraste",
+        "tribo"
+      ],
+      "b": [
+        "línguas",
+        "domínio",
+        "eterno"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Gente de todas as línguas aparece no cântico do Cordeiro e no domínio do Filho do Homem."
+    }
   },
   {
     "id": "apocalipse-cam-apo-02-cordeiro-01",
@@ -1067,11 +1138,11 @@
       },
       {
         "id": "b",
-        "text": "taças de ouro"
+        "text": "uma harpa"
       },
       {
         "id": "c",
-        "text": "uma harpa"
+        "text": "taças de ouro"
       }
     ],
     "correctOptionId": "a",
@@ -1079,8 +1150,8 @@
     "evidenceSpan": "que são as orações dos santos",
     "feedbackCorrect": "O incenso das taças são as orações dos santos diante do Cordeiro.",
     "feedbackWrong": {
-      "b": "Isso é o recipiente; a explicação vem depois.",
-      "c": "A harpa acompanha o louvor; não explica o incenso."
+      "b": "A harpa acompanha o louvor; não explica o incenso.",
+      "c": "Isso é o recipiente; a explicação vem depois."
     },
     "hint": "Procure a explicação no fim do versículo.",
     "learningObjective": "Reconhecer a explicação do incenso.",
@@ -1103,29 +1174,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele foi morto e comprou gente para Deus com seu sangue"
-      },
-      {
-        "id": "b",
-        "text": "Ele venceu os anciãos numa disputa no céu"
-      },
-      {
-        "id": "c",
         "text": "Ele recebeu o livro escondido dos outros"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ele é o ser mais antigo de toda a criação"
+      },
+      {
+        "id": "c",
+        "text": "Ele venceu os anciãos numa disputa no céu"
+      },
+      {
+        "id": "d",
+        "text": "Ele foi morto e comprou gente para Deus com seu sangue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
     "feedbackCorrect": "A dignidade do Cordeiro vem da sua morte que comprou gente para Deus.",
     "feedbackWrong": {
-      "b": "Não há disputa; há louvor unânime ao Cordeiro.",
-      "c": "Ele toma o livro abertamente da mão de quem está no trono.",
-      "d": "O cântico não fala de idade, mas da morte redentora."
+      "a": "Ele toma o livro abertamente da mão de quem está no trono.",
+      "b": "O cântico não fala de idade, mas da morte redentora.",
+      "c": "Não há disputa; há louvor unânime ao Cordeiro."
     },
     "hint": "Procure o motivo após a palavra digno.",
     "learningObjective": "Relacionar dignidade e morte do Cordeiro.",
@@ -1193,24 +1264,24 @@
     "options": [
       {
         "id": "a",
-        "text": "livro"
-      },
-      {
-        "id": "b",
         "text": "selos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sangue"
+      },
+      {
+        "id": "c",
+        "text": "livro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com o teu sangue, compraste para Deus",
     "feedbackCorrect": "Foi com o seu sangue que o Cordeiro comprou gente de todas as nações.",
     "feedbackWrong": {
-      "a": "O livro é o que o Cordeiro toma, não o preço da compra.",
-      "b": "Os selos são abertos no livro, não o preço pago."
+      "a": "Os selos são abertos no livro, não o preço pago.",
+      "c": "O livro é o que o Cordeiro toma, não o preço da compra."
     },
     "hint": "Veja o preço citado no cântico.",
     "learningObjective": "Compreender a compra pelo sangue.",
@@ -1241,23 +1312,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Cordeiro que tira o pecado"
+        "text": "Um cordeiro apenas simbólico"
       },
       {
         "id": "b",
-        "text": "Um cordeiro apenas simbólico"
+        "text": "Cordeiro que tira o pecado"
       },
       {
         "id": "c",
         "text": "Sacrifício sem efeito no mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
     "feedbackCorrect": "João Batista anuncia o Cordeiro de Deus; no trono, ele compra as nações.",
     "feedbackWrong": {
-      "b": "Nos dois textos o Cordeiro age de verdade pelo mundo.",
+      "a": "Nos dois textos o Cordeiro age de verdade pelo mundo.",
       "c": "Em Apocalipse ele compra gente de toda nação com seu sangue."
     },
     "hint": "Compare o título dado a Jesus nos dois trechos.",
@@ -1265,7 +1336,24 @@
     "evidence": [
       "Apocalipse 5:9",
       "João 1:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "foste morto",
+        "toda tribo",
+        "novo cântico"
+      ],
+      "b": [
+        "tira o pecado",
+        "João viu Jesus",
+        "dia seguinte"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem foi morto e comprou para Deus é o Cordeiro que tira o pecado."
+    }
   },
   {
     "id": "apocalipse-pro-apo-02-cordeiro-01",
@@ -1317,7 +1405,7 @@
     "options": [
       {
         "id": "a",
-        "text": "foste morto"
+        "text": "novo cântico"
       },
       {
         "id": "b",
@@ -1325,16 +1413,16 @@
       },
       {
         "id": "c",
-        "text": "novo cântico"
+        "text": "foste morto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois foste morto e, com o teu sangue, compraste para Deus",
     "feedbackCorrect": "O céu chama o Cordeiro de digno porque ele foi morto por nós.",
     "feedbackWrong": {
-      "b": "Isso mostra o alcance da compra, não o seu fundamento.",
-      "c": "Isso é a forma do louvor, não o motivo da dignidade."
+      "a": "Isso é a forma do louvor, não o motivo da dignidade.",
+      "b": "Isso mostra o alcance da compra, não o seu fundamento."
     },
     "hint": "Procure o motivo após a declaração de dignidade.",
     "learningObjective": "Sustentar a dignidade do Cordeiro com o texto.",
@@ -1365,11 +1453,11 @@
       },
       {
         "id": "c",
-        "text": "Quem conseguiu comprar a própria salvação"
+        "text": "Somente os anjos que cantam no céu"
       },
       {
         "id": "d",
-        "text": "Somente os anjos que cantam no céu"
+        "text": "Quem conseguiu comprar a própria salvação"
       }
     ],
     "correctOptionId": "a",
@@ -1378,8 +1466,8 @@
     "feedbackCorrect": "Os comprados vêm de todas as nações e são feitos reis e sacerdotes para Deus.",
     "feedbackWrong": {
       "b": "O texto lista toda tribo, língua, povo e nação.",
-      "c": "Quem compra é o Cordeiro, com seu sangue, não o salvo.",
-      "d": "Os anjos cantam; os comprados são gente das nações."
+      "c": "Os anjos cantam; os comprados são gente das nações.",
+      "d": "Quem compra é o Cordeiro, com seu sangue, não o salvo."
     },
     "hint": "Veja a origem e o destino dos comprados.",
     "learningObjective": "Escolher a interpretação sobre os salvos.",
@@ -1447,24 +1535,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sacerdotes"
-      },
-      {
-        "id": "b",
         "text": "anjos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "anciãos"
+      },
+      {
+        "id": "c",
+        "text": "sacerdotes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "E para o nosso Deus nos fizeste reis e sacerdotes",
     "feedbackCorrect": "O povo comprado é feito reis e sacerdotes para Deus.",
     "feedbackWrong": {
-      "b": "Anjos são outros seres da cena do trono.",
-      "c": "Anciãos adoram na cena; os comprados recebem outro papel."
+      "a": "Anjos são outros seres da cena do trono.",
+      "b": "Anciãos adoram na cena; os comprados recebem outro papel."
     },
     "hint": "Veja o segundo papel dado aos comprados.",
     "learningObjective": "Lembrar o papel do povo comprado.",
@@ -1499,27 +1587,45 @@
       },
       {
         "id": "b",
-        "text": "Um rei que nunca sofre"
+        "text": "Cordeiro levado à morte"
       },
       {
         "id": "c",
-        "text": "Cordeiro levado à morte"
+        "text": "Um rei que nunca sofre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um Cordeiro de pé, como se tivesse sido morto",
     "feedbackCorrect": "Isaías anuncia o servo como cordeiro à morte; João o vê de pé no trono.",
     "feedbackWrong": {
       "a": "A vitória do Cordeiro vem justamente da sua entrega até a morte.",
-      "b": "Nos dois textos o Cordeiro passa pelo sofrimento e pela morte."
+      "c": "Nos dois textos o Cordeiro passa pelo sofrimento e pela morte."
     },
     "hint": "Compare a figura do cordeiro nos dois trechos.",
     "learningObjective": "Ligar o Cordeiro do trono ao servo de Isaías.",
     "evidence": [
       "Apocalipse 5:6",
       "Isaías 53:7"
-    ]
+    ],
+    "link": {
+      "a": [
+        "sido morto",
+        "chifres",
+        "olhos"
+      ],
+      "b": [
+        "matadouro",
+        "tosquiadores",
+        "ovelha muda"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Cordeiro que parece morto é o cordeiro levado ao matadouro, de que Isaías falou.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-03-novo-01",
@@ -1571,23 +1677,23 @@
     "options": [
       {
         "id": "a",
-        "text": "uma noiva"
+        "text": "nova Jerusalém"
       },
       {
         "id": "b",
-        "text": "nova Jerusalém"
+        "text": "uma noiva"
       },
       {
         "id": "c",
         "text": "cidade santa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a nova Jerusalém, que descia do céu",
     "feedbackCorrect": "A cidade que desce do céu, da parte de Deus, é a nova Jerusalém.",
     "feedbackWrong": {
-      "a": "Isso é a comparação da cidade adornada, não seu nome.",
+      "b": "Isso é a comparação da cidade adornada, não seu nome.",
       "c": "Isso descreve a cidade, mas o nome vem em seguida."
     },
     "hint": "Procure o nome próprio da cidade.",
@@ -1615,15 +1721,15 @@
       },
       {
         "id": "b",
-        "text": "O povo de Deus"
-      },
-      {
-        "id": "c",
         "text": "A presença de Deus"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "A cidade santa"
+      },
+      {
+        "id": "d",
+        "text": "O povo de Deus"
       }
     ],
     "correctOptionId": "a",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "a morte não existirá mais, nem haverá luto, nem pranto, nem dor",
     "feedbackCorrect": "Morte, luto, pranto e dor passam com as primeiras coisas.",
     "feedbackWrong": {
-      "b": "O povo de Deus estará com ele na nova criação.",
-      "c": "Deus habitará com os homens, não se ausentará.",
-      "d": "A nova Jerusalém desce justamente para esse novo mundo."
+      "b": "Deus habitará com os homens, não se ausentará.",
+      "c": "A nova Jerusalém desce justamente para esse novo mundo.",
+      "d": "O povo de Deus estará com ele na nova criação."
     },
     "hint": "Leia a lista do que acaba.",
     "learningObjective": "Observar o fim da morte e da dor.",
@@ -1701,11 +1807,11 @@
     "options": [
       {
         "id": "a",
-        "text": "velha"
+        "text": "primeira"
       },
       {
         "id": "b",
-        "text": "primeira"
+        "text": "velha"
       },
       {
         "id": "c",
@@ -1717,8 +1823,8 @@
     "evidenceSpan": "Vi um novo céu e uma nova terra",
     "feedbackCorrect": "João vê um novo céu e uma nova terra feitos por Deus.",
     "feedbackWrong": {
-      "a": "O texto fala de novidade, não de velhice.",
-      "b": "A primeira terra é a que já passou no versículo."
+      "a": "A primeira terra é a que já passou no versículo.",
+      "b": "O texto fala de novidade, não de velhice."
     },
     "hint": "Veja como é a terra depois da primeira.",
     "learningObjective": "Lembrar o novo céu e a nova terra.",
@@ -1733,9 +1839,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 21:3 a Ezequiel 37:27?",
+    "prompt": "Que palavra liga Apocalipse 21:3 a Ezequiel 37:27?",
+    "cue": "Que palavra liga Apocalipse 21:3 a Ezequiel 37:27?",
     "verseRef": "Apocalipse 21:3",
     "passageText": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles.",
     "passageA": {
@@ -1743,36 +1849,54 @@
       "text": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus habitará para sempre com o seu povo."
+      "ref": "Ezequiel 37:27",
+      "text": "Meu tabernáculo estará com eles; serei o seu Deus, e eles serão o meu povo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Povo sem Deus presente"
+        "text": "Tabernáculo: a morada de Deus com o povo"
       },
       {
         "id": "b",
-        "text": "Deus morando com seu povo"
+        "text": "Grande voz: ouve-se do trono em Apocalipse"
       },
       {
         "id": "c",
-        "text": "Deus longe do seu povo"
+        "text": "Trono: o lugar de quem governa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
-    "feedbackCorrect": "O coração da nova criação é Deus morando com o seu povo.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Eis o tabernáculo de Deus com os homens",
+    "feedbackCorrect": "Tabernáculo aparece nos dois versos: Deus arma sua morada com o povo.",
     "feedbackWrong": {
-      "a": "Eles serão seu povo, e ele será o Deus deles.",
-      "c": "A voz do trono anuncia justamente a presença de Deus."
+      "b": "Grande voz aparece só em Apocalipse 21:3. Procure a palavra que está nos dois versos.",
+      "c": "Trono aparece só em Apocalipse 21:3. Procure a palavra que está nos dois versos."
     },
-    "hint": "Ouça a voz que vem do trono.",
-    "learningObjective": "Ligar a nova criação à presença de Deus.",
+    "hint": "Veja onde Deus decide morar com o seu povo.",
+    "learningObjective": "Ligar a morada de Deus com os homens à promessa de Ezequiel.",
     "evidence": [
-      "Apocalipse 21:3"
-    ]
+      "Apocalipse 21:3",
+      "Ezequiel 37:27"
+    ],
+    "link": {
+      "a": [
+        "tabernáculo",
+        "grande voz",
+        "trono"
+      ],
+      "b": [
+        "tabernáculo",
+        "meu povo",
+        "Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A morada de Deus com o povo aparece em Ezequiel e volta na nova Jerusalém."
+    }
   },
   {
     "id": "apocalipse-cam-apo-03-novo-01",
@@ -1864,29 +1988,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela desce do céu, da parte de Deus"
-      },
-      {
-        "id": "b",
-        "text": "Ela sobe da terra construída pelos homens"
-      },
-      {
-        "id": "c",
         "text": "Ela surge do mar depois da luta final"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela aparece apenas nos sonhos de João"
+      },
+      {
+        "id": "c",
+        "text": "Ela sobe da terra construída pelos homens"
+      },
+      {
+        "id": "d",
+        "text": "Ela desce do céu, da parte de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a nova Jerusalém, que descia do céu, da parte de Deus",
     "feedbackCorrect": "A cidade é presente de Deus que desce, não obra construída pelos homens.",
     "feedbackWrong": {
-      "b": "O texto diz que ela desce do céu, não sobe da terra.",
-      "c": "O mar já não existe na nova criação de 21:1.",
-      "d": "João a vê descendo de Deus, não apenas sonhando."
+      "a": "O mar já não existe na nova criação de 21:1.",
+      "b": "João a vê descendo de Deus, não apenas sonhando.",
+      "c": "O texto diz que ela desce do céu, não sobe da terra."
     },
     "hint": "Veja de onde a cidade vem.",
     "learningObjective": "Relacionar a cidade ao presente de Deus.",
@@ -1954,7 +2078,7 @@
     "options": [
       {
         "id": "a",
-        "text": "novas"
+        "text": "primeiras"
       },
       {
         "id": "b",
@@ -1962,16 +2086,16 @@
       },
       {
         "id": "c",
-        "text": "primeiras"
+        "text": "novas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que faço novas todas as coisas",
     "feedbackCorrect": "Quem está no trono declara que faz novas todas as coisas.",
     "feedbackWrong": {
-      "b": "Deus renova, não envelhece todas as coisas.",
-      "c": "As primeiras coisas são as que já passaram."
+      "a": "As primeiras coisas são as que já passaram.",
+      "b": "Deus renova, não envelhece todas as coisas."
     },
     "hint": "Ouça a declaração de quem está no trono.",
     "learningObjective": "Compreender a renovação de todas as coisas.",
@@ -2002,31 +2126,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Mesma terra sem mudança"
+        "text": "Novo céu e nova terra"
       },
       {
         "id": "b",
-        "text": "Fim de toda criação"
+        "text": "Mesma terra sem mudança"
       },
       {
         "id": "c",
-        "text": "Novo céu e nova terra"
+        "text": "Fim de toda criação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Vi um novo céu e uma nova terra",
     "feedbackCorrect": "Isaías já anunciava novo céu e nova terra; João os vê chegando.",
     "feedbackWrong": {
-      "a": "Nos dois textos Deus cria algo novo, não deixa tudo igual.",
-      "b": "É renovação da criação, não seu desaparecimento total."
+      "b": "Nos dois textos Deus cria algo novo, não deixa tudo igual.",
+      "c": "É renovação da criação, não seu desaparecimento total."
     },
     "hint": "Compare o que Deus cria nos trechos.",
     "learningObjective": "Relacionar a nova criação a Isaías.",
     "evidence": [
       "Apocalipse 21:1",
       "Isaías 65:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "primeiro céu",
+        "o mar",
+        "nova terra"
+      ],
+      "b": [
+        "coisas passadas",
+        "lembrança",
+        "memória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O primeiro céu passa e as coisas passadas somem: dão lugar ao novo céu e à nova terra."
+    }
   },
   {
     "id": "apocalipse-pro-apo-03-novo-01",
@@ -2082,20 +2223,20 @@
       },
       {
         "id": "b",
-        "text": "toda lágrima"
+        "text": "não existirá mais"
       },
       {
         "id": "c",
-        "text": "não existirá mais"
+        "text": "toda lágrima"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus enxugará de seus olhos toda lágrima",
     "feedbackCorrect": "Deus mesmo enxuga toda lágrima dos olhos do seu povo.",
     "feedbackWrong": {
       "a": "Isso explica por que a dor acaba, não o gesto de consolo.",
-      "c": "Isso fala da morte que acaba, não do gesto de Deus."
+      "b": "Isso fala da morte que acaba, não do gesto de Deus."
     },
     "hint": "Procure o que Deus enxuga.",
     "learningObjective": "Sustentar o consolo de Deus com o texto.",
@@ -2118,7 +2259,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus distante, e o povo sozinho para sempre"
+        "text": "O povo deixa de ser povo e vive isolado"
       },
       {
         "id": "b",
@@ -2126,21 +2267,21 @@
       },
       {
         "id": "c",
-        "text": "O povo deixa de ser povo e vive isolado"
+        "text": "Deus presente com seu povo, sem morte nem dor"
       },
       {
         "id": "d",
-        "text": "Deus presente com seu povo, sem morte nem dor"
+        "text": "Deus distante, e o povo sozinho para sempre"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "O futuro é comunhão plena: Deus com seu povo, sem lágrimas nem morte.",
     "feedbackWrong": {
-      "a": "Deus habitará com eles e será o Deus deles.",
+      "a": "Eles serão seu povo reunido junto dele.",
       "b": "Deus enxuga as lágrimas; a dor não continua escondida.",
-      "c": "Eles serão seu povo reunido junto dele."
+      "d": "Deus habitará com eles e será o Deus deles."
     },
     "hint": "Junte presença de Deus e fim da dor.",
     "learningObjective": "Escolher a interpretação da nova criação.",
@@ -2208,24 +2349,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sedento"
+        "text": "perdido"
       },
       {
         "id": "b",
-        "text": "cansado"
+        "text": "sedento"
       },
       {
         "id": "c",
-        "text": "perdido"
+        "text": "cansado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A quem estiver sedento, darei gratuitamente da fonte da água da vida",
     "feedbackCorrect": "A quem estiver sedento, Deus dará de graça da fonte da água da vida.",
     "feedbackWrong": {
-      "b": "O texto usa outra palavra para quem recebe.",
-      "c": "O convite é a quem tem sede da vida de Deus."
+      "a": "O convite é a quem tem sede da vida de Deus.",
+      "c": "O texto usa outra palavra para quem recebe."
     },
     "hint": "Veja a condição de quem recebe.",
     "learningObjective": "Lembrar o convite da água da vida.",
@@ -2260,27 +2401,45 @@
       },
       {
         "id": "b",
-        "text": "Criador faz tudo novo"
+        "text": "Criação abandonada por Deus"
       },
       {
         "id": "c",
-        "text": "Criação abandonada por Deus"
+        "text": "Criador faz tudo novo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que faço novas todas as coisas",
     "feedbackCorrect": "O Deus que criou céus e terra no princípio faz novas todas as coisas.",
     "feedbackWrong": {
       "a": "Na nova criação Deus habita com os homens.",
-      "c": "O Criador renova sua obra, não a abandona."
+      "b": "O Criador renova sua obra, não a abandona."
     },
     "hint": "Compare quem age no princípio e no fim.",
     "learningObjective": "Ligar criação e nova criação ao mesmo Deus.",
     "evidence": [
       "Apocalipse 21:5",
       "Gênesis 1:1"
-    ]
+    ],
+    "link": {
+      "a": [
+        "faço novas",
+        "fiéis e verdadeiras",
+        "Escreve"
+      ],
+      "b": [
+        "criou",
+        "os céus",
+        "a terra"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem criou os céus e a terra é quem promete fazer todas as coisas novas.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-04-visao-01",
@@ -2332,24 +2491,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dois gumes"
+        "text": "sete estrelas"
       },
       {
         "id": "b",
-        "text": "mão direita"
+        "text": "dois gumes"
       },
       {
         "id": "c",
-        "text": "sete estrelas"
+        "text": "mão direita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tinha na mão direita sete estrelas",
     "feedbackCorrect": "Na mão direita de Jesus estavam sete estrelas.",
     "feedbackWrong": {
-      "a": "Isso descreve a espada que saía da boca, não a mão.",
-      "b": "Isso diz onde estavam, não o que ele tinha ali."
+      "b": "Isso descreve a espada que saía da boca, não a mão.",
+      "c": "Isso diz onde estavam, não o que ele tinha ali."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar o que Jesus segura.",
@@ -2372,29 +2531,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sete cidades do império"
-      },
-      {
-        "id": "b",
-        "text": "Sete anjos caídos"
-      },
-      {
-        "id": "c",
         "text": "Sete reis futuros"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "As sete igrejas"
+      },
+      {
+        "id": "c",
+        "text": "Sete anjos caídos"
+      },
+      {
+        "id": "d",
+        "text": "Sete cidades do império"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "representam as sete igrejas",
     "feedbackCorrect": "O próprio Jesus explica o sinal: os candeeiros são as sete igrejas.",
     "feedbackWrong": {
-      "a": "O texto liga os candeeiros às igrejas, não a cidades do império.",
-      "b": "As estrelas são ligadas aos anjos; os candeeiros, às igrejas.",
-      "c": "O texto não fala de reis nessa explicação."
+      "a": "O texto não fala de reis nessa explicação.",
+      "c": "As estrelas são ligadas aos anjos; os candeeiros, às igrejas.",
+      "d": "O texto liga os candeeiros às igrejas, não a cidades do império."
     },
     "hint": "Leia a explicação no fim do versículo.",
     "learningObjective": "Observar a explicação dada pelo próprio texto.",
@@ -2466,20 +2625,20 @@
       },
       {
         "id": "b",
-        "text": "morto"
+        "text": "vivo"
       },
       {
         "id": "c",
-        "text": "vivo"
+        "text": "morto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "caí aos seus pés como morto",
     "feedbackCorrect": "A glória de Jesus faz João cair como morto aos seus pés.",
     "feedbackWrong": {
       "a": "Essa palavra descreve Jesus, não o estado de João.",
-      "c": "João não permanece de pé e vivo diante da visão."
+      "b": "João não permanece de pé e vivo diante da visão."
     },
     "hint": "Veja como João ficou diante de Jesus.",
     "learningObjective": "Lembrar a reação de João.",
@@ -2494,9 +2653,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
+    "prompt": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
+    "cue": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
     "verseRef": "Apocalipse 1:17–18",
     "passageText": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último; E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno.",
     "passageA": {
@@ -2504,36 +2663,54 @@
       "text": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Jesus glorioso toca João e diz para não temer."
+      "ref": "Isaías 41:10",
+      "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
     },
     "options": [
       {
         "id": "a",
-        "text": "Medo sem qualquer consolo"
+        "text": "Temas: \"não temas\" aparece nos dois versos"
       },
       {
         "id": "b",
-        "text": "Consolo de Jesus presente"
+        "text": "Pés: João cai aos pés de quem vê"
       },
       {
         "id": "c",
-        "text": "João abandonado na visão"
+        "text": "Primeiro: o primeiro e o último em Apocalipse"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Não temas; eu sou o primeiro e o último",
-    "feedbackCorrect": "Jesus toca João caído e o consola com sua presença eterna.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Não temas",
+    "feedbackCorrect": "Não temas aparece nos dois versos: quem está com Deus não precisa temer.",
     "feedbackWrong": {
-      "a": "A fala de Jesus começa justamente chamando a não temer.",
-      "c": "Jesus põe a mão sobre João; ele não é abandonado."
+      "b": "Pés aparece só em Apocalipse 1:17. Procure a palavra que está nos dois versos.",
+      "c": "Primeiro aparece só em Apocalipse 1:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o gesto e a fala de Jesus.",
-    "learningObjective": "Ligar Apocalipse 1:17 ao consolo de Jesus.",
+    "hint": "Veja o que Jesus diz a João antes de falar qualquer coisa.",
+    "learningObjective": "Ligar o medo de João à presença consoladora de Jesus.",
     "evidence": [
-      "Apocalipse 1:17"
-    ]
+      "Apocalipse 1:17",
+      "Isaías 41:10"
+    ],
+    "link": {
+      "a": [
+        "temas",
+        "aos seus pés",
+        "primeiro"
+      ],
+      "b": [
+        "temas",
+        "estou contigo",
+        "fortaleço"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem recebe a palavra não temas em Isaías ouve o mesmo consolo em Apocalipse."
+    }
   },
   {
     "id": "apocalipse-cam-apo-04-visao-01",
@@ -2585,24 +2762,24 @@
     "options": [
       {
         "id": "a",
-        "text": "como morto"
+        "text": "Não temas"
       },
       {
         "id": "b",
-        "text": "mão direita"
+        "text": "como morto"
       },
       {
         "id": "c",
-        "text": "Não temas"
+        "text": "mão direita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "dizendo-me: Não temas",
     "feedbackCorrect": "Ao tocar João caído, Jesus começa dizendo para ele não temer.",
     "feedbackWrong": {
-      "a": "Isso descreve João caído, não o consolo de Jesus.",
-      "b": "Isso é o gesto de Jesus; o consolo falado vem em seguida."
+      "b": "Isso descreve João caído, não o consolo de Jesus.",
+      "c": "Isso é o gesto de Jesus; o consolo falado vem em seguida."
     },
     "hint": "Procure a fala depois do toque.",
     "learningObjective": "Reconhecer o consolo de Jesus.",
@@ -2629,24 +2806,24 @@
       },
       {
         "id": "b",
-        "text": "João discute com Jesus sobre a visão que viu"
+        "text": "A glória vista faz João cair, e Jesus o levanta com consolo"
       },
       {
         "id": "c",
-        "text": "A glória vista faz João cair, e Jesus o levanta com consolo"
+        "text": "João discute com Jesus sobre a visão que viu"
       },
       {
         "id": "d",
         "text": "A visão termina sem nenhuma palavra de Jesus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "caí aos seus pés como morto",
     "feedbackCorrect": "A descrição gloriosa leva João ao chão, e Jesus responde tocando e consolando.",
     "feedbackWrong": {
       "a": "Jesus se aproxima e põe a mão sobre João.",
-      "b": "João não discute; ele cai como morto diante da glória.",
+      "c": "João não discute; ele cai como morto diante da glória.",
       "d": "Jesus fala longamente a partir de 1:17."
     },
     "hint": "Ligue a descrição gloriosa à reação de João.",
@@ -2715,24 +2892,24 @@
     "options": [
       {
         "id": "a",
-        "text": "morto"
-      },
-      {
-        "id": "b",
         "text": "vivo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "calado"
+      },
+      {
+        "id": "c",
+        "text": "morto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eis que estou vivo para todos os séculos",
     "feedbackCorrect": "Jesus esteve morto, mas agora está vivo para todos os séculos.",
     "feedbackWrong": {
-      "a": "Morto é o estado passado de Jesus, não o atual.",
-      "c": "Jesus está falando a João durante toda a cena."
+      "b": "Jesus está falando a João durante toda a cena.",
+      "c": "Morto é o estado passado de Jesus, não o atual."
     },
     "hint": "Veja o estado atual de Jesus.",
     "learningObjective": "Compreender a vida eterna de Jesus.",
@@ -2787,7 +2964,24 @@
     "evidence": [
       "Apocalipse 1:17",
       "Daniel 7:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "aos seus pés",
+        "Não temas",
+        "mão direita"
+      ],
+      "b": [
+        "nuvens do céu",
+        "feito chegar",
+        "visões da noite"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "João cai aos pés de quem Daniel viu vir nas nuvens: o Filho do Homem em glória."
+    }
   },
   {
     "id": "apocalipse-pro-apo-04-visao-01",
@@ -2839,7 +3033,7 @@
     "options": [
       {
         "id": "a",
-        "text": "estive morto"
+        "text": "todos os séculos"
       },
       {
         "id": "b",
@@ -2847,7 +3041,7 @@
       },
       {
         "id": "c",
-        "text": "todos os séculos"
+        "text": "estive morto"
       }
     ],
     "correctOptionId": "b",
@@ -2855,8 +3049,8 @@
     "evidenceSpan": "E tenho as chaves da morte e do inferno",
     "feedbackCorrect": "Quem esteve morto e vive tem as chaves da morte e do inferno.",
     "feedbackWrong": {
-      "a": "Isso fala do passado de Jesus, não da sua autoridade atual.",
-      "c": "Isso fala da duração da sua vida, não do seu domínio."
+      "a": "Isso fala da duração da sua vida, não do seu domínio.",
+      "c": "Isso fala do passado de Jesus, não da sua autoridade atual."
     },
     "hint": "Procure o objeto que Jesus diz ter.",
     "learningObjective": "Sustentar a autoridade de Jesus sobre a morte.",
@@ -2883,25 +3077,25 @@
       },
       {
         "id": "b",
-        "text": "Jesus vivo toca quem cai e manda não temer"
-      },
-      {
-        "id": "c",
         "text": "Só quem não cai pode ouvir Jesus falar"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O medo prova que Jesus abandonou a igreja"
+      },
+      {
+        "id": "d",
+        "text": "Jesus vivo toca quem cai e manda não temer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "ele pôs sobre mim a mão direita, dizendo-me: Não temas",
     "feedbackCorrect": "Jesus se aproxima de João caído, toca nele e o consola como o Cristo vivo.",
     "feedbackWrong": {
       "a": "Jesus põe a mão sobre João; ele não fica distante.",
-      "c": "É justamente ao caído que Jesus fala primeiro.",
-      "d": "A presença de Jesus no meio das igrejas desmente abandono."
+      "b": "É justamente ao caído que Jesus fala primeiro.",
+      "c": "A presença de Jesus no meio das igrejas desmente abandono."
     },
     "hint": "Veja o gesto de Jesus antes da sua fala.",
     "learningObjective": "Escolher a interpretação sustentada pela visão.",
@@ -2969,24 +3163,24 @@
     "options": [
       {
         "id": "a",
-        "text": "igrejas"
-      },
-      {
-        "id": "b",
         "text": "anjos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "estrelas"
+      },
+      {
+        "id": "c",
+        "text": "igrejas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "representam as sete igrejas",
     "feedbackCorrect": "O próprio texto explica que os candeeiros são as sete igrejas.",
     "feedbackWrong": {
-      "b": "Anjos é a explicação das estrelas, não dos candeeiros.",
-      "c": "As estrelas são outra parte da explicação do versículo."
+      "a": "Anjos é a explicação das estrelas, não dos candeeiros.",
+      "b": "As estrelas são outra parte da explicação do versículo."
     },
     "hint": "Leia a segunda metade da explicação.",
     "learningObjective": "Lembrar a explicação dos candeeiros.",
@@ -3001,9 +3195,9 @@
     "difficulty": "profundezas",
     "type": "connect",
     "skill": "interpret",
-    "question": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
-    "prompt": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
-    "cue": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
+    "question": "O que liga Apocalipse 1:18 a Isaías 44:6?",
+    "prompt": "O que liga Apocalipse 1:18 a Isaías 44:6?",
+    "cue": "O que liga Apocalipse 1:18 a Isaías 44:6?",
     "verseRef": "Apocalipse 1:18",
     "passageText": "E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno.",
     "passageA": {
@@ -3011,8 +3205,8 @@
       "text": "E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno."
     },
     "passageB": {
-      "ref": "Apocalipse 22:13",
-      "text": "Eu sou o Alfa e o Ômega, o Princípio e o Fim, o Primeiro e o Último."
+      "ref": "Isaías 44:6",
+      "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
     },
     "options": [
       {
@@ -3031,17 +3225,35 @@
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "eu sou aquele que vive",
-    "feedbackCorrect": "No começo e no fim do livro, Jesus é o primeiro e o último, vivo para sempre.",
+    "feedbackCorrect": "O Senhor de Isaías é o Primeiro e o Último; em Apocalipse, o Vivo é eterno assim.",
     "feedbackWrong": {
       "a": "Ele está vivo para todos os séculos, não só no passado.",
-      "b": "Os dois textos apresentam Jesus como eterno, não passageiro."
+      "b": "Primeiro e Último dizem que ele é eterno, não passageiro."
     },
-    "hint": "Compare os títulos de Jesus nos dois trechos.",
-    "learningObjective": "Ligar o Cristo vivo do começo ao do fim.",
+    "hint": "Compare como o Senhor se descreve nos dois trechos.",
+    "learningObjective": "Ligar o Vivo de Apocalipse ao Primeiro e Último de Isaías.",
     "evidence": [
       "Apocalipse 1:18",
-      "Apocalipse 22:13"
-    ]
+      "Isaías 44:6"
+    ],
+    "link": {
+      "a": [
+        "todos os séculos",
+        "estive morto",
+        "inferno"
+      ],
+      "b": [
+        "Primeiro",
+        "Rei de Israel",
+        "Exércitos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem vive para todos os séculos é o Primeiro e o Último, o eterno que Isaías anunciou.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-06-selos-01",
@@ -3133,29 +3345,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Aos anjos ao redor do trono"
-      },
-      {
-        "id": "b",
-        "text": "À própria força da multidão"
-      },
-      {
-        "id": "c",
         "text": "Aos anciãos diante do trono"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A Deus no trono e ao Cordeiro"
+      },
+      {
+        "id": "c",
+        "text": "À própria força da multidão"
+      },
+      {
+        "id": "d",
+        "text": "Aos anjos ao redor do trono"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro",
     "feedbackCorrect": "O clamor da multidão dá a salvação a Deus no trono e ao Cordeiro.",
     "feedbackWrong": {
-      "a": "Os anjos adoram junto, mas a salvação é atribuída a outro.",
-      "b": "A multidão aponta para Deus e o Cordeiro, não para si.",
-      "c": "Os anciãos participam da adoração, não recebem o clamor."
+      "a": "Os anciãos participam da adoração, não recebem o clamor.",
+      "c": "A multidão aponta para Deus e o Cordeiro, não para si.",
+      "d": "Os anjos adoram junto, mas a salvação é atribuída a outro."
     },
     "hint": "Ouça o clamor da multidão.",
     "learningObjective": "Observar a quem pertence a salvação.",
@@ -3255,9 +3467,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 7:9 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 7:9 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 7:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 7:9 a Isaías 66:18?",
+    "prompt": "Que palavra liga Apocalipse 7:9 a Isaías 66:18?",
+    "cue": "Que palavra liga Apocalipse 7:9 a Isaías 66:18?",
     "verseRef": "Apocalipse 7:9–10",
     "passageText": "Depois dessas coisas, olhei, e eis uma grande multidão que ninguém podia enumerar, de todas as nações, tribos, povos e línguas, em pé diante do trono e diante do Cordeiro, trajando vestes brancas e segurando palmas nas mãos; E clamavam em alta voz, dizendo: Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro.",
     "passageA": {
@@ -3265,36 +3477,54 @@
       "text": "Depois dessas coisas, olhei, e eis uma grande multidão que ninguém podia enumerar, de todas as nações, tribos, povos e línguas, em pé diante do trono e diante do Cordeiro, trajando vestes brancas e segurando palmas nas mãos;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus reúne um povo incontável de todas as nações."
+      "ref": "Isaías 66:18",
+      "text": "Porque conheço as suas obras e os seus pensamentos. O tempo virá em que ajuntarei todas as nações e línguas; elas virão e contemplarão a minha glória."
     },
     "options": [
       {
         "id": "a",
-        "text": "Multidão sem o Cordeiro"
+        "text": "Vestes brancas: a roupa dos que estão em pé"
       },
       {
         "id": "b",
-        "text": "Povo de todas as nações"
+        "text": "Nações: todas as nações reunidas por Deus"
       },
       {
         "id": "c",
-        "text": "Povo de uma só língua"
+        "text": "Palmas: sinal de vitória nas mãos"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "de todas as nações, tribos, povos e línguas",
-    "feedbackCorrect": "A multidão reúne gente de todas as nações diante do Cordeiro.",
+    "evidenceSpan": "de todas as nações",
+    "feedbackCorrect": "Nações aparece nos dois versos: Deus reúne gente de todos os povos.",
     "feedbackWrong": {
-      "a": "A multidão está diante do trono e diante do Cordeiro.",
-      "c": "O texto lista nações, tribos, povos e línguas."
+      "a": "Vestes brancas aparece só em Apocalipse 7:9. Procure a palavra que está nos dois versos.",
+      "c": "Palmas aparece só em Apocalipse 7:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de onde vem a multidão.",
-    "learningObjective": "Ligar a multidão às nações reunidas.",
+    "hint": "Veja de quais povos a multidão vem.",
+    "learningObjective": "Ligar a multidão de Apocalipse ao ajuntamento das nações em Isaías.",
     "evidence": [
-      "Apocalipse 7:9"
-    ]
+      "Apocalipse 7:9",
+      "Isaías 66:18"
+    ],
+    "link": {
+      "a": [
+        "nações",
+        "vestes brancas",
+        "palmas"
+      ],
+      "b": [
+        "nações",
+        "ajuntarei",
+        "glória"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus ajunta todas as nações, e a multidão de Apocalipse é esse ajuntamento."
+    }
   },
   {
     "id": "apocalipse-cam-apo-06-selos-01",
@@ -3346,11 +3576,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ao Cordeiro"
+        "text": "no trono"
       },
       {
         "id": "b",
-        "text": "no trono"
+        "text": "ao Cordeiro"
       },
       {
         "id": "c",
@@ -3362,8 +3592,8 @@
     "evidenceSpan": "E clamavam em alta voz, dizendo",
     "feedbackCorrect": "A multidão não sussurra: ela clama em alta voz a salvação de Deus.",
     "feedbackWrong": {
-      "a": "Isso diz a quem o clamor se dirige também.",
-      "b": "Isso diz onde Deus está, não como a multidão clama."
+      "a": "Isso diz onde Deus está, não como a multidão clama.",
+      "b": "Isso diz a quem o clamor se dirige também."
     },
     "hint": "Veja o modo do clamor no começo.",
     "learningObjective": "Reconhecer a força do clamor da multidão.",
@@ -3390,25 +3620,25 @@
       },
       {
         "id": "b",
-        "text": "As listas provam que só há um povo na visão"
+        "text": "A multidão cancela os selados contados antes"
       },
       {
         "id": "c",
-        "text": "Depois dos contados por tribo, surge uma multidão incontável"
+        "text": "As listas provam que só há um povo na visão"
       },
       {
         "id": "d",
-        "text": "A multidão cancela os selados contados antes"
+        "text": "Depois dos contados por tribo, surge uma multidão incontável"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Depois dessas coisas, olhei, e eis uma grande multidão",
     "feedbackCorrect": "Depois dos doze mil por tribo, João vê uma multidão que ninguém pode contar.",
     "feedbackWrong": {
       "a": "A multidão está justamente diante do trono.",
-      "b": "A multidão vem de todas as nações e línguas.",
-      "d": "O texto não cancela os selados; ele amplia a visão."
+      "b": "O texto não cancela os selados; ele amplia a visão.",
+      "c": "A multidão vem de todas as nações e línguas."
     },
     "hint": "Compare o contado com o incontável.",
     "learningObjective": "Relacionar selados e grande multidão.",
@@ -3476,7 +3706,7 @@
     "options": [
       {
         "id": "a",
-        "text": "louvor"
+        "text": "glória"
       },
       {
         "id": "b",
@@ -3484,16 +3714,16 @@
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "louvor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O louvor, a glória, a sabedoria",
     "feedbackCorrect": "O louvor dos anjos lista a glória logo depois do louvor inicial.",
     "feedbackWrong": {
-      "a": "Essa é a primeira palavra da lista.",
-      "b": "Essa palavra aparece mais adiante na lista."
+      "b": "Essa palavra aparece mais adiante na lista.",
+      "c": "Essa é a primeira palavra da lista."
     },
     "hint": "Conte as primeiras palavras da lista.",
     "learningObjective": "Compreender o louvor ao redor do trono.",
@@ -3524,31 +3754,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Comprados de toda nação"
+        "text": "Povo de uma só tribo"
       },
       {
         "id": "b",
-        "text": "Salvação sem o Cordeiro"
+        "text": "Comprados de toda nação"
       },
       {
         "id": "c",
-        "text": "Povo de uma só tribo"
+        "text": "Salvação sem o Cordeiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de todas as nações, tribos, povos e línguas",
     "feedbackCorrect": "A multidão de 7:9 é o povo que o Cordeiro comprou de toda nação em 5:9.",
     "feedbackWrong": {
-      "b": "Nos dois o Cordeiro está no centro da salvação.",
-      "c": "Os dois textos abrem o povo para todas as nações."
+      "a": "Os dois textos abrem o povo para todas as nações.",
+      "c": "Nos dois o Cordeiro está no centro da salvação."
     },
     "hint": "Compare a origem do povo nos trechos.",
     "learningObjective": "Relacionar a multidão ao povo comprado.",
     "evidence": [
       "Apocalipse 7:9",
       "Apocalipse 5:9"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todas as nações",
+        "vestes brancas",
+        "palmas"
+      ],
+      "b": [
+        "compraste",
+        "novo cântico",
+        "abrir-lhe os selos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus comprou para si gente de todas as nações, como canta o Cordeiro."
+    }
   },
   {
     "id": "apocalipse-pro-apo-06-selos-01",
@@ -3600,24 +3847,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ninguém podia enumerar"
-      },
-      {
-        "id": "b",
         "text": "todas as nações"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "diante do Cordeiro"
+      },
+      {
+        "id": "c",
+        "text": "ninguém podia enumerar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "em pé diante do trono e diante do Cordeiro",
     "feedbackCorrect": "A multidão está em pé diante do trono e diante do Cordeiro.",
     "feedbackWrong": {
-      "a": "Isso fala do tamanho da multidão, não de onde ela está.",
-      "b": "Isso fala da origem da multidão, não do seu lugar."
+      "a": "Isso fala da origem da multidão, não do seu lugar.",
+      "c": "Isso fala do tamanho da multidão, não de onde ela está."
     },
     "hint": "Procure o lugar da multidão.",
     "learningObjective": "Sustentar a presença da multidão junto ao Cordeiro.",
@@ -3644,25 +3891,25 @@
       },
       {
         "id": "b",
-        "text": "Um povo pequeno restrito a uma única língua"
-      },
-      {
-        "id": "c",
         "text": "Um povo incontável de todas as nações diante do Cordeiro"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Um povo salvo pela própria força e mérito"
+      },
+      {
+        "id": "d",
+        "text": "Um povo pequeno restrito a uma única língua"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "uma grande multidão que ninguém podia enumerar",
     "feedbackCorrect": "O povo final é incontável, vem de toda nação e adora diante do Cordeiro.",
     "feedbackWrong": {
       "a": "Ela está em pé diante do trono, clamando em alta voz.",
-      "b": "O texto lista todas as nações, tribos, povos e línguas.",
-      "d": "A multidão atribui a salvação a Deus e ao Cordeiro."
+      "c": "A multidão atribui a salvação a Deus e ao Cordeiro.",
+      "d": "O texto lista todas as nações, tribos, povos e línguas."
     },
     "hint": "Junte origem, tamanho e lugar da multidão.",
     "learningObjective": "Escolher a interpretação sobre o povo de Deus.",
@@ -3730,24 +3977,24 @@
     "options": [
       {
         "id": "a",
-        "text": "novas"
+        "text": "limpas"
       },
       {
         "id": "b",
-        "text": "brancas"
+        "text": "novas"
       },
       {
         "id": "c",
-        "text": "limpas"
+        "text": "brancas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Estes que estão vestidos com vestiduras brancas",
     "feedbackCorrect": "O ancião pergunta pelo povo de vestiduras brancas diante do trono.",
     "feedbackWrong": {
-      "a": "O texto dá uma cor, não apenas um estado novo.",
-      "c": "O texto usa outra palavra para a cor das vestes."
+      "a": "O texto usa outra palavra para a cor das vestes.",
+      "b": "O texto dá uma cor, não apenas um estado novo."
     },
     "hint": "Veja a cor citada pelo ancião.",
     "learningObjective": "Lembrar as vestes da multidão.",
@@ -3778,7 +4025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Promessa limitada a Abraão"
+        "text": "Multidão que ninguém conta"
       },
       {
         "id": "b",
@@ -3786,23 +4033,41 @@
       },
       {
         "id": "c",
-        "text": "Multidão que ninguém conta"
+        "text": "Promessa limitada a Abraão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "uma grande multidão que ninguém podia enumerar",
     "feedbackCorrect": "Como as estrelas que Abraão não podia contar, a multidão final é incontável.",
     "feedbackWrong": {
-      "a": "A promessa a Abraão alcança gente de todas as nações.",
-      "b": "Nos dois textos a descendência escapa a qualquer contagem."
+      "b": "Nos dois textos a descendência escapa a qualquer contagem.",
+      "c": "A promessa a Abraão alcança gente de todas as nações."
     },
     "hint": "Compare o que não se pode contar.",
     "learningObjective": "Ligar a multidão final à promessa a Abraão.",
     "evidence": [
       "Apocalipse 7:9",
       "Gênesis 15:5"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ninguém podia enumerar",
+        "vestes brancas",
+        "palmas"
+      ],
+      "b": [
+        "conte as estrelas",
+        "os céus",
+        "para fora"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A promessa de contar as estrelas vira uma multidão que ninguém consegue contar.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-07-babilonia-01",
@@ -3894,29 +4159,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Negociar com seus mercadores"
-      },
-      {
-        "id": "b",
-        "text": "Admirar sua força de rainha"
-      },
-      {
-        "id": "c",
         "text": "Sair dela para não ser cúmplice"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Negociar com seus mercadores"
+      },
+      {
+        "id": "c",
         "text": "Ficar nela e aproveitar seu luxo"
+      },
+      {
+        "id": "d",
+        "text": "Admirar sua força de rainha"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Retirai-vos dela, povo meu",
     "feedbackCorrect": "O chamado é sair de Babilônia para não participar dos seus pecados.",
     "feedbackWrong": {
-      "a": "Os mercadores se enriqueceram dela e lamentarão sua queda.",
-      "b": "A postura de rainha é a arrogância que será julgada.",
-      "d": "Ficar e aproveitar é justamente a cumplicidade condenada."
+      "b": "Os mercadores se enriqueceram dela e lamentarão sua queda.",
+      "c": "Ficar e aproveitar é justamente a cumplicidade condenada.",
+      "d": "A postura de rainha é a arrogância que será julgada."
     },
     "hint": "Ouça a ordem da voz do céu.",
     "learningObjective": "Observar o chamado a sair de Babilônia.",
@@ -4016,9 +4281,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 18:4 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 18:4 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 18:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 18:4 a Isaías 52:11?",
+    "prompt": "Que palavra liga Apocalipse 18:4 a Isaías 52:11?",
+    "cue": "Que palavra liga Apocalipse 18:4 a Isaías 52:11?",
     "verseRef": "Apocalipse 18:4",
     "passageText": "Ouvi outra voz do céu, dizendo: \"Retirai-vos dela, povo meu, para que não sejais cúmplices de seus pecados e para que não participeis de suas pragas.\"",
     "passageA": {
@@ -4026,36 +4291,54 @@
       "text": "Ouvi outra voz do céu, dizendo: \"Retirai-vos dela, povo meu, para que não sejais cúmplices de seus pecados e para que não participeis de suas pragas.\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus chama seu povo a sair da cumplicidade."
+      "ref": "Isaías 52:11",
+      "text": "Retirai-vos, retirai-vos, saí de lá; não toqueis coisa imunda; saí do meio dela, purificai-vos, vós que levais os utensílios do Senhor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Sair da cumplicidade"
+        "text": "Cúmplices: quem ajuda o mal fica preso"
       },
       {
         "id": "b",
-        "text": "Ficar e ser cúmplice"
+        "text": "Retirai-vos: saiam e afastem-se nos dois versos"
       },
       {
         "id": "c",
-        "text": "Admirar o luxo caído"
+        "text": "Participeis: tomar parte nas pragas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Retirai-vos dela, povo meu",
-    "feedbackCorrect": "A voz do céu chama o povo a sair para não ser cúmplice dos pecados dela.",
+    "feedbackCorrect": "Retirai-vos aparece nos dois versos: Deus chama o seu povo a sair.",
     "feedbackWrong": {
-      "b": "O chamado é justamente o contrário de ficar cúmplice.",
-      "c": "O luxo dela é causa do juízo, não motivo de admiração."
+      "a": "Cúmplices aparece só em Apocalipse 18:4. Procure a palavra que está nos dois versos.",
+      "c": "Participeis aparece só em Apocalipse 18:4. Procure a palavra que está nos dois versos."
     },
-    "hint": "Ouça a ordem dada ao povo.",
-    "learningObjective": "Ligar o chamado à saída da cumplicidade.",
+    "hint": "Veja o que Deus manda o povo fazer.",
+    "learningObjective": "Ligar o chamado a sair de Babilônia ao chamado de Isaías.",
     "evidence": [
-      "Apocalipse 18:4"
-    ]
+      "Apocalipse 18:4",
+      "Isaías 52:11"
+    ],
+    "link": {
+      "a": [
+        "Retirai-vos",
+        "cúmplices",
+        "participeis"
+      ],
+      "b": [
+        "Retirai-vos",
+        "não toqueis",
+        "imunda"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Quem se retira do que é impuro obedece ao mesmo chamado que Isaías faz."
+    }
   },
   {
     "id": "apocalipse-cam-apo-07-babilonia-01",
@@ -4147,29 +4430,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nações, reis e mercadores se envolveram com ela"
-      },
-      {
-        "id": "b",
-        "text": "Só alguns mercadores foram afetados pelo seu luxo"
-      },
-      {
-        "id": "c",
         "text": "Apenas a própria cidade sofreu com suas escolhas"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Nações, reis e mercadores se envolveram com ela"
+      },
+      {
+        "id": "c",
         "text": "Ninguém percebeu o que ela fazia na terra"
+      },
+      {
+        "id": "d",
+        "text": "Só alguns mercadores foram afetados pelo seu luxo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todas as nações beberam do vinho do furor de sua prostituição",
     "feedbackCorrect": "A sedução alcança nações inteiras, reis e mercadores enriquecidos dela.",
     "feedbackWrong": {
-      "b": "O texto fala de todas as nações, não de alguns.",
-      "c": "Reis e mercadores de fora também se envolveram.",
-      "d": "O envolvimento é amplo e conhecido no texto."
+      "a": "Reis e mercadores de fora também se envolveram.",
+      "c": "O envolvimento é amplo e conhecido no texto.",
+      "d": "O texto fala de todas as nações, não de alguns."
     },
     "hint": "Veja quem mais aparece no versículo.",
     "learningObjective": "Relacionar Babilônia e as nações seduzidas.",
@@ -4237,24 +4520,24 @@
     "options": [
       {
         "id": "a",
-        "text": "trono"
+        "text": "chão"
       },
       {
         "id": "b",
-        "text": "céu"
+        "text": "trono"
       },
       {
         "id": "c",
-        "text": "chão"
+        "text": "céu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os seus pecados se acumularam até ao céu",
     "feedbackCorrect": "Os pecados dela se acumularam até ao céu, e Deus se lembrou deles.",
     "feedbackWrong": {
-      "a": "O texto não usa essa palavra para a altura dos pecados.",
-      "c": "O texto eleva a medida dos pecados bem mais alto."
+      "a": "O texto eleva a medida dos pecados bem mais alto.",
+      "b": "O texto não usa essa palavra para a altura dos pecados."
     },
     "hint": "Veja até onde os pecados chegaram.",
     "learningObjective": "Compreender a medida do juízo anunciado.",
@@ -4285,11 +4568,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficar no meio dela"
+        "text": "Servir aos seus reis"
       },
       {
         "id": "b",
-        "text": "Servir aos seus reis"
+        "text": "Ficar no meio dela"
       },
       {
         "id": "c",
@@ -4301,15 +4584,32 @@
     "evidenceSpan": "Retirai-vos dela, povo meu",
     "feedbackCorrect": "Jeremias já chamava o povo a sair de Babilônia; Apocalipse repete o chamado.",
     "feedbackWrong": {
-      "a": "Nos dois textos a ordem é sair, não ficar.",
-      "b": "O chamado é de separação, não de serviço aos reis dela."
+      "a": "O chamado é de separação, não de serviço aos reis dela.",
+      "b": "Nos dois textos a ordem é sair, não ficar."
     },
     "hint": "Compare a ordem dada ao povo.",
     "learningObjective": "Relacionar os chamados a sair de Babilônia.",
     "evidence": [
       "Apocalipse 18:4",
       "Jeremias 51:45"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Retirai-vos",
+        "cúmplices",
+        "participeis"
+      ],
+      "b": [
+        "Sai",
+        "meu povo",
+        "Senhor"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Retirar-se do meio dela é o mesmo chamado de sair do meio dela."
+    }
   },
   {
     "id": "apocalipse-pro-apo-07-babilonia-01",
@@ -4361,24 +4661,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seus pecados"
-      },
-      {
-        "id": "b",
         "text": "povo meu"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "suas pragas"
+      },
+      {
+        "id": "c",
+        "text": "seus pecados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Retirai-vos dela, povo meu",
     "feedbackCorrect": "Deus chama os seus de povo meu ao ordenar que saiam de Babilônia.",
     "feedbackWrong": {
-      "a": "Isso é o que o povo deve evitar, não como Deus o chama.",
-      "c": "Isso é o que o povo não deve compartilhar."
+      "b": "Isso é o que o povo não deve compartilhar.",
+      "c": "Isso é o que o povo deve evitar, não como Deus o chama."
     },
     "hint": "Procure o nome que Deus dá aos seus.",
     "learningObjective": "Sustentar o chamado ao povo de Deus.",
@@ -4401,29 +4701,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Babilônia caída ainda é lugar seguro para ficar"
-      },
-      {
-        "id": "b",
-        "text": "O povo de Deus deve sair da cumplicidade com ela"
-      },
-      {
-        "id": "c",
         "text": "O povo pode lucrar com ela sem se envolver"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A voz do céu dispensa qualquer separação dela"
+      },
+      {
+        "id": "c",
+        "text": "Babilônia caída ainda é lugar seguro para ficar"
+      },
+      {
+        "id": "d",
+        "text": "O povo de Deus deve sair da cumplicidade com ela"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para que não sejais cúmplices de seus pecados",
     "feedbackCorrect": "O chamado é de separação: sair para não ser cúmplice dos pecados dela.",
     "feedbackWrong": {
-      "a": "Ela caiu e se tornou morada de demônios, não lugar seguro.",
-      "c": "Lucrar dela é o caminho dos mercadores julgados com ela.",
-      "d": "A voz do céu ordena justamente a saída dela."
+      "a": "Lucrar dela é o caminho dos mercadores julgados com ela.",
+      "b": "A voz do céu ordena justamente a saída dela.",
+      "c": "Ela caiu e se tornou morada de demônios, não lugar seguro."
     },
     "hint": "Veja o motivo da saída no versículo.",
     "learningObjective": "Escolher a interpretação sobre sair de Babilônia.",
@@ -4563,7 +4863,25 @@
     "evidence": [
       "Apocalipse 18:4",
       "2 Coríntios 6:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Retirai-vos",
+        "pragas",
+        "povo meu"
+      ],
+      "b": [
+        "separem-se",
+        "diz o Senhor",
+        "receberei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Retirar-se dela e separar-se do meio deles é o mesmo chamado a se afastar do mal.",
+      "ask": true
+    }
   },
   {
     "id": "apocalipse-sem-apo-boss-01-01",
@@ -4615,7 +4933,7 @@
     "options": [
       {
         "id": "a",
-        "text": "em prisão"
+        "text": "dez dias"
       },
       {
         "id": "b",
@@ -4623,7 +4941,7 @@
       },
       {
         "id": "c",
-        "text": "dez dias"
+        "text": "em prisão"
       }
     ],
     "correctOptionId": "b",
@@ -4631,8 +4949,8 @@
     "evidenceSpan": "eu lhe darei a coroa da vida",
     "feedbackCorrect": "Ao fiel até a morte, Jesus promete a coroa da vida.",
     "feedbackWrong": {
-      "a": "Isso é parte da provação, não do presente de Jesus.",
-      "c": "Isso é o tempo da tribulação, não a promessa."
+      "a": "Isso é o tempo da tribulação, não a promessa.",
+      "c": "Isso é parte da provação, não do presente de Jesus."
     },
     "hint": "Procure o presente no fim do versículo.",
     "learningObjective": "Revisar a promessa a Esmirna.",
@@ -4659,15 +4977,15 @@
       },
       {
         "id": "b",
-        "text": "As sete igrejas da Ásia"
+        "text": "Sete reis do império"
       },
       {
         "id": "c",
-        "text": "Sete candeeiros de ouro"
+        "text": "As sete igrejas da Ásia"
       },
       {
         "id": "d",
-        "text": "Sete reis do império"
+        "text": "Sete candeeiros de ouro"
       }
     ],
     "correctOptionId": "a",
@@ -4675,9 +4993,9 @@
     "evidenceSpan": "as sete estrelas são os anjos das sete igrejas",
     "feedbackCorrect": "O próprio Jesus explica que as estrelas são os anjos das sete igrejas.",
     "feedbackWrong": {
-      "b": "Igrejas é a explicação dos candeeiros, não das estrelas.",
-      "c": "Candeeiros é o outro sinal explicado no versículo.",
-      "d": "O texto não liga as estrelas a reis do império."
+      "b": "O texto não liga as estrelas a reis do império.",
+      "c": "Igrejas é a explicação dos candeeiros, não das estrelas.",
+      "d": "Candeeiros é o outro sinal explicado no versículo."
     },
     "hint": "Leia a primeira metade da explicação.",
     "learningObjective": "Revisar a explicação das estrelas.",
@@ -4745,24 +5063,24 @@
     "options": [
       {
         "id": "a",
-        "text": "poder"
+        "text": "honra"
       },
       {
         "id": "b",
-        "text": "louvor"
+        "text": "poder"
       },
       {
         "id": "c",
-        "text": "honra"
+        "text": "louvor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "e força, e honra, e glória, e louvor",
     "feedbackCorrect": "A lista de louvor ao Cordeiro termina com a última palavra do versículo.",
     "feedbackWrong": {
-      "a": "Essa palavra abre a lista de louvor.",
-      "c": "Essa palavra vem antes do fim da lista."
+      "a": "Essa palavra vem antes do fim da lista.",
+      "b": "Essa palavra abre a lista de louvor."
     },
     "hint": "Veja a última palavra da lista.",
     "learningObjective": "Lembrar o louvor ao Cordeiro.",
@@ -4816,6 +5134,23 @@
     "learningObjective": "Ligar a compra do Cordeiro às nações.",
     "evidence": [
       "Apocalipse 5:9"
+    ],
+    "pairs": [
+      {
+        "left": "Cordeiro",
+        "right": "Foi morto e comprou para Deus",
+        "ref": "Apocalipse 5:9"
+      },
+      {
+        "left": "Esmirna",
+        "right": "Terá dez dias de tribulação",
+        "ref": "Apocalipse 2:10"
+      },
+      {
+        "left": "Árvore da vida",
+        "right": "Dada ao que vencer",
+        "ref": "Apocalipse 2:7"
+      }
     ]
   },
   {
@@ -4833,24 +5168,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mão direita"
-      },
-      {
-        "id": "b",
         "text": "dois gumes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sete estrelas"
+      },
+      {
+        "id": "c",
+        "text": "mão direita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tinha na mão direita sete estrelas",
     "feedbackCorrect": "Na mão direita de Jesus estavam sete estrelas.",
     "feedbackWrong": {
-      "a": "Isso diz onde estavam, não o que ele tinha.",
-      "b": "Isso descreve a espada da boca, não a mão."
+      "a": "Isso descreve a espada da boca, não a mão.",
+      "c": "Isso diz onde estavam, não o que ele tinha."
     },
     "hint": "Leia o começo do versículo.",
     "learningObjective": "Observar o que Jesus segura.",
@@ -4956,20 +5291,20 @@
       },
       {
         "id": "b",
-        "text": "quais"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "quais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Você, porém, tem isso",
     "feedbackCorrect": "Depois da repreensão, Jesus reconhece também um ponto bom em Éfeso.",
     "feedbackWrong": {
       "a": "Essa palavra liga Jesus à igreja, não abre o contraste.",
-      "b": "Essa palavra retoma as obras citadas."
+      "c": "Essa palavra retoma as obras citadas."
     },
     "hint": "Procure a palavra curta após a vírgula.",
     "learningObjective": "Reconhecer o contraste na carta.",
@@ -4992,7 +5327,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus se afasta por João ter caído ao chão"
+        "text": "João foge e a visão termina em silêncio"
       },
       {
         "id": "b",
@@ -5000,21 +5335,21 @@
       },
       {
         "id": "c",
-        "text": "João cai, e Jesus o toca dizendo para não temer"
+        "text": "Jesus se afasta por João ter caído ao chão"
       },
       {
         "id": "d",
-        "text": "João foge e a visão termina em silêncio"
+        "text": "João cai, e Jesus o toca dizendo para não temer"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "caí aos seus pés como morto",
     "feedbackCorrect": "João cai diante da glória, e Jesus responde com toque e consolo.",
     "feedbackWrong": {
-      "a": "Jesus põe a mão sobre João, não se afasta.",
+      "a": "João cai, mas Jesus fala com ele em seguida.",
       "b": "João não interroga; ele cai como morto.",
-      "d": "João cai, mas Jesus fala com ele em seguida."
+      "c": "Jesus põe a mão sobre João, não se afasta."
     },
     "hint": "Ligue a glória vista à reação de João.",
     "learningObjective": "Relacionar visão gloriosa e consolo.",
@@ -5130,30 +5465,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Coroa da vida ao fiel"
-      },
-      {
-        "id": "b",
         "text": "Prisão sem propósito algum"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Vitória sem qualquer provação"
+      },
+      {
+        "id": "c",
+        "text": "Coroa da vida ao fiel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu lhe darei a coroa da vida",
     "feedbackCorrect": "Nos dois textos, quem persevera aprovado recebe a coroa da vida.",
     "feedbackWrong": {
-      "b": "Tiago chama de bem-aventurado quem suporta a provação.",
-      "c": "Nos dois a promessa vem após a provação suportada."
+      "a": "Tiago chama de bem-aventurado quem suporta a provação.",
+      "b": "Nos dois a promessa vem após a provação suportada."
     },
     "hint": "Compare a promessa final dos trechos.",
     "learningObjective": "Relacionar promessas ao fiel provado.",
     "evidence": [
       "Apocalipse 2:10",
       "Tiago 1:12"
+    ],
+    "pairs": [
+      {
+        "left": "Coroa da vida",
+        "right": "Dada ao fiel até a morte",
+        "ref": "Apocalipse 2:10"
+      },
+      {
+        "left": "Paraíso de Deus",
+        "right": "Onde se encontra a árvore",
+        "ref": "Apocalipse 2:7"
+      },
+      {
+        "left": "O livro",
+        "right": "Aberto por quem foi morto",
+        "ref": "Apocalipse 5:9"
+      }
     ]
   },
   {
@@ -5290,7 +5642,7 @@
     "options": [
       {
         "id": "a",
-        "text": "estive morto"
+        "text": "chaves da morte"
       },
       {
         "id": "b",
@@ -5298,16 +5650,16 @@
       },
       {
         "id": "c",
-        "text": "chaves da morte"
+        "text": "estive morto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E tenho as chaves da morte e do inferno",
     "feedbackCorrect": "Quem esteve morto e vive tem as chaves da morte e do inferno.",
     "feedbackWrong": {
-      "a": "Isso é o passado de Jesus, não sua autoridade atual.",
-      "b": "Isso fala da duração da vida, não do domínio."
+      "b": "Isso fala da duração da vida, não do domínio.",
+      "c": "Isso é o passado de Jesus, não sua autoridade atual."
     },
     "hint": "Procure o que Jesus diz ter.",
     "learningObjective": "Sustentar a autoridade de Jesus sobre a morte.",
@@ -5330,29 +5682,29 @@
     "options": [
       {
         "id": "a",
-        "text": "As igrejas foram deixadas sem pastor presente"
-      },
-      {
-        "id": "b",
-        "text": "O Cordeiro vivo está no centro do trono"
-      },
-      {
-        "id": "c",
         "text": "O medo do futuro governa o livro inteiro"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O trono está vazio até o fim da história"
+      },
+      {
+        "id": "c",
+        "text": "As igrejas foram deixadas sem pastor presente"
+      },
+      {
+        "id": "d",
+        "text": "O Cordeiro vivo está no centro do trono"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "um Cordeiro de pé, como se tivesse sido morto",
     "feedbackCorrect": "No centro está o Cordeiro de pé, o mesmo Jesus que anda entre as igrejas.",
     "feedbackWrong": {
-      "a": "Jesus está no meio dos candeeiros, que são as igrejas.",
-      "c": "A primeira palavra de Jesus é para não temer.",
-      "d": "Há alguém assentado no trono e o Cordeiro junto dele."
+      "a": "A primeira palavra de Jesus é para não temer.",
+      "b": "Há alguém assentado no trono e o Cordeiro junto dele.",
+      "c": "Jesus está no meio dos candeeiros, que são as igrejas."
     },
     "hint": "Veja quem ocupa o centro da cena do trono.",
     "learningObjective": "Escolher a interpretação central do bloco.",
@@ -5492,6 +5844,28 @@
     "evidence": [
       "Apocalipse 5:9",
       "João 1:29"
+    ],
+    "pairs": [
+      {
+        "left": "Cordeiro",
+        "right": "Morto, mas de pé",
+        "ref": "Apocalipse 5:6"
+      },
+      {
+        "left": "Paraíso de Deus",
+        "right": "Onde se encontra a árvore",
+        "ref": "Apocalipse 2:7"
+      },
+      {
+        "left": "Esmirna",
+        "right": "Terá dez dias de tribulação",
+        "ref": "Apocalipse 2:10"
+      },
+      {
+        "left": "Anciãos",
+        "right": "Prostram-se diante do Cordeiro",
+        "ref": "Apocalipse 5:8"
+      }
     ]
   },
   {
@@ -5509,23 +5883,23 @@
     "options": [
       {
         "id": "a",
-        "text": "toda tribo"
+        "text": "novo cântico"
       },
       {
         "id": "b",
-        "text": "novo cântico"
+        "text": "toda tribo"
       },
       {
         "id": "c",
         "text": "abrir-lhe os selos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os que procedem de toda tribo, língua, povo e nação",
     "feedbackCorrect": "Os comprados procedem de toda tribo, língua, povo e nação.",
     "feedbackWrong": {
-      "b": "Isso é a forma do louvor, não o alcance da compra.",
+      "a": "Isso é a forma do louvor, não o alcance da compra.",
       "c": "Isso fala do livro, não de quem foi comprado."
     },
     "hint": "Procure a origem dos comprados.",
@@ -5628,24 +6002,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vestes brancas"
-      },
-      {
-        "id": "b",
         "text": "palmas nas mãos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "grande multidão"
+      },
+      {
+        "id": "c",
+        "text": "vestes brancas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "segurando palmas nas mãos",
     "feedbackCorrect": "A multidão de vestes brancas segurava palmas nas mãos.",
     "feedbackWrong": {
-      "a": "Isso é o que ela vestia, não o que segurava.",
-      "c": "Isso é a própria multidão, não o que segurava."
+      "b": "Isso é a própria multidão, não o que segurava.",
+      "c": "Isso é o que ela vestia, não o que segurava."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Observar o que a multidão segurava.",
@@ -5668,29 +6042,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A queda da grande Babilônia"
-      },
-      {
-        "id": "b",
-        "text": "A riqueza eterna dos mercadores"
-      },
-      {
-        "id": "c",
         "text": "A subida de uma nova rainha"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O retorno do luxo das nações"
+      },
+      {
+        "id": "c",
+        "text": "A queda da grande Babilônia"
+      },
+      {
+        "id": "d",
+        "text": "A riqueza eterna dos mercadores"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Caiu! Caiu a grande Babilônia",
     "feedbackCorrect": "O anúncio repetido do anjo é a queda da grande Babilônia.",
     "feedbackWrong": {
-      "b": "Os mercadores se enriqueceram dela, mas lamentarão a queda.",
-      "c": "Babilônia se vê como rainha, mas o anúncio é de queda.",
-      "d": "O luxo dela é causa do juízo, não promessa de retorno."
+      "a": "Babilônia se vê como rainha, mas o anúncio é de queda.",
+      "b": "O luxo dela é causa do juízo, não promessa de retorno.",
+      "d": "Os mercadores se enriqueceram dela, mas lamentarão a queda."
     },
     "hint": "Ouça o grito repetido do anjo.",
     "learningObjective": "Revisar o anúncio da queda de Babilônia.",
@@ -5762,20 +6136,20 @@
       },
       {
         "id": "b",
-        "text": "nova"
+        "text": "velha"
       },
       {
         "id": "c",
-        "text": "velha"
+        "text": "nova"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vi um novo céu e uma nova terra",
     "feedbackCorrect": "João vê um novo céu e uma nova terra feitos por Deus.",
     "feedbackWrong": {
       "a": "A primeira terra é a que já passou.",
-      "c": "O texto fala de novidade, não de velhice."
+      "b": "O texto fala de novidade, não de velhice."
     },
     "hint": "Veja como é a terra depois da primeira.",
     "learningObjective": "Lembrar o novo céu e a nova terra.",
@@ -5806,29 +6180,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus morando com seu povo"
+        "text": "Deus longe do seu povo"
       },
       {
         "id": "b",
-        "text": "Deus longe do seu povo"
+        "text": "Deus morando com seu povo"
       },
       {
         "id": "c",
         "text": "Povo sem Deus presente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "O coração da nova criação é Deus morando com o seu povo.",
     "feedbackWrong": {
-      "b": "A voz do trono anuncia a presença de Deus.",
+      "a": "A voz do trono anuncia a presença de Deus.",
       "c": "Eles serão seu povo, e ele será o Deus deles."
     },
     "hint": "Ouça a voz que vem do trono.",
     "learningObjective": "Ligar a nova criação à presença de Deus.",
     "evidence": [
       "Apocalipse 21:3"
+    ],
+    "pairs": [
+      {
+        "left": "Nova Jerusalém",
+        "right": "Desce do céu, adornada como noiva",
+        "ref": "Apocalipse 21:2"
+      },
+      {
+        "left": "Babilônia",
+        "right": "Caiu, e virou morada de demônios",
+        "ref": "Apocalipse 18:2"
+      },
+      {
+        "left": "Alfa e Ômega",
+        "right": "Dá de graça ao sedento",
+        "ref": "Apocalipse 21:6"
+      }
     ]
   },
   {
@@ -5846,24 +6237,24 @@
     "options": [
       {
         "id": "a",
-        "text": "suas pragas"
+        "text": "seus pecados"
       },
       {
         "id": "b",
-        "text": "povo meu"
+        "text": "suas pragas"
       },
       {
         "id": "c",
-        "text": "seus pecados"
+        "text": "povo meu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Retirai-vos dela, povo meu",
     "feedbackCorrect": "Deus chama os seus de povo meu ao ordenar que saiam de Babilônia.",
     "feedbackWrong": {
-      "a": "Isso é o que o povo não deve compartilhar.",
-      "c": "Isso é o que o povo deve evitar ser cúmplice."
+      "a": "Isso é o que o povo deve evitar ser cúmplice.",
+      "b": "Isso é o que o povo não deve compartilhar."
     },
     "hint": "Procure o nome que Deus dá aos seus.",
     "learningObjective": "Observar o chamado ao povo de Deus.",
@@ -5969,20 +6360,20 @@
       },
       {
         "id": "b",
-        "text": "estará"
+        "text": "habitará"
       },
       {
         "id": "c",
-        "text": "habitará"
+        "text": "estará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "Deus não visita de passagem: ele habitará com o seu povo.",
     "feedbackWrong": {
       "a": "Isso diz o que os homens serão, não o que Deus fará.",
-      "b": "Isso reforça a presença, mas a ação principal vem antes."
+      "c": "Isso reforça a presença, mas a ação principal vem antes."
     },
     "hint": "Procure a ação principal de Deus.",
     "learningObjective": "Reconhecer a morada de Deus com o povo.",
@@ -6005,7 +6396,7 @@
     "options": [
       {
         "id": "a",
-        "text": "João deixa de olhar para o trono depois das listas"
+        "text": "Depois dos contados por tribo, surge uma multidão incontável"
       },
       {
         "id": "b",
@@ -6013,20 +6404,20 @@
       },
       {
         "id": "c",
-        "text": "Depois dos contados por tribo, surge uma multidão incontável"
+        "text": "João deixa de olhar para o trono depois das listas"
       },
       {
         "id": "d",
         "text": "As listas provam que só há um povo na visão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Depois dessas coisas, olhei, e eis uma grande multidão",
     "feedbackCorrect": "Depois dos doze mil por tribo, João vê uma multidão que ninguém pode contar.",
     "feedbackWrong": {
-      "a": "A multidão está justamente diante do trono.",
       "b": "O texto não cancela os selados; amplia a visão.",
+      "c": "A multidão está justamente diante do trono.",
       "d": "A multidão vem de todas as nações e línguas."
     },
     "hint": "Compare o contado com o incontável.",
@@ -6095,24 +6486,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chão"
+        "text": "céu"
       },
       {
         "id": "b",
-        "text": "trono"
+        "text": "chão"
       },
       {
         "id": "c",
-        "text": "céu"
+        "text": "trono"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os seus pecados se acumularam até ao céu",
     "feedbackCorrect": "Os pecados dela se acumularam até ao céu, e Deus se lembrou deles.",
     "feedbackWrong": {
-      "a": "O texto eleva a medida dos pecados bem mais alto.",
-      "b": "O texto não usa essa palavra para essa altura."
+      "b": "O texto eleva a medida dos pecados bem mais alto.",
+      "c": "O texto não usa essa palavra para essa altura."
     },
     "hint": "Veja até onde os pecados chegaram.",
     "learningObjective": "Compreender a medida do juízo anunciado.",
@@ -6167,6 +6558,23 @@
     "evidence": [
       "Apocalipse 18:4",
       "Jeremias 51:45"
+    ],
+    "pairs": [
+      {
+        "left": "Multidão",
+        "right": "Ninguém podia enumerar",
+        "ref": "Apocalipse 7:9"
+      },
+      {
+        "left": "Babilônia",
+        "right": "Retirai-vos dela, povo meu",
+        "ref": "Apocalipse 18:4"
+      },
+      {
+        "left": "O trono",
+        "right": "De onde vem uma grande voz",
+        "ref": "Apocalipse 21:3"
+      }
     ]
   },
   {
@@ -6184,7 +6592,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dela"
+        "text": "para"
       },
       {
         "id": "b",
@@ -6192,16 +6600,16 @@
       },
       {
         "id": "c",
-        "text": "para"
+        "text": "dela"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que não sejais cúmplices de seus pecados",
     "feedbackCorrect": "O povo sai com um propósito: não ser cúmplice dos pecados dela.",
     "feedbackWrong": {
-      "a": "Isso diz de onde sair, não o propósito.",
-      "b": "Isso diz quem deve sair, não por que sair."
+      "b": "Isso diz quem deve sair, não por que sair.",
+      "c": "Isso diz de onde sair, não o propósito."
     },
     "hint": "Procure a palavra antes do motivo.",
     "learningObjective": "Reconhecer o propósito do chamado.",
@@ -6303,24 +6711,24 @@
     "options": [
       {
         "id": "a",
-        "text": "toda lágrima"
-      },
-      {
-        "id": "b",
         "text": "não existirá mais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "primeiras coisas"
+      },
+      {
+        "id": "c",
+        "text": "toda lágrima"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus enxugará de seus olhos toda lágrima",
     "feedbackCorrect": "Deus mesmo enxuga toda lágrima dos olhos do seu povo.",
     "feedbackWrong": {
-      "b": "Isso fala da morte que acaba, não do gesto.",
-      "c": "Isso explica por que a dor acaba, não o gesto."
+      "a": "Isso fala da morte que acaba, não do gesto.",
+      "b": "Isso explica por que a dor acaba, não o gesto."
     },
     "hint": "Procure o que Deus enxuga.",
     "learningObjective": "Sustentar o consolo de Deus com o texto.",
@@ -6343,28 +6751,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus presente com seu povo, sem morte nem dor"
+        "text": "A dor continua escondida aos olhos de Deus"
       },
       {
         "id": "b",
-        "text": "Deus distante, e o povo sozinho para sempre"
+        "text": "Deus presente com seu povo, sem morte nem dor"
       },
       {
         "id": "c",
-        "text": "A dor continua escondida aos olhos de Deus"
+        "text": "Deus distante, e o povo sozinho para sempre"
       },
       {
         "id": "d",
         "text": "O povo vive isolado, sem ser povo de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
     "feedbackCorrect": "O futuro é comunhão plena: Deus com seu povo, sem lágrimas nem morte.",
     "feedbackWrong": {
-      "b": "Deus habitará com eles e será o Deus deles.",
-      "c": "Deus enxuga as lágrimas; a dor não continua.",
+      "a": "Deus enxuga as lágrimas; a dor não continua.",
+      "c": "Deus habitará com eles e será o Deus deles.",
       "d": "Eles serão seu povo reunido junto dele."
     },
     "hint": "Junte presença de Deus e fim da dor.",
@@ -6433,24 +6841,24 @@
     "options": [
       {
         "id": "a",
-        "text": "honra"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "Salvação"
+        "text": "honra"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "Salvação"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro",
     "feedbackCorrect": "O clamor começa atribuindo a salvação a Deus e ao Cordeiro.",
     "feedbackWrong": {
-      "a": "Essa palavra também aparece depois, em 7:12.",
-      "c": "Essa palavra aparece no louvor de 7:12."
+      "a": "Essa palavra aparece no louvor de 7:12.",
+      "b": "Essa palavra também aparece depois, em 7:12."
     },
     "hint": "Veja a primeira palavra do clamor.",
     "learningObjective": "Lembrar a quem pertence a salvação.",
@@ -6485,11 +6893,11 @@
       },
       {
         "id": "b",
-        "text": "Fim de toda criação"
+        "text": "Mesma terra sem mudança"
       },
       {
         "id": "c",
-        "text": "Mesma terra sem mudança"
+        "text": "Fim de toda criação"
       }
     ],
     "correctOptionId": "a",
@@ -6497,14 +6905,36 @@
     "evidenceSpan": "Vi um novo céu e uma nova terra",
     "feedbackCorrect": "Isaías já anunciava novo céu e nova terra; João os vê chegando.",
     "feedbackWrong": {
-      "b": "É renovação da criação, não seu fim total.",
-      "c": "Nos dois Deus cria algo novo, não deixa tudo igual."
+      "b": "Nos dois Deus cria algo novo, não deixa tudo igual.",
+      "c": "É renovação da criação, não seu fim total."
     },
     "hint": "Compare o que Deus cria nos trechos.",
     "learningObjective": "Ligar a nova criação a Isaías.",
     "evidence": [
       "Apocalipse 21:1",
       "Isaías 65:17"
+    ],
+    "pairs": [
+      {
+        "left": "Nova Jerusalém",
+        "right": "Deus morará com eles",
+        "ref": "Apocalipse 21:3"
+      },
+      {
+        "left": "Babilônia",
+        "right": "Paga em dobro o que fez",
+        "ref": "Apocalipse 18:6"
+      },
+      {
+        "left": "O vencedor",
+        "right": "Será filho de Deus",
+        "ref": "Apocalipse 21:7"
+      },
+      {
+        "left": "Multidão",
+        "right": "Trajam vestes brancas",
+        "ref": "Apocalipse 7:9"
+      }
     ]
   },
   {
@@ -6522,24 +6952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ao Cordeiro"
+        "text": "nosso Deus"
       },
       {
         "id": "b",
-        "text": "em alta voz"
+        "text": "ao Cordeiro"
       },
       {
         "id": "c",
-        "text": "nosso Deus"
+        "text": "em alta voz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Salvação ao nosso Deus, que se assenta no trono, e ao Cordeiro",
     "feedbackCorrect": "A salvação é atribuída a Deus no trono e também ao Cordeiro.",
     "feedbackWrong": {
-      "b": "Isso é como a multidão clama, não a quem ela atribui.",
-      "c": "Esse é o primeiro destinatário; falta o segundo."
+      "a": "Esse é o primeiro destinatário; falta o segundo.",
+      "c": "Isso é como a multidão clama, não a quem ela atribui."
     },
     "hint": "Procure o segundo nome do clamor.",
     "learningObjective": "Sustentar o louvor ao Cordeiro no desfecho.",

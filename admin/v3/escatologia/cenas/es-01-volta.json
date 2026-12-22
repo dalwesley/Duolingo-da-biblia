@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Soldados do templo"
-        },
-        {
-          "id": "b",
-          "text": "Dois homens vestidos de branco"
-        },
-        {
-          "id": "c",
           "text": "Uma multidão de Jerusalém"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pedro e João apenas"
+        },
+        {
+          "id": "c",
+          "text": "Dois homens vestidos de branco"
+        },
+        {
+          "id": "d",
+          "text": "Soldados do templo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "surgiram ao lado deles dois homens vestidos de branco",
       "feedbackCorrect": "Dois homens de branco surgem ao lado deles e fazem o anúncio da volta.",
       "feedbackWrong": {
-        "a": "O texto não cita soldados nessa cena.",
-        "c": "Nenhuma multidão aparece nessa cena do monte.",
-        "d": "Pedro e João fazem parte dos discípulos que olhavam."
+        "a": "Nenhuma multidão aparece nessa cena do monte.",
+        "b": "Pedro e João fazem parte dos discípulos que olhavam.",
+        "d": "O texto não cita soldados nessa cena."
       },
       "hint": "Leia quem surge ao lado deles.",
       "learningObjective": "Observar quem aparece aos discípulos.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escuro"
-        },
-        {
-          "id": "b",
           "text": "branco"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "longo"
+        },
+        {
+          "id": "c",
+          "text": "escuro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dois homens vestidos de branco",
       "feedbackCorrect": "Os dois homens que anunciam a volta estavam vestidos assim.",
       "feedbackWrong": {
-        "a": "O texto descreve a roupa com a cor clara, não essa.",
-        "c": "Isso descreveria comprimento, e o texto fala de cor."
+        "b": "Isso descreveria comprimento, e o texto fala de cor.",
+        "c": "O texto descreve a roupa com a cor clara, não essa."
       },
       "hint": "Veja como o texto descreve os dois homens.",
       "learningObjective": "Lembrar como os dois homens são descritos.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Olhando: os homens olham para o céu"
+          "text": "Abençoava: Jesus abençoa os discípulos"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "Abençoava: Jesus abençoa os discípulos"
+          "text": "Olhando: os homens olham para o céu"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "foi elevado entre vocês",
       "feedbackCorrect": "Elevado aparece nos dois versos: Jesus sobe ao céu diante dos discípulos.",
       "feedbackWrong": {
-        "a": "Olhando está só em Atos 1:11. Procure a palavra que está nos dois versos.",
-        "c": "Abençoava está só em Lucas 24:51. Procure a palavra que está nos dois versos."
+        "a": "Abençoava está só em Lucas 24:51. Procure a palavra que está nos dois versos.",
+        "c": "Olhando está só em Atos 1:11. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja como Jesus sai da vista dos discípulos.",
       "learningObjective": "Ligar a subida de Jesus nos dois relatos.",
@@ -480,20 +480,20 @@
         },
         {
           "id": "b",
-          "text": "enquanto"
+          "text": "fixamente"
         },
         {
           "id": "c",
-          "text": "fixamente"
+          "text": "enquanto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E, enquanto eles olhavam fixamente para o céu",
       "feedbackCorrect": "A palavra abre a cena e liga o surgimento ao olhar dos discípulos.",
       "feedbackWrong": {
         "a": "Isso descreve a roupa, não o tempo da cena.",
-        "c": "Isso diz como eles olhavam, não quando os homens surgem."
+        "b": "Isso diz como eles olhavam, não quando os homens surgem."
       },
       "hint": "Procure a palavra que abre a segunda parte.",
       "learningObjective": "Reconhecer a palavra que marca o momento da cena.",
@@ -516,11 +516,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Manda que fiquem ali até ele voltar"
+          "text": "Revela o dia exato do retorno"
         },
         {
           "id": "b",
-          "text": "Revela o dia exato do retorno"
+          "text": "Manda que fiquem ali até ele voltar"
         },
         {
           "id": "c",
@@ -536,8 +536,8 @@
       "evidenceSpan": "por que vocês estão olhando para o céu",
       "feedbackCorrect": "A pergunta interrompe o olhar parado e aponta para a promessa e a tarefa.",
       "feedbackWrong": {
-        "a": "Logo depois eles voltam a Jerusalém e se reúnem em oração.",
-        "b": "O anúncio fala do modo da volta, sem dar data alguma.",
+        "a": "O anúncio fala do modo da volta, sem dar data alguma.",
+        "b": "Logo depois eles voltam a Jerusalém e se reúnem em oração.",
         "d": "Eles viram Jesus subir de verdade, diante dos olhos."
       },
       "hint": "Veja o efeito da pergunta dos dois homens.",
@@ -654,24 +654,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A volta seria só interior"
-        },
-        {
-          "id": "b",
           "text": "Jesus voltará para os seus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os discípulos subiriam sozinhos"
+        },
+        {
+          "id": "c",
+          "text": "A volta seria só interior"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "voltará da mesma maneira como o viram subir",
       "feedbackCorrect": "Jesus prometeu voltar, e os dois homens confirmam essa promessa na subida.",
       "feedbackWrong": {
-        "a": "Nos dois textos ele volta de verdade para buscar os seus.",
-        "c": "Quem volta é Jesus; os discípulos são recebidos por ele."
+        "b": "Quem volta é Jesus; os discípulos são recebidos por ele.",
+        "c": "Nos dois textos ele volta de verdade para buscar os seus."
       },
       "hint": "Compare a promessa de Jesus com o anúncio.",
       "learningObjective": "Relacionar a promessa de Jesus à confirmação em Atos.",
@@ -787,29 +787,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele voltará de verdade, como subiu"
+          "text": "Ele já voltou e ninguém percebeu"
         },
         {
           "id": "b",
-          "text": "Ele voltará só no coração dos crentes"
-        },
-        {
-          "id": "c",
           "text": "Ele voltará em data que podemos marcar"
         },
         {
+          "id": "c",
+          "text": "Ele voltará só no coração dos crentes"
+        },
+        {
           "id": "d",
-          "text": "Ele já voltou e ninguém percebeu"
+          "text": "Ele voltará de verdade, como subiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Esse Jesus que foi elevado entre vocês voltará",
       "feedbackCorrect": "O texto fala desse mesmo Jesus voltando do modo como foi visto subir.",
       "feedbackWrong": {
-        "b": "A volta é ligada à subida visível que eles presenciaram.",
-        "c": "O texto fala do modo da volta, sem revelar data.",
-        "d": "O anúncio aponta para uma volta futura, ainda esperada."
+        "a": "O anúncio aponta para uma volta futura, ainda esperada.",
+        "b": "O texto fala do modo da volta, sem revelar data.",
+        "c": "A volta é ligada à subida visível que eles presenciaram."
       },
       "hint": "Veja quem volta e como ele volta.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a volta.",
@@ -883,20 +883,20 @@
         },
         {
           "id": "b",
-          "text": "outra"
+          "text": "mesma"
         },
         {
           "id": "c",
-          "text": "mesma"
+          "text": "outra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "voltará da mesma maneira como o viram subir",
       "feedbackCorrect": "A volta é anunciada em ligação direta com o modo da subida vista.",
       "feedbackWrong": {
         "a": "Não é de qualquer jeito; é ligado à subida presenciada.",
-        "b": "O texto liga a volta justamente ao modo já visto."
+        "c": "O texto liga a volta justamente ao modo já visto."
       },
       "hint": "Veja a comparação feita no fim do versículo.",
       "learningObjective": "Lembrar o termo que liga a volta à subida.",
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquecer a promessa feita"
+          "text": "Marcar a data certa"
         },
         {
           "id": "b",
@@ -935,7 +935,7 @@
         },
         {
           "id": "c",
-          "text": "Marcar a data certa"
+          "text": "Esquecer a promessa feita"
         }
       ],
       "correctOptionId": "b",
@@ -943,8 +943,8 @@
       "evidenceSpan": "voltará da mesma maneira como o viram subir",
       "feedbackCorrect": "A volta é certa, mas o dia é desconhecido; por isso Jesus manda vigiar.",
       "feedbackWrong": {
-        "a": "A promessa pede atenção constante, não esquecimento.",
-        "c": "Mateus diz que não sabemos o dia em que o Senhor virá."
+        "a": "Mateus diz que não sabemos o dia em que o Senhor virá.",
+        "c": "A promessa pede atenção constante, não esquecimento."
       },
       "hint": "Veja o que fazer quando o dia é desconhecido.",
       "learningObjective": "Ligar a certeza da volta à vigilância.",

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "bendizemos"
+          "text": "feitos"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "feitos"
+          "text": "bendizemos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Com ela, bendizemos ao Senhor e Pai",
       "feedbackCorrect": "Com a mesma língua, bendizemos a Deus e, ao mesmo tempo, ferimos pessoas.",
       "feedbackWrong": {
-        "b": "Amaldiçoar é o que se faz aos homens; ao Senhor é o outro verbo.",
-        "c": "Os homens foram feitos à semelhança de Deus; não é o verbo pedido."
+        "a": "Os homens foram feitos à semelhança de Deus; não é o verbo pedido.",
+        "b": "Amaldiçoar é o que se faz aos homens; ao Senhor é o outro verbo."
       },
       "hint": "Procure o verbo ligado ao Senhor e Pai.",
       "learningObjective": "Identificar o uso da língua para bendizer a Deus.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A uma fagulha que incendeia muito"
+          "text": "A uma fonte de água doce"
         },
         {
           "id": "b",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "A uma fonte de água doce"
+          "text": "A uma fagulha que incendeia muito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "uma fagulha pode incitar um imenso incêndio",
       "feedbackCorrect": "Pequena como ela, uma faísca verbal pode incendiar uma vida inteira.",
       "feedbackWrong": {
+        "a": "A fonte aparece só em 3:11, para falar de água doce e amarga.",
         "b": "O texto não usa essa imagem aqui; usa fogo que se espalha.",
-        "c": "A árvore frutífera não é a comparação deste versículo.",
-        "d": "A fonte aparece só em 3:11, para falar de água doce e amarga."
+        "c": "A árvore frutífera não é a comparação deste versículo."
       },
       "hint": "Veja a segunda metade do versículo.",
       "learningObjective": "Observar a comparação que mostra o efeito da língua.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fagulha"
+          "text": "vento"
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "fagulha"
         },
         {
           "id": "c",
           "text": "rio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma fagulha pode incitar um imenso incêndio",
       "feedbackCorrect": "Algo bem pequeno pode espalhar um dano enorme, como as palavras.",
       "feedbackWrong": {
-        "b": "O vento pode espalhar fogo, mas não é a palavra do versículo.",
+        "a": "O vento pode espalhar fogo, mas não é a palavra do versículo.",
         "c": "O rio apaga fogo; Tiago fala do que o começa."
       },
       "hint": "Pense em algo bem pequeno que começa o fogo.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bênção: a palavra que abençoa a Deus"
-        },
-        {
-          "id": "b",
           "text": "Boca: a palavra que liga os dois versos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Homem: a pessoa que fala com a boca"
+        },
+        {
+          "id": "c",
+          "text": "Bênção: a palavra que abençoa a Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Da mesma boca procedem",
       "feedbackCorrect": "Boca aparece nos dois versos: Tiago e Jesus falam do que sai da boca.",
       "feedbackWrong": {
-        "a": "Bênção está só em Tiago 3:10. Procure a palavra que está nos dois versos.",
-        "c": "Homem está só em Mateus 15:11. Procure a palavra que está nos dois versos."
+        "b": "Homem está só em Mateus 15:11. Procure a palavra que está nos dois versos.",
+        "c": "Bênção está só em Tiago 3:10. Procure a palavra que está nos dois versos."
       },
       "hint": "Pense no que sai da boca.",
       "learningObjective": "Ligar a boca que abençoa e amaldiçoa às palavras que contaminam.",
@@ -476,20 +476,20 @@
         },
         {
           "id": "b",
-          "text": "língua"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "língua"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas ninguém consegue domar a língua",
       "feedbackCorrect": "Depois de animais domados, essa palavra vira para a língua indomável.",
       "feedbackWrong": {
         "a": "Mortal descreve o veneno; o contraste está na primeira palavra.",
-        "b": "A língua é o assunto do versículo, não a palavra de contraste."
+        "c": "A língua é o assunto do versículo, não a palavra de contraste."
       },
       "hint": "Procure a conjunção que vira dos animais para a língua.",
       "learningObjective": "Reconhecer o contraste entre domar animais e a língua.",
@@ -512,11 +512,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Água amarga e doce são sempre iguais"
+          "text": "A boca pode amaldiçoar sem problema algum"
         },
         {
           "id": "b",
-          "text": "Uma fonte não mistura água boa e ruim sem revelar problema"
+          "text": "Água amarga e doce são sempre iguais"
         },
         {
           "id": "c",
@@ -524,17 +524,17 @@
         },
         {
           "id": "d",
-          "text": "A boca pode amaldiçoar sem problema algum"
+          "text": "Uma fonte não mistura água boa e ruim sem revelar problema"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pode jorrar do mesmo manancial água doce e água amarga",
       "feedbackCorrect": "Como a fonte, a boca revela uma mistura que não deveria existir.",
       "feedbackWrong": {
-        "a": "Doce e amarga são opostas; a fonte não jorra as duas juntas.",
-        "c": "A comparação mostra justamente que o que sai revela a fonte.",
-        "d": "Tiago diz que essa mistura não é apropriada para o crente."
+        "a": "Tiago diz que essa mistura não é apropriada para o crente.",
+        "b": "Doce e amarga são opostas; a fonte não jorra as duas juntas.",
+        "c": "A comparação mostra justamente que o que sai revela a fonte."
       },
       "hint": "Pense no que a fonte revela sobre si mesma.",
       "learningObjective": "Relacionar a imagem da fonte ao problema da boca dividida.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "salgada"
+          "text": "amarga"
         },
         {
           "id": "b",
@@ -610,16 +610,16 @@
         },
         {
           "id": "c",
-          "text": "amarga"
+          "text": "salgada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "água doce e água amarga",
       "feedbackCorrect": "Doce e amarga não saem juntas da mesma fonte, diz Tiago.",
       "feedbackWrong": {
-        "a": "A água salgada aparece no versículo seguinte, não neste contraste.",
-        "b": "O contraste do versículo é de sabor, não de sujeira."
+        "b": "O contraste do versículo é de sabor, não de sujeira.",
+        "c": "A água salgada aparece no versículo seguinte, não neste contraste."
       },
       "hint": "Releia a pergunta sobre a fonte.",
       "learningObjective": "Compreender o contraste da fonte em Tiago 3:11.",
@@ -650,24 +650,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A língua carrega vida e morte"
-        },
-        {
-          "id": "b",
           "text": "Palavras nunca trazem dano"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Falar muito é sempre sabedoria"
+        },
+        {
+          "id": "c",
+          "text": "A língua carrega vida e morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Com ela, bendizemos ao Senhor e Pai",
       "feedbackCorrect": "Nos dois textos, o que a boca produz tem peso de vida ou de morte.",
       "feedbackWrong": {
-        "b": "Provérbios e Tiago mostram dano real vindo das palavras.",
-        "c": "Falar muito não é o tema; o tema é o poder do que se fala."
+        "a": "Provérbios e Tiago mostram dano real vindo das palavras.",
+        "b": "Falar muito não é o tema; o tema é o poder do que se fala."
       },
       "hint": "Veja o poder que Provérbios atribui às palavras.",
       "learningObjective": "Relacionar o poder da língua em Tiago e em Provérbios.",
@@ -743,24 +743,24 @@
       "options": [
         {
           "id": "a",
-          "text": "boca"
-        },
-        {
-          "id": "b",
           "text": "bênção"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "maldição"
+        },
+        {
+          "id": "c",
+          "text": "boca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Da mesma boca procedem bênção e maldição",
       "feedbackCorrect": "É essa segunda saída da boca que Tiago chama de não apropriada.",
       "feedbackWrong": {
-        "a": "A boca é o canal; o problema é um dos conteúdos que saem dela.",
-        "b": "A bênção a Deus é boa; o problema é o que sai junto dela."
+        "a": "A bênção a Deus é boa; o problema é o que sai junto dela.",
+        "c": "A boca é o canal; o problema é um dos conteúdos que saem dela."
       },
       "hint": "Procure o oposto do louvor a Deus.",
       "learningObjective": "Sustentar com o texto a reprovação da boca dividida.",
@@ -875,24 +875,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pressa"
+          "text": "mansidão"
         },
         {
           "id": "b",
-          "text": "orgulho"
+          "text": "pressa"
         },
         {
           "id": "c",
-          "text": "mansidão"
+          "text": "orgulho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a mansidão que é fruto da sabedoria",
       "feedbackCorrect": "É esse fruto calmo que distingue a sabedoria que vem de Deus.",
       "feedbackWrong": {
-        "a": "A pressa não aparece; o fruto citado é um jeito de agir.",
-        "b": "Orgulho combina com discussão, não com o fruto citado."
+        "b": "A pressa não aparece; o fruto citado é um jeito de agir.",
+        "c": "Orgulho combina com discussão, não com o fruto citado."
       },
       "hint": "Procure o fruto ligado à sabedoria.",
       "learningObjective": "Lembrar o fruto que marca a sabedoria verdadeira.",
@@ -923,24 +923,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria que só discute"
-        },
-        {
-          "id": "b",
           "text": "Palavra e ação que edificam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Falar sem pensar nos outros"
+        },
+        {
+          "id": "c",
+          "text": "Sabedoria que só discute"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mostre por meio de suas boas ações",
       "feedbackCorrect": "Nos dois textos, quem é de Deus se conhece por edificar os outros.",
       "feedbackWrong": {
-        "a": "A sabedoria de Tiago se mostra agindo, não só discutindo.",
-        "c": "Efésios pede palavra útil a quem ouve, não fala descuidada."
+        "b": "Efésios pede palavra útil a quem ouve, não fala descuidada.",
+        "c": "A sabedoria de Tiago se mostra agindo, não só discutindo."
       },
       "hint": "Veja o efeito das palavras em Efésios.",
       "learningObjective": "Ligar sabedoria prática e palavras que edificam.",

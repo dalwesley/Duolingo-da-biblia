@@ -203,7 +203,7 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
+          "text": "lança"
         },
         {
           "id": "b",
@@ -211,16 +211,16 @@
         },
         {
           "id": "c",
-          "text": "lança"
+          "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Você vem contra mim com espada",
       "feedbackCorrect": "A lista das armas do filisteu começa pela espada citada por Davi.",
       "feedbackWrong": {
-        "b": "Essa é a última arma citada na lista.",
-        "c": "Essa é a segunda arma da lista de Davi."
+        "a": "Essa é a segunda arma da lista de Davi.",
+        "b": "Essa é a última arma citada na lista."
       },
       "hint": "Leia a lista na ordem em que aparece.",
       "learningObjective": "Identificar as armas do filisteu na fala de Davi.",
@@ -243,11 +243,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Do Senhor dos Exércitos"
+          "text": "Em nome de Saul"
         },
         {
           "id": "b",
-          "text": "Em nome de Jessé"
+          "text": "Do Senhor dos Exércitos"
         },
         {
           "id": "c",
@@ -255,17 +255,17 @@
         },
         {
           "id": "d",
-          "text": "Em nome de Saul"
+          "text": "Em nome de Jessé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vou a você em nome do Senhor dos Exércitos",
       "feedbackCorrect": "Davi enfrenta o filisteu confiando no nome do Senhor dos Exércitos.",
       "feedbackWrong": {
-        "b": "Jessé é o pai de Davi, não o nome invocado aqui.",
+        "a": "Saul é o rei, mas Davi invoca o nome do Senhor.",
         "c": "Davi não coloca a confiança no próprio nome.",
-        "d": "Saul é o rei, mas Davi invoca o nome do Senhor."
+        "d": "Jessé é o pai de Davi, não o nome invocado aqui."
       },
       "hint": "Veja a quem Davi liga a sua confiança.",
       "learningObjective": "Observar a fonte da confiança de Davi.",
@@ -381,7 +381,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escudo: a arma que Davi não usa"
+          "text": "Afrontado: o gigante que insulta Israel"
         },
         {
           "id": "b",
@@ -389,7 +389,7 @@
         },
         {
           "id": "c",
-          "text": "Afrontado: o gigante que insulta Israel"
+          "text": "Escudo: a arma que Davi não usa"
         }
       ],
       "correctOptionId": "b",
@@ -397,8 +397,8 @@
       "evidenceSpan": "Senhor dos Exércitos",
       "feedbackCorrect": "Senhor dos Exércitos aparece nos dois versos: Davi luta nesse nome, e o salmo diz que ele está conosco.",
       "feedbackWrong": {
-        "a": "Escudo está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos.",
-        "c": "Afrontado está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos."
+        "a": "Afrontado está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos.",
+        "c": "Escudo está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja em nome de quem Davi vai à batalha.",
       "learningObjective": "Ligar a luta de Davi em nome do Senhor à presença do Senhor dos Exércitos.",
@@ -514,11 +514,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi pede as armas de Saul"
+          "text": "Davi promete armas ainda maiores"
         },
         {
           "id": "b",
-          "text": "Davi troca armas por confiança em Deus"
+          "text": "Davi pede as armas de Saul"
         },
         {
           "id": "c",
@@ -526,17 +526,17 @@
         },
         {
           "id": "d",
-          "text": "Davi promete armas ainda maiores"
+          "text": "Davi troca armas por confiança em Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu, porém, vou a você em nome do Senhor dos Exércitos",
       "feedbackCorrect": "Davi reconhece as armas do inimigo, mas coloca sua confiança no nome de Deus.",
       "feedbackWrong": {
-        "a": "Neste versículo ele não pede arma alguma a Saul.",
-        "c": "Ele cita as três armas do filisteu antes de responder.",
-        "d": "Ele não promete arma maior; ele invoca o nome do Senhor."
+        "a": "Ele não promete arma maior; ele invoca o nome do Senhor.",
+        "b": "Neste versículo ele não pede arma alguma a Saul.",
+        "c": "Ele cita as três armas do filisteu antes de responder."
       },
       "hint": "Compare os dois lados ligados pela palavra de contraste.",
       "learningObjective": "Compreender o contraste central da fala de Davi.",
@@ -608,11 +608,11 @@
         },
         {
           "id": "b",
-          "text": "forte"
+          "text": "jovem"
         },
         {
           "id": "c",
-          "text": "jovem"
+          "text": "forte"
         }
       ],
       "correctOptionId": "a",
@@ -620,8 +620,8 @@
       "evidenceSpan": "era mais alto do que todos",
       "feedbackCorrect": "A aparência de Saul impressiona, pois ele se destaca dos ombros para cima.",
       "feedbackWrong": {
-        "b": "O texto destaca a estatura dele diante do povo.",
-        "c": "A idade não é o traço citado na apresentação."
+        "b": "A idade não é o traço citado na apresentação.",
+        "c": "O texto destaca a estatura dele diante do povo."
       },
       "hint": "É a medida dos ombros para cima.",
       "learningObjective": "Lembrar o traço visível de Saul diante do povo.",
@@ -652,24 +652,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar na própria altura"
+          "text": "Confiar em carros e cavalos"
         },
         {
           "id": "b",
-          "text": "Confiar no nome do Senhor"
+          "text": "Confiar na própria altura"
         },
         {
           "id": "c",
-          "text": "Confiar em carros e cavalos"
+          "text": "Confiar no nome do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vou a você em nome do Senhor dos Exércitos",
       "feedbackCorrect": "Davi e o salmo colocam a confiança no nome do Senhor, não no poder militar.",
       "feedbackWrong": {
-        "a": "Altura era o traço de Saul, não a confiança de Davi.",
-        "c": "O salmo contrasta justamente essa confiança com a do nome do Senhor."
+        "a": "O salmo contrasta justamente essa confiança com a do nome do Senhor.",
+        "b": "Altura era o traço de Saul, não a confiança de Davi."
       },
       "hint": "Veja o nome lembrado no salmo.",
       "learningObjective": "Relacionar a confiança de Davi com a do salmista.",
@@ -749,11 +749,11 @@
         },
         {
           "id": "b",
-          "text": "escudo"
+          "text": "contra mim"
         },
         {
           "id": "c",
-          "text": "contra mim"
+          "text": "escudo"
         }
       ],
       "correctOptionId": "a",
@@ -761,8 +761,8 @@
       "evidenceSpan": "vou a você em nome do Senhor dos Exércitos",
       "feedbackCorrect": "Davi avança em nome do Senhor, e é aí que está a sua confiança.",
       "feedbackWrong": {
-        "b": "O escudo é arma do filisteu, não a base de Davi.",
-        "c": "Essa expressão descreve o ataque do filisteu, não a confiança."
+        "b": "Essa expressão descreve o ataque do filisteu, não a confiança.",
+        "c": "O escudo é arma do filisteu, não a base de Davi."
       },
       "hint": "Procure a expressão ligada ao Senhor dos Exércitos.",
       "learningObjective": "Sustentar no texto a confiança de Davi em Deus.",
@@ -785,29 +785,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi luta só por fama pessoal"
-        },
-        {
-          "id": "b",
           "text": "Deus foi afrontado e Davi confia nele"
         },
         {
+          "id": "b",
+          "text": "O tamanho do guerreiro decide tudo"
+        },
+        {
           "id": "c",
-          "text": "A vitória depende de ter armas iguais"
+          "text": "Davi luta só por fama pessoal"
         },
         {
           "id": "d",
-          "text": "O tamanho do guerreiro decide tudo"
+          "text": "A vitória depende de ter armas iguais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Deus dos exércitos de Israel, a quem você tem afrontado",
       "feedbackCorrect": "Davi lê a luta como afronta a Deus e responde com confiança no nome dele.",
       "feedbackWrong": {
-        "a": "O centro da fala é o nome do Senhor, não a fama de Davi.",
-        "c": "Ele não iguala as armas; ele muda o terreno para o nome de Deus.",
-        "d": "Altura e armas são do outro lado; a confiança é em Deus."
+        "b": "Altura e armas são do outro lado; a confiança é em Deus.",
+        "c": "O centro da fala é o nome do Senhor, não a fama de Davi.",
+        "d": "Ele não iguala as armas; ele muda o terreno para o nome de Deus."
       },
       "hint": "Veja quem Davi diz que foi afrontado.",
       "learningObjective": "Escolher a interpretação da luta que o texto sustenta.",
@@ -877,24 +877,24 @@
       "options": [
         {
           "id": "a",
-          "text": "temido"
-        },
-        {
-          "id": "b",
           "text": "afrontado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "honrado"
+        },
+        {
+          "id": "c",
+          "text": "temido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a quem você tem afrontado",
       "feedbackCorrect": "Davi entende o desafio do filisteu como afronta direta ao Deus de Israel.",
       "feedbackWrong": {
-        "a": "Quem deveria temer é justamente quem afronta o Deus vivo.",
-        "c": "A atitude do filisteu é de desafio, não de honra a Deus."
+        "b": "A atitude do filisteu é de desafio, não de honra a Deus.",
+        "c": "Quem deveria temer é justamente quem afronta o Deus vivo."
       },
       "hint": "É o verbo final da fala de Davi.",
       "learningObjective": "Lembrar a palavra que define a afronta do filisteu.",
@@ -925,11 +925,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Armas substituem o Espírito"
+          "text": "Força humana decide tudo"
         },
         {
           "id": "b",
-          "text": "Força humana decide tudo"
+          "text": "Armas substituem o Espírito"
         },
         {
           "id": "c",
@@ -941,8 +941,8 @@
       "evidenceSpan": "vou a você em nome do Senhor dos Exércitos",
       "feedbackCorrect": "Zacarias resume o mesmo ensino, pois a obra de Deus não vem por força humana.",
       "feedbackWrong": {
-        "a": "Zacarias aponta o Espírito de Deus, não as armas.",
-        "b": "Os dois textos tiram a decisão final das mãos da força humana."
+        "a": "Os dois textos tiram a decisão final das mãos da força humana.",
+        "b": "Zacarias aponta o Espírito de Deus, não as armas."
       },
       "hint": "Veja o que Zacarias nega e o que ele afirma.",
       "learningObjective": "Ligar a confiança de Davi ao ensino de Zacarias.",

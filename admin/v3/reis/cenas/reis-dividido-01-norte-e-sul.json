@@ -195,24 +195,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel"
-        },
-        {
-          "id": "b",
           "text": "Davi"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "filho de Jessé"
+        },
+        {
+          "id": "c",
+          "text": "Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não há herança para nós no filho de Jessé",
       "feedbackCorrect": "O povo chama Davi de filho de Jessé ao declarar que não tem herança nele.",
       "feedbackWrong": {
-        "a": "Israel é o povo que está falando, não o nome dado a Davi aqui.",
-        "b": "Davi é o nome citado antes, a forma pedida vem na frase da herança."
+        "a": "Davi é o nome citado antes, a forma pedida vem na frase da herança.",
+        "c": "Israel é o povo que está falando, não o nome dado a Davi aqui."
       },
       "hint": "Leia a frase sobre a herança do povo.",
       "learningObjective": "Identificar a fala de ruptura do povo em Siquém.",
@@ -325,7 +325,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fardo"
+          "text": "jugo"
         },
         {
           "id": "b",
@@ -333,16 +333,16 @@
         },
         {
           "id": "c",
-          "text": "jugo"
+          "text": "fardo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o pesado jugo que nos impôs",
       "feedbackCorrect": "O povo chama a servidão de jugo pesado e pede que Roboão o alivie.",
       "feedbackWrong": {
-        "a": "Fardo é a primeira imagem do versículo, a segunda é a pedida aqui.",
-        "b": "Povo é quem está falando com o rei, não a imagem da servidão."
+        "b": "Povo é quem está falando com o rei, não a imagem da servidão.",
+        "c": "Fardo é a primeira imagem do versículo, a segunda é a pedida aqui."
       },
       "hint": "Veja a segunda imagem usada pelo povo.",
       "learningObjective": "Lembrar a imagem do peso sobre o povo.",
@@ -373,7 +373,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Rei: Israel proclama um rei novo"
+          "text": "Assembleia: o povo se reúne para proclamar"
         },
         {
           "id": "b",
@@ -381,7 +381,7 @@
         },
         {
           "id": "c",
-          "text": "Assembleia: o povo se reúne para proclamar"
+          "text": "Rei: Israel proclama um rei novo"
         }
       ],
       "correctOptionId": "b",
@@ -389,8 +389,8 @@
       "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
       "feedbackCorrect": "Tribo de Judá aparece nos dois versos: Judá fica com Davi, e Deus a escolheu.",
       "feedbackWrong": {
-        "a": "Rei está só em 1 Reis 12:20. Procure a palavra que está nos dois versos.",
-        "c": "Assembleia está só em 1 Reis 12:20. Procure a palavra que está nos dois versos."
+        "a": "Assembleia está só em 1 Reis 12:20. Procure a palavra que está nos dois versos.",
+        "c": "Rei está só em 1 Reis 12:20. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja qual tribo fica fiel a Davi.",
       "learningObjective": "Ligar a tribo que fica com Davi à tribo escolhida no salmo.",
@@ -466,7 +466,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desprezou"
+          "text": "jovens"
         },
         {
           "id": "b",
@@ -474,7 +474,7 @@
         },
         {
           "id": "c",
-          "text": "jovens"
+          "text": "desprezou"
         }
       ],
       "correctOptionId": "b",
@@ -482,8 +482,8 @@
       "evidenceSpan": "Ele, porém, desprezou o conselho que os anciãos lhe haviam dado",
       "feedbackCorrect": "A palavra marca a virada, em vez de ouvir os anciãos Roboão os despreza.",
       "feedbackWrong": {
-        "a": "Desprezar é a ação de Roboão, a marca do contraste vem antes dela.",
-        "c": "Os jovens são o novo conselho ouvido, não a marca da virada."
+        "a": "Os jovens são o novo conselho ouvido, não a marca da virada.",
+        "c": "Desprezar é a ação de Roboão, a marca do contraste vem antes dela."
       },
       "hint": "Procure uma palavra curta entre vírgulas.",
       "learningObjective": "Reconhecer o marcador de contraste em 1 Reis 12:8.",
@@ -510,7 +510,7 @@
         },
         {
           "id": "b",
-          "text": "Os jovens mandam ouvir os anciãos antigos"
+          "text": "Os anciãos pedem castigo maior ao povo"
         },
         {
           "id": "c",
@@ -518,7 +518,7 @@
         },
         {
           "id": "d",
-          "text": "Os anciãos pedem castigo maior ao povo"
+          "text": "Os jovens mandam ouvir os anciãos antigos"
         }
       ],
       "correctOptionId": "a",
@@ -526,9 +526,9 @@
       "evidenceSpan": "Ele, porém, desprezou o conselho que os anciãos lhe haviam dado",
       "feedbackCorrect": "O porém marca a rejeição, Roboão deixa o conselho de servir e ouve os jovens.",
       "feedbackWrong": {
-        "b": "Os jovens puxam Roboão para longe do conselho dos anciãos.",
+        "b": "Castigo maior é ideia dos jovens, os anciãos pediram boas palavras.",
         "c": "Ele faz o contrário, despreza os anciãos e aumenta o jugo prometido.",
-        "d": "Castigo maior é ideia dos jovens, os anciãos pediram boas palavras."
+        "d": "Os jovens puxam Roboão para longe do conselho dos anciãos."
       },
       "hint": "Compare quem Roboão ouve em cada versículo.",
       "learningObjective": "Relacionar o conselho rejeitado à resposta de Roboão.",
@@ -596,11 +596,11 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "povo"
         },
         {
           "id": "c",
@@ -612,8 +612,8 @@
       "evidenceSpan": "esse acontecimento vinha do Senhor",
       "feedbackCorrect": "O texto atribui o acontecimento ao Senhor, cumprindo a palavra dita a Jeroboão.",
       "feedbackWrong": {
-        "a": "O povo é quem reage ao rei, a origem apontada pelo texto é outra.",
-        "b": "O rei não atendeu ao povo, mas o acontecimento vinha de Deus segundo o texto."
+        "a": "O rei não atendeu ao povo, mas o acontecimento vinha de Deus segundo o texto.",
+        "b": "O povo é quem reage ao rei, a origem apontada pelo texto é outra."
       },
       "hint": "Veja quem confirma a palavra anterior.",
       "learningObjective": "Compreender que Deus governa até a divisão do reino.",
@@ -644,24 +644,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tribos nunca serão reunidas"
-        },
-        {
-          "id": "b",
           "text": "Divisão é plano final de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus promete um só reino"
+        },
+        {
+          "id": "c",
+          "text": "Tribos nunca serão reunidas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que parte temos nós com Davi",
       "feedbackCorrect": "Onde o povo rompe em dois, Ezequiel ouve de Deus a promessa de um só reino de novo.",
       "feedbackWrong": {
-        "a": "Ezequiel promete justamente o contrário, um só rei para todos.",
-        "b": "A divisão é juízo e dor na história, Deus promete reunir o povo depois."
+        "a": "A divisão é juízo e dor na história, Deus promete reunir o povo depois.",
+        "c": "Ezequiel promete justamente o contrário, um só rei para todos."
       },
       "hint": "Veja o que Deus promete fazer com os reinos.",
       "learningObjective": "Relacionar a divisão do reino à promessa de reunião.",
@@ -737,24 +737,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "voltaram"
         },
         {
           "id": "b",
-          "text": "obedecendo à palavra"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "voltaram"
+          "text": "obedecendo à palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "obedecendo à palavra do Senhor, voltaram",
       "feedbackCorrect": "O exército volta para casa obedecendo à palavra do Senhor dada por Semaías.",
       "feedbackWrong": {
-        "a": "Casa é o destino de cada soldado, não a atitude de obediência.",
-        "c": "Voltar é o movimento feito, a obediência à palavra vem expressa antes."
+        "a": "Voltar é o movimento feito, a obediência à palavra vem expressa antes.",
+        "b": "Casa é o destino de cada soldado, não a atitude de obediência."
       },
       "hint": "Procure a atitude antes do movimento de voltar.",
       "learningObjective": "Sustentar com o texto a obediência à palavra de Deus.",
@@ -777,11 +777,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus manda reconquistar o norte à força"
+          "text": "Semaías apoia um ataque imediato"
         },
         {
           "id": "b",
-          "text": "Semaías apoia um ataque imediato"
+          "text": "Deus manda reconquistar o norte à força"
         },
         {
           "id": "c",
@@ -797,8 +797,8 @@
       "evidenceSpan": "Não subam nem pelejem contra seus irmãos",
       "feedbackCorrect": "Deus assume a divisão como obra sua e barra a guerra de Roboão contra os irmãos.",
       "feedbackWrong": {
-        "a": "A ordem é justamente não subir nem pelejar contra Israel.",
-        "b": "Semaías traz a ordem de voltar para casa, não de atacar.",
+        "a": "Semaías traz a ordem de voltar para casa, não de atacar.",
+        "b": "A ordem é justamente não subir nem pelejar contra Israel.",
         "d": "O texto liga a volta à obediência à palavra, não ao medo de Roboão."
       },
       "hint": "Veja quem Deus chama de irmãos no versículo.",
@@ -872,20 +872,20 @@
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "Judá"
         },
         {
           "id": "c",
-          "text": "Judá"
+          "text": "Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
       "feedbackCorrect": "Somente Judá permanece com a casa de Davi quando Israel segue Jeroboão.",
       "feedbackWrong": {
         "a": "Davi é a casa servida pela tribo fiel, não o nome da tribo.",
-        "b": "Israel é o conjunto que segue Jeroboão, a exceção é outra tribo."
+        "c": "Israel é o conjunto que segue Jeroboão, a exceção é outra tribo."
       },
       "hint": "Veja a exceção no fim do versículo.",
       "learningObjective": "Lembrar quem permaneceu fiel à casa de Davi.",
@@ -916,24 +916,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Unidade dispensa ouvir a Deus"
+          "text": "Irmãos unidos são uma bênção"
         },
         {
           "id": "b",
-          "text": "Divisão é sempre uma bênção"
+          "text": "Unidade dispensa ouvir a Deus"
         },
         {
           "id": "c",
-          "text": "Irmãos unidos são uma bênção"
+          "text": "Divisão é sempre uma bênção"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
       "feedbackCorrect": "Contra o pano de fundo da divisão, o Salmo celebra irmãos vivendo unidos como bênção.",
       "feedbackWrong": {
-        "a": "A unidade celebrada nasce de ouvir a Deus juntos, não de dispensá-lo.",
-        "b": "A divisão parte o povo de Deus, o Salmo chama de bom o contrário dela."
+        "b": "A unidade celebrada nasce de ouvir a Deus juntos, não de dispensá-lo.",
+        "c": "A divisão parte o povo de Deus, o Salmo chama de bom o contrário dela."
       },
       "hint": "Veja o que o Salmo chama de bom e agradável.",
       "learningObjective": "Ligar a divisão do reino ao valor da unidade do povo.",

@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "na Escritura"
+        "text": "preciosa"
       },
       {
         "id": "b",
-        "text": "em Sião"
+        "text": "na Escritura"
       },
       {
         "id": "c",
-        "text": "preciosa"
+        "text": "em Sião"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ponho em Sião a pedra angular",
     "feedbackCorrect": "Deus põe em Sião a pedra angular, eleita e preciosa.",
     "feedbackWrong": {
-      "a": "A Escritura é onde isso está escrito, não o lugar da pedra.",
-      "c": "Preciosa descreve a pedra; o lugar vem antes."
+      "a": "Preciosa descreve a pedra; o lugar vem antes.",
+      "b": "A Escritura é onde isso está escrito, não o lugar da pedra."
     },
     "hint": "Procure o lugar nomeado no versículo.",
     "learningObjective": "Localizar onde Deus põe a pedra angular.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Antes rejeitavam a pedra, agora a constroem"
+        "text": "Antes viviam em Sião, agora vivem entre gentios"
       },
       {
         "id": "b",
-        "text": "Antes viviam em Sião, agora vivem entre gentios"
+        "text": "Antes rejeitavam a pedra, agora a constroem"
       },
       {
         "id": "c",
@@ -109,8 +109,8 @@
     "evidenceSpan": "antes não eram um povo, mas agora são o povo de Deus",
     "feedbackCorrect": "Antes não eram povo; agora são povo de Deus e alcançaram misericórdia.",
     "feedbackWrong": {
-      "a": "Quem rejeita a pedra são os construtores de 2:7, não os leitores.",
-      "b": "Sião aparece em 2:6; aqui a mudança é de não povo para povo.",
+      "a": "Sião aparece em 2:6; aqui a mudança é de não povo para povo.",
+      "b": "Quem rejeita a pedra são os construtores de 2:7, não os leitores.",
       "c": "O verso fala de passar a ser povo de Deus, não de trocar de cargo."
     },
     "hint": "Compare o antes e o agora do versículo.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
+        "text": "glória"
       },
       {
         "id": "b",
-        "text": "misericórdia"
+        "text": "justiça"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "agora alcançaram misericórdia",
     "feedbackCorrect": "Quem não havia alcançado misericórdia agora a alcançou.",
     "feedbackWrong": {
-      "a": "O verso não fala de alcançar justiça, e sim do favor de Deus.",
-      "c": "A glória não é citada aqui; o verso repete o favor recebido."
+      "a": "A glória não é citada aqui; o verso repete o favor recebido.",
+      "b": "O verso não fala de alcançar justiça, e sim do favor de Deus."
     },
     "hint": "Veja o fim do versículo 10.",
     "learningObjective": "Lembrar o que os crentes alcançaram segundo 2:10.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que 1 Pedro 2:9 comunica que se liga a este contexto?",
-    "prompt": "O que 1 Pedro 2:9 comunica que se liga a este contexto?",
-    "cue": "O que 1 Pedro 2:9 comunica que se liga a este contexto?",
+    "question": "Que palavra liga 1 Pedro 2:9 a Apocalipse 1:6?",
+    "prompt": "Que palavra liga 1 Pedro 2:9 a Apocalipse 1:6?",
+    "cue": "Que palavra liga 1 Pedro 2:9 a Apocalipse 1:6?",
     "verseRef": "1 Pedro 2:9",
     "passageText": "Mas vocês são a linhagem eleita, o sacerdócio real, a nação santa, o povo de propriedade exclusiva de Deus, para que proclamem as virtudes daquele que os chamou das trevas para a sua maravilhosa luz;",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Mas vocês são a linhagem eleita, o sacerdócio real, a nação santa, o povo de propriedade exclusiva de Deus, para que proclamem as virtudes daquele que os chamou das trevas para a sua maravilhosa luz;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus chamou seu povo das trevas para a sua luz."
+      "ref": "Apocalipse 1:6",
+      "text": "E nos constituiu reino e sacerdotes para Deus, seu Pai; a ele sejam a glória e o domínio pelos séculos dos séculos. Amém!"
     },
     "options": [
       {
         "id": "a",
-        "text": "Um povo sem missão alguma"
+        "text": "Sacerdócio: povo que serve como sacerdotes"
       },
       {
         "id": "b",
-        "text": "Um povo para anunciar Deus"
+        "text": "Nação: o povo é uma nação santa"
       },
       {
         "id": "c",
-        "text": "Um povo escondido do mundo"
+        "text": "Propriedade: o povo pertence a Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "para que proclamem as virtudes daquele",
-    "feedbackCorrect": "O povo chamado para a luz existe para proclamar as virtudes de Deus.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "o sacerdócio real",
+    "feedbackCorrect": "Sacerdócio aparece nos dois textos como sacerdotes: o povo recebe a mesma função.",
     "feedbackWrong": {
-      "a": "O verso dá uma missão clara ao povo: proclamar Deus.",
-      "c": "Quem é chamado para a luz deve anunciar, não se esconder."
+      "b": "Nação está só em 1 Pedro 2:9. Procure a palavra que está nos dois textos.",
+      "c": "Propriedade está só em 1 Pedro 2:9. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja para que Deus formou esse povo.",
-    "learningObjective": "Ligar a identidade do povo à sua missão de anunciar Deus.",
+    "hint": "Veja qual função Deus dá ao povo.",
+    "learningObjective": "Ligar o sacerdócio do povo de Deus ao reino de sacerdotes.",
     "evidence": [
-      "1 Pedro 2:9"
-    ]
+      "1 Pedro 2:9",
+      "Apocalipse 1:6"
+    ],
+    "link": {
+      "a": [
+        "sacerdócio real",
+        "nação santa",
+        "propriedade exclusiva"
+      ],
+      "b": [
+        "sacerdotes",
+        "glória",
+        "domínio"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "1 Pedro 2:9 chama o povo de sacerdócio real; Apocalipse 1:6 fala de reino e sacerdotes."
+    }
   },
   {
     "id": "cartas-gerais-cam-cg-01-01",
@@ -350,21 +368,21 @@
       },
       {
         "id": "c",
-        "text": "Troca o povo de Deus por um outro povo"
+        "text": "Mostra a mudança de quem foi chamado por Deus"
       },
       {
         "id": "d",
-        "text": "Mostra a mudança de quem foi chamado por Deus"
+        "text": "Troca o povo de Deus por um outro povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "antes não eram um povo, mas agora são o povo de Deus",
     "feedbackCorrect": "O verso 10 explica a mudança: de não povo a povo de Deus.",
     "feedbackWrong": {
       "a": "O verso 10 confirma a identidade de 2:9, não a anula.",
       "b": "O chamado alcança todo o povo descrito em 2:9–10.",
-      "c": "É o mesmo povo, agora alcançado pela misericórdia."
+      "d": "É o mesmo povo, agora alcançado pela misericórdia."
     },
     "hint": "Pense na ligação entre ser povo e ter mudado.",
     "learningObjective": "Relacionar a identidade de 2:9 com a mudança de 2:10.",
@@ -432,24 +450,24 @@
     "options": [
       {
         "id": "a",
-        "text": "malfeitores"
-      },
-      {
-        "id": "b",
         "text": "construtores"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "peregrinos"
+      },
+      {
+        "id": "c",
+        "text": "malfeitores"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como peregrinos e forasteiros que sois",
     "feedbackCorrect": "Pedro chama os crentes de peregrinos e forasteiros nesta terra.",
     "feedbackWrong": {
-      "a": "Malfeitores é como os gentios falam deles, não quem são (2:12).",
-      "b": "Construtores são os que rejeitaram a pedra em 2:7."
+      "a": "Construtores são os que rejeitaram a pedra em 2:7.",
+      "c": "Malfeitores é como os gentios falam deles, não quem são (2:12)."
     },
     "hint": "Veja como Pedro se dirige aos amados.",
     "learningObjective": "Compreender a vida cristã como caminho de peregrino.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo sem lei nem chamado"
+        "text": "Sacerdócio e povo exclusivo"
       },
       {
         "id": "b",
-        "text": "Reis sem Deus presente"
+        "text": "Povo sem lei nem chamado"
       },
       {
         "id": "c",
-        "text": "Sacerdócio e povo exclusivo"
+        "text": "Reis sem Deus presente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o sacerdócio real, a nação santa",
     "feedbackCorrect": "Pedro usa para a igreja as palavras ditas a Israel no Sinai.",
     "feedbackWrong": {
-      "a": "Êxodo e Pedro falam de um povo chamado e separado para Deus.",
-      "b": "Nos dois textos, o povo pertence ao Deus que o chamou."
+      "b": "Êxodo e Pedro falam de um povo chamado e separado para Deus.",
+      "c": "Nos dois textos, o povo pertence ao Deus que o chamou."
     },
     "hint": "Compare os títulos dados ao povo nos dois textos.",
     "learningObjective": "Relacionar o povo de Deus em Pedro e em Êxodo.",
     "evidence": [
       "1 Pedro 2:9",
       "Êxodo 19:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "propriedade exclusiva",
+        "trevas",
+        "maravilhosa luz"
+      ],
+      "b": [
+        "reino de sacerdotes",
+        "falará",
+        "palavras"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O povo exclusivo de Deus em Pedro é o reino de sacerdotes de Êxodo: gente separada para Deus."
+    }
   },
   {
     "id": "cartas-gerais-pro-cg-01-01",
@@ -560,20 +595,20 @@
       },
       {
         "id": "b",
-        "text": "rocha de ofensa"
+        "text": "tropeçam na palavra"
       },
       {
         "id": "c",
-        "text": "tropeçam na palavra"
+        "text": "rocha de ofensa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tropeçam na palavra, sendo desobedientes",
     "feedbackCorrect": "Os desobedientes tropeçam na palavra, em vez de crer nela.",
     "feedbackWrong": {
       "a": "Isso descreve a pedra para eles, não o que eles fazem.",
-      "b": "Isso também descreve a pedra, não a ação deles."
+      "c": "Isso também descreve a pedra, não a ação deles."
     },
     "hint": "Procure a ação ligada à desobediência.",
     "learningObjective": "Sustentar com o texto a resposta dos desobedientes à palavra.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele foi aceito por todos os construtores"
-      },
-      {
-        "id": "b",
         "text": "Ele só importa para quem já obedece"
       },
       {
+        "id": "b",
+        "text": "A rejeição humana anulou o seu valor"
+      },
+      {
         "id": "c",
-        "text": "Quem crê nele não será decepcionado"
+        "text": "Ele foi aceito por todos os construtores"
       },
       {
         "id": "d",
-        "text": "A rejeição humana anulou o seu valor"
+        "text": "Quem crê nele não será decepcionado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quem nela crer não será, de modo algum, decepcionado",
     "feedbackCorrect": "A promessa é para quem crê: não será decepcionado.",
     "feedbackWrong": {
-      "a": "O texto diz que os construtores a rejeitaram (2:7).",
-      "b": "Quem crê é justamente quem passa a obedecer; a pedra vem antes.",
-      "d": "Rejeitada pelos construtores, ela se tornou a principal pedra."
+      "a": "Quem crê é justamente quem passa a obedecer; a pedra vem antes.",
+      "b": "Rejeitada pelos construtores, ela se tornou a principal pedra.",
+      "c": "O texto diz que os construtores a rejeitaram (2:7)."
     },
     "hint": "Veja a promessa feita a quem crê na pedra.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a pedra.",
@@ -686,24 +721,24 @@
     "options": [
       {
         "id": "a",
-        "text": "final"
-      },
-      {
-        "id": "b",
         "text": "viva"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "angular"
+      },
+      {
+        "id": "c",
+        "text": "final"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ponho em Sião a pedra angular",
     "feedbackCorrect": "A pedra angular é a principal, que sustenta toda a construção.",
     "feedbackWrong": {
-      "a": "O texto não fala de fim aqui, e sim do lugar principal da pedra.",
-      "b": "O verso 6 não chama a pedra assim; o centro está no outro termo."
+      "a": "O verso 6 não chama a pedra assim; o centro está no outro termo.",
+      "c": "O texto não fala de fim aqui, e sim do lugar principal da pedra."
     },
     "hint": "Releia o nome dado à pedra em Sião.",
     "learningObjective": "Lembrar o termo que mostra Cristo como centro do povo de Deus.",
@@ -734,7 +769,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A pedra posta por Deus"
+        "text": "Uma pedra feita por homens"
       },
       {
         "id": "b",
@@ -742,23 +777,41 @@
       },
       {
         "id": "c",
-        "text": "Uma pedra feita por homens"
+        "text": "A pedra posta por Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que ponho em Sião a pedra angular",
     "feedbackCorrect": "Pedro cita a promessa de Isaías: Deus põe a pedra em Sião.",
     "feedbackWrong": {
-      "b": "Isaías traz justamente a promessa que Pedro retoma.",
-      "c": "Nos dois textos, quem põe a pedra em Sião é Deus."
+      "a": "Nos dois textos, quem põe a pedra em Sião é Deus.",
+      "b": "Isaías traz justamente a promessa que Pedro retoma."
     },
     "hint": "Veja quem põe a pedra nos dois textos.",
     "learningObjective": "Ligar a pedra de Pedro à promessa de Isaías.",
     "evidence": [
       "1 Pedro 2:6",
       "Isaías 28:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ponho",
+        "decepcionado",
+        "eleita"
+      ],
+      "b": [
+        "coloco",
+        "aquele que crer",
+        "firmemente assentada"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Isaías promete que Deus coloca a pedra; Pedro mostra Deus pondo a pedra em Sião.",
+      "ask": true
+    }
   },
   {
     "id": "cartas-gerais-sem-cg-02-01",
@@ -814,11 +867,11 @@
       },
       {
         "id": "b",
-        "text": "somente ouvintes"
+        "text": "a si mesmos"
       },
       {
         "id": "c",
-        "text": "a si mesmos"
+        "text": "somente ouvintes"
       }
     ],
     "correctOptionId": "a",
@@ -826,8 +879,8 @@
     "evidenceSpan": "Sejam praticantes da palavra",
     "feedbackCorrect": "Tiago pede praticantes da palavra, não somente ouvintes.",
     "feedbackWrong": {
-      "b": "Isso é justamente o que Tiago manda não ser apenas.",
-      "c": "Enganar a si mesmo é o risco de só ouvir, não o pedido."
+      "b": "Enganar a si mesmo é o risco de só ouvir, não o pedido.",
+      "c": "Isso é justamente o que Tiago manda não ser apenas."
     },
     "hint": "Leia a ordem que abre o versículo.",
     "learningObjective": "Identificar o pedido central de Tiago 1:22.",
@@ -850,29 +903,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A quem nunca se viu no espelho"
+        "text": "A quem ouve e logo pratica tudo"
       },
       {
         "id": "b",
-        "text": "A quem persevera na lei perfeita"
-      },
-      {
-        "id": "c",
         "text": "Ao homem que se olha no espelho"
       },
       {
+        "id": "c",
+        "text": "A quem nunca se viu no espelho"
+      },
+      {
         "id": "d",
-        "text": "A quem ouve e logo pratica tudo"
+        "text": "A quem persevera na lei perfeita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "assemelha-se ao homem que contempla num espelho",
     "feedbackCorrect": "O ouvinte sem prática é como quem se olha no espelho e sai.",
     "feedbackWrong": {
-      "a": "O homem do espelho se vê, sim; o problema vem depois.",
-      "b": "Perseverar na lei é a figura oposta, de 1:25.",
-      "d": "Quem pratica é o contrário da figura que Tiago descreve."
+      "a": "Quem pratica é o contrário da figura que Tiago descreve.",
+      "c": "O homem do espelho se vê, sim; o problema vem depois.",
+      "d": "Perseverar na lei é a figura oposta, de 1:25."
     },
     "hint": "Procure a comparação que Tiago faz no verso.",
     "learningObjective": "Observar a comparação do espelho em Tiago 1:23.",
@@ -940,11 +993,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
+        "text": "palavra"
       },
       {
         "id": "b",
-        "text": "palavra"
+        "text": "ira"
       },
       {
         "id": "c",
@@ -956,8 +1009,8 @@
     "evidenceSpan": "não gera a justiça que vem de Deus",
     "feedbackCorrect": "A ira do homem não gera a justiça que vem de Deus.",
     "feedbackWrong": {
-      "a": "A ira é o ponto de partida do verso, não o seu fruto.",
-      "b": "A palavra aparece no verso seguinte, acolhida com mansidão."
+      "a": "A palavra aparece no verso seguinte, acolhida com mansidão.",
+      "b": "A ira é o ponto de partida do verso, não o seu fruto."
     },
     "hint": "Leia o que a ira não produz.",
     "learningObjective": "Lembrar o fruto que a ira não produz segundo 1:20.",
@@ -972,9 +1025,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Tiago 1:22 comunica que se liga a este contexto?",
-    "prompt": "O que Tiago 1:22 comunica que se liga a este contexto?",
-    "cue": "O que Tiago 1:22 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Tiago 1:22 a Mateus 13:23?",
+    "prompt": "Que palavra liga Tiago 1:22 a Mateus 13:23?",
+    "cue": "Que palavra liga Tiago 1:22 a Mateus 13:23?",
     "verseRef": "Tiago 1:22",
     "passageText": "Sejam praticantes da palavra e não somente ouvintes, enganando-se a si mesmos.",
     "passageA": {
@@ -982,36 +1035,54 @@
       "text": "Sejam praticantes da palavra e não somente ouvintes, enganando-se a si mesmos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Ouvir a palavra sem praticar engana a própria pessoa."
+      "ref": "Mateus 13:23",
+      "text": "Mas o que foi semeado em boa terra é aquele que ouve a palavra e a compreende; esse frutifica e produz a cem, a sessenta e a trinta por um."
     },
     "options": [
       {
         "id": "a",
-        "text": "Falar sem ouvir nada"
+        "text": "Palavra: a palavra ouvida e compreendida"
       },
       {
         "id": "b",
-        "text": "Ouvir e também praticar"
+        "text": "Enganados: quem se engana a si mesmo"
       },
       {
         "id": "c",
-        "text": "Ouvir sem fazer nada"
+        "text": "Ouvintes: os que apenas escutam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Sejam praticantes da palavra e não somente ouvintes",
-    "feedbackCorrect": "Tiago liga o ouvir ao praticar: um sem o outro engana.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "praticantes da palavra",
+    "feedbackCorrect": "Palavra aparece nos dois textos: é ouvida e compreendida, e dá fruto.",
     "feedbackWrong": {
-      "a": "Tiago pede o contrário: ouvir pronto e praticar.",
-      "c": "Só ouvir é o engano que Tiago denuncia no verso."
+      "b": "Enganados está só em Tiago 1:22. Procure a palavra que está nos dois textos.",
+      "c": "Ouvintes está só em Tiago 1:22. Procure a palavra que está nos dois textos."
     },
-    "hint": "Veja os dois lados do pedido de Tiago.",
-    "learningObjective": "Ligar Tiago 1:22 à prática que acompanha o ouvir.",
+    "hint": "Procure o que se ouve.",
+    "learningObjective": "Ligar a palavra que se ouve à palavra que se compreende.",
     "evidence": [
-      "Tiago 1:22"
-    ]
+      "Tiago 1:22",
+      "Mateus 13:23"
+    ],
+    "link": {
+      "a": [
+        "palavra",
+        "somente ouvintes",
+        "enganando-se"
+      ],
+      "b": [
+        "palavra",
+        "compreende",
+        "frutifica"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tiago manda praticar a palavra; Mateus mostra a palavra ouvida e compreendida."
+    }
   },
   {
     "id": "cartas-gerais-cam-cg-02-01",
@@ -1063,23 +1134,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Portanto"
+        "text": "palavra"
       },
       {
         "id": "b",
-        "text": "palavra"
+        "text": "Portanto"
       },
       {
         "id": "c",
         "text": "mansidão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, despojados de toda impureza",
     "feedbackCorrect": "A palavra abre a conclusão: deixar a impureza e acolher a palavra.",
     "feedbackWrong": {
-      "b": "A palavra é o que deve ser acolhido, não a ligação inicial.",
+      "a": "A palavra é o que deve ser acolhido, não a ligação inicial.",
       "c": "Isso é a atitude de acolher, não a ligação com o verso anterior."
     },
     "hint": "Procure a conjunção que tira a conclusão.",
@@ -1103,28 +1174,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Troca o espelho pela lei perfeita"
-      },
-      {
-        "id": "b",
         "text": "Mostra o homem voltando ao espelho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Mostra o ouvinte esquecendo o que viu"
+      },
+      {
+        "id": "c",
+        "text": "Troca o espelho pela lei perfeita"
       },
       {
         "id": "d",
         "text": "Mostra o praticante guardando a palavra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "logo se esquece de como era a sua aparência",
     "feedbackCorrect": "Depois de se ver, o homem se afasta e logo se esquece.",
     "feedbackWrong": {
-      "a": "A lei perfeita só entra no verso 25, com outra figura.",
-      "b": "O texto diz que ele se afasta, sem volta ao espelho.",
+      "a": "O texto diz que ele se afasta, sem volta ao espelho.",
+      "c": "A lei perfeita só entra no verso 25, com outra figura.",
       "d": "Guardar a palavra é o caminho oposto, de 1:25."
     },
     "hint": "Siga o que o homem faz depois de se ver.",
@@ -1193,24 +1264,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
-      },
-      {
-        "id": "b",
         "text": "mansidão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pressa"
+      },
+      {
+        "id": "c",
+        "text": "ira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "acolham, com mansidão, a palavra",
     "feedbackCorrect": "A palavra é acolhida com mansidão, não com ira nem pressa.",
     "feedbackWrong": {
-      "a": "A ira é o que deve ser deixado, segundo o verso 20.",
-      "c": "A pressa é para ouvir; a palavra se acolhe de outro modo."
+      "b": "A pressa é para ouvir; a palavra se acolhe de outro modo.",
+      "c": "A ira é o que deve ser deixado, segundo o verso 20."
     },
     "hint": "Veja como a palavra deve ser recebida.",
     "learningObjective": "Compreender a atitude de acolher a palavra.",
@@ -1245,27 +1316,44 @@
       },
       {
         "id": "b",
-        "text": "Ouvir e praticar a palavra"
+        "text": "Praticar sem ouvir Deus"
       },
       {
         "id": "c",
-        "text": "Praticar sem ouvir Deus"
+        "text": "Ouvir e praticar a palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sejam praticantes da palavra",
     "feedbackCorrect": "Jesus e Tiago unem o mesmo par: ouvir e colocar em prática.",
     "feedbackWrong": {
       "a": "Os dois textos condenam o ouvir sem prática.",
-      "c": "Nos dois, a prática nasce de ouvir a palavra primeiro."
+      "b": "Nos dois, a prática nasce de ouvir a palavra primeiro."
     },
     "hint": "Compare o pedido dos dois textos sobre a palavra.",
     "learningObjective": "Relacionar Tiago e Jesus sobre ouvir e praticar.",
     "evidence": [
       "Tiago 1:22",
       "Mateus 7:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "somente ouvintes",
+        "enganando-se",
+        "palavra"
+      ],
+      "b": [
+        "coloca em prática",
+        "sobre a rocha",
+        "sua casa"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tiago diz que só ouvir não basta; Mateus fala de quem ouve e coloca em prática."
+    }
   },
   {
     "id": "cartas-gerais-pro-cg-02-01",
@@ -1321,20 +1409,20 @@
       },
       {
         "id": "b",
-        "text": "ouvinte negligente"
+        "text": "observa atentamente"
       },
       {
         "id": "c",
-        "text": "observa atentamente"
+        "text": "ouvinte negligente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "aquele que observa atentamente a lei perfeita",
     "feedbackCorrect": "Tudo começa por observar atentamente a lei perfeita.",
     "feedbackWrong": {
       "a": "Praticar vem depois de observar e perseverar na lei.",
-      "b": "Isso é o que essa pessoa não é, segundo o próprio verso."
+      "c": "Isso é o que essa pessoa não é, segundo o próprio verso."
     },
     "hint": "Olhe a primeira ação descrita no versículo.",
     "learningObjective": "Sustentar com o texto o ponto de partida do praticante.",
@@ -1357,29 +1445,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só quem fala muito pratica de verdade"
-      },
-      {
-        "id": "b",
         "text": "Praticar dispensa ouvir a palavra"
       },
       {
+        "id": "b",
+        "text": "Ouvir sem praticar engana a si mesmo"
+      },
+      {
         "id": "c",
-        "text": "Ouvir basta para estar bem com Deus"
+        "text": "Só quem fala muito pratica de verdade"
       },
       {
         "id": "d",
-        "text": "Ouvir sem praticar engana a si mesmo"
+        "text": "Ouvir basta para estar bem com Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enganando-se a si mesmos",
     "feedbackCorrect": "Só ouvir, sem praticar, é enganar a si mesmo, diz Tiago.",
     "feedbackWrong": {
-      "a": "Tiago pede justamente tardio para falar (1:19).",
-      "b": "A prática que Tiago pede nasce de ouvir a palavra.",
-      "c": "Tiago chama esse ouvir sozinho de engano, não de suficiência."
+      "a": "A prática que Tiago pede nasce de ouvir a palavra.",
+      "c": "Tiago pede justamente tardio para falar (1:19).",
+      "d": "Tiago chama esse ouvir sozinho de engano, não de suficiência."
     },
     "hint": "Veja o nome que Tiago dá ao só ouvir.",
     "learningObjective": "Escolher a leitura que Tiago 1:22 sustenta.",
@@ -1495,31 +1583,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Felizes os que só ouvem"
-      },
-      {
-        "id": "b",
         "text": "Felizes os que guardam a palavra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Felizes os que se esquecem"
+      },
+      {
+        "id": "c",
+        "text": "Felizes os que só ouvem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "este será bem-aventurado no que realizar",
     "feedbackCorrect": "Jesus e Tiago chamam de felizes os que guardam e praticam.",
     "feedbackWrong": {
-      "a": "Só ouvir é o que os dois textos deixam para trás.",
-      "c": "Esquecer é o erro do espelho; guardar é o caminho feliz."
+      "b": "Esquecer é o erro do espelho; guardar é o caminho feliz.",
+      "c": "Só ouvir é o que os dois textos deixam para trás."
     },
     "hint": "Compare quem os dois textos chamam de feliz.",
     "learningObjective": "Ligar a bem-aventurança de Tiago à palavra de Jesus.",
     "evidence": [
       "Tiago 1:25",
       "Lucas 11:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "observa atentamente",
+        "liberdade",
+        "bem-aventurado"
+      ],
+      "b": [
+        "guardam",
+        "ouvem",
+        "palavra de Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Tiago diz que observa a lei; Lucas diz que feliz é quem guarda a palavra.",
+      "ask": true
+    }
   },
   {
     "id": "cartas-gerais-sem-cg-boss-01",
@@ -1571,7 +1677,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sacerdócio real"
+        "text": "nação santa"
       },
       {
         "id": "b",
@@ -1579,16 +1685,16 @@
       },
       {
         "id": "c",
-        "text": "nação santa"
+        "text": "sacerdócio real"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a nação santa",
     "feedbackCorrect": "Pedro chama o povo de Deus de nação santa, separada para ele.",
     "feedbackWrong": {
-      "a": "Real descreve o sacerdócio; o título pedido vem logo depois.",
-      "b": "Eleita descreve a escolha do povo; o título pedido traz outra palavra."
+      "b": "Eleita descreve a escolha do povo; o título pedido traz outra palavra.",
+      "c": "Real descreve o sacerdócio; o título pedido vem logo depois."
     },
     "hint": "Procure o título ligado à santidade.",
     "learningObjective": "Revisar os títulos do povo de Deus em 2:9.",
@@ -1611,15 +1717,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Apenas leitores rápidos"
-      },
-      {
-        "id": "b",
         "text": "Somente ouvintes atentos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ouvintes que ensinam outros"
+      },
+      {
+        "id": "c",
+        "text": "Apenas leitores rápidos"
       },
       {
         "id": "d",
@@ -1631,9 +1737,9 @@
     "evidenceSpan": "Sejam praticantes da palavra e não somente ouvintes",
     "feedbackCorrect": "Tiago pede praticantes da palavra, não somente ouvintes.",
     "feedbackWrong": {
-      "a": "Ler rápido não é o pedido; é fazer o que a palavra diz.",
-      "b": "Só ouvir é justamente o que Tiago manda não ser apenas.",
-      "c": "Ensinar não substitui praticar o que se ouviu."
+      "a": "Só ouvir é justamente o que Tiago manda não ser apenas.",
+      "b": "Ensinar não substitui praticar o que se ouviu.",
+      "c": "Ler rápido não é o pedido; é fazer o que a palavra diz."
     },
     "hint": "Leia a ordem que abre o versículo.",
     "learningObjective": "Revisar o pedido central de Tiago 1:22.",
@@ -1701,11 +1807,11 @@
     "options": [
       {
         "id": "a",
-        "text": "glória"
+        "text": "justiça"
       },
       {
         "id": "b",
-        "text": "justiça"
+        "text": "glória"
       },
       {
         "id": "c",
@@ -1717,8 +1823,8 @@
     "evidenceSpan": "agora alcançaram misericórdia",
     "feedbackCorrect": "Quem não havia alcançado misericórdia agora a alcançou.",
     "feedbackWrong": {
-      "a": "A glória não é citada aqui; o verso repete o favor recebido.",
-      "b": "O verso não fala de alcançar justiça, e sim do favor de Deus."
+      "a": "O verso não fala de alcançar justiça, e sim do favor de Deus.",
+      "b": "A glória não é citada aqui; o verso repete o favor recebido."
     },
     "hint": "Veja o fim do versículo 10.",
     "learningObjective": "Revisar o que os crentes alcançaram segundo 2:10.",
@@ -1749,11 +1855,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugir de todas as pessoas"
+        "text": "Falar mal dos gentios"
       },
       {
         "id": "b",
-        "text": "Falar mal dos gentios"
+        "text": "Fugir de todas as pessoas"
       },
       {
         "id": "c",
@@ -1765,13 +1871,30 @@
     "evidenceSpan": "como peregrinos e forasteiros que sois",
     "feedbackCorrect": "Peregrinos vivem entre os gentios com vida exemplar (2:12).",
     "feedbackWrong": {
-      "a": "Peregrino não é fugitivo: ele vive bem no meio dos gentios.",
-      "b": "Pedro pede boas obras diante deles, não palavras contra eles."
+      "a": "Pedro pede boas obras diante deles, não palavras contra eles.",
+      "b": "Peregrino não é fugitivo: ele vive bem no meio dos gentios."
     },
     "hint": "Ligue o verso 11 ao pedido do verso 12.",
     "learningObjective": "Ligar a vida de peregrino ao testemunho entre os gentios.",
     "evidence": [
       "1 Pedro 2:11"
+    ],
+    "pairs": [
+      {
+        "left": "Peregrinos",
+        "right": "Abster-se das paixões carnais",
+        "ref": "1 Pedro 2:11"
+      },
+      {
+        "left": "Tiago",
+        "right": "Sejam praticantes da palavra",
+        "ref": "Tiago 1:22"
+      },
+      {
+        "left": "Sião",
+        "right": "Pedra angular e preciosa",
+        "ref": "1 Pedro 2:6"
+      }
     ]
   },
   {
@@ -1789,24 +1912,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pronto para ouvir"
+        "text": "tardio para falar"
       },
       {
         "id": "b",
-        "text": "amados irmãos"
+        "text": "pronto para ouvir"
       },
       {
         "id": "c",
-        "text": "tardio para falar"
+        "text": "amados irmãos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cada um esteja pronto para ouvir",
     "feedbackCorrect": "Antes de falar, cada um deve estar pronto para ouvir.",
     "feedbackWrong": {
-      "b": "Assim Tiago chama os leitores, não a atitude pedida.",
-      "c": "Isso é a atitude com a fala, que deve esperar."
+      "a": "Isso é a atitude com a fala, que deve esperar.",
+      "c": "Assim Tiago chama os leitores, não a atitude pedida."
     },
     "hint": "Veja a primeira atitude da lista.",
     "learningObjective": "Revisar a atitude pedida em Tiago 1:19.",
@@ -1908,24 +2031,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Para"
+        "text": "pedra"
       },
       {
         "id": "b",
-        "text": "mas"
+        "text": "Para"
       },
       {
         "id": "c",
-        "text": "pedra"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas, para os desobedientes",
     "feedbackCorrect": "Depois de falar de quem crê, o texto vira para os desobedientes.",
     "feedbackWrong": {
-      "a": "Essa palavra abre o verso e fala de quem crê, sem virada.",
-      "c": "A pedra é o assunto dos dois lados, não a virada entre eles."
+      "a": "A pedra é o assunto dos dois lados, não a virada entre eles.",
+      "b": "Essa palavra abre o verso e fala de quem crê, sem virada."
     },
     "hint": "Repare na virada entre as duas partes.",
     "learningObjective": "Reconhecer a palavra de contraste em 1 Pedro 2:7.",
@@ -1948,29 +2071,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Peregrinos devem se isolar dos gentios"
-      },
-      {
-        "id": "b",
-        "text": "Boas obras substituem a fé na pedra"
-      },
-      {
-        "id": "c",
         "text": "A vida exemplar pode glorificar a Deus"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Falar dos gentios dispensa boas obras"
+      },
+      {
+        "id": "c",
+        "text": "Boas obras substituem a fé na pedra"
+      },
+      {
+        "id": "d",
+        "text": "Peregrinos devem se isolar dos gentios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "glorifiquem a Deus no dia da visitação",
     "feedbackCorrect": "A vida exemplar dos peregrinos pode levar gentios a Deus.",
     "feedbackWrong": {
-      "a": "O pedido é viver bem entre eles, não se isolar deles.",
-      "b": "As obras acompanham a fé; não tomam o lugar da pedra.",
-      "d": "O texto pede justamente boas obras observáveis."
+      "b": "O texto pede justamente boas obras observáveis.",
+      "c": "As obras acompanham a fé; não tomam o lugar da pedra.",
+      "d": "O pedido é viver bem entre eles, não se isolar deles."
     },
     "hint": "Veja o resultado da vida exemplar no verso 12.",
     "learningObjective": "Relacionar o chamado de peregrino ao seu fruto.",
@@ -2038,24 +2161,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mansidão"
+        "text": "ira"
       },
       {
         "id": "b",
-        "text": "pressa"
+        "text": "mansidão"
       },
       {
         "id": "c",
-        "text": "ira"
+        "text": "pressa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "acolham, com mansidão, a palavra",
     "feedbackCorrect": "A palavra é acolhida com mansidão, não com ira nem pressa.",
     "feedbackWrong": {
-      "b": "A pressa é para ouvir; a palavra se acolhe de outro modo.",
-      "c": "A ira é o que deve ser deixado, segundo o verso 20."
+      "a": "A ira é o que deve ser deixado, segundo o verso 20.",
+      "c": "A pressa é para ouvir; a palavra se acolhe de outro modo."
     },
     "hint": "Veja como a palavra deve ser recebida.",
     "learningObjective": "Compreender a atitude de acolher a palavra.",
@@ -2086,30 +2209,47 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir sem praticar nada"
-      },
-      {
-        "id": "b",
         "text": "Ouvir e praticar a palavra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Praticar sem ouvir Deus"
+      },
+      {
+        "id": "c",
+        "text": "Ouvir sem praticar nada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Sejam praticantes da palavra",
     "feedbackCorrect": "Jesus e Tiago unem o mesmo par: ouvir e colocar em prática.",
     "feedbackWrong": {
-      "a": "Os dois textos condenam o ouvir sem prática.",
-      "c": "Nos dois, a prática nasce de ouvir a palavra primeiro."
+      "b": "Nos dois, a prática nasce de ouvir a palavra primeiro.",
+      "c": "Os dois textos condenam o ouvir sem prática."
     },
     "hint": "Compare o pedido dos dois textos sobre a palavra.",
     "learningObjective": "Relacionar Tiago e Jesus sobre ouvir e praticar.",
     "evidence": [
       "Tiago 1:22",
       "Mateus 7:24"
+    ],
+    "pairs": [
+      {
+        "left": "Só ouvir",
+        "right": "Engana a si mesmo",
+        "ref": "Tiago 1:22"
+      },
+      {
+        "left": "Homem prudente",
+        "right": "Ouve e pratica as palavras",
+        "ref": "Mateus 7:24"
+      },
+      {
+        "left": "Casa",
+        "right": "Edificada sobre a rocha",
+        "ref": "Mateus 7:24"
+      }
     ]
   },
   {
@@ -2127,24 +2267,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Portanto"
+        "text": "mansidão"
       },
       {
         "id": "b",
-        "text": "almas"
+        "text": "Portanto"
       },
       {
         "id": "c",
-        "text": "mansidão"
+        "text": "almas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, despojados de toda impureza",
     "feedbackCorrect": "A palavra abre a conclusão: deixar a impureza e acolher a palavra.",
     "feedbackWrong": {
-      "b": "Almas é o que a palavra pode salvar, no fim do verso.",
-      "c": "Isso é a atitude de acolher, não a abertura da conclusão."
+      "a": "Isso é a atitude de acolher, não a abertura da conclusão.",
+      "c": "Almas é o que a palavra pode salvar, no fim do verso."
     },
     "hint": "Procure a conjunção que tira a conclusão.",
     "learningObjective": "Reconhecer a palavra de conclusão em Tiago 1:21.",
@@ -2246,23 +2386,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tropeçam na palavra"
+        "text": "pedra de tropeço"
       },
       {
         "id": "b",
-        "text": "pedra de tropeço"
+        "text": "tropeçam na palavra"
       },
       {
         "id": "c",
         "text": "rocha de ofensa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tropeçam na palavra, sendo desobedientes",
     "feedbackCorrect": "Os desobedientes tropeçam na palavra, em vez de crer nela.",
     "feedbackWrong": {
-      "b": "Isso descreve a pedra para eles, não o que eles fazem.",
+      "a": "Isso descreve a pedra para eles, não o que eles fazem.",
       "c": "Isso também descreve a pedra, não a ação deles."
     },
     "hint": "Procure a ação ligada à desobediência.",
@@ -2286,29 +2426,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir uma vez já basta para sempre"
+        "text": "Ser feliz é esquecer o que ouviu"
       },
       {
         "id": "b",
-        "text": "A lei perfeita prende quem a pratica"
-      },
-      {
-        "id": "c",
         "text": "Quem persevera praticando será feliz"
       },
       {
+        "id": "c",
+        "text": "A lei perfeita prende quem a pratica"
+      },
+      {
         "id": "d",
-        "text": "Ser feliz é esquecer o que ouviu"
+        "text": "Ouvir uma vez já basta para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "este será bem-aventurado no que realizar",
     "feedbackCorrect": "Perseverar praticando, e não só ouvir, traz bem-aventurança.",
     "feedbackWrong": {
-      "a": "Tiago pede perseverança, não um ouvir único e passageiro.",
-      "b": "Ele chama a lei de lei da liberdade, não de prisão.",
-      "d": "Esquecer é o erro do homem do espelho (1:24)."
+      "a": "Esquecer é o erro do homem do espelho (1:24).",
+      "c": "Ele chama a lei de lei da liberdade, não de prisão.",
+      "d": "Tiago pede perseverança, não um ouvir único e passageiro."
     },
     "hint": "Veja quem o fim do verso 25 chama de feliz.",
     "learningObjective": "Escolher a leitura que Tiago 1:25 sustenta.",
@@ -2377,11 +2517,11 @@
     "options": [
       {
         "id": "a",
-        "text": "malícia"
+        "text": "impureza"
       },
       {
         "id": "b",
-        "text": "impureza"
+        "text": "malícia"
       },
       {
         "id": "c",
@@ -2393,8 +2533,8 @@
     "evidenceSpan": "a lei perfeita, a lei da liberdade",
     "feedbackCorrect": "A lei perfeita é chamada de lei da liberdade por Tiago.",
     "feedbackWrong": {
-      "a": "Malícia também fica para trás ao acolher a palavra (1:21).",
-      "b": "Impureza é o que deve ser deixado para trás (1:21)."
+      "a": "Impureza é o que deve ser deixado para trás (1:21).",
+      "b": "Malícia também fica para trás ao acolher a palavra (1:21)."
     },
     "hint": "Veja o segundo nome dado à lei.",
     "learningObjective": "Lembrar o nome que mostra a lei como liberdade.",
@@ -2425,30 +2565,52 @@
     "options": [
       {
         "id": "a",
-        "text": "Sacerdócio e povo exclusivo"
-      },
-      {
-        "id": "b",
         "text": "Povo sem sacerdote algum"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Reino sem Deus presente"
+      },
+      {
+        "id": "c",
+        "text": "Sacerdócio e povo exclusivo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o sacerdócio real, a nação santa",
     "feedbackCorrect": "Pedro usa para a igreja as palavras ditas a Israel no Sinai.",
     "feedbackWrong": {
-      "b": "Nos dois textos, o povo inteiro é chamado sacerdotal.",
-      "c": "Êxodo e Pedro falam do Deus que forma um povo para si."
+      "a": "Nos dois textos, o povo inteiro é chamado sacerdotal.",
+      "b": "Êxodo e Pedro falam do Deus que forma um povo para si."
     },
     "hint": "Compare os títulos dados ao povo nos dois textos.",
     "learningObjective": "Ligar o povo de Deus em Pedro e em Êxodo.",
     "evidence": [
       "1 Pedro 2:9",
       "Êxodo 19:6"
+    ],
+    "pairs": [
+      {
+        "left": "Israel",
+        "right": "Reino de sacerdotes",
+        "ref": "Êxodo 19:6"
+      },
+      {
+        "left": "Trevas",
+        "right": "Chamou para a sua luz",
+        "ref": "1 Pedro 2:9"
+      },
+      {
+        "left": "Sião",
+        "right": "Lugar da pedra angular",
+        "ref": "1 Pedro 2:6"
+      },
+      {
+        "left": "Quem crê",
+        "right": "Não será decepcionado",
+        "ref": "1 Pedro 2:6"
+      }
     ]
   },
   {
@@ -2466,7 +2628,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lei perfeita"
+        "text": "praticante ativo"
       },
       {
         "id": "b",
@@ -2474,16 +2636,16 @@
       },
       {
         "id": "c",
-        "text": "praticante ativo"
+        "text": "lei perfeita"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas praticante ativo",
     "feedbackCorrect": "Quem persevera na lei é praticante ativo, não ouvinte negligente.",
     "feedbackWrong": {
-      "a": "Isso é o que a pessoa observa, não como ela é chamada.",
-      "b": "Isso é justamente o que essa pessoa não é."
+      "b": "Isso é justamente o que essa pessoa não é.",
+      "c": "Isso é o que a pessoa observa, não como ela é chamada."
     },
     "hint": "Procure o oposto de ouvinte negligente.",
     "learningObjective": "Sustentar com o texto o retrato do praticante.",

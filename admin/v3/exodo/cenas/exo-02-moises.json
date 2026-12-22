@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus de Isaque"
+          "text": "Deus de Abraão"
         },
         {
           "id": "b",
-          "text": "Deus de Abraão"
+          "text": "Deus de Isaque"
         },
         {
           "id": "c",
           "text": "Deus de Jacó"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Deus de Abraão, o Deus de Isaque e o Deus de Jacó",
       "feedbackCorrect": "Deus se liga à história de Abraão, Isaque e Jacó ao chamar Moisés.",
       "feedbackWrong": {
-        "a": "Isaque é citado depois de Abraão na apresentação de Deus.",
+        "b": "Isaque é citado depois de Abraão na apresentação de Deus.",
         "c": "Jacó fecha a lista dos patriarcas citados por Deus aqui."
       },
       "hint": "Leia a ordem dos nomes na fala de Deus.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o deserto estava muito quente"
+          "text": "Porque o lugar onde está é terra santa"
         },
         {
           "id": "b",
-          "text": "Porque o rebanho precisava descansar"
+          "text": "Porque o deserto estava muito quente"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Porque o lugar onde está é terra santa"
+          "text": "Porque o rebanho precisava descansar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o lugar em que estás é terra santa",
       "feedbackCorrect": "A presença de Deus torna aquele lugar santo e pede reverência.",
       "feedbackWrong": {
-        "a": "O motivo dado por Deus é a santidade do lugar, não o calor.",
-        "b": "O rebanho não é o motivo da ordem dada a Moisés.",
-        "c": "Não há palácio aqui; Moisés está junto ao monte de Deus."
+        "b": "O motivo dado por Deus é a santidade do lugar, não o calor.",
+        "c": "Não há palácio aqui; Moisés está junto ao monte de Deus.",
+        "d": "O rebanho não é o motivo da ordem dada a Moisés."
       },
       "hint": "Leia o motivo que o próprio Deus apresenta.",
       "learningObjective": "Observar a reverência diante da presença de Deus.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "profana"
-        },
-        {
-          "id": "b",
           "text": "comum"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "santa"
+        },
+        {
+          "id": "c",
+          "text": "profana"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o lugar em que estás é terra santa",
       "feedbackCorrect": "Diante de Deus, aquele chão comum vira lugar de reverência.",
       "feedbackWrong": {
-        "a": "O texto afirma o contrário ao chamar o lugar diante de Deus.",
-        "b": "A presença de Deus distingue aquele lugar de um chão qualquer."
+        "a": "A presença de Deus distingue aquele lugar de um chão qualquer.",
+        "c": "O texto afirma o contrário ao chamar o lugar diante de Deus."
       },
       "hint": "Leia a última parte da ordem de Deus.",
       "learningObjective": "Lembrar que a presença de Deus torna o lugar santo.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Exatores: os opressores do povo"
+          "text": "Enviarei: Deus envia Moisés ao Egito"
         },
         {
           "id": "b",
-          "text": "Aflição: a dor do povo no Egito"
+          "text": "Exatores: os opressores do povo"
         },
         {
           "id": "c",
-          "text": "Enviarei: Deus envia Moisés ao Egito"
+          "text": "Aflição: a dor do povo no Egito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tenho visto a aflição do meu povo",
       "feedbackCorrect": "Aflição aparece nos dois versos: Deus vê a dor do povo no Egito.",
       "feedbackWrong": {
-        "a": "Exatores está só em Êxodo 3:7. Procure a palavra que está nos dois versos.",
-        "c": "Enviarei está só em Atos 7:34. Procure a palavra que está nos dois versos."
+        "a": "Enviarei está só em Atos 7:34. Procure a palavra que está nos dois versos.",
+        "b": "Exatores está só em Êxodo 3:7. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Deus vê no Egito.",
       "learningObjective": "Ligar a aflição do povo, vista por Deus, nos dois relatos.",
@@ -476,7 +476,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -484,16 +484,16 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "para"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desci para livrá-lo das mãos dos egípcios",
       "feedbackCorrect": "Deus desce com um alvo claro, livrar o povo das mãos dos egípcios.",
       "feedbackWrong": {
-        "b": "Esse termo indica de quem o povo será livrado, não o alvo.",
-        "c": "Esse termo nomeia o destino do povo, não o alvo da descida."
+        "a": "Esse termo nomeia o destino do povo, não o alvo da descida.",
+        "b": "Esse termo indica de quem o povo será livrado, não o alvo."
       },
       "hint": "Olhe o início da ação de Deus.",
       "learningObjective": "Reconhecer o marcador de propósito em Êxodo 3:8.",
@@ -520,7 +520,7 @@
         },
         {
           "id": "b",
-          "text": "Deus promete estar com Moisés na missão"
+          "text": "Deus troca Moisés por alguém mais confiante"
         },
         {
           "id": "c",
@@ -528,17 +528,17 @@
         },
         {
           "id": "d",
-          "text": "Deus troca Moisés por alguém mais confiante"
+          "text": "Deus promete estar com Moisés na missão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Certamente estarei contigo",
       "feedbackCorrect": "A resposta à fraqueza de Moisés é a presença prometida de Deus.",
       "feedbackWrong": {
         "a": "Deus não aponta prestígio de Moisés, e sim sua própria presença.",
-        "c": "O envio ao faraó continua; muda a garantia que Moisés recebe.",
-        "d": "Deus mantém o envio de Moisés, mesmo com a hesitação dele."
+        "b": "Deus mantém o envio de Moisés, mesmo com a hesitação dele.",
+        "c": "O envio ao faraó continua; muda a garantia que Moisés recebe."
       },
       "hint": "Veja o que Deus promete, e não o que Moisés tem.",
       "learningObjective": "Relacionar a hesitação de Moisés com a promessa de Deus.",
@@ -606,7 +606,7 @@
       "options": [
         {
           "id": "a",
-          "text": "depressa"
+          "text": "contigo"
         },
         {
           "id": "b",
@@ -614,16 +614,16 @@
         },
         {
           "id": "c",
-          "text": "contigo"
+          "text": "depressa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Certamente estarei contigo",
       "feedbackCorrect": "A garantia de Moisés não é sua força, e sim Deus com ele.",
       "feedbackWrong": {
-        "a": "Isso fala de velocidade, e o texto fala de presença de Deus.",
-        "b": "Deus promete companhia, não deixar Moisés por conta própria."
+        "b": "Deus promete companhia, não deixar Moisés por conta própria.",
+        "c": "Isso fala de velocidade, e o texto fala de presença de Deus."
       },
       "hint": "Leia a primeira frase da resposta de Deus.",
       "learningObjective": "Compreender a promessa que sustenta o chamado.",
@@ -654,24 +654,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão cria o nome de Deus"
+          "text": "Deus revela-se como aquele que é"
         },
         {
           "id": "b",
-          "text": "Moisés volta no tempo de Jesus"
+          "text": "Abraão cria o nome de Deus"
         },
         {
           "id": "c",
-          "text": "Deus revela-se como aquele que é"
+          "text": "Moisés volta no tempo de Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "EU SOU O QUE SOU",
       "feedbackCorrect": "Êxodo e Apocalipse dizem a mesma ideia: Deus é aquele que é.",
       "feedbackWrong": {
-        "a": "Abraão não aparece em nenhum dos dois versos.",
-        "b": "Jesus não aparece em nenhum dos dois versos; é o Senhor Deus quem fala."
+        "b": "Abraão não aparece em nenhum dos dois versos.",
+        "c": "Jesus não aparece em nenhum dos dois versos; é o Senhor Deus quem fala."
       },
       "hint": "Veja como Deus se apresenta nos dois textos.",
       "learningObjective": "Ligar o nome EU SOU de Êxodo ao aquele que é de Apocalipse.",
@@ -787,7 +787,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome prova que Deus depende da fé de Moisés para existir"
+          "text": "O nome esconde Deus para que ninguém o conheça de verdade"
         },
         {
           "id": "b",
@@ -799,7 +799,7 @@
         },
         {
           "id": "d",
-          "text": "O nome esconde Deus para que ninguém o conheça de verdade"
+          "text": "O nome prova que Deus depende da fé de Moisés para existir"
         }
       ],
       "correctOptionId": "b",
@@ -807,9 +807,9 @@
       "evidenceSpan": "EU SOU O QUE SOU",
       "feedbackCorrect": "Deus se apresenta por si mesmo ao povo que ele vai libertar.",
       "feedbackWrong": {
-        "a": "Deus já tinha visto, ouvido e descido antes de Moisés perguntar; ele não depende da fé de Moisés.",
+        "a": "Deus manda Moisés dizer o nome ao povo, não escondê-lo dele.",
         "c": "O nome responde à pergunta do povo, não é um truque de efeito.",
-        "d": "Deus manda Moisés dizer o nome ao povo, não escondê-lo dele."
+        "d": "Deus já tinha visto, ouvido e descido antes de Moisés perguntar; ele não depende da fé de Moisés."
       },
       "hint": "Veja a pergunta de Moisés e a resposta que Deus manda dar.",
       "learningObjective": "Escolher a interpretação sustentada sobre o nome de Deus.",
@@ -882,20 +882,20 @@
         },
         {
           "id": "b",
-          "text": "SOU"
+          "text": "era"
         },
         {
           "id": "c",
-          "text": "era"
+          "text": "SOU"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "EU SOU O QUE SOU",
       "feedbackCorrect": "Deus se apresenta no presente absoluto, dono de si e fiel ao povo.",
       "feedbackWrong": {
         "a": "Isso fala de chegada, não do nome que Deus revela de si.",
-        "c": "Isso limitaria Deus ao passado, e o texto o apresenta agora."
+        "b": "Isso limitaria Deus ao passado, e o texto o apresenta agora."
       },
       "hint": "Leia a fala de Deus citada no versículo.",
       "learningObjective": "Lembrar o termo central do nome revelado por Deus.",
@@ -926,7 +926,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Acesso à presença santa de Deus"
+          "text": "Um templo feito por mãos humanas"
         },
         {
           "id": "b",
@@ -934,16 +934,16 @@
         },
         {
           "id": "c",
-          "text": "Um templo feito por mãos humanas"
+          "text": "Acesso à presença santa de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não te chegues para cá",
       "feedbackCorrect": "Hebreus diz que agora há ousadia para entrar na presença de Deus.",
       "feedbackWrong": {
-        "b": "Moisés ouve e responde a Deus, não recusa sua voz aqui.",
-        "c": "Na sarça não há templo; há presença de Deus no deserto."
+        "a": "Na sarça não há templo; há presença de Deus no deserto.",
+        "b": "Moisés ouve e responde a Deus, não recusa sua voz aqui."
       },
       "hint": "Compare quem pode chegar perto de Deus nos dois trechos.",
       "learningObjective": "Ligar a sarça à presença de Deus aberta em Hebreus.",

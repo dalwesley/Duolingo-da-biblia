@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "boieiro"
+          "text": "profeta"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "boieiro"
         },
         {
           "id": "c",
           "text": "filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou apenas um boieiro",
       "feedbackCorrect": "Antes de profetizar, Amós cuidava de gado no campo.",
       "feedbackWrong": {
-        "b": "Esse é o título que Amós diz não ter de origem.",
+        "a": "Esse é o título que Amós diz não ter de origem.",
         "c": "Filho aparece no título negado, não no trabalho dele."
       },
       "hint": "Leia a parte da resposta que fala do campo.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jeroboão"
+          "text": "Amazias"
         },
         {
           "id": "b",
-          "text": "O próprio Amós"
-        },
-        {
-          "id": "c",
           "text": "Isaque"
         },
         {
+          "id": "c",
+          "text": "O próprio Amós"
+        },
+        {
           "id": "d",
-          "text": "Amazias"
+          "text": "Jeroboão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, Amazias disse a Amós",
       "feedbackCorrect": "Amazias, ligado ao santuário, tenta expulsar o profeta.",
       "feedbackWrong": {
-        "a": "Jeroboão é citado na profecia, não quem expulsa aqui.",
-        "b": "Amós é quem recebe a ordem de fugir, não quem a dá.",
-        "c": "Isaque aparece depois, na casa citada em 7:16."
+        "b": "Isaque aparece depois, na casa citada em 7:16.",
+        "c": "Amós é quem recebe a ordem de fugir, não quem a dá.",
+        "d": "Jeroboão é citado na profecia, não quem expulsa aqui."
       },
       "hint": "Veja quem fala no início do versículo.",
       "learningObjective": "Observar quem expulsa Amós.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "oliveiras"
-        },
-        {
-          "id": "b",
           "text": "sicômoros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vinhas"
+        },
+        {
+          "id": "c",
+          "text": "oliveiras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "colhedor de sicômoros",
       "feedbackCorrect": "Trabalho simples no campo, antes do chamado de Deus.",
       "feedbackWrong": {
-        "a": "Oliveiras não são citadas na resposta de Amós.",
-        "c": "Vinhas aparecem em outras cenas de Amós, não aqui."
+        "b": "Vinhas aparecem em outras cenas de Amós, não aqui.",
+        "c": "Oliveiras não são citadas na resposta de Amós."
       },
       "hint": "É a última palavra da resposta dele.",
       "learningObjective": "Lembrar o segundo trabalho de Amós.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gado: Amós estava com o gado no campo"
+          "text": "Leão: o leão que brada"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Leão: o leão que brada"
+          "text": "Gado: Amós estava com o gado no campo"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "profetiza ao meu povo",
       "feedbackCorrect": "Profetizar aparece nos dois versos: quando o Senhor fala, Amós não pode calar.",
       "feedbackWrong": {
-        "a": "Gado está só em Amós 7:15. Procure a palavra que está nos dois versos.",
-        "c": "Leão está só em Amós 3:8. Procure a palavra que está nos dois versos."
+        "a": "Leão está só em Amós 3:8. Procure a palavra que está nos dois versos.",
+        "c": "Gado está só em Amós 7:15. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que Amós faz quando o Senhor fala.",
       "learningObjective": "Ligar o chamado de Amós ao seu dever de profetizar.",
@@ -467,23 +467,23 @@
       "options": [
         {
           "id": "a",
-          "text": "meu"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "meu"
         },
         {
           "id": "c",
           "text": "Vai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas o Senhor me tirou de trás do gado",
       "feedbackCorrect": "Contra a expulsão humana, entra a ação do Senhor.",
       "feedbackWrong": {
-        "a": "Meu indica o povo de Deus, não marca a virada.",
+        "b": "Meu indica o povo de Deus, não marca a virada.",
         "c": "Vai é a ordem final de Deus, não a virada da cena."
       },
       "hint": "Procure a palavra que marca contraste.",
@@ -507,29 +507,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A origem simples torna o envio impossível"
-        },
-        {
-          "id": "b",
           "text": "O envio depende do santuário do rei"
         },
         {
+          "id": "b",
+          "text": "A origem simples torna o envio impossível"
+        },
+        {
           "id": "c",
-          "text": "O envio é prêmio pela fama de Amós"
+          "text": "A origem simples não impede o envio de Deus"
         },
         {
           "id": "d",
-          "text": "A origem simples não impede o envio de Deus"
+          "text": "O envio é prêmio pela fama de Amós"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas o Senhor me tirou de trás do gado",
       "feedbackCorrect": "Boieiro sem título, Amós é enviado pelo próprio Senhor.",
       "feedbackWrong": {
-        "a": "O texto mostra o contrário: Deus envia o simples.",
-        "b": "O santuário do rei expulsa; quem envia é o Senhor.",
-        "c": "Não há fama anterior: há gado e sicômoros."
+        "a": "O santuário do rei expulsa; quem envia é o Senhor.",
+        "b": "O texto mostra o contrário: Deus envia o simples.",
+        "d": "Não há fama anterior: há gado e sicômoros."
       },
       "hint": "Junte o trabalho de 7:14 com o envio de 7:15.",
       "learningObjective": "Relacionar origem simples e envio divino.",
@@ -597,23 +597,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tirou"
+          "text": "disse"
         },
         {
           "id": "b",
-          "text": "disse"
+          "text": "tirou"
         },
         {
           "id": "c",
           "text": "chamou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor me tirou de trás do gado",
       "feedbackCorrect": "Deus interrompe a vida no campo e dá nova missão.",
       "feedbackWrong": {
-        "b": "Dizer vem depois; antes, Deus age tirando Amós.",
+        "a": "Dizer vem depois; antes, Deus age tirando Amós.",
         "c": "A palavra usada é outra, ligada a sair do lugar."
       },
       "hint": "É a ação de Deus antes da fala dele.",
@@ -645,7 +645,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor envia quem chama"
+          "text": "Profeta escolhe a si mesmo"
         },
         {
           "id": "b",
@@ -653,16 +653,16 @@
         },
         {
           "id": "c",
-          "text": "Profeta escolhe a si mesmo"
+          "text": "Senhor envia quem chama"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vai, e profetiza ao meu povo de Israel",
       "feedbackCorrect": "Como Jeremias, Amós fala porque o Senhor o envia.",
       "feedbackWrong": {
-        "b": "O rei, aqui, expulsa; quem nomeia é o Senhor.",
-        "c": "Nenhum dos dois se escolhe: Deus chama e manda."
+        "a": "Nenhum dos dois se escolhe: Deus chama e manda.",
+        "b": "O rei, aqui, expulsa; quem nomeia é o Senhor."
       },
       "hint": "Veja quem manda nos dois textos.",
       "learningObjective": "Relacionar o envio de Amós e Jeremias.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "me tirou"
+          "text": "meu povo"
         },
         {
           "id": "b",
-          "text": "trás do gado"
+          "text": "me tirou"
         },
         {
           "id": "c",
-          "text": "meu povo"
+          "text": "trás do gado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor me tirou de trás do gado",
       "feedbackCorrect": "O Senhor age primeiro: ele é quem tira Amós do campo.",
       "feedbackWrong": {
-        "b": "Isso diz de onde ele saiu; a ação vem antes.",
-        "c": "Isso diz o destino do envio, não a ação sobre Amós."
+        "a": "Isso diz o destino do envio, não a ação sobre Amós.",
+        "c": "Isso diz de onde ele saiu; a ação vem antes."
       },
       "hint": "Procure o verbo ligado ao Senhor.",
       "learningObjective": "Sustentar no texto a iniciativa de Deus.",
@@ -782,25 +782,25 @@
         },
         {
           "id": "b",
-          "text": "Deus chama quem não se candidatou"
-        },
-        {
-          "id": "c",
           "text": "Só filhos de profetas podem falar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O santuário do rei manda em Deus"
+        },
+        {
+          "id": "d",
+          "text": "Deus chama quem não se candidatou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
       "feedbackCorrect": "Deus tira do campo quem nunca se candidatou a profeta.",
       "feedbackWrong": {
         "a": "A origem humilde é o ponto de partida, não anulação.",
-        "c": "Amós não é filho de profeta, e Deus o envia.",
-        "d": "Betel expulsa, mas o envio do Senhor permanece."
+        "b": "Amós não é filho de profeta, e Deus o envia.",
+        "c": "Betel expulsa, mas o envio do Senhor permanece."
       },
       "hint": "Junte a negação do título com o envio.",
       "learningObjective": "Escolher a leitura sustentada sobre o chamado.",
@@ -873,20 +873,20 @@
         },
         {
           "id": "b",
-          "text": "profetiza"
+          "text": "fuja"
         },
         {
           "id": "c",
-          "text": "fuja"
+          "text": "profetiza"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vai, e profetiza ao meu povo de Israel",
       "feedbackCorrect": "A missão dada por Deus é falar ao seu povo.",
       "feedbackWrong": {
         "a": "Comer o pão em Judá é a sugestão de Amazias.",
-        "c": "Fugir é a ordem de Amazias, não a do Senhor."
+        "b": "Fugir é a ordem de Amazias, não a do Senhor."
       },
       "hint": "É a palavra que define a missão dele.",
       "learningObjective": "Lembrar a ordem que define a missão.",
@@ -921,20 +921,20 @@
         },
         {
           "id": "b",
-          "text": "Deus escolhe os simples"
+          "text": "Deus busca os famosos"
         },
         {
           "id": "c",
-          "text": "Deus busca os famosos"
+          "text": "Deus escolhe os simples"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sou apenas um boieiro e colhedor de sicômoros",
       "feedbackCorrect": "Paulo e Amós mostram Deus agindo por quem é simples.",
       "feedbackWrong": {
         "a": "Amós não tem título herdado, e Deus o chama.",
-        "c": "Amós não tinha fama: tinha gado e sicômoros."
+        "b": "Amós não tinha fama: tinha gado e sicômoros."
       },
       "hint": "Veja quem Paulo diz que Deus escolhe.",
       "learningObjective": "Ligar Amós ao Deus que escolhe os simples.",

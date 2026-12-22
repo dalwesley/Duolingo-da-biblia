@@ -49,7 +49,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "Esaú"
       },
       {
         "id": "b",
@@ -57,16 +57,16 @@
       },
       {
         "id": "c",
-        "text": "Esaú"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não foi Esaú irmão de Jacó?",
     "feedbackCorrect": "O texto apresenta os dois irmãos ao responder à pergunta do povo.",
     "feedbackWrong": {
-      "a": "Esse nome indica quem fala, não o irmão.",
-      "b": "Esse é o outro irmão, não o nome pedido aqui."
+      "b": "Esse é o outro irmão, não o nome pedido aqui.",
+      "c": "Esse nome indica quem fala, não o irmão."
     },
     "hint": "Procure a pergunta feita dentro do versículo.",
     "learningObjective": "Identificar os irmãos citados na resposta de Deus.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Agradece sem fazer perguntas"
+        "text": "Pede um novo profeta"
       },
       {
         "id": "b",
@@ -97,21 +97,21 @@
       },
       {
         "id": "c",
-        "text": "Pede um novo profeta"
+        "text": "Pergunta em que Deus o amou"
       },
       {
         "id": "d",
-        "text": "Pergunta em que Deus o amou"
+        "text": "Agradece sem fazer perguntas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Em que nos amaste?",
     "feedbackCorrect": "O povo responde à afirmação de Deus com uma pergunta direta.",
     "feedbackWrong": {
-      "a": "O texto mostra uma pergunta, não um agradecimento.",
+      "a": "Nenhum pedido de profeta aparece neste versículo.",
       "b": "O povo fala com Deus, em vez de sair em silêncio.",
-      "c": "Nenhum pedido de profeta aparece neste versículo."
+      "d": "O texto mostra uma pergunta, não um agradecimento."
     },
     "hint": "Leia a reação do povo no meio do versículo.",
     "learningObjective": "Observar a reação do povo à afirmação de Deus.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deserto"
+        "text": "desolação"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "desolação"
+        "text": "deserto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "fiz dos seus montes uma desolação",
     "feedbackCorrect": "Os montes de Esaú viraram um lugar vazio, entregue aos animais do deserto.",
     "feedbackWrong": {
-      "a": "O deserto é o cenário citado no fim, não o destino dos montes.",
-      "b": "A herança é entregue, mas não é o que os montes viraram."
+      "b": "A herança é entregue, mas não é o que os montes viraram.",
+      "c": "O deserto é o cenário citado no fim, não o destino dos montes."
     },
     "hint": "Leia o que acontece logo depois dos montes.",
     "learningObjective": "Lembrar o destino descrito para os montes de Esaú.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Malaquias 1:2 comunica que se liga a este contexto?",
-    "prompt": "O que Malaquias 1:2 comunica que se liga a este contexto?",
-    "cue": "O que Malaquias 1:2 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Malaquias 1:2 a João 15:9?",
+    "prompt": "Que palavra liga Malaquias 1:2 a João 15:9?",
+    "cue": "Que palavra liga Malaquias 1:2 a João 15:9?",
     "verseRef": "Malaquias 1:2–3",
     "passageText": "Eu os amei, diz o Senhor; mas vocês perguntam: \"Em que nos amaste? Não foi Esaú irmão de Jacó?\" —diz o Senhor; entretanto, amei a Jacó; E aborreci Esaú; fiz dos seus montes uma desolação e entreguei a sua herança aos chacais do deserto.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "Eu os amei, diz o Senhor; mas vocês perguntam: \"Em que nos amaste? Não foi Esaú irmão de Jacó?\" —diz o Senhor; entretanto, amei a Jacó;"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo duvida do amor que Deus declarou por ele."
+      "ref": "João 15:9",
+      "text": "Assim como o Pai me amou, assim também eu os amei; permaneçam no meu amor."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo encerra a conversa"
+        "text": "Amei: o mesmo verbo nos dois versos"
       },
       {
         "id": "b",
-        "text": "O amor depende do povo"
+        "text": "Esaú: o irmão de Jacó em Malaquias"
       },
       {
         "id": "c",
-        "text": "Deus afirma seu amor"
+        "text": "Permaneçam: Jesus pede que fiquem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eu os amei, diz o Senhor",
-    "feedbackCorrect": "Antes da dúvida do povo, o Senhor já declarou o seu amor.",
+    "feedbackCorrect": "Amei aparece nos dois versos: Deus declara o seu amor em Malaquias e em João.",
     "feedbackWrong": {
-      "a": "O povo pergunta, e Deus continua falando com ele.",
-      "b": "Quem afirma o amor é Deus, não o povo."
+      "b": "Esaú está só em Malaquias 1:2. Procure a palavra que está nos dois versos.",
+      "c": "Permaneçam está só em João 15:9. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem fala primeiro no versículo.",
-    "learningObjective": "Ligar Malaquias 1:2 à afirmação do amor de Deus.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar a declaração de amor de Deus em Malaquias e em João.",
     "evidence": [
-      "Malaquias 1:2"
-    ]
+      "Malaquias 1:2",
+      "João 15:9"
+    ],
+    "link": {
+      "a": [
+        "Eu os amei",
+        "perguntam",
+        "Esaú"
+      ],
+      "b": [
+        "eu os amei",
+        "permaneçam",
+        "o Pai"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos dizem eu os amei: Deus declara o seu amor ao povo."
+    }
   },
   {
     "id": "malaquias-cam-malaquias-malaquias-01-eu-vos-tenho-amado-01",
@@ -302,23 +320,23 @@
     "options": [
       {
         "id": "a",
-        "text": "irmão"
+        "text": "entretanto"
       },
       {
         "id": "b",
-        "text": "entretanto"
+        "text": "irmão"
       },
       {
         "id": "c",
         "text": "vocês"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "entretanto, amei a Jacó",
     "feedbackCorrect": "Depois da pergunta, Deus retoma a palavra e reafirma sua escolha.",
     "feedbackWrong": {
-      "a": "Esse termo liga os dois homens citados, não retoma a fala.",
+      "b": "Esse termo liga os dois homens citados, não retoma a fala.",
       "c": "Esse pronome aponta o povo que pergunta."
     },
     "hint": "Procure a palavra curta logo antes da reafirmação.",
@@ -346,24 +364,24 @@
       },
       {
         "id": "b",
-        "text": "Recusa responder e encerra o livro"
+        "text": "Aponta uma escolha concreta na história"
       },
       {
         "id": "c",
-        "text": "Aponta uma escolha concreta na história"
+        "text": "Recusa responder e encerra o livro"
       },
       {
         "id": "d",
         "text": "Muda de assunto e fala do templo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "entretanto, amei a Jacó",
     "feedbackCorrect": "Deus responde lembrando o que fez na história de dois irmãos.",
     "feedbackWrong": {
       "a": "Nenhuma promessa de riqueza aparece nesta resposta.",
-      "b": "Deus responde com a história, em vez de encerrar a conversa.",
+      "c": "Deus responde com a história, em vez de encerrar a conversa.",
       "d": "O templo só aparece depois; aqui a resposta olha para trás."
     },
     "hint": "Veja para onde Deus aponta ao responder.",
@@ -436,11 +454,11 @@
       },
       {
         "id": "b",
-        "text": "aceitam"
+        "text": "calam"
       },
       {
         "id": "c",
-        "text": "calam"
+        "text": "aceitam"
       }
     ],
     "correctOptionId": "a",
@@ -448,8 +466,8 @@
     "evidenceSpan": "mas vocês perguntam",
     "feedbackCorrect": "A reação registrada é uma pergunta feita diretamente a Deus.",
     "feedbackWrong": {
-      "b": "O texto não mostra aceitação imediata, mas uma pergunta.",
-      "c": "O povo fala, em vez de ficar em silêncio."
+      "b": "O povo fala, em vez de ficar em silêncio.",
+      "c": "O texto não mostra aceitação imediata, mas uma pergunta."
     },
     "hint": "Leia o verbo ligado ao povo no versículo.",
     "learningObjective": "Compreender a reação do povo como pergunta a Deus.",
@@ -480,31 +498,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo retoma Jacó e Esaú"
-      },
-      {
-        "id": "b",
         "text": "Dois irmãos são esquecidos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Paulo descarta Malaquias"
+      },
+      {
+        "id": "c",
+        "text": "Paulo retoma Jacó e Esaú"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "amei a Jacó",
     "feedbackCorrect": "Paulo cita este trecho ao falar da escolha de Deus na história.",
     "feedbackWrong": {
-      "b": "Os dois irmãos são justamente o centro dos dois textos.",
-      "c": "Paulo cita Malaquias, em vez de descartar o profeta."
+      "a": "Os dois irmãos são justamente o centro dos dois textos.",
+      "b": "Paulo cita Malaquias, em vez de descartar o profeta."
     },
     "hint": "Compare os nomes citados nos dois trechos.",
     "learningObjective": "Relacionar Malaquias 1:2 com a citação feita por Paulo.",
     "evidence": [
       "Malaquias 1:2",
       "Romanos 9:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Esaú",
+        "perguntam",
+        "diz o Senhor"
+      ],
+      "b": [
+        "aborreci",
+        "Amei",
+        "Como está escrito"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Malaquias fala de Esaú; Paulo cita o texto: Deus amou Jacó e aborreceu Esaú."
+    }
   },
   {
     "id": "malaquias-pro-malaquias-malaquias-01-eu-vos-tenho-amado-01",
@@ -556,23 +591,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Jacó"
+        "text": "Esaú"
       },
       {
         "id": "b",
-        "text": "Esaú"
+        "text": "Jacó"
       },
       {
         "id": "c",
         "text": "Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "amei a Jacó",
     "feedbackCorrect": "É esse nome que sustenta a resposta de Deus à dúvida do povo.",
     "feedbackWrong": {
-      "b": "Esse irmão aparece em contraste com o nome pedido.",
+      "a": "Esse irmão aparece em contraste com o nome pedido.",
       "c": "Esse nome indica quem fala a frase toda."
     },
     "hint": "Leia o fim do versículo.",
@@ -596,29 +631,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus afirma seu amor antes de ser compreendido"
-      },
-      {
-        "id": "b",
         "text": "Perguntar a Deus encerra a conversa"
       },
       {
+        "id": "b",
+        "text": "Deus afirma seu amor antes de ser compreendido"
+      },
+      {
         "id": "c",
-        "text": "Deus ama apenas quem nunca duvida"
+        "text": "Deus prova amor tratando todos igual"
       },
       {
         "id": "d",
-        "text": "Deus prova amor tratando todos igual"
+        "text": "Deus ama apenas quem nunca duvida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eu os amei, diz o Senhor",
     "feedbackCorrect": "A declaração de Deus vem primeiro; a compreensão do povo vem depois.",
     "feedbackWrong": {
-      "b": "A pergunta recebe resposta, e não um ponto final.",
-      "c": "O povo duvida e, mesmo assim, Deus lhe fala.",
-      "d": "O texto distingue os dois irmãos, em vez de igualá-los."
+      "a": "A pergunta recebe resposta, e não um ponto final.",
+      "c": "O texto distingue os dois irmãos, em vez de igualá-los.",
+      "d": "O povo duvida e, mesmo assim, Deus lhe fala."
     },
     "hint": "Compare quem fala primeiro e quem pergunta depois.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o amor de Deus.",
@@ -688,7 +723,7 @@
     "options": [
       {
         "id": "a",
-        "text": "amei"
+        "text": "aborreci"
       },
       {
         "id": "b",
@@ -696,16 +731,16 @@
       },
       {
         "id": "c",
-        "text": "aborreci"
+        "text": "amei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "E aborreci Esaú",
     "feedbackCorrect": "O contraste do texto é forte e mostra uma escolha com lados distintos.",
     "feedbackWrong": {
-      "a": "Esse verbo foi usado para o outro irmão, no versículo anterior.",
-      "b": "Esse verbo fala da herança, não abre a frase sobre Esaú."
+      "b": "Esse verbo fala da herança, não abre a frase sobre Esaú.",
+      "c": "Esse verbo foi usado para o outro irmão, no versículo anterior."
     },
     "hint": "Leia o verbo que abre o versículo.",
     "learningObjective": "Lembrar o termo que marca o contraste entre os irmãos.",
@@ -736,7 +771,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A escolha começa em Gênesis"
+        "text": "Gênesis corrige Malaquias"
       },
       {
         "id": "b",
@@ -744,23 +779,41 @@
       },
       {
         "id": "c",
-        "text": "Gênesis corrige Malaquias"
+        "text": "A escolha começa em Gênesis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não foi Esaú irmão de Jacó?",
     "feedbackCorrect": "Antes de Malaquias, Gênesis já falava dos dois irmãos e de seus caminhos.",
     "feedbackWrong": {
-      "b": "Os textos mostram caminhos distintos para os dois irmãos.",
-      "c": "Malaquias lembra Gênesis, em vez de ser corrigido por ele."
+      "a": "Malaquias lembra Gênesis, em vez de ser corrigido por ele.",
+      "b": "Os textos mostram caminhos distintos para os dois irmãos."
     },
     "hint": "Veja há quanto tempo essa história é contada.",
     "learningObjective": "Ligar a lembrança de Malaquias ao começo da história em Gênesis.",
     "evidence": [
       "Malaquias 1:2",
       "Gênesis 25:23"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Esaú",
+        "perguntam",
+        "nos amaste"
+      ],
+      "b": [
+        "mais velho",
+        "ventre",
+        "dividirão"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esaú é o mais velho que serviria ao mais jovem: a escolha de Deus vem desde Gênesis.",
+      "ask": true
+    }
   },
   {
     "id": "malaquias-sem-malaquias-malaquias-02-o-mensageiro-da-alia-01",
@@ -816,11 +869,11 @@
       },
       {
         "id": "b",
-        "text": "caminho"
+        "text": "templo"
       },
       {
         "id": "c",
-        "text": "templo"
+        "text": "caminho"
       }
     ],
     "correctOptionId": "a",
@@ -828,8 +881,8 @@
     "evidenceSpan": "eu envio o meu mensageiro",
     "feedbackCorrect": "O enviado vai adiante, preparando tudo para a vinda do Senhor.",
     "feedbackWrong": {
-      "b": "Isso é o que será preparado, não quem é enviado.",
-      "c": "Isso é o lugar da vinda, não o enviado."
+      "b": "Isso é o lugar da vinda, não o enviado.",
+      "c": "Isso é o que será preparado, não quem é enviado."
     },
     "hint": "Procure o objeto direto do verbo enviar.",
     "learningObjective": "Identificar quem o Senhor envia em Malaquias 3:1.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um sacerdote de outro povo"
-      },
-      {
-        "id": "b",
-        "text": "O profeta que escreveu o livro"
-      },
-      {
-        "id": "c",
         "text": "O Senhor que vem ao templo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Um rei guerreiro de Judá"
+      },
+      {
+        "id": "c",
+        "text": "O profeta que escreveu o livro"
+      },
+      {
+        "id": "d",
+        "text": "Um sacerdote de outro povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "virá ao seu templo o Senhor, a quem vós buscais",
     "feedbackCorrect": "A expectativa do povo é pela vinda do próprio Senhor ao templo.",
     "feedbackWrong": {
-      "a": "Nenhum sacerdote estrangeiro é citado neste anúncio.",
-      "b": "O profeta anuncia a vinda; ele não é o esperado.",
-      "d": "O texto fala do Senhor vindo, não de um rei de Judá."
+      "b": "O texto fala do Senhor vindo, não de um rei de Judá.",
+      "c": "O profeta anuncia a vinda; ele não é o esperado.",
+      "d": "Nenhum sacerdote estrangeiro é citado neste anúncio."
     },
     "hint": "Leia os títulos dados a quem vem no versículo.",
     "learningObjective": "Observar quem o povo espera em Malaquias 3:1.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Malaquias 3:1 comunica que se liga a este contexto?",
-    "prompt": "O que Malaquias 3:1 comunica que se liga a este contexto?",
-    "cue": "O que Malaquias 3:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Malaquias 3:1 a Marcos 1:2?",
+    "prompt": "Que palavra liga Malaquias 3:1 a Marcos 1:2?",
+    "cue": "Que palavra liga Malaquias 3:1 a Marcos 1:2?",
     "verseRef": "Malaquias 3:1–2",
     "passageText": "Eis que eu envio o meu mensageiro, que preparará o caminho diante de mim; de repente, virá ao seu templo o Senhor, a quem vós buscais, o Anjo da Aliança, a quem desejais; eis que ele vem, diz o Senhor dos Exércitos. Mas quem poderá suportar o dia da sua vinda? E quem poderá subsistir quando ele aparecer? Pois ele é como o fogo do ourives e como a potassa dos lavandeiros.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Eis que eu envio o meu mensageiro, que preparará o caminho diante de mim; de repente, virá ao seu templo o Senhor, a quem vós buscais, o Anjo da Aliança, a quem desejais; eis que ele vem, diz o Senhor dos Exércitos."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo espera a vinda do Senhor ao templo."
+      "ref": "Marcos 1:2",
+      "text": "Como está escrito nos profetas: Eis que envio o meu mensageiro diante da tua face para preparar o teu caminho;"
     },
     "options": [
       {
         "id": "a",
-        "text": "O templo será abandonado"
+        "text": "Mensageiro: o enviado que vem antes"
       },
       {
         "id": "b",
-        "text": "O povo dispensa preparo"
+        "text": "Templo: o lugar da vinda em Malaquias"
       },
       {
         "id": "c",
-        "text": "Um mensageiro vem antes"
+        "text": "Aliança: a promessa que Deus renova"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu envio o meu mensageiro",
-    "feedbackCorrect": "A vinda esperada é precedida por alguém que prepara tudo.",
+    "feedbackCorrect": "Mensageiro aparece nos dois versos: Malaquias promete o enviado, e Marcos o cita.",
     "feedbackWrong": {
-      "a": "O anúncio é de vinda ao templo, não de abandono dele.",
-      "b": "O preparo é justamente o centro do anúncio."
+      "b": "Templo está só em Malaquias 3:1. Procure a palavra que está nos dois versos.",
+      "c": "Aliança está só em Malaquias 3:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o que acontece antes da vinda.",
-    "learningObjective": "Ligar Malaquias 3:1 à preparação que antecede a vinda.",
+    "hint": "Procure a palavra que aparece nos dois versos.",
+    "learningObjective": "Ligar o mensageiro prometido em Malaquias ao citado em Marcos.",
     "evidence": [
-      "Malaquias 3:1"
-    ]
+      "Malaquias 3:1",
+      "Marcos 1:2"
+    ],
+    "link": {
+      "a": [
+        "mensageiro",
+        "templo",
+        "Senhor dos Exércitos"
+      ],
+      "b": [
+        "mensageiro",
+        "nos profetas",
+        "teu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Os dois versos falam do mensageiro que vai diante do Senhor e prepara o caminho."
+    }
   },
   {
     "id": "malaquias-cam-malaquias-malaquias-02-o-mensageiro-da-alia-01",
@@ -1105,28 +1176,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Cancela a vinda anunciada antes"
-      },
-      {
-        "id": "b",
         "text": "Mostra que a vinda desejada também purifica"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Adia a vinda para outro povo"
+      },
+      {
+        "id": "c",
+        "text": "Cancela a vinda anunciada antes"
       },
       {
         "id": "d",
         "text": "Troca o templo por outro lugar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "quem poderá suportar o dia da sua vinda?",
     "feedbackCorrect": "A vinda tão desejada chega com força para limpar o seu povo.",
     "feedbackWrong": {
-      "a": "A vinda continua anunciada; o tom é que fica mais sério.",
-      "c": "O povo continua sendo o alvo da vinda anunciada.",
+      "b": "O povo continua sendo o alvo da vinda anunciada.",
+      "c": "A vinda continua anunciada; o tom é que fica mais sério.",
       "d": "O templo segue no centro; nada muda de lugar aqui."
     },
     "hint": "Compare o desejo do verso 1 com a pergunta do verso 2.",
@@ -1195,7 +1266,7 @@
     "options": [
       {
         "id": "a",
-        "text": "purificará"
+        "text": "esquecerá"
       },
       {
         "id": "b",
@@ -1203,16 +1274,16 @@
       },
       {
         "id": "c",
-        "text": "esquecerá"
+        "text": "purificará"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "purificará os filhos de Levi",
     "feedbackCorrect": "O alvo não é descartar essas pessoas, mas limpá-las por dentro.",
     "feedbackWrong": {
-      "b": "Depois disso eles oferecem; não são expulsos do serviço.",
-      "c": "O texto anuncia ação cuidadosa, não esquecimento."
+      "a": "O texto anuncia ação cuidadosa, não esquecimento.",
+      "b": "Depois disso eles oferecem; não são expulsos do serviço."
     },
     "hint": "Leia o verbo ligado aos levitas.",
     "learningObjective": "Compreender o que a vinda do Senhor faz com os levitas.",
@@ -1243,31 +1314,48 @@
     "options": [
       {
         "id": "a",
-        "text": "O caminho dispensa preparo"
-      },
-      {
-        "id": "b",
         "text": "Jesus descarta o profeta"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Jesus cita o mensageiro prometido"
+      },
+      {
+        "id": "c",
+        "text": "O caminho dispensa preparo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu envio o meu mensageiro",
     "feedbackCorrect": "Jesus usa as palavras de Malaquias ao falar de João Batista.",
     "feedbackWrong": {
-      "a": "Nos dois textos, alguém vai adiante preparando tudo.",
-      "b": "Jesus cita o texto com respeito, ao falar de João."
+      "a": "Jesus cita o texto com respeito, ao falar de João.",
+      "c": "Nos dois textos, alguém vai adiante preparando tudo."
     },
     "hint": "Veja quem Jesus está descrevendo em Mateus.",
     "learningObjective": "Relacionar a promessa de Malaquias com as palavras de Jesus.",
     "evidence": [
       "Malaquias 3:1",
       "Mateus 11:10"
-    ]
+    ],
+    "link": {
+      "a": [
+        "meu mensageiro",
+        "templo",
+        "buscais"
+      ],
+      "b": [
+        "este é aquele",
+        "diante de você",
+        "seu caminho"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Mateus cita Malaquias: este é aquele de quem está escrito, o mensageiro enviado antes do Senhor."
+    }
   },
   {
     "id": "malaquias-pro-malaquias-malaquias-02-o-mensageiro-da-alia-01",
@@ -1319,11 +1407,11 @@
     "options": [
       {
         "id": "a",
-        "text": "dia"
+        "text": "ourives"
       },
       {
         "id": "b",
-        "text": "ourives"
+        "text": "dia"
       },
       {
         "id": "c",
@@ -1335,8 +1423,8 @@
     "evidenceSpan": "ele é como o fogo do ourives",
     "feedbackCorrect": "Essa imagem mostra uma presença que limpa por dentro, como calor no metal.",
     "feedbackWrong": {
-      "a": "Esse termo marca o tempo da vinda, não a imagem pedida.",
-      "b": "Esse é o artesão da comparação, não a imagem central."
+      "a": "Esse é o artesão da comparação, não a imagem central.",
+      "b": "Esse termo marca o tempo da vinda, não a imagem pedida."
     },
     "hint": "Procure o elemento comparado a quem vem.",
     "learningObjective": "Sustentar com o texto a imagem da purificação.",
@@ -1363,25 +1451,25 @@
       },
       {
         "id": "b",
-        "text": "A vinda purifica para restaurar o culto"
+        "text": "A vinda dispensa qualquer mudança"
       },
       {
         "id": "c",
-        "text": "Só importa o templo, não as pessoas"
+        "text": "A vinda purifica para restaurar o culto"
       },
       {
         "id": "d",
-        "text": "A vinda dispensa qualquer mudança"
+        "text": "Só importa o templo, não as pessoas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "purificará os filhos de Levi",
     "feedbackCorrect": "A limpeza das pessoas leva a ofertas justas e agradáveis.",
     "feedbackWrong": {
       "a": "O resultado é um culto renovado, não abandono do povo.",
-      "c": "O texto começa pelas pessoas que servem no templo.",
-      "d": "As imagens de limpeza mostram mudança real e profunda."
+      "b": "As imagens de limpeza mostram mudança real e profunda.",
+      "d": "O texto começa pelas pessoas que servem no templo."
     },
     "hint": "Siga até o resultado final do processo descrito.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a purificação.",
@@ -1499,31 +1587,49 @@
     "options": [
       {
         "id": "a",
-        "text": "João prepara o povo"
+        "text": "O povo se prepara sozinho"
       },
       {
         "id": "b",
-        "text": "Elias dispensa João"
+        "text": "João prepara o povo"
       },
       {
         "id": "c",
-        "text": "O povo se prepara sozinho"
+        "text": "Elias dispensa João"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que preparará o caminho diante de mim",
     "feedbackCorrect": "Lucas descreve João indo adiante para deixar um povo preparado.",
     "feedbackWrong": {
-      "b": "Lucas liga João ao espírito e poder de Elias.",
-      "c": "Nos dois textos, Deus envia quem prepara o povo."
+      "a": "Nos dois textos, Deus envia quem prepara o povo.",
+      "c": "Lucas liga João ao espírito e poder de Elias."
     },
     "hint": "Veja a missão dada a João em Lucas.",
     "learningObjective": "Ligar o mensageiro de Malaquias a João Batista em Lucas.",
     "evidence": [
       "Malaquias 3:1",
       "Lucas 1:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "mensageiro",
+        "templo",
+        "Senhor dos Exércitos"
+      ],
+      "b": [
+        "Irá adiante dele",
+        "converter os corações",
+        "desobedientes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Malaquias promete um mensageiro que vai adiante; Lucas diz que João vai adiante do Senhor.",
+      "ask": true
+    }
   },
   {
     "id": "malaquias-sem-malaquias-malaquias-03-desafio-malaquias-01",
@@ -1575,24 +1681,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jacó"
-      },
-      {
-        "id": "b",
         "text": "vocês"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Esaú"
+      },
+      {
+        "id": "c",
+        "text": "Jacó"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "amei a Jacó",
     "feedbackCorrect": "Esse nome fecha a resposta de Deus à pergunta do povo.",
     "feedbackWrong": {
-      "b": "Esse pronome indica o povo que pergunta a Deus.",
-      "c": "Esse irmão aparece em contraste com o nome pedido."
+      "a": "Esse pronome indica o povo que pergunta a Deus.",
+      "b": "Esse irmão aparece em contraste com o nome pedido."
     },
     "hint": "Leia o fim do versículo.",
     "learningObjective": "Relembrar a escolha citada na abertura de Malaquias.",
@@ -1615,7 +1721,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A um rio tranquilo"
+        "text": "Ao fogo que limpa metal"
       },
       {
         "id": "b",
@@ -1623,20 +1729,20 @@
       },
       {
         "id": "c",
-        "text": "Ao fogo que limpa metal"
+        "text": "A um rio tranquilo"
       },
       {
         "id": "d",
         "text": "A um vento passageiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele é como o fogo do ourives",
     "feedbackCorrect": "As duas imagens do versículo falam de limpeza profunda.",
     "feedbackWrong": {
-      "a": "A comparação fala de calor que limpa, não de rio.",
       "b": "O tom do versículo é sério, não de festa.",
+      "c": "A comparação fala de calor que limpa, não de rio.",
       "d": "O texto usa imagens de limpeza, não de vento."
     },
     "hint": "Leia as comparações no fim do versículo.",
@@ -1705,23 +1811,23 @@
     "options": [
       {
         "id": "a",
-        "text": "antiga"
+        "text": "agradável"
       },
       {
         "id": "b",
-        "text": "agradável"
+        "text": "antiga"
       },
       {
         "id": "c",
         "text": "primeira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "será agradável ao Senhor",
     "feedbackCorrect": "Depois da purificação, a oferta volta a agradar ao Senhor.",
     "feedbackWrong": {
-      "a": "Os dias antigos são a comparação, não o adjetivo da oferta.",
+      "b": "Os dias antigos são a comparação, não o adjetivo da oferta.",
       "c": "Os primeiros anos são lembrados no fim, como comparação."
     },
     "hint": "Leia o adjetivo ligado à oferta.",
@@ -1753,29 +1859,46 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus purifica quem serve"
-      },
-      {
-        "id": "b",
         "text": "O culto dispensa mudança"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Os levitas se purificam sozinhos"
+      },
+      {
+        "id": "c",
+        "text": "Deus purifica quem serve"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "purificará os filhos de Levi",
     "feedbackCorrect": "Quem serve no templo é alcançado primeiro pela purificação.",
     "feedbackWrong": {
-      "b": "O texto inteiro fala de uma mudança profunda.",
-      "c": "Quem age para purificar é o Senhor que vem."
+      "a": "O texto inteiro fala de uma mudança profunda.",
+      "b": "Quem age para purificar é o Senhor que vem."
     },
     "hint": "Veja quem é purificado no versículo.",
     "learningObjective": "Ligar Malaquias 3:3 ao culto feito por pessoas purificadas.",
     "evidence": [
       "Malaquias 3:3"
+    ],
+    "pairs": [
+      {
+        "left": "Filhos de Levi",
+        "right": "Refinados como ouro e prata",
+        "ref": "Malaquias 3:3"
+      },
+      {
+        "left": "Esaú",
+        "right": "Aborrecido por Deus",
+        "ref": "Romanos 9:13"
+      },
+      {
+        "left": "Mensageiro",
+        "right": "Prepara o caminho do Senhor",
+        "ref": "Malaquias 3:1"
+      }
     ]
   },
   {
@@ -1793,7 +1916,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "caminho"
       },
       {
         "id": "b",
@@ -1801,16 +1924,16 @@
       },
       {
         "id": "c",
-        "text": "caminho"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "virá ao seu templo o Senhor",
     "feedbackCorrect": "A vinda anunciada tem endereço: a casa do próprio Senhor.",
     "feedbackWrong": {
-      "b": "Esse é quem vai adiante, não o lugar da vinda.",
-      "c": "Isso será preparado antes da vinda, não é o destino."
+      "a": "Isso será preparado antes da vinda, não é o destino.",
+      "b": "Esse é quem vai adiante, não o lugar da vinda."
     },
     "hint": "Procure o destino de quem vem.",
     "learningObjective": "Relembrar o destino da vinda anunciada em Malaquias 3:1.",
@@ -1912,7 +2035,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "prata"
       },
       {
         "id": "b",
@@ -1920,7 +2043,7 @@
       },
       {
         "id": "c",
-        "text": "prata"
+        "text": "ouro"
       }
     ],
     "correctOptionId": "b",
@@ -1928,8 +2051,8 @@
     "evidenceSpan": "então eles trarão ao SENHOR ofertas justas",
     "feedbackCorrect": "Essa palavra mostra o fruto que aparece depois da purificação.",
     "feedbackWrong": {
-      "a": "Esse metal também ilustra o refino, não o resultado.",
-      "c": "Esse metal ilustra o processo de limpeza."
+      "a": "Esse metal ilustra o processo de limpeza.",
+      "c": "Esse metal também ilustra o refino, não o resultado."
     },
     "hint": "Procure a palavra logo antes das ofertas.",
     "learningObjective": "Reconhecer o marcador de resultado em Malaquias 3:3.",
@@ -1952,29 +2075,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Troca o profeta por outro porta-voz"
+        "text": "Anuncia a destruição final do templo"
       },
       {
         "id": "b",
-        "text": "Abre um diálogo com afirmação e pergunta"
-      },
-      {
-        "id": "c",
         "text": "Encerra a conversa entre Deus e o povo"
       },
       {
+        "id": "c",
+        "text": "Abre um diálogo com afirmação e pergunta"
+      },
+      {
         "id": "d",
-        "text": "Anuncia a destruição final do templo"
+        "text": "Troca o profeta por outro porta-voz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas vocês perguntam",
     "feedbackCorrect": "O livro começa como conversa: Deus afirma, o povo pergunta, Deus responde.",
     "feedbackWrong": {
-      "a": "Nenhuma troca de porta-voz aparece na abertura.",
-      "c": "A conversa continua justamente a partir dessa pergunta.",
-      "d": "A abertura fala de amor e dúvida, não de destruição."
+      "a": "A abertura fala de amor e dúvida, não de destruição.",
+      "b": "A conversa continua justamente a partir dessa pergunta.",
+      "d": "Nenhuma troca de porta-voz aparece na abertura."
     },
     "hint": "Veja o ritmo de fala entre Deus e o povo.",
     "learningObjective": "Compreender a abertura de Malaquias como diálogo.",
@@ -2042,24 +2165,24 @@
     "options": [
       {
         "id": "a",
-        "text": "buscará"
-      },
-      {
-        "id": "b",
         "text": "desejará"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "preparará"
+      },
+      {
+        "id": "c",
+        "text": "buscará"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que preparará o caminho diante de mim",
     "feedbackCorrect": "A missão do enviado é deixar tudo pronto para quem vem.",
     "feedbackWrong": {
-      "a": "Quem busca é o povo, falando de quem vem.",
-      "b": "Quem deseja também é o povo, não o enviado."
+      "a": "Quem deseja também é o povo, não o enviado.",
+      "c": "Quem busca é o povo, falando de quem vem."
     },
     "hint": "Leia o verbo da missão do enviado.",
     "learningObjective": "Compreender a missão do mensageiro em Malaquias 3:1.",
@@ -2090,7 +2213,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Paulo descarta Malaquias"
+        "text": "Paulo retoma Jacó e Esaú"
       },
       {
         "id": "b",
@@ -2098,22 +2221,39 @@
       },
       {
         "id": "c",
-        "text": "Paulo retoma Jacó e Esaú"
+        "text": "Paulo descarta Malaquias"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "amei a Jacó",
     "feedbackCorrect": "Paulo cita este trecho ao falar da escolha de Deus na história.",
     "feedbackWrong": {
-      "a": "Paulo cita Malaquias, em vez de descartar o profeta.",
-      "b": "Os dois irmãos são o centro dos dois textos."
+      "b": "Os dois irmãos são o centro dos dois textos.",
+      "c": "Paulo cita Malaquias, em vez de descartar o profeta."
     },
     "hint": "Compare os nomes citados nos dois trechos.",
     "learningObjective": "Relacionar Malaquias 1:2 com a citação feita por Paulo.",
     "evidence": [
       "Malaquias 1:2",
       "Romanos 9:13"
+    ],
+    "pairs": [
+      {
+        "left": "Jacó",
+        "right": "Amado por Deus",
+        "ref": "Romanos 9:13"
+      },
+      {
+        "left": "Anjo da Aliança",
+        "right": "O Senhor a quem buscais",
+        "ref": "Malaquias 3:1"
+      },
+      {
+        "left": "Ofertas justas",
+        "right": "Trazidas por um povo purificado",
+        "ref": "Malaquias 3:3"
+      }
     ]
   },
   {
@@ -2131,24 +2271,24 @@
     "options": [
       {
         "id": "a",
-        "text": "irmão"
+        "text": "perguntam"
       },
       {
         "id": "b",
-        "text": "entretanto"
+        "text": "irmão"
       },
       {
         "id": "c",
-        "text": "perguntam"
+        "text": "entretanto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "entretanto, amei a Jacó",
     "feedbackCorrect": "Depois da pergunta do povo, Deus retoma e reafirma sua escolha.",
     "feedbackWrong": {
-      "a": "Esse termo liga os dois homens citados no texto.",
-      "c": "Esse verbo descreve a ação do povo que pergunta."
+      "a": "Esse verbo descreve a ação do povo que pergunta.",
+      "b": "Esse termo liga os dois homens citados no texto."
     },
     "hint": "Procure a palavra curta antes da reafirmação.",
     "learningObjective": "Reconhecer a virada na conversa de Malaquias 1:2.",
@@ -2291,29 +2431,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O templo importa mais que as pessoas"
+        "text": "Deus ama, vem e purifica seu povo"
       },
       {
         "id": "b",
-        "text": "O povo se salva sem a ação de Deus"
-      },
-      {
-        "id": "c",
         "text": "Deus se afasta de um povo que pergunta"
       },
       {
+        "id": "c",
+        "text": "O povo se salva sem a ação de Deus"
+      },
+      {
         "id": "d",
-        "text": "Deus ama, vem e purifica seu povo"
+        "text": "O templo importa mais que as pessoas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "purificará os filhos de Levi",
     "feedbackCorrect": "Amor afirmado, vinda anunciada e purificação resumem o trecho.",
     "feedbackWrong": {
-      "a": "A purificação começa pelas pessoas que servem ali.",
-      "b": "Em cada parte, quem age primeiro é Deus.",
-      "c": "Deus responde ao povo e anuncia sua vinda a ele."
+      "b": "Deus responde ao povo e anuncia sua vinda a ele.",
+      "c": "Em cada parte, quem age primeiro é Deus.",
+      "d": "A purificação começa pelas pessoas que servem ali."
     },
     "hint": "Junte a abertura do livro com o anúncio da vinda.",
     "learningObjective": "Escolher a leitura que resume o conjunto dos textos revisados.",
@@ -2383,7 +2523,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ferro"
+        "text": "ouro"
       },
       {
         "id": "b",
@@ -2391,7 +2531,7 @@
       },
       {
         "id": "c",
-        "text": "ouro"
+        "text": "ferro"
       }
     ],
     "correctOptionId": "b",
@@ -2399,8 +2539,8 @@
     "evidenceSpan": "como derretedor e purificador de prata",
     "feedbackCorrect": "A imagem do metal refinado mostra uma limpeza cuidadosa e profunda.",
     "feedbackWrong": {
-      "a": "Esse metal não é citado neste versículo.",
-      "c": "Esse metal aparece depois, junto com o refino dos levitas."
+      "a": "Esse metal aparece depois, junto com o refino dos levitas.",
+      "c": "Esse metal não é citado neste versículo."
     },
     "hint": "Leia o primeiro metal citado no versículo.",
     "learningObjective": "Lembrar a imagem central da purificação em Malaquias 3:3.",
@@ -2431,30 +2571,52 @@
     "options": [
       {
         "id": "a",
-        "text": "O caminho dispensa preparo"
+        "text": "Jesus descarta o profeta"
       },
       {
         "id": "b",
-        "text": "Jesus cita o mensageiro prometido"
+        "text": "O caminho dispensa preparo"
       },
       {
         "id": "c",
-        "text": "Jesus descarta o profeta"
+        "text": "Jesus cita o mensageiro prometido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu envio o meu mensageiro",
     "feedbackCorrect": "Jesus usa as palavras de Malaquias ao falar de João Batista.",
     "feedbackWrong": {
-      "a": "Nos dois textos, alguém vai adiante preparando tudo.",
-      "c": "Jesus cita o texto com respeito, ao falar de João."
+      "a": "Jesus cita o texto com respeito, ao falar de João.",
+      "b": "Nos dois textos, alguém vai adiante preparando tudo."
     },
     "hint": "Veja quem Jesus está descrevendo em Mateus.",
     "learningObjective": "Ligar a promessa de Malaquias às palavras de Jesus sobre João.",
     "evidence": [
       "Malaquias 3:1",
       "Mateus 11:10"
+    ],
+    "pairs": [
+      {
+        "left": "Filhos de Levi",
+        "right": "Purificados e refinados",
+        "ref": "Malaquias 3:3"
+      },
+      {
+        "left": "Deus",
+        "right": "Assenta-se como derretedor",
+        "ref": "Malaquias 3:3"
+      },
+      {
+        "left": "Jacó",
+        "right": "Amado por Deus",
+        "ref": "Romanos 9:13"
+      },
+      {
+        "left": "Anjo da Aliança",
+        "right": "A quem vós buscais",
+        "ref": "Malaquias 3:1"
+      }
     ]
   },
   {

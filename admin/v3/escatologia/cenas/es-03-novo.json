@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficará longe deles para sempre"
+          "text": "Deixará cada um por sua conta"
         },
         {
           "id": "b",
-          "text": "Habitará com eles como seu Deus"
-        },
-        {
-          "id": "c",
           "text": "Falará com eles só de longe"
         },
         {
+          "id": "c",
+          "text": "Ficará longe deles para sempre"
+        },
+        {
           "id": "d",
-          "text": "Deixará cada um por sua conta"
+          "text": "Habitará com eles como seu Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "A grande voz anuncia Deus morando com seu povo.",
       "feedbackWrong": {
-        "a": "A voz anuncia justamente a presença dele com eles.",
-        "c": "O texto fala de morar com eles, não de distância.",
-        "d": "Eles serão o povo dele, cuidados por sua presença."
+        "a": "Eles serão o povo dele, cuidados por sua presença.",
+        "b": "O texto fala de morar com eles, não de distância.",
+        "c": "A voz anuncia justamente a presença dele com eles."
       },
       "hint": "Ouça o que a grande voz anuncia.",
       "learningObjective": "Observar a promessa de Deus com seu povo.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "poeira"
-        },
-        {
-          "id": "b",
           "text": "lágrima"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sombra"
+        },
+        {
+          "id": "c",
+          "text": "poeira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
       "feedbackCorrect": "A promessa fala do fim de todo choro na nova criação.",
       "feedbackWrong": {
-        "a": "O texto fala do choro do povo, não de sujeira nos olhos.",
-        "c": "O texto não cita isso ao falar dos olhos deles."
+        "b": "O texto não cita isso ao falar dos olhos deles.",
+        "c": "O texto fala do choro do povo, não de sujeira nos olhos."
       },
       "hint": "Pense no que acompanha luto e dor.",
       "learningObjective": "Lembrar o que Deus enxugará dos olhos.",
@@ -512,7 +512,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Com Deus presente, sofrimento tem fim"
+          "text": "O povo de Deus fica sem consolo algum"
         },
         {
           "id": "b",
@@ -520,20 +520,20 @@
         },
         {
           "id": "c",
-          "text": "O povo de Deus fica sem consolo algum"
+          "text": "Com Deus presente, sofrimento tem fim"
         },
         {
           "id": "d",
           "text": "João volta a ver a primeira terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque as primeiras coisas já passaram",
       "feedbackCorrect": "Com o novo céu e a nova terra, as primeiras coisas e sua dor passam.",
       "feedbackWrong": {
+        "a": "Céu e terra novos aparecem juntos na mesma visão.",
         "b": "O versículo 4 anuncia o fim justamente dessas coisas.",
-        "c": "Céu e terra novos aparecem juntos na mesma visão.",
         "d": "A primeira terra é citada como a que já passou."
       },
       "hint": "Junte a novidade do início ao fim da dor.",
@@ -606,11 +606,11 @@
         },
         {
           "id": "b",
-          "text": "fome"
+          "text": "noite"
         },
         {
           "id": "c",
-          "text": "noite"
+          "text": "fome"
         }
       ],
       "correctOptionId": "a",
@@ -618,8 +618,8 @@
       "evidenceSpan": "e a morte não existirá mais",
       "feedbackCorrect": "O fim disso marca a diferença da nova criação.",
       "feedbackWrong": {
-        "b": "A lista fala de luto, pranto e dor, não disso.",
-        "c": "Esse item não aparece nessa lista do versículo 4."
+        "b": "Esse item não aparece nessa lista do versículo 4.",
+        "c": "A lista fala de luto, pranto e dor, não disso."
       },
       "hint": "Veja o primeiro item que deixa de existir.",
       "learningObjective": "Compreender o que chega ao fim na nova criação.",
@@ -650,7 +650,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O choro nunca terá fim"
+          "text": "Cada um seca o próprio choro"
         },
         {
           "id": "b",
@@ -658,7 +658,7 @@
         },
         {
           "id": "c",
-          "text": "Cada um seca o próprio choro"
+          "text": "O choro nunca terá fim"
         }
       ],
       "correctOptionId": "b",
@@ -666,8 +666,8 @@
       "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
       "feedbackCorrect": "Isaías já anunciava Deus destruindo a morte e enxugando o choro do seu povo.",
       "feedbackWrong": {
-        "a": "Os dois textos anunciam justamente o fim do choro.",
-        "c": "Nos dois textos quem age para consolar é Deus."
+        "a": "Nos dois textos quem age para consolar é Deus.",
+        "c": "Os dois textos anunciam justamente o fim do choro."
       },
       "hint": "Compare o que Deus faz com a morte nos dois textos.",
       "learningObjective": "Relacionar a promessa de Isaías ao seu cumprimento.",
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvi"
+          "text": "serão"
         },
         {
           "id": "b",
@@ -751,7 +751,7 @@
         },
         {
           "id": "c",
-          "text": "serão"
+          "text": "ouvi"
         }
       ],
       "correctOptionId": "b",
@@ -759,8 +759,8 @@
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "O verbo anuncia a morada de Deus no meio do seu povo.",
       "feedbackWrong": {
-        "a": "Isso é o que João faz ao ouvir a grande voz.",
-        "c": "Isso fala do povo, não da morada de Deus com ele."
+        "a": "Isso fala do povo, não da morada de Deus com ele.",
+        "c": "Isso é o que João faz ao ouvir a grande voz."
       },
       "hint": "Procure o que Deus fará com eles.",
       "learningObjective": "Sustentar com o texto a presença de Deus.",
@@ -783,29 +783,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Primeira terra durando para sempre"
+          "text": "Deus distante e choro sem fim"
         },
         {
           "id": "b",
-          "text": "Deus presente e sofrimento encerrado"
-        },
-        {
-          "id": "c",
           "text": "Nova terra sem a presença de Deus"
         },
         {
+          "id": "c",
+          "text": "Primeira terra durando para sempre"
+        },
+        {
           "id": "d",
-          "text": "Deus distante e choro sem fim"
+          "text": "Deus presente e sofrimento encerrado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
       "feedbackCorrect": "Deus mora com seu povo numa criação sem morte, luto nem dor.",
       "feedbackWrong": {
-        "a": "A primeira terra é citada como a que já passou.",
-        "c": "A voz do trono coloca Deus morando com os homens.",
-        "d": "O texto anuncia presença dele e fim do choro."
+        "a": "O texto anuncia presença dele e fim do choro.",
+        "b": "A voz do trono coloca Deus morando com os homens.",
+        "c": "A primeira terra é citada como a que já passou."
       },
       "hint": "Junte a morada de Deus ao fim da dor.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o futuro.",
@@ -921,24 +921,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar novos céus justos"
+          "text": "Viver sem esperar nada"
         },
         {
           "id": "b",
-          "text": "A terra nunca mudará"
+          "text": "Esperar novos céus justos"
         },
         {
           "id": "c",
-          "text": "Viver sem esperar nada"
+          "text": "A terra nunca mudará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vi um novo céu e uma nova terra",
       "feedbackCorrect": "Pedro ensina a esperar os novos céus que João depois vê.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de céu e terra renovados.",
-        "c": "Pedro chama justamente a aguardar essa promessa."
+        "a": "Pedro chama justamente a aguardar essa promessa.",
+        "c": "Os dois textos falam de céu e terra renovados."
       },
       "hint": "Veja o que Pedro manda esperar.",
       "learningObjective": "Ligar a visão de João à espera ensinada por Pedro.",

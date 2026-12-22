@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "separou"
-      },
-      {
-        "id": "b",
         "text": "trevas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "a luz"
+      },
+      {
+        "id": "c",
+        "text": "separou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Deus viu que a luz era boa",
     "feedbackCorrect": "A primeira coisa que a Bíblia chama de boa é a luz que Deus fez.",
     "feedbackWrong": {
-      "a": "\"Separou\" é uma ação de Deus, não o que ele viu.",
-      "b": "As trevas são separadas da luz; o texto não diz que eram boas."
+      "a": "As trevas são separadas da luz; o texto não diz que eram boas.",
+      "c": "\"Separou\" é uma ação de Deus, não o que ele viu."
     },
     "hint": "Procure o que vem logo antes de \"era boa\".",
     "learningObjective": "Identificar o que Deus aprova no começo da história.",
@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela surge sozinha das trevas"
+        "text": "O Espírito a acende sobre as águas"
       },
       {
         "id": "b",
-        "text": "O Espírito a acende sobre as águas"
+        "text": "Ela surge sozinha das trevas"
       },
       {
         "id": "c",
@@ -109,8 +109,8 @@
     "evidenceSpan": "Disse Deus: \"Que haja luz\"; e houve luz",
     "feedbackCorrect": "Deus diz \"Que haja luz\", e a luz existe: basta a palavra dele.",
     "feedbackWrong": {
-      "a": "A luz não nasce das trevas; ela vem da palavra de Deus.",
-      "b": "O Espírito pairava sobre as águas (Gn 1:2); a luz vem quando Deus fala.",
+      "a": "O Espírito pairava sobre as águas (Gn 1:2); a luz vem quando Deus fala.",
+      "b": "A luz não nasce das trevas; ela vem da palavra de Deus.",
       "d": "O texto ainda não falou do sol; a luz vem da palavra de Deus."
     },
     "hint": "Leia o começo do versículo.",
@@ -183,20 +183,20 @@
       },
       {
         "id": "b",
-        "text": "monte"
+        "text": "abismo"
       },
       {
         "id": "c",
-        "text": "abismo"
+        "text": "monte"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "havia trevas sobre a face do abismo",
     "feedbackCorrect": "Trevas sobre o abismo: o cenário escuro e fundo onde a história vai começar a ganhar forma.",
     "feedbackWrong": {
       "a": "O texto não fala de terra seca aqui; fala de um abismo coberto de trevas.",
-      "b": "Não há montes ainda; a terra estava sem forma e vazia."
+      "c": "Não há montes ainda; a terra estava sem forma e vazia."
     },
     "hint": "Pense em algo fundo e escuro, ligado às águas.",
     "learningObjective": "Lembrar o cenário antes da luz.",
@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-    "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-    "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+    "prompt": "Que palavra liga Gênesis 1:1 a João 1:1?",
+    "cue": "Que palavra liga Gênesis 1:1 a João 1:1?",
     "verseRef": "Gênesis 1:1",
     "passageText": "No princípio, Deus criou os céus e a terra.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "No princípio, Deus criou os céus e a terra."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "A Bíblia tem muitos livros, escritos ao longo de séculos, e este é o seu primeiro versículo."
+      "ref": "João 1:1",
+      "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
     },
     "options": [
       {
         "id": "a",
-        "text": "A história toda começa com Deus"
+        "text": "Verbo: o Verbo estava com Deus"
       },
       {
         "id": "b",
-        "text": "A Bíblia começa por Israel"
+        "text": "Céus: Deus criou os céus e a terra"
       },
       {
         "id": "c",
-        "text": "A Bíblia começa pelo ser humano"
+        "text": "Princípio: o começo de tudo nos dois versos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No princípio, Deus criou",
-    "feedbackCorrect": "A primeira frase da Bíblia inteira tem Deus como sujeito: a história começa nele.",
+    "feedbackCorrect": "Princípio aparece nos dois versos: a história começa com Deus.",
     "feedbackWrong": {
-      "b": "Israel só entra bem depois, com Abraão; antes de qualquer povo, há Deus.",
-      "c": "O ser humano entra mais tarde; a primeira frase fala de Deus criando."
+      "a": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos.",
+      "b": "Céus está só em Gênesis 1:1. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem é o sujeito da primeira frase.",
-    "learningObjective": "Ligar Gênesis 1:1 ao começo da história bíblica inteira.",
+    "hint": "Com que palavra os dois versos começam?",
+    "learningObjective": "Ligar o começo da criação ao começo do Evangelho de João.",
     "evidence": [
-      "Gênesis 1:1"
-    ]
+      "Gênesis 1:1",
+      "João 1:1"
+    ],
+    "link": {
+      "a": [
+        "No princípio",
+        "criou os céus",
+        "a terra"
+      ],
+      "b": [
+        "No princípio",
+        "era o Verbo",
+        "estava com Deus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O mesmo começo: Gênesis fala da criação, João fala do Verbo que estava com Deus."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-01-01",
@@ -302,24 +320,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chamou"
+        "text": "Noite"
       },
       {
         "id": "b",
-        "text": "primeiro"
+        "text": "chamou"
       },
       {
         "id": "c",
-        "text": "Noite"
+        "text": "primeiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o primeiro dia",
     "feedbackCorrect": "\"Primeiro\" abre uma contagem: se há um primeiro dia, a história vai continuar.",
     "feedbackWrong": {
-      "a": "\"Chamou\" mostra Deus dando nomes, não uma sequência.",
-      "c": "\"Noite\" é o nome dado às trevas; não indica que algo vai continuar."
+      "a": "\"Noite\" é o nome dado às trevas; não indica que algo vai continuar.",
+      "b": "\"Chamou\" mostra Deus dando nomes, não uma sequência."
     },
     "hint": "Procure uma palavra que abre uma contagem.",
     "learningObjective": "Reconhecer o marcador de sequência no texto.",
@@ -342,29 +360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Acaba com as trevas para sempre"
+        "text": "Deixa a luz e as trevas misturadas"
       },
       {
         "id": "b",
-        "text": "Pede ao ser humano que dê os nomes"
-      },
-      {
-        "id": "c",
         "text": "Aprova a luz, separa e dá nome a cada parte"
       },
       {
+        "id": "c",
+        "text": "Pede ao ser humano que dê os nomes"
+      },
+      {
         "id": "d",
-        "text": "Deixa a luz e as trevas misturadas"
+        "text": "Acaba com as trevas para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "e separou a luz das trevas",
     "feedbackCorrect": "Deus vê que a luz é boa, separa luz e trevas e dá nome a cada uma: ele põe ordem.",
     "feedbackWrong": {
-      "a": "As trevas continuam e recebem nome: Noite. Deus as põe em ordem.",
-      "b": "Aqui quem dá os nomes é Deus; o ser humano ainda não foi criado.",
-      "d": "O texto diz que Deus separou a luz das trevas."
+      "a": "O texto diz que Deus separou a luz das trevas.",
+      "c": "Aqui quem dá os nomes é Deus; o ser humano ainda não foi criado.",
+      "d": "As trevas continuam e recebem nome: Noite. Deus as põe em ordem."
     },
     "hint": "Siga os verbos: viu, separou, chamou.",
     "learningObjective": "Relacionar a criação da luz com a ordem que Deus estabelece.",
@@ -432,11 +450,11 @@
     "options": [
       {
         "id": "a",
-        "text": "tirou"
+        "text": "escondeu"
       },
       {
         "id": "b",
-        "text": "escondeu"
+        "text": "tirou"
       },
       {
         "id": "c",
@@ -448,8 +466,8 @@
     "evidenceSpan": "e separou a luz das trevas",
     "feedbackCorrect": "Separar é pôr cada coisa no seu lugar: a história começa com Deus trazendo ordem.",
     "feedbackWrong": {
-      "a": "As trevas não somem; continuam, com nome de Noite. Deus as distingue da luz.",
-      "b": "A luz não é escondida; ela é posta no seu lugar, ao lado das trevas."
+      "a": "A luz não é escondida; ela é posta no seu lugar, ao lado das trevas.",
+      "b": "As trevas não somem; continuam, com nome de Noite. Deus as distingue da luz."
     },
     "hint": "É a ação que põe cada coisa no seu lugar.",
     "learningObjective": "Lembrar a ação de Deus que traz ordem.",
@@ -499,12 +517,29 @@
       "a": "Apocalipse fala de começo e fim: \"o Princípio e o Fim\".",
       "b": "O fim não apaga o começo; o mesmo Senhor está nos dois."
     },
-    "hint": "Procure a mesma palavra nos dois textos.",
+    "hint": "Compare como cada texto fala do começo.",
     "learningObjective": "Relacionar o começo da Bíblia com o seu final.",
     "evidence": [
       "Gênesis 1:1",
       "Apocalipse 22:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "No princípio",
+        "criou os céus",
+        "a terra"
+      ],
+      "b": [
+        "Alfa",
+        "o Fim",
+        "Último"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O começo da Bíblia, 'no princípio', é o que Apocalipse chama de Alfa: Deus está no começo e no fim."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-01-01",
@@ -556,7 +591,7 @@
     "options": [
       {
         "id": "a",
-        "text": "das trevas"
+        "text": "era boa"
       },
       {
         "id": "b",
@@ -564,16 +599,16 @@
       },
       {
         "id": "c",
-        "text": "era boa"
+        "text": "das trevas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus viu que a luz era boa",
     "feedbackCorrect": "Deus olha o que fez e aprova: a história começa com um mundo bom, não estragado.",
     "feedbackWrong": {
-      "a": "\"Das trevas\" diz de onde a luz foi separada, não a aprovação de Deus.",
-      "b": "Separar mostra ordem; a aprovação está no que Deus viu."
+      "b": "Separar mostra ordem; a aprovação está no que Deus viu.",
+      "c": "\"Das trevas\" diz de onde a luz foi separada, não a aprovação de Deus."
     },
     "hint": "Procure o que Deus achou do que fez.",
     "learningObjective": "Sustentar com o texto que a criação começa boa.",
@@ -596,7 +631,7 @@
     "options": [
       {
         "id": "a",
-        "text": "É o começo da história que a Bíblia inteira conta"
+        "text": "Mostra um mundo que já nasce estragado pelo mal"
       },
       {
         "id": "b",
@@ -604,21 +639,21 @@
       },
       {
         "id": "c",
-        "text": "Mostra um mundo que já nasce estragado pelo mal"
+        "text": "É uma introdução solta, sem ligação com o resto"
       },
       {
         "id": "d",
-        "text": "É uma introdução solta, sem ligação com o resto"
+        "text": "É o começo da história que a Bíblia inteira conta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "No princípio, Deus criou os céus e a terra",
     "feedbackCorrect": "Tudo o que vem depois acontece no mundo que Deus criou aqui: é o primeiro passo da história.",
     "feedbackWrong": {
+      "a": "O vazio e o escuro são ponto de partida; Deus vê que o que faz é bom (Gn 1:4).",
       "b": "O primeiro sujeito é Deus: \"No princípio, Deus criou\".",
-      "c": "O vazio e o escuro são ponto de partida; Deus vê que o que faz é bom (Gn 1:4).",
-      "d": "O Deus que cria aqui é o mesmo que, no fim da Bíblia, faz tudo novo."
+      "c": "O Deus que cria aqui é o mesmo que, no fim da Bíblia, faz tudo novo."
     },
     "hint": "Compare cada opção com quem age e com o que vem depois.",
     "learningObjective": "Escolher a leitura que coloca Gênesis 1 como começo da história bíblica.",
@@ -692,20 +727,20 @@
       },
       {
         "id": "b",
-        "text": "princípio"
+        "text": "céu"
       },
       {
         "id": "c",
-        "text": "céu"
+        "text": "princípio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No princípio, Deus criou",
     "feedbackCorrect": "Antes de tudo começar, Deus já está lá: a história da Bíblia parte dele.",
     "feedbackWrong": {
       "a": "O texto não fala de silêncio; fala do começo de tudo.",
-      "c": "Os céus são o que Deus criou, não o tempo em que tudo começa."
+      "b": "Os céus são o que Deus criou, não o tempo em que tudo começa."
     },
     "hint": "É a palavra que diz quando tudo começou.",
     "learningObjective": "Lembrar o termo que abre a história bíblica.",
@@ -740,11 +775,11 @@
       },
       {
         "id": "b",
-        "text": "Só apóstolos recebem essa luz"
+        "text": "Paulo fala da luz do sol"
       },
       {
         "id": "c",
-        "text": "Paulo fala da luz do sol"
+        "text": "Só apóstolos recebem essa luz"
       }
     ],
     "correctOptionId": "a",
@@ -752,15 +787,33 @@
     "evidenceSpan": "Disse Deus: \"Que haja luz\"",
     "feedbackCorrect": "Paulo lembra Gênesis: o Deus que fez a luz no começo faz brilhar a luz de Cristo em nós.",
     "feedbackWrong": {
-      "b": "Paulo diz \"em nossos corações\": a luz é para quem crê.",
-      "c": "Paulo fala da luz que ilumina o conhecimento da glória de Deus em Cristo."
+      "b": "Paulo fala da luz que ilumina o conhecimento da glória de Deus em Cristo.",
+      "c": "Paulo diz \"em nossos corações\": a luz é para quem crê."
     },
     "hint": "Veja o que Paulo cita de Gênesis e onde essa luz brilha agora.",
     "learningObjective": "Ver como o NT relê a luz da criação na obra de Cristo.",
     "evidence": [
       "Gênesis 1:3",
       "2 Coríntios 4:6"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Disse Deus",
+        "Que haja luz",
+        "houve"
+      ],
+      "b": [
+        "em nossos corações",
+        "face de Cristo",
+        "o conhecimento"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "A ordem 'haja luz' da criação se cumpre quando Deus faz a luz resplandecer em nossos corações.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-02-01",
@@ -812,11 +865,11 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
+        "text": "árvore"
       },
       {
         "id": "b",
-        "text": "árvore"
+        "text": "olhos"
       },
       {
         "id": "c",
@@ -828,8 +881,8 @@
     "evidenceSpan": "deu também ao marido que estava com ela",
     "feedbackCorrect": "Ela deu também ao marido, que estava com ela, e ele comeu.",
     "feedbackWrong": {
-      "a": "Os olhos aparecem no que a mulher viu; o fruto foi dado a uma pessoa.",
-      "b": "A árvore é de onde vem o fruto, não quem o recebe."
+      "a": "A árvore é de onde vem o fruto, não quem o recebe.",
+      "b": "Os olhos aparecem no que a mulher viu; o fruto foi dado a uma pessoa."
     },
     "hint": "Procure quem estava junto com ela.",
     "learningObjective": "Observar que o homem também participa da queda.",
@@ -852,29 +905,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Mandando que ela comesse do fruto"
+        "text": "Oferecendo o fruto com as próprias mãos"
       },
       {
         "id": "b",
-        "text": "Elogiando a beleza da árvore"
-      },
-      {
-        "id": "c",
         "text": "Com uma pergunta sobre o que Deus disse"
       },
       {
+        "id": "c",
+        "text": "Mandando que ela comesse do fruto"
+      },
+      {
         "id": "d",
-        "text": "Oferecendo o fruto com as próprias mãos"
+        "text": "Elogiando a beleza da árvore"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "É assim que Deus disse",
     "feedbackCorrect": "A serpente não começa pelo fruto, e sim pondo em dúvida o que Deus disse.",
     "feedbackWrong": {
-      "a": "A serpente não dá ordem; ela começa com uma pergunta.",
-      "b": "Quem acha a árvore bonita é a mulher, mais adiante, em Gênesis 3:6.",
-      "d": "O texto não mostra a serpente entregando o fruto; a mulher mesma o toma."
+      "a": "O texto não mostra a serpente entregando o fruto; a mulher mesma o toma.",
+      "c": "A serpente não dá ordem; ela começa com uma pergunta.",
+      "d": "Quem acha a árvore bonita é a mulher, mais adiante, em Gênesis 3:6."
     },
     "hint": "Repare no sinal de pontuação no fim do versículo.",
     "learningObjective": "Observar que a tentação começa com uma pergunta sobre a palavra de Deus.",
@@ -942,11 +995,11 @@
     "options": [
       {
         "id": "a",
-        "text": "canto"
+        "text": "fundo"
       },
       {
         "id": "b",
-        "text": "fundo"
+        "text": "canto"
       },
       {
         "id": "c",
@@ -958,8 +1011,8 @@
     "evidenceSpan": "da árvore que está no meio do jardim",
     "feedbackCorrect": "A árvore proibida estava no centro do jardim, não escondida num canto.",
     "feedbackWrong": {
-      "a": "Releia Gênesis 3:3: a árvore não estava num canto, e sim no centro do jardim.",
-      "b": "O texto não fala do fundo do jardim; a árvore estava bem no centro."
+      "a": "O texto não fala do fundo do jardim; a árvore estava bem no centro.",
+      "b": "Releia Gênesis 3:3: a árvore não estava num canto, e sim no centro do jardim."
     },
     "hint": "Veja a localização que a mulher dá para a árvore.",
     "learningObjective": "Lembrar onde estava a árvore proibida.",
@@ -974,9 +1027,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gênesis 3:4 comunica que se liga a este contexto?",
-    "prompt": "O que Gênesis 3:4 comunica que se liga a este contexto?",
-    "cue": "O que Gênesis 3:4 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
+    "prompt": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
+    "cue": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
     "verseRef": "Gênesis 3:4",
     "passageText": "Então, a serpente disse à mulher: É certo que vocês não morrerão.",
     "passageA": {
@@ -984,36 +1037,54 @@
       "text": "Então, a serpente disse à mulher: É certo que vocês não morrerão."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Deus tinha dito que, se comessem da árvore do meio do jardim, morreriam."
+      "ref": "Gênesis 2:17",
+      "text": "Mas da árvore do conhecimento do bem e do mal, não comerás; porque no dia em que dela comeres, certamente morrerás."
     },
     "options": [
       {
         "id": "a",
-        "text": "A serpente contradiz Deus"
+        "text": "Morte: a ameaça de morrer nos dois versos"
       },
       {
         "id": "b",
-        "text": "A mulher esquece o aviso"
+        "text": "Serpente: a serpente fala à mulher"
       },
       {
         "id": "c",
-        "text": "A serpente repete o aviso"
+        "text": "Árvore: a árvore do conhecimento do bem"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "É certo que vocês não morrerão",
-    "feedbackCorrect": "Deus disse que morreriam; a serpente garante o contrário: não morrerão.",
+    "evidenceSpan": "não morrerão",
+    "feedbackCorrect": "Morte aparece nos dois versos: Deus disse que morreriam, e a serpente nega.",
     "feedbackWrong": {
-      "b": "A mulher acabou de lembrar o aviso em 3:3; quem o nega é a serpente.",
-      "c": "A serpente não repete o aviso; ela diz exatamente o oposto."
+      "b": "Serpente está só em Gênesis 3:4. Procure a palavra que está nos dois versos.",
+      "c": "Árvore está só em Gênesis 2:17. Procure a palavra que está nos dois versos."
     },
-    "hint": "Compare a fala da serpente com o aviso de Deus.",
-    "learningObjective": "Ligar a fala da serpente ao aviso que Deus tinha dado.",
+    "hint": "O que Deus disse que aconteceria?",
+    "learningObjective": "Ligar a negação da serpente à ordem original de Deus.",
     "evidence": [
-      "Gênesis 3:4"
-    ]
+      "Gênesis 3:4",
+      "Gênesis 2:17"
+    ],
+    "link": {
+      "a": [
+        "serpente disse",
+        "não morrerão",
+        "à mulher"
+      ],
+      "b": [
+        "morrerás",
+        "no dia",
+        "comeres"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Deus disse que morreriam; a serpente diz o contrário, com a mesma palavra morrer."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-02-01",
@@ -1065,24 +1136,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
+        "text": "Então"
       },
       {
         "id": "b",
-        "text": "astuta"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "Então"
+        "text": "astuta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "A serpente, porém,",
     "feedbackCorrect": "Depois de tudo bom no jardim, o \"porém\" anuncia que algo vai dar errado.",
     "feedbackWrong": {
-      "b": "\"Astuta\" descreve a serpente; a palavra de contraste vem antes dela.",
-      "c": "\"Então\" marca o que vem em seguida, não um contraste."
+      "a": "\"Então\" marca o que vem em seguida, não um contraste.",
+      "c": "\"Astuta\" descreve a serpente; a palavra de contraste vem antes dela."
     },
     "hint": "Procure uma palavra curta entre vírgulas, no começo do versículo.",
     "learningObjective": "Reconhecer o marcador que vira a história depois de Gênesis 2.",
@@ -1105,29 +1176,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Muda de assunto e fala só do jardim"
-      },
-      {
-        "id": "b",
-        "text": "Explica o aviso para a mulher entender melhor"
-      },
-      {
-        "id": "c",
         "text": "Contradiz o aviso de Deus sobre a morte"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Confirma o aviso, só que com outras palavras"
+      },
+      {
+        "id": "c",
+        "text": "Explica o aviso para a mulher entender melhor"
+      },
+      {
+        "id": "d",
+        "text": "Muda de assunto e fala só do jardim"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "É certo que vocês não morrerão",
     "feedbackCorrect": "Deus disse \"para que não morram\"; a serpente responde \"não morrerão\". É uma palavra contra a outra.",
     "feedbackWrong": {
-      "a": "A serpente fala justamente da morte, o centro do aviso de Deus.",
-      "b": "A serpente não explica o aviso; ela o desmente.",
-      "d": "Não é confirmação: a serpente nega exatamente o que Deus avisou."
+      "b": "Não é confirmação: a serpente nega exatamente o que Deus avisou.",
+      "c": "A serpente não explica o aviso; ela o desmente.",
+      "d": "A serpente fala justamente da morte, o centro do aviso de Deus."
     },
     "hint": "Compare o fim de 3:3 com o fim de 3:4.",
     "learningObjective": "Compreender o contraste entre a palavra de Deus e a da serpente.",
@@ -1243,23 +1314,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A serpente cita Deus fielmente"
+        "text": "A serpente distorce a palavra"
       },
       {
         "id": "b",
-        "text": "A serpente distorce a palavra"
+        "text": "A serpente cita Deus fielmente"
       },
       {
         "id": "c",
         "text": "Deus muda a sua ordem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Não comereis de toda a árvore do jardim",
     "feedbackCorrect": "Deus deu toda árvore, menos uma; a serpente faz parecer que ele proibiu tudo.",
     "feedbackWrong": {
-      "a": "Deus disse \"de toda árvore comerás\"; a pergunta da serpente torce isso.",
+      "b": "Deus disse \"de toda árvore comerás\"; a pergunta da serpente torce isso.",
       "c": "Deus não mudou nada; quem muda as palavras é a serpente."
     },
     "hint": "Compare o que Deus liberou com o que a serpente pergunta.",
@@ -1267,7 +1338,24 @@
     "evidence": [
       "Gênesis 3:1",
       "Gênesis 2:16"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Deus disse",
+        "Não comereis",
+        "do jardim"
+      ],
+      "b": [
+        "ao homem",
+        "De toda árvore",
+        "livremente"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "why": "A serpente proíbe o que Deus liberou: o homem pode comer livremente de toda árvore."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-02-01",
@@ -1323,20 +1411,20 @@
       },
       {
         "id": "b",
-        "text": "seus olhos"
+        "text": "como Deus"
       },
       {
         "id": "c",
-        "text": "como Deus"
+        "text": "seus olhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como Deus, conhecerão o bem e o mal",
     "feedbackCorrect": "A oferta é ser igual a Deus: decidir sozinho o que é bem e o que é mal.",
     "feedbackWrong": {
       "a": "\"No dia\" marca quando, não o que a serpente oferece.",
-      "b": "Os olhos abertos são o meio; a meta oferecida é se igualar a Deus."
+      "c": "Os olhos abertos são o meio; a meta oferecida é se igualar a Deus."
     },
     "hint": "Procure a comparação que a serpente faz.",
     "learningObjective": "Sustentar com o texto que a tentação era se igualar a Deus.",
@@ -1359,29 +1447,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O problema foi só comer uma fruta proibida"
-      },
-      {
-        "id": "b",
-        "text": "Só a mulher errou, pois o homem não estava ali"
-      },
-      {
-        "id": "c",
         "text": "Deus escondia algo bom, e a serpente revelou"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela começa ao trocar a palavra de Deus pela da serpente"
+      },
+      {
+        "id": "c",
+        "text": "Só a mulher errou, pois o homem não estava ali"
+      },
+      {
+        "id": "d",
+        "text": "O problema foi só comer uma fruta proibida"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pois Deus sabe",
     "feedbackCorrect": "A mulher passa a ver a árvore com os olhos da promessa da serpente, e então come.",
     "feedbackWrong": {
-      "a": "O fruto é o fim do caminho; antes dele, a palavra de Deus foi desacreditada.",
-      "b": "O texto diz que ela deu ao marido \"que estava com ela\".",
-      "c": "Essa é a acusação da serpente, não o que o texto afirma sobre Deus."
+      "a": "Essa é a acusação da serpente, não o que o texto afirma sobre Deus.",
+      "c": "O texto diz que ela deu ao marido \"que estava com ela\".",
+      "d": "O fruto é o fim do caminho; antes dele, a palavra de Deus foi desacreditada."
     },
     "hint": "Pense no que a mulher ouve antes de ver a árvore de outro jeito.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a origem da queda.",
@@ -1451,24 +1539,24 @@
     "options": [
       {
         "id": "a",
-        "text": "desejável"
-      },
-      {
-        "id": "b",
         "text": "útil"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "necessária"
+      },
+      {
+        "id": "c",
+        "text": "desejável"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "desejável para proporcionar entendimento",
     "feedbackCorrect": "O desejo muda de lugar: o fruto parece trazer o entendimento que a serpente prometeu.",
     "feedbackWrong": {
-      "b": "O texto vai além de utilidade: fala de desejo pelo que o fruto promete.",
-      "c": "A árvore não era necessária; havia todas as outras. O texto fala de desejo."
+      "a": "O texto vai além de utilidade: fala de desejo pelo que o fruto promete.",
+      "b": "A árvore não era necessária; havia todas as outras. O texto fala de desejo."
     },
     "hint": "A palavra mostra o que o coração da mulher sente pela árvore.",
     "learningObjective": "Lembrar o termo que mostra o desejo desviado de Deus para o fruto.",
@@ -1507,13 +1595,13 @@
       },
       {
         "id": "c",
-        "text": "A mesma astúcia ameaça a fé"
+        "text": "A astúcia ameaça a fé"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "era mais astuta",
-    "feedbackCorrect": "Paulo teme que a igreja seja enganada como Eva: o engano do jardim continua.",
+    "feedbackCorrect": "Paulo teme que a igreja seja enganada como Eva: a astúcia do jardim ameaça a simplicidade da fé em Cristo.",
     "feedbackWrong": {
       "a": "Paulo escreve justamente porque a igreja pode cair no mesmo engano.",
       "b": "Paulo não fala de vitória aqui; ele alerta contra o mesmo engano."
@@ -1523,7 +1611,25 @@
     "evidence": [
       "Gênesis 3:1",
       "2 Coríntios 11:3"
-    ]
+    ],
+    "link": {
+      "a": [
+        "era mais astuta",
+        "todos os animais",
+        "do campo"
+      ],
+      "b": [
+        "simplicidade e pureza",
+        "devidas a Cristo",
+        "se afaste"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A serpente age com astúcia; Paulo teme que ela afaste a mente da simplicidade e pureza de Cristo.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-03-01",
@@ -1575,7 +1681,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ló"
+        "text": "Sarai"
       },
       {
         "id": "b",
@@ -1583,16 +1689,16 @@
       },
       {
         "id": "c",
-        "text": "Sarai"
+        "text": "Ló"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Sarai, sua esposa",
     "feedbackCorrect": "Sarai, sua esposa, vai com Abrão rumo à terra prometida.",
     "feedbackWrong": {
-      "a": "Ló também vai, mas é filho do irmão de Abrão, não sua esposa.",
-      "b": "Harã é a cidade de onde eles saem, não uma pessoa."
+      "b": "Harã é a cidade de onde eles saem, não uma pessoa.",
+      "c": "Ló também vai, mas é filho do irmão de Abrão, não sua esposa."
     },
     "hint": "Procure quem o versículo chama de esposa.",
     "learningObjective": "Identificar quem acompanha Abrão na partida.",
@@ -1619,25 +1725,25 @@
       },
       {
         "id": "b",
-        "text": "Seus rebanhos e seus servos"
+        "text": "Sua terra, sua parentela e a casa do pai"
       },
       {
         "id": "c",
-        "text": "Só a cidade de Harã e seus bens"
+        "text": "Seus rebanhos e seus servos"
       },
       {
         "id": "d",
-        "text": "Sua terra, sua parentela e a casa do pai"
+        "text": "Só a cidade de Harã e seus bens"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Saia da sua terra, de sua parentela e da casa de seu pai",
     "feedbackCorrect": "O Senhor pede que Abrão deixe a terra, a parentela e a casa do pai.",
     "feedbackWrong": {
       "a": "Sarai e Ló vão com Abrão (Gn 12:4–5).",
-      "b": "O versículo não fala de rebanhos nem de servos; fala de terra e família.",
-      "c": "Os bens vão junto com ele (Gn 12:5); o que fica é a terra e a família do pai."
+      "c": "O versículo não fala de rebanhos nem de servos; fala de terra e família.",
+      "d": "Os bens vão junto com ele (Gn 12:5); o que fica é a terra e a família do pai."
     },
     "hint": "O versículo lista três coisas.",
     "learningObjective": "Observar o que o chamado custa a Abrão.",
@@ -1709,20 +1815,20 @@
       },
       {
         "id": "b",
-        "text": "Canaã"
+        "text": "Siquém"
       },
       {
         "id": "c",
-        "text": "Siquém"
+        "text": "Canaã"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Partiram em direção à terra de Canaã e lá chegaram",
     "feedbackCorrect": "Eles seguem para Canaã, a terra que o Senhor ia mostrar a Abrão.",
     "feedbackWrong": {
       "a": "O Egito não é o destino aqui; eles partem de Harã rumo a outra terra.",
-      "c": "Siquém é um lugar dentro da terra, por onde Abrão passa depois (Gn 12:6)."
+      "b": "Siquém é um lugar dentro da terra, por onde Abrão passa depois (Gn 12:6)."
     },
     "hint": "Veja o fim do versículo.",
     "learningObjective": "Lembrar o destino da viagem de Abrão.",
@@ -1737,9 +1843,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Gênesis 12:1 comunica que se liga a este contexto?",
-    "prompt": "O que Gênesis 12:1 comunica que se liga a este contexto?",
-    "cue": "O que Gênesis 12:1 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
+    "prompt": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
+    "cue": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
     "verseRef": "Gênesis 12:1",
     "passageText": "O Senhor disse a Abrão: Saia da sua terra, de sua parentela e da casa de seu pai e vá para a terra que eu lhe mostrarei.",
     "passageA": {
@@ -1747,36 +1853,54 @@
       "text": "Saia da sua terra, de sua parentela e da casa de seu pai"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Abrão vivia em Harã com a família do pai e tinha setenta e cinco anos."
+      "ref": "Gênesis 11:28",
+      "text": "E Harã morreu na terra de seu nascimento, em Ur dos Caldeus, na presença de seu pai Terá, que ainda estava vivo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Abrão busca terras melhores"
+        "text": "Terra: a terra natal e a terra prometida"
       },
       {
         "id": "b",
-        "text": "Abrão foge de um inimigo"
+        "text": "Parentela: a família deixada para trás"
       },
       {
         "id": "c",
-        "text": "O Senhor chama Abrão a sair"
+        "text": "Ur: a cidade natal de Abrão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Saia da sua terra",
-    "feedbackCorrect": "A partida não nasce de um plano de Abrão: é o Senhor quem chama.",
+    "feedbackCorrect": "Terra aparece nos dois versos: a terra de onde Deus tira Abrão.",
     "feedbackWrong": {
-      "a": "A ideia não é de Abrão; o versículo começa com o Senhor falando.",
-      "b": "O texto não fala de inimigo; fala de uma ordem do Senhor."
+      "b": "Parentela está só em Gênesis 12:1. Procure a palavra que está nos dois versos.",
+      "c": "Ur está só em Gênesis 11:28. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem fala no começo do versículo.",
-    "learningObjective": "Ligar a partida de Abrão ao chamado do Senhor.",
+    "hint": "De onde Abrão precisa sair?",
+    "learningObjective": "Ligar a saída de Abrão da sua terra à terra de onde ele já saiu antes.",
     "evidence": [
-      "Gênesis 12:1"
-    ]
+      "Gênesis 12:1",
+      "Gênesis 11:28"
+    ],
+    "link": {
+      "a": [
+        "da sua terra",
+        "de sua parentela",
+        "seu pai"
+      ],
+      "b": [
+        "na terra",
+        "Ur dos Caldeus",
+        "Harã morreu"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A terra de Gênesis 11 ficou para trás; Deus manda Abrão para outra terra."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-03-01",
@@ -1828,24 +1952,24 @@
     "options": [
       {
         "id": "a",
-        "text": "contava"
+        "text": "portanto"
       },
       {
         "id": "b",
-        "text": "acompanhou"
+        "text": "contava"
       },
       {
         "id": "c",
-        "text": "portanto"
+        "text": "acompanhou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Partiu, portanto, Abrão",
     "feedbackCorrect": "\"Portanto\" mostra que a partida é resposta à palavra do Senhor.",
     "feedbackWrong": {
-      "a": "\"Contava\" introduz a idade de Abrão, não a ligação com a ordem.",
-      "b": "\"Acompanhou\" fala de Ló indo junto, não do motivo da partida."
+      "b": "\"Contava\" introduz a idade de Abrão, não a ligação com a ordem.",
+      "c": "\"Acompanhou\" fala de Ló indo junto, não do motivo da partida."
     },
     "hint": "Procure uma palavra entre vírgulas, logo no começo.",
     "learningObjective": "Reconhecer o marcador que liga a ordem à obediência.",
@@ -1868,29 +1992,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Limita a bênção à família de Abrão"
-      },
-      {
-        "id": "b",
-        "text": "Troca a bênção por uma ameaça aos inimigos"
-      },
-      {
-        "id": "c",
         "text": "Amplia a bênção de Abrão para todos os povos"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Repete a promessa da terra com outras palavras"
+      },
+      {
+        "id": "c",
+        "text": "Troca a bênção por uma ameaça aos inimigos"
+      },
+      {
+        "id": "d",
+        "text": "Limita a bênção à família de Abrão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "em você todas as famílias da terra serão benditas",
     "feedbackCorrect": "O que começa em Abrão se estende: nele todas as famílias da terra serão benditas.",
     "feedbackWrong": {
-      "a": "O versículo vai além da família de Abrão: fala de todas as famílias da terra.",
-      "b": "A maldição é para quem amaldiçoar; o versículo termina na bênção para todos.",
-      "d": "A terra é tema de 12:1; 12:3 fala de quem será abençoado."
+      "b": "A terra é tema de 12:1; 12:3 fala de quem será abençoado.",
+      "c": "A maldição é para quem amaldiçoar; o versículo termina na bênção para todos.",
+      "d": "O versículo vai além da família de Abrão: fala de todas as famílias da terra."
     },
     "hint": "Compare quem é abençoado em 12:2 e no fim de 12:3.",
     "learningObjective": "Compreender o alcance da bênção prometida a Abrão.",
@@ -2001,7 +2125,7 @@
     },
     "passageB": {
       "ref": "Gênesis 11:4",
-      "text": "façamos um nome para nós"
+      "text": "Disseram: Venham, edifiquemos uma cidade e uma torre cujo topo chegue até os céus e façamos um nome para nós, para que não sejamos espalhados por toda a terra."
     },
     "options": [
       {
@@ -2030,7 +2154,24 @@
     "evidence": [
       "Gênesis 12:2",
       "Gênesis 11:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "engrandecendo",
+        "o seu",
+        "nome"
+      ],
+      "b": [
+        "até os céus",
+        "uma cidade",
+        "espalhados"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Babel tenta se engrandecer subindo até os céus; a Abrão, é Deus quem engrandece o nome."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-03-01",
@@ -2086,11 +2227,11 @@
       },
       {
         "id": "b",
-        "text": "Abençoarei"
+        "text": "amaldiçoarei"
       },
       {
         "id": "c",
-        "text": "amaldiçoarei"
+        "text": "Abençoarei"
       }
     ],
     "correctOptionId": "a",
@@ -2098,8 +2239,8 @@
     "evidenceSpan": "todas as famílias da terra serão benditas",
     "feedbackCorrect": "O alvo da promessa é o mundo inteiro: todas as famílias da terra.",
     "feedbackWrong": {
-      "b": "\"Abençoarei\" fala de quem abençoar Abrão; o alcance aparece no fim.",
-      "c": "\"Amaldiçoarei\" protege Abrão; não mostra quem recebe a bênção."
+      "b": "\"Amaldiçoarei\" protege Abrão; não mostra quem recebe a bênção.",
+      "c": "\"Abençoarei\" fala de quem abençoar Abrão; o alcance aparece no fim."
     },
     "hint": "Procure quem será bendito no fim do versículo.",
     "learningObjective": "Sustentar com o texto que a promessa alcança todos os povos.",
@@ -2122,7 +2263,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A bênção era só para Abrão e seus descendentes"
+        "text": "Abrão é escolhido para ser bênção a todos os povos"
       },
       {
         "id": "b",
@@ -2130,21 +2271,21 @@
       },
       {
         "id": "c",
-        "text": "Abrão é escolhido para ser bênção a todos os povos"
+        "text": "Deus desiste dos outros povos e fica só com um"
       },
       {
         "id": "d",
-        "text": "Deus desiste dos outros povos e fica só com um"
+        "text": "A bênção era só para Abrão e seus descendentes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "você será uma bênção",
     "feedbackCorrect": "Deus escolhe um para alcançar todos: a bênção de Abrão tem o mundo como alvo.",
     "feedbackWrong": {
-      "a": "O texto diz que nele todas as famílias da terra serão benditas.",
       "b": "O texto não fala de mérito; a iniciativa é do Senhor.",
-      "d": "Escolher Abrão é o caminho para chegar aos outros povos, não para deixá-los."
+      "c": "Escolher Abrão é o caminho para chegar aos outros povos, não para deixá-los.",
+      "d": "O texto diz que nele todas as famílias da terra serão benditas."
     },
     "hint": "Veja para onde a bênção vai no fim do trecho.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o propósito da escolha.",
@@ -2218,20 +2359,20 @@
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "bênção"
       },
       {
         "id": "c",
-        "text": "bênção"
+        "text": "glória"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "você será uma bênção",
     "feedbackCorrect": "A palavra que atravessa o trecho: Abrão é abençoado e se torna bênção.",
     "feedbackWrong": {
       "a": "A nação vem no começo do versículo; o fim diz o que Abrão será para os outros.",
-      "b": "O texto não fala de glória para Abrão; fala do bem que chega a outros por ele."
+      "c": "O texto não fala de glória para Abrão; fala do bem que chega a outros por ele."
     },
     "hint": "É a palavra que se repete no trecho, em várias formas.",
     "learningObjective": "Lembrar o termo que carrega o sentido da promessa.",
@@ -2262,31 +2403,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma lei dada a Abraão"
-      },
-      {
-        "id": "b",
         "text": "Uma bênção só para Israel"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O evangelho anunciado a Abraão"
+      },
+      {
+        "id": "c",
+        "text": "Uma lei dada a Abraão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todas as famílias da terra serão benditas",
     "feedbackCorrect": "Paulo lê Gênesis 12:3 como boa notícia antecipada: Deus abençoaria os povos pela fé.",
     "feedbackWrong": {
-      "a": "Paulo fala de evangelho e fé, não de lei, ao citar a promessa.",
-      "b": "Paulo cita a promessa justamente para mostrar que ela inclui todos os povos."
+      "a": "Paulo cita a promessa justamente para mostrar que ela inclui todos os povos.",
+      "c": "Paulo fala de evangelho e fé, não de lei, ao citar a promessa."
     },
     "hint": "Veja o que Paulo diz que a Escritura proclamou primeiro.",
     "learningObjective": "Ligar a promessa a Abrão à leitura que o NT faz dela.",
     "evidence": [
       "Gênesis 12:3",
       "Gálatas 3:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "todas as famílias",
+        "da terra",
+        "serão benditas"
+      ],
+      "b": [
+        "todos os povos",
+        "proclamou primeiro",
+        "pela fé"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A bênção prometida às famílias da terra se cumpre quando o evangelho alcança todos os povos.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-04-01",
@@ -2338,23 +2497,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vara"
+        "text": "mar"
       },
       {
         "id": "b",
-        "text": "mar"
+        "text": "vara"
       },
       {
         "id": "c",
         "text": "filhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "levante a sua vara",
     "feedbackCorrect": "Moisés levanta a vara e estende a mão sobre o mar, como o Senhor manda.",
     "feedbackWrong": {
-      "b": "O mar é sobre o que Moisés estende a mão; ele levanta outra coisa.",
+      "a": "O mar é sobre o que Moisés estende a mão; ele levanta outra coisa.",
       "c": "Os filhos de Israel são os que vão passar, não o que Moisés levanta."
     },
     "hint": "Procure o objeto que Moisés tem nas mãos.",
@@ -2378,11 +2537,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Que confiava que Deus os livraria"
+        "text": "Que estava pronto para atravessar o mar"
       },
       {
         "id": "b",
-        "text": "Que era melhor servir aos egípcios que morrer"
+        "text": "Que confiava que Deus os livraria"
       },
       {
         "id": "c",
@@ -2390,17 +2549,17 @@
       },
       {
         "id": "d",
-        "text": "Que estava pronto para atravessar o mar"
+        "text": "Que era melhor servir aos egípcios que morrer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "melhor nos seria servir aos egípcios do que morrer no deserto",
     "feedbackCorrect": "Com medo, o povo prefere a escravidão no Egito a morrer no deserto.",
     "feedbackWrong": {
-      "a": "O povo não fala de confiança; acusa Moisés de levá-los para morrer.",
-      "c": "Ninguém fala em lutar; o povo quer voltar a servir aos egípcios.",
-      "d": "O povo ainda nem sabe da travessia; está reclamando de ter saído do Egito."
+      "a": "O povo ainda nem sabe da travessia; está reclamando de ter saído do Egito.",
+      "b": "O povo não fala de confiança; acusa Moisés de levá-los para morrer.",
+      "c": "Ninguém fala em lutar; o povo quer voltar a servir aos egípcios."
     },
     "hint": "Leia o fim de 14:12.",
     "learningObjective": "Observar a queixa do povo diante do perigo.",
@@ -2468,24 +2627,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seco"
-      },
-      {
-        "id": "b",
         "text": "fila"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "barcos"
+      },
+      {
+        "id": "c",
+        "text": "seco"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "passem pelo meio do mar em seco",
     "feedbackCorrect": "O mar se abre e o povo atravessa a pé, em chão seco.",
     "feedbackWrong": {
-      "b": "O texto não fala de fila; fala do chão por onde o povo passa.",
-      "c": "Não há barcos: o mar é dividido e o povo passa a pé."
+      "a": "O texto não fala de fila; fala do chão por onde o povo passa.",
+      "b": "Não há barcos: o mar é dividido e o povo passa a pé."
     },
     "hint": "Pense no chão por onde o povo vai pisar.",
     "learningObjective": "Lembrar como o povo atravessaria o mar.",
@@ -2500,9 +2659,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 14:14 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 14:14 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 14:14 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 14:14 a Neemias 4:20?",
+    "prompt": "Que palavra liga Êxodo 14:14 a Neemias 4:20?",
+    "cue": "Que palavra liga Êxodo 14:14 a Neemias 4:20?",
     "verseRef": "Êxodo 14:14",
     "passageText": "O Senhor lutará por vocês, e vocês se calarão.",
     "passageA": {
@@ -2510,36 +2669,54 @@
       "text": "O Senhor lutará por vocês, e vocês se calarão."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O exército do faraó, com carros e cavaleiros, vinha atrás do povo."
+      "ref": "Neemias 4:20",
+      "text": "No lugar onde ouvirdes o som da trombeta, ali acorrei para estarmos juntos; o nosso Deus lutará por nós."
     },
     "options": [
       {
         "id": "a",
-        "text": "O povo vence com armas"
+        "text": "Calar: o povo se cala e fica parado"
       },
       {
         "id": "b",
-        "text": "Moisés luta sozinho"
+        "text": "Lutará: Deus luta por seu povo nos dois versos"
       },
       {
         "id": "c",
-        "text": "O Senhor luta pelo povo"
+        "text": "Trombeta: o som da trombeta chama o povo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O Senhor lutará por vocês",
-    "feedbackCorrect": "Diante de um exército, o povo não luta: o Senhor luta por ele.",
+    "feedbackCorrect": "Lutará aparece nos dois versos: quem luta é Deus, não o povo.",
     "feedbackWrong": {
-      "a": "O povo não pega em armas; o versículo diz que ele vai se calar.",
-      "b": "Moisés não luta; ele anuncia que o Senhor vai lutar."
+      "a": "Calar está só em Êxodo 14:14. Procure a palavra que está nos dois versos.",
+      "c": "Trombeta está só em Neemias 4:20. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja quem é o sujeito do verbo lutar.",
-    "learningObjective": "Ligar a promessa de 14:14 ao perigo que o povo enfrentava.",
+    "hint": "Quem vai à frente na batalha?",
+    "learningObjective": "Ligar a batalha de Deus no Êxodo à luta de Deus pelo povo de Neemias.",
     "evidence": [
-      "Êxodo 14:14"
-    ]
+      "Êxodo 14:14",
+      "Neemias 4:20"
+    ],
+    "link": {
+      "a": [
+        "lutará por vocês",
+        "se calarão",
+        "O Senhor"
+      ],
+      "b": [
+        "lutará por nós",
+        "som da trombeta",
+        "ali acorrei"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Em Êxodo e em Neemias, Deus luta pelo povo, e o povo confia."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-04-01",
@@ -2595,20 +2772,20 @@
       },
       {
         "id": "b",
-        "text": "hoje"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "hoje"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Moisés, porém, disse ao povo",
     "feedbackCorrect": "\"Porém\" vira a cena: o povo quer voltar, mas Moisés manda ficar firme.",
     "feedbackWrong": {
       "a": "\"Porque\" explica um motivo; o contraste vem no começo do versículo.",
-      "b": "\"Hoje\" diz quando o Senhor agirá, não marca contraste."
+      "c": "\"Hoje\" diz quando o Senhor agirá, não marca contraste."
     },
     "hint": "Procure uma palavra curta entre vírgulas, logo depois do nome de Moisés.",
     "learningObjective": "Reconhecer o marcador que separa o medo do povo da palavra de Moisés.",
@@ -2631,11 +2808,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pede que o povo negocie a paz com o faraó"
+        "text": "Manda o povo pegar em armas contra o faraó"
       },
       {
         "id": "b",
-        "text": "Concorda que era melhor voltar ao Egito"
+        "text": "Pede que o povo negocie a paz com o faraó"
       },
       {
         "id": "c",
@@ -2643,7 +2820,7 @@
       },
       {
         "id": "d",
-        "text": "Manda o povo pegar em armas contra o faraó"
+        "text": "Concorda que era melhor voltar ao Egito"
       }
     ],
     "correctOptionId": "c",
@@ -2651,9 +2828,9 @@
     "evidenceSpan": "Não temais; aquietai-vos",
     "feedbackCorrect": "O povo diz que vai morrer; Moisés responde: não temam, vejam o que o Senhor fará hoje.",
     "feedbackWrong": {
-      "a": "Não há negociação; Moisés aponta para o que o Senhor vai fazer.",
-      "b": "Moisés vai na direção contrária: o povo não deve voltar, e sim ver o livramento.",
-      "d": "Moisés não fala em armas; manda o povo se aquietar."
+      "a": "Moisés não fala em armas; manda o povo se aquietar.",
+      "b": "Não há negociação; Moisés aponta para o que o Senhor vai fazer.",
+      "d": "Moisés vai na direção contrária: o povo não deve voltar, e sim ver o livramento."
     },
     "hint": "Compare o medo de 14:12 com a primeira ordem de Moisés.",
     "learningObjective": "Compreender a resposta de Moisés como contraste com a queixa do povo.",
@@ -2721,23 +2898,23 @@
     "options": [
       {
         "id": "a",
-        "text": "lutará"
+        "text": "esperará"
       },
       {
         "id": "b",
-        "text": "esperará"
+        "text": "lutará"
       },
       {
         "id": "c",
         "text": "orará"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "O Senhor lutará por vocês",
     "feedbackCorrect": "A batalha é do Senhor: ele age, e o povo só precisa confiar.",
     "feedbackWrong": {
-      "b": "O Senhor não fica esperando; ele age em favor do povo.",
+      "a": "O Senhor não fica esperando; ele age em favor do povo.",
       "c": "Quem clama é o povo; o Senhor responde agindo."
     },
     "hint": "É a ação que o Senhor faz no lugar do povo.",
@@ -2769,11 +2946,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo é salvo por merecer"
+        "text": "O faraó se arrepende no fim"
       },
       {
         "id": "b",
-        "text": "O faraó se arrepende no fim"
+        "text": "O povo é salvo por merecer"
       },
       {
         "id": "c",
@@ -2785,15 +2962,32 @@
     "evidenceSpan": "serei glorificado em Faraó",
     "feedbackCorrect": "Nos dois textos, o livramento revela o poder e a glória do Senhor.",
     "feedbackWrong": {
-      "a": "O salmo diz que Deus salvou \"por amor do seu nome\", não pelo mérito do povo.",
-      "b": "Nenhum dos textos fala de arrependimento do faraó; falam da glória de Deus."
+      "a": "Nenhum dos textos fala de arrependimento do faraó; falam da glória de Deus.",
+      "b": "O salmo diz que Deus salvou \"por amor do seu nome\", não pelo mérito do povo."
     },
     "hint": "Compare por que Deus age em cada texto.",
     "learningObjective": "Relacionar o livramento do mar com a glória de Deus nos Salmos.",
     "evidence": [
       "Êxodo 14:17",
       "Salmos 106:8"
-    ]
+    ],
+    "link": {
+      "a": [
+        "serei",
+        "glorificado",
+        "em Faraó"
+      ],
+      "b": [
+        "manifestar",
+        "ele os salvou",
+        "por amor"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Deus é glorificado em Faraó, e o salmo diz que ele salva o povo para mostrar o seu poder."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-04-01",
@@ -2885,7 +3079,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo foi salvo porque merecia"
+        "text": "O povo confia no Senhor e obedece quando ele manda"
       },
       {
         "id": "b",
@@ -2893,21 +3087,21 @@
       },
       {
         "id": "c",
-        "text": "O povo confia no Senhor e obedece quando ele manda"
+        "text": "O povo foi salvo por ter coragem e lutar bem"
       },
       {
         "id": "d",
-        "text": "O povo foi salvo por ter coragem e lutar bem"
+        "text": "O povo foi salvo porque merecia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O Senhor lutará por vocês",
     "feedbackCorrect": "O Senhor luta; o povo para de se desesperar e avança quando Deus manda.",
     "feedbackWrong": {
-      "a": "O povo acabou de reclamar e querer voltar; o livramento é graça, não prêmio.",
       "b": "Logo depois do \"calarão\", o Senhor manda o povo seguir em frente.",
-      "d": "O povo estava com medo; o texto diz que o Senhor lutaria por ele."
+      "c": "O povo estava com medo; o texto diz que o Senhor lutaria por ele.",
+      "d": "O povo acabou de reclamar e querer voltar; o livramento é graça, não prêmio."
     },
     "hint": "Leia os dois versículos juntos: o que cabe ao Senhor e o que cabe ao povo.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre fé e obediência.",
@@ -2977,23 +3171,23 @@
     "options": [
       {
         "id": "a",
-        "text": "livramento"
+        "text": "poder"
       },
       {
         "id": "b",
-        "text": "poder"
+        "text": "livramento"
       },
       {
         "id": "c",
         "text": "juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vejam o livramento do Senhor",
     "feedbackCorrect": "É salvação feita pelo Senhor: o povo não conquista, só vê e recebe.",
     "feedbackWrong": {
-      "b": "O poder de Deus vai aparecer, mas Moisés fala da salvação que o povo vai receber.",
+      "a": "O poder de Deus vai aparecer, mas Moisés fala da salvação que o povo vai receber.",
       "c": "Haverá juízo sobre os egípcios, mas Moisés fala do que o Senhor fará por vocês."
     },
     "hint": "É a palavra que resume o que Deus faz pelo povo nesta cena.",
@@ -3025,7 +3219,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só os fortes atravessaram o mar"
+        "text": "Uma vitória militar de Israel"
       },
       {
         "id": "b",
@@ -3033,7 +3227,7 @@
       },
       {
         "id": "c",
-        "text": "Uma vitória militar de Israel"
+        "text": "Só os fortes atravessaram o mar"
       }
     ],
     "correctOptionId": "b",
@@ -3041,15 +3235,33 @@
     "evidenceSpan": "passem pelo meio do mar em seco",
     "feedbackCorrect": "Paulo lê a travessia como figura do batismo: todos passaram pelo mar e foram batizados.",
     "feedbackWrong": {
-      "a": "Paulo insiste em \"todos\": todos atravessaram o mar.",
-      "c": "Paulo não fala de batalha; fala do povo inteiro passando pelo mar."
+      "a": "Paulo não fala de batalha; fala do povo inteiro passando pelo mar.",
+      "c": "Paulo insiste em \"todos\": todos atravessaram o mar."
     },
     "hint": "Veja o que Paulo diz que aconteceu \"na nuvem e no mar\".",
     "learningObjective": "Ligar a travessia do mar à leitura que o NT faz dela.",
     "evidence": [
       "Êxodo 14:16",
       "1 Coríntios 10:1–2"
-    ]
+    ],
+    "link": {
+      "a": [
+        "meio do mar",
+        "em seco",
+        "filhos de Israel"
+      ],
+      "b": [
+        "foram batizados",
+        "sob a nuvem",
+        "ignorantes"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Paulo lê a travessia pelo meio do mar como imagem do batismo do povo.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-05-01",
@@ -3105,11 +3317,11 @@
       },
       {
         "id": "b",
-        "text": "cada um"
+        "text": "Todos nós"
       },
       {
         "id": "c",
-        "text": "Todos nós"
+        "text": "cada um"
       }
     ],
     "correctOptionId": "a",
@@ -3117,8 +3329,8 @@
     "evidenceSpan": "o Senhor fez cair sobre ele a iniquidade de todos nós",
     "feedbackCorrect": "Quem age no fim do versículo é Deus: ele põe sobre o Servo a culpa de todos.",
     "feedbackWrong": {
-      "b": "\"Cada um\" se desviava pelo próprio caminho; quem age sobre o Servo é outro.",
-      "c": "\"Todos nós\" somos os que andávamos desgarrados, não quem fez a culpa cair."
+      "b": "\"Todos nós\" somos os que andávamos desgarrados, não quem fez a culpa cair.",
+      "c": "\"Cada um\" se desviava pelo próprio caminho; quem age sobre o Servo é outro."
     },
     "hint": "Procure quem faz a ação depois do \"mas\".",
     "learningObjective": "Identificar quem põe a culpa do povo sobre o Servo.",
@@ -3141,29 +3353,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Firmes no caminho do Senhor"
-      },
-      {
-        "id": "b",
         "text": "Desgarrados, como ovelhas"
       },
       {
+        "id": "b",
+        "text": "Firmes no caminho do Senhor"
+      },
+      {
         "id": "c",
-        "text": "Juntos, seguindo um só pastor"
+        "text": "Escondidos, com medo do Servo"
       },
       {
         "id": "d",
-        "text": "Escondidos, com medo do Servo"
+        "text": "Juntos, seguindo um só pastor"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Todos nós andávamos desgarrados como ovelhas",
     "feedbackCorrect": "O texto compara todos a ovelhas desgarradas, cada uma no próprio caminho.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário: cada um se desviava pelo seu próprio caminho.",
-      "c": "Não havia um rebanho unido; cada um ia para um lado.",
-      "d": "O versículo não fala de medo; fala de ovelhas que se perderam."
+      "b": "O texto diz o contrário: cada um se desviava pelo seu próprio caminho.",
+      "c": "O versículo não fala de medo; fala de ovelhas que se perderam.",
+      "d": "Não havia um rebanho unido; cada um ia para um lado."
     },
     "hint": "Leia a primeira frase do versículo.",
     "learningObjective": "Observar a imagem que Isaías usa para o povo.",
@@ -3231,24 +3443,24 @@
     "options": [
       {
         "id": "a",
-        "text": "bezerro"
+        "text": "cordeiro"
       },
       {
         "id": "b",
-        "text": "carneiro"
+        "text": "bezerro"
       },
       {
         "id": "c",
-        "text": "cordeiro"
+        "text": "carneiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como cordeiro foi levado ao matadouro",
     "feedbackCorrect": "Como um cordeiro, ele vai ao matadouro sem resistir e sem abrir a boca.",
     "feedbackWrong": {
-      "a": "O texto não fala de gado; a imagem é do rebanho de ovelhas.",
-      "b": "Quase: o texto usa o animal mais novo e manso do rebanho."
+      "b": "O texto não fala de gado; a imagem é do rebanho de ovelhas.",
+      "c": "Quase: o texto usa o animal mais novo e manso do rebanho."
     },
     "hint": "A imagem vem do mesmo rebanho das ovelhas do versículo 6.",
     "learningObjective": "Lembrar a imagem que Isaías usa para o silêncio do Servo.",
@@ -3263,9 +3475,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Isaías 53:5 comunica que se liga a este contexto?",
-    "prompt": "O que Isaías 53:5 comunica que se liga a este contexto?",
-    "cue": "O que Isaías 53:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Isaías 53:5 a João 19:37?",
+    "prompt": "Que palavra liga Isaías 53:5 a João 19:37?",
+    "cue": "Que palavra liga Isaías 53:5 a João 19:37?",
     "verseRef": "Isaías 53:5",
     "passageText": "Ele, porém, foi traspassado por nossas transgressões e moído por nossas iniquidades; o castigo que nos trouxe paz estava sobre ele, e pelas suas feridas fomos curados.",
     "passageA": {
@@ -3273,36 +3485,54 @@
       "text": "Ele, porém, foi traspassado por nossas transgressões e moído por nossas iniquidades"
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O povo via o Servo sofrer e achava que ele estava pagando pelos próprios erros."
+      "ref": "João 19:37",
+      "text": "E novamente a Escritura diz: \"Eles verão aquele a quem traspassaram.\""
     },
     "options": [
       {
         "id": "a",
-        "text": "Ele sofre sem motivo algum"
+        "text": "Escritura: o texto cita a Escritura"
       },
       {
         "id": "b",
-        "text": "Ele sofre pelos próprios erros"
+        "text": "Moído: o Servo foi moído por nossas iniquidades"
       },
       {
         "id": "c",
-        "text": "Ele sofre no lugar do povo"
+        "text": "Traspassado: o mesmo verbo nos dois versos"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "foi traspassado por nossas transgressões",
-    "feedbackCorrect": "As transgressões são \"nossas\": o Servo sofre pelo que o povo fez.",
+    "feedbackCorrect": "Traspassado aparece nos dois versos: Isaías anuncia o Servo traspassado, e João vê isso na cruz.",
     "feedbackWrong": {
-      "a": "Há um motivo, e o texto o diz: as transgressões do povo.",
-      "b": "O texto diz \"nossas transgressões\", não as dele."
+      "a": "Escritura está só em João 19:37. Procure a palavra que está nos dois versos.",
+      "b": "Moído está só em Isaías 53:5. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja de quem são as transgressões.",
-    "learningObjective": "Ligar Isaías 53:5 à ideia de que o Servo sofre pelos outros.",
+    "hint": "O que fizeram com o corpo do Servo?",
+    "learningObjective": "Ligar o Servo traspassado de Isaías ao que João vê na cruz.",
     "evidence": [
-      "Isaías 53:5"
-    ]
+      "Isaías 53:5",
+      "João 19:37"
+    ],
+    "link": {
+      "a": [
+        "foi traspassado",
+        "por nossas transgressões",
+        "moído"
+      ],
+      "b": [
+        "traspassaram",
+        "Eles verão",
+        "a Escritura"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Isaías diz que o Servo foi traspassado; João cita a Escritura: verão aquele a quem traspassaram."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-05-01",
@@ -3354,24 +3584,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "feridas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "paz"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele, porém,",
     "feedbackCorrect": "\"Porém\" vira a página: o povo o achava castigado por Deus, mas ele sofria por nós.",
     "feedbackWrong": {
-      "b": "\"Feridas\" mostra o sofrimento, não a correção do que o povo pensava.",
-      "c": "\"Paz\" é o resultado do castigo sobre ele, não a palavra que marca a virada."
+      "a": "\"Feridas\" mostra o sofrimento, não a correção do que o povo pensava.",
+      "b": "\"Paz\" é o resultado do castigo sobre ele, não a palavra que marca a virada."
     },
     "hint": "Procure uma palavra curta entre vírgulas no começo do versículo 5.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -3394,29 +3624,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O povo se desvia, e a culpa de todos cai sobre o Servo"
+        "text": "O povo se desvia e volta sozinho ao caminho certo"
       },
       {
         "id": "b",
-        "text": "Cada um se desvia e paga sozinho pela própria culpa"
-      },
-      {
-        "id": "c",
         "text": "O povo se desvia, e o Senhor o deixa perdido"
       },
       {
+        "id": "c",
+        "text": "Cada um se desvia e paga sozinho pela própria culpa"
+      },
+      {
         "id": "d",
-        "text": "O povo se desvia e volta sozinho ao caminho certo"
+        "text": "O povo se desvia, e a culpa de todos cai sobre o Servo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "mas o Senhor fez cair sobre ele a iniquidade de todos nós",
     "feedbackCorrect": "O \"mas\" muda a direção: a culpa de quem se desviou cai sobre um só.",
     "feedbackWrong": {
-      "b": "O texto diz que a iniquidade de todos caiu sobre ele, não sobre cada um.",
-      "c": "O Senhor não abandona o povo; ele põe a culpa do povo sobre o Servo.",
-      "d": "Ninguém volta sozinho no texto; quem age é o Senhor."
+      "a": "Ninguém volta sozinho no texto; quem age é o Senhor.",
+      "b": "O Senhor não abandona o povo; ele põe a culpa do povo sobre o Servo.",
+      "c": "O texto diz que a iniquidade de todos caiu sobre ele, não sobre cada um."
     },
     "hint": "Repare no que vem depois do \"mas\".",
     "learningObjective": "Relacionar o desvio do povo com a ação do Senhor sobre o Servo.",
@@ -3484,24 +3714,24 @@
     "options": [
       {
         "id": "a",
-        "text": "carregou"
-      },
-      {
-        "id": "b",
         "text": "ignorou"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "causou"
+      },
+      {
+        "id": "c",
+        "text": "carregou"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "carregou nossas dores",
     "feedbackCorrect": "Ele tomou sobre si o que era nosso: as dores passam do povo para o Servo.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário: ele tomou sobre si nossas enfermidades.",
-      "c": "As dores eram do povo; o Servo não as causou, ele as tomou sobre si."
+      "a": "O texto diz o contrário: ele tomou sobre si nossas enfermidades.",
+      "b": "As dores eram do povo; o Servo não as causou, ele as tomou sobre si."
     },
     "hint": "O verbo repete a ideia de \"tomou sobre si\".",
     "learningObjective": "Compreender a ação do Servo em favor do povo.",
@@ -3556,7 +3786,24 @@
     "evidence": [
       "Isaías 53:5",
       "1 Pedro 2:24"
-    ]
+    ],
+    "link": {
+      "a": [
+        "fomos curados",
+        "nos trouxe paz",
+        "estava sobre ele"
+      ],
+      "b": [
+        "foram sarados",
+        "para a justiça",
+        "mortos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Pelas feridas do Servo somos curados; Pedro diz que por elas vocês foram sarados."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-05-01",
@@ -3608,24 +3855,24 @@
     "options": [
       {
         "id": "a",
-        "text": "entre os ímpios"
-      },
-      {
-        "id": "b",
         "text": "nunca praticou injustiça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "com o rico"
+      },
+      {
+        "id": "c",
+        "text": "entre os ímpios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois nunca praticou injustiça, nem houve dolo em sua boca",
     "feedbackCorrect": "Ele era inocente: o sofrimento não vinha de algo que ele tivesse feito.",
     "feedbackWrong": {
-      "a": "\"Entre os ímpios\" diz onde quiseram sepultá-lo, não como ele viveu.",
-      "c": "\"Com o rico\" fala da sua morte, não da sua inocência."
+      "b": "\"Com o rico\" fala da sua morte, não da sua inocência.",
+      "c": "\"Entre os ímpios\" diz onde quiseram sepultá-lo, não como ele viveu."
     },
     "hint": "Procure o que o versículo diz sobre a conduta dele.",
     "learningObjective": "Sustentar com o texto a inocência do Servo.",
@@ -3648,29 +3895,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Seu sofrimento prova que Deus o rejeitou"
-      },
-      {
-        "id": "b",
         "text": "Ele sofre no lugar do povo, e isso traz cura"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ele sofre porque ele mesmo tinha pecado"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Ele é só um exemplo de paciência para imitar"
+      },
+      {
+        "id": "d",
+        "text": "Seu sofrimento prova que Deus o rejeitou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pelas suas feridas fomos curados",
     "feedbackCorrect": "Ele leva o que era nosso, e o resultado é paz e cura para o povo.",
     "feedbackWrong": {
-      "a": "Era o que o povo pensava, mas o \"porém\" do versículo 5 corrige essa ideia.",
-      "c": "As transgressões são \"nossas\"; o texto nunca atribui culpa a ele.",
-      "d": "O texto vai além de um exemplo: pelas feridas dele somos curados."
+      "b": "As transgressões são \"nossas\"; o texto nunca atribui culpa a ele.",
+      "c": "O texto vai além de um exemplo: pelas feridas dele somos curados.",
+      "d": "Era o que o povo pensava, mas o \"porém\" do versículo 5 corrige essa ideia."
     },
     "hint": "Compare o que o povo pensava (v. 4) com o que o texto afirma (v. 5).",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o sofrimento do Servo.",
@@ -3740,24 +3987,24 @@
     "options": [
       {
         "id": "a",
-        "text": "iniquidade"
-      },
-      {
-        "id": "b",
         "text": "doença"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vergonha"
+      },
+      {
+        "id": "c",
+        "text": "iniquidade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a iniquidade de todos nós",
     "feedbackCorrect": "É a culpa acumulada de todos, posta sobre um só: o centro da obra do Servo.",
     "feedbackWrong": {
-      "b": "As enfermidades aparecem no versículo 4; aqui o que cai sobre ele é a culpa de todos.",
-      "c": "Ele foi desprezado, mas o versículo 6 fala da culpa de todos posta sobre ele."
+      "a": "As enfermidades aparecem no versículo 4; aqui o que cai sobre ele é a culpa de todos.",
+      "b": "Ele foi desprezado, mas o versículo 6 fala da culpa de todos posta sobre ele."
     },
     "hint": "É a mesma ideia de \"transgressões\" no versículo 5.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -3812,7 +4059,25 @@
     "evidence": [
       "Isaías 53:7",
       "João 1:29"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ovelha muda",
+        "foi levado",
+        "tosquiadores"
+      ],
+      "b": [
+        "Eis o Cordeiro",
+        "tira o pecado",
+        "viu Jesus"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "O Servo que não abre a boca como ovelha é o Cordeiro que tira o pecado do mundo.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-06-01",
@@ -3864,7 +4129,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus"
+        "text": "anjo"
       },
       {
         "id": "b",
@@ -3872,7 +4137,7 @@
       },
       {
         "id": "c",
-        "text": "anjo"
+        "text": "Jesus"
       }
     ],
     "correctOptionId": "b",
@@ -3880,8 +4145,8 @@
     "evidenceSpan": "dirigindo-se às mulheres",
     "feedbackCorrect": "O anjo se dirige às mulheres: são elas as primeiras a ouvir a notícia.",
     "feedbackWrong": {
-      "a": "Jesus é aquele que elas buscam; o anjo fala com quem foi ao túmulo.",
-      "c": "O anjo é quem fala, não quem ouve."
+      "a": "O anjo é quem fala, não quem ouve.",
+      "c": "Jesus é aquele que elas buscam; o anjo fala com quem foi ao túmulo."
     },
     "hint": "Veja a quem o anjo se dirige.",
     "learningObjective": "Identificar quem recebe o primeiro anúncio da ressurreição.",
@@ -3908,25 +4173,25 @@
       },
       {
         "id": "b",
-        "text": "Chamar os guardas do túmulo"
-      },
-      {
-        "id": "c",
         "text": "Ver o lugar onde ele estava"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Esperar ali até Jesus voltar"
+      },
+      {
+        "id": "d",
+        "text": "Chamar os guardas do túmulo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Venham ver onde ele estava",
     "feedbackCorrect": "O anjo as chama para ver com os próprios olhos o lugar vazio.",
     "feedbackWrong": {
       "a": "Não há corpo para preparar: Jesus já ressuscitou.",
-      "b": "Os guardas nem aparecem na fala do anjo; ele chama as mulheres para ver.",
-      "d": "O anjo não pede espera: ele diz que Jesus não está ali."
+      "c": "O anjo não pede espera: ele diz que Jesus não está ali.",
+      "d": "Os guardas nem aparecem na fala do anjo; ele chama as mulheres para ver."
     },
     "hint": "Leia a última frase do versículo.",
     "learningObjective": "Observar o convite do anjo diante do túmulo vazio.",
@@ -3994,24 +4259,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dúvida"
-      },
-      {
-        "id": "b",
         "text": "alegria"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "tristeza"
+      },
+      {
+        "id": "c",
+        "text": "dúvida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tomadas de medo e grande alegria",
     "feedbackCorrect": "Medo e grande alegria juntos: a notícia assusta e, ao mesmo tempo, enche de vida.",
     "feedbackWrong": {
-      "a": "Elas não ficam paradas em dúvida: correm para anunciar.",
-      "c": "Elas chegaram ao túmulo para um luto, mas saem com outra coisa no coração."
+      "b": "Elas chegaram ao túmulo para um luto, mas saem com outra coisa no coração.",
+      "c": "Elas não ficam paradas em dúvida: correm para anunciar."
     },
     "hint": "Ao lado do medo aparece um sentimento oposto.",
     "learningObjective": "Lembrar como as mulheres reagem ao anúncio.",
@@ -4026,9 +4291,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Mateus 28:6 comunica que se liga a este contexto?",
-    "prompt": "O que Mateus 28:6 comunica que se liga a este contexto?",
-    "cue": "O que Mateus 28:6 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
+    "prompt": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
+    "cue": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
     "verseRef": "Mateus 28:6",
     "passageText": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava.",
     "passageA": {
@@ -4036,36 +4301,54 @@
       "text": "Não está aqui, pois já ressuscitou, como ele havia dito."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "As mulheres foram ao túmulo esperando encontrar o corpo de Jesus."
+      "ref": "Lucas 24:34",
+      "text": "Verdadeiramente, o Senhor ressuscitou e já se apresentou a Simão!"
     },
     "options": [
       {
         "id": "a",
-        "text": "Elas erraram de túmulo"
+        "text": "Ressuscitou: Jesus voltou a viver nos dois versos"
       },
       {
         "id": "b",
-        "text": "Ele ressuscitou e não está ali"
+        "text": "Aqui: o corpo ainda está no túmulo"
       },
       {
         "id": "c",
-        "text": "O corpo foi levado embora"
+        "text": "Simão: Pedro viu Jesus primeiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Não está aqui, pois já ressuscitou",
-    "feedbackCorrect": "Elas buscavam um corpo, e o anjo anuncia: ele não está aqui porque ressuscitou.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "pois já ressuscitou",
+    "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus está vivo.",
     "feedbackWrong": {
-      "a": "O anjo chama para ver o lugar onde ele estava: é o túmulo certo.",
-      "c": "O anjo não fala de roubo: diz que ele ressuscitou."
+      "b": "Aqui está só em Mateus 28:6. Procure a palavra que está nos dois versos.",
+      "c": "Simão está só em Lucas 24:34. Procure a palavra que está nos dois versos."
     },
-    "hint": "Veja o motivo que o anjo dá para o túmulo vazio.",
-    "learningObjective": "Ligar Mateus 28:6 à surpresa das mulheres no túmulo.",
+    "hint": "O que o anjo e os discípulos anunciam?",
+    "learningObjective": "Ligar o anúncio do túmulo vazio ao testemunho de Lucas.",
     "evidence": [
-      "Mateus 28:6"
-    ]
+      "Mateus 28:6",
+      "Lucas 24:34"
+    ],
+    "link": {
+      "a": [
+        "Não está aqui",
+        "já ressuscitou",
+        "ele havia dito"
+      ],
+      "b": [
+        "o Senhor ressuscitou",
+        "apresentou a Simão",
+        "Verdadeiramente"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "O túmulo vazio e a aparição a Simão dizem a mesma coisa: o Senhor ressuscitou."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-06-01",
@@ -4117,24 +4400,24 @@
     "options": [
       {
         "id": "a",
-        "text": "como"
+        "text": "onde"
       },
       {
         "id": "b",
-        "text": "pois"
+        "text": "como"
       },
       {
         "id": "c",
-        "text": "onde"
+        "text": "pois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois já ressuscitou",
     "feedbackCorrect": "\"Pois\" abre a explicação: ele não está ali porque já ressuscitou.",
     "feedbackWrong": {
-      "a": "\"Como\" liga a ressurreição ao que Jesus tinha dito, não dá o motivo.",
-      "c": "\"Onde\" aponta o lugar em que ele estava, não a razão."
+      "a": "\"Onde\" aponta o lugar em que ele estava, não a razão.",
+      "b": "\"Como\" liga a ressurreição ao que Jesus tinha dito, não dá o motivo."
     },
     "hint": "Procure a palavra que vem logo após \"Não está aqui\".",
     "learningObjective": "Reconhecer o marcador de causa no anúncio do anjo.",
@@ -4157,29 +4440,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ela só vale para quem já acreditava antes"
-      },
-      {
-        "id": "b",
-        "text": "Ela pegou até Jesus de surpresa"
-      },
-      {
-        "id": "c",
         "text": "Ela foi uma ideia das mulheres no túmulo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ela cumpre o que o próprio Jesus tinha anunciado"
+      },
+      {
+        "id": "c",
+        "text": "Ela pegou até Jesus de surpresa"
+      },
+      {
+        "id": "d",
+        "text": "Ela só vale para quem já acreditava antes"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como ele havia dito",
     "feedbackCorrect": "A ressurreição não é improviso: Jesus tinha dito que ia acontecer, e aconteceu.",
     "feedbackWrong": {
-      "a": "A expressão fala da palavra de Jesus, não de quem acreditava.",
-      "b": "Jesus tinha anunciado isso antes; nada o pegou de surpresa.",
-      "c": "Quem anuncia é o anjo, lembrando a palavra de Jesus, não as mulheres."
+      "a": "Quem anuncia é o anjo, lembrando a palavra de Jesus, não as mulheres.",
+      "c": "Jesus tinha anunciado isso antes; nada o pegou de surpresa.",
+      "d": "A expressão fala da palavra de Jesus, não de quem acreditava."
     },
     "hint": "Pense em quem tinha dito e o que tinha dito.",
     "learningObjective": "Relacionar a ressurreição com a palavra anterior de Jesus.",
@@ -4247,24 +4530,24 @@
     "options": [
       {
         "id": "a",
-        "text": "adiante"
-      },
-      {
-        "id": "b",
         "text": "atrás"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "longe"
+      },
+      {
+        "id": "c",
+        "text": "adiante"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vai adiante de vocês para a Galileia",
     "feedbackCorrect": "Jesus vivo vai na frente: ele já está esperando os seus na Galileia.",
     "feedbackWrong": {
-      "b": "Jesus não vem depois; ele chega antes à Galileia.",
-      "c": "Ele não se afasta: marca um encontro com eles."
+      "a": "Jesus não vem depois; ele chega antes à Galileia.",
+      "b": "Ele não se afasta: marca um encontro com eles."
     },
     "hint": "Pense em quem chega primeiro à Galileia.",
     "learningObjective": "Compreender a ação de Jesus ressuscitado em relação aos seus.",
@@ -4295,31 +4578,48 @@
     "options": [
       {
         "id": "a",
-        "text": "Os discípulos já esperavam isso"
+        "text": "Jesus anunciou que ressuscitaria"
       },
       {
         "id": "b",
-        "text": "Jesus escaparia da morte"
+        "text": "Os discípulos já esperavam isso"
       },
       {
         "id": "c",
-        "text": "Jesus anunciou que ressuscitaria"
+        "text": "Jesus escaparia da morte"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como ele havia dito",
     "feedbackCorrect": "Em 16:21 Jesus diz que ia morrer e ressuscitar; em 28:6 o anjo lembra: como ele havia dito.",
     "feedbackWrong": {
-      "a": "Quem anuncia é Jesus; as mulheres vão ao túmulo esperando achar um corpo.",
-      "b": "Jesus não fala em escapar: diz que seria morto e ressuscitaria."
+      "b": "Quem anuncia é Jesus; as mulheres vão ao túmulo esperando achar um corpo.",
+      "c": "Jesus não fala em escapar: diz que seria morto e ressuscitaria."
     },
     "hint": "Compare o fim dos dois versículos.",
     "learningObjective": "Relacionar o túmulo vazio com o anúncio feito por Jesus.",
     "evidence": [
       "Mateus 28:6",
       "Mateus 16:21"
-    ]
+    ],
+    "link": {
+      "a": [
+        "ele havia dito",
+        "Não está aqui",
+        "onde ele estava"
+      ],
+      "b": [
+        "começou a mostrar",
+        "ir a Jerusalém",
+        "dos anciãos"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Jesus disse antes que ressuscitaria; em Mateus 16 ele começa a mostrar isso aos discípulos."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-06-01",
@@ -4371,7 +4671,7 @@
     "options": [
       {
         "id": "a",
-        "text": "abraçando seus pés"
+        "text": "Saudações"
       },
       {
         "id": "b",
@@ -4379,16 +4679,16 @@
       },
       {
         "id": "c",
-        "text": "Saudações"
+        "text": "abraçando seus pés"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "adoraram-no abraçando seus pés",
     "feedbackCorrect": "Elas tocam nos pés dele: não é uma visão nem uma lembrança, é Jesus vivo, com corpo.",
     "feedbackWrong": {
-      "b": "Elas se aproximam, mas o gesto que mostra o corpo vem logo depois.",
-      "c": "É a fala de Jesus; mostra que ele fala, mas não que pode ser tocado."
+      "a": "É a fala de Jesus; mostra que ele fala, mas não que pode ser tocado.",
+      "b": "Elas se aproximam, mas o gesto que mostra o corpo vem logo depois."
     },
     "hint": "Procure o que as mulheres tocam.",
     "learningObjective": "Sustentar com o texto que a ressurreição é corporal.",
@@ -4411,29 +4711,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus só desmaiou e depois se recuperou"
+        "text": "A memória de Jesus continuou viva entre os seus"
       },
       {
         "id": "b",
-        "text": "Jesus morreu de fato e voltou a viver, como disse"
+        "text": "Jesus só desmaiou e depois se recuperou"
       },
       {
         "id": "c",
-        "text": "É só um detalhe no fim da história de Jesus"
+        "text": "Jesus morreu de fato e voltou a viver, como disse"
       },
       {
         "id": "d",
-        "text": "A memória de Jesus continuou viva entre os seus"
+        "text": "É só um detalhe no fim da história de Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus, que foi crucificado",
     "feedbackCorrect": "O texto junta as duas pontas: o crucificado é o mesmo que ressuscitou, como tinha dito.",
     "feedbackWrong": {
-      "a": "O anjo fala de \"Jesus, que foi crucificado\": a morte foi real.",
-      "c": "Jesus já a tinha anunciado, e dela parte o envio das mulheres.",
-      "d": "O anjo não fala de memória: mostra o lugar vazio onde o corpo estava."
+      "a": "O anjo não fala de memória: mostra o lugar vazio onde o corpo estava.",
+      "b": "O anjo fala de \"Jesus, que foi crucificado\": a morte foi real.",
+      "d": "Jesus já a tinha anunciado, e dela parte o envio das mulheres."
     },
     "hint": "Compare cada opção com o que o anjo diz de Jesus nos dois versículos.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre a ressurreição.",
@@ -4507,20 +4807,20 @@
       },
       {
         "id": "b",
-        "text": "ressuscitou"
+        "text": "fugiu"
       },
       {
         "id": "c",
-        "text": "fugiu"
+        "text": "ressuscitou"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois já ressuscitou",
     "feedbackCorrect": "Ele não saiu do túmulo como alguém que vai embora: voltou da morte para a vida.",
     "feedbackWrong": {
       "a": "\"Partiu\" diria só que ele foi embora; o anjo diz que ele venceu a morte.",
-      "c": "Ninguém foge de um túmulo: o anjo anuncia vida nova, não escape."
+      "b": "Ninguém foge de um túmulo: o anjo anuncia vida nova, não escape."
     },
     "hint": "É a palavra que dá nome à cena.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -4551,31 +4851,49 @@
     "options": [
       {
         "id": "a",
-        "text": "Só Jesus volta a viver"
-      },
-      {
-        "id": "b",
         "text": "Em Adão morte, em Cristo vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Uma volta à vida de antes"
+      },
+      {
+        "id": "c",
+        "text": "Só Jesus volta a viver"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "já ressuscitou",
     "feedbackCorrect": "A morte veio por um homem; a ressurreição de Jesus abre a vida para todos que estão nele.",
     "feedbackWrong": {
-      "a": "Paulo diz mais: em Cristo, todos serão ressuscitados.",
-      "c": "Não é voltar à vida de antes: é a vitória sobre a morte que entrou com Adão."
+      "b": "Não é voltar à vida de antes: é a vitória sobre a morte que entrou com Adão.",
+      "c": "Paulo diz mais: em Cristo, todos serão ressuscitados."
     },
     "hint": "Veja quem Paulo coloca de cada lado: um traz a morte, o outro a vida.",
     "learningObjective": "Ligar a ressurreição de Jesus à morte que entrou na queda.",
     "evidence": [
       "Mateus 28:6",
       "1 Coríntios 15:21–22"
-    ]
+    ],
+    "link": {
+      "a": [
+        "já ressuscitou",
+        "Não está aqui",
+        "Venham ver"
+      ],
+      "b": [
+        "em Cristo",
+        "morrem em Adão",
+        "entrou no mundo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "A ressurreição de Jesus é a primeira: em Cristo todos serão ressuscitados.",
+      "ask": true
+    }
   },
   {
     "id": "entender-a-biblia-sem-entrada-biblia-07-01",
@@ -4667,7 +4985,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A cidade santa e o seu povo"
+        "text": "O canto e a alegria do povo"
       },
       {
         "id": "b",
@@ -4675,21 +4993,21 @@
       },
       {
         "id": "c",
-        "text": "O canto e a alegria do povo"
+        "text": "A morte, o luto e a dor"
       },
       {
         "id": "d",
-        "text": "A morte, o luto e a dor"
+        "text": "A cidade santa e o seu povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a morte não existirá mais, nem haverá luto, nem pranto, nem dor",
     "feedbackCorrect": "O texto lista o que acaba: morte, luto, pranto e dor.",
     "feedbackWrong": {
-      "a": "A cidade e o povo ficam; é Deus quem vem morar com eles.",
+      "a": "O que acaba é o pranto, não a alegria.",
       "b": "O trono continua: é de lá que vem a voz que anuncia tudo novo.",
-      "c": "O que acaba é o pranto, não a alegria."
+      "d": "A cidade e o povo ficam; é Deus quem vem morar com eles."
     },
     "hint": "Leia a lista depois de \"não existirá mais\".",
     "learningObjective": "Observar o que a nova criação deixa para trás.",
@@ -4761,20 +5079,20 @@
       },
       {
         "id": "b",
-        "text": "ferida"
+        "text": "lágrima"
       },
       {
         "id": "c",
-        "text": "lágrima"
+        "text": "ferida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Deus enxugará de seus olhos toda lágrima",
     "feedbackCorrect": "É um gesto de perto, de quem cuida: Deus mesmo enxuga cada lágrima.",
     "feedbackWrong": {
       "a": "O versículo fala do que sai dos olhos de quem chora, não de culpa.",
-      "b": "O que se enxuga dos olhos é o choro; a dor aparece no fim do versículo."
+      "c": "O que se enxuga dos olhos é o choro; a dor aparece no fim do versículo."
     },
     "hint": "Pense no que escorre dos olhos de quem chora.",
     "learningObjective": "Lembrar o cuidado de Deus descrito na visão.",
@@ -4789,9 +5107,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "prompt": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-    "cue": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Apocalipse 21:3 a 2 Coríntios 6:16?",
+    "prompt": "Que palavra liga Apocalipse 21:3 a 2 Coríntios 6:16?",
+    "cue": "Que palavra liga Apocalipse 21:3 a 2 Coríntios 6:16?",
     "verseRef": "Apocalipse 21:3",
     "passageText": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles.",
     "passageA": {
@@ -4799,36 +5117,54 @@
       "text": "Ele habitará com eles, e eles serão o Seu povo."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "No jardim do começo, Deus estava perto do ser humano; depois da queda, veio a distância."
+      "ref": "2 Coríntios 6:16",
+      "text": "E que conexão pode existir entre o santuário de Deus e os ídolos? Pois vocês são o santuário do Deus vivente, conforme Deus declarou: “Habitarei neles e andarei entre eles; eu serei o seu Deus, e eles serão o meu povo.”"
     },
     "options": [
       {
         "id": "a",
-        "text": "Deus volta a morar conosco"
+        "text": "Habitar: Deus mora com o seu povo"
       },
       {
         "id": "b",
-        "text": "O povo se afasta de Deus"
+        "text": "Templo: o templo é feito por mãos humanas"
       },
       {
         "id": "c",
-        "text": "Deus visita o povo às vezes"
+        "text": "Distância: Deus fica longe do povo"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "Ele habitará com eles",
-    "feedbackCorrect": "A distância que começou na queda termina: Deus mora com o seu povo.",
+    "feedbackCorrect": "Habitar aparece nos dois versos: Deus escolhe morar com o seu povo.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário: Deus é quem vem morar com eles.",
-      "c": "Não é visita: o verbo é habitar, morar junto."
+      "b": "Templo está só em 2 Coríntios 6:16. Procure a palavra que está nos dois versos.",
+      "c": "Distância não está em nenhum dos dois versos. Procure a palavra que está nos dois."
     },
-    "hint": "Veja o que Deus fará em relação aos homens.",
-    "learningObjective": "Ligar Apocalipse 21:3 à volta da presença de Deus perdida na queda.",
+    "hint": "Onde Deus escolhe morar?",
+    "learningObjective": "Ligar a morada de Deus com o seu povo no fim da Bíblia à promessa antiga.",
     "evidence": [
-      "Apocalipse 21:3"
-    ]
+      "Apocalipse 21:3",
+      "2 Coríntios 6:16"
+    ],
+    "link": {
+      "a": [
+        "Ele habitará",
+        "o Seu povo",
+        "eles serão"
+      ],
+      "b": [
+        "Habitarei neles",
+        "os ídolos",
+        "Deus vivente"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus habitará com o seu povo: no fim se cumpre a promessa de morar neles."
+    }
   },
   {
     "id": "entender-a-biblia-cam-entrada-biblia-07-01",
@@ -4880,24 +5216,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nem"
+        "text": "mais"
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "nem"
       },
       {
         "id": "c",
-        "text": "mais"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque as primeiras coisas já passaram",
     "feedbackCorrect": "A explicação vem no fim: as primeiras coisas, com sua morte e dor, já passaram.",
     "feedbackWrong": {
-      "a": "\"Nem\" soma itens da lista; não explica a razão.",
-      "c": "\"Mais\" diz que a morte acabou, mas não diz por quê."
+      "a": "\"Mais\" diz que a morte acabou, mas não diz por quê.",
+      "b": "\"Nem\" soma itens da lista; não explica a razão."
     },
     "hint": "Procure a palavra que abre a última parte do versículo.",
     "learningObjective": "Reconhecer o marcador de causa no versículo.",
@@ -4920,7 +5256,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus passa a morar só no alto do céu"
+        "text": "Eles pertencem a Deus, e ele a eles"
       },
       {
         "id": "b",
@@ -4932,17 +5268,17 @@
       },
       {
         "id": "d",
-        "text": "Eles pertencem a Deus, e ele a eles"
+        "text": "Deus passa a morar só no alto do céu"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles",
     "feedbackCorrect": "A presença de Deus cria um laço dos dois lados: eles são o povo dele, e ele o Deus deles.",
     "feedbackWrong": {
-      "a": "O texto diz que Deus mora com os homens, não longe deles.",
       "b": "O resultado é pertencer a Deus, não seguir cada um o seu caminho.",
-      "c": "É o contrário: com Deus por perto, eles são o povo dele."
+      "c": "É o contrário: com Deus por perto, eles são o povo dele.",
+      "d": "O texto diz que Deus mora com os homens, não longe deles."
     },
     "hint": "Leia o que vem depois de \"Ele habitará com eles\".",
     "learningObjective": "Relacionar a presença de Deus com o laço entre ele e o povo.",
@@ -5058,11 +5394,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus distante no alto céu"
+        "text": "Um templo feito por mãos"
       },
       {
         "id": "b",
-        "text": "Um templo feito por mãos"
+        "text": "Deus distante no alto céu"
       },
       {
         "id": "c",
@@ -5074,15 +5410,32 @@
     "evidenceSpan": "eles serão o Seu povo",
     "feedbackCorrect": "A promessa feita a Israel volta no fim: Deus anda com eles, e eles são o seu povo.",
     "feedbackWrong": {
-      "a": "Nos dois textos Deus está entre o povo, não longe dele.",
-      "b": "Os dois textos falam da presença de Deus, não de um prédio."
+      "a": "Os dois textos falam da presença de Deus, não de um prédio.",
+      "b": "Nos dois textos Deus está entre o povo, não longe dele."
     },
     "hint": "Compare as palavras sobre Deus e o povo nos dois textos.",
     "learningObjective": "Ver a nova criação como cumprimento da promessa de Deus ao seu povo.",
     "evidence": [
       "Apocalipse 21:3",
       "Levítico 26:12"
-    ]
+    ],
+    "link": {
+      "a": [
+        "Ele habitará",
+        "grande voz",
+        "do trono"
+      ],
+      "b": [
+        "Andarei entre vocês",
+        "o vosso Deus",
+        "o meu povo"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Deus habitará com o seu povo, como prometeu andar entre vocês em Levítico."
+    }
   },
   {
     "id": "entender-a-biblia-pro-entrada-biblia-07-01",
@@ -5134,7 +5487,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sedento"
+        "text": "gratuitamente"
       },
       {
         "id": "b",
@@ -5142,16 +5495,16 @@
       },
       {
         "id": "c",
-        "text": "gratuitamente"
+        "text": "sedento"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "darei gratuitamente da fonte da água da vida",
     "feedbackCorrect": "Ninguém paga nem conquista: Deus dá de graça a quem tem sede.",
     "feedbackWrong": {
-      "a": "\"Sedento\" diz quem recebe, não como recebe.",
-      "b": "\"Fonte\" diz de onde vem a água, não que ela é dada de graça."
+      "b": "\"Fonte\" diz de onde vem a água, não que ela é dada de graça.",
+      "c": "\"Sedento\" diz quem recebe, não como recebe."
     },
     "hint": "Procure como Deus dá a água a quem tem sede.",
     "learningObjective": "Sustentar com o texto que a vida nova é dom de Deus.",
@@ -5174,29 +5527,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus fica distante, e o povo precisa subir até ele"
-      },
-      {
-        "id": "b",
         "text": "Deus acaba com a morte e renova todas as coisas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus só consola a dor, que continua existindo"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "O mundo novo é um prêmio que cada um conquista"
+      },
+      {
+        "id": "d",
+        "text": "Deus fica distante, e o povo precisa subir até ele"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eis que faço novas todas as coisas",
     "feedbackCorrect": "A promessa vai além do consolo: a morte acaba, e quem está no trono faz tudo novo.",
     "feedbackWrong": {
-      "a": "Logo antes, em 21:3, é Deus quem vem habitar com os homens.",
-      "c": "O versículo 4 diz que a dor não existirá mais, não só que será consolada.",
-      "d": "Quem faz tudo novo é Deus; e em 21:6 a água da vida é dada de graça."
+      "b": "O versículo 4 diz que a dor não existirá mais, não só que será consolada.",
+      "c": "Quem faz tudo novo é Deus; e em 21:6 a água da vida é dada de graça.",
+      "d": "Logo antes, em 21:3, é Deus quem vem habitar com os homens."
     },
     "hint": "Compare cada opção com quem age nos dois versículos.",
     "learningObjective": "Escolher a interpretação que o texto sustenta sobre o fim da história.",
@@ -5276,11 +5629,11 @@
       },
       {
         "id": "b",
-        "text": "trono"
+        "text": "reino"
       },
       {
         "id": "c",
-        "text": "reino"
+        "text": "trono"
       }
     ],
     "correctOptionId": "a",
@@ -5288,8 +5641,8 @@
     "evidenceSpan": "Eis o tabernáculo de Deus com os homens",
     "feedbackCorrect": "A tenda onde Deus morava no meio de Israel agora é a presença dele com todo o povo.",
     "feedbackWrong": {
-      "b": "O trono é de onde vem a voz; a palavra aqui fala de morar junto.",
-      "c": "A palavra não é de governo, mas de casa: a tenda onde Deus mora."
+      "b": "A palavra não é de governo, mas de casa: a tenda onde Deus mora.",
+      "c": "O trono é de onde vem a voz; a palavra aqui fala de morar junto."
     },
     "hint": "É a tenda onde Deus morava no meio de Israel.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -5344,6 +5697,24 @@
     "evidence": [
       "Apocalipse 21:1",
       "Isaías 65:17"
-    ]
+    ],
+    "link": {
+      "a": [
+        "uma nova terra",
+        "primeiro céu",
+        "o mar"
+      ],
+      "b": [
+        "eu crio",
+        "não haverá mais",
+        "lembrança"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Isaías promete que Deus cria uma nova terra, e João vê essa promessa cumprida.",
+      "ask": true
+    }
   }
 ]

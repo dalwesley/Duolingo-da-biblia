@@ -200,11 +200,11 @@
       "options": [
         {
           "id": "a",
-          "text": "cidades-celeiros"
+          "text": "suas cargas"
         },
         {
           "id": "b",
-          "text": "suas cargas"
+          "text": "cidades-celeiros"
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       "evidenceSpan": "colocaram sobre eles supervisores de obras",
       "feedbackCorrect": "O faraó usa chefes de trabalho para afligir Israel com cargas pesadas.",
       "feedbackWrong": {
-        "a": "Isso é o que Israel edifica, não quem manda no trabalho.",
-        "b": "Isso é o peso imposto ao povo, não quem manda no trabalho."
+        "a": "Isso é o peso imposto ao povo, não quem manda no trabalho.",
+        "b": "Isso é o que Israel edifica, não quem manda no trabalho."
       },
       "hint": "Procure quem foi posto sobre o povo.",
       "learningObjective": "Identificar os agentes da opressão em Êxodo 1:11.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Com linho e lã para tecidos"
-        },
-        {
-          "id": "b",
-          "text": "Com argila e fabricação de tijolos"
-        },
-        {
-          "id": "c",
           "text": "Com ferro e bronze para armas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Com pedra e madeira para templos"
+        },
+        {
+          "id": "c",
+          "text": "Com linho e lã para tecidos"
+        },
+        {
+          "id": "d",
+          "text": "Com argila e fabricação de tijolos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com dura servidão, na argila e na fabricação de tijolos",
       "feedbackCorrect": "O trabalho forçado era na argila e nos tijolos, além do campo.",
       "feedbackWrong": {
-        "a": "Tecidos não são citados entre os serviços impostos ao povo.",
-        "c": "Armas não aparecem no trabalho descrito em Êxodo 1:14.",
-        "d": "O texto fala do trabalho no campo e nos tijolos, não em templos."
+        "a": "Armas não aparecem no trabalho descrito em Êxodo 1:14.",
+        "b": "O texto fala do trabalho no campo e nos tijolos, não em templos.",
+        "c": "Tecidos não são citados entre os serviços impostos ao povo."
       },
       "hint": "Leia a lista de trabalhos do versículo.",
       "learningObjective": "Observar os trabalhos impostos a Israel.",
@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "novo"
+          "text": "justo"
         },
         {
           "id": "b",
@@ -338,16 +338,16 @@
         },
         {
           "id": "c",
-          "text": "justo"
+          "text": "novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantou-se um novo rei sobre o Egito",
       "feedbackCorrect": "É um rei que não conhecia José, sem vínculo com o passado de Israel.",
       "feedbackWrong": {
-        "b": "O texto não fala da idade dele, e sim de que era uma nova fase no Egito.",
-        "c": "O foco não é o caráter dele, e sim que ele não conhecia José."
+        "a": "O foco não é o caráter dele, e sim que ele não conhecia José.",
+        "b": "O texto não fala da idade dele, e sim de que era uma nova fase no Egito."
       },
       "hint": "Leia o começo do versículo.",
       "learningObjective": "Lembrar que um rei sem memória de José inicia a opressão.",
@@ -382,20 +382,20 @@
         },
         {
           "id": "b",
-          "text": "Multiplicar: o povo cresce nos dois versos"
+          "text": "Promessa: Deus jurou a Abraão"
         },
         {
           "id": "c",
-          "text": "Promessa: Deus jurou a Abraão"
+          "text": "Multiplicar: o povo cresce nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tanto mais se multiplicavam",
       "feedbackCorrect": "A raiz multiplic- aparece nos dois versos: o povo cresce mesmo sob opressão.",
       "feedbackWrong": {
         "a": "Inquietavam está só em Êxodo 1:12. Procure a palavra que está nos dois versos.",
-        "c": "Promessa está só em Atos 7:17. Procure a palavra que está nos dois versos."
+        "b": "Promessa está só em Atos 7:17. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o que cresce mesmo com a opressão.",
       "learningObjective": "Ligar o crescimento de Israel no Egito nos dois relatos.",
@@ -471,24 +471,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "mais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "causa"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas, quanto mais os oprimiam",
       "feedbackCorrect": "A palavra inicial vira o esperado, pois a opressão produz crescimento.",
       "feedbackWrong": {
-        "b": "Essa palavra mede intensidade, mas não abre o contraste do versículo.",
-        "c": "Essa palavra aparece no fim, ligada à inquietação dos egípcios."
+        "a": "Essa palavra mede intensidade, mas não abre o contraste do versículo.",
+        "b": "Essa palavra aparece no fim, ligada à inquietação dos egípcios."
       },
       "hint": "Procure a palavra que vira o rumo esperado.",
       "learningObjective": "Reconhecer o marcador de contraste em Êxodo 1:12.",
@@ -601,24 +601,24 @@
       "options": [
         {
           "id": "a",
-          "text": "libertavam"
-        },
-        {
-          "id": "b",
           "text": "oprimiam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "protegiam"
+        },
+        {
+          "id": "c",
+          "text": "libertavam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quanto mais os oprimiam",
       "feedbackCorrect": "A pressão dos egípcios aumenta, e mesmo assim o povo se multiplica.",
       "feedbackWrong": {
-        "a": "Libertar é o oposto do que os supervisores fazem com o povo.",
-        "c": "Quem aflige com cargas não está protegendo o povo afligido."
+        "b": "Quem aflige com cargas não está protegendo o povo afligido.",
+        "c": "Libertar é o oposto do que os supervisores fazem com o povo."
       },
       "hint": "Leia o verbo ligado aos egípcios no versículo.",
       "learningObjective": "Compreender a ação que acompanha o crescimento de Israel.",
@@ -649,24 +649,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O faraó muda de ideia"
+          "text": "Israel esquece sua história"
         },
         {
           "id": "b",
-          "text": "Deus ouve e lembra"
+          "text": "O faraó muda de ideia"
         },
         {
           "id": "c",
-          "text": "Israel esquece sua história"
+          "text": "Deus ouve e lembra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tanto mais se multiplicavam",
       "feedbackCorrect": "O povo oprimido cresce, e Deus ouve seu gemido lembrando a aliança.",
       "feedbackWrong": {
-        "a": "Nenhum dos trechos mostra arrependimento do faraó nesse ponto.",
-        "c": "Quem lembra no segundo trecho é Deus, não Israel esquecendo."
+        "a": "Quem lembra no segundo trecho é Deus, não Israel esquecendo.",
+        "b": "Nenhum dos trechos mostra arrependimento do faraó nesse ponto."
       },
       "hint": "Veja o que Deus faz ao ouvir o povo oprimido.",
       "learningObjective": "Relacionar a opressão com Deus ouvindo o clamor do povo.",
@@ -782,7 +782,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A força do opressor decide sozinha o destino de Israel"
+          "text": "A opressão prova que Deus abandonou Israel no Egito"
         },
         {
           "id": "b",
@@ -794,7 +794,7 @@
         },
         {
           "id": "d",
-          "text": "A opressão prova que Deus abandonou Israel no Egito"
+          "text": "A força do opressor decide sozinha o destino de Israel"
         }
       ],
       "correctOptionId": "b",
@@ -802,9 +802,9 @@
       "evidenceSpan": "tanto mais se multiplicavam",
       "feedbackCorrect": "O faraó manda, mas o crescimento do povo escapa ao seu controle.",
       "feedbackWrong": {
-        "a": "O resultado contradiz a ideia de controle total do opressor.",
+        "a": "Crescer sob aflição não é sinal de abandono no rumo da história.",
         "c": "O crescimento sob opressão mostra limite claro desse controle.",
-        "d": "Crescer sob aflição não é sinal de abandono no rumo da história."
+        "d": "O resultado contradiz a ideia de controle total do opressor."
       },
       "hint": "Julgue cada leitura pelo resultado de Êxodo 1:12.",
       "learningObjective": "Escolher a interpretação sustentada sobre o limite do poder humano.",
@@ -877,20 +877,20 @@
         },
         {
           "id": "b",
-          "text": "liberdade"
+          "text": "tirania"
         },
         {
           "id": "c",
-          "text": "tirania"
+          "text": "liberdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que lhes impuseram sob tirania",
       "feedbackCorrect": "O serviço imposto sob domínio cruel resume a experiência de Israel.",
       "feedbackWrong": {
         "a": "O texto chama o domínio de cruel, não de justo com o povo.",
-        "b": "Liberdade é justamente o que o povo ainda não tem no Egito."
+        "c": "Liberdade é justamente o que o povo ainda não tem no Egito."
       },
       "hint": "Leia como o texto chama o domínio do Egito.",
       "learningObjective": "Lembrar o termo que resume o domínio opressor.",

@@ -232,29 +232,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cobriu-se de pano de saco e sentou nas cinzas"
-        },
-        {
-          "id": "b",
           "text": "Fugiu do palácio para o campo"
         },
         {
+          "id": "b",
+          "text": "Ignorou a mensagem do profeta"
+        },
+        {
           "id": "c",
-          "text": "Mandou prender Jonas na cidade"
+          "text": "Cobriu-se de pano de saco e sentou nas cinzas"
         },
         {
           "id": "d",
-          "text": "Ignorou a mensagem do profeta"
+          "text": "Mandou prender Jonas na cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cobriu-se com pano de saco e sentou-se sobre cinzas",
       "feedbackCorrect": "O rei desce do trono, cobre-se de saco e senta sobre cinzas.",
       "feedbackWrong": {
-        "b": "Ele não foge; levanta-se do trono para se humilhar.",
-        "c": "O rei não prende Jonas; ele mesmo se humilha diante de Deus.",
-        "d": "Ele responde com pano de saco, cinzas e um decreto."
+        "a": "Ele não foge; levanta-se do trono para se humilhar.",
+        "b": "Ele responde com pano de saco, cinzas e um decreto.",
+        "d": "O rei não prende Jonas; ele mesmo se humilha diante de Deus."
       },
       "hint": "Veja o que ele faz com as vestes reais.",
       "learningObjective": "Observar a reação do rei de Nínive.",
@@ -322,11 +322,11 @@
       "options": [
         {
           "id": "a",
-          "text": "jejum"
+          "text": "cinzas"
         },
         {
           "id": "b",
-          "text": "cinzas"
+          "text": "jejum"
         },
         {
           "id": "c",
@@ -338,8 +338,8 @@
       "evidenceSpan": "se vestiram de panos de saco",
       "feedbackCorrect": "Eles se vestiram de panos de saco, sinal visível de luto.",
       "feedbackWrong": {
-        "a": "Jejum é proclamado, não vestido pelo corpo.",
-        "b": "Cinzas são onde o rei se senta no versículo seguinte."
+        "a": "Cinzas são onde o rei se senta no versículo seguinte.",
+        "b": "Jejum é proclamado, não vestido pelo corpo."
       },
       "hint": "Pense na roupa de luto citada aqui.",
       "learningObjective": "Lembrar o sinal visível da resposta de Nínive.",
@@ -374,20 +374,20 @@
         },
         {
           "id": "b",
-          "text": "Jejum: a palavra que aparece nos dois versos"
+          "text": "Creram: Nínive crê em Deus"
         },
         {
           "id": "c",
-          "text": "Creram: Nínive crê em Deus"
+          "text": "Jejum: a palavra que aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "proclamaram um jejum",
       "feedbackCorrect": "Jejum aparece nos dois versos: Nínive jejua, e Joel chama o povo ao jejum e ao choro.",
       "feedbackWrong": {
         "a": "Panos está só em Jonas 3:5. Procure a palavra que está nos dois versos.",
-        "c": "Creram está só em Jonas 3:5. Procure a palavra que está nos dois versos."
+        "b": "Creram está só em Jonas 3:5. Procure a palavra que está nos dois versos."
       },
       "hint": "Veja o gesto que a cidade faz para mostrar arrependimento.",
       "learningObjective": "Ligar o jejum de Nínive ao chamado de Joel à conversão.",
@@ -467,20 +467,20 @@
         },
         {
           "id": "b",
-          "text": "converterá"
+          "text": "violência"
         },
         {
           "id": "c",
-          "text": "violência"
+          "text": "converterá"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cada um se converterá de seu mau caminho",
       "feedbackCorrect": "Converter-se é virar do mau caminho e da violência das mãos.",
       "feedbackWrong": {
         "a": "Clamar é o grito a Deus; a virada de caminho vem depois.",
-        "c": "Violência é o que deve ser deixado, não a virada pedida."
+        "b": "Violência é o que deve ser deixado, não a virada pedida."
       },
       "hint": "Procure o verbo da mudança de direção.",
       "learningObjective": "Reconhecer a conversão pedida no decreto do rei.",
@@ -503,7 +503,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei desiste antes de Deus responder"
+          "text": "Deus vê a conversão e afasta o mal anunciado"
         },
         {
           "id": "b",
@@ -511,21 +511,21 @@
         },
         {
           "id": "c",
-          "text": "Deus ignora a mudança e destrói a cidade"
+          "text": "O rei desiste antes de Deus responder"
         },
         {
           "id": "d",
-          "text": "Deus vê a conversão e afasta o mal anunciado"
+          "text": "Deus ignora a mudança e destrói a cidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como se converteram de seu mau caminho",
       "feedbackCorrect": "O rei espera essa virada; Deus a vê e não faz o mal anunciado.",
       "feedbackWrong": {
-        "a": "O decreto é cumprido; Deus vê as obras da cidade.",
         "b": "O texto registra conversão do mau caminho, não retorno a ele.",
-        "c": "O texto diz o contrário, que Deus não fez o mal dito."
+        "c": "O decreto é cumprido; Deus vê as obras da cidade.",
+        "d": "O texto diz o contrário, que Deus não fez o mal dito."
       },
       "hint": "Compare a esperança do rei com o que Deus vê.",
       "learningObjective": "Relacionar o decreto do rei à resposta de Deus.",
@@ -593,24 +593,24 @@
       "options": [
         {
           "id": "a",
-          "text": "terceira"
+          "text": "primeira"
         },
         {
           "id": "b",
-          "text": "segunda"
+          "text": "terceira"
         },
         {
           "id": "c",
-          "text": "primeira"
+          "text": "segunda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "veio a Jonas pela segunda vez",
       "feedbackCorrect": "É a segunda vez; Deus chama de novo o profeta que fugiu.",
       "feedbackWrong": {
-        "a": "O texto fala da segunda vez, não de uma terceira.",
-        "c": "A primeira chamada está em Jonas 1 e foi recusada."
+        "a": "A primeira chamada está em Jonas 1 e foi recusada.",
+        "b": "O texto fala da segunda vez, não de uma terceira."
       },
       "hint": "Compare com o chamado do capítulo um.",
       "learningObjective": "Compreender que Deus chama Jonas outra vez.",
@@ -734,24 +734,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus viu"
-        },
-        {
-          "id": "b",
           "text": "se converteram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "havia dito"
+        },
+        {
+          "id": "c",
+          "text": "Deus viu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como se converteram de seu mau caminho",
       "feedbackCorrect": "Eles se converteram do mau caminho; Deus vê essa virada.",
       "feedbackWrong": {
-        "a": "Isso mostra Deus observando, não a mudança deles.",
-        "c": "Isso lembra o anúncio anterior, não a virada da cidade."
+        "b": "Isso lembra o anúncio anterior, não a virada da cidade.",
+        "c": "Isso mostra Deus observando, não a mudança deles."
       },
       "hint": "Procure o verbo da virada da cidade.",
       "learningObjective": "Sustentar a conversão de Nínive com o texto.",
@@ -774,7 +774,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Houve obediência perfeita para sempre"
+          "text": "Houve só medo passageiro, sem obras"
         },
         {
           "id": "b",
@@ -782,21 +782,21 @@
         },
         {
           "id": "c",
-          "text": "Houve fé acompanhada de jejum e virada"
+          "text": "Houve obediência perfeita para sempre"
         },
         {
           "id": "d",
-          "text": "Houve só medo passageiro, sem obras"
+          "text": "Houve fé acompanhada de jejum e virada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus, proclamaram um jejum",
       "feedbackCorrect": "Fé, jejum, pano de saco e conversão do mau caminho aparecem juntos.",
       "feedbackWrong": {
-        "a": "O texto não promete perfeição futura da cidade.",
+        "a": "Deus vê obras de conversão, não só medo passageiro.",
         "b": "A reação é luto e jejum, não festa pela visita.",
-        "d": "Deus vê obras de conversão, não só medo passageiro."
+        "c": "O texto não promete perfeição futura da cidade."
       },
       "hint": "Junte fé, jejum e obras citadas no trecho.",
       "learningObjective": "Escolher a leitura sustentada da resposta de Nínive.",
@@ -866,24 +866,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rei"
-        },
-        {
-          "id": "b",
           "text": "Jonas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus",
       "feedbackCorrect": "Eles creram em Deus, não no profeta que pregava a mensagem.",
       "feedbackWrong": {
-        "a": "O rei só entra na cena no versículo seguinte.",
-        "b": "Jonas prega, mas a fé da cidade se dirige a Deus."
+        "a": "Jonas prega, mas a fé da cidade se dirige a Deus.",
+        "c": "O rei só entra na cena no versículo seguinte."
       },
       "hint": "Veja o objeto da fé dos habitantes.",
       "learningObjective": "Lembrar que a fé de Nínive se volta para Deus.",
@@ -914,24 +914,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A cidade foi destruída"
+          "text": "Jonas amou a cidade"
         },
         {
           "id": "b",
-          "text": "Arrependimento ao ouvir Jonas"
+          "text": "A cidade foi destruída"
         },
         {
           "id": "c",
-          "text": "Jonas amou a cidade"
+          "text": "Arrependimento ao ouvir Jonas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como se converteram de seu mau caminho",
       "feedbackCorrect": "Jesus diz que eles se arrependeram com a pregação de Jonas.",
       "feedbackWrong": {
-        "a": "Deus não fez o mal anunciado contra a cidade.",
-        "c": "Jonas se ira depois; Jesus destaca a resposta deles."
+        "a": "Jonas se ira depois; Jesus destaca a resposta deles.",
+        "b": "Deus não fez o mal anunciado contra a cidade."
       },
       "hint": "Veja o verbo que Jesus usa para Nínive.",
       "learningObjective": "Ligar a conversão de Nínive à citação de Jesus em Lucas.",
