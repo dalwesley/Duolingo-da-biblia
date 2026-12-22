@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 1:16 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 1:16 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 1:16 comunica que se liga a este contexto?",
+      "question": "Que palavras ligam Jonas 1:16 a Jonas 1:10?",
+      "prompt": "Que palavras ligam Jonas 1:16 a Jonas 1:10?",
+      "cue": "Que palavras ligam Jonas 1:16 a Jonas 1:10?",
       "verseRef": "Jonas 1:16",
       "passageText": "Eles, portanto, temeram grandemente o Senhor; e ofereceram sacrifícios ao Senhor e fizeram votos.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Eles, portanto, temeram grandemente o Senhor; e ofereceram sacrifícios ao Senhor e fizeram votos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Até marinheiros pagãos passam a temer o Senhor depois da tempestade."
+        "ref": "Jonas 1:10",
+        "text": "Então, os homens ficaram possuídos de grande temor e lhe disseram: Que é isto que fizeste?"
       },
       "options": [
         {
           "id": "a",
-          "text": "Jonas oferece os sacrifícios"
+          "text": "Temor: o medo vira culto"
         },
         {
           "id": "b",
-          "text": "Temor e culto ao Senhor"
+          "text": "Homens: Jonas conversa com os marinheiros"
         },
         {
           "id": "c",
-          "text": "Eles ignoram o Senhor"
+          "text": "Votos: os homens prometem salvar Jonas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temeram grandemente o Senhor; e ofereceram sacrifícios",
-      "feedbackCorrect": "Eles temem o Senhor, oferecem sacrifícios e fazem votos.",
+      "feedbackCorrect": "O grande temor da tempestade vira temor do Senhor: os marinheiros terminam adorando.",
       "feedbackWrong": {
-        "a": "Quem teme o Senhor e oferece sacrifícios são os marinheiros.",
-        "c": "O texto diz que temeram e cultuaram o Senhor."
+        "b": "Em 1:10 os homens falam com Jonas, mas a ligação está no que eles sentem.",
+        "c": "Os votos aparecem só em 1:16, e são feitos ao Senhor."
       },
-      "hint": "Veja a reação final dos homens após o mar acalmar.",
-      "learningObjective": "Ligar Jonas 1:16 ao temor dos marinheiros.",
+      "hint": "Veja o que os homens sentem nos dois versos.",
+      "learningObjective": "Ligar o medo dos marinheiros ao temor do Senhor.",
       "evidence": [
-        "Jonas 1:16"
-      ]
+        "Jonas 1:16",
+        "Jonas 1:10"
+      ],
+      "link": {
+        "a": [
+          "temeram grandemente",
+          "sacrifícios",
+          "votos"
+        ],
+        "b": [
+          "homens",
+          "possuídos",
+          "grande temor"
+        ],
+        "answer": [
+          0,
+          2
+        ],
+        "why": "O grande temor da tempestade vira temor do Senhor: os marinheiros terminam adorando."
+      }
     },
     {
       "id": "jonas-cap-cam-jnc-01-a-sorte-cai-sobre-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Jonas 1:15",
         "Salmos 107:28–29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "levantaram",
+          "lançaram",
+          "acalmou"
+        ],
+        "b": [
+          "angústia",
+          "clamaram",
+          "aquietam"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "A calma do mar em Jonas é a mesma que o salmo canta: é o Senhor quem aquieta as ondas."
+      }
     },
     {
       "id": "jonas-cap-pro-jnc-01-a-sorte-cai-sobre-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Jonas 1:10",
         "Salmos 139:7–8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "temor",
+          "fugia",
+          "declarado"
+        ],
+        "b": [
+          "fugir",
+          "céus",
+          "Espírito"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Jonas tentou fugir da presença do Senhor; o salmo responde que não há lugar para onde fugir.",
+        "ask": true
+      }
     }
   ]
 }

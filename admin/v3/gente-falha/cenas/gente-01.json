@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "Diante disso, o que Gênesis 32:27 mostra?",
-      "prompt": "Diante disso, o que Gênesis 32:27 mostra?",
-      "cue": "Diante disso, o que Gênesis 32:27 mostra?",
+      "question": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
+      "prompt": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
+      "cue": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
       "verseRef": "Gênesis 32:27",
       "passageText": "E perguntou-lhe: Qual é o teu nome? Ele respondeu: Jacó.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "E perguntou-lhe: Qual é o teu nome? Ele respondeu: Jacó."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O nome Jacó lembra o calcanhar que ele agarrou. Esaú disse que ele o enganou duas vezes."
+        "ref": "Gênesis 25:26",
+        "text": "E, depois, nasceu seu irmão, segurando o calcanhar de Esaú; por isso, lhe deram o nome de Jacó."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jacó mente sobre quem ele é"
+          "text": "Calcanhar: ele agarra o irmão outra vez"
         },
         {
           "id": "b",
-          "text": "Dizer o nome é confessar quem ele foi"
+          "text": "Pergunta: Isaque quer saber quem ele é"
         },
         {
           "id": "c",
-          "text": "Jacó não lembra o próprio nome"
+          "text": "Nome: ele diz o nome que recebeu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Ele respondeu: Jacó",
-      "feedbackCorrect": "Ao dizer \"Jacó\", ele admite o enganador que foi.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Qual é o teu nome?",
+      "feedbackCorrect": "O nome volta nos dois: ao dizer \"Jacó\", ele admite quem foi desde o nascimento.",
       "feedbackWrong": {
-        "a": "Desta vez Jacó diz a verdade sobre si.",
-        "c": "Ele responde na hora: Jacó."
+        "a": "O calcanhar aparece só em Gênesis 25:26. Procure a palavra que está nos dois versos.",
+        "b": "Em 32:27 quem pergunta é o homem da luta, e Isaque não fala em 25:26."
       },
-      "hint": "Pense no que o nome Jacó lembrava.",
-      "learningObjective": "Ligar o nome de Jacó à confissão.",
+      "hint": "Veja o que deram a Jacó quando ele nasceu.",
+      "learningObjective": "Ligar a resposta de Jacó ao nome que recebeu ao nascer.",
       "evidence": [
-        "Gênesis 32:27"
-      ]
+        "Gênesis 32:27",
+        "Gênesis 25:26"
+      ],
+      "link": {
+        "a": [
+          "perguntou",
+          "nome",
+          "respondeu"
+        ],
+        "b": [
+          "irmão",
+          "calcanhar",
+          "nome"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "O nome dado no nascimento, ligado ao calcanhar de Esaú, é o que Jacó precisa dizer agora."
+      }
     },
     {
       "id": "gente-falha-cam-gente-01-01",
@@ -621,7 +639,7 @@
       },
       "passageB": {
         "ref": "Oséias 12:4",
-        "text": "Como príncipe, lutou com o anjo e prevaleceu; chorou e lhe pediu misericórdia. Em Betel, encontrou Deus e ali falou conosco."
+        "text": "Como príncipe, lutou com o anjo e prevaleceu; chorou e lhe pediu misericórdia."
       },
       "options": [
         {
@@ -649,7 +667,24 @@
       "learningObjective": "Ligar a luta à leitura do profeta.",
       "evidence": [
         "Gênesis 32:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "chamarás",
+          "Israel",
+          "Deus"
+        ],
+        "b": [
+          "anjo",
+          "chorou",
+          "pediu"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Gênesis diz que Jacó lutou com Deus; Oséias conta a mesma luta e fala de um anjo."
+      }
     },
     {
       "id": "gente-falha-pro-gente-01-01",
@@ -879,7 +914,7 @@
       },
       "passageB": {
         "ref": "Gênesis 27:36",
-        "text": "Então ele disse: Não é justo que se chame o seu nome Jacó? Pois ele já me enganou duas vezes; tomou meu direito de primogenitura e agora usurpa minha bênção. E ainda perguntou: Não reservou, então, nenhuma bênção para mim?"
+        "text": "Então ele disse: Não é justo que se chame o seu nome Jacó? Pois ele já me enganou duas vezes; tomou meu direito de primogenitura e agora usurpa minha bênção."
       },
       "options": [
         {
@@ -907,7 +942,25 @@
       "learningObjective": "Ligar a troca de nome à história de engano.",
       "evidence": [
         "Gênesis 32:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "chamarás",
+          "príncipe",
+          "homens"
+        ],
+        "b": [
+          "chame",
+          "duas vezes",
+          "bênção"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esaú achava justo chamá-lo Jacó, o enganador; Deus decide que ele não se chamará mais assim.",
+        "ask": true
+      }
     }
   ]
 }

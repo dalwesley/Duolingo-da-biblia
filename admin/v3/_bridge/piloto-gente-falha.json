@@ -1,0 +1,371 @@
+{
+  "trails": ["gente-falha", "exodo-cap", "2samuel-cap", "1reis-cap", "jonas-cap", "1timoteo-cap"],
+  "questions": {
+    "gente-falha-sem-gente-01-06": {
+      "question": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
+      "passageB": {
+        "ref": "Gênesis 25:26",
+        "text": "E, depois, nasceu seu irmão, segurando o calcanhar de Esaú; por isso, lhe deram o nome de Jacó."
+      },
+      "options": [
+        { "id": "a", "text": "Calcanhar: ele agarra o irmão outra vez" },
+        { "id": "b", "text": "Pergunta: Isaque quer saber quem ele é" },
+        { "id": "c", "text": "Nome: ele diz o nome que recebeu" }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "O nome volta nos dois: ao dizer \"Jacó\", ele admite quem foi desde o nascimento.",
+      "feedbackWrong": {
+        "a": "O calcanhar aparece só em Gênesis 25:26. Procure a palavra que está nos dois versos.",
+        "b": "Em 32:27 quem pergunta é o homem da luta, e Isaque não fala em 25:26."
+      },
+      "hint": "Veja o que deram a Jacó quando ele nasceu.",
+      "learningObjective": "Ligar a resposta de Jacó ao nome que recebeu ao nascer.",
+      "evidence": ["Gênesis 32:27", "Gênesis 25:26"],
+      "evidenceSpan": "Qual é o teu nome?",
+      "link": {
+        "a": ["perguntou", "nome", "respondeu"],
+        "b": ["irmão", "calcanhar", "nome"],
+        "answer": [1, 2],
+        "why": "O nome dado no nascimento, ligado ao calcanhar de Esaú, é o que Jacó precisa dizer agora."
+      }
+    },
+    "gente-falha-cam-gente-01-06": {
+      "passageB": {
+        "ref": "Oséias 12:4",
+        "text": "Como príncipe, lutou com o anjo e prevaleceu; chorou e lhe pediu misericórdia."
+      },
+      "link": {
+        "a": ["chamarás", "Israel", "Deus"],
+        "b": ["anjo", "chorou", "pediu"],
+        "answer": [2, 0],
+        "why": "Gênesis diz que Jacó lutou com Deus; Oséias conta a mesma luta e fala de um anjo."
+      }
+    },
+    "gente-falha-pro-gente-01-06": {
+      "passageB": {
+        "ref": "Gênesis 27:36",
+        "text": "Então ele disse: Não é justo que se chame o seu nome Jacó? Pois ele já me enganou duas vezes; tomou meu direito de primogenitura e agora usurpa minha bênção."
+      },
+      "link": {
+        "a": ["chamarás", "príncipe", "homens"],
+        "b": ["chame", "duas vezes", "bênção"],
+        "answer": [0, 0],
+        "why": "Esaú achava justo chamá-lo Jacó, o enganador; Deus decide que ele não se chamará mais assim.",
+        "ask": true
+      }
+    },
+
+    "gente-falha-sem-gente-06-06": {
+      "question": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
+      "passageB": {
+        "ref": "Lucas 22:60",
+        "text": "Pedro respondeu: \"Homem, não compreendo o que estás dizendo.\" Enquanto ele ainda falava, o galo cantou."
+      },
+      "options": [
+        { "id": "a", "text": "Galo: o aviso de Jesus se cumpre" },
+        { "id": "b", "text": "Homem: Pedro fala com o próprio Jesus" },
+        { "id": "c", "text": "Olhos: Pedro olha para o galo cantando" }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "O galo canta enquanto Pedro ainda nega, e na mesma hora o Senhor se volta e olha para ele.",
+      "feedbackWrong": {
+        "b": "Em 22:60 Pedro fala com um homem do pátio, não com Jesus.",
+        "c": "Em 22:61 quem fixa os olhos é o Senhor, e ele olha para Pedro."
+      },
+      "hint": "Veja o que acontece enquanto Pedro ainda fala.",
+      "learningObjective": "Ligar o canto do galo ao aviso de Jesus.",
+      "evidence": ["Lucas 22:61", "Lucas 22:60"],
+      "evidenceSpan": "Antes que o galo cante hoje, me negarás três vezes",
+      "link": {
+        "a": ["olhos", "galo", "três vezes"],
+        "b": ["Homem", "compreendo", "galo"],
+        "answer": [1, 2],
+        "why": "O galo canta enquanto Pedro ainda nega, e é nessa hora que o Senhor se volta e olha para ele."
+      }
+    },
+    "gente-falha-cam-gente-06-06": {
+      "link": {
+        "a": ["voltando-se", "olhos", "galo"],
+        "b": ["orei", "converter", "irmãos"],
+        "answer": [0, 1],
+        "why": "O Senhor se volta para Pedro na queda; antes, já tinha falado da volta de Pedro."
+      }
+    },
+    "gente-falha-pro-gente-06-06": {
+      "passageB": {
+        "ref": "João 21:17",
+        "text": "Simão se entristeceu por ele ter perguntado pela terceira vez: Tu me amas? E respondeu: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus lhe disse: Apascenta as minhas ovelhas."
+      },
+      "link": {
+        "a": ["saindo", "fora", "chorou"],
+        "b": ["entristeceu", "terceira vez", "ovelhas"],
+        "answer": [2, 0],
+        "why": "A tristeza volta na terceira pergunta, mas agora Pedro não sai: recebe as ovelhas para cuidar.",
+        "ask": true
+      }
+    },
+
+    "gente-falha-sem-gente-boss-06": {
+      "pairs": [
+        { "left": "Jacó", "right": "Recebe um nome novo", "ref": "Gênesis 32:28" },
+        { "left": "Jonas", "right": "É lançado ao mar", "ref": "Jonas 1:15" },
+        { "left": "Davi", "right": "Vê uma mulher do terraço", "ref": "2 Samuel 11:2" }
+      ]
+    },
+    "gente-falha-cam-gente-boss-06": {
+      "pairs": [
+        { "left": "Moisés", "right": "Teme que o povo não creia", "ref": "Êxodo 4:1" },
+        { "left": "Elias", "right": "Acha que só ele restou", "ref": "1 Reis 19:10" },
+        { "left": "Pedro", "right": "Diz que não conhece Jesus", "ref": "Lucas 22:57" }
+      ]
+    },
+    "gente-falha-pro-gente-boss-06": {
+      "pairs": [
+        { "left": "Paulo", "right": "O principal pecador vira modelo", "ref": "1 Timóteo 1:16" },
+        { "left": "Pedro", "right": "Recebe ovelhas para apascentar", "ref": "João 21:17" },
+        { "left": "Davi", "right": "Ouve de Natã: não morrerás", "ref": "2 Samuel 12:13" },
+        { "left": "Jonas", "right": "É enviado de novo a Nínive", "ref": "Jonas 3:1" }
+      ]
+    },
+
+    "exodo-cap-sem-exc-04-sinais-na-mao-06": {
+      "question": "Que palavra liga Êxodo 4:5 a Êxodo 4:1?",
+      "passageB": {
+        "ref": "Êxodo 4:1",
+        "text": "Então Moisés respondeu: Mas, se eu os convocar, não crerão em mim, nem atenderão à minha voz, pois dirão: O SENHOR não te apareceu."
+      },
+      "options": [
+        { "id": "a", "text": "Voz: o povo vai atender ao chamado dele" },
+        { "id": "b", "text": "Apareceu: o sinal responde ao medo" },
+        { "id": "c", "text": "Pais: Moisés quer falar só dos antigos" }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Moisés temia ouvir \"o Senhor não te apareceu\"; o sinal existe para que creiam que apareceu.",
+      "feedbackWrong": {
+        "a": "A voz aparece só em Êxodo 4:1, onde Moisés teme não ser ouvido.",
+        "c": "Os pais aparecem só em Êxodo 4:5. Procure a palavra que volta nos dois versos."
+      },
+      "hint": "Veja o que Moisés temia que o povo dissesse.",
+      "learningObjective": "Ligar o propósito dos sinais ao medo de Moisés.",
+      "evidence": ["Êxodo 4:5", "Êxodo 4:1"],
+      "evidenceSpan": "apareceu a ti",
+      "link": {
+        "a": ["pais", "Jacó", "apareceu"],
+        "b": ["convocar", "voz", "apareceu"],
+        "answer": [2, 2],
+        "why": "Moisés temia ouvir que o Senhor não lhe apareceu; o sinal serve para provar que apareceu."
+      }
+    },
+    "exodo-cap-cam-exc-04-sinais-na-mao-06": {
+      "link": {
+        "a": ["creiam", "pais", "apareceu"],
+        "b": ["discípulos", "creiam", "vida"],
+        "answer": [0, 1],
+        "why": "Os sinais de Moisés e os sinais escritos por João têm o mesmo fim: levar as pessoas a crer."
+      }
+    },
+    "exodo-cap-pro-exc-04-sinais-na-mao-06": {
+      "link": {
+        "a": ["pais", "Jacó", "apareceu"],
+        "b": ["Testificando", "distribuição", "vontade"],
+        "answer": [2, 0],
+        "why": "Em Êxodo o sinal prova que o Senhor apareceu; em Hebreus o próprio Deus dá testemunho com sinais.",
+        "ask": true
+      }
+    },
+
+    "2samuel-cap-sem-s2c-10-o-olhar-na-cobertura-06": {
+      "question": "Que palavras ligam 2 Samuel 11:4 a 2 Samuel 11:3?",
+      "passageB": {
+        "ref": "2 Samuel 11:3",
+        "text": "E Davi enviou mensageiros para perguntar quem era aquela mulher; disseram-lhe: \"É Bate-Seba, filha de Eliã e mulher de Urias, o heteu.\""
+      },
+      "options": [
+        { "id": "a", "text": "Purificar: ela vai ao templo para se limpar" },
+        { "id": "b", "text": "Perguntar: Davi pergunta a Urias onde ela está" },
+        { "id": "c", "text": "Mensageiros: ele já sabia quem ela era" }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "Davi envia mensageiros para saber quem ela é; ouve \"mulher de Urias\" e envia de novo.",
+      "feedbackWrong": {
+        "a": "Purificar aparece só em 11:4. Veja o que Davi faz no começo dos dois versos.",
+        "b": "Em 11:3 Davi pergunta aos seus homens, não a Urias, que está na guerra."
+      },
+      "hint": "Compare o que Davi faz no começo de cada verso.",
+      "learningObjective": "Ligar o que Davi já sabia ao que ele faz em seguida.",
+      "evidence": ["2 Samuel 11:4", "2 Samuel 11:3"],
+      "evidenceSpan": "Davi enviou mensageiros para buscá-la",
+      "link": {
+        "a": ["enviou mensageiros", "deitou", "purificar"],
+        "b": ["enviou mensageiros", "perguntar", "filha"],
+        "answer": [0, 0],
+        "why": "Davi manda os mensageiros duas vezes: para saber quem ela é e, já sabendo, para buscá-la."
+      }
+    },
+    "2samuel-cap-cam-s2c-10-o-olhar-na-cobertura-06": {
+      "link": {
+        "a": ["comeu", "embebedou", "servos"],
+        "b": ["encobre", "confessa", "misericórdia"],
+        "answer": [1, 0],
+        "why": "Embebedar Urias era um jeito de esconder o pecado; o provérbio diz que quem encobre não prospera."
+      }
+    },
+    "2samuel-cap-pro-s2c-10-o-olhar-na-cobertura-06": {
+      "passageA": {
+        "ref": "2 Samuel 11:2",
+        "text": "Davi se levantou da cama e começou a passear pelo terraço do palácio; e viu, do terraço, uma mulher que estava se banhando"
+      },
+      "link": {
+        "a": ["passear", "palácio", "viu"],
+        "b": ["digo", "olhar", "coração"],
+        "answer": [2, 1],
+        "why": "Jesus mostra onde a queda de Davi começou: num olhar que deseja, antes de qualquer ato.",
+        "ask": true
+      }
+    },
+
+    "1reis-cap-sem-r1c-17-voz-suave-06": {
+      "question": "Que palavra liga 1 Reis 19:9 a 1 Reis 19:13?",
+      "passageB": {
+        "ref": "1 Reis 19:13",
+        "text": "Elias envolveu o rosto no seu manto e, saindo, pôs-se à entrada da caverna."
+      },
+      "options": [
+        { "id": "a", "text": "Noite: Elias dorme até o sol nascer de novo" },
+        { "id": "b", "text": "Caverna: de esconderijo a lugar de ouvir" },
+        { "id": "c", "text": "Manto: Elias se cobre para dormir na noite" }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Elias entrou na caverna para se esconder; depois do cicio, sai até a entrada para ouvir.",
+      "feedbackWrong": {
+        "a": "A noite aparece só em 19:9. Procure o que volta nos dois versos.",
+        "c": "O manto aparece só em 19:13, e Elias cobre o rosto diante da voz."
+      },
+      "hint": "Veja onde Elias está em cada verso.",
+      "learningObjective": "Ligar a fuga de Elias à saída para ouvir o Senhor.",
+      "evidence": ["1 Reis 19:9", "1 Reis 19:13"],
+      "link": {
+        "a": ["caverna", "noite", "palavra"],
+        "b": ["rosto", "manto", "caverna"],
+        "answer": [0, 2],
+        "why": "Elias entrou na caverna para se esconder; depois do cicio, sai até a entrada dela para ouvir."
+      }
+    },
+    "1reis-cap-cam-r1c-17-voz-suave-06": {
+      "passageA": {
+        "ref": "1 Reis 19:12",
+        "text": "E, após o terremoto, veio um fogo; mas o Senhor não estava no fogo; e, depois do fogo, ouviu-se um cicio tranquilo e suave."
+      },
+      "link": {
+        "a": ["terremoto", "fogo", "cicio"],
+        "b": ["ovelhas", "voz", "seguem"],
+        "answer": [2, 1],
+        "why": "O Senhor não fala no fogo, mas num cicio suave; é essa voz que as ovelhas reconhecem."
+      }
+    },
+    "1reis-cap-pro-r1c-17-voz-suave-06": {
+      "passageA": {
+        "ref": "1 Reis 19:18",
+        "text": "Ainda deixei em Israel sete mil, todos os joelhos que não se dobraram a Baal, e toda boca que não o beijou."
+      },
+      "link": {
+        "a": ["deixei", "joelhos", "beijou"],
+        "b": ["resposta", "Reservei", "homens"],
+        "answer": [0, 1],
+        "why": "Paulo lê o \"deixei\" de Elias como obra de Deus: é ele quem guarda para si um povo fiel.",
+        "ask": true
+      }
+    },
+
+    "jonas-cap-sem-jnc-01-a-sorte-cai-sobre-06": {
+      "question": "Que palavras ligam Jonas 1:16 a Jonas 1:10?",
+      "passageB": {
+        "ref": "Jonas 1:10",
+        "text": "Então, os homens ficaram possuídos de grande temor e lhe disseram: Que é isto que fizeste?"
+      },
+      "options": [
+        { "id": "a", "text": "Temor: o medo vira culto" },
+        { "id": "b", "text": "Homens: Jonas conversa com os marinheiros" },
+        { "id": "c", "text": "Votos: os homens prometem salvar Jonas" }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "O grande temor da tempestade vira temor do Senhor: os marinheiros terminam adorando.",
+      "feedbackWrong": {
+        "b": "Em 1:10 os homens falam com Jonas, mas a ligação está no que eles sentem.",
+        "c": "Os votos aparecem só em 1:16, e são feitos ao Senhor."
+      },
+      "hint": "Veja o que os homens sentem nos dois versos.",
+      "learningObjective": "Ligar o medo dos marinheiros ao temor do Senhor.",
+      "evidence": ["Jonas 1:16", "Jonas 1:10"],
+      "link": {
+        "a": ["temeram grandemente", "sacrifícios", "votos"],
+        "b": ["homens", "possuídos", "grande temor"],
+        "answer": [0, 2],
+        "why": "O grande temor da tempestade vira temor do Senhor: os marinheiros terminam adorando."
+      }
+    },
+    "jonas-cap-cam-jnc-01-a-sorte-cai-sobre-06": {
+      "link": {
+        "a": ["levantaram", "lançaram", "acalmou"],
+        "b": ["angústia", "clamaram", "aquietam"],
+        "answer": [2, 2],
+        "why": "A calma do mar em Jonas é a mesma que o salmo canta: é o Senhor quem aquieta as ondas."
+      }
+    },
+    "jonas-cap-pro-jnc-01-a-sorte-cai-sobre-06": {
+      "link": {
+        "a": ["temor", "fugia", "declarado"],
+        "b": ["fugir", "céus", "Espírito"],
+        "answer": [1, 0],
+        "why": "Jonas tentou fugir da presença do Senhor; o salmo responde que não há lugar para onde fugir.",
+        "ask": true
+      }
+    },
+
+    "1timoteo-cap-sem-i1c-01-o-primeiro-dos-pecadores-06": {
+      "question": "Que palavra liga 1 Timóteo 1:15 a 1 Timóteo 1:16?",
+      "passageB": {
+        "ref": "1 Timóteo 1:16",
+        "text": "me foi concedida misericórdia, para que, em mim, o principal, Jesus Cristo evidenciasse toda a Sua completa longanimidade, servindo de modelo"
+      },
+      "options": [
+        { "id": "a", "text": "Mundo: Jesus veio salvar o mundo inteiro" },
+        { "id": "b", "text": "Principal: o pior pecador vira modelo" },
+        { "id": "c", "text": "Fiel: Paulo garante que sempre foi fiel" }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Paulo se diz o principal dos pecadores, e é nele, o principal, que Jesus mostra sua paciência.",
+      "feedbackWrong": {
+        "a": "O mundo aparece só em 1:15. Procure a palavra que Paulo usa para si nos dois.",
+        "c": "Em 1:15 fiel é a palavra, não Paulo; e 1:16 não fala em fidelidade."
+      },
+      "hint": "Veja como Paulo chama a si mesmo.",
+      "learningObjective": "Ligar o pior dos pecadores ao modelo da misericórdia.",
+      "evidence": ["1 Timóteo 1:15", "1 Timóteo 1:16"],
+      "evidenceSpan": "dos quais eu sou o principal",
+      "link": {
+        "a": ["palavra fiel", "mundo", "principal"],
+        "b": ["misericórdia", "principal", "modelo"],
+        "answer": [2, 1],
+        "why": "O principal dos pecadores vira o modelo da paciência de Jesus para quem ainda vai crer."
+      }
+    },
+    "1timoteo-cap-cam-i1c-01-o-primeiro-dos-pecadores-06": {
+      "link": {
+        "a": ["aceitação", "pecadores", "principal"],
+        "b": ["Filho do Homem", "buscar", "perdidos"],
+        "answer": [1, 2],
+        "why": "Paulo chama de pecadores os perdidos que Jesus veio buscar, e se coloca no meio deles."
+      }
+    },
+    "1timoteo-cap-pro-i1c-01-o-primeiro-dos-pecadores-06": {
+      "link": {
+        "a": ["Senhor", "transbordou", "amor"],
+        "b": ["lei", "pecado", "superabundou"],
+        "answer": [1, 2],
+        "why": "A graça que transbordou em Paulo é a que supera o pecado, por maior que ele seja.",
+        "ask": true
+      }
+    }
+  }
+}

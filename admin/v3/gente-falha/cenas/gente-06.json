@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "Diante disso, o que Lucas 22:61 mostra?",
-      "prompt": "Diante disso, o que Lucas 22:61 mostra?",
-      "cue": "Diante disso, o que Lucas 22:61 mostra?",
+      "question": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
+      "prompt": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
+      "cue": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
       "verseRef": "Lucas 22:61",
       "passageText": "E, voltando-se o Senhor, fixou os olhos em Pedro, e Pedro se lembrou da palavra do Senhor, como lhe dissera: Antes que o galo cante hoje, me negarás três vezes.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E, voltando-se o Senhor, fixou os olhos em Pedro, e Pedro se lembrou da palavra do Senhor, como lhe dissera: Antes que o galo cante hoje, me negarás três vezes."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na ceia, Pedro jurou: Senhor, estou disposto a ir contigo para a prisão e a morte."
+        "ref": "Lucas 22:60",
+        "text": "Pedro respondeu: \"Homem, não compreendo o que estás dizendo.\" Enquanto ele ainda falava, o galo cantou."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus não tinha avisado nada"
+          "text": "Galo: o aviso de Jesus se cumpre"
         },
         {
           "id": "b",
-          "text": "Pedro lembra que Jesus avisou da queda"
+          "text": "Homem: Pedro fala com o próprio Jesus"
         },
         {
           "id": "c",
-          "text": "Pedro esquece tudo o que Jesus disse"
+          "text": "Olhos: Pedro olha para o galo cantando"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Pedro se lembrou da palavra do Senhor",
-      "feedbackCorrect": "Pedro jurou firmeza; Jesus tinha avisado. Agora ele lembra.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Antes que o galo cante hoje, me negarás três vezes",
+      "feedbackCorrect": "O galo canta enquanto Pedro ainda nega, e na mesma hora o Senhor se volta e olha para ele.",
       "feedbackWrong": {
-        "a": "Jesus avisou: antes que o galo cante, me negarás.",
-        "c": "O verso diz que Pedro se lembrou da palavra."
+        "b": "Em 22:60 Pedro fala com um homem do pátio, não com Jesus.",
+        "c": "Em 22:61 quem fixa os olhos é o Senhor, e ele olha para Pedro."
       },
-      "hint": "Veja do que Pedro se lembra.",
-      "learningObjective": "Ligar a queda ao aviso de Jesus.",
+      "hint": "Veja o que acontece enquanto Pedro ainda fala.",
+      "learningObjective": "Ligar o canto do galo ao aviso de Jesus.",
       "evidence": [
-        "Lucas 22:61"
-      ]
+        "Lucas 22:61",
+        "Lucas 22:60"
+      ],
+      "link": {
+        "a": [
+          "olhos",
+          "galo",
+          "três vezes"
+        ],
+        "b": [
+          "Homem",
+          "compreendo",
+          "galo"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "O galo canta enquanto Pedro ainda nega, e é nessa hora que o Senhor se volta e olha para ele."
+      }
     },
     {
       "id": "gente-falha-cam-gente-06-01",
@@ -655,7 +673,24 @@
       "learningObjective": "Ligar o olhar à oração de Jesus.",
       "evidence": [
         "Lucas 22:61"
-      ]
+      ],
+      "link": {
+        "a": [
+          "voltando-se",
+          "olhos",
+          "galo"
+        ],
+        "b": [
+          "orei",
+          "converter",
+          "irmãos"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "O Senhor se volta para Pedro na queda; antes, já tinha falado da volta de Pedro."
+      }
     },
     {
       "id": "gente-falha-pro-gente-06-01",
@@ -885,7 +920,7 @@
       },
       "passageB": {
         "ref": "João 21:17",
-        "text": "Jesus lhe perguntou pela terceira vez: Simão, filho de Jonas, tu me amas? Simão se entristeceu por ele ter perguntado pela terceira vez: Tu me amas? E respondeu: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus lhe disse: Apascenta as minhas ovelhas."
+        "text": "Simão se entristeceu por ele ter perguntado pela terceira vez: Tu me amas? E respondeu: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus lhe disse: Apascenta as minhas ovelhas."
       },
       "options": [
         {
@@ -913,7 +948,25 @@
       "learningObjective": "Ligar a queda à restauração.",
       "evidence": [
         "Lucas 22:62"
-      ]
+      ],
+      "link": {
+        "a": [
+          "saindo",
+          "fora",
+          "chorou"
+        ],
+        "b": [
+          "entristeceu",
+          "terceira vez",
+          "ovelhas"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A tristeza volta na terceira pergunta, mas agora Pedro não sai: recebe as ovelhas para cuidar.",
+        "ask": true
+      }
     }
   ]
 }

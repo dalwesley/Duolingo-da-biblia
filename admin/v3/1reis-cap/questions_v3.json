@@ -12405,9 +12405,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que 1 Reis 19:9 mostra?",
-    "prompt": "Diante disso, o que 1 Reis 19:9 mostra?",
-    "cue": "Diante disso, o que 1 Reis 19:9 mostra?",
+    "question": "Que palavra liga 1 Reis 19:9 a 1 Reis 19:13?",
+    "prompt": "Que palavra liga 1 Reis 19:9 a 1 Reis 19:13?",
+    "cue": "Que palavra liga 1 Reis 19:9 a 1 Reis 19:13?",
     "verseRef": "1 Reis 19:9",
     "passageText": "E ali, entrou numa caverna e passou a noite. E eis que a palavra do Senhor veio até ele e disse: \"O que fazes aqui, Elias?\"",
     "passageA": {
@@ -12415,36 +12415,54 @@
       "text": "E ali, entrou numa caverna e passou a noite. E eis que a palavra do Senhor veio até ele e disse: \"O que fazes aqui, Elias?\""
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Elias tinha fugido de Jezabel logo depois da vitória no Carmelo."
+      "ref": "1 Reis 19:13",
+      "text": "Elias envolveu o rosto no seu manto e, saindo, pôs-se à entrada da caverna."
     },
     "options": [
       {
         "id": "a",
-        "text": "O profeta forte também se esgota"
+        "text": "Noite: Elias dorme até o sol nascer de novo"
       },
       {
         "id": "b",
-        "text": "Jezabel o alcança na caverna"
+        "text": "Caverna: de esconderijo a lugar de ouvir"
       },
       {
         "id": "c",
-        "text": "Ele foge para tramar vingança"
+        "text": "Manto: Elias se cobre para dormir na noite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "entrou numa caverna e passou a noite",
-    "feedbackCorrect": "Fraqueza.",
+    "feedbackCorrect": "Elias entrou na caverna para se esconder; depois do cicio, sai até a entrada para ouvir.",
     "feedbackWrong": {
-      "b": "19:9 mostra Elias só na caverna, e a palavra do Senhor vem até ele.",
-      "c": "19:9 o acha na caverna e pergunta o que faz ali; não há plano de vingança."
+      "a": "A noite aparece só em 19:9. Procure o que volta nos dois versos.",
+      "c": "O manto aparece só em 19:13, e Elias cobre o rosto diante da voz."
     },
-    "hint": "Veja onde Elias está.",
-    "learningObjective": "Ligar o versículo ao seu contexto (19:9).",
+    "hint": "Veja onde Elias está em cada verso.",
+    "learningObjective": "Ligar a fuga de Elias à saída para ouvir o Senhor.",
     "evidence": [
-      "1 Reis 19:9"
-    ]
+      "1 Reis 19:9",
+      "1 Reis 19:13"
+    ],
+    "link": {
+      "a": [
+        "caverna",
+        "noite",
+        "palavra"
+      ],
+      "b": [
+        "rosto",
+        "manto",
+        "caverna"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "why": "Elias entrou na caverna para se esconder; depois do cicio, sai até a entrada dela para ouvir."
+    }
   },
   {
     "id": "1reis-cap-cam-r1c-17-voz-suave-01",
@@ -12665,7 +12683,7 @@
     "passageText": "E, após o terremoto, veio um fogo; mas o Senhor não estava no fogo; e, depois do fogo, ouviu-se um cicio tranquilo e suave.",
     "passageA": {
       "ref": "1 Reis 19:12",
-      "text": "ouviu-se um cicio tranquilo e suave"
+      "text": "E, após o terremoto, veio um fogo; mas o Senhor não estava no fogo; e, depois do fogo, ouviu-se um cicio tranquilo e suave."
     },
     "passageB": {
       "ref": "João 10:27",
@@ -12698,7 +12716,24 @@
     "evidence": [
       "1 Reis 19:12",
       "João 10:27"
-    ]
+    ],
+    "link": {
+      "a": [
+        "terremoto",
+        "fogo",
+        "cicio"
+      ],
+      "b": [
+        "ovelhas",
+        "voz",
+        "seguem"
+      ],
+      "answer": [
+        2,
+        1
+      ],
+      "why": "O Senhor não fala no fogo, mas num cicio suave; é essa voz que as ovelhas reconhecem."
+    }
   },
   {
     "id": "1reis-cap-pro-r1c-17-voz-suave-01",
@@ -12919,7 +12954,7 @@
     "passageText": "Ainda deixei em Israel sete mil, todos os joelhos que não se dobraram a Baal, e toda boca que não o beijou.",
     "passageA": {
       "ref": "1 Reis 19:18",
-      "text": "deixei em Israel sete mil"
+      "text": "Ainda deixei em Israel sete mil, todos os joelhos que não se dobraram a Baal, e toda boca que não o beijou."
     },
     "passageB": {
       "ref": "Romanos 11:4",
@@ -12952,7 +12987,25 @@
     "evidence": [
       "1 Reis 19:18",
       "Romanos 11:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "deixei",
+        "joelhos",
+        "beijou"
+      ],
+      "b": [
+        "resposta",
+        "Reservei",
+        "homens"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "why": "Paulo lê o \"deixei\" de Elias como obra de Deus: é ele quem guarda para si um povo fiel.",
+      "ask": true
+    }
   },
   {
     "id": "1reis-cap-sem-r1c-18-acabe-poupa-ben-hadade-01",

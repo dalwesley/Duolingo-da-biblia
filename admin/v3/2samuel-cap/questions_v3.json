@@ -7067,9 +7067,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que 2 Samuel 11:4 mostra?",
-    "prompt": "Diante disso, o que 2 Samuel 11:4 mostra?",
-    "cue": "Diante disso, o que 2 Samuel 11:4 mostra?",
+    "question": "Que palavras ligam 2 Samuel 11:4 a 2 Samuel 11:3?",
+    "prompt": "Que palavras ligam 2 Samuel 11:4 a 2 Samuel 11:3?",
+    "cue": "Que palavras ligam 2 Samuel 11:4 a 2 Samuel 11:3?",
     "verseRef": "2 Samuel 11:4",
     "passageText": "Então, Davi enviou mensageiros para buscá-la; ela veio, e ele se deitou com ela. Depois de se purificar de sua imundícia, voltou para sua casa.",
     "passageA": {
@@ -7077,36 +7077,54 @@
       "text": "Então, Davi enviou mensageiros para buscá-la; ela veio, e ele se deitou com ela. Depois de se purificar de sua imundícia, voltou para sua casa."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Os mensageiros acabam de dizer ao rei que a mulher tem marido."
+      "ref": "2 Samuel 11:3",
+      "text": "E Davi enviou mensageiros para perguntar quem era aquela mulher; disseram-lhe: \"É Bate-Seba, filha de Eliã e mulher de Urias, o heteu.\""
     },
     "options": [
       {
         "id": "a",
-        "text": "O rei a busca e se deita com ela"
+        "text": "Purificar: ela vai ao templo para se limpar"
       },
       {
         "id": "b",
-        "text": "O rei a manda de volta para casa"
+        "text": "Perguntar: Davi pergunta a Urias onde ela está"
       },
       {
         "id": "c",
-        "text": "O rei chama o marido do campo"
+        "text": "Mensageiros: ele já sabia quem ela era"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "ele se deitou com ela",
-    "feedbackCorrect": "Sabendo quem ela é, ele manda buscá-la e se deita com ela.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Davi enviou mensageiros para buscá-la",
+    "feedbackCorrect": "Davi envia mensageiros para saber quem ela é; ouve \"mulher de Urias\" e envia de novo.",
     "feedbackWrong": {
-      "b": "Quem volta para casa, depois, é ela; antes disso ele se deita com ela.",
-      "c": "O marido só é chamado depois do recado da gravidez, não neste versículo."
+      "a": "Purificar aparece só em 11:4. Veja o que Davi faz no começo dos dois versos.",
+      "b": "Em 11:3 Davi pergunta aos seus homens, não a Urias, que está na guerra."
     },
-    "hint": "Olhe o que o rei faz ao mandar que a tragam.",
+    "hint": "Compare o que Davi faz no começo de cada verso.",
     "learningObjective": "Ligar o que Davi já sabia ao que ele faz em seguida.",
     "evidence": [
-      "2 Samuel 11:4"
-    ]
+      "2 Samuel 11:4",
+      "2 Samuel 11:3"
+    ],
+    "link": {
+      "a": [
+        "enviou mensageiros",
+        "deitou",
+        "purificar"
+      ],
+      "b": [
+        "enviou mensageiros",
+        "perguntar",
+        "filha"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Davi manda os mensageiros duas vezes: para saber quem ela é e, já sabendo, para buscá-la."
+    }
   },
   {
     "id": "2samuel-cap-cam-s2c-10-o-olhar-na-cobertura-01",
@@ -7360,7 +7378,24 @@
     "evidence": [
       "2 Samuel 11:13",
       "Provérbios 28:13"
-    ]
+    ],
+    "link": {
+      "a": [
+        "comeu",
+        "embebedou",
+        "servos"
+      ],
+      "b": [
+        "encobre",
+        "confessa",
+        "misericórdia"
+      ],
+      "answer": [
+        1,
+        0
+      ],
+      "why": "Embebedar Urias era um jeito de esconder o pecado; o provérbio diz que quem encobre não prospera."
+    }
   },
   {
     "id": "2samuel-cap-pro-s2c-10-o-olhar-na-cobertura-01",
@@ -7581,7 +7616,7 @@
     "passageText": "E aconteceu que, ao cair da tarde, Davi se levantou da cama e começou a passear pelo terraço do palácio; e viu, do terraço, uma mulher que estava se banhando, e ela era extremamente formosa.",
     "passageA": {
       "ref": "2 Samuel 11:2",
-      "text": "E aconteceu que, ao cair da tarde, Davi se levantou da cama e começou a passear pelo terraço do palácio; e viu, do terraço, uma mulher que estava se banhando, e ela era extremamente formosa."
+      "text": "Davi se levantou da cama e começou a passear pelo terraço do palácio; e viu, do terraço, uma mulher que estava se banhando"
     },
     "passageB": {
       "ref": "Mateus 5:28",
@@ -7614,7 +7649,25 @@
     "evidence": [
       "2 Samuel 11:2",
       "Mateus 5:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "passear",
+        "palácio",
+        "viu"
+      ],
+      "b": [
+        "digo",
+        "olhar",
+        "coração"
+      ],
+      "answer": [
+        2,
+        1
+      ],
+      "why": "Jesus mostra onde a queda de Davi começou: num olhar que deseja, antes de qualquer ato.",
+      "ask": true
+    }
   },
   {
     "id": "2samuel-cap-sem-s2c-11-a-ovelha-do-pobre-01",

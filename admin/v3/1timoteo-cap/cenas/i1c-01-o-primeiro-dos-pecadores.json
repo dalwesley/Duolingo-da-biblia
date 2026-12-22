@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Timóteo 1:15 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Timóteo 1:15 comunica que se liga a este contexto?",
-      "cue": "O que 1 Timóteo 1:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Timóteo 1:15 a 1 Timóteo 1:16?",
+      "prompt": "Que palavra liga 1 Timóteo 1:15 a 1 Timóteo 1:16?",
+      "cue": "Que palavra liga 1 Timóteo 1:15 a 1 Timóteo 1:16?",
       "verseRef": "1 Timóteo 1:15",
       "passageText": "Esta é uma palavra fiel e digna de toda aceitação: Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o principal.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Esta é uma palavra fiel e digna de toda aceitação: Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o principal."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo escreve a Timóteo, que cuida da igreja em Éfeso."
+        "ref": "1 Timóteo 1:16",
+        "text": "me foi concedida misericórdia, para que, em mim, o principal, Jesus Cristo evidenciasse toda a Sua completa longanimidade, servindo de modelo"
       },
       "options": [
         {
           "id": "a",
-          "text": "Salvar os que já creem"
+          "text": "Mundo: Jesus veio salvar o mundo inteiro"
         },
         {
           "id": "b",
-          "text": "Paulo como exceção única"
+          "text": "Principal: o pior pecador vira modelo"
         },
         {
           "id": "c",
-          "text": "Salvar pecadores"
+          "text": "Fiel: Paulo garante que sempre foi fiel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "para salvar os pecadores",
-      "feedbackCorrect": "Salvação.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "dos quais eu sou o principal",
+      "feedbackCorrect": "Paulo se diz o principal dos pecadores, e é nele, o principal, que Jesus mostra sua paciência.",
       "feedbackWrong": {
-        "a": "1:15 diz que Cristo Jesus veio ao mundo para salvar os pecadores.",
-        "b": "1:16 faz de Paulo, o principal, modelo para os que hão de crer."
+        "a": "O mundo aparece só em 1:15. Procure a palavra que Paulo usa para si nos dois.",
+        "c": "Em 1:15 fiel é a palavra, não Paulo; e 1:16 não fala em fidelidade."
       },
-      "hint": "O propósito.",
-      "learningObjective": "Ligar.",
+      "hint": "Veja como Paulo chama a si mesmo.",
+      "learningObjective": "Ligar o pior dos pecadores ao modelo da misericórdia.",
       "evidence": [
-        "1 Timóteo 1:15"
-      ]
+        "1 Timóteo 1:15",
+        "1 Timóteo 1:16"
+      ],
+      "link": {
+        "a": [
+          "palavra fiel",
+          "mundo",
+          "principal"
+        ],
+        "b": [
+          "misericórdia",
+          "principal",
+          "modelo"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "O principal dos pecadores vira o modelo da paciência de Jesus para quem ainda vai crer."
+      }
     },
     {
       "id": "1timoteo-cap-cam-i1c-01-o-primeiro-dos-pecadores-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "1 Timóteo 1:15",
         "Lucas 19:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aceitação",
+          "pecadores",
+          "principal"
+        ],
+        "b": [
+          "Filho do Homem",
+          "buscar",
+          "perdidos"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Paulo chama de pecadores os perdidos que Jesus veio buscar, e se coloca no meio deles."
+      }
     },
     {
       "id": "1timoteo-cap-pro-i1c-01-o-primeiro-dos-pecadores-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "1 Timóteo 1:14",
         "Romanos 5:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Senhor",
+          "transbordou",
+          "amor"
+        ],
+        "b": [
+          "lei",
+          "pecado",
+          "superabundou"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "A graça que transbordou em Paulo é a que supera o pecado, por maior que ele seja.",
+        "ask": true
+      }
     }
   ]
 }

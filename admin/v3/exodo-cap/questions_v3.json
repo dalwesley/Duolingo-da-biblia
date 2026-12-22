@@ -2502,9 +2502,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "O que Êxodo 4:5 comunica que se liga a este contexto?",
-    "prompt": "O que Êxodo 4:5 comunica que se liga a este contexto?",
-    "cue": "O que Êxodo 4:5 comunica que se liga a este contexto?",
+    "question": "Que palavra liga Êxodo 4:5 a Êxodo 4:1?",
+    "prompt": "Que palavra liga Êxodo 4:5 a Êxodo 4:1?",
+    "cue": "Que palavra liga Êxodo 4:5 a Êxodo 4:1?",
     "verseRef": "Êxodo 4:5",
     "passageText": "Para que creiam que o Senhor, o Deus de seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, apareceu a ti.",
     "passageA": {
@@ -2512,36 +2512,54 @@
       "text": "Para que creiam que o Senhor, o Deus de seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, apareceu a ti."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Moisés teme que digam que o Senhor não apareceu."
+      "ref": "Êxodo 4:1",
+      "text": "Então Moisés respondeu: Mas, se eu os convocar, não crerão em mim, nem atenderão à minha voz, pois dirão: O SENHOR não te apareceu."
     },
     "options": [
       {
         "id": "a",
-        "text": "Sinais sem propósito"
+        "text": "Voz: o povo vai atender ao chamado dele"
       },
       {
         "id": "b",
-        "text": "Sinais só para Faraó"
+        "text": "Apareceu: o sinal responde ao medo"
       },
       {
         "id": "c",
-        "text": "Sinais para que creiam"
+        "text": "Pais: Moisés quer falar só dos antigos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "Para que creiam que o Senhor",
-    "feedbackCorrect": "O propósito é para que creiam.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "apareceu a ti",
+    "feedbackCorrect": "Moisés temia ouvir \"o Senhor não te apareceu\"; o sinal existe para que creiam que apareceu.",
     "feedbackWrong": {
-      "a": "O texto declara o propósito.",
-      "b": "O alvo é a fé do povo."
+      "a": "A voz aparece só em Êxodo 4:1, onde Moisés teme não ser ouvido.",
+      "c": "Os pais aparecem só em Êxodo 4:5. Procure a palavra que volta nos dois versos."
     },
-    "hint": "Observe o fim que os sinais buscam no povo.",
-    "learningObjective": "Ligar sinais e fé.",
+    "hint": "Veja o que Moisés temia que o povo dissesse.",
+    "learningObjective": "Ligar o propósito dos sinais ao medo de Moisés.",
     "evidence": [
-      "Êxodo 4:5"
-    ]
+      "Êxodo 4:5",
+      "Êxodo 4:1"
+    ],
+    "link": {
+      "a": [
+        "pais",
+        "Jacó",
+        "apareceu"
+      ],
+      "b": [
+        "convocar",
+        "voz",
+        "apareceu"
+      ],
+      "answer": [
+        2,
+        2
+      ],
+      "why": "Moisés temia ouvir que o Senhor não lhe apareceu; o sinal serve para provar que apareceu."
+    }
   },
   {
     "id": "exodo-cap-cam-exc-04-sinais-na-mao-01",
@@ -2796,7 +2814,24 @@
     "evidence": [
       "Êxodo 4:5",
       "João 20:30–31"
-    ]
+    ],
+    "link": {
+      "a": [
+        "creiam",
+        "pais",
+        "apareceu"
+      ],
+      "b": [
+        "discípulos",
+        "creiam",
+        "vida"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "why": "Os sinais de Moisés e os sinais escritos por João têm o mesmo fim: levar as pessoas a crer."
+    }
   },
   {
     "id": "exodo-cap-pro-exc-04-sinais-na-mao-01",
@@ -3053,7 +3088,25 @@
     "evidence": [
       "Êxodo 4:5",
       "Hebreus 2:4"
-    ]
+    ],
+    "link": {
+      "a": [
+        "pais",
+        "Jacó",
+        "apareceu"
+      ],
+      "b": [
+        "Testificando",
+        "distribuição",
+        "vontade"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "Em Êxodo o sinal prova que o Senhor apareceu; em Hebreus o próprio Deus dá testemunho com sinais.",
+      "ask": true
+    }
   },
   {
     "id": "exodo-cap-sem-exc-05-deixem-o-povo-ir-01",

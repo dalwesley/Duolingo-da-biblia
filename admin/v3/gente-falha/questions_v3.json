@@ -211,9 +211,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Gênesis 32:27 mostra?",
-    "prompt": "Diante disso, o que Gênesis 32:27 mostra?",
-    "cue": "Diante disso, o que Gênesis 32:27 mostra?",
+    "question": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
+    "prompt": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
+    "cue": "Que palavra liga Gênesis 32:27 a Gênesis 25:26?",
     "verseRef": "Gênesis 32:27",
     "passageText": "E perguntou-lhe: Qual é o teu nome? Ele respondeu: Jacó.",
     "passageA": {
@@ -221,36 +221,54 @@
       "text": "E perguntou-lhe: Qual é o teu nome? Ele respondeu: Jacó."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "O nome Jacó lembra o calcanhar que ele agarrou. Esaú disse que ele o enganou duas vezes."
+      "ref": "Gênesis 25:26",
+      "text": "E, depois, nasceu seu irmão, segurando o calcanhar de Esaú; por isso, lhe deram o nome de Jacó."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jacó mente sobre quem ele é"
+        "text": "Calcanhar: ele agarra o irmão outra vez"
       },
       {
         "id": "b",
-        "text": "Dizer o nome é confessar quem ele foi"
+        "text": "Pergunta: Isaque quer saber quem ele é"
       },
       {
         "id": "c",
-        "text": "Jacó não lembra o próprio nome"
+        "text": "Nome: ele diz o nome que recebeu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Ele respondeu: Jacó",
-    "feedbackCorrect": "Ao dizer \"Jacó\", ele admite o enganador que foi.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Qual é o teu nome?",
+    "feedbackCorrect": "O nome volta nos dois: ao dizer \"Jacó\", ele admite quem foi desde o nascimento.",
     "feedbackWrong": {
-      "a": "Desta vez Jacó diz a verdade sobre si.",
-      "c": "Ele responde na hora: Jacó."
+      "a": "O calcanhar aparece só em Gênesis 25:26. Procure a palavra que está nos dois versos.",
+      "b": "Em 32:27 quem pergunta é o homem da luta, e Isaque não fala em 25:26."
     },
-    "hint": "Pense no que o nome Jacó lembrava.",
-    "learningObjective": "Ligar o nome de Jacó à confissão.",
+    "hint": "Veja o que deram a Jacó quando ele nasceu.",
+    "learningObjective": "Ligar a resposta de Jacó ao nome que recebeu ao nascer.",
     "evidence": [
-      "Gênesis 32:27"
-    ]
+      "Gênesis 32:27",
+      "Gênesis 25:26"
+    ],
+    "link": {
+      "a": [
+        "perguntou",
+        "nome",
+        "respondeu"
+      ],
+      "b": [
+        "irmão",
+        "calcanhar",
+        "nome"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "why": "O nome dado no nascimento, ligado ao calcanhar de Esaú, é o que Jacó precisa dizer agora."
+    }
   },
   {
     "id": "gente-falha-cam-gente-01-01",
@@ -475,7 +493,7 @@
     },
     "passageB": {
       "ref": "Oséias 12:4",
-      "text": "Como príncipe, lutou com o anjo e prevaleceu; chorou e lhe pediu misericórdia. Em Betel, encontrou Deus e ali falou conosco."
+      "text": "Como príncipe, lutou com o anjo e prevaleceu; chorou e lhe pediu misericórdia."
     },
     "options": [
       {
@@ -503,7 +521,24 @@
     "learningObjective": "Ligar a luta à leitura do profeta.",
     "evidence": [
       "Gênesis 32:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "chamarás",
+        "Israel",
+        "Deus"
+      ],
+      "b": [
+        "anjo",
+        "chorou",
+        "pediu"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "Gênesis diz que Jacó lutou com Deus; Oséias conta a mesma luta e fala de um anjo."
+    }
   },
   {
     "id": "gente-falha-pro-gente-01-01",
@@ -733,7 +768,7 @@
     },
     "passageB": {
       "ref": "Gênesis 27:36",
-      "text": "Então ele disse: Não é justo que se chame o seu nome Jacó? Pois ele já me enganou duas vezes; tomou meu direito de primogenitura e agora usurpa minha bênção. E ainda perguntou: Não reservou, então, nenhuma bênção para mim?"
+      "text": "Então ele disse: Não é justo que se chame o seu nome Jacó? Pois ele já me enganou duas vezes; tomou meu direito de primogenitura e agora usurpa minha bênção."
     },
     "options": [
       {
@@ -761,7 +796,25 @@
     "learningObjective": "Ligar a troca de nome à história de engano.",
     "evidence": [
       "Gênesis 32:28"
-    ]
+    ],
+    "link": {
+      "a": [
+        "chamarás",
+        "príncipe",
+        "homens"
+      ],
+      "b": [
+        "chame",
+        "duas vezes",
+        "bênção"
+      ],
+      "answer": [
+        0,
+        0
+      ],
+      "why": "Esaú achava justo chamá-lo Jacó, o enganador; Deus decide que ele não se chamará mais assim.",
+      "ask": true
+    }
   },
   {
     "id": "gente-falha-sem-gente-06-01",
@@ -975,9 +1028,9 @@
     "difficulty": "semente",
     "type": "connect",
     "skill": "observe",
-    "question": "Diante disso, o que Lucas 22:61 mostra?",
-    "prompt": "Diante disso, o que Lucas 22:61 mostra?",
-    "cue": "Diante disso, o que Lucas 22:61 mostra?",
+    "question": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
+    "prompt": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
+    "cue": "Que palavra liga Lucas 22:61 a Lucas 22:60?",
     "verseRef": "Lucas 22:61",
     "passageText": "E, voltando-se o Senhor, fixou os olhos em Pedro, e Pedro se lembrou da palavra do Senhor, como lhe dissera: Antes que o galo cante hoje, me negarás três vezes.",
     "passageA": {
@@ -985,36 +1038,54 @@
       "text": "E, voltando-se o Senhor, fixou os olhos em Pedro, e Pedro se lembrou da palavra do Senhor, como lhe dissera: Antes que o galo cante hoje, me negarás três vezes."
     },
     "passageB": {
-      "ref": "Contexto",
-      "text": "Na ceia, Pedro jurou: Senhor, estou disposto a ir contigo para a prisão e a morte."
+      "ref": "Lucas 22:60",
+      "text": "Pedro respondeu: \"Homem, não compreendo o que estás dizendo.\" Enquanto ele ainda falava, o galo cantou."
     },
     "options": [
       {
         "id": "a",
-        "text": "Jesus não tinha avisado nada"
+        "text": "Galo: o aviso de Jesus se cumpre"
       },
       {
         "id": "b",
-        "text": "Pedro lembra que Jesus avisou da queda"
+        "text": "Homem: Pedro fala com o próprio Jesus"
       },
       {
         "id": "c",
-        "text": "Pedro esquece tudo o que Jesus disse"
+        "text": "Olhos: Pedro olha para o galo cantando"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Pedro se lembrou da palavra do Senhor",
-    "feedbackCorrect": "Pedro jurou firmeza; Jesus tinha avisado. Agora ele lembra.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Antes que o galo cante hoje, me negarás três vezes",
+    "feedbackCorrect": "O galo canta enquanto Pedro ainda nega, e na mesma hora o Senhor se volta e olha para ele.",
     "feedbackWrong": {
-      "a": "Jesus avisou: antes que o galo cante, me negarás.",
-      "c": "O verso diz que Pedro se lembrou da palavra."
+      "b": "Em 22:60 Pedro fala com um homem do pátio, não com Jesus.",
+      "c": "Em 22:61 quem fixa os olhos é o Senhor, e ele olha para Pedro."
     },
-    "hint": "Veja do que Pedro se lembra.",
-    "learningObjective": "Ligar a queda ao aviso de Jesus.",
+    "hint": "Veja o que acontece enquanto Pedro ainda fala.",
+    "learningObjective": "Ligar o canto do galo ao aviso de Jesus.",
     "evidence": [
-      "Lucas 22:61"
-    ]
+      "Lucas 22:61",
+      "Lucas 22:60"
+    ],
+    "link": {
+      "a": [
+        "olhos",
+        "galo",
+        "três vezes"
+      ],
+      "b": [
+        "Homem",
+        "compreendo",
+        "galo"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "why": "O galo canta enquanto Pedro ainda nega, e é nessa hora que o Senhor se volta e olha para ele."
+    }
   },
   {
     "id": "gente-falha-cam-gente-06-01",
@@ -1267,7 +1338,24 @@
     "learningObjective": "Ligar o olhar à oração de Jesus.",
     "evidence": [
       "Lucas 22:61"
-    ]
+    ],
+    "link": {
+      "a": [
+        "voltando-se",
+        "olhos",
+        "galo"
+      ],
+      "b": [
+        "orei",
+        "converter",
+        "irmãos"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "why": "O Senhor se volta para Pedro na queda; antes, já tinha falado da volta de Pedro."
+    }
   },
   {
     "id": "gente-falha-pro-gente-06-01",
@@ -1497,7 +1585,7 @@
     },
     "passageB": {
       "ref": "João 21:17",
-      "text": "Jesus lhe perguntou pela terceira vez: Simão, filho de Jonas, tu me amas? Simão se entristeceu por ele ter perguntado pela terceira vez: Tu me amas? E respondeu: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus lhe disse: Apascenta as minhas ovelhas."
+      "text": "Simão se entristeceu por ele ter perguntado pela terceira vez: Tu me amas? E respondeu: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus lhe disse: Apascenta as minhas ovelhas."
     },
     "options": [
       {
@@ -1525,7 +1613,25 @@
     "learningObjective": "Ligar a queda à restauração.",
     "evidence": [
       "Lucas 22:62"
-    ]
+    ],
+    "link": {
+      "a": [
+        "saindo",
+        "fora",
+        "chorou"
+      ],
+      "b": [
+        "entristeceu",
+        "terceira vez",
+        "ovelhas"
+      ],
+      "answer": [
+        2,
+        0
+      ],
+      "why": "A tristeza volta na terceira pergunta, mas agora Pedro não sai: recebe as ovelhas para cuidar.",
+      "ask": true
+    }
   },
   {
     "id": "gente-falha-sem-gente-boss-01",
@@ -1778,6 +1884,23 @@
     "learningObjective": "Ligar o milagre à confissão de Pedro.",
     "evidence": [
       "Lucas 5:8"
+    ],
+    "pairs": [
+      {
+        "left": "Jacó",
+        "right": "Recebe um nome novo",
+        "ref": "Gênesis 32:28"
+      },
+      {
+        "left": "Jonas",
+        "right": "É lançado ao mar",
+        "ref": "Jonas 1:15"
+      },
+      {
+        "left": "Davi",
+        "right": "Vê uma mulher do terraço",
+        "ref": "2 Samuel 11:2"
+      }
     ]
   },
   {
@@ -2115,6 +2238,23 @@
     "learningObjective": "Ligar a história de Jacó à fé do povo.",
     "evidence": [
       "Gênesis 32:28"
+    ],
+    "pairs": [
+      {
+        "left": "Moisés",
+        "right": "Teme que o povo não creia",
+        "ref": "Êxodo 4:1"
+      },
+      {
+        "left": "Elias",
+        "right": "Acha que só ele restou",
+        "ref": "1 Reis 19:10"
+      },
+      {
+        "left": "Pedro",
+        "right": "Diz que não conhece Jesus",
+        "ref": "Lucas 22:57"
+      }
     ]
   },
   {
@@ -2457,6 +2597,28 @@
     "learningObjective": "Ligar a fraqueza à escolha de Deus.",
     "evidence": [
       "2 Coríntios 12:9"
+    ],
+    "pairs": [
+      {
+        "left": "Paulo",
+        "right": "O principal pecador vira modelo",
+        "ref": "1 Timóteo 1:16"
+      },
+      {
+        "left": "Pedro",
+        "right": "Recebe ovelhas para apascentar",
+        "ref": "João 21:17"
+      },
+      {
+        "left": "Davi",
+        "right": "Ouve de Natã: não morrerás",
+        "ref": "2 Samuel 12:13"
+      },
+      {
+        "left": "Jonas",
+        "right": "É enviado de novo a Nínive",
+        "ref": "Jonas 3:1"
+      }
     ]
   },
   {
