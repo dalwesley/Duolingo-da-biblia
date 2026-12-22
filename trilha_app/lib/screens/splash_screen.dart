@@ -157,6 +157,10 @@ class _SplashScreenState extends State<SplashScreen>
       );
     }());
 
+    // Conta excluída noutro aparelho (visto no hydrate): o app já está
+    // voltando ao login (BackendService.onAccountGone).
+    if (backend.accountGone) return;
+
     final Widget next;
     if (!backend.isSignedIn) {
       // Sem conta: segue como visitante (a 1ª cena vem antes do login; o

@@ -34,6 +34,7 @@ import 'theme/app_theme.dart';
 import 'utils/appearance.dart';
 import 'utils/boot_clock.dart';
 import 'utils/day_phase.dart';
+import 'utils/leave_to_login.dart';
 
 void main() {
   BootClock.start();
@@ -71,6 +72,16 @@ void main() {
   unawaited(StudyOverlay.instance.ensureLoaded());
 }
 
+/// Conta excluída noutro aparelho: zera o resto da sessão e volta ao
+/// login, como o sair da conta (o contexto é o do Navigator da raiz, abaixo
+/// dos providers).
+Future<void> _leaveGoneAccount() async {
+  final navigator = appNavigatorKey.currentState;
+  final context = appNavigatorKey.currentContext;
+  if (navigator == null || context == null || !context.mounted) return;
+  await leaveToLogin(context, navigator: navigator);
+}
+
 class TrilhaApp extends StatelessWidget {
   const TrilhaApp({super.key});
 
@@ -81,7 +92,11 @@ class TrilhaApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => ProgressService()..load()),
         ChangeNotifierProvider(create: (_) => SyncService()..init()),
         ChangeNotifierProvider(create: (_) => LeagueService()..init()),
-        ChangeNotifierProvider(create: (_) => BackendService()..init()),
+        ChangeNotifierProvider(
+          create: (_) => BackendService()
+            ..onAccountGone = _leaveGoneAccount
+            ..init(),
+        ),
         ChangeNotifierProxyProvider<BackendService, SubscriptionService>(
           create: (_) => SubscriptionService()..init(),
           update: (_, backend, previous) {
@@ -186,6 +201,7 @@ class TrilhaApp extends StatelessWidget {
           final appearance = AppearanceStyle.resolve(appearanceMode);
           SoundService.instance.setEnabled(sound);
           return MaterialApp(
+            navigatorKey: appNavigatorKey,
             title: 'Stway',
             debugShowCheckedModeBanner: false,
             locale: language.locale,

@@ -5,7 +5,6 @@ import 'package:intl/intl.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:provider/provider.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import '../data/trail_repository.dart';
 import '../l10n/app_language.dart';
 import '../models/difficulty.dart';
@@ -16,15 +15,11 @@ import '../services/app_update_service.dart';
 import '../services/backend_service.dart';
 import '../services/bible_service.dart';
 import '../services/bible_study_service.dart';
-import '../services/companion_service.dart';
-import '../services/corner_service.dart';
 import '../services/league_service.dart';
 import '../services/medal_engagement_service.dart';
 import '../services/moderation_service.dart';
 import '../services/notification_service.dart';
 import '../services/progress_service.dart';
-import '../services/room_service.dart';
-import '../services/scene_checkpoint_service.dart';
 import '../services/sound_service.dart';
 import '../services/family_service.dart';
 import '../services/subscription_service.dart';
@@ -32,6 +27,7 @@ import '../services/sync_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/store_rating_pace.dart';
 import '../utils/guest_gate.dart';
+import '../utils/leave_to_login.dart';
 import '../utils/content_filter.dart';
 import '../utils/appearance.dart';
 import '../utils/difficulty_visuals.dart';
@@ -61,7 +57,6 @@ import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import '../widgets/user_avatar.dart';
 import '../widgets/profile_section.dart';
-import 'login_screen.dart';
 import 'paywall_screen.dart';
 import 'onboarding_screen.dart';
 import 'plus_lab_screen.dart';
@@ -1000,43 +995,7 @@ class _SettingsScreenState extends State<SettingsScreen>
   }
 
   /// Volta à tela de entrar sem herdar nada da conta que saiu.
-  Future<void> _leaveToLogin() async {
-    final progress = context.read<ProgressService>();
-    // O reset zera capítulos e dispara a checagem de medalhas.
-    // Sem isso, a folha de conquista abre na tela de entrar.
-    MedalEngagementService.instance.cancelPending();
-    ScaffoldMessenger.of(context).clearSnackBars();
-    await progress.resetMemoryToDefaults();
-    if (!mounted) return;
-    await context.read<LeagueService>().resetForLogout();
-    // Limpa códigos locais de companhia/sala (evita herdar na próxima conta).
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.remove('companionCodes');
-    await prefs.remove('activeRoomCode');
-    if (!mounted) return;
-    // Grupo, dupla e Desafio abertos na memória eram da conta que saiu: o
-    // save da próxima gravaria o membro dela no grupo da anterior.
-    await context.read<RoomService>().resetForLogout();
-    if (!mounted) return;
-    context.read<CompanionService>().resetForLogout();
-    if (!mounted) return;
-    context.read<CornerService>().markCloudUnsynced();
-    // Cena parada no meio é da conta que saiu.
-    await SceneCheckpointService.instance.clearAll();
-    if (!mounted) return;
-    MedalEngagementService.instance.cancelPending();
-    ScaffoldMessenger.of(context).clearSnackBars();
-    Navigator.of(context, rootNavigator: true).pushAndRemoveUntil(
-      PageRouteBuilder(
-        pageBuilder: (context, animation, secondaryAnimation) =>
-            const LoginScreen(),
-        transitionsBuilder: (context, animation, secondaryAnimation, child) =>
-            FadeTransition(opacity: animation, child: child),
-        transitionDuration: AppMotion.gentle,
-      ),
-      (route) => false,
-    );
-  }
+  Future<void> _leaveToLogin() => leaveToLogin(context);
 
   Future<void> _exportProgress(
     ProgressService progress,

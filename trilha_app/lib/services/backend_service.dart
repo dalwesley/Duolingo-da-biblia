@@ -221,6 +221,15 @@ class BackendService extends ChangeNotifier {
   /// Conta que sumiu da nuvem (excluída noutro aparelho): não grava mais.
   String? _goneUid;
 
+  /// A conta da sessão sumiu (excluída noutro aparelho) e o app está
+  /// voltando ao login por [onAccountGone]. A splash não segue o caminho
+  /// dela por cima. Desliga no próximo login.
+  bool accountGone = false;
+
+  /// Quem monta o app liga isto: zera o que a conta excluída deixou na
+  /// memória (grupo, dupla, Desafio) e volta ao login, como o sair da conta.
+  Future<void> Function()? onAccountGone;
+
   /// Grupo aberto agora no RoomService (ele se registra aqui). O save só
   /// grava o membro no grupo que ainda estiver aberto na hora.
   String? Function()? liveRoomCode;
@@ -228,6 +237,12 @@ class BackendService extends ChangeNotifier {
   /// Conta cujo `users/{uid}` este aparelho já viu na nuvem (ver
   /// [_hydrateProgress]: doc sumido depois disso = conta excluída).
   static const _keyCloudDocSeen = 'cloud_doc_seen_uid';
+
+  /// Conta em que um visitante entrou e cujo 1º hydrate ainda não deu
+  /// certo: a marca de "zerar" da nuvem é adotada mesmo numa nova tentativa
+  /// (o 1º hydrate já trocou o dono do espelho e não dá mais para saber
+  /// pelo dono que era visitante). Sai quando o hydrate dá certo.
+  static const _keyGuestAdoptUid = 'guest_adopt_uid';
 
   bool get isActive => _available && _uid != null;
   bool get isFirebaseReady => _firebaseReady;
@@ -351,7 +366,10 @@ class BackendService extends ChangeNotifier {
     if (user?.uid != _uid) _hydratedUid = null;
     _uid = user?.uid;
     _available = _uid != null;
-    if (_available) lastError = null;
+    if (_available) {
+      lastError = null;
+      accountGone = false;
+    }
   }
 
   Future<void> _ensureGoogleSignInInitialized() async {
@@ -976,6 +994,11 @@ class BackendService extends ChangeNotifier {
     'bibleReadingPlan',
     'companionCodes',
     'activeRoomCode',
+    // Junto com o código, no mesmo doc: código e marca gravam juntos (um
+    // save que falha num doc não deixa a marca nova com o código velho).
+    // Doc antigo com a marca no público: a leitura junta os dois docs
+    // (privado por cima) e ela ainda vale até o próximo save.
+    'activeRoomCodeAt',
     'claimedReferralRewards',
     'firstOpenAtMs',
     // Só o próprio aparelho usa; no público pesavam (lista por cena).
@@ -1433,6 +1456,7 @@ class BackendService extends ChangeNotifier {
     LeagueService? league,
   }) async {
     final result = await _hydrateProgress(progress, league: league);
+    if (result != hydrateFailed) await _clearGuestAdopt();
     if (result != hydrateFailed) {
       // Conta nova saía com firstOpenDate nulo na nuvem (a coorte do
       // aparelho se perdia no login). Usa o dia em que a conta nasceu.
@@ -1454,6 +1478,10 @@ class BackendService extends ChangeNotifier {
     }
     // Quem era dono da memória antes deste hydrate (visitante adotado?).
     final previousOwner = progress.cacheUid;
+    // Visitante entrando: marca guardada até um hydrate dar certo. Com o
+    // 1º falhando, o dono já é esta conta e a nova tentativa (ou o próximo
+    // arranque) ainda precisa saber que a memória era do visitante.
+    final wasGuest = await _guestAdoptPending(previousOwner);
     progress.bindCacheUid(_uid);
     progress.markCloudNotReady();
     try {
@@ -1494,9 +1522,7 @@ class BackendService extends ChangeNotifier {
         );
         // Visitante entrando numa conta com nuvem: a marca de "zerar" dele
         // não decide contra a da conta.
-        if (previousOwner == ProgressService.guestCacheUid) {
-          progress.adoptCloudEpoch(data);
-        }
+        if (wasGuest) progress.adoptCloudEpoch(data);
         await progress.applyFromCloud(data);
         BootClock.mark('hydrate: aplicou nuvem');
         // Se a nuvem veio vazia/atrasada, recupera espelho local mais rico (mesmo uid).
@@ -1593,6 +1619,14 @@ class BackendService extends ChangeNotifier {
         );
         return hydrateFromLegacy;
       }
+      // Conta nova sem nada: a memória pode ser de outra conta (trocou sem
+      // passar pelo sair). Zera antes de liberar o save, senão o andar da
+      // conta anterior nasce nesta.
+      if (previousOwner != null && previousOwner != _uid && !wasGuest) {
+        _authLog('hydrate empty: memory of another account — reset');
+        await progress.resetMemoryToDefaults();
+        progress.bindCacheUid(_uid);
+      }
       await progress.ensureUserNameFromAuth(userDisplayName);
       progress.markCloudHydrated(); // usuário novo — defaults ok para gravar
       _hydratedUid = _uid;
@@ -1615,6 +1649,31 @@ class BackendService extends ChangeNotifier {
       _restoreCloudReadyAfterFailure(progress);
       return hydrateFailed;
     }
+  }
+
+  /// true = a memória deste hydrate era do visitante: agora (dono
+  /// [ProgressService.guestCacheUid]) ou num hydrate anterior desta conta
+  /// que falhou (marca no aparelho).
+  Future<bool> _guestAdoptPending(String? previousOwner) async {
+    final uid = _uid;
+    if (uid == null) return false;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      if (previousOwner == ProgressService.guestCacheUid) {
+        await prefs.setString(_keyGuestAdoptUid, uid);
+        return true;
+      }
+      return prefs.getString(_keyGuestAdoptUid) == uid;
+    } catch (_) {
+      return previousOwner == ProgressService.guestCacheUid;
+    }
+  }
+
+  Future<void> _clearGuestAdopt() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.remove(_keyGuestAdoptUid);
+    } catch (_) {}
   }
 
   Future<void> _markCloudDocSeen() async {
@@ -1661,11 +1720,16 @@ class BackendService extends ChangeNotifier {
     _debounce?.cancel();
     _saveGeneration++;
     progress.markCloudNotReady();
+    accountGone = true;
     try {
       await progress.clearLocalCache();
+      // O andar da conta excluída sai da memória: o visitante (ou a
+      // próxima conta) não o herda.
+      await progress.resetMemoryToDefaults();
       progress.bindCacheUid(null);
       final prefs = await SharedPreferences.getInstance();
       await prefs.remove(_keyCloudDocSeen);
+      await prefs.remove(_keyGuestAdoptUid);
     } catch (e, st) {
       quietError(e, st, 'sync:account-gone');
     }
@@ -1680,6 +1744,15 @@ class BackendService extends ChangeNotifier {
     _applyUser(null);
     unawaited(AnalyticsService.instance.setUserId(null));
     notifyListeners();
+    // Grupo, dupla, Desafio e a tela: o mesmo caminho do sair da conta.
+    final leave = onAccountGone;
+    if (leave != null) {
+      unawaited(
+        leave().catchError(
+          (Object e, StackTrace st) => quietError(e, st, 'sync:account-gone'),
+        ),
+      );
+    }
   }
 
   /// Meu doc de membro em `rooms/{code}` existe no servidor? null = não

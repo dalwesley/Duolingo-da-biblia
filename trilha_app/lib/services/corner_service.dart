@@ -319,6 +319,22 @@ class CornerService extends ChangeNotifier {
     }
   }
 
+  /// Fornalha de [day] já jogada: vale o que o servidor aceitou (as regras
+  /// recusam o aceite com `fornalha/{day}/players/{uid}`). Resultado só
+  /// do aparelho: recusado pelo servidor não conta; entrega ainda pendente
+  /// conta (o placar já é conhecido aqui). Sem rede, fica o do aparelho.
+  Future<bool> _fornalhaPlayedBeforeAccept(String day) async {
+    final fornalha = FornalhaService.instance;
+    final onServer = await fornalha.playedOnServer(day, _uid);
+    if (onServer == true) return true;
+    final local = await fornalha.localResult(day, _uid);
+    if (local == null || local.refused) return false;
+    if (!local.submitted) return true;
+    // Entregue e aceito pelo aparelho, mas o servidor diz que não há
+    // jogada: confia no servidor. Sem resposta dele, no aparelho.
+    return onServer == null;
+  }
+
   Future<bool> accept(String id) async {
     final kind =
         mine.where((c) => c.id == id).firstOrNull?.kind ?? CornerKind.scenes;
@@ -332,8 +348,7 @@ class CornerService extends ChangeNotifier {
     final pending = mine.where((c) => c.id == id).firstOrNull;
     final pendingDay = pending?.fornalhaDay;
     if (pending != null && pending.isFornalha && pendingDay != null) {
-      final played = await FornalhaService.instance.myResult(pendingDay, _uid);
-      if (played != null) {
+      if (await _fornalhaPlayedBeforeAccept(pendingDay)) {
         lastError = CornerCopy.fornalhaPlayedAccept;
         notifyListeners();
         return false;
@@ -352,7 +367,8 @@ class CornerService extends ChangeNotifier {
     if (ok && c != null && c.isFornalha && day != null) {
       final fornalha = FornalhaService.instance;
       final played = await fornalha.myResult(day, _uid);
-      if (played != null) {
+      // Entrega recusada (dia fechado) não tem placar: não conta.
+      if (played != null && !played.refused) {
         // Mesmos passos que a Fornalha deu (domingo soma a de fogo).
         final sunday = FornalhaWeek.weekdayOf(day) == 6;
         final week = sunday ? await fornalha.weekOf(day, _uid) : null;

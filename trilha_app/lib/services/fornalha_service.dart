@@ -340,6 +340,28 @@ class FornalhaService {
     }
   }
 
+  /// Só o resultado guardado neste aparelho (sem rede).
+  Future<FornalhaResult?> localResult(String day, String? uid) {
+    _scope(uid);
+    return _readLocal(day, uid);
+  }
+
+  /// O servidor aceitou a entrega de [day] (`fornalha/{day}/players/{uid}`
+  /// existe)? É o que as regras olham para recusar o aceite de um Desafio
+  /// Fornalha. null = não deu para saber (rede).
+  Future<bool?> playedOnServer(String day, String? uid) async {
+    if (uid == null) return null;
+    try {
+      final snap = await _db
+          .doc('fornalha/$day/players/$uid')
+          .get(const GetOptions(source: Source.server))
+          .timeout(const Duration(seconds: 8));
+      return snap.exists;
+    } catch (_) {
+      return null;
+    }
+  }
+
   /// Graus da semana de [day]: de segunda até hoje (resultados do aparelho
   /// ou do servidor). Hoje ainda não jogado e dias que vêm ficam pendentes.
   Future<FornalhaWeek> weekOf(String day, String? uid) async {

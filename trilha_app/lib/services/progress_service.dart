@@ -632,6 +632,18 @@ class ProgressService extends ChangeNotifier {
   /// que ainda tinha o grupo não desfaz a saída feita no outro.
   int activeRoomCodeAt = 0;
 
+  /// O último merge trouxe da nuvem uma marca de grupo mais nova que a
+  /// deste aparelho (outro aparelho entrou, trocou ou saiu depois).
+  /// [RoomService.followCloudRoom] só segue a nuvem com isto ligado e o
+  /// desliga ao tratar. Marca igual (inclusive build antiga, sem marca)
+  /// não tira ninguém do grupo em que acabou de entrar.
+  bool activeRoomFromCloud = false;
+
+  /// Marca de mudança que sempre sobe: relógio deste aparelho atrás do de
+  /// outro não faz a mudança daqui perder para a anterior no merge.
+  static int nextStamp(int previous, {int? now}) =>
+      math.max(now ?? DateTime.now().millisecondsSinceEpoch, previous + 1);
+
   /// Códigos de companhia cuja recompensa de referral já foi concedida ao host.
   List<String> claimedReferralRewards = [];
 
@@ -1708,6 +1720,7 @@ class ProgressService extends ChangeNotifier {
     companionCodes = [];
     activeRoomCode = null;
     activeRoomCodeAt = 0;
+    activeRoomFromCloud = false;
     firstOpenDate = null;
     firstLessonDate = null;
     firstLessonTrailSlug = null;
@@ -2438,10 +2451,12 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Marca a mudança do plano (ver [BibleReadingPlan.changedAt]).
-  void _stampPlan() {
+  /// Marca a mudança do plano (ver [BibleReadingPlan.changedAt]). Sempre
+  /// acima da marca anterior ([previousAt]; plano trocado inteiro perde a
+  /// dele, quem chama passa).
+  void _stampPlan([int? previousAt]) {
     bibleReadingPlan = bibleReadingPlan.copyWith(
-      changedAt: DateTime.now().millisecondsSinceEpoch,
+      changedAt: nextStamp(previousAt ?? bibleReadingPlan.changedAt),
     );
   }
 
@@ -2456,6 +2471,7 @@ class ProgressService extends ChangeNotifier {
       seq,
       readKeys,
     );
+    final previousAt = bibleReadingPlan.changedAt;
     bibleReadingPlan = BibleReadingPlan(
       active: true,
       order: order,
@@ -2469,7 +2485,7 @@ class ProgressService extends ChangeNotifier {
       startedAt: today,
       reminderHour: bibleReadingPlan.reminderHour,
     );
-    _stampPlan();
+    _stampPlan(previousAt);
     await _save();
     notifyListeners();
   }
@@ -2480,6 +2496,7 @@ class ProgressService extends ChangeNotifier {
   /// Mantém o lembrete que já estava ligado.
   Future<void> startGuidedReadingPlan(String guidedId) async {
     final used = (guidedSampleDays[guidedId] ?? 0).clamp(0, 100000);
+    final previousAt = bibleReadingPlan.changedAt;
     bibleReadingPlan = BibleReadingPlan(
       active: true,
       order: BibleReadingOrder.canonical,
@@ -2491,7 +2508,7 @@ class ProgressService extends ChangeNotifier {
       guidedId: guidedId,
       reminderHour: bibleReadingPlan.reminderHour,
     );
-    _stampPlan();
+    _stampPlan(previousAt);
     await _save();
     notifyListeners();
   }
@@ -2604,8 +2621,9 @@ class ProgressService extends ChangeNotifier {
   }
 
   Future<void> clearBibleReadingPlan() async {
+    final previousAt = bibleReadingPlan.changedAt;
     bibleReadingPlan = BibleReadingPlan.inactive;
-    _stampPlan();
+    _stampPlan(previousAt);
     await _save();
     notifyListeners();
   }
@@ -4721,9 +4739,11 @@ class ProgressService extends ChangeNotifier {
   static int _maxInt(int a, int? b) => b != null && b > a ? b : a;
 
   /// Grupo ativo no merge: vale o lado com a marca mais nova — inclusive
-  /// a saída (código vazio). Marcas iguais (ou doc sem marca, de versão
-  /// antiga): o código da nuvem, se houver, senão o local.
-  static ({String? code, int at}) mergeActiveRoom({
+  /// a saída (código vazio). Marcas iguais com marca (> 0): fica o local
+  /// (o save deste aparelho é que leva a mudança). Sem marca dos dois
+  /// lados (versão antiga): o código da nuvem, se houver, senão o local.
+  /// [fromCloud]: a nuvem era estritamente mais nova antes do merge.
+  static ({String? code, int at, bool fromCloud}) mergeActiveRoom({
     required String? local,
     required int localAt,
     required String? cloud,
@@ -4734,9 +4754,13 @@ class ProgressService extends ChangeNotifier {
       return t == null || t.isEmpty ? null : t;
     }
 
-    if (cloudAt > localAt) return (code: clean(cloud), at: cloudAt);
-    if (localAt > cloudAt) return (code: clean(local), at: localAt);
-    return (code: clean(cloud) ?? clean(local), at: localAt);
+    if (cloudAt > localAt) {
+      return (code: clean(cloud), at: cloudAt, fromCloud: true);
+    }
+    if (localAt > cloudAt || localAt > 0) {
+      return (code: clean(local), at: localAt, fromCloud: false);
+    }
+    return (code: clean(cloud) ?? clean(local), at: localAt, fromCloud: false);
   }
 
   /// Aplica documento da nuvem (v1 parcial ou v2 completo) na memória da sessão.
@@ -5425,6 +5449,7 @@ class ProgressService extends ChangeNotifier {
         );
         activeRoomCode = room.code;
         activeRoomCodeAt = room.at;
+        if (room.fromCloud) activeRoomFromCloud = true;
       }
       if (data.containsKey('firstOpenDate')) {
         final v = data['firstOpenDate'] as String?;
@@ -5872,7 +5897,9 @@ class ProgressService extends ChangeNotifier {
         : code.trim().toUpperCase();
     if (activeRoomCode == next) return;
     activeRoomCode = next;
-    activeRoomCodeAt = DateTime.now().millisecondsSinceEpoch;
+    activeRoomCodeAt = nextStamp(activeRoomCodeAt);
+    // A mudança daqui é a mais nova: não há nuvem a seguir.
+    activeRoomFromCloud = false;
     await _save();
   }
 

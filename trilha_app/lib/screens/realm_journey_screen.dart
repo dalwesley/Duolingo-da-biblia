@@ -69,11 +69,23 @@ class _RealmJourneyScreenState extends State<RealmJourneyScreen> {
     if (!mounted) return;
     final backend = context.read<BackendService>();
     if (!backend.isActive) return;
-    await backend.pullLatestProgress(
-      context.read<ProgressService>(),
-      league: context.read<LeagueService>(),
-      roomCode: context.read<RoomService>().activeCode,
-    );
+    final progress = context.read<ProgressService>();
+    final league = context.read<LeagueService>();
+    final rooms = context.read<RoomService>();
+    // Como na casca: sem o grupo no save do pull (saí ou troquei de grupo
+    // noutro aparelho: ele recriaria meu membro no antigo). Segue a nuvem
+    // e só então grava com o grupo de agora.
+    final pulled = await backend.pullLatestProgress(progress, league: league);
+    await rooms.followCloudRoom(progress);
+    if (pulled == BackendService.hydrateFromCloud ||
+        pulled == BackendService.hydrateFromLegacy) {
+      backend.scheduleSave(
+        progress,
+        LeagueService.weekKey(),
+        roomCode: rooms.activeCode,
+        league: league,
+      );
+    }
   }
 
   @override

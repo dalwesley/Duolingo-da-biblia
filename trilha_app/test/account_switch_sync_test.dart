@@ -3,7 +3,9 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:trilha_app/models/bible_reading_plan.dart';
+import 'package:trilha_app/services/backend_service.dart';
 import 'package:trilha_app/services/progress_service.dart';
+import 'package:trilha_app/services/room_service.dart';
 import 'package:trilha_app/services/scene_checkpoint_service.dart';
 
 /// Troca de conta, saída de grupo e plano de leitura entre aparelhos.
@@ -102,6 +104,161 @@ void main() {
       });
       expect(p.activeRoomCode, isNull);
       expect(p.toCloudMap()['activeRoomCodeAt'], mine + 1000);
+    });
+
+    test('marcas iguais (> 0): fica o local, não a nuvem', () {
+      final r = ProgressService.mergeActiveRoom(
+        local: 'NEW111',
+        localAt: 500,
+        cloud: 'OLD222',
+        cloudAt: 500,
+      );
+      expect(r.code, 'NEW111');
+      expect(r.at, 500);
+      expect(r.fromCloud, isFalse);
+      // Saída local com a mesma marca também fica.
+      expect(
+        ProgressService.mergeActiveRoom(
+          local: null,
+          localAt: 500,
+          cloud: 'OLD222',
+          cloudAt: 500,
+        ).code,
+        isNull,
+      );
+    });
+
+    test('fromCloud só com a nuvem estritamente mais nova', () {
+      expect(
+        ProgressService.mergeActiveRoom(
+          local: 'A',
+          localAt: 1,
+          cloud: 'B',
+          cloudAt: 2,
+        ).fromCloud,
+        isTrue,
+      );
+      for (final at in [0, 1]) {
+        expect(
+          ProgressService.mergeActiveRoom(
+            local: 'A',
+            localAt: 1,
+            cloud: 'B',
+            cloudAt: at,
+          ).fromCloud,
+          isFalse,
+        );
+      }
+      expect(
+        ProgressService.mergeActiveRoom(
+          local: null,
+          localAt: 0,
+          cloud: 'B',
+          cloudAt: 0,
+        ).fromCloud,
+        isFalse,
+      );
+    });
+
+    test('código e marca vão juntos no doc privado', () {
+      final split = BackendService.splitPayload({
+        'activeRoomCode': 'ABC123',
+        'activeRoomCodeAt': 42,
+        'steps': 10,
+      });
+      expect(split.private['activeRoomCode'], 'ABC123');
+      expect(split.private['activeRoomCodeAt'], 42);
+      expect(split.public.containsKey('activeRoomCodeAt'), isFalse);
+    });
+
+    test('marca igual da nuvem não liga o seguir; mais nova liga', () async {
+      final p = ProgressService();
+      await p.setSyncedRoomCode('NEW111');
+      final mine = p.activeRoomCodeAt;
+      await p.applyFromCloud({
+        'version': 2,
+        'activeRoomCode': 'OLD222',
+        'activeRoomCodeAt': mine,
+      });
+      expect(p.activeRoomCode, 'NEW111');
+      expect(p.activeRoomFromCloud, isFalse);
+      await p.applyFromCloud({
+        'version': 2,
+        'activeRoomCode': 'OTHER3',
+        'activeRoomCodeAt': mine + 1,
+      });
+      expect(p.activeRoomCode, 'OTHER3');
+      expect(p.activeRoomFromCloud, isTrue);
+      // Mudança daqui depois: nada a seguir.
+      await p.setSyncedRoomCode(null);
+      expect(p.activeRoomFromCloud, isFalse);
+    });
+  });
+
+  group('seguir o grupo da nuvem (followCloudRoom)', () {
+    test('marca igual: não tira do grupo em que acabou de entrar', () async {
+      SharedPreferences.setMockInitialValues({'activeRoomCode': 'NEW111'});
+      final p = ProgressService();
+      await p.setSyncedRoomCode('NEW111');
+      // Aparelho de build antiga grava o código velho com a mesma marca.
+      await p.applyFromCloud({
+        'version': 2,
+        'activeRoomCode': 'OLD222',
+        'activeRoomCodeAt': p.activeRoomCodeAt,
+      });
+      final rooms = RoomService(BackendService());
+      expect(await rooms.followCloudRoom(p), isFalse);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString('activeRoomCode'), 'NEW111');
+    });
+
+    test('saída mais nova noutro aparelho: larga o grupo só aqui', () async {
+      SharedPreferences.setMockInitialValues({'activeRoomCode': 'ABC123'});
+      final p = ProgressService();
+      await p.setSyncedRoomCode('ABC123');
+      await p.applyFromCloud({
+        'version': 2,
+        'activeRoomCode': null,
+        'activeRoomCodeAt': p.activeRoomCodeAt + 10,
+      });
+      final rooms = RoomService(BackendService());
+      expect(await rooms.followCloudRoom(p), isTrue);
+      expect(rooms.activeRoom, isNull);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString('activeRoomCode'), isNull);
+      // Tratou uma vez: a próxima chamada não segue de novo.
+      expect(p.activeRoomFromCloud, isFalse);
+      expect(await rooms.followCloudRoom(p), isFalse);
+    });
+  });
+
+  group('marcas que sempre sobem (relógio atrasado)', () {
+    test('nextStamp passa da marca anterior', () {
+      expect(ProgressService.nextStamp(100, now: 50), 101);
+      expect(ProgressService.nextStamp(100, now: 500), 500);
+    });
+
+    test('grupo: relógio atrás da marca anterior ainda sobe', () async {
+      final p = ProgressService();
+      final future = DateTime.now().millisecondsSinceEpoch + 3600000;
+      p.activeRoomCodeAt = future;
+      await p.setSyncedRoomCode('ABC123');
+      expect(p.activeRoomCodeAt, future + 1);
+      await p.setSyncedRoomCode(null);
+      expect(p.activeRoomCodeAt, future + 2);
+    });
+
+    test('plano: relógio atrás da marca anterior ainda sobe', () async {
+      final p = ProgressService();
+      final future = DateTime.now().millisecondsSinceEpoch + 3600000;
+      p.bibleReadingPlan = p.bibleReadingPlan.copyWith(changedAt: future);
+      await p.setBibleReadingReminder(8);
+      expect(p.bibleReadingPlan.changedAt, future + 1);
+      // Plano trocado inteiro (encerrar) também passa da anterior.
+      await p.clearBibleReadingPlan();
+      expect(p.bibleReadingPlan.changedAt, future + 2);
+      await p.startGuidedReadingPlan('x');
+      expect(p.bibleReadingPlan.changedAt, future + 3);
     });
   });
 

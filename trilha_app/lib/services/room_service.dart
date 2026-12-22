@@ -60,6 +60,10 @@ class RoomService extends ChangeNotifier {
   /// Conta dona do estado acima (grupo aberto, membros, convites).
   String? _ownerUid;
 
+  /// Grupo em que entrei agora há pouco (código e quando): se meu membro
+  /// some logo depois, foi o servidor tirando a entrada do grupo cheio.
+  ({String code, DateTime at})? _justJoined;
+
   RoomService(this.backend) {
     ModerationService.instance.addListener(notifyListeners);
     // O save confere na hora de gravar se o grupo ainda é este.
@@ -558,6 +562,7 @@ class RoomService extends ChangeNotifier {
     _answers.clear();
     _answersLoading.clear();
     _ownerUid = null;
+    _justJoined = null;
   }
 
   /// Saída da conta (o código salvo no aparelho sai junto).
@@ -620,11 +625,16 @@ class RoomService extends ChangeNotifier {
   }
 
   /// Outro aparelho trocou de grupo ou saiu depois deste: a marca
-  /// [ProgressService.activeRoomCodeAt] da nuvem venceu no merge e o
+  /// [ProgressService.activeRoomCodeAt] da nuvem era estritamente mais
+  /// nova que a daqui no merge ([ProgressService.activeRoomFromCloud]) e o
   /// código do progresso já não bate com o deste aparelho. Segue o
   /// progresso. true = tratou (saiu ou abriu o grupo da nuvem).
+  /// Marca igual não segue: um aparelho de build antiga (sem marca) não
+  /// tira daqui o grupo em que acabei de entrar.
   Future<bool> followCloudRoom(ProgressService progress) async {
     _progress = progress;
+    if (!progress.activeRoomFromCloud) return false;
+    progress.activeRoomFromCloud = false;
     if (progress.activeRoomCodeAt <= 0) return false;
     String? clean(String? c) {
       final t = c?.trim().toUpperCase();
@@ -635,10 +645,15 @@ class RoomService extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     final local = clean(prefs.getString(_keyActiveCode)) ?? activeRoom?.code;
     if (target == local) return false;
-    if (target != null && !backend.isActive) return false;
-    final previous = activeRoom?.code == local ? activeRoom : null;
-    // Larga o grupo antigo já na memória: um save no meio do caminho não
-    // repõe o membro nele (ver BackendService.liveRoomCode).
+    if (target != null && !backend.isActive) {
+      // Sem sessão ainda: fica para a próxima (a marca da nuvem segue lá).
+      progress.activeRoomFromCloud = true;
+      return false;
+    }
+    // Larga o grupo antigo só neste aparelho: o que saiu já apagou meu
+    // membro lá. Apagar daqui de novo tiraria do grupo quem saiu e voltou
+    // (grupo encerrado e reaberto, dois aparelhos). Sem o grupo na memória,
+    // o save daqui não repõe o membro nele (ver BackendService.liveRoomCode).
     activeRoom = null;
     members = const [];
     nudgedToday = const {};
@@ -646,20 +661,6 @@ class RoomService extends ChangeNotifier {
     lastError = null;
     loadFailed = false;
     await prefs.remove(_keyActiveCode);
-    // O save deste aparelho pode ter recriado meu membro no grupo antigo
-    // antes de saber da saída: tira de novo (a liderança já passou no
-    // aparelho que saiu; líder não sai por aqui).
-    if (local != null && backend.isActive) {
-      var room = previous;
-      try {
-        room ??= await backend.fetchRoom(local);
-      } catch (_) {
-        // Sem rede: o membro fantasma fica até a próxima saída.
-      }
-      if (room != null && !room.isOwner(backend.uid)) {
-        await backend.leaveRoom(local);
-      }
-    }
     if (target == null) {
       notifyListeners();
       return true;
@@ -794,6 +795,7 @@ class RoomService extends ChangeNotifier {
       return false;
     }
     activeRoom = room;
+    _justJoined = (code: room.code, at: DateTime.now());
     await _persistCode(room.code, progress: progress);
     await refreshMembers();
     return true;
@@ -868,13 +870,27 @@ class RoomService extends ChangeNotifier {
       final gone = removed || await backend.roomMemberExists(code) == false;
       if (gone) {
         if (activeRoom?.code != code) return;
+        // Grupo cheio (ou entrada de agora há pouco): o servidor apagou
+        // meu membro porque não cabia mais ninguém. Diz isso; fora disso,
+        // sai calado (saí noutro aparelho).
+        final joined = _justJoined;
+        final justJoined =
+            joined != null &&
+            joined.code == code &&
+            DateTime.now().difference(joined.at) < const Duration(minutes: 5);
+        final full = fetched.length >= kRoomMemberLimit;
         activeRoom = null;
         members = const [];
         nudgedToday = const {};
         latestClosing = null;
         loading = false;
+        _justJoined = null;
         await _persistCode(null);
-        lastError = removed ? L10n.current.roomRemovedNotice : null;
+        lastError = removed
+            ? L10n.current.roomRemovedNotice
+            : (full || justJoined)
+            ? L10n.current.roomErrorFullAskLeader(kRoomMemberLimit)
+            : null;
         notifyListeners();
         return;
       }
