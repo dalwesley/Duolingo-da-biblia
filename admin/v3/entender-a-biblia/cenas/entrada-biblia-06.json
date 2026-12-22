@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 28:6 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 28:6 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 28:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
+      "prompt": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
+      "cue": "Que palavra liga Mateus 28:6 a Lucas 24:34?",
       "verseRef": "Mateus 28:6",
       "passageText": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Não está aqui, pois já ressuscitou, como ele havia dito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "As mulheres foram ao túmulo esperando encontrar o corpo de Jesus."
+        "ref": "Lucas 24:34",
+        "text": "Verdadeiramente, o Senhor ressuscitou e já se apresentou a Simão!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Elas erraram de túmulo"
+          "text": "Ressuscitou: Jesus voltou a viver nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ele ressuscitou e não está ali"
+          "text": "Aqui: o corpo ainda está no túmulo"
         },
         {
           "id": "c",
-          "text": "O corpo foi levado embora"
+          "text": "Simão: Pedro viu Jesus primeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Não está aqui, pois já ressuscitou",
-      "feedbackCorrect": "Elas buscavam um corpo, e o anjo anuncia: ele não está aqui porque ressuscitou.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pois já ressuscitou",
+      "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus está vivo.",
       "feedbackWrong": {
-        "a": "O anjo chama para ver o lugar onde ele estava: é o túmulo certo.",
-        "c": "O anjo não fala de roubo: diz que ele ressuscitou."
+        "b": "Aqui está só em Mateus 28:6. Procure a palavra que está nos dois versos.",
+        "c": "Simão está só em Lucas 24:34. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o motivo que o anjo dá para o túmulo vazio.",
-      "learningObjective": "Ligar Mateus 28:6 à surpresa das mulheres no túmulo.",
+      "hint": "O que o anjo e os discípulos anunciam?",
+      "learningObjective": "Ligar o anúncio do túmulo vazio ao testemunho de Lucas.",
       "evidence": [
-        "Mateus 28:6"
-      ]
+        "Mateus 28:6",
+        "Lucas 24:34"
+      ],
+      "link": {
+        "a": [
+          "Não está aqui",
+          "já ressuscitou",
+          "ele havia dito"
+        ],
+        "b": [
+          "o Senhor ressuscitou",
+          "apresentou a Simão",
+          "Verdadeiramente"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "O túmulo vazio e a aparição a Simão dizem a mesma coisa: o Senhor ressuscitou."
+      }
     },
     {
       "id": "entender-a-biblia-cam-entrada-biblia-06-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Mateus 28:6",
         "Mateus 16:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ele havia dito",
+          "Não está aqui",
+          "onde ele estava"
+        ],
+        "b": [
+          "começou a mostrar",
+          "ir a Jerusalém",
+          "dos anciãos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus disse antes que ressuscitaria; em Mateus 16 ele começa a mostrar isso aos discípulos."
+      }
     },
     {
       "id": "entender-a-biblia-pro-entrada-biblia-06-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Mateus 28:6",
         "1 Coríntios 15:21–22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "já ressuscitou",
+          "Não está aqui",
+          "Venham ver"
+        ],
+        "b": [
+          "em Cristo",
+          "morrem em Adão",
+          "entrou no mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ressurreição de Jesus é a primeira: em Cristo todos serão ressuscitados.",
+        "ask": true
+      }
     }
   ]
 }

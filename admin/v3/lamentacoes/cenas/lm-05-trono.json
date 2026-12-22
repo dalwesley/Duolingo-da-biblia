@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lamentações 5:19 comunica que se liga a este contexto?",
-      "prompt": "O que Lamentações 5:19 comunica que se liga a este contexto?",
-      "cue": "O que Lamentações 5:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
+      "prompt": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
+      "cue": "Que palavra liga Lamentações 5:19 a Salmos 45:6?",
       "verseRef": "Lamentações 5:19",
       "passageText": "Tu, Senhor, reinas eternamente, e o teu trono permanece de geração em geração.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Tu, Senhor, reinas eternamente, e o teu trono permanece de geração em geração."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A coroa do povo caiu, mas o trono de Deus não cai."
+        "ref": "Salmos 45:6",
+        "text": "O teu trono, ó Deus, é para todo o sempre; o cetro do teu reino é um cetro de equidade e justiça."
       },
       "options": [
         {
           "id": "a",
-          "text": "A coroa do povo permanece"
+          "text": "Geração: só aparece em Lamentações 5:19"
         },
         {
           "id": "b",
-          "text": "Todo trono caiu para sempre"
+          "text": "Trono: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O trono de Deus permanece"
+          "text": "Senhor: só aparece em Lamentações 5:19"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o teu trono permanece",
-      "feedbackCorrect": "Tudo caiu ao redor, mas o trono do Senhor permanece para sempre.",
+      "feedbackCorrect": "Trono aparece nos dois versos: o trono de Deus não passa, é para sempre.",
       "feedbackWrong": {
-        "a": "A coroa do povo caiu, como o próprio povo confessa.",
-        "b": "Um trono não caiu: o do Senhor, de geração em geração."
+        "a": "Geração está só em Lamentações 5:19. Procure a palavra que está nos dois versos.",
+        "c": "Senhor está só em Lamentações 5:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que permanece no versículo.",
-      "learningObjective": "Ligar a permanência do trono à esperança no luto.",
+      "hint": "Veja de quem é o trono que não cai.",
+      "learningObjective": "Ligar o trono de Deus que permanece em Lamentações 5:19 ao salmo do trono.",
       "evidence": [
-        "Lamentações 5:19"
-      ]
+        "Lamentações 5:19",
+        "Salmos 45:6"
+      ],
+      "link": {
+        "a": [
+          "trono",
+          "geração",
+          "Senhor"
+        ],
+        "b": [
+          "trono",
+          "cetro",
+          "justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos dizem que o trono de Deus não passa: é para sempre e de justiça."
+      }
     },
     {
       "id": "lamentacoes-cam-lm-05-trono-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Lamentações 5:21",
         "Salmos 85:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "seremos restaurados",
+          "renova nossos dias",
+          "como eram antigamente"
+        ],
+        "b": [
+          "nossa salvação",
+          "afasta de nós",
+          "a tua ira"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser restaurado vem de Deus, o Deus da nossa salvação, e não da própria força."
+      }
     },
     {
       "id": "lamentacoes-pro-lm-05-trono-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Lamentações 5:21",
         "Jeremias 31:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Restaura-nos",
+          "nossos dias",
+          "antigamente"
+        ],
+        "b": [
+          "converte-me",
+          "tu me castigaste",
+          "um novilho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Só Deus converte: pedir restauração é reconhecer que a mudança vem dele.",
+        "ask": true
+      }
     }
   ]
 }

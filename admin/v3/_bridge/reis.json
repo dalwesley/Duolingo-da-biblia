@@ -1,0 +1,651 @@
+{
+  "trails": [
+    "reis"
+  ],
+  "questions": {
+    "reis-sem-reis-dividido-01-norte-e-sul-06": {
+      "question": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
+      "passageB": {
+        "ref": "Salmos 78:68",
+        "text": "Escolheu, porém, a tribo de Judá, o monte Sião, que Ele amava."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Rei: Israel proclama um rei novo"
+        },
+        {
+          "id": "b",
+          "text": "Tribo de Judá: a mesma tribo nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Assembleia: o povo se reúne para proclamar"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Tribo de Judá aparece nos dois versos: Judá fica com Davi, e Deus a escolheu.",
+      "feedbackWrong": {
+        "a": "Rei está só em 1 Reis 12:20. Procure a palavra que está nos dois versos.",
+        "c": "Assembleia está só em 1 Reis 12:20. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja qual tribo fica fiel a Davi.",
+      "learningObjective": "Ligar a tribo que fica com Davi à tribo escolhida no salmo.",
+      "evidence": [
+        "1 Reis 12:20",
+        "Salmos 78:68"
+      ],
+      "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
+      "link": {
+        "a": [
+          "tribo de Judá",
+          "Jeroboão",
+          "mensageiros"
+        ],
+        "b": [
+          "tribo de Judá",
+          "monte Sião",
+          "Ele amava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judá fica com Davi em 1 Reis; no salmo, Deus escolhe essa mesma tribo."
+      }
+    },
+    "reis-cam-reis-dividido-01-norte-e-sul-06": {
+      "link": {
+        "a": [
+          "todo o Israel",
+          "Não há herança",
+          "Às vossas tendas"
+        ],
+        "b": [
+          "uma só nação",
+          "montes",
+          "nunca mais"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel se separa em 1 Reis; Ezequiel promete uma só nação, sem nova divisão."
+      }
+    },
+    "reis-pro-reis-dividido-01-norte-e-sul-06": {
+      "link": {
+        "a": [
+          "tribo de Judá",
+          "Jeroboão",
+          "mensageiros"
+        ],
+        "b": [
+          "irmãos",
+          "habitem unidos",
+          "bom e agradável"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "Só a tribo de Judá ficou com Davi; o salmo louva irmãos que habitam unidos.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-dividido-02-elias-no-carmelo-06": {
+      "question": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
+      "passageB": {
+        "ref": "Romanos 11:4",
+        "text": "Mas o que diz a resposta de Deus? Reservei para mim sete mil homens que não se curvaram diante de Baal."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Elias: o profeta pede escolha ao povo"
+        },
+        {
+          "id": "b",
+          "text": "Baal: o rival de Deus nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Povo: o povo não responde a Elias"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Baal aparece nos dois versos: o povo é chamado a escolher entre o Senhor e Baal.",
+      "feedbackWrong": {
+        "a": "Elias está só em 1 Reis 18:21. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 1 Reis 18:21. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja qual deus rival aparece nos dois textos.",
+      "learningObjective": "Ligar a escolha entre Deus e Baal ao remanescente de Romanos.",
+      "evidence": [
+        "1 Reis 18:21",
+        "Romanos 11:4"
+      ],
+      "evidenceSpan": "Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o",
+      "link": {
+        "a": [
+          "Baal",
+          "Elias",
+          "nada lhe respondeu"
+        ],
+        "b": [
+          "Baal",
+          "sete mil homens",
+          "Reservei para mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Elias pede escolha entre Deus e Baal; Romanos lembra quem não se curvou ao Baal."
+      }
+    },
+    "reis-cam-reis-dividido-02-elias-no-carmelo-06": {
+      "link": {
+        "a": [
+          "entre dois pensamentos",
+          "Baal",
+          "Até quando"
+        ],
+        "b": [
+          "único",
+          "Ouve, Israel",
+          "nosso Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Elias fala de dois pensamentos; Deuteronômio afirma que o Senhor é único."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Seguir um só Deus, não dois"
+        },
+        {
+          "id": "b",
+          "text": "Dois deuses dividem Israel"
+        },
+        {
+          "id": "c",
+          "text": "Cada tribo escolhe seu deus"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "Elias fala de dois pensamentos; Deuteronômio diz que o Senhor é único, só ele se segue.",
+      "feedbackWrong": {
+        "b": "A fé de Israel confessa um só Deus, não dois dividindo o povo.",
+        "c": "A escolha pedida é por um Deus só, não um deus por tribo."
+      },
+      "hint": "Veja o que Israel confessa sobre o Senhor."
+    },
+    "reis-pro-reis-dividido-02-elias-no-carmelo-06": {
+      "link": {
+        "a": [
+          "nada lhe respondeu",
+          "Baal",
+          "Até quando"
+        ],
+        "b": [
+          "orando com instância",
+          "não chovesse",
+          "mesmas emoções"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo nada responde, mas Elias ora com instância: a oração de um homem comum é ouvida.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-queda-reis-01-queda-de-samaria-06": {
+      "question": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
+      "passageB": {
+        "ref": "Oseias 11:1",
+        "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Faraó: o rei do Egito, só em 2 Reis"
+        },
+        {
+          "id": "b",
+          "text": "Egito: Deus liberta Israel do Egito nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Temeram: o povo teme outros deuses"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Egito aparece nos dois versos: Deus tirou Israel de lá, e Oseias lembra esse chamado.",
+      "feedbackWrong": {
+        "a": "Faraó está só em 2 Reis 17:7. Procure a palavra que está nos dois versos.",
+        "c": "Temeram está só em 2 Reis 17:7. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja de onde Deus tirou Israel.",
+      "learningObjective": "Ligar a saída do Egito à lembrança de Deus no profeta Oseias.",
+      "evidence": [
+        "2 Reis 17:7",
+        "Oseias 11:1"
+      ],
+      "evidenceSpan": "que os fizera sair da terra do Egito",
+      "link": {
+        "a": [
+          "Egito",
+          "pecaram",
+          "temeram"
+        ],
+        "b": [
+          "Egito",
+          "Israel",
+          "chamei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel pecou contra o Deus que o tirou do Egito; Oseias lembra o chamado de lá."
+      }
+    },
+    "reis-cam-reis-queda-reis-01-queda-de-samaria-06": {
+      "link": {
+        "a": [
+          "advertiu",
+          "videntes",
+          "estatutos"
+        ],
+        "b": [
+          "maldições virão",
+          "ouvidos",
+          "seu Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus avisa, e Deuteronômio anuncia as maldições para quem não obedece."
+      }
+    },
+    "reis-pro-reis-queda-reis-01-queda-de-samaria-06": {
+      "link": {
+        "a": [
+          "se indignou intensamente",
+          "restou apenas",
+          "tribo de Judá"
+        ],
+        "b": [
+          "te castigará",
+          "ídolos",
+          "temor de mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias anuncia o castigo, e 2 Reis mostra a ira cumprida: o afastamento foi a correção.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-queda-reis-02-queda-de-jerusalem-06": {
+      "question": "Que palavra liga 2 Reis 17:19 a Jeremias 3:11?",
+      "passageB": {
+        "ref": "Jeremias 3:11",
+        "text": "E o SENHOR me disse: A pérfida Israel se mostrou mais justa do que a infiel Judá."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Costumes: Israel introduz costumes novos"
+        },
+        {
+          "id": "b",
+          "text": "Judá: o sul segue o mesmo pecado"
+        },
+        {
+          "id": "c",
+          "text": "Observou: Judá guarda os mandamentos"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Judá aparece nos dois versos: o reino do sul também se afasta do Senhor.",
+      "feedbackWrong": {
+        "a": "Costumes está só em 2 Reis 17:19. Procure a palavra que está nos dois versos.",
+        "c": "Observou está só em 2 Reis 17:19. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja qual reino segue o mesmo caminho.",
+      "learningObjective": "Ligar a queda de Judá ao pecado que Jeremias denuncia.",
+      "evidence": [
+        "2 Reis 17:19",
+        "Jeremias 3:11"
+      ],
+      "evidenceSpan": "Até Judá não observou os mandamentos do SENHOR",
+      "link": {
+        "a": [
+          "Judá",
+          "costumes",
+          "observou"
+        ],
+        "b": [
+          "Judá",
+          "mais justa",
+          "SENHOR"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judá aparece nos dois textos: o reino do sul também foge do Senhor."
+      }
+    },
+    "reis-cam-reis-queda-reis-02-queda-de-jerusalem-06": {
+      "link": {
+        "a": [
+          "a Ele temereis",
+          "sacrifícios",
+          "grande poder"
+        ],
+        "b": [
+          "teu Deus",
+          "casa da servidão",
+          "o Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Deus que liberta pede temor exclusivo: é o teu Deus, e só a ele se presta culto."
+      }
+    },
+    "reis-pro-reis-queda-reis-02-queda-de-jerusalem-06": {
+      "link": {
+        "a": [
+          "não vos esquecereis",
+          "temereis outros deuses",
+          "convosco"
+        ],
+        "b": [
+          "nova aliança",
+          "vêm dias",
+          "casa de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo devia lembrar a aliança; Jeremias anuncia que Deus fará uma aliança nova.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-salomao-01-sabedoria-e-o-templo-06": {
+      "question": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
+      "passageB": {
+        "ref": "Tiago 1:5",
+        "text": "E, se algum de vocês carece de sabedoria, peça-a a Deus, que a todos concede livremente e não censura, e ela lhe será oferecida."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Julgar: Salomão pede para julgar o povo"
+        },
+        {
+          "id": "b",
+          "text": "Sabedoria: pedir sabedoria nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Povo: Deus cuida do povo grandioso"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Sabedoria aparece nos dois versos: quem a pede a recebe de Deus.",
+      "feedbackWrong": {
+        "a": "Julgar está só em 1 Reis 3:9. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 1 Reis 3:9. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que Salomão pede a Deus.",
+      "learningObjective": "Ligar o pedido de sabedoria de Salomão à promessa de Tiago.",
+      "evidence": [
+        "1 Reis 3:9",
+        "Tiago 1:5"
+      ],
+      "evidenceSpan": "discernir com sabedoria entre o bem e o mal",
+      "link": {
+        "a": [
+          "sabedoria",
+          "julgar",
+          "coração compreensivo"
+        ],
+        "b": [
+          "sabedoria",
+          "peça-a a Deus",
+          "concede livremente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão pede sabedoria para governar; Tiago diz que Deus a concede a quem pede."
+      }
+    },
+    "reis-cam-reis-salomao-01-sabedoria-e-o-templo-06": {
+      "link": {
+        "a": [
+          "Dá, portanto",
+          "julgar",
+          "grandioso povo"
+        ],
+        "b": [
+          "concede",
+          "da Sua boca",
+          "provêm"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão pede que Deus dê sabedoria; Provérbios diz que o Senhor a concede."
+      }
+    },
+    "reis-pro-reis-salomao-01-sabedoria-e-o-templo-06": {
+      "link": {
+        "a": [
+          "nem depois",
+          "solicitação",
+          "dei-lhe"
+        ],
+        "b": [
+          "alguém maior",
+          "a condenará",
+          "confins da terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão ouve que ninguém virá depois; Mateus diz que alguém maior chegou.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-salomao-02-o-coracao-dividido-06": {
+      "question": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
+      "passageB": {
+        "ref": "Gênesis 28:19",
+        "text": "E chamou o nome daquele lugar de Betel, mas o nome daquela cidade antes era Luz."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Dã: a outra cidade do bezerro"
+        },
+        {
+          "id": "b",
+          "text": "Betel: o nome do lugar nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Luz: o nome antigo da cidade"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Betel aparece nos dois versos: o mesmo lugar, nomeado por Jacó e usado por Jeroboão.",
+      "feedbackWrong": {
+        "a": "Dã está só em 1 Reis 12:29. Procure a palavra que está nos dois versos.",
+        "c": "Luz está só em Gênesis 28:19. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o lugar onde Jeroboão colocou o primeiro bezerro.",
+      "learningObjective": "Ligar o altar de Betel de Jeroboão ao lugar que Jacó nomeou.",
+      "evidence": [
+        "1 Reis 12:29",
+        "Gênesis 28:19"
+      ],
+      "evidenceSpan": "Colocou um em Betel",
+      "link": {
+        "a": [
+          "Betel",
+          "outro em Dã",
+          "colocou um"
+        ],
+        "b": [
+          "Betel",
+          "chamou o nome",
+          "Luz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeroboão põe um bezerro em Betel, o lugar que Jacó chamou assim."
+      }
+    },
+    "reis-cam-reis-salomao-02-o-coracao-dividido-06": {
+      "link": {
+        "a": [
+          "fez dois bezerros",
+          "tomado conselho",
+          "Já é difícil"
+        ],
+        "b": [
+          "moldou o ouro",
+          "recebeu",
+          "disseram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeroboão fez bezerros, como no Êxodo se moldou um: ídolos feitos à mão e chamados deuses."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Culto fiel sem nenhum ídolo"
+        },
+        {
+          "id": "b",
+          "text": "Bezerro feito à mão, chamado deus"
+        },
+        {
+          "id": "c",
+          "text": "Bezerro aprovado pelo Senhor Deus"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Jeroboão repete Êxodo: um bezerro feito por mãos humanas, apresentado como o deus que tirou Israel do Egito.",
+      "feedbackWrong": {
+        "a": "Há um ídolo no centro dos dois textos, feito para ser adorado.",
+        "c": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus."
+      },
+      "hint": "Compare quem faz o bezerro nos dois textos."
+    },
+    "reis-pro-reis-salomao-02-o-coracao-dividido-06": {
+      "link": {
+        "a": [
+          "completamente fiel",
+          "velhice de Salomão",
+          "mulheres"
+        ],
+        "b": [
+          "Ninguém pode servir",
+          "às riquezas",
+          "desprezará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão tem coração dividido; Mateus diz que ninguém serve a dois senhores.",
+        "ask": true
+      }
+    },
+    "reis-sem-reis-dividido-03-desafio-fidelidade-06": {
+      "pairs": [
+        {
+          "left": "Jeroboão",
+          "right": "Chamado à assembleia e proclamado rei",
+          "ref": "1 Reis 12:20"
+        },
+        {
+          "left": "Elias",
+          "right": "Aproximou-se de todo o povo",
+          "ref": "1 Reis 18:21"
+        },
+        {
+          "left": "Faraó",
+          "right": "Israel esteve debaixo da sua mão",
+          "ref": "2 Reis 17:7"
+        }
+      ]
+    },
+    "reis-cam-reis-dividido-03-desafio-fidelidade-06": {
+      "pairs": [
+        {
+          "left": "Davi",
+          "right": "Filho de Jessé",
+          "ref": "1 Reis 12:16"
+        },
+        {
+          "left": "Elias",
+          "right": "Coxeareis entre dois pensamentos",
+          "ref": "1 Reis 18:21"
+        },
+        {
+          "left": "Salomão",
+          "right": "Mulheres lhe desviaram o coração",
+          "ref": "1 Reis 11:4"
+        }
+      ]
+    },
+    "reis-pro-reis-dividido-03-desafio-fidelidade-06": {
+      "pairs": [
+        {
+          "left": "Jeroboão",
+          "right": "Fez dois bezerros de ouro",
+          "ref": "1 Reis 12:28"
+        },
+        {
+          "left": "Elias",
+          "right": "Segui-o se o Senhor é Deus",
+          "ref": "1 Reis 18:21"
+        },
+        {
+          "left": "Judá",
+          "right": "Permaneceu fiel à casa de Davi",
+          "ref": "1 Reis 12:20"
+        },
+        {
+          "left": "Salomão",
+          "right": "Recebeu um coração sábio",
+          "ref": "1 Reis 3:12"
+        }
+      ]
+    }
+  }
+}

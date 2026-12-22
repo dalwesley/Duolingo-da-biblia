@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
-      "cue": "O que 1 Reis 12:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
+      "prompt": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
+      "cue": "Que palavra liga 1 Reis 12:20 a Salmos 78:68?",
       "verseRef": "1 Reis 12:20",
       "passageText": "E aconteceu que, ao ouvir todo o Israel que Jeroboão havia retornado, enviaram mensageiros e o chamaram para a assembleia, e o proclamaram rei sobre todo o Israel; somente a tribo de Judá permaneceu fiel à casa de Davi.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "E aconteceu que, ao ouvir todo o Israel que Jeroboão havia retornado, enviaram mensageiros e o chamaram para a assembleia, e o proclamaram rei sobre todo o Israel; somente a tribo de Judá permaneceu fiel à casa de Davi."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Dez tribos seguem Jeroboão e rompem com a casa de Davi."
+        "ref": "Salmos 78:68",
+        "text": "Escolheu, porém, a tribo de Judá, o monte Sião, que Ele amava."
       },
       "options": [
         {
           "id": "a",
-          "text": "Benjamim lidera o norte rebelde"
+          "text": "Rei: Israel proclama um rei novo"
         },
         {
           "id": "b",
-          "text": "Só Judá permanece com Davi"
+          "text": "Tribo de Judá: a mesma tribo nos dois versos"
         },
         {
           "id": "c",
-          "text": "Todas as tribos ficam com Roboão"
+          "text": "Assembleia: o povo se reúne para proclamar"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "somente a tribo de Judá permaneceu fiel à casa de Davi",
-      "feedbackCorrect": "No meio da ruptura geral, somente Judá permanece fiel à casa de Davi.",
+      "feedbackCorrect": "Tribo de Judá aparece nos dois versos: Judá fica com Davi, e Deus a escolheu.",
       "feedbackWrong": {
-        "a": "Benjamim aparece com Judá ao lado de Roboão, não liderando o norte.",
-        "c": "Todo Israel segue Jeroboão, só Judá fica com a casa de Davi."
+        "a": "Rei está só em 1 Reis 12:20. Procure a palavra que está nos dois versos.",
+        "c": "Assembleia está só em 1 Reis 12:20. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a exceção no fim do versículo.",
-      "learningObjective": "Ligar a proclamação de Jeroboão à fidelidade de Judá.",
+      "hint": "Veja qual tribo fica fiel a Davi.",
+      "learningObjective": "Ligar a tribo que fica com Davi à tribo escolhida no salmo.",
       "evidence": [
-        "1 Reis 12:20"
-      ]
+        "1 Reis 12:20",
+        "Salmos 78:68"
+      ],
+      "link": {
+        "a": [
+          "tribo de Judá",
+          "Jeroboão",
+          "mensageiros"
+        ],
+        "b": [
+          "tribo de Judá",
+          "monte Sião",
+          "Ele amava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judá fica com Davi em 1 Reis; no salmo, Deus escolhe essa mesma tribo."
+      }
     },
     {
       "id": "reis-cam-reis-dividido-01-norte-e-sul-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "1 Reis 12:16",
         "Ezequiel 37:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todo o Israel",
+          "Não há herança",
+          "Às vossas tendas"
+        ],
+        "b": [
+          "uma só nação",
+          "montes",
+          "nunca mais"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel se separa em 1 Reis; Ezequiel promete uma só nação, sem nova divisão."
+      }
     },
     {
       "id": "reis-pro-reis-dividido-01-norte-e-sul-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "1 Reis 12:20",
         "Salmos 133:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tribo de Judá",
+          "Jeroboão",
+          "mensageiros"
+        ],
+        "b": [
+          "irmãos",
+          "habitem unidos",
+          "bom e agradável"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "Só a tribo de Judá ficou com Davi; o salmo louva irmãos que habitam unidos.",
+        "ask": true
+      }
     }
   ]
 }

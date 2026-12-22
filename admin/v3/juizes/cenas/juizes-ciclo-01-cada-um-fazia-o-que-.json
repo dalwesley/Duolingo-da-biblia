@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Juízes 17:6 comunica que se liga a este contexto?",
-      "prompt": "O que Juízes 17:6 comunica que se liga a este contexto?",
-      "cue": "O que Juízes 17:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
+      "prompt": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
+      "cue": "Que palavra liga Juízes 17:6 a Juízes 21:25?",
       "verseRef": "Juízes 17:6",
       "passageText": "Naqueles dias, não havia rei em Israel; cada um fazia o que julgava ser certo.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Naqueles dias, não havia rei em Israel; cada um fazia o que julgava ser certo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel estava sem rei e cada pessoa seguia o próprio critério."
+        "ref": "Juízes 21:25",
+        "text": "Naqueles dias, não havia rei em Israel; cada um fazia o que lhe parecia mais reto."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um sacerdote aprovado pelo Senhor"
+          "text": "Julgava: só aparece em Juízes 17:6"
         },
         {
           "id": "b",
-          "text": "Um culto organizado pelo rei"
+          "text": "Rei: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cada um pelo próprio critério"
+          "text": "Ser certo: só aparece em Juízes 17:6"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "cada um fazia o que julgava ser certo",
-      "feedbackCorrect": "Sem rei, cada um fazia o que julgava ser certo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não havia rei em Israel",
+      "feedbackCorrect": "Rei aparece nos dois versos: naqueles dias não havia rei em Israel.",
       "feedbackWrong": {
-        "a": "O sacerdote de Mica foi consagrado por ele, não aprovado no texto.",
-        "b": "O versículo diz justamente que não havia rei em Israel."
+        "a": "Julgava está só em Juízes 17:6. Procure a palavra que está nos dois versos.",
+        "c": "Certo está só em Juízes 17:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a segunda parte do versículo.",
-      "learningObjective": "Ligar Juízes 17:6 ao critério próprio de cada um.",
+      "hint": "Veja quem governava Israel naqueles dias.",
+      "learningObjective": "Ligar a falta de rei em Juízes 17:6 ao mesmo quadro em Juízes 21:25.",
       "evidence": [
-        "Juízes 17:6"
-      ]
+        "Juízes 17:6",
+        "Juízes 21:25"
+      ],
+      "link": {
+        "a": [
+          "rei",
+          "cada um",
+          "julgava ser certo"
+        ],
+        "b": [
+          "rei",
+          "em Israel",
+          "Naqueles dias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos repetem a mesma falta: não havia rei em Israel naqueles dias."
+      }
     },
     {
       "id": "juizes-cam-juizes-ciclo-01-cada-um-fazia-o-que--01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Juízes 17:6",
         "Deuteronômio 12:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "julgava ser certo",
+          "não havia rei",
+          "naqueles dias"
+        ],
+        "b": [
+          "lhe parece bem",
+          "Não farão",
+          "estamos fazendo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Julgar o que é certo é o mesmo que fazer o que parece bem aos próprios olhos."
+      }
     },
     {
       "id": "juizes-pro-juizes-ciclo-01-cada-um-fazia-o-que--01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Juízes 21:25",
         "Provérbios 21:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "parecia mais reto",
+          "Naqueles dias",
+          "não havia rei"
+        ],
+        "b": [
+          "sonda os corações",
+          "homem",
+          "caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cada um acha reto o seu caminho, mas só o Senhor sonda o coração.",
+        "ask": true
+      }
     }
   ]
 }

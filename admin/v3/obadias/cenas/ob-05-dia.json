@@ -349,9 +349,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Obadias 1:15 comunica que se liga a este contexto?",
-      "prompt": "O que Obadias 1:15 comunica que se liga a este contexto?",
-      "cue": "O que Obadias 1:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Obadias 1:15 a Joel 3:14?",
+      "prompt": "Que palavra liga Obadias 1:15 a Joel 3:14?",
+      "cue": "Que palavra liga Obadias 1:15 a Joel 3:14?",
       "verseRef": "Obadias 1:15",
       "passageText": "Porque o Dia do Senhor está prestes a vir sobre todas as nações; como tu fizeste, assim também será feito a ti; a tua maldade retornará sobre a tua cabeça.",
       "passageA": {
@@ -359,36 +359,54 @@
         "text": "Porque o Dia do Senhor está prestes a vir sobre todas as nações; como tu fizeste, assim também será feito a ti; a tua maldade retornará sobre a tua cabeça."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O que Edom fez aos outros não fica sem resposta de Deus."
+        "ref": "Joel 3:14",
+        "text": "Multidões, multidões no vale da Decisão! Porque o Dia do Senhor se aproxima, neste vale da Decisão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Feito nunca retorna"
+          "text": "Dia do Senhor: a mesma expressão nos dois versos"
         },
         {
           "id": "b",
-          "text": "Edom escapa do Dia"
+          "text": "Nações: só em Obadias 1:15"
         },
         {
           "id": "c",
-          "text": "O mal feito retorna"
+          "text": "Maldade: só em Obadias 1:15"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
-      "feedbackCorrect": "O que Edom fez volta sobre a sua própria cabeça.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o Dia do Senhor está prestes a vir",
+      "feedbackCorrect": "Dia do Senhor aparece nos dois versos: o juízo chega a todas as nações.",
       "feedbackWrong": {
-        "a": "O texto afirma justamente que retorna.",
-        "b": "Edom não escapa; o Dia também o alcança."
+        "b": "Nações está só em Obadias 1:15. Procure a expressão que está nos dois versos.",
+        "c": "Maldade está só em Obadias 1:15. Procure a expressão que está nos dois versos."
       },
-      "hint": "Veja o fim do versículo.",
-      "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+      "hint": "Procure o dia que Obadias e Joel anunciam.",
+      "learningObjective": "Ligar o Dia do Senhor de Obadias ao vale da decisão de Joel.",
       "evidence": [
-        "Obadias 1:15"
-      ]
+        "Obadias 1:15",
+        "Joel 3:14"
+      ],
+      "link": {
+        "a": [
+          "Dia do Senhor",
+          "nações",
+          "maldade"
+        ],
+        "b": [
+          "Dia do Senhor",
+          "se aproxima",
+          "vale da Decisão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mesmo Dia do Senhor que vem sobre as nações chega também ao vale da Decisão."
+      }
     },
     {
       "id": "obadias-cam-ob-05-dia-01",
@@ -642,7 +660,24 @@
       "evidence": [
         "Obadias 1:15",
         "Lamentações 4:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "será feito",
+          "todas as nações",
+          "a tua cabeça"
+        ],
+        "b": [
+          "o cálice",
+          "terra de Uz",
+          "Alegra-te e exulta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O que Edom fez volta a ele: o cálice que Lamentações anuncia também chega a Edom."
+      }
     },
     {
       "id": "obadias-pro-ob-05-dia-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Obadias 1:15",
         "Salmos 82:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Dia do Senhor",
+          "como tu fizeste",
+          "a tua cabeça"
+        ],
+        "b": [
+          "julga a terra",
+          "Levanta-te, ó Deus",
+          "a ti pertence"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Dia do Senhor vem, e Deus se levanta para julgar a terra, como o salmo diz.",
+        "ask": true
+      }
     }
   ]
 }

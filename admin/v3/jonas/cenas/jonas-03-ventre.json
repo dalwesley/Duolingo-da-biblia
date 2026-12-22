@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 2:2 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 2:2 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 2:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
+      "prompt": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
+      "cue": "Que palavra liga Jonas 2:2 a Salmos 130:1?",
       "verseRef": "Jonas 2:2",
       "passageText": "E disse: Na minha angústia, clamei ao Senhor, e ele me respondeu; do ventre do abismo, gritei, e tu ouviste a minha voz.",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "E disse: Na minha angústia, clamei ao Senhor, e ele me respondeu; do ventre do abismo, gritei, e tu ouviste a minha voz."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jonas está no fundo, dentro do peixe, longe de qualquer templo."
+        "ref": "Salmos 130:1",
+        "text": "Das profundezas clamo a ti, ó Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus ouve no fundo"
+          "text": "Ventre: Jonas fala do ventre do peixe"
         },
         {
           "id": "b",
-          "text": "Jonas desiste de orar"
+          "text": "Clamar: Jonas e o salmista clamam a Deus"
         },
         {
           "id": "c",
-          "text": "Deus só ouve no templo"
+          "text": "Voz: Deus ouve a voz de Jonas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "e tu ouviste a minha voz",
-      "feedbackCorrect": "Mesmo do ventre do abismo, Deus ouve a voz de Jonas.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Na minha angústia, clamei ao Senhor",
+      "feedbackCorrect": "Clamei e clamo têm a mesma raiz: Jonas clama do abismo, e o salmista, das profundezas.",
       "feedbackWrong": {
-        "b": "Ele clama e grita, não desiste de falar com Deus.",
-        "c": "Ele é ouvido do fundo, antes de qualquer templo."
+        "a": "Ventre está só em Jonas 2:2. Procure a palavra que está nos dois versos.",
+        "c": "Voz está só em Jonas 2:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Deus fez com a voz dele.",
-      "learningObjective": "Ligar o clamor do fundo à escuta de Deus.",
+      "hint": "Veja como os dois clamam a quem está no fundo.",
+      "learningObjective": "Ligar o clamor de Jonas no peixe ao clamor do salmo.",
       "evidence": [
-        "Jonas 2:2"
-      ]
+        "Jonas 2:2",
+        "Salmos 130:1"
+      ],
+      "link": {
+        "a": [
+          "clamei",
+          "respondeu",
+          "ouviste"
+        ],
+        "b": [
+          "clamo",
+          "profundezas",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas clama ao Senhor do ventre do abismo, e o salmo clama das profundezas."
+      }
     },
     {
       "id": "jonas-cam-jonas-03-ventre-01",
@@ -647,7 +665,24 @@
       "evidence": [
         "Jonas 2:2",
         "Salmos 120:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "respondeu",
+          "ventre do abismo",
+          "clamei"
+        ],
+        "b": [
+          "me ouviu",
+          "Senhor",
+          "angústia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus responde ao clamor na angústia: em Jonas ele responde, no salmo ele ouve."
+      }
     },
     {
       "id": "jonas-pro-jonas-03-ventre-01",
@@ -879,7 +914,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Três dias no ventre"
+          "text": "Jonas, sinal do Filho do Homem"
         },
         {
           "id": "b",
@@ -893,17 +928,35 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "do ventre do peixe",
-      "feedbackCorrect": "Jesus liga o tempo de Jonas no peixe aos seus três dias.",
+      "feedbackCorrect": "Jesus aponta o ventre do peixe como sinal: o Filho do Homem estará no coração da terra.",
       "feedbackWrong": {
-        "b": "O jejum é de Nínive depois, não do tempo no peixe.",
+        "b": "O jejum é de Nínive depois, não do sinal que Jesus cita.",
         "c": "Társis pertence à fuga, não ao sinal citado por Jesus."
       },
-      "hint": "Compare o tempo citado por Jesus.",
+      "hint": "Veja de quem Jesus diz que Jonas é sinal.",
       "learningObjective": "Ligar a oração no peixe ao sinal de Jonas em Jesus.",
       "evidence": [
         "Jonas 2:1",
         "Mateus 12:40"
-      ]
+      ],
+      "link": {
+        "a": [
+          "orou ao SENHOR",
+          "seu Deus",
+          "ventre do peixe"
+        ],
+        "b": [
+          "coração da terra",
+          "Filho do Homem",
+          "estará"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O ventre do peixe aponta para o coração da terra: sinal de Jonas, realidade de Jesus.",
+        "ask": true
+      }
     }
   ]
 }

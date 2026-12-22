@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Juízes 4:5 comunica que se liga a este contexto?",
-      "prompt": "O que Juízes 4:5 comunica que se liga a este contexto?",
-      "cue": "O que Juízes 4:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
+      "prompt": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
+      "cue": "Que palavra liga Juízes 4:5 a 1 Samuel 7:15?",
       "verseRef": "Juízes 4:5",
       "passageText": "Ela habitava debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel subiam a ela a juízo.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Ela habitava debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel subiam a ela a juízo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel buscava Débora para juízo debaixo da palmeira."
+        "ref": "1 Samuel 7:15",
+        "text": "Samuel exerceu juízo sobre Israel todos os dias de sua vida."
       },
       "options": [
         {
           "id": "a",
-          "text": "Israel subia a Débora a juízo"
+          "text": "Palmeira: só aparece em Juízes 4:5"
         },
         {
           "id": "b",
-          "text": "Baraque liderava sem Débora"
+          "text": "Juízo: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Sísera julgava Israel"
+          "text": "Subiam: só aparece em Juízes 4:5"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "os filhos de Israel subiam a ela a juízo",
-      "feedbackCorrect": "O povo procurava Débora para juízo antes da batalha ser anunciada.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "subiam a ela a juízo",
+      "feedbackCorrect": "Juízo aparece nos dois versos: Israel buscava juízo com Débora, e Samuel também exerceu juízo.",
       "feedbackWrong": {
-        "b": "Baraque só entra em cena quando Débora o chama.",
-        "c": "Sísera é o comandante inimigo, não quem julga Israel."
+        "a": "Palmeira está só em Juízes 4:5. Procure a palavra que está nos dois versos.",
+        "c": "Subiam está só em Juízes 4:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o povo fazia junto a Débora.",
-      "learningObjective": "Ligar Juízes 4:5 ao papel de Débora.",
+      "hint": "Veja a palavra que descreve o trabalho de quem julga.",
+      "learningObjective": "Ligar o juízo de Débora ao juízo exercido por Samuel.",
       "evidence": [
-        "Juízes 4:5"
-      ]
+        "Juízes 4:5",
+        "1 Samuel 7:15"
+      ],
+      "link": {
+        "a": [
+          "juízo",
+          "palmeira",
+          "subiam"
+        ],
+        "b": [
+          "juízo",
+          "exerceu",
+          "todos os dias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel buscava juízo em Débora, e Samuel exerceu juízo sobre Israel por toda a vida."
+      }
     },
     {
       "id": "juizes-cam-juizes-juizes-01-debora-e-baraque-01",
@@ -611,9 +629,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Juízes 4:8 a Hebreus 11:32?",
-      "prompt": "O que liga Juízes 4:8 a Hebreus 11:32?",
-      "cue": "O que liga Juízes 4:8 a Hebreus 11:32?",
+      "question": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
+      "prompt": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
+      "cue": "O que liga Juízes 4:8 a Eclesiastes 4:9?",
       "verseRef": "Juízes 4:8",
       "passageText": "Então, Baraque respondeu: Se você for comigo, irei; mas se não for comigo, não irei.",
       "passageA": {
@@ -621,37 +639,54 @@
         "text": "Então, Baraque respondeu: Se você for comigo, irei; mas se não for comigo, não irei."
       },
       "passageB": {
-        "ref": "Hebreus 11:32",
-        "text": "E que mais posso dizer? Certamente, não teria tempo suficiente para relatar o que há a respeito de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e os profetas."
+        "ref": "Eclesiastes 4:9",
+        "text": "Melhor é serem dois do que um, pois têm melhor recompensa pelo seu trabalho."
       },
       "options": [
         {
           "id": "a",
-          "text": "Baraque lembrado pela fé"
+          "text": "Dois valem mais do que um"
         },
         {
           "id": "b",
-          "text": "Sísera agiu pela fé"
+          "text": "Quem vai sozinho recebe a honra"
         },
         {
           "id": "c",
-          "text": "Baraque dispensou Débora"
+          "text": "Baraque dispensou a companhia"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Se você for comigo, irei",
-      "feedbackCorrect": "Mesmo hesitante, Baraque é citado em Hebreus entre os da fé.",
+      "feedbackCorrect": "Baraque só vai com Débora, e Eclesiastes diz que ser dois é melhor do que um.",
       "feedbackWrong": {
-        "b": "Hebreus cita Baraque, não o comandante inimigo Sísera.",
+        "b": "Nenhum dos versos promete honra a quem vai só; Eclesiastes elogia a companhia.",
         "c": "Baraque pede justamente que Débora vá com ele."
       },
-      "hint": "Veja qual nome de Juízes aparece em Hebreus.",
-      "learningObjective": "Relacionar Baraque à lembrança de Hebreus 11.",
+      "hint": "Veja o que Baraque exige antes de ir.",
+      "learningObjective": "Ligar o pedido de companhia de Baraque ao valor de ir junto em Eclesiastes 4:9.",
       "evidence": [
         "Juízes 4:8",
-        "Hebreus 11:32"
-      ]
+        "Eclesiastes 4:9"
+      ],
+      "link": {
+        "a": [
+          "for comigo",
+          "Baraque",
+          "não irei"
+        ],
+        "b": [
+          "serem dois",
+          "melhor recompensa",
+          "seu trabalho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Baraque só vai se Débora for com ele; Eclesiastes diz que ser dois é melhor do que um."
+      }
     },
     {
       "id": "juizes-pro-juizes-juizes-01-debora-e-baraque-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Juízes 4:9",
         "Juízes 5:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a honra",
+          "uma mulher",
+          "foi com Baraque"
+        ],
+        "b": [
+          "Jael",
+          "Héber",
+          "tendas"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Débora prometeu a honra a uma mulher, e Jael a recebe em Juízes 5:24.",
+        "ask": true
+      }
     }
   ]
 }

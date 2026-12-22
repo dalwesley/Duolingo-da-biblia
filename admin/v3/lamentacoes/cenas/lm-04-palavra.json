@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lamentações 2:17 comunica que se liga a este contexto?",
-      "prompt": "O que Lamentações 2:17 comunica que se liga a este contexto?",
-      "cue": "O que Lamentações 2:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
+      "prompt": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
+      "cue": "Que palavra liga Lamentações 2:17 a 1 Reis 8:24?",
       "verseRef": "Lamentações 2:17",
       "passageText": "O Senhor executou o que havia planejado, cumpriu a Sua palavra que proclamou desde os tempos antigos; derrubou e não teve compaixão; fez com que o inimigo se alegrasse por sua causa e exaltou o poder de seus adversários.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "O Senhor executou o que havia planejado, cumpriu a Sua palavra que proclamou desde os tempos antigos; derrubou e não teve compaixão; fez com que o inimigo se alegrasse por sua causa e exaltou o poder de seus adversários."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A queda não foi acidente: Deus cumpriu o que havia falado."
+        "ref": "1 Reis 8:24",
+        "text": "Que cumpriste para com teu servo Davi, meu pai, o que lhe prometeste; pois com a tua boca falaste e com a tua mão o realizaste, como se vê hoje."
       },
       "options": [
         {
           "id": "a",
-          "text": "Os inimigos venceram sozinhos"
+          "text": "Derrubou: só aparece em Lamentações 2:17"
         },
         {
           "id": "b",
-          "text": "Deus improvisou a queda"
+          "text": "Cumprir: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "A palavra antiga se cumpriu"
+          "text": "Tempos antigos: só aparece em Lamentações 2:17"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "desde os tempos antigos",
-      "feedbackCorrect": "A palavra proclamada desde os tempos antigos se cumpriu na queda.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "cumpriu a Sua palavra",
+      "feedbackCorrect": "Cumprir aparece nos dois versos: Deus cumpre o que disse ao seu povo.",
       "feedbackWrong": {
-        "a": "O inimigo se alegra, mas quem cumpre a palavra é o Senhor.",
-        "b": "Nada foi improviso: o plano era antigo e foi executado."
+        "a": "Derrubou está só em Lamentações 2:17. Procure a palavra que está nos dois versos.",
+        "c": "Tempos antigos está só em Lamentações 2:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de quando é a palavra cumprida.",
-      "learningObjective": "Ligar a queda ao cumprimento da palavra antiga.",
+      "hint": "Veja o que Deus fez com a promessa feita.",
+      "learningObjective": "Ligar o cumprimento da palavra de Deus em Lamentações 2:17 à oração de Salomão.",
       "evidence": [
-        "Lamentações 2:17"
-      ]
+        "Lamentações 2:17",
+        "1 Reis 8:24"
+      ],
+      "link": {
+        "a": [
+          "cumpriu",
+          "derrubou",
+          "tempos antigos"
+        ],
+        "b": [
+          "cumpriste",
+          "prometeste",
+          "Davi"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos mostram Deus cumprindo o que havia prometido ao seu povo."
+      }
     },
     {
       "id": "lamentacoes-cam-lm-04-palavra-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Lamentações 2:17",
         "Deuteronômio 28:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cumpriu",
+          "compaixão",
+          "tempos antigos"
+        ],
+        "b": [
+          "virão sobre você",
+          "maldições",
+          "não der ouvidos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A aliança avisava das maldições, e o juízo que veio foi o que ela previa."
+      }
     },
     {
       "id": "lamentacoes-pro-lm-04-palavra-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Lamentações 2:17",
         "Daniel 9:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não teve compaixão",
+          "alegrasse",
+          "exaltou o poder"
+        ],
+        "b": [
+          "justo",
+          "não obedecemos",
+          "à sua voz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus não teve compaixão porque o povo desobedeceu; o juízo é justo, diz Daniel.",
+        "ask": true
+      }
     }
   ]
 }

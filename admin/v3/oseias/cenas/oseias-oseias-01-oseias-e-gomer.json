@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Oseias 1:2 comunica que se liga a este contexto?",
-      "prompt": "O que Oseias 1:2 comunica que se liga a este contexto?",
-      "cue": "O que Oseias 1:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Oseias 1:2 a Ezequiel 16:32?",
+      "prompt": "Que palavra liga Oseias 1:2 a Ezequiel 16:32?",
+      "cue": "Que palavra liga Oseias 1:2 a Ezequiel 16:32?",
       "verseRef": "Oseias 1:2",
       "passageText": "No início da palavra do Senhor por meio do profeta Oséias, o Senhor lhe disse: \"Vai, toma uma mulher de prostituições, e terás filhos de prostituição; pois a terra se prostituiu, desviando-se do Senhor.\"",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "No início da palavra do Senhor por meio do profeta Oséias, o Senhor lhe disse: \"Vai, toma uma mulher de prostituições, e terás filhos de prostituição; pois a terra se prostituiu, desviando-se do Senhor.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A terra se desviou do Senhor como numa infidelidade."
+        "ref": "Ezequiel 16:32",
+        "text": "Eras como uma mulher adúltera que, em vez de seu esposo, acolhe estranhos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oseias escolheu sozinho"
+          "text": "Filhos: os filhos de prostituição de Oseias"
         },
         {
           "id": "b",
-          "text": "A terra abandonou o Senhor"
+          "text": "Mulher: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus aprovou o desvio"
+          "text": "Terra: a terra abandona o Senhor"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "a terra se prostituiu, desviando-se do Senhor",
-      "feedbackCorrect": "O casamento sinaliza o abandono da terra, que se desviou do Senhor.",
+      "evidenceSpan": "toma uma mulher de prostituições",
+      "feedbackCorrect": "Mulher aparece nos dois versos: Oseias toma uma mulher, e Ezequiel fala de uma mulher adúltera.",
       "feedbackWrong": {
-        "a": "Quem dá a ordem do casamento é o Senhor, e não Oseias sozinho.",
-        "c": "Deus expõe o desvio para julgar e chamar, e não para aprovar."
+        "a": "Filhos está só em Oseias 1:2. Procure a palavra que está nos dois versos.",
+        "c": "Terra está só em Oseias 1:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ligue o casamento ao que a terra fez.",
-      "learningObjective": "Ligar o casamento de Oseias ao desvio da terra.",
+      "hint": "Veja quem a mulher deixa para trás.",
+      "learningObjective": "Ligar a mulher infiel de Oseias à imagem de Ezequiel.",
       "evidence": [
-        "Oseias 1:2"
-      ]
+        "Oseias 1:2",
+        "Ezequiel 16:32"
+      ],
+      "link": {
+        "a": [
+          "mulher",
+          "filhos",
+          "terra"
+        ],
+        "b": [
+          "mulher",
+          "acolhe",
+          "estranhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel é como a mulher que, em vez do esposo, acolhe estranhos."
+      }
     },
     {
       "id": "oseias-cam-oseias-oseias-01-oseias-e-gomer-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Oseias 6:6",
         "Mateus 9:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "desejo",
+          "holocaustos",
+          "conhecimento de Deus"
+        ],
+        "b": [
+          "Quero",
+          "pecadores",
+          "justos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Oseias diz o que Deus deseja, e Jesus repete esse desejo ao citar o profeta."
+      }
     },
     {
       "id": "oseias-pro-oseias-oseias-01-oseias-e-gomer-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Oseias 6:6",
         "Miqueias 6:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sacrifício",
+          "conhecimento",
+          "desejo"
+        ],
+        "b": [
+          "pratiques a justiça",
+          "homem",
+          "bom"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Oseias põe o sacrifício de lado; Miqueias pede que o povo pratique a justiça.",
+        "ask": true
+      }
     }
   ]
 }

@@ -365,9 +365,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 17:45 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 17:45 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 17:45 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 17:45 a Salmos 46:7?",
+      "prompt": "Que palavra liga 1 Samuel 17:45 a Salmos 46:7?",
+      "cue": "Que palavra liga 1 Samuel 17:45 a Salmos 46:7?",
       "verseRef": "1 Samuel 17:45",
       "passageText": "Davi, porém, disse ao filisteu: Você vem contra mim com espada, lança e escudo; eu, porém, vou a você em nome do Senhor dos Exércitos, o Deus dos exércitos de Israel, a quem você tem afrontado.",
       "passageA": {
@@ -375,36 +375,54 @@
         "text": "Davi, porém, disse ao filisteu: Você vem contra mim com espada, lança e escudo; eu, porém, vou a você em nome do Senhor dos Exércitos, o Deus dos exércitos de Israel, a quem você tem afrontado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A batalha de Davi é travada na confiança no Senhor."
+        "ref": "Salmos 46:7",
+        "text": "O Senhor dos Exércitos está conosco; o Deus de Jacó é o nosso refúgio. (Selá)"
       },
       "options": [
         {
           "id": "a",
-          "text": "Lutar em nome do Senhor"
+          "text": "Escudo: a arma que Davi não usa"
         },
         {
           "id": "b",
-          "text": "Confiar nas próprias armas"
+          "text": "Senhor dos Exércitos: o mesmo nome nos dois versos"
         },
         {
           "id": "c",
-          "text": "Fugir do inimigo armado"
+          "text": "Afrontado: o gigante que insulta Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "vou a você em nome do Senhor dos Exércitos",
-      "feedbackCorrect": "O contexto e o versículo apontam a mesma confiança no nome do Senhor.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Senhor dos Exércitos",
+      "feedbackCorrect": "Senhor dos Exércitos aparece nos dois versos: Davi luta nesse nome, e o salmo diz que ele está conosco.",
       "feedbackWrong": {
-        "b": "As armas são do filisteu; Davi confia em outro nome.",
-        "c": "Davi vai ao encontro do filisteu, não foge dele."
+        "a": "Escudo está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos.",
+        "c": "Afrontado está só em 1 Samuel 17:45. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja em nome de quem Davi avança.",
-      "learningObjective": "Ligar a fala de Davi à confiança no Senhor.",
+      "hint": "Veja em nome de quem Davi vai à batalha.",
+      "learningObjective": "Ligar a luta de Davi em nome do Senhor à presença do Senhor dos Exércitos.",
       "evidence": [
-        "1 Samuel 17:45"
-      ]
+        "1 Samuel 17:45",
+        "Salmos 46:7"
+      ],
+      "link": {
+        "a": [
+          "afrontado",
+          "Davi",
+          "Senhor dos Exércitos"
+        ],
+        "b": [
+          "refúgio",
+          "Jacó",
+          "Senhor dos Exércitos"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Davi vai em nome do Senhor dos Exércitos, o mesmo Senhor que está com o povo."
+      }
     },
     {
       "id": "samuel-cam-samuel-davi-02-davi-e-golias-01",
@@ -658,7 +676,24 @@
       "evidence": [
         "1 Samuel 17:45",
         "Salmos 20:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nome do Senhor",
+          "afrontado",
+          "Davi"
+        ],
+        "b": [
+          "nos gloriaremos",
+          "carros",
+          "cavalos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Confiar no nome do Senhor é gloriar-se nele, e não em carros ou cavalos."
+      }
     },
     {
       "id": "samuel-pro-samuel-davi-02-davi-e-golias-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "1 Samuel 17:45",
         "Zacarias 4:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "espada",
+          "afrontado",
+          "Davi"
+        ],
+        "b": [
+          "força",
+          "Espírito",
+          "Senhor dos Exércitos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Davi vai sem espada; Zacarias diz que a vitória vem do Espírito, não da força.",
+        "ask": true
+      }
     }
   ]
 }

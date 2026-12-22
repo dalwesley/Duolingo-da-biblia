@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Oseias 11:1 comunica que se liga a este contexto?",
-      "prompt": "O que Oseias 11:1 comunica que se liga a este contexto?",
-      "cue": "O que Oseias 11:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Oseias 11:1 a Êxodo 4:22?",
+      "prompt": "Que palavra liga Oseias 11:1 a Êxodo 4:22?",
+      "cue": "Que palavra liga Oseias 11:1 a Êxodo 4:22?",
       "verseRef": "Oseias 11:1",
       "passageText": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus trata Israel como filho amado desde o começo."
+        "ref": "Êxodo 4:22",
+        "text": "Dirás a Faraó: Assim diz o Senhor: Israel é meu filho, meu primogênito."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus abandona o filho pequeno"
+          "text": "Jovem: Israel era jovem quando foi amado"
         },
         {
           "id": "b",
-          "text": "Deus ama Israel como filho"
+          "text": "Filho: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Israel nunca foi chamado"
+          "text": "Amei: Deus ama Israel nos dois versos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Quando Israel era jovem eu o amei",
-      "feedbackCorrect": "O versículo e o contexto falam do mesmo amor de pai pelo filho.",
+      "evidenceSpan": "e do Egito chamei meu filho",
+      "feedbackCorrect": "Filho aparece nos dois versos: Deus chama Israel de seu filho.",
       "feedbackWrong": {
-        "a": "Deus chama o filho para perto, e não o abandona ainda pequeno.",
-        "c": "O chamado do Egito é justamente o começo dessa história."
+        "a": "Jovem está só em Oseias 11:1. Procure a palavra que está nos dois versos.",
+        "c": "Amei está só em Oseias 11:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ligue o versículo à relação citada no contexto.",
-      "learningObjective": "Ligar Oseias 11:1 ao amor de pai de Deus.",
+      "hint": "Veja como Deus chama Israel.",
+      "learningObjective": "Ligar o filho chamado do Egito ao filho de Êxodo.",
       "evidence": [
-        "Oseias 11:1"
-      ]
+        "Oseias 11:1",
+        "Êxodo 4:22"
+      ],
+      "link": {
+        "a": [
+          "filho",
+          "amei",
+          "jovem"
+        ],
+        "b": [
+          "filho",
+          "Faraó",
+          "Dirás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus chama Israel de filho desde o Egito; Êxodo repete essa filiação."
+      }
     },
     {
       "id": "oseias-cam-os-05-menino-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Oseias 11:1",
         "Mateus 2:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Israel",
+          "jovem",
+          "amei"
+        ],
+        "b": [
+          "Filho",
+          "Herodes",
+          "profeta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel, o filho chamado do Egito, aponta para o Filho que Mateus cita."
+      }
     },
     {
       "id": "oseias-pro-os-05-menino-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Oseias 11:3",
         "Lucas 15:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nos braços",
+          "não perceberam",
+          "criança"
+        ],
+        "b": [
+          "pescoço",
+          "Levantou-se",
+          "longe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus pega o povo nos braços como criança; o pai corre e abraça o filho.",
+        "ask": true
+      }
     }
   ]
 }

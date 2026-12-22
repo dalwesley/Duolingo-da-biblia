@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Obadias 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Obadias 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Obadias 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
+      "prompt": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
+      "cue": "Que palavra liga Obadias 1:3 a Provérbios 29:23?",
       "verseRef": "Obadias 1:3",
       "passageText": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Edom mora no alto e pensa que ninguém pode derrubá-lo."
+        "ref": "Provérbios 29:23",
+        "text": "A soberba do homem o abaterá, mas o humilde de espírito obterá honra."
       },
       "options": [
         {
           "id": "a",
-          "text": "Humildade que busca Deus"
+          "text": "Soberba: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Soberba que se julga segura"
+          "text": "Rochas: só em Obadias 1:3"
         },
         {
           "id": "c",
-          "text": "Medo que busca abrigo em Deus"
+          "text": "Honra: só em Provérbios 29:23"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "dizes em teu coração",
-      "feedbackCorrect": "Edom diz no coração que ninguém o derrubará; sua segurança é soberba.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "A soberba do teu coração te enganou",
+      "feedbackCorrect": "Soberba aparece nos dois versos: o orgulho que enganou Edom é o que abate o homem.",
       "feedbackWrong": {
-        "a": "Não há humildade aqui; há um coração enganado pela soberba.",
-        "c": "Edom não tem medo; confia na própria altura."
+        "b": "Rochas está só em Obadias 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Honra está só em Provérbios 29:23. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Edom diz no coração.",
-      "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+      "hint": "Procure o que enganou o coração de Edom.",
+      "learningObjective": "Ver que a soberba que enganou Edom é a que abate o homem.",
       "evidence": [
-        "Obadias 1:3"
-      ]
+        "Obadias 1:3",
+        "Provérbios 29:23"
+      ],
+      "link": {
+        "a": [
+          "soberba",
+          "rochas",
+          "alta morada"
+        ],
+        "b": [
+          "soberba",
+          "abaterá",
+          "humilde de espírito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A soberba que enganou Edom é a mesma que, segundo Provérbios, abate o homem."
+      }
     },
     {
       "id": "obadias-cam-obadias-obadias-01-orgulho-abatido-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Obadias 1:4",
         "Jeremias 49:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Se te remontares",
+          "diz o Senhor",
+          "como águia"
+        ],
+        "b": [
+          "mesmo que eleves",
+          "tu que habitas",
+          "o temor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mesmo que Edom se eleve como águia, Deus o derruba de lá, como diz Jeremias."
+      }
     },
     {
       "id": "obadias-pro-obadias-obadias-01-orgulho-abatido-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Obadias 1:3",
         "Provérbios 16:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Quem me derrubará",
+          "te enganou",
+          "fendas das rochas"
+        ],
+        "b": [
+          "a queda",
+          "altivez do espírito",
+          "precede"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Edom desafia: quem me derruba? Provérbios responde: a soberba acaba em queda.",
+        "ask": true
+      }
     }
   ]
 }

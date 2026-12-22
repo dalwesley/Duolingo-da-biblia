@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 3:10 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 3:10 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 3:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 3:10 a Deuteronômio 6:4?",
+      "prompt": "Que palavra liga 1 Samuel 3:10 a Deuteronômio 6:4?",
+      "cue": "Que palavra liga 1 Samuel 3:10 a Deuteronômio 6:4?",
       "verseRef": "1 Samuel 3:10",
       "passageText": "Então, o Senhor veio e permaneceu ali, chamando como nas outras vezes: Samuel, Samuel! Este respondeu: Fala, pois o Teu servo ouve.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Então, o Senhor veio e permaneceu ali, chamando como nas outras vezes: Samuel, Samuel! Este respondeu: Fala, pois o Teu servo ouve."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Samuel aprende a responder a Deus com escuta pronta."
+        "ref": "Deuteronômio 6:4",
+        "text": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ouvir pronto para obedecer"
+          "text": "Fala: o servo fala antes de ouvir"
         },
         {
           "id": "b",
-          "text": "Falar sem ouvir primeiro"
+          "text": "Ouve: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Dormir sem responder a ninguém"
+          "text": "Respondeu: Samuel responde sem escutar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Fala, pois o Teu servo ouve",
-      "feedbackCorrect": "Samuel já não corre a Eli; ele se coloca diante de Deus pronto para escutar.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o Teu servo ouve",
+      "feedbackCorrect": "Ouve aparece nos dois versos: Samuel responde com escuta pronta, e Israel é chamado a ouvir.",
       "feedbackWrong": {
-        "b": "Ele pede que Deus fale porque ele está ouvindo.",
-        "c": "Desta vez Samuel responde ao Senhor em vez de voltar a dormir."
+        "a": "Fala está só em 1 Samuel 3:10. Procure a palavra que está nos dois versos.",
+        "c": "Respondeu não aparece em Deuteronômio 6:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a resposta final de Samuel.",
-      "learningObjective": "Ligar a resposta de Samuel à escuta pronta diante de Deus.",
+      "hint": "Veja o que Samuel faz quando Deus chama.",
+      "learningObjective": "Ligar a escuta pronta de Samuel ao chamado de Israel para ouvir.",
       "evidence": [
-        "1 Samuel 3:10"
-      ]
+        "1 Samuel 3:10",
+        "Deuteronômio 6:4"
+      ],
+      "link": {
+        "a": [
+          "ouve",
+          "Este respondeu",
+          "Fala"
+        ],
+        "b": [
+          "Ouve",
+          "Israel",
+          "único Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Samuel ouve e responde, como Israel é chamado a ouvir o Senhor."
+      }
     },
     {
       "id": "samuel-cam-samuel-samuel-01-o-chamado-de-samuel-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "1 Samuel 3:10",
         "Salmos 85:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ouve",
+          "permaneceu",
+          "Samuel"
+        ],
+        "b": [
+          "Escutarei",
+          "falará de paz",
+          "insensatez"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Samuel ouve a voz de Deus, e o salmo promete escutar o que Deus vai falar."
+      }
     },
     {
       "id": "samuel-pro-samuel-samuel-01-o-chamado-de-samuel-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "1 Samuel 3:20",
         "João 10:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "reconheceu",
+          "Dã até Berseba",
+          "estabelecido"
+        ],
+        "b": [
+          "ouvem",
+          "ovelhas",
+          "seguem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel reconhece a voz de Samuel, como as ovelhas de Jesus ouvem a sua voz.",
+        "ask": true
+      }
     }
   ]
 }

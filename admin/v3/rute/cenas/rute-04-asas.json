@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Rute 2:12 comunica que se liga a este contexto?",
-      "prompt": "O que Rute 2:12 comunica que se liga a este contexto?",
-      "cue": "O que Rute 2:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Rute 2:12 a Salmos 46:1?",
+      "prompt": "Que palavra liga Rute 2:12 a Salmos 46:1?",
+      "cue": "Que palavra liga Rute 2:12 a Salmos 46:1?",
       "verseRef": "Rute 2:12",
       "passageText": "O Senhor retribua a tua atitude, e que a tua recompensa venha do Senhor, Deus de Israel, sob cujas asas tu buscaste refúgio.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "O Senhor retribua a tua atitude, e que a tua recompensa venha do Senhor, Deus de Israel, sob cujas asas tu buscaste refúgio."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Rute deixou pai, mãe e terra para cuidar da sogra viúva num povo que não conhecia."
+        "ref": "Salmos 46:1",
+        "text": "Deus é nosso refúgio e fortaleza, socorro bem presente nas tribulações."
       },
       "options": [
         {
           "id": "a",
-          "text": "Trabalho recompensado com salário"
+          "text": "Recompensa: o pagamento que Boaz promete"
         },
         {
           "id": "b",
-          "text": "Volta arrependida para Moabe"
+          "text": "Refúgio: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Refúgio debaixo das asas de Deus"
+          "text": "Fortaleza: o Senhor é forte na batalha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "sob cujas asas tu buscaste refúgio",
-      "feedbackCorrect": "Boaz lê a vinda dela como busca de abrigo no Deus de Israel.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "buscaste refúgio",
+      "feedbackCorrect": "Refúgio aparece nos dois versos: Rute busca abrigo sob as asas de Deus, e o salmo diz que Deus é o refúgio.",
       "feedbackWrong": {
-        "a": "Boaz fala de recompensa do Senhor, não de salário.",
-        "b": "Ela não voltou: ela buscou refúgio e ficou."
+        "a": "Recompensa está só em Rute 2:12. Procure a palavra que está nos dois versos.",
+        "c": "Fortaleza está só em Salmos 46:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a imagem que Boaz usa no fim.",
-      "learningObjective": "Ligar Rute 2:12 à imagem do refúgio.",
+      "hint": "Veja onde Rute encontrou abrigo.",
+      "learningObjective": "Ligar o refúgio de Rute ao refúgio que o salmo promete.",
       "evidence": [
-        "Rute 2:12"
-      ]
+        "Rute 2:12",
+        "Salmos 46:1"
+      ],
+      "link": {
+        "a": [
+          "recompensa",
+          "refúgio",
+          "retribua"
+        ],
+        "b": [
+          "fortaleza",
+          "refúgio",
+          "tribulações"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Rute busca refúgio sob as asas do Senhor, e o salmo chama Deus de refúgio."
+      }
     },
     {
       "id": "rute-cam-rute-04-asas-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Rute 2:12",
         "Salmos 91:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "asas",
+          "recompensa",
+          "retribua"
+        ],
+        "b": [
+          "penas",
+          "verdade",
+          "encontrarás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As asas de Deus cobrem Rute, como as penas de Salmos 91 cobrem quem busca refúgio."
+      }
     },
     {
       "id": "rute-pro-rute-04-asas-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Rute 2:12",
         "Mateus 23:37"
-      ]
+      ],
+      "link": {
+        "a": [
+          "refúgio",
+          "recompensa",
+          "retribua"
+        ],
+        "b": [
+          "pintinhos",
+          "não quiseram",
+          "Jerusalém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute achou refúgio sob as asas de Deus; Jesus quer reunir Jerusalém como a galinha ajunta os pintinhos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 13:9 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 13:9 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 13:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 13:9 a 1 Samuel 10:8?",
+      "prompt": "Que palavra liga 1 Samuel 13:9 a 1 Samuel 10:8?",
+      "cue": "Que palavra liga 1 Samuel 13:9 a 1 Samuel 10:8?",
       "verseRef": "1 Samuel 13:9",
       "passageText": "Então, disse Saul: Tragam-me aqui o holocausto e as ofertas pacíficas. E ele ofereceu o holocausto.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Então, disse Saul: Tragam-me aqui o holocausto e as ofertas pacíficas. E ele ofereceu o holocausto."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Pressionado, Saul age sem esperar por Samuel."
+        "ref": "1 Samuel 10:8",
+        "text": "Tu, porém, descerás diante de mim a Gilgal, e eis que eu descerei a ti para sacrificar holocaustos e apresentar ofertas pacíficas; durante sete dias, tu esperarás, até que eu venha a ti e te declare o que deves fazer."
       },
       "options": [
         {
           "id": "a",
-          "text": "Esperar com paciência por Deus"
+          "text": "Holocausto: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Agir pressionado sem esperar"
+          "text": "Esperar: Samuel manda esperar sete dias"
         },
         {
           "id": "c",
-          "text": "Ouvir Samuel até o fim"
+          "text": "Tragam: Saul manda trazer as ofertas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E ele ofereceu o holocausto",
-      "feedbackCorrect": "O versículo mostra Saul tomando a iniciativa sem esperar a chegada de Samuel.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ofereceu o holocausto",
+      "feedbackCorrect": "Holocausto aparece nos dois versos: Saul oferece o que Samuel mandou esperar para oferecer.",
       "feedbackWrong": {
-        "a": "Ele esperou dias, mas não até Samuel chegar.",
-        "c": "Samuel só chega depois que o holocausto é oferecido."
+        "b": "Esperar está só em 1 Samuel 10:8. Procure a palavra que está nos dois versos.",
+        "c": "Tragam está só em 1 Samuel 13:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem oferece o holocausto.",
-      "learningObjective": "Ligar a oferta de Saul à pressão do momento.",
+      "hint": "Veja o que Saul oferece sem esperar.",
+      "learningObjective": "Ligar o holocausto oferecido por Saul ao holocausto que Samuel mandou esperar.",
       "evidence": [
-        "1 Samuel 13:9"
-      ]
+        "1 Samuel 13:9",
+        "1 Samuel 10:8"
+      ],
+      "link": {
+        "a": [
+          "holocausto",
+          "Tragam",
+          "Saul"
+        ],
+        "b": [
+          "holocaustos",
+          "sete dias",
+          "esperarás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Saul oferece o holocausto, mas Samuel tinha mandado esperar sete dias."
+      }
     },
     {
       "id": "samuel-cam-samuel-saul-01-saul-ungido-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "1 Samuel 13:13",
         "Provérbios 21:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mandamento",
+          "reino",
+          "insensata"
+        ],
+        "b": [
+          "Fazer justiça",
+          "juízo",
+          "aceitável"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Saul não obedeceu ao mandamento; o provérbio põe o fazer justiça acima de oferecer sacrifícios."
+      }
     },
     {
       "id": "samuel-pro-samuel-saul-01-saul-ungido-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "1 Samuel 13:14",
         "Oseias 6:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Seu coração",
+          "príncipe",
+          "reino"
+        ],
+        "b": [
+          "misericórdia",
+          "holocaustos",
+          "sacrifício"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor procura um homem segundo o seu coração, e Oseias diz que Deus quer misericórdia, não sacrifício.",
+        "ask": true
+      }
     }
   ]
 }

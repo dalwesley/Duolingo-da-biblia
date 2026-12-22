@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lamentações 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Lamentações 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Lamentações 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
+      "prompt": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
+      "cue": "Que palavra liga Lamentações 1:1 a Isaías 27:10?",
       "verseRef": "Lamentações 1:1",
       "passageText": "Como está solitária a cidade que outrora foi populosa! Tornou-se como viúva a que foi grande entre as nações; como princesa entre as províncias, agora está sujeita a trabalhos forçados!",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Como está solitária a cidade que outrora foi populosa! Tornou-se como viúva a que foi grande entre as nações; como princesa entre as províncias, agora está sujeita a trabalhos forçados!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jerusalém perdeu povo, honra e liberdade depois da queda."
+        "ref": "Isaías 27:10",
+        "text": "A cidade fortificada ficará solitária, e a habitação será desamparada e abandonada como um deserto; ali pastarão os bezerros, deitar-se-ão e devorarão seus ramos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cidade livre e honrada"
+          "text": "Viúva: só aparece em Lamentações 1:1"
         },
         {
           "id": "b",
-          "text": "Cidade cheia e celebrada"
+          "text": "Solitária: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cidade só, viúva e serva"
+          "text": "Trabalhos: só aparece em Lamentações 1:1"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Como está solitária a cidade",
-      "feedbackCorrect": "Só, como viúva e sob trabalhos: assim está a cidade que foi grande.",
+      "feedbackCorrect": "Solitária aparece nos dois versos: a cidade fica só, sem povo que a habite.",
       "feedbackWrong": {
-        "a": "Ela está sujeita a trabalhos forçados, não livre e honrada.",
-        "b": "Cheia e celebrada era o passado; agora ela está solitária."
+        "a": "Viúva está só em Lamentações 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Trabalhos está só em Lamentações 1:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja as três imagens do versículo.",
-      "learningObjective": "Ligar a solidão da cidade às suas perdas concretas.",
+      "hint": "Veja como a cidade está depois da queda.",
+      "learningObjective": "Ligar a cidade solitária de Lamentações 1:1 à profecia de Isaías sobre a cidade deserta.",
       "evidence": [
-        "Lamentações 1:1"
-      ]
+        "Lamentações 1:1",
+        "Isaías 27:10"
+      ],
+      "link": {
+        "a": [
+          "solitária",
+          "viúva",
+          "trabalhos forçados"
+        ],
+        "b": [
+          "solitária",
+          "cidade fortificada",
+          "pastarão os bezerros"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de uma cidade deixada só, sem gente que a habite."
+      }
     },
     {
       "id": "lamentacoes-cam-lm-03-solitaria-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Lamentações 1:2",
         "Salmos 137:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "suas lágrimas",
+          "quem a console",
+          "seus amigos"
+        ],
+        "b": [
+          "choramos",
+          "Sião",
+          "margens dos rios"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As lágrimas da cidade e o choro do exílio são o mesmo luto diante de Sião."
+      }
     },
     {
       "id": "lamentacoes-pro-lm-03-solitaria-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Lamentações 1:1",
         "Lucas 19:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "solitária",
+          "princesa",
+          "trabalhos forçados"
+        ],
+        "b": [
+          "chorou por ela",
+          "ao se aproximar",
+          "ver a cidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus chora pela cidade que Lamentações lamenta, em Lucas 19:41.",
+        "ask": true
+      }
     }
   ]
 }

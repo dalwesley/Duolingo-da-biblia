@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lamentações 3:24 comunica que se liga a este contexto?",
-      "prompt": "O que Lamentações 3:24 comunica que se liga a este contexto?",
-      "cue": "O que Lamentações 3:24 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
+      "prompt": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
+      "cue": "Que palavra liga Lamentações 3:24 a Salmos 16:5?",
       "verseRef": "Lamentações 3:24",
       "passageText": "O Senhor é a minha porção, declara a minha alma; por isso, esperarei nele.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "O Senhor é a minha porção, declara a minha alma; por isso, esperarei nele."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O poeta não tem terra nem segurança, mas tem o Senhor."
+        "ref": "Salmos 16:5",
+        "text": "O Senhor é a minha porção e o meu cálice; tu és o suporte da minha herança e do meu destino."
       },
       "options": [
         {
           "id": "a",
-          "text": "A herança é só terra"
+          "text": "Alma: só aparece em Lamentações 3:24"
         },
         {
           "id": "b",
-          "text": "Esperar não vale a pena"
+          "text": "Porção: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O Senhor é a minha parte"
+          "text": "Esperarei: só aparece em Lamentações 3:24"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor é a minha porção",
-      "feedbackCorrect": "A parte do poeta é o próprio Senhor: por isso, ele pode esperar.",
+      "feedbackCorrect": "Porção aparece nos dois versos: o Senhor é a parte que basta a quem o busca.",
       "feedbackWrong": {
-        "a": "A porção aqui não é terra; é o próprio Senhor.",
-        "b": "Porque o Senhor é sua porção, esperar nele vale a pena."
+        "a": "Alma está só em Lamentações 3:24. Procure a palavra que está nos dois versos.",
+        "c": "Esperarei está só em Lamentações 3:24. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o Senhor é para o poeta.",
-      "learningObjective": "Ligar o Senhor como porção à esperança do poeta.",
+      "hint": "Veja o que o Senhor é para quem o escolhe.",
+      "learningObjective": "Ligar a porção do Senhor em Lamentações 3:24 ao salmo da herança.",
       "evidence": [
-        "Lamentações 3:24"
-      ]
+        "Lamentações 3:24",
+        "Salmos 16:5"
+      ],
+      "link": {
+        "a": [
+          "porção",
+          "a minha alma",
+          "esperarei"
+        ],
+        "b": [
+          "porção",
+          "Senhor",
+          "suporte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor é a porção dos dois textos, a herança que basta a quem espera."
+      }
     },
     {
       "id": "lamentacoes-cam-lamentacoes-luto-02-as-misericordias-do--01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Lamentações 3:23",
         "Salmos 90:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Renovam-se",
+          "grande",
+          "fidelidade"
+        ],
+        "b": [
+          "Sacia-nos",
+          "regozijemos",
+          "alegremos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Renovar cada manhã e saciar de manhã descrevem o mesmo bem de Deus."
+      }
     },
     {
       "id": "lamentacoes-pro-lamentacoes-luto-02-as-misericordias-do--01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Lamentações 3:25",
         "Isaías 54:7–8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Bom",
+          "alma",
+          "busca"
+        ],
+        "b": [
+          "misericórdia eterna",
+          "breve momento",
+          "Redentor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A bondade de Deus para quem o busca dura: o abandono é breve, a misericórdia é eterna.",
+        "ask": true
+      }
     }
   ]
 }

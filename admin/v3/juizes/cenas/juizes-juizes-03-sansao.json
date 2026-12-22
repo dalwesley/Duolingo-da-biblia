@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Juízes 16:25 comunica que se liga a este contexto?",
-      "prompt": "O que Juízes 16:25 comunica que se liga a este contexto?",
-      "cue": "O que Juízes 16:25 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
+      "prompt": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
+      "cue": "Que palavra liga Juízes 16:25 a Gênesis 39:20?",
       "verseRef": "Juízes 16:25",
       "passageText": "E aconteceu que, alegrando-se o coração deles, disseram: Mandem chamar Sansão para que nos entretenha. Chamaram Sansão do cárcere, e ele se divertiu diante deles, e o fizeram ficar em pé entre as colunas.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E aconteceu que, alegrando-se o coração deles, disseram: Mandem chamar Sansão para que nos entretenha. Chamaram Sansão do cárcere, e ele se divertiu diante deles, e o fizeram ficar em pé entre as colunas."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Sansão preso era exposto para divertir os filisteus."
+        "ref": "Gênesis 39:20",
+        "text": "E o senhor de José o prendeu e o lançou na cela do cárcere, no lugar onde os prisioneiros do rei estavam encarcerados; ali ele permaneceu na prisão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Forte sem clamar a Deus"
+          "text": "Entreter: só aparece em Juízes 16:25"
         },
         {
           "id": "b",
-          "text": "Chamado do cárcere para entreter"
+          "text": "Cárcere: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Livre para julgar Israel"
+          "text": "Colunas: só aparece em Juízes 16:25"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Mandem chamar Sansão para que nos entretenha",
-      "feedbackCorrect": "O juiz preso vira diversão dos filisteus entre as colunas.",
+      "evidenceSpan": "Chamaram Sansão do cárcere",
+      "feedbackCorrect": "Cárcere aparece nos dois versos: Sansão e José foram levados de uma prisão.",
       "feedbackWrong": {
-        "a": "A força será justamente pedida ao Senhor em 16:28.",
-        "c": "Ele está preso, não livre para julgar naquele momento."
+        "a": "Entreter está só em Juízes 16:25. Procure a palavra que está nos dois versos.",
+        "c": "Colunas está só em Juízes 16:25. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para que chamam Sansão do cárcere.",
-      "learningObjective": "Ligar Juízes 16:25 à humilhação de Sansão.",
+      "hint": "Veja de onde Sansão foi tirado.",
+      "learningObjective": "Ligar a prisão de Sansão à prisão de José em Gênesis.",
       "evidence": [
-        "Juízes 16:25"
-      ]
+        "Juízes 16:25",
+        "Gênesis 39:20"
+      ],
+      "link": {
+        "a": [
+          "cárcere",
+          "entretenha",
+          "colunas"
+        ],
+        "b": [
+          "cárcere",
+          "senhor de José",
+          "permaneceu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos mostram um homem preso no cárcere, José e agora Sansão."
+      }
     },
     {
       "id": "juizes-cam-juizes-juizes-03-sansao-01",
@@ -612,9 +630,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Juízes 16:28 a Hebreus 11:32?",
-      "prompt": "O que liga Juízes 16:28 a Hebreus 11:32?",
-      "cue": "O que liga Juízes 16:28 a Hebreus 11:32?",
+      "question": "O que liga Juízes 16:28 a Salmos 50:15?",
+      "prompt": "O que liga Juízes 16:28 a Salmos 50:15?",
+      "cue": "O que liga Juízes 16:28 a Salmos 50:15?",
       "verseRef": "Juízes 16:28",
       "passageText": "Então Sansão clamou ao Senhor e disse: Senhor Deus, peço-te que te lembres de mim e me dês força apenas esta vez, ó Deus, para que eu me vingue dos filisteus, ao menos por um dos meus olhos.",
       "passageA": {
@@ -622,37 +640,54 @@
         "text": "Então Sansão clamou ao Senhor e disse: Senhor Deus, peço-te que te lembres de mim e me dês força apenas esta vez, ó Deus, para que eu me vingue dos filisteus, ao menos por um dos meus olhos."
       },
       "passageB": {
-        "ref": "Hebreus 11:32",
-        "text": "E que mais posso dizer? Certamente, não teria tempo suficiente para relatar o que há a respeito de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e os profetas."
+        "ref": "Salmos 50:15",
+        "text": "Invoca-me no dia da aflição; eu te libertarei, e tu me glorificarás."
       },
       "options": [
         {
           "id": "a",
-          "text": "Filisteus citados pela fé"
+          "text": "Clamar a Deus na aflição"
         },
         {
           "id": "b",
-          "text": "Sansão lembrado em Hebreus"
+          "text": "Só o forte é ouvido"
         },
         {
           "id": "c",
-          "text": "Sansão esquecido pelo Novo Testamento"
+          "text": "Pedir ajuda aos filisteus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então Sansão clamou ao Senhor",
-      "feedbackCorrect": "Hebreus cita Sansão pelo nome entre os lembrados no capítulo da fé.",
+      "feedbackCorrect": "Sansão clama ao Senhor na prisão, e o salmo manda invocá-lo no dia da aflição.",
       "feedbackWrong": {
-        "a": "Os filisteus são os adversários, não os citados pela fé.",
-        "c": "Hebreus cita Sansão; ele não é esquecido ali."
+        "b": "O salmo convida quem está aflito a invocar a Deus, não só o forte.",
+        "c": "Sansão clama ao Senhor, não aos filisteus."
       },
-      "hint": "Veja qual nome de Juízes aparece em Hebreus.",
-      "learningObjective": "Relacionar Sansão à lembrança de Hebreus 11.",
+      "hint": "Veja a quem Sansão se dirige e em que situação.",
+      "learningObjective": "Relacionar o clamor de Sansão ao convite de invocar a Deus na aflição.",
       "evidence": [
         "Juízes 16:28",
-        "Hebreus 11:32"
-      ]
+        "Salmos 50:15"
+      ],
+      "link": {
+        "a": [
+          "clamou ao Senhor",
+          "meus olhos",
+          "filisteus"
+        ],
+        "b": [
+          "Invoca-me",
+          "libertarei",
+          "glorificarás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sansão clamou ao Senhor, e o Salmo 50 manda invocá-lo na aflição, com promessa de livramento."
+      }
     },
     {
       "id": "juizes-pro-juizes-juizes-03-sansao-01",
@@ -908,7 +943,25 @@
       "evidence": [
         "Juízes 16:31",
         "Juízes 2:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "julgou Israel",
+          "sepultaram-no",
+          "seus irmãos"
+        ],
+        "b": [
+          "levantou juízes",
+          "saqueavam",
+          "mãos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sansão julga Israel como os juízes que Deus levantou para livrar o povo.",
+        "ask": true
+      }
     }
   ]
 }

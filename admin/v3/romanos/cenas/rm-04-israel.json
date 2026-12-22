@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 11:36 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 11:36 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 11:36 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
+      "prompt": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
+      "cue": "Que palavra liga Romanos 11:36 a Colossenses 1:16?",
       "verseRef": "Romanos 11:36",
       "passageText": "Porque dele, por meio dele, e para ele são todas as coisas; a ele, portanto, seja a glória eternamente. Amém!",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque dele, por meio dele, e para ele são todas as coisas; a ele, portanto, seja a glória eternamente. Amém!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo contempla a soberania, a misericórdia e a fidelidade de Deus em seu plano."
+        "ref": "Colossenses 1:16",
+        "text": "Porque nele foram criadas todas as coisas que existem nos céus e sobre a terra, as visíveis e as invisíveis, sejam tronos, sejam soberanias, sejam principados, sejam potestades. Todas as coisas foram criadas por meio dele e para ele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tudo depende só do homem"
+          "text": "Glória: a glória é dele, só em Romanos"
         },
         {
           "id": "b",
-          "text": "Tudo foge das mãos dele"
+          "text": "Coisas: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Tudo é dele e para ele"
+          "text": "Amém: o amém final de Romanos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "dele, por meio dele, e para ele são todas as coisas",
-      "feedbackCorrect": "Origem, meio e fim estão em Deus; a ele seja a glória.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "são todas as coisas",
+      "feedbackCorrect": "Coisas aparece nos dois versos: tudo é dele e para ele.",
       "feedbackWrong": {
-        "a": "A frase atribui todas as coisas a Deus, não só ao homem.",
-        "b": "O texto coloca todas as coisas nele, não fora dele."
+        "a": "Glória está só em Romanos 11:36. Procure a palavra que está nos dois versos.",
+        "c": "Amém está só em Romanos 11:36. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja origem e fim de todas as coisas.",
-      "learningObjective": "Ligar Romanos 11:36 à soberania fiel de Deus.",
+      "hint": "Veja o que existe por meio dele.",
+      "learningObjective": "Ligar o senhorio de Deus sobre todas as coisas em Romanos e Colossenses.",
       "evidence": [
-        "Romanos 11:36"
-      ]
+        "Romanos 11:36",
+        "Colossenses 1:16"
+      ],
+      "link": {
+        "a": [
+          "coisas",
+          "glória",
+          "Amém"
+        ],
+        "b": [
+          "coisas",
+          "criadas",
+          "céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tudo é dele e para ele: as coisas que Paulo cita em Romanos foram criadas por ele."
+      }
     },
     {
       "id": "romanos-cam-rm-04-israel-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Romanos 11:32",
         "Efésios 2:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "desobediência",
+          "colocou"
+        ],
+        "b": [
+          "grande amor",
+          "rico",
+          "imensamente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo fala da misericórdia de Deus, e Efésios diz o mesmo com o grande amor."
+      }
     },
     {
       "id": "romanos-pro-rm-04-israel-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Romanos 11:33",
         "Isaías 55:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "inescrutáveis",
+          "riquezas",
+          "profundidade"
+        ],
+        "b": [
+          "os meus caminhos",
+          "Senhor",
+          "pensamentos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo chama inescrutáveis os caminhos de Deus; Isaías diz que eles são mais altos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
-      "prompt": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
-      "cue": "O que Deuteronômio 32:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
+      "prompt": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
+      "cue": "Que palavra liga Deuteronômio 32:4 a Salmos 145:17?",
       "verseRef": "Deuteronômio 32:4",
       "passageText": "Ele é a Rocha, cujas obras são perfeitas, pois todos os seus caminhos são juízo; Deus é fidelidade, e nele não há injustiça; é justo e reto.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Ele é a Rocha, cujas obras são perfeitas, pois todos os seus caminhos são juízo; Deus é fidelidade, e nele não há injustiça; é justo e reto."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo pode confiar num Deus que não erra nem é injusto."
+        "ref": "Salmos 145:17",
+        "text": "Justo é o Senhor em todos os seus caminhos, benigno em todas as suas obras."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus injusto e falho"
+          "text": "Rocha: Deus é a Rocha de Israel"
         },
         {
           "id": "b",
-          "text": "Rocha justa e fiel"
+          "text": "Justo: Deus é justo nos dois versos"
         },
         {
           "id": "c",
-          "text": "Povo sem fundamento algum"
+          "text": "Benigno: Deus é benigno com as obras"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Deus é fidelidade, e nele não há injustiça",
-      "feedbackCorrect": "A Rocha é firme porque Deus é justo, reto e fiel.",
+      "evidenceSpan": "é justo e reto",
+      "feedbackCorrect": "Justo aparece nos dois versos: Deus é justo em tudo o que faz.",
       "feedbackWrong": {
-        "a": "O texto nega injustiça em Deus: ele é justo e reto.",
-        "c": "O fundamento do povo é justamente a Rocha."
+        "a": "Rocha está só em Deuteronômio 32:4. Procure a palavra que está nos dois versos.",
+        "c": "Benigno está só em Salmos 145:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o caráter de Deus no fim.",
-      "learningObjective": "Ligar a Rocha ao caráter justo de Deus.",
+      "hint": "Como é o caráter de Deus nos dois versos?",
+      "learningObjective": "Ligar a justiça de Deus no cântico de Moisés ao salmo.",
       "evidence": [
-        "Deuteronômio 32:4"
-      ]
+        "Deuteronômio 32:4",
+        "Salmos 145:17"
+      ],
+      "link": {
+        "a": [
+          "Rocha",
+          "justo e reto",
+          "fidelidade"
+        ],
+        "b": [
+          "Justo",
+          "seus caminhos",
+          "benigno em todas"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deus é justo e reto, e justo em todos os seus caminhos, como canta o salmo."
+      }
     },
     {
       "id": "deuteronomio-cam-deuteronomio-despedida-02-cantico-de-moises-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Deuteronômio 32:2",
         "Isaías 55:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a minha doutrina",
+          "como o orvalho",
+          "sobre os brotos"
+        ],
+        "b": [
+          "a chuva",
+          "não retornam",
+          "reguem a terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A doutrina de Moisés desce como chuva, e a chuva de Isaías rega a terra e faz brotar."
+      }
     },
     {
       "id": "deuteronomio-pro-deuteronomio-despedida-02-cantico-de-moises-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Deuteronômio 32:3",
         "Apocalipse 15:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "proclamarei o nome",
+          "engrandecei",
+          "nosso Deus"
+        ],
+        "b": [
+          "cântico de Moisés",
+          "Rei das nações",
+          "Justos e verdadeiros"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Moisés proclama o nome do Senhor em seu cântico, e no céu esse cântico volta a ser cantado.",
+        "ask": true
+      }
     }
   ]
 }

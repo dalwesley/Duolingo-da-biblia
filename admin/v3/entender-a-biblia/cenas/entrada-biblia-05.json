@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 53:5 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 53:5 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 53:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 53:5 a João 19:37?",
+      "prompt": "Que palavra liga Isaías 53:5 a João 19:37?",
+      "cue": "Que palavra liga Isaías 53:5 a João 19:37?",
       "verseRef": "Isaías 53:5",
       "passageText": "Ele, porém, foi traspassado por nossas transgressões e moído por nossas iniquidades; o castigo que nos trouxe paz estava sobre ele, e pelas suas feridas fomos curados.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Ele, porém, foi traspassado por nossas transgressões e moído por nossas iniquidades"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo via o Servo sofrer e achava que ele estava pagando pelos próprios erros."
+        "ref": "João 19:37",
+        "text": "E novamente a Escritura diz: \"Eles verão aquele a quem traspassaram.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Ele sofre sem motivo algum"
+          "text": "Traspassado: o mesmo verbo nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ele sofre pelos próprios erros"
+          "text": "Moído: o Servo foi moído por nossas iniquidades"
         },
         {
           "id": "c",
-          "text": "Ele sofre no lugar do povo"
+          "text": "Escritura: o texto cita a Escritura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi traspassado por nossas transgressões",
-      "feedbackCorrect": "As transgressões são \"nossas\": o Servo sofre pelo que o povo fez.",
+      "feedbackCorrect": "Traspassado aparece nos dois versos: Isaías anuncia o Servo traspassado, e João vê isso na cruz.",
       "feedbackWrong": {
-        "a": "Há um motivo, e o texto o diz: as transgressões do povo.",
-        "b": "O texto diz \"nossas transgressões\", não as dele."
+        "b": "Moído está só em Isaías 53:5. Procure a palavra que está nos dois versos.",
+        "c": "Escritura está só em João 19:37. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de quem são as transgressões.",
-      "learningObjective": "Ligar Isaías 53:5 à ideia de que o Servo sofre pelos outros.",
+      "hint": "O que fizeram com o corpo do Servo?",
+      "learningObjective": "Ligar o Servo traspassado de Isaías ao que João vê na cruz.",
       "evidence": [
-        "Isaías 53:5"
-      ]
+        "Isaías 53:5",
+        "João 19:37"
+      ],
+      "link": {
+        "a": [
+          "foi traspassado",
+          "por nossas transgressões",
+          "moído"
+        ],
+        "b": [
+          "traspassaram",
+          "Eles verão",
+          "a Escritura"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Isaías diz que o Servo foi traspassado; João cita a Escritura: verão aquele a quem traspassaram."
+      }
     },
     {
       "id": "entender-a-biblia-cam-entrada-biblia-05-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Isaías 53:5",
         "1 Pedro 2:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fomos curados",
+          "nos trouxe paz",
+          "estava sobre ele"
+        ],
+        "b": [
+          "foram sarados",
+          "para a justiça",
+          "mortos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pelas feridas do Servo somos curados; Pedro diz que por elas vocês foram sarados."
+      }
     },
     {
       "id": "entender-a-biblia-pro-entrada-biblia-05-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Isaías 53:7",
         "João 1:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ovelha muda",
+          "foi levado",
+          "tosquiadores"
+        ],
+        "b": [
+          "Eis o Cordeiro",
+          "tira o pecado",
+          "viu Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Servo que não abre a boca como ovelha é o Cordeiro que tira o pecado do mundo.",
+        "ask": true
+      }
     }
   ]
 }

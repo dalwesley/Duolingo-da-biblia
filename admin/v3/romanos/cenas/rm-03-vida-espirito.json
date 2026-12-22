@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 8:1 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 8:1 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 8:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
+      "prompt": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
+      "cue": "Que palavra liga Romanos 8:1 a Romanos 8:34?",
       "verseRef": "Romanos 8:1",
       "passageText": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Unidos a Cristo, os cristãos morrem para o domínio do pecado e vivem pelo Espírito."
+        "ref": "Romanos 8:34",
+        "text": "Quem poderá nos condenar? É Cristo Jesus quem morreu, ou antes, quem ressuscitou dentre os mortos; ele está à direita de Deus e também intercede por nós."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vida longe do Espírito"
+          "text": "Carne: não andam conforme a carne"
         },
         {
           "id": "b",
-          "text": "Sem condenação em Cristo"
+          "text": "Condenação: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Condenação para quem crê"
+          "text": "Andar: andar segundo o Espírito, nos dois versos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "já não há condenação para os que estão em Cristo Jesus",
-      "feedbackCorrect": "Estar em Cristo Jesus muda a sentença: já não há condenação.",
+      "feedbackCorrect": "Condenação e condenar têm a mesma raiz: em Cristo ninguém pode nos condenar.",
       "feedbackWrong": {
-        "a": "O versículo liga essa liberdade a andar segundo o Espírito.",
-        "c": "O texto afirma justamente o fim da condenação em Cristo."
+        "a": "Carne está só em Romanos 8:1. Procure a palavra que está nos dois versos.",
+        "c": "Andar está só em Romanos 8:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a nova situação em Cristo.",
-      "learningObjective": "Ligar Romanos 8:1 à nova vida em Cristo.",
+      "hint": "Veja quem pode condenar.",
+      "learningObjective": "Ligar a ausência de condenação em Cristo à pergunta de Romanos 8:34.",
       "evidence": [
-        "Romanos 8:1"
-      ]
+        "Romanos 8:1",
+        "Romanos 8:34"
+      ],
+      "link": {
+        "a": [
+          "condenação",
+          "carne",
+          "andam"
+        ],
+        "b": [
+          "condenar",
+          "morreu",
+          "intercede"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Não há condenação em Cristo; quem poderá nos condenar? Cristo morreu e intercede por nós."
+      }
     },
     {
       "id": "romanos-cam-rm-03-vida-espirito-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Romanos 8:4",
         "Gálatas 5:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vivemos segundo",
+          "preceito da lei",
+          "cumprisse em nós"
+        ],
+        "b": [
+          "andem",
+          "desejos da carne",
+          "Digo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Viver segundo o Espírito é o mesmo que andar nele: Romanos e Gálatas dizem isso."
+      }
     },
     {
       "id": "romanos-pro-rm-03-vida-espirito-01",
@@ -865,9 +900,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
-      "prompt": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
-      "cue": "O que liga Romanos 8:1 a 2 Coríntios 5:17?",
+      "question": "O que liga Romanos 8:1 a Ezequiel 36:27?",
+      "prompt": "O que liga Romanos 8:1 a Ezequiel 36:27?",
+      "cue": "O que liga Romanos 8:1 a Ezequiel 36:27?",
       "verseRef": "Romanos 8:1",
       "passageText": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito.",
       "passageA": {
@@ -875,37 +910,55 @@
         "text": "Portanto, agora já não há condenação para os que estão em Cristo Jesus, que não andam conforme a carne, mas segundo o Espírito."
       },
       "passageB": {
-        "ref": "2 Coríntios 5:17",
-        "text": "Portanto, se alguém está em Cristo, é uma nova criação; as coisas antigas já passaram; eis que tudo se tornou novo."
+        "ref": "Ezequiel 36:27",
+        "text": "E colocarei dentro de vós o meu Espírito e farei com que andeis nos meus estatutos, guardeis os meus juízos e os observeis."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vida igual em Cristo"
+          "text": "Espírito só para os sem pecado"
         },
         {
           "id": "b",
-          "text": "Nova vida em Cristo"
+          "text": "Promessa do Espírito cumprida"
         },
         {
           "id": "c",
-          "text": "Velha vida em Cristo"
+          "text": "Espírito no lugar de Deus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "para os que estão em Cristo Jesus",
-      "feedbackCorrect": "Estar em Cristo é nova criação e fim da antiga condenação.",
+      "feedbackCorrect": "Deus prometeu pôr o seu Espírito no povo; em Romanos, quem anda segundo o Espírito não é condenado.",
       "feedbackWrong": {
-        "a": "Em Cristo há mudança real, não uma vida sem novidade.",
-        "c": "Paulo anuncia novidade para quem está em Cristo."
+        "a": "Ezequiel 36:27 é promessa de Deus que dá o Espírito; não é prêmio para quem não peca.",
+        "c": "O Espírito leva a andar nos caminhos de Deus; ele não toma o lugar de Deus."
       },
-      "hint": "Veja o que Paulo diz de quem está em Cristo.",
-      "learningObjective": "Ligar Romanos 8:1 à nova criação em Cristo.",
+      "hint": "Veja o que Deus promete pôr dentro do povo.",
+      "learningObjective": "Ligar a promessa do Espírito em Ezequiel à vida segundo o Espírito em Romanos 8.",
       "evidence": [
         "Romanos 8:1",
-        "2 Coríntios 5:17"
-      ]
+        "Ezequiel 36:27"
+      ],
+      "link": {
+        "a": [
+          "segundo o Espírito",
+          "condenação",
+          "carne"
+        ],
+        "b": [
+          "dentro de vós",
+          "estatutos",
+          "observeis"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus prometeu pôr o seu Espírito dentro do povo; em Romanos, vive-se segundo o Espírito.",
+        "ask": true
+      }
     }
   ]
 }

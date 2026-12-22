@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Juízes 2:16 comunica que se liga a este contexto?",
-      "prompt": "O que Juízes 2:16 comunica que se liga a este contexto?",
-      "cue": "O que Juízes 2:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
+      "prompt": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
+      "cue": "Que palavra liga Juízes 2:16 a Juízes 3:9?",
       "verseRef": "Juízes 2:16",
       "passageText": "Então o Senhor levantou juízes que os libertaram das mãos dos que os saqueavam.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Então o Senhor levantou juízes que os libertaram das mãos dos que os saqueavam."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo era saqueado e precisava de libertação."
+        "ref": "Juízes 3:9",
+        "text": "E os filhos de Israel clamaram ao SENHOR e o SENHOR lhes levantou um libertador, Otniel, filho de Quenaz, que era irmão de Caleb e mais novo do que ele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Reis governam Israel sempre"
+          "text": "Mãos: só aparece em Juízes 2:16"
         },
         {
           "id": "b",
-          "text": "O Senhor levanta libertadores"
+          "text": "Levantou: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O povo se salva sozinho"
+          "text": "Clamaram: só aparece em Juízes 3:9"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "o Senhor levantou juízes",
-      "feedbackCorrect": "Diante do saque, o Senhor levanta juízes que libertam o povo.",
+      "feedbackCorrect": "Levantou aparece nos dois versos: o Senhor levanta libertadores para o povo.",
       "feedbackWrong": {
-        "a": "O fim do livro diz que não havia rei em Israel.",
-        "c": "O texto credita a iniciativa ao Senhor, não ao povo."
+        "a": "Mãos está só em Juízes 2:16. Procure a palavra que está nos dois versos.",
+        "c": "Clamaram está só em Juízes 3:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem toma a iniciativa no versículo.",
-      "learningObjective": "Ligar Juízes 2:16 à iniciativa do Senhor.",
+      "hint": "Veja quem o Senhor levanta para salvar o povo.",
+      "learningObjective": "Ligar os juízes de Juízes 2:16 ao primeiro libertador de Juízes 3:9.",
       "evidence": [
-        "Juízes 2:16"
-      ]
+        "Juízes 2:16",
+        "Juízes 3:9"
+      ],
+      "link": {
+        "a": [
+          "levantou",
+          "mãos",
+          "saqueavam"
+        ],
+        "b": [
+          "levantou",
+          "clamaram",
+          "Otniel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor levanta libertadores nos dois versos, e o primeiro deles é Otniel."
+      }
     },
     {
       "id": "juizes-cam-juizes-ciclo-02-deus-levanta-juizes-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Juízes 2:16",
         "Hebreus 11:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "levantou juízes",
+          "mãos",
+          "saqueavam"
+        ],
+        "b": [
+          "Gideão",
+          "tempo suficiente",
+          "relatar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os juízes que Deus levantou são os que a fé lembra em Hebreus, como Gideão."
+      }
     },
     {
       "id": "juizes-pro-juizes-ciclo-02-deus-levanta-juizes-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Juízes 2:16",
         "Atos 13:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "o Senhor levantou",
+          "mãos",
+          "saqueavam"
+        ],
+        "b": [
+          "deu-lhes juízes",
+          "cinquenta anos",
+          "depois disso"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor levantou juízes, e Atos diz que Deus lhes deu juízes por séculos.",
+        "ask": true
+      }
     }
   ]
 }

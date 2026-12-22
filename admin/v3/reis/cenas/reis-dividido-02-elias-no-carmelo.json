@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
-      "cue": "O que 1 Reis 18:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
+      "prompt": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
+      "cue": "Que palavra liga 1 Reis 18:21 a Romanos 11:4?",
       "verseRef": "1 Reis 18:21",
       "passageText": "Então, Elias se aproximou de todo o povo e disse: Até quando coxeareis entre dois pensamentos? Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o. Porém, o povo nada lhe respondeu.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "Então, Elias se aproximou de todo o povo e disse: Até quando coxeareis entre dois pensamentos? Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o. Porém, o povo nada lhe respondeu."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Desde Jeroboão, Israel adora bezerros e divide o coração entre deuses."
+        "ref": "Romanos 11:4",
+        "text": "Mas o que diz a resposta de Deus? Reservei para mim sete mil homens que não se curvaram diante de Baal."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escolher quem é Deus de verdade"
+          "text": "Elias: o profeta pede escolha ao povo"
         },
         {
           "id": "b",
-          "text": "Ficar calado diante de Deus"
+          "text": "Baal: o rival de Deus nos dois versos"
         },
         {
           "id": "c",
-          "text": "Servir aos dois sem escolher"
+          "text": "Povo: o povo não responde a Elias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Se o Senhor é Deus, segui-o",
-      "feedbackCorrect": "Depois de gerações divididas, Elias chama o povo a escolher quem é Deus de verdade.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Se o Senhor é Deus, segui-o; se Baal é Deus, segui-o",
+      "feedbackCorrect": "Baal aparece nos dois versos: o povo é chamado a escolher entre o Senhor e Baal.",
       "feedbackWrong": {
-        "b": "O silêncio é o problema exposto, não a resposta que Elias espera.",
-        "c": "Servir aos dois é justamente o coxear que Elias denuncia."
+        "a": "Elias está só em 1 Reis 18:21. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 1 Reis 18:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo que Elias repete para os dois lados.",
-      "learningObjective": "Ligar a pergunta de Elias à divisão antiga de Israel.",
+      "hint": "Veja qual deus rival aparece nos dois textos.",
+      "learningObjective": "Ligar a escolha entre Deus e Baal ao remanescente de Romanos.",
       "evidence": [
-        "1 Reis 18:21"
-      ]
+        "1 Reis 18:21",
+        "Romanos 11:4"
+      ],
+      "link": {
+        "a": [
+          "Baal",
+          "Elias",
+          "nada lhe respondeu"
+        ],
+        "b": [
+          "Baal",
+          "sete mil homens",
+          "Reservei para mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Elias pede escolha entre Deus e Baal; Romanos lembra quem não se curvou ao Baal."
+      }
     },
     {
       "id": "reis-cam-reis-dividido-02-elias-no-carmelo-01",
@@ -626,7 +644,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor é o único Deus"
+          "text": "Seguir um só Deus, não dois"
         },
         {
           "id": "b",
@@ -640,7 +658,7 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Se o Senhor é Deus, segui-o",
-      "feedbackCorrect": "A confissão antiga de Israel sustenta Elias, o Senhor é o único Deus a seguir.",
+      "feedbackCorrect": "Elias fala de dois pensamentos; Deuteronômio diz que o Senhor é único, só ele se segue.",
       "feedbackWrong": {
         "b": "A fé de Israel confessa um só Deus, não dois dividindo o povo.",
         "c": "A escolha pedida é por um Deus só, não um deus por tribo."
@@ -650,7 +668,24 @@
       "evidence": [
         "1 Reis 18:21",
         "Deuteronômio 6:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "entre dois pensamentos",
+          "Baal",
+          "Até quando"
+        ],
+        "b": [
+          "único",
+          "Ouve, Israel",
+          "nosso Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Elias fala de dois pensamentos; Deuteronômio afirma que o Senhor é único."
+      }
     },
     {
       "id": "reis-pro-reis-dividido-02-elias-no-carmelo-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "1 Reis 18:21",
         "Tiago 5:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nada lhe respondeu",
+          "Baal",
+          "Até quando"
+        ],
+        "b": [
+          "orando com instância",
+          "não chovesse",
+          "mesmas emoções"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo nada responde, mas Elias ora com instância: a oração de um homem comum é ouvida.",
+        "ask": true
+      }
     }
   ]
 }

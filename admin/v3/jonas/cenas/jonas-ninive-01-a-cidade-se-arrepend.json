@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 3:5 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 3:5 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 3:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 3:5 a Joel 2:12?",
+      "prompt": "Que palavra liga Jonas 3:5 a Joel 2:12?",
+      "cue": "Que palavra liga Jonas 3:5 a Joel 2:12?",
       "verseRef": "Jonas 3:5",
       "passageText": "Os habitantes de Nínive creram em Deus, proclamaram um jejum e se vestiram de panos de saco, desde o maior até o menor.",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "Os habitantes de Nínive creram em Deus, proclamaram um jejum e se vestiram de panos de saco, desde o maior até o menor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jonas pregou juízo em Nínive e a cidade inteira respondeu."
+        "ref": "Joel 2:12",
+        "text": "Agora, assim, diz o Senhor: Convertei-vos a Mim de todo o vosso coração; e isso com jejum, com choro e com lamento."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jonas fugiu da cidade"
+          "text": "Panos: Nínive se veste de panos de saco"
         },
         {
           "id": "b",
-          "text": "A cidade creu em Deus"
+          "text": "Jejum: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "A cidade ignorou a pregação"
+          "text": "Creram: Nínive crê em Deus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Os habitantes de Nínive creram em Deus",
-      "feedbackCorrect": "A pregação curta de Jonas leva a cidade inteira a crer em Deus.",
+      "evidenceSpan": "proclamaram um jejum",
+      "feedbackCorrect": "Jejum aparece nos dois versos: Nínive jejua, e Joel chama o povo ao jejum e ao choro.",
       "feedbackWrong": {
-        "a": "Desta vez Jonas entra na cidade e prega nela.",
-        "c": "Ela responde com fé, jejum e pano de saco."
+        "a": "Panos está só em Jonas 3:5. Procure a palavra que está nos dois versos.",
+        "c": "Creram está só em Jonas 3:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o primeiro verbo dos habitantes.",
-      "learningObjective": "Ligar a pregação de Jonas à fé de Nínive.",
+      "hint": "Veja o gesto que a cidade faz para mostrar arrependimento.",
+      "learningObjective": "Ligar o jejum de Nínive ao chamado de Joel à conversão.",
       "evidence": [
-        "Jonas 3:5"
-      ]
+        "Jonas 3:5",
+        "Joel 2:12"
+      ],
+      "link": {
+        "a": [
+          "jejum",
+          "creram em Deus",
+          "proclamaram"
+        ],
+        "b": [
+          "jejum",
+          "choro",
+          "lamento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nínive faz jejum, e Joel chama o povo ao jejum: sinal de conversão ao Senhor."
+      }
     },
     {
       "id": "jonas-cam-jonas-ninive-01-a-cidade-se-arrepend-01",
@@ -647,7 +665,24 @@
       "evidence": [
         "Jonas 3:5",
         "Mateus 12:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "creram em Deus",
+          "habitantes",
+          "Nínive"
+        ],
+        "b": [
+          "se arrependeram",
+          "condenarão",
+          "aqui está"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Creram em Deus: é o arrependimento dos ninivitas que Mateus lembra."
+      }
     },
     {
       "id": "jonas-pro-jonas-ninive-01-a-cidade-se-arrepend-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Jonas 3:10",
         "Lucas 11:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se converteram",
+          "não o fez",
+          "obras deles"
+        ],
+        "b": [
+          "pregação de Jonas",
+          "aqui está",
+          "esta geração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cidade se converte ao ouvir Jonas: a palavra vem antes da mudança de vida.",
+        "ask": true
+      }
     }
   ]
 }

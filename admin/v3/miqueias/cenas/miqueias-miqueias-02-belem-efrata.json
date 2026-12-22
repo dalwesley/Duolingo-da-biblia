@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-      "prompt": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-      "cue": "O que Miqueias 5:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
+      "prompt": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
+      "cue": "Que palavra liga Miqueias 5:2 a Mateus 2:6?",
       "verseRef": "Miqueias 5:2",
       "passageText": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus escolhe um lugar pequeno para o reinante prometido."
+        "ref": "Mateus 2:6",
+        "text": "E tu, Belém, terra de Judá, certamente não és a menor entre as principais cidades de Judá; pois de ti sairá o Guia que há de apascentar o meu povo, Israel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só cidades grandes recebem promessas"
+          "text": "Judá: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Israel sairá de si mesmo"
+          "text": "Eternidade: só em Miqueias 5:2"
         },
         {
           "id": "c",
-          "text": "Pequena Belém, grande promessa"
+          "text": "Pequena: só em Miqueias 5:2"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
-      "feedbackCorrect": "O lugar pequeno recebe uma promessa desproporcional.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "milhares de Judá",
+      "feedbackCorrect": "Judá aparece nos dois versos: Belém fica na terra de Judá.",
       "feedbackWrong": {
-        "a": "O texto não mede a promessa pelo tamanho da cidade.",
-        "b": "Quem sai de Belém reinará em Israel, não o contrário."
+        "b": "Eternidade está só em Miqueias 5:2. Procure a palavra que está nos dois versos.",
+        "c": "Pequena está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare o tamanho do lugar com a promessa.",
-      "learningObjective": "Ligar Belém pequena à promessa do reinante.",
+      "hint": "Procure o nome da terra onde fica Belém.",
+      "learningObjective": "Ligar a Belém pequena da promessa à Belém citada em Mateus.",
       "evidence": [
-        "Miqueias 5:2"
-      ]
+        "Miqueias 5:2",
+        "Mateus 2:6"
+      ],
+      "link": {
+        "a": [
+          "Judá",
+          "pequena demais",
+          "eternidade"
+        ],
+        "b": [
+          "Judá",
+          "apascentar",
+          "o Guia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Belém fica na terra de Judá: a cidade pequena da promessa é a mesma de Mateus."
+      }
     },
     {
       "id": "miqueias-cam-miqueias-miqueias-02-belem-efrata-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Miqueias 5:2",
         "Mateus 2:5–6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "deve reinar",
+          "tempos antigos",
+          "dias da eternidade"
+        ],
+        "b": [
+          "o Guia",
+          "principais cidades",
+          "terra de Judá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O governante prometido para Belém é o Guia que Mateus cita ao falar do reinar em Israel."
+      }
     },
     {
       "id": "miqueias-pro-miqueias-miqueias-02-belem-efrata-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Miqueias 5:2",
         "João 7:42"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sairá aquele",
+          "pequena demais",
+          "dias da eternidade"
+        ],
+        "b": [
+          "o Cristo vem",
+          "descendência de Davi",
+          "a Escritura"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de sair de Belém se cumpre quando o Cristo vem da linhagem de Davi.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-      "prompt": "O que Miqueias 5:2 comunica que se liga a este contexto?",
-      "cue": "O que Miqueias 5:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
+      "prompt": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
+      "cue": "Que palavra liga Miqueias 5:2 a Lucas 2:4?",
       "verseRef": "Miqueias 5:2",
       "passageText": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E você, Belém, embora sejas pequena demais para ser contada entre os milhares de Judá, de você me sairá aquele que deve reinar em Israel, cujas origens são desde os tempos antigos, desde os dias da eternidade."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Séculos depois, José sobe com Maria à cidade de Davi, chamada Belém, e ali Jesus nasce."
+        "ref": "Lucas 2:4",
+        "text": "E também José subiu da Galileia, da cidade de Nazaré, para a Judeia, à cidade de Davi, chamada Belém, pois era da casa e da família de Davi."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus nasce na Belém prometida"
+          "text": "Belém: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "José leva Maria para a capital"
+          "text": "Galileia: só em Lucas 2:4"
         },
         {
           "id": "c",
-          "text": "O Evangelho esquece Belém"
+          "text": "Reinar: só em Miqueias 5:2"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "de você me sairá aquele que deve reinar em Israel",
-      "feedbackCorrect": "A cidade pequena da promessa é onde José e Maria chegam para o nascimento.",
+      "evidenceSpan": "E você, Belém",
+      "feedbackCorrect": "Belém aparece nos dois versos: a cidade pequena da promessa é onde Jesus nasce.",
       "feedbackWrong": {
-        "b": "Lucas leva José à cidade de Davi, Belém, não à capital.",
-        "c": "Lucas nomeia Belém de propósito: a cidade de Davi."
+        "b": "Galileia está só em Lucas 2:4. Procure a palavra que está nos dois versos.",
+        "c": "Reinar está só em Miqueias 5:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para qual cidade José e Maria sobem.",
-      "learningObjective": "Ligar a promessa de Belém ao nascimento de Jesus.",
+      "hint": "Procure a cidade para onde José sobe.",
+      "learningObjective": "Ligar a Belém da promessa à cidade onde Jesus nasce.",
       "evidence": [
-        "Miqueias 5:2"
-      ]
+        "Miqueias 5:2",
+        "Lucas 2:4"
+      ],
+      "link": {
+        "a": [
+          "Belém",
+          "deve reinar",
+          "tempos antigos"
+        ],
+        "b": [
+          "Belém",
+          "José subiu",
+          "da Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Belém, a cidade de Davi, é a pequena cidade da promessa que José alcança."
+      }
     },
     {
       "id": "miqueias-cam-mq-04-belem-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Miqueias 5:2",
         "Mateus 2:5–6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "deve reinar",
+          "tempos antigos",
+          "dias da eternidade"
+        ],
+        "b": [
+          "há de apascentar",
+          "principais cidades",
+          "Belém da Judeia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem deve reinar em Israel é quem há de apascentar o povo, como Mateus cita."
+      }
     },
     {
       "id": "miqueias-pro-mq-04-belem-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Miqueias 5:2",
         "João 7:42"
-      ]
+      ],
+      "link": {
+        "a": [
+          "deve reinar",
+          "pequena demais",
+          "dias da eternidade"
+        ],
+        "b": [
+          "descendência de Davi",
+          "donde era",
+          "a Escritura"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O rei prometido para Belém é o Cristo da descendência de Davi que o povo espera.",
+        "ask": true
+      }
     }
   ]
 }

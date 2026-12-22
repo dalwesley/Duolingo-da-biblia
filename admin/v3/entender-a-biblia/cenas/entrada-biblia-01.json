@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "prompt": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "cue": "Que palavra liga Gênesis 1:1 a João 1:1?",
       "verseRef": "Gênesis 1:1",
       "passageText": "No princípio, Deus criou os céus e a terra.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "No princípio, Deus criou os céus e a terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A Bíblia tem muitos livros, escritos ao longo de séculos, e este é o seu primeiro versículo."
+        "ref": "João 1:1",
+        "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "A história toda começa com Deus"
+          "text": "Princípio: o começo de tudo nos dois versos"
         },
         {
           "id": "b",
-          "text": "A Bíblia começa por Israel"
+          "text": "Céus: Deus criou os céus e a terra"
         },
         {
           "id": "c",
-          "text": "A Bíblia começa pelo ser humano"
+          "text": "Verbo: o Verbo estava com Deus"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "No princípio, Deus criou",
-      "feedbackCorrect": "A primeira frase da Bíblia inteira tem Deus como sujeito: a história começa nele.",
+      "feedbackCorrect": "Princípio aparece nos dois versos: a história começa com Deus.",
       "feedbackWrong": {
-        "b": "Israel só entra bem depois, com Abraão; antes de qualquer povo, há Deus.",
-        "c": "O ser humano entra mais tarde; a primeira frase fala de Deus criando."
+        "b": "Céus está só em Gênesis 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem é o sujeito da primeira frase.",
-      "learningObjective": "Ligar Gênesis 1:1 ao começo da história bíblica inteira.",
+      "hint": "Com que palavra os dois versos começam?",
+      "learningObjective": "Ligar o começo da criação ao começo do Evangelho de João.",
       "evidence": [
-        "Gênesis 1:1"
-      ]
+        "Gênesis 1:1",
+        "João 1:1"
+      ],
+      "link": {
+        "a": [
+          "No princípio",
+          "criou os céus",
+          "a terra"
+        ],
+        "b": [
+          "No princípio",
+          "era o Verbo",
+          "estava com Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mesmo começo: Gênesis fala da criação, João fala do Verbo que estava com Deus."
+      }
     },
     {
       "id": "entender-a-biblia-cam-entrada-biblia-01-01",
@@ -651,12 +669,29 @@
         "a": "Apocalipse fala de começo e fim: \"o Princípio e o Fim\".",
         "b": "O fim não apaga o começo; o mesmo Senhor está nos dois."
       },
-      "hint": "Procure a mesma palavra nos dois textos.",
+      "hint": "Compare como cada texto fala do começo.",
       "learningObjective": "Relacionar o começo da Bíblia com o seu final.",
       "evidence": [
         "Gênesis 1:1",
         "Apocalipse 22:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "No princípio",
+          "criou os céus",
+          "a terra"
+        ],
+        "b": [
+          "Alfa",
+          "o Fim",
+          "Último"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O começo da Bíblia, 'no princípio', é o que Apocalipse chama de Alfa: Deus está no começo e no fim."
+      }
     },
     {
       "id": "entender-a-biblia-pro-entrada-biblia-01-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Gênesis 1:3",
         "2 Coríntios 4:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Disse Deus",
+          "Que haja luz",
+          "houve"
+        ],
+        "b": [
+          "em nossos corações",
+          "face de Cristo",
+          "o conhecimento"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A ordem 'haja luz' da criação se cumpre quando Deus faz a luz resplandecer em nossos corações.",
+        "ask": true
+      }
     }
   ]
 }

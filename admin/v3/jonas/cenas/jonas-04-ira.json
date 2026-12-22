@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 4:2 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 4:2 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 4:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
+      "prompt": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
+      "cue": "Que palavra liga Jonas 4:2 a Salmos 103:8?",
       "verseRef": "Jonas 4:2",
       "passageText": "E orou ao Senhor e disse: Ah! Senhor! Não foi isso a palavra que eu disse, estando eu ainda na minha terra? Por isso, me antecipei, fugindo para Társis, pois sabia que Tu és Deus clemente, e misericordioso, tardio em irar-se, e grande em benignidade, e que Te arrependes do mal.",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "E orou ao Senhor e disse: Ah! Senhor! Não foi isso a palavra que eu disse, estando eu ainda na minha terra? Por isso, me antecipei, fugindo para Társis, pois sabia que Tu és Deus clemente, e misericordioso, tardio em irar-se, e grande em benignidade, e que Te arrependes do mal."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus poupou Nínive arrependida, e Jonas ficou furioso com isso."
+        "ref": "Salmos 103:8",
+        "text": "O Senhor é misericordioso e compassivo; é longânimo e assaz benigno."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jonas desconhecia Deus"
+          "text": "Clemente: Deus é clemente com quem se arrepende"
         },
         {
           "id": "b",
-          "text": "Jonas temia a cidade"
+          "text": "Misericordioso: o Senhor é misericordioso nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jonas conhecia a clemência"
+          "text": "Terra: Jonas volta para a sua terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "pois sabia que Tu és Deus clemente",
-      "feedbackCorrect": "Ele fugiu justamente porque conhecia a clemência de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deus clemente, e misericordioso",
+      "feedbackCorrect": "Misericordioso aparece nos dois versos: Jonas confessa o Deus que o salmo também descreve.",
       "feedbackWrong": {
-        "a": "Ele conhecia bem o caráter de Deus e o cita aqui.",
-        "b": "O motivo confessado é a clemência, não medo da cidade."
+        "a": "Clemente está só em Jonas 4:2. Procure a palavra que está nos dois versos.",
+        "c": "Terra está só em Jonas 4:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ele diz que já sabia.",
-      "learningObjective": "Ligar a fuga ao conhecimento da clemência de Deus.",
+      "hint": "Veja como Jonas descreve o caráter de Deus.",
+      "learningObjective": "Ligar a misericórdia de Deus que Jonas confessa ao salmo.",
       "evidence": [
-        "Jonas 4:2"
-      ]
+        "Jonas 4:2",
+        "Salmos 103:8"
+      ],
+      "link": {
+        "a": [
+          "misericordioso",
+          "terra",
+          "palavra"
+        ],
+        "b": [
+          "misericordioso",
+          "Senhor",
+          "longânimo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas confessa o Deus misericordioso que o salmo também descreve com a mesma palavra."
+      }
     },
     {
       "id": "jonas-cam-jonas-04-ira-01",
@@ -623,7 +641,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus clemente e misericordioso"
+          "text": "Deus lento para se irar"
         },
         {
           "id": "b",
@@ -637,17 +655,34 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Tu és Deus clemente, e misericordioso",
-      "feedbackCorrect": "Jonas ecoa a confissão de Êxodo sobre o Deus clemente.",
+      "feedbackCorrect": "Jonas ecoa a confissão de Êxodo: Deus é tardio em irar-se, longânime.",
       "feedbackWrong": {
         "b": "Nos dois, Deus se revela perto e cheio de bondade.",
         "c": "Os dois textos dizem tardio em irar-se, não apressado."
       },
-      "hint": "Compare os adjetivos dados a Deus.",
+      "hint": "Compare como os dois descrevem a ira de Deus.",
       "learningObjective": "Relacionar a confissão de Jonas à de Êxodo.",
       "evidence": [
         "Jonas 4:2",
         "Êxodo 34:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tardio em irar-se",
+          "palavra",
+          "arrependes do mal"
+        ],
+        "b": [
+          "longânime",
+          "Senhor Deus",
+          "fidelidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tardio em irar-se e longânime: o mesmo caráter de Deus, em Jonas e em Êxodo."
+      }
     },
     {
       "id": "jonas-pro-jonas-04-ira-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Jonas 4:1",
         "Mateus 12:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se irou grandemente",
+          "desgostoso",
+          "Jonas ficou"
+        ],
+        "b": [
+          "se arrependeram",
+          "juízo",
+          "esta geração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas se irou, e Nínive se arrependeu: a graça alcança quem o profeta não queria.",
+        "ask": true
+      }
     }
   ]
 }

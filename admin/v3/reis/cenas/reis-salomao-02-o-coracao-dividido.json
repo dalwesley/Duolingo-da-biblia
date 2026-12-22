@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
-      "cue": "O que 1 Reis 12:29 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
+      "prompt": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
+      "cue": "Que palavra liga 1 Reis 12:29 a Gênesis 28:19?",
       "verseRef": "1 Reis 12:29",
       "passageText": "Colocou um em Betel e o outro em Dã.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Colocou um em Betel e o outro em Dã."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jeroboão temia que o povo voltasse a Jerusalém e ao rei de Judá."
+        "ref": "Gênesis 28:19",
+        "text": "E chamou o nome daquele lugar de Betel, mas o nome daquela cidade antes era Luz."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um só templo para todos"
+          "text": "Dã: a outra cidade do bezerro"
         },
         {
           "id": "b",
-          "text": "Festa na cidade de Jerusalém"
+          "text": "Betel: o nome do lugar nos dois versos"
         },
         {
           "id": "c",
-          "text": "Dois altares longe de Jerusalém"
+          "text": "Luz: o nome antigo da cidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Colocou um em Betel e o outro em Dã",
-      "feedbackCorrect": "Betel e Dã viram centros de culto no norte, longe de Jerusalém.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Colocou um em Betel",
+      "feedbackCorrect": "Betel aparece nos dois versos: o mesmo lugar, nomeado por Jacó e usado por Jeroboão.",
       "feedbackWrong": {
-        "a": "Há dois lugares de culto, não um só templo reunindo o povo.",
-        "b": "A festa nova é em Betel, justamente para não subir a Jerusalém."
+        "a": "Dã está só em 1 Reis 12:29. Procure a palavra que está nos dois versos.",
+        "c": "Luz está só em Gênesis 28:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde os bezerros foram colocados.",
-      "learningObjective": "Ligar os bezerros ao medo de Jeroboão de perder o povo.",
+      "hint": "Veja o lugar onde Jeroboão colocou o primeiro bezerro.",
+      "learningObjective": "Ligar o altar de Betel de Jeroboão ao lugar que Jacó nomeou.",
       "evidence": [
-        "1 Reis 12:29"
-      ]
+        "1 Reis 12:29",
+        "Gênesis 28:19"
+      ],
+      "link": {
+        "a": [
+          "Betel",
+          "outro em Dã",
+          "colocou um"
+        ],
+        "b": [
+          "Betel",
+          "chamou o nome",
+          "Luz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeroboão põe um bezerro em Betel, o lugar que Jacó chamou assim."
+      }
     },
     {
       "id": "reis-cam-reis-salomao-02-o-coracao-dividido-01",
@@ -635,7 +653,7 @@
         },
         {
           "id": "b",
-          "text": "Bezerro chamado de deus libertador"
+          "text": "Bezerro feito à mão, chamado deus"
         },
         {
           "id": "c",
@@ -645,17 +663,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "aqui estão os seus deuses, ó Israel",
-      "feedbackCorrect": "Jeroboão repete a cena do deserto, um bezerro apresentado como o deus que tirou Israel do Egito.",
+      "feedbackCorrect": "Jeroboão repete Êxodo: um bezerro feito por mãos humanas, apresentado como o deus que tirou Israel do Egito.",
       "feedbackWrong": {
         "a": "Há um ídolo no centro dos dois textos, feito para ser adorado.",
         "c": "Nos dois casos o bezerro desvia o povo, não tem aprovação de Deus."
       },
-      "hint": "Compare a frase dita diante do bezerro.",
+      "hint": "Compare quem faz o bezerro nos dois textos.",
       "learningObjective": "Relacionar os bezerros de Jeroboão ao bezerro do deserto.",
       "evidence": [
         "1 Reis 12:28",
         "Êxodo 32:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fez dois bezerros",
+          "tomado conselho",
+          "Já é difícil"
+        ],
+        "b": [
+          "moldou o ouro",
+          "recebeu",
+          "disseram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeroboão fez bezerros, como no Êxodo se moldou um: ídolos feitos à mão e chamados deuses."
+      }
     },
     {
       "id": "reis-pro-reis-salomao-02-o-coracao-dividido-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "1 Reis 11:4",
         "Mateus 6:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "completamente fiel",
+          "velhice de Salomão",
+          "mulheres"
+        ],
+        "b": [
+          "Ninguém pode servir",
+          "às riquezas",
+          "desprezará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão tem coração dividido; Mateus diz que ninguém serve a dois senhores.",
+        "ask": true
+      }
     }
   ]
 }

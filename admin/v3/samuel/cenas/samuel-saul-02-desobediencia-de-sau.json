@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 14:15 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 14:15 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 14:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 14:15 a Gênesis 35:5?",
+      "prompt": "Que palavra liga 1 Samuel 14:15 a Gênesis 35:5?",
+      "cue": "Que palavra liga 1 Samuel 14:15 a Gênesis 35:5?",
       "verseRef": "1 Samuel 14:15",
       "passageText": "E houve grande espanto no acampamento, no campo e em todo o povo; também a mesma guarda e os saqueadores tremeram, e até a terra se agitou; pois era um terror de Deus.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E houve grande espanto no acampamento, no campo e em todo o povo; também a mesma guarda e os saqueadores tremeram, e até a terra se agitou; pois era um terror de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus age e o acampamento inimigo entra em pavor."
+        "ref": "Gênesis 35:5",
+        "text": "E, tendo partido, o terror de Deus se apoderou das cidades ao redor de modo que não perseguiram os filhos de Jacó."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vitória só por armas"
+          "text": "Acampamento: onde o povo se espanta"
         },
         {
           "id": "b",
-          "text": "Terror enviado por Deus"
+          "text": "Terror: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Calma entre os filisteus"
+          "text": "Calma: os filisteus se acalmam"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "pois era um terror de Deus",
-      "feedbackCorrect": "O próprio texto chama o pavor de terror de Deus sobre os inimigos.",
+      "evidenceSpan": "era um terror de Deus",
+      "feedbackCorrect": "Terror aparece nos dois versos: é Deus quem espalha pavor sobre os inimigos.",
       "feedbackWrong": {
-        "a": "Israel quase não tinha armas; o pavor vem de Deus.",
-        "c": "O acampamento treme, longe de qualquer calma."
+        "a": "Acampamento está só em 1 Samuel 14:15. Procure a palavra que está nos dois versos.",
+        "c": "Calma não aparece nos dois versos. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como o texto nomeia o pavor.",
-      "learningObjective": "Ligar o pavor dos filisteus à ação de Deus.",
+      "hint": "Veja quem causa o pavor no acampamento.",
+      "learningObjective": "Ligar o terror de Deus no acampamento filisteu ao terror de Deus em Gênesis.",
       "evidence": [
-        "1 Samuel 14:15"
-      ]
+        "1 Samuel 14:15",
+        "Gênesis 35:5"
+      ],
+      "link": {
+        "a": [
+          "terror de Deus",
+          "acampamento",
+          "saqueadores"
+        ],
+        "b": [
+          "terror",
+          "cidades",
+          "perseguiram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O terror de Deus paralisa os inimigos, como em Gênesis ele se espalhou sobre as cidades."
+      }
     },
     {
       "id": "samuel-cam-samuel-saul-02-desobediencia-de-sau-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "1 Samuel 13:9",
         "1 Samuel 15:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ofertas pacíficas",
+          "Saul",
+          "Tragam-me"
+        ],
+        "b": [
+          "sacrifícios",
+          "prazer",
+          "palavra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Samuel diz que obedecer é melhor que sacrificar: a oferta de Saul não substitui a obediência."
+      }
     },
     {
       "id": "samuel-pro-samuel-saul-02-desobediencia-de-sau-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "1 Samuel 14:6",
         "Miqueias 6:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nos ajudará",
+          "poucos",
+          "incircuncisos"
+        ],
+        "b": [
+          "andes humildemente",
+          "justiça",
+          "exige"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jônatas confia que o Senhor ajuda; Miqueias diz que andar com Deus é o que ele exige.",
+        "ask": true
+      }
     }
   ]
 }

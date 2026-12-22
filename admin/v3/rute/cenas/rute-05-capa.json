@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Rute 3:11 comunica que se liga a este contexto?",
-      "prompt": "O que Rute 3:11 comunica que se liga a este contexto?",
-      "cue": "O que Rute 3:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Rute 3:11 a Provérbios 31:10?",
+      "prompt": "Que palavra liga Rute 3:11 a Provérbios 31:10?",
+      "cue": "Que palavra liga Rute 3:11 a Provérbios 31:10?",
       "verseRef": "Rute 3:11",
       "passageText": "Agora, minha filha, não tenha receio; tudo o que você disse eu farei, pois toda a cidade do meu povo sabe que você é uma mulher de valor.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Agora, minha filha, não tenha receio; tudo o que você disse eu farei, pois toda a cidade do meu povo sabe que você é uma mulher de valor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na eira, à noite, Rute segue a orientação de Noemi e fala a sós com Boaz."
+        "ref": "Provérbios 31:10",
+        "text": "Mulher virtuosa, quem a encontrará? O seu valor é muito maior do que o de finas joias."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pedido de cobertura do resgatador"
+          "text": "Receio: Boaz pede que ela não tenha medo"
         },
         {
           "id": "b",
-          "text": "Despedida antes de voltar"
+          "text": "Valor: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Pedido de mais trabalho"
+          "text": "Cidade: toda a cidade sabe quem ela é"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "tudo o que você disse eu farei",
-      "feedbackCorrect": "Ela pede a cobertura de quem pode resgatar a família.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "uma mulher de valor",
+      "feedbackCorrect": "Valor aparece nos dois versos: Rute é mulher de valor, e a mulher virtuosa tem valor maior que joias.",
       "feedbackWrong": {
-        "b": "Ela não se despede: ela pede compromisso.",
-        "c": "Trabalho ela já tinha no campo; o pedido é outro."
+        "a": "Receio está só em Rute 3:11. Procure a palavra que está nos dois versos.",
+        "c": "Cidade está só em Rute 3:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o fundamento que ela dá ao pedido.",
-      "learningObjective": "Ligar Rute 3:9 ao pedido de resgate.",
+      "hint": "Veja como Boaz chama Rute.",
+      "learningObjective": "Ligar o valor de Rute ao valor da mulher virtuosa.",
       "evidence": [
-        "Rute 3:11"
-      ]
+        "Rute 3:11",
+        "Provérbios 31:10"
+      ],
+      "link": {
+        "a": [
+          "não tenha receio",
+          "cidade",
+          "valor"
+        ],
+        "b": [
+          "mulher",
+          "joias",
+          "valor"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Boaz chama Rute de mulher de valor, e Provérbios diz que esse valor supera joias."
+      }
     },
     {
       "id": "rute-cam-rute-05-capa-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Rute 3:9",
         "Ezequiel 16:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sua capa",
+          "sua serva",
+          "Quem é você"
+        ],
+        "b": [
+          "manto",
+          "nudez",
+          "juramento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute pede a capa sobre si, e Ezequiel fala do manto estendido como juramento e cuidado."
+      }
     },
     {
       "id": "rute-pro-rute-05-capa-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Rute 3:9",
         "Levítico 25:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estenda",
+          "Quem é você",
+          "o resgatador"
+        ],
+        "b": [
+          "seu parente",
+          "empobrecer",
+          "possessões"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Rute chama Boaz de resgatador, e a lei diz que o parente próximo resgata o que foi vendido.",
+        "ask": true
+      }
     }
   ]
 }

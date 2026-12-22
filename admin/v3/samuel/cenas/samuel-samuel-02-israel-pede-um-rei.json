@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 8:7 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 8:7 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 8:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 8:7 a 1 Samuel 15:23?",
+      "prompt": "Que palavra liga 1 Samuel 8:7 a 1 Samuel 15:23?",
+      "cue": "Que palavra liga 1 Samuel 8:7 a 1 Samuel 15:23?",
       "verseRef": "1 Samuel 8:7",
       "passageText": "E o Senhor disse a Samuel: \"Atenda à voz do povo em tudo o que eles te pedirem, pois não é a você que estão rejeitando, mas a mim, para que eu não reine sobre eles.\"",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E o Senhor disse a Samuel: \"Atenda à voz do povo em tudo o que eles te pedirem, pois não é a você que estão rejeitando, mas a mim, para que eu não reine sobre eles.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel quer um rei e, com isso, rejeita o governo de Deus."
+        "ref": "1 Samuel 15:23",
+        "text": "Porque a rebeldia é como o pecado de feitiçaria, e a obstinação é como a idolatria e o culto a ídolos. Visto que rejeitaste a palavra do Senhor, Ele também te rejeitou a ti, para que não sejas rei."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escolher Samuel como rei"
+          "text": "Atenda: Samuel deve ouvir o povo"
         },
         {
           "id": "b",
-          "text": "Rejeitar o reinado de Deus"
+          "text": "Rejeitar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ouvir somente a Samuel"
+          "text": "Povo: quem pede um rei a Samuel"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "para que eu não reine sobre eles",
-      "feedbackCorrect": "O contexto e o versículo mostram o mesmo ponto, a recusa do reinado de Deus.",
+      "evidenceSpan": "estão rejeitando",
+      "feedbackCorrect": "Rejeitar aparece nos dois versos: Israel rejeita o reinado de Deus, e Saul rejeitou a palavra do Senhor.",
       "feedbackWrong": {
-        "a": "Samuel é profeta, e o povo não o está escolhendo como rei.",
-        "c": "Deus manda Samuel ouvir o povo, mas a questão é o reinado de Deus."
+        "a": "Atenda está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 1 Samuel 8:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo ligado ao governo de Deus.",
-      "learningObjective": "Ligar o pedido do povo à rejeição do reinado de Deus.",
+      "hint": "Veja o que está sendo rejeitado.",
+      "learningObjective": "Ligar a rejeição de Israel à rejeição da palavra do Senhor.",
       "evidence": [
-        "1 Samuel 8:7"
-      ]
+        "1 Samuel 8:7",
+        "1 Samuel 15:23"
+      ],
+      "link": {
+        "a": [
+          "rejeitando",
+          "pedirem",
+          "Samuel"
+        ],
+        "b": [
+          "rejeitaste",
+          "palavra do Senhor",
+          "rei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel rejeita o Senhor, e Samuel mostra depois que rejeitar a palavra de Deus tem preço."
+      }
     },
     {
       "id": "samuel-cam-samuel-samuel-02-israel-pede-um-rei-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "1 Samuel 8:7",
         "Juízes 8:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "reine",
+          "Atenda",
+          "rejeitando"
+        ],
+        "b": [
+          "dominará",
+          "Gideão",
+          "filho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo rejeita o reinado do Senhor, e Gideão já dissera que só o Senhor dominaria."
+      }
     },
     {
       "id": "samuel-pro-samuel-samuel-02-israel-pede-um-rei-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "1 Samuel 8:7",
         "Êxodo 15:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "rejeitando",
+          "Atenda",
+          "voz do povo"
+        ],
+        "b": [
+          "reinará",
+          "sempre",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel rejeita o Senhor, mas o Senhor reina para sempre: a rejeição não muda o reino.",
+        "ask": true
+      }
     }
   ]
 }

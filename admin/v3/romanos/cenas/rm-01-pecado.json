@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 3:23 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 3:23 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 3:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
+      "prompt": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
+      "cue": "Que palavra liga Romanos 3:23 a Romanos 5:12?",
       "verseRef": "Romanos 3:23",
       "passageText": "Porque todos pecaram e carecem da glória de Deus,",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque todos pecaram e carecem da glória de Deus,"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Judeus e gentios estão todos sob o pecado e precisam do evangelho."
+        "ref": "Romanos 5:12",
+        "text": "Assim como por um só homem o pecado entrou no mundo, e pelo pecado a morte, assim também a morte passou a todos os homens, visto que todos pecaram."
       },
       "options": [
         {
           "id": "a",
-          "text": "Todos precisam de Deus"
+          "text": "Glória: a glória de Deus que falta a todos"
         },
         {
           "id": "b",
-          "text": "Só alguns pecaram"
+          "text": "Pecaram: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A lei salva sozinha"
+          "text": "Mundo: o mundo fora do evangelho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos pecaram e carecem da glória de Deus",
-      "feedbackCorrect": "Todos pecaram e carecem da glória: ninguém se basta diante de Deus.",
+      "feedbackCorrect": "Pecaram aparece nos dois versos: todos pecaram, e o pecado entrou no mundo.",
       "feedbackWrong": {
-        "b": "O texto diz todos, sem deixar um grupo de fora.",
-        "c": "A lei mostra o pecado; ela não justifica ninguém."
+        "a": "Glória está só em Romanos 3:23. Procure a palavra que está nos dois versos.",
+        "c": "Mundo está só em Romanos 5:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem o versículo inclui.",
-      "learningObjective": "Ligar Romanos 3:23 à necessidade universal do evangelho.",
+      "hint": "Veja o que todos fizeram.",
+      "learningObjective": "Ligar o pecado de todos ao relato de Romanos 5.",
       "evidence": [
-        "Romanos 3:23"
-      ]
+        "Romanos 3:23",
+        "Romanos 5:12"
+      ],
+      "link": {
+        "a": [
+          "pecaram",
+          "glória",
+          "carecem"
+        ],
+        "b": [
+          "pecaram",
+          "mundo",
+          "homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra pecaram aparece nos dois textos: todos pecaram, e o pecado entrou no mundo."
+      }
     },
     {
       "id": "romanos-cam-rm-01-pecado-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Romanos 3:22",
         "Habacuque 2:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os que creem",
+          "para todos",
+          "não há distinção"
+        ],
+        "b": [
+          "justo",
+          "soberbo",
+          "afastará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem crê é o justo de Habacuque: viver pela fé, e não pela soberba."
+      }
     },
     {
       "id": "romanos-pro-rm-01-pecado-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Romanos 3:24",
         "Gênesis 15:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "gratuitamente",
+          "através da redenção",
+          "Cristo Jesus"
+        ],
+        "b": [
+          "imputado como justiça",
+          "Senhor",
+          "creu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gratuitamente Deus conta como justiça o que nasce da fé, e Gênesis já diz isso.",
+        "ask": true
+      }
     }
   ]
 }

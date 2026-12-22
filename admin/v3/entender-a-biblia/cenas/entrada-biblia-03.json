@@ -361,9 +361,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 12:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 12:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 12:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
+      "prompt": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
+      "cue": "Que palavra liga Gênesis 12:1 a Gênesis 11:28?",
       "verseRef": "Gênesis 12:1",
       "passageText": "O Senhor disse a Abrão: Saia da sua terra, de sua parentela e da casa de seu pai e vá para a terra que eu lhe mostrarei.",
       "passageA": {
@@ -371,36 +371,54 @@
         "text": "Saia da sua terra, de sua parentela e da casa de seu pai"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Abrão vivia em Harã com a família do pai e tinha setenta e cinco anos."
+        "ref": "Gênesis 11:28",
+        "text": "E Harã morreu na terra de seu nascimento, em Ur dos Caldeus, na presença de seu pai Terá, que ainda estava vivo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abrão busca terras melhores"
+          "text": "Terra: a terra natal e a terra prometida"
         },
         {
           "id": "b",
-          "text": "Abrão foge de um inimigo"
+          "text": "Parentela: a família deixada para trás"
         },
         {
           "id": "c",
-          "text": "O Senhor chama Abrão a sair"
+          "text": "Ur: a cidade natal de Abrão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Saia da sua terra",
-      "feedbackCorrect": "A partida não nasce de um plano de Abrão: é o Senhor quem chama.",
+      "feedbackCorrect": "Terra aparece nos dois versos: a terra de onde Deus tira Abrão.",
       "feedbackWrong": {
-        "a": "A ideia não é de Abrão; o versículo começa com o Senhor falando.",
-        "b": "O texto não fala de inimigo; fala de uma ordem do Senhor."
+        "b": "Parentela está só em Gênesis 12:1. Procure a palavra que está nos dois versos.",
+        "c": "Ur está só em Gênesis 11:28. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem fala no começo do versículo.",
-      "learningObjective": "Ligar a partida de Abrão ao chamado do Senhor.",
+      "hint": "De onde Abrão precisa sair?",
+      "learningObjective": "Ligar a saída de Abrão da sua terra à terra de onde ele já saiu antes.",
       "evidence": [
-        "Gênesis 12:1"
-      ]
+        "Gênesis 12:1",
+        "Gênesis 11:28"
+      ],
+      "link": {
+        "a": [
+          "da sua terra",
+          "de sua parentela",
+          "seu pai"
+        ],
+        "b": [
+          "na terra",
+          "Ur dos Caldeus",
+          "Harã morreu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra de Gênesis 11 ficou para trás; Deus manda Abrão para outra terra."
+      }
     },
     {
       "id": "entender-a-biblia-cam-entrada-biblia-03-01",
@@ -625,7 +643,7 @@
       },
       "passageB": {
         "ref": "Gênesis 11:4",
-        "text": "façamos um nome para nós"
+        "text": "Disseram: Venham, edifiquemos uma cidade e uma torre cujo topo chegue até os céus e façamos um nome para nós, para que não sejamos espalhados por toda a terra."
       },
       "options": [
         {
@@ -654,7 +672,24 @@
       "evidence": [
         "Gênesis 12:2",
         "Gênesis 11:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "engrandecendo",
+          "o seu",
+          "nome"
+        ],
+        "b": [
+          "até os céus",
+          "uma cidade",
+          "espalhados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Babel tenta se engrandecer subindo até os céus; a Abrão, é Deus quem engrandece o nome."
+      }
     },
     {
       "id": "entender-a-biblia-pro-entrada-biblia-03-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Gênesis 12:3",
         "Gálatas 3:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as famílias",
+          "da terra",
+          "serão benditas"
+        ],
+        "b": [
+          "todos os povos",
+          "proclamou primeiro",
+          "pela fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A bênção prometida às famílias da terra se cumpre quando o evangelho alcança todos os povos.",
+        "ask": true
+      }
     }
   ]
 }

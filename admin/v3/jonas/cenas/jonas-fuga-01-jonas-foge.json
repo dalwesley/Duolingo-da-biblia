@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
+      "prompt": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
+      "cue": "Que palavra liga Jonas 1:3 a Gênesis 4:16?",
       "verseRef": "Jonas 1:3",
       "passageText": "Jonas se dispôs a fugir da presença do Senhor e partiu para Társis. Desceu a Jope, onde encontrou um navio que ia para Társis. Pagou a passagem e embarcou, com a intenção de ir com eles para Társis, distante da presença do Senhor.",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "Jonas se dispôs a fugir da presença do Senhor e partiu para Társis. Desceu a Jope, onde encontrou um navio que ia para Társis. Pagou a passagem e embarcou, com a intenção de ir com eles para Társis, distante da presença do Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus chamou Jonas para ir a Nínive, não para longe dele."
+        "ref": "Gênesis 4:16",
+        "text": "E Caim afastou-se da presença do Senhor e foi residir na terra de Node, ao oriente do Éden."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jonas obedece ao chamado"
+          "text": "Társis: Jonas foge para a cidade de Társis"
         },
         {
           "id": "b",
-          "text": "Jonas foge da presença"
+          "text": "Presença: Jonas foge da presença do Senhor"
         },
         {
           "id": "c",
-          "text": "Jonas prega em Nínive"
+          "text": "Navio: Jonas embarca num navio para Társis"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Jonas se dispôs a fugir da presença do Senhor",
-      "feedbackCorrect": "Em vez de ir a Nínive, Jonas foge da presença do Senhor.",
+      "evidenceSpan": "fugir da presença do Senhor",
+      "feedbackCorrect": "Presença aparece nos dois versos: Jonas e Caim se afastam da presença do Senhor.",
       "feedbackWrong": {
-        "a": "Ele faz o contrário do chamado, fugindo para Társis.",
-        "c": "Ele ainda não prega; está embarcando para fugir."
+        "a": "Társis está só em Jonas 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Navio está só em Jonas 1:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare o destino escolhido com o chamado.",
-      "learningObjective": "Ligar a fuga de Jonas ao chamado que ele recusa.",
+      "hint": "Veja o que Jonas quer deixar para trás.",
+      "learningObjective": "Ligar a fuga de Jonas à fuga de Caim da presença do Senhor.",
       "evidence": [
-        "Jonas 1:3"
-      ]
+        "Jonas 1:3",
+        "Gênesis 4:16"
+      ],
+      "link": {
+        "a": [
+          "presença",
+          "Társis",
+          "navio"
+        ],
+        "b": [
+          "presença",
+          "Caim",
+          "Éden"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas foge da presença do Senhor, como Caim, que se afasta dela para residir em Node."
+      }
     },
     {
       "id": "jonas-cam-jonas-fuga-01-jonas-foge-01",
@@ -647,7 +665,24 @@
       "evidence": [
         "Jonas 1:3",
         "Salmos 139:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "distante",
+          "Társis",
+          "desceu a Jope"
+        ],
+        "b": [
+          "ausentarei",
+          "teu Espírito",
+          "poderei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas tenta ficar distante de Deus; o salmo diz que nenhum lugar lhe dá ausência dele."
+      }
     },
     {
       "id": "jonas-pro-jonas-fuga-01-jonas-foge-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Jonas 1:2",
         "Mateus 12:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "clame contra ela",
+          "malícia subiu",
+          "grande cidade"
+        ],
+        "b": [
+          "pregação de Jonas",
+          "aqui está",
+          "se levantarão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas recebe ordem de clamar contra Nínive; Mateus diz que a pregação foi ouvida.",
+        "ask": true
+      }
     }
   ]
 }

@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Obadias 1:4 comunica que se liga a este contexto?",
-      "prompt": "O que Obadias 1:4 comunica que se liga a este contexto?",
-      "cue": "O que Obadias 1:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
+      "prompt": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
+      "cue": "Que palavra liga Obadias 1:4 a Isaías 14:13?",
       "verseRef": "Obadias 1:4",
       "passageText": "Se te remontares como águia e puseres o teu ninho entre as estrelas, de lá eu te derribarei, diz o Senhor.",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "Se te remontares como águia e puseres o teu ninho entre as estrelas, de lá eu te derribarei, diz o Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Edom se esconde no alto achando que ninguém o alcança."
+        "ref": "Isaías 14:13",
+        "text": "E tu dizias no teu coração: Eu subirei ao céu; acima das estrelas de Deus exaltarei o meu trono e no monte da congregação me assentarei, nas extremidades do norte;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Altura que impede Deus"
+          "text": "Estrelas: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus derruba do alto"
+          "text": "Derribarei: só em Obadias 1:4"
         },
         {
           "id": "c",
-          "text": "Ninho fora do alcance"
+          "text": "Águia: só em Obadias 1:4"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "de lá eu te derribarei, diz o Senhor",
-      "feedbackCorrect": "Mesmo entre as estrelas, Deus derrubaria Edom de lá.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "entre as estrelas",
+      "feedbackCorrect": "Estrelas aparece nos dois versos: é o alto que Edom quer alcançar.",
       "feedbackWrong": {
-        "a": "A altura não impede Deus; ele alcança Edom lá.",
-        "c": "O ninho alto está justamente ao alcance de Deus."
+        "b": "Derribarei está só em Obadias 1:4. Procure a palavra que está nos dois versos.",
+        "c": "Águia está só em Obadias 1:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de onde Deus derruba.",
-      "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+      "hint": "Procure o lugar alto onde Edom põe o ninho.",
+      "learningObjective": "Ligar o orgulho de Edom ao de quem quis subir acima das estrelas.",
       "evidence": [
-        "Obadias 1:4"
-      ]
+        "Obadias 1:4",
+        "Isaías 14:13"
+      ],
+      "link": {
+        "a": [
+          "estrelas",
+          "derribarei",
+          "águia"
+        ],
+        "b": [
+          "estrelas",
+          "subirei ao céu",
+          "exaltarei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Edom põe o ninho entre as estrelas; o rei de Isaías quis subir acima delas."
+      }
     },
     {
       "id": "obadias-cam-ob-03-soberba-01",
@@ -647,7 +665,24 @@
       "evidence": [
         "Obadias 1:4",
         "Jeremias 49:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "entre as estrelas",
+          "diz o Senhor",
+          "como águia"
+        ],
+        "b": [
+          "alturas dos montes",
+          "arrogância",
+          "o temor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As estrelas e as alturas dos montes são o alto onde Edom se acha seguro; dali Deus o derruba."
+      }
     },
     {
       "id": "obadias-pro-ob-03-soberba-01",
@@ -861,9 +896,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Obadias 1:3 a Provérbios 16:18?",
-      "prompt": "O que liga Obadias 1:3 a Provérbios 16:18?",
-      "cue": "O que liga Obadias 1:3 a Provérbios 16:18?",
+      "question": "O que liga Obadias 1:3 a Isaías 2:17?",
+      "prompt": "O que liga Obadias 1:3 a Isaías 2:17?",
+      "cue": "O que liga Obadias 1:3 a Isaías 2:17?",
       "verseRef": "Obadias 1:3",
       "passageText": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?",
       "passageA": {
@@ -871,13 +906,13 @@
         "text": "A soberba do teu coração te enganou, ó tu que habitas nas fendas das rochas, na tua alta morada e dizes em teu coração: Quem me derrubará por terra?"
       },
       "passageB": {
-        "ref": "Provérbios 16:18",
-        "text": "A soberba precede a ruína, e a altivez do espírito, a queda."
+        "ref": "Isaías 2:17",
+        "text": "E o orgulho do homem será humilhado, e a altivez dos seres humanos será derrubada; somente o Senhor será exaltado naquele dia."
       },
       "options": [
         {
           "id": "a",
-          "text": "Orgulho termina em queda"
+          "text": "Deus abate o orgulho humano"
         },
         {
           "id": "b",
@@ -885,23 +920,41 @@
         },
         {
           "id": "c",
-          "text": "Queda sem soberba antes"
+          "text": "Só o humilde é derrubado"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "A soberba do teu coração te enganou",
-      "feedbackCorrect": "Provérbios diz em frase o que Obadias mostra acontecendo com Edom.",
+      "feedbackCorrect": "Edom pergunta quem o derruba; Isaías responde que o orgulho do homem será humilhado.",
       "feedbackWrong": {
-        "b": "Obadias mostra a altura sem proteger o soberbo.",
-        "c": "Nos dois textos a soberba vem antes da queda."
+        "b": "Isaías diz que a altivez será derrubada, não protegida.",
+        "c": "Isaías fala do orgulho humilhado, não do humilde."
       },
-      "hint": "Veja o que antecede a ruína.",
+      "hint": "Veja o que acontece com o orgulho do homem.",
       "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
       "evidence": [
         "Obadias 1:3",
-        "Provérbios 16:18"
-      ]
+        "Isaías 2:17"
+      ],
+      "link": {
+        "a": [
+          "Quem me derrubará",
+          "te enganou",
+          "fendas das rochas"
+        ],
+        "b": [
+          "será humilhado",
+          "seres humanos",
+          "naquele dia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Edom pergunta quem o derruba; Isaías responde que o orgulho do homem será humilhado.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Obadias 1:21 comunica que se liga a este contexto?",
-      "prompt": "O que Obadias 1:21 comunica que se liga a este contexto?",
-      "cue": "O que Obadias 1:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
+      "prompt": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
+      "cue": "Que palavra liga Obadias 1:21 a Salmos 2:6?",
       "verseRef": "Obadias 1:21",
       "passageText": "E surgirão salvadores ao monte Sião, para julgar a montanha de Esaú; e o reino será do Senhor.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E surgirão salvadores ao monte Sião, para julgar a montanha de Esaú; e o reino será do Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois do juízo, o livro termina afirmando quem reina."
+        "ref": "Salmos 2:6",
+        "text": "Eu, porém, estabeleci o meu Rei sobre o meu santo monte Sião."
       },
       "options": [
         {
           "id": "a",
-          "text": "Edom reina para sempre"
+          "text": "Sião: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Sião sem nenhum livramento"
+          "text": "Salvadores: só em Obadias 1:21"
         },
         {
           "id": "c",
-          "text": "O reino é do Senhor"
+          "text": "Esaú: só em Obadias 1:21"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "o reino será do Senhor",
-      "feedbackCorrect": "A última frase do livro entrega o reino ao Senhor.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "surgirão salvadores ao monte Sião",
+      "feedbackCorrect": "Sião aparece nos dois versos: dali vem o juízo e o reino do Senhor.",
       "feedbackWrong": {
-        "a": "Quem reina no fim é o Senhor, não Edom.",
-        "b": "Em Sião há salvadores e juízo; o reino é do Senhor."
+        "b": "Salvadores está só em Obadias 1:21. Procure a palavra que está nos dois versos.",
+        "c": "Esaú está só em Obadias 1:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Leia a última frase do livro.",
-      "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+      "hint": "Procure o monte de onde saem os salvadores.",
+      "learningObjective": "Ligar o monte Sião ao rei que Deus estabelece.",
       "evidence": [
-        "Obadias 1:21"
-      ]
+        "Obadias 1:21",
+        "Salmos 2:6"
+      ],
+      "link": {
+        "a": [
+          "Sião",
+          "salvadores",
+          "Esaú"
+        ],
+        "b": [
+          "Sião",
+          "estabeleci",
+          "o meu Rei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sião é o monte do Rei: dele sairão os salvadores que julgam Esaú."
+      }
     },
     {
       "id": "obadias-cam-obadias-obadias-02-o-reino-sera-do-senh-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Obadias 1:21",
         "Salmos 82:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "surgirão salvadores",
+          "monte Sião",
+          "Esaú"
+        ],
+        "b": [
+          "Levanta-te, ó Deus",
+          "a terra",
+          "pertence"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salvadores surgem em Sião, e o salmo pede que Deus se levante para julgar."
+      }
     },
     {
       "id": "obadias-pro-obadias-obadias-02-o-reino-sera-do-senh-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Obadias 1:21",
         "Salmos 22:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "julgar a montanha",
+          "surgirão salvadores",
+          "Sião"
+        ],
+        "b": [
+          "governa sobre",
+          "pertence ao Senhor",
+          "as nações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Julgar a montanha de Esaú é o modo como o Senhor governa; o reino é dele.",
+        "ask": true
+      }
     }
   ]
 }

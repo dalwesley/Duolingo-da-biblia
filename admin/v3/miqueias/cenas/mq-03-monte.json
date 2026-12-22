@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Miqueias 4:2 comunica que se liga a este contexto?",
-      "prompt": "O que Miqueias 4:2 comunica que se liga a este contexto?",
-      "cue": "O que Miqueias 4:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
+      "prompt": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
+      "cue": "Que palavra liga Miqueias 4:2 a Salmos 2:6?",
       "verseRef": "Miqueias 4:2",
       "passageText": "E muitas nações irão e dirão: Venham, subamos ao monte do Senhor e à casa do Deus de Jacó, para que nos ensine os seus caminhos, e andemos pelas suas veredas; porque de Sião procederá a lei, e a palavra do Senhor, de Jerusalém.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "E muitas nações irão e dirão: Venham, subamos ao monte do Senhor e à casa do Deus de Jacó, para que nos ensine os seus caminhos, e andemos pelas suas veredas; porque de Sião procederá a lei, e a palavra do Senhor, de Jerusalém."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Povos de muitos lugares buscam a instrução que sai de Sião."
+        "ref": "Salmos 2:6",
+        "text": "Eu, porém, estabeleci o meu Rei sobre o meu santo monte Sião."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povos sobem para guerrear"
+          "text": "Sião: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Nações sobem para ensinar Deus"
+          "text": "Nações: só em Miqueias 4:2"
         },
         {
           "id": "c",
-          "text": "Nações buscam aprender de Deus"
+          "text": "Veredas: só em Miqueias 4:2"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "para que nos ensine os seus caminhos",
-      "feedbackCorrect": "Os povos sobem porque querem ser ensinados por Deus.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "porque de Sião procederá a lei",
+      "feedbackCorrect": "Sião aparece nos dois versos: dali sai a lei do Senhor.",
       "feedbackWrong": {
-        "a": "A subida não é para travar guerra no monte.",
-        "b": "Eles pedem ensino a Deus, não o oferecem a ele."
+        "b": "Nações está só em Miqueias 4:2. Procure a palavra que está nos dois versos.",
+        "c": "Veredas está só em Miqueias 4:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o motivo da subida no versículo.",
-      "learningObjective": "Ligar a subida das nações ao desejo de aprender.",
+      "hint": "Procure o lugar de onde sai a lei.",
+      "learningObjective": "Ligar a lei que sai de Sião ao ensino que atrai as nações.",
       "evidence": [
-        "Miqueias 4:2"
-      ]
+        "Miqueias 4:2",
+        "Salmos 2:6"
+      ],
+      "link": {
+        "a": [
+          "Sião",
+          "nações",
+          "veredas"
+        ],
+        "b": [
+          "Sião",
+          "estabeleci",
+          "o meu Rei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sião é o monte de onde sai a lei, e ali o Rei é estabelecido."
+      }
     },
     {
       "id": "miqueias-cam-mq-03-monte-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Miqueias 4:2",
         "Isaías 2:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nações irão",
+          "procederá a lei",
+          "palavra do Senhor"
+        ],
+        "b": [
+          "povos virão",
+          "Deus de Jacó",
+          "em suas veredas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nações e povos vêm ao monte de Deus para ser ensinados nos seus caminhos."
+      }
     },
     {
       "id": "miqueias-pro-mq-03-monte-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Miqueias 4:2",
         "Apocalipse 21:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pelas suas veredas",
+          "procederá a lei",
+          "subamos ao monte"
+        ],
+        "b": [
+          "à sua luz",
+          "reis da terra",
+          "a sua glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Andar pelas veredas de Deus é andar na sua luz, como a promessa mostra.",
+        "ask": true
+      }
     }
   ]
 }

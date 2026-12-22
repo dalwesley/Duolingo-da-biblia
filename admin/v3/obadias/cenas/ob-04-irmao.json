@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Obadias 1:11 comunica que se liga a este contexto?",
-      "prompt": "O que Obadias 1:11 comunica que se liga a este contexto?",
-      "cue": "O que Obadias 1:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Obadias 1:11 a Joel 3:3?",
+      "prompt": "Que palavra liga Obadias 1:11 a Joel 3:3?",
+      "cue": "Que palavra liga Obadias 1:11 a Joel 3:3?",
       "verseRef": "Obadias 1:11",
       "passageText": "No dia em que o enfrentaste, quando os estranhos levaram os bens e os estrangeiros entraram pelas portas, lançando sortes sobre Jerusalém, tu também eras um deles.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "No dia em que o enfrentaste, quando os estranhos levaram os bens e os estrangeiros entraram pelas portas, lançando sortes sobre Jerusalém, tu também eras um deles."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No dia do ataque, Edom ficou do lado oposto ao do irmão."
+        "ref": "Joel 3:3",
+        "text": "E lançaram sorte sobre o meu povo, deram um menino por uma meretriz, e venderam uma menina por vinho, para que se embriagassem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Edom era como invasor"
+          "text": "Sortes: a mesma sorte nos dois versos"
         },
         {
           "id": "b",
-          "text": "Edom ficou longe da cidade"
+          "text": "Estranhos: só em Obadias 1:11"
         },
         {
           "id": "c",
-          "text": "Edom defendeu o irmão"
+          "text": "Bens: só em Obadias 1:11"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "tu também eras um deles",
-      "feedbackCorrect": "Edom não defendeu Jacó; foi contado como um dos invasores.",
+      "evidenceSpan": "lançando sortes sobre Jerusalém",
+      "feedbackCorrect": "Sorte aparece nos dois versos: lançar sortes sobre a cidade é o mesmo gesto.",
       "feedbackWrong": {
-        "b": "Edom estava presente e participando, não longe.",
-        "c": "Edom enfrentou o irmão, não o defendeu."
+        "b": "Estranhos está só em Obadias 1:11. Procure a palavra que está nos dois versos.",
+        "c": "Bens está só em Obadias 1:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como Edom é contado.",
-      "learningObjective": "Relacionar o texto da cena com o contexto ou texto ligado.",
+      "hint": "Procure o gesto de lançar algo sobre a cidade.",
+      "learningObjective": "Ligar a partilha de Jerusalém pelos estrangeiros ao lançar de sortes em Joel.",
       "evidence": [
-        "Obadias 1:11"
-      ]
+        "Obadias 1:11",
+        "Joel 3:3"
+      ],
+      "link": {
+        "a": [
+          "sortes",
+          "estranhos",
+          "entraram pelas portas"
+        ],
+        "b": [
+          "sorte",
+          "meu povo",
+          "por vinho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lançar sortes sobre Jerusalém é a mesma ação que Joel descreve contra o povo."
+      }
     },
     {
       "id": "obadias-cam-ob-04-irmao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Obadias 1:11",
         "Salmos 137:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tu também eras",
+          "levaram os bens",
+          "entraram pelas portas"
+        ],
+        "b": [
+          "filhos de Edom",
+          "Lembra-te, Senhor",
+          "dia de Jerusalém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Edom estava entre os que saquearam; o salmo lembra os filhos de Edom naquele dia."
+      }
     },
     {
       "id": "obadias-pro-ob-04-irmao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Obadias 1:10",
         "Ezequiel 25:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "teu irmão Jacó",
+          "cobrir-te-ás de vergonha",
+          "serás exterminado"
+        ],
+        "b": [
+          "casa de Judá",
+          "Senhor Deus",
+          "se vingar dela"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O irmão Jacó de Obadias é a casa de Judá em Ezequiel: Edom agiu contra ele.",
+        "ask": true
+      }
     }
   ]
 }

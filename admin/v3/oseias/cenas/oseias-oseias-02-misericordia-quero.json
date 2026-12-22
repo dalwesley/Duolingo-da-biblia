@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Oseias 6:6 comunica que se liga a este contexto?",
-      "prompt": "O que Oseias 6:6 comunica que se liga a este contexto?",
-      "cue": "O que Oseias 6:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Oseias 6:6 a Êxodo 34:6?",
+      "prompt": "Que palavra liga Oseias 6:6 a Êxodo 34:6?",
+      "cue": "Que palavra liga Oseias 6:6 a Êxodo 34:6?",
       "verseRef": "Oseias 6:6",
       "passageText": "Porque o que eu desejo é a misericórdia e não o sacrifício e o conhecimento de Deus mais do que os holocaustos",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Porque o que eu desejo é a misericórdia e não o sacrifício e o conhecimento de Deus mais do que os holocaustos"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo oferecia sacrifícios sem amor fiel a Deus."
+        "ref": "Êxodo 34:6",
+        "text": "E, passando o Senhor por diante dele, exclamou: \"O Senhor, o Senhor Deus é compassivo, clemente, longânime e grande em misericórdia e fidelidade;\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus quer amor fiel"
+          "text": "Sacrifício: Deus recusa sacrifícios em Oseias"
         },
         {
           "id": "b",
-          "text": "Deus ignora o coração"
+          "text": "Misericórdia: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Oferta substitui o coração"
+          "text": "Conhecimento: o conhecimento de Deus em Oseias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "eu desejo é a misericórdia e não o sacrifício",
-      "feedbackCorrect": "O contexto e o versículo apontam para o mesmo desejo de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o que eu desejo é a misericórdia",
+      "feedbackCorrect": "Misericórdia aparece nos dois versos: Deus é grande em misericórdia e fidelidade.",
       "feedbackWrong": {
-        "b": "O versículo inteiro mostra Deus olhando para o coração do povo.",
-        "c": "Deus recusa justamente a oferta que tenta substituir o coração."
+        "a": "Sacrifício está só em Oseias 6:6. Procure a palavra que está nos dois versos.",
+        "c": "Conhecimento está só em Oseias 6:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ligue a oferta citada ao que Deus deseja.",
-      "learningObjective": "Ligar Oseias 6:6 ao contexto do culto sem coração.",
+      "hint": "Veja como Deus se descreve a Moisés.",
+      "learningObjective": "Ligar a misericórdia que Deus quer à que ele mesmo proclama.",
       "evidence": [
-        "Oseias 6:6"
-      ]
+        "Oseias 6:6",
+        "Êxodo 34:6"
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "sacrifício",
+          "conhecimento de Deus"
+        ],
+        "b": [
+          "misericórdia",
+          "longânime",
+          "exclamou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus quer misericórdia, e Êxodo mostra o próprio Senhor como misericordioso."
+      }
     },
     {
       "id": "oseias-cam-oseias-oseias-02-misericordia-quero-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Oseias 6:6",
         "Mateus 12:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "holocaustos",
+          "desejo",
+          "Deus"
+        ],
+        "b": [
+          "sacrifícios",
+          "inocentes",
+          "condenado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Holocaustos e sacrifícios são a mesma oferta, que Deus põe depois do amor fiel."
+      }
     },
     {
       "id": "oseias-pro-oseias-oseias-02-misericordia-quero-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Oseias 6:6",
         "Mateus 9:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "holocaustos",
+          "desejo"
+        ],
+        "b": [
+          "pecadores",
+          "aprendam",
+          "significa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Oseias põe a misericórdia de Deus; Jesus a vive ao chamar os pecadores.",
+        "ask": true
+      }
     }
   ]
 }

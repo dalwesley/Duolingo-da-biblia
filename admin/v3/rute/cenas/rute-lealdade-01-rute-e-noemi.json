@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Rute 1:16 comunica que se liga a este contexto?",
-      "prompt": "O que Rute 1:16 comunica que se liga a este contexto?",
-      "cue": "O que Rute 1:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Rute 1:16 a Romanos 9:25?",
+      "prompt": "Que palavra liga Rute 1:16 a Romanos 9:25?",
+      "cue": "Que palavra liga Rute 1:16 a Romanos 9:25?",
       "verseRef": "Rute 1:16",
       "passageText": "Disse, porém, Rute: Não me instes para que te deixe e me obrigue a não seguir-te; porque, aonde quer que tu fores, eu irei, e onde quer que pousares à noite, ali pousarei eu; o teu povo é o meu povo, e o teu Deus é o meu Deus.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Disse, porém, Rute: Não me instes para que te deixe e me obrigue a não seguir-te; porque, aonde quer que tu fores, eu irei, e onde quer que pousares à noite, ali pousarei eu; o teu povo é o meu povo, e o teu Deus é o meu Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Uma moabita decide ficar com Noemi e seguir com ela para Belém."
+        "ref": "Romanos 9:25",
+        "text": "Assim como também diz em Oséias: Chamarei meu povo ao que não era meu povo; e amada, à que não era amada."
       },
       "options": [
         {
           "id": "a",
-          "text": "Volta para Moabe"
+          "text": "Sepultada: Rute quer morrer em Moabe"
         },
         {
           "id": "b",
-          "text": "Busca por casamento"
+          "text": "Povo: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Lealdade que escolhe ficar"
+          "text": "Amada: Deus ama quem não era amada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o teu povo é o meu povo",
-      "feedbackCorrect": "Ela escolhe ficar: povo, Deus e caminho de Noemi viram os dela.",
+      "feedbackCorrect": "Povo aparece nos dois versos: Rute escolhe o povo de Noemi, e Romanos cita Oseias sobre o povo chamado de seu.",
       "feedbackWrong": {
-        "a": "Voltar era o caminho de Órfa, que ela recusa.",
-        "b": "Nenhum casamento é mencionado na decisão dela."
+        "a": "Sepultada está só em Rute 1:16. Procure a palavra que está nos dois versos.",
+        "c": "Amada está só em Romanos 9:25. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ela diz sobre povo e Deus.",
-      "learningObjective": "Ligar Rute 1:16 à lealdade que escolhe ficar.",
+      "hint": "Veja de que povo Rute quer fazer parte.",
+      "learningObjective": "Ligar a escolha de Rute por um novo povo ao povo chamado de seu.",
       "evidence": [
-        "Rute 1:16"
-      ]
+        "Rute 1:16",
+        "Romanos 9:25"
+      ],
+      "link": {
+        "a": [
+          "eu irei",
+          "o teu povo",
+          "o teu Deus"
+        ],
+        "b": [
+          "amada",
+          "chamarei",
+          "povo"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Rute escolhe o povo de Noemi, e Oséias fala de um povo chamado de seu."
+      }
     },
     {
       "id": "rute-cam-rute-lealdade-01-rute-e-noemi-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Rute 1:16",
         "2 Samuel 15:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "eu irei",
+          "o teu povo",
+          "o teu Deus"
+        ],
+        "b": [
+          "estará",
+          "morte",
+          "servo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute promete ir aonde Noemi for, como Itai promete estar onde o rei estiver."
+      }
     },
     {
       "id": "rute-pro-rute-lealdade-01-rute-e-noemi-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Rute 1:16",
         "Mateus 1:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "o teu povo",
+          "tu fores",
+          "ali pousarei eu"
+        ],
+        "b": [
+          "de Rute",
+          "Obede",
+          "Salmon"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute faz do povo de Noemi o seu povo, e entra na linhagem que chega a Jesus.",
+        "ask": true
+      }
     }
   ]
 }

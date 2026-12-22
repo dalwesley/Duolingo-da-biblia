@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Miqueias 6:8 comunica que se liga a este contexto?",
-      "prompt": "O que Miqueias 6:8 comunica que se liga a este contexto?",
-      "cue": "O que Miqueias 6:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
+      "prompt": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
+      "cue": "Que palavra liga Miqueias 6:8 a Deuteronômio 10:12?",
       "verseRef": "Miqueias 6:8",
       "passageText": "Já te foi declarado, ó homem, o que é bom; e o que o SENHOR exige de ti é que pratiques a justiça, ames a misericórdia e andes humildemente com o teu Deus.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Já te foi declarado, ó homem, o que é bom; e o que o SENHOR exige de ti é que pratiques a justiça, ames a misericórdia e andes humildemente com o teu Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus já declarou ao homem o que é bom."
+        "ref": "Deuteronômio 10:12",
+        "text": "Agora, pois, ó Israel, o que o SENHOR, teu Deus, requer de ti é que o temas, andes em todos os seus caminhos, o ames e sirvas ao SENHOR, teu Deus, com todo o teu coração e com toda a tua alma."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ofertas grandes pagam o perdão"
+          "text": "Andes: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Justiça com misericórdia e humildade"
+          "text": "Justiça: só em Miqueias 6:8"
         },
         {
           "id": "c",
-          "text": "Deus nada declarou ao homem"
+          "text": "Temas: só em Deuteronômio 10:12"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "pratiques a justiça, ames a misericórdia",
-      "feedbackCorrect": "Deus já declarou o caminho: vida justa, bondosa e humilde.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "andes humildemente com o teu Deus",
+      "feedbackCorrect": "Andes aparece nos dois versos: andar com Deus é andar nos seus caminhos.",
       "feedbackWrong": {
-        "a": "O texto não trata oferta grande como pagamento.",
-        "c": "Deus declara o que é bom; não fica em silêncio."
+        "b": "Justiça está só em Miqueias 6:8. Procure a palavra que está nos dois versos.",
+        "c": "Temas está só em Deuteronômio 10:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a lista que o versículo apresenta.",
-      "learningObjective": "Ligar Miqueias 6:8 ao que Deus já declarou.",
+      "hint": "Procure o verbo de caminho que aparece nos dois versos.",
+      "learningObjective": "Ligar o andar humilde com Deus ao andar nos caminhos do Senhor.",
       "evidence": [
-        "Miqueias 6:8"
-      ]
+        "Miqueias 6:8",
+        "Deuteronômio 10:12"
+      ],
+      "link": {
+        "a": [
+          "andes",
+          "justiça",
+          "misericórdia"
+        ],
+        "b": [
+          "andes",
+          "temas",
+          "sirvas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Andar com Deus em humildade é andar nos caminhos que ele pede."
+      }
     },
     {
       "id": "miqueias-cam-miqueias-miqueias-01-o-senhor-requer-de-t-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Miqueias 6:8",
         "1 Samuel 15:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pratiques a justiça",
+          "ames a misericórdia",
+          "ó homem"
+        ],
+        "b": [
+          "obedecer é melhor",
+          "sacrificar",
+          "carneiros"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Praticar o que Deus pede vale mais que ofertar: obedecer é melhor que sacrificar."
+      }
     },
     {
       "id": "miqueias-pro-miqueias-miqueias-01-o-senhor-requer-de-t-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Miqueias 6:8",
         "Oseias 6:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ames a misericórdia",
+          "pratiques a justiça",
+          "andes humildemente"
+        ],
+        "b": [
+          "não o sacrifício",
+          "holocaustos",
+          "conhecimento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus quer misericórdia no lugar de sacrifício vazio, como diz Oseias.",
+        "ask": true
+      }
     }
   ]
 }

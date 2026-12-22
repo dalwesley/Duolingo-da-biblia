@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lamentações 3:21 comunica que se liga a este contexto?",
-      "prompt": "O que Lamentações 3:21 comunica que se liga a este contexto?",
-      "cue": "O que Lamentações 3:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
+      "prompt": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
+      "cue": "Que palavra liga Lamentações 3:21 a Salmos 71:5?",
       "verseRef": "Lamentações 3:21",
       "passageText": "Isso trarei à memória; é por isso que encontro esperança.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Isso trarei à memória; é por isso que encontro esperança."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Mesmo abatido, o poeta decide lembrar o que Deus fez."
+        "ref": "Salmos 71:5",
+        "text": "Pois tu és a minha esperança, Senhor Deus; minha confiança em ti vem desde a minha mocidade."
       },
       "options": [
         {
           "id": "a",
-          "text": "Esquecer o passado por completo"
+          "text": "Memória: só aparece em Lamentações 3:21"
         },
         {
           "id": "b",
-          "text": "Lembrar e encontrar esperança"
+          "text": "Esperança: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Negar a dor que sente"
+          "text": "Encontro: só aparece em Lamentações 3:21"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Isso trarei à memória",
-      "feedbackCorrect": "Trazer à memória o que Deus fez é o caminho para encontrar esperança.",
+      "evidenceSpan": "é por isso que encontro esperança",
+      "feedbackCorrect": "Esperança aparece nos dois versos: o poeta encontra em Deus a sua esperança.",
       "feedbackWrong": {
-        "a": "O poeta faz o contrário: decide lembrar, e não esquecer.",
-        "c": "Ele não nega a dor; lembra dela e, ainda assim, espera."
+        "a": "Memória está só em Lamentações 3:21. Procure a palavra que está nos dois versos.",
+        "c": "Encontro está só em Lamentações 3:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o poeta decide trazer à memória.",
-      "learningObjective": "Ligar a memória do poeta à esperança no Senhor.",
+      "hint": "Veja de onde vem a esperança do poeta.",
+      "learningObjective": "Ligar a esperança que nasce da lembrança à esperança que está no Senhor.",
       "evidence": [
-        "Lamentações 3:21"
-      ]
+        "Lamentações 3:21",
+        "Salmos 71:5"
+      ],
+      "link": {
+        "a": [
+          "esperança",
+          "trarei à memória",
+          "encontro"
+        ],
+        "b": [
+          "esperança",
+          "Senhor Deus",
+          "mocidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos dizem que a esperança vem de Deus, não da força do próprio poeta."
+      }
     },
     {
       "id": "lamentacoes-cam-lamentacoes-luto-01-como-esta-sentada-so-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Lamentações 3:23",
         "Salmos 30:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a cada manhã",
+          "fidelidade",
+          "grande"
+        ],
+        "b": [
+          "a alegria vem",
+          "o choro",
+          "a sua ira"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fidelidade de Deus se renova a cada manhã, e a alegria depois do choro também vem com ela."
+      }
     },
     {
       "id": "lamentacoes-pro-lamentacoes-luto-01-como-esta-sentada-so-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Lamentações 1:1",
         "Lucas 19:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "solitária",
+          "princesa",
+          "trabalhos forçados"
+        ],
+        "b": [
+          "chorou por ela",
+          "ao se aproximar",
+          "ver a cidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cidade solitária é a mesma por quem Jesus chorou em Lucas 19:41.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Oseias 1:2 comunica que se liga a este contexto?",
-      "prompt": "O que Oseias 1:2 comunica que se liga a este contexto?",
-      "cue": "O que Oseias 1:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Oseias 1:2 a Êxodo 34:15?",
+      "prompt": "Que palavra liga Oseias 1:2 a Êxodo 34:15?",
+      "cue": "Que palavra liga Oseias 1:2 a Êxodo 34:15?",
       "verseRef": "Oseias 1:2",
       "passageText": "No início da palavra do Senhor por meio do profeta Oséias, o Senhor lhe disse: \"Vai, toma uma mulher de prostituições, e terás filhos de prostituição; pois a terra se prostituiu, desviando-se do Senhor.\"",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "No início da palavra do Senhor por meio do profeta Oséias, o Senhor lhe disse: \"Vai, toma uma mulher de prostituições, e terás filhos de prostituição; pois a terra se prostituiu, desviando-se do Senhor.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A terra se desviou do Senhor e quebrou a aliança com ele."
+        "ref": "Êxodo 34:15",
+        "text": "Para que você não faça aliança com os moradores da terra, e não suceda que, ao se prostituírem com os deuses deles e lhes sacrificarem, alguém te convide e você coma dos seus sacrifícios."
       },
       "options": [
         {
           "id": "a",
-          "text": "A terra permaneceu fiel"
+          "text": "Mulher: Oseias recebe uma mulher em casamento"
         },
         {
           "id": "b",
-          "text": "Infidelidade quebra a aliança"
+          "text": "Prostituir: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus aprovou a infidelidade"
+          "text": "Senhor: o Senhor fala com o profeta"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "a terra se prostituiu, desviando-se do Senhor",
-      "feedbackCorrect": "O casamento mostra na vida do profeta a aliança quebrada pela terra.",
+      "feedbackCorrect": "Prostituir aparece nos dois versos: a terra se prostitui com outros deuses.",
       "feedbackWrong": {
-        "a": "O contexto e o versículo dizem que a terra se desviou.",
-        "c": "Deus expõe a infidelidade para julgar, e não para aprovar."
+        "a": "Mulher está só em Oseias 1:2. Procure a palavra que está nos dois versos.",
+        "c": "Senhor está só em Oseias 1:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ligue o casamento ao que a terra fez.",
-      "learningObjective": "Ligar o casamento de Oseias à aliança quebrada.",
+      "hint": "Veja com quem a terra se desvia.",
+      "learningObjective": "Ligar a infidelidade da terra à idolatria de Êxodo.",
       "evidence": [
-        "Oseias 1:2"
-      ]
+        "Oseias 1:2",
+        "Êxodo 34:15"
+      ],
+      "link": {
+        "a": [
+          "prostituiu",
+          "mulher",
+          "filhos"
+        ],
+        "b": [
+          "prostituírem",
+          "aliança",
+          "sacrifícios"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Se prostituir é trair a aliança e ir atrás de outros deuses."
+      }
     },
     {
       "id": "oseias-cam-os-03-fornicacao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Oseias 1:2",
         "Jeremias 3:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "desviando-se",
+          "filhos",
+          "terra"
+        ],
+        "b": [
+          "traiu",
+          "marido",
+          "SENHOR"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra se afasta do Senhor, como a mulher que trai o marido, diz Jeremias."
+      }
     },
     {
       "id": "oseias-pro-os-03-fornicacao-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Oseias 1:2",
         "Romanos 9:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "filhos de prostituição",
+          "terra",
+          "desviando-se"
+        ],
+        "b": [
+          "amada",
+          "Chamarei",
+          "Oséias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete chamar amado o povo que antes não era amado, como diz Oséias.",
+        "ask": true
+      }
     }
   ]
 }

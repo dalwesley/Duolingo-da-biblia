@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Miqueias 7:19 comunica que se liga a este contexto?",
-      "prompt": "O que Miqueias 7:19 comunica que se liga a este contexto?",
-      "cue": "O que Miqueias 7:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
+      "prompt": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
+      "cue": "Que palavra liga Miqueias 7:19 a Salmos 32:1?",
       "verseRef": "Miqueias 7:19",
       "passageText": "Terá compaixão de nós; pisará aos pés as nossas iniquidades e lançará todos os nossos pecados nas profundezas do mar.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Terá compaixão de nós; pisará aos pés as nossas iniquidades e lançará todos os nossos pecados nas profundezas do mar."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus perdoa de um jeito que remove o pecado para longe."
+        "ref": "Salmos 32:1",
+        "text": "Bem-aventurado aquele cuja transgressão é perdoada, cuja iniquidade é encoberta."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo escondido no fundo do mar"
+          "text": "Iniquidade: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Pecados guardados para cobrança"
+          "text": "Lançará: só em Miqueias 7:19"
         },
         {
           "id": "c",
-          "text": "Perdão que lança pecados longe"
+          "text": "Transgressão: só em Salmos 32:1"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "lançará todos os nossos pecados nas profundezas do mar",
-      "feedbackCorrect": "Perdoar, aqui, é remover o pecado para bem longe.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pisará aos pés as nossas iniquidades",
+      "feedbackCorrect": "Iniquidade aparece nos dois versos: Deus tira o pecado da vista.",
       "feedbackWrong": {
-        "a": "O mar é destino dos pecados, não esconderijo do povo.",
-        "b": "A imagem não guarda pecados para cobrança fácil."
+        "b": "Lançará está só em Miqueias 7:19. Procure a palavra que está nos dois versos.",
+        "c": "Transgressão está só em Salmos 32:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para onde vão os pecados no versículo.",
-      "learningObjective": "Ligar o perdão ao lançamento dos pecados.",
+      "hint": "Veja o que Deus pisa aos pés.",
+      "learningObjective": "Ligar a iniquidade lançada ao mar à iniquidade encoberta no salmo.",
       "evidence": [
-        "Miqueias 7:19"
-      ]
+        "Miqueias 7:19",
+        "Salmos 32:1"
+      ],
+      "link": {
+        "a": [
+          "iniquidades",
+          "pisará aos pés",
+          "lançará"
+        ],
+        "b": [
+          "iniquidade",
+          "perdoada",
+          "Bem-aventurado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A iniquidade que Deus afasta é a mesma que o salmo diz ser encoberta."
+      }
     },
     {
       "id": "miqueias-cam-mq-05-mar-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Miqueias 7:19",
         "Salmos 103:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "lançará",
+          "nossas iniquidades",
+          "Terá compaixão"
+        ],
+        "b": [
+          "afasta de nós",
+          "Oriente",
+          "Ocidente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus lança os pecados longe, como o salmo diz que os afasta de nós."
+      }
     },
     {
       "id": "miqueias-pro-mq-05-mar-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Miqueias 7:18",
         "Isaías 43:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "esquece a transgressão",
+          "sua herança",
+          "para sempre"
+        ],
+        "b": [
+          "não me lembro",
+          "Eu sou aquele",
+          "por amor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete esquecer o pecado, e em Isaías diz que não se lembra mais.",
+        "ask": true
+      }
     }
   ]
 }

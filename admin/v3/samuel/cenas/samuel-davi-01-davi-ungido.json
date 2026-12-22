@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Samuel 16:12 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 16:12 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 16:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Samuel 16:12 a 1 Samuel 16:7?",
+      "prompt": "Que palavra liga 1 Samuel 16:12 a 1 Samuel 16:7?",
+      "cue": "Que palavra liga 1 Samuel 16:12 a 1 Samuel 16:7?",
       "verseRef": "1 Samuel 16:12",
       "passageText": "Então mandou que o chamassem e o fizessem entrar. Ele era ruivo, de olhos formosos e boa aparência. Disse o SENHOR: Levanta-te e unge-o, pois este é ele.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Então mandou que o chamassem e o fizessem entrar. Ele era ruivo, de olhos formosos e boa aparência. Disse o SENHOR: Levanta-te e unge-o, pois este é ele."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus aponta quem ele escolheu entre os filhos de Jessé."
+        "ref": "1 Samuel 16:7",
+        "text": "Porém, o Senhor disse a Samuel: Não atente para a aparência nem para a altura de sua estatura, pois eu o rejeitei; o Senhor não vê como vê o homem. O homem observa o exterior, mas o Senhor contempla o coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus aponta o escolhido"
+          "text": "Ruivo: a cor do cabelo de Davi"
         },
         {
           "id": "b",
-          "text": "Ninguém é escolhido"
+          "text": "Aparência: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jessé escolhe sozinho"
+          "text": "Formosos: os olhos bonitos de Davi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Levanta-te e unge-o, pois este é ele",
-      "feedbackCorrect": "É o Senhor quem identifica Davi e manda Samuel ungi-lo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "boa aparência",
+      "feedbackCorrect": "Aparência aparece nos dois versos: Davi é belo por fora, mas o Senhor olha o coração.",
       "feedbackWrong": {
-        "b": "A fala de Deus mostra que há um escolhido definido.",
-        "c": "Jessé apresenta os filhos, mas quem escolhe é Deus."
+        "a": "Ruivo está só em 1 Samuel 16:12. Procure a palavra que está nos dois versos.",
+        "c": "Formosos está só em 1 Samuel 16:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem diz este é ele.",
-      "learningObjective": "Ligar a fala de Deus à escolha de Davi.",
+      "hint": "Veja o que o homem observa e o que Deus observa.",
+      "learningObjective": "Ligar a boa aparência de Davi ao que o Senhor olha no coração.",
       "evidence": [
-        "1 Samuel 16:12"
-      ]
+        "1 Samuel 16:12",
+        "1 Samuel 16:7"
+      ],
+      "link": {
+        "a": [
+          "ruivo",
+          "formosos",
+          "boa aparência"
+        ],
+        "b": [
+          "aparência",
+          "coração",
+          "Senhor"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Davi tem boa aparência, mas o Senhor contempla o coração, não o exterior."
+      }
     },
     {
       "id": "samuel-cam-samuel-davi-01-davi-ungido-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "1 Samuel 16:11",
         "Salmos 78:70"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Manda chamá-lo",
+          "o mais moço",
+          "teus filhos"
+        ],
+        "b": [
+          "escolheu",
+          "servo",
+          "Davi"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Samuel manda chamar o mais moço, e o salmo diz que foi o Senhor quem o escolheu."
+      }
     },
     {
       "id": "samuel-pro-samuel-davi-01-davi-ungido-01",
@@ -918,7 +953,25 @@
       "evidence": [
         "1 Samuel 16:13",
         "Atos 13:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "chifre de azeite",
+          "Espírito do Senhor",
+          "Ramá"
+        ],
+        "b": [
+          "coração",
+          "removê-lo",
+          "testemunho"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "O Espírito que vem sobre Davi o torna homem segundo o coração de Deus.",
+        "ask": true
+      }
     }
   ]
 }

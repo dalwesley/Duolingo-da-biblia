@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Juízes 7:2 comunica que se liga a este contexto?",
-      "prompt": "O que Juízes 7:2 comunica que se liga a este contexto?",
-      "cue": "O que Juízes 7:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
+      "prompt": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
+      "cue": "Que palavra liga Juízes 7:2 a Jeremias 9:23?",
       "verseRef": "Juízes 7:2",
       "passageText": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Gideão tinha gente demais para a batalha contra os midianitas."
+        "ref": "Jeremias 9:23",
+        "text": "Que o sábio não se glorie em sua sabedoria, nem o forte em sua força, nem o rico em suas riquezas;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Gideão livra a si mesmo"
+          "text": "Povo: só aparece em Juízes 7:2"
         },
         {
           "id": "b",
-          "text": "A força está no tamanho"
+          "text": "Gloriar-se: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Israel não se gloriará sozinho"
+          "text": "Mão: só aparece em Juízes 7:2"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Israel não se gloriará contra mim",
-      "feedbackCorrect": "Com povo demais, Israel poderia se gloriar; o Senhor impede esse crédito.",
+      "feedbackCorrect": "Gloriar-se aparece nos dois versos: Deus não quer que o povo se glorie na própria força.",
       "feedbackWrong": {
-        "a": "Quem entrega os midianitas é o Senhor, não Gideão sozinho.",
-        "b": "O tamanho do povo é justamente o problema apontado."
+        "a": "Povo está só em Juízes 7:2. Procure a palavra que está nos dois versos.",
+        "c": "Mão está só em Juízes 7:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o motivo dado pelo Senhor.",
-      "learningObjective": "Ligar Juízes 7:2 ao risco da glória própria.",
+      "hint": "Veja o que Deus quer evitar que Israel diga.",
+      "learningObjective": "Ligar o aviso de Deus a Gideão ao ensino de 1 Coríntios sobre a glória.",
       "evidence": [
-        "Juízes 7:2"
-      ]
+        "Juízes 7:2",
+        "Jeremias 9:23"
+      ],
+      "link": {
+        "a": [
+          "gloriará",
+          "povo demais",
+          "minha própria mão"
+        ],
+        "b": [
+          "glorie",
+          "sabedoria",
+          "riquezas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nos dois versos aparece o gloriar-se: Israel não deve se gloriar na mão, nem o forte na força."
+      }
     },
     {
       "id": "juizes-cam-juizes-juizes-02-gideao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Juízes 7:2",
         "1 Coríntios 1:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mão me livrou",
+          "midianitas",
+          "entregue"
+        ],
+        "b": [
+          "ninguém se glorie",
+          "diante d'Ele",
+          "presença de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Dizer que a própria mão livrou é o que Paulo corta: ninguém se glorie diante de Deus."
+      }
     },
     {
       "id": "juizes-pro-juizes-juizes-02-gideao-01",
@@ -872,9 +907,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
-      "prompt": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
-      "cue": "O que liga Juízes 7:2 a Deuteronômio 8:17?",
+      "question": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
+      "prompt": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
+      "cue": "O que liga Juízes 7:2 a Deuteronômio 8:18?",
       "verseRef": "Juízes 7:2",
       "passageText": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou.",
       "passageA": {
@@ -882,8 +917,8 @@
         "text": "E o Senhor disse a Gideão: Há povo demais contigo para que eu entregue os midianitas em suas mãos; assim, Israel não se gloriará contra mim, dizendo: A minha própria mão me livrou."
       },
       "passageB": {
-        "ref": "Deuteronômio 8:17",
-        "text": "Não digas em teu coração: A minha força e o poder do meu braço me trouxeram estas riquezas."
+        "ref": "Deuteronômio 8:18",
+        "text": "Mas te lembrarás do Senhor, teu Deus, porque é Ele quem te dá a força para adquirires riquezas, para confirmar a aliança que, sob juramento, prometeu a teus pais, como se vê hoje."
       },
       "options": [
         {
@@ -902,17 +937,35 @@
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "A minha própria mão me livrou",
-      "feedbackCorrect": "Moisés já avisava: não creditar a força a si; o Senhor é quem a dá.",
+      "feedbackCorrect": "Contra a mão que se gaba, Moisés manda lembrar do Senhor, que é quem dá a força.",
       "feedbackWrong": {
         "a": "Os dois textos chamam a lembrar do Senhor, não a esquecê-lo.",
-        "b": "Nenhum dos textos pede mais soldados; os dois avisam contra a glória própria."
+        "b": "Nenhum dos textos pede mais soldados; os dois afastam a glória própria."
       },
-      "hint": "Veja o aviso de Moisés sobre o coração.",
-      "learningObjective": "Ligar Gideão ao aviso de Deuteronômio.",
+      "hint": "Veja quem, segundo Moisés, dá a força.",
+      "learningObjective": "Ligar a mão que se gaba em Gideão à força dada pelo Senhor em Deuteronômio.",
       "evidence": [
         "Juízes 7:2",
-        "Deuteronômio 8:17"
-      ]
+        "Deuteronômio 8:18"
+      ],
+      "link": {
+        "a": [
+          "minha própria mão",
+          "povo demais",
+          "midianitas"
+        ],
+        "b": [
+          "dá a força",
+          "aliança",
+          "riquezas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel diria: minha mão me livrou; Deuteronômio diz que é o Senhor quem dá a força.",
+        "ask": true
+      }
     }
   ]
 }

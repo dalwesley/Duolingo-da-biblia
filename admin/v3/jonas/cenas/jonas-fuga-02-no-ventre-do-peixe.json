@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 1:17 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 1:17 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 1:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
+      "prompt": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
+      "cue": "Que palavra liga Jonas 1:17 a Jonas 2:10?",
       "verseRef": "Jonas 1:17",
       "passageText": "O Senhor designou um grande peixe para que engolisse Jonas; e ele ficou três dias e três noites no ventre do peixe.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "O Senhor designou um grande peixe para que engolisse Jonas; e ele ficou três dias e três noites no ventre do peixe."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jonas fugiu pelo mar, mas o Senhor continuou agindo sobre ele."
+        "ref": "Jonas 2:10",
+        "text": "Então o Senhor falou ao peixe, e ele vomitou a Jonas na terra."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Senhor guardou Jonas"
+          "text": "Engolir: o peixe engole Jonas por ordem"
         },
         {
           "id": "b",
-          "text": "O mar venceu o Senhor"
+          "text": "Peixe: o peixe aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jonas escapou do Senhor"
+          "text": "Vomitar: o peixe vomita Jonas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O Senhor designou um grande peixe",
-      "feedbackCorrect": "Mesmo no mar da fuga, o Senhor designa o peixe e guarda Jonas.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ficou três dias e três noites no ventre do peixe",
+      "feedbackCorrect": "Peixe aparece nos dois versos: o peixe engole Jonas e depois o vomita na terra.",
       "feedbackWrong": {
-        "b": "Quem age no mar é o Senhor, com vento e peixe.",
-        "c": "Ele não escapa; o Senhor o alcança também no mar."
+        "a": "Engolir está só em Jonas 1:17. Procure a palavra que está nos dois versos.",
+        "c": "Vomitar está só em Jonas 2:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem designa o peixe no versículo.",
-      "learningObjective": "Ligar o grande peixe à ação do Senhor na fuga.",
+      "hint": "Veja o animal que guarda Jonas e depois o solta.",
+      "learningObjective": "Ligar a estadia de Jonas no peixe à oração feita de lá.",
       "evidence": [
-        "Jonas 1:17"
-      ]
+        "Jonas 1:17",
+        "Jonas 2:10"
+      ],
+      "link": {
+        "a": [
+          "peixe",
+          "designou",
+          "engolisse"
+        ],
+        "b": [
+          "peixe",
+          "Senhor",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mesmo peixe engole Jonas em 1:17 e o vomita na terra em 2:10."
+      }
     },
     {
       "id": "jonas-cam-jonas-fuga-02-no-ventre-do-peixe-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "Jonas 1:17",
         "Mateus 12:40"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ventre do peixe",
+          "designou",
+          "engolisse"
+        ],
+        "b": [
+          "coração da terra",
+          "Filho do Homem",
+          "estará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O ventre do peixe e o coração da terra são o mesmo lugar de espera, dizem os dois versos."
+      }
     },
     {
       "id": "jonas-pro-jonas-fuga-02-no-ventre-do-peixe-01",
@@ -901,7 +936,25 @@
       "evidence": [
         "Jonas 1:3",
         "Salmos 139:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "partiu para Társis",
+          "desceu a Jope",
+          "pagou a passagem"
+        ],
+        "b": [
+          "ausentarei",
+          "teu Espírito",
+          "poderei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jonas parte para Társis, mas o salmo diz: não há lugar onde se ausentar de Deus.",
+        "ask": true
+      }
     }
   ]
 }

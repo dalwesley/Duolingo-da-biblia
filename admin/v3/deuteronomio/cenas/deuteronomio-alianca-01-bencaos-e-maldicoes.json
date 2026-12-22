@@ -379,9 +379,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
-      "prompt": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
-      "cue": "O que Deuteronômio 10:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
+      "prompt": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
+      "cue": "Que palavra liga Deuteronômio 10:18 a Salmos 68:5?",
       "verseRef": "Deuteronômio 10:18",
       "passageText": "Que faz justiça ao órfão e à viúva, e que ama o estrangeiro, provendo-lhe pão e vestes.",
       "passageA": {
@@ -389,36 +389,54 @@
         "text": "Que faz justiça ao órfão e à viúva, e que ama o estrangeiro, provendo-lhe pão e vestes."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus cuida de quem não tem quem o defenda."
+        "ref": "Salmos 68:5",
+        "text": "Pai dos órfãos e juiz das viúvas é Deus em sua santa morada, no seu lugar sagrado."
       },
       "options": [
         {
           "id": "a",
-          "text": "Favor para os poderosos"
+          "text": "Órfão: Deus é pai e protetor dos órfãos"
         },
         {
           "id": "b",
-          "text": "Justiça para quem não tem defesa"
+          "text": "Estrangeiro: Deus ama o estrangeiro"
         },
         {
           "id": "c",
-          "text": "Indiferença com quem sofre"
+          "text": "Santo: Deus habita em sua santa morada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "faz justiça ao órfão e à viúva",
-      "feedbackCorrect": "O Deus grande se inclina para órfão, viúva e estrangeiro.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "faz justiça ao órfão",
+      "feedbackCorrect": "Órfão aparece nos dois versos: Deus cuida de quem não tem quem o defenda.",
       "feedbackWrong": {
-        "a": "Deus não faz acepção; ele defende quem não tem poder.",
-        "c": "O texto mostra Deus agindo a favor dos fracos."
+        "b": "Estrangeiro está só em Deuteronômio 10:18. Procure a palavra que está nos dois versos.",
+        "c": "Santo está só em Salmos 68:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a favor de quem Deus age.",
-      "learningObjective": "Ligar o cuidado de Deus aos mais fracos.",
+      "hint": "Veja quem Deus protege.",
+      "learningObjective": "Ligar o cuidado de Deus pelo órfão ao salmo.",
       "evidence": [
-        "Deuteronômio 10:18"
-      ]
+        "Deuteronômio 10:18",
+        "Salmos 68:5"
+      ],
+      "link": {
+        "a": [
+          "órfão",
+          "estrangeiro",
+          "pão"
+        ],
+        "b": [
+          "órfãos",
+          "juiz das viúvas",
+          "santa morada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Órfão ecoa em órfãos: Deus faz justiça a quem não tem pai, como diz o salmo."
+      }
     },
     {
       "id": "deuteronomio-cam-deuteronomio-alianca-01-bencaos-e-maldicoes-01",
@@ -632,9 +650,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Deuteronômio 10:17 a Atos 10:34?",
-      "prompt": "O que liga Deuteronômio 10:17 a Atos 10:34?",
-      "cue": "O que liga Deuteronômio 10:17 a Atos 10:34?",
+      "question": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
+      "prompt": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
+      "cue": "O que liga Deuteronômio 10:17 a Gálatas 2:6?",
       "verseRef": "Deuteronômio 10:17",
       "passageText": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;",
       "passageA": {
@@ -642,8 +660,8 @@
         "text": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;"
       },
       "passageB": {
-        "ref": "Atos 10:34",
-        "text": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;"
+        "ref": "Gálatas 2:6",
+        "text": "E, quanto àqueles que pareciam ser de maior influência (sejam o que forem no passado, Deus não aceita a aparência do homem), esses, digo, que me pareceram ser importantes, nada me acrescentaram."
       },
       "options": [
         {
@@ -656,23 +674,40 @@
         },
         {
           "id": "c",
-          "text": "Deus escolhe os mais ricos"
+          "text": "Deus escolhe os mais influentes"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "não faz acepção de pessoas",
-      "feedbackCorrect": "Pedro reconhece em Atos o mesmo Deus que Moisés anunciou.",
+      "feedbackCorrect": "Paulo ecoa Moisés: Deus não faz acepção de pessoas nem aceita a aparência.",
       "feedbackWrong": {
         "a": "Deuteronômio diz que Deus não aceita suborno.",
-        "c": "Os dois textos negam favoritismo por posição ou riqueza."
+        "c": "Os dois textos negam favoritismo por posição ou influência."
       },
       "hint": "Compare o que os dois dizem de Deus.",
-      "learningObjective": "Ligar a imparcialidade de Deus em Moisés e Pedro.",
+      "learningObjective": "Ligar a imparcialidade de Deus em Moisés e em Paulo.",
       "evidence": [
         "Deuteronômio 10:17",
-        "Atos 10:34"
-      ]
+        "Gálatas 2:6"
+      ],
+      "link": {
+        "a": [
+          "não faz acepção",
+          "Deus dos deuses",
+          "temível"
+        ],
+        "b": [
+          "aceita a aparência",
+          "maior influência",
+          "nada me acrescentaram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Moisés diz que Deus não faz acepção de pessoas; Paulo diz que ele não aceita a aparência."
+      }
     },
     {
       "id": "deuteronomio-pro-deuteronomio-alianca-01-bencaos-e-maldicoes-01",
@@ -927,7 +962,25 @@
       "evidence": [
         "Deuteronômio 30:6",
         "Romanos 2:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "circuncidará",
+          "ames ao SENHOR",
+          "que vivas"
+        ],
+        "b": [
+          "no espírito",
+          "segundo a letra",
+          "louvor não provém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de circuncidar o coração se cumpre na circuncisão no espírito.",
+        "ask": true
+      }
     }
   ]
 }

@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
-      "prompt": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
-      "cue": "O que Deuteronômio 31:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
+      "prompt": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
+      "cue": "Que palavra liga Deuteronômio 31:8 a Isaías 41:10?",
       "verseRef": "Deuteronômio 31:8",
       "passageText": "O Senhor vai adiante de ti; Ele estará contigo, não te deixará, nem te abandonará; não temas, nem te atemorizes.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "O Senhor vai adiante de ti; Ele estará contigo, não te deixará, nem te abandonará; não temas, nem te atemorizes."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Josué pode avançar sem medo porque Deus vai à frente."
+        "ref": "Isaías 41:10",
+        "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus vai adiante do povo"
+          "text": "Não temas: a mesma ordem nos dois versos"
         },
         {
           "id": "b",
-          "text": "Josué anda sozinho"
+          "text": "Abandono: Deus não abandona o povo"
         },
         {
           "id": "c",
-          "text": "O medo governa Josué"
+          "text": "Fortaleza: Deus fortalece com a mão direita"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "O Senhor vai adiante de ti",
-      "feedbackCorrect": "Josué não abre caminho sozinho: o Senhor vai adiante dele.",
+      "evidenceSpan": "não temas, nem te atemorizes",
+      "feedbackCorrect": "Não temas aparece nos dois versos: Deus vai adiante e está com quem o segue.",
       "feedbackWrong": {
-        "b": "O Senhor estará com Josué; ele não anda sozinho.",
-        "c": "A ordem é não temer, porque Deus está presente."
+        "b": "Abandono está só em Deuteronômio 31:8. Procure a palavra que está nos dois versos.",
+        "c": "Fortaleza está só em Isaías 41:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem vai primeiro.",
-      "learningObjective": "Ligar a coragem de Josué à presença de Deus.",
+      "hint": "Qual ordem Deus repete?",
+      "learningObjective": "Ligar a promessa de Deus diante do medo ao consolo de Isaías.",
       "evidence": [
-        "Deuteronômio 31:8"
-      ]
+        "Deuteronômio 31:8",
+        "Isaías 41:10"
+      ],
+      "link": {
+        "a": [
+          "vai adiante",
+          "não temas",
+          "te abandonará"
+        ],
+        "b": [
+          "Não temas",
+          "estou contigo",
+          "te fortaleço"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deus diz 'não temas' nos dois versos: ele vai adiante e está com o seu povo."
+      }
     },
     {
       "id": "deuteronomio-cam-deuteronomio-lembrar-02-o-shema-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Deuteronômio 31:8",
         "Hebreus 13:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vai adiante",
+          "não te deixará",
+          "não temas"
+        ],
+        "b": [
+          "te abandonarei",
+          "sem avareza",
+          "contentando-se"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deixar e abandonar são a mesma promessa: Deus não se afasta de quem confia nele."
+      }
     },
     {
       "id": "deuteronomio-pro-deuteronomio-lembrar-02-o-shema-01",
@@ -880,9 +915,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
-      "prompt": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
-      "cue": "O que liga Deuteronômio 6:5 a Mateus 22:37?",
+      "question": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
+      "prompt": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
+      "cue": "O que liga Deuteronômio 6:5 a Romanos 13:10?",
       "verseRef": "Deuteronômio 6:5",
       "passageText": "Amarás, portanto, o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de toda a tua força.",
       "passageA": {
@@ -890,37 +925,55 @@
         "text": "Amarás, portanto, o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de toda a tua força."
       },
       "passageB": {
-        "ref": "Mateus 22:37",
-        "text": "Jesus lhe respondeu: \"Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.\""
+        "ref": "Romanos 13:10",
+        "text": "O amor não faz o mal ao próximo; assim, o cumprimento da lei é o amor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus troca Deus por outro senhor"
+          "text": "O amor dispensa a lei"
         },
         {
           "id": "b",
-          "text": "Amor dispensa o coração"
+          "text": "Moisés e Paulo opõem duas leis"
         },
         {
           "id": "c",
-          "text": "Jesus cita o maior mandamento"
+          "text": "O amor cumpre toda a lei"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "Amarás, portanto, o Senhor, teu Deus",
-      "feedbackCorrect": "Jesus toma o Shemá como o grande e primeiro mandamento.",
+      "feedbackCorrect": "Moisés manda amar a Deus por inteiro; Paulo diz que o amor é o cumprimento da lei.",
       "feedbackWrong": {
-        "a": "Jesus confirma o mesmo Senhor e o mesmo amor inteiro.",
-        "b": "Nos dois textos o coração está no centro do amor."
+        "a": "Paulo não dispensa a lei: diz que o amor é o seu cumprimento.",
+        "b": "Os dois textos tratam do mesmo amor que cumpre a lei."
       },
-      "hint": "Veja o que Jesus faz com estas palavras.",
-      "learningObjective": "Ligar o Shemá ao ensino de Jesus.",
+      "hint": "Veja o que Paulo chama de cumprimento da lei.",
+      "learningObjective": "Ligar o mandamento de amar a Deus ao amor como cumprimento da lei.",
       "evidence": [
         "Deuteronômio 6:5",
-        "Mateus 22:37"
-      ]
+        "Romanos 13:10"
+      ],
+      "link": {
+        "a": [
+          "Amarás, portanto",
+          "tua alma",
+          "tua força"
+        ],
+        "b": [
+          "cumprimento da lei",
+          "ao próximo",
+          "o mal"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amar a Deus por inteiro resume a lei, e Paulo diz que o amor é o seu cumprimento.",
+        "ask": true
+      }
     }
   ]
 }

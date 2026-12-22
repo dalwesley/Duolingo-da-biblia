@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
-      "cue": "O que 1 Reis 3:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
+      "prompt": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
+      "cue": "Que palavra liga 1 Reis 3:9 a Tiago 1:5?",
       "verseRef": "1 Reis 3:9",
       "passageText": "Dá, portanto, ao teu servo um coração compreensivo para julgar o teu povo, a fim de que possa discernir com sabedoria entre o bem e o mal; pois quem seria capaz de julgar este tão grandioso povo?",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Dá, portanto, ao teu servo um coração compreensivo para julgar o teu povo, a fim de que possa discernir com sabedoria entre o bem e o mal; pois quem seria capaz de julgar este tão grandioso povo?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um rei novo precisa julgar um povo numeroso com justiça."
+        "ref": "Tiago 1:5",
+        "text": "E, se algum de vocês carece de sabedoria, peça-a a Deus, que a todos concede livremente e não censura, e ela lhe será oferecida."
       },
       "options": [
         {
           "id": "a",
-          "text": "Força para vencer inimigos"
+          "text": "Julgar: Salomão pede para julgar o povo"
         },
         {
           "id": "b",
-          "text": "Sabedoria para governar com justiça"
+          "text": "Sabedoria: pedir sabedoria nos dois versos"
         },
         {
           "id": "c",
-          "text": "Riqueza para enriquecer o reino"
+          "text": "Povo: Deus cuida do povo grandioso"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "discernir com sabedoria entre o bem e o mal",
-      "feedbackCorrect": "O pedido de Salomão responde à tarefa, julgar um povo grande discernindo o bem e o mal.",
+      "feedbackCorrect": "Sabedoria aparece nos dois versos: quem a pede a recebe de Deus.",
       "feedbackWrong": {
-        "a": "Salomão não pede força contra inimigos, pede coração para julgar.",
-        "c": "Riquezas ele não pediu, Deus as deu depois por sua conta."
+        "a": "Julgar está só em 1 Reis 3:9. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 1 Reis 3:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja entre o que Salomão quer discernir.",
-      "learningObjective": "Ligar o pedido de 1 Reis 3:9 à tarefa de julgar o povo.",
+      "hint": "Veja o que Salomão pede a Deus.",
+      "learningObjective": "Ligar o pedido de sabedoria de Salomão à promessa de Tiago.",
       "evidence": [
-        "1 Reis 3:9"
-      ]
+        "1 Reis 3:9",
+        "Tiago 1:5"
+      ],
+      "link": {
+        "a": [
+          "sabedoria",
+          "julgar",
+          "coração compreensivo"
+        ],
+        "b": [
+          "sabedoria",
+          "peça-a a Deus",
+          "concede livremente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão pede sabedoria para governar; Tiago diz que Deus a concede a quem pede."
+      }
     },
     {
       "id": "reis-cam-reis-salomao-01-sabedoria-e-o-templo-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "1 Reis 3:9",
         "Provérbios 2:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Dá, portanto",
+          "julgar",
+          "grandioso povo"
+        ],
+        "b": [
+          "concede",
+          "da Sua boca",
+          "provêm"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão pede que Deus dê sabedoria; Provérbios diz que o Senhor a concede."
+      }
     },
     {
       "id": "reis-pro-reis-salomao-01-sabedoria-e-o-templo-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "1 Reis 3:12",
         "Mateus 12:42"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nem depois",
+          "solicitação",
+          "dei-lhe"
+        ],
+        "b": [
+          "alguém maior",
+          "a condenará",
+          "confins da terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Salomão ouve que ninguém virá depois; Mateus diz que alguém maior chegou.",
+        "ask": true
+      }
     }
   ]
 }

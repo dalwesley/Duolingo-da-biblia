@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
-      "cue": "O que 2 Reis 17:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
+      "prompt": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
+      "cue": "Que palavra liga 2 Reis 17:7 a Oseias 11:1?",
       "verseRef": "2 Reis 17:7",
       "passageText": "Porque aconteceu que os filhos de Israel pecaram contra o Senhor, seu Deus, que os fizera sair da terra do Egito, debaixo da mão de Faraó, rei do Egito; e temeram a outros deuses.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "Porque aconteceu que os filhos de Israel pecaram contra o Senhor, seu Deus, que os fizera sair da terra do Egito, debaixo da mão de Faraó, rei do Egito; e temeram a outros deuses."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel foi levado para a Assíria depois de séculos de avisos dos profetas."
+        "ref": "Oseias 11:1",
+        "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pecado contra Deus libertador"
+          "text": "Faraó: o rei do Egito, só em 2 Reis"
         },
         {
           "id": "b",
-          "text": "Fé fiel até o fim"
+          "text": "Egito: Deus liberta Israel do Egito nos dois versos"
         },
         {
           "id": "c",
-          "text": "Derrota sem nenhuma causa"
+          "text": "Temeram: o povo teme outros deuses"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que os fizera sair da terra do Egito",
-      "feedbackCorrect": "A gravidade está aqui, pecaram contra o Deus que os libertou do Egito.",
+      "feedbackCorrect": "Egito aparece nos dois versos: Deus tirou Israel de lá, e Oseias lembra esse chamado.",
       "feedbackWrong": {
-        "b": "O povo temeu outros deuses, o contrário de uma fé fiel até o fim.",
-        "c": "O texto dá a causa com clareza, pecado contra o Senhor libertador."
+        "a": "Faraó está só em 2 Reis 17:7. Procure a palavra que está nos dois versos.",
+        "c": "Temeram está só em 2 Reis 17:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem Deus é para Israel no versículo.",
-      "learningObjective": "Ligar a queda de Samaria ao pecado contra o Libertador.",
+      "hint": "Veja de onde Deus tirou Israel.",
+      "learningObjective": "Ligar a saída do Egito à lembrança de Deus no profeta Oseias.",
       "evidence": [
-        "2 Reis 17:7"
-      ]
+        "2 Reis 17:7",
+        "Oseias 11:1"
+      ],
+      "link": {
+        "a": [
+          "Egito",
+          "pecaram",
+          "temeram"
+        ],
+        "b": [
+          "Egito",
+          "Israel",
+          "chamei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel pecou contra o Deus que o tirou do Egito; Oseias lembra o chamado de lá."
+      }
     },
     {
       "id": "reis-cam-reis-queda-reis-01-queda-de-samaria-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "2 Reis 17:13",
         "Deuteronômio 28:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "advertiu",
+          "videntes",
+          "estatutos"
+        ],
+        "b": [
+          "maldições virão",
+          "ouvidos",
+          "seu Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus avisa, e Deuteronômio anuncia as maldições para quem não obedece."
+      }
     },
     {
       "id": "reis-pro-reis-queda-reis-01-queda-de-samaria-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "2 Reis 17:18",
         "Jeremias 2:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se indignou intensamente",
+          "restou apenas",
+          "tribo de Judá"
+        ],
+        "b": [
+          "te castigará",
+          "ídolos",
+          "temor de mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias anuncia o castigo, e 2 Reis mostra a ira cumprida: o afastamento foi a correção.",
+        "ask": true
+      }
     }
   ]
 }

@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
-      "prompt": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
-      "cue": "O que Deuteronômio 33:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
+      "prompt": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
+      "cue": "Que palavra liga Deuteronômio 33:4 a Salmos 16:6?",
       "verseRef": "Deuteronômio 33:4",
       "passageText": "Moisés nos concedeu a lei como herança da congregação de Jacó.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Moisés nos concedeu a lei como herança da congregação de Jacó."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um líder sai, outro é levantado, e o povo continua ouvindo a palavra."
+        "ref": "Salmos 16:6",
+        "text": "As porções que me pertencem estão em lugares agradáveis; sim, é muito bela a minha herança."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo fica sem líder"
+          "text": "Herança: a porção dada ao povo nos dois versos"
         },
         {
           "id": "b",
-          "text": "Liderança passa, palavra fica"
+          "text": "Lei: Moisés concede a lei ao povo"
         },
         {
           "id": "c",
-          "text": "Promessa termina com Moisés"
+          "text": "Agradáveis: lugares bons para o salmista"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Moisés nos concedeu a lei como herança",
-      "feedbackCorrect": "A lei fica como herança: Moisés sai, a palavra permanece com o povo.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "como herança da congregação",
+      "feedbackCorrect": "Herança aparece nos dois versos: a parte que Deus dá ao seu povo.",
       "feedbackWrong": {
-        "a": "Josué é levantado e ouvido pelo povo.",
-        "c": "A promessa segue com Josué e com a lei herdada."
+        "b": "Lei está só em Deuteronômio 33:4. Procure a palavra que está nos dois versos.",
+        "c": "Agradáveis está só em Salmos 16:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem o povo ouve agora.",
-      "learningObjective": "Ligar a transição de liderança à continuidade.",
+      "hint": "O que cada um recebe de Deus?",
+      "learningObjective": "Ligar a herança de Israel à herança que o salmista celebra.",
       "evidence": [
-        "Deuteronômio 33:4"
-      ]
+        "Deuteronômio 33:4",
+        "Salmos 16:6"
+      ],
+      "link": {
+        "a": [
+          "como herança",
+          "Moisés nos concedeu",
+          "lei"
+        ],
+        "b": [
+          "a minha herança",
+          "lugares agradáveis",
+          "é muito bela"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Herança é a porção dada ao povo, e o salmista diz que a sua herança é bela."
+      }
     },
     {
       "id": "deuteronomio-cam-deuteronomio-despedida-01-josue-designado-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Deuteronômio 34:9",
         "Josué 1:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "repleto do espírito",
+          "filhos de Israel",
+          "fizeram conforme"
+        ],
+        "b": [
+          "serei contigo",
+          "não te deixarei",
+          "te poderá resistir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Josué é cheio do espírito, e Deus promete estar com ele como esteve com Moisés."
+      }
     },
     {
       "id": "deuteronomio-pro-deuteronomio-despedida-01-josue-designado-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Deuteronômio 33:27",
         "Salmos 90:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tua habitação",
+          "Destrói-o",
+          "expulsou o inimigo"
+        ],
+        "b": [
+          "nosso refúgio",
+          "geração em geração",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus é a habitação do povo, e o salmo confessa o mesmo refúgio de geração em geração.",
+        "ask": true
+      }
     }
   ]
 }

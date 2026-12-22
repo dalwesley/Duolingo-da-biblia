@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Rute 1:20 comunica que se liga a este contexto?",
-      "prompt": "O que Rute 1:20 comunica que se liga a este contexto?",
-      "cue": "O que Rute 1:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Rute 1:20 a Provérbios 14:10?",
+      "prompt": "Que palavra liga Rute 1:20 a Provérbios 14:10?",
+      "cue": "Que palavra liga Rute 1:20 a Provérbios 14:10?",
       "verseRef": "Rute 1:20",
       "passageText": "Não me chamem de Noemi; chamem-me de Mara, pois o Todo-Poderoso me causou grande amargura.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Não me chamem de Noemi; chamem-me de Mara, pois o Todo-Poderoso me causou grande amargura."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Noemi volta a Belém viúva, sem filhos e sem sustento, depois de anos em Moabe."
+        "ref": "Provérbios 14:10",
+        "text": "O coração conhece a sua própria amargura, e o estranho não participa de sua alegria."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vergonha de ser reconhecida"
+          "text": "Mara: o nome que Noemi pede para si"
         },
         {
           "id": "b",
-          "text": "Amargura de quem voltou vazia"
+          "text": "Amargura: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Alegria de quem voltou rica"
+          "text": "Todo-Poderoso: o Deus que a afligiu"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "me causou grande amargura",
-      "feedbackCorrect": "O nome novo nomeia a dor de voltar sem nada nem ninguém.",
+      "evidenceSpan": "grande amargura",
+      "feedbackCorrect": "Amargura aparece nos dois versos: Noemi nomeia a própria dor, e o provérbio fala dela.",
       "feedbackWrong": {
-        "a": "Ela fala com as mulheres, sem se esconder delas.",
-        "c": "Ela não celebra riqueza: ela lamenta a perda."
+        "a": "Mara está só em Rute 1:20. Procure a palavra que está nos dois versos.",
+        "c": "Todo-Poderoso está só em Rute 1:20. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o sentimento que ela mesma declara.",
-      "learningObjective": "Ligar o nome Mara à amargura da volta.",
+      "hint": "Veja o que Noemi chama de amargura.",
+      "learningObjective": "Ligar a amargura de Noemi à amargura que o coração conhece.",
       "evidence": [
-        "Rute 1:20"
-      ]
+        "Rute 1:20",
+        "Provérbios 14:10"
+      ],
+      "link": {
+        "a": [
+          "Mara",
+          "Todo-Poderoso",
+          "amargura"
+        ],
+        "b": [
+          "coração",
+          "alegria",
+          "amargura"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Noemi chama a própria dor de amargura, e o provérbio diz que o coração a conhece."
+      }
     },
     {
       "id": "rute-cam-rute-03-mara-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Rute 1:20",
         "Salmos 13:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "grande amargura",
+          "Noemi",
+          "Mara"
+        ],
+        "b": [
+          "Até quando",
+          "Esquecer-te-ás",
+          "rosto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Noemi diz a amargura em voz alta, e o salmista também grita seu \"até quando\"."
+      }
     },
     {
       "id": "rute-pro-rute-03-mara-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Rute 1:20",
         "Êxodo 15:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "chamem-me de Mara",
+          "Noemi",
+          "Todo-Poderoso"
+        ],
+        "b": [
+          "amargas",
+          "beber",
+          "chegaram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mara é o nome das águas amargas, e Noemi o toma para dizer a própria amargura.",
+        "ask": true
+      }
     }
   ]
 }

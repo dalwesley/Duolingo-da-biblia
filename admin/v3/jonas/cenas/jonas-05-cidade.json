@@ -354,9 +354,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jonas 4:11 comunica que se liga a este contexto?",
-      "prompt": "O que Jonas 4:11 comunica que se liga a este contexto?",
-      "cue": "O que Jonas 4:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
+      "prompt": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
+      "cue": "Que palavra liga Jonas 4:11 a Salmos 103:13?",
       "verseRef": "Jonas 4:11",
       "passageText": "E eu não deveria ter compaixão da grande cidade de Nínive, onde há mais de cento e vinte mil pessoas que não sabem discernir entre a mão direita e a mão esquerda, e também muitos animais?",
       "passageA": {
@@ -364,36 +364,54 @@
         "text": "E eu não deveria ter compaixão da grande cidade de Nínive, onde há mais de cento e vinte mil pessoas que não sabem discernir entre a mão direita e a mão esquerda, e também muitos animais?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jonas teve compaixão de uma planta que durou apenas uma noite."
+        "ref": "Salmos 103:13",
+        "text": "Como um pai se compadece de seus filhos, assim o Senhor se compadece dos que o temem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus tem compaixão da cidade"
+          "text": "Pessoas: cento e vinte mil em Nínive"
         },
         {
           "id": "b",
-          "text": "A planta vale mais que pessoas"
+          "text": "Compaixão: Deus se compadece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus ignora a cidade grande"
+          "text": "Animais: Nínive tem muitos animais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E eu não deveria ter compaixão da grande cidade de Nínive",
-      "feedbackCorrect": "Se Jonas tem pena da planta, Deus tem compaixão da cidade.",
+      "feedbackCorrect": "Compaixão e compadece têm a mesma raiz: Deus se compadece da cidade e dos que o temem.",
       "feedbackWrong": {
-        "b": "A planta de uma noite não vale mais que a cidade.",
-        "c": "A pergunta de Deus afirma o cuidado dele pela cidade."
+        "a": "Pessoas está só em Jonas 4:11. Procure a palavra que está nos dois versos.",
+        "c": "Animais está só em Jonas 4:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare planta de uma noite e cidade.",
-      "learningObjective": "Ligar a planta à compaixão de Deus por Nínive.",
+      "hint": "Veja de quem Deus tem pena nesse versículo.",
+      "learningObjective": "Ligar a compaixão de Deus pela cidade ao cuidado de pai no salmo.",
       "evidence": [
-        "Jonas 4:11"
-      ]
+        "Jonas 4:11",
+        "Salmos 103:13"
+      ],
+      "link": {
+        "a": [
+          "compaixão",
+          "mão direita",
+          "animais"
+        ],
+        "b": [
+          "compadece",
+          "filhos",
+          "temem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus tem compaixão da cidade, como um pai se compadece dos filhos: mesma raiz."
+      }
     },
     {
       "id": "jonas-cam-jonas-05-cidade-01",
@@ -623,7 +641,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nínive se arrependeu com Jonas"
+          "text": "Jesus fala da gente de Nínive"
         },
         {
           "id": "b",
@@ -637,17 +655,34 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "compaixão da grande cidade de Nínive",
-      "feedbackCorrect": "A cidade da compaixão de Deus é a que se arrependeu com Jonas.",
+      "feedbackCorrect": "As pessoas da grande cidade de Jonas 4:11 são os ninivitas que Jesus cita.",
       "feedbackWrong": {
         "b": "Jesus afirma que eles se arrependeram com a pregação.",
         "c": "Jonas se ira pela cidade poupada; não a ama aqui."
       },
-      "hint": "Veja o que Jesus diz dos ninivitas.",
+      "hint": "Veja de quem Jesus fala em Mateus.",
       "learningObjective": "Relacionar a compaixão por Nínive ao ensino de Jesus.",
       "evidence": [
         "Jonas 4:11",
         "Mateus 12:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pessoas",
+          "compaixão",
+          "animais"
+        ],
+        "b": [
+          "ninivitas",
+          "condenarão",
+          "aqui está"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As pessoas da grande cidade são os ninivitas, que Mateus diz terem se arrependido."
+      }
     },
     {
       "id": "jonas-pro-jonas-05-cidade-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Jonas 4:10",
         "Lucas 15:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "teve compaixão",
+          "planta",
+          "uma noite"
+        ],
+        "b": [
+          "júbilo no céu",
+          "noventa e nove",
+          "pecador"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus tem compaixão de uma planta; no céu, há alegria por um pecador que volta.",
+        "ask": true
+      }
     }
   ]
 }

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 3:4 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 3:4 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 3:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
+      "prompt": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
+      "cue": "Que palavra liga Gênesis 3:4 a Gênesis 2:17?",
       "verseRef": "Gênesis 3:4",
       "passageText": "Então, a serpente disse à mulher: É certo que vocês não morrerão.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Então, a serpente disse à mulher: É certo que vocês não morrerão."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus tinha dito que, se comessem da árvore do meio do jardim, morreriam."
+        "ref": "Gênesis 2:17",
+        "text": "Mas da árvore do conhecimento do bem e do mal, não comerás; porque no dia em que dela comeres, certamente morrerás."
       },
       "options": [
         {
           "id": "a",
-          "text": "A serpente contradiz Deus"
+          "text": "Morte: a ameaça de morrer nos dois versos"
         },
         {
           "id": "b",
-          "text": "A mulher esquece o aviso"
+          "text": "Serpente: a serpente fala à mulher"
         },
         {
           "id": "c",
-          "text": "A serpente repete o aviso"
+          "text": "Árvore: a árvore do conhecimento do bem"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "É certo que vocês não morrerão",
-      "feedbackCorrect": "Deus disse que morreriam; a serpente garante o contrário: não morrerão.",
+      "evidenceSpan": "não morrerão",
+      "feedbackCorrect": "Morte aparece nos dois versos: Deus disse que morreriam, e a serpente nega.",
       "feedbackWrong": {
-        "b": "A mulher acabou de lembrar o aviso em 3:3; quem o nega é a serpente.",
-        "c": "A serpente não repete o aviso; ela diz exatamente o oposto."
+        "b": "Serpente está só em Gênesis 3:4. Procure a palavra que está nos dois versos.",
+        "c": "Árvore está só em Gênesis 2:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare a fala da serpente com o aviso de Deus.",
-      "learningObjective": "Ligar a fala da serpente ao aviso que Deus tinha dado.",
+      "hint": "O que Deus disse que aconteceria?",
+      "learningObjective": "Ligar a negação da serpente à ordem original de Deus.",
       "evidence": [
-        "Gênesis 3:4"
-      ]
+        "Gênesis 3:4",
+        "Gênesis 2:17"
+      ],
+      "link": {
+        "a": [
+          "serpente disse",
+          "não morrerão",
+          "à mulher"
+        ],
+        "b": [
+          "morrerás",
+          "no dia",
+          "comeres"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deus disse que morreriam; a serpente diz o contrário, com a mesma palavra morrer."
+      }
     },
     {
       "id": "entender-a-biblia-cam-entrada-biblia-02-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Gênesis 3:1",
         "Gênesis 2:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Deus disse",
+          "Não comereis",
+          "do jardim"
+        ],
+        "b": [
+          "ao homem",
+          "De toda árvore",
+          "livremente"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "A serpente proíbe o que Deus liberou: o homem pode comer livremente de toda árvore."
+      }
     },
     {
       "id": "entender-a-biblia-pro-entrada-biblia-02-01",
@@ -891,13 +926,13 @@
         },
         {
           "id": "c",
-          "text": "A mesma astúcia ameaça a fé"
+          "text": "A astúcia ameaça a fé"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "era mais astuta",
-      "feedbackCorrect": "Paulo teme que a igreja seja enganada como Eva: o engano do jardim continua.",
+      "feedbackCorrect": "Paulo teme que a igreja seja enganada como Eva: a astúcia do jardim ameaça a simplicidade da fé em Cristo.",
       "feedbackWrong": {
         "a": "Paulo escreve justamente porque a igreja pode cair no mesmo engano.",
         "b": "Paulo não fala de vitória aqui; ele alerta contra o mesmo engano."
@@ -907,7 +942,25 @@
       "evidence": [
         "Gênesis 3:1",
         "2 Coríntios 11:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "era mais astuta",
+          "todos os animais",
+          "do campo"
+        ],
+        "b": [
+          "simplicidade e pureza",
+          "devidas a Cristo",
+          "se afaste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A serpente age com astúcia; Paulo teme que ela afaste a mente da simplicidade e pureza de Cristo.",
+        "ask": true
+      }
     }
   ]
 }

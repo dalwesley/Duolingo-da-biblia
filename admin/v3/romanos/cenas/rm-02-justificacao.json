@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 5:1 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 5:1 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 5:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
+      "prompt": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
+      "cue": "Que palavra liga Romanos 5:1 a Gálatas 2:16?",
       "verseRef": "Romanos 5:1",
       "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus declara justo o pecador que confia em Cristo, como Abraão creu."
+        "ref": "Gálatas 2:16",
+        "text": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada."
       },
       "options": [
         {
           "id": "a",
-          "text": "Paz com Deus pela fé"
+          "text": "Paz: a paz com Deus está só em Romanos"
         },
         {
           "id": "b",
-          "text": "Guerra com Deus para sempre"
+          "text": "Justificar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Paz comprada por obras"
+          "text": "Senhor: Senhor Jesus Cristo, só em Romanos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Justificados, pois, mediante a fé, temos paz com Deus",
-      "feedbackCorrect": "Quem é justificado mediante a fé tem paz com Deus em Cristo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Justificados, pois, mediante a fé",
+      "feedbackCorrect": "Justificados e justificado têm a mesma raiz: o homem é declarado justo pela fé.",
       "feedbackWrong": {
-        "b": "O texto anuncia o fim da guerra para quem crê.",
-        "c": "A paz vem mediante a fé em Cristo, não por compra."
+        "a": "Paz está só em Romanos 5:1. Procure a palavra que está nos dois versos.",
+        "c": "Senhor está só em Romanos 5:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resultado de ser justificado.",
-      "learningObjective": "Ligar Romanos 5:1 à justificação pela fé.",
+      "hint": "Veja como o homem é declarado diante de Deus.",
+      "learningObjective": "Ligar a justificação pela fé de Romanos e de Gálatas.",
       "evidence": [
-        "Romanos 5:1"
-      ]
+        "Romanos 5:1",
+        "Gálatas 2:16"
+      ],
+      "link": {
+        "a": [
+          "Justificados",
+          "Senhor Jesus Cristo",
+          "temos paz"
+        ],
+        "b": [
+          "justificado",
+          "carne",
+          "lei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mesmo verbo nos dois textos: o homem é justificado pela fé, e não por obras da lei."
+      }
     },
     {
       "id": "romanos-cam-rm-02-justificacao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Romanos 5:3",
         "Tiago 1:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tribulação",
+          "sabendo",
+          "produz"
+        ],
+        "b": [
+          "provação",
+          "fé",
+          "confirmada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tribulação e provação são a mesma prova da fé, que gera perseverança."
+      }
     },
     {
       "id": "romanos-pro-rm-02-justificacao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Romanos 5:2",
         "João 14:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Por meio dele",
+          "acesso",
+          "glória de Deus"
+        ],
+        "b": [
+          "a minha paz",
+          "mundo",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Por meio dele temos acesso à graça; em João, ele mesmo dá a sua paz.",
+        "ask": true
+      }
     }
   ]
 }

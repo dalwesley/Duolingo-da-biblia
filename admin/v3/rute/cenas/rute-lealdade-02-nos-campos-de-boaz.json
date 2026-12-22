@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Rute 2:8 comunica que se liga a este contexto?",
-      "prompt": "O que Rute 2:8 comunica que se liga a este contexto?",
-      "cue": "O que Rute 2:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Rute 2:8 a Mateus 9:37?",
+      "prompt": "Que palavra liga Rute 2:8 a Mateus 9:37?",
+      "cue": "Que palavra liga Rute 2:8 a Mateus 9:37?",
       "verseRef": "Rute 2:8",
       "passageText": "Boaz disse a Rute: \"Ouve, minha filha, não vá colher em outro campo, nem tampouco passes daqui; mas fique perto das minhas servas.\"",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Boaz disse a Rute: \"Ouve, minha filha, não vá colher em outro campo, nem tampouco passes daqui; mas fique perto das minhas servas.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Uma viúva estrangeira chegou a Belém sem sustento e foi colher num campo."
+        "ref": "Mateus 9:37",
+        "text": "Então, disse aos seus discípulos: A colheita, de fato, é grande, mas poucos são os trabalhadores."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fim da colheita em Belém"
+          "text": "Campo: o lugar de trabalho de Boaz"
         },
         {
           "id": "b",
-          "text": "Volta para Moabe"
+          "text": "Colher e colheita: mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Proteção no campo de Boaz"
+          "text": "Servas: as criadas que Boaz protege"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "fique perto das minhas servas",
-      "feedbackCorrect": "O dono do campo a mantém ali, junto das servas: proteção.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não vá colher em outro campo",
+      "feedbackCorrect": "Colher e colheita têm a mesma raiz: Rute colhe no campo de Boaz, e Jesus fala da colheita.",
       "feedbackWrong": {
-        "a": "A colheita está começando para ela, não terminando.",
-        "b": "Boaz a mantém em Belém, não a manda de volta."
+        "a": "Campo está só em Rute 2:8. Procure a palavra que está nos dois versos.",
+        "c": "Servas está só em Rute 2:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o dono do campo oferece a ela.",
-      "learningObjective": "Ligar Rute 2:8 à proteção recebida no campo.",
+      "hint": "Veja o trabalho da colheita.",
+      "learningObjective": "Ligar o colher de Rute ao trabalho da colheita de Jesus.",
       "evidence": [
-        "Rute 2:8"
-      ]
+        "Rute 2:8",
+        "Mateus 9:37"
+      ],
+      "link": {
+        "a": [
+          "colher",
+          "outro campo",
+          "fique perto"
+        ],
+        "b": [
+          "colheita",
+          "trabalhadores",
+          "poucos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute vai colher no campo de Boaz, e Jesus diz que a colheita é grande e os trabalhadores poucos."
+      }
     },
     {
       "id": "rute-cam-rute-lealdade-02-nos-campos-de-boaz-01",
@@ -611,9 +629,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Rute 2:8 a Levítico 19:9?",
-      "prompt": "O que liga Rute 2:8 a Levítico 19:9?",
-      "cue": "O que liga Rute 2:8 a Levítico 19:9?",
+      "question": "O que liga Rute 2:8 a Levítico 23:22?",
+      "prompt": "O que liga Rute 2:8 a Levítico 23:22?",
+      "cue": "O que liga Rute 2:8 a Levítico 23:22?",
       "verseRef": "Rute 2:8",
       "passageText": "Boaz disse a Rute: \"Ouve, minha filha, não vá colher em outro campo, nem tampouco passes daqui; mas fique perto das minhas servas.\"",
       "passageA": {
@@ -621,8 +639,8 @@
         "text": "Boaz disse a Rute: \"Ouve, minha filha, não vá colher em outro campo, nem tampouco passes daqui; mas fique perto das minhas servas.\""
       },
       "passageB": {
-        "ref": "Levítico 19:9",
-        "text": "Quando vocês colherem a messe da sua terra, não colherão completamente as bordas do seu campo, nem pegarão as espigas caídas durante a colheita."
+        "ref": "Levítico 23:22",
+        "text": "Quando colherem a messe da sua terra, não rebusquem os cantos do seu campo, nem colham as espigas caídas da sua sega; deixem-nas para o pobre e para o estrangeiro. Eu sou o Senhor, o seu Deus."
       },
       "options": [
         {
@@ -650,8 +668,25 @@
       "learningObjective": "Relacionar o respigar de Rute à lei da colheita.",
       "evidence": [
         "Rute 2:8",
-        "Levítico 19:9"
-      ]
+        "Levítico 23:22"
+      ],
+      "link": {
+        "a": [
+          "outro campo",
+          "fique perto",
+          "minhas servas"
+        ],
+        "b": [
+          "espigas caídas",
+          "pobre",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Rute colhe no campo de Boaz, e a lei manda deixar as espigas caídas ao pobre e ao estrangeiro."
+      }
     },
     {
       "id": "rute-pro-rute-lealdade-02-nos-campos-de-boaz-01",
@@ -866,9 +901,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Rute 2:8 a Salmos 68:5?",
-      "prompt": "O que liga Rute 2:8 a Salmos 68:5?",
-      "cue": "O que liga Rute 2:8 a Salmos 68:5?",
+      "question": "O que liga Rute 2:9 a Salmos 68:5?",
+      "prompt": "O que liga Rute 2:9 a Salmos 68:5?",
+      "cue": "O que liga Rute 2:9 a Salmos 68:5?",
       "verseRef": "Rute 2:9",
       "passageText": "Os teus olhos estarão atentos ao campo que estão ceifando, e irás atrás delas; não dei ordem aos moços para que não te toquem? Quando tiveres sede, vai aos vasos e bebe do que os moços tiraram.",
       "passageA": {
@@ -906,7 +941,25 @@
       "evidence": [
         "Rute 2:9",
         "Salmos 68:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não te toquem",
+          "moços",
+          "Quando tiveres sede"
+        ],
+        "b": [
+          "juiz das viúvas",
+          "santa morada",
+          "lugar sagrado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Boaz manda que ninguém toque em Rute, e Deus é o juiz que defende as viúvas.",
+        "ask": true
+      }
     }
   ]
 }

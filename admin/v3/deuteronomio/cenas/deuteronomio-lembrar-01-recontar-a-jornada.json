@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-      "prompt": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
-      "cue": "O que Deuteronômio 6:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
+      "prompt": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
+      "cue": "Que palavra liga Deuteronômio 6:4 a Efésios 4:5?",
       "verseRef": "Deuteronômio 6:4",
       "passageText": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Ouve, Israel: o Senhor, nosso Deus, é o único Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel deve amar um só Deus com tudo o que é."
+        "ref": "Efésios 4:5",
+        "text": "Um só Senhor, uma única fé, um único batismo;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Um só Senhor para amar"
+          "text": "Senhor: um só Senhor nos dois versos"
         },
         {
           "id": "b",
-          "text": "Muitos deuses para Israel"
+          "text": "Nosso Deus: o Senhor é nosso Deus"
         },
         {
           "id": "c",
-          "text": "Deus divide seu lugar"
+          "text": "Batismo: um batismo para o povo"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "é o único Senhor",
-      "feedbackCorrect": "Um só Senhor pede um amor sem divisão nem rivais.",
+      "feedbackCorrect": "Senhor aparece nos dois versos: Israel e a igreja confessam um só Senhor.",
       "feedbackWrong": {
-        "b": "Israel confessa um só Senhor, não muitos deuses.",
-        "c": "O texto diz o contrário: o Senhor é único."
+        "b": "Nosso Deus está só em Deuteronômio 6:4. Procure a palavra que está nos dois versos.",
+        "c": "Batismo está só em Efésios 4:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem o versículo apresenta.",
-      "learningObjective": "Ligar a confissão de um só Senhor ao amor inteiro.",
+      "hint": "Quantos Senhores há?",
+      "learningObjective": "Ligar a confissão de um só Senhor em Israel à unidade da fé cristã.",
       "evidence": [
-        "Deuteronômio 6:4"
-      ]
+        "Deuteronômio 6:4",
+        "Efésios 4:5"
+      ],
+      "link": {
+        "a": [
+          "o único Senhor",
+          "nosso Deus",
+          "Ouve, Israel"
+        ],
+        "b": [
+          "Um só Senhor",
+          "fé",
+          "batismo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel confessa o único Senhor, e Efésios repete: um só Senhor."
+      }
     },
     {
       "id": "deuteronomio-cam-deuteronomio-lembrar-01-recontar-a-jornada-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Deuteronômio 6:5",
         "Mateus 22:37"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tua força",
+          "Amarás, portanto",
+          "teu Deus"
+        ],
+        "b": [
+          "Jesus lhe respondeu",
+          "teu entendimento",
+          "tua alma"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "Jesus repete o mandamento e troca a força pelo entendimento, sem mudar o sentido."
+      }
     },
     {
       "id": "deuteronomio-pro-deuteronomio-lembrar-01-recontar-a-jornada-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Deuteronômio 6:6",
         "Josué 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "palavras",
+          "no teu coração",
+          "hoje te ordeno"
+        ],
+        "b": [
+          "medita nele",
+          "da tua boca",
+          "Livro desta Lei"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Guardar a palavra no coração é o mesmo que meditar nela dia e noite.",
+        "ask": true
+      }
     }
   ]
 }
