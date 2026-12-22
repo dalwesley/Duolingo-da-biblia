@@ -51,6 +51,7 @@ Trail _promiseFixture() {
 }
 
 void main() {
+  group('Culpa e perdão', _guiltTests);
   final promise = _promiseFixture();
   setUp(() => CuratedTrails.attach([promise]));
 
@@ -104,5 +105,48 @@ void main() {
     expect(CuratedTrails.mistakesFor(mistakes, first), [
       'genesis-12-50-sem-gen12-09-moria-03',
     ]);
+  });
+}
+
+/// Culpa e perdão: trilha costurada de -cap, sem pintura própria.
+void _guiltTests() {
+  final guilt = Trail.fromJson({
+    'slug': 'culpa-e-perdao',
+    'title': 'Culpa e perdão',
+    'description': '',
+    'icon': '🕊️',
+    'realm': 'vida-crista',
+    'category': 'paz-no-dia',
+    'modules': [
+      {
+        'title': 'O peso',
+        'icon': '🌑',
+        'missions': [
+          {
+            'slug': 'perdao-03',
+            'title': 'Enquanto calei',
+            'type': 'lesson',
+            'hookRef': 'Salmos 32:1–11',
+            'bankTrailSlug': 'salmos-cap',
+            'bankSection': 'slc-30-bem-aventurado-o-perdoado',
+          },
+        ],
+      },
+    ],
+  });
+
+  test('cena emprestada sem pintura usa a do livro de origem', () {
+    CuratedTrails.attach([guilt]);
+    expect(CuratedTrails.originTrailOf('perdao-03'), 'salmos-cap');
+    expect(
+      TrailArt.ofScene('culpa-e-perdao', 'perdao-03'),
+      TrailArt.of('salmos-cap'),
+    );
+    expect(TrailArt.of('salmos-cap'), isNotNull);
+  });
+
+  test('fica em Paz no dia, grátis e depois de Ansiedade', () {
+    expect(guilt.journey, TrailJourney.pazNoDia);
+    expect(PlusAccess.trailInPlus(guilt), isFalse);
   });
 }

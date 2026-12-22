@@ -17,12 +17,28 @@ class CuratedTrails {
 
   static List<Trail> _trails = const [];
   static Map<String, String>? _origins;
+  static Map<String, String>? _originTrails;
 
   /// O catálogo chama a cada carga (disco ou Firestore).
   static void attach(List<Trail> trails) {
     _trails = trails;
     _origins = null;
+    _originTrails = null;
   }
+
+  /// Cena emprestada → trilha da cena de origem.
+  static Map<String, String> get _originTrailMap => _originTrails ??= {
+    for (final t in _trails)
+      for (final mod in t.modules)
+        for (final m in mod.missions)
+          if (m.bankTrailSlug != null &&
+              m.bankTrailSlug != t.slug &&
+              m.bankSection != null &&
+              m.bankSection != m.slug)
+            m.slug: m.bankTrailSlug!,
+  };
+
+  static String? originTrailOf(String sceneSlug) => _originTrailMap[sceneSlug];
 
   /// Cena emprestada → cena de origem, em qualquer trilha do catálogo.
   static Map<String, String> get origins => _origins ??= {

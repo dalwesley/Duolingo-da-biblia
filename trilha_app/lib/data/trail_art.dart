@@ -120,11 +120,15 @@ class TrailArt {
   }
 
   /// Pintura da cena; sem arte própria, a da trilha.
-  /// Cena costurada ([CuratedTrails]) mostra a pintura da cena de origem.
+  /// Cena costurada ([CuratedTrails]) mostra a pintura da cena de origem;
+  /// se nem ela nem a trilha costurada têm pintura, a do livro de origem
+  /// (`salmos-cap` → Salmos).
   static String? ofScene(String trailSlug, String sceneSlug) {
     final scene = CuratedTrails.originOf(sceneSlug) ?? sceneSlug;
-    return scenesWithArt.contains(scene)
-        ? 'assets/art/scene_$scene.jpg'
-        : of(trailSlug);
+    if (scenesWithArt.contains(scene)) return 'assets/art/scene_$scene.jpg';
+    final own = of(trailSlug);
+    if (own != null) return own;
+    final originTrail = CuratedTrails.originTrailOf(sceneSlug);
+    return originTrail == null ? null : of(originTrail);
   }
 }
