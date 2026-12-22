@@ -493,6 +493,12 @@ service cloud.firestore {
         && (!('opensAt' in resource.data) || request.time >= resource.data.opensAt);
       allow write: if false;
     }
+    // Gabarito do dia: só o servidor grava; o painel lê (relato de pergunta
+    // aponta o id opaco, o id do banco está em `sources`).
+    match /fornalha/{day}/key/{doc} {
+      allow read: if isContentEditor();
+      allow write: if false;
+    }
     match /fornalha/{day}/players/{uid} {
       allow read: if isSignedIn();
       allow write: if false;

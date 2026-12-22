@@ -18,6 +18,17 @@ import { openQuestionStudio } from './question-studio.js';
 import { openPersonModal } from './person-modal.js';
 import { escapeHtml, showToast } from './ui.js';
 
+/**
+ * Pergunta da Fornalha tem id opaco por dia ("fq-…"); o id do banco fica no
+ * gabarito do dia (`fornalha/{dia}/key/answers.sources`).
+ */
+async function bankIdOf(questionId, missionSlug) {
+  const day = /^fornalha-(\d{4}-\d{2}-\d{2})$/.exec(missionSlug || '')?.[1];
+  if (!day || !String(questionId).startsWith('fq-')) return questionId;
+  const key = await getDocById(`fornalha/${day}/key`, 'answers');
+  return key?.sources?.[questionId] || questionId;
+}
+
 const FIREBASE_PROJECT = import.meta.env.VITE_FIREBASE_PROJECT_ID || 'trilha-biblia';
 
 const STATUS = {
@@ -211,7 +222,7 @@ const TABS = [
       return {
         tags: [[QUESTION_CATEGORY[r.category] || r.category || '—', '']],
         extraAction: r.questionId
-          ? `<button type="button" class="btn btn-sm btn-secondary" data-open-q="${escapeHtml(r.questionId)}">Abrir pergunta</button>`
+          ? `<button type="button" class="btn btn-sm btn-secondary" data-open-q="${escapeHtml(r.questionId)}" data-mission="${escapeHtml(r.missionSlug || '')}">Abrir pergunta</button>`
           : '',
         facts: [
           ['Pergunta', `${escapeHtml(r.questionText || '—')}${r.verseRef ? ` <span class="field-hint">· ${escapeHtml(r.verseRef)}</span>` : ''}`],
@@ -441,7 +452,7 @@ export async function renderReportsPage(root) {
     root.querySelectorAll('[data-open-q]').forEach((btn) => {
       btn.addEventListener('click', async () => {
         try {
-          const q = await getDocById(COL.bank, btn.dataset.openQ);
+          const q = await getDocById(COL.bank, await bankIdOf(btn.dataset.openQ, btn.dataset.mission));
           if (!q) {
             showToast('A pergunta não existe mais no banco', 'error');
             return;
