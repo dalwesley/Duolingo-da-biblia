@@ -118,7 +118,10 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
   function checkQuestion(q, slug, mode, nn, gesture, err, warn) {
     const id = `${TRAIL}-${SHORT[mode]}-${slug}-${String(nn).padStart(2, '0')}`;
     const where = id;
-    if (q.id !== id) err(`${where}: id "${q.id}" esperado "${id}"`);
+    // Hebraico foi publicado com "hb-boss" no id da Travessia "hbr-boss".
+    // O id fica como está no ar, porque o progresso de quem jogou depende dele.
+    const legacyId = id.replace('-hbr-boss-', '-hb-boss-');
+    if (q.id !== id && !(TRAIL === 'hebraico' && q.id === legacyId)) err(`${where}: id "${q.id}" esperado "${id}"`);
     if (q.trail !== TRAIL) err(`${where}: trail`);
     if (q.section !== slug) err(`${where}: section`);
     if (q.difficulty !== mode) err(`${where}: difficulty`);

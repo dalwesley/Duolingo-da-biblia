@@ -15,7 +15,9 @@ const STOP = new Set(
     // Pronomes e advérbios soltos: ninguém escolhe, então não servem de distrator.
     'você vocês nós vós mim ti si comigo contigo consigo conosco dele dela deles delas ' +
     'nosso nossa nossos nossas vosso vossa vossos vossas aquilo aqui ali lá então pois também ' +
-    'mesmo mesma mesmos mesmas todo toda todos todas assim'
+    'mesmo mesma mesmos mesmas todo toda todos todas assim ' +
+    // Contrações de "por": ligam a frase, não carregam ideia própria.
+    'pelo pela pelos pelas'
   )
     .split(' ')
     // Comparada sem acento, como as palavras do texto (fold): "não" vira "nao".
@@ -50,11 +52,28 @@ const fold = (s) =>
 
 const contentWords = (s) => fold(s).split(/\s+/).filter((w) => w && !STOP.has(w));
 
-/** Mesma raiz: as 4 primeiras letras iguais (palavra curta: igual inteira). */
+// Terminações de verbo comuns, da mais longa à mais curta. Tiradas só para
+// comparar formas curtas do mesmo verbo ("irar" × "irem", "creu" × "creia"),
+// que as 4 primeiras letras não pegam.
+const VERB_ENDINGS = ['ariam', 'eriam', 'iriam', 'assem', 'essem', 'issem', 'aram', 'eram', 'iram', 'avam', 'ando', 'endo', 'indo', 'arem', 'erem', 'irem', 'ados', 'idos', 'adas', 'idas', 'ado', 'ido', 'ada', 'ida', 'iam', 'ava', 'ar', 'er', 'ir', 'am', 'em', 'ou', 'eu', 'iu', 'ia', 'ei', 'a', 'e', 'o', 'u'];
+
+function verbStem(w) {
+  for (const e of VERB_ENDINGS) if (w.length - e.length >= 2 && w.endsWith(e)) return w.slice(0, -e.length);
+  return w;
+}
+
+/**
+ * Mesma raiz: as 4 primeiras letras iguais (palavra curta: igual inteira),
+ * ou, para palavras de 4 a 6 letras, o mesmo radical depois de tirar a
+ * terminação verbal.
+ */
 function sameRootWord(x, y) {
   if (x === y) return true;
-  if (Math.min(x.length, y.length) < 4) return false;
-  return x.slice(0, 4) === y.slice(0, 4);
+  if (Math.min(x.length, y.length) >= 4 && x.slice(0, 4) === y.slice(0, 4)) return true;
+  if (Math.max(x.length, y.length) > 6 || Math.min(x.length, y.length) < 4) return false;
+  const sx = verbStem(x);
+  const sy = verbStem(y);
+  return sx.length >= 2 && sx === sy;
 }
 
 export function sameRoot(a, b) {
