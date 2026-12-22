@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 6:11 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 6:11 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 6:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 6:11 a João 6:35?",
+      "prompt": "Que palavra liga Mateus 6:11 a João 6:35?",
+      "cue": "Que palavra liga Mateus 6:11 a João 6:35?",
       "verseRef": "Mateus 6:11",
       "passageText": "Dá-nos hoje o nosso pão de cada dia;",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Dá-nos hoje o nosso pão de cada dia;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No tempo de Jesus, muitos trabalhadores recebiam por dia e compravam o pão daquele dia."
+        "ref": "João 6:35",
+        "text": "Jesus lhes declarou: \"Eu sou o pão da vida; quem se aproxima de mim nunca sentirá fome, e quem crê em mim jamais terá sede.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Depender de Deus a cada dia"
+          "text": "Dia: o pão de cada dia, só em Mateus"
         },
         {
           "id": "b",
-          "text": "Pedir só pelas necessidades alheias"
+          "text": "Pão: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Garantir estoque para o mês"
+          "text": "Sede: a sede que Jesus promete, só em João"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o nosso pão de cada dia",
-      "feedbackCorrect": "Para quem vivia da diária, pedir o pão de cada dia era entregar o hoje ao Pai.",
+      "feedbackCorrect": "Pão aparece nos dois versos: Deus sustenta o povo, e Jesus é o pão da vida.",
       "feedbackWrong": {
-        "b": "O texto diz \"Dá-nos\": o pedido inclui quem ora.",
-        "c": "O pedido é pelo pão do dia, não por estoque."
+        "a": "Dia está só em Mateus 6:11. Procure a palavra que está nos dois versos.",
+        "c": "Sede está só em João 6:35. Procure a palavra que está nos dois versos."
       },
-      "hint": "Repare na medida de tempo do pedido.",
-      "learningObjective": "Ligar Mateus 6:11 à vida de quem dependia da diária.",
+      "hint": "Veja o que Jesus diz que dá vida.",
+      "learningObjective": "Ligar o pão de cada dia ao pão da vida em João.",
       "evidence": [
-        "Mateus 6:11"
-      ]
+        "Mateus 6:11",
+        "João 6:35"
+      ],
+      "link": {
+        "a": [
+          "nosso pão",
+          "Dá-nos",
+          "hoje"
+        ],
+        "b": [
+          "pão da vida",
+          "jamais terá sede",
+          "se aproxima"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pão de cada dia e pão da vida: Deus sustenta o povo, e Jesus é o pão."
+      }
     },
     {
       "id": "ansiedade-cam-dor-ansia-04-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Mateus 6:11",
         "Êxodo 16:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Dá-nos",
+          "hoje",
+          "pão"
+        ],
+        "b": [
+          "diariamente",
+          "coloque à prova",
+          "a minha lei"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Pedir o pão de hoje e colher a porção do dia são a mesma provisão diária."
+      }
     },
     {
       "id": "ansiedade-pro-dor-ansia-04-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Mateus 6:8",
         "Isaías 65:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "lho pedirdes",
+          "tendes necessidade",
+          "vosso Pai sabe"
+        ],
+        "b": [
+          "antes que clamem",
+          "estão falando",
+          "eu responderei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Antes do pedido, Deus já sabe e responde: o que se pede é o que ele antecipa.",
+        "ask": true
+      }
     }
   ]
 }

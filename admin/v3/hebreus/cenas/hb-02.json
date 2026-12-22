@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Hebreus 4:15 comunica que se liga a este contexto?",
-      "prompt": "O que Hebreus 4:15 comunica que se liga a este contexto?",
-      "cue": "O que Hebreus 4:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Hebreus 4:15 a 2 Coríntios 12:9?",
+      "prompt": "Que palavra liga Hebreus 4:15 a 2 Coríntios 12:9?",
+      "cue": "Que palavra liga Hebreus 4:15 a 2 Coríntios 12:9?",
       "verseRef": "Hebreus 4:15",
       "passageText": "Pois não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas; antes, foi ele tentado em todas as coisas, à nossa semelhança, mas sem pecado.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Pois não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas; antes, foi ele tentado em todas as coisas, à nossa semelhança, mas sem pecado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus conhece por dentro a fraqueza de quem ele recebe."
+        "ref": "2 Coríntios 12:9",
+        "text": "E ele me disse: A minha graça te basta, pois o meu poder se aperfeiçoa na fraqueza. Portanto, de bom grado me gloriarei nas minhas fraquezas, para que o poder de Cristo descanse sobre mim."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ele nunca foi provado"
+          "text": "Fraqueza: a mesma raiz nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ele entende nossa fraqueza"
+          "text": "Sacerdote: só aparece em Hebreus 4:15"
         },
         {
           "id": "c",
-          "text": "Ele ignora nossa fraqueza"
+          "text": "Semelhança: só aparece em Hebreus 4:15"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "compadecer-se das nossas fraquezas",
-      "feedbackCorrect": "Tentado como nós, ele se compadece em vez de se afastar.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "das nossas fraquezas",
+      "feedbackCorrect": "Fraqueza aparece nos dois versos: o sumo sacerdote entende a nossa, e a graça basta.",
       "feedbackWrong": {
-        "a": "Ele foi tentado em todas as coisas, à nossa semelhança.",
-        "c": "Compadecer-se é o contrário de ignorar quem sofre."
+        "b": "Sacerdote está só em Hebreus 4:15. Procure a palavra que está nos dois versos.",
+        "c": "Semelhança está só em Hebreus 4:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ele sente diante das fraquezas.",
-      "learningObjective": "Ligar Hebreus 4:15 à compaixão de Jesus.",
+      "hint": "Veja o que o sumo sacerdote não ignora.",
+      "learningObjective": "Ligar a fraqueza que Jesus entende à fraqueza em que a graça basta.",
       "evidence": [
-        "Hebreus 4:15"
-      ]
+        "Hebreus 4:15",
+        "2 Coríntios 12:9"
+      ],
+      "link": {
+        "a": [
+          "fraquezas",
+          "sem pecado",
+          "compadecer-se"
+        ],
+        "b": [
+          "fraqueza",
+          "poder",
+          "gloriarei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fraqueza que o sumo sacerdote entende é a mesma em que a graça basta."
+      }
     },
     {
       "id": "hebreus-cam-hb-02-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Hebreus 4:15",
         "Hebreus 2:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "compadecer-se",
+          "fraquezas",
+          "tentado"
+        ],
+        "b": [
+          "misericordioso",
+          "propiciação",
+          "fiel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem se compadece da nossa fraqueza é o sacerdote misericordioso de 2:17."
+      }
     },
     {
       "id": "hebreus-pro-hb-02-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Hebreus 4:16",
         "Efésios 3:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "trono da graça",
+          "receber misericórdia",
+          "tempo oportuno"
+        ],
+        "b": [
+          "acesso",
+          "fé nele",
+          "temos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ao trono da graça chegamos com acesso: a promessa de Hebreus se cumpre em Cristo.",
+        "ask": true
+      }
     }
   ]
 }

@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 6:13 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 6:13 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 6:13 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
+      "prompt": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
+      "cue": "Que palavra liga Isaías 6:13 a Mateus 13:24?",
       "verseRef": "Isaías 6:13",
       "passageText": "Contudo, ainda restará um décimo dela, que será novamente destruído assim como o carvalho e o terebinto dos quais, depois de derrubados, ainda fica o toco; assim será a semente santa que é o seu toco.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Contudo, ainda restará um décimo dela, que será novamente destruído assim como o carvalho e o terebinto dos quais, depois de derrubados, ainda fica o toco; assim será a semente santa que é o seu toco."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois do juízo sobre a terra, Deus ainda guarda um restante."
+        "ref": "Mateus 13:24",
+        "text": "Propôs-lhes outra parábola, dizendo: O reino dos céus é semelhante a um homem que semeou boa semente no seu campo;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Resta uma semente santa"
+          "text": "Semente: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "O povo escapará sem perda"
+          "text": "Carvalho: só aparece em Isaías 6:13"
         },
         {
           "id": "c",
-          "text": "Nada restará depois do juízo"
+          "text": "Toco: só aparece em Isaías 6:13"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "assim será a semente santa que é o seu toco",
-      "feedbackCorrect": "Mesmo derrubada, a árvore deixa um toco chamado de semente santa.",
+      "evidenceSpan": "semente santa",
+      "feedbackCorrect": "Semente aparece nos dois versos e liga os dois textos.",
       "feedbackWrong": {
-        "b": "Há perda real e desolação antes de qualquer restante.",
-        "c": "Um décimo e um toco permanecem; nem tudo se perde."
+        "b": "Carvalho está só em Isaías 6:13. Procure a palavra que está nos dois versos.",
+        "c": "Toco está só em Isaías 6:13. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que fica depois que a árvore é derrubada.",
-      "learningObjective": "Ligar Isaías 6:13 à esperança de um restante.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar Isaías 6:13 a Mateus 13:24 pela mesma palavra.",
       "evidence": [
-        "Isaías 6:13"
-      ]
+        "Isaías 6:13",
+        "Mateus 13:24"
+      ],
+      "link": {
+        "a": [
+          "semente",
+          "carvalho",
+          "toco"
+        ],
+        "b": [
+          "semente",
+          "campo",
+          "reino dos céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra semente liga o resto santo de Isaías à boa semente da parábola de Jesus."
+      }
     },
     {
       "id": "isaias-cam-isaias-chamado-is-02-aqui-estou-eu-envia--01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Isaías 6:10",
         "João 12:40"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Torna insensível",
+          "ouvidos",
+          "deste povo"
+        ],
+        "b": [
+          "endureceu",
+          "convertam",
+          "eu os cure"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tornar insensível e endurecer: o coração fica duro, como diz João 12:40."
+      }
     },
     {
       "id": "isaias-pro-isaias-chamado-is-02-aqui-estou-eu-envia--01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Isaías 6:9",
         "Atos 28:26"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não compreendam",
+          "Vá e diga",
+          "este povo"
+        ],
+        "b": [
+          "não entenderão",
+          "vocês verão",
+          "vocês ouvirão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ordem de Isaías se cumpre no povo: ouve sem entender, como Paulo cita em Atos.",
+        "ask": true
+      }
     }
   ]
 }

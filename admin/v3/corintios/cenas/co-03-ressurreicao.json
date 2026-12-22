@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
-      "cue": "O que 1 Coríntios 15:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
+      "prompt": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
+      "cue": "Que palavra liga 1 Coríntios 15:4 a Lucas 24:46?",
       "verseRef": "1 Coríntios 15:4",
       "passageText": "e que foi sepultado, e que ressuscitou ao terceiro dia, conforme as Escrituras,",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "e que foi sepultado, e que ressuscitou ao terceiro dia, conforme as Escrituras,"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo entrega aos coríntios o que ele mesmo recebeu sobre Cristo."
+        "ref": "Lucas 24:46",
+        "text": "E lhes disse: Assim está escrito, que era necessário que o Cristo sofresse e ressuscitasse dos mortos no terceiro dia;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Mensagem inventada por Paulo"
+          "text": "Sepultado: foi sepultado, só em 1 Coríntios"
         },
         {
           "id": "b",
-          "text": "Morte e ressurreição anunciadas"
+          "text": "Terceiro dia: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "Um Cristo que ficou no túmulo"
+          "text": "Escrituras: conforme as Escrituras, só em 1 Coríntios"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "e que ressuscitou ao terceiro dia, conforme as Escrituras",
-      "feedbackCorrect": "O que ele entrega é Cristo morto, sepultado e ressuscitado.",
+      "evidenceSpan": "ressuscitou ao terceiro dia",
+      "feedbackCorrect": "Terceiro dia aparece nos dois versos: Cristo ressuscita conforme o que estava escrito.",
       "feedbackWrong": {
-        "a": "Ele diz que entregou o que também havia recebido.",
-        "c": "O versículo afirma que ele ressuscitou ao terceiro dia."
+        "a": "Sepultado está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos.",
+        "c": "Escrituras está só em 1 Coríntios 15:4. Procure a expressão que está nos dois versos."
       },
-      "hint": "Veja os dois fatos do versículo 4.",
-      "learningObjective": "Ligar o versículo ao evangelho transmitido.",
+      "hint": "Veja quando, segundo os dois textos, Cristo ressuscita.",
+      "learningObjective": "Ligar o anúncio do terceiro dia em Coríntios ao que Jesus disse em Lucas.",
       "evidence": [
-        "1 Coríntios 15:4"
-      ]
+        "1 Coríntios 15:4",
+        "Lucas 24:46"
+      ],
+      "link": {
+        "a": [
+          "terceiro dia",
+          "sepultado",
+          "Escrituras"
+        ],
+        "b": [
+          "terceiro dia",
+          "sofresse",
+          "ressuscitasse"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Terceiro dia aparece nos dois textos: a ressurreição segue o que estava escrito."
+      }
     },
     {
       "id": "corintios-cam-co-03-ressurreicao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "1 Coríntios 15:5",
         "Atos 2:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "visto por Cefas",
+          "pelos doze",
+          "em seguida"
+        ],
+        "b": [
+          "somos testemunhas",
+          "Deus ressuscitou",
+          "Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem viu Cristo vivo, como Cefas, é testemunha; Atos diz o mesmo de todos os apóstolos."
+      }
     },
     {
       "id": "corintios-pro-co-03-ressurreicao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "1 Coríntios 15:3",
         "Romanos 4:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "por nossos pecados",
+          "em primeiro lugar",
+          "conforme as Escrituras"
+        ],
+        "b": [
+          "a nossa justificação",
+          "ressuscitou",
+          "Foi entregue"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os pecados que Cristo levou são a razão da justificação que ele traz com a ressurreição.",
+        "ask": true
+      }
     }
   ]
 }

@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Hebreus 8:8 comunica que se liga a este contexto?",
-      "prompt": "O que Hebreus 8:8 comunica que se liga a este contexto?",
-      "cue": "O que Hebreus 8:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Hebreus 8:8 a Hebreus 9:15?",
+      "prompt": "Que palavra liga Hebreus 8:8 a Hebreus 9:15?",
+      "cue": "Que palavra liga Hebreus 8:8 a Hebreus 9:15?",
       "verseRef": "Hebreus 8:8",
       "passageText": "Porque, repreendendo-os, diz: Eis que vêm dias, diz o Senhor, em que firmarei uma nova aliança com a casa de Israel e com a casa de Judá.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Porque, repreendendo-os, diz: Eis que vêm dias, diz o Senhor, em que firmarei uma nova aliança com a casa de Israel e com a casa de Judá."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus mesmo promete firmar algo novo com seu povo."
+        "ref": "Hebreus 9:15",
+        "text": "Por isso, Ele é o Mediador da nova aliança, a fim de que, por meio de Sua morte para remissão das transgressões cometidas sob a primeira aliança, aqueles que foram chamados recebam a promessa da eterna herança."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus desiste do seu povo"
+          "text": "Aliança: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus promete nova aliança"
+          "text": "Repreendendo: só aparece em Hebreus 8:8"
         },
         {
           "id": "c",
-          "text": "O povo cria nova aliança"
+          "text": "Judá: só aparece em Hebreus 8:8"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "firmarei uma nova aliança",
-      "feedbackCorrect": "É Deus quem diz que firmará a nova aliança com Israel e Judá.",
+      "feedbackCorrect": "Aliança aparece nos dois versos: a nova aliança é firmada e mediada por Cristo.",
       "feedbackWrong": {
-        "a": "Desistir seria o contrário de firmar uma nova aliança.",
-        "c": "Quem firma é Deus: a promessa parte dele, não do povo."
+        "b": "Repreendendo está só em Hebreus 8:8. Procure a palavra que está nos dois versos.",
+        "c": "Judá está só em Hebreus 8:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem promete e o que ele promete fazer.",
-      "learningObjective": "Ligar Hebreus 8:8 à promessa de Deus.",
+      "hint": "Veja o que Deus firma com o seu povo.",
+      "learningObjective": "Ligar a nova aliança prometida à aliança mediada por Cristo.",
       "evidence": [
-        "Hebreus 8:8"
-      ]
+        "Hebreus 8:8",
+        "Hebreus 9:15"
+      ],
+      "link": {
+        "a": [
+          "aliança",
+          "repreendendo",
+          "casa de Judá"
+        ],
+        "b": [
+          "aliança",
+          "mediador",
+          "herança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A aliança nova que Deus firma tem um mediador, e a herança vem com ela."
+      }
     },
     {
       "id": "hebreus-cam-hb-03-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Hebreus 8:8",
         "Jeremias 31:31"
-      ]
+      ],
+      "link": {
+        "a": [
+          "firmarei",
+          "repreendendo",
+          "Judá"
+        ],
+        "b": [
+          "estabelecerei",
+          "vêm dias",
+          "diz o Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Firmar e estabelecer são o mesmo ato: Deus promete uma aliança nova."
+      }
     },
     {
       "id": "hebreus-pro-hb-03-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Hebreus 8:6",
         "Lucas 22:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "promessas melhores",
+          "ministério",
+          "excelente"
+        ],
+        "b": [
+          "nova aliança",
+          "cálice",
+          "derramado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa melhor de Hebreus se cumpre na nova aliança do cálice de Jesus.",
+        "ask": true
+      }
     }
   ]
 }

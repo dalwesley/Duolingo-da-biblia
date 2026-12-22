@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jó 1:8 comunica que se liga a este contexto?",
-      "prompt": "O que Jó 1:8 comunica que se liga a este contexto?",
-      "cue": "O que Jó 1:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
+      "prompt": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
+      "cue": "Que palavra liga Jó 1:8 a Provérbios 11:3?",
       "verseRef": "Jó 1:8",
       "passageText": "Então o Senhor perguntou a Satanás: Você notou o meu servo Jó? Pois não há ninguém na terra semelhante a ele, homem íntegro e reto, temente a Deus e que se desvia do mal.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Então o Senhor perguntou a Satanás: Você notou o meu servo Jó? Pois não há ninguém na terra semelhante a ele, homem íntegro e reto, temente a Deus e que se desvia do mal."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus mesmo apresenta Jó como servo diferente de todos na terra."
+        "ref": "Provérbios 11:3",
+        "text": "A integridade dos justos os guiará, mas a falsidade dos traiçoeiros os levará à destruição."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jó pede para ser provado"
+          "text": "Destruição: Jó é levado à destruição"
         },
         {
           "id": "b",
-          "text": "Deus confirma a integridade de Jó"
+          "text": "Íntegro: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Satanás elogia a fé de Jó"
+          "text": "Guiará: Deus guia Jó pelo caminho"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "não há ninguém na terra semelhante a ele",
-      "feedbackCorrect": "É o próprio Deus quem testemunha que não há ninguém como Jó na terra.",
+      "evidenceSpan": "homem íntegro e reto",
+      "feedbackCorrect": "Íntegro e integridade têm a mesma raiz: a retidão de Jó é a que guia os justos.",
       "feedbackWrong": {
-        "a": "Jó não pede prova alguma; Deus é quem o aponta a Satanás.",
-        "c": "Quem fala bem de Jó aqui é Deus, não Satanás."
+        "a": "Destruição está só em Provérbios 11:3. Procure a palavra que está nos dois versos.",
+        "c": "Guiará está só em Provérbios 11:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem está falando de Jó nesse versículo.",
-      "learningObjective": "Ligar Jó 1:8 ao testemunho de Deus sobre Jó.",
+      "hint": "Procure a qualidade que Deus vê em Jó.",
+      "learningObjective": "Ligar a integridade de Jó ao que guia os justos.",
       "evidence": [
-        "Jó 1:8"
-      ]
+        "Jó 1:8",
+        "Provérbios 11:3"
+      ],
+      "link": {
+        "a": [
+          "íntegro",
+          "perguntou a Satanás",
+          "desvia do mal"
+        ],
+        "b": [
+          "integridade",
+          "destruição",
+          "guiará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Íntegro e integridade têm a mesma raiz: a retidão de Jó guia os justos."
+      }
     },
     {
       "id": "jo-cam-jo-prova-01-jo-integro-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Jó 1:22",
         "Tiago 5:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "atribuiu a Deus",
+          "não pecou",
+          "todas essas coisas"
+        ],
+        "b": [
+          "paciência",
+          "terna misericórdia",
+          "felizes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jó não culpa Deus, e Tiago chama de paciência essa mesma firmeza."
+      }
     },
     {
       "id": "jo-pro-jo-prova-01-jo-integro-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Jó 1:1",
         "Ezequiel 14:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "íntegro e reto",
+          "terra de Uz",
+          "desviava do mal"
+        ],
+        "b": [
+          "pela sua justiça",
+          "três homens",
+          "livrariam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jó é lembrado como justo: íntegro e reto em Uz, ao lado de Noé e Daniel.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
-      "cue": "O que 2 Coríntios 12:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
+      "prompt": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
+      "cue": "Que palavra liga 2 Coríntios 12:9 a Hebreus 4:16?",
       "verseRef": "2 Coríntios 12:9",
       "passageText": "E ele me disse: A minha graça te basta, pois o meu poder se aperfeiçoa na fraqueza. Portanto, de bom grado me gloriarei nas minhas fraquezas, para que o poder de Cristo descanse sobre mim.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E ele me disse: A minha graça te basta, pois o meu poder se aperfeiçoa na fraqueza. Portanto, de bom grado me gloriarei nas minhas fraquezas, para que o poder de Cristo descanse sobre mim."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo pediu três vezes que o espinho fosse afastado dele."
+        "ref": "Hebreus 4:16",
+        "text": "Cheguemos, pois, com confiança ao trono da graça, para receber misericórdia e encontrar graça como auxílio em tempo oportuno."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fraqueza prova pouca fé"
+          "text": "Poder: o poder de Cristo, só em 2 Coríntios"
         },
         {
           "id": "b",
-          "text": "Espinho some na hora"
+          "text": "Graça: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Graça basta na fraqueza"
+          "text": "Confiança: confiança, só em Hebreus 4:16"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A minha graça te basta",
-      "feedbackCorrect": "A resposta ao pedido não foi tirar, foi sustentar com favor.",
+      "feedbackCorrect": "Graça aparece nos dois versos: a graça basta na fraqueza, e é nela que se pode chegar com confiança.",
       "feedbackWrong": {
-        "a": "Nela o poder de Deus se aperfeiçoa, diz o Senhor.",
-        "b": "O Senhor não promete tirar; ele promete o que basta."
+        "a": "Poder está só em 2 Coríntios 12:9. Procure a palavra que está nos dois versos.",
+        "c": "Confiança está só em Hebreus 4:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a primeira frase da resposta do Senhor.",
-      "learningObjective": "Ligar a resposta de Deus ao pedido de Paulo.",
+      "hint": "Veja o que basta para quem está fraco.",
+      "learningObjective": "Ligar a graça que basta na fraqueza à graça do trono em Hebreus.",
       "evidence": [
-        "2 Coríntios 12:9"
-      ]
+        "2 Coríntios 12:9",
+        "Hebreus 4:16"
+      ],
+      "link": {
+        "a": [
+          "graça",
+          "poder se aperfeiçoa",
+          "fraqueza"
+        ],
+        "b": [
+          "graça",
+          "Cheguemos",
+          "trono"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Graça aparece nos dois textos: é ela que basta, e por ela o crente se aproxima de Deus."
+      }
     },
     {
       "id": "corintios-cam-co-04-consolacao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "2 Coríntios 12:9",
         "2 Coríntios 1:3–4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "graça te basta",
+          "me gloriarei",
+          "poder de Cristo"
+        ],
+        "b": [
+          "Pai das misericórdias",
+          "nossa tribulação",
+          "qualquer angústia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A graça que basta é a misericórdia do Pai, que consola em toda tribulação."
+      }
     },
     {
       "id": "corintios-pro-co-04-consolacao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "2 Coríntios 12:10",
         "Filipenses 4:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quando estou fraco",
+          "nas perseguições",
+          "nas injúrias"
+        ],
+        "b": [
+          "me dá força",
+          "Posso todas",
+          "por meio daquele"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quando Paulo está fraco, é então que é forte: a força vem daquele que o fortalece.",
+        "ask": true
+      }
     }
   ]
 }

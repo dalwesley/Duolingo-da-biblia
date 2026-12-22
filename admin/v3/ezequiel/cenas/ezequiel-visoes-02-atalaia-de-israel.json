@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
-      "prompt": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
-      "cue": "O que Ezequiel 3:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
+      "prompt": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
+      "cue": "Que palavra liga Ezequiel 3:17 a Jeremias 6:17?",
       "verseRef": "Ezequiel 3:17",
       "passageText": "Filho do homem, eu te constituí como atalaia sobre a casa de Israel; da minha boca ouvirás a palavra e os avisarás da minha parte.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Filho do homem, eu te constituí como atalaia sobre a casa de Israel; da minha boca ouvirás a palavra e os avisarás da minha parte."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Alguém é posto para vigiar e avisar o povo de Deus."
+        "ref": "Jeremias 6:17",
+        "text": "Também pus atalaias sobre vocês, dizendo: Estejam atentos ao som da trombeta; mas eles dizem: Não escutaremos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vigiar e avisar o povo"
+          "text": "Atalaia: a mesma raiz nos dois versos"
         },
         {
           "id": "b",
-          "text": "Guardar silêncio no perigo"
+          "text": "Casa de Israel: só aparece em Ezequiel 3:17"
         },
         {
           "id": "c",
-          "text": "Falar sem ouvir Deus"
+          "text": "Boca: só aparece em Ezequiel 3:17"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
-      "feedbackCorrect": "O atalaia vigia sobre o povo e o avisa com a palavra de Deus.",
+      "evidenceSpan": "eu te constituí como atalaia",
+      "feedbackCorrect": "Atalaia aparece nos dois versos: quem vigia avisa o povo de Deus.",
       "feedbackWrong": {
-        "b": "O atalaia existe justamente para não ficar calado.",
-        "c": "Ele só avisa depois de ouvir da boca de Deus."
+        "b": "Casa de Israel está só em Ezequiel 3:17. Procure a palavra que está nos dois versos.",
+        "c": "Boca está só em Ezequiel 3:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Junte a função com a ação final do versículo.",
-      "learningObjective": "Ligar o atalaia à tarefa de vigiar e avisar.",
+      "hint": "Veja quem é posto para vigiar.",
+      "learningObjective": "Ligar o chamado de Ezequiel como atalaia ao vigia de Jeremias.",
       "evidence": [
-        "Ezequiel 3:17"
-      ]
+        "Ezequiel 3:17",
+        "Jeremias 6:17"
+      ],
+      "link": {
+        "a": [
+          "atalaia",
+          "casa de Israel",
+          "minha boca"
+        ],
+        "b": [
+          "atalaias",
+          "estejam atentos",
+          "trombeta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é posto como atalaia ouve e avisa, como o vigia que toca a trombeta."
+      }
     },
     {
       "id": "ezequiel-cam-ezequiel-visoes-02-atalaia-de-israel-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Ezequiel 3:17",
         "Habacuque 2:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "atalaia",
+          "casa de Israel",
+          "Filho do homem"
+        ],
+        "b": [
+          "torre de vigia",
+          "fortaleza",
+          "minha queixa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O atalaia vigia do alto, como Habacuque na torre à espera de Deus."
+      }
     },
     {
       "id": "ezequiel-pro-ezequiel-visoes-02-atalaia-de-israel-01",
@@ -894,7 +929,25 @@
       "evidence": [
         "Ezequiel 3:17",
         "2 Timóteo 4:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "avisarás",
+          "casa de Israel",
+          "constituí"
+        ],
+        "b": [
+          "prega a palavra",
+          "longanimidade",
+          "doutrina"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ezequiel é atalaia que avisa; Paulo manda pregar a palavra a tempo e fora de tempo.",
+        "ask": true
+      }
     }
   ]
 }

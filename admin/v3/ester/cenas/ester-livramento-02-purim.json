@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ester 9:22 comunica que se liga a este contexto?",
-      "prompt": "O que Ester 9:22 comunica que se liga a este contexto?",
-      "cue": "O que Ester 9:22 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ester 9:22 a Isaías 61:3?",
+      "prompt": "Que palavra liga Ester 9:22 a Isaías 61:3?",
+      "cue": "Que palavra liga Ester 9:22 a Isaías 61:3?",
       "verseRef": "Ester 9:22",
       "passageText": "Como os dias em que os judeus tiveram sossego de seus inimigos, e no mês em que a tristeza se lhes mudou em alegria, e o luto em dia de festa; para que os fizessem dias de banquetes e de alegria, e de mandarem porções dos banquetes uns aos outros, e dádivas aos pobres.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Como os dias em que os judeus tiveram sossego de seus inimigos, e no mês em que a tristeza se lhes mudou em alegria, e o luto em dia de festa; para que os fizessem dias de banquetes e de alegria, e de mandarem porções dos banquetes uns aos outros, e dádivas aos pobres."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os judeus tiveram sossego depois de dias de ameaça e luto."
+        "ref": "Isaías 61:3",
+        "text": "A ordem aos tristes de Sião é que lhes dêem um ornamento em lugar de cinzas, óleo de alegria em vez de pranto, vestes de louvor ao invés de um espírito angustiado; para que sejam chamados carvalhos de justiça, plantados pelo SENHOR para a sua glória."
       },
       "options": [
         {
           "id": "a",
-          "text": "Festa apaga os pobres"
+          "text": "Alegria: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Livramento vira festa lembrada"
+          "text": "Sossego: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Luto dura para sempre"
+          "text": "Banquetes: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a tristeza se lhes mudou em alegria",
-      "feedbackCorrect": "O sossego após a ameaça se torna festa celebrada e partilhada.",
+      "feedbackCorrect": "Alegria aparece nos dois versos: a tristeza vira alegria, como o óleo que Isaías anuncia.",
       "feedbackWrong": {
-        "a": "A festa inclui justamente dádivas aos pobres.",
-        "c": "O texto diz que a tristeza se mudou em alegria."
+        "b": "Sossego está só em Ester 9:22. Procure a palavra que está nos dois versos.",
+        "c": "Banquetes está só em Ester 9:22. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que acontece com a tristeza do povo.",
-      "learningObjective": "Ligar o livramento à festa de Purim.",
+      "hint": "Veja o que muda a tristeza dos judeus.",
+      "learningObjective": "Ligar a tristeza que vira alegria em Ester à alegria anunciada por Isaías.",
       "evidence": [
-        "Ester 9:22"
-      ]
+        "Ester 9:22",
+        "Isaías 61:3"
+      ],
+      "link": {
+        "a": [
+          "alegria",
+          "sossego",
+          "banquetes"
+        ],
+        "b": [
+          "alegria",
+          "cinzas",
+          "vestes de louvor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra alegria liga a tristeza que muda em Ester ao óleo de Isaías."
+      }
     },
     {
       "id": "ester-cam-ester-livramento-02-purim-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Ester 9:27",
         "Êxodo 12:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "celebrar",
+          "descendência",
+          "todos os anos"
+        ],
+        "b": [
+          "memorial",
+          "estatuto perpétuo",
+          "Esse dia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Celebrar e lembrar são o mesmo gesto: um memorial que o povo guarda por gerações."
+      }
     },
     {
       "id": "ester-pro-ester-livramento-02-purim-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Ester 9:28",
         "Salmos 145:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "memória",
+          "Purim",
+          "descendentes"
+        ],
+        "b": [
+          "anunciará",
+          "louvará",
+          "tuas obras"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A memória que passa aos descendentes é o anúncio que uma geração faz à outra.",
+        "ask": true
+      }
     }
   ]
 }

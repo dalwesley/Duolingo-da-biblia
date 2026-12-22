@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Ezequiel 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
+      "prompt": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
+      "cue": "Que palavra liga Ezequiel 1:1 a Atos 7:56?",
       "verseRef": "Ezequiel 1:1",
       "passageText": "No quinto dia do quarto mês, no trigésimo ano, enquanto eu estava entre os exilados à margem do rio Quebar, os céus se abriram e eu tive visões de Deus.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "No quinto dia do quarto mês, no trigésimo ano, enquanto eu estava entre os exilados à margem do rio Quebar, os céus se abriram e eu tive visões de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ezequiel está longe de casa, entre os exilados na Babilônia."
+        "ref": "Atos 7:56",
+        "text": "E disse: Eis que vejo os céus abertos e o Filho do Homem em pé à destra de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus se mostra no exílio"
+          "text": "Céus: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "O exílio esconde Deus"
+          "text": "Quebar: só aparece em Ezequiel 1:1"
         },
         {
           "id": "c",
-          "text": "Deus só fala em Jerusalém"
+          "text": "Exilados: só aparece em Ezequiel 1:1"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "os céus se abriram e eu tive visões de Deus",
-      "feedbackCorrect": "Mesmo entre os exilados, os céus se abrem e Ezequiel vê Deus.",
+      "evidenceSpan": "os céus se abriram",
+      "feedbackCorrect": "Céus aparece nos dois versos: nos dois relatos, Deus se mostra a quem vê os céus abertos.",
       "feedbackWrong": {
-        "b": "No exílio Deus se mostra; ele não fica escondido.",
-        "c": "Os céus se abrem junto ao Quebar, longe de Jerusalém."
+        "b": "Quebar está só em Ezequiel 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Exilados está só em Ezequiel 1:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que acontece com os céus naquele lugar.",
-      "learningObjective": "Ligar a visão à presença de Deus no exílio.",
+      "hint": "Veja o que se abre sobre a cabeça de quem vê a visão.",
+      "learningObjective": "Ligar a visão de Ezequiel no exílio à visão de Estêvão, com os céus abertos.",
       "evidence": [
-        "Ezequiel 1:1"
-      ]
+        "Ezequiel 1:1",
+        "Atos 7:56"
+      ],
+      "link": {
+        "a": [
+          "céus",
+          "rio Quebar",
+          "exilados"
+        ],
+        "b": [
+          "céus",
+          "Filho do Homem",
+          "destra de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os céus se abrem diante de quem vê a Deus, nos dois relatos."
+      }
     },
     {
       "id": "ezequiel-cam-ezequiel-visoes-01-a-gloria-de-deus-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "Ezequiel 1:26",
         "Isaías 6:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "um homem",
+          "safira",
+          "firmamento"
+        ],
+        "b": [
+          "vi o Senhor",
+          "Uzias",
+          "templo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A figura no trono de Ezequiel é o Senhor que Isaías vê assentado."
+      }
     },
     {
       "id": "ezequiel-pro-ezequiel-visoes-01-a-gloria-de-deus-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Ezequiel 1:28",
         "Apocalipse 4:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "resplendor",
+          "rosto em terra",
+          "nuvem"
+        ],
+        "b": [
+          "arco-íris",
+          "sentado",
+          "pedra de jaspe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O arco de luz que cerca a glória em Ezequiel cerca o trono em Apocalipse.",
+        "ask": true
+      }
     }
   ]
 }

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Amós 7:15 comunica que se liga a este contexto?",
-      "prompt": "O que Amós 7:15 comunica que se liga a este contexto?",
-      "cue": "O que Amós 7:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Amós 7:15 a Amós 3:8?",
+      "prompt": "Que palavra liga Amós 7:15 a Amós 3:8?",
+      "cue": "Que palavra liga Amós 7:15 a Amós 3:8?",
       "verseRef": "Amós 7:15",
       "passageText": "Mas o Senhor me tirou de trás do gado e me disse: Vai, e profetiza ao meu povo de Israel.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Mas o Senhor me tirou de trás do gado e me disse: Vai, e profetiza ao meu povo de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Amós não se ofereceu para profetizar; o Senhor o tirou do trabalho no campo."
+        "ref": "Amós 3:8",
+        "text": "Bradou o leão, quem não temerá? Falou o Senhor Deus, quem não profetizará?"
       },
       "options": [
         {
           "id": "a",
-          "text": "Fama buscada pelo profeta"
+          "text": "Gado: Amós estava com o gado no campo"
         },
         {
           "id": "b",
-          "text": "Chamado que vem de Deus"
+          "text": "Profetizar: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Título herdado do pai"
+          "text": "Leão: o leão que brada"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o Senhor me tirou de trás do gado",
-      "feedbackCorrect": "A iniciativa é do Senhor: ele tira e ele envia.",
+      "evidenceSpan": "profetiza ao meu povo",
+      "feedbackCorrect": "Profetizar aparece nos dois versos: quando o Senhor fala, Amós não pode calar.",
       "feedbackWrong": {
-        "a": "Nada aqui é busca de fama: Amós é tirado do campo.",
-        "c": "Amós nega ter herdado título de profeta."
+        "a": "Gado está só em Amós 7:15. Procure a palavra que está nos dois versos.",
+        "c": "Leão está só em Amós 3:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem age primeiro no versículo.",
-      "learningObjective": "Ligar 7:15 ao chamado que vem de Deus.",
+      "hint": "Veja o que Amós faz quando o Senhor fala.",
+      "learningObjective": "Ligar o chamado de Amós ao seu dever de profetizar.",
       "evidence": [
-        "Amós 7:15"
-      ]
+        "Amós 7:15",
+        "Amós 3:8"
+      ],
+      "link": {
+        "a": [
+          "profetiza",
+          "tirou",
+          "gado"
+        ],
+        "b": [
+          "profetizará",
+          "leão",
+          "temerá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Profetizar aparece nos dois versos: Amós fala porque o Senhor falou com ele."
+      }
     },
     {
       "id": "amos-cam-am-05-pastor-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Amós 7:15",
         "Jeremias 1:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Vai",
+          "gado",
+          "Israel"
+        ],
+        "b": [
+          "enviar",
+          "criança",
+          "Não digas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vai, em Amós, e enviar, em Jeremias: o Senhor é quem manda o profeta."
+      }
     },
     {
       "id": "amos-pro-am-05-pastor-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Amós 7:14",
         "1 Coríntios 1:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não sou profeta",
+          "sicômoros",
+          "Amazias"
+        ],
+        "b": [
+          "escolheu",
+          "loucas",
+          "mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amós nega ser profeta, mas Deus o escolheu: o Senhor chama os simples.",
+        "ask": true
+      }
     }
   ]
 }

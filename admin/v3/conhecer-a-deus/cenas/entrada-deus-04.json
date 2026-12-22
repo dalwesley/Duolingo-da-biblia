@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 23:1 comunica que se liga a este contexto?",
-      "prompt": "O que Salmos 23:1 comunica que se liga a este contexto?",
-      "cue": "O que Salmos 23:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Salmos 23:1 a João 10:11?",
+      "prompt": "Que palavra liga Salmos 23:1 a João 10:11?",
+      "cue": "Que palavra liga Salmos 23:1 a João 10:11?",
       "verseRef": "Salmos 23:1",
       "passageText": "O Senhor é o meu pastor; nada me faltará.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "O Senhor é o meu pastor; nada me faltará."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Davi cuidou de ovelhas antes de ser rei: sabia guiar, alimentar e defender o rebanho."
+        "ref": "João 10:11",
+        "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Davi se vê como o pastor"
+          "text": "Faltará: nada me faltará, só no salmo"
         },
         {
           "id": "b",
-          "text": "Davi vê no Senhor um pastor"
+          "text": "Pastor: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Davi sente saudade das ovelhas"
+          "text": "Entrega: Jesus entrega a vida, só em João"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "O Senhor é o meu pastor",
-      "feedbackCorrect": "Quem foi pastor agora se vê como ovelha: o Senhor faz por ele o que ele fazia pelo rebanho.",
+      "feedbackCorrect": "Pastor aparece nos dois versos: o Senhor guia, e Jesus é o bom Pastor.",
       "feedbackWrong": {
-        "a": "Aqui o pastor é o Senhor; Davi se coloca como ovelha.",
-        "c": "O salmo não olha para o passado de Davi; fala de quem cuida dele agora."
+        "a": "Faltará está só em Salmos 23:1. Procure a palavra que está nos dois versos.",
+        "c": "Entrega está só em João 10:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem ocupa o lugar de pastor no versículo.",
-      "learningObjective": "Ligar a experiência de Davi com ovelhas à imagem do Senhor como pastor.",
+      "hint": "Veja quem cuida do rebanho nos dois textos.",
+      "learningObjective": "Ligar o Senhor pastor do salmo ao bom Pastor de João.",
       "evidence": [
-        "Salmos 23:1"
-      ]
+        "Salmos 23:1",
+        "João 10:11"
+      ],
+      "link": {
+        "a": [
+          "pastor",
+          "nada me faltará",
+          "O Senhor"
+        ],
+        "b": [
+          "bom Pastor",
+          "a sua vida",
+          "pelas ovelhas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor é o pastor que cuida; Jesus é o bom Pastor que dá a vida pelas ovelhas."
+      }
     },
     {
       "id": "conhecer-a-deus-cam-entrada-deus-04-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Salmos 23:1",
         "Isaías 40:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "meu pastor",
+          "nada me faltará",
+          "O Senhor"
+        ],
+        "b": [
+          "apascentará seu rebanho",
+          "em seus braços",
+          "guiará com mansidão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O pastor do salmo é o mesmo que apascenta o rebanho em Isaías: o Senhor cuida do seu povo."
+      }
     },
     {
       "id": "conhecer-a-deus-pro-entrada-deus-04-01",
@@ -872,47 +907,65 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 23:1 a João 10:11?",
-      "prompt": "O que liga Salmos 23:1 a João 10:11?",
-      "cue": "O que liga Salmos 23:1 a João 10:11?",
+      "question": "O que liga Salmos 23:1 a Ezequiel 34:23?",
+      "prompt": "O que liga Salmos 23:1 a Ezequiel 34:23?",
+      "cue": "O que liga Salmos 23:1 a Ezequiel 34:23?",
       "verseRef": "Salmos 23:1",
       "passageText": "O Senhor é o meu pastor; nada me faltará.",
       "passageA": {
-        "ref": "Salmos 23:1",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Salmos 23:1–2",
+        "text": "O Senhor é o meu pastor; nada me faltará. Ele me faz repousar em pastos verdejantes; leva-me para junto das águas de descanso."
       },
       "passageB": {
-        "ref": "João 10:11",
-        "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
+        "ref": "Ezequiel 34:23",
+        "text": "Levantarei sobre elas um só pastor, e ele as apascentará; meu servo Davi é quem as apascentará; ele lhes servirá de pastor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Davi é o bom pastor"
+          "text": "Davi toma o lugar do Senhor"
         },
         {
           "id": "b",
-          "text": "Jesus é o bom Pastor"
+          "text": "O Senhor dá um pastor"
         },
         {
           "id": "c",
-          "text": "Pastores lideram as igrejas"
+          "text": "Só os reis são chamados pastores"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "O Senhor é o meu pastor",
-      "feedbackCorrect": "Jesus assume a imagem do Salmo 23: ele é o pastor, e dá a vida pelas ovelhas.",
+      "feedbackCorrect": "O Senhor é o pastor do salmo e promete levantar um só pastor para cuidar do povo.",
       "feedbackWrong": {
-        "a": "Davi se coloca como ovelha; em João, quem diz \"Eu sou o bom Pastor\" é Jesus.",
-        "c": "João 10 não fala de líderes de igreja; fala de Jesus e das suas ovelhas."
+        "a": "Ezequiel chama Davi de servo do Senhor; ele não toma o lugar de Deus.",
+        "c": "O texto não diz isso; fala do pastor que o Senhor levanta para o povo."
       },
-      "hint": "Veja quem fala em primeira pessoa em João 10:11.",
-      "learningObjective": "Ligar o pastor do Salmo 23 a Jesus, como o próprio Jesus faz.",
+      "hint": "Veja quem levanta o pastor em Ezequiel 34:23.",
+      "learningObjective": "Ligar o Senhor, pastor do salmo, ao pastor que ele promete levantar.",
       "evidence": [
         "Salmos 23:1",
-        "João 10:11"
-      ]
+        "Ezequiel 34:23"
+      ],
+      "link": {
+        "a": [
+          "O Senhor",
+          "nada me faltará",
+          "águas de descanso"
+        ],
+        "b": [
+          "um só pastor",
+          "Levantarei sobre elas",
+          "meu servo Davi"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor que é pastor promete levantar um só pastor para cuidar do povo.",
+        "ask": true
+      }
     }
   ]
 }

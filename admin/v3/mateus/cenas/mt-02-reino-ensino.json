@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:6 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:6 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:6 a Romanos 14:17?",
+      "prompt": "Que palavra liga Mateus 5:6 a Romanos 14:17?",
+      "cue": "Que palavra liga Mateus 5:6 a Romanos 14:17?",
       "verseRef": "Mateus 5:6",
       "passageText": "Bem-aventurados os que têm fome e sede de justiça, pois serão fartos.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Bem-aventurados os que têm fome e sede de justiça, pois serão fartos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os discípulos desejam a justiça e Deus promete fartá-los."
+        "ref": "Romanos 14:17",
+        "text": "Porque o Reino de Deus não se resume a comida ou bebida, mas sim a justiça, a paz e a alegria no Espírito Santo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Buscar justiça é perda de tempo"
+          "text": "Fome: Deus farta quem tem fome"
         },
         {
           "id": "b",
-          "text": "Deus farta quem busca justiça"
+          "text": "Justiça: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A justiça nunca será alcançada"
+          "text": "Paz: a paz vem de Deus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "pois serão fartos",
-      "feedbackCorrect": "Ao desejo por justiça corresponde a promessa de Deus fartar.",
+      "evidenceSpan": "fome e sede de justiça",
+      "feedbackCorrect": "Justiça aparece nos dois versos: o reino de Deus é feito de justiça, paz e alegria.",
       "feedbackWrong": {
-        "a": "Jesus chama de bem-aventurado quem tem esse desejo.",
-        "c": "O texto promete que serão fartos, não que ficarão vazios."
+        "a": "Fome está só em Mateus 5:6. Procure a palavra que está nos dois versos.",
+        "c": "Paz está só em Romanos 14:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a promessa no fim do versículo.",
-      "learningObjective": "Ligar o desejo de justiça à promessa de Deus.",
+      "hint": "Procure o que os que têm fome e sede desejam.",
+      "learningObjective": "Ligar a fome de justiça ao reino de Deus descrito por Paulo.",
       "evidence": [
-        "Mateus 5:6"
-      ]
+        "Mateus 5:6",
+        "Romanos 14:17"
+      ],
+      "link": {
+        "a": [
+          "justiça",
+          "fome e sede",
+          "fartos"
+        ],
+        "b": [
+          "justiça",
+          "Reino de Deus",
+          "Espírito Santo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem tem fome e sede de justiça recebe o reino que Paulo descreve como justiça."
+      }
     },
     {
       "id": "mateus-cam-mt-02-reino-ensino-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Mateus 5:3",
         "Lucas 6:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "humildes de espírito",
+          "dos céus",
+          "porque deles"
+        ],
+        "b": [
+          "os pobres",
+          "erguendo os olhos",
+          "discípulos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mateus diz humildes de espírito e Lucas diz pobres: é o mesmo reino dos que se rebaixam."
+      }
     },
     {
       "id": "mateus-pro-mt-02-reino-ensino-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Mateus 5:9",
         "Tiago 3:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pacificadores",
+          "filhos de Deus",
+          "serão chamados"
+        ],
+        "b": [
+          "promovem a paz",
+          "fruto da justiça",
+          "semeado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os pacificadores são chamados filhos de Deus: o fruto da justiça é semeado em paz.",
+        "ask": true
+      }
     }
   ]
 }

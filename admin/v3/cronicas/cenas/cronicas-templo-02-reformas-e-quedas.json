@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Crônicas 6:25 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Crônicas 6:25 comunica que se liga a este contexto?",
-      "cue": "O que 2 Crônicas 6:25 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Crônicas 6:25 a Salmos 103:3?",
+      "prompt": "Que palavra liga 2 Crônicas 6:25 a Salmos 103:3?",
+      "cue": "Que palavra liga 2 Crônicas 6:25 a Salmos 103:3?",
       "verseRef": "2 Crônicas 6:25",
       "passageText": "Então, ouve dos céus e perdoa os pecados do teu povo de Israel; e faze-os voltar à terra que lhes deste a eles e a seus pais.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Então, ouve dos céus e perdoa os pecados do teu povo de Israel; e faze-os voltar à terra que lhes deste a eles e a seus pais."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo que confessa volta à terra com o perdão de Deus."
+        "ref": "Salmos 103:3",
+        "text": "Ele é quem perdoa todas as tuas iniquidades e sara todas as tuas enfermidades."
       },
       "options": [
         {
           "id": "a",
-          "text": "Perdão sem ouvir oração"
+          "text": "Perdoa: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Exílio sem volta possível"
+          "text": "Terra: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Perdão e retorno à terra"
+          "text": "Céus: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "ouve dos céus e perdoa os pecados do teu povo de Israel; e faze-os voltar à terra",
-      "feedbackCorrect": "Quem confessa é ouvido, perdoado e trazido de volta à terra.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "perdoa os pecados do teu povo de Israel",
+      "feedbackCorrect": "Perdoa aparece nos dois versos: Deus perdoa o povo que volta a ele.",
       "feedbackWrong": {
-        "a": "O perdão vem porque Deus ouve dos céus a oração.",
-        "b": "O pedido é justamente fazê-los voltar à terra dada."
+        "b": "Terra está só em 2 Crônicas 6:25. Procure a palavra que está nos dois versos.",
+        "c": "Céus está só em 2 Crônicas 6:25. Procure a palavra que está nos dois versos."
       },
-      "hint": "Junte ouvir, perdoar e fazer voltar.",
-      "learningObjective": "Ligar a confissão do povo ao perdão e ao retorno.",
+      "hint": "Veja quem tira os pecados do povo.",
+      "learningObjective": "Ligar o perdão pedido por Salomão ao perdão que o salmo canta.",
       "evidence": [
-        "2 Crônicas 6:25"
-      ]
+        "2 Crônicas 6:25",
+        "Salmos 103:3"
+      ],
+      "link": {
+        "a": [
+          "perdoa",
+          "ouve dos céus",
+          "voltar à terra"
+        ],
+        "b": [
+          "perdoa",
+          "enfermidades",
+          "sara"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra perdoa liga o pedido de perdão do templo ao salmo."
+      }
     },
     {
       "id": "cronicas-cam-cronicas-templo-02-reformas-e-quedas-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "2 Crônicas 6:25",
         "Joel 2:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "faze-os voltar",
+          "a seus pais",
+          "ouve dos céus"
+        ],
+        "b": [
+          "convertei-vos",
+          "grande em bondade",
+          "tardio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Que o povo volte e se converta ao Senhor: é o mesmo chamado, e o perdão o espera."
+      }
     },
     {
       "id": "cronicas-pro-cronicas-templo-02-reformas-e-quedas-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "2 Crônicas 6:24",
         "2 Crônicas 7:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tendo pecado",
+          "ferido",
+          "nesta casa"
+        ],
+        "b": [
+          "perdoarei",
+          "me buscar",
+          "dos céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Do pecado ao perdão há um caminho: humilhar-se, orar e converter-se.",
+        "ask": true
+      }
     }
   ]
 }

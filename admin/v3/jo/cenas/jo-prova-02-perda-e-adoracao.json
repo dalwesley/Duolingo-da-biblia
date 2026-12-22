@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jó 1:21 comunica que se liga a este contexto?",
-      "prompt": "O que Jó 1:21 comunica que se liga a este contexto?",
-      "cue": "O que Jó 1:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
+      "prompt": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
+      "cue": "Que palavra liga Jó 1:21 a Gênesis 14:19?",
       "verseRef": "Jó 1:21",
       "passageText": "E disse: Nu saí do ventre de minha mãe e nu voltarei para lá; o SENHOR deu e o SENHOR tomou; bendito seja o nome do SENHOR!",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E disse: Nu saí do ventre de minha mãe e nu voltarei para lá; o SENHOR deu e o SENHOR tomou; bendito seja o nome do SENHOR!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jó perdeu bens e filhos no mesmo dia e responde falando de Deus."
+        "ref": "Gênesis 14:19",
+        "text": "E abençoou-o dizendo: \"Bendito seja Abrão pelo Deus Altíssimo, que é o Criador dos céus e da terra.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Jó exige seus bens de volta"
+          "text": "Nu: Jó volta nu à terra"
         },
         {
           "id": "b",
-          "text": "Jó bendiz o nome do Senhor"
+          "text": "Bendito: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jó amaldiçoa seu nascimento"
+          "text": "Altíssimo: Deus é chamado de Altíssimo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "bendito seja o nome do SENHOR",
-      "feedbackCorrect": "No dia da maior perda, a boca de Jó bendiz o nome do Senhor.",
+      "feedbackCorrect": "Bendito aparece nos dois versos: Jó bendiz a Deus em meio à perda.",
       "feedbackWrong": {
-        "a": "Não há exigência na fala de Jó, mas reconhecimento e louvor.",
-        "c": "Jó não amaldiçoa; ele bendiz o nome do Senhor."
+        "a": "Nu está só em Jó 1:21. Procure a palavra que está nos dois versos.",
+        "c": "Altíssimo está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a última frase da fala de Jó.",
-      "learningObjective": "Ligar Jó 1:21 à adoração em meio à perda.",
+      "hint": "Veja o que Jó diz depois de perder tudo.",
+      "learningObjective": "Ligar a bênção de Jó na perda à bênção dita a Abrão.",
       "evidence": [
-        "Jó 1:21"
-      ]
+        "Jó 1:21",
+        "Gênesis 14:19"
+      ],
+      "link": {
+        "a": [
+          "bendito seja",
+          "nu voltarei",
+          "o SENHOR tomou"
+        ],
+        "b": [
+          "Bendito seja",
+          "Criador",
+          "Altíssimo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jó diz \"bendito seja\" a Deus na perda; Gênesis 14:19 usa o mesmo \"bendito seja\"."
+      }
     },
     {
       "id": "jo-cam-jo-prova-02-perda-e-adoracao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Jó 1:21",
         "Salmos 34:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "bendito seja",
+          "nu voltarei",
+          "o SENHOR tomou"
+        ],
+        "b": [
+          "o seu louvor",
+          "nos meus lábios",
+          "sempre"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Louvor e bênção são a mesma resposta de Jó: bendizer ao Senhor mesmo na perda."
+      }
     },
     {
       "id": "jo-pro-jo-prova-02-perda-e-adoracao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Jó 1:22",
         "Tiago 5:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas essas coisas",
+          "não pecou",
+          "nem atribuiu"
+        ],
+        "b": [
+          "o fim",
+          "terna misericórdia",
+          "felizes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em todas as perdas Jó não pecou; Tiago diz que o Senhor deu a ele um fim.",
+        "ask": true
+      }
     }
   ]
 }

@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 24:47 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 24:47 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 24:47 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 24:47 a Atos 17:30?",
+      "prompt": "Que palavra liga Lucas 24:47 a Atos 17:30?",
+      "cue": "Que palavra liga Lucas 24:47 a Atos 17:30?",
       "verseRef": "Lucas 24:47",
       "passageText": "E em seu nome se proclamará arrependimento para a remissão dos pecados a todas as nações, começando por Jerusalém.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E em seu nome se proclamará arrependimento para a remissão dos pecados a todas as nações, começando por Jerusalém."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A mensagem do Cristo ressuscitado não fica fechada num só lugar."
+        "ref": "Atos 17:30",
+        "text": "Portanto, Deus, não levando em conta os tempos da ignorância, agora notifica a todos os homens, em toda parte, que se arrependam;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Arrependimento para todas nações"
+          "text": "Jerusalém: a mensagem começa em Jerusalém"
         },
         {
           "id": "b",
-          "text": "Perdão sem arrependimento algum"
+          "text": "Nações: a mensagem vai a todas as nações"
         },
         {
           "id": "c",
-          "text": "Mensagem só para Jerusalém"
+          "text": "Arrependimento: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "se proclamará arrependimento para a remissão dos pecados a todas as nações",
-      "feedbackCorrect": "Começando por Jerusalém, a proclamação alcança todas as nações.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "arrependimento para a remissão dos pecados",
+      "feedbackCorrect": "Arrependimento aparece nos dois versos: o chamado é o mesmo, para todos.",
       "feedbackWrong": {
-        "b": "O texto liga a proclamação justamente ao arrependimento.",
-        "c": "Jerusalém é o começo, não o limite da proclamação."
+        "a": "Jerusalém está só em Lucas 24:47. Procure a palavra que está nos dois versos.",
+        "b": "Nações está só em Lucas 24:47. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja até onde a proclamação deve chegar.",
-      "learningObjective": "Ligar a ressurreição à missão universal.",
+      "hint": "Procure o chamado que os dois versos fazem a todos.",
+      "learningObjective": "Ligar a mensagem de arrependimento para todos ao chamado de Atos.",
       "evidence": [
-        "Lucas 24:47"
-      ]
+        "Lucas 24:47",
+        "Atos 17:30"
+      ],
+      "link": {
+        "a": [
+          "arrependimento",
+          "Jerusalém",
+          "todas as nações"
+        ],
+        "b": [
+          "arrependam",
+          "notifica",
+          "tempos da ignorância"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lucas diz que o arrependimento é proclamado; Atos diz que Deus manda todos se arrependerem."
+      }
     },
     {
       "id": "lucas-cam-lc-04-vitoria-ressurreicao-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Lucas 24:48",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vocês são",
+          "coisas",
+          "dessas"
+        ],
+        "b": [
+          "sereis minhas",
+          "confins da terra",
+          "Espírito Santo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vocês são testemunhas agora; Atos mostra até onde a testemunha alcança."
+      }
     },
     {
       "id": "lucas-pro-lc-04-vitoria-ressurreicao-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Lucas 24:46",
         "Isaías 53:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sofresse",
+          "ressuscitasse",
+          "terceiro dia"
+        ],
+        "b": [
+          "pelas suas feridas",
+          "nossas transgressões",
+          "trouxe paz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Era necessário que Cristo sofresse; Isaías diz que pelas suas feridas fomos curados.",
+        "ask": true
+      }
     }
   ]
 }

@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Amós 5:24 comunica que se liga a este contexto?",
-      "prompt": "O que Amós 5:24 comunica que se liga a este contexto?",
-      "cue": "O que Amós 5:24 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Amós 5:24 a Isaías 1:27?",
+      "prompt": "Que palavra liga Amós 5:24 a Isaías 1:27?",
+      "cue": "Que palavra liga Amós 5:24 a Isaías 1:27?",
       "verseRef": "Amós 5:24",
       "passageText": "Que o juízo flua como as águas; e a justiça, como um ribeiro perene.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Que o juízo flua como as águas; e a justiça, como um ribeiro perene."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus quer uma vida justa, e não só festa e canto no culto."
+        "ref": "Isaías 1:27",
+        "text": "Sião será redimida pela justiça, e os que se arrependem, pela retidão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Festa sem justiça"
+          "text": "Justiça: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Canto sem obediência"
+          "text": "Águas: o juízo corre como um rio"
         },
         {
           "id": "c",
-          "text": "Justiça que flui sempre"
+          "text": "Sião: a cidade que Deus guarda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "e a justiça, como um ribeiro perene",
-      "feedbackCorrect": "Como rio que não seca, a justiça deve correr sempre.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "a justiça, como um ribeiro perene",
+      "feedbackCorrect": "Justiça aparece nos dois versos: é ela que redime e que deve correr.",
       "feedbackWrong": {
-        "a": "Festa sem justiça é o que Deus rejeita antes.",
-        "b": "Canto sem obediência é o barulho afastado em 5:23."
+        "b": "Águas está só em Amós 5:24. Procure a palavra que está nos dois versos.",
+        "c": "Sião está só em Isaías 1:27. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a imagem das águas no versículo.",
-      "learningObjective": "Ligar Amós 5:24 a uma justiça contínua.",
+      "hint": "Veja o que Deus quer que corra como um rio.",
+      "learningObjective": "Ligar a justiça que deve correr ao que Isaías diz sobre Sião.",
       "evidence": [
-        "Amós 5:24"
-      ]
+        "Amós 5:24",
+        "Isaías 1:27"
+      ],
+      "link": {
+        "a": [
+          "justiça",
+          "águas",
+          "ribeiro perene"
+        ],
+        "b": [
+          "justiça",
+          "Sião",
+          "arrependem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A justiça que corre em Amós é a que redime Sião em Isaías."
+      }
     },
     {
       "id": "amos-cam-amos-amos-01-rugido-de-siao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Amós 5:24",
         "Provérbios 21:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "juízo",
+          "águas",
+          "ribeiro perene"
+        ],
+        "b": [
+          "justiça",
+          "aceitável",
+          "sacrifícios"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Juízo e justiça são o que Deus prefere a sacrifícios, como ensina Provérbios."
+      }
     },
     {
       "id": "amos-pro-amos-amos-01-rugido-de-siao-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Amós 5:26",
         "Atos 7:43"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tenda",
+          "imagem",
+          "estrela"
+        ],
+        "b": [
+          "tabernáculo",
+          "desterrarei",
+          "Babilônia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A tenda de Moloque de Amós aparece como tabernáculo em Atos: Estêvão cita o profeta.",
+        "ask": true
+      }
     }
   ]
 }

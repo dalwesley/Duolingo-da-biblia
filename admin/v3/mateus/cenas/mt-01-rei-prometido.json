@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 1:23 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 1:23 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 1:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 1:23 a Isaías 8:8?",
+      "prompt": "Que palavra liga Mateus 1:23 a Isaías 8:8?",
+      "cue": "Que palavra liga Mateus 1:23 a Isaías 8:8?",
       "verseRef": "Mateus 1:23",
       "passageText": "A virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel (que quer dizer: Deus conosco).",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "A virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel (que quer dizer: Deus conosco)."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No filho que nasce, Deus está presente com seu povo."
+        "ref": "Isaías 8:8",
+        "text": "E penetrará em Judá, inundando-a, e, ao passar por ela, alcançará até o pescoço; a extensão de suas asas cobrirá a largura da tua terra, ó Emanuel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus está com seu povo"
+          "text": "Virgem: a virgem concebe em Isaías"
         },
         {
           "id": "b",
-          "text": "Deus permanece distante do povo"
+          "text": "Emanuel: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "José lidera o povo sozinho"
+          "text": "Terra: a terra de Judá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Deus conosco",
-      "feedbackCorrect": "O nome anunciado é explicado no texto como Deus presente com seu povo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "pelo nome de Emanuel",
+      "feedbackCorrect": "Emanuel aparece nos dois versos: Deus conosco, o nome anunciado desde Isaías.",
       "feedbackWrong": {
-        "b": "O nome aponta presença de Deus, não distância.",
-        "c": "José obedece, mas quem está com o povo é Deus."
+        "a": "Virgem está só em Mateus 1:23. Procure a palavra que está nos dois versos.",
+        "c": "Terra está só em Isaías 8:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a explicação dada ao nome.",
-      "learningObjective": "Ligar Mateus 1:23 à presença de Deus com seu povo.",
+      "hint": "Procure o nome que aparece nos dois versos.",
+      "learningObjective": "Ligar o nome Emanuel em Mateus ao anúncio de Isaías.",
       "evidence": [
-        "Mateus 1:23"
-      ]
+        "Mateus 1:23",
+        "Isaías 8:8"
+      ],
+      "link": {
+        "a": [
+          "Emanuel",
+          "virgem conceberá",
+          "Deus conosco"
+        ],
+        "b": [
+          "Emanuel",
+          "Judá",
+          "asas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Emanuel, Deus conosco: o nome que Mateus cita já aparece em Isaías 8:8."
+      }
     },
     {
       "id": "mateus-cam-mt-01-rei-prometido-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Mateus 1:21",
         "Lucas 1:31"
-      ]
+      ],
+      "link": {
+        "a": [
+          "você lhe porá",
+          "o seu povo",
+          "dos seus pecados"
+        ],
+        "b": [
+          "a quem dará",
+          "conceberá",
+          "Eis que você"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem dá o nome é o anjo: a ordem de nomear o filho vem de Lucas 1:31."
+      }
     },
     {
       "id": "mateus-pro-mt-01-rei-prometido-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Mateus 1:23",
         "Isaías 7:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Emanuel",
+          "chamado pelo nome",
+          "virgem conceberá"
+        ],
+        "b": [
+          "um sinal",
+          "o próprio Senhor",
+          "vos dará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O sinal prometido por Isaías é Emanuel: Deus conosco, cumprido no nascimento.",
+        "ask": true
+      }
     }
   ]
 }

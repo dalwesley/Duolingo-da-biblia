@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Cantares 8:5 comunica que se liga a este contexto?",
-      "prompt": "O que Cantares 8:5 comunica que se liga a este contexto?",
-      "cue": "O que Cantares 8:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Cantares 8:5 a Oseias 2:14?",
+      "prompt": "Que palavra liga Cantares 8:5 a Oseias 2:14?",
+      "cue": "Que palavra liga Cantares 8:5 a Oseias 2:14?",
       "verseRef": "Cantares 8:5",
       "passageText": "Quem é esta que sobe do deserto e vem apoiada em seu amado? Debaixo da macieira te despertei; ali esteve tua mãe em dores; ali esteve em dores a que te deu à luz.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Quem é esta que sobe do deserto e vem apoiada em seu amado? Debaixo da macieira te despertei; ali esteve tua mãe em dores; ali esteve em dores a que te deu à luz."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ela sobe do deserto encostada em quem ama, sem andar sozinha."
+        "ref": "Oseias 2:14",
+        "text": "Portanto, eis que a atrairei e a levarei ao deserto, e ali lhe falarei ao coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Apoiada no amado"
+          "text": "Macieira: árvore que aparece só em Cantares"
         },
         {
           "id": "b",
-          "text": "Longe do amado"
+          "text": "Deserto: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Sozinha no deserto"
+          "text": "Amado: aparece só em Cantares 8:5"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "vem apoiada em seu amado",
-      "feedbackCorrect": "A imagem é de proximidade: ela sobe encostada no seu amado.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Quem é esta que sobe do deserto",
+      "feedbackCorrect": "Deserto aparece nos dois versos: a amada sobe do deserto, e Deus a leva ao deserto.",
       "feedbackWrong": {
-        "b": "O texto a mostra bem perto dele, não longe.",
-        "c": "Ela não sobe sozinha; vem apoiada em seu amado."
+        "a": "Macieira está só em Cantares 8:5. Procure a palavra que está nos dois versos.",
+        "c": "Amado está só em Cantares 8:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como ela vem subindo.",
-      "learningObjective": "Ligar Cantares 8:5 à proximidade com o amado.",
+      "hint": "Veja de onde a amada sobe.",
+      "learningObjective": "Ligar a subida do deserto em Cantares ao deserto de Oseias.",
       "evidence": [
-        "Cantares 8:5"
-      ]
+        "Cantares 8:5",
+        "Oseias 2:14"
+      ],
+      "link": {
+        "a": [
+          "deserto",
+          "amado",
+          "macieira"
+        ],
+        "b": [
+          "deserto",
+          "falarei",
+          "Portanto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O deserto onde a amada sobe é o deserto onde Deus fala ao coração."
+      }
     },
     {
       "id": "cantares-cam-cantares-amor-02-selado-no-coracao-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Cantares 8:6",
         "Malaquias 2:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "selo",
+          "brasas",
+          "sepultura"
+        ],
+        "b": [
+          "aliança",
+          "juventude",
+          "companheira"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Selo e aliança são o mesmo compromisso: o amor marcado como pacto fiel."
+      }
     },
     {
       "id": "cantares-pro-cantares-amor-02-selado-no-coracao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Cantares 8:4",
         "1 Coríntios 13:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "filhas de Jerusalém",
+          "ele o queira",
+          "Conjuro-vos"
+        ],
+        "b": [
+          "é paciente",
+          "arde em ciúmes",
+          "não se vangloria"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A amada pede que se espere o tempo do amor; 1 Coríntios diz que o amor é paciente.",
+        "ask": true
+      }
     }
   ]
 }

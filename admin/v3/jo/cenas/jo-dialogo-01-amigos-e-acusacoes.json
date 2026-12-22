@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jó 38:2 comunica que se liga a este contexto?",
-      "prompt": "O que Jó 38:2 comunica que se liga a este contexto?",
-      "cue": "O que Jó 38:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jó 38:2 a Jó 35:16?",
+      "prompt": "Que palavra liga Jó 38:2 a Jó 35:16?",
+      "cue": "Que palavra liga Jó 38:2 a Jó 35:16?",
       "verseRef": "Jó 38:2",
       "passageText": "Quem é este que obscurece o meu propósito com palavras sem entendimento?",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Quem é este que obscurece o meu propósito com palavras sem entendimento?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Muitas palavras sobre Deus e a dor foram ditas antes de Deus falar."
+        "ref": "Jó 35:16",
+        "text": "Portanto, Jó abre a boca com palavras vazias, acumulando frases de ignorante."
       },
       "options": [
         {
           "id": "a",
-          "text": "Falar sem entendimento obscurece"
+          "text": "Obscurece: Deus obscurece o propósito de Jó"
         },
         {
           "id": "b",
-          "text": "Deus aprova cada discurso anterior"
+          "text": "Palavras: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Toda fala humana acerta sempre"
+          "text": "Boca: Jó abre a boca nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "obscurece o meu propósito com palavras sem entendimento",
-      "feedbackCorrect": "Deus avalia que palavras sem entendimento tornam seu propósito mais escuro.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "palavras sem entendimento",
+      "feedbackCorrect": "Palavras aparece nos dois versos: falar muito sem entendimento não ilumina nada.",
       "feedbackWrong": {
-        "b": "A primeira fala de Deus é de correção, não de aprovação geral.",
-        "c": "Deus corrige justamente a falta de entendimento nas palavras."
+        "a": "Obscurece está só em Jó 38:2. Procure a palavra que está nos dois versos.",
+        "c": "Boca está só em Jó 35:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o efeito das palavras citado por Deus.",
-      "learningObjective": "Ligar Jó 38:2 ao risco de falar sem entender.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Reconhecer o discurso sem entendimento que Deus confronta.",
       "evidence": [
-        "Jó 38:2"
-      ]
+        "Jó 38:2",
+        "Jó 35:16"
+      ],
+      "link": {
+        "a": [
+          "palavras",
+          "obscurece",
+          "propósito"
+        ],
+        "b": [
+          "palavras",
+          "abre a boca",
+          "acumulando frases"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os discursos antes de Deus falar são palavras sem entendimento e palavras vazias."
+      }
     },
     {
       "id": "jo-cam-jo-dialogo-01-amigos-e-acusacoes-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Jó 38:4",
         "Gênesis 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "lançava os fundamentos",
+          "Dize-mo",
+          "tens entendimento"
+        ],
+        "b": [
+          "criou",
+          "No princípio",
+          "céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus lançou os fundamentos e criou a terra: a mesma obra de Gênesis 1:1."
+      }
     },
     {
       "id": "jo-pro-jo-dialogo-01-amigos-e-acusacoes-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Jó 38:11",
         "Salmos 104:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não mais além",
+          "tuas ondas",
+          "aqui se quebrará"
+        ],
+        "b": [
+          "não ultrapassarão",
+          "tornem a cobrir",
+          "Puseste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ordem até aqui e não mais além se cumpre: as águas não ultrapassam o limite.",
+        "ask": true
+      }
     }
   ]
 }

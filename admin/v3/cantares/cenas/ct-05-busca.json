@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Cantares 3:4 comunica que se liga a este contexto?",
-      "prompt": "O que Cantares 3:4 comunica que se liga a este contexto?",
-      "cue": "O que Cantares 3:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Cantares 3:4 a Josué 24:15?",
+      "prompt": "Que palavra liga Cantares 3:4 a Josué 24:15?",
+      "cue": "Que palavra liga Cantares 3:4 a Josué 24:15?",
       "verseRef": "Cantares 3:4",
       "passageText": "Afastei-me um pouco deles, e logo encontrei o amado da minha alma; agarrei-me a ele e não o deixei, até que o fiz entrar na casa de minha mãe, na câmara daquela que me gerou",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Afastei-me um pouco deles, e logo encontrei o amado da minha alma; agarrei-me a ele e não o deixei, até que o fiz entrar na casa de minha mãe, na câmara daquela que me gerou"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois de procurar sem achar, ela finalmente encontra quem ama."
+        "ref": "Josué 24:15",
+        "text": "Todavia, se lhe parece mal servir ao SENHOR, escolham hoje a quem desejam servir: aos deuses que os seus pais serviram dalém do Eufrates ou aos deuses dos amorreus na terra onde habitam. Eu e a minha casa serviremos ao SENHOR."
       },
       "options": [
         {
           "id": "a",
-          "text": "Busca que desiste"
+          "text": "Câmara: aparece só em Cantares 3:4"
         },
         {
           "id": "b",
-          "text": "Busca que encontra"
+          "text": "Casa: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Encontro sem procura"
+          "text": "Agarrei-me: gesto que aparece só em Cantares"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "e logo encontrei o amado da minha alma",
-      "feedbackCorrect": "A procura da noite termina em encontro: ela acha quem buscava.",
+      "evidenceSpan": "entrar na casa de minha mãe",
+      "feedbackCorrect": "Casa aparece nos dois versos: a amada leva o amado à casa de sua mãe, e Josué fala da casa que serve.",
       "feedbackWrong": {
-        "a": "Ela não desiste: rodeia a cidade até encontrar.",
-        "c": "O encontro é fruto de uma procura longa pela cidade."
+        "a": "Câmara está só em Cantares 3:4. Procure a palavra que está nos dois versos.",
+        "c": "Agarrei-me está só em Cantares 3:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como a procura termina.",
-      "learningObjective": "Ligar Cantares 3:4 ao encontro após a busca.",
+      "hint": "Aonde ela leva o amado?",
+      "learningObjective": "Ligar a casa onde a busca termina ao compromisso da casa em Josué.",
       "evidence": [
-        "Cantares 3:4"
-      ]
+        "Cantares 3:4",
+        "Josué 24:15"
+      ],
+      "link": {
+        "a": [
+          "casa",
+          "câmara",
+          "agarrei-me"
+        ],
+        "b": [
+          "casa",
+          "escolham",
+          "servir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Casa: onde o amor é levado em Cantares e onde a família serve ao Senhor em Josué."
+      }
     },
     {
       "id": "cantares-cam-ct-05-busca-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Cantares 3:4",
         "Provérbios 18:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "amado",
+          "agarrei-me",
+          "câmara"
+        ],
+        "b": [
+          "uma esposa",
+          "benevolência",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amado achado em Cantares é a esposa achada em Provérbios: encontrar quem se ama é achar o bem."
+      }
     },
     {
       "id": "cantares-pro-ct-05-busca-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Cantares 3:1",
         "Gênesis 2:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "minha alma ama",
+          "Na noite",
+          "busquei-o"
+        ],
+        "b": [
+          "se unirá",
+          "deixará seu pai",
+          "sua mãe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A alma que ama move a busca até a união; Gênesis mostra o que essa busca alcança.",
+        "ask": true
+      }
     }
   ]
 }

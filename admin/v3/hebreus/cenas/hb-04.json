@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Hebreus 11:4 comunica que se liga a este contexto?",
-      "prompt": "O que Hebreus 11:4 comunica que se liga a este contexto?",
-      "cue": "O que Hebreus 11:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Hebreus 11:4 a Mateus 23:35?",
+      "prompt": "Que palavra liga Hebreus 11:4 a Mateus 23:35?",
+      "cue": "Que palavra liga Hebreus 11:4 a Mateus 23:35?",
       "verseRef": "Hebreus 11:4",
       "passageText": "Pela fé, Abel ofereceu a Deus um sacrifício mais excelente do que o de Caim; por meio dele obteve testemunho de ser justo, tendo a aprovação de Deus quanto às suas ofertas. E, mesmo depois de morto, ainda fala.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "Pela fé, Abel ofereceu a Deus um sacrifício mais excelente do que o de Caim; por meio dele obteve testemunho de ser justo, tendo a aprovação de Deus quanto às suas ofertas. E, mesmo depois de morto, ainda fala."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A confiança em Deus aparece também no que a pessoa oferece."
+        "ref": "Mateus 23:35",
+        "text": "Para que recaia sobre vocês todo o sangue justo derramado na terra, desde o sangue do justo Abel até o sangue de Zacarias, filho de Baraquias, que vocês mataram entre o santuário e o altar."
       },
       "options": [
         {
           "id": "a",
-          "text": "Caim oferece melhor que Abel"
+          "text": "Abel: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Abel oferece com fé"
+          "text": "Caim: só aparece em Hebreus 11:4"
         },
         {
           "id": "c",
-          "text": "Abel oferece sem fé"
+          "text": "Sacrifício: só aparece em Hebreus 11:4"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Pela fé, Abel ofereceu a Deus",
-      "feedbackCorrect": "Pela fé, Abel ofereceu a Deus um sacrifício mais excelente.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Pela fé, Abel ofereceu",
+      "feedbackCorrect": "Abel aparece nos dois versos: o justo que oferece com fé e cujo sangue é lembrado.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: a oferta de Abel foi mais excelente.",
-        "c": "O versículo começa ligando a oferta de Abel à fé dele."
+        "b": "Caim está só em Hebreus 11:4. Procure a palavra que está nos dois versos.",
+        "c": "Sacrifício está só em Hebreus 11:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja as duas primeiras palavras do versículo.",
-      "learningObjective": "Ligar a oferta de Abel à fé dele.",
+      "hint": "Veja o nome do justo que oferece com fé.",
+      "learningObjective": "Ligar a oferta de fé de Abel ao sangue justo lembrado em Mateus.",
       "evidence": [
-        "Hebreus 11:4"
-      ]
+        "Hebreus 11:4",
+        "Mateus 23:35"
+      ],
+      "link": {
+        "a": [
+          "Abel",
+          "Caim",
+          "sacrifício"
+        ],
+        "b": [
+          "Abel",
+          "Zacarias",
+          "Baraquias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O nome de Abel aparece nos dois textos, como o justo cujo sangue foi lembrado."
+      }
     },
     {
       "id": "hebreus-cam-hb-04-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Hebreus 11:3",
         "Gênesis 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "formados",
+          "visível",
+          "entendemos"
+        ],
+        "b": [
+          "criou",
+          "princípio",
+          "os céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus cria o mundo pela sua palavra: é o que a fé entende e o Gênesis diz."
+      }
     },
     {
       "id": "hebreus-pro-hb-04-01",
@@ -899,7 +934,25 @@
       "evidence": [
         "Hebreus 11:4",
         "Gênesis 4:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aprovação de Deus",
+          "Caim",
+          "ainda fala"
+        ],
+        "b": [
+          "se agradou",
+          "primícias",
+          "gordura delas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus aprova a oferta de Abel, e Gênesis mostra o Senhor agradado com ela.",
+        "ask": true
+      }
     }
   ]
 }

@@ -365,9 +365,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Cantares 2:16 comunica que se liga a este contexto?",
-      "prompt": "O que Cantares 2:16 comunica que se liga a este contexto?",
-      "cue": "O que Cantares 2:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Cantares 2:16 a Salmos 100:3?",
+      "prompt": "Que palavra liga Cantares 2:16 a Salmos 100:3?",
+      "cue": "Que palavra liga Cantares 2:16 a Salmos 100:3?",
       "verseRef": "Cantares 2:16",
       "passageText": "Meu amado é meu, e eu sou dele; ele apascenta o seu rebanho entre os lírios.",
       "passageA": {
@@ -375,36 +375,54 @@
         "text": "Meu amado é meu, e eu sou dele; ele apascenta o seu rebanho entre os lírios."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ela não pertence só a ele; ele também é dela."
+        "ref": "Salmos 100:3",
+        "text": "Sabei que o Senhor é Deus; foi Ele quem nos fez, e não nós mesmos; somos o seu povo e rebanho do seu pastoreio."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pertença dos dois lados"
+          "text": "Amado: aparece só em Cantares 2:16"
         },
         {
           "id": "b",
-          "text": "Pertença de um só"
+          "text": "Rebanho: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cada um por si"
+          "text": "Lírios: flor que aparece só em Cantares"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Meu amado é meu, e eu sou dele",
-      "feedbackCorrect": "A frase vai e volta: ele é dela, e ela é dele.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ele apascenta o seu rebanho",
+      "feedbackCorrect": "Rebanho aparece nos dois versos: o povo é o rebanho que o pastor cuida.",
       "feedbackWrong": {
-        "b": "Há dois lados na frase, não um só.",
-        "c": "O texto une os dois, em vez de separar cada um."
+        "a": "Amado está só em Cantares 2:16. Procure a palavra que está nos dois versos.",
+        "c": "Lírios está só em Cantares 2:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Conte os lados da declaração.",
-      "learningObjective": "Ligar Cantares 2:16 à pertença mútua.",
+      "hint": "Quem o pastor cuida?",
+      "learningObjective": "Ligar o pastor e seu rebanho em Cantares ao povo de Deus em Salmos.",
       "evidence": [
-        "Cantares 2:16"
-      ]
+        "Cantares 2:16",
+        "Salmos 100:3"
+      ],
+      "link": {
+        "a": [
+          "amado",
+          "rebanho",
+          "lírios"
+        ],
+        "b": [
+          "rebanho",
+          "fez",
+          "Sabei"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A palavra rebanho une os dois textos: o povo de Deus é o rebanho que ele guia."
+      }
     },
     {
       "id": "cantares-cam-ct-04-pertence-01",
@@ -658,7 +676,24 @@
       "evidence": [
         "Cantares 2:16",
         "Gênesis 2:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "eu sou dele",
+          "rebanho",
+          "lírios"
+        ],
+        "b": [
+          "uma só carne",
+          "deixará",
+          "seu pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Um é do outro, como no casamento: os dois se tornam uma só carne."
+      }
     },
     {
       "id": "cantares-pro-ct-04-pertence-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Cantares 2:16",
         "1 Coríntios 7:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "eu sou dele",
+          "rebanho",
+          "lírios"
+        ],
+        "b": [
+          "seu próprio corpo",
+          "semelhantemente",
+          "poder"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Eu sou dele: pertencer ao outro vale também para o próprio corpo, dos dois lados.",
+        "ask": true
+      }
     }
   ]
 }

@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Joel 1:6 comunica que se liga a este contexto?",
-      "prompt": "O que Joel 1:6 comunica que se liga a este contexto?",
-      "cue": "O que Joel 1:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Joel 1:6 a Salmos 3:7?",
+      "prompt": "Que palavra liga Joel 1:6 a Salmos 3:7?",
+      "cue": "Que palavra liga Joel 1:6 a Salmos 3:7?",
       "verseRef": "Joel 1:6",
       "passageText": "Porque uma nação veio contra a minha terra, poderosa e inumerável; seus dentes são como os dentes de leão, e têm queixais de uma leoa.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Porque uma nação veio contra a minha terra, poderosa e inumerável; seus dentes são como os dentes de leão, e têm queixais de uma leoa."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Uma praga devoradora atingiu a terra como força invasora."
+        "ref": "Salmos 3:7",
+        "text": "Levanta-te, Senhor! Salva-me, meu Deus, pois feres os queixos de todos os meus inimigos e quebras os dentes dos ímpios."
       },
       "options": [
         {
           "id": "a",
-          "text": "Exército que protege a terra"
+          "text": "Nação: povo que aparece só em Joel 1:6"
         },
         {
           "id": "b",
-          "text": "Invasão que devora a terra"
+          "text": "Dentes: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Colheita guardada com fartura"
+          "text": "Leoa: animal que aparece só em Joel 1:6"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "uma nação veio contra a minha terra",
-      "feedbackCorrect": "A força invasora devora a terra como a praga devora a colheita.",
+      "evidenceSpan": "seus dentes são como os dentes de leão",
+      "feedbackCorrect": "Dentes aparece nos dois versos: a imagem do ataque que morde.",
       "feedbackWrong": {
-        "a": "Quem vem contra a terra a devora, não a protege.",
-        "c": "O versículo fala de invasão, não de colheita guardada."
+        "a": "Nação está só em Joel 1:6. Procure a palavra que está nos dois versos.",
+        "c": "Leoa está só em Joel 1:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o efeito de quem veio contra a terra.",
-      "learningObjective": "Ligar Joel 1:6 à perda que atinge a terra.",
+      "hint": "Qual parte do corpo aparece nos dois?",
+      "learningObjective": "Ligar a imagem dos dentes de Joel à imagem dos dentes do salmo.",
       "evidence": [
-        "Joel 1:6"
-      ]
+        "Joel 1:6",
+        "Salmos 3:7"
+      ],
+      "link": {
+        "a": [
+          "nação",
+          "dentes",
+          "leoa"
+        ],
+        "b": [
+          "dentes",
+          "ímpios",
+          "Levanta-te"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Dentes aparecem nos dois textos, como imagem do inimigo que ataca a terra."
+      }
     },
     {
       "id": "joel-cam-joel-joel-01-gafanhotos-e-juizo-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Joel 2:28",
         "Atos 2:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "velhos",
+          "derramarei",
+          "depois"
+        ],
+        "b": [
+          "idosos",
+          "vossos jovens",
+          "vossas filhas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Velhos e idosos são a mesma gente: o Espírito se derrama sobre todas as idades."
+      }
     },
     {
       "id": "joel-pro-joel-joel-01-gafanhotos-e-juizo-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Joel 2:28",
         "Isaías 44:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda a carne",
+          "sonharão",
+          "visões"
+        ],
+        "b": [
+          "tua posteridade",
+          "torrentes",
+          "terra seca"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Toda a carne recebe o Espírito, como a descendência prometida em Isaías.",
+        "ask": true
+      }
     }
   ]
 }

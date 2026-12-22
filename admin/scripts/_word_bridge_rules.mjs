@@ -16,7 +16,10 @@ const STOP = new Set(
     'você vocês nós vós mim ti si comigo contigo consigo conosco dele dela deles delas ' +
     'nosso nossa nossos nossas vosso vossa vossos vossas aquilo aqui ali lá então pois também ' +
     'mesmo mesma mesmos mesmas todo toda todos todas assim'
-  ).split(' '),
+  )
+    .split(' ')
+    // Comparada sem acento, como as palavras do texto (fold): "não" vira "nao".
+    .map((w) => w.normalize('NFD').replace(/\p{M}/gu, '')),
 );
 
 const letter = /\p{L}/u;

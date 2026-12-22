@@ -369,9 +369,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
-      "prompt": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
-      "cue": "O que Ezequiel 37:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
+      "prompt": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
+      "cue": "Que palavra liga Ezequiel 37:11 a Provérbios 13:12?",
       "verseRef": "Ezequiel 37:11",
       "passageText": "Então, ele me disse: Filho do homem, estes ossos são toda a casa de Israel. Eles dizem: Nossos ossos se secaram, e pereceu a nossa esperança; estamos totalmente exterminados.",
       "passageA": {
@@ -379,36 +379,54 @@
         "text": "Então, ele me disse: Filho do homem, estes ossos são toda a casa de Israel. Eles dizem: Nossos ossos se secaram, e pereceu a nossa esperança; estamos totalmente exterminados."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo no exílio diz que sua esperança pereceu."
+        "ref": "Provérbios 13:12",
+        "text": "A esperança adiada faz adoecer o coração, mas o desejo realizado é árvore de vida."
       },
       "options": [
         {
           "id": "a",
-          "text": "O vale fica fora da promessa"
+          "text": "Esperança: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ossos são a casa de Israel"
+          "text": "Ossos: só aparece em Ezequiel 37:11"
         },
         {
           "id": "c",
-          "text": "Ossos são povos estrangeiros"
+          "text": "Exterminados: só aparece em Ezequiel 37:11"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "estes ossos são toda a casa de Israel",
-      "feedbackCorrect": "O próprio Deus explica que os ossos são toda a casa de Israel.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pereceu a nossa esperança",
+      "feedbackCorrect": "Esperança aparece nos dois versos: o povo acha que ela morreu, e o provérbio diz que esperança adiada adoece.",
       "feedbackWrong": {
-        "a": "O vale é justamente onde a promessa de vida é anunciada.",
-        "c": "A explicação nomeia Israel, não povos estrangeiros."
+        "b": "Ossos está só em Ezequiel 37:11. Procure a palavra que está nos dois versos.",
+        "c": "Exterminados está só em Ezequiel 37:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ouça a explicação que Deus mesmo dá da visão.",
-      "learningObjective": "Ligar os ossos à casa de Israel, como o texto faz.",
+      "hint": "Veja o que o povo diz que pereceu.",
+      "learningObjective": "Ligar a esperança perdida do exílio ao que a Escritura diz da esperança adiada.",
       "evidence": [
-        "Ezequiel 37:11"
-      ]
+        "Ezequiel 37:11",
+        "Provérbios 13:12"
+      ],
+      "link": {
+        "a": [
+          "esperança",
+          "ossos",
+          "exterminados"
+        ],
+        "b": [
+          "esperança",
+          "adoecer",
+          "árvore de vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esperança perdida em Ezequiel, esperança adiada em Provérbios: a mesma palavra."
+      }
     },
     {
       "id": "ezequiel-cam-ezequiel-restauraca-02-vale-de-ossos-secos-01",
@@ -663,7 +681,24 @@
       "evidence": [
         "Ezequiel 37:5",
         "Gênesis 2:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "espírito",
+          "estes ossos",
+          "Senhor Deus"
+        ],
+        "b": [
+          "fôlego de vida",
+          "narinas",
+          "pó da terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O espírito que entra nos ossos é o fôlego que Deus sopra no homem."
+      }
     },
     {
       "id": "ezequiel-pro-ezequiel-restauraca-02-vale-de-ossos-secos-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Ezequiel 37:14",
         "Romanos 8:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vivereis",
+          "sabereis",
+          "falei isso"
+        ],
+        "b": [
+          "vivificará",
+          "Cristo Jesus",
+          "habita em vocês"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de vida de Ezequiel se cumpre: o Espírito vivifica os corpos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -362,46 +362,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Pedro 1:6 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Pedro 1:6 comunica que se liga a este contexto?",
-      "cue": "O que 1 Pedro 1:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Pedro 1:6 a Tiago 1:2–3?",
+      "prompt": "Que palavra liga 1 Pedro 1:6 a Tiago 1:2–3?",
+      "cue": "Que palavra liga 1 Pedro 1:6 a Tiago 1:2–3?",
       "verseRef": "1 Pedro 1:6",
       "passageText": "Nisso vocês exultam, embora, no presente, se necessário, estejam por breve tempo entristecidos por diversas provações.",
       "passageA": {
         "ref": "1 Pedro 1:6",
-        "text": "estejam por breve tempo entristecidos por diversas provações"
+        "text": "Nisso vocês exultam, embora, no presente, se necessário, estejam por breve tempo entristecidos por diversas provações."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Pedro escreve a cristãos espalhados, que sofriam hostilidade por causa da fé."
+        "ref": "Tiago 1:2–3",
+        "text": "Meus irmãos, considerem como um motivo de grande alegria o passarem por diversas provações. Sabendo que a provação da sua fé, uma vez confirmada, gera perseverança."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cristãos não devem ficar tristes"
+          "text": "Alegria: motivo de alegria, só em Tiago"
         },
         {
           "id": "b",
-          "text": "As provações já tinham acabado"
+          "text": "Provações: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Pedro leva a dor a sério"
+          "text": "Exultam: vocês exultam, só em 1 Pedro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "entristecidos por diversas provações",
-      "feedbackCorrect": "Pedro nomeia a tristeza e as provações: a esperança não começa negando a dor.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "diversas provações",
+      "feedbackCorrect": "Diversas provações aparecem nos dois textos: a fé passa por elas e cresce.",
       "feedbackWrong": {
-        "a": "O texto diz que eles estão entristecidos, e Pedro não os repreende por isso.",
-        "b": "Pedro fala \"no presente\": as provações estão acontecendo."
+        "a": "Alegria está só em Tiago 1:2. Procure a palavra que está nos dois versos.",
+        "c": "Exultam está só em 1 Pedro 1:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como Pedro descreve o que eles sentem.",
-      "learningObjective": "Ligar 1 Pedro 1:6 à situação dos leitores.",
+      "hint": "Veja como os dois textos chamam o que vem em meio à fé.",
+      "learningObjective": "Ligar a dor da provação à fé que é provada e cresce.",
       "evidence": [
-        "1 Pedro 1:6"
-      ]
+        "1 Pedro 1:6",
+        "Tiago 1:2–3"
+      ],
+      "link": {
+        "a": [
+          "diversas provações",
+          "exultam",
+          "entristecidos"
+        ],
+        "b": [
+          "provações",
+          "perseverança",
+          "confirmada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As mesmas provações aparecem nos dois textos: a fé passa por elas e cresce."
+      }
     },
     {
       "id": "ansiedade-cam-dor-ansia-05-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "1 Pedro 1:6",
         "2 Coríntios 4:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "breve tempo",
+          "diversas provações",
+          "exultam"
+        ],
+        "b": [
+          "momentânea",
+          "peso de glória",
+          "toda comparação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Aflição breve e leve, e glória que pesa para sempre: a mesma ideia nos dois textos."
+      }
     },
     {
       "id": "ansiedade-pro-dor-ansia-05-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "1 Pedro 1:5",
         "João 10:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estão sendo guardados",
+          "pela fé",
+          "último tempo"
+        ],
+        "b": [
+          "ninguém as arrebatará",
+          "a vida eterna",
+          "lhes dou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem Deus guarda não é arrancado: a guarda de Deus é mais forte que a ameaça.",
+        "ask": true
+      }
     }
   ]
 }

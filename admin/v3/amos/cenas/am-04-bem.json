@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Amós 5:15 comunica que se liga a este contexto?",
-      "prompt": "O que Amós 5:15 comunica que se liga a este contexto?",
-      "cue": "O que Amós 5:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
+      "prompt": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
+      "cue": "Que palavra liga Amós 5:15 a Provérbios 22:22?",
       "verseRef": "Amós 5:15",
       "passageText": "Aborreçam o mal, e amem o bem; estabeleçam o juízo na porta; talvez o Senhor, o Deus dos Exércitos, tenha compaixão do remanescente de José.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Aborreçam o mal, e amem o bem; estabeleçam o juízo na porta; talvez o Senhor, o Deus dos Exércitos, tenha compaixão do remanescente de José."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O pobre precisa encontrar justiça onde a cidade decide suas causas."
+        "ref": "Provérbios 22:22",
+        "text": "Não roubes do pobre, porque ele é pobre nem oprimas o aflito à porta."
       },
       "options": [
         {
           "id": "a",
-          "text": "Suborno na porta"
+          "text": "Juízo: a justiça decidida na cidade"
         },
         {
           "id": "b",
-          "text": "Juízo na porta"
+          "text": "Porta: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Silêncio na porta"
+          "text": "Compaixão: Deus olha para o remanescente"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "estabeleçam o juízo na porta",
-      "feedbackCorrect": "A porta deve voltar a ser lugar de justiça para o pobre.",
+      "feedbackCorrect": "Porta aparece nos dois versos: era na porta da cidade que se decidiam as causas.",
       "feedbackWrong": {
-        "a": "Suborno é a injustiça denunciada em 5:12.",
-        "c": "Silêncio é fuga; Deus pede decisão justa."
+        "a": "Juízo está só em Amós 5:15. Procure a palavra que está nos dois versos.",
+        "c": "Compaixão está só em Amós 5:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que deve ser estabelecido no versículo.",
-      "learningObjective": "Ligar 5:15 à justiça onde a cidade decide.",
+      "hint": "Veja onde o juízo era feito na cidade.",
+      "learningObjective": "Ligar o juízo na porta à proteção do aflito na mesma porta.",
       "evidence": [
-        "Amós 5:15"
-      ]
+        "Amós 5:15",
+        "Provérbios 22:22"
+      ],
+      "link": {
+        "a": [
+          "porta",
+          "juízo",
+          "Exércitos"
+        ],
+        "b": [
+          "porta",
+          "aflito",
+          "Não roubes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Porta aparece nos dois versos: o juízo na porta deve proteger o aflito."
+      }
     },
     {
       "id": "amos-cam-am-04-bem-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Amós 5:15",
         "Isaías 1:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "juízo",
+          "porta",
+          "Exércitos"
+        ],
+        "b": [
+          "justiça",
+          "órfão",
+          "opressor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estabelecer juízo na porta é buscar a justiça, como manda Isaías."
+      }
     },
     {
       "id": "amos-pro-am-04-bem-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Amós 5:14",
         "Miquéias 6:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Busquem o bem",
+          "não o mal",
+          "Deus dos Exércitos"
+        ],
+        "b": [
+          "pratiques",
+          "exige",
+          "homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Buscar o bem é praticar justiça e misericórdia, como Miquéias ensina.",
+        "ask": true
+      }
     }
   ]
 }

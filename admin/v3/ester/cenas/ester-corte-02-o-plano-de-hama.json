@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ester 2:5 comunica que se liga a este contexto?",
-      "prompt": "O que Ester 2:5 comunica que se liga a este contexto?",
-      "cue": "O que Ester 2:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ester 2:5 a Filipenses 3:5?",
+      "prompt": "Que palavra liga Ester 2:5 a Filipenses 3:5?",
+      "cue": "Que palavra liga Ester 2:5 a Filipenses 3:5?",
       "verseRef": "Ester 2:5",
       "passageText": "Havia um homem judeu na cidadela de Susã, chamado Mardoqueu filho de Jair, filho de Simei, filho de Quis, da tribo de Benjamim",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Havia um homem judeu na cidadela de Susã, chamado Mardoqueu filho de Jair, filho de Simei, filho de Quis, da tribo de Benjamim"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes da acusação de Hamã, judeus já viviam na cidadela de Susã."
+        "ref": "Filipenses 3:5",
+        "text": "Circuncidado ao oitavo dia, da linhagem de Israel, da tribo de Benjamim, hebreu de hebreus; quanto à lei, fariseu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Judeus vivem em Susã"
+          "text": "Benjamim: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Hamã mora em Jerusalém"
+          "text": "Susã: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Susã fica sem judeus"
+          "text": "Mardoqueu: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Havia um homem judeu na cidadela de Susã",
-      "feedbackCorrect": "Mardoqueu mostra que havia vida judia em Susã antes da acusação.",
+      "evidenceSpan": "da tribo de Benjamim",
+      "feedbackCorrect": "Benjamim aparece nos dois versos: Mardoqueu é da tribo de Benjamim, e Paulo também.",
       "feedbackWrong": {
-        "b": "O versículo fala de Mardoqueu em Susã, não de Hamã.",
-        "c": "O texto coloca justamente um judeu vivendo em Susã."
+        "b": "Susã está só em Ester 2:5. Procure a palavra que está nos dois versos.",
+        "c": "Mardoqueu está só em Ester 2:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem vivia na cidadela de Susã.",
-      "learningObjective": "Ligar a presença judia em Susã ao cenário da acusação.",
+      "hint": "Veja de qual tribo é o judeu de Susã.",
+      "learningObjective": "Ligar Mardoqueu, judeu de Susã, à tribo de Benjamim.",
       "evidence": [
-        "Ester 2:5"
-      ]
+        "Ester 2:5",
+        "Filipenses 3:5"
+      ],
+      "link": {
+        "a": [
+          "Benjamim",
+          "Susã",
+          "Mardoqueu"
+        ],
+        "b": [
+          "Benjamim",
+          "fariseu",
+          "oitavo dia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma tribo de Benjamim aparece nos dois textos, em Ester e em Filipenses."
+      }
     },
     {
       "id": "ester-cam-ester-corte-02-o-plano-de-hama-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Ester 3:8",
         "Salmos 33:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não convém",
+          "leis",
+          "espalhado"
+        ],
+        "b": [
+          "planos das nações",
+          "O Senhor",
+          "anula"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O plano de Hamã contra o povo é um plano de homens, e o Senhor frustra os planos das nações."
+      }
     },
     {
       "id": "ester-pro-ester-corte-02-o-plano-de-hama-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Ester 3:8",
         "Provérbios 19:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Hamã",
+          "espalhado",
+          "cujas leis"
+        ],
+        "b": [
+          "desígnio",
+          "permanecerá",
+          "no coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os planos de Hamã são humanos, mas o desígnio do Senhor é o que permanece.",
+        "ask": true
+      }
     }
   ]
 }

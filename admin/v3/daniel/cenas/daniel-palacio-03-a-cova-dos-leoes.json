@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Daniel 6:22 comunica que se liga a este contexto?",
-      "prompt": "O que Daniel 6:22 comunica que se liga a este contexto?",
-      "cue": "O que Daniel 6:22 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
+      "prompt": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
+      "cue": "Que palavra liga Daniel 6:22 a Salmos 91:11?",
       "verseRef": "Daniel 6:22",
       "passageText": "Meu Deus enviou o seu anjo e fechou a boca dos leões, para que não me fizessem dano, pois em mim foi achada inocência diante dele; e também contra ti, ó rei, não cometi delito algum.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Meu Deus enviou o seu anjo e fechou a boca dos leões, para que não me fizessem dano, pois em mim foi achada inocência diante dele; e também contra ti, ó rei, não cometi delito algum."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Daniel foi lançado na cova dos leões e o rei volta de manhã para saber se ele vive."
+        "ref": "Salmos 91:11",
+        "text": "Pois aos seus anjos dará ordens a teu respeito, para que te guardem em todos os teus caminhos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus guardou Daniel na cova"
+          "text": "Anjo: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Os leões protegeram Daniel sozinhos"
+          "text": "Leões: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "O rei lutou na cova"
+          "text": "Inocência: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "fechou a boca dos leões, para que não me fizessem dano",
-      "feedbackCorrect": "Na cova, foi Deus quem guardou Daniel, por meio do seu anjo.",
+      "evidenceSpan": "enviou o seu anjo",
+      "feedbackCorrect": "Anjo aparece nos dois versos: Deus envia o seu anjo, e o salmo fala dos anjos que guardam.",
       "feedbackWrong": {
-        "b": "Os leões foram impedidos por Deus; não agiram por conta própria.",
-        "c": "O rei fica fora da cova e chama Daniel de cima."
+        "b": "Leões está só em Daniel 6:22. Procure a palavra que está nos dois versos.",
+        "c": "Inocência está só em Daniel 6:22. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem age a favor de Daniel.",
-      "learningObjective": "Ligar Daniel 6:22 à proteção de Deus.",
+      "hint": "Veja quem Deus envia para proteger Daniel.",
+      "learningObjective": "Ligar o anjo enviado a Daniel aos anjos que guardam o fiel no salmo.",
       "evidence": [
-        "Daniel 6:22"
-      ]
+        "Daniel 6:22",
+        "Salmos 91:11"
+      ],
+      "link": {
+        "a": [
+          "anjo",
+          "leões",
+          "inocência"
+        ],
+        "b": [
+          "anjos",
+          "teus caminhos",
+          "guardem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Anjo e anjos são a mesma palavra: Deus guarda o fiel por meio deles."
+      }
     },
     {
       "id": "daniel-cam-daniel-palacio-03-a-cova-dos-leoes-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Daniel 6:22",
         "Salmos 34:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fechou a boca",
+          "inocência",
+          "delito"
+        ],
+        "b": [
+          "os livra",
+          "acampa-se ao redor",
+          "temem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Fechar a boca dos leões e livrar são o mesmo socorro: Deus guarda quem é fiel."
+      }
     },
     {
       "id": "daniel-pro-daniel-palacio-03-a-cova-dos-leoes-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Daniel 6:22",
         "Hebreus 11:33"
-      ]
+      ],
+      "link": {
+        "a": [
+          "inocência",
+          "dano",
+          "delito"
+        ],
+        "b": [
+          "pela fé",
+          "subjugaram reinos",
+          "obtiveram promessas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Daniel é achado inocente, e Hebreus diz que a fé fecha a boca dos leões.",
+        "ask": true
+      }
     }
   ]
 }

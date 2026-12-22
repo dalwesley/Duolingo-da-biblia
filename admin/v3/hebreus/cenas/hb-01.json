@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Hebreus 1:6 comunica que se liga a este contexto?",
-      "prompt": "O que Hebreus 1:6 comunica que se liga a este contexto?",
-      "cue": "O que Hebreus 1:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Hebreus 1:6 a Apocalipse 5:11?",
+      "prompt": "Que palavra liga Hebreus 1:6 a Apocalipse 5:11?",
+      "cue": "Que palavra liga Hebreus 1:6 a Apocalipse 5:11?",
       "verseRef": "Hebreus 1:6",
       "passageText": "E, novamente, ao apresentar o Primogênito no mundo, diz: \"Que todos os anjos de Deus o adorem.\"",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E, novamente, ao apresentar o Primogênito no mundo, diz: \"Que todos os anjos de Deus o adorem.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os anjos reconhecem quem o Filho é diante de Deus."
+        "ref": "Apocalipse 5:11",
+        "text": "E olhei, e ouvi uma voz de muitos anjos ao redor do trono, dos seres viventes e dos anciãos; e o número deles era de milhões de milhões e milhares de milhares."
       },
       "options": [
         {
           "id": "a",
-          "text": "Os anjos mandam no Filho"
+          "text": "Anjos: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Os anjos adoram o Filho"
+          "text": "Primogênito: só aparece em Hebreus 1:6"
         },
         {
           "id": "c",
-          "text": "Os anjos substituem o Filho"
+          "text": "Adorem: só aparece em Hebreus 1:6"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Que todos os anjos de Deus o adorem",
-      "feedbackCorrect": "Os anjos adoram o Filho: eles o servem, e não o contrário.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "todos os anjos de Deus",
+      "feedbackCorrect": "Anjos aparece nos dois versos: eles cercam o trono e adoram o Filho.",
       "feedbackWrong": {
-        "a": "Quem manda é Deus, ao apresentar o Primogênito no mundo.",
-        "c": "Os anjos adoram o Filho; ninguém toma o lugar dele."
+        "b": "Primogênito está só em Hebreus 1:6. Procure a palavra que está nos dois versos.",
+        "c": "Adorem está só em Hebreus 1:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Deus ordena aos anjos fazer.",
-      "learningObjective": "Ligar Hebreus 1:6 ao lugar do Filho acima dos anjos.",
+      "hint": "Veja quem cerca o trono nos dois livros.",
+      "learningObjective": "Ligar os anjos de Hebreus ao coro ao redor do trono no Apocalipse.",
       "evidence": [
-        "Hebreus 1:6"
-      ]
+        "Hebreus 1:6",
+        "Apocalipse 5:11"
+      ],
+      "link": {
+        "a": [
+          "anjos",
+          "Primogênito",
+          "adorem"
+        ],
+        "b": [
+          "anjos",
+          "trono",
+          "seres viventes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Anjos adoram o Filho em Hebreus; em Apocalipse, anjos cercam o trono."
+      }
     },
     {
       "id": "hebreus-cam-hb-01-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Hebreus 1:5",
         "Salmos 2:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "um Pai",
+          "anjos",
+          "Eu serei"
+        ],
+        "b": [
+          "meu Filho",
+          "decreto do Senhor",
+          "Proclamarei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Pai fala do Filho em Hebreus, e o salmo traz o decreto: Tu és meu Filho."
+      }
     },
     {
       "id": "hebreus-pro-hb-01-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Hebreus 1:2",
         "João 1:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "herdeiro",
+          "designou",
+          "universo"
+        ],
+        "b": [
+          "Todas as coisas",
+          "sem ele",
+          "nada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O herdeiro de todas as coisas é o mesmo por meio de quem tudo foi feito.",
+        "ask": true
+      }
     }
   ]
 }

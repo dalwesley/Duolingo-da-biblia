@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Crônicas 5:14 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Crônicas 5:14 comunica que se liga a este contexto?",
-      "cue": "O que 2 Crônicas 5:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Crônicas 5:14 a Ezequiel 43:5?",
+      "prompt": "Que palavra liga 2 Crônicas 5:14 a Ezequiel 43:5?",
+      "cue": "Que palavra liga 2 Crônicas 5:14 a Ezequiel 43:5?",
       "verseRef": "2 Crônicas 5:14",
       "passageText": "E os sacerdotes não podiam permanecer ali para ministrar, por causa da nuvem, pois a glória do SENHOR encheu a casa de Deus.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "E os sacerdotes não podiam permanecer ali para ministrar, por causa da nuvem, pois a glória do SENHOR encheu a casa de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na dedicação, a glória do Senhor enche a casa."
+        "ref": "Ezequiel 43:5",
+        "text": "E o Espírito me levantou e me levou ao átrio interior; e eis que a glória do Senhor encheu o templo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus longe da casa"
+          "text": "Glória: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Glória enche a casa"
+          "text": "Sacerdotes: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Sacerdotes donos da casa"
+          "text": "Nuvem: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a glória do SENHOR encheu a casa de Deus",
-      "feedbackCorrect": "A casa dedicada é enchida pela glória do próprio Senhor.",
+      "feedbackCorrect": "Glória aparece nos dois versos: a glória do Senhor enche a casa e o templo.",
       "feedbackWrong": {
-        "a": "A glória enchendo a casa mostra Deus presente ali.",
-        "c": "Até os sacerdotes precisam sair; a casa é do Senhor."
+        "b": "Sacerdotes está só em 2 Crônicas 5:14. Procure a palavra que está nos dois versos.",
+        "c": "Nuvem está só em 2 Crônicas 5:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem enche a casa no versículo.",
-      "learningObjective": "Ligar a dedicação à presença gloriosa de Deus.",
+      "hint": "Veja o que enche a casa de Deus.",
+      "learningObjective": "Ligar a glória que enche a casa à glória que enche o templo.",
       "evidence": [
-        "2 Crônicas 5:14"
-      ]
+        "2 Crônicas 5:14",
+        "Ezequiel 43:5"
+      ],
+      "link": {
+        "a": [
+          "glória",
+          "sacerdotes",
+          "nuvem"
+        ],
+        "b": [
+          "glória",
+          "átrio interior",
+          "Espírito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra glória liga a casa de Deus, em Crônicas, ao templo de Ezequiel."
+      }
     },
     {
       "id": "cronicas-cam-cronicas-templo-01-salomao-dedica-o-tem-01",
@@ -622,7 +640,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Misericórdia dura para sempre"
+          "text": "Dar graças porque Deus é bom"
         },
         {
           "id": "b",
@@ -630,23 +648,40 @@
         },
         {
           "id": "c",
-          "text": "Misericórdia acaba na festa"
+          "text": "Dar graças só nas festas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "porque a Sua misericórdia dura para sempre",
-      "feedbackCorrect": "Os dois textos repetem o mesmo refrão sobre a misericórdia do Senhor.",
+      "feedbackCorrect": "Nos dois textos, louvar e dar graças nascem da bondade de Deus.",
       "feedbackWrong": {
         "b": "O salmo é um chamado a dar graças, não só a tocar.",
-        "c": "Os dois afirmam o contrário, que ela dura para sempre."
+        "c": "Os dois textos dão graças porque Deus é bom, não só em festas."
       },
-      "hint": "Compare o refrão dos dois textos.",
+      "hint": "Compare o que o povo faz diante da bondade de Deus.",
       "learningObjective": "Relacionar o louvor da dedicação ao refrão dos Salmos.",
       "evidence": [
         "2 Crônicas 5:13",
         "Salmos 136:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "louvando e exaltando",
+          "uma nuvem",
+          "címbalos"
+        ],
+        "b": [
+          "Rendei graças",
+          "dura",
+          "para sempre"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Louvar e dar graças são o mesmo ato: o povo canta a bondade de Deus."
+      }
     },
     {
       "id": "cronicas-pro-cronicas-templo-01-salomao-dedica-o-tem-01",
@@ -860,9 +895,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga 2 Crônicas 6:21 a Salmos 130:4?",
-      "prompt": "O que liga 2 Crônicas 6:21 a Salmos 130:4?",
-      "cue": "O que liga 2 Crônicas 6:21 a Salmos 130:4?",
+      "question": "O que liga 2 Crônicas 6:21 a Salmos 130:3–4?",
+      "prompt": "O que liga 2 Crônicas 6:21 a Salmos 130:3–4?",
+      "cue": "O que liga 2 Crônicas 6:21 a Salmos 130:3–4?",
       "verseRef": "2 Crônicas 6:21",
       "passageText": "Ouça, pois, as súplicas do seu servo e do seu povo de Israel, quando orarem neste lugar; ouça do lugar da sua habitação, nos céus; ouça e perdoe",
       "passageA": {
@@ -870,8 +905,8 @@
         "text": "Ouça, pois, as súplicas do seu servo e do seu povo de Israel, quando orarem neste lugar; ouça do lugar da sua habitação, nos céus; ouça e perdoe"
       },
       "passageB": {
-        "ref": "Salmos 130:4",
-        "text": "Contigo, porém, está o perdão, para que te respeitem"
+        "ref": "Salmos 130:3–4",
+        "text": "Se você, Senhor, observar as iniquidades, quem poderá subsistir? Contigo, porém, está o perdão, para que te respeitem"
       },
       "options": [
         {
@@ -900,7 +935,25 @@
       "evidence": [
         "2 Crônicas 6:21",
         "Salmos 130:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "as súplicas",
+          "neste lugar",
+          "nos céus"
+        ],
+        "b": [
+          "perdão",
+          "iniquidades",
+          "respeitem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O pedido do povo, em oração, encontra no perdão de Deus a resposta.",
+        "ask": true
+      }
     }
   ]
 }

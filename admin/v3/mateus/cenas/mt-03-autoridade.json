@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 8:26 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 8:26 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 8:26 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 8:26 a Salmos 104:7?",
+      "prompt": "Que palavra liga Mateus 8:26 a Salmos 104:7?",
+      "cue": "Que palavra liga Mateus 8:26 a Salmos 104:7?",
       "verseRef": "Mateus 8:26",
       "passageText": "E ele lhes disse: Por que estais com medo, homens de pequena fé? Então, levantando-se, repreendeu os ventos e o mar, e houve uma grande bonança.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E ele lhes disse: Por que estais com medo, homens de pequena fé? Então, levantando-se, repreendeu os ventos e o mar, e houve uma grande bonança."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus repreende os ventos e o mar, e vem uma grande calmaria."
+        "ref": "Salmos 104:7",
+        "text": "À tua repreensão fugiram; à voz do teu trovão se retiraram."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus acalma a tempestade"
+          "text": "Ventos: Jesus manda nos ventos"
         },
         {
           "id": "b",
-          "text": "A tempestade vence o barco"
+          "text": "Trovão: Deus fala com trovão"
         },
         {
           "id": "c",
-          "text": "Os discípulos acalmam o mar"
+          "text": "Repreendeu: a mesma raiz nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "houve uma grande bonança",
-      "feedbackCorrect": "À ordem de Jesus segue uma grande calmaria sobre o mar.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "repreendeu os ventos e o mar",
+      "feedbackCorrect": "Repreendeu e repreensão têm a mesma raiz: o mar e os ventos ouvem a ordem.",
       "feedbackWrong": {
-        "b": "O desfecho é calmaria, não a vitória da tempestade.",
-        "c": "Quem repreende ventos e mar é Jesus, não os discípulos."
+        "a": "Ventos está só em Mateus 8:26. Procure a palavra que está nos dois versos.",
+        "b": "Trovão está só em Salmos 104:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resultado da ordem de Jesus.",
-      "learningObjective": "Ligar Mateus 8:26 à calmaria que Jesus produz.",
+      "hint": "Procure o gesto de quem dá ordem aos ventos e ao mar.",
+      "learningObjective": "Ligar a repreensão de Jesus ao poder do Senhor sobre a criação.",
       "evidence": [
-        "Mateus 8:26"
-      ]
+        "Mateus 8:26",
+        "Salmos 104:7"
+      ],
+      "link": {
+        "a": [
+          "repreendeu os ventos",
+          "levantando-se",
+          "bonança"
+        ],
+        "b": [
+          "À tua repreensão",
+          "teu trovão",
+          "se retiraram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor repreende e o mar obedece: a mesma força que faz fugir a tempestade."
+      }
     },
     {
       "id": "mateus-cam-mt-03-autoridade-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Mateus 8:27",
         "Salmos 107:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "lhe obedecem",
+          "ficaram maravilhados",
+          "Quem é este"
+        ],
+        "b": [
+          "se aquietam",
+          "suas ondas",
+          "a tempestade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os ventos e o mar obedecem, e as ondas se aquietam: a mesma ordem de Jesus."
+      }
     },
     {
       "id": "mateus-pro-mt-03-autoridade-01",
@@ -918,7 +953,25 @@
       "evidence": [
         "Mateus 8:29",
         "Marcos 5:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Filho de Deus",
+          "Vieste aqui",
+          "antes do tempo"
+        ],
+        "b": [
+          "Altíssimo",
+          "Conjuro-te",
+          "alta voz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os espíritos reconhecem Jesus: Filho de Deus em Mateus, Filho do Deus Altíssimo em Marcos.",
+        "ask": true
+      }
     }
   ]
 }

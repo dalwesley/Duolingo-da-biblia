@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 6:3 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 6:3 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 6:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
+      "prompt": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
+      "cue": "Que palavra liga Isaías 6:3 a Salmos 72:19?",
       "verseRef": "Isaías 6:3",
       "passageText": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Isaías entra num templo cheio da presença do Rei santo."
+        "ref": "Salmos 72:19",
+        "text": "Bendito seja para sempre o seu nome glorioso, e que toda a terra se encha da sua glória! Amém e amém!"
       },
       "options": [
         {
           "id": "a",
-          "text": "O templo ficou vazio"
+          "text": "Glória: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "A glória enche a terra"
+          "text": "Exércitos: só aparece em Isaías 6:3"
         },
         {
           "id": "c",
-          "text": "Deus está longe da terra"
+          "text": "Proclamavam: só aparece em Isaías 6:3"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "toda a terra está repleta da sua glória",
-      "feedbackCorrect": "Os serafins dizem que a glória do Senhor enche toda a terra.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "repleta da sua glória",
+      "feedbackCorrect": "Glória aparece nos dois versos e liga os dois textos.",
       "feedbackWrong": {
-        "a": "O templo está cheio das vestes do Senhor e da sua presença.",
-        "c": "A glória está presente em toda a terra, não longe dela."
+        "b": "Exércitos está só em Isaías 6:3. Procure a palavra que está nos dois versos.",
+        "c": "Proclamavam está só em Isaías 6:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja até onde vai a glória proclamada.",
-      "learningObjective": "Ligar Isaías 6:3 à presença gloriosa do Senhor.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar Isaías 6:3 a Salmos 72:19 pela mesma palavra.",
       "evidence": [
-        "Isaías 6:3"
-      ]
+        "Isaías 6:3",
+        "Salmos 72:19"
+      ],
+      "link": {
+        "a": [
+          "glória",
+          "Exércitos",
+          "proclamavam"
+        ],
+        "b": [
+          "glória",
+          "toda a terra",
+          "Amém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A glória de Deus enche a terra nos dois textos, e o louvor responde a ela."
+      }
     },
     {
       "id": "isaias-cam-isaias-chamado-is-01-visao-do-trono-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Isaías 6:9–10",
         "Mateus 13:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não compreendam",
+          "coração deste povo",
+          "não se converta"
+        ],
+        "b": [
+          "não percebereis",
+          "se cumpre",
+          "Isaías"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo ouve sem compreender; Mateus diz que não perceberão, e a profecia se cumpre."
+      }
     },
     {
       "id": "isaias-pro-isaias-chamado-is-01-visao-do-trono-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Isaías 6:3",
         "Apocalipse 4:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "SENHOR dos Exércitos",
+          "glória",
+          "toda a terra"
+        ],
+        "b": [
+          "Todo-Poderoso",
+          "seis asas",
+          "não descansavam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor dos Exércitos de Isaías é o Todo-Poderoso que os seres viventes adoram.",
+        "ask": true
+      }
     }
   ]
 }

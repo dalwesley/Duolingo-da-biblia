@@ -362,46 +362,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Filipenses 4:12 comunica que se liga a este contexto?",
-      "prompt": "O que Filipenses 4:12 comunica que se liga a este contexto?",
-      "cue": "O que Filipenses 4:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Filipenses 4:12 a Romanos 8:35?",
+      "prompt": "Que palavra liga Filipenses 4:12 a Romanos 8:35?",
+      "cue": "Que palavra liga Filipenses 4:12 a Romanos 8:35?",
       "verseRef": "Filipenses 4:12",
       "passageText": "Sei o que é estar humilhado e também o que é ser honrado; em todas as circunstâncias e em tudo já tenho experiência, tanto de fartura quanto de fome, assim como de abundância e de escassez.",
       "passageA": {
         "ref": "Filipenses 4:12",
-        "text": "tanto de fartura quanto de fome"
+        "text": "Sei o que é estar humilhado e também o que é ser honrado; em todas as circunstâncias e em tudo já tenho experiência, tanto de fartura quanto de fome, assim como de abundância e de escassez."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo escreve da prisão e agradece uma ajuda que os filipenses lhe enviaram."
+        "ref": "Romanos 8:35",
+        "text": "Quem nos separará do amor de Cristo? Será a tribulação, a angústia, a perseguição, a fome, a nudez, o perigo ou a espada?"
       },
       "options": [
         {
           "id": "a",
-          "text": "Paulo conhece a falta por dentro"
+          "text": "Honrado: Paulo foi honrado e também humilhado"
         },
         {
           "id": "b",
-          "text": "Paulo nunca passou necessidade"
+          "text": "Fome: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Paulo despreza a ajuda recebida"
+          "text": "Amor: o amor de Cristo, só em Romanos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tanto de fartura quanto de fome",
-      "feedbackCorrect": "Paulo não fala de longe: ele já passou fome e sabe o que é depender de ajuda.",
+      "feedbackCorrect": "Fome aparece nos dois versos: Paulo a conheceu, e nada separa do amor de Cristo.",
       "feedbackWrong": {
-        "b": "O versículo diz o contrário: ele já teve experiência de fome e escassez.",
-        "c": "Ele se alegra com a ajuda (4:10); só não depende dela para ter paz."
+        "a": "Honrado está só em Filipenses 4:12. Procure a palavra que está nos dois versos.",
+        "c": "Amor está só em Romanos 8:35. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja que experiências Paulo diz já ter.",
-      "learningObjective": "Ligar Filipenses 4:12 à situação real de Paulo.",
+      "hint": "Veja o que Paulo viveu com pouco e com muito.",
+      "learningObjective": "Ligar a experiência de Paulo à lista de Romanos 8:35.",
       "evidence": [
-        "Filipenses 4:12"
-      ]
+        "Filipenses 4:12",
+        "Romanos 8:35"
+      ],
+      "link": {
+        "a": [
+          "fome",
+          "honrado",
+          "humilhado"
+        ],
+        "b": [
+          "fome",
+          "espada",
+          "separará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo conheceu a fome por dentro; Romanos lista a fome entre o que não separa do amor."
+      }
     },
     {
       "id": "ansiedade-cam-dor-ansia-02-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Filipenses 4:7",
         "Isaías 26:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "protegerá",
+          "ultrapassa toda compreensão",
+          "em Cristo Jesus"
+        ],
+        "b": [
+          "manterás",
+          "propósito é firme",
+          "confia em ti"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A paz que Deus guarda no coração é a paz que ele mantém em quem confia."
+      }
     },
     {
       "id": "ansiedade-pro-dor-ansia-02-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Filipenses 4:13",
         "João 15:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as coisas",
+          "força",
+          "por meio daquele"
+        ],
+        "b": [
+          "nada podem fazer",
+          "dá muito fruto",
+          "os ramos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo pode tudo por Cristo; Jesus diz que sem ele nada se faz: a força vem dele.",
+        "ask": true
+      }
     }
   ]
 }

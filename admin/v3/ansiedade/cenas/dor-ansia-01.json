@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 6:32 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 6:32 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 6:32 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 6:32 a Filipenses 4:19?",
+      "prompt": "Que palavra liga Mateus 6:32 a Filipenses 4:19?",
+      "cue": "Que palavra liga Mateus 6:32 a Filipenses 4:19?",
       "verseRef": "Mateus 6:32",
       "passageText": "Pois o seu Pai celeste sabe que vocês necessitam de todas essas coisas;",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Pois o seu Pai celeste sabe que vocês necessitam de todas essas coisas;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os ouvintes de Jesus viviam do trabalho do dia e se perguntavam o que iam comer e vestir."
+        "ref": "Filipenses 4:19",
+        "text": "E o meu Deus, segundo a sua riqueza em glória, há de suprir todas as suas necessidades por meio de Cristo Jesus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Quem crê não tem necessidades"
+          "text": "Pai: o Pai celeste aparece só em Mateus"
         },
         {
           "id": "b",
-          "text": "O Pai conhece essas necessidades"
+          "text": "Necessidades: a mesma raiz de necessitam"
         },
         {
           "id": "c",
-          "text": "Essas necessidades não importam"
+          "text": "Riqueza: a riqueza de Deus, só em Filipenses"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o seu Pai celeste sabe",
-      "feedbackCorrect": "Jesus não diz que comida e roupa não importam: diz que o Pai sabe que precisamos delas.",
+      "evidenceSpan": "necessitam de todas essas coisas",
+      "feedbackCorrect": "Necessitam e necessidades têm a mesma raiz: Deus supre o que o povo precisa.",
       "feedbackWrong": {
-        "a": "O texto diz \"vocês necessitam\": a necessidade é real.",
-        "c": "Jesus chama essas coisas de necessidades; ele não as despreza."
+        "a": "Pai aparece só em Mateus 6:32. Procure a palavra que tem a mesma raiz nos dois versos.",
+        "c": "Riqueza aparece só em Filipenses 4:19. Procure a palavra que tem a mesma raiz nos dois versos."
       },
-      "hint": "Repare no que o Pai sabe.",
-      "learningObjective": "Ligar Mateus 6:32 às preocupações concretas dos ouvintes.",
+      "hint": "Veja o que o Pai sabe que vocês precisam.",
+      "learningObjective": "Ligar a necessidade que Deus conhece em Mateus à provisão de Deus em Filipenses.",
       "evidence": [
-        "Mateus 6:32"
-      ]
+        "Mateus 6:32",
+        "Filipenses 4:19"
+      ],
+      "link": {
+        "a": [
+          "necessitam",
+          "sabe",
+          "celeste"
+        ],
+        "b": [
+          "necessidades",
+          "riqueza em glória",
+          "Cristo Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Necessitam e necessidades têm a mesma raiz: Deus supre o que o povo precisa."
+      }
     },
     {
       "id": "ansiedade-cam-dor-ansia-01-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Mateus 6:26",
         "Salmos 147:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "as sustenta",
+          "não semeiam",
+          "muito mais valor"
+        ],
+        "b": [
+          "dá alimento",
+          "clamam",
+          "corvos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus sustenta as aves; o mesmo Deus dá alimento aos corvos e aos seus filhotes."
+      }
     },
     {
       "id": "ansiedade-pro-dor-ansia-01-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Mateus 6:32",
         "1 Pedro 5:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Pai celeste sabe",
+          "necessitam",
+          "todas essas coisas"
+        ],
+        "b": [
+          "se importa com",
+          "preocupação",
+          "Lancem sobre ele"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Pai que sabe do que precisamos é o mesmo que se importa com vocês.",
+        "ask": true
+      }
     }
   ]
 }

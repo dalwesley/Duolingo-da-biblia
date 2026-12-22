@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Joel 2:28 comunica que se liga a este contexto?",
-      "prompt": "O que Joel 2:28 comunica que se liga a este contexto?",
-      "cue": "O que Joel 2:28 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
+      "prompt": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
+      "cue": "Que palavra liga Joel 2:28 a Ezequiel 37:14?",
       "verseRef": "Joel 2:28",
       "passageText": "E acontecerá que, depois, derramarei o meu Espírito sobre toda a carne; os vossos filhos e filhas profetizarão, os vossos velhos sonharão e os jovens terão visões;",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E acontecerá que, depois, derramarei o meu Espírito sobre toda a carne; os vossos filhos e filhas profetizarão, os vossos velhos sonharão e os jovens terão visões;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A promessa alcança gente comum de todas as idades."
+        "ref": "Ezequiel 37:14",
+        "text": "Porei em vós o meu Espírito, e vivereis; vos estabelecerei na vossa própria terra. Então, sabereis que eu, o Senhor, falei isso e o realizei, diz o Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Espírito sem profecia"
+          "text": "Carne: aparece só em Joel 2:28"
         },
         {
           "id": "b",
-          "text": "Espírito para toda a carne"
+          "text": "Espírito: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Espírito só para reis"
+          "text": "Visões: aparece só em Joel 2:28"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "sobre toda a carne",
-      "feedbackCorrect": "A promessa alcança gente comum, de idades e condições variadas.",
+      "evidenceSpan": "derramarei o meu Espírito",
+      "feedbackCorrect": "Espírito aparece nos dois versos: Deus põe o seu Espírito no povo.",
       "feedbackWrong": {
-        "a": "Filhos e filhas profetizarão, diz o próprio versículo.",
-        "c": "Reis nem são nomeados; o alcance é bem mais amplo."
+        "a": "Carne está só em Joel 2:28. Procure a palavra que está nos dois versos.",
+        "c": "Visões está só em Joel 2:28. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a amplitude de quem é alcançado.",
-      "learningObjective": "Ligar Joel 2:28 à inclusão de todas as pessoas.",
+      "hint": "Qual é a promessa que Deus faz de dar?",
+      "learningObjective": "Ligar o Espírito derramado em Joel ao Espírito posto no povo em Ezequiel.",
       "evidence": [
-        "Joel 2:28"
-      ]
+        "Joel 2:28",
+        "Ezequiel 37:14"
+      ],
+      "link": {
+        "a": [
+          "Espírito",
+          "carne",
+          "visões"
+        ],
+        "b": [
+          "Espírito",
+          "estabelecerei",
+          "realizei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito que Joel promete é o mesmo que Ezequiel diz que Deus põe no povo."
+      }
     },
     {
       "id": "joel-cam-joel-joel-02-derramarei-o-meu-esp-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Joel 2:28",
         "Números 11:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda a carne",
+          "sonharão",
+          "visões"
+        ],
+        "b": [
+          "todo o povo",
+          "Moisés",
+          "ciúmes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Toda a carne e todo o povo: o Espírito que Moisés desejou para todos."
+      }
     },
     {
       "id": "joel-pro-joel-joel-02-derramarei-o-meu-esp-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Joel 2:28",
         "Atos 2:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "depois",
+          "filhos e filhas",
+          "toda a carne"
+        ],
+        "b": [
+          "últimos dias",
+          "diz o Senhor",
+          "sonhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Joel diz 'depois' e Atos diz 'nos últimos dias': a mesma promessa do Espírito derramado.",
+        "ask": true
+      }
     }
   ]
 }

@@ -370,9 +370,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ester 2:17 comunica que se liga a este contexto?",
-      "prompt": "O que Ester 2:17 comunica que se liga a este contexto?",
-      "cue": "O que Ester 2:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ester 2:17 a Salmos 21:3?",
+      "prompt": "Que palavra liga Ester 2:17 a Salmos 21:3?",
+      "cue": "Que palavra liga Ester 2:17 a Salmos 21:3?",
       "verseRef": "Ester 2:17",
       "passageText": "E o rei amou Ester mais do que a todas as mulheres, e encontrou nela favor e benevolência mais do que em todas as virgens; e colocou a coroa real em sua cabeça, fazendo dela rainha em lugar de Vasti.",
       "passageA": {
@@ -380,36 +380,54 @@
         "text": "E o rei amou Ester mais do que a todas as mulheres, e encontrou nela favor e benevolência mais do que em todas as virgens; e colocou a coroa real em sua cabeça, fazendo dela rainha em lugar de Vasti."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Uma judia órfã, criada por Mardoqueu, é levada à casa do rei em Susã."
+        "ref": "Salmos 21:3",
+        "text": "Pois o prevines com bênçãos de bondade; pões-lhe na cabeça uma coroa de ouro puro."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ester abandona seu povo"
+          "text": "Coroa: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Vasti volta ao trono"
+          "text": "Virgens: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ester se torna rainha"
+          "text": "Ouro: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "fazendo dela rainha em lugar de Vasti",
-      "feedbackCorrect": "A órfã levada à casa do rei é feita rainha em lugar de Vasti.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "colocou a coroa real em sua cabeça",
+      "feedbackCorrect": "Coroa aparece nos dois versos: o rei põe a coroa em Ester, e o salmo fala de uma coroa de bênção.",
       "feedbackWrong": {
-        "a": "Ester não abandona seu povo; ela apenas guarda sua origem.",
-        "b": "É Ester quem ocupa o lugar deixado por Vasti."
+        "b": "Virgens está só em Ester 2:17. Procure a palavra que está nos dois versos.",
+        "c": "Ouro está só em Salmos 21:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o lugar que Ester passa a ocupar.",
-      "learningObjective": "Ligar a trajetória de Ester à sua chegada ao lugar de rainha.",
+      "hint": "Veja o que o rei coloca na cabeça de Ester.",
+      "learningObjective": "Ligar a coroa que Ester recebe à coroa de bênção do salmo.",
       "evidence": [
-        "Ester 2:17"
-      ]
+        "Ester 2:17",
+        "Salmos 21:3"
+      ],
+      "link": {
+        "a": [
+          "coroa",
+          "Vasti",
+          "virgens"
+        ],
+        "b": [
+          "coroa",
+          "bênçãos de bondade",
+          "prevines"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra coroa liga a rainha de Ester à coroa de bênção do salmo."
+      }
     },
     {
       "id": "ester-cam-ester-corte-01-ester-rainha-01",
@@ -663,7 +681,24 @@
       "evidence": [
         "Ester 2:17",
         "Provérbios 21:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "favor",
+          "virgens",
+          "rainha"
+        ],
+        "b": [
+          "inclina",
+          "ribeiros de águas",
+          "para onde quer"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus inclina o coração do rei, e o favor que Ester recebe vem dessa mão."
+      }
     },
     {
       "id": "ester-pro-ester-corte-01-ester-rainha-01",
@@ -917,7 +952,25 @@
       "evidence": [
         "Ester 2:17",
         "Gênesis 50:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "rainha",
+          "Vasti",
+          "a coroa real"
+        ],
+        "b": [
+          "muitos em vida",
+          "mal contra mim",
+          "transformou em bem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser rainha é a posição que Deus usa para conservar muitos em vida.",
+        "ask": true
+      }
     }
   ]
 }

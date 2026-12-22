@@ -363,46 +363,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 3:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 3:14 a João 8:58?",
+      "prompt": "Que palavra liga Êxodo 3:14 a João 8:58?",
+      "cue": "Que palavra liga Êxodo 3:14 a João 8:58?",
       "verseRef": "Êxodo 3:14",
       "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
       "passageA": {
         "ref": "Êxodo 3:14",
-        "text": "EU SOU me enviou a vocês"
+        "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Moisés precisava mostrar ao povo quem o tinha mandado."
+        "ref": "João 8:58",
+        "text": "Disse-lhes Jesus: \"Em verdade, em verdade lhes digo: antes que Abraão existisse, EU SOU.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Moisés vai em nome próprio"
+          "text": "Enviou: Deus envia Moisés, só em Êxodo"
         },
         {
           "id": "b",
-          "text": "Deus nomeia quem o envia"
+          "text": "EU SOU: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "O Faraó autoriza a viagem"
+          "text": "Abraão: Abraão aparece só em João"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "EU SOU me enviou a vocês",
-      "feedbackCorrect": "Deus dá a Moisés o nome que ele vai levar: \"EU SOU me enviou a vocês\".",
+      "feedbackCorrect": "EU SOU aparece nos dois versos: Jesus fala com o mesmo nome que Deus deu a Moisés.",
       "feedbackWrong": {
-        "a": "Moisés não vai por conta própria; vai em nome de quem o envia.",
-        "c": "O Faraó não manda Moisés; quem envia é Deus."
+        "a": "Enviou está só em Êxodo 3:14. Procure a expressão que está nos dois versos.",
+        "c": "Abraão está só em João 8:58. Procure a expressão que está nos dois versos."
       },
-      "hint": "Veja o que Moisés deve dizer aos filhos de Israel.",
-      "learningObjective": "Ligar o nome revelado à missão de Moisés.",
+      "hint": "Veja o nome que Deus dá de si mesmo.",
+      "learningObjective": "Ligar o nome EU SOU, dado a Moisés, à fala de Jesus em João.",
       "evidence": [
-        "Êxodo 3:14"
-      ]
+        "Êxodo 3:14",
+        "João 8:58"
+      ],
+      "link": {
+        "a": [
+          "EU SOU",
+          "me enviou",
+          "Assim dirás"
+        ],
+        "b": [
+          "EU SOU",
+          "Abraão",
+          "antes que"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "EU SOU aparece nos dois versos: o nome que Deus deu a Moisés é o de Jesus."
+      }
     },
     {
       "id": "conhecer-a-deus-cam-entrada-deus-02-01",
@@ -623,7 +641,7 @@
       "passageText": "E Deus disse ainda mais a Moisés: Assim dirás aos filhos de Israel: O SENHOR, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês; este é o meu nome eternamente, e assim serei lembrado de geração em geração.",
       "passageA": {
         "ref": "Êxodo 3:15",
-        "text": "este é o meu nome eternamente"
+        "text": "E Deus disse ainda mais a Moisés: Assim dirás aos filhos de Israel: O SENHOR, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês; este é o meu nome eternamente, e assim serei lembrado de geração em geração."
       },
       "passageB": {
         "ref": "Salmos 9:10",
@@ -656,7 +674,24 @@
       "evidence": [
         "Êxodo 3:15",
         "Salmos 9:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "serei lembrado",
+          "eternamente",
+          "geração em geração"
+        ],
+        "b": [
+          "os que conhecem",
+          "confiarão",
+          "te buscam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem conhece o nome do Senhor se lembra dele e confia; é o que diz o salmo."
+      }
     },
     {
       "id": "conhecer-a-deus-pro-entrada-deus-02-01",
@@ -872,47 +907,65 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Êxodo 3:14 a João 8:58?",
-      "prompt": "O que liga Êxodo 3:14 a João 8:58?",
-      "cue": "O que liga Êxodo 3:14 a João 8:58?",
+      "question": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
+      "prompt": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
+      "cue": "O que liga Êxodo 3:14 a Apocalipse 1:17?",
       "verseRef": "Êxodo 3:14",
       "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
       "passageA": {
         "ref": "Êxodo 3:14",
-        "text": "EU SOU O QUE SOU"
+        "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
       },
       "passageB": {
-        "ref": "João 8:58",
-        "text": "Disse-lhes Jesus: \"Em verdade, em verdade lhes digo: antes que Abraão existisse, EU SOU.\""
+        "ref": "Apocalipse 1:17",
+        "text": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus usa o mesmo \"EU SOU\""
+          "text": "Jesus fala como o Deus eterno"
         },
         {
           "id": "b",
-          "text": "Jesus fala só da sua idade"
+          "text": "Jesus fala só como homem"
         },
         {
           "id": "c",
-          "text": "Abraão já conhecia esse nome"
+          "text": "O nome é só de Moisés"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "EU SOU O QUE SOU",
-      "feedbackCorrect": "Jesus diz \"antes que Abraão existisse, EU SOU\": usa para si o nome da sarça.",
+      "feedbackCorrect": "Jesus diz \"eu sou o primeiro e o último\": fala como o Deus que se revelou a Moisés.",
       "feedbackWrong": {
-        "b": "Jesus não diz \"eu era\", mas \"EU SOU\": fala de quem ele é, antes de Abraão.",
-        "c": "Nenhum dos textos diz isso; o ponto é quem fala \"EU SOU\"."
+        "b": "Ele diz ser o primeiro e o último: fala como Deus, não só como homem.",
+        "c": "Nenhum dos textos limita o nome a Moisés; o ponto é quem diz \"eu sou\"."
       },
-      "hint": "Compare as últimas palavras de Jesus com o nome dado a Moisés.",
-      "learningObjective": "Ligar o nome revelado na sarça à fala de Jesus, como o NT faz.",
+      "hint": "Veja o que aquele que aparece a João diz ser.",
+      "learningObjective": "Ligar o nome revelado na sarça à fala de Jesus em Apocalipse.",
       "evidence": [
         "Êxodo 3:14",
-        "João 8:58"
-      ]
+        "Apocalipse 1:17"
+      ],
+      "link": {
+        "a": [
+          "O QUE SOU",
+          "me enviou",
+          "filhos de Israel"
+        ],
+        "b": [
+          "o primeiro",
+          "Não temas",
+          "como morto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é o que é, como disse a Moisés, é o primeiro e o último: Jesus fala como esse Deus.",
+        "ask": true
+      }
     }
   ]
 }

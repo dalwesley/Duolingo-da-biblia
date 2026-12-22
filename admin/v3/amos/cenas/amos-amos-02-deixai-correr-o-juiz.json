@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Amós 5:23 comunica que se liga a este contexto?",
-      "prompt": "O que Amós 5:23 comunica que se liga a este contexto?",
-      "cue": "O que Amós 5:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
+      "prompt": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
+      "cue": "Que palavra liga Amós 5:23 a Zacarias 7:13?",
       "verseRef": "Amós 5:23",
       "passageText": "Afasta de mim o estrépito das suas canções pois não ouvirei as melodias dos seus instrumentos",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Afasta de mim o estrépito das suas canções pois não ouvirei as melodias dos seus instrumentos"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um culto com muito barulho, mas sem justiça na vida do povo."
+        "ref": "Zacarias 7:13",
+        "text": "E aconteceu que, quando eu clamei, eles não quiseram ouvir; assim, quando eles clamaram, eu não os ouvi, diz o Senhor dos Exércitos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Rio de justiça"
+          "text": "Canções: o louvor cantado pelo povo"
         },
         {
           "id": "b",
-          "text": "Festa aprovada por Deus"
+          "text": "Ouvir: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Canto sem justiça"
+          "text": "Clamor: o povo clama por ajuda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Afasta de mim o estrépito das suas canções",
-      "feedbackCorrect": "Canto sem justiça vira barulho que Deus manda afastar.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não ouvirei",
+      "feedbackCorrect": "Ouvir aparece nos dois versos: Deus não ouve um culto sem justiça.",
       "feedbackWrong": {
-        "a": "O rio aparece em 5:24 como pedido, não neste barulho.",
-        "b": "Esta festa é rejeitada, não aprovada por Deus."
+        "a": "Canções está só em Amós 5:23. Procure a palavra que está nos dois versos.",
+        "c": "Clamor não está nos dois versos. Procure a palavra que está nos dois versos."
       },
-      "hint": "Junte o som do versículo com a falta do contexto.",
-      "learningObjective": "Ligar 5:23 ao culto barulhento sem justiça.",
+      "hint": "Veja o que Deus deixa de fazer quando o povo não obedece.",
+      "learningObjective": "Ligar a recusa de Deus em ouvir o culto ao que Zacarias diz do clamor sem resposta.",
       "evidence": [
-        "Amós 5:23"
-      ]
+        "Amós 5:23",
+        "Zacarias 7:13"
+      ],
+      "link": {
+        "a": [
+          "ouvirei",
+          "instrumentos",
+          "melodias"
+        ],
+        "b": [
+          "ouvi",
+          "clamei",
+          "Senhor dos Exércitos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ouvir aparece nos dois versos: Deus recusa ouvir um culto que não traz justiça."
+      }
     },
     {
       "id": "amos-cam-amos-amos-02-deixai-correr-o-juiz-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Amós 5:24",
         "Miquéias 6:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "juízo",
+          "águas",
+          "ribeiro perene"
+        ],
+        "b": [
+          "justiça",
+          "misericórdia",
+          "humildemente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deixar o juízo fluir é fazer a justiça correr, com misericórdia."
+      }
     },
     {
       "id": "amos-pro-amos-amos-02-deixai-correr-o-juiz-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Amós 5:22",
         "1 Samuel 15:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "holocaustos",
+          "não me agradarei",
+          "apresentem"
+        ],
+        "b": [
+          "obedecer",
+          "Samuel",
+          "palavra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus prefere a obediência aos holocaustos: obedecer é melhor do que sacrificar.",
+        "ask": true
+      }
     }
   ]
 }

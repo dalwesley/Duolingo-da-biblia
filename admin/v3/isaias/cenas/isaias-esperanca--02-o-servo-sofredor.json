@@ -370,9 +370,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 53:12 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 53:12 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 53:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
+      "prompt": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
+      "cue": "Que palavra liga Isaías 53:12 a Mateus 26:28?",
       "verseRef": "Isaías 53:12",
       "passageText": "Por isso, lhe darei a parte dos numerosos, e com os poderosos repartirá o despojo; pois entregou sua alma à morte e foi contado entre os transgressores; levou sobre si o pecado de muitos e intercedeu pelos transgressores.",
       "passageA": {
@@ -380,36 +380,54 @@
         "text": "Por isso, lhe darei a parte dos numerosos, e com os poderosos repartirá o despojo; pois entregou sua alma à morte e foi contado entre os transgressores; levou sobre si o pecado de muitos e intercedeu pelos transgressores."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um inocente é contado entre culpados e intercede por eles."
+        "ref": "Mateus 26:28",
+        "text": "Porque este é o meu sangue, o sangue da nova aliança, derramado em favor de muitos, para a remissão de pecados."
       },
       "options": [
         {
           "id": "a",
-          "text": "Culpados intercedem por ele"
+          "text": "Muitos: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ele intercede pelos transgressores"
+          "text": "Despojo: só aparece em Isaías 53:12"
         },
         {
           "id": "c",
-          "text": "Ele acusa todos sem piedade"
+          "text": "Intercedeu: só aparece em Isaías 53:12"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "intercedeu pelos transgressores",
-      "feedbackCorrect": "Contado entre transgressores, ele ainda intercede por eles.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "muitos",
+      "feedbackCorrect": "Muitos aparece nos dois versos e liga os dois textos.",
       "feedbackWrong": {
-        "a": "É o Servo quem intercede, não os culpados por ele.",
-        "c": "Ele não acusa; o texto diz que ele intercede por eles."
+        "b": "Despojo está só em Isaías 53:12. Procure a palavra que está nos dois versos.",
+        "c": "Intercedeu está só em Isaías 53:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ele faz pelos transgressores no fim.",
-      "learningObjective": "Ligar Isaías 53:12 à intercessão do Servo.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar Isaías 53:12 a Mateus 26:28 pela mesma palavra.",
       "evidence": [
-        "Isaías 53:12"
-      ]
+        "Isaías 53:12",
+        "Mateus 26:28"
+      ],
+      "link": {
+        "a": [
+          "muitos",
+          "despojo",
+          "transgressores"
+        ],
+        "b": [
+          "muitos",
+          "nova aliança",
+          "sangue"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O servo leva o pecado de muitos, e Mateus mostra o sangue dado por muitos."
+      }
     },
     {
       "id": "isaias-cam-isaias-esperanca--02-o-servo-sofredor-01",
@@ -663,7 +681,24 @@
       "evidence": [
         "Isaías 53:7",
         "Atos 8:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ovelha",
+          "oprimido",
+          "humilhado"
+        ],
+        "b": [
+          "cordeiro",
+          "Escritura",
+          "lendo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ovelha e cordeiro são a mesma imagem: o servo levado calado ao matadouro."
+      }
     },
     {
       "id": "isaias-pro-isaias-esperanca--02-o-servo-sofredor-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Isaías 53:12",
         "Lucas 22:37"
-      ]
+      ],
+      "link": {
+        "a": [
+          "foi contado entre",
+          "despojo",
+          "poderosos"
+        ],
+        "b": [
+          "cumpra em mim",
+          "necessário",
+          "vos digo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O servo foi contado entre os transgressores; Jesus diz que isso se cumpre nele.",
+        "ask": true
+      }
     }
   ]
 }

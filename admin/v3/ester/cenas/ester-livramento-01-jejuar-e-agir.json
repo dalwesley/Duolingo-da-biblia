@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ester 4:16 comunica que se liga a este contexto?",
-      "prompt": "O que Ester 4:16 comunica que se liga a este contexto?",
-      "cue": "O que Ester 4:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ester 4:16 a Joel 2:12?",
+      "prompt": "Que palavra liga Ester 4:16 a Joel 2:12?",
+      "cue": "Que palavra liga Ester 4:16 a Joel 2:12?",
       "verseRef": "Ester 4:16",
       "passageText": "Vá, reúna todos os judeus que se encontram em Susã e jejuem por mim; não comam nem bebam por três dias, nem de dia nem de noite. Eu e minhas servas também jejuaremos. Depois, irei ter com o rei, ainda que isso contrarie a lei; se perecer, que assim aconteça.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Vá, reúna todos os judeus que se encontram em Susã e jejuem por mim; não comam nem bebam por três dias, nem de dia nem de noite. Eu e minhas servas também jejuaremos. Depois, irei ter com o rei, ainda que isso contrarie a lei; se perecer, que assim aconteça."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ester está prestes a ir ao rei sem ser chamada, correndo risco de morte."
+        "ref": "Joel 2:12",
+        "text": "Agora, assim, diz o Senhor: Convertei-vos a Mim de todo o vosso coração; e isso com jejum, com choro e com lamento."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ester age mesmo com risco"
+          "text": "Jejum: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ester desiste de ir"
+          "text": "Susã: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ester já está segura"
+          "text": "Perecer: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "se perecer, que assim aconteça",
-      "feedbackCorrect": "Ester decide ir ao rei mesmo sabendo que pode perecer.",
+      "evidenceSpan": "e jejuem por mim",
+      "feedbackCorrect": "Jejum aparece nos dois versos: o povo jejua antes de agir, como Ester, e Joel chama a jejuar.",
       "feedbackWrong": {
-        "b": "Ela afirma que irá ao rei depois do jejum.",
-        "c": "Ir sem ser chamada contrariava a lei e trazia risco."
+        "b": "Susã está só em Ester 4:16. Procure a palavra que está nos dois versos.",
+        "c": "Perecer está só em Ester 4:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a frase final da fala de Ester.",
-      "learningObjective": "Ligar o jejum à decisão arriscada de Ester.",
+      "hint": "Veja o que o povo faz antes de Ester ir ao rei.",
+      "learningObjective": "Ligar o jejum de Ester ao jejum que Joel chama de conversão.",
       "evidence": [
-        "Ester 4:16"
-      ]
+        "Ester 4:16",
+        "Joel 2:12"
+      ],
+      "link": {
+        "a": [
+          "jejuem",
+          "Susã",
+          "perecer"
+        ],
+        "b": [
+          "jejum",
+          "choro",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma raiz de jejum liga o jejum de Ester ao chamado de Joel."
+      }
     },
     {
       "id": "ester-cam-ester-livramento-01-jejuar-e-agir-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Ester 4:16",
         "Esdras 8:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não comam",
+          "irei",
+          "Susã"
+        ],
+        "b": [
+          "jejuamos",
+          "atendeu",
+          "ao nosso Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Não comer nem beber é o mesmo que jejuar: o jejum vem antes da ação de Ester."
+      }
     },
     {
       "id": "ester-pro-ester-livramento-01-jejuar-e-agir-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Ester 9:22",
         "Salmos 30:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tristeza",
+          "inimigos",
+          "dádivas aos pobres"
+        ],
+        "b": [
+          "júbilo",
+          "me cingiste",
+          "tiraste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tristeza que vira júbilo: o salmo fala da mesma virada que Ester descreve.",
+        "ask": true
+      }
     }
   ]
 }

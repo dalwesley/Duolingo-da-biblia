@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 23:1–2 comunica que se liga a este contexto?",
-      "prompt": "O que Salmos 23:1–2 comunica que se liga a este contexto?",
-      "cue": "O que Salmos 23:1–2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Salmos 23:1–2 a João 10:11?",
+      "prompt": "Que palavra liga Salmos 23:1–2 a João 10:11?",
+      "cue": "Que palavra liga Salmos 23:1–2 a João 10:11?",
       "verseRef": "Salmos 23:1–2",
       "passageText": "O Senhor é o meu pastor; nada me faltará. Ele me faz repousar em pastos verdejantes; leva-me para junto das águas de descanso.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "O Senhor é o meu pastor; nada me faltará. Ele me faz repousar em pastos verdejantes; leva-me para junto das águas de descanso."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Davi conhecia o ofício de pastor: guiar, alimentar e proteger as ovelhas."
+        "ref": "João 10:11",
+        "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
       },
       "options": [
         {
           "id": "a",
-          "text": "A ovelha se vira sozinha"
+          "text": "Repousar: Deus faz a ovelha repousar, só no salmo"
         },
         {
           "id": "b",
-          "text": "Deus guia e protege de perto"
+          "text": "Pastor: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus vigia de longe"
+          "text": "Entrega: Jesus entrega a vida, só em João"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "O Senhor é o meu pastor",
-      "feedbackCorrect": "Davi sabia o que é pastorear: ao chamar o Senhor de pastor, fala de cuidado próximo.",
+      "feedbackCorrect": "Pastor aparece nos dois versos: o Senhor cuida do povo, e Jesus é o bom Pastor.",
       "feedbackWrong": {
-        "a": "No salmo, todos os verbos de cuidado são do pastor.",
-        "c": "Pastor anda com o rebanho; não vigia de longe."
+        "a": "Repousar está só em Salmos 23:1–2. Procure a palavra que está nos dois versos.",
+        "c": "Entrega está só em João 10:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que um pastor faz com as ovelhas.",
-      "learningObjective": "Ligar a imagem do pastor em Salmos 23:1–2 ao que Davi conhecia.",
+      "hint": "Veja quem cuida das ovelhas nos dois textos.",
+      "learningObjective": "Ligar o cuidado do pastor no salmo ao bom Pastor de João.",
       "evidence": [
-        "Salmos 23:1–2"
-      ]
+        "Salmos 23:1–2",
+        "João 10:11"
+      ],
+      "link": {
+        "a": [
+          "pastor",
+          "repousar",
+          "águas de descanso"
+        ],
+        "b": [
+          "bom Pastor",
+          "a sua vida",
+          "pelas ovelhas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor é o pastor que cuida; Jesus é o bom Pastor que dá a vida pelas ovelhas."
+      }
     },
     {
       "id": "ansiedade-cam-dor-ansia-03-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Salmos 23:1",
         "Filipenses 4:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nada me faltará",
+          "O Senhor",
+          "meu pastor"
+        ],
+        "b": [
+          "há de suprir",
+          "riqueza em glória",
+          "Cristo Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor como pastor garante que nada falte; o Deus de Filipenses supre tudo."
+      }
     },
     {
       "id": "ansiedade-pro-dor-ansia-03-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Salmos 23:3",
         "Mateus 11:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Refrigera",
+          "guia-me",
+          "veredas da justiça"
+        ],
+        "b": [
+          "encontrarão descanso",
+          "o meu jugo",
+          "manso e humilde"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Refrigerar a alma e achar descanso são o mesmo alívio que o Senhor dá.",
+        "ask": true
+      }
     }
   ]
 }

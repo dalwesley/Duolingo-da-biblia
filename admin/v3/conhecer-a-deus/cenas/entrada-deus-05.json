@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-      "cue": "O que João 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 1:14 a Lucas 24:39?",
+      "prompt": "Que palavra liga João 1:14 a Lucas 24:39?",
+      "cue": "Que palavra liga João 1:14 a Lucas 24:39?",
       "verseRef": "João 1:14",
       "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "E o Verbo se fez carne e habitou entre nós"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus nasceu, cresceu e viveu entre as pessoas como gente de carne e osso."
+        "ref": "Lucas 24:39",
+        "text": "Vejam as minhas mãos e os meus pés, que sou eu mesmo; toquem-me e verifiquem, pois um espírito não tem carne nem ossos, como vocês veem que eu tenho."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Verbo ficou longe, no céu"
+          "text": "Glória: a glória de Jesus, só em João"
         },
         {
           "id": "b",
-          "text": "O Verbo se tornou gente"
+          "text": "Carne: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O Verbo apareceu só como visão"
+          "text": "Espírito: só em Lucas, um espírito não tem carne"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
-      "feedbackCorrect": "\"Se fez carne\": o Verbo, que era Deus, passou a viver como gente no meio de nós.",
+      "evidenceSpan": "E o Verbo se fez carne",
+      "feedbackCorrect": "Carne aparece nos dois versos: Jesus se tornou gente de carne e osso.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: ele habitou entre nós.",
-        "c": "João diz \"se fez carne\": não foi aparência, foi vida humana de verdade."
+        "a": "Glória está só em João 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Espírito está só em Lucas 24:39. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o Verbo se tornou e onde ele morou.",
-      "learningObjective": "Ligar João 1:14 à vida humana de Jesus.",
+      "hint": "Veja o que Jesus mostra aos discípulos no corpo dele.",
+      "learningObjective": "Ligar o Verbo que se fez carne ao Jesus ressuscitado que mostra as mãos.",
       "evidence": [
-        "João 1:14"
-      ]
+        "João 1:14",
+        "Lucas 24:39"
+      ],
+      "link": {
+        "a": [
+          "carne",
+          "habitou entre nós",
+          "o Verbo"
+        ],
+        "b": [
+          "carne",
+          "ossos",
+          "as minhas mãos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Carne aparece nos dois textos: o Verbo se fez gente, e Jesus tem carne e ossos."
+      }
     },
     {
       "id": "conhecer-a-deus-cam-entrada-deus-05-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "João 1:1",
         "Gênesis 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "No princípio",
+          "estava com",
+          "era o Verbo"
+        ],
+        "b": [
+          "criou",
+          "os céus",
+          "a terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "No princípio, o Verbo já estava presente quando Deus criou os céus e a terra."
+      }
     },
     {
       "id": "conhecer-a-deus-pro-entrada-deus-05-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "João 1:3",
         "Hebreus 1:1–2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as coisas",
+          "sem ele",
+          "foram feitas"
+        ],
+        "b": [
+          "o universo",
+          "falou pelo Filho",
+          "nestes últimos dias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Todas as coisas e o universo são tudo o que existe: tudo foi feito por meio do Filho.",
+        "ask": true
+      }
     }
   ]
 }

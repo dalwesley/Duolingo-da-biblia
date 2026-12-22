@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
-      "cue": "O que 1 Coríntios 1:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
+      "prompt": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
+      "cue": "Que palavra liga 1 Coríntios 1:17 a Filipenses 2:8?",
       "verseRef": "1 Coríntios 1:17",
       "passageText": "Porque Cristo me enviou, não para batizar, mas para pregar o evangelho; não com sabedoria de palavras, para que a cruz de Cristo não se anule.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque Cristo me enviou, não para batizar, mas para pregar o evangelho; não com sabedoria de palavras, para que a cruz de Cristo não se anule."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo não quer discípulos em torno do nome dele, mas da cruz."
+        "ref": "Filipenses 2:8",
+        "text": "E, reconhecendo-se como homem, humilhou-se a si mesmo, tornando-se obediente até à morte, e morte de cruz."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um nome humano divide"
+          "text": "Batizar: só em 1 Coríntios 1:17"
         },
         {
           "id": "b",
-          "text": "A cruz une a igreja"
+          "text": "Cruz: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O batismo apaga a cruz"
+          "text": "Sabedoria: só em 1 Coríntios 1:17"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "a cruz de Cristo não se anule",
-      "feedbackCorrect": "Paulo prega de modo que ninguém se prenda a ele, e sim à cruz.",
+      "feedbackCorrect": "Cruz aparece nos dois versos: Cristo se humilhou até a morte de cruz, e Paulo prega essa cruz.",
       "feedbackWrong": {
-        "a": "O contexto mostra Paulo fugindo de virar nome de grupo.",
-        "c": "O batismo continua; o problema é usá-lo para fazer nome."
+        "a": "Batizar está só em 1 Coríntios 1:17. Procure a palavra que está nos dois versos.",
+        "c": "Sabedoria está só em 1 Coríntios 1:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Paulo quer proteger ao pregar.",
-      "learningObjective": "Ligar a pregação de Paulo à unidade em torno da cruz.",
+      "hint": "Veja o que Cristo aceitou até o fim.",
+      "learningObjective": "Ligar a cruz que Paulo prega à morte de cruz de Filipenses 2.",
       "evidence": [
-        "1 Coríntios 1:17"
-      ]
+        "1 Coríntios 1:17",
+        "Filipenses 2:8"
+      ],
+      "link": {
+        "a": [
+          "cruz de Cristo",
+          "batizar",
+          "sabedoria de palavras"
+        ],
+        "b": [
+          "morte de cruz",
+          "humilhou-se",
+          "tornando-se obediente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cruz aparece nos dois textos: a mensagem de Paulo é a mesma morte de Cristo."
+      }
     },
     {
       "id": "corintios-cam-co-01-cruz-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "1 Coríntios 1:18",
         "Romanos 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mensagem da cruz",
+          "loucura",
+          "que se perdem"
+        ],
+        "b": [
+          "do evangelho",
+          "do judeu",
+          "todo aquele"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mensagem da cruz é o evangelho que Paulo não tem vergonha de anunciar."
+      }
     },
     {
       "id": "corintios-pro-co-01-cruz-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "1 Coríntios 1:17",
         "Gálatas 6:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sabedoria de palavras",
+          "batizar",
+          "pregar o evangelho"
+        ],
+        "b": [
+          "gloriar-me",
+          "crucificado",
+          "longe de mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sabedoria de palavras é gloriar-se em si; Paulo só se gloria na cruz, como em Gálatas.",
+        "ask": true
+      }
     }
   ]
 }

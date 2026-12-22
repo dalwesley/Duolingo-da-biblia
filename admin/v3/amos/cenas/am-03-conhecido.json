@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Amós 3:1 comunica que se liga a este contexto?",
-      "prompt": "O que Amós 3:1 comunica que se liga a este contexto?",
-      "cue": "O que Amós 3:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
+      "prompt": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
+      "cue": "Que palavra liga Amós 3:1 a Êxodo 20:2?",
       "verseRef": "Amós 3:1",
       "passageText": "Ouvi a palavra que o Senhor fala contra vós, filhos de Israel, contra toda a família que Ele fez subir da terra do Egito, dizendo:",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Ouvi a palavra que o Senhor fala contra vós, filhos de Israel, contra toda a família que Ele fez subir da terra do Egito, dizendo:"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus fez Israel subir da terra do Egito e agora lhe fala."
+        "ref": "Êxodo 20:2",
+        "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo esquecido por Deus"
+          "text": "Ouvir: o povo ouve a palavra de Deus"
         },
         {
           "id": "b",
-          "text": "Povo tirado do Egito"
+          "text": "Egito: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Povo igual ao Egito"
+          "text": "Servidão: o povo vivia como escravo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "que Ele fez subir da terra do Egito",
-      "feedbackCorrect": "A palavra chega ao povo que Deus tirou do Egito.",
+      "evidenceSpan": "da terra do Egito",
+      "feedbackCorrect": "Egito aparece nos dois versos: Deus tirou o povo da terra do Egito.",
       "feedbackWrong": {
-        "a": "Deus fala a ele justamente por conhecê-lo de perto.",
-        "c": "Israel foi tirado do Egito, não se tornou igual a ele."
+        "a": "Ouvir está só em Amós 3:1. Procure a palavra que está nos dois versos.",
+        "c": "Servidão está só em Êxodo 20:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de onde Deus fez o povo subir.",
-      "learningObjective": "Ligar 3:1 ao povo tirado do Egito.",
+      "hint": "Veja de onde Deus tirou o povo.",
+      "learningObjective": "Ligar o chamado de Amós à libertação do Egito contada em Êxodo.",
       "evidence": [
-        "Amós 3:1"
-      ]
+        "Amós 3:1",
+        "Êxodo 20:2"
+      ],
+      "link": {
+        "a": [
+          "Egito",
+          "Ouvi a palavra",
+          "filhos de Israel"
+        ],
+        "b": [
+          "Egito",
+          "Senhor, teu Deus",
+          "servidão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Egito aparece nos dois versos: Deus lembra o povo de que o tirou de lá."
+      }
     },
     {
       "id": "amos-cam-am-03-conhecido-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Amós 3:2",
         "Deuteronômio 7:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "conheci",
+          "punirei",
+          "iniquidades"
+        ],
+        "b": [
+          "escolheu",
+          "santo",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Conhecer em Amós é escolher: Deuteronômio diz que Deus escolheu Israel como povo seu."
+      }
     },
     {
       "id": "amos-pro-am-03-conhecido-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Amós 3:2",
         "Lucas 12:48"
-      ]
+      ],
+      "link": {
+        "a": [
+          "conheci",
+          "gerações",
+          "terra"
+        ],
+        "b": [
+          "dado",
+          "exigido",
+          "pedido"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser conhecido por Deus é ter muito dado, e por isso Deus cobra muito.",
+        "ask": true
+      }
     }
   ]
 }

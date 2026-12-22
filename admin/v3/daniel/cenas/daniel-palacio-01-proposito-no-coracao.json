@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Daniel 1:8 comunica que se liga a este contexto?",
-      "prompt": "O que Daniel 1:8 comunica que se liga a este contexto?",
-      "cue": "O que Daniel 1:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
+      "prompt": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
+      "cue": "Que palavra liga Daniel 1:8 a Salmos 119:11?",
       "verseRef": "Daniel 1:8",
       "passageText": "E Daniel decidiu firmemente em seu coração não se contaminar com as finas iguarias do rei nem com o vinho que ele bebia; por isso, pediu ao chefe dos eunucos que lhe permitisse não se contaminar.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E Daniel decidiu firmemente em seu coração não se contaminar com as finas iguarias do rei nem com o vinho que ele bebia; por isso, pediu ao chefe dos eunucos que lhe permitisse não se contaminar."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Daniel decide ser fiel a Deus mesmo longe de casa, no palácio do rei."
+        "ref": "Salmos 119:11",
+        "text": "Guardei a tua palavra no meu coração, para não pecar contra ti."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fidelidade decidida no coração"
+          "text": "Coração: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Obediência por medo do rei"
+          "text": "Eunucos: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Recusa por gosto pessoal"
+          "text": "Vinho: aparece nos dois versos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "decidiu firmemente em seu coração",
-      "feedbackCorrect": "A fidelidade de Daniel é decidida por dentro, antes de virar atitude.",
+      "feedbackCorrect": "Coração aparece nos dois versos: Daniel decide em seu coração, e o salmo guarda a palavra no coração.",
       "feedbackWrong": {
-        "b": "Daniel não age por medo do rei; ele decide diante de Deus.",
-        "c": "O texto fala de não se contaminar, não de gosto pessoal."
+        "b": "Eunucos está só em Daniel 1:8. Procure a palavra que está nos dois versos.",
+        "c": "Vinho está só em Daniel 1:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde a decisão acontece no versículo.",
-      "learningObjective": "Ligar Daniel 1:8 à decisão interior de fidelidade.",
+      "hint": "Veja onde Daniel toma a decisão.",
+      "learningObjective": "Ligar a decisão de Daniel no coração à palavra guardada no coração do salmo.",
       "evidence": [
-        "Daniel 1:8"
-      ]
+        "Daniel 1:8",
+        "Salmos 119:11"
+      ],
+      "link": {
+        "a": [
+          "coração",
+          "chefe dos eunucos",
+          "vinho"
+        ],
+        "b": [
+          "coração",
+          "tua palavra",
+          "pecar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra coração liga a decisão de Daniel à palavra guardada no salmo."
+      }
     },
     {
       "id": "daniel-cam-daniel-palacio-01-proposito-no-coracao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Daniel 1:9",
         "Provérbios 16:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "chefe dos eunucos",
+          "entendimento"
+        ],
+        "b": [
+          "reconcilia",
+          "caminhos do homem",
+          "agradam ao Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Misericórdia e reconciliação mostram que o favor vem de Deus, não de simpatia."
+      }
     },
     {
       "id": "daniel-pro-daniel-palacio-01-proposito-no-coracao-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Daniel 1:8",
         "Romanos 12:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "finas iguarias",
+          "chefe dos eunucos",
+          "decidiu firmemente"
+        ],
+        "b": [
+          "este mundo",
+          "transformem-se",
+          "experimentar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As finas iguarias do rei são o modo deste mundo, e Daniel não se conforma a ele.",
+        "ask": true
+      }
     }
   ]
 }

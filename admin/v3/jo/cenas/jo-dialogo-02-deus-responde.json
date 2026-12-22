@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jó 38:3 comunica que se liga a este contexto?",
-      "prompt": "O que Jó 38:3 comunica que se liga a este contexto?",
-      "cue": "O que Jó 38:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jó 38:3 a Isaías 11:5?",
+      "prompt": "Que palavra liga Jó 38:3 a Isaías 11:5?",
+      "cue": "Que palavra liga Jó 38:3 a Isaías 11:5?",
       "verseRef": "Jó 38:3",
       "passageText": "Cinge, portanto, os lombos como um homem; eu te perguntarei, e tu me ensinarás.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Cinge, portanto, os lombos como um homem; eu te perguntarei, e tu me ensinarás."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois de ouvir muitos discursos, Jó vai responder diante do próprio Deus."
+        "ref": "Isaías 11:5",
+        "text": "A justiça será o cinto dos seus lombos, e a fidelidade, o cinto dos seus rins."
       },
       "options": [
         {
           "id": "a",
-          "text": "Outro amigo fala primeiro"
+          "text": "Perguntarei: Deus faz perguntas a Jó"
         },
         {
           "id": "b",
-          "text": "Deus assume as perguntas"
+          "text": "Lombos: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jó encerra o encontro"
+          "text": "Cinto: a justiça é um cinto"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "eu te perguntarei, e tu me ensinarás",
-      "feedbackCorrect": "A cena muda quando Deus deixa de ser assunto e passa a perguntar.",
+      "evidenceSpan": "os lombos como um homem",
+      "feedbackCorrect": "Lombos aparece nos dois versos: cingir os lombos é estar pronto para agir com justiça.",
       "feedbackWrong": {
-        "a": "Quem fala e pergunta agora é o próprio Deus.",
-        "c": "O encontro está começando, não se encerrando nesse versículo."
+        "a": "Perguntarei está só em Jó 38:3. Procure a palavra que está nos dois versos.",
+        "c": "Cinto está só em Isaías 11:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a inversão de papéis no versículo.",
-      "learningObjective": "Ligar Jó 38:3 à virada do encontro com Deus.",
+      "hint": "Veja o que se cinge ao corpo nos dois versos.",
+      "learningObjective": "Ligar o chamado a estar pronto para responder a Deus à imagem de Isaías.",
       "evidence": [
-        "Jó 38:3"
-      ]
+        "Jó 38:3",
+        "Isaías 11:5"
+      ],
+      "link": {
+        "a": [
+          "lombos",
+          "perguntarei",
+          "ensinarás"
+        ],
+        "b": [
+          "lombos",
+          "fidelidade",
+          "justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os lombos cingidos de Jó 38:3 lembram o cinto da justiça de Isaías 11:5."
+      }
     },
     {
       "id": "jo-cam-jo-dialogo-02-deus-responde-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Jó 38:33",
         "Isaías 40:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Conheces",
+          "estabelecer",
+          "influência"
+        ],
+        "b": [
+          "Não sabes",
+          "eterno",
+          "nem se cansa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus pergunta o que Jó conhece; Isaías diz que ninguém sabe o entendimento de Deus."
+      }
     },
     {
       "id": "jo-pro-jo-dialogo-02-deus-responde-01",
@@ -918,7 +953,25 @@
       "evidence": [
         "Jó 42:5",
         "Romanos 11:33"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os meus olhos",
+          "te conhecia",
+          "agora"
+        ],
+        "b": [
+          "inescrutáveis",
+          "profundidade das riquezas",
+          "juízos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jó vê Deus com os próprios olhos, mas os caminhos de Deus seguem inescrutáveis.",
+        "ask": true
+      }
     }
   ]
 }

@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Joel 1:4 comunica que se liga a este contexto?",
-      "prompt": "O que Joel 1:4 comunica que se liga a este contexto?",
-      "cue": "O que Joel 1:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
+      "prompt": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
+      "cue": "Que palavra liga Joel 1:4 a Malaquias 3:11?",
       "verseRef": "Joel 1:4",
       "passageText": "O que a lagarta deixou, comeu o gafanhoto; o que o gafanhoto deixou, comeu o gafanhoto migrador; e o que o gafanhoto migrador deixou, comeu o gafanhoto devorador; o que o gafanhoto devorador deixou, comeu o gafanhoto destruidor.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "O que a lagarta deixou, comeu o gafanhoto; o que o gafanhoto deixou, comeu o gafanhoto migrador; e o que o gafanhoto migrador deixou, comeu o gafanhoto devorador; o que o gafanhoto devorador deixou, comeu o gafanhoto destruidor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A perda passou de um devorador para outro até não restar."
+        "ref": "Malaquias 3:11",
+        "text": "E por causa de vocês, repreenderei o devorador, para que o fruto da terra não seja consumido e a vide no campo não seja estéril, diz o Senhor dos Exércitos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Colheita que se guarda"
+          "text": "Lagarta: aparece só em Joel 1:4"
         },
         {
           "id": "b",
-          "text": "Perda que se completa"
+          "text": "Devorador: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Plantio que recomeça"
+          "text": "Estéril: aparece só em Malaquias 3:11"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "comeu o gafanhoto destruidor",
-      "feedbackCorrect": "Um devorador após outro, até a perda se completar na terra.",
+      "evidenceSpan": "o que o gafanhoto devorador deixou",
+      "feedbackCorrect": "Devorador aparece nos dois versos: a praga que come tudo é a mesma que Malaquias repreende.",
       "feedbackWrong": {
-        "a": "Nada é guardado aqui; cada resto é comido pelo próximo.",
-        "c": "O versículo descreve perda, não um novo plantio começando."
+        "a": "Lagarta está só em Joel 1:4. Procure a palavra que está nos dois versos.",
+        "c": "Estéril está só em Malaquias 3:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que acontece com cada resto deixado.",
-      "learningObjective": "Ligar Joel 1:4 à perda que se completa aos poucos.",
+      "hint": "Qual é o nome da praga que come?",
+      "learningObjective": "Ligar o gafanhoto devorador de Joel ao devorador que Malaquias repreende.",
       "evidence": [
-        "Joel 1:4"
-      ]
+        "Joel 1:4",
+        "Malaquias 3:11"
+      ],
+      "link": {
+        "a": [
+          "lagarta",
+          "devorador",
+          "destruidor"
+        ],
+        "b": [
+          "devorador",
+          "estéril",
+          "vide"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Devorador aparece nos dois textos: a praga que come a terra é a que Malaquias repreende."
+      }
     },
     {
       "id": "joel-cam-jl-03-gafanhoto-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Joel 1:4",
         "Êxodo 10:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "comeu",
+          "lagarta",
+          "deixou"
+        ],
+        "b": [
+          "devoraram",
+          "chuva de pedras",
+          "Egito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Comer e devorar: nos dois textos a praga consome tudo o que a terra dá."
+      }
     },
     {
       "id": "joel-pro-jl-03-gafanhoto-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Joel 1:3",
         "Salmos 78:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "transmitam",
+          "seus filhos",
+          "próxima"
+        ],
+        "b": [
+          "anunciaremos",
+          "louvores do Senhor",
+          "maravilhas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Transmitir aos filhos é anunciar: a fé passa de uma geração para a seguinte.",
+        "ask": true
+      }
     }
   ]
 }

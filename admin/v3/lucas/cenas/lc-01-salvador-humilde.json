@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 2:11 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 2:11 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 2:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 2:11 a Atos 13:23?",
+      "prompt": "Que palavra liga Lucas 2:11 a Atos 13:23?",
+      "cue": "Que palavra liga Lucas 2:11 a Atos 13:23?",
       "verseRef": "Lucas 2:11",
       "passageText": "Hoje, na cidade de Davi, nasceu para vocês o Salvador, que é Cristo, o Senhor.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Hoje, na cidade de Davi, nasceu para vocês o Salvador, que é Cristo, o Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus manda a maior notícia primeiro a trabalhadores simples do campo."
+        "ref": "Atos 13:23",
+        "text": "Da descendência dele, conforme a promessa, Deus trouxe Jesus como Salvador para Israel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Notícia guardada em segredo"
+          "text": "Cidade: Jesus nasce na cidade de Davi"
         },
         {
           "id": "b",
-          "text": "Boas novas para todo povo"
+          "text": "Israel: o Salvador vem para Israel"
         },
         {
           "id": "c",
-          "text": "Salvação só para importantes"
+          "text": "Salvador: a mesma palavra nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "nasceu para vocês o Salvador",
-      "feedbackCorrect": "A alegria anunciada não é de poucos, mas para todo o povo.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o Salvador, que é Cristo",
+      "feedbackCorrect": "Salvador aparece nos dois versos: Jesus é anunciado como o Salvador.",
       "feedbackWrong": {
-        "a": "Os pastores ouvem abertamente e o sinal é dado a eles.",
-        "c": "O anjo fala de alegria para todo o povo."
+        "a": "Cidade está só em Lucas 2:11. Procure a palavra que está nos dois versos.",
+        "b": "Israel está só em Atos 13:23. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para quem o anjo diz que a alegria será.",
-      "learningObjective": "Ligar o nascimento à alegria para todo o povo.",
+      "hint": "Procure o título dado a Jesus nos dois versos.",
+      "learningObjective": "Ligar o anúncio do Salvador no nascimento ao anúncio em Atos.",
       "evidence": [
-        "Lucas 2:11"
-      ]
+        "Lucas 2:11",
+        "Atos 13:23"
+      ],
+      "link": {
+        "a": [
+          "Salvador",
+          "cidade de Davi",
+          "Hoje"
+        ],
+        "b": [
+          "Salvador",
+          "Israel",
+          "Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Salvador anunciado em Lucas é o que Deus trouxe conforme a promessa."
+      }
     },
     {
       "id": "lucas-cam-lc-01-salvador-humilde-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Lucas 2:11",
         "Mateus 1:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nasceu para vocês",
+          "cidade de Davi",
+          "Hoje"
+        ],
+        "b": [
+          "salvará",
+          "dos seus pecados",
+          "nome de Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nascer para vocês é nascer para salvar: o anjo diz que Jesus salvará o povo."
+      }
     },
     {
       "id": "lucas-pro-lc-01-salvador-humilde-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Lucas 2:14",
         "Isaías 9:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quer bem",
+          "maiores alturas",
+          "glória"
+        ],
+        "b": [
+          "se nos deu",
+          "governo",
+          "Maravilhoso Conselheiro"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus quer bem aos homens e dá um filho: o favor anunciado se cumpre no menino.",
+        "ask": true
+      }
     }
   ]
 }

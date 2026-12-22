@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Daniel 3:18 comunica que se liga a este contexto?",
-      "prompt": "O que Daniel 3:18 comunica que se liga a este contexto?",
-      "cue": "O que Daniel 3:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
+      "prompt": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
+      "cue": "Que palavra liga Daniel 3:18 a Salmos 115:4?",
       "verseRef": "Daniel 3:18",
       "passageText": "E, se não for assim, saiba, ó rei, que não serviremos a teus deuses, nem adoraremos a imagem de ouro que levantaste.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E, se não for assim, saiba, ó rei, que não serviremos a teus deuses, nem adoraremos a imagem de ouro que levantaste."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os jovens são ameaçados por se recusarem a adorar a imagem levantada pelo rei."
+        "ref": "Salmos 115:4",
+        "text": "Os ídolos deles são prata e ouro, produto das mãos dos homens."
       },
       "options": [
         {
           "id": "a",
-          "text": "Busca por favor do rei"
+          "text": "Ouro: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Recusa de adorar outro deus"
+          "text": "Imagem: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Medo de perder o cargo"
+          "text": "Deuses: aparece nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "nem adoraremos a imagem de ouro que levantaste",
-      "feedbackCorrect": "A imagem levantada pelo rei não recebe a adoração dos três.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "a imagem de ouro que levantaste",
+      "feedbackCorrect": "Ouro aparece nos dois versos: a imagem do rei e os ídolos são feitos de ouro.",
       "feedbackWrong": {
-        "a": "Eles não buscam agradar o rei; respondem com uma recusa.",
-        "c": "A fala deles não é cálculo de cargo, e sim fidelidade a Deus."
+        "b": "Imagem está só em Daniel 3:18. Procure a palavra que está nos dois versos.",
+        "c": "Deuses está só em Daniel 3:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que eles negam à imagem.",
-      "learningObjective": "Ligar Daniel 3:18 à recusa da idolatria.",
+      "hint": "Veja do que é feita a imagem do rei.",
+      "learningObjective": "Ligar a imagem de ouro do rei aos ídolos de ouro do salmo.",
       "evidence": [
-        "Daniel 3:18"
-      ]
+        "Daniel 3:18",
+        "Salmos 115:4"
+      ],
+      "link": {
+        "a": [
+          "ouro",
+          "imagem",
+          "serviremos"
+        ],
+        "b": [
+          "ouro",
+          "prata",
+          "mãos dos homens"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma palavra ouro liga a imagem do rei aos ídolos de que fala o salmo."
+      }
     },
     {
       "id": "daniel-cam-daniel-palacio-02-a-fornalha-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Daniel 3:18",
         "Êxodo 20:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não serviremos",
+          "saiba, ó rei",
+          "levantaste"
+        ],
+        "b": [
+          "não te prostrarás",
+          "até a terceira",
+          "aborrecem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Recusar servir a outros deuses é o mesmo que não se prostrar diante deles."
+      }
     },
     {
       "id": "daniel-pro-daniel-palacio-02-a-fornalha-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Daniel 3:18",
         "Atos 5:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "saiba, ó rei",
+          "imagem de ouro",
+          "levantaste"
+        ],
+        "b": [
+          "aos homens",
+          "os apóstolos",
+          "mais importante"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O rei é um homem: Daniel obedece a Deus antes do que ao poder humano.",
+        "ask": true
+      }
     }
   ]
 }

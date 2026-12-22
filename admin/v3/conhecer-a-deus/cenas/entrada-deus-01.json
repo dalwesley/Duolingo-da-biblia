@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "prompt": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "cue": "Que palavra liga Gênesis 1:1 a João 1:1?",
       "verseRef": "Gênesis 1:1",
       "passageText": "No princípio, Deus criou os céus e a terra.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "No princípio, Deus criou"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quando tudo começou, Deus já estava presente e agindo."
+        "ref": "João 1:1",
+        "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus já estava lá no começo"
+          "text": "Criou: Deus criou, só em Gênesis 1:1"
         },
         {
           "id": "b",
-          "text": "O começo não teve autor"
+          "text": "Princípio: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus surgiu junto com o mundo"
+          "text": "Verbo: o Verbo, só em João 1:1"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No princípio, Deus criou",
-      "feedbackCorrect": "\"No princípio, Deus\": quando tudo começa, ele já está lá, criando.",
+      "feedbackCorrect": "Princípio aparece nos dois versos: Deus já estava lá no começo de tudo.",
       "feedbackWrong": {
-        "b": "O texto dá um autor ao começo: Deus criou.",
-        "c": "O mundo tem começo; Deus já está lá quando ele começa."
+        "a": "Criou está só em Gênesis 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Verbo está só em João 1:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem já está presente na primeira frase.",
-      "learningObjective": "Ligar Gênesis 1:1 à ideia de que Deus vem antes de tudo.",
+      "hint": "Veja como os dois livros começam.",
+      "learningObjective": "Ligar o começo da criação ao começo do Evangelho de João.",
       "evidence": [
-        "Gênesis 1:1"
-      ]
+        "Gênesis 1:1",
+        "João 1:1"
+      ],
+      "link": {
+        "a": [
+          "No princípio",
+          "Deus",
+          "criou"
+        ],
+        "b": [
+          "princípio",
+          "o Verbo",
+          "estava com"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "No princípio aparece nos dois versos: Deus já existia quando tudo começou."
+      }
     },
     {
       "id": "conhecer-a-deus-cam-entrada-deus-01-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Gênesis 1:3",
         "Salmos 33:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Disse Deus",
+          "Que haja",
+          "houve luz"
+        ],
+        "b": [
+          "Pela palavra",
+          "exército",
+          "os céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus fala e tudo surge: a palavra que cria é a mesma que o salmo descreve."
+      }
     },
     {
       "id": "conhecer-a-deus-pro-entrada-deus-01-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Gênesis 1:1",
         "Salmos 90:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "No princípio",
+          "criou os céus",
+          "Deus"
+        ],
+        "b": [
+          "de eternidade",
+          "os montes",
+          "o mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "No princípio e de eternidade a eternidade: Deus já existia antes de tudo começar.",
+        "ask": true
+      }
     }
   ]
 }

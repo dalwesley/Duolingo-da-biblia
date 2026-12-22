@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
-      "cue": "O que 1 Coríntios 13:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
+      "prompt": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
+      "cue": "Que palavra liga 1 Coríntios 13:4 a Gálatas 5:20?",
       "verseRef": "1 Coríntios 13:4",
       "passageText": "O amor é paciente, é benigno; o amor não arde em ciúmes, não se vangloria, não se ensoberbece;",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "O amor é paciente, é benigno; o amor não arde em ciúmes, não se vangloria, não se ensoberbece;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na igreja, os dons servem pessoas concretas no dia a dia."
+        "ref": "Gálatas 5:20",
+        "text": "Idolatria, feitiçarias, inimizades, porfias, ciúmes, iras, discórdias, dissensões, facções."
       },
       "options": [
         {
           "id": "a",
-          "text": "Amor paciente no convívio"
+          "text": "Paciente: a paciência do amor, só em 1 Coríntios"
         },
         {
           "id": "b",
-          "text": "Amor só em palavras"
+          "text": "Ciúmes: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Dom exibido sem cuidado"
+          "text": "Facções: só em Gálatas 5:20"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O amor é paciente, é benigno",
-      "feedbackCorrect": "Servir pessoas reais pede paciência, que é o primeiro traço citado.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não arde em ciúmes",
+      "feedbackCorrect": "Ciúmes aparece nos dois versos: o amor não arde em ciúmes, e Gálatas lista os ciúmes entre as obras da carne.",
       "feedbackWrong": {
-        "b": "O texto mostra atitudes, não só palavras bonitas.",
-        "c": "Exibir dom sem cuidar de pessoas foge do contexto."
+        "a": "Paciente está só em 1 Coríntios 13:4. Procure a palavra que está nos dois versos.",
+        "c": "Facções está só em Gálatas 5:20. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o primeiro traço citado no versículo.",
-      "learningObjective": "Ligar o amor à vida concreta da igreja.",
+      "hint": "Veja o que o amor não faz na comunidade.",
+      "learningObjective": "Ligar o amor que não arde em ciúmes à lista de obras de Gálatas.",
       "evidence": [
-        "1 Coríntios 13:4"
-      ]
+        "1 Coríntios 13:4",
+        "Gálatas 5:20"
+      ],
+      "link": {
+        "a": [
+          "ciúmes",
+          "paciente",
+          "não se vangloria"
+        ],
+        "b": [
+          "ciúmes",
+          "facções",
+          "feitiçarias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ciúmes aparece nos dois textos: o amor não arde neles, e Gálatas os põe na lista."
+      }
     },
     {
       "id": "corintios-cam-co-02-amor-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "1 Coríntios 13:4",
         "Colossenses 3:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "é benigno",
+          "não se ensoberbece",
+          "paciente"
+        ],
+        "b": [
+          "vínculo da perfeição",
+          "revesti-vos",
+          "Acima de tudo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amor benigno é o vínculo que une a comunidade, como diz Colossenses."
+      }
     },
     {
       "id": "corintios-pro-co-02-amor-01",
@@ -871,9 +906,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
-      "prompt": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
-      "cue": "O que liga 1 Coríntios 13:7 a 1 João 4:8?",
+      "question": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
+      "prompt": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
+      "cue": "O que liga 1 Coríntios 13:7 a Romanos 2:4?",
       "verseRef": "1 Coríntios 13:7",
       "passageText": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta.",
       "passageA": {
@@ -881,8 +916,8 @@
         "text": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta."
       },
       "passageB": {
-        "ref": "1 João 4:8",
-        "text": "Aquele que não ama não conhece a Deus, pois Deus é amor."
+        "ref": "Romanos 2:4",
+        "text": "Ou você despreza a riqueza da sua bondade, tolerância e longanimidade, ignorando que a bondade de Deus é que o conduz ao arrependimento?"
       },
       "options": [
         {
@@ -901,17 +936,35 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Tudo suporta, tudo crê, tudo espera, tudo enfrenta",
-      "feedbackCorrect": "Quem ama desse jeito reflete o próprio Deus, que é amor.",
+      "feedbackCorrect": "Quem ama desse jeito reflete a tolerância do próprio Deus.",
       "feedbackWrong": {
         "b": "O versículo 5 diz que ele não guarda rancor.",
-        "c": "João liga esse jeito diretamente a quem Deus é."
+        "c": "Paulo mostra que essa paciência vem do próprio Deus."
       },
-      "hint": "Veja como João define o próprio Deus.",
+      "hint": "Veja o que Paulo diz que Deus tem com você.",
       "learningObjective": "Ligar o amor praticado a quem Deus é.",
       "evidence": [
         "1 Coríntios 13:7",
-        "1 João 4:8"
-      ]
+        "Romanos 2:4"
+      ],
+      "link": {
+        "a": [
+          "suporta",
+          "crê",
+          "enfrenta"
+        ],
+        "b": [
+          "tolerância",
+          "riqueza",
+          "arrependimento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amor tudo suporta; Paulo mostra que o próprio Deus é tolerante e paciente conosco.",
+        "ask": true
+      }
     }
   ]
 }

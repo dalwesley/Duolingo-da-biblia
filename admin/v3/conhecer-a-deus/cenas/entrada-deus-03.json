@@ -363,46 +363,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 6:1 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 6:1 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 6:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
+      "prompt": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
+      "cue": "Que palavra liga Isaías 6:1 a Apocalipse 4:2?",
       "verseRef": "Isaías 6:1",
       "passageText": "No ano da morte do rei Uzias, eu vi o Senhor assentado sobre um alto e sublime trono; e as abas de suas vestes enchiam o templo.",
       "passageA": {
         "ref": "Isaías 6:1",
-        "text": "No ano da morte do rei Uzias, eu vi o Senhor assentado"
+        "text": "No ano da morte do rei Uzias, eu vi o Senhor assentado sobre um alto e sublime trono; e as abas de suas vestes enchiam o templo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O rei de Judá tinha acabado de morrer, e o povo vivia inseguro."
+        "ref": "Apocalipse 4:2",
+        "text": "Imediatamente, fui arrebatado em espírito, e eis que vi um trono posto no céu, e alguém estava sentado sobre o trono."
       },
       "options": [
         {
           "id": "a",
-          "text": "O trono ficou vazio"
+          "text": "Uzias: o rei que morreu, só em Isaías"
         },
         {
           "id": "b",
-          "text": "Isaías vira o novo rei"
+          "text": "Trono: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "O Senhor segue reinando"
+          "text": "Vestes: as vestes enchem o templo, só em Isaías"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "eu vi o Senhor assentado sobre um alto e sublime trono",
-      "feedbackCorrect": "O rei da terra morre, mas Isaías vê o Senhor assentado no trono.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o Senhor assentado sobre um alto e sublime trono",
+      "feedbackCorrect": "Trono aparece nos dois versos: o Senhor segue sentado no trono, acima de tudo.",
       "feedbackWrong": {
-        "a": "Na visão, o trono está ocupado: o Senhor está assentado nele.",
-        "b": "Isaías não sobe ao trono; ele vê quem já está lá."
+        "a": "Uzias está só em Isaías 6:1. Procure a palavra que está nos dois versos.",
+        "c": "Vestes está só em Isaías 6:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem está no trono no ano em que o rei morreu.",
-      "learningObjective": "Ligar a visão do trono ao momento de crise de Judá.",
+      "hint": "Veja onde o Senhor está sentado nos dois textos.",
+      "learningObjective": "Ligar a visão de Isaías ao trono que João vê no céu.",
       "evidence": [
-        "Isaías 6:1"
-      ]
+        "Isaías 6:1",
+        "Apocalipse 4:2"
+      ],
+      "link": {
+        "a": [
+          "trono",
+          "Uzias",
+          "suas vestes"
+        ],
+        "b": [
+          "trono",
+          "fui arrebatado",
+          "em espírito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Trono aparece nos dois textos: Deus é visto sentado, e reina sobre tudo."
+      }
     },
     {
       "id": "conhecer-a-deus-cam-entrada-deus-03-01",
@@ -623,7 +641,7 @@
       "passageText": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória.",
       "passageA": {
         "ref": "Isaías 6:3",
-        "text": "Santo, santo, santo é o SENHOR dos Exércitos"
+        "text": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória."
       },
       "passageB": {
         "ref": "Apocalipse 4:8",
@@ -656,7 +674,24 @@
       "evidence": [
         "Isaías 6:3",
         "Apocalipse 4:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dos Exércitos",
+          "toda a terra",
+          "uns aos outros"
+        ],
+        "b": [
+          "o Todo-Poderoso",
+          "não descansavam",
+          "seis asas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos cantam o mesmo Santo, com outro título: Senhor dos Exércitos e Todo-Poderoso."
+      }
     },
     {
       "id": "conhecer-a-deus-pro-entrada-deus-03-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Isaías 6:3",
         "1 Pedro 1:15–16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Santo, santo, santo",
+          "toda a terra",
+          "uns aos outros"
+        ],
+        "b": [
+          "vos chamou",
+          "maneira de viver",
+          "tornai-vos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Deus três vezes santo chama o seu povo a viver em santidade.",
+        "ask": true
+      }
     }
   ]
 }
