@@ -1,6 +1,8 @@
 # Trilha "O Espelho" (Gênesis ↔ Apocalipse) — engatilhada, pós-lançamento
 
-Status: **planejada, não construir antes do lançamento do app** (decisão 2026-11-06).
+Status: **construída em 2026-12-22, ainda não publicada.** Nome "A Bíblia termina onde começou", Plus (primeira cena grátis), card Promessa e cumprimento depois de A Promessa. Especificação em `admin/curated/o-espelho.json`; banco em `admin/v3/o-espelho/` (cenas `esp-01`…`esp-12` + `esp-boss`, 240 perguntas). O Conectar usa a Ponte de palavras nas cenas e Ligar pares na Travessia ([PONTE_DE_PALAVRAS.md](PONTE_DE_PALAVRAS.md)). Publicar: `node admin/scripts/publish_pilot_v3.mjs --trail o-espelho --apply`, depois `node admin/scripts/publish_curated_trail.mjs admin/curated/o-espelho.json --apply`.
+
+Desvios do plano abaixo: o palco de cada pergunta é um verso só (Gn, Ap ou o elo), e as duas pontas aparecem juntas no Conectar e no estudo (`passages`). O par 10 usa Ap 2:7 no Conectar da Interpretação, e Ap 22:14 ficou de fora.
 
 Origem: reel "A Bíblia termina onde começou" (arcos de referências cruzadas, 63.779 ligações — Harrison & Römhild 2007). O vídeo mostra só as pontas (Gn ↔ Ap); o valor pedagógico está no **elo do meio** (Lv, Is, Ez, Zc) e na leitura de que o fim **supera** o Éden (jardim → cidade, árvore guardada → aberta às nações, Deus que visita → Deus que habita).
 

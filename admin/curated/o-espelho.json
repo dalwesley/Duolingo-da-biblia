@@ -1,0 +1,438 @@
+{
+  "slug": "o-espelho",
+  "realm": "antigo-testamento",
+  "category": "promessa-cumprimento",
+  "order": 2,
+  "color": "#3E7C8C",
+  "icon": "🪞",
+  "title": {
+    "pt": "A Bíblia termina onde começou",
+    "en": "The Bible Ends Where It Began",
+    "es": "La Biblia termina donde empezó"
+  },
+  "description": {
+    "pt": "Gênesis e Apocalipse são espelhos: céu e terra, luz, rio, árvore, noiva, serpente. O fim devolve o que a queda tirou, e vai além do Éden.",
+    "en": "Genesis and Revelation mirror each other: heaven and earth, light, river, tree, bride, serpent. The end gives back what the fall took, and goes beyond Eden.",
+    "es": "Génesis y Apocalipsis son espejos: cielo y tierra, luz, río, árbol, novia, serpiente. El final devuelve lo que la caída quitó, y va más allá del Edén."
+  },
+  "modules": [
+    {
+      "title": {
+        "pt": "A criação refeita",
+        "en": "Creation made new",
+        "es": "La creación renovada"
+      },
+      "icon": "🌍",
+      "scenes": [
+        {
+          "slug": "esp-01",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:1" },
+          "title": {
+            "pt": "Céus e terra",
+            "en": "Heaven and earth",
+            "es": "Cielos y tierra"
+          },
+          "intro": {
+            "pt": "A Bíblia abre com Deus criando os céus e a terra. Na última visão de João, aparecem de novo os céus e a terra.",
+            "en": "The Bible opens with God creating the heavens and the earth. In John's last vision, heaven and earth appear again.",
+            "es": "La Biblia abre con Dios creando los cielos y la tierra. En la última visión de Juan, aparecen de nuevo el cielo y la tierra."
+          },
+          "hookNote": {
+            "pt": "Gênesis 1:1 começa com céus e terra. Apocalipse 21:1 termina com um novo céu e uma nova terra, como Isaías tinha anunciado (Is 65:17).",
+            "en": "Genesis 1:1 begins with heaven and earth. Revelation 21:1 ends with a new heaven and a new earth, as Isaiah had announced (Is 65:17).",
+            "es": "Génesis 1:1 empieza con cielos y tierra. Apocalipsis 21:1 termina con un cielo nuevo y una tierra nueva, como Isaías había anunciado (Is 65:17)."
+          },
+          "centralInsight": {
+            "pt": "O Deus que criou no princípio faz tudo novo no fim",
+            "en": "The God who created in the beginning makes all things new at the end",
+            "es": "El Dios que creó en el principio hace todo nuevo al final"
+          },
+          "objective": {
+            "pt": "Ver o primeiro e o último verso da história como um par.",
+            "en": "See the first and last verses of the story as a pair.",
+            "es": "Ver el primer y el último versículo de la historia como un par."
+          }
+        },
+        {
+          "slug": "esp-02",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:23" },
+          "title": {
+            "pt": "A luz",
+            "en": "The light",
+            "es": "La luz"
+          },
+          "intro": {
+            "pt": "A primeira palavra de Deus na criação é luz. Na cidade final, a luz vem de outro lugar.",
+            "en": "God's first word in creation is light. In the final city, the light comes from somewhere else.",
+            "es": "La primera palabra de Dios en la creación es luz. En la ciudad final, la luz viene de otro lugar."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis, Deus cria a luz e separa o dia da noite. No fim, a cidade não precisa de sol nem de lua: a glória de Deus é a sua luz (Is 60:19).",
+            "en": "In Genesis, God creates light and separates day from night. At the end, the city needs no sun or moon: God's glory is its light (Is 60:19).",
+            "es": "En Génesis, Dios crea la luz y separa el día de la noche. Al final, la ciudad no necesita sol ni luna: la gloria de Dios es su luz (Is 60:19)."
+          },
+          "centralInsight": {
+            "pt": "No princípio Deus criou a luz; no fim, ele mesmo é a luz",
+            "en": "In the beginning God created light; at the end, he himself is the light",
+            "es": "En el principio Dios creó la luz; al final, él mismo es la luz"
+          },
+          "objective": {
+            "pt": "Comparar a luz criada com a luz da cidade de Deus.",
+            "en": "Compare the created light with the light of God's city.",
+            "es": "Comparar la luz creada con la luz de la ciudad de Dios."
+          }
+        },
+        {
+          "slug": "esp-03",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 22:5" },
+          "title": {
+            "pt": "Reinar",
+            "en": "To reign",
+            "es": "Reinar"
+          },
+          "intro": {
+            "pt": "Deus fez o ser humano à sua imagem e lhe deu domínio. O último verso da visão volta a esse chamado.",
+            "en": "God made humans in his image and gave them dominion. The last verse of the vision returns to that calling.",
+            "es": "Dios hizo al ser humano a su imagen y le dio dominio. El último versículo de la visión vuelve a ese llamado."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis 1:28, o homem e a mulher recebem a terra para dominar. Em Apocalipse 22:5, os servos de Deus reinam para sempre, como Daniel viu (Dn 7:27).",
+            "en": "In Genesis 1:28, the man and the woman receive the earth to rule. In Revelation 22:5, God's servants reign forever, as Daniel saw (Dn 7:27).",
+            "es": "En Génesis 1:28, el hombre y la mujer reciben la tierra para dominar. En Apocalipsis 22:5, los siervos de Dios reinan para siempre, como Daniel vio (Dn 7:27)."
+          },
+          "centralInsight": {
+            "pt": "O chamado de reinar, dado na criação, se cumpre para sempre",
+            "en": "The calling to reign, given at creation, is fulfilled forever",
+            "es": "El llamado a reinar, dado en la creación, se cumple para siempre"
+          },
+          "objective": {
+            "pt": "Ligar o domínio de Gênesis ao reinado do fim.",
+            "en": "Link the dominion of Genesis to the reign at the end.",
+            "es": "Unir el dominio de Génesis al reinado del final."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "O jardim vira cidade",
+        "en": "The garden becomes a city",
+        "es": "El jardín se vuelve ciudad"
+      },
+      "icon": "🏙️",
+      "scenes": [
+        {
+          "slug": "esp-04",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 22:1" },
+          "title": {
+            "pt": "O rio",
+            "en": "The river",
+            "es": "El río"
+          },
+          "intro": {
+            "pt": "Um rio saía do Éden para regar o jardim. No fim, João vê outro rio, e ele sai de um trono.",
+            "en": "A river flowed out of Eden to water the garden. At the end, John sees another river, and it flows from a throne.",
+            "es": "Un río salía del Edén para regar el jardín. Al final, Juan ve otro río, y sale de un trono."
+          },
+          "hookNote": {
+            "pt": "O rio do Éden regava o jardim. O rio do fim é água da vida e brota do trono de Deus e do Cordeiro. Ezequiel viu águas saindo do templo (Ez 47:1).",
+            "en": "Eden's river watered the garden. The river at the end is the water of life and flows from the throne of God and of the Lamb. Ezekiel saw water coming out of the temple (Ez 47:1).",
+            "es": "El río del Edén regaba el jardín. El río del final es agua de vida y brota del trono de Dios y del Cordero. Ezequiel vio aguas saliendo del templo (Ez 47:1)."
+          },
+          "centralInsight": {
+            "pt": "A vida que regava o jardim agora brota do trono de Deus",
+            "en": "The life that watered the garden now flows from God's throne",
+            "es": "La vida que regaba el jardín ahora brota del trono de Dios"
+          },
+          "objective": {
+            "pt": "Ver de onde vem o rio no começo e no fim.",
+            "en": "See where the river comes from at the beginning and at the end.",
+            "es": "Ver de dónde viene el río al principio y al final."
+          }
+        },
+        {
+          "slug": "esp-05",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:18" },
+          "title": {
+            "pt": "Ouro e pedras",
+            "en": "Gold and stones",
+            "es": "Oro y piedras"
+          },
+          "intro": {
+            "pt": "Gênesis menciona ouro e pedras preciosas perto do Éden. Na cidade do fim, eles estão por toda parte.",
+            "en": "Genesis mentions gold and precious stones near Eden. In the city at the end, they are everywhere.",
+            "es": "Génesis menciona oro y piedras preciosas cerca del Edén. En la ciudad del final, están por todas partes."
+          },
+          "hookNote": {
+            "pt": "O ouro do Éden estava numa terra vizinha, Havilá. Na nova Jerusalém, a cidade inteira é de ouro puro, e os alicerces são pedras preciosas (Is 54:11–12).",
+            "en": "Eden's gold was in a neighboring land, Havilah. In the new Jerusalem, the whole city is pure gold, and its foundations are precious stones (Is 54:11–12).",
+            "es": "El oro del Edén estaba en una tierra vecina, Havila. En la nueva Jerusalén, toda la ciudad es de oro puro, y los cimientos son piedras preciosas (Is 54:11–12)."
+          },
+          "centralInsight": {
+            "pt": "O que no Éden estava ao redor agora é a própria cidade",
+            "en": "What was around Eden is now the city itself",
+            "es": "Lo que en el Edén estaba alrededor ahora es la ciudad misma"
+          },
+          "objective": {
+            "pt": "Comparar a riqueza do Éden com a da cidade final.",
+            "en": "Compare the riches of Eden with those of the final city.",
+            "es": "Comparar la riqueza del Edén con la de la ciudad final."
+          }
+        },
+        {
+          "slug": "esp-06",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:2" },
+          "title": {
+            "pt": "A noiva",
+            "en": "The bride",
+            "es": "La novia"
+          },
+          "intro": {
+            "pt": "A história humana começa com um casamento no jardim. Termina com uma cidade vestida de noiva.",
+            "en": "Human history begins with a wedding in the garden. It ends with a city dressed as a bride.",
+            "es": "La historia humana empieza con una boda en el jardín. Termina con una ciudad vestida de novia."
+          },
+          "hookNote": {
+            "pt": "Deus leva a mulher até Adão, e os dois viram uma só carne. Paulo diz que esse mistério fala de Cristo e da igreja (Ef 5:32). No fim, a noiva é a esposa do Cordeiro.",
+            "en": "God brings the woman to Adam, and the two become one flesh. Paul says this mystery speaks of Christ and the church (Eph 5:32). At the end, the bride is the wife of the Lamb.",
+            "es": "Dios lleva la mujer a Adán, y los dos se vuelven una sola carne. Pablo dice que ese misterio habla de Cristo y de la iglesia (Ef 5:32). Al final, la novia es la esposa del Cordero."
+          },
+          "centralInsight": {
+            "pt": "O primeiro casamento aponta para as bodas de Cristo com o seu povo",
+            "en": "The first marriage points to the wedding of Christ and his people",
+            "es": "El primer matrimonio apunta a las bodas de Cristo con su pueblo"
+          },
+          "objective": {
+            "pt": "Ligar o casamento do Éden à noiva do Cordeiro.",
+            "en": "Link the marriage in Eden to the bride of the Lamb.",
+            "es": "Unir el matrimonio del Edén con la novia del Cordero."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "O que a queda tirou",
+        "en": "What the fall took away",
+        "es": "Lo que la caída quitó"
+      },
+      "icon": "⛓️",
+      "scenes": [
+        {
+          "slug": "esp-07",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 20:2" },
+          "title": {
+            "pt": "A serpente",
+            "en": "The serpent",
+            "es": "La serpiente"
+          },
+          "intro": {
+            "pt": "No jardim, a serpente enganou. Deus promete que a cabeça dela será ferida. No fim, João vê a antiga serpente presa.",
+            "en": "In the garden, the serpent deceived. God promises that its head will be crushed. At the end, John sees the ancient serpent bound.",
+            "es": "En el jardín, la serpiente engañó. Dios promete que su cabeza será herida. Al final, Juan ve a la serpiente antigua atada."
+          },
+          "hookNote": {
+            "pt": "Gênesis 3:15 promete que o descendente da mulher feriria a cabeça da serpente. Apocalipse 20 chama o dragão de antiga serpente e o mostra vencido. Paulo diz que Deus esmagará Satanás (Rm 16:20).",
+            "en": "Genesis 3:15 promises that the woman's offspring would crush the serpent's head. Revelation 20 calls the dragon the ancient serpent and shows it defeated. Paul says God will crush Satan (Rom 16:20).",
+            "es": "Génesis 3:15 promete que el descendiente de la mujer heriría la cabeza de la serpiente. Apocalipsis 20 llama al dragón la serpiente antigua y lo muestra vencido. Pablo dice que Dios aplastará a Satanás (Ro 16:20)."
+          },
+          "centralInsight": {
+            "pt": "A serpente que enganou no começo é vencida no fim",
+            "en": "The serpent that deceived at the beginning is defeated at the end",
+            "es": "La serpiente que engañó al principio es vencida al final"
+          },
+          "objective": {
+            "pt": "Seguir a promessa de Gênesis 3:15 até o fim da serpente.",
+            "en": "Follow the promise of Genesis 3:15 to the serpent's end.",
+            "es": "Seguir la promesa de Génesis 3:15 hasta el fin de la serpiente."
+          }
+        },
+        {
+          "slug": "esp-08",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 22:3" },
+          "title": {
+            "pt": "A maldição",
+            "en": "The curse",
+            "es": "La maldición"
+          },
+          "intro": {
+            "pt": "Depois da queda, a terra fica maldita, e o trabalho vira fadiga. No fim, uma frase curta desfaz isso.",
+            "en": "After the fall, the ground is cursed, and work becomes toil. At the end, one short sentence undoes it.",
+            "es": "Después de la caída, la tierra queda maldita, y el trabajo se vuelve fatiga. Al final, una frase corta lo deshace."
+          },
+          "hookNote": {
+            "pt": "Gênesis 3:17 diz: maldita é a terra por sua causa. Apocalipse 22:3 diz: nunca mais haverá qualquer maldição, a mesma promessa de Zacarias 14:11.",
+            "en": "Genesis 3:17 says: cursed is the ground because of you. Revelation 22:3 says: there will no longer be any curse, the same promise as Zechariah 14:11.",
+            "es": "Génesis 3:17 dice: maldita es la tierra por tu causa. Apocalipsis 22:3 dice: nunca más habrá maldición, la misma promesa de Zacarías 14:11."
+          },
+          "centralInsight": {
+            "pt": "A maldição que começou na queda termina diante do trono",
+            "en": "The curse that began at the fall ends before the throne",
+            "es": "La maldición que empezó en la caída termina ante el trono"
+          },
+          "objective": {
+            "pt": "Ver a maldição de Gênesis 3 desfeita no fim.",
+            "en": "See the curse of Genesis 3 undone at the end.",
+            "es": "Ver la maldición de Génesis 3 deshecha al final."
+          }
+        },
+        {
+          "slug": "esp-09",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:4" },
+          "title": {
+            "pt": "Morte e dor",
+            "en": "Death and pain",
+            "es": "Muerte y dolor"
+          },
+          "intro": {
+            "pt": "A queda trouxe dor e um destino: voltar ao pó. No fim, Deus faz um gesto pessoal com cada um.",
+            "en": "The fall brought pain and a destiny: return to dust. At the end, God makes a personal gesture toward each one.",
+            "es": "La caída trajo dolor y un destino: volver al polvo. Al final, Dios hace un gesto personal con cada uno."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis 3, vêm a dor e o pó. Em Apocalipse 21:4, Deus enxuga toda lágrima, e a morte não existirá mais, como Isaías prometeu (Is 25:8).",
+            "en": "In Genesis 3 come pain and dust. In Revelation 21:4, God wipes away every tear, and death will be no more, as Isaiah promised (Is 25:8).",
+            "es": "En Génesis 3 vienen el dolor y el polvo. En Apocalipsis 21:4, Dios enjuga toda lágrima, y la muerte no existirá más, como Isaías prometió (Is 25:8)."
+          },
+          "centralInsight": {
+            "pt": "A dor e a morte que entraram com a queda não existirão mais",
+            "en": "The pain and death that came in with the fall will be no more",
+            "es": "El dolor y la muerte que entraron con la caída no existirán más"
+          },
+          "objective": {
+            "pt": "Comparar a sentença da queda com a promessa do fim.",
+            "en": "Compare the sentence of the fall with the promise of the end.",
+            "es": "Comparar la sentencia de la caída con la promesa del final."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Deus volta a morar",
+        "en": "God dwells with us again",
+        "es": "Dios vuelve a habitar"
+      },
+      "icon": "🏠",
+      "scenes": [
+        {
+          "slug": "esp-10",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 22:2" },
+          "title": {
+            "pt": "A árvore da vida",
+            "en": "The tree of life",
+            "es": "El árbol de la vida"
+          },
+          "intro": {
+            "pt": "No meio do Éden estava a árvore da vida. Depois da queda, ela ficou guardada. No fim, ela reaparece.",
+            "en": "In the middle of Eden stood the tree of life. After the fall, it was guarded. At the end, it appears again.",
+            "es": "En medio del Edén estaba el árbol de la vida. Después de la caída, quedó guardado. Al final, reaparece."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis 3:22, Deus afasta o homem da árvore da vida. Em Apocalipse 22:2, ela está na praça da cidade, dá fruto todo mês e as folhas curam as nações (Ez 47:12).",
+            "en": "In Genesis 3:22, God keeps man away from the tree of life. In Revelation 22:2, it stands in the city square, bears fruit every month, and its leaves heal the nations (Ez 47:12).",
+            "es": "En Génesis 3:22, Dios aparta al hombre del árbol de la vida. En Apocalipsis 22:2, está en la plaza de la ciudad, da fruto cada mes y sus hojas sanan a las naciones (Ez 47:12)."
+          },
+          "centralInsight": {
+            "pt": "A árvore que ficou guardada agora é aberta às nações",
+            "en": "The tree that was guarded is now open to the nations",
+            "es": "El árbol que quedó guardado ahora está abierto a las naciones"
+          },
+          "objective": {
+            "pt": "Ver a árvore da vida fechada no começo e aberta no fim.",
+            "en": "See the tree of life closed at the beginning and open at the end.",
+            "es": "Ver el árbol de la vida cerrado al principio y abierto al final."
+          }
+        },
+        {
+          "slug": "esp-11",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:25" },
+          "title": {
+            "pt": "As portas",
+            "en": "The gates",
+            "es": "Las puertas"
+          },
+          "intro": {
+            "pt": "O Éden terminou com o caminho fechado por querubins e uma espada. A cidade do fim tem doze portas.",
+            "en": "Eden ended with the way closed by cherubim and a sword. The city at the end has twelve gates.",
+            "es": "El Edén terminó con el camino cerrado por querubines y una espada. La ciudad del final tiene doce puertas."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis 3:24, querubins guardam a entrada. Em Apocalipse 21:25, as portas nunca se fecham, como Isaías anunciou (Is 60:11). Só não entra o que contamina (21:27).",
+            "en": "In Genesis 3:24, cherubim guard the entrance. In Revelation 21:25, the gates never close, as Isaiah announced (Is 60:11). Only what defiles does not enter (21:27).",
+            "es": "En Génesis 3:24, querubines guardan la entrada. En Apocalipsis 21:25, las puertas nunca se cierran, como Isaías anunció (Is 60:11). Solo no entra lo que contamina (21:27)."
+          },
+          "centralInsight": {
+            "pt": "O caminho fechado no Éden se abre em portas que nunca se fecham",
+            "en": "The way closed in Eden opens into gates that never close",
+            "es": "El camino cerrado en el Edén se abre en puertas que nunca se cierran"
+          },
+          "objective": {
+            "pt": "Comparar a saída do Éden com a entrada da cidade.",
+            "en": "Compare the exit from Eden with the entrance to the city.",
+            "es": "Comparar la salida del Edén con la entrada a la ciudad."
+          }
+        },
+        {
+          "slug": "esp-12",
+          "own": { "type": "lesson", "hookRef": "Apocalipse 21:3" },
+          "title": {
+            "pt": "Deus com o homem",
+            "en": "God with humanity",
+            "es": "Dios con el hombre"
+          },
+          "intro": {
+            "pt": "No jardim, Deus andava e o homem se escondia. No fim, uma voz anuncia onde Deus vai morar.",
+            "en": "In the garden, God walked and man hid. At the end, a voice announces where God will dwell.",
+            "es": "En el jardín, Dios andaba y el hombre se escondía. Al final, una voz anuncia dónde Dios va a habitar."
+          },
+          "hookNote": {
+            "pt": "Em Gênesis 3:8, Adão e a mulher se escondem da presença de Deus. Em Apocalipse 21:3, Deus habita com os homens. No meio, Levítico promete: andarei entre vocês (Lv 26:12).",
+            "en": "In Genesis 3:8, Adam and the woman hide from God's presence. In Revelation 21:3, God dwells with people. In between, Leviticus promises: I will walk among you (Lev 26:12).",
+            "es": "En Génesis 3:8, Adán y la mujer se esconden de la presencia de Dios. En Apocalipsis 21:3, Dios habita con los hombres. En medio, Levítico promete: andaré entre ustedes (Lv 26:12)."
+          },
+          "centralInsight": {
+            "pt": "O homem fugiu da presença de Deus; no fim, Deus vem morar com ele",
+            "en": "Man fled from God's presence; at the end, God comes to dwell with him",
+            "es": "El hombre huyó de la presencia de Dios; al final, Dios viene a habitar con él"
+          },
+          "objective": {
+            "pt": "Ver a presença perdida no Éden e devolvida no fim.",
+            "en": "See the presence lost in Eden and given back at the end.",
+            "es": "Ver la presencia perdida en el Edén y devuelta al final."
+          }
+        },
+        {
+          "slug": "esp-boss",
+          "own": { "type": "boss", "hookRef": "Apocalipse 22:4" },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: o espelho inteiro",
+            "en": "Crossing: the whole mirror",
+            "es": "Travesía: el espejo entero"
+          },
+          "intro": {
+            "pt": "Doze pares, do primeiro jardim à última cidade. Hora de olhar o espelho inteiro.",
+            "en": "Twelve pairs, from the first garden to the last city. Time to look at the whole mirror.",
+            "es": "Doce pares, del primer jardín a la última ciudad. Es hora de mirar el espejo entero."
+          },
+          "hookNote": {
+            "pt": "Adão se escondeu do rosto de Deus. No fim, os servos de Deus verão a sua face (Ap 22:4). É a volta completa do Éden, e mais.",
+            "en": "Adam hid from the face of God. At the end, God's servants will see his face (Rev 22:4). It is the full return to Eden, and more.",
+            "es": "Adán se escondió del rostro de Dios. Al final, los siervos de Dios verán su rostro (Ap 22:4). Es la vuelta completa al Edén, y más."
+          },
+          "centralInsight": {
+            "pt": "O fim devolve o Éden e vai além: Deus face a face com o seu povo",
+            "en": "The end gives Eden back and goes beyond it: God face to face with his people",
+            "es": "El final devuelve el Edén y va más allá: Dios cara a cara con su pueblo"
+          },
+          "objective": {
+            "pt": "Juntar os doze pares e ver o que o fim supera.",
+            "en": "Bring the twelve pairs together and see what the end surpasses.",
+            "es": "Juntar los doce pares y ver lo que el final supera."
+          }
+        }
+      ]
+    }
+  ]
+}
