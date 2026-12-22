@@ -148,6 +148,7 @@ class SessionComposer {
       matchLeft: pairSet?.left ?? const [],
       matchRight: pairSet?.right ?? const [],
       correctPairs: pairSet?.correct ?? const {},
+      matchRefs: pairSet?.refs ?? const {},
     );
   }
 

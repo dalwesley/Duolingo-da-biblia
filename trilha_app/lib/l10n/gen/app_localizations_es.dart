@@ -3135,6 +3135,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get exerciseNoteLabel => 'Contexto';
 
   @override
+  String get exercisePairsCue => 'Estampa cada nombre en la frase correcta';
+
+  @override
   String get exercisePairsUndo => 'Toca un par para deshacerlo';
 
   @override

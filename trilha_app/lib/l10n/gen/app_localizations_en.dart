@@ -3126,6 +3126,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exerciseNoteLabel => 'Context';
 
   @override
+  String get exercisePairsCue => 'Stamp each name on the right phrase';
+
+  @override
   String get exercisePairsUndo => 'Tap a pair to undo it';
 
   @override

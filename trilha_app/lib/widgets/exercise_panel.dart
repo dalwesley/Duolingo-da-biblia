@@ -207,9 +207,6 @@ class _ActTile extends StatelessWidget {
   final EdgeInsetsGeometry padding;
   final Widget Function(_Skin skin) builder;
 
-  /// Contorno próprio (cor do par no Ligar pares); nulo = o do estado.
-  final Color? rim;
-
   const _ActTile({
     required this.state,
     required this.accent,
@@ -222,15 +219,12 @@ class _ActTile extends StatelessWidget {
     this.fade = false,
     this.width,
     this.alignment,
-    this.rim,
   });
 
   @override
   Widget build(BuildContext context) {
     final skin = _ActSkin.paint(state, accent, Appearance.of(context));
-    final outline = rim == null
-        ? skin.outline
-        : Border.all(color: rim!, width: 2);
+    final outline = skin.outline;
     Widget tile = AnimatedContainer(
       duration: _ActSkin.anim,
       curve: AppMotion.enter,
@@ -424,6 +418,36 @@ class _ExercisePanelState extends State<ExercisePanel>
     _ => false,
   };
 
+  /// Frases do Ligar pares embaralhadas sem nenhuma ficar na frente do
+  /// seu par: a linha não entrega a resposta.
+  static List<QuestionOption> _derangedRight(Exercise ex) {
+    final left = ex.matchLeft;
+    final items = List<QuestionOption>.from(ex.matchRight);
+    if (items.length < 2 || left.length != items.length) {
+      return items..shuffle();
+    }
+    bool facing(List<QuestionOption> list) {
+      for (var i = 0; i < list.length; i++) {
+        if (ex.correctPairs[left[i].id] == list[i].id) return true;
+      }
+      return false;
+    }
+
+    for (var t = 0; t < 40; t++) {
+      items.shuffle();
+      if (!facing(items)) return items;
+    }
+    // Sem sorte: gira a ordem certa uma casa.
+    final want = [
+      for (final l in left)
+        items.firstWhere(
+          (o) => o.id == ex.correctPairs[l.id],
+          orElse: () => items.first,
+        ),
+    ];
+    return [...want.skip(1), want.first];
+  }
+
   void _resetLocal({
     bool keepOrder = false,
     bool keepRightPairs = false,
@@ -469,9 +493,7 @@ class _ExercisePanelState extends State<ExercisePanel>
         }
       }
       _shuffledOrderItems = items;
-      _shuffledMatchRight = List<QuestionOption>.from(
-        widget.exercise.matchRight,
-      )..shuffle();
+      _shuffledMatchRight = _derangedRight(widget.exercise);
     }
     _pulse.stop();
     if (_usesPulse(widget.exercise)) _pulse.repeat(reverse: true);
@@ -634,13 +656,17 @@ class _ExercisePanelState extends State<ExercisePanel>
                   0,
                   0.42,
                   _GestureSeal(
+                    // Ligar pares tem instrução própria: a pergunta do banco
+                    // é a do Conectar antigo, que não serve aqui.
                     title: _bridgeStep2
                         ? context.l10n.exerciseWordBridgeAsk
+                        : _sealGesture
+                        ? context.l10n.exercisePairsCue
                         : ex.displayCue.trim().isNotEmpty
                         ? ex.displayCue
                         : ex.instructionTitle,
-                    reference: _witnessRef(ex),
-                    isPrompt: ex.showsStagePrompt,
+                    reference: _sealGesture ? null : _witnessRef(ex),
+                    isPrompt: !_sealGesture && ex.showsStagePrompt,
                     picked: widget.selected ?? _picked,
                     hint: widget.hintText,
                     onRevealHint: widget.onRevealHint,
@@ -843,15 +869,8 @@ class _ExercisePanelState extends State<ExercisePanel>
           framed: true,
           fill: true,
           fit: false,
-          child: Center(
-            child: SingleChildScrollView(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: _matchBody(ex),
-              ),
-            ),
-          ),
+          // Selos no alto, pergaminhos embaixo: arraste o selo até a frase.
+          child: _pairBoard(ex),
         );
       default:
         return null;
@@ -1233,152 +1252,123 @@ class _ExercisePanelState extends State<ExercisePanel>
     AppColors.sky,
   ];
 
-  List<Widget> _matchBody(Exercise ex) {
-    final left = ex.matchLeft.isNotEmpty ? ex.matchLeft : ex.effectiveOptions;
+  /// Ligar pares vindo de `pairs` (selos e pergaminhos).
+  bool get _sealGesture =>
+      widget.exercise.type == ExerciseType.match &&
+      widget.exercise.matchLeft.isNotEmpty;
+
+  bool get _pairCompact => MediaQuery.sizeOf(context).height < 700;
+
+  List<QuestionOption> _pairLeft(Exercise ex) =>
+      ex.matchLeft.isNotEmpty ? ex.matchLeft : ex.effectiveOptions;
+
+  String? _ownerOf(String rightId) {
+    for (final e in _pairs.entries) {
+      if (e.value == rightId) return e.key;
+    }
+    return null;
+  }
+
+  /// Carimba o selo [leftId] no pergaminho [rightId]. Um selo que já
+  /// estava ali volta para a bandeja.
+  void _sealPair(String leftId, String rightId) {
+    if (_locked || widget.selected != null) return;
+    if (_lockedPairs.contains(leftId)) return;
+    final owner = _ownerOf(rightId);
+    if (owner != null && _lockedPairs.contains(owner)) return;
+    setState(() {
+      if (owner != null) _pairs.remove(owner);
+      _pairs.remove(leftId);
+      _pairs[leftId] = rightId;
+      _matchLeft = null;
+    });
+    ActHaptics.confirm();
+  }
+
+  void _unseal(String leftId) {
+    if (_locked || widget.selected != null) return;
+    if (_lockedPairs.contains(leftId)) return;
+    ActHaptics.tap();
+    setState(() {
+      _pairs.remove(leftId);
+      _matchLeft = null;
+    });
+  }
+
+  void _pickSeal(String leftId) {
+    if (_locked || widget.selected != null) return;
+    ActHaptics.tap();
+    setState(() => _matchLeft = _matchLeft == leftId ? null : leftId);
+  }
+
+  void _tapScroll(String rightId) {
+    final l = _matchLeft;
+    if (l != null) {
+      _sealPair(l, rightId);
+      return;
+    }
+    final owner = _ownerOf(rightId);
+    if (owner != null) _unseal(owner);
+  }
+
+  /// Palco do Ligar pares: selos na bandeja, pergaminhos embaixo.
+  Widget _pairBoard(Exercise ex) {
+    final left = _pairLeft(ex);
     final right = _shuffledMatchRight;
     final resolved = widget.selected != null && widget.isCorrect != null;
+    final reveal =
+        resolved && widget.isCorrect == false && widget.revealCorrect;
     final want = ex.correctPairs;
 
-    Color inkOf(String leftId) {
-      final i = left.indexWhere((o) => o.id == leftId);
-      return _pairInks[(i < 0 ? 0 : i) % _pairInks.length];
-    }
-
-    String? leftOf(String rightId) {
-      for (final e in _pairs.entries) {
-        if (e.value == rightId) return e.key;
-      }
-      return null;
-    }
-
-    // Depois do veredito (ou travado de uma tentativa anterior), cada par
-    // mostra se está certo; antes, só a cor do par.
-    _OptState pairState(String leftId) {
-      final r = _pairs[leftId];
-      if (r == null) return _OptState.idle;
-      if (resolved || _lockedPairs.contains(leftId)) {
-        return want[leftId] == r ? _OptState.correct : _OptState.wrong;
+    // Revelação: os selos certos no lugar dos escolhidos.
+    final links = reveal ? Map<String, String>.from(want) : _pairs;
+    _OptState judge(String l) {
+      if (reveal) return _OptState.correct;
+      if (resolved || _lockedPairs.contains(l)) {
+        return want[l] == links[l] ? _OptState.correct : _OptState.wrong;
       }
       return _OptState.idle;
     }
 
-    void undo(String leftId) {
-      if (_locked || _lockedPairs.contains(leftId)) return;
-      ActHaptics.tap();
-      setState(() {
-        _pairs.remove(leftId);
-        _matchLeft = null;
-      });
-    }
-
-    final canUndo =
-        !_locked && _pairs.keys.any((k) => !_lockedPairs.contains(k));
-
-    return [
-      _MatchStepper(pickingLeft: _matchLeft == null),
-      const SizedBox(height: AppSpace.md),
-      Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Expanded(
-            child: Column(
-              children: [
-                for (var i = 0; i < left.length; i++)
-                  Padding(
-                    padding: EdgeInsets.only(
-                      bottom: i == left.length - 1 ? 0 : _ActSkin.gap,
-                    ),
-                    child: () {
-                      final id = left[i].id;
-                      final paired = _pairs.containsKey(id);
-                      final state = paired
-                          ? pairState(id)
-                          : (_matchLeft == id
-                                ? _OptState.picked
-                                : _OptState.idle);
-                      return _PairTile(
-                        text: left[i].text,
-                        state: state,
-                        accent: widget.accent,
-                        ink: paired && state == _OptState.idle
-                            ? inkOf(id)
-                            : null,
-                        locked: _lockedPairs.contains(id),
-                        onTap: _locked || _lockedPairs.contains(id)
-                            ? null
-                            : paired
-                            ? () => undo(id)
-                            : () {
-                                ActHaptics.tap();
-                                setState(
-                                  () =>
-                                      _matchLeft = _matchLeft == id ? null : id,
-                                );
-                              },
-                      );
-                    }(),
-                  ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 8),
-          Expanded(
-            child: Column(
-              children: [
-                for (var i = 0; i < right.length; i++)
-                  Padding(
-                    padding: EdgeInsets.only(
-                      bottom: i == right.length - 1 ? 0 : _ActSkin.gap,
-                    ),
-                    child: () {
-                      final id = right[i].id;
-                      final owner = leftOf(id);
-                      final state = owner == null
-                          ? _OptState.idle
-                          : pairState(owner);
-                      return _PairTile(
-                        text: right[i].text,
-                        state: state,
-                        accent: widget.accent,
-                        ink: owner != null && state == _OptState.idle
-                            ? inkOf(owner)
-                            : null,
-                        locked: owner != null && _lockedPairs.contains(owner),
-                        onTap: _locked
-                            ? null
-                            : owner != null
-                            ? (_lockedPairs.contains(owner)
-                                  ? null
-                                  : () => undo(owner))
-                            : _matchLeft == null
-                            ? null
-                            : () {
-                                ActHaptics.tap();
-                                setState(() {
-                                  _pairs[_matchLeft!] = id;
-                                  _matchLeft = null;
-                                });
-                              },
-                      );
-                    }(),
-                  ),
-              ],
-            ),
-          ),
-        ],
-      ),
-      if (canUndo) ...[
-        const SizedBox(height: AppSpace.sm),
-        Text(
-          context.l10n.exercisePairsUndo,
-          textAlign: TextAlign.center,
-          style: AppTypography.body(
-            size: 12,
-            color: Appearance.of(context).textFaint,
-          ),
+    final seals = [
+      for (var i = 0; i < left.length; i++)
+        _SealData(
+          id: left[i].id,
+          text: left[i].text,
+          ink: _pairInks[i % _pairInks.length],
+          placed: links.containsKey(left[i].id),
         ),
-      ],
     ];
+    final sealById = {for (final s in seals) s.id: s};
+    final ownerOf = {for (final e in links.entries) e.value: e.key};
+    final live = !resolved && !_locked;
+    return _SealBoard(
+      compact: _pairCompact,
+      picked: _matchLeft,
+      seals: seals,
+      scrolls: [
+        for (final o in right)
+          () {
+            final owner = ownerOf[o.id];
+            final state = owner == null ? _OptState.idle : judge(owner);
+            final ref = owner != null && state == _OptState.correct
+                ? ex.matchRefs[owner]
+                : null;
+            return _ScrollData(
+              id: o.id,
+              text: o.text,
+              seal: owner == null ? null : sealById[owner],
+              state: state,
+              reference: (ref ?? '').trim().isEmpty ? null : ref,
+              locked: owner != null && _lockedPairs.contains(owner),
+            );
+          }(),
+      ],
+      onSeal: live ? _sealPair : null,
+      onUnseal: live ? _unseal : null,
+      onTapSeal: live ? _pickSeal : null,
+      onTapScroll: live ? _tapScroll : null,
+    );
   }
 
   /// A dica mora no Anan (toque nele); aqui fica só o Verificar.
@@ -4023,74 +4013,842 @@ class _OptionTile extends StatelessWidget {
   }
 }
 
-/// Item do Ligar pares: bolinha na cor do par (vazia sem par), contorno na
-/// mesma cor; cadeado no par certo que ficou de uma tentativa anterior.
-class _PairTile extends StatelessWidget {
+/// Um selo do Ligar pares (item da esquerda), com a cor dele.
+class _SealData {
+  final String id;
   final String text;
-  final _OptState state;
-  final Color accent;
-  final Color? ink;
-  final bool locked;
-  final VoidCallback? onTap;
+  final Color ink;
 
-  const _PairTile({
+  /// Já carimbado num pergaminho: na bandeja fica só o contorno.
+  final bool placed;
+
+  const _SealData({
+    required this.id,
     required this.text,
+    required this.ink,
+    required this.placed,
+  });
+}
+
+/// Um pergaminho do Ligar pares (frase da direita) e o selo que recebeu.
+class _ScrollData {
+  final String id;
+  final String text;
+  final _SealData? seal;
+  final _OptState state;
+  final String? reference;
+  final bool locked;
+
+  const _ScrollData({
+    required this.id,
+    required this.text,
+    required this.seal,
     required this.state,
-    required this.accent,
-    this.ink,
+    this.reference,
     this.locked = false,
-    this.onTap,
+  });
+}
+
+const _sealPaper = Color(0xFFFFF8EC);
+const _sealInkText = Color(0xFF14202E);
+
+/// Ligar pares como selar cartas: os selos (nomes) ficam na bandeja do
+/// alto; as frases são pergaminhos espalhados embaixo. Arraste um selo até
+/// o pergaminho certo e ele carimba ali. Tocar no selo carimbado o devolve.
+/// Tocar num selo e depois num pergaminho também carimba.
+class _SealBoard extends StatefulWidget {
+  final List<_SealData> seals;
+  final List<_ScrollData> scrolls;
+  final String? picked;
+  final void Function(String sealId, String scrollId)? onSeal;
+  final ValueChanged<String>? onUnseal;
+  final ValueChanged<String>? onTapSeal;
+  final ValueChanged<String>? onTapScroll;
+  final bool compact;
+
+  const _SealBoard({
+    required this.seals,
+    required this.scrolls,
+    required this.picked,
+    required this.onSeal,
+    required this.onUnseal,
+    required this.onTapSeal,
+    required this.onTapScroll,
+    required this.compact,
+  });
+
+  @override
+  State<_SealBoard> createState() => _SealBoardState();
+}
+
+class _SealBoardState extends State<_SealBoard> with TickerProviderStateMixin {
+  final _stack = GlobalKey();
+  final _trayKeys = <String, GlobalKey>{};
+  final _scrollKeys = <String, GlobalKey>{};
+
+  /// Respiro dos pergaminhos e pulso das vagas.
+  late final AnimationController _bob = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 2800),
+  );
+
+  /// Volta do selo solto fora de um pergaminho.
+  late final AnimationController _fly = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 360),
+  );
+
+  String? _dragId;
+  Offset _dragPos = Offset.zero;
+  Offset _grab = Offset.zero;
+  double _tilt = 0;
+  String? _hover;
+
+  String? _flyId;
+  Offset _flyFrom = Offset.zero;
+  Offset _flyTo = Offset.zero;
+
+  /// Contador por pergaminho: muda a chave do carimbo e toca a explosão.
+  final _stamps = <String, int>{};
+
+  bool _reduced = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _reduced = AppMotion.reduced(context);
+    if (_reduced) {
+      _bob.stop();
+    } else if (!_bob.isAnimating) {
+      _bob.repeat();
+    }
+  }
+
+  @override
+  void dispose() {
+    _bob.dispose();
+    _fly.dispose();
+    super.dispose();
+  }
+
+  GlobalKey _trayKey(String id) => _trayKeys.putIfAbsent(id, GlobalKey.new);
+  GlobalKey _scrollKey(String id) => _scrollKeys.putIfAbsent(id, GlobalKey.new);
+
+  Rect? _rectOf(GlobalKey? key) {
+    final stack = _stack.currentContext?.findRenderObject() as RenderBox?;
+    final box = key?.currentContext?.findRenderObject() as RenderBox?;
+    if (stack == null || box == null || !box.hasSize || !stack.hasSize) {
+      return null;
+    }
+    final topLeft = stack.globalToLocal(box.localToGlobal(Offset.zero));
+    return topLeft & box.size;
+  }
+
+  Offset _local(Offset global) {
+    final stack = _stack.currentContext?.findRenderObject() as RenderBox?;
+    return stack == null ? global : stack.globalToLocal(global);
+  }
+
+  String? _scrollAt(Offset p) {
+    for (final s in widget.scrolls) {
+      if (s.locked) continue;
+      final r = _rectOf(_scrollKeys[s.id]);
+      if (r != null && r.inflate(10).contains(p)) return s.id;
+    }
+    return null;
+  }
+
+  void _start(String id, DragStartDetails d) {
+    if (widget.onSeal == null) return;
+    final r = _rectOf(_trayKeys[id]);
+    if (r == null) return;
+    final p = _local(d.globalPosition);
+    setState(() {
+      _dragId = id;
+      _grab = p - r.topLeft;
+      _dragPos = p;
+      _tilt = 0;
+      _hover = null;
+    });
+    ActHaptics.light();
+  }
+
+  void _update(DragUpdateDetails d) {
+    if (_dragId == null) return;
+    final p = _local(d.globalPosition);
+    final over = _scrollAt(p);
+    if (over != _hover && over != null) ActHaptics.tap();
+    setState(() {
+      _dragPos = p;
+      _tilt = (_tilt * 0.75 + d.delta.dx * 0.014).clamp(-0.24, 0.24);
+      _hover = over;
+    });
+  }
+
+  void _end() {
+    final id = _dragId;
+    if (id == null) return;
+    final target = _hover;
+    if (target != null) {
+      setState(() {
+        _dragId = null;
+        _hover = null;
+        _stamps[target] = (_stamps[target] ?? 0) + 1;
+      });
+      widget.onSeal?.call(id, target);
+      return;
+    }
+    // Solto no vazio: o selo volta voando para a bandeja.
+    final home = _rectOf(_trayKeys[id]);
+    setState(() {
+      _dragId = null;
+      _hover = null;
+      if (home != null && !_reduced) {
+        _flyId = id;
+        _flyFrom = _dragPos - _grab;
+        _flyTo = home.topLeft;
+      }
+    });
+    if (_flyId != null) {
+      _fly.forward(from: 0).whenComplete(() {
+        if (mounted) setState(() => _flyId = null);
+      });
+    }
+  }
+
+  void _tapScroll(String id) {
+    final cb = widget.onTapScroll;
+    if (cb == null) return;
+    if (widget.picked != null) {
+      _stamps[id] = (_stamps[id] ?? 0) + 1;
+    }
+    cb(id);
+  }
+
+  _SealData? _seal(String? id) {
+    if (id == null) return null;
+    for (final s in widget.seals) {
+      if (s.id == id) return s;
+    }
+    return null;
+  }
+
+  Widget _trayItem(_SealData s) {
+    final away = s.placed || s.id == _dragId || s.id == _flyId;
+    final drag = widget.onSeal != null && !s.placed;
+    // O detector fica na árvore durante o arrasto (só o desenho troca),
+    // senão o gesto morre quando o selo sai da bandeja.
+    return GestureDetector(
+      key: _trayKey(s.id),
+      behavior: HitTestBehavior.opaque,
+      onTap: s.placed
+          ? (widget.onUnseal == null ? null : () => widget.onUnseal!(s.id))
+          : (widget.onTapSeal == null ? null : () => widget.onTapSeal!(s.id)),
+      onPanStart: drag ? (d) => _start(s.id, d) : null,
+      onPanUpdate: drag ? _update : null,
+      onPanEnd: drag ? (_) => _end() : null,
+      onPanCancel: drag ? _end : null,
+      child: away
+          ? _SealGhost(text: s.text, ink: s.ink, compact: widget.compact)
+          : TweenAnimationBuilder<double>(
+              // Volta para a bandeja com um estalo.
+              key: ValueKey('tray-${s.id}-${s.placed}'),
+              tween: Tween(begin: _reduced ? 1 : 0.7, end: 1),
+              duration: AppMotion.gentle,
+              curve: AppMotion.pop,
+              builder: (context, v, child) =>
+                  Transform.scale(scale: v, child: child),
+              child: _SealChip(
+                text: s.text,
+                ink: s.ink,
+                compact: widget.compact,
+                lifted: widget.picked == s.id,
+              ),
+            ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final compact = widget.compact;
+    final picking = widget.picked != null || _dragId != null;
+    return Stack(
+      key: _stack,
+      clipBehavior: Clip.none,
+      children: [
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(top: 2),
+              child: Wrap(
+                alignment: WrapAlignment.center,
+                spacing: _ActSkin.gap,
+                runSpacing: _ActSkin.gap,
+                children: [for (final s in widget.seals) _trayItem(s)],
+              ),
+            ),
+            SizedBox(height: compact ? 16 : 26),
+            Expanded(
+              child: LayoutBuilder(
+                builder: (context, c) => FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: const Alignment(0, -0.35),
+                  child: SizedBox(
+                    width: c.maxWidth,
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (var i = 0; i < widget.scrolls.length; i++)
+                          Padding(
+                            padding: EdgeInsets.only(
+                              top: i == 0 ? 0 : (compact ? 6 : 10),
+                            ),
+                            child: _scroll(i, picking),
+                          ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+        if (_dragId != null && _seal(_dragId) != null)
+          Positioned(
+            left: _dragPos.dx - _grab.dx,
+            top: _dragPos.dy - _grab.dy,
+            child: IgnorePointer(
+              child: Transform.rotate(
+                angle: _tilt,
+                child: Transform.scale(
+                  scale: _hover != null ? 1.04 : 1.14,
+                  child: _SealChip(
+                    text: _seal(_dragId)!.text,
+                    ink: _seal(_dragId)!.ink,
+                    compact: compact,
+                    lifted: true,
+                  ),
+                ),
+              ),
+            ),
+          ),
+        if (_flyId != null && _seal(_flyId) != null)
+          AnimatedBuilder(
+            animation: _fly,
+            builder: (context, child) {
+              final t = AppMotion.pop.transform(_fly.value);
+              final at = Offset.lerp(_flyFrom, _flyTo, t)!;
+              return Positioned(
+                left: at.dx,
+                top: at.dy,
+                child: IgnorePointer(
+                  child: Transform.rotate(angle: _tilt * (1 - t), child: child),
+                ),
+              );
+            },
+            child: _SealChip(
+              text: _seal(_flyId)!.text,
+              ink: _seal(_flyId)!.ink,
+              compact: compact,
+              lifted: true,
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _scroll(int i, bool picking) {
+    final s = widget.scrolls[i];
+    // Cada pergaminho meio torto, de um jeito: parece papel solto na mesa.
+    const tilts = [-0.022, 0.018, -0.012, 0.026, -0.016];
+    const shifts = [-10.0, 12.0, -4.0, 8.0, -12.0];
+    final tilt = tilts[i % tilts.length];
+    final shift = shifts[i % shifts.length] * (widget.compact ? 0.6 : 1);
+    final card = _ScrollCard(
+      key: _scrollKey(s.id),
+      data: s,
+      hover: _hover == s.id,
+      inviting: picking && s.seal == null && !s.locked,
+      stamp: _stamps[s.id] ?? 0,
+      pulse: _bob,
+      compact: widget.compact,
+      onTap: widget.onTapScroll == null || s.locked
+          ? null
+          : () => _tapScroll(s.id),
+      onTapSeal: widget.onUnseal == null || s.locked || s.seal == null
+          ? null
+          : () => widget.onUnseal!(s.seal!.id),
+    );
+    return Padding(
+      padding: EdgeInsets.only(
+        left: 12 + math.max(0, shift),
+        right: 12 + math.max(0, -shift),
+      ),
+      child: AnimatedBuilder(
+        animation: _bob,
+        builder: (context, child) {
+          final y = _reduced
+              ? 0.0
+              : math.sin(_bob.value * 2 * math.pi + i * 1.7) * 2.2;
+          return Transform.translate(
+            offset: Offset(0, y),
+            child: Transform.rotate(angle: tilt, child: child),
+          );
+        },
+        child: card,
+      ),
+    );
+  }
+}
+
+/// Selo na mão: pílula na cor do par, com a gota de cera à esquerda.
+class _SealChip extends StatelessWidget {
+  final String text;
+  final Color ink;
+  final bool compact;
+  final bool lifted;
+
+  const _SealChip({
+    required this.text,
+    required this.ink,
+    required this.compact,
+    this.lifted = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    return _ActTile(
-      state: state,
-      accent: accent,
-      rim: ink,
-      onTap: onTap,
-      width: double.infinity,
-      minHeight: 56,
-      alignment: Alignment.centerLeft,
-      padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
-      builder: (skin) => Row(
+    final deep = Color.lerp(ink, Colors.black, 0.38)!;
+    return AnimatedContainer(
+      duration: _ActSkin.anim,
+      curve: AppMotion.enter,
+      transform: Matrix4.translationValues(0, lifted ? -4 : 0, 0),
+      padding: EdgeInsets.fromLTRB(6, 6, compact ? 12 : 14, 6),
+      decoration: BoxDecoration(
+        color: ink,
+        borderRadius: BorderRadius.circular(_ActSkin.radius),
+        border: Border.all(
+          color: lifted ? Colors.white.withValues(alpha: 0.9) : deep,
+          width: lifted ? 2.5 : 1.5,
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: deep,
+            offset: Offset(0, lifted ? 6 : 3),
+            blurRadius: 0,
+          ),
+          if (lifted)
+            BoxShadow(
+              color: Colors.black.withValues(alpha: 0.35),
+              offset: const Offset(0, 14),
+              blurRadius: 18,
+            ),
+        ],
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
         children: [
-          AnimatedContainer(
-            duration: _ActSkin.anim,
-            width: 10,
-            height: 10,
+          // Gota de cera: o "carimbo" do selo.
+          Container(
+            width: compact ? 22 : 26,
+            height: compact ? 22 : 26,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: ink ?? Colors.transparent,
+              color: deep,
               border: Border.all(
-                color: ink ?? skin.text.withValues(alpha: 0.3),
+                color: Colors.white.withValues(alpha: 0.35),
                 width: 1.5,
               ),
             ),
+            child: Icon(
+              Icons.approval_rounded,
+              size: compact ? 12 : 14,
+              color: Colors.white.withValues(alpha: 0.85),
+            ),
           ),
-          const SizedBox(width: 10),
-          Expanded(
+          const SizedBox(width: 8),
+          Flexible(
             child: Text(
               text,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
               style: AppTypography.title(
-                size: _ActSkin.optionSize(context) - 1,
-                height: 1.25,
-                color: skin.text,
+                size: _ActSkin.optionSize(context) - (compact ? 2 : 1),
+                height: 1.1,
+                color: _sealInkText,
               ),
             ),
           ),
-          if (locked) ...[
-            const SizedBox(width: 6),
-            Icon(
-              Icons.lock_rounded,
-              size: 14,
-              color: skin.text.withValues(alpha: 0.7),
-            ),
-          ],
         ],
       ),
     );
   }
+}
+
+/// Lugar vazio do selo na bandeja: o contorno do que saiu.
+class _SealGhost extends StatelessWidget {
+  final String text;
+  final Color ink;
+  final bool compact;
+
+  const _SealGhost({
+    required this.text,
+    required this.ink,
+    required this.compact,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return CustomPaint(
+      painter: _DashedPillPainter(color: ink.withValues(alpha: 0.45)),
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(6, 6, compact ? 12 : 14, 6),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            SizedBox(width: compact ? 22 : 26, height: compact ? 22 : 26),
+            const SizedBox(width: 8),
+            // RichText guarda a largura sem repetir o texto na árvore.
+            RichText(
+              maxLines: 2,
+              text: TextSpan(
+                text: text,
+                style: AppTypography.title(
+                  size: _ActSkin.optionSize(context) - (compact ? 2 : 1),
+                  height: 1.1,
+                  color: Colors.transparent,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Pergaminho com a frase. Vazio, mostra a vaga do selo no canto; com selo,
+/// o selo fica carimbado ali, meio para fora do papel.
+class _ScrollCard extends StatelessWidget {
+  final _ScrollData data;
+  final bool hover;
+  final bool inviting;
+  final int stamp;
+  final Animation<double> pulse;
+  final bool compact;
+  final VoidCallback? onTap;
+  final VoidCallback? onTapSeal;
+
+  const _ScrollCard({
+    super.key,
+    required this.data,
+    required this.hover,
+    required this.inviting,
+    required this.stamp,
+    required this.pulse,
+    required this.compact,
+    this.onTap,
+    this.onTapSeal,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final state = data.state;
+    final right = state == _OptState.correct;
+    final wrong = state == _OptState.wrong;
+    final rim = right
+        ? AppRoles.action
+        : wrong
+        ? AppRoles.error
+        : hover
+        ? AppRoles.action
+        : const Color(0xFFD9C7A6);
+    final fill = wrong
+        ? Color.lerp(_sealPaper, AppRoles.error, 0.16)!
+        : right
+        ? Color.lerp(_sealPaper, AppRoles.action, 0.22)!
+        : _sealPaper;
+    final seal = data.seal;
+    final size = _ActSkin.optionSize(context) - (compact ? 2 : 1);
+
+    final paper = AnimatedScale(
+      scale: hover ? 1.04 : 1,
+      duration: _ActSkin.anim,
+      curve: AppMotion.pop,
+      child: AnimatedContainer(
+        duration: _ActSkin.anim,
+        curve: AppMotion.enter,
+        constraints: BoxConstraints(minHeight: compact ? 50 : 60),
+        // Alto o bastante para o selo carimbado não cobrir a frase.
+        padding: EdgeInsets.fromLTRB(16, compact ? 28 : 26, 14, 12),
+        decoration: BoxDecoration(
+          color: fill,
+          borderRadius: BorderRadius.circular(_ActSkin.radius),
+          border: Border.all(
+            color: rim,
+            width: right || wrong || hover ? 3 : 1.5,
+          ),
+          boxShadow: [
+            BoxShadow(
+              color: const Color(0xFF8A6A3A).withValues(alpha: 0.55),
+              offset: const Offset(0, 4),
+            ),
+            BoxShadow(
+              color: (hover || right ? AppRoles.action : Colors.black)
+                  .withValues(alpha: hover || right ? 0.35 : 0.22),
+              blurRadius: hover || right ? 22 : 12,
+              offset: const Offset(0, 8),
+            ),
+          ],
+        ),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    data.text,
+                    style: AppTypography.body(
+                      size: size + 1,
+                      height: 1.25,
+                      weight: FontWeight.w800,
+                      color: _sealInkText,
+                    ),
+                  ),
+                  if (data.reference != null && !compact) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      data.reference!,
+                      style: AppTypography.label(
+                        size: 10,
+                        letterSpacing: 0.6,
+                        color: AppColors.sandDeep,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+            if (data.locked || right) ...[
+              const SizedBox(width: 6),
+              Icon(
+                data.locked ? Icons.lock_rounded : Icons.check_circle_rounded,
+                size: 18,
+                color: data.locked ? AppColors.sandDeep : AppColors.sandDeep,
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onTap,
+      child: ActShake(
+        active: wrong,
+        child: Stack(
+          clipBehavior: Clip.none,
+          children: [
+            // Folga no alto para o selo caber dentro da área de toque.
+            Padding(
+              padding: EdgeInsets.only(top: compact ? 14 : 16),
+              child: paper,
+            ),
+            Positioned(
+              left: 10,
+              top: 0,
+              child: seal == null
+                  ? _SealSlot(
+                      hover: hover,
+                      inviting: inviting,
+                      pulse: pulse,
+                      compact: compact,
+                    )
+                  : GestureDetector(
+                      onTap: onTapSeal,
+                      child: _Stamped(
+                        key: ValueKey('stamp-${seal.id}-$stamp'),
+                        child: Transform.rotate(
+                          angle: -0.07,
+                          child: _SealChip(
+                            text: seal.text,
+                            ink: seal.ink,
+                            compact: true,
+                          ),
+                        ),
+                      ),
+                    ),
+            ),
+            if (seal != null && stamp > 0)
+              Positioned(
+                left: -20,
+                top: -34,
+                width: 100,
+                height: 70,
+                child: IgnorePointer(
+                  child: _SealBurst(
+                    key: ValueKey('burst-${seal.id}-$stamp'),
+                    color: seal.ink,
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Vaga do selo no canto do pergaminho. Pulsa em ouro quando há um selo
+/// na mão; acende cheia quando o selo está por cima.
+class _SealSlot extends StatelessWidget {
+  final bool hover;
+  final bool inviting;
+  final Animation<double> pulse;
+  final bool compact;
+
+  const _SealSlot({
+    required this.hover,
+    required this.inviting,
+    required this.pulse,
+    required this.compact,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final box = SizedBox(width: compact ? 64 : 76, height: compact ? 28 : 32);
+    if (!inviting && !hover) {
+      return CustomPaint(
+        painter: _DashedPillPainter(color: const Color(0xFFB79A6A)),
+        child: box,
+      );
+    }
+    return AnimatedBuilder(
+      animation: pulse,
+      builder: (context, child) {
+        final glow = hover
+            ? 1.0
+            : 0.55 + 0.45 * (0.5 + 0.5 * math.sin(pulse.value * 4 * math.pi));
+        return Opacity(opacity: glow, child: child);
+      },
+      child: CustomPaint(
+        painter: _DashedPillPainter(color: AppRoles.action),
+        child: box,
+      ),
+    );
+  }
+}
+
+/// Carimbo: o selo desce grande e assenta com um quique.
+class _Stamped extends StatelessWidget {
+  final Widget child;
+
+  const _Stamped({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    if (AppMotion.reduced(context)) return child;
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 420),
+      builder: (context, t, child) {
+        // 1.6 → 0.92 → 1: desce, amassa e assenta.
+        final s = t < 0.55
+            ? 1.6 - 0.68 * Curves.easeIn.transform(t / 0.55)
+            : 0.92 + 0.08 * Curves.easeOutBack.transform((t - 0.55) / 0.45);
+        return Opacity(
+          opacity: (t * 3).clamp(0, 1),
+          child: Transform.scale(scale: s, child: child),
+        );
+      },
+      child: child,
+    );
+  }
+}
+
+/// Faíscas e anel na cor do selo, uma vez, quando ele carimba.
+class _SealBurst extends StatefulWidget {
+  final Color color;
+
+  const _SealBurst({super.key, required this.color});
+
+  @override
+  State<_SealBurst> createState() => _SealBurstState();
+}
+
+class _SealBurstState extends State<_SealBurst>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 640),
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    _c.forward();
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (AppMotion.reduced(context)) return const SizedBox.shrink();
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (context, _) => CustomPaint(
+        painter: _SealBurstPainter(t: _c.value, color: widget.color),
+      ),
+    );
+  }
+}
+
+class _SealBurstPainter extends CustomPainter {
+  final double t;
+  final Color color;
+
+  const _SealBurstPainter({required this.t, required this.color});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (t <= 0 || t >= 1) return;
+    // A faísca nasce depois que o selo assenta (meio da animação).
+    final k = ((t - 0.35) / 0.65).clamp(0.0, 1.0);
+    if (k <= 0) return;
+    final c = Offset(size.width * 0.5, size.height * 0.62);
+    final ease = Curves.easeOutCubic.transform(k);
+    final fade = 1 - k;
+    canvas.drawCircle(
+      c,
+      10 + 34 * ease,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 3 * fade
+        ..color = color.withValues(alpha: 0.8 * fade),
+    );
+    final dot = Paint()..color = color.withValues(alpha: fade);
+    final gold = Paint()..color = AppRoles.action.withValues(alpha: fade);
+    for (var i = 0; i < 12; i++) {
+      final a = i / 12 * 2 * math.pi + 0.3;
+      final r = 12 + 40 * ease * (i.isEven ? 1 : 0.75);
+      canvas.drawCircle(
+        c + Offset(math.cos(a), math.sin(a) * 0.8) * r,
+        (i.isEven ? 3.2 : 2.4) * fade + 0.4,
+        i % 3 == 0 ? gold : dot,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_SealBurstPainter old) => old.t != t;
 }
 
 class _OrderTick extends StatelessWidget {
@@ -4223,61 +4981,6 @@ class _OrderGrip extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-class _MatchStepper extends StatelessWidget {
-  final bool pickingLeft;
-
-  const _MatchStepper({required this.pickingLeft});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    Widget step(int n, String label, bool on) {
-      return Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Container(
-            width: 22,
-            height: 22,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(AppRadii.xs),
-              color: on ? AppRoles.action : a.divider,
-            ),
-            child: Text(
-              '$n',
-              style: AppTypography.title(
-                size: 11,
-                color: on ? AppRoles.onAction : a.textFaint,
-              ),
-            ),
-          ),
-          const SizedBox(width: 6),
-          Text(
-            label,
-            style: AppTypography.label(
-              size: 10,
-              letterSpacing: 0.8,
-              color: on ? AppRoles.action : a.textFaint,
-            ),
-          ),
-        ],
-      );
-    }
-
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        step(1, context.l10n.exerciseMatchPick, pickingLeft),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10),
-          child: Container(width: 18, height: 1, color: a.divider),
-        ),
-        step(2, context.l10n.exerciseMatchPair, !pickingLeft),
-      ],
     );
   }
 }

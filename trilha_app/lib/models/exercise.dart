@@ -221,12 +221,14 @@ class WordLink {
   List<QuestionOption> left,
   List<QuestionOption> right,
   Map<String, String> correct,
+  Map<String, String> refs,
 })?
 parseLinkPairs(Object? raw) {
   if (raw is! List) return null;
   final left = <QuestionOption>[];
   final right = <QuestionOption>[];
   final correct = <String, String>{};
+  final refs = <String, String>{};
   for (final p in raw.whereType<Map>()) {
     final l = (p['left'] ?? '').toString().trim();
     final r = (p['right'] ?? '').toString().trim();
@@ -235,9 +237,11 @@ parseLinkPairs(Object? raw) {
     left.add(QuestionOption(id: 'l$i', text: l));
     right.add(QuestionOption(id: 'r$i', text: r));
     correct['l$i'] = 'r$i';
+    final ref = (p['ref'] ?? '').toString().trim();
+    if (ref.isNotEmpty) refs['l$i'] = ref;
   }
   if (left.length < 2) return null;
-  return (left: left, right: right, correct: correct);
+  return (left: left, right: right, correct: correct, refs: refs);
 }
 
 /// Exercício tipado — um micro-ato da sessão.
@@ -279,6 +283,9 @@ class Exercise {
   final List<QuestionOption> matchLeft;
   final List<QuestionOption> matchRight;
 
+  /// Referência de cada par (leftId→ref), mostrada quando o par acende.
+  final Map<String, String> matchRefs;
+
   /// Trecho literal do palco que prova a resposta — acende no feedback.
   final String? evidenceSpan;
 
@@ -310,6 +317,7 @@ class Exercise {
     this.correctPairs = const {},
     this.matchLeft = const [],
     this.matchRight = const [],
+    this.matchRefs = const {},
     this.evidenceSpan,
     this.link,
   });
@@ -330,9 +338,10 @@ class Exercise {
     final pb = passageB;
     if (l == null || pa == null || pb == null) return false;
     bool all(String text, List<QuestionOption> words) =>
-        buildTapSpans(text.trim(), words)
-            .where((s) => s.optionId != null)
-            .length ==
+        buildTapSpans(
+          text.trim(),
+          words,
+        ).where((s) => s.optionId != null).length ==
         words.length;
     return all(pa.text, l.optionsA) && all(pb.text, l.optionsB);
   }
@@ -847,6 +856,7 @@ class Exercise {
       correctPairs: correctPairs,
       matchLeft: matchLeft,
       matchRight: matchRight,
+      matchRefs: pairSet?.refs ?? const {},
       evidenceSpan: json['evidenceSpan'] as String?,
       link: type == ExerciseType.connect
           ? WordLink.fromJson(json['link'])

@@ -23,8 +23,9 @@ import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 
 /// Laboratório de gestos: cada gesto sozinho, em cada modo. Os de hoje vêm
-/// do banco real (sorteados); a Ponte de palavras e o Ligar pares da
-/// Travessia ainda não têm conteúdo no banco e usam exemplos fixos daqui.
+/// do banco real (sorteados); no Conectar, as trilhas do piloto já abrem
+/// como Ponte de palavras (cenas) e Ligar pares (Travessia). Os exemplos
+/// fixos daqui mostram os gestos novos em qualquer modo.
 /// Só em build de desenvolvimento; textos fixos em português de propósito.
 class GestureLabScreen extends StatefulWidget {
   const GestureLabScreen({super.key});
@@ -80,6 +81,34 @@ class _GestureLabScreenState extends State<GestureLabScreen> {
               SessionComposer.bankSlot(q) == slot,
         )
         .toList();
+  }
+
+  /// Perguntas do banco com o dado novo: `link` (Ponte) ou `pairs` (Pares).
+  List<BankQuestion> _pilot({required bool pairs}) {
+    final bank = _bank ?? const <BankQuestion>[];
+    return bank
+        .where(
+          (q) =>
+              q.difficulty == _mode &&
+              (pairs ? q.pairs != null : q.link != null),
+        )
+        .toList();
+  }
+
+  void _playPilot({required bool pairs}) {
+    final pool = _pilot(pairs: pairs)..shuffle(Random());
+    if (pool.isEmpty) {
+      showAppToastFor(context, message: 'Nada publicado nesse modo');
+      return;
+    }
+    _play(pairs ? 'Ligar pares (banco)' : 'Ponte de palavras (banco)', [
+      for (final q in pool)
+        _LabItem(
+          exercise: SessionComposer.fromBankQuestion(q),
+          source: '${q.trailSlug} · ${q.section}',
+          art: TrailArt.ofScene(q.trailSlug, q.section),
+        ),
+    ]);
   }
 
   void _playBank(ExerciseType slot, String label) {
@@ -226,7 +255,7 @@ class _GestureLabScreenState extends State<GestureLabScreen> {
                       ]),
                       section('Novos (protótipo)', [
                         line(
-                          'Exemplos fixos, sem conteúdo no banco ainda. '
+                          'Exemplos fixos, em qualquer modo. '
                           'Ponte: toque uma palavra em cada texto. Pares: '
                           'toque um item da esquerda e um da direita; '
                           'toque num par para desfazer; no erro, os pares '
@@ -239,6 +268,22 @@ class _GestureLabScreenState extends State<GestureLabScreen> {
                         button(
                           'Ligar pares · Travessia (${pairs.length})',
                           () => _play('Ligar pares', pairs),
+                        ),
+                      ]),
+                      section('Novos (banco real)', [
+                        line(
+                          'Perguntas publicadas com Ponte ou Pares no modo '
+                          'escolhido, de todas as trilhas do piloto '
+                          '(Gênesis 1–11, Gente falha e as cenas -cap que '
+                          'ela usa).',
+                        ),
+                        button(
+                          'Ponte de palavras · banco (${_pilot(pairs: false).length})',
+                          () => _playPilot(pairs: false),
+                        ),
+                        button(
+                          'Ligar pares · banco (${_pilot(pairs: true).length})',
+                          () => _playPilot(pairs: true),
                         ),
                       ]),
                       section('Gestos de hoje (banco real)', [

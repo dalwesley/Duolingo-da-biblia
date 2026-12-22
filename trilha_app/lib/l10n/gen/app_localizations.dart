@@ -4756,6 +4756,12 @@ abstract class AppLocalizations {
   /// **'Contexto'**
   String get exerciseNoteLabel;
 
+  /// Ligar pares (selos): instrução no balão do Anan
+  ///
+  /// In pt, this message translates to:
+  /// **'Carimbe cada nome na frase certa'**
+  String get exercisePairsCue;
+
   /// Ligar pares: dica embaixo dos itens
   ///
   /// In pt, this message translates to:

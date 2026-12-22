@@ -221,6 +221,57 @@ void main() {
     expect(sent, '1:0');
   });
 
+  testWidgets('pares: arrastar o selo até o pergaminho carimba', (
+    tester,
+  ) async {
+    final ex = Exercise.fromJson(_pairsJson);
+    String? sent;
+    tester.view.physicalSize = const Size(393, 780);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.dark,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('pt'),
+        home: Scaffold(
+          body: ExercisePanel(
+            exercise: ex,
+            selected: null,
+            isCorrect: null,
+            showFeedback: false,
+            onSelect: (a) => sent = a,
+            index: 1,
+            total: 6,
+          ),
+        ),
+      ),
+    );
+    await tester.pump(const Duration(milliseconds: 600));
+    Future<void> drag(String from, String to) async {
+      final g = await tester.startGesture(tester.getCenter(find.text(from)));
+      await tester.pump(const Duration(milliseconds: 50));
+      final target = tester.getCenter(find.text(to));
+      await g.moveTo(Offset.lerp(tester.getCenter(find.text(from)), target, 0.5)!);
+      await tester.pump(const Duration(milliseconds: 50));
+      await g.moveTo(target);
+      await tester.pump(const Duration(milliseconds: 50));
+      await g.up();
+      for (var k = 0; k < 4; k++) {
+        await tester.pump(const Duration(milliseconds: 150));
+      }
+    }
+
+    await drag('Abraão', 'sai da sua terra');
+    await drag('Jacó', 'recebe o nome Israel');
+    await drag('José', 'é vendido pelos irmãos');
+    await tester.tap(find.text('Verificar'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(sent, isNotNull);
+    expect(ex.checkAnswer(sent!), isTrue);
+  });
+
   testWidgets('pares: no erro, o par certo fica e o errado volta', (
     tester,
   ) async {
@@ -286,7 +337,9 @@ void main() {
       selected = null;
       correct = null;
     });
-    await tester.pump(const Duration(milliseconds: 300));
+    for (var k = 0; k < 8; k++) {
+      await tester.pump(const Duration(milliseconds: 200));
+    }
 
     // Abraão ficou travado; Jacó e José voltaram e o Verificar espera.
     sent = null;
