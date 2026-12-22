@@ -1,0 +1,299 @@
+{
+  "slug": "os-nomes-de-deus",
+  "realm": "vida-crista",
+  "category": "conhecer-a-deus",
+  "order": 1,
+  "unlockAfter": "conhecer-a-deus",
+  "color": "#A15C2E",
+  "icon": "🌟",
+  "title": {
+    "pt": "Os nomes de Deus",
+    "en": "The Names of God",
+    "es": "Los nombres de Dios"
+  },
+  "description": {
+    "pt": "Sete nomes, do Todo-Poderoso de Abraão ao Aba de quem é filho. Cada nome mostra quem Deus é.",
+    "en": "Seven names, from Abraham's Almighty to the Abba of those who are his children. Each name shows who God is.",
+    "es": "Siete nombres, del Todopoderoso de Abraham al Abba de quien es hijo. Cada nombre muestra quién es Dios."
+  },
+  "modules": [
+    {
+      "title": {
+        "pt": "Deus diz quem é",
+        "en": "God says who he is",
+        "es": "Dios dice quién es"
+      },
+      "icon": "⛰️",
+      "scenes": [
+        {
+          "slug": "nomes-01",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Gênesis 17:1"
+          },
+          "title": {
+            "pt": "El Shaddai",
+            "en": "El Shaddai",
+            "es": "El Shaddai"
+          },
+          "intro": {
+            "pt": "Abrão tem 99 anos e ainda não tem o filho da promessa. Deus aparece e diz quem ele é.",
+            "en": "Abram is 99 and still has no son of the promise. God appears and says who he is.",
+            "es": "Abram tiene 99 años y aún no tiene el hijo de la promesa. Dios aparece y dice quién es."
+          },
+          "hookNote": {
+            "pt": "Todo-Poderoso, em hebraico El Shaddai: o Deus que basta quando a força de Abrão já acabou.",
+            "en": "Almighty, in Hebrew El Shaddai: the God who is enough when Abram's strength is gone.",
+            "es": "Todopoderoso, en hebreo El Shaddai: el Dios que basta cuando la fuerza de Abram ya se acabó."
+          },
+          "centralInsight": {
+            "pt": "O Todo-Poderoso basta para cumprir o que promete",
+            "en": "The Almighty is enough to keep his promise",
+            "es": "El Todopoderoso basta para cumplir lo que promete"
+          },
+          "objective": {
+            "pt": "Ver o que o nome Todo-Poderoso garante a quem já não pode nada.",
+            "en": "See what the name Almighty guarantees to someone who can do nothing.",
+            "es": "Ver lo que el nombre Todopoderoso garantiza a quien ya no puede nada."
+          }
+        },
+        {
+          "slug": "nomes-02",
+          "from": {
+            "trail": "genesis-cap",
+            "section": "gnc-19-toma-o-teu-filho"
+          },
+          "title": {
+            "pt": "O Senhor proverá",
+            "en": "The Lord will provide",
+            "es": "El Señor proveerá"
+          },
+          "intro": {
+            "pt": "Deus pede Isaque. No caminho do monte, o filho pergunta pelo cordeiro.",
+            "en": "God asks for Isaac. On the way up the mountain, the son asks about the lamb.",
+            "es": "Dios pide a Isaac. Camino al monte, el hijo pregunta por el cordero."
+          },
+          "hookNote": {
+            "pt": "No alto do monte, Abraão vai chamar o lugar de Javé Jiré, o Senhor proverá (22:14). Antes do nome, veja a confiança.",
+            "en": "At the top, Abraham will call the place Yahweh Yireh, the Lord will provide (22:14). Before the name, watch the trust.",
+            "es": "En la cima, Abraham llamará al lugar Yahvé Yiré, el Señor proveerá (22:14). Antes del nombre, mira la confianza."
+          },
+          "centralInsight": {
+            "pt": "O Senhor provê antes de se ver como",
+            "en": "The Lord provides before we can see how",
+            "es": "El Señor provee antes de que se vea cómo"
+          },
+          "objective": {
+            "pt": "Ver como o nome Javé Jiré nasce da confiança de Abraão.",
+            "en": "See how the name Yahweh Yireh grows out of Abraham's trust.",
+            "es": "Ver cómo el nombre Yahvé Yiré nace de la confianza de Abraham."
+          }
+        },
+        {
+          "slug": "nomes-03",
+          "from": {
+            "trail": "exodo-cap",
+            "section": "exc-03-este-e-o-meu"
+          },
+          "title": {
+            "pt": "Este é o meu nome",
+            "en": "This is my name",
+            "es": "Este es mi nombre"
+          },
+          "intro": {
+            "pt": "Depois do EU SOU, Deus diz a Moisés como quer ser lembrado para sempre.",
+            "en": "After I AM, God tells Moses how he wants to be remembered forever.",
+            "es": "Después del YO SOY, Dios le dice a Moisés cómo quiere ser recordado para siempre."
+          },
+          "hookNote": {
+            "pt": "SENHOR, em maiúsculas, traduz YHWH, o nome próprio de Deus. Ele se apresenta como o Deus de Abraão, Isaque e Jacó: o que não esquece.",
+            "en": "LORD, in capitals, stands for YHWH, God's own name. He presents himself as the God of Abraham, Isaac and Jacob: the one who does not forget.",
+            "es": "SEÑOR, en mayúsculas, traduce YHWH, el nombre propio de Dios. Se presenta como el Dios de Abraham, Isaac y Jacob: el que no olvida."
+          },
+          "centralInsight": {
+            "pt": "O SENHOR é o Deus que lembra das promessas",
+            "en": "The LORD is the God who remembers his promises",
+            "es": "El SEÑOR es el Dios que recuerda sus promesas"
+          },
+          "objective": {
+            "pt": "Entender o que o nome SENHOR carrega: um Deus que lembra e age.",
+            "en": "Understand what the name LORD carries: a God who remembers and acts.",
+            "es": "Entender lo que lleva el nombre SEÑOR: un Dios que recuerda y actúa."
+          }
+        },
+        {
+          "slug": "nomes-04",
+          "from": {
+            "trail": "juizes-cap",
+            "section": "jzc-06-gideao-no-lagar"
+          },
+          "title": {
+            "pt": "O Senhor é paz",
+            "en": "The Lord is peace",
+            "es": "El Señor es paz"
+          },
+          "intro": {
+            "pt": "Gideão malha o trigo escondido, com medo de Midiã. Deus vai até ele.",
+            "en": "Gideon threshes wheat in hiding, afraid of Midian. God comes to him.",
+            "es": "Gedeón trilla el trigo a escondidas, con miedo de Madián. Dios va a su encuentro."
+          },
+          "hookNote": {
+            "pt": "Com medo de morrer por ter visto o anjo, Gideão ouve \"paz seja contigo\" e chama o altar de Javé Shalom (6:24).",
+            "en": "Afraid he will die for seeing the angel, Gideon hears \"peace be with you\" and names the altar Yahweh Shalom (6:24).",
+            "es": "Con miedo de morir por haber visto al ángel, Gedeón oye \"paz a ti\" y llama al altar Yahvé Shalom (6:24)."
+          },
+          "centralInsight": {
+            "pt": "O Senhor é paz no meio do medo",
+            "en": "The Lord is peace in the middle of fear",
+            "es": "El Señor es paz en medio del miedo"
+          },
+          "objective": {
+            "pt": "Ver como o nome Javé Shalom responde ao medo de Gideão.",
+            "en": "See how the name Yahweh Shalom answers Gideon's fear.",
+            "es": "Ver cómo el nombre Yahvé Shalom responde al miedo de Gedeón."
+          }
+        },
+        {
+          "slug": "nomes-05",
+          "from": {
+            "trail": "exodo-cap",
+            "section": "exc-31-novas-tabuas"
+          },
+          "title": {
+            "pt": "Compassivo e clemente",
+            "en": "Compassionate and gracious",
+            "es": "Compasivo y clemente"
+          },
+          "intro": {
+            "pt": "Depois do bezerro de ouro, Moisés sobe de novo com tábuas novas.",
+            "en": "After the golden calf, Moses goes up again with new tablets.",
+            "es": "Después del becerro de oro, Moisés sube de nuevo con tablas nuevas."
+          },
+          "hookNote": {
+            "pt": "Aqui Deus explica o próprio nome: compassivo, clemente, longânime. Salmos, Joel e Jonas repetem esta frase.",
+            "en": "Here God explains his own name: compassionate, gracious, slow to anger. Psalms, Joel and Jonah repeat these words.",
+            "es": "Aquí Dios explica su propio nombre: compasivo, clemente, lento para la ira. Salmos, Joel y Jonás repiten esta frase."
+          },
+          "centralInsight": {
+            "pt": "O nome de Deus é o seu caráter",
+            "en": "God's name is his character",
+            "es": "El nombre de Dios es su carácter"
+          },
+          "objective": {
+            "pt": "Ler o nome de Deus pela descrição que ele mesmo dá.",
+            "en": "Read God's name through the description he gives of himself.",
+            "es": "Leer el nombre de Dios por la descripción que él mismo da."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "O nome chega perto",
+        "en": "The name comes near",
+        "es": "El nombre se acerca"
+      },
+      "icon": "🤲",
+      "scenes": [
+        {
+          "slug": "nomes-06",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Mateus 1:23"
+          },
+          "title": {
+            "pt": "Emanuel",
+            "en": "Immanuel",
+            "es": "Emanuel"
+          },
+          "intro": {
+            "pt": "José pensa em deixar Maria em segredo. Um anjo lhe fala em sonho.",
+            "en": "Joseph plans to send Mary away quietly. An angel speaks to him in a dream.",
+            "es": "José piensa dejar a María en secreto. Un ángel le habla en sueños."
+          },
+          "hookNote": {
+            "pt": "Dois nomes para um menino: Jesus, o Senhor salva, e Emanuel, Deus conosco. Isaías anunciou, Mateus mostra cumprido.",
+            "en": "Two names for one child: Jesus, the Lord saves, and Immanuel, God with us. Isaiah foretold it, Matthew shows it fulfilled.",
+            "es": "Dos nombres para un niño: Jesús, el Señor salva, y Emanuel, Dios con nosotros. Isaías lo anunció, Mateo lo muestra cumplido."
+          },
+          "centralInsight": {
+            "pt": "Em Jesus, Deus está conosco",
+            "en": "In Jesus, God is with us",
+            "es": "En Jesús, Dios está con nosotros"
+          },
+          "objective": {
+            "pt": "Entender o que os nomes Jesus e Emanuel dizem do menino.",
+            "en": "Understand what the names Jesus and Immanuel say about the child.",
+            "es": "Entender lo que los nombres Jesús y Emanuel dicen del niño."
+          }
+        },
+        {
+          "slug": "nomes-07",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Romanos 8:15"
+          },
+          "stepsReward": 70,
+          "title": {
+            "pt": "Aba, Pai",
+            "en": "Abba, Father",
+            "es": "Abba, Padre"
+          },
+          "intro": {
+            "pt": "Paulo escreve a gente que vivia com medo, como escravo diante de um senhor.",
+            "en": "Paul writes to people who lived in fear, like slaves before a master.",
+            "es": "Pablo escribe a gente que vivía con miedo, como esclavos ante un amo."
+          },
+          "hookNote": {
+            "pt": "Aba é a palavra aramaica de um filho para o pai. Jesus orou assim no Getsêmani (Mc 14:36). Pelo Espírito, nós também.",
+            "en": "Abba is the Aramaic word a child uses for a father. Jesus prayed this way in Gethsemane (Mk 14:36). Through the Spirit, so do we.",
+            "es": "Abba es la palabra aramea de un hijo para su padre. Jesús oró así en Getsemaní (Mc 14:36). Por el Espíritu, nosotros también."
+          },
+          "centralInsight": {
+            "pt": "Pelo Espírito, chamamos Deus de Pai",
+            "en": "Through the Spirit, we call God Father",
+            "es": "Por el Espíritu, llamamos Padre a Dios"
+          },
+          "objective": {
+            "pt": "Ver que o nome mais próximo de Deus é dado a quem é filho.",
+            "en": "See that God's closest name is given to those who are his children.",
+            "es": "Ver que el nombre más cercano de Dios se da a quien es hijo."
+          }
+        },
+        {
+          "slug": "nomes-boss",
+          "own": {
+            "type": "boss",
+            "hookRef": "Filipenses 2:9–11"
+          },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: o nome acima de todo nome",
+            "en": "Crossing: the name above every name",
+            "es": "Travesía: el nombre sobre todo nombre"
+          },
+          "intro": {
+            "pt": "Sete nomes, um só Deus. Hora de ligar cada nome ao que ele revela.",
+            "en": "Seven names, one God. Time to link each name to what it reveals.",
+            "es": "Siete nombres, un solo Dios. Es hora de unir cada nombre con lo que revela."
+          },
+          "hookNote": {
+            "pt": "Todo-Poderoso, o Senhor proverá, SENHOR, o Senhor é paz, compassivo, Emanuel, Aba. Paulo termina no nome de Jesus.",
+            "en": "Almighty, the Lord will provide, LORD, the Lord is peace, compassionate, Immanuel, Abba. Paul ends with the name of Jesus.",
+            "es": "Todopoderoso, el Señor proveerá, SEÑOR, el Señor es paz, compasivo, Emanuel, Abba. Pablo termina en el nombre de Jesús."
+          },
+          "centralInsight": {
+            "pt": "Cada nome mostra Deus, e em Jesus todos se encontram",
+            "en": "Each name shows God, and in Jesus they all meet",
+            "es": "Cada nombre muestra a Dios, y en Jesús todos se encuentran"
+          },
+          "objective": {
+            "pt": "Ligar cada nome de Deus ao que ele revela.",
+            "en": "Link each name of God to what it reveals.",
+            "es": "Unir cada nombre de Dios con lo que revela."
+          }
+        }
+      ]
+    }
+  ]
+}

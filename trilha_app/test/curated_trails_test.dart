@@ -53,7 +53,7 @@ Trail _promiseFixture() {
 
 void main() {
   group('Culpa e perdão', _guiltTests);
-  group('Como ler a Bíblia', _howToReadTests);
+  group('Segunda trilha do cartão', _secondTrailTests);
   final promise = _promiseFixture();
   setUp(() => CuratedTrails.attach([promise]));
 
@@ -155,32 +155,31 @@ void _guiltTests() {
 
 /// Como ler a Bíblia: segunda trilha de Entender a Bíblia, aberta só depois
 /// dela (Entender a Bíblia é de um motivo só e não entra na fila do card).
-void _howToReadTests() {
-  Trail trail(String slug, List<String> scenes, {String? unlockAfter}) =>
-      Trail.fromJson({
-        'slug': slug,
-        'title': slug,
-        'description': '',
+void _secondTrailTests() {
+  Trail trail(
+    String slug,
+    List<String> scenes, {
+    String? unlockAfter,
+    String category = 'entender-a-biblia',
+  }) => Trail.fromJson({
+    'slug': slug,
+    'title': slug,
+    'description': '',
+    'icon': '📜',
+    'realm': 'vida-crista',
+    'category': category,
+    'unlockAfter': ?unlockAfter,
+    'modules': [
+      {
+        'title': 'm',
         'icon': '📜',
-        'realm': 'vida-crista',
-        'category': 'entender-a-biblia',
-        'unlockAfter': ?unlockAfter,
-        'modules': [
-          {
-            'title': 'm',
-            'icon': '📜',
-            'missions': [
-              for (final s in scenes)
-                {
-                  'slug': s,
-                  'title': s,
-                  'type': 'lesson',
-                  'hookRef': 'Salmos 1:1',
-                },
-            ],
-          },
+        'missions': [
+          for (final s in scenes)
+            {'slug': s, 'title': s, 'type': 'lesson', 'hookRef': 'Salmos 1:1'},
         ],
-      });
+      },
+    ],
+  });
   final entry = trail('entender-a-biblia', [
     'entrada-biblia-01',
     'entrada-biblia-02',
@@ -189,7 +188,7 @@ void _howToReadTests() {
     'ler-01',
   ], unlockAfter: 'entender-a-biblia');
 
-  test('fica trancada até terminar Entender a Bíblia', () {
+  test('Como ler a Bíblia fica trancada até terminar Entender a Bíblia', () {
     final all = [entry, howTo];
     expect(howTo.journey, TrailJourney.entenderABiblia);
     expect(PlusAccess.trailInPlus(howTo), isFalse);
@@ -201,6 +200,33 @@ void _howToReadTests() {
       TrailProgress.blockingTrail(howTo, all, [
         'entrada-biblia-01',
         'entrada-biblia-02',
+      ]),
+      isNull,
+    );
+  });
+
+  test('Os nomes de Deus fica trancada até terminar Conhecer a Deus', () {
+    final knowGod = trail('conhecer-a-deus', [
+      'entrada-deus-01',
+      'entrada-deus-02',
+    ], category: 'conhecer-a-deus');
+    final names = trail(
+      'os-nomes-de-deus',
+      ['nomes-01'],
+      unlockAfter: 'conhecer-a-deus',
+      category: 'conhecer-a-deus',
+    );
+    final all = [knowGod, names];
+    expect(names.journey, TrailJourney.conhecerADeus);
+    expect(PlusAccess.trailInPlus(names), isFalse);
+    expect(
+      TrailProgress.blockingTrail(names, all, ['entrada-deus-01'])?.slug,
+      'conhecer-a-deus',
+    );
+    expect(
+      TrailProgress.blockingTrail(names, all, [
+        'entrada-deus-01',
+        'entrada-deus-02',
       ]),
       isNull,
     );
