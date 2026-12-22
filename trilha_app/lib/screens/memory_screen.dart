@@ -7,6 +7,7 @@ import 'package:provider/provider.dart';
 import '../data/memory_ladder.dart';
 import '../data/memory_verses.dart';
 import '../l10n/app_language.dart';
+import 'bible_reader_screen.dart';
 import '../services/bible_service.dart';
 import '../services/progress_service.dart';
 import '../services/sound_service.dart';
@@ -18,9 +19,9 @@ import '../utils/day_phase.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/anan_speech.dart';
 import '../widgets/cinematic_icon.dart';
+import '../widgets/cloud_mascot.dart';
 import '../widgets/cloze_pieces.dart';
 import '../widgets/immersive_background.dart';
-import '../widgets/relic_panel.dart';
 import '../widgets/stage_plate.dart';
 import '../widgets/stage_tag.dart';
 import '../widgets/top_bar.dart';
@@ -48,7 +49,6 @@ class _Chip {
 
 class _MemoryScreenState extends State<MemoryScreen>
     with TickerProviderStateMixin {
-  static const _bgAsset = 'assets/icon/splash_bg.png';
   final _random = math.Random();
 
   // Baralho.
@@ -96,7 +96,7 @@ class _MemoryScreenState extends State<MemoryScreen>
   bool _answering = false;
 
   late final AnimationController _pulse;
-  late final AnimationController _flip;
+  late final AnimationController _reveal;
 
   int get _rung => _rungs[_rungPos];
   MemoryVerse get _current => _deck[_index];
@@ -108,11 +108,7 @@ class _MemoryScreenState extends State<MemoryScreen>
       vsync: this,
       duration: const Duration(milliseconds: 1600),
     );
-    _flip = AnimationController(vsync: this, duration: AppMotion.slow);
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      precacheImage(const AssetImage(_bgAsset), context);
-    });
+    _reveal = AnimationController(vsync: this, duration: AppMotion.slow);
     _load();
   }
 
@@ -121,7 +117,7 @@ class _MemoryScreenState extends State<MemoryScreen>
     TtsService.instance.stop();
     _shakeReset?.cancel();
     _pulse.dispose();
-    _flip.dispose();
+    _reveal.dispose();
     super.dispose();
   }
 
@@ -241,7 +237,7 @@ class _MemoryScreenState extends State<MemoryScreen>
       _revealed = false;
     });
     if (_rung == MemoryLadder.recallRung) {
-      _flip.value = 0;
+      _reveal.value = 0;
       _pulse.repeat(reverse: true);
     } else {
       if (_hidden.isNotEmpty) {
@@ -332,10 +328,10 @@ class _MemoryScreenState extends State<MemoryScreen>
   }
 
   void _revealCard() {
-    if (_revealed || _flip.isAnimating) return;
+    if (_revealed || _reveal.isAnimating) return;
     _pulse.stop();
     setState(() => _revealed = true);
-    _flip.forward(from: 0);
+    _reveal.forward(from: 0);
   }
 
   /// Degrau sem ajuda: firma só se as fichas foram bem e a pessoa sabia.
@@ -441,6 +437,9 @@ class _MemoryScreenState extends State<MemoryScreen>
                             earned: _earned,
                             practice: _practice,
                             tomorrow: _tomorrow,
+                            streak: context.select(
+                              (ProgressService p) => p.streak,
+                            ),
                             onAgain: () => _load(practice: _practice),
                             onClose: () => Navigator.pop(context),
                           )
@@ -469,12 +468,13 @@ class _MemoryScreenState extends State<MemoryScreen>
               : l10n.memoryTagNew);
 
     final Widget card = recall
-        ? _FlashCard(
+        ? _RecallCard(
             key: ValueKey('recall-$_index'),
             verse: _current,
             revealed: _revealed,
             pulse: _pulse,
-            flip: _flip,
+            reveal: _reveal,
+            accent: _accent,
             onReveal: _revealCard,
           )
         // Soltar uma peça em qualquer ponto do palco = tocar nela.
@@ -521,7 +521,7 @@ class _MemoryScreenState extends State<MemoryScreen>
     } else {
       bottom = AnimatedBuilder(
         key: const ValueKey('recall'),
-        animation: _flip,
+        animation: _reveal,
         builder: (context, _) {
           if (!_revealed) {
             return CopperCta(
@@ -530,7 +530,7 @@ class _MemoryScreenState extends State<MemoryScreen>
               onTap: _revealCard,
             );
           }
-          if (_flip.value < 0.55) {
+          if (_reveal.value < 0.4) {
             return const SizedBox(height: CopperCta.height);
           }
           return _AnswerRow(
@@ -610,6 +610,13 @@ class _MemoryScreenState extends State<MemoryScreen>
 }
 
 // ── Cabeçalho ───────────────────────────────────────────────────────────
+
+/// Toque na etiqueta do versículo: o capítulo no leitor, com o verso marcado.
+void _openChapter(BuildContext context, String reference) {
+  if (reference.trim().isEmpty) return;
+  ActHaptics.tap();
+  BibleReaderScreen.open(context, reference);
+}
 
 class _ProgressHeader extends StatelessWidget {
   final int index;
@@ -760,91 +767,6 @@ class _GestureCue extends StatelessWidget {
 
 // ── Cartão ──────────────────────────────────────────────────────────────
 
-/// Moldura do cartão: céu do caminho ao fundo, apagado quando há texto.
-class _CardShell extends StatelessWidget {
-  final bool dim;
-  final double borderAlpha;
-  final Widget child;
-
-  const _CardShell({
-    required this.dim,
-    required this.borderAlpha,
-    required this.child,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: double.infinity,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(AppMetrics.heroRadius),
-        border: Border.all(
-          color: AppMetrics.accentBorder(
-            color: AppRoles.chrome,
-            alpha: borderAlpha,
-          ),
-          width: 1.2,
-        ),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.4),
-            blurRadius: 24,
-            offset: const Offset(0, 14),
-          ),
-        ],
-      ),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(AppMetrics.heroRadius - 1.2),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            const ColoredBox(color: AppColors.primaryDark),
-            Opacity(
-              // Frente viva; com texto, apagada para ele sobressair.
-              opacity: dim ? 0.45 : 1.0,
-              child: const Image(
-                image: AssetImage('assets/icon/splash_bg.png'),
-                fit: BoxFit.cover,
-                alignment: Alignment(0, -0.08),
-                filterQuality: FilterQuality.high,
-              ),
-            ),
-            DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: dim
-                      ? [
-                          AppColors.primaryDark.withValues(alpha: 0.62),
-                          AppColors.primaryDark.withValues(alpha: 0.74),
-                          AppColors.primaryDark.withValues(alpha: 0.9),
-                        ]
-                      : [
-                          Colors.black.withValues(alpha: 0.18),
-                          Colors.transparent,
-                          Colors.black.withValues(alpha: 0.42),
-                        ],
-                  stops: const [0.0, 0.4, 1.0],
-                ),
-              ),
-            ),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(
-                AppSpace.xl,
-                AppSpace.xl,
-                AppSpace.xl,
-                AppSpace.lg,
-              ),
-              child: child,
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
 /// Degraus 1–4: o palco da cena ([StagePlate], etiqueta do versículo à
 /// esquerda, Ouvir à direita) onde o versículo é montado.
 ///
@@ -994,11 +916,19 @@ class _LadderCard extends StatelessWidget {
                   Expanded(
                     child: Align(
                       alignment: AlignmentDirectional.centerStart,
-                      child: VerseTag(reference: reference),
+                      // Abre o capítulo só na leitura ou no fim: no meio
+                      // da montagem o texto entregaria as palavras.
+                      child: VerseTag(
+                        reference: reference,
+                        onTap: rung <= MemoryLadder.firstRung || done
+                            ? () => _openChapter(context, reference)
+                            : null,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 8),
-                  ListenTag(parts: [_spoken]),
+                  // Palco estreito: Ouvir só no ícone, a referência inteira.
+                  ListenTag(parts: [_spoken], compact: box.maxWidth < 300),
                 ],
               ),
               SizedBox(height: compact ? 10 : 14),
@@ -1185,212 +1115,184 @@ class _ChipTray extends StatelessWidget {
   }
 }
 
-// ── Degrau sem ajuda: carta que vira ────────────────────────────────────
+// ── Degrau sem ajuda: recitar e revelar ─────────────────────────────────
 
-/// Frente com a referência; verso com o versículo.
-class _FlashCard extends StatelessWidget {
+/// Degrau 5 no mesmo palco dos outros: antes de revelar, só a referência e
+/// as linhas do verso veladas (respirando); revelado, o versículo inteiro
+/// aparece e o Ouvir também. [reveal] vai de 0 a 1 na revelação.
+class _RecallCard extends StatelessWidget {
   final MemoryVerse verse;
   final bool revealed;
-  final AnimationController pulse;
-  final AnimationController flip;
+  final Animation<double> pulse;
+  final Animation<double> reveal;
+  final Color accent;
   final VoidCallback onReveal;
 
-  const _FlashCard({
+  const _RecallCard({
     super.key,
     required this.verse,
     required this.revealed,
     required this.pulse,
-    required this.flip,
+    required this.reveal,
+    required this.accent,
     required this.onReveal,
   });
 
+  /// Mesma régua de letra do palco de montagem.
+  double get _size {
+    final n = MemoryLadder.tokenize(verse.text).length;
+    if (n <= 16) return 28;
+    if (n <= 28) return 24;
+    return 21;
+  }
+
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: revealed
-          ? null
-          : () {
-              ActHaptics.light();
-              onReveal();
-            },
-      behavior: HitTestBehavior.opaque,
-      child: AnimatedBuilder(
-        animation: Listenable.merge([pulse, flip]),
-        builder: (context, _) {
-          final breathe = revealed ? 1.0 : 0.92 + (pulse.value * 0.08);
-          final angle = AppMotion.move.transform(flip.value) * math.pi;
-          final showFront = angle <= (math.pi / 2);
-
-          return Transform(
-            alignment: Alignment.center,
-            transform: Matrix4.identity()
-              ..setEntry(3, 2, 0.0012)
-              ..rotateY(angle),
-            child: Transform(
-              alignment: Alignment.center,
-              // Desfaz o espelhamento do verso depois do meio giro.
-              transform: showFront
-                  ? Matrix4.identity()
-                  : Matrix4.rotationY(math.pi),
-              child: _CardShell(
-                dim: !showFront,
-                borderAlpha: showFront ? 0.55 + (0.12 * breathe) : 0.75,
-                child: showFront
-                    ? _CardFront(reference: verse.reference, pulse: breathe)
-                    : _CardBack(reference: verse.reference, text: verse.text),
-              ),
-            ),
-          );
-        },
+    final a = Appearance.of(context);
+    final style = clozeVerseStyle(size: _size, height: 1.55, color: a.text);
+    return Semantics(
+      button: !revealed,
+      label: revealed ? null : context.l10n.memoryReveal,
+      child: GestureDetector(
+        onTap: revealed
+            ? null
+            : () {
+                ActHaptics.light();
+                onReveal();
+              },
+        behavior: HitTestBehavior.opaque,
+        child: LayoutBuilder(
+          builder: (context, box) {
+            final compact = box.maxHeight < 240;
+            return AnimatedBuilder(
+              animation: Listenable.merge([pulse, reveal]),
+              builder: (context, _) {
+                final t = AppMotion.enter.transform(reveal.value);
+                // Revelado é leitura, como o degrau 1: mesmo céu do palco
+                // (o aceso dourado é da peça certa, não do texto).
+                return StagePlate(
+                  accent: accent,
+                  tint: true,
+                  radius: AppRadii.scene,
+                  height: double.infinity,
+                  padding: compact
+                      ? const EdgeInsets.fromLTRB(14, 12, 14, 18)
+                      : const EdgeInsets.fromLTRB(16, 14, 16, 22),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Align(
+                              alignment: AlignmentDirectional.centerStart,
+                              // Capítulo só depois de revelar.
+                              child: VerseTag(
+                                reference: verse.reference,
+                                onTap: revealed
+                                    ? () =>
+                                          _openChapter(context, verse.reference)
+                                    : null,
+                              ),
+                            ),
+                          ),
+                          // Ouvir só depois: antes entregaria a resposta.
+                          if (revealed) ...[
+                            const SizedBox(width: 8),
+                            Opacity(
+                              opacity: t,
+                              child: ListenTag(
+                                parts: [verse.text],
+                                compact: box.maxWidth < 300,
+                              ),
+                            ),
+                          ],
+                        ],
+                      ),
+                      SizedBox(height: compact ? 10 : 14),
+                      Expanded(
+                        child: Stack(
+                          fit: StackFit.expand,
+                          children: [
+                            if (t < 1)
+                              Opacity(
+                                opacity: 1 - t,
+                                child: _VeiledVerse(
+                                  breathe: pulse.value,
+                                  color: a.text,
+                                ),
+                              ),
+                            if (t > 0)
+                              Opacity(
+                                opacity: t,
+                                child: Transform.scale(
+                                  scale: 0.96 + 0.04 * t,
+                                  child: LayoutBuilder(
+                                    builder: (context, inner) =>
+                                        SingleChildScrollView(
+                                          physics:
+                                              const BouncingScrollPhysics(),
+                                          child: ConstrainedBox(
+                                            constraints: BoxConstraints(
+                                              minHeight: inner.maxHeight,
+                                            ),
+                                            child: Center(
+                                              child: Text(
+                                                verse.text,
+                                                textAlign: TextAlign.center,
+                                                style: style,
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                );
+              },
+            );
+          },
+        ),
       ),
     );
   }
 }
 
-/// Frente: a referência grande no centro, o texto escondido respirando
-/// embaixo e o convite a recitar antes de virar.
-class _CardFront extends StatelessWidget {
-  final String reference;
-  final double pulse;
+/// O verso coberto: três linhas apagadas que respiram, no lugar do texto.
+class _VeiledVerse extends StatelessWidget {
+  final double breathe;
+  final Color color;
 
-  const _CardFront({required this.reference, required this.pulse});
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      children: [
-        const CinematicIcon(
-          glyph: CinematicGlyph.heart,
-          size: AppMetrics.leadingIcon,
-          accent: AppRoles.chrome,
-          glowing: false,
-        ),
-        Expanded(
-          child: Center(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  reference,
-                  textAlign: TextAlign.center,
-                  style: AppTypography.display(
-                    size: 30,
-                    color: AppColors.textOnDark,
-                  ),
-                ),
-                const SizedBox(height: AppSpace.lg),
-                const _CardRule(),
-                const SizedBox(height: AppSpace.xxl),
-                Opacity(
-                  opacity: (0.35 + (pulse - 0.92) * 4).clamp(0.0, 1.0),
-                  child: const Column(
-                    children: [
-                      _VerseSkeleton(widthFactor: 0.86),
-                      SizedBox(height: 10),
-                      _VerseSkeleton(widthFactor: 0.72),
-                      SizedBox(height: 10),
-                      _VerseSkeleton(widthFactor: 0.5),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-/// Verso: o versículo no centro do cartão, a referência assinando embaixo.
-class _CardBack extends StatelessWidget {
-  final String reference;
-  final String text;
-
-  const _CardBack({required this.reference, required this.text});
-
-  /// Verso curto em letra grande; longo encolhe antes de precisar rolar.
-  double get _size {
-    final n = text.length;
-    if (n <= 110) return 27;
-    if (n <= 190) return 24;
-    if (n <= 280) return 21;
-    return 19;
-  }
+  const _VeiledVerse({required this.breathe, required this.color});
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-        const CinematicIcon(
-          glyph: CinematicGlyph.quote,
-          size: AppMetrics.leadingIcon,
-          accent: AppRoles.chrome,
-          glowing: true,
-        ),
-        const SizedBox(height: AppSpace.md),
-        Expanded(
-          child: LayoutBuilder(
-            builder: (context, box) => SingleChildScrollView(
-              physics: const BouncingScrollPhysics(),
-              child: ConstrainedBox(
-                constraints: BoxConstraints(minHeight: box.maxHeight),
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Text(
-                      text,
-                      textAlign: TextAlign.center,
-                      style: AppTypography.verse(
-                        size: _size,
-                        weight: FontWeight.w600,
-                        height: 1.45,
-                        // Verso sobre a arte escura do cartão: tinta clara fixa.
-                        color: AppColors.textOnDark.withValues(alpha: 0.98),
-                      ),
-                    ),
-                    const SizedBox(height: AppSpace.xl),
-                    const _CardRule(),
-                    const SizedBox(height: AppSpace.md),
-                    SectionLabel(reference, size: 13, color: AppRoles.chrome),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class _CardRule extends StatelessWidget {
-  const _CardRule();
-
-  @override
-  Widget build(BuildContext context) {
-    return const SizedBox(
-      width: 40,
-      child: RelicHairline(accent: AppRoles.chrome),
-    );
-  }
-}
-
-class _VerseSkeleton extends StatelessWidget {
-  final double widthFactor;
-
-  const _VerseSkeleton({required this.widthFactor});
-
-  @override
-  Widget build(BuildContext context) {
-    return FractionallySizedBox(
-      widthFactor: widthFactor,
+    final alpha = 0.08 + 0.08 * breathe;
+    Widget line(double f) => FractionallySizedBox(
+      widthFactor: f,
       child: Container(
         height: 12,
         decoration: BoxDecoration(
-          color: AppColors.textOnDark.withValues(alpha: 0.14),
+          color: color.withValues(alpha: alpha),
           borderRadius: BorderRadius.circular(AppRadii.pill),
         ),
+      ),
+    );
+    return Center(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          line(0.82),
+          const SizedBox(height: 16),
+          line(0.7),
+          const SizedBox(height: 16),
+          line(0.46),
+        ],
       ),
     );
   }
@@ -1404,39 +1306,50 @@ class _AnswerRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      children: [
-        Expanded(
-          child: GhostCta(
-            label: context.l10n.memoryNotYet,
-            leading: CinematicGlyph.refresh,
-            onTap: onLearning,
-            expanded: true,
-            matchCopper: true,
-          ),
-        ),
-        const SizedBox(width: AppSpace.md),
-        Expanded(
-          child: CopperCta(
-            label: context.l10n.memoryKnown,
-            leading: CinematicGlyph.check,
-            trailing: null,
-            onTap: onKnown,
-          ),
-        ),
-      ],
+    return LayoutBuilder(
+      builder: (context, box) {
+        // Meia largura apertada (telefone pequeno): sem ícone, rótulo numa
+        // linha só.
+        final roomy = box.maxWidth >= 340;
+        return Row(
+          children: [
+            Expanded(
+              child: GhostCta(
+                label: context.l10n.memoryNotYet,
+                leading: roomy ? CinematicGlyph.refresh : null,
+                onTap: onLearning,
+                expanded: true,
+                matchCopper: true,
+              ),
+            ),
+            const SizedBox(width: AppSpace.md),
+            Expanded(
+              child: CopperCta(
+                label: context.l10n.memoryKnown,
+                leading: roomy ? CinematicGlyph.check : null,
+                trailing: null,
+                onTap: onKnown,
+              ),
+            ),
+          ],
+        );
+      },
     );
   }
 }
 
 // ── Fim ─────────────────────────────────────────────────────────────────
 
+/// O Anan fecha a sessão: o que firmou, o que volta, os passos e a
+/// sequência. Concluir é o caminho principal; mais versículos fica ao lado
+/// para quem quer seguir (ainda rende até o teto do dia).
 class _DonePane extends StatelessWidget {
   final int known;
   final int learning;
   final int earned;
   final bool practice;
   final int tomorrow;
+  final int streak;
   final VoidCallback onAgain;
   final VoidCallback onClose;
 
@@ -1446,6 +1359,7 @@ class _DonePane extends StatelessWidget {
     required this.earned,
     required this.practice,
     required this.tomorrow,
+    required this.streak,
     required this.onAgain,
     required this.onClose,
   });
@@ -1453,66 +1367,65 @@ class _DonePane extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    return Padding(
-      padding: const EdgeInsets.all(AppSpace.xxl),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          const CinematicIcon(
-            glyph: CinematicGlyph.spark,
-            size: AppMetrics.iconHero,
-            glowing: false,
-          ),
-          const SizedBox(height: AppSpace.xl),
-          Text(
-            context.l10n.memoryDoneTitle,
-            textAlign: TextAlign.center,
-            style: AppTypography.display(size: 28, color: a.text),
-          ),
-          const SizedBox(height: AppSpace.md),
-          Text(
-            context.l10n.memoryDoneSummary(known, learning),
-            textAlign: TextAlign.center,
-            style: AppTypography.body(color: a.textSecondary),
-          ),
-          const SizedBox(height: AppSpace.md),
-          // Passos sempre à vista: o que rendeu agora, ou por que não rendeu.
-          if (practice)
-            Text(
-              context.l10n.memoryPracticeNote,
-              textAlign: TextAlign.center,
-              style: AppTypography.body(size: 13, color: a.textFaint),
-            )
-          else if (earned > 0)
+    final l10n = context.l10n;
+    final summary = [
+      if (known > 0) l10n.memoryDoneHeld(known),
+      if (learning > 0) l10n.memoryDoneLearning(learning),
+    ].join(' · ');
+    return _EndPane(
+      face: known > 0 ? CloudFace.sucesso : CloudFace.feliz,
+      title: l10n.memoryDoneTitle,
+      body: summary,
+      footer: [
+        // Passos sempre à vista: o que rendeu agora, ou por que não rendeu.
+        if (practice)
+          _EndNote(l10n.memoryPracticeNote)
+        else ...[
+          if (earned > 0)
             StepsReward(steps: earned)
           else
-            Text(
-              context.l10n.memoryDoneCapReached,
-              textAlign: TextAlign.center,
-              style: AppTypography.body(size: 13, color: a.textFaint),
-            ),
-          if (!practice) ...[
-            const SizedBox(height: AppSpace.lg),
-            Text(
-              context.l10n.memoryDoneNext(tomorrow),
-              textAlign: TextAlign.center,
-              style: AppTypography.body(
-                size: 14,
-                weight: FontWeight.w700,
-                color: a.text,
-              ),
+            _EndNote(l10n.memoryDoneCapReached),
+          if (streak > 0) ...[
+            const SizedBox(height: AppSpace.md),
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const CinematicIcon(
+                  glyph: CinematicGlyph.flame,
+                  size: 16,
+                  accent: AppRoles.reward,
+                  framed: false,
+                ),
+                const SizedBox(width: 6),
+                Flexible(
+                  child: Text(
+                    l10n.memoryDoneStreak(streak),
+                    style: AppTypography.body(
+                      size: 14,
+                      weight: FontWeight.w700,
+                      color: a.text,
+                    ),
+                  ),
+                ),
+              ],
             ),
           ],
-          const SizedBox(height: AppSpace.xxl),
-          CopperCta(
-            label: context.l10n.commonTryAgain,
-            trailing: CinematicGlyph.refresh,
-            onTap: onAgain,
-          ),
           const SizedBox(height: AppSpace.sm),
-          TextCta(label: context.l10n.commonClose, onTap: onClose),
+          Text(
+            l10n.memoryDoneNext(tomorrow),
+            textAlign: TextAlign.center,
+            style: AppTypography.body(size: 13, color: a.textSecondary),
+          ),
         ],
+      ],
+      primary: CopperCta(
+        label: l10n.memoryFinish,
+        trailing: null,
+        onTap: onClose,
+      ),
+      secondary: TextCta(
+        label: practice ? l10n.commonTryAgain : l10n.memoryMore,
+        onTap: onAgain,
       ),
     );
   }
@@ -1533,45 +1446,117 @@ class _CaughtUpPane extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    return _EndPane(
+      face: CloudFace.feliz,
+      title: l10n.memoryCaughtUpTitle,
+      body: l10n.memoryCaughtUpBody(nextDueDays),
+      footer: [_EndNote(l10n.memoryPracticeNote)],
+      primary: CopperCta(
+        label: l10n.memoryPractice,
+        trailing: CinematicGlyph.refresh,
+        onTap: onPractice,
+      ),
+      secondary: TextCta(label: l10n.commonClose, onTap: onClose),
+    );
+  }
+}
+
+/// Molde das telas de fim: o Anan falando o título e o resumo no balão,
+/// o que rendeu embaixo e as ações no pé, como no fim da cena.
+class _EndPane extends StatelessWidget {
+  final CloudFace face;
+  final String title;
+  final String body;
+  final List<Widget> footer;
+  final Widget primary;
+  final Widget secondary;
+
+  const _EndPane({
+    required this.face,
+    required this.title,
+    required this.body,
+    required this.footer,
+    required this.primary,
+    required this.secondary,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final small = MediaQuery.sizeOf(context).height < 700;
     return Padding(
-      padding: const EdgeInsets.all(AppSpace.xxl),
+      padding: EdgeInsets.fromLTRB(
+        AppSpace.screen,
+        AppSpace.lg,
+        AppSpace.screen,
+        AppSpace.xxl + MediaQuery.viewPaddingOf(context).bottom,
+      ),
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const CinematicIcon(
-            glyph: CinematicGlyph.check,
-            size: AppMetrics.iconHero,
-            accent: AppRoles.success,
-            glowing: false,
+          Expanded(
+            child: SingleChildScrollView(
+              physics: const BouncingScrollPhysics(),
+              child: Column(
+                children: [
+                  SizedBox(height: small ? AppSpace.lg : AppSpace.xxl * 2),
+                  AnanSpeech(
+                    face: face,
+                    ananSize: small ? 72 : 96,
+                    padding: const EdgeInsets.fromLTRB(20, 16, 20, 18),
+                    child: Column(
+                      children: [
+                        Text(
+                          title,
+                          textAlign: TextAlign.center,
+                          style: AppTypography.title(
+                            size: 20,
+                            color: AnanSpeechBubble.ink,
+                          ),
+                        ),
+                        if (body.isNotEmpty) ...[
+                          const SizedBox(height: 6),
+                          Text(
+                            body,
+                            textAlign: TextAlign.center,
+                            style: AppTypography.body(
+                              size: 14,
+                              color: AnanSpeechBubble.muted,
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: AppSpace.xl),
+                  ...footer,
+                ],
+              ),
+            ),
           ),
-          const SizedBox(height: AppSpace.xl),
-          Text(
-            context.l10n.memoryCaughtUpTitle,
-            textAlign: TextAlign.center,
-            style: AppTypography.display(size: 28, color: a.text),
-          ),
-          const SizedBox(height: AppSpace.md),
-          Text(
-            context.l10n.memoryCaughtUpBody(nextDueDays),
-            textAlign: TextAlign.center,
-            style: AppTypography.body(color: a.textSecondary),
-          ),
+          const SizedBox(height: AppSpace.lg),
+          primary,
           const SizedBox(height: AppSpace.sm),
-          Text(
-            context.l10n.memoryPracticeNote,
-            textAlign: TextAlign.center,
-            style: AppTypography.body(size: 13, color: a.textFaint),
-          ),
-          const SizedBox(height: AppSpace.xxl),
-          CopperCta(
-            label: context.l10n.memoryPractice,
-            trailing: CinematicGlyph.refresh,
-            onTap: onPractice,
-          ),
-          const SizedBox(height: AppSpace.sm),
-          TextCta(label: context.l10n.commonClose, onTap: onClose),
+          Center(child: secondary),
         ],
+      ),
+    );
+  }
+}
+
+class _EndNote extends StatelessWidget {
+  final String text;
+
+  const _EndNote(this.text);
+
+  @override
+  Widget build(BuildContext context) {
+    return Text(
+      text,
+      textAlign: TextAlign.center,
+      style: AppTypography.body(
+        size: 13,
+        color: Appearance.of(context).textFaint,
       ),
     );
   }

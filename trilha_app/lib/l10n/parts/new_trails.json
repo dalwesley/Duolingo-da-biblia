@@ -20,18 +20,14 @@
     "en": "Pilgrim+",
     "es": "Peregrino+"
   },
-  "newTrailAlso": {
-    "pt": "{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}",
-    "en": "{count, plural, =1{Also new: {names}.} other{Also new: {names}.}}",
-    "es": "{count, plural, =1{También llegó: {names}.} other{También llegaron: {names}.}}",
-    "placeholders": {
-      "count": "int",
-      "names": "String"
-    }
-  },
   "newTrailOpen": {
     "pt": "Ver a trilha",
     "en": "See the trail",
     "es": "Ver la ruta"
+  },
+  "newTrailsPick": {
+    "pt": "Por qual você começa?",
+    "en": "Where will you start?",
+    "es": "¿Por cuál empiezas?"
   }
 }

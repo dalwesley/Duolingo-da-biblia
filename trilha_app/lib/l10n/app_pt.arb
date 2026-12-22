@@ -5143,7 +5143,7 @@
   "medalWordChapters100Title": "Leitor constante",
   "medalWordChapters25Title": "Leitor atento",
   "medalWordChapters3Title": "Palavra aberta",
-  "memoryCard": "Carta",
+  "memoryCard": "Versículo",
   "memoryCaughtUpBody": "{days, plural, =0{Nenhum verso para revisar agora.} =1{Próxima revisão amanhã.} other{Próxima revisão em {days} dias.}}",
   "@memoryCaughtUpBody": {
     "placeholders": {
@@ -5154,6 +5154,22 @@
   },
   "memoryCaughtUpTitle": "Tudo em dia",
   "memoryDoneCapReached": "Os passos do Memorizar de hoje já foram todos. Amanhã rende de novo.",
+  "memoryDoneHeld": "{count, plural, =1{1 versículo firmou} other{{count} versículos firmaram}}",
+  "@memoryDoneHeld": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memoryDoneLearning": "{count, plural, =1{1 volta amanhã} other{{count} voltam amanhã}}",
+  "@memoryDoneLearning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "memoryDoneNext": "{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}",
   "@memoryDoneNext": {
     "placeholders": {
@@ -5162,13 +5178,10 @@
       }
     }
   },
-  "memoryDoneSummary": "{known} firmes · {learning} em progresso",
-  "@memoryDoneSummary": {
+  "memoryDoneStreak": "{count, plural, =1{Sequência de 1 dia garantida} other{Sequência de {count} dias garantida}}",
+  "@memoryDoneStreak": {
     "placeholders": {
-      "known": {
-        "type": "int"
-      },
-      "learning": {
+      "count": {
         "type": "int"
       }
     }
@@ -5192,9 +5205,11 @@
     }
   },
   "memoryEntrySubtitle": "Versículos para guardar no coração",
+  "memoryFinish": "Concluir",
   "memoryFrontHint": "Recite de cabeça. Depois, revele.",
   "memoryKnown": "Já sei",
   "memoryListen": "Ouvir",
+  "memoryMore": "Mais versículos",
   "memoryNotYet": "Ainda não",
   "memoryPractice": "Treinar mesmo assim",
   "memoryPracticeNote": "Treino livre: não muda as revisões nem rende passos.",
@@ -6022,17 +6037,6 @@
   },
   "navTogether": "Juntos",
   "navTrails": "Explorar",
-  "newTrailAlso": "{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}",
-  "@newTrailAlso": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "names": {
-        "type": "String"
-      }
-    }
-  },
   "newTrailEyebrow": "{count, plural, =1{Trilha nova} other{{count} trilhas novas}}",
   "@newTrailEyebrow": {
     "placeholders": {
@@ -6051,6 +6055,7 @@
       }
     }
   },
+  "newTrailsPick": "Por qual você começa?",
   "nextStepDeepenCta": "Começar",
   "nextStepDeepenLineCaminhada": "Você foi firme: {percent}% de primeira. Agora as mesmas cenas perguntam por quê.",
   "@nextStepDeepenLineCaminhada": {

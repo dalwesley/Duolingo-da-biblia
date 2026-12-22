@@ -73,4 +73,10 @@ class NewTrails {
       ..addAll(slugs);
     await prefs.setStringList(_seenKey, seen.toList());
   }
+
+  /// Laboratório: esquece as avisadas neste aparelho.
+  static Future<void> resetSeen() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.remove(_seenKey);
+  }
 }

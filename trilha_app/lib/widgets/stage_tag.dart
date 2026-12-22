@@ -120,7 +120,10 @@ class VerseTag extends StatelessWidget {
 class ListenTag extends StatelessWidget {
   final List<String> parts;
 
-  const ListenTag({super.key, required this.parts});
+  /// Só o ícone (palco estreito: a referência ao lado precisa do espaço).
+  final bool compact;
+
+  const ListenTag({super.key, required this.parts, this.compact = false});
 
   /// Chave da leitura do palco no [TtsService] (para parar ao sair).
   static const ttsKey = 'stage';
@@ -153,7 +156,9 @@ class ListenTag extends StatelessWidget {
             accent: accent,
             framed: false,
           ),
-          label: speaking
+          label: compact
+              ? null
+              : speaking
               ? context.l10n.lessonListenStop
               : context.l10n.stageListenShort,
           color: accent,

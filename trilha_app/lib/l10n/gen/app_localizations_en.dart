@@ -7182,7 +7182,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get medalWordChapters3Title => 'Open Word';
 
   @override
-  String get memoryCard => 'Card';
+  String get memoryCard => 'Verse';
 
   @override
   String memoryCaughtUpBody(int days) {
@@ -7204,6 +7204,28 @@ class AppLocalizationsEn extends AppLocalizations {
       'Today\'s Memorize steps are all in. It pays again tomorrow.';
 
   @override
+  String memoryDoneHeld(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count verses held',
+      one: '1 verse held',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memoryDoneLearning(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count come back tomorrow',
+      one: '1 comes back tomorrow',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String memoryDoneNext(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -7216,8 +7238,14 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String memoryDoneSummary(int known, int learning) {
-    return '$known solid · $learning in progress';
+  String memoryDoneStreak(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count-day streak kept',
+      one: '1-day streak kept',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -7246,6 +7274,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get memoryEntrySubtitle => 'Verses to keep in your heart';
 
   @override
+  String get memoryFinish => 'Finish';
+
+  @override
   String get memoryFrontHint => 'Say it from memory. Then reveal.';
 
   @override
@@ -7253,6 +7284,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get memoryListen => 'Listen';
+
+  @override
+  String get memoryMore => 'More verses';
 
   @override
   String get memoryNotYet => 'Not yet';
@@ -8526,17 +8560,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navTrails => 'Explore';
 
   @override
-  String newTrailAlso(int count, String names) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Also new: $names.',
-      one: 'Also new: $names.',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String newTrailEyebrow(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -8563,6 +8586,9 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get newTrailsPick => 'Where will you start?';
 
   @override
   String get nextStepDeepenCta => 'Start';

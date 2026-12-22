@@ -11106,7 +11106,7 @@ abstract class AppLocalizations {
   /// No description provided for @memoryCard.
   ///
   /// In pt, this message translates to:
-  /// **'Carta'**
+  /// **'Versículo'**
   String get memoryCard;
 
   /// No description provided for @memoryCaughtUpBody.
@@ -11127,17 +11127,29 @@ abstract class AppLocalizations {
   /// **'Os passos do Memorizar de hoje já foram todos. Amanhã rende de novo.'**
   String get memoryDoneCapReached;
 
+  /// No description provided for @memoryDoneHeld.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 versículo firmou} other{{count} versículos firmaram}}'**
+  String memoryDoneHeld(int count);
+
+  /// No description provided for @memoryDoneLearning.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 volta amanhã} other{{count} voltam amanhã}}'**
+  String memoryDoneLearning(int count);
+
   /// No description provided for @memoryDoneNext.
   ///
   /// In pt, this message translates to:
   /// **'{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}'**
   String memoryDoneNext(int count);
 
-  /// No description provided for @memoryDoneSummary.
+  /// No description provided for @memoryDoneStreak.
   ///
   /// In pt, this message translates to:
-  /// **'{known} firmes · {learning} em progresso'**
-  String memoryDoneSummary(int known, int learning);
+  /// **'{count, plural, =1{Sequência de 1 dia garantida} other{Sequência de {count} dias garantida}}'**
+  String memoryDoneStreak(int count);
 
   /// No description provided for @memoryDoneTitle.
   ///
@@ -11169,6 +11181,12 @@ abstract class AppLocalizations {
   /// **'Versículos para guardar no coração'**
   String get memoryEntrySubtitle;
 
+  /// No description provided for @memoryFinish.
+  ///
+  /// In pt, this message translates to:
+  /// **'Concluir'**
+  String get memoryFinish;
+
   /// No description provided for @memoryFrontHint.
   ///
   /// In pt, this message translates to:
@@ -11186,6 +11204,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ouvir'**
   String get memoryListen;
+
+  /// No description provided for @memoryMore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mais versículos'**
+  String get memoryMore;
 
   /// No description provided for @memoryNotYet.
   ///
@@ -13250,12 +13274,6 @@ abstract class AppLocalizations {
   /// **'Explorar'**
   String get navTrails;
 
-  /// No description provided for @newTrailAlso.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}'**
-  String newTrailAlso(int count, String names);
-
   /// No description provided for @newTrailEyebrow.
   ///
   /// In pt, this message translates to:
@@ -13279,6 +13297,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{count, plural, =1{1 cena} other{{count} cenas}}'**
   String newTrailScenes(int count);
+
+  /// No description provided for @newTrailsPick.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por qual você começa?'**
+  String get newTrailsPick;
 
   /// No description provided for @nextStepDeepenCta.
   ///

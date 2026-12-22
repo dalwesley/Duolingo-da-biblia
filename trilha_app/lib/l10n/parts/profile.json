@@ -257,9 +257,9 @@
     "es": "Revelar"
   },
   "memoryCard": {
-    "pt": "Carta",
-    "en": "Card",
-    "es": "Tarjeta"
+    "pt": "Versículo",
+    "en": "Verse",
+    "es": "Versículo"
   },
   "memoryFrontHint": {
     "pt": "Recite de cabeça. Depois, revele.",
@@ -360,14 +360,39 @@
     "en": "Session complete",
     "es": "Sesión completada"
   },
-  "memoryDoneSummary": {
-    "pt": "{known} firmes · {learning} em progresso",
-    "en": "{known} solid · {learning} in progress",
-    "es": "{known} firmes · {learning} en progreso",
+  "memoryDoneHeld": {
+    "pt": "{count, plural, =1{1 versículo firmou} other{{count} versículos firmaram}}",
+    "en": "{count, plural, =1{1 verse held} other{{count} verses held}}",
+    "es": "{count, plural, =1{1 versículo quedó firme} other{{count} versículos quedaron firmes}}",
     "placeholders": {
-      "known": "int",
-      "learning": "int"
+      "count": "int"
     }
+  },
+  "memoryDoneLearning": {
+    "pt": "{count, plural, =1{1 volta amanhã} other{{count} voltam amanhã}}",
+    "en": "{count, plural, =1{1 comes back tomorrow} other{{count} come back tomorrow}}",
+    "es": "{count, plural, =1{1 vuelve mañana} other{{count} vuelven mañana}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "memoryDoneStreak": {
+    "pt": "{count, plural, =1{Sequência de 1 dia garantida} other{Sequência de {count} dias garantida}}",
+    "en": "{count, plural, =1{1-day streak kept} other{{count}-day streak kept}}",
+    "es": "{count, plural, =1{Racha de 1 día asegurada} other{Racha de {count} días asegurada}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "memoryFinish": {
+    "pt": "Concluir",
+    "en": "Finish",
+    "es": "Terminar"
+  },
+  "memoryMore": {
+    "pt": "Mais versículos",
+    "en": "More verses",
+    "es": "Más versículos"
   },
   "memoryEntrySubtitle": {
     "pt": "Versículos para guardar no coração",

@@ -7221,7 +7221,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get medalWordChapters3Title => 'Palabra abierta';
 
   @override
-  String get memoryCard => 'Tarjeta';
+  String get memoryCard => 'Versículo';
 
   @override
   String memoryCaughtUpBody(int days) {
@@ -7243,6 +7243,28 @@ class AppLocalizationsEs extends AppLocalizations {
       'Los pasos de Memorizar de hoy ya se dieron todos. Mañana rinde de nuevo.';
 
   @override
+  String memoryDoneHeld(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count versículos quedaron firmes',
+      one: '1 versículo quedó firme',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memoryDoneLearning(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count vuelven mañana',
+      one: '1 vuelve mañana',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String memoryDoneNext(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -7255,8 +7277,14 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String memoryDoneSummary(int known, int learning) {
-    return '$known firmes · $learning en progreso';
+  String memoryDoneStreak(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Racha de $count días asegurada',
+      one: 'Racha de 1 día asegurada',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -7285,6 +7313,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get memoryEntrySubtitle => 'Versículos para guardar en el corazón';
 
   @override
+  String get memoryFinish => 'Terminar';
+
+  @override
   String get memoryFrontHint => 'Recítalo de memoria. Luego, revela.';
 
   @override
@@ -7292,6 +7323,9 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get memoryListen => 'Escuchar';
+
+  @override
+  String get memoryMore => 'Más versículos';
 
   @override
   String get memoryNotYet => 'Todavía no';
@@ -8567,17 +8601,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get navTrails => 'Explorar';
 
   @override
-  String newTrailAlso(int count, String names) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'También llegaron: $names.',
-      one: 'También llegó: $names.',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String newTrailEyebrow(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -8604,6 +8627,9 @@ class AppLocalizationsEs extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get newTrailsPick => '¿Por cuál empiezas?';
 
   @override
   String get nextStepDeepenCta => 'Empezar';

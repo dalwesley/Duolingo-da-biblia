@@ -32,6 +32,10 @@ import '../widgets/fornalha_sheet.dart';
 import '../widgets/store_rating_sheet.dart';
 import '../widgets/juntos_invite_sheet.dart';
 import '../widgets/whats_new_sheet.dart';
+import '../widgets/new_trail_sheet.dart';
+import '../utils/new_trails.dart';
+import '../models/trail.dart';
+import 'trail_map_screen.dart';
 import '../widgets/family_plan.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/daily_chest_sheet.dart';
@@ -42,11 +46,11 @@ import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import '../widgets/year_review_home_card.dart';
 import 'cord_lab_screen.dart';
+import 'gesture_lab_screen.dart';
 import 'lesson_screen.dart';
 import 'paywall_screen.dart';
 import 'room_reveal_screen.dart';
 import 'support_screen.dart';
-import 'gesture_lab_screen.dart';
 import 'weekly_review_screen.dart';
 import 'year_review_screen.dart';
 import '../data/year_review.dart';
@@ -360,6 +364,26 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
     Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
   }
 
+  /// Abre a folha de trilhas novas com [count] trilhas reais do catálogo.
+  Future<void> _previewNewTrails(int count) async {
+    final all = await TrailRepository().getTrails();
+    final open = all
+        .where((t) => !t.comingSoon && t.missionSlugs.isNotEmpty)
+        .toList();
+    final announced = open.where((t) => t.announceAt != null).toList()
+      ..sort((a, b) => b.announceAt!.compareTo(a.announceAt!));
+    final picked = <Trail>[
+      ...announced,
+      ...open.where((t) => t.announceAt == null),
+    ].take(count).toList();
+    if (!mounted || picked.isEmpty) return;
+    final trail = await showNewTrailSheet(context, trails: picked);
+    if (trail == null || !mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => TrailMapScreen(slug: trail.slug)),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     if (!kDebugMode) return const SizedBox.shrink();
@@ -546,6 +570,17 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         }),
                         button('Limpar registro', PlusLog.instance.clear),
                       ]),
+                      section('Gestos', [
+                        line(
+                          'Cada gesto sozinho, em cada modo: os de hoje com '
+                          'perguntas reais do banco, e a Ponte de palavras e '
+                          'o Ligar pares (Travessia) com exemplos.',
+                        ),
+                        button(
+                          'Abrir laboratório de gestos',
+                          () => _open(const GestureLabScreen()),
+                        ),
+                      ]),
                       section('Cordão da Companhia', [
                         line(
                           'Todos os estados e tamanhos do cordão (fio de '
@@ -570,17 +605,6 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         toggle(
                           'Assinante Pioneiro (simulado, selo próprio)',
                           sub.hasPioneerBadge,
-                      section('Gestos', [
-                        line(
-                          'Cada gesto sozinho, em cada modo: os de hoje com '
-                          'perguntas reais do banco, e a Ponte de palavras e '
-                          'o Ligar pares (Travessia) com exemplos.',
-                        ),
-                        button(
-                          'Abrir laboratório de gestos',
-                          () => _open(const GestureLabScreen()),
-                        ),
-                      ]),
                           (v) => sub.debugSetPlus(v, pioneer: true),
                         ),
                         toggle(
@@ -712,6 +736,22 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         button('Zerar novidades vistas', () async {
                           await WhatsNew.reset();
                           _toast('Novidades zeradas');
+                        }),
+                      ]),
+                      section('Trilhas novas', [
+                        line(
+                          'Folha da Home quando chegam trilhas pelo '
+                          'catálogo (announceAt). Uma trilha: prévia com a '
+                          'pintura. Várias: cards do Explorar. Usa as '
+                          'anunciadas mais recentes; sem nenhuma, as '
+                          'primeiras do catálogo.',
+                        ),
+                        button('Ver com 1 trilha', () => _previewNewTrails(1)),
+                        button('Ver com 3 trilhas', () => _previewNewTrails(3)),
+                        button('Ver com 5 trilhas', () => _previewNewTrails(5)),
+                        button('Zerar trilhas avisadas', () async {
+                          await NewTrails.resetSeen();
+                          _toast('Avisos zerados: volte à Home');
                         }),
                       ]),
                       section('Convite da aba Juntos', [

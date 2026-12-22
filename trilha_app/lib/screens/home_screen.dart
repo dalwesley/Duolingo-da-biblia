@@ -747,14 +747,8 @@ class _HomeScreenState extends State<HomeScreen>
         await NewTrails.markSeen(fresh.map((t) => t.slug));
         if (!mounted) return;
         _autoSheetShown = true;
-        final sub = context.read<SubscriptionService>();
-        final trail = fresh.first;
-        final open = await showNewTrailSheet(
-          context,
-          trails: fresh,
-          plusChip: !sub.plusFeaturesOpen && PlusAccess.trailIsPlus(trail),
-        );
-        if (!open || !mounted) return;
+        final trail = await showNewTrailSheet(context, trails: fresh);
+        if (trail == null || !mounted) return;
         unawaited(ContentCatalogService.instance.ensureTrailBank(trail.slug));
         await Navigator.of(context).push(
           MaterialPageRoute<void>(
