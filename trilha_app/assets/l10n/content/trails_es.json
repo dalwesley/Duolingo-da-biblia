@@ -355,6 +355,10 @@
     "culpa-e-perdao": {
       "title": "Culpa y perdón",
       "description": "Nueve escenas del escondite al abrazo: lo que Dios hace con la culpa."
+    },
+    "como-ler-a-biblia": {
+      "title": "Cómo leer la Biblia",
+      "description": "Ocho maneras en que habla la Biblia, una escena para cada una: narrativa, ley, poesía, sabiduría, profecía, evangelio, carta y visión."
     }
   },
   "modules": {
@@ -762,6 +766,12 @@
     },
     "culpa-e-perdao:1": {
       "title": "El abrazo"
+    },
+    "como-ler-a-biblia:0": {
+      "title": "Antiguo Testamento"
+    },
+    "como-ler-a-biblia:1": {
+      "title": "Nuevo Testamento"
     }
   },
   "missions": {
@@ -4124,6 +4134,69 @@
       "hookNote": "La culpa acusa, pero es Dios quien justifica. Y nada nos separa del amor de Dios que está en Cristo Jesús.",
       "centralInsight": "Nada nos separa del amor de Dios en Cristo",
       "objective": "Descansar en el amor de Dios cuando la culpa vuelve."
+    },
+    "ler-01": {
+      "title": "Narrativa",
+      "intro": "La narrativa enseña mostrando. En Rut, sigue lo que hace cada persona antes de buscar la lección.",
+      "hookNote": "Nadie explica la lealtad de Rut: la historia la muestra. Fíjate en las decisiones de cada personaje.",
+      "centralInsight": "La narrativa enseña mostrando, no explicando",
+      "objective": "Leer una historia bíblica por lo que sucede en ella."
+    },
+    "ler-02": {
+      "title": "Ley",
+      "intro": "La ley fue dada a un pueblo que Dios ya había liberado. Lee los mandamientos recordando Egipto.",
+      "hookNote": "Antes de \"no harás\", Dios dijo \"yo te saqué de Egipto\". La ley muestra cómo vive un pueblo liberado.",
+      "centralInsight": "La ley viene después de la liberación",
+      "objective": "Leer la ley como respuesta a la gracia, no como su precio."
+    },
+    "ler-03": {
+      "title": "Poesía",
+      "intro": "La poesía habla con imágenes y repeticiones. En el Salmo 1, mira el árbol y la paja.",
+      "hookNote": "Un verso repite al otro con otras palabras. La imagen dice más que una definición.",
+      "centralInsight": "La poesía habla con imágenes",
+      "objective": "Leer un salmo prestando atención a las imágenes y repeticiones."
+    },
+    "ler-04": {
+      "title": "Sabiduría",
+      "intro": "La sabiduría habla de la vida como suele ser. En Proverbios, la sabiduría clama en la calle.",
+      "hookNote": "Un proverbio es una verdad general, no una promesa con garantía. Pregunta: ¿en qué situación vale esto?",
+      "centralInsight": "Un proverbio es verdad general, no garantía",
+      "objective": "Leer la sabiduría con discernimiento."
+    },
+    "ler-05": {
+      "title": "Profecía",
+      "intro": "La profecía habló primero a un pueblo real. Isaías consuela a Jerusalén después del castigo.",
+      "hookNote": "Primero pregunta qué oyó Jerusalén. Después mira cómo la voz en el desierto apunta a Cristo.",
+      "centralInsight": "La profecía habló primero a quien la oyó",
+      "objective": "Leer la profecía en su tiempo antes de aplicarla."
+    },
+    "ler-06": {
+      "title": "Evangelio",
+      "intro": "El evangelio es un relato con testigos, escrito para mostrar quién es Jesús. Lucas lo investigó todo.",
+      "hookNote": "Fíjate en lo que el ángel dice del niño: cada escena del evangelio responde quién es Jesús.",
+      "centralInsight": "Todo evangelio muestra quién es Jesús",
+      "objective": "Leer un evangelio preguntando qué revela la escena sobre Jesús."
+    },
+    "ler-07": {
+      "title": "Carta",
+      "intro": "Una carta tiene quien escribe, quien lee y un motivo. Pablo escribe a una iglesia que ama.",
+      "hookNote": "Pablo agradece y ora por la iglesia de Filipos. Lee sabiendo quién escribe, a quién y por qué.",
+      "centralInsight": "Una carta se lee entera, con quien escribe y a quién",
+      "objective": "Leer una carta por la situación de quien escribe y de quien recibe."
+    },
+    "ler-08": {
+      "title": "Visión",
+      "intro": "Apocalipsis es una visión llena de figuras, escrita a siete iglesias reales. Juan empieza como en una carta.",
+      "hookNote": "Las figuras no son un código secreto: el libro da las claves. Y todo gira en torno a Jesús, que viene.",
+      "centralInsight": "Figuras con clave, no código secreto",
+      "objective": "Leer el Apocalipsis por las claves que él mismo da."
+    },
+    "como-ler-boss": {
+      "title": "Travesía: toda la Escritura",
+      "intro": "Ocho maneras de hablar, una sola fuente. Es hora de leer cada parte como corresponde.",
+      "hookNote": "Toda la Escritura es inspirada por Dios: narrativa, ley, poesía, sabiduría, profecía, evangelio, carta y visión.",
+      "centralInsight": "Cada parte habla a su manera, y toda viene de Dios",
+      "objective": "Reconocer cada género y saber cómo leerlo."
     }
   }
 }

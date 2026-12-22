@@ -9,6 +9,11 @@
  *     chegam ao usuário na próxima versão do app;
  *   - sobe `content_meta/catalog.version` para os apps buscarem o catálogo.
  *
+ * Uma cena pode ter banco próprio em vez de origem (`own: { type, hookRef }`,
+ * ex.: a Travessia): usa admin/v3/<slug>/questions_v3.json, section = slug da
+ * cena, e o texto JFAAL de `hookRef`. Publique esse banco antes, com
+ * publish_pilot_v3.mjs --trail <slug>. `unlockAfter` (opcional) passa adiante.
+ *
  * Confere antes de gravar: a cena de origem existe no catálogo e tem
  * perguntas nos três modos em admin/v3/<trilha>/questions_v3.json; todo
  * texto existe nas três línguas; nenhum slug de cena já é usado por outra
@@ -22,6 +27,7 @@ import { createRequire } from 'module';
 import { existsSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, join, resolve } from 'path';
 import { fileURLToPath } from 'url';
+import { passageText } from './_jfaal.mjs';
 
 const require = createRequire(import.meta.url);
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -83,14 +89,13 @@ function build(spec, idx) {
       color: spec.color,
       realm: spec.realm,
       category: spec.category,
+      ...(spec.unlockAfter ? { unlockAfter: spec.unlockAfter } : {}),
       isActive: true,
       modules: spec.modules.map((mod, i) => ({
         title: text(mod.title, lang, `etapa ${i + 1}`),
         icon: mod.icon,
         missions: mod.scenes.map((sc) => {
           const where = `${sc.slug}`;
-          const origin = idx.scenes.get(`${sc.from.trail}/${sc.from.section}`);
-          if (!origin) throw new Error(`${where}: cena de origem ${sc.from.trail}/${sc.from.section} não está no catálogo`);
           if (lang === 'pt') {
             if (seen.has(sc.slug)) throw new Error(`${where}: slug repetido na especificação`);
             seen.add(sc.slug);
@@ -98,16 +103,33 @@ function build(spec, idx) {
               throw new Error(`${where}: slug já usado por outra trilha`);
             }
           }
-          const m = origin.mission;
-          const scene = {
-            slug: sc.slug,
-            type: 'lesson',
-            stepsReward: sc.stepsReward ?? 60,
-            hookRef: m.hookRef,
-            bankSection: sc.from.section,
-            bankTrailSlug: sc.from.trail,
-          };
-          if (m.hookVerse) scene.hookVerse = m.hookVerse;
+          let scene;
+          if (sc.own) {
+            const verse = passageText(sc.own.hookRef);
+            if (!verse) throw new Error(`${where}: hookRef sem texto JFAAL "${sc.own.hookRef}"`);
+            scene = {
+              slug: sc.slug,
+              type: sc.own.type || 'lesson',
+              stepsReward: sc.stepsReward ?? 60,
+              hookRef: sc.own.hookRef,
+              hookVerse: verse,
+              bankSection: sc.slug,
+              bankTrailSlug: spec.slug,
+            };
+          } else {
+            const origin = idx.scenes.get(`${sc.from.trail}/${sc.from.section}`);
+            if (!origin) throw new Error(`${where}: cena de origem ${sc.from.trail}/${sc.from.section} não está no catálogo`);
+            const m = origin.mission;
+            scene = {
+              slug: sc.slug,
+              type: 'lesson',
+              stepsReward: sc.stepsReward ?? 60,
+              hookRef: m.hookRef,
+              bankSection: sc.from.section,
+              bankTrailSlug: sc.from.trail,
+            };
+            if (m.hookVerse) scene.hookVerse = m.hookVerse;
+          }
           for (const k of TEXTS) scene[k] = text(sc[k], lang, `${where}.${k}`);
           return scene;
         }),
@@ -152,7 +174,7 @@ async function main() {
   const docs = build(spec, idx);
   const pt = docs.pt;
 
-  console.log(`${pt.title} (${spec.slug}) · ${spec.realm}/${spec.category} · order ${spec.order}`);
+  console.log(`${pt.title} (${spec.slug}) · ${spec.realm}/${spec.category} · order ${spec.order}${spec.unlockAfter ? ` · abre depois de ${spec.unlockAfter}` : ''}`);
   let problems = 0;
   for (const mod of pt.modules) {
     console.log(`\n${mod.icon} ${mod.title}`);
@@ -161,7 +183,7 @@ async function main() {
       const counts = n ? MODES.map((d) => n[d]).join('/') : 'sem banco local';
       const low = !n || MODES.some((d) => n[d] < 6);
       if (low) problems++;
-      console.log(`  ${m.slug} ${m.title} ← ${m.bankTrailSlug}/${m.bankSection} · ${m.hookRef} · banco ${counts}${low ? '  ⚠' : ''}`);
+      console.log(`  ${m.slug} [${m.type}] ${m.title} ← ${m.bankTrailSlug}/${m.bankSection} · ${m.hookRef} · banco ${counts}${low ? '  ⚠' : ''}`);
     }
   }
   if (problems) throw new Error(`${problems} cena(s) sem 6 perguntas em cada modo`);

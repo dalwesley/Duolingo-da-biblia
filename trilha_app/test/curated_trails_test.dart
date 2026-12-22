@@ -4,6 +4,7 @@ import 'package:trilha_app/data/trail_art.dart';
 import 'package:trilha_app/models/trail.dart';
 import 'package:trilha_app/models/trail_catalog.dart';
 import 'package:trilha_app/utils/plus_access.dart';
+import 'package:trilha_app/utils/trail_progress.dart';
 
 /// A Promessa como vem do Firestore (content_trails/a-promessa), resumida.
 Trail _promiseFixture() {
@@ -52,6 +53,7 @@ Trail _promiseFixture() {
 
 void main() {
   group('Culpa e perdão', _guiltTests);
+  group('Como ler a Bíblia', _howToReadTests);
   final promise = _promiseFixture();
   setUp(() => CuratedTrails.attach([promise]));
 
@@ -148,5 +150,59 @@ void _guiltTests() {
   test('fica em Paz no dia, grátis e depois de Ansiedade', () {
     expect(guilt.journey, TrailJourney.pazNoDia);
     expect(PlusAccess.trailInPlus(guilt), isFalse);
+  });
+}
+
+/// Como ler a Bíblia: segunda trilha de Entender a Bíblia, aberta só depois
+/// dela (Entender a Bíblia é de um motivo só e não entra na fila do card).
+void _howToReadTests() {
+  Trail trail(String slug, List<String> scenes, {String? unlockAfter}) =>
+      Trail.fromJson({
+        'slug': slug,
+        'title': slug,
+        'description': '',
+        'icon': '📜',
+        'realm': 'vida-crista',
+        'category': 'entender-a-biblia',
+        'unlockAfter': ?unlockAfter,
+        'modules': [
+          {
+            'title': 'm',
+            'icon': '📜',
+            'missions': [
+              for (final s in scenes)
+                {
+                  'slug': s,
+                  'title': s,
+                  'type': 'lesson',
+                  'hookRef': 'Salmos 1:1',
+                },
+            ],
+          },
+        ],
+      });
+  final entry = trail('entender-a-biblia', [
+    'entrada-biblia-01',
+    'entrada-biblia-02',
+  ]);
+  final howTo = trail('como-ler-a-biblia', [
+    'ler-01',
+  ], unlockAfter: 'entender-a-biblia');
+
+  test('fica trancada até terminar Entender a Bíblia', () {
+    final all = [entry, howTo];
+    expect(howTo.journey, TrailJourney.entenderABiblia);
+    expect(PlusAccess.trailInPlus(howTo), isFalse);
+    expect(
+      TrailProgress.blockingTrail(howTo, all, ['entrada-biblia-01'])?.slug,
+      'entender-a-biblia',
+    );
+    expect(
+      TrailProgress.blockingTrail(howTo, all, [
+        'entrada-biblia-01',
+        'entrada-biblia-02',
+      ]),
+      isNull,
+    );
   });
 }

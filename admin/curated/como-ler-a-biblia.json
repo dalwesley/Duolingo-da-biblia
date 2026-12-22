@@ -1,0 +1,330 @@
+{
+  "slug": "como-ler-a-biblia",
+  "realm": "vida-crista",
+  "category": "entender-a-biblia",
+  "order": 1,
+  "unlockAfter": "entender-a-biblia",
+  "color": "#2F7D6D",
+  "icon": "🔎",
+  "title": {
+    "pt": "Como ler a Bíblia",
+    "en": "How to Read the Bible",
+    "es": "Cómo leer la Biblia"
+  },
+  "description": {
+    "pt": "Oito jeitos de a Bíblia falar, uma cena para cada: narrativa, lei, poesia, sabedoria, profecia, evangelho, carta e visão.",
+    "en": "Eight ways the Bible speaks, one scene for each: narrative, law, poetry, wisdom, prophecy, gospel, letter and vision.",
+    "es": "Ocho maneras en que habla la Biblia, una escena para cada una: narrativa, ley, poesía, sabiduría, profecía, evangelio, carta y visión."
+  },
+  "modules": [
+    {
+      "icon": "📜",
+      "title": {
+        "pt": "Antigo Testamento",
+        "en": "Old Testament",
+        "es": "Antiguo Testamento"
+      },
+      "scenes": [
+        {
+          "slug": "ler-01",
+          "from": {
+            "trail": "rute-cap",
+            "section": "rtc-01-volta-de-moabe"
+          },
+          "title": {
+            "pt": "Narrativa",
+            "en": "Narrative",
+            "es": "Narrativa"
+          },
+          "intro": {
+            "pt": "Narrativa ensina mostrando. Em Rute, siga o que as pessoas fazem antes de procurar a lição.",
+            "en": "Narrative teaches by showing. In Ruth, follow what people do before looking for the lesson.",
+            "es": "La narrativa enseña mostrando. En Rut, sigue lo que hace cada persona antes de buscar la lección."
+          },
+          "hookNote": {
+            "pt": "Ninguém explica a lealdade de Rute: a história mostra. Repare nas escolhas de cada personagem.",
+            "en": "No one explains Ruth's loyalty: the story shows it. Notice the choices each character makes.",
+            "es": "Nadie explica la lealtad de Rut: la historia la muestra. Fíjate en las decisiones de cada personaje."
+          },
+          "centralInsight": {
+            "pt": "Narrativa ensina mostrando, não explicando",
+            "en": "Narrative teaches by showing, not explaining",
+            "es": "La narrativa enseña mostrando, no explicando"
+          },
+          "objective": {
+            "pt": "Ler uma história bíblica pelo que acontece nela.",
+            "en": "Read a Bible story through what happens in it.",
+            "es": "Leer una historia bíblica por lo que sucede en ella."
+          }
+        },
+        {
+          "slug": "ler-02",
+          "from": {
+            "trail": "exodo-cap",
+            "section": "exc-19-as-palavras-do-sinai"
+          },
+          "title": {
+            "pt": "Lei",
+            "en": "Law",
+            "es": "Ley"
+          },
+          "intro": {
+            "pt": "A lei foi dada a um povo que Deus já tinha libertado. Leia os mandamentos lembrando o Egito.",
+            "en": "The law was given to a people God had already set free. Read the commandments remembering Egypt.",
+            "es": "La ley fue dada a un pueblo que Dios ya había liberado. Lee los mandamientos recordando Egipto."
+          },
+          "hookNote": {
+            "pt": "Antes de \"não farás\", Deus disse \"eu te tirei do Egito\". A lei mostra como vive um povo liberto.",
+            "en": "Before \"you shall not\", God said \"I brought you out of Egypt\". The law shows how a freed people lives.",
+            "es": "Antes de \"no harás\", Dios dijo \"yo te saqué de Egipto\". La ley muestra cómo vive un pueblo liberado."
+          },
+          "centralInsight": {
+            "pt": "A lei vem depois da libertação",
+            "en": "The law comes after the rescue",
+            "es": "La ley viene después de la liberación"
+          },
+          "objective": {
+            "pt": "Ler a lei como resposta à graça, não como preço dela.",
+            "en": "Read the law as a response to grace, not as its price.",
+            "es": "Leer la ley como respuesta a la gracia, no como su precio."
+          }
+        },
+        {
+          "slug": "ler-03",
+          "from": {
+            "trail": "salmos-cap",
+            "section": "slc-01-dois-caminhos"
+          },
+          "title": {
+            "pt": "Poesia",
+            "en": "Poetry",
+            "es": "Poesía"
+          },
+          "intro": {
+            "pt": "Poesia fala por imagens e repetições. No Salmo 1, veja a árvore e a palha.",
+            "en": "Poetry speaks through images and repetition. In Psalm 1, look at the tree and the chaff.",
+            "es": "La poesía habla con imágenes y repeticiones. En el Salmo 1, mira el árbol y la paja."
+          },
+          "hookNote": {
+            "pt": "Um verso repete o outro com outras palavras. A imagem diz mais que uma definição.",
+            "en": "One line repeats the other in different words. The image says more than a definition.",
+            "es": "Un verso repite al otro con otras palabras. La imagen dice más que una definición."
+          },
+          "centralInsight": {
+            "pt": "Poesia fala por imagens",
+            "en": "Poetry speaks in images",
+            "es": "La poesía habla con imágenes"
+          },
+          "objective": {
+            "pt": "Ler um salmo prestando atenção às imagens e às repetições.",
+            "en": "Read a psalm paying attention to images and repetition.",
+            "es": "Leer un salmo prestando atención a las imágenes y repeticiones."
+          }
+        },
+        {
+          "slug": "ler-04",
+          "from": {
+            "trail": "proverbios-cap",
+            "section": "pvc-01-a-sabedoria-clama"
+          },
+          "title": {
+            "pt": "Sabedoria",
+            "en": "Wisdom",
+            "es": "Sabiduría"
+          },
+          "intro": {
+            "pt": "Sabedoria fala da vida como ela costuma ser. Em Provérbios, a sabedoria grita na rua.",
+            "en": "Wisdom speaks of life as it usually goes. In Proverbs, wisdom cries out in the street.",
+            "es": "La sabiduría habla de la vida como suele ser. En Proverbios, la sabiduría clama en la calle."
+          },
+          "hookNote": {
+            "pt": "Provérbio é verdade geral, não promessa com garantia. Pergunte: em que situação isto vale?",
+            "en": "A proverb is a general truth, not a guaranteed promise. Ask: in what situation does this apply?",
+            "es": "Un proverbio es una verdad general, no una promesa con garantía. Pregunta: ¿en qué situación vale esto?"
+          },
+          "centralInsight": {
+            "pt": "Provérbio é verdade geral, não garantia",
+            "en": "A proverb is a general truth, not a guarantee",
+            "es": "Un proverbio es verdad general, no garantía"
+          },
+          "objective": {
+            "pt": "Ler a sabedoria com discernimento.",
+            "en": "Read wisdom with discernment.",
+            "es": "Leer la sabiduría con discernimiento."
+          }
+        },
+        {
+          "slug": "ler-05",
+          "from": {
+            "trail": "isaias-cap",
+            "section": "isc-40-consolai-o-meu-povo"
+          },
+          "title": {
+            "pt": "Profecia",
+            "en": "Prophecy",
+            "es": "Profecía"
+          },
+          "intro": {
+            "pt": "Profecia falou primeiro a um povo real. Isaías consola Jerusalém depois do castigo.",
+            "en": "Prophecy first spoke to a real people. Isaiah comforts Jerusalem after the punishment.",
+            "es": "La profecía habló primero a un pueblo real. Isaías consuela a Jerusalén después del castigo."
+          },
+          "hookNote": {
+            "pt": "Primeiro pergunte o que Jerusalém ouviu. Depois veja como a voz no deserto aponta para Cristo.",
+            "en": "First ask what Jerusalem heard. Then see how the voice in the wilderness points to Christ.",
+            "es": "Primero pregunta qué oyó Jerusalén. Después mira cómo la voz en el desierto apunta a Cristo."
+          },
+          "centralInsight": {
+            "pt": "Profecia falou primeiro a quem ouviu",
+            "en": "Prophecy spoke first to those who heard it",
+            "es": "La profecía habló primero a quien la oyó"
+          },
+          "objective": {
+            "pt": "Ler a profecia no tempo dela antes de aplicá-la.",
+            "en": "Read prophecy in its own time before applying it.",
+            "es": "Leer la profecía en su tiempo antes de aplicarla."
+          }
+        }
+      ]
+    },
+    {
+      "icon": "✝️",
+      "title": {
+        "pt": "Novo Testamento",
+        "en": "New Testament",
+        "es": "Nuevo Testamento"
+      },
+      "scenes": [
+        {
+          "slug": "ler-06",
+          "from": {
+            "trail": "lucas-cap",
+            "section": "lcc-01-o-anjo-e-maria"
+          },
+          "title": {
+            "pt": "Evangelho",
+            "en": "Gospel",
+            "es": "Evangelio"
+          },
+          "intro": {
+            "pt": "Evangelho é relato com testemunhas, escrito para mostrar quem é Jesus. Lucas investigou tudo.",
+            "en": "A gospel is an account from witnesses, written to show who Jesus is. Luke investigated everything.",
+            "es": "El evangelio es un relato con testigos, escrito para mostrar quién es Jesús. Lucas lo investigó todo."
+          },
+          "hookNote": {
+            "pt": "Repare no que o anjo diz sobre o menino: cada cena do evangelho responde quem é Jesus.",
+            "en": "Notice what the angel says about the child: every gospel scene answers who Jesus is.",
+            "es": "Fíjate en lo que el ángel dice del niño: cada escena del evangelio responde quién es Jesús."
+          },
+          "centralInsight": {
+            "pt": "Todo evangelho mostra quem é Jesus",
+            "en": "Every gospel shows who Jesus is",
+            "es": "Todo evangelio muestra quién es Jesús"
+          },
+          "objective": {
+            "pt": "Ler um evangelho perguntando o que a cena revela sobre Jesus.",
+            "en": "Read a gospel asking what the scene reveals about Jesus.",
+            "es": "Leer un evangelio preguntando qué revela la escena sobre Jesús."
+          }
+        },
+        {
+          "slug": "ler-07",
+          "from": {
+            "trail": "filipenses-cap",
+            "section": "flc-01-obra-comecada"
+          },
+          "title": {
+            "pt": "Carta",
+            "en": "Letter",
+            "es": "Carta"
+          },
+          "intro": {
+            "pt": "Carta tem quem escreve, quem lê e um motivo. Paulo escreve a uma igreja que ama.",
+            "en": "A letter has a writer, readers and a reason. Paul writes to a church he loves.",
+            "es": "Una carta tiene quien escribe, quien lee y un motivo. Pablo escribe a una iglesia que ama."
+          },
+          "hookNote": {
+            "pt": "Paulo agradece e ora pela igreja de Filipos. Leia sabendo quem escreve, para quem e por quê.",
+            "en": "Paul gives thanks and prays for the church in Philippi. Read knowing who writes, to whom and why.",
+            "es": "Pablo agradece y ora por la iglesia de Filipos. Lee sabiendo quién escribe, a quién y por qué."
+          },
+          "centralInsight": {
+            "pt": "Carta se lê inteira, com quem escreve e para quem",
+            "en": "A letter is read whole, with its writer and readers",
+            "es": "Una carta se lee entera, con quien escribe y a quién"
+          },
+          "objective": {
+            "pt": "Ler uma carta pela situação de quem escreve e de quem recebe.",
+            "en": "Read a letter through the situation of its writer and readers.",
+            "es": "Leer una carta por la situación de quien escribe y de quien recibe."
+          }
+        },
+        {
+          "slug": "ler-08",
+          "from": {
+            "trail": "apocalipse-cap",
+            "section": "apc-01-graca-das-sete-igrejas"
+          },
+          "title": {
+            "pt": "Visão",
+            "en": "Vision",
+            "es": "Visión"
+          },
+          "intro": {
+            "pt": "Apocalipse é visão cheia de figuras, escrita a sete igrejas reais. João começa como numa carta.",
+            "en": "Revelation is a vision full of images, written to seven real churches. John begins as in a letter.",
+            "es": "Apocalipsis es una visión llena de figuras, escrita a siete iglesias reales. Juan empieza como en una carta."
+          },
+          "hookNote": {
+            "pt": "Figuras não são código secreto: o livro dá as chaves. E tudo gira em torno de Jesus, que vem.",
+            "en": "Images are not a secret code: the book gives the keys. And everything turns on Jesus, who is coming.",
+            "es": "Las figuras no son un código secreto: el libro da las claves. Y todo gira en torno a Jesús, que viene."
+          },
+          "centralInsight": {
+            "pt": "Figuras com chave, não código secreto",
+            "en": "Images with keys, not a secret code",
+            "es": "Figuras con clave, no código secreto"
+          },
+          "objective": {
+            "pt": "Ler o Apocalipse pelas chaves que ele mesmo dá.",
+            "en": "Read Revelation through the keys it gives itself.",
+            "es": "Leer el Apocalipsis por las claves que él mismo da."
+          }
+        },
+        {
+          "slug": "como-ler-boss",
+          "own": {
+            "type": "boss",
+            "hookRef": "2 Timóteo 3:16–17"
+          },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: toda a Escritura",
+            "en": "Crossing: all Scripture",
+            "es": "Travesía: toda la Escritura"
+          },
+          "intro": {
+            "pt": "Oito jeitos de falar, uma só fonte. Hora de ler cada parte do jeito certo.",
+            "en": "Eight ways of speaking, one source. Time to read each part the right way.",
+            "es": "Ocho maneras de hablar, una sola fuente. Es hora de leer cada parte como corresponde."
+          },
+          "hookNote": {
+            "pt": "Toda a Escritura é inspirada por Deus: narrativa, lei, poesia, sabedoria, profecia, evangelho, carta e visão.",
+            "en": "All Scripture is breathed out by God: narrative, law, poetry, wisdom, prophecy, gospel, letter and vision.",
+            "es": "Toda la Escritura es inspirada por Dios: narrativa, ley, poesía, sabiduría, profecía, evangelio, carta y visión."
+          },
+          "centralInsight": {
+            "pt": "Cada parte fala de um jeito, e toda vem de Deus",
+            "en": "Each part speaks its own way, and all comes from God",
+            "es": "Cada parte habla a su manera, y toda viene de Dios"
+          },
+          "objective": {
+            "pt": "Reconhecer cada gênero e saber como lê-lo.",
+            "en": "Recognize each genre and know how to read it.",
+            "es": "Reconocer cada género y saber cómo leerlo."
+          }
+        }
+      ]
+    }
+  ]
+}
