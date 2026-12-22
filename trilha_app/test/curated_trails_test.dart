@@ -53,7 +53,7 @@ Trail _promiseFixture() {
 
 void main() {
   group('Culpa e perdão', _guiltTests);
-  group('Segunda trilha do cartão', _secondTrailTests);
+  group('Trilhas dos Temas', _secondTrailTests);
   final promise = _promiseFixture();
   setUp(() => CuratedTrails.attach([promise]));
 
@@ -161,12 +161,13 @@ void _secondTrailTests() {
     List<String> scenes, {
     String? unlockAfter,
     String category = 'entender-a-biblia',
+    String realm = 'vida-crista',
   }) => Trail.fromJson({
     'slug': slug,
     'title': slug,
     'description': '',
     'icon': '📜',
-    'realm': 'vida-crista',
+    'realm': realm,
     'category': category,
     'unlockAfter': ?unlockAfter,
     'modules': [
@@ -230,5 +231,17 @@ void _secondTrailTests() {
       ]),
       isNull,
     );
+  });
+
+  test('Os sete sinais abre o cartão Parábolas e milagres, no Plus', () {
+    final signs = trail(
+      'os-sete-sinais',
+      ['sinais-01', 'sinais-02'],
+      category: 'parabolas-milagres',
+      realm: 'novo-testamento',
+    );
+    expect(signs.journey, TrailJourney.parabolasMilagres);
+    expect(PlusAccess.trailInPlus(signs), isTrue);
+    expect(TrailProgress.blockingTrail(signs, [signs], const []), isNull);
   });
 }

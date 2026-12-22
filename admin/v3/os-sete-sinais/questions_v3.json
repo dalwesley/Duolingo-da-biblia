@@ -1,0 +1,4079 @@
+[
+  {
+    "id": "os-sete-sinais-sem-sinais-02-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em João 4:50, o oficial espera ver o filho curado para só então ir embora",
+    "prompt": "Em João 4:50, o oficial espera ver o filho curado para só então ir embora",
+    "cue": "Em João 4:50, o oficial espera ver o filho curado para só então ir embora",
+    "verseRef": "João 4:50",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "o homem creu na palavra que Jesus lhe falou e partiu",
+    "feedbackCorrect": "O pai confia na palavra e vai embora antes de ver.",
+    "feedbackWrong": {
+      "true": "Ele creu na palavra e partiu sem ter visto o filho."
+    },
+    "hint": "Veja o que o homem faz logo depois de ouvir Jesus.",
+    "learningObjective": "Observar a resposta do pai à palavra de Jesus.",
+    "evidence": [
+      "João 4:50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-02-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 4:52, toque o que deixou o menino na sétima hora.",
+    "prompt": "Em João 4:52, toque o que deixou o menino na sétima hora.",
+    "cue": "Em João 4:52, toque o que deixou o menino na sétima hora.",
+    "verseRef": "João 4:52",
+    "passageText": "Perguntou-lhes a que hora o seu filho se sentira melhor, e informaram-no: Ontem, à sétima hora, a febre o deixou.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ontem"
+      },
+      {
+        "id": "b",
+        "text": "hora"
+      },
+      {
+        "id": "c",
+        "text": "febre"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "à sétima hora, a febre o deixou",
+    "feedbackCorrect": "A febre foi embora: o menino que estava à morte melhorou.",
+    "feedbackWrong": {
+      "a": "Ontem diz o dia; o que deixou o menino é outra palavra.",
+      "b": "A hora marca quando aconteceu; o que deixou o menino é outra palavra."
+    },
+    "hint": "Era o mal que prendia o menino na cama.",
+    "learningObjective": "Observar o que mudou na casa do oficial.",
+    "evidence": [
+      "João 4:52"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-02-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo João 4:46, onde estava o filho doente do oficial?",
+    "prompt": "Segundo João 4:46, onde estava o filho doente do oficial?",
+    "cue": "Segundo João 4:46, onde estava o filho doente do oficial?",
+    "verseRef": "João 4:46",
+    "passageText": "Mais uma vez, Jesus voltou a Caná da Galileia, onde havia transformado água em vinho. Havia ali um oficial do rei, cujo filho estava doente em Cafarnaum.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em Caná da Galileia"
+      },
+      {
+        "id": "b",
+        "text": "Em Nazaré"
+      },
+      {
+        "id": "c",
+        "text": "Em Cafarnaum"
+      },
+      {
+        "id": "d",
+        "text": "Em Jerusalém"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "cujo filho estava doente em Cafarnaum",
+    "feedbackCorrect": "O filho estava em Cafarnaum, longe de Caná, onde Jesus estava.",
+    "feedbackWrong": {
+      "a": "Caná é onde Jesus estava; o filho estava em outra cidade.",
+      "b": "O verso não fala de Nazaré; diz Cafarnaum.",
+      "d": "Jerusalém fica na Judeia; o filho estava na Galileia, em Cafarnaum."
+    },
+    "hint": "Veja o nome da cidade no fim do verso.",
+    "learningObjective": "Observar a distância entre Jesus e o menino.",
+    "evidence": [
+      "João 4:46"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-02-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 4:50 na ordem do texto.",
+    "prompt": "Monte João 4:50 na ordem do texto.",
+    "cue": "Monte João 4:50 na ordem do texto.",
+    "verseRef": "João 4:50",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "E o homem creu na palavra que Jesus lhe falou"
+      },
+      {
+        "id": "b",
+        "text": "e partiu"
+      },
+      {
+        "id": "c",
+        "text": "Disse-lhe Jesus: Vai, teu filho vive"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "E o homem creu na palavra que Jesus lhe falou",
+    "feedbackCorrect": "Jesus fala, o homem crê e vai: a fé responde à palavra.",
+    "feedbackWrong": {
+      "default": "A palavra de Jesus vem primeiro; a fé e a partida respondem a ela."
+    },
+    "hint": "A fé do pai responde à palavra.",
+    "learningObjective": "Reconhecer a sequência de João 4:50.",
+    "evidence": [
+      "João 4:50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-02-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em João 4:54, que número João dá a este sinal?",
+    "prompt": "Em João 4:54, que número João dá a este sinal?",
+    "cue": "Em João 4:54, que número João dá a este sinal?",
+    "verseRef": "João 4:54",
+    "passageText": "Jesus realizou este segundo sinal ao ir da Judeia para a Galileia.",
+    "template": "Jesus realizou este ___ sinal ao ir da Judeia para a Galileia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "segundo"
+      },
+      {
+        "id": "b",
+        "text": "primeiro"
+      },
+      {
+        "id": "c",
+        "text": "último"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Jesus realizou este segundo sinal",
+    "feedbackCorrect": "Segundo sinal: o primeiro foi a água em vinho, também em Caná.",
+    "feedbackWrong": {
+      "b": "O primeiro foi a água em vinho (2:11).",
+      "c": "Ainda virão outros sinais; este é o segundo."
+    },
+    "hint": "Lembre do sinal que veio antes, em Caná.",
+    "learningObjective": "Observar que João conta os sinais.",
+    "evidence": [
+      "João 4:54"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-02-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que João 4:49 mostra?",
+    "prompt": "Diante disso, o que João 4:49 mostra?",
+    "cue": "Diante disso, o que João 4:49 mostra?",
+    "verseRef": "João 4:49",
+    "passageText": "O oficial pediu-lhe: Senhor, desça antes que meu filho morra.",
+    "passageA": {
+      "ref": "João 4:49",
+      "text": "O oficial pediu-lhe: Senhor, desça antes que meu filho morra."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "O filho do oficial estava em Cafarnaum, longe de Caná, onde Jesus estava."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "O pai pede que Jesus cure de longe"
+      },
+      {
+        "id": "b",
+        "text": "O pai pensa que Jesus precisa estar lá"
+      },
+      {
+        "id": "c",
+        "text": "O pai desiste de pedir ajuda a Jesus"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "desça antes que meu filho morra",
+    "feedbackCorrect": "O pai pede que Jesus desça: acha que precisa ir até o menino.",
+    "feedbackWrong": {
+      "a": "Ele pede que Jesus desça até Cafarnaum.",
+      "c": "Ele insiste: Senhor, desça antes que meu filho morra."
+    },
+    "hint": "Veja o verbo que o pai usa para pedir.",
+    "learningObjective": "Ligar o pedido do pai à distância.",
+    "evidence": [
+      "João 4:49"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em João 4:53, a fé do oficial alcança também a sua família",
+    "prompt": "Em João 4:53, a fé do oficial alcança também a sua família",
+    "cue": "Em João 4:53, a fé do oficial alcança também a sua família",
+    "verseRef": "João 4:53",
+    "passageText": "Entendeu, portanto, o pai que era aquela precisamente a hora em que Jesus lhe dissera: \"Teu filho vive\"; e creu ele e toda a sua casa.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "creu ele e toda a sua casa",
+    "feedbackCorrect": "A fé do pai chega a toda a casa.",
+    "feedbackWrong": {
+      "false": "O verso diz: creu ele e toda a sua casa."
+    },
+    "hint": "Veja quem mais creu no fim do verso.",
+    "learningObjective": "Entender o alcance da fé do oficial.",
+    "evidence": [
+      "João 4:53"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 4:50, toque a palavra que diz em que o homem confiou.",
+    "prompt": "Em João 4:50, toque a palavra que diz em que o homem confiou.",
+    "cue": "Em João 4:50, toque a palavra que diz em que o homem confiou.",
+    "verseRef": "João 4:50",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "filho"
+      },
+      {
+        "id": "b",
+        "text": "palavra"
+      },
+      {
+        "id": "c",
+        "text": "partiu"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "o homem creu na palavra que Jesus lhe falou",
+    "feedbackCorrect": "Ele não viu nada: confiou só na palavra de Jesus.",
+    "feedbackWrong": {
+      "a": "O filho é por quem ele pede; a confiança está em outra coisa.",
+      "c": "Partir é o que ele faz porque confiou."
+    },
+    "hint": "Ele não tinha visto nada, só ouvido.",
+    "learningObjective": "Entender em que a fé do pai se apoia.",
+    "evidence": [
+      "João 4:50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Em João 4:48, o que Jesus questiona ao falar de sinais e prodígios?",
+    "prompt": "Em João 4:48, o que Jesus questiona ao falar de sinais e prodígios?",
+    "cue": "Em João 4:48, o que Jesus questiona ao falar de sinais e prodígios?",
+    "verseRef": "João 4:48",
+    "passageText": "Então Jesus lhe disse: Se acaso não virdes sinais e prodígios, de modo nenhum crereis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O costume de orar em voz alta na rua"
+      },
+      {
+        "id": "b",
+        "text": "O pedido do pai, por ser grande demais"
+      },
+      {
+        "id": "c",
+        "text": "Uma fé que só crê se vir algo espantoso"
+      },
+      {
+        "id": "d",
+        "text": "A falta de dinheiro para pagar a cura"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Se acaso não virdes sinais e prodígios, de modo nenhum crereis",
+    "feedbackCorrect": "Jesus quer fé nele, não só vontade de ver prodígios.",
+    "feedbackWrong": {
+      "a": "Não há oração na rua aqui; Jesus fala de sinais e fé.",
+      "b": "Jesus atende o pedido; o que ele questiona é a fé que só quer ver.",
+      "d": "Ninguém fala de pagamento; Jesus fala de ver para crer."
+    },
+    "hint": "Note a condição que vem com \"Se acaso\".",
+    "learningObjective": "Entender a fé que Jesus procura.",
+    "evidence": [
+      "João 4:48"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 4:51–52.",
+    "prompt": "Ponha em ordem o que acontece em João 4:51–52.",
+    "cue": "Ponha em ordem o que acontece em João 4:51–52.",
+    "verseRef": "João 4:51–52",
+    "passageText": "E, enquanto descia, encontrou seus servos que vieram ao seu encontro e lhe anunciaram que o seu filho vivia. Perguntou-lhes a que hora o seu filho se sentira melhor, e informaram-no: Ontem, à sétima hora, a febre o deixou.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O pai pergunta a hora da melhora"
+      },
+      {
+        "id": "b",
+        "text": "O pai encontra os servos no caminho"
+      },
+      {
+        "id": "c",
+        "text": "Os servos dizem que o menino vive"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "Perguntou-lhes a que hora o seu filho se sentira melhor",
+    "feedbackCorrect": "A notícia vem pelo caminho, e o pai quer saber a hora.",
+    "feedbackWrong": {
+      "default": "Os servos encontram o pai, dão a notícia, e ele pergunta a hora."
+    },
+    "hint": "O pai quer saber se foi coincidência.",
+    "learningObjective": "Entender como a notícia chega ao pai.",
+    "evidence": [
+      "João 4:51–52"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em João 4:47, como o oficial pede a Jesus pelo filho?",
+    "prompt": "Em João 4:47, como o oficial pede a Jesus pelo filho?",
+    "cue": "Em João 4:47, como o oficial pede a Jesus pelo filho?",
+    "verseRef": "João 4:47",
+    "passageText": "Ouvindo que Jesus viera da Judeia para a Galileia, ele foi ao encontro de Jesus e lhe implorou que descesse e curasse seu filho, que estava à morte.",
+    "template": "Ouvindo que Jesus viera da Judeia para a Galileia, ele foi ao encontro de Jesus e lhe ___ que descesse e curasse seu filho, que estava à morte.",
+    "options": [
+      {
+        "id": "a",
+        "text": "implorou"
+      },
+      {
+        "id": "b",
+        "text": "ordenou"
+      },
+      {
+        "id": "c",
+        "text": "proibiu"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "lhe implorou que descesse e curasse seu filho",
+    "feedbackCorrect": "Um homem do rei implora: diante da morte, o cargo não vale nada.",
+    "feedbackWrong": {
+      "b": "Ele não manda em Jesus: implora.",
+      "c": "Não há proibição; há um pai suplicando."
+    },
+    "hint": "Pense em como um pai desesperado pede.",
+    "learningObjective": "Entender a situação do oficial.",
+    "evidence": [
+      "João 4:47"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-02-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como João 4:54 e João 2:11 se ligam?",
+    "prompt": "Como João 4:54 e João 2:11 se ligam?",
+    "cue": "Como João 4:54 e João 2:11 se ligam?",
+    "verseRef": "João 4:54",
+    "passageText": "Jesus realizou este segundo sinal ao ir da Judeia para a Galileia.",
+    "passageA": {
+      "ref": "João 4:54",
+      "text": "Jesus realizou este segundo sinal ao ir da Judeia para a Galileia."
+    },
+    "passageB": {
+      "ref": "João 2:11",
+      "text": "Jesus deu início a seus sinais em Caná da Galileia, manifestando sua glória; e seus discípulos creram nele."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Os dois sinais acontecem em Caná"
+      },
+      {
+        "id": "b",
+        "text": "Os dois são o primeiro sinal"
+      },
+      {
+        "id": "c",
+        "text": "Nenhum dos dois leva à fé"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "este segundo sinal",
+    "feedbackCorrect": "João conta: primeiro sinal em Caná, segundo também a partir de Caná.",
+    "feedbackWrong": {
+      "b": "João numera: um é o primeiro, o outro o segundo.",
+      "c": "Nos dois, alguém crê: os discípulos e a casa do oficial."
+    },
+    "hint": "Compare o lugar e a contagem dos dois sinais.",
+    "learningObjective": "Ligar os dois primeiros sinais de João.",
+    "evidence": [
+      "João 4:54"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em João 4:48, Jesus se recusa a ajudar o oficial por causa da fé fraca dele",
+    "prompt": "Em João 4:48, Jesus se recusa a ajudar o oficial por causa da fé fraca dele",
+    "cue": "Em João 4:48, Jesus se recusa a ajudar o oficial por causa da fé fraca dele",
+    "verseRef": "João 4:48",
+    "passageText": "Então Jesus lhe disse: Se acaso não virdes sinais e prodígios, de modo nenhum crereis.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "Se acaso não virdes sinais e prodígios",
+    "feedbackCorrect": "Jesus questiona a fé que só quer ver, mas cura o filho logo depois.",
+    "feedbackWrong": {
+      "true": "Jesus questiona, mas não recusa: dois versos depois diz \"teu filho vive\"."
+    },
+    "hint": "Veja o que Jesus diz ao pai logo em seguida.",
+    "learningObjective": "Interpretar a frase dura de Jesus.",
+    "evidence": [
+      "João 4:48"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 4:53, toque a palavra que mostra que a cura não foi coincidência.",
+    "prompt": "Em João 4:53, toque a palavra que mostra que a cura não foi coincidência.",
+    "cue": "Em João 4:53, toque a palavra que mostra que a cura não foi coincidência.",
+    "verseRef": "João 4:53",
+    "passageText": "Entendeu, portanto, o pai que era aquela precisamente a hora em que Jesus lhe dissera: \"Teu filho vive\"; e creu ele e toda a sua casa.",
+    "options": [
+      {
+        "id": "a",
+        "text": "pai"
+      },
+      {
+        "id": "b",
+        "text": "precisamente"
+      },
+      {
+        "id": "c",
+        "text": "casa"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "era aquela precisamente a hora em que Jesus lhe dissera",
+    "feedbackCorrect": "A mesma hora exata: a palavra de Jesus curou de longe.",
+    "feedbackWrong": {
+      "a": "Pai é quem confere; a exatidão vem em outra palavra.",
+      "c": "A casa é quem crê; a hora exata vem marcada por outra palavra."
+    },
+    "hint": "Procure a palavra que marca a hora exata.",
+    "learningObjective": "Interpretar a confirmação do sinal.",
+    "evidence": [
+      "João 4:53"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "O oficial creu antes de ver o filho. O que isso ensina sobre a fé?",
+    "prompt": "O oficial creu antes de ver o filho. O que isso ensina sobre a fé?",
+    "cue": "O oficial creu antes de ver o filho. O que isso ensina sobre a fé?",
+    "verseRef": "João 4:50",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que a fé obriga Deus a fazer o que pedimos"
+      },
+      {
+        "id": "b",
+        "text": "Que a fé verdadeira nunca sente medo algum"
+      },
+      {
+        "id": "c",
+        "text": "Que a fé só vale quando se vê um prodígio"
+      },
+      {
+        "id": "d",
+        "text": "Que a fé confia na palavra antes do resultado"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "evidenceSpan": "o homem creu na palavra que Jesus lhe falou e partiu",
+    "feedbackCorrect": "Fé é tomar a estrada só com a palavra de Jesus.",
+    "feedbackWrong": {
+      "a": "Jesus não desce como o pai pediu; faz do jeito dele.",
+      "b": "O pai estava aflito; mesmo assim confiou e partiu.",
+      "c": "É o contrário: o pai creu antes de ver."
+    },
+    "hint": "Pense no caminho de volta, sem notícia nenhuma.",
+    "learningObjective": "Interpretar a fé do oficial.",
+    "evidence": [
+      "João 4:50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o caminho da fé em João 4:49–50.",
+    "prompt": "Ponha em ordem o caminho da fé em João 4:49–50.",
+    "cue": "Ponha em ordem o caminho da fé em João 4:49–50.",
+    "verseRef": "João 4:49–50",
+    "passageText": "O oficial pediu-lhe: Senhor, desça antes que meu filho morra. Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O pai confia nessa palavra"
+      },
+      {
+        "id": "b",
+        "text": "O pai insiste no pedido"
+      },
+      {
+        "id": "c",
+        "text": "O pai começa a viagem de volta"
+      },
+      {
+        "id": "d",
+        "text": "Jesus responde com uma palavra"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "correctAnswer": "b,d,a,c",
+    "evidenceSpan": "Vai, teu filho vive",
+    "feedbackCorrect": "Pedido, palavra, fé e estrada: a fé do pai anda.",
+    "feedbackWrong": {
+      "default": "O pai insiste, Jesus fala, o pai crê e só então parte."
+    },
+    "hint": "A fé do pai cresce no meio da conversa.",
+    "learningObjective": "Interpretar o movimento da fé.",
+    "evidence": [
+      "João 4:49–50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em João 4:53, até onde chega a fé do oficial?",
+    "prompt": "Em João 4:53, até onde chega a fé do oficial?",
+    "cue": "Em João 4:53, até onde chega a fé do oficial?",
+    "verseRef": "João 4:53",
+    "passageText": "Entendeu, portanto, o pai que era aquela precisamente a hora em que Jesus lhe dissera: \"Teu filho vive\"; e creu ele e toda a sua casa.",
+    "template": "Entendeu, portanto, o pai que era aquela precisamente a hora em que Jesus lhe dissera: \"Teu filho vive\"; e creu ele e toda a sua ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "rua"
+      },
+      {
+        "id": "b",
+        "text": "cidade"
+      },
+      {
+        "id": "c",
+        "text": "casa"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "creu ele e toda a sua casa",
+    "feedbackCorrect": "A fé de um pai alcança toda a casa.",
+    "feedbackWrong": {
+      "a": "A fé chega à família inteira, a casa.",
+      "b": "O verso não fala da cidade; fala da casa do oficial."
+    },
+    "hint": "Pense na família e nos servos do oficial.",
+    "learningObjective": "Interpretar o fruto do sinal.",
+    "evidence": [
+      "João 4:53"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-02-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-02",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como João 4:50 e Salmos 107:20 se ligam?",
+    "prompt": "Como João 4:50 e Salmos 107:20 se ligam?",
+    "cue": "Como João 4:50 e Salmos 107:20 se ligam?",
+    "verseRef": "João 4:50",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu.",
+    "passageA": {
+      "ref": "João 4:50",
+      "text": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu."
+    },
+    "passageB": {
+      "ref": "Salmos 107:20",
+      "text": "Ele enviou a sua palavra e os sarou; livrou-os do que lhes era fatal."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Só a presença física cura"
+      },
+      {
+        "id": "b",
+        "text": "O salmo fala de remédios"
+      },
+      {
+        "id": "c",
+        "text": "A palavra enviada cura"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Vai, teu filho vive",
+    "feedbackCorrect": "Como no salmo, Deus envia a palavra e sara: Jesus faz o mesmo.",
+    "feedbackWrong": {
+      "a": "Jesus cura de longe, só com a palavra.",
+      "b": "O salmo diz que Deus enviou a sua palavra e os sarou."
+    },
+    "hint": "Veja o que o salmo diz que Deus enviou.",
+    "learningObjective": "Ligar a cura à palavra de Deus.",
+    "evidence": [
+      "João 4:50"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em João 6:9, os pães que o rapaz tinha eram de trigo fino",
+    "prompt": "Em João 6:9, os pães que o rapaz tinha eram de trigo fino",
+    "cue": "Em João 6:9, os pães que o rapaz tinha eram de trigo fino",
+    "verseRef": "João 6:9",
+    "passageText": "Aqui está um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isso para tanta gente?",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "cinco pães de cevada",
+    "feedbackCorrect": "Pão de cevada: o pão simples que um rapaz pobre tinha.",
+    "feedbackWrong": {
+      "true": "Eram pães de cevada, o pão simples dos pobres."
+    },
+    "hint": "Veja de que eram feitos os pães.",
+    "learningObjective": "Observar o pouco que havia.",
+    "evidence": [
+      "João 6:9"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 6:11, toque o que Jesus faz com os pães nas mãos, antes de reparti-los.",
+    "prompt": "Em João 6:11, toque o que Jesus faz com os pães nas mãos, antes de reparti-los.",
+    "cue": "Em João 6:11, toque o que Jesus faz com os pães nas mãos, antes de reparti-los.",
+    "verseRef": "João 6:11",
+    "passageText": "E Jesus pegou os pães, deu graças e os distribuiu entre os discípulos, que por sua vez os repartiram entre os que estavam assentados. Também repartiu dos peixes na medida em que desejavam.",
+    "options": [
+      {
+        "id": "a",
+        "text": "peixes"
+      },
+      {
+        "id": "b",
+        "text": "graças"
+      },
+      {
+        "id": "c",
+        "text": "pães"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "deu graças e os distribuiu",
+    "feedbackCorrect": "Jesus dá graças pelo pouco, e o pouco se multiplica.",
+    "feedbackWrong": {
+      "a": "Os peixes vêm depois; antes de repartir, ele faz outra coisa.",
+      "c": "Os pães são o que ele segura; a pergunta é o que ele faz."
+    },
+    "hint": "É o que se faz olhando para Deus antes de comer.",
+    "learningObjective": "Observar o gesto de Jesus.",
+    "evidence": [
+      "João 6:11"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo João 6:10, quantos homens se assentaram?",
+    "prompt": "Segundo João 6:10, quantos homens se assentaram?",
+    "cue": "Segundo João 6:10, quantos homens se assentaram?",
+    "verseRef": "João 6:10",
+    "passageText": "E disse Jesus: Façam o povo se assentar; havia muita relva naquele lugar. Assim, os homens se assentaram, totalizando quase cinco mil.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quase cinco mil"
+      },
+      {
+        "id": "b",
+        "text": "Quase mil"
+      },
+      {
+        "id": "c",
+        "text": "Doze ao todo"
+      },
+      {
+        "id": "d",
+        "text": "Uns duzentos"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "totalizando quase cinco mil",
+    "feedbackCorrect": "Quase cinco mil homens, e só cinco pães.",
+    "feedbackWrong": {
+      "b": "O verso diz quase cinco mil.",
+      "c": "Doze são os cestos que sobram, não as pessoas.",
+      "d": "Duzentos é o valor em denários que Filipe calculou (6:7)."
+    },
+    "hint": "Veja o número no fim do verso.",
+    "learningObjective": "Observar o tamanho da multidão.",
+    "evidence": [
+      "João 6:10"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 6:13 na ordem do texto.",
+    "prompt": "Monte João 6:13 na ordem do texto.",
+    "cue": "Monte João 6:13 na ordem do texto.",
+    "verseRef": "João 6:13",
+    "passageText": "Recolheram, portanto, e encheram doze cestos com os pedaços dos cinco pães de cevada que sobraram aos que haviam comido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "com os pedaços dos cinco pães de cevada"
+      },
+      {
+        "id": "b",
+        "text": "Recolheram, portanto"
+      },
+      {
+        "id": "c",
+        "text": "e encheram doze cestos"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "e encheram doze cestos",
+    "feedbackCorrect": "Sobra mais do que havia: doze cestos de cinco pães.",
+    "feedbackWrong": {
+      "default": "Eles recolhem, enchem os cestos e o verso diz do que eram os pedaços."
+    },
+    "hint": "A sobra é medida pelos cestos.",
+    "learningObjective": "Reconhecer a sequência de João 6:13.",
+    "evidence": [
+      "João 6:13"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em João 6:12, por que Jesus manda recolher os pedaços?",
+    "prompt": "Em João 6:12, por que Jesus manda recolher os pedaços?",
+    "cue": "Em João 6:12, por que Jesus manda recolher os pedaços?",
+    "verseRef": "João 6:12",
+    "passageText": "E, quando já estavam satisfeitos, disse Jesus aos seus discípulos: Recolham os pedaços que sobraram, para que nada se perca.",
+    "template": "E, quando já estavam satisfeitos, disse Jesus aos seus discípulos: Recolham os pedaços que sobraram, para que nada se ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "perca"
+      },
+      {
+        "id": "b",
+        "text": "venda"
+      },
+      {
+        "id": "c",
+        "text": "guarde"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "para que nada se perca",
+    "feedbackCorrect": "Nada se perde: o cuidado de Jesus vai até as migalhas.",
+    "feedbackWrong": {
+      "b": "Ninguém vende nada; Jesus não quer que se perca.",
+      "c": "O motivo dado é outro: que nada se perca."
+    },
+    "hint": "Pense em desperdício.",
+    "learningObjective": "Observar o cuidado com as sobras.",
+    "evidence": [
+      "João 6:12"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-04-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que João 6:9 mostra?",
+    "prompt": "Diante disso, o que João 6:9 mostra?",
+    "cue": "Diante disso, o que João 6:9 mostra?",
+    "verseRef": "João 6:9",
+    "passageText": "Aqui está um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isso para tanta gente?",
+    "passageA": {
+      "ref": "João 6:9",
+      "text": "Aqui está um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isso para tanta gente?"
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Filipe calculou que nem duzentos denários de pão dariam um pedaço a cada um."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "André também vê o pouco diante da multidão"
+      },
+      {
+        "id": "b",
+        "text": "André compra pão com o dinheiro de Filipe"
+      },
+      {
+        "id": "c",
+        "text": "André acha comida para todos sem ajuda"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "mas que é isso para tanta gente",
+    "feedbackCorrect": "Filipe faz a conta, André mostra o pouco: ninguém vê saída.",
+    "feedbackWrong": {
+      "b": "Ninguém compra nada; André aponta o lanche de um rapaz.",
+      "c": "André acha cinco pães e pergunta: que é isso para tanta gente?"
+    },
+    "hint": "Veja a pergunta que André faz no fim do verso.",
+    "learningObjective": "Ligar a fala de André à conta de Filipe.",
+    "evidence": [
+      "João 6:9"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em João 6:14, o povo entende o milagre como um sinal sobre quem Jesus é",
+    "prompt": "Em João 6:14, o povo entende o milagre como um sinal sobre quem Jesus é",
+    "cue": "Em João 6:14, o povo entende o milagre como um sinal sobre quem Jesus é",
+    "verseRef": "João 6:14",
+    "passageText": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o profeta que deveria vir ao mundo.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "Este é, de fato, o profeta",
+    "feedbackCorrect": "Ao ver o sinal, o povo pergunta quem é Jesus e fala do profeta.",
+    "feedbackWrong": {
+      "false": "Ao ver o sinal, o povo diz: este é o profeta que deveria vir."
+    },
+    "hint": "Veja o que o povo diz depois de ver o sinal.",
+    "learningObjective": "Entender que o sinal aponta para Jesus.",
+    "evidence": [
+      "João 6:14"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 6:12, toque a palavra que mostra que todos comeram o bastante.",
+    "prompt": "Em João 6:12, toque a palavra que mostra que todos comeram o bastante.",
+    "cue": "Em João 6:12, toque a palavra que mostra que todos comeram o bastante.",
+    "verseRef": "João 6:12",
+    "passageText": "E, quando já estavam satisfeitos, disse Jesus aos seus discípulos: Recolham os pedaços que sobraram, para que nada se perca.",
+    "options": [
+      {
+        "id": "a",
+        "text": "satisfeitos"
+      },
+      {
+        "id": "b",
+        "text": "pedaços"
+      },
+      {
+        "id": "c",
+        "text": "discípulos"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "quando já estavam satisfeitos",
+    "feedbackCorrect": "Todos satisfeitos: não foi um pedaço para cada, foi fartura.",
+    "feedbackWrong": {
+      "b": "Os pedaços são o que sobrou, depois que todos comeram.",
+      "c": "Os discípulos recebem a ordem; a fartura vem em outra palavra."
+    },
+    "hint": "Pense em como alguém fica depois de comer bem.",
+    "learningObjective": "Entender a fartura do sinal.",
+    "evidence": [
+      "João 6:12"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Segundo João 6:6, por que Jesus perguntou a Filipe onde comprar pão?",
+    "prompt": "Segundo João 6:6, por que Jesus perguntou a Filipe onde comprar pão?",
+    "cue": "Segundo João 6:6, por que Jesus perguntou a Filipe onde comprar pão?",
+    "verseRef": "João 6:6",
+    "passageText": "Mas dizia isso para o experimentar; pois ele já conhecia o que estava prestes a fazer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque queria que Filipe pagasse a comida"
+      },
+      {
+        "id": "b",
+        "text": "Para provar Filipe, pois já sabia o que faria"
+      },
+      {
+        "id": "c",
+        "text": "Para mandar a multidão embora mais cedo"
+      },
+      {
+        "id": "d",
+        "text": "Porque não sabia o que fazer com o povo"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "dizia isso para o experimentar",
+    "feedbackCorrect": "Jesus já sabia o que ia fazer; a pergunta era para Filipe crescer.",
+    "feedbackWrong": {
+      "a": "A pergunta era para experimentar Filipe, não para cobrar.",
+      "c": "Jesus quer dar de comer, não mandar embora.",
+      "d": "João diz que ele já conhecia o que estava prestes a fazer."
+    },
+    "hint": "O verso explica a intenção da pergunta.",
+    "learningObjective": "Entender por que Jesus pergunta.",
+    "evidence": [
+      "João 6:6"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 6:10–11.",
+    "prompt": "Ponha em ordem o que acontece em João 6:10–11.",
+    "cue": "Ponha em ordem o que acontece em João 6:10–11.",
+    "verseRef": "João 6:10–11",
+    "passageText": "E disse Jesus: Façam o povo se assentar; havia muita relva naquele lugar. Assim, os homens se assentaram, totalizando quase cinco mil. E Jesus pegou os pães, deu graças e os distribuiu entre os discípulos, que por sua vez os repartiram entre os que estavam assentados. Também repartiu dos peixes na medida em que desejavam.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus dá graças pelos pães"
+      },
+      {
+        "id": "b",
+        "text": "Os discípulos repartem a comida"
+      },
+      {
+        "id": "c",
+        "text": "Jesus manda o povo se assentar"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "Façam o povo se assentar",
+    "feedbackCorrect": "Jesus prepara a mesa, dá graças e os discípulos servem.",
+    "feedbackWrong": {
+      "default": "O povo se assenta, Jesus dá graças e os discípulos repartem."
+    },
+    "hint": "Jesus age como quem preside uma refeição.",
+    "learningObjective": "Entender a refeição que Jesus prepara.",
+    "evidence": [
+      "João 6:10–11"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em João 6:13, quantos cestos sobraram?",
+    "prompt": "Em João 6:13, quantos cestos sobraram?",
+    "cue": "Em João 6:13, quantos cestos sobraram?",
+    "verseRef": "João 6:13",
+    "passageText": "Recolheram, portanto, e encheram doze cestos com os pedaços dos cinco pães de cevada que sobraram aos que haviam comido.",
+    "template": "Recolheram, portanto, e encheram ___ cestos com os pedaços dos cinco pães de cevada que sobraram aos que haviam comido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doze"
+      },
+      {
+        "id": "b",
+        "text": "sete"
+      },
+      {
+        "id": "c",
+        "text": "dois"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "encheram doze cestos",
+    "feedbackCorrect": "Doze cestos: mais sobra do que havia no começo.",
+    "feedbackWrong": {
+      "b": "Sete cestos é outro relato, nos outros evangelhos; aqui são doze.",
+      "c": "Dois eram os peixes do rapaz; cestos foram doze."
+    },
+    "hint": "É o número das tribos de Israel.",
+    "learningObjective": "Entender a fartura do sinal.",
+    "evidence": [
+      "João 6:13"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-04-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como João 6:13 e 2 Reis 4:44 se ligam?",
+    "prompt": "Como João 6:13 e 2 Reis 4:44 se ligam?",
+    "cue": "Como João 6:13 e 2 Reis 4:44 se ligam?",
+    "verseRef": "João 6:13",
+    "passageText": "Recolheram, portanto, e encheram doze cestos com os pedaços dos cinco pães de cevada que sobraram aos que haviam comido.",
+    "passageA": {
+      "ref": "João 6:13",
+      "text": "Recolheram, portanto, e encheram doze cestos com os pedaços dos cinco pães de cevada que sobraram aos que haviam comido."
+    },
+    "passageB": {
+      "ref": "2 Reis 4:44",
+      "text": "Então, os colocou diante deles, e comeram e ainda sobrou conforme a palavra do SENHOR."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Eliseu multiplicou peixes"
+      },
+      {
+        "id": "b",
+        "text": "Deus dá e ainda sobra"
+      },
+      {
+        "id": "c",
+        "text": "Sobrar é sinal de desperdício"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "que sobraram aos que haviam comido",
+    "feedbackCorrect": "Com Eliseu, comeram e sobrou; com Jesus, de novo e maior.",
+    "feedbackWrong": {
+      "a": "Em 2 Reis o texto fala de pães, e não de peixes.",
+      "c": "Nos dois, a sobra mostra a fartura de Deus."
+    },
+    "hint": "Veja o que acontece depois que todos comem.",
+    "learningObjective": "Ligar o sinal a um eco do Antigo Testamento.",
+    "evidence": [
+      "João 6:13"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em João 6:15, Jesus aceita que o povo o faça rei depois do sinal",
+    "prompt": "Em João 6:15, Jesus aceita que o povo o faça rei depois do sinal",
+    "cue": "Em João 6:15, Jesus aceita que o povo o faça rei depois do sinal",
+    "verseRef": "João 6:15",
+    "passageText": "Sabendo, pois, que estavam para vir com a intenção de arrebatá-lo e proclamá-lo rei, Jesus retirou-se novamente, sozinho, para o monte.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "Jesus retirou-se novamente, sozinho, para o monte",
+    "feedbackCorrect": "Jesus não aceita o reino que o povo queria dar.",
+    "feedbackWrong": {
+      "true": "Jesus se retira para o monte: não aceita o reino que o povo queria."
+    },
+    "hint": "Veja para onde Jesus vai.",
+    "learningObjective": "Interpretar a reação de Jesus ao entusiasmo do povo.",
+    "evidence": [
+      "João 6:15"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 6:14, toque como João chama o que Jesus fez.",
+    "prompt": "Em João 6:14, toque como João chama o que Jesus fez.",
+    "cue": "Em João 6:14, toque como João chama o que Jesus fez.",
+    "verseRef": "João 6:14",
+    "passageText": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o profeta que deveria vir ao mundo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "mundo"
+      },
+      {
+        "id": "b",
+        "text": "profeta"
+      },
+      {
+        "id": "c",
+        "text": "sinal"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "o sinal que Jesus fizera",
+    "feedbackCorrect": "Sinal: o pão aponta para além do pão, para o próprio Jesus.",
+    "feedbackWrong": {
+      "a": "Mundo é para onde o profeta viria; o feito tem outro nome.",
+      "b": "Profeta é como o povo chama Jesus, não o feito."
+    },
+    "hint": "É a palavra que João usa para estes feitos.",
+    "learningObjective": "Interpretar o feito como sinal.",
+    "evidence": [
+      "João 6:14"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Depois do sinal, Jesus diz em João 6:35 que é o pão da vida. O que isso mostra?",
+    "prompt": "Depois do sinal, Jesus diz em João 6:35 que é o pão da vida. O que isso mostra?",
+    "cue": "Depois do sinal, Jesus diz em João 6:35 que é o pão da vida. O que isso mostra?",
+    "verseRef": "João 6:35",
+    "passageText": "Jesus lhes declarou: \"Eu sou o pão da vida; quem se aproxima de mim nunca sentirá fome, e quem crê em mim jamais terá sede.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que os pães apontavam para o próprio Jesus"
+      },
+      {
+        "id": "b",
+        "text": "Que o povo devia guardar os pães que sobraram"
+      },
+      {
+        "id": "c",
+        "text": "Que o sinal valeu só para aquela tarde"
+      },
+      {
+        "id": "d",
+        "text": "Que Jesus prometeu pão de graça para sempre"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Eu sou o pão da vida",
+    "feedbackCorrect": "O pão da multidão era placa; o pão de verdade é Jesus.",
+    "feedbackWrong": {
+      "b": "As sobras não são o ponto; Jesus fala de si mesmo.",
+      "c": "O sinal aponta para uma vida que não acaba.",
+      "d": "Ele fala de outra fome: quem vem a ele nunca terá fome."
+    },
+    "hint": "Pense em quem é o pão na frase de Jesus.",
+    "learningObjective": "Interpretar o sentido do sinal dos pães.",
+    "evidence": [
+      "João 6:35"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o que Jesus faz em João 6:11–12.",
+    "prompt": "Ponha em ordem o que Jesus faz em João 6:11–12.",
+    "cue": "Ponha em ordem o que Jesus faz em João 6:11–12.",
+    "verseRef": "João 6:11–12",
+    "passageText": "E Jesus pegou os pães, deu graças e os distribuiu entre os discípulos, que por sua vez os repartiram entre os que estavam assentados. Também repartiu dos peixes na medida em que desejavam. E, quando já estavam satisfeitos, disse Jesus aos seus discípulos: Recolham os pedaços que sobraram, para que nada se perca.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus manda recolher as sobras"
+      },
+      {
+        "id": "b",
+        "text": "Jesus dá graças"
+      },
+      {
+        "id": "c",
+        "text": "Jesus pega os pães"
+      },
+      {
+        "id": "d",
+        "text": "Todos comem até ficar satisfeitos"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "b",
+      "d",
+      "a"
+    ],
+    "correctAnswer": "c,b,d,a",
+    "evidenceSpan": "Recolham os pedaços que sobraram",
+    "feedbackCorrect": "Toma, agradece, reparte e recolhe: nada se perde nas mãos dele.",
+    "feedbackWrong": {
+      "default": "Jesus pega os pães e dá graças; as sobras são recolhidas no fim."
+    },
+    "hint": "O cuidado de Jesus vai até os pedaços.",
+    "learningObjective": "Interpretar os gestos de Jesus.",
+    "evidence": [
+      "João 6:11–12"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em João 6:14, quem o povo diz que Jesus é?",
+    "prompt": "Em João 6:14, quem o povo diz que Jesus é?",
+    "cue": "Em João 6:14, quem o povo diz que Jesus é?",
+    "verseRef": "João 6:14",
+    "passageText": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o profeta que deveria vir ao mundo.",
+    "template": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o ___ que deveria vir ao mundo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "rei"
+      },
+      {
+        "id": "b",
+        "text": "profeta"
+      },
+      {
+        "id": "c",
+        "text": "sacerdote"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Este é, de fato, o profeta que deveria vir ao mundo",
+    "feedbackCorrect": "O povo lembra o profeta prometido, como Moisés, que deu pão no deserto.",
+    "feedbackWrong": {
+      "a": "Eles vão querer fazê-lo rei logo depois, mas aqui dizem outra coisa.",
+      "c": "O povo não fala de sacerdote; fala do que deveria vir."
+    },
+    "hint": "Pense no homem que Moisés anunciou.",
+    "learningObjective": "Interpretar o que o povo entendeu.",
+    "evidence": [
+      "João 6:14"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-04-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-04",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como João 6:14 e Deuteronômio 18:15 se ligam?",
+    "prompt": "Como João 6:14 e Deuteronômio 18:15 se ligam?",
+    "cue": "Como João 6:14 e Deuteronômio 18:15 se ligam?",
+    "verseRef": "João 6:14",
+    "passageText": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o profeta que deveria vir ao mundo.",
+    "passageA": {
+      "ref": "João 6:14",
+      "text": "Vendo, então, aqueles homens o sinal que Jesus fizera, diziam: Este é, de fato, o profeta que deveria vir ao mundo."
+    },
+    "passageB": {
+      "ref": "Deuteronômio 18:15",
+      "text": "O Senhor, seu Deus, levantará um profeta do meio de você, entre seus irmãos, semelhante a mim; a ele vocês ouvirão."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "O povo esquece a promessa antiga"
+      },
+      {
+        "id": "b",
+        "text": "Moisés voltou do deserto em pessoa"
+      },
+      {
+        "id": "c",
+        "text": "O povo lembra o profeta prometido"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "o profeta que deveria vir ao mundo",
+    "feedbackCorrect": "Moisés prometeu um profeta como ele; o povo vê o pão e lembra.",
+    "feedbackWrong": {
+      "a": "É o contrário: o povo lembra a promessa de Moisés.",
+      "b": "Moisés falou de outro profeta, semelhante a ele."
+    },
+    "hint": "Veja quem Moisés disse que Deus levantaria.",
+    "learningObjective": "Ligar o sinal à promessa de Moisés.",
+    "evidence": [
+      "João 6:14"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em João 6:17, Jesus estava no barco com os discípulos desde o começo da travessia",
+    "prompt": "Em João 6:17, Jesus estava no barco com os discípulos desde o começo da travessia",
+    "cue": "Em João 6:17, Jesus estava no barco com os discípulos desde o começo da travessia",
+    "verseRef": "João 6:17",
+    "passageText": "Entrando no barco passaram para o outro lado do mar, em direção a Cafarnaum. Já se fazia escuro, e Jesus ainda não havia vindo ter com eles.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "Jesus ainda não havia vindo ter com eles",
+    "feedbackCorrect": "Eles saíram sozinhos, no escuro, sem Jesus.",
+    "feedbackWrong": {
+      "true": "Jesus ainda não tinha vindo: eles saíram sozinhos."
+    },
+    "hint": "Veja o fim do verso.",
+    "learningObjective": "Observar a situação dos discípulos.",
+    "evidence": [
+      "João 6:17"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 6:18, toque o que agitava o mar.",
+    "prompt": "Em João 6:18, toque o que agitava o mar.",
+    "cue": "Em João 6:18, toque o que agitava o mar.",
+    "verseRef": "João 6:18",
+    "passageText": "E o mar se levantou agitado por um forte vento que soprava.",
+    "options": [
+      {
+        "id": "a",
+        "text": "vento"
+      },
+      {
+        "id": "b",
+        "text": "mar"
+      },
+      {
+        "id": "c",
+        "text": "forte"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "agitado por um forte vento que soprava",
+    "feedbackCorrect": "Um vento forte levanta o mar no meio da noite.",
+    "feedbackWrong": {
+      "b": "O mar é o que se agita; a causa é outra palavra.",
+      "c": "Forte diz como era a causa; toque a própria causa."
+    },
+    "hint": "É algo que sopra.",
+    "learningObjective": "Observar o perigo no mar.",
+    "evidence": [
+      "João 6:18"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo João 6:19, como Jesus se aproxima do barco?",
+    "prompt": "Segundo João 6:19, como Jesus se aproxima do barco?",
+    "cue": "Segundo João 6:19, como Jesus se aproxima do barco?",
+    "verseRef": "João 6:19",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Num outro barco"
+      },
+      {
+        "id": "b",
+        "text": "Pela margem do lago"
+      },
+      {
+        "id": "c",
+        "text": "Nadando até eles"
+      },
+      {
+        "id": "d",
+        "text": "Caminhando sobre o mar"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "evidenceSpan": "viram Jesus caminhando sobre o mar",
+    "feedbackCorrect": "Jesus vem andando por cima das ondas agitadas.",
+    "feedbackWrong": {
+      "a": "Ele não vem de barco: vem caminhando sobre o mar.",
+      "b": "Eles já estavam longe da margem; Jesus vem sobre o mar.",
+      "c": "O verso diz caminhando, não nadando."
+    },
+    "hint": "Veja o verbo que descreve Jesus.",
+    "learningObjective": "Observar o sinal.",
+    "evidence": [
+      "João 6:19"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 6:20–21 na ordem do texto.",
+    "prompt": "Monte João 6:20–21 na ordem do texto.",
+    "cue": "Monte João 6:20–21 na ordem do texto.",
+    "verseRef": "João 6:20–21",
+    "passageText": "Entretanto, ele lhes disse: Sou eu. Não temais! Então, eles o receberam de bom grado, e logo o barco chegou ao destino para onde se dirigiam.",
+    "options": [
+      {
+        "id": "a",
+        "text": "logo o barco chegou ao destino"
+      },
+      {
+        "id": "b",
+        "text": "Sou eu. Não temais"
+      },
+      {
+        "id": "c",
+        "text": "Então, eles o receberam de bom grado"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "Então, eles o receberam de bom grado",
+    "feedbackCorrect": "A voz de Jesus tira o medo, e com ele a bordo o barco chega.",
+    "feedbackWrong": {
+      "default": "Jesus fala, eles o recebem, e só então o barco chega."
+    },
+    "hint": "A voz de Jesus muda o medo em acolhida.",
+    "learningObjective": "Reconhecer a sequência de João 6:20–21.",
+    "evidence": [
+      "João 6:20–21"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em João 6:16, quando os discípulos desceram para o mar?",
+    "prompt": "Em João 6:16, quando os discípulos desceram para o mar?",
+    "cue": "Em João 6:16, quando os discípulos desceram para o mar?",
+    "verseRef": "João 6:16",
+    "passageText": "Ao cair da tarde, os discípulos desceram para o mar.",
+    "template": "Ao cair da ___, os discípulos desceram para o mar.",
+    "options": [
+      {
+        "id": "a",
+        "text": "noite"
+      },
+      {
+        "id": "b",
+        "text": "tarde"
+      },
+      {
+        "id": "c",
+        "text": "manhã"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Ao cair da tarde",
+    "feedbackCorrect": "Ao cair da tarde: a travessia entra pela noite.",
+    "feedbackWrong": {
+      "a": "A noite vem depois; eles descem quando a luz está caindo.",
+      "c": "Não era de manhã: o dia estava acabando."
+    },
+    "hint": "Pense no fim do dia.",
+    "learningObjective": "Observar quando a travessia começa.",
+    "evidence": [
+      "João 6:16"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-05-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que João 6:19 mostra?",
+    "prompt": "Diante disso, o que João 6:19 mostra?",
+    "cue": "Diante disso, o que João 6:19 mostra?",
+    "verseRef": "João 6:19",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
+    "passageA": {
+      "ref": "João 6:19",
+      "text": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Na Bíblia, o mar fundo e agitado é lugar de perigo que só Deus domina."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus anda por cima do que ameaça os discípulos"
+      },
+      {
+        "id": "b",
+        "text": "Jesus mostra que o mar estava calmo"
+      },
+      {
+        "id": "c",
+        "text": "Os discípulos pedem que Jesus venha nadando"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "viram Jesus caminhando sobre o mar",
+    "feedbackCorrect": "O mar que assusta os discípulos está debaixo dos pés de Jesus.",
+    "feedbackWrong": {
+      "b": "O mar estava agitado (6:18); Jesus anda sobre ele assim mesmo.",
+      "c": "Eles não pedem nada: veem Jesus e têm medo."
+    },
+    "hint": "Compare o mar agitado com o modo como Jesus vem.",
+    "learningObjective": "Ligar o sinal ao domínio de Deus sobre o mar.",
+    "evidence": [
+      "João 6:19"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em João 6:19, os discípulos sentem medo quando veem Jesus vindo sobre o mar",
+    "prompt": "Em João 6:19, os discípulos sentem medo quando veem Jesus vindo sobre o mar",
+    "cue": "Em João 6:19, os discípulos sentem medo quando veem Jesus vindo sobre o mar",
+    "verseRef": "João 6:19",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "e sentiram grande temor",
+    "feedbackCorrect": "Antes de entender, eles têm medo: um vulto sobre as ondas.",
+    "feedbackWrong": {
+      "false": "O verso diz que sentiram grande temor ao vê-lo."
+    },
+    "hint": "Veja a reação deles no fim do verso.",
+    "learningObjective": "Entender a reação dos discípulos.",
+    "evidence": [
+      "João 6:19"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 6:20, toque as palavras com que Jesus se identifica.",
+    "prompt": "Em João 6:20, toque as palavras com que Jesus se identifica.",
+    "cue": "Em João 6:20, toque as palavras com que Jesus se identifica.",
+    "verseRef": "João 6:20",
+    "passageText": "Entretanto, ele lhes disse: Sou eu. Não temais!",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sou eu"
+      },
+      {
+        "id": "b",
+        "text": "Entretanto"
+      },
+      {
+        "id": "c",
+        "text": "Não temais"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Sou eu. Não temais!",
+    "feedbackCorrect": "Sou eu: antes de tudo, Jesus diz quem está ali.",
+    "feedbackWrong": {
+      "b": "Entretanto liga as frases; não é Jesus falando de si.",
+      "c": "Não temais acalma; a identificação vem antes."
+    },
+    "hint": "São duas palavras sobre quem está ali.",
+    "learningObjective": "Entender o que Jesus diz primeiro.",
+    "evidence": [
+      "João 6:20"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Por que João conta que já estava escuro e Jesus não tinha vindo?",
+    "prompt": "Por que João conta que já estava escuro e Jesus não tinha vindo?",
+    "cue": "Por que João conta que já estava escuro e Jesus não tinha vindo?",
+    "verseRef": "João 6:17",
+    "passageText": "Entrando no barco passaram para o outro lado do mar, em direção a Cafarnaum. Já se fazia escuro, e Jesus ainda não havia vindo ter com eles.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para mostrar que estavam sós e no perigo"
+      },
+      {
+        "id": "b",
+        "text": "Para explicar que pescavam de noite"
+      },
+      {
+        "id": "c",
+        "text": "Para dizer que Jesus esqueceu os amigos"
+      },
+      {
+        "id": "d",
+        "text": "Para marcar a hora de uma festa judaica"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Já se fazia escuro, e Jesus ainda não havia vindo ter com eles",
+    "feedbackCorrect": "Escuro e sem Jesus: é aí que ele vem até eles.",
+    "feedbackWrong": {
+      "b": "Eles não pescavam: atravessavam para Cafarnaum.",
+      "c": "Jesus vem até eles no meio do mar; não esqueceu.",
+      "d": "Não há festa aqui; o escuro marca o perigo."
+    },
+    "hint": "Pense no que é estar no mar, à noite, sozinho.",
+    "learningObjective": "Entender o cenário do sinal.",
+    "evidence": [
+      "João 6:17"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 6:17–18.",
+    "prompt": "Ponha em ordem o que acontece em João 6:17–18.",
+    "cue": "Ponha em ordem o que acontece em João 6:17–18.",
+    "verseRef": "João 6:17–18",
+    "passageText": "Entrando no barco passaram para o outro lado do mar, em direção a Cafarnaum. Já se fazia escuro, e Jesus ainda não havia vindo ter com eles. E o mar se levantou agitado por um forte vento que soprava.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O vento forte agita o mar"
+      },
+      {
+        "id": "b",
+        "text": "Os discípulos partem rumo a Cafarnaum"
+      },
+      {
+        "id": "c",
+        "text": "A noite cai sem Jesus por perto"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "o mar se levantou agitado por um forte vento",
+    "feedbackCorrect": "Primeiro a partida, depois o escuro, por fim o vento.",
+    "feedbackWrong": {
+      "default": "Eles partem, escurece sem Jesus, e só então o vento levanta o mar."
+    },
+    "hint": "O perigo cresce aos poucos na travessia.",
+    "learningObjective": "Entender como o perigo cresce.",
+    "evidence": [
+      "João 6:17–18"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em João 6:21, o que acontece logo que recebem Jesus no barco?",
+    "prompt": "Em João 6:21, o que acontece logo que recebem Jesus no barco?",
+    "cue": "Em João 6:21, o que acontece logo que recebem Jesus no barco?",
+    "verseRef": "João 6:21",
+    "passageText": "Então, eles o receberam de bom grado, e logo o barco chegou ao destino para onde se dirigiam.",
+    "template": "Então, eles o receberam de bom grado, e logo o barco chegou ao ___ para onde se dirigiam.",
+    "options": [
+      {
+        "id": "a",
+        "text": "destino"
+      },
+      {
+        "id": "b",
+        "text": "fundo"
+      },
+      {
+        "id": "c",
+        "text": "porto"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "logo o barco chegou ao destino",
+    "feedbackCorrect": "Com Jesus a bordo, o barco chega ao destino.",
+    "feedbackWrong": {
+      "b": "O barco não afunda: chega aonde queriam ir.",
+      "c": "O verso não fala de porto; fala do lugar para onde iam."
+    },
+    "hint": "Pense no lugar para onde iam.",
+    "learningObjective": "Entender o fim da travessia.",
+    "evidence": [
+      "João 6:21"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-05-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como João 6:19 e Jó 9:8 se ligam?",
+    "prompt": "Como João 6:19 e Jó 9:8 se ligam?",
+    "cue": "Como João 6:19 e Jó 9:8 se ligam?",
+    "verseRef": "João 6:19",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
+    "passageA": {
+      "ref": "João 6:19",
+      "text": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor."
+    },
+    "passageB": {
+      "ref": "Jó 9:8",
+      "text": "Ele é quem estende os céus e caminha sobre as profundezas do mar;"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Jó também andou sobre o mar"
+      },
+      {
+        "id": "b",
+        "text": "O mar não tem dono"
+      },
+      {
+        "id": "c",
+        "text": "Jesus pisa o mar como Deus"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "caminhando sobre o mar",
+    "feedbackCorrect": "Jó diz que Deus caminha sobre o mar; João mostra Jesus fazendo isso.",
+    "feedbackWrong": {
+      "a": "Jó fala de Deus, não de si mesmo.",
+      "b": "Jó diz que Deus estende os céus e pisa o mar."
+    },
+    "hint": "Veja de quem Jó diz que caminha sobre o mar.",
+    "learningObjective": "Ligar o sinal a quem Deus é.",
+    "evidence": [
+      "João 6:19"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em João 6:20–21, o que muda tudo é a chegada de Jesus, e o texto nem fala do vento parar",
+    "prompt": "Em João 6:20–21, o que muda tudo é a chegada de Jesus, e o texto nem fala do vento parar",
+    "cue": "Em João 6:20–21, o que muda tudo é a chegada de Jesus, e o texto nem fala do vento parar",
+    "verseRef": "João 6:20–21",
+    "passageText": "Entretanto, ele lhes disse: Sou eu. Não temais! Então, eles o receberam de bom grado, e logo o barco chegou ao destino para onde se dirigiam.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "Sou eu. Não temais",
+    "feedbackCorrect": "João não conta o vento parando: conta Jesus chegando.",
+    "feedbackWrong": {
+      "false": "João não conta o vento parando; conta Jesus chegando e o barco chegando."
+    },
+    "hint": "Procure o vento nestes dois versos.",
+    "learningObjective": "Interpretar o foco do relato de João.",
+    "evidence": [
+      "João 6:20–21"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 6:21, toque a palavra que mostra a rapidez da chegada.",
+    "prompt": "Em João 6:21, toque a palavra que mostra a rapidez da chegada.",
+    "cue": "Em João 6:21, toque a palavra que mostra a rapidez da chegada.",
+    "verseRef": "João 6:21",
+    "passageText": "Então, eles o receberam de bom grado, e logo o barco chegou ao destino para onde se dirigiam.",
+    "options": [
+      {
+        "id": "a",
+        "text": "logo"
+      },
+      {
+        "id": "b",
+        "text": "Então"
+      },
+      {
+        "id": "c",
+        "text": "barco"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "logo o barco chegou ao destino",
+    "feedbackCorrect": "Logo: com Jesus, a travessia difícil termina de repente.",
+    "feedbackWrong": {
+      "b": "Então liga ao que veio antes; a rapidez é outra palavra.",
+      "c": "O barco é o que chega; a rapidez está em outra palavra."
+    },
+    "hint": "Procure uma palavra de tempo curto.",
+    "learningObjective": "Interpretar o efeito da presença de Jesus.",
+    "evidence": [
+      "João 6:21"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Em grego, \"Sou eu\" de João 6:20 é \"Eu sou\". Por que isso importa?",
+    "prompt": "Em grego, \"Sou eu\" de João 6:20 é \"Eu sou\". Por que isso importa?",
+    "cue": "Em grego, \"Sou eu\" de João 6:20 é \"Eu sou\". Por que isso importa?",
+    "verseRef": "João 6:20",
+    "passageText": "Entretanto, ele lhes disse: Sou eu. Não temais!",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lembra o nome com que Deus falou a Moisés"
+      },
+      {
+        "id": "b",
+        "text": "Prova que os discípulos não o conheciam"
+      },
+      {
+        "id": "c",
+        "text": "Mostra que Jesus estava com frio no mar"
+      },
+      {
+        "id": "d",
+        "text": "Era só o jeito comum de cumprimentar alguém"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Sou eu",
+    "feedbackCorrect": "Sobre o mar, Jesus usa as palavras do nome de Deus: Eu sou.",
+    "feedbackWrong": {
+      "b": "Eles o conheciam; o medo veio do escuro e do mar.",
+      "c": "Nada no texto fala de frio; a frase diz quem ele é.",
+      "d": "Sobre o mar, dito por quem pisa as ondas, a frase pesa mais."
+    },
+    "hint": "Lembre da sarça ardente.",
+    "learningObjective": "Interpretar a frase de Jesus.",
+    "evidence": [
+      "João 6:20"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o que acontece em João 6:19–20.",
+    "prompt": "Ponha em ordem o que acontece em João 6:19–20.",
+    "cue": "Ponha em ordem o que acontece em João 6:19–20.",
+    "verseRef": "João 6:19–20",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor. Entretanto, ele lhes disse: Sou eu. Não temais!",
+    "options": [
+      {
+        "id": "a",
+        "text": "O medo toma conta deles"
+      },
+      {
+        "id": "b",
+        "text": "Jesus fala e tira o medo"
+      },
+      {
+        "id": "c",
+        "text": "Os discípulos remam mar adentro"
+      },
+      {
+        "id": "d",
+        "text": "Eles veem Jesus sobre as águas"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "d",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,d,a,b",
+    "evidenceSpan": "Entretanto, ele lhes disse",
+    "feedbackCorrect": "Remam, veem, temem, ouvem: a voz de Jesus responde ao medo.",
+    "feedbackWrong": {
+      "default": "Eles remam, veem Jesus, têm medo e então ouvem a voz dele."
+    },
+    "hint": "O medo encontra resposta na voz de Jesus.",
+    "learningObjective": "Interpretar a sequência do encontro.",
+    "evidence": [
+      "João 6:19–20"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em João 6:19, como os discípulos reagem a Jesus vindo sobre o mar?",
+    "prompt": "Em João 6:19, como os discípulos reagem a Jesus vindo sobre o mar?",
+    "cue": "Em João 6:19, como os discípulos reagem a Jesus vindo sobre o mar?",
+    "verseRef": "João 6:19",
+    "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
+    "template": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "temor"
+      },
+      {
+        "id": "b",
+        "text": "fome"
+      },
+      {
+        "id": "c",
+        "text": "alegria"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "e sentiram grande temor",
+    "feedbackCorrect": "Temor: diante de quem pisa o mar, o medo é a primeira reação.",
+    "feedbackWrong": {
+      "b": "Eles tinham comido bem; o que sentem aqui é outra coisa.",
+      "c": "A alegria vem depois, quando o recebem; primeiro vem o medo."
+    },
+    "hint": "Pense no que se sente diante do que não se entende.",
+    "learningObjective": "Interpretar o medo dos discípulos.",
+    "evidence": [
+      "João 6:19"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-05-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-05",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como João 6:20 e Êxodo 3:14 se ligam?",
+    "prompt": "Como João 6:20 e Êxodo 3:14 se ligam?",
+    "cue": "Como João 6:20 e Êxodo 3:14 se ligam?",
+    "verseRef": "João 6:20",
+    "passageText": "Entretanto, ele lhes disse: Sou eu. Não temais!",
+    "passageA": {
+      "ref": "João 6:20",
+      "text": "Entretanto, ele lhes disse: Sou eu. Não temais!"
+    },
+    "passageB": {
+      "ref": "Êxodo 3:14",
+      "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus muda de nome"
+      },
+      {
+        "id": "b",
+        "text": "Moisés andou sobre o mar"
+      },
+      {
+        "id": "c",
+        "text": "Jesus usa o nome de Deus"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Sou eu",
+    "feedbackCorrect": "Na sarça, Deus disse \"EU SOU\"; no mar, Jesus diz o mesmo.",
+    "feedbackWrong": {
+      "a": "É o mesmo nome: EU SOU.",
+      "b": "Moisés ouviu o nome na sarça; quem anda sobre o mar é Jesus."
+    },
+    "hint": "Compare o que Jesus diz com a resposta da sarça.",
+    "learningObjective": "Ligar o sinal ao nome de Deus.",
+    "evidence": [
+      "João 6:20"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em João 11:39, Lázaro estava morto havia apenas algumas horas",
+    "prompt": "Em João 11:39, Lázaro estava morto havia apenas algumas horas",
+    "cue": "Em João 11:39, Lázaro estava morto havia apenas algumas horas",
+    "verseRef": "João 11:39",
+    "passageText": "Disse Jesus: Tirem a pedra. Marta, irmã do falecido, respondeu: Senhor, já exala mau odor, pois já se passaram quatro dias.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "já se passaram quatro dias",
+    "feedbackCorrect": "Quatro dias no túmulo: não havia dúvida de que estava morto.",
+    "feedbackWrong": {
+      "true": "Marta diz que já se passaram quatro dias."
+    },
+    "hint": "Veja o que Marta diz sobre o tempo.",
+    "learningObjective": "Observar há quanto tempo Lázaro estava morto.",
+    "evidence": [
+      "João 11:39"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 11:43, toque o nome que Jesus chama em alta voz.",
+    "prompt": "Em João 11:43, toque o nome que Jesus chama em alta voz.",
+    "cue": "Em João 11:43, toque o nome que Jesus chama em alta voz.",
+    "verseRef": "João 11:43",
+    "passageText": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora!",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lázaro"
+      },
+      {
+        "id": "b",
+        "text": "fora"
+      },
+      {
+        "id": "c",
+        "text": "voz"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Lázaro, vem para fora!",
+    "feedbackCorrect": "Jesus chama o amigo pelo nome, e a morte obedece.",
+    "feedbackWrong": {
+      "b": "Fora é para onde ele manda vir; toque o nome.",
+      "c": "Voz é como Jesus chama; toque quem ele chama."
+    },
+    "hint": "É o amigo que estava no túmulo.",
+    "learningObjective": "Observar o chamado de Jesus.",
+    "evidence": [
+      "João 11:43"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo João 11:39, o que Jesus manda fazer primeiro no túmulo?",
+    "prompt": "Segundo João 11:39, o que Jesus manda fazer primeiro no túmulo?",
+    "cue": "Segundo João 11:39, o que Jesus manda fazer primeiro no túmulo?",
+    "verseRef": "João 11:39",
+    "passageText": "Disse Jesus: Tirem a pedra. Marta, irmã do falecido, respondeu: Senhor, já exala mau odor, pois já se passaram quatro dias.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chamar os sacerdotes"
+      },
+      {
+        "id": "b",
+        "text": "Lavar o corpo"
+      },
+      {
+        "id": "c",
+        "text": "Cantar um salmo"
+      },
+      {
+        "id": "d",
+        "text": "Tirar a pedra"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "evidenceSpan": "Disse Jesus: Tirem a pedra",
+    "feedbackCorrect": "Jesus manda abrir o túmulo: a primeira ordem é tirar a pedra.",
+    "feedbackWrong": {
+      "a": "Ninguém chama sacerdotes; Jesus manda tirar a pedra.",
+      "b": "O corpo estava enterrado havia dias; a ordem é tirar a pedra.",
+      "c": "Não há canto aqui; a primeira ordem é tirar a pedra."
+    },
+    "hint": "Pense no que fechava a entrada da caverna.",
+    "learningObjective": "Observar a primeira ordem de Jesus.",
+    "evidence": [
+      "João 11:39"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 11:44 na ordem do texto.",
+    "prompt": "Monte João 11:44 na ordem do texto.",
+    "cue": "Monte João 11:44 na ordem do texto.",
+    "verseRef": "João 11:44",
+    "passageText": "O morto saiu, com as mãos e os pés atados com ataduras, e o rosto envolto em um lenço. Jesus lhes ordenou: \"Desatai-o e deixai-o ir.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "com as mãos e os pés atados com ataduras"
+      },
+      {
+        "id": "b",
+        "text": "Desatai-o e deixai-o ir"
+      },
+      {
+        "id": "c",
+        "text": "O morto saiu"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "O morto saiu",
+    "feedbackCorrect": "Lázaro sai ainda atado, e Jesus manda soltá-lo.",
+    "feedbackWrong": {
+      "default": "Lázaro sai, o verso descreve as ataduras e Jesus manda soltá-lo."
+    },
+    "hint": "Quem estava preso pela morte termina livre.",
+    "learningObjective": "Reconhecer a sequência de João 11:44.",
+    "evidence": [
+      "João 11:44"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em João 11:38, como era o sepulcro de Lázaro?",
+    "prompt": "Em João 11:38, como era o sepulcro de Lázaro?",
+    "cue": "Em João 11:38, como era o sepulcro de Lázaro?",
+    "verseRef": "João 11:38",
+    "passageText": "Jesus, agitando-se novamente em si mesmo, dirigiu-se ao sepulcro; era uma caverna cuja entrada tinha uma pedra colocada.",
+    "template": "Jesus, agitando-se novamente em si mesmo, dirigiu-se ao sepulcro; era uma ___ cuja entrada tinha uma pedra colocada.",
+    "options": [
+      {
+        "id": "a",
+        "text": "caverna"
+      },
+      {
+        "id": "b",
+        "text": "casa"
+      },
+      {
+        "id": "c",
+        "text": "torre"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "era uma caverna cuja entrada tinha uma pedra colocada",
+    "feedbackCorrect": "Uma caverna fechada com pedra: um túmulo de verdade.",
+    "feedbackWrong": {
+      "b": "Não era casa: era um túmulo escavado na rocha.",
+      "c": "Não era torre: era uma caverna com uma pedra na entrada."
+    },
+    "hint": "Pense em um buraco na rocha.",
+    "learningObjective": "Observar o lugar do sinal.",
+    "evidence": [
+      "João 11:38"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-07-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que João 11:40 mostra?",
+    "prompt": "Diante disso, o que João 11:40 mostra?",
+    "cue": "Diante disso, o que João 11:40 mostra?",
+    "verseRef": "João 11:40",
+    "passageText": "Jesus respondeu: \"Não te disse que, se creres, verás a glória de Deus?\"",
+    "passageA": {
+      "ref": "João 11:40",
+      "text": "Jesus respondeu: \"Não te disse que, se creres, verás a glória de Deus?\""
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Pouco antes, Jesus disse a Marta: Eu sou a ressurreição e a vida."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus desiste de abrir o túmulo"
+      },
+      {
+        "id": "b",
+        "text": "Jesus lembra Marta de crer na promessa"
+      },
+      {
+        "id": "c",
+        "text": "Jesus repreende Marta por estar triste"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "se creres, verás a glória de Deus",
+    "feedbackCorrect": "Diante da pedra, Jesus lembra a Marta: crer é o caminho para ver.",
+    "feedbackWrong": {
+      "a": "A pedra é tirada logo em seguida (11:41).",
+      "c": "Jesus não repreende a tristeza; lembra a promessa."
+    },
+    "hint": "Jesus retoma uma conversa anterior com Marta.",
+    "learningObjective": "Ligar o sinal à promessa de Jesus.",
+    "evidence": [
+      "João 11:40"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em João 11:42, Jesus ora em voz alta pensando nas pessoas que estavam ali",
+    "prompt": "Em João 11:42, Jesus ora em voz alta pensando nas pessoas que estavam ali",
+    "cue": "Em João 11:42, Jesus ora em voz alta pensando nas pessoas que estavam ali",
+    "verseRef": "João 11:42",
+    "passageText": "Eu sei que sempre me ouves, mas falei isso por causa da multidão que está presente, para que creiam que tu me enviaste.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "por causa da multidão que está presente",
+    "feedbackCorrect": "A oração em voz alta é para que a multidão creia.",
+    "feedbackWrong": {
+      "false": "Jesus diz que falou por causa da multidão presente."
+    },
+    "hint": "Veja por causa de quem Jesus falou.",
+    "learningObjective": "Entender a oração de Jesus.",
+    "evidence": [
+      "João 11:42"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 11:40, toque o que Marta vai ver se crer.",
+    "prompt": "Em João 11:40, toque o que Marta vai ver se crer.",
+    "cue": "Em João 11:40, toque o que Marta vai ver se crer.",
+    "verseRef": "João 11:40",
+    "passageText": "Jesus respondeu: \"Não te disse que, se creres, verás a glória de Deus?\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "creres"
+      },
+      {
+        "id": "b",
+        "text": "glória"
+      },
+      {
+        "id": "c",
+        "text": "Deus"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "verás a glória de Deus",
+    "feedbackCorrect": "Crer e ver a glória: a ordem que Jesus propõe a Marta.",
+    "feedbackWrong": {
+      "a": "Crer é a condição; toque o que ela vai ver.",
+      "c": "Deus é de quem é a coisa vista; toque o que ela vai ver."
+    },
+    "hint": "É o brilho de quem Deus é em ação.",
+    "learningObjective": "Entender a promessa a Marta.",
+    "evidence": [
+      "João 11:40"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Por que Marta hesita quando Jesus manda tirar a pedra?",
+    "prompt": "Por que Marta hesita quando Jesus manda tirar a pedra?",
+    "cue": "Por que Marta hesita quando Jesus manda tirar a pedra?",
+    "verseRef": "João 11:39",
+    "passageText": "Disse Jesus: Tirem a pedra. Marta, irmã do falecido, respondeu: Senhor, já exala mau odor, pois já se passaram quatro dias.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a lei proibia abrir túmulos no sábado"
+      },
+      {
+        "id": "b",
+        "text": "Porque o corpo já cheirava, após quatro dias"
+      },
+      {
+        "id": "c",
+        "text": "Porque Lázaro tinha pedido para ficar lá"
+      },
+      {
+        "id": "d",
+        "text": "Porque a pedra era sagrada para os judeus"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "já exala mau odor, pois já se passaram quatro dias",
+    "feedbackCorrect": "Marta pensa no corpo; Jesus pensa na glória de Deus.",
+    "feedbackWrong": {
+      "a": "O texto não fala de sábado; Marta fala do mau odor.",
+      "c": "Nada disso no texto; Marta fala dos quatro dias.",
+      "d": "Marta não fala da pedra, fala do corpo e do cheiro."
+    },
+    "hint": "Veja o que Marta diz logo depois da ordem.",
+    "learningObjective": "Entender a dúvida de Marta.",
+    "evidence": [
+      "João 11:39"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 11:41–42.",
+    "prompt": "Ponha em ordem o que acontece em João 11:41–42.",
+    "cue": "Ponha em ordem o que acontece em João 11:41–42.",
+    "verseRef": "João 11:41–42",
+    "passageText": "Tiraram, então, a pedra onde estava o morto. E Jesus, levantando os olhos para o céu, disse: Pai, agradeço-Te porque Me ouviste. Eu sei que sempre me ouves, mas falei isso por causa da multidão que está presente, para que creiam que tu me enviaste.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus agradece ao Pai"
+      },
+      {
+        "id": "b",
+        "text": "Jesus diz por que orou em voz alta"
+      },
+      {
+        "id": "c",
+        "text": "Tiram a pedra do túmulo"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "Pai, agradeço-Te porque Me ouviste",
+    "feedbackCorrect": "A pedra sai, Jesus agradece e explica a oração.",
+    "feedbackWrong": {
+      "default": "A pedra é tirada; depois vem a oração e a explicação dela."
+    },
+    "hint": "A oração de Jesus tem o povo em vista.",
+    "learningObjective": "Entender o que prepara o sinal.",
+    "evidence": [
+      "João 11:41–42"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em João 11:44, com o que Lázaro sai amarrado?",
+    "prompt": "Em João 11:44, com o que Lázaro sai amarrado?",
+    "cue": "Em João 11:44, com o que Lázaro sai amarrado?",
+    "verseRef": "João 11:44",
+    "passageText": "O morto saiu, com as mãos e os pés atados com ataduras, e o rosto envolto em um lenço. Jesus lhes ordenou: \"Desatai-o e deixai-o ir.\"",
+    "template": "O morto saiu, com as mãos e os pés atados com ___, e o rosto envolto em um lenço. Jesus lhes ordenou: \"Desatai-o e deixai-o ir.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "cordas"
+      },
+      {
+        "id": "b",
+        "text": "correntes"
+      },
+      {
+        "id": "c",
+        "text": "ataduras"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "atados com ataduras",
+    "feedbackCorrect": "Ataduras do enterro: Lázaro sai com as marcas da morte.",
+    "feedbackWrong": {
+      "a": "Não eram cordas: eram as faixas usadas no enterro.",
+      "b": "Não eram correntes de prisão: eram faixas de enterro."
+    },
+    "hint": "Pense nas faixas usadas para enterrar um corpo.",
+    "learningObjective": "Entender como Lázaro sai do túmulo.",
+    "evidence": [
+      "João 11:44"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-07-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como João 11:43 e João 11:25 se ligam?",
+    "prompt": "Como João 11:43 e João 11:25 se ligam?",
+    "cue": "Como João 11:43 e João 11:25 se ligam?",
+    "verseRef": "João 11:43",
+    "passageText": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora!",
+    "passageA": {
+      "ref": "João 11:43",
+      "text": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora!"
+    },
+    "passageB": {
+      "ref": "João 11:25",
+      "text": "Disse-lhe Jesus: Eu sou a ressurreição e a vida; aquele que crê em mim, ainda que morra, viverá."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "O sinal prova a promessa"
+      },
+      {
+        "id": "b",
+        "text": "Lázaro não precisava crer"
+      },
+      {
+        "id": "c",
+        "text": "A promessa fica só em palavras"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Lázaro, vem para fora!",
+    "feedbackCorrect": "Jesus disse \"Eu sou a ressurreição\"; agora mostra.",
+    "feedbackWrong": {
+      "b": "A promessa de 11:25 é para quem crê; o sinal a confirma.",
+      "c": "A promessa vira sinal: Lázaro sai do túmulo."
+    },
+    "hint": "Compare o que Jesus disse com o que ele faz.",
+    "learningObjective": "Ligar o sinal à palavra de Jesus.",
+    "evidence": [
+      "João 11:43"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em João 11:41, Jesus agradece ao Pai como se a oração já tivesse sido atendida",
+    "prompt": "Em João 11:41, Jesus agradece ao Pai como se a oração já tivesse sido atendida",
+    "cue": "Em João 11:41, Jesus agradece ao Pai como se a oração já tivesse sido atendida",
+    "verseRef": "João 11:41",
+    "passageText": "Tiraram, então, a pedra onde estava o morto. E Jesus, levantando os olhos para o céu, disse: Pai, agradeço-Te porque Me ouviste.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "agradeço-Te porque Me ouviste",
+    "feedbackCorrect": "Jesus agradece antes de Lázaro sair: ele sabe que o Pai já ouviu.",
+    "feedbackWrong": {
+      "false": "Jesus agradece antes de Lázaro sair: \"porque Me ouviste\"."
+    },
+    "hint": "Veja o tempo do verbo \"ouviste\".",
+    "learningObjective": "Interpretar a confiança de Jesus no Pai.",
+    "evidence": [
+      "João 11:41"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 11:42, toque a palavra que mostra que o Pai ouve Jesus o tempo todo.",
+    "prompt": "Em João 11:42, toque a palavra que mostra que o Pai ouve Jesus o tempo todo.",
+    "cue": "Em João 11:42, toque a palavra que mostra que o Pai ouve Jesus o tempo todo.",
+    "verseRef": "João 11:42",
+    "passageText": "Eu sei que sempre me ouves, mas falei isso por causa da multidão que está presente, para que creiam que tu me enviaste.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sempre"
+      },
+      {
+        "id": "b",
+        "text": "enviaste"
+      },
+      {
+        "id": "c",
+        "text": "multidão"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "Eu sei que sempre me ouves",
+    "feedbackCorrect": "Sempre: a oração de Jesus vem de uma comunhão contínua com o Pai.",
+    "feedbackWrong": {
+      "b": "Enviaste diz o que a multidão deve crer.",
+      "c": "A multidão é por quem ele ora em voz alta."
+    },
+    "hint": "Procure a palavra que fala de toda hora.",
+    "learningObjective": "Interpretar a relação de Jesus com o Pai.",
+    "evidence": [
+      "João 11:42"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Lázaro sai ainda atado, e Jesus manda soltá-lo. O que a cena mostra?",
+    "prompt": "Lázaro sai ainda atado, e Jesus manda soltá-lo. O que a cena mostra?",
+    "cue": "Lázaro sai ainda atado, e Jesus manda soltá-lo. O que a cena mostra?",
+    "verseRef": "João 11:44",
+    "passageText": "O morto saiu, com as mãos e os pés atados com ataduras, e o rosto envolto em um lenço. Jesus lhes ordenou: \"Desatai-o e deixai-o ir.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que as ataduras faziam parte do próprio milagre"
+      },
+      {
+        "id": "b",
+        "text": "Que Jesus esqueceu um detalhe do enterro"
+      },
+      {
+        "id": "c",
+        "text": "Que Lázaro ainda não estava vivo de verdade"
+      },
+      {
+        "id": "d",
+        "text": "Que Jesus dá vida e chama outros a libertar"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "evidenceSpan": "Desatai-o e deixai-o ir",
+    "feedbackCorrect": "Só Jesus dá a vida; os outros ajudam a tirar as faixas.",
+    "feedbackWrong": {
+      "a": "As ataduras eram do enterro; Jesus manda tirá-las.",
+      "b": "Jesus dá a ordem de propósito: desatai-o.",
+      "c": "Ele sai andando: estava vivo, só ainda atado."
+    },
+    "hint": "Veja a quem Jesus dá a última ordem.",
+    "learningObjective": "Interpretar o fim do sinal.",
+    "evidence": [
+      "João 11:44"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o que acontece em João 11:43–44.",
+    "prompt": "Ponha em ordem o que acontece em João 11:43–44.",
+    "cue": "Ponha em ordem o que acontece em João 11:43–44.",
+    "verseRef": "João 11:43–44",
+    "passageText": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora! O morto saiu, com as mãos e os pés atados com ataduras, e o rosto envolto em um lenço. Jesus lhes ordenou: \"Desatai-o e deixai-o ir.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jesus manda que o soltem"
+      },
+      {
+        "id": "b",
+        "text": "Lázaro sai do túmulo"
+      },
+      {
+        "id": "c",
+        "text": "Jesus clama em alta voz"
+      },
+      {
+        "id": "d",
+        "text": "Lázaro ainda está todo atado"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "b",
+      "d",
+      "a"
+    ],
+    "correctAnswer": "c,b,d,a",
+    "evidenceSpan": "clamou em alta voz",
+    "feedbackCorrect": "A voz dá vida, e a ordem seguinte dá liberdade.",
+    "feedbackWrong": {
+      "default": "Jesus clama, Lázaro sai atado e só então Jesus manda soltá-lo."
+    },
+    "hint": "A voz que dá vida também manda dar liberdade.",
+    "learningObjective": "Interpretar a sequência do sinal.",
+    "evidence": [
+      "João 11:43–44"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em João 11:42, o que Jesus quer que a multidão creia?",
+    "prompt": "Em João 11:42, o que Jesus quer que a multidão creia?",
+    "cue": "Em João 11:42, o que Jesus quer que a multidão creia?",
+    "verseRef": "João 11:42",
+    "passageText": "Eu sei que sempre me ouves, mas falei isso por causa da multidão que está presente, para que creiam que tu me enviaste.",
+    "template": "Eu sei que sempre me ouves, mas falei isso por causa da multidão que está presente, para que creiam que tu me ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "curaste"
+      },
+      {
+        "id": "b",
+        "text": "enviaste"
+      },
+      {
+        "id": "c",
+        "text": "chamaste"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "para que creiam que tu me enviaste",
+    "feedbackCorrect": "O sinal aponta para quem enviou Jesus: o Pai.",
+    "feedbackWrong": {
+      "a": "Jesus não fala de cura aqui; fala de quem o enviou.",
+      "c": "O verbo é sobre ser mandado pelo Pai."
+    },
+    "hint": "Pense em quem mandou Jesus ao mundo.",
+    "learningObjective": "Interpretar o alvo do sinal.",
+    "evidence": [
+      "João 11:42"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-07-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-07",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como João 11:43 e Isaías 25:8 se ligam?",
+    "prompt": "Como João 11:43 e Isaías 25:8 se ligam?",
+    "cue": "Como João 11:43 e Isaías 25:8 se ligam?",
+    "verseRef": "João 11:43",
+    "passageText": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora!",
+    "passageA": {
+      "ref": "João 11:43",
+      "text": "E, tendo dito isso, clamou em alta voz: Lázaro, vem para fora!"
+    },
+    "passageB": {
+      "ref": "Isaías 25:8",
+      "text": "Destruirá a morte para sempre, e assim o Senhor Deus enxugará as lágrimas de todos os rostos, e tirará de toda a terra o opróbrio do seu povo, porque o Senhor falou."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A morte vence no fim"
+      },
+      {
+        "id": "b",
+        "text": "Isaías fala só de lágrimas"
+      },
+      {
+        "id": "c",
+        "text": "Deus vence a morte"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Lázaro, vem para fora!",
+    "feedbackCorrect": "Isaías promete a morte destruída; em Lázaro, um primeiro sinal disso.",
+    "feedbackWrong": {
+      "a": "Isaías diz o contrário: Deus destruirá a morte para sempre.",
+      "b": "Antes das lágrimas, Isaías fala da morte destruída."
+    },
+    "hint": "Veja o que Isaías diz que Deus fará com a morte.",
+    "learningObjective": "Ligar o sinal à esperança dos profetas.",
+    "evidence": [
+      "João 11:43"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em João 2:11, o sinal em Caná termina com os discípulos crendo em Jesus",
+    "prompt": "Em João 2:11, o sinal em Caná termina com os discípulos crendo em Jesus",
+    "cue": "Em João 2:11, o sinal em Caná termina com os discípulos crendo em Jesus",
+    "verseRef": "João 2:11",
+    "passageText": "Jesus deu início a seus sinais em Caná da Galileia, manifestando sua glória; e seus discípulos creram nele.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "e seus discípulos creram nele",
+    "feedbackCorrect": "Desde o primeiro sinal, o alvo é a fé em Jesus.",
+    "feedbackWrong": {
+      "false": "O verso termina dizendo que os discípulos creram nele."
+    },
+    "hint": "Veja o fim do verso.",
+    "learningObjective": "Observar o efeito do primeiro sinal.",
+    "evidence": [
+      "João 2:11"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 9:7, toque o nome do tanque onde o cego se lavou.",
+    "prompt": "Em João 9:7, toque o nome do tanque onde o cego se lavou.",
+    "cue": "Em João 9:7, toque o nome do tanque onde o cego se lavou.",
+    "verseRef": "João 9:7",
+    "passageText": "Vai, lava-te no tanque de Siloé (que significa \"Enviado\"). Ele foi, lavou-se e voltou a ver.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enviado"
+      },
+      {
+        "id": "b",
+        "text": "Siloé"
+      },
+      {
+        "id": "c",
+        "text": "tanque"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "lava-te no tanque de Siloé",
+    "feedbackCorrect": "Siloé quer dizer Enviado: o cego se lava e vê.",
+    "feedbackWrong": {
+      "a": "Enviado é o sentido do nome; toque o próprio nome.",
+      "c": "Tanque é o lugar; toque o nome dele."
+    },
+    "hint": "O nome vem explicado entre parênteses.",
+    "learningObjective": "Observar o sinal do cego.",
+    "evidence": [
+      "João 9:7"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Em João 5:8, o que Jesus manda o paralítico fazer?",
+    "prompt": "Em João 5:8, o que Jesus manda o paralítico fazer?",
+    "cue": "Em João 5:8, o que Jesus manda o paralítico fazer?",
+    "verseRef": "João 5:8",
+    "passageText": "Jesus lhe disse: Levanta-te, toma a tua cama e anda.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ir ao templo oferecer sacrifício"
+      },
+      {
+        "id": "b",
+        "text": "Lavar-se no tanque de Siloé"
+      },
+      {
+        "id": "c",
+        "text": "Esperar a água se agitar"
+      },
+      {
+        "id": "d",
+        "text": "Levantar, pegar a cama e andar"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "evidenceSpan": "Levanta-te, toma a tua cama e anda",
+    "feedbackCorrect": "Com uma palavra, quem esperou 38 anos se levanta.",
+    "feedbackWrong": {
+      "a": "Jesus não fala de templo aqui: manda levantar e andar.",
+      "b": "Siloé é o sinal do cego; ao paralítico Jesus manda andar.",
+      "c": "Esperar foi o que ele fez por anos; Jesus manda levantar."
+    },
+    "hint": "São três ordens seguidas.",
+    "learningObjective": "Observar o sinal do paralítico.",
+    "evidence": [
+      "João 5:8"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 20:31 na ordem do texto.",
+    "prompt": "Monte João 20:31 na ordem do texto.",
+    "cue": "Monte João 20:31 na ordem do texto.",
+    "verseRef": "João 20:31",
+    "passageText": "Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "e para que, ao crerem, tenham vida em seu nome"
+      },
+      {
+        "id": "b",
+        "text": "Estes foram escritos para que vocês creiam"
+      },
+      {
+        "id": "c",
+        "text": "que Jesus é o Cristo, o Filho de Deus"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "tenham vida em seu nome",
+    "feedbackCorrect": "Escritos para crer, crer em Jesus, e crendo, viver.",
+    "feedbackWrong": {
+      "default": "João diz que escreveu, em quem crer e o que vem de crer."
+    },
+    "hint": "João diz por que escreveu e o que espera do leitor.",
+    "learningObjective": "Reconhecer o propósito do livro.",
+    "evidence": [
+      "João 20:31"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em João 6:35, o que Jesus diz que ele é?",
+    "prompt": "Em João 6:35, o que Jesus diz que ele é?",
+    "cue": "Em João 6:35, o que Jesus diz que ele é?",
+    "verseRef": "João 6:35",
+    "passageText": "Jesus lhes declarou: \"Eu sou o pão da vida; quem se aproxima de mim nunca sentirá fome, e quem crê em mim jamais terá sede.\"",
+    "template": "Jesus lhes declarou: \"Eu sou o ___ da vida; quem se aproxima de mim nunca sentirá fome, e quem crê em mim jamais terá sede.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "rei"
+      },
+      {
+        "id": "b",
+        "text": "pão"
+      },
+      {
+        "id": "c",
+        "text": "vinho"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "Eu sou o pão da vida",
+    "feedbackCorrect": "O sinal dos pães aponta para ele: o pão da vida.",
+    "feedbackWrong": {
+      "a": "O povo quis fazê-lo rei; ele diz que é o pão da vida.",
+      "c": "O vinho é o sinal de Caná; aqui Jesus fala de outra coisa."
+    },
+    "hint": "Lembre do sinal com cinco mil pessoas.",
+    "learningObjective": "Observar o que o sinal dos pães revela.",
+    "evidence": [
+      "João 6:35"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que João 20:30 mostra?",
+    "prompt": "Diante disso, o que João 20:30 mostra?",
+    "cue": "Diante disso, o que João 20:30 mostra?",
+    "verseRef": "João 20:30",
+    "passageText": "Jesus realmente fez, na presença de seus discípulos, muitos outros sinais que não estão registrados neste livro.",
+    "passageA": {
+      "ref": "João 20:30",
+      "text": "Jesus realmente fez, na presença de seus discípulos, muitos outros sinais que não estão registrados neste livro."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "João contou alguns sinais de Jesus: vinho, cura, pão, mar, vista e vida."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "João contou todos os sinais de Jesus"
+      },
+      {
+        "id": "b",
+        "text": "Jesus fez apenas os sinais deste livro"
+      },
+      {
+        "id": "c",
+        "text": "João escolheu só alguns sinais para contar"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "muitos outros sinais que não estão registrados",
+    "feedbackCorrect": "Houve muitos outros; João escolheu estes com um propósito.",
+    "feedbackWrong": {
+      "a": "João diz que muitos sinais não estão registrados.",
+      "b": "Jesus fez muitos outros, diz o verso."
+    },
+    "hint": "Veja o que o verso diz dos sinais que ficaram de fora.",
+    "learningObjective": "Ligar os sinais à escolha de João.",
+    "evidence": [
+      "João 20:30"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-07",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em João 2:10, toque a palavra que descreve o vinho que Jesus deu.",
+    "prompt": "Em João 2:10, toque a palavra que descreve o vinho que Jesus deu.",
+    "cue": "Em João 2:10, toque a palavra que descreve o vinho que Jesus deu.",
+    "verseRef": "João 2:10",
+    "passageText": "E lhe disse: Todo homem serve primeiro o vinho de melhor qualidade, e, quando já beberam fartamente, serve o inferior; mas você guardou o melhor vinho até agora.",
+    "options": [
+      {
+        "id": "a",
+        "text": "melhor"
+      },
+      {
+        "id": "b",
+        "text": "primeiro"
+      },
+      {
+        "id": "c",
+        "text": "inferior"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "você guardou o melhor vinho até agora",
+    "feedbackCorrect": "O melhor vinho veio por último: o sinal fala de fartura.",
+    "feedbackWrong": {
+      "b": "Primeiro diz quando se servia o bom vinho; o de Jesus veio depois.",
+      "c": "Inferior é o que se costumava servir no fim; o de Jesus é outro."
+    },
+    "hint": "O mestre-sala estranha a ordem da festa.",
+    "learningObjective": "Observar o sinal de Caná.",
+    "evidence": [
+      "João 2:10"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-sem-sinais-boss-08",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte João 11:25 na ordem do texto.",
+    "prompt": "Monte João 11:25 na ordem do texto.",
+    "cue": "Monte João 11:25 na ordem do texto.",
+    "verseRef": "João 11:25",
+    "passageText": "Disse-lhe Jesus: Eu sou a ressurreição e a vida; aquele que crê em mim, ainda que morra, viverá.",
+    "options": [
+      {
+        "id": "a",
+        "text": "aquele que crê em mim"
+      },
+      {
+        "id": "b",
+        "text": "ainda que morra, viverá"
+      },
+      {
+        "id": "c",
+        "text": "Eu sou a ressurreição e a vida"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "aquele que crê em mim, ainda que morra, viverá",
+    "feedbackCorrect": "Jesus diz quem é e o que isso significa para quem crê.",
+    "feedbackWrong": {
+      "default": "Jesus se apresenta e depois fala de quem crê nele."
+    },
+    "hint": "A promessa vale para quem crê.",
+    "learningObjective": "Reconhecer a promessa do último sinal.",
+    "evidence": [
+      "João 11:25"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em João 6:26, Jesus diz que a multidão o buscava por causa dos sinais que viu",
+    "prompt": "Em João 6:26, Jesus diz que a multidão o buscava por causa dos sinais que viu",
+    "cue": "Em João 6:26, Jesus diz que a multidão o buscava por causa dos sinais que viu",
+    "verseRef": "João 6:26",
+    "passageText": "Jesus respondeu: \"Em verdade, em verdade vos digo: vocês me buscam não por causa dos sinais que viram, mas porque comeram do pão e ficaram saciados.\"",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "não por causa dos sinais que viram, mas porque comeram do pão",
+    "feedbackCorrect": "Eles buscavam o pão, não aquilo para onde o sinal apontava.",
+    "feedbackWrong": {
+      "true": "Jesus diz o contrário: buscavam o pão, não o sentido do sinal."
+    },
+    "hint": "Veja o \"não\" e o \"mas\" no verso.",
+    "learningObjective": "Entender a diferença entre milagre e sinal.",
+    "evidence": [
+      "João 6:26"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 9:25, toque o verbo do que o homem pode fazer agora.",
+    "prompt": "Em João 9:25, toque o verbo do que o homem pode fazer agora.",
+    "cue": "Em João 9:25, toque o verbo do que o homem pode fazer agora.",
+    "verseRef": "João 9:25",
+    "passageText": "Ele respondeu: Se é pecador, não sei; uma coisa sei: eu era cego e agora vejo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sei"
+      },
+      {
+        "id": "b",
+        "text": "era"
+      },
+      {
+        "id": "c",
+        "text": "vejo"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "eu era cego e agora vejo",
+    "feedbackCorrect": "Ele não sabe responder a tudo, mas sabe: agora vê.",
+    "feedbackWrong": {
+      "a": "Sei é o que ele tem certeza; o que ele faz agora é outro verbo.",
+      "b": "Era fala de antes, quando era cego."
+    },
+    "hint": "É o sentido que ele não tinha.",
+    "learningObjective": "Entender o testemunho do cego.",
+    "evidence": [
+      "João 9:25"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Segundo João 20:31, para que os sinais foram escritos?",
+    "prompt": "Segundo João 20:31, para que os sinais foram escritos?",
+    "cue": "Segundo João 20:31, para que os sinais foram escritos?",
+    "verseRef": "João 20:31",
+    "passageText": "Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para provar que os fariseus estavam errados"
+      },
+      {
+        "id": "b",
+        "text": "Para guardar a história de um bom mestre"
+      },
+      {
+        "id": "c",
+        "text": "Para que se creia em Jesus e se tenha vida"
+      },
+      {
+        "id": "d",
+        "text": "Para que o leitor faça os mesmos milagres"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Estes foram escritos para que vocês creiam",
+    "feedbackCorrect": "O alvo dos sinais é a fé em Jesus e a vida que ela traz.",
+    "feedbackWrong": {
+      "a": "O alvo é o leitor crer e ter vida.",
+      "b": "João diz que Jesus é o Cristo, o Filho de Deus.",
+      "d": "João não pede milagres ao leitor; pede fé."
+    },
+    "hint": "Leia o que vem depois de \"para que\".",
+    "learningObjective": "Entender o propósito dos sinais.",
+    "evidence": [
+      "João 20:31"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 9:6–7.",
+    "prompt": "Ponha em ordem o que acontece em João 9:6–7.",
+    "cue": "Ponha em ordem o que acontece em João 9:6–7.",
+    "verseRef": "João 9:6–7",
+    "passageText": "E, ao dizer isso, cuspiu na terra, fez lodo com a saliva e aplicou-o aos olhos do cego. Vai, lava-te no tanque de Siloé (que significa \"Enviado\"). Ele foi, lavou-se e voltou a ver.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O homem se lava e volta a ver"
+      },
+      {
+        "id": "b",
+        "text": "Jesus faz lodo com a terra"
+      },
+      {
+        "id": "c",
+        "text": "Jesus põe o lodo nos olhos do cego"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "Ele foi, lavou-se e voltou a ver",
+    "feedbackCorrect": "Jesus age, o homem obedece e vê.",
+    "feedbackWrong": {
+      "default": "Jesus faz o lodo, aplica nos olhos e só então o homem vai se lavar."
+    },
+    "hint": "A cura vem junto com a obediência do cego.",
+    "learningObjective": "Entender o sinal do cego.",
+    "evidence": [
+      "João 9:6–7"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em João 9:5, o que Jesus diz que ele é enquanto está no mundo?",
+    "prompt": "Em João 9:5, o que Jesus diz que ele é enquanto está no mundo?",
+    "cue": "Em João 9:5, o que Jesus diz que ele é enquanto está no mundo?",
+    "verseRef": "João 9:5",
+    "passageText": "Enquanto permaneço no mundo, sou a luz do mundo.",
+    "template": "Enquanto permaneço no mundo, sou a ___ do mundo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "fonte"
+      },
+      {
+        "id": "b",
+        "text": "luz"
+      },
+      {
+        "id": "c",
+        "text": "porta"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "sou a luz do mundo",
+    "feedbackCorrect": "Luz do mundo: o cego que passa a ver é o sinal disso.",
+    "feedbackWrong": {
+      "a": "Neste verso Jesus fala de luz, não de fonte.",
+      "c": "Jesus também se diz porta, mas em outro capítulo (10:9)."
+    },
+    "hint": "É o contrário das trevas.",
+    "learningObjective": "Entender o que o sinal do cego revela.",
+    "evidence": [
+      "João 9:5"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como João 9:7 e Isaías 35:5 se ligam?",
+    "prompt": "Como João 9:7 e Isaías 35:5 se ligam?",
+    "cue": "Como João 9:7 e Isaías 35:5 se ligam?",
+    "verseRef": "João 9:7",
+    "passageText": "Vai, lava-te no tanque de Siloé (que significa \"Enviado\"). Ele foi, lavou-se e voltou a ver.",
+    "passageA": {
+      "ref": "João 9:7",
+      "text": "Vai, lava-te no tanque de Siloé (que significa \"Enviado\"). Ele foi, lavou-se e voltou a ver."
+    },
+    "passageB": {
+      "ref": "Isaías 35:5",
+      "text": "Então, os olhos dos cegos se abrirão, e os ouvidos dos surdos se desimpedirão."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Isaías fala só de doença"
+      },
+      {
+        "id": "b",
+        "text": "O cego ainda não vê"
+      },
+      {
+        "id": "c",
+        "text": "Jesus cumpre o sinal prometido"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "lavou-se e voltou a ver",
+    "feedbackCorrect": "Isaías prometeu olhos de cegos abertos; Jesus faz isso.",
+    "feedbackWrong": {
+      "a": "Isaías fala do tempo em que Deus vem salvar.",
+      "b": "Ele se lava e volta a ver."
+    },
+    "hint": "Veja o que Isaías diz dos olhos dos cegos.",
+    "learningObjective": "Ligar o sinal à promessa dos profetas.",
+    "evidence": [
+      "João 9:7"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-07",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em João 4:54, toque a palavra que mostra que João conta os sinais.",
+    "prompt": "Em João 4:54, toque a palavra que mostra que João conta os sinais.",
+    "cue": "Em João 4:54, toque a palavra que mostra que João conta os sinais.",
+    "verseRef": "João 4:54",
+    "passageText": "Jesus realizou este segundo sinal ao ir da Judeia para a Galileia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "segundo"
+      },
+      {
+        "id": "b",
+        "text": "sinal"
+      },
+      {
+        "id": "c",
+        "text": "Galileia"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "este segundo sinal",
+    "feedbackCorrect": "Segundo: João numera os sinais, como quem monta uma série.",
+    "feedbackWrong": {
+      "b": "Sinal é o nome do feito; a contagem vem em outra palavra.",
+      "c": "Galileia é o lugar, não a contagem."
+    },
+    "hint": "É um número de ordem.",
+    "learningObjective": "Entender que os sinais formam uma série.",
+    "evidence": [
+      "João 4:54"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-cam-sinais-boss-08",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha em ordem o que acontece em João 4:50–51.",
+    "prompt": "Ponha em ordem o que acontece em João 4:50–51.",
+    "cue": "Ponha em ordem o que acontece em João 4:50–51.",
+    "verseRef": "João 4:50–51",
+    "passageText": "Disse-lhe Jesus: Vai, teu filho vive. E o homem creu na palavra que Jesus lhe falou e partiu. E, enquanto descia, encontrou seus servos que vieram ao seu encontro e lhe anunciaram que o seu filho vivia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O pai crê e começa a viagem"
+      },
+      {
+        "id": "b",
+        "text": "Os servos trazem a boa notícia"
+      },
+      {
+        "id": "c",
+        "text": "Jesus diz ao pai que o filho vive"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "lhe anunciaram que o seu filho vivia",
+    "feedbackCorrect": "A palavra, a fé e só então a confirmação.",
+    "feedbackWrong": {
+      "default": "Jesus fala, o pai crê e parte, e os servos vêm no caminho."
+    },
+    "hint": "A confirmação chega a quem já tinha crido.",
+    "learningObjective": "Entender a fé que vem antes de ver.",
+    "evidence": [
+      "João 4:50–51"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-01",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em João 12:37, ver muitos sinais bastou para todos crerem em Jesus",
+    "prompt": "Em João 12:37, ver muitos sinais bastou para todos crerem em Jesus",
+    "cue": "Em João 12:37, ver muitos sinais bastou para todos crerem em Jesus",
+    "verseRef": "João 12:37",
+    "passageText": "E, embora tivesse realizado tantos sinais em sua presença, não creram nele;",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "não creram nele",
+    "feedbackCorrect": "Ver sinais não basta: muitos viram e não creram.",
+    "feedbackWrong": {
+      "true": "O verso diz que, mesmo com tantos sinais, não creram."
+    },
+    "hint": "Veja o fim do verso.",
+    "learningObjective": "Interpretar a relação entre ver e crer.",
+    "evidence": [
+      "João 12:37"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-02",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 20:31, toque o que recebe quem crê, segundo João.",
+    "prompt": "Em João 20:31, toque o que recebe quem crê, segundo João.",
+    "cue": "Em João 20:31, toque o que recebe quem crê, segundo João.",
+    "verseRef": "João 20:31",
+    "passageText": "Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "vida"
+      },
+      {
+        "id": "b",
+        "text": "nome"
+      },
+      {
+        "id": "c",
+        "text": "Cristo"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "tenham vida em seu nome",
+    "feedbackCorrect": "Vida: o último sinal, Lázaro, mostra que Jesus a dá.",
+    "feedbackWrong": {
+      "b": "O nome é por onde a vida vem; toque o que se recebe.",
+      "c": "Cristo é quem Jesus é; toque o que recebe quem crê."
+    },
+    "hint": "É o contrário da morte de Lázaro.",
+    "learningObjective": "Interpretar o fruto da fé.",
+    "evidence": [
+      "João 20:31"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-03",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Em João 10:38, Jesus pede que creiam nas obras. Para quê?",
+    "prompt": "Em João 10:38, Jesus pede que creiam nas obras. Para quê?",
+    "cue": "Em João 10:38, Jesus pede que creiam nas obras. Para quê?",
+    "verseRef": "João 10:38",
+    "passageText": "Porém, se eu as faço e vocês não creem em mim, creiam nas obras; para que saibam e compreendam que o Pai está em mim e eu estou no Pai.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para que deixem de crer em Jesus"
+      },
+      {
+        "id": "b",
+        "text": "Para que copiem os milagres que ele fez"
+      },
+      {
+        "id": "c",
+        "text": "Para que saibam que o Pai está nele"
+      },
+      {
+        "id": "d",
+        "text": "Para que paguem pelas curas que viram"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "o Pai está em mim e eu estou no Pai",
+    "feedbackCorrect": "As obras mostram que o Pai está em Jesus: são sinais.",
+    "feedbackWrong": {
+      "a": "É o contrário: as obras levam a crer.",
+      "b": "Jesus fala de saber quem ele é, não de copiar.",
+      "d": "Ninguém paga nada; as obras mostram quem é Jesus."
+    },
+    "hint": "Leia o fim do verso, depois de \"para que\".",
+    "learningObjective": "Interpretar para onde as obras apontam.",
+    "evidence": [
+      "João 10:38"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-04",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o raciocínio de João 20:30–31.",
+    "prompt": "Ponha em ordem o raciocínio de João 20:30–31.",
+    "cue": "Ponha em ordem o raciocínio de João 20:30–31.",
+    "verseRef": "João 20:30–31",
+    "passageText": "Jesus realmente fez, na presença de seus discípulos, muitos outros sinais que não estão registrados neste livro. Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O alvo é crer que Jesus é o Cristo"
+      },
+      {
+        "id": "b",
+        "text": "Quem crê tem vida no seu nome"
+      },
+      {
+        "id": "c",
+        "text": "Jesus fez muitos outros sinais"
+      },
+      {
+        "id": "d",
+        "text": "João escreveu só alguns deles"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "d",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,d,a,b",
+    "evidenceSpan": "Estes foram escritos para que vocês creiam",
+    "feedbackCorrect": "Muitos sinais, alguns escritos, fé em Jesus e vida.",
+    "feedbackWrong": {
+      "default": "João fala dos muitos sinais, dos escritos, da fé e da vida."
+    },
+    "hint": "João explica a razão de todo o livro.",
+    "learningObjective": "Interpretar o propósito do evangelho.",
+    "evidence": [
+      "João 20:30–31"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-05",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em João 2:11, o que Jesus manifesta com o sinal de Caná?",
+    "prompt": "Em João 2:11, o que Jesus manifesta com o sinal de Caná?",
+    "cue": "Em João 2:11, o que Jesus manifesta com o sinal de Caná?",
+    "verseRef": "João 2:11",
+    "passageText": "Jesus deu início a seus sinais em Caná da Galileia, manifestando sua glória; e seus discípulos creram nele.",
+    "template": "Jesus deu início a seus sinais em Caná da Galileia, manifestando sua ___; e seus discípulos creram nele.",
+    "options": [
+      {
+        "id": "a",
+        "text": "riqueza"
+      },
+      {
+        "id": "b",
+        "text": "glória"
+      },
+      {
+        "id": "c",
+        "text": "poder"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "manifestando sua glória",
+    "feedbackCorrect": "Glória: cada sinal deixa ver quem Jesus é.",
+    "feedbackWrong": {
+      "a": "O vinho não mostra riqueza; mostra quem Jesus é.",
+      "c": "O verso não diz poder; diz o que os discípulos viram dele."
+    },
+    "hint": "É o que João diz ter visto no Verbo (1:14).",
+    "learningObjective": "Interpretar o que os sinais mostram.",
+    "evidence": [
+      "João 2:11"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-06",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como João 20:31 e João 3:16 se ligam?",
+    "prompt": "Como João 20:31 e João 3:16 se ligam?",
+    "cue": "Como João 20:31 e João 3:16 se ligam?",
+    "verseRef": "João 20:31",
+    "passageText": "Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome.",
+    "passageA": {
+      "ref": "João 20:31",
+      "text": "Estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, ao crerem, tenham vida em seu nome."
+    },
+    "passageB": {
+      "ref": "João 3:16",
+      "text": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Só ver sinais salva"
+      },
+      {
+        "id": "b",
+        "text": "A vida depende de ver Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Crer em Jesus dá vida"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "ao crerem, tenham vida em seu nome",
+    "feedbackCorrect": "Os dois versos dizem o mesmo: quem crê no Filho tem vida.",
+    "feedbackWrong": {
+      "a": "Os dois falam de crer, não só de ver.",
+      "b": "Felizes os que não viram e creram (20:29)."
+    },
+    "hint": "Compare o que os dois versos prometem a quem crê.",
+    "learningObjective": "Ligar o fim do livro ao centro dele.",
+    "evidence": [
+      "João 20:31"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-07",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em João 11:25, toque o que Jesus diz ser, além da vida.",
+    "prompt": "Em João 11:25, toque o que Jesus diz ser, além da vida.",
+    "cue": "Em João 11:25, toque o que Jesus diz ser, além da vida.",
+    "verseRef": "João 11:25",
+    "passageText": "Disse-lhe Jesus: Eu sou a ressurreição e a vida; aquele que crê em mim, ainda que morra, viverá.",
+    "options": [
+      {
+        "id": "a",
+        "text": "vida"
+      },
+      {
+        "id": "b",
+        "text": "crê"
+      },
+      {
+        "id": "c",
+        "text": "ressurreição"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Eu sou a ressurreição e a vida",
+    "feedbackCorrect": "Ressurreição: o último sinal antes da cruz mostra isso em Lázaro.",
+    "feedbackWrong": {
+      "a": "A pergunta pede o que vem além da vida.",
+      "b": "Crer é o que se pede de quem ouve."
+    },
+    "hint": "É o que Lázaro vai experimentar.",
+    "learningObjective": "Interpretar o último sinal.",
+    "evidence": [
+      "João 11:25"
+    ]
+  },
+  {
+    "id": "os-sete-sinais-pro-sinais-boss-08",
+    "trail": "os-sete-sinais",
+    "section": "sinais-boss",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha em ordem o que acontece em João 2:10–11.",
+    "prompt": "Ponha em ordem o que acontece em João 2:10–11.",
+    "cue": "Ponha em ordem o que acontece em João 2:10–11.",
+    "verseRef": "João 2:10–11",
+    "passageText": "E lhe disse: Todo homem serve primeiro o vinho de melhor qualidade, e, quando já beberam fartamente, serve o inferior; mas você guardou o melhor vinho até agora. Jesus deu início a seus sinais em Caná da Galileia, manifestando sua glória; e seus discípulos creram nele.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os discípulos creem nele"
+      },
+      {
+        "id": "b",
+        "text": "Caná vê o início dos sinais"
+      },
+      {
+        "id": "c",
+        "text": "Jesus manifesta a sua glória"
+      },
+      {
+        "id": "d",
+        "text": "O mestre-sala estranha o melhor vinho no fim"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctOrder": [
+      "d",
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "d,b,c,a",
+    "evidenceSpan": "Jesus deu início a seus sinais em Caná da Galileia",
+    "feedbackCorrect": "Do vinho à glória, da glória à fé: o caminho de todos os sinais.",
+    "feedbackWrong": {
+      "default": "O vinho surpreende, os sinais começam, a glória aparece e os discípulos creem."
+    },
+    "hint": "O sinal leva do vinho à fé.",
+    "learningObjective": "Interpretar o caminho de um sinal.",
+    "evidence": [
+      "João 2:10–11"
+    ]
+  }
+]

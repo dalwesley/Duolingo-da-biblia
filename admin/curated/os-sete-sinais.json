@@ -1,0 +1,330 @@
+{
+  "slug": "os-sete-sinais",
+  "realm": "novo-testamento",
+  "category": "parabolas-milagres",
+  "order": 0,
+  "color": "#B8862B",
+  "icon": "🏺",
+  "title": {
+    "pt": "Os sete sinais",
+    "en": "The Seven Signs",
+    "es": "Las siete señales"
+  },
+  "description": {
+    "pt": "Os sinais de Jesus no evangelho de João, da água em vinho a Lázaro saindo do túmulo. Cada sinal mostra quem ele é.",
+    "en": "The signs of Jesus in John's Gospel, from water into wine to Lazarus walking out of the tomb. Each sign shows who he is.",
+    "es": "Las señales de Jesús en el evangelio de Juan, del agua en vino a Lázaro saliendo de la tumba. Cada señal muestra quién es él."
+  },
+  "modules": [
+    {
+      "title": {
+        "pt": "Os primeiros sinais",
+        "en": "The first signs",
+        "es": "Las primeras señales"
+      },
+      "icon": "🏺",
+      "scenes": [
+        {
+          "slug": "sinais-01",
+          "from": {
+            "trail": "joao-cap",
+            "section": "joc-02-o-vinho-em-cana"
+          },
+          "title": {
+            "pt": "Água em vinho",
+            "en": "Water into wine",
+            "es": "Agua en vino"
+          },
+          "intro": {
+            "pt": "O vinho acaba numa festa de casamento em Caná. É ali que os sinais começam.",
+            "en": "The wine runs out at a wedding in Cana. That is where the signs begin.",
+            "es": "Se acaba el vino en una boda en Caná. Ahí comienzan las señales."
+          },
+          "hookNote": {
+            "pt": "João não chama estes feitos de milagres, mas de sinais: placas que apontam para quem Jesus é. Este é o primeiro (2:11).",
+            "en": "John does not call these deeds miracles but signs: signposts that point to who Jesus is. This is the first (2:11).",
+            "es": "Juan no llama milagros a estos hechos, sino señales: carteles que apuntan a quién es Jesús. Esta es la primera (2:11)."
+          },
+          "centralInsight": {
+            "pt": "O primeiro sinal mostra a glória de Jesus",
+            "en": "The first sign shows Jesus' glory",
+            "es": "La primera señal muestra la gloria de Jesús"
+          },
+          "objective": {
+            "pt": "Ver para onde aponta o primeiro sinal de Jesus.",
+            "en": "See where Jesus' first sign points.",
+            "es": "Ver hacia dónde apunta la primera señal de Jesús."
+          }
+        },
+        {
+          "slug": "sinais-02",
+          "own": {
+            "type": "lesson",
+            "hookRef": "João 4:50"
+          },
+          "title": {
+            "pt": "O filho do oficial",
+            "en": "The official's son",
+            "es": "El hijo del oficial"
+          },
+          "intro": {
+            "pt": "Um oficial do rei corre até Jesus. O filho está à morte, longe dali, em Cafarnaum.",
+            "en": "A royal official hurries to Jesus. His son is dying far away, in Capernaum.",
+            "es": "Un oficial del rey corre hacia Jesús. Su hijo se está muriendo lejos, en Capernaúm."
+          },
+          "hookNote": {
+            "pt": "O pai pede que Jesus desça até a casa. Jesus só diz uma frase. O sinal pede fé na palavra antes de ver.",
+            "en": "The father asks Jesus to come down to the house. Jesus says only one sentence. The sign asks for faith in his word before seeing.",
+            "es": "El padre pide que Jesús baje hasta la casa. Jesús dice una sola frase. La señal pide fe en su palabra antes de ver."
+          },
+          "centralInsight": {
+            "pt": "A palavra de Jesus basta, mesmo de longe",
+            "en": "Jesus' word is enough, even from far away",
+            "es": "La palabra de Jesús basta, aun de lejos"
+          },
+          "objective": {
+            "pt": "Ver a fé que confia na palavra de Jesus antes do resultado.",
+            "en": "See the faith that trusts Jesus' word before the outcome.",
+            "es": "Ver la fe que confía en la palabra de Jesús antes del resultado."
+          }
+        },
+        {
+          "slug": "sinais-03",
+          "from": {
+            "trail": "joao-cap",
+            "section": "joc-05-levanta-te-e-anda"
+          },
+          "title": {
+            "pt": "Levanta-te e anda",
+            "en": "Get up and walk",
+            "es": "Levántate y anda"
+          },
+          "intro": {
+            "pt": "Há 38 anos um homem espera junto ao tanque de Betesda. Jesus vai até ele.",
+            "en": "For 38 years a man has waited by the pool of Bethesda. Jesus goes to him.",
+            "es": "Hace 38 años que un hombre espera junto al estanque de Betesda. Jesús va hacia él."
+          },
+          "hookNote": {
+            "pt": "O homem espera a água se agitar. Jesus faz com uma palavra o que a espera não fez. E é sábado.",
+            "en": "The man waits for the water to stir. Jesus does with one word what the waiting never did. And it is the Sabbath.",
+            "es": "El hombre espera que el agua se agite. Jesús hace con una palabra lo que la espera no hizo. Y es sábado."
+          },
+          "centralInsight": {
+            "pt": "Jesus faz o que a espera não fez",
+            "en": "Jesus does what the waiting could not",
+            "es": "Jesús hace lo que la espera no hizo"
+          },
+          "objective": {
+            "pt": "Ver o sinal que mostra Jesus agindo como o Pai.",
+            "en": "See the sign that shows Jesus acting as the Father does.",
+            "es": "Ver la señal que muestra a Jesús obrando como el Padre."
+          }
+        },
+        {
+          "slug": "sinais-04",
+          "own": {
+            "type": "lesson",
+            "hookRef": "João 6:11"
+          },
+          "title": {
+            "pt": "Pão para cinco mil",
+            "en": "Bread for five thousand",
+            "es": "Pan para cinco mil"
+          },
+          "intro": {
+            "pt": "Uma multidão com fome, e só cinco pães de cevada nas mãos de um rapaz.",
+            "en": "A hungry crowd, and only five barley loaves in a boy's hands.",
+            "es": "Una multitud con hambre, y solo cinco panes de cebada en manos de un muchacho."
+          },
+          "hookNote": {
+            "pt": "Todos comem e ainda sobram doze cestos. No dia seguinte, Jesus explica o sinal: Eu sou o pão da vida (6:35).",
+            "en": "Everyone eats and twelve baskets are left over. The next day Jesus explains the sign: I am the bread of life (6:35).",
+            "es": "Todos comen y aún sobran doce cestas. Al día siguiente, Jesús explica la señal: Yo soy el pan de vida (6:35)."
+          },
+          "centralInsight": {
+            "pt": "Nas mãos de Jesus, o pouco basta e sobra",
+            "en": "In Jesus' hands, little is enough and more",
+            "es": "En manos de Jesús, lo poco basta y sobra"
+          },
+          "objective": {
+            "pt": "Ver o que o sinal dos pães mostra sobre Jesus.",
+            "en": "See what the sign of the loaves shows about Jesus.",
+            "es": "Ver lo que la señal de los panes muestra sobre Jesús."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Luz e vida",
+        "en": "Light and life",
+        "es": "Luz y vida"
+      },
+      "icon": "🌅",
+      "scenes": [
+        {
+          "slug": "sinais-05",
+          "own": {
+            "type": "lesson",
+            "hookRef": "João 6:20"
+          },
+          "title": {
+            "pt": "Sobre o mar",
+            "en": "On the sea",
+            "es": "Sobre el mar"
+          },
+          "intro": {
+            "pt": "Noite, vento forte e os discípulos sozinhos no barco. Então alguém vem andando sobre as ondas.",
+            "en": "Night, a strong wind and the disciples alone in the boat. Then someone comes walking on the waves.",
+            "es": "Noche, viento fuerte y los discípulos solos en la barca. Entonces alguien viene caminando sobre las olas."
+          },
+          "hookNote": {
+            "pt": "\"Sou eu\", em grego, é \"Eu sou\": as palavras com que Deus se apresentou a Moisés. Só Deus pisa o mar (Jó 9:8).",
+            "en": "\"It is I\", in Greek, is \"I am\": the words with which God introduced himself to Moses. Only God treads the sea (Job 9:8).",
+            "es": "\"Soy yo\", en griego, es \"Yo soy\": las palabras con que Dios se presentó a Moisés. Solo Dios pisa el mar (Job 9:8)."
+          },
+          "centralInsight": {
+            "pt": "No mar agitado, Jesus vem e diz: Sou eu",
+            "en": "On the rough sea, Jesus comes and says: It is I",
+            "es": "En el mar agitado, Jesús viene y dice: Soy yo"
+          },
+          "objective": {
+            "pt": "Ver o que Jesus revela de si quando caminha sobre o mar.",
+            "en": "See what Jesus reveals about himself when he walks on the sea.",
+            "es": "Ver lo que Jesús revela de sí cuando camina sobre el mar."
+          }
+        },
+        {
+          "slug": "sinais-06",
+          "from": {
+            "trail": "joao-cap",
+            "section": "joc-09-o-cego-de-nascenca"
+          },
+          "title": {
+            "pt": "O cego de nascença",
+            "en": "The man born blind",
+            "es": "El ciego de nacimiento"
+          },
+          "intro": {
+            "pt": "Os discípulos querem saber de quem é a culpa. Jesus vê ali uma obra de Deus.",
+            "en": "The disciples want to know whose fault it is. Jesus sees a work of God there.",
+            "es": "Los discípulos quieren saber de quién es la culpa. Jesús ve allí una obra de Dios."
+          },
+          "hookNote": {
+            "pt": "Antes de abrir os olhos do cego, Jesus diz: sou a luz do mundo (9:5). O sinal mostra a luz chegando a quem nunca viu.",
+            "en": "Before opening the blind man's eyes, Jesus says: I am the light of the world (9:5). The sign shows light reaching someone who has never seen.",
+            "es": "Antes de abrir los ojos del ciego, Jesús dice: soy la luz del mundo (9:5). La señal muestra la luz llegando a quien nunca vio."
+          },
+          "centralInsight": {
+            "pt": "Jesus é a luz que abre os olhos",
+            "en": "Jesus is the light that opens eyes",
+            "es": "Jesús es la luz que abre los ojos"
+          },
+          "objective": {
+            "pt": "Ver como o sinal mostra Jesus como a luz do mundo.",
+            "en": "See how the sign shows Jesus as the light of the world.",
+            "es": "Ver cómo la señal muestra a Jesús como la luz del mundo."
+          }
+        },
+        {
+          "slug": "sinais-07",
+          "own": {
+            "type": "lesson",
+            "hookRef": "João 11:43–44"
+          },
+          "stepsReward": 70,
+          "title": {
+            "pt": "Lázaro, vem para fora",
+            "en": "Lazarus, come out",
+            "es": "Lázaro, sal fuera"
+          },
+          "intro": {
+            "pt": "Lázaro está no túmulo há quatro dias. Jesus chorou com as irmãs, e agora manda tirar a pedra.",
+            "en": "Lazarus has been in the tomb for four days. Jesus wept with his sisters, and now he orders the stone removed.",
+            "es": "Lázaro lleva cuatro días en la tumba. Jesús lloró con sus hermanas, y ahora manda quitar la piedra."
+          },
+          "hookNote": {
+            "pt": "Jesus tinha dito a Marta: Eu sou a ressurreição e a vida (11:25). Diante do túmulo, a palavra vira sinal.",
+            "en": "Jesus had told Martha: I am the resurrection and the life (11:25). At the tomb, the word becomes a sign.",
+            "es": "Jesús le había dicho a Marta: Yo soy la resurrección y la vida (11:25). Ante la tumba, la palabra se vuelve señal."
+          },
+          "centralInsight": {
+            "pt": "Diante da morte, a voz de Jesus dá vida",
+            "en": "In the face of death, Jesus' voice gives life",
+            "es": "Ante la muerte, la voz de Jesús da vida"
+          },
+          "objective": {
+            "pt": "Ver o maior dos sinais e o que ele promete a quem crê.",
+            "en": "See the greatest of the signs and what it promises to those who believe.",
+            "es": "Ver la mayor de las señales y lo que promete a quien cree."
+          }
+        },
+        {
+          "slug": "sinais-08",
+          "from": {
+            "trail": "joao-cap",
+            "section": "joc-20-senhor-meu-e-deus"
+          },
+          "title": {
+            "pt": "Sem ver e crer",
+            "en": "Believing without seeing",
+            "es": "Creer sin ver"
+          },
+          "intro": {
+            "pt": "Tomé quer tocar as feridas para crer. Jesus volta e se mostra a ele.",
+            "en": "Thomas wants to touch the wounds before he believes. Jesus comes back and shows himself to him.",
+            "es": "Tomás quiere tocar las heridas para creer. Jesús vuelve y se le muestra."
+          },
+          "hookNote": {
+            "pt": "Depois da ressurreição, o maior sinal, Jesus fala de nós: felizes os que não viram e creram (20:29).",
+            "en": "After the resurrection, the greatest sign, Jesus speaks of us: blessed are those who have not seen and yet believe (20:29).",
+            "es": "Después de la resurrección, la mayor señal, Jesús habla de nosotros: dichosos los que no vieron y creyeron (20:29)."
+          },
+          "centralInsight": {
+            "pt": "Os sinais chamam a crer sem ter visto",
+            "en": "The signs call us to believe without having seen",
+            "es": "Las señales llaman a creer sin haber visto"
+          },
+          "objective": {
+            "pt": "Ver como a fé de Tomé fala da fé de quem lê hoje.",
+            "en": "See how Thomas's faith speaks to the faith of readers today.",
+            "es": "Ver cómo la fe de Tomás habla de la fe de quien lee hoy."
+          }
+        },
+        {
+          "slug": "sinais-boss",
+          "own": {
+            "type": "boss",
+            "hookRef": "João 20:30–31"
+          },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: para que creiam",
+            "en": "Crossing: so that you may believe",
+            "es": "Travesía: para que crean"
+          },
+          "intro": {
+            "pt": "Vinho, cura, pão, mar, vista e vida. Hora de ver para onde apontam os sinais.",
+            "en": "Wine, healing, bread, sea, sight and life. Time to see where the signs point.",
+            "es": "Vino, sanidad, pan, mar, vista y vida. Es hora de ver hacia dónde apuntan las señales."
+          },
+          "hookNote": {
+            "pt": "João conta por que escreveu: para que você creia que Jesus é o Cristo e, crendo, tenha vida.",
+            "en": "John tells why he wrote: so that you may believe that Jesus is the Christ and, believing, have life.",
+            "es": "Juan cuenta por qué escribió: para que creas que Jesús es el Cristo y, creyendo, tengas vida."
+          },
+          "centralInsight": {
+            "pt": "Os sinais apontam para Jesus, e crer nele dá vida",
+            "en": "The signs point to Jesus, and believing in him gives life",
+            "es": "Las señales apuntan a Jesús, y creer en él da vida"
+          },
+          "objective": {
+            "pt": "Ligar cada sinal ao que ele revela sobre Jesus.",
+            "en": "Link each sign to what it reveals about Jesus.",
+            "es": "Unir cada señal con lo que revela sobre Jesús."
+          }
+        }
+      ]
+    }
+  ]
+}
