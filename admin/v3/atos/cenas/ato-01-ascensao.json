@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 1:8 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 1:8 comunica que se liga a este contexto?",
-      "cue": "O que Atos 1:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 1:8 a Atos 1:22?",
+      "prompt": "Que palavra liga Atos 1:8 a Atos 1:22?",
+      "cue": "Que palavra liga Atos 1:8 a Atos 1:22?",
       "verseRef": "Atos 1:8",
       "passageText": "Mas recebereis poder, ao descer sobre vós o Espírito Santo; e sereis minhas testemunhas tanto em Jerusalém como em toda a Judéia e Samaria, e até os confins da terra.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Mas recebereis poder, ao descer sobre vós o Espírito Santo; e sereis minhas testemunhas tanto em Jerusalém como em toda a Judéia e Samaria, e até os confins da terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de agir, os discípulos deveriam esperar a promessa do Pai."
+        "ref": "Atos 1:22",
+        "text": "Desde o batismo de João até o dia em que foi levado dentre nós, um desses deve ser testemunha conosco da sua ressurreição."
       },
       "options": [
         {
           "id": "a",
-          "text": "Poder para ser testemunhas"
+          "text": "Poder: o poder aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Conhecer todas as datas"
+          "text": "Testemunha: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Agir sem esperar nada"
+          "text": "Confins: a missão chega aos confins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "recebereis poder",
-      "feedbackCorrect": "O poder prometido serve ao testemunho, após a espera obediente.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "sereis minhas testemunhas",
+      "feedbackCorrect": "Testemunha aparece nos dois versos: os discípulos devem dar testemunho da ressurreição.",
       "feedbackWrong": {
-        "b": "Jesus recusa revelar tempos e épocas em 1:7.",
-        "c": "Jesus manda esperar o Espírito antes da missão."
+        "a": "Poder está só em Atos 1:8. Procure a palavra que está nos dois versos.",
+        "c": "Confins está só em Atos 1:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar Atos 1:8 à espera pelo Espírito.",
+      "hint": "Veja quem deve ser testemunha.",
+      "learningObjective": "Ligar a missão de testemunhar à escolha de uma testemunha da ressurreição.",
       "evidence": [
-        "Atos 1:8"
-      ]
+        "Atos 1:8",
+        "Atos 1:22"
+      ],
+      "link": {
+        "a": [
+          "testemunhas",
+          "recebereis poder",
+          "confins da terra"
+        ],
+        "b": [
+          "testemunha",
+          "da sua ressurreição",
+          "dentre nós"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atos 1:8 e 1:22 falam do mesmo testemunho: os discípulos são testemunhas."
+      }
     },
     {
       "id": "atos-cam-ato-01-ascensao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Atos 1:8",
         "Lucas 24:49"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Espírito Santo",
+          "testemunhas",
+          "confins da terra"
+        ],
+        "b": [
+          "promessa",
+          "permaneçam",
+          "cidade de Jerusalém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito Santo é a promessa do Pai, que Lucas 24:49 manda esperar."
+      }
     },
     {
       "id": "atos-pro-ato-01-ascensao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Atos 1:8",
         "Joel 2:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Espírito Santo",
+          "testemunhas",
+          "Jerusalém"
+        ],
+        "b": [
+          "toda a carne",
+          "filhos e filhas",
+          "jovens terão visões"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito que Joel prometeu é o que Atos 1:8 dá às testemunhas.",
+        "ask": true
+      }
     }
   ]
 }

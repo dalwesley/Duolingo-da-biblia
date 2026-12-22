@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Levítico 8:12 comunica que se liga a este contexto?",
-      "prompt": "O que Levítico 8:12 comunica que se liga a este contexto?",
-      "cue": "O que Levítico 8:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
+      "prompt": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
+      "cue": "Que palavra liga Levítico 8:12 a Êxodo 29:7?",
       "verseRef": "Levítico 8:12",
       "passageText": "Depois, derramou o óleo da unção sobre a cabeça de Arão e o ungiu para consagrá-lo.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Depois, derramou o óleo da unção sobre a cabeça de Arão e o ungiu para consagrá-lo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Arão foi separado para servir como sacerdote."
+        "ref": "Êxodo 29:7",
+        "text": "Você pegará o óleo da unção e o derramará sobre a cabeça dele; assim, o ungirá."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escolhido pelo voto do povo"
+          "text": "Consagrar: só aparece em Levítico 8:12"
         },
         {
           "id": "b",
-          "text": "Nomeado rei de Israel"
+          "text": "Ungir: a mesma raiz nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Ungido para ser consagrado"
+          "text": "Pegar: só aparece em Êxodo 29:7"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e o ungiu para consagrá-lo",
-      "feedbackCorrect": "O óleo sobre a cabeça marcava Arão separado para o serviço.",
+      "feedbackCorrect": "Ungir aparece nos dois versos: Arão é ungido com o óleo sobre a cabeça.",
       "feedbackWrong": {
-        "a": "Quem ordena e consagra aqui é o Senhor por Moisés.",
-        "b": "Arão é separado para sacerdote, não para rei."
+        "a": "Consagrar está só em Levítico 8:12. Procure a palavra que está nos dois versos.",
+        "c": "Pegar está só em Êxodo 29:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a finalidade citada no fim do versículo.",
-      "learningObjective": "Ligar a unção à consagração de Arão.",
+      "hint": "Veja o que se faz com o óleo sobre a cabeça.",
+      "learningObjective": "Ligar a unção de Arão à ordem de ungir o sacerdote.",
       "evidence": [
-        "Levítico 8:12"
-      ]
+        "Levítico 8:12",
+        "Êxodo 29:7"
+      ],
+      "link": {
+        "a": [
+          "ungiu",
+          "consagrá-lo",
+          "derramou"
+        ],
+        "b": [
+          "ungirá",
+          "pegará",
+          "sobre a cabeça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Arão é ungido com o óleo, e a mesma ordem de ungir aparece em Êxodo."
+      }
     },
     {
       "id": "levitico-cam-levitico-sacerdocio-01-arao-e-os-sacerdotes-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Levítico 8:12",
         "Hebreus 7:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Arão",
+          "cabeça",
+          "derramou"
+        ],
+        "b": [
+          "sumos sacerdotes",
+          "necessidade",
+          "diariamente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Arão foi o primeiro sumo sacerdote; Hebreus fala dos sumos sacerdotes que vieram depois dele."
+      }
     },
     {
       "id": "levitico-pro-levitico-sacerdocio-01-arao-e-os-sacerdotes-01",
@@ -924,7 +959,25 @@
       "evidence": [
         "Levítico 8:30",
         "Hebreus 4:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Arão",
+          "aspergiu",
+          "suas vestes"
+        ],
+        "b": [
+          "grande sumo sacerdote",
+          "Filho de Deus",
+          "céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Arão, ungido sacerdote, aponta para Jesus, o grande sumo sacerdote.",
+        "ask": true
+      }
     }
   ]
 }

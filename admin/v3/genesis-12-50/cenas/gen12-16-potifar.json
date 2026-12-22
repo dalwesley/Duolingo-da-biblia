@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 39:21 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 39:21 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 39:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 39:21 a Lamentações 3:22–23?",
+      "prompt": "Que palavra liga Gênesis 39:21 a Lamentações 3:22–23?",
+      "cue": "Que palavra liga Gênesis 39:21 a Lamentações 3:22–23?",
       "verseRef": "Gênesis 39:21",
       "passageText": "Mas o Senhor estava com José e o favoreceu concedendo-lhe misericórdia aos olhos do carcereiro.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Mas o Senhor estava com José e o favoreceu concedendo-lhe misericórdia aos olhos do carcereiro."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "José está preso por uma acusação falsa após recusar a mulher de Potifar."
+        "ref": "Lamentações 3:22–23",
+        "text": "As misericórdias do Senhor são a causa pela qual não somos consumidos, pois as suas misericórdias não têm fim. Renovam-se a cada manhã; grande é a tua fidelidade."
       },
       "options": [
         {
           "id": "a",
-          "text": "José desiste de fazer o bem"
+          "text": "Carcereiro: o chefe da prisão"
         },
         {
           "id": "b",
-          "text": "Deus abandona José no cárcere"
+          "text": "Misericórdia: Deus mostra favor mesmo na prisão"
         },
         {
           "id": "c",
-          "text": "Deus continua com José preso"
+          "text": "José: o prisioneiro de quem Deus cuida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Mas o Senhor estava com José e o favoreceu",
-      "feedbackCorrect": "Mesmo no cárcere, o Senhor está com José e lhe concede misericórdia e favor.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "concedendo-lhe misericórdia aos olhos do carcereiro",
+      "feedbackCorrect": "Misericórdia aparece nos dois textos: a bondade de Deus não se esgota.",
       "feedbackWrong": {
-        "a": "Ele segue servindo e prosperando até na prisão.",
-        "b": "O texto afirma justamente a presença de Deus ali."
+        "a": "Carcereiro está só em Gênesis 39:21. Procure a palavra que está nos dois textos.",
+        "c": "José está só em Gênesis 39:21. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja quem continua com ele na prisão.",
-      "learningObjective": "Ligar a prisão à presença contínua de Deus.",
+      "hint": "Procure a bondade de Deus que não tem fim.",
+      "learningObjective": "Ligar o favor de Deus a José na prisão à misericórdia que não se esgota.",
       "evidence": [
-        "Gênesis 39:21"
-      ]
+        "Gênesis 39:21",
+        "Lamentações 3:22–23"
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "carcereiro",
+          "José"
+        ],
+        "b": [
+          "misericórdias",
+          "renovam-se",
+          "a cada manhã"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As duas passagens falam da misericórdia de Deus, que não se acaba nem na prisão."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-16-potifar-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 39:2",
         "Atos 7:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "homem próspero",
+          "casa",
+          "senhor egípcio"
+        ],
+        "b": [
+          "Deus estava",
+          "venderam José",
+          "patriarcas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "José prospera porque Deus está com ele, e continua com ele mesmo vendido pelos irmãos."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-16-potifar-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 39:21",
         "Salmos 105:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estava com José",
+          "misericórdia",
+          "carcereiro"
+        ],
+        "b": [
+          "provado",
+          "profecia",
+          "se cumprisse"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus está com José na prisão, e a prisão é a prova até a palavra se cumprir.",
+        "ask": true
+      }
     }
   ]
 }

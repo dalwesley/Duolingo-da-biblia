@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 7:5 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 7:5 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 7:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
+      "prompt": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
+      "cue": "Que palavra liga Êxodo 7:5 a Êxodo 14:21?",
       "verseRef": "Êxodo 7:5",
       "passageText": "Os egípcios saberão que eu sou o Senhor, quando eu estender a minha mão sobre o Egito e tirar do meio deles os filhos de Israel.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Os egípcios saberão que eu sou o Senhor, quando eu estender a minha mão sobre o Egito e tirar do meio deles os filhos de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus quer que os egípcios saibam quem ele é de verdade."
+        "ref": "Êxodo 14:21",
+        "text": "Então, Moisés estendeu a mão sobre o mar, e o SENHOR, por um forte vento oriental que soprou toda aquela noite, fez o mar retirar-se, transformando-se em terra seca, e as águas foram divididas."
       },
       "options": [
         {
           "id": "a",
-          "text": "O faraó se revela deus"
+          "text": "Saberão: os egípcios reconhecem o Senhor"
         },
         {
           "id": "b",
-          "text": "Israel se esconde de Deus"
+          "text": "Estender: o gesto da mão de Deus"
         },
         {
           "id": "c",
-          "text": "Deus se revela como Senhor"
+          "text": "Vento: o Senhor usa um vento forte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Os egípcios saberão que eu sou o Senhor",
-      "feedbackCorrect": "Os sinais mostram ao Egito que o Senhor é quem age e liberta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "quando eu estender a minha mão",
+      "feedbackCorrect": "Estender e estendeu têm a mesma raiz: a mão de Deus age no Egito e no mar.",
       "feedbackWrong": {
-        "a": "Quem se faz conhecer pelos sinais é o Senhor, não o faraó.",
-        "b": "Israel é tirado do meio dos egípcios, não escondido de Deus."
+        "a": "Saberão está só em Êxodo 7:5. Procure a palavra que está nos dois versos.",
+        "c": "Vento está só em Êxodo 14:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem os egípcios virão a conhecer.",
-      "learningObjective": "Ligar os sinais ao conhecimento de quem Deus é.",
+      "hint": "Veja o gesto da mão de Deus.",
+      "learningObjective": "Ligar a mão estendida de Deus sobre o Egito e sobre o mar.",
       "evidence": [
-        "Êxodo 7:5"
-      ]
+        "Êxodo 7:5",
+        "Êxodo 14:21"
+      ],
+      "link": {
+        "a": [
+          "estender",
+          "saberão",
+          "o Egito"
+        ],
+        "b": [
+          "estendeu a mão",
+          "forte vento",
+          "terra seca"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus estende a mão sobre o Egito, e depois estende a mão sobre o mar."
+      }
     },
     {
       "id": "exodo-cam-exo-03-pragas-01",
@@ -624,9 +642,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Êxodo 7:17 a Êxodo 14:18?",
-      "prompt": "O que liga Êxodo 7:17 a Êxodo 14:18?",
-      "cue": "O que liga Êxodo 7:17 a Êxodo 14:18?",
+      "question": "O que liga Êxodo 7:17 a Salmos 105:29?",
+      "prompt": "O que liga Êxodo 7:17 a Salmos 105:29?",
+      "cue": "O que liga Êxodo 7:17 a Salmos 105:29?",
       "verseRef": "Êxodo 7:17",
       "passageText": "Assim diz o Senhor: Nisto saberás que eu sou o Senhor: Com esta vara que tenho em minha mão, ferirei as águas do rio, e elas se tornarão em sangue.",
       "passageA": {
@@ -634,37 +652,54 @@
         "text": "Assim diz o Senhor: Nisto saberás que eu sou o Senhor: Com esta vara que tenho em minha mão, ferirei as águas do rio, e elas se tornarão em sangue."
       },
       "passageB": {
-        "ref": "Êxodo 14:18",
-        "text": "E os egípcios saberão que eu sou o Senhor, quando eu for glorificado em Faraó, nos seus carros e nos seus cavaleiros."
+        "ref": "Salmos 105:29",
+        "text": "Ele transformou as águas deles em sangue e, assim, fez com que os peixes morressem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Egípcios saberão quem é Deus"
+          "text": "O faraó vence a magia"
         },
         {
           "id": "b",
-          "text": "O faraó será sempre vencedor"
+          "text": "Deus transforma a água em sangue"
         },
         {
           "id": "c",
-          "text": "O rio protegerá o Egito"
+          "text": "Os peixes sobrevivem à praga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Nisto saberás que eu sou o Senhor",
-      "feedbackCorrect": "Do rio ao mar, Deus se faz conhecer como Senhor diante do Egito.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "elas se tornarão em sangue",
+      "feedbackCorrect": "Tornar-se e transformou: as águas viram sangue pela ordem de Deus.",
       "feedbackWrong": {
-        "b": "No mar, o faraó e seu exército são vencidos pelo Senhor.",
-        "c": "O rio vira sangue e não protege o Egito do juízo de Deus."
+        "a": "Nenhum dos dois textos fala de vitória do faraó nessa praga.",
+        "c": "O salmo diz que os peixes morreram, não que sobreviveram."
       },
-      "hint": "Compare o que o Egito virá a saber nos dois trechos.",
-      "learningObjective": "Relacionar os sinais ao conhecimento de Deus no Egito.",
+      "hint": "Veja o que acontece com a água.",
+      "learningObjective": "Ligar a praga da água ao poder de Deus que a transforma.",
       "evidence": [
         "Êxodo 7:17",
-        "Êxodo 14:18"
-      ]
+        "Salmos 105:29"
+      ],
+      "link": {
+        "a": [
+          "tornarão",
+          "Nisto saberás",
+          "em minha mão"
+        ],
+        "b": [
+          "transformou",
+          "as águas deles",
+          "peixes morressem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A água de Êxodo vira sangue, e o salmo diz que Deus a transformou."
+      }
     },
     {
       "id": "exodo-pro-exo-03-pragas-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Êxodo 8:10",
         "Atos 7:36"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não existe ninguém",
+          "a tua palavra",
+          "Que seja"
+        ],
+        "b": [
+          "prodígios e sinais",
+          "quarenta anos",
+          "mar Vermelho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ninguém é como o Senhor, e os sinais do Egito mostram que só ele age.",
+        "ask": true
+      }
     }
   ]
 }

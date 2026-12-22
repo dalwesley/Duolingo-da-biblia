@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:5 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:5 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:5 a Salmos 25:13?",
+      "prompt": "Que palavra liga Mateus 5:5 a Salmos 25:13?",
+      "cue": "Que palavra liga Mateus 5:5 a Salmos 25:13?",
       "verseRef": "Mateus 5:4–5",
       "passageText": "Bem-aventurados os que choram, porque serão consolados. Bem-aventurados os mansos, porque herdarão a terra.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os mansos, porque herdarão a terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Reino, a herança não é de quem se impõe pela força, mas de quem entrega a força a Deus."
+        "ref": "Salmos 25:13",
+        "text": "A sua alma encontrará descanso na prosperidade e seus descendentes herdarão a terra."
       },
       "options": [
         {
           "id": "a",
-          "text": "Força vence e herda tudo"
+          "text": "Mansos: os mansos aparecem nos dois textos"
         },
         {
           "id": "b",
-          "text": "Fraqueza é a maior virtude"
+          "text": "Herdarão: a mesma promessa de herança nos dois"
         },
         {
           "id": "c",
-          "text": "Mansidão recebe a herança"
+          "text": "Descanso: Deus dá descanso aos mansos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "os mansos",
-      "feedbackCorrect": "Jesus inverte a lógica da força: quem é manso recebe de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "herdarão a terra",
+      "feedbackCorrect": "Herdarão aparece nos dois textos: a terra é herança prometida por Deus.",
       "feedbackWrong": {
-        "a": "A promessa não é de quem vence os outros.",
-        "b": "Mansidão não é fraqueza, é força sob o senhorio de Deus."
+        "a": "Mansos está só em Mateus 5:5. Procure a palavra que está nos dois versos.",
+        "c": "Descanso está só em Salmos 25:13. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense em quem Deus escolhe para herdar.",
-      "learningObjective": "Ligar mansidão à herança prometida por Deus.",
+      "hint": "Pense na herança que Deus promete.",
+      "learningObjective": "Ligar a herança da terra de Mateus 5:5 à promessa do Salmo.",
       "evidence": [
-        "Mateus 5:5"
-      ]
+        "Mateus 5:5",
+        "Salmos 25:13"
+      ],
+      "link": {
+        "a": [
+          "herdarão",
+          "mansos",
+          "terra"
+        ],
+        "b": [
+          "herdarão",
+          "descendentes",
+          "alma"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Herdar a terra é a promessa de Deus aos mansos e aos seus descendentes."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-04-os-mansos-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:5",
         "Salmos 37:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mansos",
+          "Bem-aventurados",
+          "terra"
+        ],
+        "b": [
+          "humildes",
+          "deleitarão",
+          "abundância de paz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mansos e humildes são o mesmo povo que recebe a terra de Deus."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-04-os-mansos-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Mateus 5:4–5",
         "Mateus 11:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mansos",
+          "terra",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "humilde de coração",
+          "jugo",
+          "alma"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os mansos de Mateus 5:5 se reconhecem em Jesus, humilde de coração, que dá descanso.",
+        "ask": true
+      }
     }
   ]
 }

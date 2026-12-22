@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 28:6 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 28:6 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 28:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 28:6 a Atos 2:24?",
+      "prompt": "Que palavra liga Mateus 28:6 a Atos 2:24?",
+      "cue": "Que palavra liga Mateus 28:6 a Atos 2:24?",
       "verseRef": "Mateus 28:6",
       "passageText": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "Não está aqui, pois já ressuscitou, como ele havia dito. Venham ver onde ele estava."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O túmulo vazio lança a missão do Senhor vivo."
+        "ref": "Atos 2:24",
+        "text": "A quem Deus ressuscitou, rompendo os grilhões da morte; pois não era possível que fosse retido por ela."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ele vive e venceu a morte"
+          "text": "Sepulcro: o túmulo aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "O sepulcro guardou Jesus"
+          "text": "Ressuscitou: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A morte venceu Jesus"
+          "text": "Mortos: os mortos aparecem nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Não está aqui, pois já ressuscitou",
-      "feedbackCorrect": "O túmulo vazio anuncia que a morte não tem a última palavra.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "já ressuscitou",
+      "feedbackCorrect": "Ressuscitou aparece nos dois versos: Deus rompe a morte, e o túmulo vazio anuncia isso.",
       "feedbackWrong": {
-        "b": "Ele não está mais onde o puseram.",
-        "c": "Ressuscitou mostra o contrário da derrota."
+        "a": "Sepulcro não está em nenhum dos dois versos. Procure a palavra que está nos dois.",
+        "c": "Mortos não está nos dois versos. Procure a palavra que está nos dois."
       },
-      "hint": "Ouça a explicação do sepulcro vazio.",
-      "learningObjective": "Ligar o túmulo vazio a Jesus vivo.",
+      "hint": "Procure o verbo que diz o que aconteceu com ele.",
+      "learningObjective": "Ligar o túmulo vazio à ressurreição anunciada em Atos.",
       "evidence": [
-        "Mateus 28:6"
-      ]
+        "Mateus 28:6",
+        "Atos 2:24"
+      ],
+      "link": {
+        "a": [
+          "já ressuscitou",
+          "Não está aqui",
+          "onde ele estava"
+        ],
+        "b": [
+          "ressuscitou",
+          "rompendo",
+          "não era possível"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ressuscitou aparece nos dois versos: Deus rompe a morte, e o túmulo vazio anuncia isso."
+      }
     },
     {
       "id": "evangelhos-cam-evg-09-ressurreicao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Mateus 28:6",
         "1 Coríntios 15:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não está aqui",
+          "ele havia dito",
+          "onde ele estava"
+        ],
+        "b": [
+          "dentre os mortos",
+          "as primícias",
+          "tornando-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O túmulo vazio e o Cristo fora dentre os mortos dizem a mesma verdade."
+      }
     },
     {
       "id": "evangelhos-pro-evg-09-ressurreicao-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Mateus 28:9",
         "João 20:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ao seu encontro",
+          "adoraram-no",
+          "abraçando seus pés"
+        ],
+        "b": [
+          "Vi o Senhor",
+          "Maria Madalena",
+          "essas coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus vem ao encontro das mulheres, e Maria vai dizer: vi o Senhor.",
+        "ask": true
+      }
     }
   ]
 }

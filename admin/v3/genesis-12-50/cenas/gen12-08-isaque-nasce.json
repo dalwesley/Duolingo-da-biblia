@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 21:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 21:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 21:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 21:1 a Hebreus 10:23?",
+      "prompt": "Que palavra liga Gênesis 21:1 a Hebreus 10:23?",
+      "cue": "Que palavra liga Gênesis 21:1 a Hebreus 10:23?",
       "verseRef": "Gênesis 21:1",
       "passageText": "E o Senhor visitou Sara, como havia prometido, e realizou com ela o que havia dito.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E o Senhor visitou Sara, como havia prometido, e realizou com ela o que havia dito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Anos antes, Deus prometeu um filho a Abraão e Sara já idosos."
+        "ref": "Hebreus 10:23",
+        "text": "Mantenhamos firme a nossa confissão de esperança, sem vacilar, pois fiel é quem fez a promessa."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sara dispensa a promessa"
+          "text": "Visitou: Deus visita Sara com cuidado"
         },
         {
           "id": "b",
-          "text": "Deus muda a promessa antiga"
+          "text": "Prometido: a promessa aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus cumpre o que prometeu"
+          "text": "Realizou: Deus realiza o que disse"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "como havia prometido, e realizou com ela o que havia dito",
-      "feedbackCorrect": "O Senhor visita Sara e realiza exatamente o que havia dito antes.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "como havia prometido",
+      "feedbackCorrect": "Prometido e promessa têm a mesma raiz: Deus cumpre o que prometeu, e é fiel.",
       "feedbackWrong": {
-        "a": "Sara recebe o cumprimento e ri de alegria.",
-        "b": "A promessa é cumprida, não trocada por outra neste capítulo."
+        "a": "Visitou está só em Gênesis 21:1. Procure a palavra que está nos dois versos.",
+        "c": "Realizou está só em Gênesis 21:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a comparação com o que foi dito antes.",
-      "learningObjective": "Ligar o nascimento ao cumprimento da promessa.",
+      "hint": "Veja o que Deus fez com a promessa.",
+      "learningObjective": "Ligar o cumprimento da promessa a Sara à fidelidade de Deus.",
       "evidence": [
-        "Gênesis 21:1"
-      ]
+        "Gênesis 21:1",
+        "Hebreus 10:23"
+      ],
+      "link": {
+        "a": [
+          "prometido",
+          "realizou",
+          "visitou"
+        ],
+        "b": [
+          "promessa",
+          "fiel",
+          "esperança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus cumpre a promessa feita, e o texto de Hebreus diz que ele é fiel."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-08-isaque-nasce-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 21:2",
         "Hebreus 11:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "concebeu",
+          "no tempo",
+          "estabelecido"
+        ],
+        "b": [
+          "Pela fé",
+          "ser mãe",
+          "teve por fiel"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "Sara concebe o filho prometido, e a fé recebe o cumprimento de Deus."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-08-isaque-nasce-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 21:12",
         "Gálatas 4:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a tua descendência",
+          "tua serva",
+          "voz de Sara"
+        ],
+        "b": [
+          "filhos da promessa",
+          "Nós, irmãos",
+          "tal como"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A descendência vem pela promessa, e os filhos da promessa são os que creem.",
+        "ask": true
+      }
     }
   ]
 }

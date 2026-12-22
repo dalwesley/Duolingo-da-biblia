@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:9 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:9 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:9 a Romanos 8:14?",
+      "prompt": "Que palavra liga Mateus 5:9 a Romanos 8:14?",
+      "cue": "Que palavra liga Mateus 5:9 a Romanos 8:14?",
       "verseRef": "Mateus 5:8–9",
       "passageText": "Bem-aventurados os puros de coração, pois verão a Deus. Bem-aventurados os pacificadores, porque serão chamados filhos de Deus.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os pacificadores, porque serão chamados filhos de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A paz verdadeira começa na reconciliação com Deus e alcança as relações com as pessoas."
+        "ref": "Romanos 8:14",
+        "text": "Pois todos os que são conduzidos pelo Espírito de Deus são filhos de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Paz é fugir de conflitos"
+          "text": "Espírito: o Espírito aparece só em Romanos"
         },
         {
           "id": "b",
-          "text": "Paz nasce da reconciliação"
+          "text": "Filhos: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Paz é vencer toda discussão"
+          "text": "Chamados: a palavra aparece só em Mateus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "os pacificadores",
-      "feedbackCorrect": "Pacificar é reconciliar, não apenas evitar conversa difícil.",
+      "evidenceSpan": "serão chamados filhos de Deus",
+      "feedbackCorrect": "Filhos aparece nos dois textos: os filhos de Deus, conduzidos pelo Espírito.",
       "feedbackWrong": {
-        "a": "Quem faz a paz age; não foge do conflito.",
-        "c": "Vencer discussões pode aumentar a guerra, não a paz."
+        "a": "Espírito está só em Romanos 8:14. Procure a palavra que está nos dois versos.",
+        "c": "Chamados está só em Mateus 5:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense em relações restauradas, não evitadas.",
-      "learningObjective": "Ligar pacificação à reconciliação com Deus e pessoas.",
+      "hint": "Procure a palavra que diz quem é da família de Deus.",
+      "learningObjective": "Ligar os filhos de Deus de Mateus 5:9 aos conduzidos pelo Espírito.",
       "evidence": [
-        "Mateus 5:8–9"
-      ]
+        "Mateus 5:9",
+        "Romanos 8:14"
+      ],
+      "link": {
+        "a": [
+          "filhos de Deus",
+          "pacificadores",
+          "chamados"
+        ],
+        "b": [
+          "filhos",
+          "conduzidos",
+          "Espírito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é conduzido pelo Espírito de Deus é chamado filho, como diz Mateus 5:9."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-08-pacificadores-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:9",
         "Romanos 12:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pacificadores",
+          "Bem-aventurados",
+          "filhos de Deus"
+        ],
+        "b": [
+          "vivam em paz",
+          "depender",
+          "homens"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pacificador é quem vive em paz com todos, como pede Romanos 12:18."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-08-pacificadores-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:8–9",
         "2 Coríntios 5:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pacificadores",
+          "Bem-aventurados",
+          "filhos de Deus"
+        ],
+        "b": [
+          "reconciliou",
+          "confiou",
+          "intermédio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pacificadores são feitos pela paz que Deus reconciliou e confiou a eles.",
+        "ask": true
+      }
     }
   ]
 }

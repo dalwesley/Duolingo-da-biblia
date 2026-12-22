@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:28 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:28 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:28 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:28 a Provérbios 4:23?",
+      "prompt": "Que palavra liga Mateus 5:28 a Provérbios 4:23?",
+      "cue": "Que palavra liga Mateus 5:28 a Provérbios 4:23?",
       "verseRef": "Mateus 5:28",
       "passageText": "Eu, porém, lhes digo que qualquer que olhar para uma mulher com intenção impura, já adulterou com ela em seu coração.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Eu, porém, lhes digo que qualquer que olhar para uma mulher com intenção impura, já adulterou com ela em seu coração."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Sermão, a fidelidade a Deus e à aliança começa no desejo, antes de qualquer ato."
+        "ref": "Provérbios 4:23",
+        "text": "Sobre tudo o que deve guardar, guarde o seu coração, porque dele procedem as fontes da vida."
       },
       "options": [
         {
           "id": "a",
-          "text": "Desejo nunca conta para Deus"
+          "text": "Adultério: só aparece em Mateus 5:28"
         },
         {
           "id": "b",
-          "text": "Só aparência importa a Deus"
+          "text": "Olhar: só aparece em Mateus 5:28"
         },
         {
           "id": "c",
-          "text": "Desejo pode adulterar antes"
+          "text": "Coração: a palavra aparece nos dois versos"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "intenção impura",
-      "feedbackCorrect": "Jesus não suaviza: o coração é o primeiro campo da fidelidade.",
+      "evidenceSpan": "em seu coração",
+      "feedbackCorrect": "Coração aparece nos dois versos: o desejo nasce dentro, e Provérbios manda guardá-lo.",
       "feedbackWrong": {
-        "a": "O versículo inteiro mostra que o desejo conta, sim.",
-        "b": "Deus vê o coração, não apenas a aparência externa."
+        "a": "Adultério está só em Mateus 5:28. Procure a palavra que está nos dois versos.",
+        "b": "Olhar está só em Mateus 5:28. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja até onde Jesus desce a partir do ato.",
-      "learningObjective": "Ligar o desejo interior à fidelidade exterior.",
+      "hint": "Pense no lugar de onde nascem as ações.",
+      "learningObjective": "Ligar o desejo do coração ao cuidado com ele.",
       "evidence": [
-        "Mateus 5:28"
-      ]
+        "Mateus 5:28",
+        "Provérbios 4:23"
+      ],
+      "link": {
+        "a": [
+          "adulterou",
+          "intenção impura",
+          "em seu coração"
+        ],
+        "b": [
+          "seu coração",
+          "fontes da vida",
+          "dele procedem"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O coração é de onde procedem as fontes da vida e também o adultério."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-14-adulterio-do-coracao-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:28",
         "Jó 31:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "uma mulher",
+          "já adulterou",
+          "em seu coração"
+        ],
+        "b": [
+          "fixar-me numa donzela",
+          "pacto",
+          "como, então"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus e Jó tratam o olhar para uma mulher como algo a vigiar antes do ato."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-14-adulterio-do-coracao-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:27–28",
         "Hebreus 13:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "já adulterou",
+          "olhar",
+          "em seu coração"
+        ],
+        "b": [
+          "leito conjugal",
+          "por todos",
+          "Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus chama o olhar impuro de adultério; Hebreus pede o leito conjugal sem mácula.",
+        "ask": true
+      }
     }
   ]
 }

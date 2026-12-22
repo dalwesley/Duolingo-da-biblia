@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
-      "prompt": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
-      "cue": "O que Apocalipse 1:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
+      "prompt": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
+      "cue": "Que palavra liga Apocalipse 1:17 a Isaías 41:10?",
       "verseRef": "Apocalipse 1:17–18",
       "passageText": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último; E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E eu, quando o vi, caí aos seus pés como morto; porém ele pôs sobre mim a mão direita, dizendo-me: Não temas; eu sou o primeiro e o último;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus glorioso toca João e diz para não temer."
+        "ref": "Isaías 41:10",
+        "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Medo sem qualquer consolo"
+          "text": "Primeiro: o primeiro e o último em Apocalipse"
         },
         {
           "id": "b",
-          "text": "Consolo de Jesus presente"
+          "text": "Temas: \"não temas\" aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "João abandonado na visão"
+          "text": "Pés: João cai aos pés de quem vê"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Não temas; eu sou o primeiro e o último",
-      "feedbackCorrect": "Jesus toca João caído e o consola com sua presença eterna.",
+      "evidenceSpan": "Não temas",
+      "feedbackCorrect": "Não temas aparece nos dois versos: quem está com Deus não precisa temer.",
       "feedbackWrong": {
-        "a": "A fala de Jesus começa justamente chamando a não temer.",
-        "c": "Jesus põe a mão sobre João; ele não é abandonado."
+        "a": "Primeiro aparece só em Apocalipse 1:17. Procure a palavra que está nos dois versos.",
+        "c": "Pés aparece só em Apocalipse 1:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o gesto e a fala de Jesus.",
-      "learningObjective": "Ligar Apocalipse 1:17 ao consolo de Jesus.",
+      "hint": "Veja o que Jesus diz a João antes de falar qualquer coisa.",
+      "learningObjective": "Ligar o medo de João à presença consoladora de Jesus.",
       "evidence": [
-        "Apocalipse 1:17"
-      ]
+        "Apocalipse 1:17",
+        "Isaías 41:10"
+      ],
+      "link": {
+        "a": [
+          "temas",
+          "aos seus pés",
+          "primeiro"
+        ],
+        "b": [
+          "temas",
+          "estou contigo",
+          "fortaleço"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem recebe a palavra não temas em Isaías ouve o mesmo consolo em Apocalipse."
+      }
     },
     {
       "id": "apocalipse-cam-apo-04-visao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Apocalipse 1:17",
         "Daniel 7:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aos seus pés",
+          "Não temas",
+          "mão direita"
+        ],
+        "b": [
+          "nuvens do céu",
+          "feito chegar",
+          "visões da noite"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João cai aos pés de quem Daniel viu vir nas nuvens: o Filho do Homem em glória."
+      }
     },
     {
       "id": "apocalipse-pro-apo-04-visao-01",
@@ -869,9 +904,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
-      "prompt": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
-      "cue": "O que liga Apocalipse 1:18 a Apocalipse 22:13?",
+      "question": "O que liga Apocalipse 1:18 a Isaías 44:6?",
+      "prompt": "O que liga Apocalipse 1:18 a Isaías 44:6?",
+      "cue": "O que liga Apocalipse 1:18 a Isaías 44:6?",
       "verseRef": "Apocalipse 1:18",
       "passageText": "E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno.",
       "passageA": {
@@ -879,8 +914,8 @@
         "text": "E eu sou aquele que vive; estive morto, mas eis que estou vivo para todos os séculos. Amém! E tenho as chaves da morte e do inferno."
       },
       "passageB": {
-        "ref": "Apocalipse 22:13",
-        "text": "Eu sou o Alfa e o Ômega, o Princípio e o Fim, o Primeiro e o Último."
+        "ref": "Isaías 44:6",
+        "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
       },
       "options": [
         {
@@ -899,17 +934,35 @@
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "eu sou aquele que vive",
-      "feedbackCorrect": "No começo e no fim do livro, Jesus é o primeiro e o último, vivo para sempre.",
+      "feedbackCorrect": "O Senhor de Isaías é o Primeiro e o Último; em Apocalipse, o Vivo é eterno assim.",
       "feedbackWrong": {
         "a": "Ele está vivo para todos os séculos, não só no passado.",
-        "b": "Os dois textos apresentam Jesus como eterno, não passageiro."
+        "b": "Primeiro e Último dizem que ele é eterno, não passageiro."
       },
-      "hint": "Compare os títulos de Jesus nos dois trechos.",
-      "learningObjective": "Ligar o Cristo vivo do começo ao do fim.",
+      "hint": "Compare como o Senhor se descreve nos dois trechos.",
+      "learningObjective": "Ligar o Vivo de Apocalipse ao Primeiro e Último de Isaías.",
       "evidence": [
         "Apocalipse 1:18",
-        "Apocalipse 22:13"
-      ]
+        "Isaías 44:6"
+      ],
+      "link": {
+        "a": [
+          "todos os séculos",
+          "estive morto",
+          "inferno"
+        ],
+        "b": [
+          "Primeiro",
+          "Rei de Israel",
+          "Exércitos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem vive para todos os séculos é o Primeiro e o Último, o eterno que Isaías anunciou.",
+        "ask": true
+      }
     }
   ]
 }

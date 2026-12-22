@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 24:12 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 24:12 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 24:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 24:12 a Salmos 23:6?",
+      "prompt": "Que palavra liga Gênesis 24:12 a Salmos 23:6?",
+      "cue": "Que palavra liga Gênesis 24:12 a Salmos 23:6?",
       "verseRef": "Gênesis 24:12",
       "passageText": "E disse consigo: Ó Senhor, Deus do meu senhor Abraão, atende-me hoje e usa de bondade para com o meu senhor Abraão!",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E disse consigo: Ó Senhor, Deus do meu senhor Abraão, atende-me hoje e usa de bondade para com o meu senhor Abraão!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O servo chega a uma cidade distante sem saber quem será a esposa de Isaque."
+        "ref": "Salmos 23:6",
+        "text": "Certamente, a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do Senhor por toda a eternidade."
       },
       "options": [
         {
           "id": "a",
-          "text": "Desistência antes de tentar"
+          "text": "Atende: pedido de resposta imediata"
         },
         {
           "id": "b",
-          "text": "Dependência de Deus na missão"
+          "text": "Bondade: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Confiança só na própria sorte"
+          "text": "Misericórdia: Deus tem misericórdia do servo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "atende-me hoje e usa de bondade",
-      "feedbackCorrect": "O servo depende de Deus em oração para cumprir a missão que recebeu.",
+      "evidenceSpan": "usa de bondade",
+      "feedbackCorrect": "Bondade aparece nos dois versos: o servo pede bondade, e a bondade segue quem confia.",
       "feedbackWrong": {
-        "a": "Ele ora e age, em vez de desistir da missão.",
-        "c": "Ele ora a Deus em vez de confiar na sorte do encontro."
+        "a": "Atende está só em Gênesis 24:12. Procure a palavra que está nos dois versos.",
+        "c": "Misericórdia está só em Salmos 23:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a primeira atitude do servo.",
-      "learningObjective": "Ligar a missão do servo à sua dependência de Deus.",
+      "hint": "Veja o que o servo pede a Deus.",
+      "learningObjective": "Ligar o pedido de bondade do servo à bondade que acompanha quem confia em Deus.",
       "evidence": [
-        "Gênesis 24:12"
-      ]
+        "Gênesis 24:12",
+        "Salmos 23:6"
+      ],
+      "link": {
+        "a": [
+          "bondade",
+          "atende-me hoje",
+          "meu senhor Abraão"
+        ],
+        "b": [
+          "bondade",
+          "misericórdia",
+          "seguirão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O servo pede bondade a Deus, e o salmo diz que a bondade o segue."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-10-rebeca-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 24:12",
         "Provérbios 3:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Ó Senhor",
+          "atende-me hoje",
+          "usa de bondade"
+        ],
+        "b": [
+          "Reconheça-o",
+          "seus caminhos",
+          "endireitará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O servo pede ao Senhor, e Provérbios manda reconhecê-lo em todo caminho."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-10-rebeca-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 24:14",
         "Salmos 37:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a quem designaste",
+          "usaste de bondade",
+          "Inclina o cântaro"
+        ],
+        "b": [
+          "Entrega",
+          "confia nele",
+          "caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O servo deixa a escolha com Deus, e o salmo manda entregar o caminho a ele.",
+        "ask": true
+      }
     }
   ]
 }

@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Josué 6:2 comunica que se liga a este contexto",
-      "prompt": "O que Josué 6:2 comunica que se liga a este contexto",
-      "cue": "O que Josué 6:2 comunica que se liga a este contexto",
+      "question": "Que palavra liga Josué 6:2 a 1 Samuel 17:47?",
+      "prompt": "Que palavra liga Josué 6:2 a 1 Samuel 17:47?",
+      "cue": "Que palavra liga Josué 6:2 a 1 Samuel 17:47?",
       "verseRef": "Josué 6:2",
       "passageText": "Então, o Senhor disse a Josué: Eis que entreguei nas suas mãos Jericó, seu rei e os valentes.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "Então, o Senhor disse a Josué: Eis que entreguei nas suas mãos Jericó, seu rei e os valentes."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jericó está fechada, com rei e guerreiros prontos para resistir."
+        "ref": "1 Samuel 17:47",
+        "text": "E saberá toda esta congregação que o Senhor salva, não com espada nem com lança; pois a guerra pertence ao Senhor, e Ele os entregará em nossas mãos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jericó vence sem lutar"
+          "text": "Espada: a arma que não salva Israel"
         },
         {
           "id": "b",
-          "text": "Deus já entregou Jericó"
+          "text": "Seu rei: o rei de Jericó, só em Josué"
         },
         {
           "id": "c",
-          "text": "Israel deve negociar a paz"
+          "text": "Entregar: Deus entrega o inimigo ao seu povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Eis que entreguei nas suas mãos Jericó",
-      "feedbackCorrect": "Antes das voltas, Deus garante: a cidade já está entregue.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "entreguei nas suas mãos Jericó",
+      "feedbackCorrect": "Entregar aparece nos dois versos: Deus entrega o inimigo nas mãos do seu povo.",
       "feedbackWrong": {
-        "a": "Quem recebe a cidade é Josué, pela palavra do Senhor.",
-        "c": "Deus não manda negociar; ele promete entregar a cidade."
+        "a": "Espada aparece só em 1 Samuel 17:47. Procure a palavra que está nos dois versos.",
+        "b": "Seu rei aparece só em Josué 6:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a garantia que Deus dá antes do plano.",
-      "learningObjective": "Ligar a promessa de Deus à conquista de Jericó.",
+      "hint": "Veja o que Deus diz que já fez com Jericó.",
+      "learningObjective": "Ligar a entrega de Jericó à vitória que Deus dá ao seu povo.",
       "evidence": [
-        "Josué 6:2"
-      ]
+        "Josué 6:2",
+        "1 Samuel 17:47"
+      ],
+      "link": {
+        "a": [
+          "entreguei",
+          "seu rei",
+          "Jericó"
+        ],
+        "b": [
+          "entregará",
+          "espada",
+          "congregação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus entrega a cidade nas mãos do seu povo, como faz na batalha de Davi."
+      }
     },
     {
       "id": "josue-cam-josue-conquista-01-jerico-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Josué 6:20",
         "Hebreus 11:30"
-      ]
+      ],
+      "link": {
+        "a": [
+          "grande clamor",
+          "trombetas",
+          "subiu à cidade"
+        ],
+        "b": [
+          "Pela fé",
+          "sete dias",
+          "cercados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gritar com fé faz os muros cair: a vitória vem pela fé, não pela força."
+      }
     },
     {
       "id": "josue-pro-josue-conquista-01-jerico-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Josué 6:26",
         "1 Reis 16:34"
-      ]
+      ],
+      "link": {
+        "a": [
+          "filho mais novo",
+          "amaldiçoar",
+          "povo"
+        ],
+        "b": [
+          "seu último",
+          "betelita",
+          "Num"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O filho mais novo, o último, morre quando Hiel reconstrói: a maldição de Josué se cumpre.",
+        "ask": true
+      }
     }
   ]
 }

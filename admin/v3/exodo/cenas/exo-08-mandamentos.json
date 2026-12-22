@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 20:2 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 20:2 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 20:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
+      "prompt": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
+      "cue": "Que palavra liga Êxodo 20:2 a Miqueias 6:4?",
       "verseRef": "Êxodo 20:2",
       "passageText": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes do não terás, vem o eu te tirei, e a lei caminha sobre a libertação."
+        "ref": "Miqueias 6:4",
+        "text": "Certamente, eu te fiz sair da terra do Egito e te libertei da casa da servidão; enviei à tua frente Moisés, Arão e Miriã."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo se liberta sozinho"
+          "text": "Senhor: Deus fala sozinho no Sinai"
         },
         {
           "id": "b",
-          "text": "Graça vem antes da regra"
+          "text": "Servidão: a casa da servidão, nos dois versos"
         },
         {
           "id": "c",
-          "text": "Regra vem antes da graça"
+          "text": "Moisés: Deus envia Moisés à frente"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
-      "feedbackCorrect": "Deus primeiro liberta o povo, e então lhe mostra como viver livre.",
+      "evidenceSpan": "da casa da servidão",
+      "feedbackCorrect": "Servidão aparece nos dois versos: Deus liberta da casa da servidão.",
       "feedbackWrong": {
-        "a": "Quem tira o povo da servidão é o próprio Deus que fala.",
-        "c": "A apresentação como libertador vem antes de qualquer proibição."
+        "a": "Senhor está só em Êxodo 20:2. Procure a palavra que está nos dois versos.",
+        "c": "Moisés está só em Miqueias 6:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a ordem entre libertar e mandar.",
-      "learningObjective": "Ligar os mandamentos à libertação prévia de Deus.",
+      "hint": "Veja de onde Deus tira o povo.",
+      "learningObjective": "Ligar a libertação da casa da servidão em Êxodo e Miqueias.",
       "evidence": [
-        "Êxodo 20:2"
-      ]
+        "Êxodo 20:2",
+        "Miqueias 6:4"
+      ],
+      "link": {
+        "a": [
+          "servidão",
+          "Senhor",
+          "teu Deus"
+        ],
+        "b": [
+          "servidão",
+          "Arão",
+          "Miriã"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus tira o povo da casa da servidão, e Miqueias lembra essa libertação."
+      }
     },
     {
       "id": "exodo-cam-exo-08-mandamentos-01",
@@ -611,9 +629,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
-      "prompt": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
-      "cue": "O que liga Êxodo 20:2 a Deuteronômio 5:6?",
+      "question": "O que liga Êxodo 20:2 a Colossenses 1:13?",
+      "prompt": "O que liga Êxodo 20:2 a Colossenses 1:13?",
+      "cue": "O que liga Êxodo 20:2 a Colossenses 1:13?",
       "verseRef": "Êxodo 20:2",
       "passageText": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão.",
       "passageA": {
@@ -621,37 +639,54 @@
         "text": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
       },
       "passageB": {
-        "ref": "Deuteronômio 5:6",
-        "text": "Eu sou o Senhor, teu Deus, que te tirei do Egito, da casa da servidão."
+        "ref": "Colossenses 1:13",
+        "text": "Ele nos libertou do domínio das trevas e nos transportou para o reino do Filho do seu amor;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Mesmo Deus libertador anuncia"
-        },
-        {
-          "id": "b",
           "text": "Outro deus dá novas ordens"
         },
         {
+          "id": "b",
+          "text": "Deus liberta do domínio que escraviza"
+        },
+        {
           "id": "c",
-          "text": "Povo dispensa a libertação"
+          "text": "O povo se liberta sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito",
-      "feedbackCorrect": "Moisés repete no fim da vida as mesmas palavras do Sinai ao povo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "que te tirei da terra do Egito, da casa da servidão",
+      "feedbackCorrect": "Nos dois textos Deus tira o seu povo de um domínio que escraviza e o liberta.",
       "feedbackWrong": {
-        "b": "É o mesmo Senhor quem fala nos dois momentos da história.",
-        "c": "A libertação continua sendo a base das palavras repetidas."
+        "a": "É o mesmo Deus que age nos dois textos, não outro deus.",
+        "c": "Nos dois textos quem liberta é Deus, não o povo por si mesmo."
       },
-      "hint": "Compare a apresentação de Deus nos dois trechos.",
-      "learningObjective": "Relacionar os mandamentos com sua repetição por Moisés.",
+      "hint": "Veja quem tira o povo e de onde ele o tira.",
+      "learningObjective": "Ligar a libertação do Egito à libertação das trevas.",
       "evidence": [
         "Êxodo 20:2",
-        "Deuteronômio 5:6"
-      ]
+        "Colossenses 1:13"
+      ],
+      "link": {
+        "a": [
+          "te tirei",
+          "Eu sou",
+          "teu Deus"
+        ],
+        "b": [
+          "nos libertou",
+          "reino",
+          "trevas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus tira o povo da servidão do Egito, e Paulo diz que ele nos libertou das trevas."
+      }
     },
     {
       "id": "exodo-pro-exo-08-mandamentos-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Êxodo 20:3",
         "Mateus 22:37"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não terás outros",
+          "minha presença",
+          "deuses"
+        ],
+        "b": [
+          "teu coração",
+          "tua alma",
+          "entendimento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Não ter outros deuses é amar o Senhor com todo o coração, diz Jesus.",
+        "ask": true
+      }
     }
   ]
 }

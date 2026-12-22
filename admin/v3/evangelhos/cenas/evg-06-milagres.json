@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 6:34 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 6:34 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 6:34 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
+      "prompt": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
+      "cue": "Que palavra liga Marcos 6:34 a Ezequiel 34:23?",
       "verseRef": "Marcos 6:34",
       "passageText": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, pois eram como ovelhas sem pastor; e começou a ensinar-lhes muitas coisas.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, pois eram como ovelhas sem pastor; e começou a ensinar-lhes muitas coisas."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Sinais revelam o Rei compassivo que cuida da multidão."
+        "ref": "Ezequiel 34:23",
+        "text": "Levantarei sobre elas um só pastor, e ele as apascentará; meu servo Davi é quem as apascentará; ele lhes servirá de pastor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Poder sem cuidado algum"
+          "text": "Multidão: a grande multidão nos dois versos"
         },
         {
           "id": "b",
-          "text": "Compaixão que ensina e cuida"
+          "text": "Pastor: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Multidão sem nenhuma necessidade"
+          "text": "Ensinar: Jesus começa a ensinar em ambos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "teve compaixão dela",
-      "feedbackCorrect": "O poder de Jesus aparece unido ao cuidado com a multidão.",
+      "evidenceSpan": "ovelhas sem pastor",
+      "feedbackCorrect": "Pastor aparece nos dois versos: Jesus cuida do povo como o pastor que Deus promete.",
       "feedbackWrong": {
-        "a": "A compaixão vem antes do ensino e do alimento.",
-        "c": "Eram como ovelhas sem pastor, necessitadas."
+        "a": "Multidão está só em Marcos 6:34. Procure a palavra que está nos dois versos.",
+        "c": "Ensinar está só em Marcos 6:34. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o sentimento que move Jesus.",
-      "learningObjective": "Ligar o sinal à compaixão de Jesus.",
+      "hint": "Quem cuida das ovelhas quando elas não têm guia?",
+      "learningObjective": "Ligar a compaixão de Jesus ao pastor que Deus promete por Ezequiel.",
       "evidence": [
-        "Marcos 6:34"
-      ]
+        "Marcos 6:34",
+        "Ezequiel 34:23"
+      ],
+      "link": {
+        "a": [
+          "pastor",
+          "grande multidão",
+          "teve compaixão"
+        ],
+        "b": [
+          "um só pastor",
+          "servo Davi",
+          "Levantarei sobre elas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Marcos mostra o pastor que faltava; Ezequiel promete um só pastor para elas."
+      }
     },
     {
       "id": "evangelhos-cam-evg-06-milagres-01",
@@ -616,14 +634,14 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Marcos 6:42 a Salmos 145:15?",
-      "prompt": "O que liga Marcos 6:42 a Salmos 145:15?",
-      "cue": "O que liga Marcos 6:42 a Salmos 145:15?",
-      "verseRef": "Marcos 6:42",
-      "passageText": "Todos comeram e se saciaram",
+      "question": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+      "prompt": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+      "cue": "O que liga Marcos 6:41–42 a Salmos 145:15?",
+      "verseRef": "Marcos 6:41–42",
+      "passageText": "E, ao tomar os cinco pães e os dois peixes, erguendo os olhos ao céu, abençoou-os e, partindo-os, os entregou aos discípulos para que os distribuíssem à multidão. Também repartiu os dois peixes entre todos. Todos comeram e se saciaram",
       "passageA": {
-        "ref": "Marcos 6:42",
-        "text": "Todos comeram e se saciaram"
+        "ref": "Marcos 6:41–42",
+        "text": "E, ao tomar os cinco pães e os dois peixes, erguendo os olhos ao céu, abençoou-os e, partindo-os, os entregou aos discípulos para que os distribuíssem à multidão. Também repartiu os dois peixes entre todos. Todos comeram e se saciaram"
       },
       "passageB": {
         "ref": "Salmos 145:15",
@@ -654,9 +672,26 @@
       "hint": "Compare quem dá o alimento nos dois.",
       "learningObjective": "Relacionar o sustento em Marcos e no salmo.",
       "evidence": [
-        "Marcos 6:42",
+        "Marcos 6:41–42",
         "Salmos 145:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se saciaram",
+          "partindo-os",
+          "abençoou-os"
+        ],
+        "b": [
+          "dás o alimento",
+          "a seu tempo",
+          "te esperam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Todos se saciaram: é Deus quem dá o alimento a seu tempo, como diz o salmo."
+      }
     },
     {
       "id": "evangelhos-pro-evg-06-milagres-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Marcos 6:41",
         "2 Reis 4:43"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os distribuíssem",
+          "abençoou-os",
+          "erguendo os olhos"
+        ],
+        "b": [
+          "Dá ao povo",
+          "vinte pães",
+          "de cevada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Eliseu manda dar ao povo, e Jesus reparte: o pouco alimenta muitos.",
+        "ask": true
+      }
     }
   ]
 }

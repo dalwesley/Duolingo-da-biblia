@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:10 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:10 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:10 a 2 Timóteo 3:12?",
+      "prompt": "Que palavra liga Mateus 5:10 a 2 Timóteo 3:12?",
+      "cue": "Que palavra liga Mateus 5:10 a 2 Timóteo 3:12?",
       "verseRef": "Mateus 5:10–11",
       "passageText": "Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o reino dos céus. Bem-aventurados sois, quando vos injuriarem e vos perseguirem, e, mentindo, disserem todo mal contra vós, por minha causa.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o reino dos céus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Seguir Jesus com fidelidade pode custar a aprovação das pessoas ao redor."
+        "ref": "2 Timóteo 3:12",
+        "text": "E todos os que desejam viver piedosamente em Cristo Jesus enfrentarão perseguições."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fidelidade custa aprovação"
+          "text": "Justiça: a palavra está só em Mateus 5:10"
         },
         {
           "id": "b",
-          "text": "Perseguição cancela o Reino"
+          "text": "Perseguidos: a perseguição aparece nos dois"
         },
         {
           "id": "c",
-          "text": "Aprovação prova fidelidade"
+          "text": "Desejam: a palavra está só em Timóteo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "são perseguidos por causa da justiça",
-      "feedbackCorrect": "Jesus prepara os discípulos: o Reino pode custar aplauso humano.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "perseguidos por causa da justiça",
+      "feedbackCorrect": "Perseguidos e perseguições vêm da mesma raiz nos dois textos.",
       "feedbackWrong": {
-        "b": "Deles continua sendo o reino dos céus, diz Jesus.",
-        "c": "Em 5:10, fiéis sofrem oposição em vez de aplauso."
+        "a": "Justiça está só em Mateus 5:10. Procure a palavra que está nos dois versos.",
+        "c": "Desejam está só em 2 Timóteo 3:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no preço social citado no versículo.",
-      "learningObjective": "Ligar perseguição ao custo da fidelidade.",
+      "hint": "Veja o que acontece com quem segue Jesus.",
+      "learningObjective": "Ligar a perseguição de Mateus 5:10 a 2 Timóteo 3:12.",
       "evidence": [
-        "Mateus 5:10"
-      ]
+        "Mateus 5:10",
+        "2 Timóteo 3:12"
+      ],
+      "link": {
+        "a": [
+          "perseguidos",
+          "justiça",
+          "reino dos céus"
+        ],
+        "b": [
+          "perseguições",
+          "desejam",
+          "Cristo Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é perseguido por causa da justiça enfrenta o que 2 Timóteo descreve."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-09-perseguidos-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Mateus 5:12",
         "1 Pedro 4:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "perseguiram",
+          "galardão",
+          "céus"
+        ],
+        "b": [
+          "nome de Cristo",
+          "repousa sobre vocês",
+          "Espírito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Perseguidos pelo nome de Cristo: o sofrimento que 1 Pedro chama de glória."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-09-perseguidos-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "Mateus 5:10–11",
         "Romanos 8:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "perseguirem",
+          "Bem-aventurados",
+          "por minha causa"
+        ],
+        "b": [
+          "glorificados",
+          "herdeiros",
+          "filhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sofrer agora com Cristo e ser glorificado com ele: a promessa de Romanos 8.",
+        "ask": true
+      }
     }
   ]
 }

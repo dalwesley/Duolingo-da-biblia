@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 14:19 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 14:19 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 14:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 14:19 a Salmos 91:1?",
+      "prompt": "Que palavra liga Gênesis 14:19 a Salmos 91:1?",
+      "cue": "Que palavra liga Gênesis 14:19 a Salmos 91:1?",
       "verseRef": "Gênesis 14:19–20",
       "passageText": "E abençoou-o dizendo: \"Bendito seja Abrão pelo Deus Altíssimo, que é o Criador dos céus e da terra.\" E bendito seja o Deus Altíssimo, que entregou os teus adversários nas tuas mãos. E de tudo, Abrão lhe deu o dízimo.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E abençoou-o dizendo: \"Bendito seja Abrão pelo Deus Altíssimo, que é o Criador dos céus e da terra.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Abrão vence os reis que haviam levado Ló cativo."
+        "ref": "Salmos 91:1",
+        "text": "Aquele que habita no esconderijo do Altíssimo e descansa à sombra do Onipotente."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abrão venceu sozinho"
+          "text": "Criador: Deus criou os céus e a terra"
         },
         {
           "id": "b",
-          "text": "Deus entregou os adversários"
+          "text": "Altíssimo: o mesmo nome de Deus nos dois versos"
         },
         {
           "id": "c",
-          "text": "Os reis abençoaram Abrão"
+          "text": "Céus: Deus é o Criador dos céus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "que entregou os teus adversários nas tuas mãos",
-      "feedbackCorrect": "Melquisedeque atribui a vitória a Deus, que entregou os adversários a Abrão.",
+      "evidenceSpan": "Deus Altíssimo",
+      "feedbackCorrect": "Altíssimo aparece nos dois versos: o Deus Altíssimo abençoa e protege quem habita nele.",
       "feedbackWrong": {
-        "a": "A bênção aponta para Deus como autor da vitória.",
-        "c": "Quem abençoa é Melquisedeque, reconhecendo a ação de Deus."
+        "a": "Criador está só em Gênesis 14:19. Procure a palavra que está nos dois versos.",
+        "c": "Céus está só em Gênesis 14:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a quem a bênção atribui a vitória.",
-      "learningObjective": "Ligar a vitória de Abrão à ação de Deus.",
+      "hint": "Veja o nome de Deus usado nos dois versos.",
+      "learningObjective": "Ligar a bênção de Melquisedeque ao Deus Altíssimo que protege quem habita nele.",
       "evidence": [
-        "Gênesis 14:19–20"
-      ]
+        "Gênesis 14:19",
+        "Salmos 91:1"
+      ],
+      "link": {
+        "a": [
+          "Altíssimo",
+          "abençoou",
+          "céus"
+        ],
+        "b": [
+          "Altíssimo",
+          "esconderijo",
+          "sombra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Deus Altíssimo abençoa Abrão, e quem habita nele descansa à sombra."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-03-melquisedeque-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 14:18",
         "Salmos 110:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "era sacerdote",
+          "rei de Salém",
+          "pão e vinho"
+        ],
+        "b": [
+          "segundo a ordem",
+          "para sempre",
+          "O Senhor jurou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Melquisedeque era sacerdote, e o salmo fala de um sacerdote segundo a sua ordem."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-03-melquisedeque-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 14:18",
         "Hebreus 7:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "era sacerdote",
+          "rei de Salém",
+          "Deus Altíssimo"
+        ],
+        "b": [
+          "abençoou",
+          "saiu ao encontro",
+          "quando voltava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Melquisedeque é sacerdote e abençoa Abraão, rei e sacerdote ao mesmo tempo.",
+        "ask": true
+      }
     }
   ]
 }

@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 22:13 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 22:13 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 22:13 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 22:13 a João 3:16?",
+      "prompt": "Que palavra liga Gênesis 22:13 a João 3:16?",
+      "cue": "Que palavra liga Gênesis 22:13 a João 3:16?",
       "verseRef": "Gênesis 22:13",
       "passageText": "Então Abraão levantou os olhos e viu que atrás dele havia um carneiro preso pelos chifres em um arbusto. Abraão foi, tomou o carneiro e o ofereceu em holocausto em lugar de seu filho.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Então Abraão levantou os olhos e viu que atrás dele havia um carneiro preso pelos chifres em um arbusto. Abraão foi, tomou o carneiro e o ofereceu em holocausto em lugar de seu filho."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Abraão está a ponto de oferecer Isaque quando o Anjo o detém."
+        "ref": "João 3:16",
+        "text": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abraão desce sem oferecer nada"
+          "text": "Carneiro: o animal preso no arbusto"
         },
         {
           "id": "b",
-          "text": "Deus provê no lugar do filho"
+          "text": "Filho: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Isaque é oferecido no altar"
+          "text": "Mundo: Deus ama o mundo inteiro"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o ofereceu em holocausto em lugar de seu filho",
-      "feedbackCorrect": "Deus provê um carneiro, oferecido em holocausto no lugar de Isaque.",
+      "evidenceSpan": "em lugar de seu filho",
+      "feedbackCorrect": "Filho aparece nos dois versos: um filho é poupado, e o Filho é entregue.",
       "feedbackWrong": {
-        "a": "Abraão oferece o carneiro antes de descer do monte.",
-        "c": "Quem é oferecido é o carneiro provido por Deus."
+        "a": "Carneiro está só em Gênesis 22:13. Procure a palavra que está nos dois versos.",
+        "c": "Mundo está só em João 3:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem ocupa o lugar no altar.",
-      "learningObjective": "Ligar a detenção de Abraão à provisão de Deus.",
+      "hint": "Veja quem é entregue nos dois versos.",
+      "learningObjective": "Ligar o filho oferecido por Abraão ao Filho entregue por Deus.",
       "evidence": [
-        "Gênesis 22:13"
-      ]
+        "Gênesis 22:13",
+        "João 3:16"
+      ],
+      "link": {
+        "a": [
+          "carneiro",
+          "holocausto",
+          "filho"
+        ],
+        "b": [
+          "mundo",
+          "amou",
+          "Filho"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Abraão oferece um filho, e Deus entrega o seu Filho por amor ao mundo."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-09-moria-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 22:12",
         "Hebreus 11:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não me negaste",
+          "tua mão",
+          "temes a Deus"
+        ],
+        "b": [
+          "ofereceu Isaque",
+          "posto à prova",
+          "acolheu com alegria"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abraão não nega o filho a Deus, e Hebreus diz que ele o ofereceu na prova."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-09-moria-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 22:13",
         "Romanos 8:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "em lugar de",
+          "carneiro",
+          "levantou os olhos"
+        ],
+        "b": [
+          "por todos nós",
+          "graciosamente",
+          "não nos dará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O carneiro morre no lugar do filho; o Filho é entregue por todos nós.",
+        "ask": true
+      }
     }
   ]
 }

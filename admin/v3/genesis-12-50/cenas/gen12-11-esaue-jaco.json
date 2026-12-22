@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 25:23 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 25:23 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 25:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 25:23 a Gênesis 38:27?",
+      "prompt": "Que palavra liga Gênesis 25:23 a Gênesis 38:27?",
+      "cue": "Que palavra liga Gênesis 25:23 a Gênesis 38:27?",
       "verseRef": "Gênesis 25:23",
       "passageText": "E o Senhor lhe disse: Há duas nações no seu ventre, e dois povos se dividirão das suas entranhas; um povo será mais forte que o outro, e o mais velho servirá ao mais jovem.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "E o Senhor lhe disse: Há duas nações no seu ventre, e dois povos se dividirão das suas entranhas; um povo será mais forte que o outro, e o mais velho servirá ao mais jovem."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Rebeca sente os filhos lutando dentro dela e vai consultar o Senhor."
+        "ref": "Gênesis 38:27",
+        "text": "E aconteceu que, no momento de dar à luz, havia gêmeos em seu ventre."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um só filho sem irmão"
+          "text": "Nações: Deus fala de dois povos"
         },
         {
           "id": "b",
-          "text": "Fim da promessa a Isaque"
+          "text": "Ventre: gêmeos se formam no corpo da mãe"
         },
         {
           "id": "c",
-          "text": "Dois povos desde o ventre"
+          "text": "Mais velho: o filho que nasce primeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Há duas nações no seu ventre",
-      "feedbackCorrect": "Deus explica a luta no ventre como dois povos que se dividirão.",
+      "feedbackCorrect": "Ventre aparece nos dois textos: gêmeos se formam no corpo da mãe.",
       "feedbackWrong": {
-        "a": "O texto fala de gêmeos que formam dois povos distintos.",
-        "b": "A promessa segue justamente por essa família dividida."
+        "a": "Nações está só em Gênesis 25:23. Procure a palavra que está nos dois textos.",
+        "c": "Mais velho está só em Gênesis 25:23. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a explicação que Deus dá à luta.",
-      "learningObjective": "Ligar a luta no ventre ao anúncio de Deus.",
+      "hint": "Pense no corpo da mãe onde os gêmeos se formam.",
+      "learningObjective": "Ligar os gêmeos de Rebeca aos gêmeos de Tamar.",
       "evidence": [
-        "Gênesis 25:23"
-      ]
+        "Gênesis 25:23",
+        "Gênesis 38:27"
+      ],
+      "link": {
+        "a": [
+          "ventre",
+          "nações",
+          "mais velho"
+        ],
+        "b": [
+          "ventre",
+          "momento",
+          "dar à luz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam de gêmeos no ventre, e o parto de Tamar mostra o mesmo cenário."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-11-esaue-jaco-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Gênesis 25:23",
         "Romanos 9:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mais velho",
+          "dois povos",
+          "ventre"
+        ],
+        "b": [
+          "maior",
+          "Disse-lhe",
+          "mais jovem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos dizem que o mais velho, ou maior, servirá ao mais novo."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-11-esaue-jaco-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Gênesis 25:34",
         "Hebreus 12:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "desprezou",
+          "saiu",
+          "levantou-se"
+        ],
+        "b": [
+          "profano",
+          "prato de comida",
+          "Esaú"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esaú despreza o que Deus valoriza; Hebreus chama esse ato de profano.",
+        "ask": true
+      }
     }
   ]
 }

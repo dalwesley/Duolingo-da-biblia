@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-      "cue": "O que João 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 1:14 a Êxodo 40:34?",
+      "prompt": "Que palavra liga João 1:14 a Êxodo 40:34?",
+      "cue": "Que palavra liga João 1:14 a Êxodo 40:34?",
       "verseRef": "João 1:14",
       "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus se aproximou e habitou entre os homens."
+        "ref": "Êxodo 40:34",
+        "text": "Então, a nuvem cobriu a tenda da congregação, e a glória do SENHOR encheu o tabernáculo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus ficou distante"
+          "text": "Tabernáculo: a tenda onde Deus habita"
         },
         {
           "id": "b",
-          "text": "O Verbo deixou de existir"
+          "text": "Glória: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus se fez presente"
+          "text": "Nuvem: a nuvem que cobre a tenda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E o Verbo se fez carne e habitou entre nós",
-      "feedbackCorrect": "Ao se fazer carne, o Verbo torna Deus presente entre os homens.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "vimos a sua glória",
+      "feedbackCorrect": "Glória aparece nos dois versos: a glória de Deus enchia a tenda, e em Jesus ela se vê.",
       "feedbackWrong": {
-        "a": "Habitar entre nós mostra proximidade, não distância.",
-        "b": "O Verbo continua agindo, agora em carne humana."
+        "a": "Tabernáculo está só em Êxodo 40:34. Procure a palavra que está nos dois versos.",
+        "c": "Nuvem está só em Êxodo 40:34. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde o Verbo passa a habitar.",
-      "learningObjective": "Ligar a encarnação à proximidade de Deus.",
+      "hint": "Procure o que foi visto, e o que enchia um lugar santo.",
+      "learningObjective": "Ligar a glória vista em Jesus à glória que enchia a tenda.",
       "evidence": [
-        "João 1:14"
-      ]
+        "João 1:14",
+        "Êxodo 40:34"
+      ],
+      "link": {
+        "a": [
+          "glória",
+          "se fez carne",
+          "cheio de graça"
+        ],
+        "b": [
+          "glória do SENHOR",
+          "tabernáculo",
+          "nuvem cobriu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A glória vista em Jesus é a mesma que enchia o tabernáculo no deserto."
+      }
     },
     {
       "id": "evangelhos-cam-evg-01-encarnacao-01",
@@ -615,9 +633,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga João 1:1 a Gênesis 1:1?",
-      "prompt": "O que liga João 1:1 a Gênesis 1:1?",
-      "cue": "O que liga João 1:1 a Gênesis 1:1?",
+      "question": "O que liga João 1:1 a Colossenses 1:17?",
+      "prompt": "O que liga João 1:1 a Colossenses 1:17?",
+      "cue": "O que liga João 1:1 a Colossenses 1:17?",
       "verseRef": "João 1:1",
       "passageText": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
       "passageA": {
@@ -625,17 +643,17 @@
         "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
       },
       "passageB": {
-        "ref": "Gênesis 1:1",
-        "text": "No princípio, Deus criou os céus e a terra."
+        "ref": "Colossenses 1:17",
+        "text": "Ele é antes de todas as coisas, e por meio dele todas as coisas subsistem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus presente no princípio"
+          "text": "Existia antes de todas as coisas"
         },
         {
           "id": "b",
-          "text": "O Verbo criado no princípio"
+          "text": "Criado pelo Pai no começo"
         },
         {
           "id": "c",
@@ -645,17 +663,34 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "No princípio, era o Verbo",
-      "feedbackCorrect": "João retoma o princípio de Gênesis e mostra o Verbo já presente com Deus.",
+      "feedbackCorrect": "No princípio e antes de todas as coisas: o Verbo existe antes da criação.",
       "feedbackWrong": {
-        "b": "O Verbo já era no princípio, não foi criado nele.",
-        "c": "Nos dois textos Deus está presente no princípio."
+        "b": "Criado não está nos dois textos como ideia do Verbo. Procure a ligação do tempo.",
+        "c": "Sem Deus não combina com os dois textos. Procure quem existe antes de tudo."
       },
-      "hint": "Compare a primeira palavra dos dois textos.",
-      "learningObjective": "Relacionar o princípio de João ao de Gênesis.",
+      "hint": "Veja o que existia antes de tudo.",
+      "learningObjective": "Ligar a existência eterna do Verbo à supremacia de Cristo sobre a criação.",
       "evidence": [
         "João 1:1",
-        "Gênesis 1:1"
-      ]
+        "Colossenses 1:17"
+      ],
+      "link": {
+        "a": [
+          "no princípio",
+          "estava com Deus",
+          "o Verbo"
+        ],
+        "b": [
+          "antes de todas",
+          "subsistem",
+          "as coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "No princípio e antes de todas as coisas: o mesmo tempo sem começo."
+      }
     },
     {
       "id": "evangelhos-pro-evg-01-encarnacao-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "João 1:3",
         "Colossenses 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sem ele, nada",
+          "coisas",
+          "se fez"
+        ],
+        "b": [
+          "nele foram criadas",
+          "tronos",
+          "para ele"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sem ele nada se fez; nele foram criadas todas as coisas: o Verbo como Criador.",
+        "ask": true
+      }
     }
   ]
 }

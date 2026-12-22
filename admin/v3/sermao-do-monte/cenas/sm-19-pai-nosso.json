@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 6:9 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 6:9 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 6:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 6:9 a Salmos 8:1?",
+      "prompt": "Que palavra liga Mateus 6:9 a Salmos 8:1?",
+      "cue": "Que palavra liga Mateus 6:9 a Salmos 8:1?",
       "verseRef": "Mateus 6:9–10",
       "passageText": "Portanto, vocês devem orar desta forma: Pai nosso, que estás nos céus, santificado seja o teu nome; Venha o teu reino; que a tua vontade seja feita, assim na terra como no céu.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Portanto, vocês devem orar desta forma: Pai nosso, que estás nos céus, santificado seja o teu nome;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus ensina filhos a orar: primeiro o Pai, o nome dele, o Reino e a vontade dele."
+        "ref": "Salmos 8:1",
+        "text": "Ó Senhor, nosso Deus quão magnífico é o teu nome em toda a terra! Pois manifestaste a tua majestade nos céus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Palavras compram a atenção"
+          "text": "Pai: só aparece em Mateus 6:9"
         },
         {
           "id": "b",
-          "text": "Primeiro o Pai e o Reino"
+          "text": "Nome: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Primeiro os meus desejos"
+          "text": "Majestade: só aparece em Salmos 8:1"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Pai nosso, que estás nos céus",
-      "feedbackCorrect": "A ordem do Pai Nosso educa o coração antes de apresentar necessidades.",
+      "evidenceSpan": "santificado seja o teu nome",
+      "feedbackCorrect": "Nome aparece nos dois versos: a oração começa por santificar o nome de Deus.",
       "feedbackWrong": {
-        "a": "O Pai já sabe; não é a quantidade que o convence (6:8).",
-        "c": "Os pedidos por nós só vêm depois, em 6:11–13."
+        "a": "Pai está só em Mateus 6:9. Procure a palavra que está nos dois versos.",
+        "c": "Majestade está só em Salmos 8:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ocupa os versículos 9 e 10.",
-      "learningObjective": "Ligar o Pai Nosso à prioridade do Pai.",
+      "hint": "Pense no que se santifica antes de pedir.",
+      "learningObjective": "Ligar a oração ao nome de Deus que se engrandece.",
       "evidence": [
-        "Mateus 6:9–10"
-      ]
+        "Mateus 6:9",
+        "Salmos 8:1"
+      ],
+      "link": {
+        "a": [
+          "teu nome",
+          "Pai nosso",
+          "estás nos céus"
+        ],
+        "b": [
+          "teu nome",
+          "toda a terra",
+          "majestade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos põem o nome de Deus em primeiro lugar, antes de qualquer pedido."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-19-pai-nosso-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 6:9",
         "Lucas 11:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "desta forma",
+          "Pai nosso",
+          "santificado seja"
+        ],
+        "b": [
+          "digam",
+          "o teu reino",
+          "a tua vontade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mateus diz \"desta forma\" e Lucas \"digam\": nos dois, Jesus entrega as palavras da oração."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-19-pai-nosso-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 6:9–10",
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Pai nosso",
+          "estás nos céus",
+          "santificado seja"
+        ],
+        "b": [
+          "espírito de adoção",
+          "viver com medo",
+          "clamamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem recebeu o espírito de adoção chama Deus de Pai, como na oração que Jesus ensina.",
+        "ask": true
+      }
     }
   ]
 }

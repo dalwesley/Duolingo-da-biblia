@@ -351,9 +351,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 6:21 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 6:21 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 6:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 6:21 a Mateus 13:44?",
+      "prompt": "Que palavra liga Mateus 6:21 a Mateus 13:44?",
+      "cue": "Que palavra liga Mateus 6:21 a Mateus 13:44?",
       "verseRef": "Mateus 6:20–21",
       "passageText": "Mas ajuntem para vocês tesouros no céu, onde nem a traça nem a ferrugem corroem e onde os ladrões não cavam nem roubam. Pois onde estiver o seu tesouro, ali estará também o seu coração.",
       "passageA": {
@@ -361,36 +361,54 @@
         "text": "Pois onde estiver o seu tesouro, ali estará também o seu coração."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Dinheiro, olhar e preocupações mostram, no Sermão, quem é o senhor do coração."
+        "ref": "Mateus 13:44",
+        "text": "O reino dos céus é semelhante a um tesouro oculto no campo, o qual um homem, tendo-o achado, escondeu. E, transbordante de alegria, vai, vende tudo o que tem e compra aquele campo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tesouro puxa o coração"
+          "text": "Coração: só aparece em Mateus 6:21"
         },
         {
           "id": "b",
-          "text": "Tesouro não revela nada"
+          "text": "Ali: só aparece em Mateus 6:21"
         },
         {
           "id": "c",
-          "text": "Coração ignora o tesouro"
+          "text": "Tesouro: a palavra aparece nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "o seu tesouro, ali estará também o seu coração",
-      "feedbackCorrect": "Jesus lê o coração pelo cofre: o que se guarda manda na pessoa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o seu tesouro",
+      "feedbackCorrect": "Tesouro aparece nos dois versos: onde está o tesouro, ali está o coração.",
       "feedbackWrong": {
-        "b": "O tesouro revela justamente quem governa por dentro.",
-        "c": "O texto liga os dois de forma direta e inseparável."
+        "a": "Coração está só em Mateus 6:21. Procure a palavra que está nos dois versos.",
+        "b": "Ali está só em Mateus 6:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a direção do puxão citado por Jesus.",
-      "learningObjective": "Ligar tesouro guardado e senhorio do coração.",
+      "hint": "Pense no que um homem vende tudo para ter.",
+      "learningObjective": "Ligar o tesouro ao coração de quem o procura.",
       "evidence": [
-        "Mateus 6:20–21"
-      ]
+        "Mateus 6:21",
+        "Mateus 13:44"
+      ],
+      "link": {
+        "a": [
+          "o seu tesouro",
+          "o seu coração",
+          "ali estará"
+        ],
+        "b": [
+          "tesouro oculto",
+          "transbordante de alegria",
+          "vende tudo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O tesouro escondido prende o coração: o homem vende tudo para tê-lo."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-21-tesouros-e-ansiedade-01",
@@ -644,7 +662,24 @@
       "evidence": [
         "Mateus 6:24",
         "1 Timóteo 6:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "às riquezas",
+          "Ninguém pode",
+          "aborrecer-se"
+        ],
+        "b": [
+          "amor ao dinheiro",
+          "raiz",
+          "desviaram da fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Servir às riquezas e amar o dinheiro são o mesmo rival de Deus, que desvia da fé."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-21-tesouros-e-ansiedade-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "Mateus 6:25–26",
         "Filipenses 4:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pela vida",
+          "não fiquem ansiosos",
+          "o alimento"
+        ],
+        "b": [
+          "apresentem suas petições",
+          "ações de graças",
+          "em tudo"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A ansiedade que Jesus proíbe é entregue a Deus em oração, com petições e graças.",
+        "ask": true
+      }
     }
   ]
 }

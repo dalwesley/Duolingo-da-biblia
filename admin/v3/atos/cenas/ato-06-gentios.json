@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 10:34 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 10:34 comunica que se liga a este contexto?",
-      "cue": "O que Atos 10:34 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
+      "prompt": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
+      "cue": "Que palavra liga Atos 10:34 a Deuteronômio 10:17?",
       "verseRef": "Atos 10:34",
       "passageText": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E Pedro, tomando a palavra, declarou: Na verdade, reconheço que Deus não faz acepção de pessoas;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Pedro entrou na casa de Cornélio, um gentio que temia a Deus."
+        "ref": "Deuteronômio 10:17",
+        "text": "Pois o Senhor, o teu Deus, é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e temível, que não faz acepção de pessoas nem aceita suborno;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Gentios ficam sempre de fora"
+          "text": "Pedro: Pedro fala nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus só aceita um povo"
+          "text": "Acepção: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus não favorece um povo"
+          "text": "Suborno: Deus não aceita suborno em ambos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Deus não faz acepção de pessoas",
-      "feedbackCorrect": "Na casa de um gentio, Pedro reconhece Deus sem favoritismo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não faz acepção de pessoas",
+      "feedbackCorrect": "Acepção de pessoas aparece nos dois versos: é a mesma afirmação sobre Deus.",
       "feedbackWrong": {
-        "a": "Pedro está dentro da casa anunciando Jesus a eles.",
-        "b": "Ele afirma justamente que não há acepção de pessoas."
+        "a": "Pedro está só em Atos 10:34. Procure a expressão que está nos dois versos.",
+        "c": "Suborno está só em Deuteronômio 10:17. Procure a expressão que está nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar a declaração à porta aberta aos gentios.",
+      "hint": "Procure o que Deus não faz com as pessoas.",
+      "learningObjective": "Ligar a imparcialidade de Deus, dita por Pedro, à lei de Deuteronômio.",
       "evidence": [
-        "Atos 10:34"
-      ]
+        "Atos 10:34",
+        "Deuteronômio 10:17"
+      ],
+      "link": {
+        "a": [
+          "acepção de pessoas",
+          "reconheço",
+          "Pedro"
+        ],
+        "b": [
+          "acepção de pessoas",
+          "aceita suborno",
+          "temível"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus não faz acepção de pessoas: o mesmo ensino está em Deuteronômio."
+      }
     },
     {
       "id": "atos-cam-ato-06-gentios-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 10:34",
         "Romanos 2:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "acepção de pessoas",
+          "reconheço",
+          "Pedro"
+        ],
+        "b": [
+          "favoritismo",
+          "diante de Deus",
+          "não há"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Acepção de pessoas e favoritismo dizem a mesma coisa: Deus trata a todos igual."
+      }
     },
     {
       "id": "atos-pro-ato-06-gentios-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 10:36",
         "Gênesis 12:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Senhor de todos",
+          "Ele enviou",
+          "Jesus Cristo"
+        ],
+        "b": [
+          "famílias da terra",
+          "amaldiçoarei",
+          "serão benditas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor de todos cumpre a bênção prometida a todas as famílias da terra.",
+        "ask": true
+      }
     }
   ]
 }

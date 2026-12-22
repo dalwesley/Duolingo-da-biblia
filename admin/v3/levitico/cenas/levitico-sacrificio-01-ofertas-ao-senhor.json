@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Levítico 17:11 comunica que se liga a este contexto?",
-      "prompt": "O que Levítico 17:11 comunica que se liga a este contexto?",
-      "cue": "O que Levítico 17:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
+      "prompt": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
+      "cue": "Que palavra liga Levítico 17:11 a Gênesis 9:4?",
       "verseRef": "Levítico 17:11",
       "passageText": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Pois a vida da carne está no sangue; por isso, eu o dei sobre o altar para expiar por vocês, pois é o sangue que fará expiação em virtude da vida."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus deu o sangue no altar porque a vida está nele."
+        "ref": "Gênesis 9:4",
+        "text": "Não comerão a carne com a sua vida, isto é, o seu sangue."
       },
       "options": [
         {
           "id": "a",
-          "text": "A vida dada no altar"
+          "text": "Altar: só aparece em Levítico 17:11"
         },
         {
           "id": "b",
-          "text": "Um alimento para o povo"
+          "text": "Sangue: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Um sinal sem valor"
+          "text": "Comer: só aparece em Gênesis 9:4"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "eu o dei sobre o altar",
-      "feedbackCorrect": "Deus deu o sangue sobre o altar porque nele está a vida.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "a vida da carne está no sangue",
+      "feedbackCorrect": "Sangue aparece nos dois versos: a vida está no sangue, e ele não deve ser comido.",
       "feedbackWrong": {
-        "b": "O sangue não foi dado como comida ao povo.",
-        "c": "O texto dá ao sangue um papel dado por Deus."
+        "a": "Altar está só em Levítico 17:11. Procure a palavra que está nos dois versos.",
+        "c": "Comer está só em Gênesis 9:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o destino que Deus dá ao sangue.",
-      "learningObjective": "Ligar Levítico 17:11 ao sangue dado no altar.",
+      "hint": "Veja o que Deus deu sobre o altar.",
+      "learningObjective": "Ligar a vida no sangue à proibição de comer sangue.",
       "evidence": [
-        "Levítico 17:11"
-      ]
+        "Levítico 17:11",
+        "Gênesis 9:4"
+      ],
+      "link": {
+        "a": [
+          "sangue",
+          "expiar",
+          "altar"
+        ],
+        "b": [
+          "sangue",
+          "comerão",
+          "carne"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A vida está no sangue, por isso Deus o deu para expiar e não para comer."
+      }
     },
     {
       "id": "levitico-cam-levitico-sacrificio-01-ofertas-ao-senhor-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Levítico 17:11",
         "Hebreus 9:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "expiar",
+          "altar",
+          "vida"
+        ],
+        "b": [
+          "remissão",
+          "conforme a lei",
+          "todas as coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O sangue dado para expiar é o que traz a remissão do pecado."
+      }
     },
     {
       "id": "levitico-pro-levitico-sacrificio-01-ofertas-ao-senhor-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Levítico 17:11",
         "Mateus 26:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vida",
+          "carne",
+          "altar"
+        ],
+        "b": [
+          "favor de muitos",
+          "remissão de pecados",
+          "nova aliança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A vida dada no altar aponta para a vida de Jesus dada em favor de muitos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:6 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:6 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:6 a Salmos 107:9?",
+      "prompt": "Que palavra liga Mateus 5:6 a Salmos 107:9?",
+      "cue": "Que palavra liga Mateus 5:6 a Salmos 107:9?",
       "verseRef": "Mateus 5:5–6",
       "passageText": "Bem-aventurados os mansos, porque herdarão a terra. Bem-aventurados os que têm fome e sede de justiça, pois serão fartos.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os que têm fome e sede de justiça, pois serão fartos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O desejo mais forte do discípulo mostra quem governa o seu coração."
+        "ref": "Salmos 107:9",
+        "text": "Pois saciou a alma sedenta e fartou a alma faminta de bens."
       },
       "options": [
         {
           "id": "a",
-          "text": "Desejo revela senhorio"
+          "text": "Justiça: a palavra está só em Mateus 5:6"
         },
         {
           "id": "b",
-          "text": "Justiça é só dos outros"
+          "text": "Sede: a mesma raiz nos dois textos"
         },
         {
           "id": "c",
-          "text": "Fome espiritual é fraqueza"
+          "text": "Bens: Deus enche de bens a alma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fome e sede de justiça",
-      "feedbackCorrect": "Jesus lê o coração pelo apetite: quem tem fome de justiça vive para Deus.",
+      "feedbackCorrect": "Sede aparece nos dois textos: a sede que Deus sacia.",
       "feedbackWrong": {
-        "b": "A justiça é buscada pelo próprio discípulo, não só exigida.",
-        "c": "Essa fome é abençoada por Jesus, não desprezada."
+        "a": "Justiça está só em Mateus 5:6. Procure a palavra que está nos dois versos.",
+        "c": "Bens está só em Salmos 107:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que o seu maior desejo revela.",
-      "learningObjective": "Ligar o desejo pela justiça ao senhorio de Deus.",
+      "hint": "Veja o que o Salmo diz sobre quem tem sede.",
+      "learningObjective": "Ligar a sede de justiça à sede que Deus sacia.",
       "evidence": [
-        "Mateus 5:6"
-      ]
+        "Mateus 5:6",
+        "Salmos 107:9"
+      ],
+      "link": {
+        "a": [
+          "sede",
+          "justiça",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "sedenta",
+          "bens",
+          "fartou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A sede de Mateus 5:6 e a alma sedenta do Salmo são a mesma necessidade."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-05-fome-e-sede-de-justica-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:6",
         "Isaías 55:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fartos",
+          "Bem-aventurados",
+          "justiça"
+        ],
+        "b": [
+          "águas",
+          "dinheiro",
+          "venham"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem tem sede é saciado: Deus convida às águas, e a fome de justiça será farta."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-05-fome-e-sede-de-justica-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:5–6",
         "Mateus 6:33"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fartos",
+          "justiça",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "acrescentadas",
+          "Busquem",
+          "coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser farto é o que Deus acrescenta a quem busca o Reino primeiro.",
+        "ask": true
+      }
     }
   ]
 }

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 2:32 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 2:32 comunica que se liga a este contexto?",
-      "cue": "O que Atos 2:32 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 2:32 a Atos 5:32?",
+      "prompt": "Que palavra liga Atos 2:32 a Atos 5:32?",
+      "cue": "Que palavra liga Atos 2:32 a Atos 5:32?",
       "verseRef": "Atos 2:32",
       "passageText": "Deus ressuscitou Jesus, e todos nós somos testemunhas disso.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Deus ressuscitou Jesus, e todos nós somos testemunhas disso."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os apóstolos anunciavam publicamente o Jesus ressuscitado."
+        "ref": "Atos 5:32",
+        "text": "E nós somos testemunhas desses fatos, assim como o Espírito Santo, que Deus concedeu àqueles que lhe obedecem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus ainda está morto"
+          "text": "Ressuscitou: a palavra está nos dois versos"
         },
         {
           "id": "b",
-          "text": "Testemunhas da ressurreição de Jesus"
+          "text": "Testemunhas: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Um espetáculo sem mensagem"
+          "text": "Jesus: o nome de Jesus aparece nos dois versos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "todos nós somos testemunhas disso",
-      "feedbackCorrect": "O anúncio nasce de testemunhas da ressurreição.",
+      "feedbackCorrect": "Testemunhas aparece nos dois versos: os apóstolos são testemunhas do que viram.",
       "feedbackWrong": {
-        "a": "Pedro afirma justamente que Deus o ressuscitou.",
-        "c": "Há mensagem clara sobre Jesus ressuscitado e exaltado."
+        "a": "Ressuscitou está só em Atos 2:32. Procure a palavra que está nos dois versos.",
+        "c": "Jesus está só em Atos 2:32. Procure a palavra que está nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar o sermão ao testemunho da ressurreição.",
+      "hint": "Procure quem viu e anuncia o que aconteceu.",
+      "learningObjective": "Ligar a ressurreição ao testemunho dos discípulos.",
       "evidence": [
-        "Atos 2:32"
-      ]
+        "Atos 2:32",
+        "Atos 5:32"
+      ],
+      "link": {
+        "a": [
+          "testemunhas",
+          "ressuscitou",
+          "Jesus"
+        ],
+        "b": [
+          "testemunhas",
+          "Espírito Santo",
+          "obedecem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os apóstolos são testemunhas do que viram, como diz Atos 5:32."
+      }
     },
     {
       "id": "atos-cam-ato-02-pentecostes-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 2:33",
         "Joel 2:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a promessa",
+          "exaltado à direita",
+          "agora vocês veem"
+        ],
+        "b": [
+          "meu Espírito",
+          "filhos e filhas",
+          "velhos sonharão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa é o Espírito derramado: Pedro mostra o cumprimento de Joel."
+      }
     },
     {
       "id": "atos-pro-ato-02-pentecostes-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 2:34–35",
         "Salmos 110:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Davi não subiu",
+          "aos céus",
+          "declarou"
+        ],
+        "b": [
+          "meu Senhor",
+          "inimigos",
+          "teus pés"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Davi não subiu aos céus; o Senhor do salmo está à direita de Deus.",
+        "ask": true
+      }
     }
   ]
 }

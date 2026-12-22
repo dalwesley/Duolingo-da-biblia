@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:3 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:3 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
+      "prompt": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
+      "cue": "Que palavra liga Mateus 5:3 a Provérbios 3:34?",
       "verseRef": "Mateus 5:3",
       "passageText": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Reino começa na dependência humilde de Deus."
+        "ref": "Provérbios 3:34",
+        "text": "Certamente, ele escarnece dos escarnecedores, mas concede graça aos humildes."
       },
       "options": [
         {
           "id": "a",
-          "text": "Orgulho abre o reino"
+          "text": "Riqueza: os ricos herdam o reino"
         },
         {
           "id": "b",
-          "text": "Riqueza abre o reino"
+          "text": "Humildes: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Dependência abre o reino"
+          "text": "Reino: o reino dos céus nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "deles é o reino dos céus",
-      "feedbackCorrect": "O reino pertence a quem chega humilde de espírito diante de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Bem-aventurados os humildes de espírito",
+      "feedbackCorrect": "Humildes aparece nos dois versos: Deus dá graça e reino aos humildes.",
       "feedbackWrong": {
-        "a": "O texto valoriza humildade, não orgulho.",
-        "b": "A condição citada é pobreza de espírito."
+        "a": "Riqueza não está em nenhum dos dois versos. Procure a palavra que está nos dois.",
+        "c": "Reino está só em Mateus 5:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a atitude nomeada no versículo.",
-      "learningObjective": "Ligar a bem-aventurança à dependência.",
+      "hint": "Quem recebe o favor de Deus nos dois versos?",
+      "learningObjective": "Ligar a bênção dos humildes no sermão à graça dada aos humildes em Provérbios.",
       "evidence": [
-        "Mateus 5:3"
-      ]
+        "Mateus 5:3",
+        "Provérbios 3:34"
+      ],
+      "link": {
+        "a": [
+          "humildes de espírito",
+          "reino dos céus",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "aos humildes",
+          "concede graça",
+          "escarnece"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os humildes de Mateus recebem graça de Deus, como diz Provérbios."
+      }
     },
     {
       "id": "evangelhos-cam-evg-04-sermao-01",
@@ -657,7 +675,24 @@
       "evidence": [
         "Mateus 5:5",
         "Salmos 37:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mansos",
+          "herdarão a terra",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "os humildes",
+          "deleitarão",
+          "abundância de paz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mansos e humildes são os mesmos que herdam a terra; o salmo fala deles assim."
+      }
     },
     {
       "id": "evangelhos-pro-evg-04-sermao-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Mateus 5:3",
         "Lucas 6:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "humildes de espírito",
+          "reino dos céus",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "os pobres",
+          "erguendo os olhos",
+          "disse-lhes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem depende de Deus recebe o reino: a bênção que Lucas mostra aos discípulos.",
+        "ask": true
+      }
     }
   ]
 }

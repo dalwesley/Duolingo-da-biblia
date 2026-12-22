@@ -361,9 +361,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 27:18 comunica que se liga a este contexto?",
-      "prompt": "O que Números 27:18 comunica que se liga a este contexto?",
-      "cue": "O que Números 27:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 27:18 a Atos 6:6?",
+      "prompt": "Que palavra liga Números 27:18 a Atos 6:6?",
+      "cue": "Que palavra liga Números 27:18 a Atos 6:6?",
       "verseRef": "Números 27:18",
       "passageText": "Então o Senhor disse a Moisés: \"Escolha Josué, filho de Nun, um homem em quem está o Espírito, e imponha as mãos sobre ele.\"",
       "passageA": {
@@ -371,36 +371,54 @@
         "text": "Então o Senhor disse a Moisés: \"Escolha Josué, filho de Nun, um homem em quem está o Espírito, e imponha as mãos sobre ele.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Preparação pública para a nova geração herdar a terra."
+        "ref": "Atos 6:6",
+        "text": "E foram apresentados aos apóstolos, que, orando, impuseram-lhes as mãos."
       },
       "options": [
         {
           "id": "a",
-          "text": "O povo fica sem líder"
+          "text": "Escolha: só aparece em Números 27:18"
         },
         {
           "id": "b",
-          "text": "Um sucessor sem preparo"
+          "text": "Mãos: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Deus prepara quem guiará"
+          "text": "Apóstolos: só aparece em Atos 6:6"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "um homem em quem está o Espírito",
-      "feedbackCorrect": "Deus prepara Josué, homem capacitado, para guiar o povo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "e imponha as mãos sobre ele",
+      "feedbackCorrect": "Mãos aparece nos dois versos: impor as mãos é o gesto de preparar quem vai servir.",
       "feedbackWrong": {
-        "a": "A cena existe justamente para não deixar o povo sem guia.",
-        "b": "Josué é escolhido e apresentado com ordem clara de Deus."
+        "a": "Escolha está só em Números 27:18. Procure a palavra que está nos dois versos.",
+        "c": "Apóstolos está só em Atos 6:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como Deus descreve o escolhido.",
-      "learningObjective": "Ligar Josué à preparação da nova geração.",
+      "hint": "Veja o gesto que aparece nos dois versos.",
+      "learningObjective": "Ligar a escolha de Josué pelo gesto de impor as mãos ao gesto usado na igreja.",
       "evidence": [
-        "Números 27:18"
-      ]
+        "Números 27:18",
+        "Atos 6:6"
+      ],
+      "link": {
+        "a": [
+          "mãos",
+          "Escolha",
+          "Espírito"
+        ],
+        "b": [
+          "mãos",
+          "apóstolos",
+          "orando"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Impor as mãos aparece nos dois versos como gesto de escolha para um serviço."
+      }
     },
     {
       "id": "numeros-cam-numeros-portas-02-nova-geracao-01",
@@ -654,7 +672,24 @@
       "evidence": [
         "Números 27:23",
         "Deuteronômio 34:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "impôs as mãos",
+          "ordens",
+          "falado"
+        ],
+        "b": [
+          "espírito de sabedoria",
+          "filhos de Israel",
+          "Moisés"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Impor as mãos dá a Josué o espírito de sabedoria, como o Senhor disse."
+      }
     },
     {
       "id": "numeros-pro-numeros-portas-02-nova-geracao-01",
@@ -908,7 +943,25 @@
       "evidence": [
         "Números 27:18",
         "Josué 1:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Escolha Josué",
+          "imponha as mãos",
+          "filho de Nun"
+        ],
+        "b": [
+          "serei contigo",
+          "resistir",
+          "todos os dias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus escolhe Josué e, em Josué 1, promete estar com ele como esteve com Moisés.",
+        "ask": true
+      }
     }
   ]
 }

@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Josué 3:17 comunica que se liga a este contexto",
-      "prompt": "O que Josué 3:17 comunica que se liga a este contexto",
-      "cue": "O que Josué 3:17 comunica que se liga a este contexto",
+      "question": "Que palavra liga Josué 3:17 a Josué 4:23?",
+      "prompt": "Que palavra liga Josué 3:17 a Josué 4:23?",
+      "cue": "Que palavra liga Josué 3:17 a Josué 4:23?",
       "verseRef": "Josué 3:17",
       "passageText": "Os sacerdotes que carregavam a arca da aliança do Senhor pararam firmes no meio do Jordão, e todo o Israel atravessou em terra seca, até que toda a nação completou a travessia do Jordão.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Os sacerdotes que carregavam a arca da aliança do Senhor pararam firmes no meio do Jordão, e todo o Israel atravessou em terra seca, até que toda a nação completou a travessia do Jordão."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Israel entra na terra prometida atravessando o Jordão a pé enxuto."
+        "ref": "Josué 4:23",
+        "text": "Porque o Senhor, o vosso Deus, fez secar as águas do Jordão diante de vós, até que passásseis; assim como o Senhor, o vosso Deus, fez com o Mar Vermelho, que secou diante de nós, até que cruzássemos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus abre o caminho"
+          "text": "Arca: vai à frente do povo"
         },
         {
           "id": "b",
-          "text": "O povo entra escondido"
+          "text": "Jordão: o rio que Deus secou nos dois versos"
         },
         {
           "id": "c",
-          "text": "O rio impede a promessa"
+          "text": "Mar Vermelho: o mar que secou no Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "todo o Israel atravessou em terra seca",
-      "feedbackCorrect": "O rio cheio não barra a promessa: Deus abre caminho para todo o povo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "pararam firmes no meio do Jordão",
+      "feedbackCorrect": "Jordão aparece nos dois versos: o mesmo rio que Deus fez secar para o povo passar.",
       "feedbackWrong": {
-        "b": "Toda a nação passa à vista, defronte de Jericó; não há segredo.",
-        "c": "A promessa se cumpre justamente com o rio aberto por Deus."
+        "a": "Arca aparece só em Josué 3:17. Procure a palavra que está nos dois versos.",
+        "c": "Mar Vermelho aparece só em Josué 4:23. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Deus faz com o rio cheio.",
-      "learningObjective": "Ligar a travessia ao Deus que cumpre a promessa.",
+      "hint": "Veja que rio o povo atravessa.",
+      "learningObjective": "Ligar a travessia do Jordão à obra de Deus que secou as águas.",
       "evidence": [
-        "Josué 3:17"
-      ]
+        "Josué 3:17",
+        "Josué 4:23"
+      ],
+      "link": {
+        "a": [
+          "Jordão",
+          "arca da aliança",
+          "nação completou"
+        ],
+        "b": [
+          "Jordão",
+          "secar as águas",
+          "Mar Vermelho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus seca o Jordão para o povo passar, como fez no Mar Vermelho."
+      }
     },
     {
       "id": "josue-cam-josue-entrada-03-o-jordao-01",
@@ -607,9 +625,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Josué 3:17 a Êxodo 14:22",
-      "prompt": "O que liga Josué 3:17 a Êxodo 14:22",
-      "cue": "O que liga Josué 3:17 a Êxodo 14:22",
+      "question": "O que liga Josué 3:17 a Êxodo 14:29?",
+      "prompt": "O que liga Josué 3:17 a Êxodo 14:29?",
+      "cue": "O que liga Josué 3:17 a Êxodo 14:29?",
       "verseRef": "Josué 3:17",
       "passageText": "Os sacerdotes que carregavam a arca da aliança do Senhor pararam firmes no meio do Jordão, e todo o Israel atravessou em terra seca, até que toda a nação completou a travessia do Jordão.",
       "passageA": {
@@ -617,8 +635,8 @@
         "text": "Os sacerdotes que carregavam a arca da aliança do Senhor pararam firmes no meio do Jordão, e todo o Israel atravessou em terra seca, até que toda a nação completou a travessia do Jordão."
       },
       "passageB": {
-        "ref": "Êxodo 14:22",
-        "text": "E os filhos de Israel atravessaram o mar em seco, com as águas formando um muro à sua direita e à sua esquerda."
+        "ref": "Êxodo 14:29",
+        "text": "Mas os filhos de Israel atravessaram o mar a pé enxuto, e as águas eram como muros, à sua direita e à sua esquerda."
       },
       "options": [
         {
@@ -646,8 +664,25 @@
       "learningObjective": "Relacionar a travessia do Jordão à do Mar Vermelho.",
       "evidence": [
         "Josué 3:17",
-        "Êxodo 14:22"
-      ]
+        "Êxodo 14:29"
+      ],
+      "link": {
+        "a": [
+          "terra seca",
+          "arca da aliança",
+          "sacerdotes"
+        ],
+        "b": [
+          "a pé enxuto",
+          "muros",
+          "mar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atravessar em terra seca é passar a pé enxuto: o mesmo milagre que Deus fez no mar."
+      }
     },
     {
       "id": "josue-pro-josue-entrada-03-o-jordao-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Josué 3:16",
         "Salmos 114:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pararam",
+          "Adã",
+          "Jericó"
+        ],
+        "b": [
+          "fugiu",
+          "Jordão",
+          "viu isso"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As águas param e o mar foge: a natureza obedece, e o Jordão testemunha.",
+        "ask": true
+      }
     }
   ]
 }

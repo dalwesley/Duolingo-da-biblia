@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 29:32 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 29:32 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 29:32 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 29:32 a Gênesis 16:11?",
+      "prompt": "Que palavra liga Gênesis 29:32 a Gênesis 16:11?",
+      "cue": "Que palavra liga Gênesis 29:32 a Gênesis 16:11?",
       "verseRef": "Gênesis 29:32",
       "passageText": "E Lia concebeu e deu à luz um filho, e chamou o seu nome Rúben, pois disse: O Senhor atendeu à minha aflição; por isso, agora meu marido me amará.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E Lia concebeu e deu à luz um filho, e chamou o seu nome Rúben, pois disse: O Senhor atendeu à minha aflição; por isso, agora meu marido me amará."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Lia é a esposa menos amada por Jacó dentro de sua própria casa."
+        "ref": "Gênesis 16:11",
+        "text": "Disse-lhe também o anjo do Senhor: Concebeste e darás à luz um filho, a quem chamarás Ismael, porque o Senhor te ouviu na tua aflição."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus esqueceu Lia na casa"
+          "text": "Marido: Jacó dá nome ao filho"
         },
         {
           "id": "b",
-          "text": "Lia era a preferida de Jacó"
+          "text": "Aflição: Deus ouve quem sofre, como Agar"
         },
         {
           "id": "c",
-          "text": "Deus atendeu à aflição de Lia"
+          "text": "Rúben: nome do filho primogênito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor atendeu à minha aflição",
-      "feedbackCorrect": "Lia reconhece que o Senhor atendeu à sua aflição ao lhe dar um filho.",
+      "feedbackCorrect": "Aflição aparece nos dois textos: Deus ouve quem sofre, como Lia e Agar.",
       "feedbackWrong": {
-        "a": "Ela nomeia o filho justamente porque Deus a atendeu.",
-        "b": "O texto diz que ela era desprezada, não a preferida."
+        "a": "Marido está só em Gênesis 29:32. Procure a palavra que está nos dois textos.",
+        "c": "Rúben está só em Gênesis 29:32. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja o motivo que Lia dá ao nome.",
-      "learningObjective": "Ligar o filho de Lia ao cuidado de Deus.",
+      "hint": "Procure o sofrimento que Deus ouve nos dois textos.",
+      "learningObjective": "Ligar o sofrimento de Lia ao de Agar.",
       "evidence": [
-        "Gênesis 29:32"
-      ]
+        "Gênesis 29:32",
+        "Gênesis 16:11"
+      ],
+      "link": {
+        "a": [
+          "aflição",
+          "marido",
+          "Rúben"
+        ],
+        "b": [
+          "aflição",
+          "te ouviu",
+          "anjo do Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lia e Agar sofrem, e nas duas o Senhor ouve a aflição."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-13-labao-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 29:32",
         "Salmos 34:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "atendeu",
+          "marido",
+          "Rúben"
+        ],
+        "b": [
+          "ouviu",
+          "tribulações",
+          "clamou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus atende o aflito que clama, e o salmo diz que ele o ouviu e livrou."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-13-labao-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 29:35",
         "Mateus 1:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "chamou seu nome",
+          "cessou",
+          "louvarei"
+        ],
+        "b": [
+          "Judá gerou",
+          "Zera",
+          "Esrom"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lia dá o nome Judá; a linhagem dele segue na genealogia que leva a Jesus.",
+        "ask": true
+      }
     }
   ]
 }

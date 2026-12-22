@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 19:6 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 19:6 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 19:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
+      "prompt": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
+      "cue": "Que palavra liga Êxodo 19:6 a Apocalipse 1:6?",
       "verseRef": "Êxodo 19:6",
       "passageText": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A libertação tem destino, um povo que pertence a Deus e serve diante das nações."
+        "ref": "Apocalipse 1:6",
+        "text": "E nos constituiu reino e sacerdotes para Deus, seu Pai; a ele sejam a glória e o domínio pelos séculos dos séculos. Amém!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo sem nenhuma vocação"
+          "text": "Palavras: Moisés fala ao povo"
         },
         {
           "id": "b",
-          "text": "Libertos para servir a Deus"
+          "text": "Reino: Deus faz do povo um reino"
         },
         {
           "id": "c",
-          "text": "Libertos para viver isolados"
+          "text": "Glória: a glória é de Deus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "vocês me serão um reino de sacerdotes e uma nação santa",
-      "feedbackCorrect": "Sair do Egito leva a pertencer a Deus e servir como sacerdotes.",
+      "evidenceSpan": "um reino de sacerdotes",
+      "feedbackCorrect": "Reino aparece nos dois versos: Deus faz do povo um reino de sacerdotes.",
       "feedbackWrong": {
-        "a": "O texto dá ao povo uma vocação clara diante das nações.",
-        "c": "Sacerdotes servem diante de Deus pelos outros, não isolados."
+        "a": "Palavras está só em Êxodo 19:6. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em Apocalipse 1:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o título que Deus dá ao povo liberto.",
-      "learningObjective": "Ligar a libertação à vocação de pertencer a Deus.",
+      "hint": "Veja o que Deus faz do povo.",
+      "learningObjective": "Ligar o reino de sacerdotes do Sinai ao reino de Apocalipse.",
       "evidence": [
-        "Êxodo 19:6"
-      ]
+        "Êxodo 19:6",
+        "Apocalipse 1:6"
+      ],
+      "link": {
+        "a": [
+          "reino",
+          "nação santa",
+          "palavras"
+        ],
+        "b": [
+          "reino",
+          "seu Pai",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus faz de um povo um reino que lhe serve, nos dois textos."
+      }
     },
     {
       "id": "exodo-cam-exo-07-sinai-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Êxodo 19:6",
         "1 Pedro 2:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "um reino",
+          "você falará",
+          "filhos de Israel"
+        ],
+        "b": [
+          "sacerdócio real",
+          "das trevas",
+          "maravilhosa luz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Israel é chamado reino de sacerdotes; Pedro chama o povo de Deus sacerdócio real."
+      }
     },
     {
       "id": "exodo-pro-exo-07-sinai-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Êxodo 19:5",
         "Deuteronômio 7:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "propriedade peculiar",
+          "realmente ouvirem",
+          "toda a terra"
+        ],
+        "b": [
+          "povo especial",
+          "te escolheu",
+          "Senhor, teu Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de ser povo próprio se cumpre no povo especial que Deus escolheu.",
+        "ask": true
+      }
     }
   ]
 }

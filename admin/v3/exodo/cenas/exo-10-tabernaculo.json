@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 25:8 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 25:8 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 25:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
+      "prompt": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
+      "cue": "Que palavra liga Êxodo 25:8 a 2 Coríntios 6:16?",
       "verseRef": "Êxodo 25:8",
       "passageText": "E me farão um santuário, para que eu possa habitar no meio deles.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E me farão um santuário, para que eu possa habitar no meio deles."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O objetivo não é só sair do Egito, e sim Deus no meio do acampamento."
+        "ref": "2 Coríntios 6:16",
+        "text": "E que conexão pode existir entre o santuário de Deus e os ídolos? Pois vocês são o santuário do Deus vivente, conforme Deus declarou: “Habitarei neles e andarei entre eles; eu serei o seu Deus, e eles serão o meu povo.”"
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus fica longe do acampamento"
+          "text": "Farão: o povo constrói o templo"
         },
         {
           "id": "b",
-          "text": "Povo dispensa a presença divina"
+          "text": "Santuário: a casa de Deus, nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus habita no meio do povo"
+          "text": "Povo: Deus fica com o meu povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "para que eu possa habitar no meio deles",
-      "feedbackCorrect": "Libertar é o começo; Deus quer morar com o povo no caminho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "E me farão um santuário",
+      "feedbackCorrect": "Santuário aparece nos dois versos: Deus quer morar no meio do povo.",
       "feedbackWrong": {
-        "a": "O santuário é justamente para Deus estar no meio, não longe.",
-        "b": "O povo constrói o santuário a pedido do próprio Deus presente."
+        "a": "Farão está só em Êxodo 25:8. Procure a palavra que está nos dois versos.",
+        "c": "Povo está só em 2 Coríntios 6:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde Deus quer estar com seu povo.",
-      "learningObjective": "Ligar o tabernáculo à presença de Deus no caminho.",
+      "hint": "Veja onde Deus quer morar.",
+      "learningObjective": "Ligar o santuário de Êxodo ao templo do Deus vivo em Coríntios.",
       "evidence": [
-        "Êxodo 25:8"
-      ]
+        "Êxodo 25:8",
+        "2 Coríntios 6:16"
+      ],
+      "link": {
+        "a": [
+          "santuário",
+          "me farão",
+          "meio deles"
+        ],
+        "b": [
+          "santuário",
+          "o seu Deus",
+          "ídolos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O santuário que o povo faz é o lugar onde Deus quer morar, diz Paulo."
+      }
     },
     {
       "id": "exodo-cam-exo-10-tabernaculo-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Êxodo 25:8",
         "Êxodo 40:34"
-      ]
+      ],
+      "link": {
+        "a": [
+          "habitar",
+          "me farão",
+          "meio deles"
+        ],
+        "b": [
+          "glória do SENHOR",
+          "a nuvem cobriu",
+          "tenda da congregação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus quer habitar no meio do povo, e a glória enche a tenda pronta."
+      }
     },
     {
       "id": "exodo-pro-exo-10-tabernaculo-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Êxodo 25:8",
         "João 1:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "farão um santuário",
+          "no meio deles",
+          "possa habitar"
+        ],
+        "b": [
+          "se fez carne",
+          "cheio de graça",
+          "unigênito do Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O santuário prometido se cumpre quando o Verbo se faz carne e habita entre nós.",
+        "ask": true
+      }
     }
   ]
 }

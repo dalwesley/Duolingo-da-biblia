@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 13:8 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 13:8 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 13:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
+      "prompt": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
+      "cue": "Que palavra liga Mateus 13:8 a Jeremias 17:8?",
       "verseRef": "Mateus 13:8",
       "passageText": "E outra caiu em boa terra e produziu fruto: um grão produziu cem, outro sessenta e outro trinta.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "E outra caiu em boa terra e produziu fruto: um grão produziu cem, outro sessenta e outro trinta."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Reino cresce pela Palavra acolhida em boa terra."
+        "ref": "Jeremias 17:8",
+        "text": "Será como a árvore plantada junto às águas, que estende suas raízes para o ribeiro e não teme quando vem o calor; sua folha permanece verde, e no ano da seca não se perturba, nem deixa de produzir frutos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ouvir dispensa entender"
+          "text": "Terra: a semente cai na terra"
         },
         {
           "id": "b",
-          "text": "Semente sempre se perde"
+          "text": "Fruto: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Palavra acolhida frutifica"
+          "text": "Cem: a colheita de cem vezes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "produziu fruto: um grão produziu cem",
-      "feedbackCorrect": "Na boa terra, a palavra acolhida produz fruto abundante.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "produziu fruto",
+      "feedbackCorrect": "Fruto aparece nos dois versos: a vida boa produz fruto no tempo certo.",
       "feedbackWrong": {
-        "a": "A explicação liga fruto a ouvir e compreender.",
-        "b": "Na boa terra a semente não se perde."
+        "a": "Terra está só em Mateus 13:8. Procure a palavra que está nos dois versos.",
+        "c": "Cem está só em Mateus 13:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resultado na boa terra.",
-      "learningObjective": "Ligar a boa terra ao fruto da palavra.",
+      "hint": "Procure o que a semente ou a árvore entrega.",
+      "learningObjective": "Ligar o fruto da boa terra ao fruto da árvore junto às águas.",
       "evidence": [
-        "Mateus 13:8"
-      ]
+        "Mateus 13:8",
+        "Jeremias 17:8"
+      ],
+      "link": {
+        "a": [
+          "produziu fruto",
+          "boa terra",
+          "sessenta"
+        ],
+        "b": [
+          "frutos",
+          "ano da seca",
+          "folha"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em Mateus a boa terra dá fruto; em Jeremias a árvore plantada não deixa de dar frutos."
+      }
     },
     {
       "id": "evangelhos-cam-evg-05-parabolas-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Mateus 13:14",
         "Isaías 6:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não percebereis",
+          "Ouvindo, ouvireis",
+          "profecia de Isaías"
+        ],
+        "b": [
+          "não conheçam",
+          "Vá e diga",
+          "vejam realmente"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Não perceber e não conhecer dizem o mesmo: ouvir e ver sem entender."
+      }
     },
     {
       "id": "evangelhos-pro-evg-05-parabolas-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Mateus 13:23",
         "Lucas 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a compreende",
+          "a cem",
+          "esse frutifica"
+        ],
+        "b": [
+          "coração bom",
+          "os que caíram",
+          "com perseverança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Compreender a palavra é o que o coração bom guarda e faz render, como Lucas mostra.",
+        "ask": true
+      }
     }
   ]
 }

@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:44 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:44 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:44 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:44 a Êxodo 23:4?",
+      "prompt": "Que palavra liga Mateus 5:44 a Êxodo 23:4?",
+      "cue": "Que palavra liga Mateus 5:44 a Êxodo 23:4?",
       "verseRef": "Mateus 5:44–45",
       "passageText": "Amem os seus inimigos, orem por aqueles que os perseguem, e pratiquem o bem para os que os odeiam. Para que vocês se tornem filhos do seu Pai que está nos céus; porque ele faz nascer o seu sol sobre maus e bons e faz chover sobre justos e injustos.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Amem os seus inimigos, orem por aqueles que os perseguem, e pratiquem o bem para os que os odeiam."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Reino, amar só quem ama de volta não distingue o discípulo de ninguém."
+        "ref": "Êxodo 23:4",
+        "text": "Se encontrares o boi ou o jumento do teu inimigo desgarrado, deverás levá-lo de volta a ele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Amar só amigos basta sempre"
+          "text": "Inimigo: a palavra aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Amor alcança até inimigos"
+          "text": "Perseguir: só aparece em Mateus 5:44"
         },
         {
           "id": "c",
-          "text": "Inimigo deve ser ignorado"
+          "text": "Orar: só aparece em Mateus 5:44"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Amem os seus inimigos",
-      "feedbackCorrect": "O traço que distingue o discípulo é um amor que atravessa a inimizade.",
+      "feedbackCorrect": "Inimigo aparece nos dois versos: o bem alcança até quem é inimigo.",
       "feedbackWrong": {
-        "a": "Jesus pergunta que recompensa há nisso em 5:46.",
-        "c": "Ignorar é pouco: Jesus manda amar, orar e fazer bem."
+        "b": "Perseguir está só em Mateus 5:44. Procure a palavra que está nos dois versos.",
+        "c": "Orar está só em Mateus 5:44. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem entra no alcance do amor aqui.",
-      "learningObjective": "Ligar amor aos inimigos à identidade do discípulo.",
+      "hint": "Pense em quem se opõe a você e no que a Lei manda fazer por ele.",
+      "learningObjective": "Ligar o amor ao inimigo a um ato concreto de bem.",
       "evidence": [
-        "Mateus 5:44"
-      ]
+        "Mateus 5:44",
+        "Êxodo 23:4"
+      ],
+      "link": {
+        "a": [
+          "inimigos",
+          "orem por aqueles",
+          "perseguem"
+        ],
+        "b": [
+          "teu inimigo",
+          "o jumento",
+          "levá-lo de volta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem devolve o animal do inimigo já pratica o amor que Jesus manda."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-17-amor-aos-inimigos-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:44",
         "Romanos 12:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pratiquem o bem",
+          "orem por aqueles",
+          "odeiam"
+        ],
+        "b": [
+          "dê-lhe de comer",
+          "amontoando brasas",
+          "cabeça dele"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Dar comida ao inimigo faminto é fazer o bem a quem odeia, como Jesus manda."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-17-amor-aos-inimigos-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:44–45",
         "Lucas 6:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Amem",
+          "perseguem",
+          "orem"
+        ],
+        "b": [
+          "façam o bem",
+          "estão ouvindo",
+          "eu digo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amar o inimigo, diz Lucas, é agir: fazer o bem a quem odeia.",
+        "ask": true
+      }
     }
   ]
 }

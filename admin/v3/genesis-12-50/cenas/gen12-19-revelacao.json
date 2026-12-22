@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 45:8 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 45:8 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 45:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 45:8 a Gênesis 41:41?",
+      "prompt": "Que palavra liga Gênesis 45:8 a Gênesis 41:41?",
+      "cue": "Que palavra liga Gênesis 45:8 a Gênesis 41:41?",
       "verseRef": "Gênesis 45:8",
       "passageText": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os irmãos tremem achando que José vai se vingar da venda que fizeram."
+        "ref": "Gênesis 41:41",
+        "text": "Disse ainda Faraó a José: Veja, eu lhe dei autoridade sobre toda a terra do Egito."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus enviou, não só os irmãos"
+          "text": "Terra do Egito: o governo de José"
         },
         {
           "id": "b",
-          "text": "A vingança de José chegou"
+          "text": "Pai: José se torna pai de Faraó"
         },
         {
           "id": "c",
-          "text": "Deus não participou da história"
+          "text": "Vendidos: os irmãos venderam José"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "não foram vocês que me enviaram para cá, mas Deus",
-      "feedbackCorrect": "José acalma os irmãos dizendo que, no fundo, foi Deus quem o enviou ao Egito.",
+      "evidenceSpan": "governador de toda a terra do Egito",
+      "feedbackCorrect": "Terra do Egito aparece nos dois textos: José recebe o governo sobre a terra.",
       "feedbackWrong": {
-        "b": "Ele beija e abraça os irmãos em vez de se vingar deles.",
-        "c": "Ele atribui sua presença no Egito diretamente a Deus."
+        "b": "Pai está só em Gênesis 45:8. Procure a palavra que está nos dois textos.",
+        "c": "Vendidos não aparece em Gênesis 41:41. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja quem José diz que o enviou.",
-      "learningObjective": "Ligar a revelação à leitura de fé de José.",
+      "hint": "Procure o lugar que José passa a governar.",
+      "learningObjective": "Ligar o governo de José sobre o Egito à autoridade que Faraó lhe dá.",
       "evidence": [
-        "Gênesis 45:8"
-      ]
+        "Gênesis 45:8",
+        "Gênesis 41:41"
+      ],
+      "link": {
+        "a": [
+          "terra do Egito",
+          "enviaram",
+          "Deus"
+        ],
+        "b": [
+          "terra do Egito",
+          "dei autoridade",
+          "Disse ainda"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Faraó dá a José autoridade sobre a terra do Egito; Gênesis 45:8 diz que Deus o pôs lá."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-19-revelacao-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Gênesis 45:5",
         "Romanos 8:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "haverem vendido",
+          "angústia",
+          "corações"
+        ],
+        "b": [
+          "para o bem",
+          "amam a Deus",
+          "chamados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O que os irmãos fizeram de mal, Deus usa para o bem, como Paulo ensina."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-19-revelacao-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Gênesis 45:5",
         "Gênesis 50:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "preservação da vida",
+          "não fiquem tristes",
+          "Deus me enviou"
+        ],
+        "b": [
+          "intentaram o mal",
+          "transformou em bem",
+          "contra mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os irmãos intentaram o mal, e Deus transformou esse mal em bem para preservar a vida.",
+        "ask": true
+      }
     }
   ]
 }

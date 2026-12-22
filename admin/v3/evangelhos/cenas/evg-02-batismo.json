@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 3:17 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 3:17 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 3:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
+      "prompt": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
+      "cue": "Que palavra liga Mateus 3:17 a Oseias 11:1?",
       "verseRef": "Mateus 3:17",
       "passageText": "Eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me agrado.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "Eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me agrado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus começa a missão ouvido como Filho amado do Pai."
+        "ref": "Oseias 11:1",
+        "text": "Quando Israel era jovem eu o amei; e do Egito chamei meu filho."
       },
       "options": [
         {
           "id": "a",
-          "text": "Identidade declarada pelo Pai"
+          "text": "Voz: a voz de Deus nos dois versos"
         },
         {
           "id": "b",
-          "text": "A missão dispensa o Pai"
+          "text": "Filho: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jesus ainda busca identidade"
+          "text": "Proclamar: o decreto é proclamado em ambos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o meu Filho amado",
-      "feedbackCorrect": "Antes da missão pública, o Pai declara quem Jesus é.",
+      "feedbackCorrect": "Filho aparece nos dois versos: o Pai declara quem é o seu Filho.",
       "feedbackWrong": {
-        "b": "Pai, Filho e Espírito estão presentes na cena.",
-        "c": "A voz declara, não deixa Jesus em busca."
+        "a": "Voz não está nos dois versos. Procure a palavra que está nos dois.",
+        "c": "Proclamar não está nos dois versos. Procure a palavra que está nos dois."
       },
-      "hint": "Ouça quem fala e o que é declarado.",
-      "learningObjective": "Ligar o batismo à identidade de Jesus.",
+      "hint": "Veja quem é declarado nos dois versos.",
+      "learningObjective": "Ligar a voz do Pai no batismo ao filho chamado do Egito em Oseias.",
       "evidence": [
-        "Mateus 3:17"
-      ]
+        "Mateus 3:17",
+        "Oseias 11:1"
+      ],
+      "link": {
+        "a": [
+          "Filho amado",
+          "voz dos céus",
+          "me agrado"
+        ],
+        "b": [
+          "meu filho",
+          "era jovem",
+          "do Egito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Filho aparece nos dois versos: Deus chama Israel de filho, como o Pai chama Jesus."
+      }
     },
     {
       "id": "evangelhos-cam-evg-02-batismo-01",
@@ -657,7 +675,24 @@
       "evidence": [
         "Mateus 3:16",
         "Isaías 42:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vindo sobre ele",
+          "logo da água",
+          "se lhe abriram"
+        ],
+        "b": [
+          "o meu Espírito",
+          "os gentios",
+          "proclamará a justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito que vem sobre Jesus é o que o Pai pôs sobre o Servo escolhido."
+      }
     },
     {
       "id": "evangelhos-pro-evg-02-batismo-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Mateus 3:17",
         "Salmos 2:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "voz dos céus",
+          "Filho amado",
+          "me agrado"
+        ],
+        "b": [
+          "Ele me disse",
+          "Proclamarei o decreto",
+          "do Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A voz do céu cumpre o decreto: o Pai declara ao Filho no batismo o que o salmo anunciou.",
+        "ask": true
+      }
     }
   ]
 }

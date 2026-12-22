@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 32:1 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 32:1 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 32:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
+      "prompt": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
+      "cue": "Que palavra liga Êxodo 32:1 a Atos 7:40?",
       "verseRef": "Êxodo 32:1",
       "passageText": "Quando o povo viu que Moisés se demorava a descer do monte, aproximou-se de Arão e lhe disse: Levante-se, faça para nós deuses que vão à nossa frente; pois, a respeito deste Moisés, o homem que nos tirou da terra do Egito, não sabemos o que lhe aconteceu.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Quando o povo viu que Moisés se demorava a descer do monte, aproximou-se de Arão e lhe disse: Levante-se, faça para nós deuses que vão à nossa frente; pois, a respeito deste Moisés, o homem que nos tirou da terra do Egito, não sabemos o que lhe aconteceu."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A demora revela o coração, que prefere um ídolo visível a um Deus santo e livre."
+        "ref": "Atos 7:40",
+        "text": "Dizendo a Arão: Faze-nos deuses que caminhem à nossa frente; porque a este Moisés, que nos tirou da terra do Egito, não sabemos o que lhe aconteceu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Demora revela impaciência do povo"
+          "text": "Descer: Moisés demora a descer do monte"
         },
         {
           "id": "b",
-          "text": "Moisés abandona o povo no monte"
+          "text": "Deuses: o povo pede deuses, nos dois versos"
         },
         {
           "id": "c",
-          "text": "Espera fortalece sempre o povo"
+          "text": "Caminhem: os deuses vão à frente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "o povo viu que Moisés se demorava a descer do monte",
-      "feedbackCorrect": "A espera expõe um povo que quer um deus visível e controlável.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "faça para nós deuses",
+      "feedbackCorrect": "Deuses aparece nos dois versos: o povo pede deuses que vão à frente.",
       "feedbackWrong": {
-        "b": "Moisés está com Deus no monte, não abandonando o povo.",
-        "c": "Aqui a espera não fortalece; ela expõe pressa e troca de Deus."
+        "a": "Descer está só em Êxodo 32:1. Procure a palavra que está nos dois versos.",
+        "c": "Caminhem está só em Atos 7:40. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o efeito da demora sobre o povo.",
-      "learningObjective": "Ligar a demora à impaciência idólatra do povo.",
+      "hint": "Veja o que o povo pede quando Moisés demora.",
+      "learningObjective": "Ligar o pedido de deuses de Êxodo ao relato de Estêvão.",
       "evidence": [
-        "Êxodo 32:1"
-      ]
+        "Êxodo 32:1",
+        "Atos 7:40"
+      ],
+      "link": {
+        "a": [
+          "deuses",
+          "descer do monte",
+          "Levante-se"
+        ],
+        "b": [
+          "deuses",
+          "Faze-nos",
+          "caminhem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo quer deuses que vão à frente, e Atos repete esse pedido."
+      }
     },
     {
       "id": "exodo-cam-exo-09-bezerro-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Êxodo 32:4",
         "Êxodo 20:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "bezerro fundido",
+          "buril",
+          "tiraram da terra"
+        ],
+        "b": [
+          "outros deuses",
+          "Não terás",
+          "minha presença"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Um bezerro fundido é outro deus, e o primeiro mandamento o proíbe."
+      }
     },
     {
       "id": "exodo-pro-exo-09-bezerro-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Êxodo 32:4",
         "1 Coríntios 10:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "bezerro fundido",
+          "buril",
+          "tiraram da terra"
+        ],
+        "b": [
+          "idólatras",
+          "como alguns deles",
+          "está escrito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O bezerro fundido de Êxodo é o retrato da idolatria que Paulo proíbe.",
+        "ask": true
+      }
     }
   ]
 }

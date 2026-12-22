@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:39 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:39 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:39 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:39 a Lamentações 3:30?",
+      "prompt": "Que palavra liga Mateus 5:39 a Lamentações 3:30?",
+      "cue": "Que palavra liga Mateus 5:39 a Lamentações 3:30?",
       "verseRef": "Mateus 5:39–40",
       "passageText": "Eu, porém, lhes digo: não resistam ao perverso; mas, se alguém lhe ferir a face direita, ofereça também a outra. E, se alguém quiser demandar contra você e tirar-lhe a túnica, entregue também o manto.",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "Eu, porém, lhes digo: não resistam ao perverso; mas, se alguém lhe ferir a face direita, ofereça também a outra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Reino, quem é ofendido não precisa provar força pagando o mal na mesma moeda."
+        "ref": "Lamentações 3:30",
+        "text": "Dê sua face a quem o fere; suporte a afronta."
       },
       "options": [
         {
           "id": "a",
-          "text": "Face oferecida é derrota total"
+          "text": "Perverso: só aparece em Mateus 5:39"
         },
         {
           "id": "b",
-          "text": "Não retaliar quebra o ciclo"
+          "text": "Face: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Vingança prova força do Reino"
+          "text": "Ofereça: só aparece em Mateus 5:39"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "ofereça também a outra",
-      "feedbackCorrect": "Oferecer a outra face interrompe a corrente de golpe contra golpe.",
+      "evidenceSpan": "face direita",
+      "feedbackCorrect": "Face aparece nos dois versos: quem é ferido não devolve o golpe.",
       "feedbackWrong": {
-        "a": "É força sob senhorio de Deus, não derrota sem sentido.",
-        "c": "Jesus manda justamente não resistir com esse espírito."
+        "a": "Perverso está só em Mateus 5:39. Procure a palavra que está nos dois versos.",
+        "c": "Ofereça está só em Mateus 5:39. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que acontece com o ciclo de golpes.",
-      "learningObjective": "Ligar a outra face ao fim da retaliação.",
+      "hint": "Pense na parte do corpo que recebe o tapa.",
+      "learningObjective": "Ligar a face ferida à resposta sem revidar.",
       "evidence": [
-        "Mateus 5:39"
-      ]
+        "Mateus 5:39",
+        "Lamentações 3:30"
+      ],
+      "link": {
+        "a": [
+          "face direita",
+          "a outra",
+          "perverso"
+        ],
+        "b": [
+          "Dê sua face",
+          "quem o fere",
+          "suporte a afronta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam de receber o golpe na face sem devolver o mal."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-16-outra-face-01",
@@ -636,7 +654,24 @@
       "evidence": [
         "Mateus 5:39",
         "Romanos 12:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "resistam ao perverso",
+          "face direita",
+          "a outra"
+        ],
+        "b": [
+          "mal pelo mal",
+          "esforcem-se",
+          "diante de todos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus manda não resistir ao perverso; Paulo, não retribuir o mal pelo mal."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-16-outra-face-01",
@@ -891,7 +926,25 @@
       "evidence": [
         "Mateus 5:38–39",
         "1 Pedro 3:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a outra",
+          "face direita",
+          "perverso"
+        ],
+        "b": [
+          "abençoem",
+          "foram chamados",
+          "herança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em vez de revidar, oferece-se a outra face e se abençoa: o mal vira bênção.",
+        "ask": true
+      }
     }
   ]
 }

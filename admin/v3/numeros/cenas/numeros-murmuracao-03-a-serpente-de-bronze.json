@@ -365,9 +365,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 21:9 comunica que se liga a este contexto?",
-      "prompt": "O que Números 21:9 comunica que se liga a este contexto?",
-      "cue": "O que Números 21:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
+      "prompt": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
+      "cue": "Que palavra liga Números 21:9 a 2 Reis 18:4?",
       "verseRef": "Números 21:9",
       "passageText": "E Moisés fez uma serpente de bronze e a colocou sobre uma haste; e quando alguém era mordido por uma serpente, se olhava para a serpente de bronze, sarava.",
       "passageA": {
@@ -375,36 +375,54 @@
         "text": "E Moisés fez uma serpente de bronze e a colocou sobre uma haste; e quando alguém era mordido por uma serpente, se olhava para a serpente de bronze, sarava."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Olhar e viver: Deus abre uma saída no meio do juízo."
+        "ref": "2 Reis 18:4",
+        "text": "Ele removeu os altos, quebrou as colunas, derrubou os bosques e destruiu a serpente de bronze que Moisés fizera, pois até aquele dia os filhos de Israel queimavam incenso a ela e a chamavam Neustã."
       },
       "options": [
         {
           "id": "a",
-          "text": "Olhar para viver"
+          "text": "Sarava: só aparece em Números 21:9"
         },
         {
           "id": "b",
-          "text": "Fugir sem olhar"
+          "text": "Serpente: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Esconder a serpente"
+          "text": "Queimavam: só aparece em 2 Reis 18:4"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "se olhava para a serpente de bronze, sarava",
-      "feedbackCorrect": "Quem olhava para a serpente de bronze sarava e vivia.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "se olhava para a serpente de bronze",
+      "feedbackCorrect": "Serpente aparece nos dois versos: a serpente que Moisés fez virou objeto de culto e foi destruída.",
       "feedbackWrong": {
-        "b": "A saída não é fugir, mas olhar como Deus mandou.",
-        "c": "Ela é levantada justamente para ser vista por todos."
+        "a": "Sarava está só em Números 21:9. Procure a palavra que está nos dois versos.",
+        "c": "Queimavam está só em 2 Reis 18:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o gesto que traz cura no versículo.",
-      "learningObjective": "Ligar olhar e vida na cena.",
+      "hint": "Veja o que aconteceu com a serpente depois.",
+      "learningObjective": "Ligar a serpente que curava à serpente que o povo passou a adorar.",
       "evidence": [
-        "Números 21:9"
-      ]
+        "Números 21:9",
+        "2 Reis 18:4"
+      ],
+      "link": {
+        "a": [
+          "serpente",
+          "sarava",
+          "haste"
+        ],
+        "b": [
+          "serpente",
+          "queimavam incenso",
+          "Moisés"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A serpente que curava foi feita por Moisés, mas depois o povo lhe queimava incenso."
+      }
     },
     {
       "id": "numeros-cam-numeros-murmuracao-03-a-serpente-de-bronze-01",
@@ -658,7 +676,24 @@
       "evidence": [
         "Números 21:9",
         "1 Coríntios 10:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "mordido",
+          "olhava",
+          "haste"
+        ],
+        "b": [
+          "pereceram",
+          "ponhamos à prova",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em Números, quem era mordido corria perigo; Paulo lembra os que pereceram pelas serpentes."
+      }
     },
     {
       "id": "numeros-pro-numeros-murmuracao-03-a-serpente-de-bronze-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Números 21:8",
         "João 3:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "haste",
+          "mordido",
+          "abrasadora"
+        ],
+        "b": [
+          "Filho do Homem",
+          "necessário",
+          "deserto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A haste levantada no deserto aponta para o Filho do Homem levantado.",
+        "ask": true
+      }
     }
   ]
 }

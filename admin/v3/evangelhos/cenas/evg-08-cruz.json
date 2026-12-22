@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 15:39 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 15:39 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 15:39 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
+      "prompt": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
+      "cue": "Que palavra liga Marcos 15:39 a Êxodo 4:22?",
       "verseRef": "Marcos 15:39",
       "passageText": "E o centurião que estava diante dele, ao ver como ele expirou, disse: Verdadeiramente, este homem era o Filho de Deus.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "E o centurião que estava diante dele, ao ver como ele expirou, disse: Verdadeiramente, este homem era o Filho de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na cruz, o amor se entrega até o fim, sem descer dela."
+        "ref": "Êxodo 4:22",
+        "text": "Dirás a Faraó: Assim diz o Senhor: Israel é meu filho, meu primogênito."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um romano reconheceu o Filho"
+          "text": "Deus: o nome de Deus aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Jesus desceu da cruz"
+          "text": "Filho: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ninguém reconheceu Jesus"
+          "text": "Expirou: Jesus expirou na cruz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Verdadeiramente, este homem era o Filho de Deus",
-      "feedbackCorrect": "Até um oficial romano reconhece Jesus na cruz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "este homem era o Filho de Deus",
+      "feedbackCorrect": "Filho aparece nos dois versos: o centurião reconhece o Filho de Deus na cruz.",
       "feedbackWrong": {
-        "b": "Jesus permanece na cruz até expirar.",
-        "c": "O centurião faz justamente esse reconhecimento."
+        "a": "Deus está só em Marcos 15:39. Procure a palavra que está nos dois versos.",
+        "c": "Expirou está só em Marcos 15:39. Procure a palavra que está nos dois versos."
       },
-      "hint": "Ouça a fala final da cena.",
-      "learningObjective": "Ligar a cruz ao reconhecimento de Jesus.",
+      "hint": "Veja de quem se diz que é filho nos dois versos.",
+      "learningObjective": "Ligar a confissão do centurião ao chamado de Israel como filho de Deus.",
       "evidence": [
-        "Marcos 15:39"
-      ]
+        "Marcos 15:39",
+        "Êxodo 4:22"
+      ],
+      "link": {
+        "a": [
+          "Filho de Deus",
+          "expirou",
+          "centurião"
+        ],
+        "b": [
+          "meu filho",
+          "a Faraó",
+          "Dirás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Filho de Deus ecoa a palavra do Senhor sobre Israel: meu filho, meu primogênito."
+      }
     },
     {
       "id": "evangelhos-cam-evg-08-cruz-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Marcos 15:34",
         "Salmos 22:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "em alta voz",
+          "Eloí",
+          "Às três horas"
+        ],
+        "b": [
+          "meu bramido",
+          "estás longe",
+          "minha salvação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus clama, como o salmista, com as palavras de quem se sente longe de Deus."
+      }
     },
     {
       "id": "evangelhos-pro-evg-08-cruz-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Marcos 15:28",
         "Isaías 53:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "malfeitores",
+          "cumpriu-se",
+          "Escritura que diz"
+        ],
+        "b": [
+          "entre os transgressores",
+          "levou sobre si",
+          "intercedeu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Contado com malfeitores: Isaías anunciou que seria contado entre os transgressores.",
+        "ask": true
+      }
     }
   ]
 }

@@ -361,9 +361,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 22:28 comunica que se liga a este contexto?",
-      "prompt": "O que Números 22:28 comunica que se liga a este contexto?",
-      "cue": "O que Números 22:28 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
+      "prompt": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
+      "cue": "Que palavra liga Números 22:28 a 2 Pedro 2:15?",
       "verseRef": "Números 22:28",
       "passageText": "Então, o Senhor fez a jumenta falar, e ela disse a Balaão: \"O que te fiz, que me espancaste já três vezes?\"",
       "passageA": {
@@ -371,36 +371,54 @@
         "text": "Então, o Senhor fez a jumenta falar, e ela disse a Balaão: \"O que te fiz, que me espancaste já três vezes?\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Bênção que não se compra e um profeta freado no caminho errado."
+        "ref": "2 Pedro 2:15",
+        "text": "Deixando o caminho reto, desviaram-se seguindo o caminho de Balaão, filho de Beor, que amou a recompensa da injustiça."
       },
       "options": [
         {
           "id": "a",
-          "text": "Balaão enxerga tudo sozinho"
+          "text": "Jumenta: só aparece em Números 22:28"
         },
         {
           "id": "b",
-          "text": "A jumenta decide a bênção"
+          "text": "Balaão: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Deus freia o caminho errado"
+          "text": "Caminho: só aparece em 2 Pedro 2:15"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "o Senhor fez a jumenta falar",
-      "feedbackCorrect": "Pela jumenta, Deus freia Balaão no caminho que ele seguia.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "que me espancaste já três vezes",
+      "feedbackCorrect": "Balaão aparece nos dois versos: o profeta que quis o prêmio da injustiça.",
       "feedbackWrong": {
-        "a": "Balaão não enxerga o anjo até Deus lhe abrir os olhos.",
-        "b": "Quem age e fala por meio dela é o Senhor."
+        "a": "Jumenta está só em Números 22:28. Procure a palavra que está nos dois versos.",
+        "c": "Caminho está só em 2 Pedro 2:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem faz a jumenta falar.",
-      "learningObjective": "Ligar a jumenta à correção de Deus.",
+      "hint": "Veja quem é o profeta nos dois versos.",
+      "learningObjective": "Ligar a jumenta que freou Balaão ao caminho de Balaão em 2 Pedro.",
       "evidence": [
-        "Números 22:28"
-      ]
+        "Números 22:28",
+        "2 Pedro 2:15"
+      ],
+      "link": {
+        "a": [
+          "Balaão",
+          "jumenta",
+          "três vezes"
+        ],
+        "b": [
+          "Balaão",
+          "caminho",
+          "recompensa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Balaão aparece nos dois versos: o caminho dele foi condenado por amar a recompensa."
+      }
     },
     {
       "id": "numeros-cam-numeros-portas-01-balaao-01",
@@ -654,7 +672,24 @@
       "evidence": [
         "Números 22:28",
         "2 Pedro 2:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "jumenta",
+          "espancaste",
+          "três vezes"
+        ],
+        "b": [
+          "refreou",
+          "insensatez",
+          "profeta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A jumenta, muda, freia o profeta que seguia a insensatez."
+      }
     },
     {
       "id": "numeros-pro-numeros-portas-01-balaao-01",
@@ -868,9 +903,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 22:32 a Judas 1:11?",
-      "prompt": "O que liga Números 22:32 a Judas 1:11?",
-      "cue": "O que liga Números 22:32 a Judas 1:11?",
+      "question": "O que liga Números 22:32 a Neemias 13:2?",
+      "prompt": "O que liga Números 22:32 a Neemias 13:2?",
+      "cue": "O que liga Números 22:32 a Neemias 13:2?",
       "verseRef": "Números 22:32",
       "passageText": "Então, o anjo do Senhor lhe disse: \"Por que você espancou sua jumenta três vezes? Eis que venho como teu adversário, porque o teu caminho é perverso diante de mim.\"",
       "passageA": {
@@ -878,13 +913,13 @@
         "text": "Então, o anjo do Senhor lhe disse: \"Por que você espancou sua jumenta três vezes? Eis que venho como teu adversário, porque o teu caminho é perverso diante de mim.\""
       },
       "passageB": {
-        "ref": "Judas 1:11",
-        "text": "Ai deles! Porque se deixaram levar pelo caminho de Caim, e, movidos de ganância, se precipitaram no erro de Balaão, e pereceram na revolta de Corá."
+        "ref": "Neemias 13:2",
+        "text": "Porque não vieram ao encontro dos filhos de Israel com pão e água; antes, assalariaram Balaão para os amaldiçoar; porém, nosso Deus converteu a maldição em bênção."
       },
       "options": [
         {
           "id": "a",
-          "text": "O erro de Balaão lembrado"
+          "text": "Maldição desejada, bênção dada por Deus"
         },
         {
           "id": "b",
@@ -898,17 +933,35 @@
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "porque o teu caminho é perverso diante de mim",
-      "feedbackCorrect": "Judas cita Balaão como alerta contra correr para o erro.",
+      "feedbackCorrect": "Neemias lembra que Deus converteu em bênção a maldição que Balaão foi pago para lançar.",
       "feedbackWrong": {
-        "b": "Judas usa Balaão como aviso, não como modelo a seguir.",
-        "c": "Judas foca o erro dele; a jumenta cumpriu papel central aqui."
+        "b": "Neemias não faz de Balaão um modelo: Deus desfez a maldição dele.",
+        "c": "Neemias foca a maldição virada em bênção; a jumenta teve papel central em Números."
       },
-      "hint": "Veja como Judas avalia o caminho de Balaão.",
-      "learningObjective": "Ligar Balaão ao alerta de Judas.",
+      "hint": "Compare o caminho perverso de Balaão com o que Deus fez da maldição.",
+      "learningObjective": "Contrastar o caminho perverso de Balaão com a bênção dada por Deus.",
       "evidence": [
         "Números 22:32",
-        "Judas 1:11"
-      ]
+        "Neemias 13:2"
+      ],
+      "link": {
+        "a": [
+          "perverso",
+          "jumenta",
+          "três vezes"
+        ],
+        "b": [
+          "bênção",
+          "pão e água",
+          "filhos de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O caminho de Balaão era perverso, mas Deus converteu a maldição dele em bênção.",
+        "ask": true
+      }
     }
   ]
 }

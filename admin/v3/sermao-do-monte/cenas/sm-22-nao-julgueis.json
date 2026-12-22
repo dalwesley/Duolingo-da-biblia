@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 7:3 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 7:3 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 7:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 7:3 a Gálatas 6:1?",
+      "prompt": "Que palavra liga Mateus 7:3 a Gálatas 6:1?",
+      "cue": "Que palavra liga Mateus 7:3 a Gálatas 6:1?",
       "verseRef": "Mateus 7:3–4",
       "passageText": "Por que vocês observam o argueiro no olho do seu irmão, mas não percebem a trave que está no seu próprio? Ou como vocês podem dizer a seu irmão: Deixe-me tirar o argueiro do seu olho, quando há uma trave no seu próprio?",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Por que vocês observam o argueiro no olho do seu irmão, mas não percebem a trave que está no seu próprio?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A hipocrisia enxerga grande o pecado do outro e esconde o pecado de quem olha."
+        "ref": "Gálatas 6:1",
+        "text": "Irmãos, se alguém for surpreendido em alguma falta, vós, que sois espirituais, deveis restaurá-lo com espírito de brandura, cuidando de vós mesmos, para que não sejais também tentados."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pecado próprio sempre some"
+          "text": "Argueiro: só aparece em Mateus 7:3"
         },
         {
           "id": "b",
-          "text": "Hipocrisia amplia o alheio"
+          "text": "Irmão: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Corrigir é sempre proibido"
+          "text": "Trave: só aparece em Mateus 7:3"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "argueiro no olho do seu irmão",
-      "feedbackCorrect": "Cisco no outro vira manchete; trave em mim nem é percebida por mim.",
+      "evidenceSpan": "do seu irmão",
+      "feedbackCorrect": "Irmão aparece nos dois versos: quem corrige deve cuidar de si mesmo.",
       "feedbackWrong": {
-        "a": "A trave continua lá, só não é percebida (7:3).",
-        "c": "Em 7:5, ajudar o irmão continua no plano de Jesus."
+        "a": "Argueiro está só em Mateus 7:3. Procure a palavra que está nos dois versos.",
+        "c": "Trave está só em Mateus 7:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare o tamanho dos dois problemas citados.",
-      "learningObjective": "Ligar argueiro e trave à hipocrisia.",
+      "hint": "Pense em quem você observa e em quem você corrige.",
+      "learningObjective": "Ligar o olhar para o irmão ao cuidado com o próprio coração.",
       "evidence": [
-        "Mateus 7:3–4"
-      ]
+        "Mateus 7:3",
+        "Gálatas 6:1"
+      ],
+      "link": {
+        "a": [
+          "irmão",
+          "argueiro",
+          "trave"
+        ],
+        "b": [
+          "Irmãos",
+          "espírito de brandura",
+          "cuidando de vós"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gálatas manda corrigir o irmão com brandura, cuidando de si mesmo."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-22-nao-julgueis-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 7:5",
         "Lucas 6:41"
-      ]
+      ],
+      "link": {
+        "a": [
+          "viga",
+          "Hipócrita",
+          "removam primeiro"
+        ],
+        "b": [
+          "trave",
+          "você observa",
+          "percebe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus e Lucas dão a mesma imagem: a viga, ou trave, que está no próprio olho."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-22-nao-julgueis-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 7:1–2",
         "Romanos 2:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "com a medida",
+          "critério",
+          "utilizarem"
+        ],
+        "b": [
+          "se condena",
+          "as mesmas coisas",
+          "indesculpável"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Com a medida que usar para julgar, a pessoa se condena a si mesma.",
+        "ask": true
+      }
     }
   ]
 }

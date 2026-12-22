@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:17 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:17 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:17 a Romanos 3:31?",
+      "prompt": "Que palavra liga Mateus 5:17 a Romanos 3:31?",
+      "cue": "Que palavra liga Mateus 5:17 a Romanos 3:31?",
       "verseRef": "Mateus 5:17–18",
       "passageText": "Não pensem que vim revogar a Lei ou os profetas; não vim para revogar, vim para cumprir. Pois em verdade vos digo que, até que o céu e a terra passem, nem um iota ou um til jamais se omitirá da lei, até que tudo se cumpra.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Não pensem que vim revogar a Lei ou os profetas; não vim para revogar, vim para cumprir."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus não relaxa a vontade de Deus no Sermão: ele a leva ao seu sentido mais profundo."
+        "ref": "Romanos 3:31",
+        "text": "Não anulamos a lei pela fé; de forma alguma! Pelo contrário, reafirmamos a lei."
       },
       "options": [
         {
           "id": "a",
-          "text": "Lei descartada por Jesus"
+          "text": "Profetas: os profetas aparecem só em Mateus"
         },
         {
           "id": "b",
-          "text": "Lei aprofundada por Jesus"
+          "text": "Lei: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Lei só para o passado"
+          "text": "Anulamos: a palavra aparece só em Romanos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "vim para cumprir",
-      "feedbackCorrect": "Cumprir é aprofundar: os mandamentos seguintes vão ao coração (5:21–22).",
+      "evidenceSpan": "revogar a Lei",
+      "feedbackCorrect": "Lei aparece nos dois textos: Jesus não a revoga, e Paulo a reafirma.",
       "feedbackWrong": {
-        "a": "O próprio versículo nega que ele a descartou.",
-        "c": "Ela permanece até que tudo se cumpra, diz 5:18."
+        "a": "Profetas está só em Mateus 5:17. Procure a palavra que está nos dois versos.",
+        "c": "Anulamos está só em Romanos 3:31. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo que resume a missão dele aqui.",
-      "learningObjective": "Ligar o cumprir de Jesus ao aprofundamento do Sermão.",
+      "hint": "Veja o que Jesus diz que não veio revogar.",
+      "learningObjective": "Ligar a Lei de Mateus 5:17 ao que Paulo afirma sobre a lei.",
       "evidence": [
-        "Mateus 5:17"
-      ]
+        "Mateus 5:17",
+        "Romanos 3:31"
+      ],
+      "link": {
+        "a": [
+          "Lei",
+          "cumprir",
+          "profetas"
+        ],
+        "b": [
+          "lei",
+          "fé",
+          "Anulamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A mesma lei aparece nos dois textos, em contextos diferentes."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-12-jesus-e-a-lei-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:17",
         "Romanos 10:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cumprir",
+          "profetas",
+          "Lei"
+        ],
+        "b": [
+          "fim",
+          "Cristo",
+          "justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cumprir a lei: Cristo é o alvo da lei, para a justiça de quem crê."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-12-jesus-e-a-lei-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:17–18",
         "Mateus 22:40"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cumprir",
+          "revogar",
+          "vim"
+        ],
+        "b": [
+          "dois mandamentos",
+          "dependem",
+          "Lei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cumprir a Lei é amar: os dois mandamentos resumem toda a Lei e os Profetas.",
+        "ask": true
+      }
     }
   ]
 }

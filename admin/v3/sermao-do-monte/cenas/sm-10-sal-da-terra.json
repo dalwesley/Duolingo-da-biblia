@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:13 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:13 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:13 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:13 a Levítico 2:13?",
+      "prompt": "Que palavra liga Mateus 5:13 a Levítico 2:13?",
+      "cue": "Que palavra liga Mateus 5:13 a Levítico 2:13?",
       "verseRef": "Mateus 5:12–13",
       "passageText": "Alegrem-se e exultem, pois grande é o galardão de vocês nos céus; pois assim também perseguiram os profetas que viveram antes de vocês. Vocês são o sal da terra; contudo, se o sal se tornar insípido, como poderá recuperar o seu sabor? Para nada mais serve, senão para ser lançado fora e pisado pelos homens.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Vocês são o sal da terra; contudo, se o sal se tornar insípido, como poderá recuperar o seu sabor? Para nada mais serve, senão para ser lançado fora e pisado pelos homens."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O discípulo foi colocado no mundo para influenciá-lo com o caráter do Reino."
+        "ref": "Levítico 2:13",
+        "text": "E toda a oferta dos teus manjares será temperada com sal; não deixarás faltar à tua oferta de manjares o sal da aliança do teu Deus; em todas as tuas ofertas aplicarás sal."
       },
       "options": [
         {
           "id": "a",
-          "text": "Mundo influencia o discípulo"
+          "text": "Terra: a terra aparece só em Mateus 5:13"
         },
         {
           "id": "b",
-          "text": "Discípulo influencia o mundo"
+          "text": "Sal: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Isolamento preserva o discípulo"
+          "text": "Aliança: a aliança aparece só em Levítico"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "sal da terra",
-      "feedbackCorrect": "Sal só cumpre seu papel dentro do ambiente que precisa dele.",
+      "feedbackCorrect": "Sal aparece nos dois textos: o sal da terra e o sal da aliança.",
       "feedbackWrong": {
-        "a": "Jesus declara o discípulo sal da terra, não terra do sal.",
-        "c": "Sal isolado num canto não preserva alimento algum."
+        "a": "Terra está só em Mateus 5:13. Procure a palavra que está nos dois versos.",
+        "c": "Aliança está só em Levítico 2:13. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense onde o sal precisa estar para agir.",
-      "learningObjective": "Ligar a imagem do sal à influência do discípulo.",
+      "hint": "Procure o que dá sabor e que nunca deve faltar.",
+      "learningObjective": "Ligar o sal de Mateus 5:13 ao sal que temperava as ofertas.",
       "evidence": [
-        "Mateus 5:13"
-      ]
+        "Mateus 5:13",
+        "Levítico 2:13"
+      ],
+      "link": {
+        "a": [
+          "sal",
+          "terra",
+          "pisado"
+        ],
+        "b": [
+          "sal",
+          "aliança",
+          "manjares"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O sal de Mateus 5:13 e o sal de Levítico 2:13 temperam o que é de Deus."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-10-sal-da-terra-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:13",
         "Colossenses 4:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sabor",
+          "pisado",
+          "terra"
+        ],
+        "b": [
+          "agradável",
+          "responder",
+          "sempre"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Palavra de sabor agradável: a fala que tempera a vida, como pede Colossenses."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-10-sal-da-terra-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:12–13",
         "Marcos 9:50"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Vocês são",
+          "insípido",
+          "pisado pelos homens"
+        ],
+        "b": [
+          "entre vocês",
+          "paz",
+          "mantenham"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vocês são o sal da terra e, em Marcos, esse sal precisa estar entre vocês.",
+        "ask": true
+      }
     }
   ]
 }

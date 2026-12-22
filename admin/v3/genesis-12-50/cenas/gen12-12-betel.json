@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 28:15 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 28:15 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 28:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 28:15 a Salmos 121:7?",
+      "prompt": "Que palavra liga Gênesis 28:15 a Salmos 121:7?",
+      "cue": "Que palavra liga Gênesis 28:15 a Salmos 121:7?",
       "verseRef": "Gênesis 28:15",
       "passageText": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jacó está sozinho, fugindo de casa, dormindo no caminho para Harã."
+        "ref": "Salmos 121:7–8",
+        "text": "O Senhor te guardará de todo mal; guardará a tua alma. O Senhor protegerá a sua saída e a sua entrada, desde agora e para sempre."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jacó voltará sozinho sem Deus"
+          "text": "Terra: Deus promete voltar à terra"
         },
         {
           "id": "b",
-          "text": "Deus estará com Jacó no caminho"
+          "text": "Guardar: Deus protege Jacó no caminho"
         },
         {
           "id": "c",
-          "text": "A viagem termina em Betel"
+          "text": "Prometer: Deus cumpre o que disse"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Eis que estou contigo e te guardarei por onde quer que fores",
-      "feedbackCorrect": "Deus promete estar com Jacó e guardá-lo por onde quer que ele vá.",
+      "evidenceSpan": "te guardarei por onde quer que fores",
+      "feedbackCorrect": "Guardar aparece nos dois textos: Deus promete guardar quem vai pelo caminho.",
       "feedbackWrong": {
-        "a": "A promessa é justamente de presença e guarda no caminho.",
-        "c": "Betel é uma parada; a jornada até Harã continua."
+        "a": "Terra está só em Gênesis 28:15. Procure a palavra que está nos dois textos.",
+        "c": "Prometer está só em Gênesis 28:15. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a promessa feita ao fugitivo.",
-      "learningObjective": "Ligar o sonho à presença de Deus no caminho.",
+      "hint": "Veja o que Deus faz por quem está no caminho.",
+      "learningObjective": "Ligar a promessa de guarda a Jacó ao cuidado de Deus no Salmo.",
       "evidence": [
-        "Gênesis 28:15"
-      ]
+        "Gênesis 28:15",
+        "Salmos 121:7–8"
+      ],
+      "link": {
+        "a": [
+          "guardarei",
+          "terra",
+          "prometi"
+        ],
+        "b": [
+          "guardará",
+          "desde agora",
+          "para sempre"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus diz que guarda Jacó; o salmo diz que o Senhor guarda quem sai e entra."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-12-betel-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 28:15",
         "Deuteronômio 31:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não te deixarei",
+          "retornar",
+          "prometi"
+        ],
+        "b": [
+          "nem te abandonará",
+          "te atemorizes",
+          "vai adiante"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus diz que não deixa Jacó; Moisés diz que ele não abandona. É a mesma presença."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-12-betel-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 28:12",
         "João 1:51"
-      ]
+      ],
+      "link": {
+        "a": [
+          "escada",
+          "apoiada na terra",
+          "topo chegava"
+        ],
+        "b": [
+          "Filho do Homem",
+          "vereis",
+          "Em verdade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A escada de Betel aponta para Jesus, o Filho do Homem, por quem os anjos sobem e descem.",
+        "ask": true
+      }
     }
   ]
 }

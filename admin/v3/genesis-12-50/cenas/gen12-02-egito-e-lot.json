@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 13:15 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 13:15 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 13:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 13:15 a Salmos 37:29?",
+      "prompt": "Que palavra liga Gênesis 13:15 a Salmos 37:29?",
+      "cue": "Que palavra liga Gênesis 13:15 a Salmos 37:29?",
       "verseRef": "Gênesis 13:15",
       "passageText": "Porque toda esta terra que você vê eu a darei a você e à sua descendência, para sempre.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Porque toda esta terra que você vê eu a darei a você e à sua descendência, para sempre."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois da separação, Deus reafirma a Abrão a promessa da terra."
+        "ref": "Salmos 37:29",
+        "text": "Os justos herdarão a terra e nela habitarão para sempre."
       },
       "options": [
         {
           "id": "a",
-          "text": "A promessa é cancelada"
+          "text": "Darei: Deus promete dar a você"
         },
         {
           "id": "b",
-          "text": "Deus reafirma a terra prometida"
+          "text": "Terra: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ló recebe a terra inteira"
+          "text": "Descendência: a promessa passa à descendência"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "toda esta terra que você vê eu a darei a você",
-      "feedbackCorrect": "Depois que Ló sai, Deus reafirma a Abrão que lhe dará toda aquela terra.",
+      "evidenceSpan": "toda esta terra",
+      "feedbackCorrect": "Terra aparece nos dois versos: a terra prometida é herança para sempre.",
       "feedbackWrong": {
-        "a": "A separação não cancela a promessa; Deus a confirma.",
-        "c": "Quem ouve a reafirmação é Abrão, já separado de Ló."
+        "a": "Darei está só em Gênesis 13:15. Procure a palavra que está nos dois versos.",
+        "c": "Descendência está só em Gênesis 13:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem Deus procura depois da separação.",
-      "learningObjective": "Ligar a separação à reafirmação da promessa.",
+      "hint": "Veja quem recebe a terra nos dois versos.",
+      "learningObjective": "Ligar a terra prometida a Abrão à herança dos justos.",
       "evidence": [
-        "Gênesis 13:15"
-      ]
+        "Gênesis 13:15",
+        "Salmos 37:29"
+      ],
+      "link": {
+        "a": [
+          "terra",
+          "descendência",
+          "eu a darei"
+        ],
+        "b": [
+          "terra",
+          "justos",
+          "habitarão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra prometida a Abrão é a mesma herança que os justos recebem."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-02-egito-e-lot-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Gênesis 13:8",
         "Romanos 12:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não haja contenda",
+          "parentes chegados",
+          "pastores"
+        ],
+        "b": [
+          "vivam em paz",
+          "quanto depender",
+          "todos os homens"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abrão pede paz a Ló, e Paulo manda viver em paz com todos."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-02-egito-e-lot-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Gênesis 13:15",
         "Hebreus 11:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "eu a darei",
+          "descendência",
+          "você vê"
+        ],
+        "b": [
+          "terra estranha",
+          "Pela fé",
+          "habitando"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus dá a terra a Abraão, mas ele vive nela como estrangeiro, confiando na promessa.",
+        "ask": true
+      }
     }
   ]
 }

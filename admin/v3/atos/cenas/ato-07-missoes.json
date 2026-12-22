@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 13:2 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 13:2 comunica que se liga a este contexto?",
-      "cue": "O que Atos 13:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 13:2 a Romanos 8:30?",
+      "prompt": "Que palavra liga Atos 13:2 a Romanos 8:30?",
+      "cue": "Que palavra liga Atos 13:2 a Romanos 8:30?",
       "verseRef": "Atos 13:2",
       "passageText": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\"",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A igreja de Antioquia servia ao Senhor e jejuava reunida."
+        "ref": "Romanos 8:30",
+        "text": "E aos que predestinou, a esses também chamou; e aos que chamou, a esses também justificou; e aos que justificou, a esses também glorificou."
       },
       "options": [
         {
           "id": "a",
-          "text": "Decisão sem nenhuma oração"
+          "text": "Barnabé: a palavra que está nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ouvir o Espírito no jejum"
+          "text": "Chamado: a mesma raiz de chamar nos dois versos"
         },
         {
           "id": "c",
-          "text": "Envio feito às pressas"
+          "text": "Separar: a palavra que está nos dois versos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam",
-      "feedbackCorrect": "O Espírito fala a uma igreja que serve e jejua.",
+      "evidenceSpan": "a obra a que os tenho chamado",
+      "feedbackCorrect": "Chamado e chamou vêm da mesma raiz: Deus chama para a obra.",
       "feedbackWrong": {
-        "a": "Serviço e jejum cercam a fala do Espírito.",
-        "c": "Há jejum e oração antes e depois, não pressa."
+        "a": "Barnabé está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos.",
+        "c": "Separar está só em Atos 13:2. Procure a palavra que tem a mesma raiz nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar o envio à escuta no jejum.",
+      "hint": "Veja quem chama e quem é chamado.",
+      "learningObjective": "Ligar o envio para a obra ao chamado de Deus em Romanos.",
       "evidence": [
-        "Atos 13:2"
-      ]
+        "Atos 13:2",
+        "Romanos 8:30"
+      ],
+      "link": {
+        "a": [
+          "chamado",
+          "Barnabé e Saulo",
+          "Separem-me"
+        ],
+        "b": [
+          "chamou",
+          "predestinou",
+          "justificou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Chamado e chamou: Deus chama para a obra, como diz Romanos 8:30."
+      }
     },
     {
       "id": "atos-cam-ato-07-missoes-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 13:4",
         "Romanos 10:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "enviados pelo Espírito",
+          "navegaram para Chipre",
+          "desceram a Selêucia"
+        ],
+        "b": [
+          "dos que anunciam",
+          "coisas boas",
+          "está escrito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os enviados pelo Espírito são os que anunciam o evangelho, como diz Romanos."
+      }
     },
     {
       "id": "atos-pro-ato-07-missoes-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 13:2",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "para a obra",
+          "serviam ao Senhor",
+          "jejuavam"
+        ],
+        "b": [
+          "confins da terra",
+          "recebereis poder",
+          "Jerusalém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A obra para que o Espírito separa Barnabé e Saulo leva a testemunha aos confins.",
+        "ask": true
+      }
     }
   ]
 }

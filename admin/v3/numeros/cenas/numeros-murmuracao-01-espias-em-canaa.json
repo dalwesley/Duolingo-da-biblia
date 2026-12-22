@@ -365,9 +365,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 13:30 comunica que se liga a este contexto?",
-      "prompt": "O que Números 13:30 comunica que se liga a este contexto?",
-      "cue": "O que Números 13:30 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
+      "prompt": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
+      "cue": "Que palavra liga Números 13:30 a Deuteronômio 1:21?",
       "verseRef": "Números 13:30",
       "passageText": "Então, Calebe fez o povo silenciar diante de Moisés e disse: Vamos subir e possuí-la, pois com certeza prevaleceremos contra ela.",
       "passageA": {
@@ -375,36 +375,54 @@
         "text": "Então, Calebe fez o povo silenciar diante de Moisés e disse: Vamos subir e possuí-la, pois com certeza prevaleceremos contra ela."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na porta da terra, fé e medo leem o mesmo relatório de modos opostos."
+        "ref": "Deuteronômio 1:21",
+        "text": "Eis que o SENHOR, teu Deus, te colocou esta terra diante de ti: sobe, possui-a, conforme te falou o SENHOR, Deus de teus pais: Não temas, nem te assustes."
       },
       "options": [
         {
           "id": "a",
-          "text": "O medo tem a palavra final"
+          "text": "Calebe: só aparece em Números 13:30"
         },
         {
           "id": "b",
-          "text": "Confiança na promessa de Deus"
+          "text": "Possuir: a mesma raiz nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Desistir antes de lutar"
+          "text": "Temer: só aparece em Deuteronômio 1:21"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Vamos subir e possuí-la",
-      "feedbackCorrect": "Calebe responde ao relatório com confiança na promessa.",
+      "feedbackCorrect": "Possuir aparece nos dois versos: o povo é chamado a subir e possuir a terra que Deus deu.",
       "feedbackWrong": {
-        "a": "Calebe não deixa o medo fechar a conversa.",
-        "c": "Ele chama o povo a subir, não a desistir."
+        "a": "Calebe está só em Números 13:30. Procure a palavra que está nos dois versos.",
+        "c": "Temer está só em Deuteronômio 1:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a atitude de Calebe ao falar.",
-      "learningObjective": "Ligar a fala de Calebe à confiança em Deus.",
+      "hint": "Veja o que o povo deve fazer com a terra.",
+      "learningObjective": "Ligar o convite de Calebe a subir e possuir a terra ao mesmo convite em Deuteronômio.",
       "evidence": [
-        "Números 13:30"
-      ]
+        "Números 13:30",
+        "Deuteronômio 1:21"
+      ],
+      "link": {
+        "a": [
+          "possuí-la",
+          "prevaleceremos",
+          "Calebe"
+        ],
+        "b": [
+          "possui-a",
+          "teus pais",
+          "Não temas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Calebe chama o povo a possuir a terra, a mesma terra que Deus colocou diante deles."
+      }
     },
     {
       "id": "numeros-cam-numeros-murmuracao-01-espias-em-canaa-01",
@@ -658,7 +676,24 @@
       "evidence": [
         "Números 13:30",
         "Josué 14:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Calebe",
+          "silenciar",
+          "prevaleceremos"
+        ],
+        "b": [
+          "espiar a terra",
+          "Cades-Barnéia",
+          "quarenta anos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Calebe, enviado a espiar a terra, lembra a mesma missão e o seu relato."
+      }
     },
     {
       "id": "numeros-pro-numeros-murmuracao-01-espias-em-canaa-01",
@@ -873,9 +908,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 13:31 a Hebreus 3:19?",
-      "prompt": "O que liga Números 13:31 a Hebreus 3:19?",
-      "cue": "O que liga Números 13:31 a Hebreus 3:19?",
+      "question": "O que liga Números 13:31 a Hebreus 3:18-19?",
+      "prompt": "O que liga Números 13:31 a Hebreus 3:18-19?",
+      "cue": "O que liga Números 13:31 a Hebreus 3:18-19?",
       "verseRef": "Números 13:31",
       "passageText": "Porém os homens que estavam com ele disseram: Não conseguiremos subir contra aquele povo, porque é mais forte do que nós.",
       "passageA": {
@@ -883,8 +918,8 @@
         "text": "Porém os homens que estavam com ele disseram: Não conseguiremos subir contra aquele povo, porque é mais forte do que nós."
       },
       "passageB": {
-        "ref": "Hebreus 3:19",
-        "text": "Vemos, pois, que não puderam entrar por causa de sua incredulidade."
+        "ref": "Hebreus 3:18-19",
+        "text": "E a quem ele jurou que não entrariam no seu descanso, senão aos que foram desobedientes? Vemos, pois, que não puderam entrar por causa de sua incredulidade."
       },
       "options": [
         {
@@ -912,8 +947,26 @@
       "learningObjective": "Ligar o medo dos espias à leitura de Hebreus.",
       "evidence": [
         "Números 13:31",
-        "Hebreus 3:19"
-      ]
+        "Hebreus 3:18-19"
+      ],
+      "link": {
+        "a": [
+          "mais forte",
+          "homens",
+          "povo"
+        ],
+        "b": [
+          "incredulidade",
+          "descanso",
+          "jurou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os espias temeram um povo mais forte; Hebreus diz que a incredulidade fechou a entrada.",
+        "ask": true
+      }
     }
   ]
 }

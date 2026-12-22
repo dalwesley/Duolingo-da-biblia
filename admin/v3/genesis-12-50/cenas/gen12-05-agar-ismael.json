@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 16:11 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 16:11 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 16:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 16:11 a Salmos 34:19?",
+      "prompt": "Que palavra liga Gênesis 16:11 a Salmos 34:19?",
+      "cue": "Que palavra liga Gênesis 16:11 a Salmos 34:19?",
       "verseRef": "Gênesis 16:11",
       "passageText": "Disse-lhe também o anjo do Senhor: Concebeste e darás à luz um filho, a quem chamarás Ismael, porque o Senhor te ouviu na tua aflição.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Disse-lhe também o anjo do Senhor: Concebeste e darás à luz um filho, a quem chamarás Ismael, porque o Senhor te ouviu na tua aflição."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Agar foge aflita para o deserto e ali Deus fala com ela."
+        "ref": "Salmos 34:19",
+        "text": "Muitas são as aflições do justo, mas o Senhor o livra de todas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus ouviu a aflição de Agar"
+          "text": "Anjo: o anjo do Senhor fala com Agar"
         },
         {
           "id": "b",
-          "text": "Fim de Agar no deserto"
+          "text": "Aflição: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Agar some da história de Deus"
+          "text": "Ismael: o nome dado ao filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "porque o Senhor te ouviu na tua aflição",
-      "feedbackCorrect": "O nome Ismael guarda a lembrança de que Deus ouviu Agar na aflição.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "na tua aflição",
+      "feedbackCorrect": "Aflição aparece nos dois versos, na raiz: Deus ouve e livra quem sofre.",
       "feedbackWrong": {
-        "b": "No deserto ela é encontrada e ouve uma promessa de Deus.",
-        "c": "Ela recebe promessa e nome para o filho, em vez de sumir da história."
+        "a": "Anjo está só em Gênesis 16:11. Procure a palavra que está nos dois versos.",
+        "c": "Ismael está só em Gênesis 16:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a razão dada para o nome do filho.",
-      "learningObjective": "Ligar o nome Ismael ao cuidado de Deus.",
+      "hint": "Veja o que Deus faz com quem sofre.",
+      "learningObjective": "Ligar a aflição de Agar à libertação que Deus dá a quem sofre.",
       "evidence": [
-        "Gênesis 16:11"
-      ]
+        "Gênesis 16:11",
+        "Salmos 34:19"
+      ],
+      "link": {
+        "a": [
+          "aflição",
+          "anjo do Senhor",
+          "Ismael"
+        ],
+        "b": [
+          "aflições",
+          "livra",
+          "justo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus ouve a aflição de Agar, e o salmo diz que ele livra o justo dela."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-05-agar-ismael-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 16:11",
         "Gênesis 21:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "na tua aflição",
+          "darás à luz",
+          "Concebeste"
+        ],
+        "b": [
+          "Não temas",
+          "do céu",
+          "onde ele está"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus ouve a aflição de Agar e depois a conforta: não temas, Deus ouviu."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-05-agar-ismael-01",
@@ -879,11 +914,11 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 16:11 a Salmos 34:15?",
-      "prompt": "O que liga Gênesis 16:11 a Salmos 34:15?",
-      "cue": "O que liga Gênesis 16:11 a Salmos 34:15?",
-      "verseRef": "Gênesis 16:11",
-      "passageText": "Disse-lhe também o anjo do Senhor: Concebeste e darás à luz um filho, a quem chamarás Ismael, porque o Senhor te ouviu na tua aflição.",
+      "question": "O que liga Gênesis 16:13 a Salmos 34:15?",
+      "prompt": "O que liga Gênesis 16:13 a Salmos 34:15?",
+      "cue": "O que liga Gênesis 16:13 a Salmos 34:15?",
+      "verseRef": "Gênesis 16:13",
+      "passageText": "E ela invocou o nome do Senhor que falava com ela: \"Tu és o Deus que vê; pois disse: 'Eu realmente olhei para aquele que me vê.'\"",
       "passageA": {
         "ref": "Gênesis 16:13",
         "text": "E ela invocou o nome do Senhor que falava com ela: \"Tu és o Deus que vê; pois disse: 'Eu realmente olhei para aquele que me vê.'\""
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 16:13",
         "Salmos 34:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Deus que vê",
+          "invocou o nome",
+          "falava com ela"
+        ],
+        "b": [
+          "olhos do Senhor",
+          "justos",
+          "voltados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus vê Agar, e o salmo diz que os olhos do Senhor se voltam a quem clama.",
+        "ask": true
+      }
     }
   ]
 }

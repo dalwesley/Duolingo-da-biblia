@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 7:60 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 7:60 comunica que se liga a este contexto?",
-      "cue": "O que Atos 7:60 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 7:60 a Romanos 4:8?",
+      "prompt": "Que palavra liga Atos 7:60 a Romanos 4:8?",
+      "cue": "Que palavra liga Atos 7:60 a Romanos 4:8?",
       "verseRef": "Atos 7:60",
       "passageText": "E, ajoelhando-se, clamou em alta voz: Senhor, não lhes imputes este pecado! Com estas palavras, adormeceu.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E, ajoelhando-se, clamou em alta voz: Senhor, não lhes imputes este pecado! Com estas palavras, adormeceu."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Estêvão foi apedrejado após anunciar o que viu no céu."
+        "ref": "Romanos 4:8",
+        "text": "Bem-aventurado o homem a quem o Senhor jamais imputará pecado."
       },
       "options": [
         {
           "id": "a",
-          "text": "Perdão pedido pelos algozes"
+          "text": "Adormeceu: a morte aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Ódio contra os algozes"
+          "text": "Imputar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Silêncio diante da morte"
+          "text": "Clamou: o grito aparece nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Senhor, não lhes imputes este pecado",
-      "feedbackCorrect": "Mesmo morrendo, ele pede perdão para quem o mata.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não lhes imputes este pecado",
+      "feedbackCorrect": "Imputar aparece nos dois versos com a mesma raiz: Deus não imputa o pecado.",
       "feedbackWrong": {
-        "b": "Sua última fala pede justamente o contrário do ódio.",
-        "c": "Ele clama em alta voz, não fica em silêncio."
+        "a": "Adormeceu está só em Atos 7:60. Procure a palavra que tem a mesma raiz nos dois versos.",
+        "c": "Clamou está só em Atos 7:60. Procure a palavra que tem a mesma raiz nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar a última fala ao perdão.",
+      "hint": "Veja o que Estêvão pede a Deus sobre o pecado.",
+      "learningObjective": "Ligar o pedido de Estêvão ao que Deus não imputa, em Romanos.",
       "evidence": [
-        "Atos 7:60"
-      ]
+        "Atos 7:60",
+        "Romanos 4:8"
+      ],
+      "link": {
+        "a": [
+          "não lhes imputes",
+          "adormeceu",
+          "ajoelhando-se"
+        ],
+        "b": [
+          "jamais imputará",
+          "Bem-aventurado",
+          "o homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estêvão pede que Deus não impute o pecado, como diz Romanos 4:8."
+      }
     },
     {
       "id": "atos-cam-ato-04-estevao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 7:60",
         "Lucas 23:34"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não lhes imputes",
+          "ajoelhando-se",
+          "adormeceu"
+        ],
+        "b": [
+          "perdoa-lhes",
+          "lançaram sortes",
+          "repartindo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estêvão pede que o pecado não seja imputado; Jesus pede o perdão."
+      }
     },
     {
       "id": "atos-pro-ato-04-estevao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 7:55",
         "Salmos 110:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Jesus",
+          "fixou os olhos",
+          "glória de Deus"
+        ],
+        "b": [
+          "meu Senhor",
+          "inimigos",
+          "pés"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estêvão vê Jesus à direita de Deus, e o salmo chama o Senhor de meu Senhor.",
+        "ask": true
+      }
     }
   ]
 }

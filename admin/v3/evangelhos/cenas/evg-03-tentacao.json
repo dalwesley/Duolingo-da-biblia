@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 4:4 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 4:4 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 4:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
+      "prompt": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
+      "cue": "Que palavra liga Mateus 4:4 a Jeremias 15:16?",
       "verseRef": "Mateus 4:4",
       "passageText": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No deserto, Jesus permanece fiel confiando na palavra de Deus."
+        "ref": "Jeremias 15:16",
+        "text": "Encontrei as tuas palavras e as consumi; as tuas palavras foram gozo e alegria para o meu coração, pois pelo teu nome sou chamado, ó Senhor, Deus dos Exércitos."
       },
       "options": [
         {
           "id": "a",
-          "text": "A palavra também sustenta"
+          "text": "Pão: o pão aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "A fome manda em Jesus"
+          "text": "Palavra: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Só o pão sustenta"
+          "text": "Boca: a boca de Deus aparece nos dois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "mas de toda palavra que procede da boca de Deus",
-      "feedbackCorrect": "Jesus confia na palavra do Pai mesmo com fome.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "toda palavra que procede da boca de Deus",
+      "feedbackCorrect": "Palavra aparece nos dois versos: a palavra de Deus sustenta quem a recebe.",
       "feedbackWrong": {
-        "b": "Jesus responde ao tentador, não obedece à fome.",
-        "c": "O texto amplia o sustento para além do pão."
+        "a": "Pão está só em Mateus 4:4. Procure a palavra que está nos dois versos.",
+        "c": "Boca está só em Mateus 4:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o contraste feito por Jesus.",
-      "learningObjective": "Ligar a resposta à fidelidade no deserto.",
+      "hint": "Procure o que alimenta, e não só o que se come.",
+      "learningObjective": "Ligar a palavra que sustenta em Mateus às palavras que Jeremias consumiu.",
       "evidence": [
-        "Mateus 4:4"
-      ]
+        "Mateus 4:4",
+        "Jeremias 15:16"
+      ],
+      "link": {
+        "a": [
+          "toda palavra",
+          "só de pão",
+          "procede da boca"
+        ],
+        "b": [
+          "tuas palavras",
+          "gozo e alegria",
+          "pelo teu nome"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra que sustenta Jesus é a que Jeremias recebeu e consumiu com alegria."
+      }
     },
     {
       "id": "evangelhos-cam-evg-03-tentacao-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Mateus 4:4",
         "Deuteronômio 8:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda palavra",
+          "Está escrito",
+          "respondeu"
+        ],
+        "b": [
+          "o que procede",
+          "com o maná",
+          "te humilhou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Toda palavra de Deus e tudo o que sai da sua boca: é isso que sustenta o homem."
+      }
     },
     {
       "id": "evangelhos-pro-evg-03-tentacao-01",
@@ -917,7 +952,25 @@
       "evidence": [
         "Mateus 4:11",
         "Hebreus 4:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "diabo o abandonou",
+          "apareceram anjos",
+          "o serviram"
+        ],
+        "b": [
+          "sem pecado",
+          "sumo sacerdote",
+          "à nossa semelhança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O diabo se afasta vencido: Jesus foi tentado em tudo e saiu sem pecado.",
+        "ask": true
+      }
     }
   ]
 }

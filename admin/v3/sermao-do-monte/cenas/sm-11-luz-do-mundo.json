@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:14 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:14 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:14 a Isaías 60:1?",
+      "prompt": "Que palavra liga Mateus 5:14 a Isaías 60:1?",
+      "cue": "Que palavra liga Mateus 5:14 a Isaías 60:1?",
       "verseRef": "Mateus 5:14–15",
       "passageText": "Vocês são a luz do mundo. Não se pode ocultar a cidade que está situada sobre um monte. Nem se acende uma candeia para colocá-la debaixo do alqueire, mas sim no velador, e ilumina todos os que estão na casa.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Vocês são a luz do mundo. Não se pode ocultar a cidade que está situada sobre um monte."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus declara que a presença dos discípulos no mundo foi feita para ser vista."
+        "ref": "Isaías 60:1",
+        "text": "Levanta-te, brilha, porque chegou a tua luz, e a glória do Senhor se manifesta sobre ti."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fé deve ficar escondida"
+          "text": "Cidade: a cidade aparece só em Mateus 5:14"
         },
         {
           "id": "b",
-          "text": "Luz existe para ser vista"
+          "text": "Luz: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Cidade foi feita invisível"
+          "text": "Monte: o monte aparece só em Mateus 5:14"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "luz do mundo",
-      "feedbackCorrect": "Cidade no monte e candeia no velador dizem a mesma coisa: visibilidade.",
+      "evidenceSpan": "Vocês são a luz do mundo",
+      "feedbackCorrect": "Luz aparece nos dois textos: a luz que chega e se manifesta sobre o povo.",
       "feedbackWrong": {
-        "a": "Esconder a candeia é justamente o que Jesus nega.",
-        "c": "A cidade no monte não se pode ocultar, diz o texto."
+        "a": "Cidade está só em Mateus 5:14. Procure a palavra que está nos dois versos.",
+        "c": "Monte está só em Mateus 5:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Junte a cidade do monte com a candeia da casa.",
-      "learningObjective": "Ligar a luz à visibilidade do Reino.",
+      "hint": "Veja o que os discípulos são para o mundo.",
+      "learningObjective": "Ligar a luz dos discípulos à glória do Senhor que se manifesta.",
       "evidence": [
-        "Mateus 5:14–15"
-      ]
+        "Mateus 5:14",
+        "Isaías 60:1"
+      ],
+      "link": {
+        "a": [
+          "luz",
+          "cidade",
+          "monte"
+        ],
+        "b": [
+          "luz",
+          "glória do Senhor",
+          "manifesta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A luz de Mateus 5:14 é a luz que se manifesta sobre o povo em Isaías 60:1."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-11-luz-do-mundo-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:14",
         "João 8:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Vocês são",
+          "cidade",
+          "monte"
+        ],
+        "b": [
+          "Eu sou",
+          "trevas",
+          "vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vocês são luz porque Jesus diz: Eu sou a luz do mundo."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-11-luz-do-mundo-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Mateus 5:15–16",
         "2 Coríntios 4:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "diante dos homens",
+          "boas obras",
+          "seu Pai"
+        ],
+        "b": [
+          "em nossos corações",
+          "iluminar",
+          "conhecimento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A luz que brilha diante dos homens nasce de Deus em nossos corações.",
+        "ask": true
+      }
     }
   ]
 }

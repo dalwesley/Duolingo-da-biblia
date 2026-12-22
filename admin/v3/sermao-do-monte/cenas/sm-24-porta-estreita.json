@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 7:13 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 7:13 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 7:13 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 7:13 a Salmos 1:6?",
+      "prompt": "Que palavra liga Mateus 7:13 a Salmos 1:6?",
+      "cue": "Que palavra liga Mateus 7:13 a Salmos 1:6?",
       "verseRef": "Mateus 7:13–14",
       "passageText": "Entrem pela porta estreita; pois ampla é a porta e espaçoso é o caminho que leva à perdição, e muitos são os que entram por ele. Porque estreita é a porta e apertado é o caminho que conduz à vida, e poucos são os que o acertam.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Entrem pela porta estreita; pois ampla é a porta e espaçoso é o caminho que leva à perdição, e muitos são os que entram por ele."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No fim do Sermão, cada ouvinte precisa escolher qual caminho vai seguir de verdade."
+        "ref": "Salmos 1:6",
+        "text": "Pois o Senhor conhece o caminho dos justos, mas o caminho dos ímpios será destruído."
       },
       "options": [
         {
           "id": "a",
-          "text": "Porta larga salva a todos"
+          "text": "Porta: só aparece em Mateus 7:13"
         },
         {
           "id": "b",
-          "text": "Multidão acerta o caminho"
+          "text": "Perdição: só aparece em Mateus 7:13"
         },
         {
           "id": "c",
-          "text": "Popular nem sempre é vida"
+          "text": "Caminho: a palavra aparece nos dois versos"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "pela porta estreita",
-      "feedbackCorrect": "Jesus prepara a decisão final do Sermão separando popularidade e vida.",
+      "feedbackCorrect": "Caminho aparece nos dois versos: há dois caminhos, o dos justos e o que leva à perdição.",
       "feedbackWrong": {
-        "a": "A porta larga é a que deve ser evitada, diz Jesus.",
-        "b": "Muitos entram justamente pela porta da perdição aqui."
+        "a": "Porta está só em Mateus 7:13. Procure a palavra que está nos dois versos.",
+        "b": "Perdição está só em Mateus 7:13. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare tamanho da porta e número de pessoas.",
-      "learningObjective": "Ligar porta estreita à escolha do caminho.",
+      "hint": "Pense nas duas estradas que o texto põe lado a lado.",
+      "learningObjective": "Ligar os dois caminhos ao destino de cada um.",
       "evidence": [
-        "Mateus 7:13–14"
-      ]
+        "Mateus 7:13",
+        "Salmos 1:6"
+      ],
+      "link": {
+        "a": [
+          "porta estreita",
+          "espaçoso",
+          "caminho"
+        ],
+        "b": [
+          "caminho dos ímpios",
+          "conhece",
+          "será destruído"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Os dois textos põem dois caminhos, um que leva à vida e outro que termina em destruição."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-24-porta-estreita-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 7:13",
         "João 10:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "porta estreita",
+          "espaçoso",
+          "muitos"
+        ],
+        "b": [
+          "será salvo",
+          "pastagem",
+          "sairá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A porta estreita leva à salvação, e Jesus é essa porta: quem entra por ele é salvo."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-24-porta-estreita-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 7:13–14",
         "João 14:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "conduz à vida",
+          "apertado",
+          "o acertam"
+        ],
+        "b": [
+          "senão por mim",
+          "a verdade",
+          "Disse-lhe Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O caminho que leva à vida é Jesus: ninguém vai ao Pai senão por ele.",
+        "ask": true
+      }
     }
   ]
 }

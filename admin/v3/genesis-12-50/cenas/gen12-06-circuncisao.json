@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 17:5 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 17:5 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 17:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 17:5 a Romanos 4:17?",
+      "prompt": "Que palavra liga Gênesis 17:5 a Romanos 4:17?",
+      "cue": "Que palavra liga Gênesis 17:5 a Romanos 4:17?",
       "verseRef": "Gênesis 17:5",
       "passageText": "E o seu nome não será mais Abrão, mas Abraão; pois por pai de numerosas nações eu o constituí.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "E o seu nome não será mais Abrão, mas Abraão; pois por pai de numerosas nações eu o constituí."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus promete que de Abraão procederão nações e reis."
+        "ref": "Romanos 4:17",
+        "text": "Como está escrito: Por pai de muitas nações te constituí, perante aquele em quem creu, isto é, Deus, que vivifica os mortos e chama à existência as coisas que não existem como se já existissem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abraão perde a promessa antiga"
+          "text": "Nome: Abrão recebe um nome novo"
         },
         {
           "id": "b",
-          "text": "Sara deixa a casa de Abraão"
+          "text": "Nações: a palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Nome novo anuncia muitas nações"
+          "text": "Vivifica: Deus dá vida aos mortos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "por pai de numerosas nações eu o constituí",
-      "feedbackCorrect": "O nome Abraão já carrega a promessa de ser pai de numerosas nações.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "numerosas nações",
+      "feedbackCorrect": "Nações aparece nos dois versos: Abraão é feito pai de muitas nações.",
       "feedbackWrong": {
-        "a": "A promessa é renovada e ampliada, não perdida neste capítulo.",
-        "b": "Sara recebe nome novo e a promessa de um filho."
+        "a": "Nome está só em Gênesis 17:5. Procure a palavra que está nos dois versos.",
+        "c": "Vivifica está só em Romanos 4:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o futuro embutido no nome novo.",
-      "learningObjective": "Ligar o nome novo à promessa de nações.",
+      "hint": "Veja o que o novo nome anuncia.",
+      "learningObjective": "Ligar o novo nome de Abraão à promessa de muitas nações.",
       "evidence": [
-        "Gênesis 17:5"
-      ]
+        "Gênesis 17:5",
+        "Romanos 4:17"
+      ],
+      "link": {
+        "a": [
+          "nações",
+          "numerosas",
+          "nome"
+        ],
+        "b": [
+          "nações",
+          "vivifica os mortos",
+          "chama à existência"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abraão é pai de muitas nações, como Deus diz ao dar o novo nome."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-06-circuncisao-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Gênesis 17:11",
         "Romanos 4:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sinal de aliança",
+          "prepúcio",
+          "circuncidarão"
+        ],
+        "b": [
+          "selo",
+          "justiça da fé",
+          "pai de todos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus chama a circuncisão de sinal de aliança; Paulo a chama de selo da fé."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-06-circuncisao-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Gênesis 17:7",
         "Deuteronômio 10:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aliança perpétua",
+          "seu Deus",
+          "descendência"
+        ],
+        "b": [
+          "o coração",
+          "endureçais",
+          "vossa cerviz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete uma aliança perpétua, e pede um coração que a receba.",
+        "ask": true
+      }
     }
   ]
 }

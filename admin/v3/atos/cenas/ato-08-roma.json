@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 28:31 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 28:31 comunica que se liga a este contexto?",
-      "cue": "O que Atos 28:31 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 28:31 a Atos 1:3?",
+      "prompt": "Que palavra liga Atos 28:31 a Atos 1:3?",
+      "cue": "Que palavra liga Atos 28:31 a Atos 1:3?",
       "verseRef": "Atos 28:31",
       "passageText": "Pregando o Reino de Deus e, com toda a ousadia, ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Pregando o Reino de Deus e, com toda a ousadia, ensinava as coisas que se referem ao Senhor Jesus Cristo sem nenhum impedimento"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo estava sob custódia em Roma, numa casa alugada."
+        "ref": "Atos 1:3",
+        "text": "A eles também, após ter sofrido, apresentou-se vivo, com muitas provas incontestáveis, aparecendo-lhes durante quarenta dias e falando a respeito do reino de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pregação só com liberdade total"
+          "text": "Quarenta: quarenta dias aparecem nos dois"
         },
         {
           "id": "b",
-          "text": "Palavra totalmente parada"
+          "text": "Reino de Deus: o mesmo tema nos dois versos"
         },
         {
           "id": "c",
-          "text": "Palavra sem nenhum impedimento"
+          "text": "Ousadia: a ousadia aparece nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "sem nenhum impedimento",
-      "feedbackCorrect": "Preso, ele ainda ensinava sobre Jesus sem impedimento.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Pregando o Reino de Deus",
+      "feedbackCorrect": "Reino de Deus aparece nos dois versos: o assunto é o mesmo Reino.",
       "feedbackWrong": {
-        "a": "Ele ensina justamente sem ter liberdade total.",
-        "b": "O fim do livro diz o contrário sobre o ensino dele."
+        "a": "Quarenta está só em Atos 1:3. Procure a expressão que está nos dois versos.",
+        "c": "Ousadia está só em Atos 28:31. Procure a expressão que está nos dois versos."
       },
-      "hint": "Olhe o fim do versículo.",
-      "learningObjective": "Ligar o fim de Atos à palavra livre.",
+      "hint": "Veja sobre o que se fala em cada verso.",
+      "learningObjective": "Ligar o ensino de Paulo ao ensino sobre o Reino de Deus.",
       "evidence": [
-        "Atos 28:31"
-      ]
+        "Atos 28:31",
+        "Atos 1:3"
+      ],
+      "link": {
+        "a": [
+          "Reino de Deus",
+          "ousadia",
+          "sem nenhum impedimento"
+        ],
+        "b": [
+          "reino de Deus",
+          "quarenta dias",
+          "provas incontestáveis"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Reino de Deus é o assunto do ensino de Atos 28 e de Atos 1."
+      }
     },
     {
       "id": "atos-cam-ato-08-roma-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 28:31",
         "2 Timóteo 2:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sem nenhum impedimento",
+          "Pregando",
+          "Senhor Jesus Cristo"
+        ],
+        "b": [
+          "não está algemada",
+          "estou sofrendo",
+          "malfeitor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sem impedimento e não algemada: a palavra não fica presa, mesmo com Paulo preso."
+      }
     },
     {
       "id": "atos-pro-ato-08-roma-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Atos 28:28",
         "Isaías 49:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "salvação de Deus",
+          "ouvirão",
+          "Saiba"
+        ],
+        "b": [
+          "confins da terra",
+          "tribos de Jacó",
+          "remanescentes de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A salvação de Deus enviada aos gentios cumpre a promessa de ir até os confins.",
+        "ask": true
+      }
     }
   ]
 }

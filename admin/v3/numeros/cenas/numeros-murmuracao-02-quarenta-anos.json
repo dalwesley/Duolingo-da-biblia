@@ -369,9 +369,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 14:33 comunica que se liga a este contexto?",
-      "prompt": "O que Números 14:33 comunica que se liga a este contexto?",
-      "cue": "O que Números 14:33 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
+      "prompt": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
+      "cue": "Que palavra liga Números 14:33 a 1 Coríntios 10:5?",
       "verseRef": "Números 14:33",
       "passageText": "E seus filhos serão pastores neste deserto por quarenta anos e levarão sobre si as consequências das suas infidelidades, até que os seus cadáveres se consumam neste deserto.",
       "passageA": {
@@ -379,36 +379,54 @@
         "text": "E seus filhos serão pastores neste deserto por quarenta anos e levarão sobre si as consequências das suas infidelidades, até que os seus cadáveres se consumam neste deserto."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A geração que não entrou deixa os filhos por décadas no deserto."
+        "ref": "1 Coríntios 10:5",
+        "text": "Entretanto, Deus não se agradou da maioria deles, razão por que ficaram prostrados no deserto."
       },
       "options": [
         {
           "id": "a",
-          "text": "Décadas no deserto"
+          "text": "Infidelidades: só aparece em Números 14:33"
         },
         {
           "id": "b",
-          "text": "Entrada imediata na terra"
+          "text": "Deserto: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Fim rápido da jornada"
+          "text": "Prostrados: só aparece em 1 Coríntios 10:5"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "seus filhos serão pastores neste deserto por quarenta anos",
-      "feedbackCorrect": "Os filhos ficam quarenta anos como pastores neste deserto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "neste deserto por quarenta anos",
+      "feedbackCorrect": "Deserto aparece nos dois versos: a geração que não entrou caiu e morreu no deserto.",
       "feedbackWrong": {
-        "b": "A entrada não é imediata: há quarenta anos de deserto.",
-        "c": "A jornada se alonga por uma geração inteira."
+        "a": "Infidelidades está só em Números 14:33. Procure a palavra que está nos dois versos.",
+        "c": "Prostrados está só em 1 Coríntios 10:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja por quanto tempo os filhos ficam.",
-      "learningObjective": "Ligar os quarenta anos ao tempo no deserto.",
+      "hint": "Pense onde o povo ficou por quarenta anos.",
+      "learningObjective": "Ligar a geração que caiu no deserto ao aviso de 1 Coríntios.",
       "evidence": [
-        "Números 14:33"
-      ]
+        "Números 14:33",
+        "1 Coríntios 10:5"
+      ],
+      "link": {
+        "a": [
+          "deserto",
+          "infidelidades",
+          "cadáveres"
+        ],
+        "b": [
+          "deserto",
+          "prostrados",
+          "maioria"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos mostram que a geração infiel ficou e caiu no deserto."
+      }
     },
     {
       "id": "numeros-cam-numeros-murmuracao-02-quarenta-anos-01",
@@ -662,7 +680,24 @@
       "evidence": [
         "Números 14:34",
         "Deuteronômio 8:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "desagrado",
+          "terra",
+          "iniquidades"
+        ],
+        "b": [
+          "testar-te",
+          "caminho",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os quarenta anos sob o desagrado de Deus servem para testar o povo no deserto."
+      }
     },
     {
       "id": "numeros-pro-numeros-murmuracao-02-quarenta-anos-01",
@@ -917,7 +952,25 @@
       "evidence": [
         "Números 14:34",
         "Hebreus 3:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "iniquidades",
+          "dias",
+          "exploraram"
+        ],
+        "b": [
+          "cadáveres",
+          "indignou",
+          "deserto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem levou a iniquidade por quarenta anos é quem pecou: seus cadáveres caíram no deserto.",
+        "ask": true
+      }
     }
   ]
 }

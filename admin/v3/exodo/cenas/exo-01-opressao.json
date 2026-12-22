@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 1:12 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 1:12 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 1:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
+      "prompt": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
+      "cue": "Que palavra liga Êxodo 1:12 a Atos 7:17?",
       "verseRef": "Êxodo 1:12",
       "passageText": "Mas, quanto mais os oprimiam, tanto mais se multiplicavam e tanto mais se espalhavam; de maneira que se inquietavam por causa dos filhos de Israel.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Mas, quanto mais os oprimiam, tanto mais se multiplicavam e tanto mais se espalhavam; de maneira que se inquietavam por causa dos filhos de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus faz o povo crescer mesmo sob opressão no Egito."
+        "ref": "Atos 7:17",
+        "text": "Mas, à medida que o tempo da promessa que Deus havia jurado a Abraão se aproximava, o povo cresceu e se multiplicou no Egito;"
       },
       "options": [
         {
           "id": "a",
-          "text": "O faraó protege Israel"
+          "text": "Inquietavam: os egípcios temem Israel"
         },
         {
           "id": "b",
-          "text": "Deus faz crescer sob opressão"
+          "text": "Multiplicar: o povo cresce nos dois versos"
         },
         {
           "id": "c",
-          "text": "A opressão apaga o povo"
+          "text": "Promessa: Deus jurou a Abraão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "tanto mais se multiplicavam",
-      "feedbackCorrect": "Mesmo afligido, o povo se multiplica, e o plano do faraó falha.",
+      "feedbackCorrect": "A raiz multiplic- aparece nos dois versos: o povo cresce mesmo sob opressão.",
       "feedbackWrong": {
-        "a": "O faraó aflige o povo com cargas, não o protege.",
-        "c": "O texto mostra crescimento, não desaparecimento do povo."
+        "a": "Inquietavam está só em Êxodo 1:12. Procure a palavra que está nos dois versos.",
+        "c": "Promessa está só em Atos 7:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que aumenta junto com a opressão.",
-      "learningObjective": "Ligar o crescimento de Israel à ação de Deus sob opressão.",
+      "hint": "Veja o que cresce mesmo com a opressão.",
+      "learningObjective": "Ligar o crescimento de Israel no Egito nos dois relatos.",
       "evidence": [
-        "Êxodo 1:12"
-      ]
+        "Êxodo 1:12",
+        "Atos 7:17"
+      ],
+      "link": {
+        "a": [
+          "multiplicavam",
+          "oprimiam",
+          "inquietavam"
+        ],
+        "b": [
+          "multiplicou",
+          "promessa",
+          "aproximava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos dizem que o povo se multiplica no Egito, mesmo sob pressão."
+      }
     },
     {
       "id": "exodo-cam-exo-01-opressao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Êxodo 1:12",
         "Êxodo 2:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os oprimiam",
+          "espalhavam",
+          "inquietavam"
+        ],
+        "b": [
+          "o seu gemido",
+          "aliança",
+          "se lembrou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sob a opressão, Deus ouve o gemido do povo e se lembra da aliança."
+      }
     },
     {
       "id": "exodo-pro-exo-01-opressao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Êxodo 1:14",
         "Deuteronômio 26:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sob tirania",
+          "na argila",
+          "lhes impuseram"
+        ],
+        "b": [
+          "ouviu nossa voz",
+          "nosso Deus",
+          "atentando"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A tirania do Egito contrasta com o Deus que ouve a voz do povo.",
+        "ask": true
+      }
     }
   ]
 }

@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:7 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:7 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:7 a Tiago 2:13?",
+      "prompt": "Que palavra liga Mateus 5:7 a Tiago 2:13?",
+      "cue": "Que palavra liga Mateus 5:7 a Tiago 2:13?",
       "verseRef": "Mateus 5:6–7",
       "passageText": "Bem-aventurados os que têm fome e sede de justiça, pois serão fartos. Bem-aventurados os misericordiosos, porque alcançarão misericórdia.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os misericordiosos, porque alcançarão misericórdia."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem foi alcançado pela graça de Deus aprende a oferecer graça às pessoas."
+        "ref": "Tiago 2:13",
+        "text": "Porque o juízo virá sem misericórdia sobre aquele que não tiver demonstrado misericórdia; e a misericórdia triunfa sobre o juízo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Perdão é sinal de fraqueza"
+          "text": "Juízo: a palavra aparece só em Tiago 2:13"
         },
         {
           "id": "b",
-          "text": "Graça só para receber"
+          "text": "Misericórdia: a mesma raiz de misericordiosos"
         },
         {
           "id": "c",
-          "text": "Graça recebida vira graça dada"
+          "text": "Alcançarão: a promessa aparece em Tiago"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "os misericordiosos",
-      "feedbackCorrect": "No Reino, a misericórdia recebida se transforma em misericórdia praticada.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "misericordiosos",
+      "feedbackCorrect": "Misericórdia tem a mesma raiz de misericordiosos, e triunfa sobre o juízo.",
       "feedbackWrong": {
-        "a": "Jesus coloca essa prática entre as bem-aventuranças.",
-        "b": "Jesus abençoa quem oferece, não só quem recebe."
+        "a": "Juízo está só em Tiago 2:13. Procure a palavra que está nos dois versos.",
+        "c": "Alcançarão está só em Mateus 5:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no movimento de receber e depois oferecer.",
-      "learningObjective": "Ligar misericórdia recebida e misericórdia praticada.",
+      "hint": "Veja a palavra do adjetivo de Mateus 5:7.",
+      "learningObjective": "Ligar quem é misericordioso à misericórdia que vence o juízo.",
       "evidence": [
-        "Mateus 5:7"
-      ]
+        "Mateus 5:7",
+        "Tiago 2:13"
+      ],
+      "link": {
+        "a": [
+          "misericordiosos",
+          "alcançarão",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "misericórdia",
+          "juízo",
+          "triunfa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é misericordioso mostra a misericórdia que triunfa sobre o juízo."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-06-misericordiosos-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:7",
         "Mateus 6:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "misericordiosos",
+          "alcançarão",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "perdoarem",
+          "ofensas",
+          "homens"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O misericordioso perdoa as ofensas, e o Pai celestial perdoa a ele."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-06-misericordiosos-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Mateus 5:6–7",
         "Lucas 6:36"
-      ]
+      ],
+      "link": {
+        "a": [
+          "misericordiosos",
+          "alcançarão",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "Pai de vocês",
+          "Sejam",
+          "assim como"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os misericordiosos se parecem com o Pai, que é misericordioso.",
+        "ask": true
+      }
     }
   ]
 }

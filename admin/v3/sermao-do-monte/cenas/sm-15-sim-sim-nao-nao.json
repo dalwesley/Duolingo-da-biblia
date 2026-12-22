@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:37 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:37 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:37 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:37 a Números 30:2?",
+      "prompt": "Que palavra liga Mateus 5:37 a Números 30:2?",
+      "cue": "Que palavra liga Mateus 5:37 a Números 30:2?",
       "verseRef": "Mateus 5:37",
       "passageText": "Seja, portanto, a palavra de vocês: \"Sim, sim; não, não; o que passar disso vem do maligno.\"",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "Seja, portanto, a palavra de vocês: \"Sim, sim; não, não; o que passar disso vem do maligno.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Reino, o caráter da pessoa sustenta a palavra, sem precisar de juramentos de reforço."
+        "ref": "Números 30:2",
+        "text": "Quando um homem fizer um voto ao Senhor ou prometer um juramento comprometendo-se a alguma abstenção, não violará sua palavra; cumprirá tudo o que prometeu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Exagero torna tudo verdade"
+          "text": "Palavra: aparece nos dois versos"
         },
         {
           "id": "b",
-          "text": "Palavra simples revela caráter"
+          "text": "Maligno: só aparece em Mateus 5:37"
         },
         {
           "id": "c",
-          "text": "Juramento prova caráter sempre"
+          "text": "Sim: só aparece em Mateus 5:37"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a palavra de vocês",
-      "feedbackCorrect": "Sim que é sim dispensa palco: quem vive a verdade fala com simplicidade.",
+      "feedbackCorrect": "Palavra aparece nos dois versos: quem fez um voto não viola a sua palavra.",
       "feedbackWrong": {
-        "a": "O que passa do sim e do não vem do maligno, diz ele.",
-        "c": "Jesus torna o juramento desnecessário, não uma prova."
+        "b": "Maligno está só em Mateus 5:37. Procure a palavra que está nos dois versos.",
+        "c": "Sim está só em Mateus 5:37. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que uma palavra simples mostra de alguém.",
-      "learningObjective": "Ligar palavra simples e caráter verdadeiro.",
+      "hint": "Pense no que se diz com a boca e no que se cumpre.",
+      "learningObjective": "Ligar a palavra simples à palavra cumprida.",
       "evidence": [
-        "Mateus 5:37"
-      ]
+        "Mateus 5:37",
+        "Números 30:2"
+      ],
+      "link": {
+        "a": [
+          "palavra de vocês",
+          "maligno",
+          "Sim, sim"
+        ],
+        "b": [
+          "sua palavra",
+          "não violará",
+          "cumprirá tudo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem cumpre a palavra dada não precisa de juramento: a palavra basta."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-15-sim-sim-nao-nao-01",
@@ -636,7 +654,24 @@
       "evidence": [
         "Mateus 5:37",
         "Tiago 5:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "passar disso",
+          "Sim, sim",
+          "maligno"
+        ],
+        "b": [
+          "outro juramento",
+          "pelo céu",
+          "nem pela terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O que passa do sim e do não é juramento, e Tiago proíbe qualquer outro juramento."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-15-sim-sim-nao-nao-01",
@@ -891,7 +926,25 @@
       "evidence": [
         "Mateus 5:36–37",
         "Efésios 4:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Sim, sim",
+          "passar disso",
+          "maligno"
+        ],
+        "b": [
+          "fale a verdade",
+          "membros",
+          "com seu próximo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sim e não bastam: falar a verdade ao próximo, como membros uns dos outros.",
+        "ask": true
+      }
     }
   ]
 }

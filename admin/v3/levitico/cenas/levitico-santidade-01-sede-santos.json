@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Levítico 19:2 comunica que se liga a este contexto?",
-      "prompt": "O que Levítico 19:2 comunica que se liga a este contexto?",
-      "cue": "O que Levítico 19:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
+      "prompt": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
+      "cue": "Que palavra liga Levítico 19:2 a Êxodo 19:6?",
       "verseRef": "Levítico 19:2",
       "passageText": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus chama todo o povo a refletir quem ele é."
+        "ref": "Êxodo 19:6",
+        "text": "E vocês me serão um reino de sacerdotes e uma nação santa. Essas são as palavras que você falará aos filhos de Israel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Santos porque Deus é santo"
+          "text": "Congregação: só aparece em Levítico 19:2"
         },
         {
           "id": "b",
-          "text": "Santos por serem melhores"
+          "text": "Santo: a mesma raiz nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Separados sem nenhum Deus"
+          "text": "Reino: só aparece em Êxodo 19:6"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Serão santos porque eu, o SENHOR, seu Deus, sou santo",
-      "feedbackCorrect": "O povo é chamado a refletir a santidade do seu Deus.",
+      "feedbackCorrect": "Santo aparece nos dois versos: o povo é chamado a ser santo, uma nação santa.",
       "feedbackWrong": {
-        "b": "O motivo citado é quem Deus é, não orgulho do povo.",
-        "c": "O chamado nasce justamente do Senhor ser santo."
+        "a": "Congregação está só em Levítico 19:2. Procure a palavra que está nos dois versos.",
+        "c": "Reino está só em Êxodo 19:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o motivo depois do chamado.",
-      "learningObjective": "Ligar o chamado ao caráter de Deus.",
+      "hint": "Veja o que Deus chama o povo a ser.",
+      "learningObjective": "Ligar o povo que deve ser santo ao povo santo de Êxodo.",
       "evidence": [
-        "Levítico 19:2"
-      ]
+        "Levítico 19:2",
+        "Êxodo 19:6"
+      ],
+      "link": {
+        "a": [
+          "santos",
+          "SENHOR",
+          "digam-lhes"
+        ],
+        "b": [
+          "nação santa",
+          "reino de sacerdotes",
+          "palavras"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo deve ser santo, e em Êxodo ele é chamado nação santa."
+      }
     },
     {
       "id": "levitico-cam-levitico-santidade-01-sede-santos-01",
@@ -611,9 +629,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
-      "prompt": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
-      "cue": "O que liga Levítico 19:2 a 1 Pedro 1:16?",
+      "question": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
+      "prompt": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
+      "cue": "O que liga Levítico 19:2 a 1 Pedro 1:15-16?",
       "verseRef": "Levítico 19:2",
       "passageText": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo.",
       "passageA": {
@@ -621,8 +639,8 @@
         "text": "Falem a toda a congregação dos filhos de Israel e digam-lhes: Serão santos porque eu, o SENHOR, seu Deus, sou santo."
       },
       "passageB": {
-        "ref": "1 Pedro 1:16",
-        "text": "Sede santos, pois eu sou santo."
+        "ref": "1 Pedro 1:15-16",
+        "text": "Mas, assim como é santo aquele que vos chamou, tornai-vos também santos em toda a vossa maneira de viver; Sede santos, pois eu sou santo."
       },
       "options": [
         {
@@ -650,8 +668,25 @@
       "learningObjective": "Relacionar o chamado em Levítico e Pedro.",
       "evidence": [
         "Levítico 19:2",
-        "1 Pedro 1:16"
-      ]
+        "1 Pedro 1:15-16"
+      ],
+      "link": {
+        "a": [
+          "SENHOR",
+          "congregação",
+          "filhos de Israel"
+        ],
+        "b": [
+          "vos chamou",
+          "maneira de viver",
+          "Sede santos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor, o Deus santo que fala a Israel, é quem chama o povo a ser santo."
+      }
     },
     {
       "id": "levitico-pro-levitico-santidade-01-sede-santos-01",
@@ -908,7 +943,25 @@
       "evidence": [
         "Levítico 19:2",
         "Efésios 1:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "SENHOR, seu Deus",
+          "digam-lhes",
+          "congregação"
+        ],
+        "b": [
+          "nos escolheu",
+          "antes da fundação",
+          "irrepreensíveis"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor que manda ser santo é quem nos escolheu para isso.",
+        "ask": true
+      }
     }
   ]
 }

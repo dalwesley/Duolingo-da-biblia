@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Josué 24:15 comunica que se liga a este contexto",
-      "prompt": "O que Josué 24:15 comunica que se liga a este contexto",
-      "cue": "O que Josué 24:15 comunica que se liga a este contexto",
+      "question": "Que palavra liga Josué 24:15 a Josué 24:22?",
+      "prompt": "Que palavra liga Josué 24:15 a Josué 24:22?",
+      "cue": "Que palavra liga Josué 24:15 a Josué 24:22?",
       "verseRef": "Josué 24:15",
       "passageText": "Todavia, se lhe parece mal servir ao SENHOR, escolham hoje a quem desejam servir: aos deuses que os seus pais serviram dalém do Eufrates ou aos deuses dos amorreus na terra onde habitam. Eu e a minha casa serviremos ao SENHOR.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Todavia, se lhe parece mal servir ao SENHOR, escolham hoje a quem desejam servir: aos deuses que os seus pais serviram dalém do Eufrates ou aos deuses dos amorreus na terra onde habitam. Eu e a minha casa serviremos ao SENHOR."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Josué reúne o povo em Siquém para renovar a aliança antes de morrer."
+        "ref": "Josué 24:22",
+        "text": "E Josué disse ao povo: Vocês são testemunhas contra vós mesmos de que escolhestes o SENHOR para O servir. E responderam: Nós somos testemunhas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escolha que não pode adiar"
+          "text": "Eufrates: o rio onde estavam os antigos pais"
         },
         {
           "id": "b",
-          "text": "Fé herdada sem decisão"
+          "text": "Testemunhas: o povo confirma a escolha"
         },
         {
           "id": "c",
-          "text": "Servir a todos os deuses"
+          "text": "Servir: servir ao Senhor nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "escolham hoje a quem desejam servir",
-      "feedbackCorrect": "A palavra urgente do discurso é hoje: a decisão não fica para depois.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "servir ao SENHOR",
+      "feedbackCorrect": "Servir aparece nos dois versos: escolher quem servir é decidir pelo Senhor.",
       "feedbackWrong": {
-        "b": "Josué exige decisão pessoal; fé de família não dispensa escolha.",
-        "c": "A escolha é entre senhores; não é servir a todos ao mesmo tempo."
+        "a": "Eufrates aparece só em Josué 24:15. Procure a palavra que está nos dois versos.",
+        "b": "Testemunhas aparece só em Josué 24:22. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o prazo que Josué marca para a decisão.",
-      "learningObjective": "Ligar o discurso de Siquém à urgência da escolha.",
+      "hint": "Veja o que o povo decide servir.",
+      "learningObjective": "Ligar a escolha de Josué à confirmação pública do povo.",
       "evidence": [
-        "Josué 24:15"
-      ]
+        "Josué 24:15",
+        "Josué 24:22"
+      ],
+      "link": {
+        "a": [
+          "servir",
+          "deuses dos amorreus",
+          "Eufrates"
+        ],
+        "b": [
+          "servir",
+          "testemunhas",
+          "escolhestes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Escolher servir ao Senhor é o mesmo ato que o povo confirma diante de Josué."
+      }
     },
     {
       "id": "josue-cam-josue-alianca-jo-02-escolhei-hoje-a-quem-01",
@@ -635,7 +653,7 @@
         },
         {
           "id": "b",
-          "text": "Escolha diante do povo"
+          "text": "Escolher a quem servir"
         },
         {
           "id": "c",
@@ -645,17 +663,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "escolham hoje a quem desejam servir",
-      "feedbackCorrect": "Moisés e Josué põem a decisão diante do povo, com o céu por testemunha.",
+      "feedbackCorrect": "Josué e Moisés põem o povo diante de uma escolha: a quem servir, a vida ou a morte.",
       "feedbackWrong": {
-        "a": "Os dois discursos marcam urgência: a escolha é para hoje.",
-        "c": "Nos dois textos, escolher é decidir entre caminhos opostos."
+        "a": "Os dois pedem a escolha hoje, sem adiar. Procure o que cada um deve decidir.",
+        "c": "Os dois textos não tratam os caminhos como iguais: é preciso escolher um."
       },
-      "hint": "Compare o gesto que os dois líderes fazem diante do povo.",
+      "hint": "Veja o que cada texto coloca diante do povo.",
       "learningObjective": "Relacionar a escolha em Siquém à escolha de Deuteronômio.",
       "evidence": [
         "Josué 24:15",
         "Deuteronômio 30:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "escolham hoje",
+          "Eufrates",
+          "deuses dos amorreus"
+        ],
+        "b": [
+          "propus",
+          "testemunhas",
+          "descendências"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cada um recebe a escolha posta diante de si: a quem servir, entre a vida e a morte."
+      }
     },
     {
       "id": "josue-pro-josue-alianca-jo-02-escolhei-hoje-a-quem-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Josué 24:15",
         "Mateus 6:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "deuses dos amorreus",
+          "minha casa",
+          "Eufrates"
+        ],
+        "b": [
+          "às riquezas",
+          "desprezará",
+          "aborrecer-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os deuses dos amorreus e as riquezas disputam o mesmo lugar: ninguém serve a dois.",
+        "ask": true
+      }
     }
   ]
 }

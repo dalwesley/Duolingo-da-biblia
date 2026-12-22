@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
-      "prompt": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
-      "cue": "O que Apocalipse 5:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
+      "prompt": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
+      "cue": "Que palavra liga Apocalipse 5:9 a Daniel 7:14?",
       "verseRef": "Apocalipse 5:9",
       "passageText": "E cantavam um novo cântico, dizendo: Digno és de tomar o livro e de abrir-lhe os selos, pois foste morto e, com o teu sangue, compraste para Deus os que procedem de toda tribo, língua, povo e nação.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E cantavam um novo cântico, dizendo: Digno és de tomar o livro e de abrir-lhe os selos, pois foste morto e, com o teu sangue, compraste para Deus os que procedem de toda tribo, língua, povo e nação."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Cordeiro comprou gente de todas as nações."
+        "ref": "Daniel 7:14",
+        "text": "Foi-lhe dado domínio, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído."
       },
       "options": [
         {
           "id": "a",
-          "text": "Salvação para um só povo"
+          "text": "Tribo: só aparece em Apocalipse 5:9"
         },
         {
           "id": "b",
-          "text": "Salvação para todas as nações"
+          "text": "Compraste: o Cordeiro comprou para Deus"
         },
         {
           "id": "c",
-          "text": "Louvor só dos anjos"
+          "text": "Língua: todas as línguas nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "compraste para Deus os que procedem de toda tribo, língua, povo e nação",
-      "feedbackCorrect": "Os comprados pelo sangue vêm de toda tribo, língua, povo e nação.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "de toda tribo, língua, povo e nação",
+      "feedbackCorrect": "Língua aparece nos dois versos: Deus reúne gente de todos os povos e línguas.",
       "feedbackWrong": {
-        "a": "O texto abre a compra para todas as nações.",
-        "c": "Em 5:13, toda criatura se une ao louvor."
+        "a": "Tribo aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos.",
+        "b": "Compraste aparece só em Apocalipse 5:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a origem dos comprados.",
-      "learningObjective": "Ligar Apocalipse 5:9 à salvação das nações.",
+      "hint": "Veja de quais povos vêm os que foram comprados.",
+      "learningObjective": "Ligar a salvação das nações em Apocalipse à visão de Daniel.",
       "evidence": [
-        "Apocalipse 5:9"
-      ]
+        "Apocalipse 5:9",
+        "Daniel 7:14"
+      ],
+      "link": {
+        "a": [
+          "língua",
+          "compraste",
+          "tribo"
+        ],
+        "b": [
+          "línguas",
+          "domínio",
+          "eterno"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gente de todas as línguas aparece no cântico do Cordeiro e no domínio do Filho do Homem."
+      }
     },
     {
       "id": "apocalipse-cam-apo-02-cordeiro-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Apocalipse 5:9",
         "João 1:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "foste morto",
+          "toda tribo",
+          "novo cântico"
+        ],
+        "b": [
+          "tira o pecado",
+          "João viu Jesus",
+          "dia seguinte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem foi morto e comprou para Deus é o Cordeiro que tira o pecado."
+      }
     },
     {
       "id": "apocalipse-pro-apo-02-cordeiro-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Apocalipse 5:6",
         "Isaías 53:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sido morto",
+          "chifres",
+          "olhos"
+        ],
+        "b": [
+          "matadouro",
+          "tosquiadores",
+          "ovelha muda"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Cordeiro que parece morto é o cordeiro levado ao matadouro, de que Isaías falou.",
+        "ask": true
+      }
     }
   ]
 }

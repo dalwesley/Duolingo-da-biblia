@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:4 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:4 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:4 a 2 Coríntios 1:4?",
+      "prompt": "Que palavra liga Mateus 5:4 a 2 Coríntios 1:4?",
+      "cue": "Que palavra liga Mateus 5:4 a 2 Coríntios 1:4?",
       "verseRef": "Mateus 5:3–4",
       "passageText": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus. Bem-aventurados os que choram, porque serão consolados.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os que choram, porque serão consolados."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No Reino, chorar diante de Deus não é fraqueza escondida, mas caminho para o consolo."
+        "ref": "2 Coríntios 1:4",
+        "text": "Ele nos consola em toda a nossa tribulação, para que também possamos consolar os que estiverem passando por qualquer angústia, com a consolação com que nós mesmos somos consolados por Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Lamento abre espaço ao consolo"
+          "text": "Choram: quem chora aparece só em Mateus"
         },
         {
           "id": "b",
-          "text": "Dor deve ser anestesiada"
+          "text": "Consolados: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Choro sempre é vergonha"
+          "text": "Deus: a palavra aparece em Mateus 5:4"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "os que choram",
-      "feedbackCorrect": "Jesus coloca o lamento dentro da bem-aventurança, não fora dela.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "serão consolados",
+      "feedbackCorrect": "Consolados aparece nos dois textos: a promessa de consolo de Deus.",
       "feedbackWrong": {
-        "b": "O texto promete consolo, não anestesia da dor.",
-        "c": "Jesus abençoa quem chora; não há vergonha nisso."
+        "a": "Choram está só em Mateus 5:4. Procure a palavra que está nos dois versos.",
+        "c": "Deus está só em 2 Coríntios 1:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o destino de quem chora no versículo.",
-      "learningObjective": "Ligar o choro abençoado ao consolo de Deus.",
+      "hint": "Procure a promessa que Deus faz a quem sofre.",
+      "learningObjective": "Ligar a promessa de consolo de Mateus 5:4 ao consolo de Deus em 2 Coríntios.",
       "evidence": [
-        "Mateus 5:1–4"
-      ]
+        "Mateus 5:4",
+        "2 Coríntios 1:4"
+      ],
+      "link": {
+        "a": [
+          "consolados",
+          "Bem-aventurados",
+          "choram"
+        ],
+        "b": [
+          "consolados",
+          "Deus",
+          "passando"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus consola na tribulação, e o consolado de Mateus 5:4 vem dessa mesma promessa."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-03-os-que-choram-01",
@@ -600,9 +618,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Mateus 5:4 a Isaías 61:2?",
-      "prompt": "O que liga Mateus 5:4 a Isaías 61:2?",
-      "cue": "O que liga Mateus 5:4 a Isaías 61:2?",
+      "question": "O que liga Mateus 5:4 a Apocalipse 21:4?",
+      "prompt": "O que liga Mateus 5:4 a Apocalipse 21:4?",
+      "cue": "O que liga Mateus 5:4 a Apocalipse 21:4?",
       "verseRef": "Mateus 5:4",
       "passageText": "Bem-aventurados os que choram, porque serão consolados.",
       "passageA": {
@@ -610,37 +628,54 @@
         "text": "Bem-aventurados os que choram, porque serão consolados."
       },
       "passageB": {
-        "ref": "Isaías 61:2",
-        "text": "A proclamar o ano aceitável do Senhor e o dia da vingança do nosso Deus, para consolar todos os que choram"
+        "ref": "Apocalipse 21:4",
+        "text": "E Deus enxugará de seus olhos toda lágrima; e a morte não existirá mais, nem haverá luto, nem pranto, nem dor, porque as primeiras coisas já passaram."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus consola quem chora"
+          "text": "Lágrimas sem qualquer esperança"
         },
         {
           "id": "b",
-          "text": "Consolo só para os fortes"
+          "text": "Deus enxuga toda lágrima"
         },
         {
           "id": "c",
           "text": "Choro afasta o consolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão consolados",
-      "feedbackCorrect": "Isaías já anunciava consolo aos enlutados; Jesus o retoma na bênção.",
+      "feedbackCorrect": "Deus enxuga as lágrimas de quem chora: é o consolo de Mateus 5:4 em ação.",
       "feedbackWrong": {
-        "b": "O consolo alcança justamente quem está abatido.",
-        "c": "Nos dois textos o choro é alcançado pelo consolo."
+        "a": "Apocalipse 21:4 não fala de lágrimas sem esperança: fala de Deus que as enxuga.",
+        "c": "Mateus 5:4 diz o contrário: quem chora recebe consolo."
       },
-      "hint": "Compare a promessa feita a quem está de luto.",
-      "learningObjective": "Relacionar o consolo de Jesus ao anúncio de Isaías.",
+      "hint": "Veja quem enxuga as lágrimas no fim.",
+      "learningObjective": "Ligar o consolo de Mateus 5:4 ao Deus que enxuga as lágrimas.",
       "evidence": [
         "Mateus 5:4",
-        "Isaías 61:2"
-      ]
+        "Apocalipse 21:4"
+      ],
+      "link": {
+        "a": [
+          "serão consolados",
+          "Bem-aventurados",
+          "choram"
+        ],
+        "b": [
+          "enxugará",
+          "morte",
+          "passaram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem chora é consolado porque Deus mesmo enxuga toda lágrima."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-03-os-que-choram-01",
@@ -856,9 +891,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Mateus 5:4 a Salmos 126:5?",
-      "prompt": "O que liga Mateus 5:4 a Salmos 126:5?",
-      "cue": "O que liga Mateus 5:4 a Salmos 126:5?",
+      "question": "O que liga Mateus 5:4 a Isaías 61:3?",
+      "prompt": "O que liga Mateus 5:4 a Isaías 61:3?",
+      "cue": "O que liga Mateus 5:4 a Isaías 61:3?",
       "verseRef": "Mateus 5:3–4",
       "passageText": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus. Bem-aventurados os que choram, porque serão consolados.",
       "passageA": {
@@ -866,8 +901,8 @@
         "text": "Bem-aventurados os que choram, porque serão consolados."
       },
       "passageB": {
-        "ref": "Salmos 126:5",
-        "text": "Os que semeiam com lágrimas, com júbilo colherão."
+        "ref": "Isaías 61:3",
+        "text": "A ordem aos tristes de Sião é que lhes dêem um ornamento em lugar de cinzas, óleo de alegria em vez de pranto, vestes de louvor ao invés de um espírito angustiado; para que sejam chamados carvalhos de justiça, plantados pelo SENHOR para a sua glória."
       },
       "options": [
         {
@@ -886,17 +921,35 @@
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "serão consolados",
-      "feedbackCorrect": "O Salmo semeia em lágrimas e colhe com alegria; Jesus promete consolo.",
+      "feedbackCorrect": "Isaías troca o pranto por óleo de alegria; Jesus promete consolo a quem chora.",
       "feedbackWrong": {
         "a": "Os dois textos dão futuro ao choro diante de Deus.",
-        "b": "A alegria prometida atravessa a dor, não a ignora."
+        "b": "A alegria prometida vem no lugar do pranto, não ignora a dor."
       },
-      "hint": "Veja o que nasce de semear chorando no Salmo.",
+      "hint": "Veja o que Deus dá em lugar do pranto em Isaías.",
       "learningObjective": "Ligar o choro abençoado à alegria prometida.",
       "evidence": [
         "Mateus 5:3–4",
-        "Salmos 126:5"
-      ]
+        "Isaías 61:3"
+      ],
+      "link": {
+        "a": [
+          "os que choram",
+          "serão consolados",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "óleo de alegria",
+          "Sião",
+          "carvalhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem chora recebe óleo de alegria: Deus troca o pranto por consolo.",
+        "ask": true
+      }
     }
   ]
 }

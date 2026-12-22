@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:3 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:3 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:3 a Isaías 57:15?",
+      "prompt": "Que palavra liga Mateus 5:3 a Isaías 57:15?",
+      "cue": "Que palavra liga Mateus 5:3 a Isaías 57:15?",
       "verseRef": "Mateus 5:2–3",
       "passageText": "E, abrindo a boca, passou a ensiná-los, dizendo: Bem-aventurados os humildes de espírito, porque deles é o reino dos céus.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Sermão começa abençoando quem reconhece a própria pobreza diante de Deus."
+        "ref": "Isaías 57:15",
+        "text": "Porque assim diz o Altíssimo, que habita na eternidade, cujo nome é Santo: Eu habito no lugar alto e santo, mas também estou com o contrito e abatido de espírito, para vivificar o espírito dos abatidos e reviver o coração dos contritos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Reino para quem se basta"
+          "text": "Vivificar: Deus dá vida aos humildes"
         },
         {
           "id": "b",
-          "text": "Reino só para os fortes"
+          "text": "Espírito: a mesma palavra nos dois textos"
         },
         {
           "id": "c",
-          "text": "Reino para quem depende"
+          "text": "Santo: Deus é santo nos dois textos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "humildes de espírito",
-      "feedbackCorrect": "A porta do Reino, no Sermão, é a dependência humilde de Deus.",
+      "feedbackCorrect": "Espírito aparece nos dois textos: humildes de espírito e abatido de espírito.",
       "feedbackWrong": {
-        "a": "Quem se basta não é o abençoado de 5:3.",
-        "b": "A força própria não abre o Sermão; a humildade, sim."
+        "a": "Vivificar está só em Isaías 57:15. Procure a palavra que está nos dois versos.",
+        "c": "Santo está só em Isaías 57:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense na postura interior abençoada.",
-      "learningObjective": "Ligar Mateus 5:3 à dependência de Deus.",
+      "hint": "Procure a palavra que descreve a postura interior.",
+      "learningObjective": "Ligar a humildade de espírito ao olhar de Deus para os abatidos.",
       "evidence": [
-        "Mateus 5:1–3"
-      ]
+        "Mateus 5:3",
+        "Isaías 57:15"
+      ],
+      "link": {
+        "a": [
+          "humildes",
+          "espírito",
+          "reino dos céus"
+        ],
+        "b": [
+          "espírito",
+          "vivificar",
+          "Santo"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Espírito liga os dois: o abatido de espírito que Deus revive."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-02-pobres-de-espirito-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:3",
         "Salmos 34:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "humildes",
+          "reino dos céus",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "quebrantado",
+          "Senhor",
+          "salva"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Humildes e quebrantados: os dois descrevem quem Deus recebe perto de si."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-02-pobres-de-espirito-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:2–3",
         "Lucas 18:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "humildes",
+          "reino dos céus",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "exaltado",
+          "desceu",
+          "sua casa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O humilde da bem-aventurança é o que Jesus diz que será exaltado.",
+        "ask": true
+      }
     }
   ]
 }

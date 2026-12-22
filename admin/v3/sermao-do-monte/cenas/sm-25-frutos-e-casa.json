@@ -351,9 +351,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 7:16 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 7:16 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 7:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 7:16 a Gálatas 5:22?",
+      "prompt": "Que palavra liga Mateus 7:16 a Gálatas 5:22?",
+      "cue": "Que palavra liga Mateus 7:16 a Gálatas 5:22?",
       "verseRef": "Mateus 7:16–17",
       "passageText": "Pelos seus frutos vocês os conhecerão. Por acaso se colhem uvas dos espinheiros ou figos dos abrolhos? Assim, toda árvore boa produz bons frutos, porém uma árvore má produz frutos maus.",
       "passageA": {
@@ -361,36 +361,54 @@
         "text": "Pelos seus frutos vocês os conhecerão. Por acaso se colhem uvas dos espinheiros ou figos dos abrolhos?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No fim do Sermão, o fruto de uma vida revela o que a aparência consegue esconder por um tempo."
+        "ref": "Gálatas 5:22",
+        "text": "Mas o fruto do Espírito é amor, alegria, paz, longanimidade, benignidade, bondade, fidelidade, mansidão e autocontrole."
       },
       "options": [
         {
           "id": "a",
-          "text": "Disfarce prova a árvore"
+          "text": "Espinheiros: só aparece em Mateus 7:16"
         },
         {
           "id": "b",
-          "text": "Aparência esconde para sempre"
+          "text": "Frutos: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Fruto revela a verdade"
+          "text": "Figos: só aparece em Mateus 7:16"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Pelos seus frutos vocês os conhecerão",
-      "feedbackCorrect": "Jesus fecha o Sermão com teste de realidade: tempo, fruto e fundamento.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Pelos seus frutos",
+      "feedbackCorrect": "Frutos aparece nos dois versos: o fruto mostra a árvore, boa ou má.",
       "feedbackWrong": {
-        "a": "Disfarce é casca; fruto é quem a árvore é de verdade.",
-        "b": "O fruto chega e a verdade aparece com ele."
+        "a": "Espinheiros está só em Mateus 7:16. Procure a palavra que está nos dois versos.",
+        "c": "Figos está só em Mateus 7:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que uma estação inteira revela.",
-      "learningObjective": "Ligar frutos à verdade revelada com o tempo.",
+      "hint": "Pense no que a árvore dá e no que ela mostra.",
+      "learningObjective": "Ligar o fruto visível ao caráter de quem vive em Deus.",
       "evidence": [
-        "Mateus 7:16–17"
-      ]
+        "Mateus 7:16",
+        "Gálatas 5:22"
+      ],
+      "link": {
+        "a": [
+          "Pelos seus frutos",
+          "figos",
+          "abrolhos"
+        ],
+        "b": [
+          "fruto do Espírito",
+          "amor, alegria",
+          "mansidão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O fruto que a pessoa mostra revela a árvore, como o fruto do Espírito revela a vida."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-25-frutos-e-casa-01",
@@ -644,7 +662,24 @@
       "evidence": [
         "Mateus 7:24",
         "Tiago 1:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "coloca em prática",
+          "edificou sua casa",
+          "rocha"
+        ],
+        "b": [
+          "não somente ouvintes",
+          "enganando-se",
+          "a si mesmos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Praticar a palavra, e não só ouvi-la, é o que Tiago e Jesus pedem."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-25-frutos-e-casa-01",
@@ -899,7 +934,25 @@
       "evidence": [
         "Mateus 7:24–25",
         "Lucas 6:48"
-      ]
+      ],
+      "link": {
+        "a": [
+          "rocha",
+          "homem prudente",
+          "coloca em prática"
+        ],
+        "b": [
+          "derrubar",
+          "enchente",
+          "semelhante"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A casa na rocha resiste: a enchente vem, mas nada consegue derrubá-la.",
+        "ask": true
+      }
     }
   ]
 }

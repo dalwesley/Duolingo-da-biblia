@@ -379,9 +379,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 32:26 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 32:26 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 32:26 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 32:26 a Gênesis 12:2?",
+      "prompt": "Que palavra liga Gênesis 32:26 a Gênesis 12:2?",
+      "cue": "Que palavra liga Gênesis 32:26 a Gênesis 12:2?",
       "verseRef": "Gênesis 32:26",
       "passageText": "Disse ele: Deixa-me ir, pois já rompeu o dia. Mas Jacó respondeu: Não te deixarei ir, a menos que me abençoes.",
       "passageA": {
@@ -389,36 +389,54 @@
         "text": "Disse ele: Deixa-me ir, pois já rompeu o dia. Mas Jacó respondeu: Não te deixarei ir, a menos que me abençoes."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jacó está sozinho de noite, a caminho do temido reencontro com Esaú."
+        "ref": "Gênesis 12:2",
+        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Jacó desiste ao amanhecer"
+          "text": "Abençoes: Jacó pede a bênção de Deus"
         },
         {
           "id": "b",
-          "text": "Jacó se agarra pela bênção"
+          "text": "Rompeu: o dia começa a clarear"
         },
         {
           "id": "c",
-          "text": "Esaú luta no lugar de Jacó"
+          "text": "Nação: Deus promete fazer um povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Não te deixarei ir, a menos que me abençoes",
-      "feedbackCorrect": "Mesmo ferido, Jacó se agarra ao homem e só o deixará ir se for abençoado.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "a menos que me abençoes",
+      "feedbackCorrect": "Abençoar aparece nos dois textos: Jacó pede a bênção que Deus já prometeu.",
       "feedbackWrong": {
-        "a": "Ele justamente se recusa a soltar ao romper do dia.",
-        "c": "Quem luta junto ao ribeiro é Jacó sozinho, não Esaú."
+        "b": "Rompeu está só em Gênesis 32:26. Procure a palavra que está nos dois textos.",
+        "c": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a exigência que Jacó faz na luta.",
-      "learningObjective": "Ligar a luta à busca da bênção.",
+      "hint": "Procure o que Jacó pede e o que Deus prometeu a Abrão.",
+      "learningObjective": "Ligar o pedido de Jacó à promessa de bênção feita a Abrão.",
       "evidence": [
-        "Gênesis 32:26"
-      ]
+        "Gênesis 32:26",
+        "Gênesis 12:2"
+      ],
+      "link": {
+        "a": [
+          "abençoes",
+          "rompeu o dia",
+          "Deixa-me ir"
+        ],
+        "b": [
+          "abençoarei",
+          "grande nação",
+          "seu nome"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jacó pede bênção, e Deus já tinha prometido abençoar. O mesmo verbo une os textos."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-14-peniel-01",
@@ -648,31 +666,48 @@
       "options": [
         {
           "id": "a",
-          "text": "Luta que termina em bênção"
+          "text": "Jacó lutando contra Esaú"
         },
         {
           "id": "b",
-          "text": "Jacó lutando contra Esaú"
+          "text": "O mesmo adversário: Deus, o anjo"
         },
         {
           "id": "c",
           "text": "Uma luta vencida sem choro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "pois como príncipe lutaste com Deus e com os homens",
-      "feedbackCorrect": "Oseias retoma Jacó lutando com o anjo, prevalecendo e pedindo misericórdia.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "lutaste com Deus e com os homens",
+      "feedbackCorrect": "Gênesis diz que Jacó lutou com Deus; Oseias diz que foi com o anjo: o mesmo adversário.",
       "feedbackWrong": {
-        "b": "O adversário da luta é Deus, não o irmão Esaú.",
-        "c": "Oseias destaca justamente o choro pedindo misericórdia."
+        "a": "Esaú não aparece nos dois textos. Procure quem Jacó enfrenta na noite.",
+        "c": "Choro aparece só em Oseias. Procure quem Jacó enfrenta na noite."
       },
-      "hint": "Compare a luta nos dois textos.",
-      "learningObjective": "Relacionar Peniel à retomada em Oseias.",
+      "hint": "Quem é o adversário de Jacó nos dois textos?",
+      "learningObjective": "Reconhecer o adversário da luta de Jacó nos dois textos.",
       "evidence": [
         "Gênesis 32:28",
         "Oseias 12:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "com Deus",
+          "prevaleceste",
+          "Israel"
+        ],
+        "b": [
+          "com o anjo",
+          "chorou",
+          "misericórdia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gênesis diz que Jacó lutou com Deus; Oseias diz que foi com o anjo."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-14-peniel-01",
@@ -927,7 +962,25 @@
       "evidence": [
         "Gênesis 32:28",
         "Gênesis 35:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não te chamarás",
+          "lutaste",
+          "homens"
+        ],
+        "b": [
+          "não será mais",
+          "Deus disse",
+          "Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus repete a Jacó que o nome antigo acabou e que Israel é o nome novo.",
+        "ask": true
+      }
     }
   ]
 }

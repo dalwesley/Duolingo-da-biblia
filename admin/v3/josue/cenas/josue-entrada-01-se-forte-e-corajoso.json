@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Josué 1:9 comunica que se liga a este contexto",
-      "prompt": "O que Josué 1:9 comunica que se liga a este contexto",
-      "cue": "O que Josué 1:9 comunica que se liga a este contexto",
+      "question": "Que palavra liga Josué 1:9 a Deuteronômio 31:6?",
+      "prompt": "Que palavra liga Josué 1:9 a Deuteronômio 31:6?",
+      "cue": "Que palavra liga Josué 1:9 a Deuteronômio 31:6?",
       "verseRef": "Josué 1:9",
       "passageText": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes; porque o Senhor, teu Deus, está contigo por onde quer que andares.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes; porque o Senhor, teu Deus, está contigo por onde quer que andares."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Josué assume a liderança depois de Moisés e precisa de coragem para guiar o povo."
+        "ref": "Deuteronômio 31:6",
+        "text": "Esforcem-se e sejam corajosos; não temam nem se aterrorizem diante deles, pois o Senhor, seu Deus, está com vocês; Ele não os abandonará nem os deixará."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus está com Josué"
+          "text": "Espantes: não te espantes, diz o Senhor"
         },
         {
           "id": "b",
-          "text": "Josué confia só em si"
+          "text": "Corajoso: sejam corajosos, nos dois versos"
         },
         {
           "id": "c",
-          "text": "A terra já foi conquistada"
+          "text": "Abandonar: Deus não abandona o povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "está contigo por onde quer que andares",
-      "feedbackCorrect": "A coragem de Josué se apoia na promessa de que Deus vai com ele.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Sê forte e corajoso",
+      "feedbackCorrect": "Corajoso aparece nos dois versos: Deus manda ser forte diante da tarefa.",
       "feedbackWrong": {
-        "b": "A força de Josué não vem dele mesmo, e sim de Deus estar junto.",
-        "c": "A terra ainda será herdada; Josué está só começando a missão."
+        "a": "Espantes aparece só em Josué 1:9. Procure a palavra que está nos dois versos.",
+        "c": "Abandonar aparece só em Deuteronômio 31:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a promessa que Deus faz no fim do versículo.",
-      "learningObjective": "Ligar a coragem de Josué à presença prometida de Deus.",
+      "hint": "Veja o que Deus manda Josué ser diante da tarefa.",
+      "learningObjective": "Ligar a coragem de Josué à ordem de Moisés em Deuteronômio.",
       "evidence": [
-        "Josué 1:9"
-      ]
+        "Josué 1:9",
+        "Deuteronômio 31:6"
+      ],
+      "link": {
+        "a": [
+          "corajoso",
+          "não temas",
+          "espantes"
+        ],
+        "b": [
+          "corajosos",
+          "abandonará",
+          "deixará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser corajoso diante da tarefa é a ordem que Moisés repete ao povo."
+      }
     },
     {
       "id": "josue-cam-josue-entrada-01-se-forte-e-corajoso-01",
@@ -606,9 +624,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Josué 1:8 a Salmos 1:2",
-      "prompt": "O que liga Josué 1:8 a Salmos 1:2",
-      "cue": "O que liga Josué 1:8 a Salmos 1:2",
+      "question": "O que liga Josué 1:8 a Deuteronômio 6:7?",
+      "prompt": "O que liga Josué 1:8 a Deuteronômio 6:7?",
+      "cue": "O que liga Josué 1:8 a Deuteronômio 6:7?",
       "verseRef": "Josué 1:8",
       "passageText": "Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido.",
       "passageA": {
@@ -616,8 +634,8 @@
         "text": "Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
       },
       "passageB": {
-        "ref": "Salmos 1:2",
-        "text": "Antes, o seu prazer está na lei do Senhor, e na sua lei medita de dia e de noite."
+        "ref": "Deuteronômio 6:7",
+        "text": "E as inculcarás a teus filhos, e delas falarás assentado em tua casa, e andando pelo caminho, e ao deitar-te, e ao levantar-te."
       },
       "options": [
         {
@@ -626,7 +644,7 @@
         },
         {
           "id": "b",
-          "text": "Meditar na Lei dia e noite"
+          "text": "Falar da Lei o tempo todo"
         },
         {
           "id": "c",
@@ -636,17 +654,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "medita nele dia e noite",
-      "feedbackCorrect": "Josué e o salmista descrevem a mesma prática: viver com a Lei no coração.",
+      "feedbackCorrect": "Dia e noite ligam ao deitar-te: a Lei fica sempre na boca e na casa.",
       "feedbackWrong": {
-        "a": "A força vem de Deus e da sua palavra, não da pessoa sozinha.",
-        "c": "Os dois textos falam de permanecer na palavra, não de fugir."
+        "a": "Própria força não aparece nos dois textos. Procure o que deve estar sempre presente.",
+        "c": "Fugir não aparece nos dois textos. Procure o que se repete no dia e na casa."
       },
-      "hint": "Compare o hábito que os dois textos descrevem.",
-      "learningObjective": "Relacionar a meditação de Josué com a do Salmo 1.",
+      "hint": "Veja quando a Lei deve estar na boca.",
+      "learningObjective": "Ligar a meditação de Josué ao ensino constante em Deuteronômio.",
       "evidence": [
         "Josué 1:8",
-        "Salmos 1:2"
-      ]
+        "Deuteronômio 6:7"
+      ],
+      "link": {
+        "a": [
+          "dia e noite",
+          "Não se afaste",
+          "prosperar"
+        ],
+        "b": [
+          "ao deitar-te",
+          "tua casa",
+          "teus filhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Meditar dia e noite é a mesma Lei lembrada em casa, ao deitar e ao levantar."
+      }
     },
     {
       "id": "josue-pro-josue-entrada-01-se-forte-e-corajoso-01",
@@ -902,7 +937,25 @@
       "evidence": [
         "Josué 1:9",
         "Hebreus 13:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "está contigo",
+          "não temas",
+          "Sê forte"
+        ],
+        "b": [
+          "abandonarei",
+          "avareza",
+          "contentando-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus está com quem vai e não o deixa: a promessa de Hebreus é a mesma.",
+        "ask": true
+      }
     }
   ]
 }

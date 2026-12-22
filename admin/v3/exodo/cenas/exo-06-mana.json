@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 16:4 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 16:4 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 16:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
+      "prompt": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
+      "cue": "Que palavra liga Êxodo 16:4 a Salmos 78:24?",
       "verseRef": "Êxodo 16:4–5",
       "passageText": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não. E acontecerá que, no sexto dia, vocês prepararão o que colherem, e será o dobro do que colhem nos outros dias.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus sustenta o povo livre da fome, ensinando confiança dia a dia."
+        "ref": "Salmos 78:24",
+        "text": "E fez chover maná sobre eles, para que se alimentassem, e lhes deu o cereal do céu."
       },
       "options": [
         {
           "id": "a",
-          "text": "O povo volta ao Egito"
+          "text": "Prova: Deus testa o povo no deserto"
         },
         {
           "id": "b",
-          "text": "O deserto alimenta sozinho"
+          "text": "Chover: Deus faz chover sustento, nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus sustenta a cada dia"
+          "text": "Cereal: o alimento que Deus dá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "colherá diariamente a porção de cada dia",
-      "feedbackCorrect": "Um dia por vez, o povo aprende que seu sustento vem de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "vos farei chover do céu pão",
+      "feedbackCorrect": "Chover aparece nos dois versos: Deus faz chover o sustento do povo.",
       "feedbackWrong": {
-        "a": "Deus sustenta o povo no caminho, sem devolvê-lo à servidão.",
-        "b": "Quem faz chover o pão é Deus, não o deserto por si mesmo."
+        "a": "Prova está só em Êxodo 16:4. Procure a palavra que está nos dois versos.",
+        "c": "Cereal está só em Salmos 78:24. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o ritmo da colheita anunciada por Deus.",
-      "learningObjective": "Ligar o maná ao sustento diário de Deus.",
+      "hint": "Veja o que Deus faz cair do céu.",
+      "learningObjective": "Ligar a chuva de pão do céu de Êxodo ao sustento do salmo.",
       "evidence": [
-        "Êxodo 16:4"
-      ]
+        "Êxodo 16:4",
+        "Salmos 78:24"
+      ],
+      "link": {
+        "a": [
+          "chover",
+          "à prova",
+          "a minha lei"
+        ],
+        "b": [
+          "fez chover",
+          "cereal do céu",
+          "alimentassem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus faz chover o sustento no deserto, e o salmo lembra que ele o deu."
+      }
     },
     {
       "id": "exodo-cam-exo-06-mana-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Êxodo 16:4",
         "Deuteronômio 8:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a minha lei",
+          "à prova",
+          "colherá"
+        ],
+        "b": [
+          "procede da boca",
+          "somente de pão",
+          "homem não viverá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O homem vive do que procede da boca do Senhor, e não só de pão."
+      }
     },
     {
       "id": "exodo-pro-exo-06-mana-01",
@@ -867,9 +902,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Êxodo 16:4 a João 6:31?",
-      "prompt": "O que liga Êxodo 16:4 a João 6:31?",
-      "cue": "O que liga Êxodo 16:4 a João 6:31?",
+      "question": "O que liga Êxodo 16:4 a João 6:51?",
+      "prompt": "O que liga Êxodo 16:4 a João 6:51?",
+      "cue": "O que liga Êxodo 16:4 a João 6:51?",
       "verseRef": "Êxodo 16:4",
       "passageText": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não.",
       "passageA": {
@@ -877,8 +912,8 @@
         "text": "Então, disse o Senhor a Moisés: Eis que vos farei chover do céu pão, e o povo sairá e colherá diariamente a porção de cada dia, para que eu o coloque à prova, a fim de saber se anda segundo a minha lei ou não."
       },
       "passageB": {
-        "ref": "João 6:31",
-        "text": "Nossos pais comeram o maná no deserto, como está escrito: Deu-lhes a comer o pão do céu."
+        "ref": "João 6:51",
+        "text": "Sou o pão vivo que desceu do céu; se alguém comer deste pão viverá eternamente; e o pão que eu darei pela vida do mundo é a minha carne."
       },
       "options": [
         {
@@ -897,17 +932,35 @@
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "Eis que vos farei chover do céu pão",
-      "feedbackCorrect": "A multidão cita o maná, e Jesus se apresenta como o pão verdadeiro.",
+      "feedbackCorrect": "Jesus se apresenta como o pão vivo que desceu do céu, o que o maná anunciava.",
       "feedbackWrong": {
-        "a": "João não promete maná caindo, e sim aponta para Jesus presente.",
+        "a": "João não promete maná caindo, e sim o pão que é Jesus.",
         "b": "Moisés anuncia o pão; quem se apresenta como pão é Jesus."
       },
-      "hint": "Veja quem Jesus diz ser diante da multidão.",
+      "hint": "Veja quem diz ser o pão que desceu do céu.",
       "learningObjective": "Ligar o maná do deserto a Jesus em João.",
       "evidence": [
         "Êxodo 16:4",
-        "João 6:31"
-      ]
+        "João 6:51"
+      ],
+      "link": {
+        "a": [
+          "farei chover",
+          "cada dia",
+          "à prova"
+        ],
+        "b": [
+          "desceu do céu",
+          "viverá eternamente",
+          "vida do mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O pão que Deus fez chover do céu aponta para Jesus, o pão vivo que desceu.",
+        "ask": true
+      }
     }
   ]
 }

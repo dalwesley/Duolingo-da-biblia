@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 18:23 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 18:23 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 18:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 18:23 a Salmos 1:6?",
+      "prompt": "Que palavra liga Gênesis 18:23 a Salmos 1:6?",
+      "cue": "Que palavra liga Gênesis 18:23 a Salmos 1:6?",
       "verseRef": "Gênesis 18:23",
       "passageText": "E Abraão aproximou-se e disse: Você destruirá o justo com o ímpio?",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E Abraão aproximou-se e disse: Você destruirá o justo com o ímpio?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus anuncia juízo sobre Sodoma e Abraão se aproxima para falar com ele."
+        "ref": "Salmos 1:6",
+        "text": "Pois o Senhor conhece o caminho dos justos, mas o caminho dos ímpios será destruído."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abraão intercede pela cidade"
+          "text": "Aproximou: Abraão se aproxima de Deus"
         },
         {
           "id": "b",
-          "text": "Abraão foge de Sodoma"
+          "text": "Justo: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus esconde tudo de Abraão"
+          "text": "Caminho: o caminho dos ímpios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E Abraão aproximou-se e disse",
-      "feedbackCorrect": "Abraão se aproxima de Deus e intercede pela cidade ameaçada de juízo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o justo com o ímpio",
+      "feedbackCorrect": "Justo aparece nos dois versos: Deus conhece o caminho do justo e separa o ímpio.",
       "feedbackWrong": {
-        "b": "Abraão permanece diante do Senhor, não foge da cidade.",
-        "c": "Deus justamente revela a Abraão o que está para fazer."
+        "a": "Aproximou está só em Gênesis 18:23. Procure a palavra que está nos dois versos.",
+        "c": "Caminho está só em Salmos 1:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Abraão faz diante da notícia.",
-      "learningObjective": "Ligar o anúncio do juízo à intercessão.",
+      "hint": "Veja quem Abraão defende na pergunta.",
+      "learningObjective": "Ligar a pergunta de Abraão sobre o justo ao caminho que Deus conhece.",
       "evidence": [
-        "Gênesis 18:23"
-      ]
+        "Gênesis 18:23",
+        "Salmos 1:6"
+      ],
+      "link": {
+        "a": [
+          "justo",
+          "destruirá",
+          "aproximou"
+        ],
+        "b": [
+          "justos",
+          "conhece",
+          "caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abraão pergunta sobre o justo, e o salmo diz que Deus conhece o caminho do justo."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-07-sodoma-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 18:25",
         "Tiago 5:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Longe de Ti",
+          "o ímpio",
+          "o Juiz"
+        ],
+        "b": [
+          "A súplica",
+          "curados",
+          "poderosa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abraão suplica a Deus pela cidade, e Tiago diz que a súplica do justo é poderosa."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-07-sodoma-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 18:32",
         "Ezequiel 22:30"
-      ]
+      ],
+      "link": {
+        "a": [
+          "amor dos dez",
+          "Não se ire",
+          "Disse ainda Abraão"
+        ],
+        "b": [
+          "defendesse o muro",
+          "ninguém encontrei",
+          "um homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abraão pede por dez; Deus procura um homem para a brecha e não o acha.",
+        "ask": true
+      }
     }
   ]
 }

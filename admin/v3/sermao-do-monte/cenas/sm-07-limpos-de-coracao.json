@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:8 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:8 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:8 a Salmos 73:1?",
+      "prompt": "Que palavra liga Mateus 5:8 a Salmos 73:1?",
+      "cue": "Que palavra liga Mateus 5:8 a Salmos 73:1?",
       "verseRef": "Mateus 5:7–8",
       "passageText": "Bem-aventurados os misericordiosos, porque alcançarão misericórdia. Bem-aventurados os puros de coração, pois verão a Deus.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Bem-aventurados os puros de coração, pois verão a Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de mudar a aparência, Deus transforma primeiro o interior da pessoa."
+        "ref": "Salmos 73:1",
+        "text": "Certamente, Deus é bom para Israel, para aqueles que têm um coração puro."
       },
       "options": [
         {
           "id": "a",
-          "text": "Coração não importa para Deus"
+          "text": "Verão: Deus é visto nos dois textos"
         },
         {
           "id": "b",
-          "text": "Deus transforma primeiro o interior"
+          "text": "Puros: a mesma raiz de puro nos dois textos"
         },
         {
           "id": "c",
-          "text": "Aparência vale mais que interior"
+          "text": "Israel: o povo de Israel aparece em Mateus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "puros de coração",
-      "feedbackCorrect": "Jesus põe o coração no centro: é ali que a vida do Reino começa.",
+      "feedbackCorrect": "Puros aparece nos dois textos: quem tem coração puro é favorecido por Deus.",
       "feedbackWrong": {
-        "a": "O coração puro é justamente o que Deus valoriza aqui.",
-        "c": "A bem-aventurança é sobre o coração, não a imagem."
+        "a": "Verão está só em Mateus 5:8. Procure a palavra que está nos dois versos.",
+        "c": "Israel está só em Salmos 73:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde Jesus localiza a pureza abençoada.",
-      "learningObjective": "Ligar pureza à transformação interior.",
+      "hint": "Veja a qualidade do coração de quem vê a Deus.",
+      "learningObjective": "Ligar os puros de coração de Mateus 5:8 ao coração puro do Salmo.",
       "evidence": [
-        "Mateus 5:7–8"
-      ]
+        "Mateus 5:8",
+        "Salmos 73:1"
+      ],
+      "link": {
+        "a": [
+          "puros",
+          "verão",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "puro",
+          "bom",
+          "Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os puros de coração são os que Deus favorece e os que veem a Deus."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-07-limpos-de-coracao-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:8",
         "Salmos 24:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "puros",
+          "verão",
+          "coração"
+        ],
+        "b": [
+          "limpo de mãos",
+          "falsidade",
+          "jura"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Puro e limpo: os dois descrevem o coração que se apresenta diante de Deus."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-07-limpos-de-coracao-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:7–8",
         "Salmos 51:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "coração",
+          "verão a Deus",
+          "Bem-aventurados"
+        ],
+        "b": [
+          "Cria em mim",
+          "renova",
+          "inabalável"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O coração puro de Mateus 5:8 é obra de Deus: é ele quem cria o coração puro.",
+        "ask": true
+      }
     }
   ]
 }

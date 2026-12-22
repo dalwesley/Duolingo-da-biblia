@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 42:9 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 42:9 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 42:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 42:9 a Josué 2:2?",
+      "prompt": "Que palavra liga Gênesis 42:9 a Josué 2:2?",
+      "cue": "Que palavra liga Gênesis 42:9 a Josué 2:2?",
       "verseRef": "Gênesis 42:9",
       "passageText": "Então, José se lembrou dos sonhos que tivera a respeito deles e disse: Vocês são espiões e vieram para examinar os pontos fracos da terra.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Então, José se lembrou dos sonhos que tivera a respeito deles e disse: Vocês são espiões e vieram para examinar os pontos fracos da terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os irmãos se prostram diante de José sem saber quem ele é."
+        "ref": "Josué 2:2",
+        "text": "Então, o rei de Jericó recebeu a notícia, dizendo: \"Esta noite, vieram aqui alguns homens dos filhos de Israel para espiar a terra.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "José esquece o que lhe fizeram"
+          "text": "Espiar: homens são vistos como espiões"
         },
         {
           "id": "b",
-          "text": "Os irmãos reconhecem o governador"
+          "text": "Sonhos: José se lembra deles"
         },
         {
           "id": "c",
-          "text": "José lembra dos sonhos antigos"
+          "text": "Rei: o rei de Jericó recebe a notícia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "José se lembrou dos sonhos que tivera a respeito deles",
-      "feedbackCorrect": "Ao vê-los prostrados, José se lembra dos sonhos que tivera sobre eles.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Vocês são espiões",
+      "feedbackCorrect": "Espiões e espiar vêm da mesma ideia: homens acusados de olhar a terra.",
       "feedbackWrong": {
-        "a": "A lembrança dos sonhos mostra que ele não esqueceu.",
-        "b": "Eles justamente não o reconhecem como governador."
+        "b": "Sonhos está só em Gênesis 42:9. Procure a palavra que está nos dois textos.",
+        "c": "Rei está só em Josué 2:2. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a lembrança que o gesto desperta.",
-      "learningObjective": "Ligar a prostração à lembrança dos sonhos.",
+      "hint": "Procure o que os homens estão fazendo na terra nos dois textos.",
+      "learningObjective": "Ligar a acusação de espionagem contra os irmãos à espionagem em Jericó.",
       "evidence": [
-        "Gênesis 42:9"
-      ]
+        "Gênesis 42:9",
+        "Josué 2:2"
+      ],
+      "link": {
+        "a": [
+          "espiões",
+          "se lembrou",
+          "sonhos"
+        ],
+        "b": [
+          "espiar",
+          "rei de Jericó",
+          "filhos de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "José acusa os irmãos de espiões; em Josué, homens vêm espiar a terra de Jericó."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-18-irmaos-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 42:21",
         "Gênesis 45:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "somos culpados",
+          "não o atendemos",
+          "nosso irmão"
+        ],
+        "b": [
+          "não fiquem tristes",
+          "Deus me enviou",
+          "preservação da vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "José tranquiliza os irmãos culpados: a culpa antiga não fica sem perdão adiante."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-18-irmaos-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 42:6",
         "Atos 7:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "prostraram",
+          "governador daquela terra",
+          "vendia"
+        ],
+        "b": [
+          "se fez reconhecer",
+          "segunda vez",
+          "revelada a Faraó"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os irmãos se prostram sem reconhecer José; na segunda vez, ele se faz reconhecer.",
+        "ask": true
+      }
     }
   ]
 }

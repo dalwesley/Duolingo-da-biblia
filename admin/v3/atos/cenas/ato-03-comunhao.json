@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 2:44 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 2:44 comunica que se liga a este contexto?",
-      "cue": "O que Atos 2:44 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 2:44 a Atos 4:32?",
+      "prompt": "Que palavra liga Atos 2:44 a Atos 4:32?",
+      "cue": "Que palavra liga Atos 2:44 a Atos 4:32?",
       "verseRef": "Atos 2:44",
       "passageText": "Todos os que criam estavam juntos e tinham tudo em comum.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Todos os que criam estavam juntos e tinham tudo em comum."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os que criam viviam juntos e partilhavam o que tinham."
+        "ref": "Atos 4:32",
+        "text": "A multidão dos que criam era de um só coração e de uma só alma; ninguém considerava exclusivamente sua nem uma das coisas que possuía, mas tudo, entre eles, lhes era comum."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cada um isolado de todos"
+          "text": "Juntos: a palavra que está nos dois versos"
         },
         {
           "id": "b",
-          "text": "Fé sem nenhuma partilha"
+          "text": "Comum: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Vida e bens em comum"
+          "text": "Possuía: a palavra que está nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tinham tudo em comum",
-      "feedbackCorrect": "Estar juntos e ter tudo em comum marcava a comunidade.",
+      "feedbackCorrect": "Comum aparece nos dois versos: os que creem partilham o que têm.",
       "feedbackWrong": {
-        "a": "O texto diz que estavam juntos, não isolados.",
-        "b": "A fé deles se mostrava também na partilha."
+        "a": "Juntos está só em Atos 2:44. Procure a palavra que está nos dois versos.",
+        "c": "Possuía está só em Atos 4:32. Procure a palavra que está nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar o versículo à vida partilhada.",
+      "hint": "Veja o que os que creem têm em comum.",
+      "learningObjective": "Ligar a vida em comum da igreja à partilha de Atos 4.",
       "evidence": [
-        "Atos 2:44"
-      ]
+        "Atos 2:44",
+        "Atos 4:32"
+      ],
+      "link": {
+        "a": [
+          "comum",
+          "estavam juntos",
+          "os que criam"
+        ],
+        "b": [
+          "comum",
+          "ninguém considerava",
+          "possuía"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os que creem têm tudo em comum, e Atos 4 mostra essa partilha."
+      }
     },
     {
       "id": "atos-cam-ato-03-comunhao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 2:42",
         "Hebreus 10:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "comunhão",
+          "doutrina dos apóstolos",
+          "orações"
+        ],
+        "b": [
+          "nos reunir",
+          "Dia se aproxima",
+          "costume de alguns"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Viver a comunhão é não deixar de se reunir, como manda Hebreus 10:25."
+      }
     },
     {
       "id": "atos-pro-ato-03-comunhao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 2:44–45",
         "João 13:35"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tudo em comum",
+          "propriedades e bens",
+          "estavam juntos"
+        ],
+        "b": [
+          "amor",
+          "saberão",
+          "meus discípulos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Partilhar tudo em comum é o amor que mostra quem são os discípulos.",
+        "ask": true
+      }
     }
   ]
 }

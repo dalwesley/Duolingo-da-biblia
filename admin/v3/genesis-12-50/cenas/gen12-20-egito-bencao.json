@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 46:4 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 46:4 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 46:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 46:4 a Êxodo 3:8?",
+      "prompt": "Que palavra liga Gênesis 46:4 a Êxodo 3:8?",
+      "cue": "Que palavra liga Gênesis 46:4 a Êxodo 3:8?",
       "verseRef": "Gênesis 46:4",
       "passageText": "E descerei contigo ao Egito, e certamente te farei voltar a subir; a mão de José fechará os teus olhos.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "E descerei contigo ao Egito, e certamente te farei voltar a subir; a mão de José fechará os teus olhos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jacó é idoso e teme descer ao Egito para não mais voltar de lá."
+        "ref": "Êxodo 3:8",
+        "text": "Portanto, desci para livrá-lo das mãos dos egípcios e para fazê-lo subir daquela terra a uma terra boa e ampla, uma terra que mana leite e mel, ao lugar dos cananeus, dos heteus, dos amorreus, dos ferezeus, dos heveus e dos jebuseus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus descerá e trará de volta"
+          "text": "Subir: Deus fará o povo voltar à terra"
         },
         {
           "id": "b",
-          "text": "O Egito será a sepultura final"
+          "text": "Fechará: José cuida do pai na morte"
         },
         {
           "id": "c",
-          "text": "Jacó descerá sozinho e esquecido"
+          "text": "Olhos: Jacó vê a morte chegar"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "descerei contigo ao Egito, e certamente te farei voltar a subir",
-      "feedbackCorrect": "Deus promete companhia na descida e um retorno futuro para seu povo.",
+      "evidenceSpan": "te farei voltar a subir",
+      "feedbackCorrect": "Subir aparece nos dois textos: Deus promete tirar o povo daquela terra.",
       "feedbackWrong": {
-        "b": "Seus ossos voltam, e o povo subirá no tempo de Deus.",
-        "c": "A promessa é justamente de companhia na ida ao Egito."
+        "b": "Fechará está só em Gênesis 46:4. Procure a palavra que está nos dois textos.",
+        "c": "Olhos está só em Gênesis 46:4. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a companhia prometida para a viagem.",
-      "learningObjective": "Ligar a descida ao Egito à presença de Deus.",
+      "hint": "Veja para onde Deus promete levar o povo.",
+      "learningObjective": "Ligar a promessa de subir do Egito ao êxodo anunciado em Êxodo.",
       "evidence": [
-        "Gênesis 46:4"
-      ]
+        "Gênesis 46:4",
+        "Êxodo 3:8"
+      ],
+      "link": {
+        "a": [
+          "voltar a subir",
+          "fechará",
+          "olhos"
+        ],
+        "b": [
+          "subir daquela terra",
+          "leite e mel",
+          "cananeus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete subir com Jacó; em Êxodo ele desce para tirar o povo daquela terra."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-20-egito-bencao-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Gênesis 46:3",
         "Êxodo 1:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "grande nação",
+          "não temas",
+          "Eu sou Deus"
+        ],
+        "b": [
+          "multiplicaram-se",
+          "filhos de Israel",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete fazer uma grande nação, e Êxodo mostra o povo multiplicado no Egito."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-20-egito-bencao-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Gênesis 50:24",
         "Hebreus 11:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os fará subir",
+          "prometeu a Abraão",
+          "Deus certamente"
+        ],
+        "b": [
+          "êxodo dos filhos",
+          "deu ordens",
+          "seus ossos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de subir da terra se cumpre no êxodo que José antecipa pela fé.",
+        "ask": true
+      }
     }
   ]
 }

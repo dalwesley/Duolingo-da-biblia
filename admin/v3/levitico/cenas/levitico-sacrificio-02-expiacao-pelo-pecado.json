@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Levítico 16:10 comunica que se liga a este contexto?",
-      "prompt": "O que Levítico 16:10 comunica que se liga a este contexto?",
-      "cue": "O que Levítico 16:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
+      "prompt": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
+      "cue": "Que palavra liga Levítico 16:10 a Mateus 4:1?",
       "verseRef": "Levítico 16:10",
       "passageText": "Mas o bode sobre o qual cair a sorte para ser o bode expiatório será apresentado vivo diante do Senhor, para fazer expiação por meio dele e enviado ao deserto como bode expiatório.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Mas o bode sobre o qual cair a sorte para ser o bode expiatório será apresentado vivo diante do Senhor, para fazer expiação por meio dele e enviado ao deserto como bode expiatório."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um bode era apresentado vivo e depois enviado ao deserto."
+        "ref": "Mateus 4:1",
+        "text": "Então, Jesus foi conduzido pelo Espírito ao deserto, a fim de ser tentado pelo diabo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Dois bodes mortos no altar"
+          "text": "Bode: só aparece em Levítico 16:10"
         },
         {
           "id": "b",
-          "text": "Perdão sem nenhum bode"
+          "text": "Deserto: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "O bode vivo enviado fora"
+          "text": "Espírito: só aparece em Mateus 4:1"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "será apresentado vivo diante do Senhor",
-      "feedbackCorrect": "Um bode era apresentado vivo e depois enviado ao deserto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "enviado ao deserto como bode expiatório",
+      "feedbackCorrect": "Deserto aparece nos dois versos: o bode era enviado ao deserto, e Jesus foi conduzido até lá.",
       "feedbackWrong": {
-        "a": "Apenas um caminho incluía bode vivo enviado ao deserto.",
-        "b": "Os bodes estão no centro do que o texto apresenta."
+        "a": "Bode está só em Levítico 16:10. Procure a palavra que está nos dois versos.",
+        "c": "Espírito está só em Mateus 4:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja se esse bode era morto ou apresentado vivo.",
-      "learningObjective": "Ligar Levítico 16:10 ao bode vivo enviado.",
+      "hint": "Pense para onde o bode era enviado.",
+      "learningObjective": "Ligar o bode enviado ao deserto à entrada de Jesus no deserto.",
       "evidence": [
-        "Levítico 16:10"
-      ]
+        "Levítico 16:10",
+        "Mateus 4:1"
+      ],
+      "link": {
+        "a": [
+          "deserto",
+          "bode",
+          "vivo"
+        ],
+        "b": [
+          "deserto",
+          "Espírito",
+          "tentado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O bode era enviado ao deserto; Jesus também foi conduzido ao deserto."
+      }
     },
     {
       "id": "levitico-cam-levitico-sacrificio-02-expiacao-pelo-pecado-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Levítico 16:10",
         "Hebreus 9:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "diante do Senhor",
+          "sorte",
+          "vivo"
+        ],
+        "b": [
+          "sumo sacerdote",
+          "não sem sangue",
+          "pecados de ignorância"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Apresentado diante do Senhor, como o sumo sacerdote que entra uma vez por ano com sangue."
+      }
     },
     {
       "id": "levitico-pro-levitico-sacrificio-02-expiacao-pelo-pecado-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Levítico 16:11",
         "Hebreus 9:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fará expiação",
+          "novilho",
+          "imolará"
+        ],
+        "b": [
+          "redenção eterna",
+          "próprio sangue",
+          "Santo dos Santos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Arão faz expiação ano após ano; Cristo obtém redenção eterna de uma vez.",
+        "ask": true
+      }
     }
   ]
 }

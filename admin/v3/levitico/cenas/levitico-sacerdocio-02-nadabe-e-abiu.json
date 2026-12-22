@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Levítico 10:1 comunica que se liga a este contexto?",
-      "prompt": "O que Levítico 10:1 comunica que se liga a este contexto?",
-      "cue": "O que Levítico 10:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Levítico 10:1 a Números 3:4?",
+      "prompt": "Que palavra liga Levítico 10:1 a Números 3:4?",
+      "cue": "Que palavra liga Levítico 10:1 a Números 3:4?",
       "verseRef": "Levítico 10:1–2",
       "passageText": "E os filhos de Arão, Nadabe e Abiú, tomaram cada um o seu incensário, colocaram fogo neles, puseram incenso sobre este e trouxeram fogo estranho diante do Senhor, o que Ele não lhes havia ordenado. E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E os filhos de Arão, Nadabe e Abiú, tomaram cada um o seu incensário, colocaram fogo neles, puseram incenso sobre este e trouxeram fogo estranho diante do Senhor, o que Ele não lhes havia ordenado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Eles agiram sem que o Senhor lhes tivesse ordenado."
+        "ref": "Números 3:4",
+        "text": "Mas Nadabe e Abiú morreram perante o Senhor quando ofereceram fogo estranho perante o Senhor no deserto do Sinai e não tiveram filhos; porém Eleazar e Itamar oficiaram como sacerdotes diante de Arão, seu pai."
       },
       "options": [
         {
           "id": "a",
-          "text": "Incenso oferecido por estrangeiros"
+          "text": "Incensário: só aparece em Levítico 10:1"
         },
         {
           "id": "b",
-          "text": "Fogo sem ordem do Senhor"
+          "text": "Fogo: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "Um novo rito aprovado por Deus"
+          "text": "Deserto: só aparece em Números 3:4"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o que Ele não lhes havia ordenado",
-      "feedbackCorrect": "O fogo era estranho porque veio sem ordem do Senhor.",
+      "evidenceSpan": "trouxeram fogo estranho diante do Senhor",
+      "feedbackCorrect": "Fogo aparece nos dois versos: os filhos de Arão trouxeram fogo que o Senhor não ordenou.",
       "feedbackWrong": {
-        "a": "Quem traz são filhos de Arão, não estrangeiros.",
-        "c": "O texto diz que ele não havia ordenado aquilo."
+        "a": "Incensário está só em Levítico 10:1. Procure a palavra que está nos dois versos.",
+        "c": "Deserto está só em Números 3:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o Senhor não tinha feito.",
-      "learningObjective": "Ligar o fogo estranho à falta de ordem.",
+      "hint": "Procure o que foi trazido diante do Senhor.",
+      "learningObjective": "Ligar o fogo estranho de Nadabe e Abiú ao fogo que não foi ordenado.",
       "evidence": [
-        "Levítico 10:1–2"
-      ]
+        "Levítico 10:1",
+        "Números 3:4"
+      ],
+      "link": {
+        "a": [
+          "fogo estranho",
+          "incensário",
+          "ordenado"
+        ],
+        "b": [
+          "fogo estranho",
+          "Itamar",
+          "deserto do Sinai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nadabe e Abiú ofereceram fogo estranho, algo que o Senhor não tinha ordenado."
+      }
     },
     {
       "id": "levitico-cam-levitico-sacerdocio-02-nadabe-e-abiu-01",
@@ -665,7 +683,24 @@
       "evidence": [
         "Levítico 10:2",
         "Números 16:35"
-      ]
+      ],
+      "link": {
+        "a": [
+          "consumiu",
+          "morreram",
+          "perante o Senhor"
+        ],
+        "b": [
+          "ofereciam o incenso",
+          "duzentos",
+          "cinquenta"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nos dois casos o fogo do Senhor consumiu quem ofereceu incenso."
+      }
     },
     {
       "id": "levitico-pro-levitico-sacerdocio-02-nadabe-e-abiu-01",
@@ -880,9 +915,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Levítico 10:2 a Hebreus 12:29?",
-      "prompt": "O que liga Levítico 10:2 a Hebreus 12:29?",
-      "cue": "O que liga Levítico 10:2 a Hebreus 12:29?",
+      "question": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
+      "prompt": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
+      "cue": "O que liga Levítico 10:2 a Hebreus 12:28-29?",
       "verseRef": "Levítico 10:2",
       "passageText": "E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor.",
       "passageA": {
@@ -890,8 +925,8 @@
         "text": "E saiu fogo da presença do Senhor e os consumiu; e assim morreram perante o Senhor."
       },
       "passageB": {
-        "ref": "Hebreus 12:29",
-        "text": "Porque o nosso Deus é fogo que consome."
+        "ref": "Hebreus 12:28-29",
+        "text": "Portanto, recebendo um reino inabalável, mantenhamos a graça pela qual sirvamos a Deus de forma agradável, com reverência e santo temor. Porque o nosso Deus é fogo que consome."
       },
       "options": [
         {
@@ -919,8 +954,26 @@
       "learningObjective": "Ligar o juízo em Levítico ao Deus consumidor.",
       "evidence": [
         "Levítico 10:2",
-        "Hebreus 12:29"
-      ]
+        "Hebreus 12:28-29"
+      ],
+      "link": {
+        "a": [
+          "presença do Senhor",
+          "morreram",
+          "saiu"
+        ],
+        "b": [
+          "fogo que consome",
+          "reino inabalável",
+          "graça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A presença do Senhor que consumiu Nadabe e Abiú é o Deus que é fogo que consome.",
+        "ask": true
+      }
     }
   ]
 }

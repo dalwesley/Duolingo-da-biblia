@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Josué 2:11 comunica que se liga a este contexto",
-      "prompt": "O que Josué 2:11 comunica que se liga a este contexto",
-      "cue": "O que Josué 2:11 comunica que se liga a este contexto",
+      "question": "Que palavra liga Josué 2:11 a Deuteronômio 4:39?",
+      "prompt": "Que palavra liga Josué 2:11 a Deuteronômio 4:39?",
+      "cue": "Que palavra liga Josué 2:11 a Deuteronômio 4:39?",
       "verseRef": "Josué 2:11",
       "passageText": "Ouvindo isso, nosso coração desmaiou e não há ânimo algum em nós por causa da vossa presença; pois o Senhor, o vosso Deus, é Deus acima nos céus e embaixo na terra.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Ouvindo isso, nosso coração desmaiou e não há ânimo algum em nós por causa da vossa presença; pois o Senhor, o vosso Deus, é Deus acima nos céus e embaixo na terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Em Jericó, o povo está sem ânimo diante do Deus de Israel."
+        "ref": "Deuteronômio 4:39",
+        "text": "Sabe hoje e reflete em teu coração que só o Senhor é Deus no céu acima e na terra abaixo; não há outro."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jericó confia nas muralhas"
+          "text": "Desmaiou: o coração cai diante do medo"
         },
         {
           "id": "b",
-          "text": "O Senhor é Deus universal"
+          "text": "Ânimo: falta coragem a Jericó"
         },
         {
           "id": "c",
-          "text": "Israel vence pela própria força"
+          "text": "Deus: só o Senhor é Deus, nos dois versos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é Deus acima nos céus e embaixo na terra",
-      "feedbackCorrect": "Raabe confessa um Deus que reina nos céus e na terra, não só em Israel.",
+      "feedbackCorrect": "Deus aparece nos dois versos: só o Senhor é Deus em cima e embaixo.",
       "feedbackWrong": {
-        "a": "O coração de Jericó desmaiou; não há confiança nas muralhas aqui.",
-        "c": "Quem age na fala de Raabe é o Senhor, e não a força de Israel."
+        "a": "Desmaiou aparece só em Josué 2:11. Procure a palavra que está nos dois versos.",
+        "b": "Ânimo aparece só em Josué 2:11. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja até onde vai o reinado que Raabe confessa.",
-      "learningObjective": "Ligar a confissão de Raabe ao alcance universal de Deus.",
+      "hint": "Veja quem é Deus em cima e embaixo.",
+      "learningObjective": "Ligar o medo de Jericó ao único Deus, que reina em cima e embaixo.",
       "evidence": [
-        "Josué 2:11"
-      ]
+        "Josué 2:11",
+        "Deuteronômio 4:39"
+      ],
+      "link": {
+        "a": [
+          "Deus",
+          "ânimo",
+          "desmaiou"
+        ],
+        "b": [
+          "Deus",
+          "só o Senhor",
+          "não há outro"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor é Deus em cima e embaixo, e por isso Jericó perde o ânimo diante dele."
+      }
     },
     {
       "id": "josue-cam-josue-entrada-02-raabe-e-os-espias-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "Josué 2:11",
         "Hebreus 11:31"
-      ]
+      ],
+      "link": {
+        "a": [
+          "acima nos céus",
+          "desmaiou",
+          "ânimo"
+        ],
+        "b": [
+          "Pela fé",
+          "espiões",
+          "em paz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Raabe reconhece o Deus dos céus e da terra; é essa fé que a salva, diz Hebreus."
+      }
     },
     {
       "id": "josue-pro-josue-entrada-02-raabe-e-os-espias-01",
@@ -862,9 +897,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Josué 2:9 a Mateus 1:5",
-      "prompt": "O que liga Josué 2:9 a Mateus 1:5",
-      "cue": "O que liga Josué 2:9 a Mateus 1:5",
+      "question": "O que liga Josué 2:9 a Josué 6:25?",
+      "prompt": "O que liga Josué 2:9 a Josué 6:25?",
+      "cue": "O que liga Josué 2:9 a Josué 6:25?",
       "verseRef": "Josué 2:9",
       "passageText": "E disse aos homens: Bem sei que o Senhor vos deu esta terra, e que o pavor que infundis caiu sobre nós, e que todos os moradores da terra estão desmaiados.",
       "passageA": {
@@ -872,37 +907,55 @@
         "text": "E disse aos homens: Bem sei que o Senhor vos deu esta terra, e que o pavor que infundis caiu sobre nós, e que todos os moradores da terra estão desmaiados."
       },
       "passageB": {
-        "ref": "Mateus 1:5",
-        "text": "Salmon gerou de Raabe a Boaz; este, de Rute, gerou a Obede; e Obede gerou a Jessé;"
+        "ref": "Josué 6:25",
+        "text": "Assim, Josué preservou a vida da prostituta Raabe, sua família e tudo o que tinha; e ela habitou no meio de Israel até o dia de hoje, porque escondeu os mensageiros que Josué enviou a espiar Jericó."
       },
       "options": [
         {
           "id": "a",
-          "text": "Espias na genealogia de Jesus"
+          "text": "Espias: a missão deles termina ali"
         },
         {
           "id": "b",
-          "text": "Jericó no centro da promessa"
+          "text": "Jericó: fica de fora da promessa"
         },
         {
           "id": "c",
-          "text": "Raabe na família de Jesus"
+          "text": "Promessa: terra dada a quem acolhe"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Bem sei que o Senhor vos deu esta terra",
-      "feedbackCorrect": "A mulher que creu em Jericó aparece na genealogia do Salvador.",
+      "evidenceSpan": "o Senhor vos deu esta terra",
+      "feedbackCorrect": "A terra prometida chega a Raabe, que vive no meio de Israel.",
       "feedbackWrong": {
-        "a": "Quem Mateus nomeia é Raabe, e não os espias que ela escondeu.",
-        "b": "Mateus cita Raabe entre os antepassados, não Jericó como centro."
+        "a": "Espias não liga os dois textos. Procure o que Deus dá e o que se cumpre.",
+        "b": "Jericó não é deixada de fora: procure a promessa que chega a alguém."
       },
-      "hint": "Veja quem Mateus nomeia na genealogia.",
-      "learningObjective": "Ligar a fé de Raabe ao seu lugar na história de Jesus.",
+      "hint": "Veja o que Deus disse que daria e o que aconteceu depois.",
+      "learningObjective": "Ligar a terra que Deus dá à acolhida de Raabe no meio de Israel.",
       "evidence": [
         "Josué 2:9",
-        "Mateus 1:5"
-      ]
+        "Josué 6:25"
+      ],
+      "link": {
+        "a": [
+          "esta terra",
+          "pavor",
+          "desmaiados"
+        ],
+        "b": [
+          "meio de Israel",
+          "sua família",
+          "dia de hoje"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra que Deus deu chega a Raabe, que vive no meio de Israel.",
+        "ask": true
+      }
     }
   ]
 }

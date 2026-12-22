@@ -369,9 +369,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 9:17 comunica que se liga a este contexto?",
-      "prompt": "O que Números 9:17 comunica que se liga a este contexto?",
-      "cue": "O que Números 9:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Números 9:17 a Neemias 9:19?",
+      "prompt": "Que palavra liga Números 9:17 a Neemias 9:19?",
+      "cue": "Que palavra liga Números 9:17 a Neemias 9:19?",
       "verseRef": "Números 9:17",
       "passageText": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento.",
       "passageA": {
@@ -379,36 +379,54 @@
         "text": "Sempre que a nuvem se erguia sobre a tenda, os filhos de Israel partiam. No local onde a nuvem parava, ali os filhos de Israel armavam o seu acampamento."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus guia quando o povo deve partir ou parar."
+        "ref": "Neemias 9:19",
+        "text": "Contudo, pela grandeza das Tuas misericórdias, não os deixaste no deserto: a coluna de nuvem nunca se afastou deles durante o dia, para guiá-los pelo caminho, nem a coluna de fogo à noite, para lhes alumiar e mostrar o caminho que deviam seguir."
       },
       "options": [
         {
           "id": "a",
-          "text": "A tenda anda sozinha"
+          "text": "Tenda: só aparece em Números 9:17"
         },
         {
           "id": "b",
-          "text": "Deus guia o caminho"
+          "text": "Nuvem: a mesma palavra nos dois versículos"
         },
         {
           "id": "c",
-          "text": "O povo decide sozinho"
+          "text": "Caminho: só aparece em Neemias 9:19"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Sempre que a nuvem se erguia sobre a tenda",
-      "feedbackCorrect": "A nuvem marca partida e parada: Deus guia o caminho do povo.",
+      "feedbackCorrect": "Nuvem aparece nos dois versos: a coluna de nuvem guiava o povo pelo caminho.",
       "feedbackWrong": {
-        "a": "Quem se move é o povo, guiado pela nuvem de Deus.",
-        "c": "O povo se move conforme a nuvem, não por decisão própria."
+        "a": "Tenda está só em Números 9:17. Procure a palavra que está nos dois versos.",
+        "c": "Caminho está só em Neemias 9:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem marca a partida e a parada.",
-      "learningObjective": "Ligar a nuvem à direção de Deus no caminho.",
+      "hint": "Veja o que se move junto com o povo.",
+      "learningObjective": "Ligar a nuvem que marca a partida e a parada à nuvem que guia o povo.",
       "evidence": [
-        "Números 9:17"
-      ]
+        "Números 9:17",
+        "Neemias 9:19"
+      ],
+      "link": {
+        "a": [
+          "nuvem",
+          "tenda",
+          "acampamento"
+        ],
+        "b": [
+          "nuvem",
+          "guiá-los",
+          "caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A nuvem que marcava a partida também guiava o povo pelo caminho."
+      }
     },
     {
       "id": "numeros-cam-numeros-partida-01-o-censo-do-povo-01",
@@ -662,7 +680,24 @@
       "evidence": [
         "Números 9:17",
         "Êxodo 40:36"
-      ]
+      ],
+      "link": {
+        "a": [
+          "partiam",
+          "erguia",
+          "acampamento"
+        ],
+        "b": [
+          "prosseguiam",
+          "tabernáculo",
+          "filhos de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Partir e prosseguir dizem a mesma coisa: o povo sai quando a nuvem se move."
+      }
     },
     {
       "id": "numeros-pro-numeros-partida-01-o-censo-do-povo-01",
@@ -917,7 +952,25 @@
       "evidence": [
         "Números 9:18",
         "1 Coríntios 10:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sobre o tabernáculo",
+          "mandado do Senhor",
+          "todos os dias"
+        ],
+        "b": [
+          "sob a nuvem",
+          "nossos pais",
+          "ignorantes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A nuvem sobre o tabernáculo cobria o povo; Paulo diz que os pais estiveram sob essa nuvem.",
+        "ask": true
+      }
     }
   ]
 }

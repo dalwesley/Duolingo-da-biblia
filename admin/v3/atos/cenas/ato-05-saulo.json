@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 9:15 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 9:15 comunica que se liga a este contexto?",
-      "cue": "O que Atos 9:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 9:15 a Atos 22:21?",
+      "prompt": "Que palavra liga Atos 9:15 a Atos 22:21?",
+      "cue": "Que palavra liga Atos 9:15 a Atos 22:21?",
       "verseRef": "Atos 9:15",
       "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Saulo perseguia os discípulos e foi encontrado pelo Senhor."
+        "ref": "Atos 22:21",
+        "text": "E Ele me disse: Vai, porque eu te enviarei para longe, aos gentios."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um inimigo sem nenhuma esperança"
+          "text": "Reis: os reis ouvem o evangelho em ambos"
         },
         {
           "id": "b",
-          "text": "Graça que alcança um perseguidor"
+          "text": "Gentios: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Mérito que compra uma missão"
+          "text": "Instrumento: o escolhido aparece nos dois versos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "este é um instrumento escolhido",
-      "feedbackCorrect": "O perseguidor é alcançado e chamado pelo Senhor.",
+      "evidenceSpan": "para levar o meu nome diante dos gentios",
+      "feedbackCorrect": "Gentios aparece nos dois versos: o Senhor envia para levar o nome aos gentios.",
       "feedbackWrong": {
-        "a": "O Senhor o chama justamente de instrumento escolhido.",
-        "c": "Ele perseguia quando foi escolhido; não houve mérito."
+        "a": "Reis está só em Atos 9:15. Procure a palavra que está nos dois versos.",
+        "c": "Instrumento está só em Atos 9:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Releia o versículo com atenção.",
-      "learningObjective": "Ligar a escolha de Saulo à graça.",
+      "hint": "Veja para quem o Senhor envia.",
+      "learningObjective": "Ligar a missão aos gentios em Atos 9 ao envio de Atos 22.",
       "evidence": [
-        "Atos 9:15"
-      ]
+        "Atos 9:15",
+        "Atos 22:21"
+      ],
+      "link": {
+        "a": [
+          "gentios",
+          "instrumento escolhido",
+          "reis"
+        ],
+        "b": [
+          "gentios",
+          "Vai",
+          "longe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em Atos 9 e 22, o Senhor envia a missão aos gentios."
+      }
     },
     {
       "id": "atos-cam-ato-05-saulo-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 9:15",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "instrumento escolhido",
+          "dos reis",
+          "filhos de Israel"
+        ],
+        "b": [
+          "minhas testemunhas",
+          "confins da terra",
+          "recebereis poder"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Saulo é instrumento escolhido, como as testemunhas que levam o nome."
+      }
     },
     {
       "id": "atos-pro-ato-05-saulo-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Atos 9:15",
         "Isaías 49:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "instrumento escolhido",
+          "meu nome",
+          "dos reis"
+        ],
+        "b": [
+          "constituí como luz",
+          "minha salvação",
+          "tribos de Jacó"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Saulo é o servo escolhido que Isaías anunciou como luz para os gentios.",
+        "ask": true
+      }
     }
   ]
 }

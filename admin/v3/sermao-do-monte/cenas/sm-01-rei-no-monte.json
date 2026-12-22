@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:1 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:1 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:1 a Marcos 3:13?",
+      "prompt": "Que palavra liga Mateus 5:1 a Marcos 3:13?",
+      "cue": "Que palavra liga Mateus 5:1 a Marcos 3:13?",
       "verseRef": "Mateus 5:1–2",
       "passageText": "E, vendo Jesus as multidões, subiu a um monte, e, ao se assentar, aproximaram-se dele os seus discípulos. E, abrindo a boca, passou a ensiná-los, dizendo:",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "E, vendo Jesus as multidões, subiu a um monte, e, ao se assentar, aproximaram-se dele os seus discípulos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus sobe ao monte e os discípulos se aproximam para ouvir o seu ensino."
+        "ref": "Marcos 3:13",
+        "text": "E subiu ao monte e chamou aqueles que Ele mesmo quis; e vieram para perto dele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só sábios podem seguir"
+          "text": "Chamou: Jesus chama um grupo escolhido"
         },
         {
           "id": "b",
-          "text": "Jesus foge da multidão"
+          "text": "Monte: Jesus sobe ao monte nos dois textos"
         },
         {
           "id": "c",
-          "text": "O Reino começa com ouvir"
+          "text": "Multidões: a multidão aparece só em Mateus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "aproximaram-se dele os seus discípulos",
-      "feedbackCorrect": "Antes de qualquer palavra do Sermão, os discípulos chegam perto para ouvir.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "subiu a um monte",
+      "feedbackCorrect": "Monte aparece nos dois textos: Jesus sobe ao monte em Mateus e em Marcos.",
       "feedbackWrong": {
-        "a": "Quem se aproxima são seguidores comuns, não uma elite.",
-        "b": "Ele se assenta para ensinar, não para se esconder."
+        "a": "Chamou está só em Marcos 3:13. Procure a palavra que está nos dois versos.",
+        "c": "Multidões está só em Mateus 5:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a atitude de quem chega perto.",
-      "learningObjective": "Ligar a cena à disposição de ouvir Jesus de perto.",
+      "hint": "Veja para onde Jesus sobe.",
+      "learningObjective": "Ligar o monte de Mateus 5 ao monte de Marcos 3.",
       "evidence": [
-        "Mateus 5:1"
-      ]
+        "Mateus 5:1",
+        "Marcos 3:13"
+      ],
+      "link": {
+        "a": [
+          "monte",
+          "multidões",
+          "vendo"
+        ],
+        "b": [
+          "monte",
+          "quis",
+          "chamou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus sobe ao monte nos dois textos: o mesmo lugar do ensino e do chamado."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-01-rei-no-monte-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:1",
         "Êxodo 19:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aproximaram-se",
+          "multidões",
+          "vendo"
+        ],
+        "b": [
+          "chamou",
+          "Moisés",
+          "anunciarás"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "No monte Deus chama para perto e fala: os discípulos se aproximam de Jesus."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-01-rei-no-monte-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Mateus 5:2",
         "Mateus 4:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ensiná-los",
+          "abrindo a boca",
+          "dizendo"
+        ],
+        "b": [
+          "reino dos céus",
+          "próximo",
+          "desde então"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O ensino do monte desdobra o Reino que Jesus anunciou como próximo.",
+        "ask": true
+      }
     }
   ]
 }

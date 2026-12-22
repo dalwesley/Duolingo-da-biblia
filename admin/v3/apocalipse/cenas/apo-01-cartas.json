@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
-      "prompt": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
-      "cue": "O que Apocalipse 2:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
+      "prompt": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
+      "cue": "Que palavra liga Apocalipse 2:7 a Gênesis 2:9?",
       "verseRef": "Apocalipse 2:7",
       "passageText": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer, dar-lhe-ei que se alimente da árvore da vida, que se encontra no paraíso de Deus.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer, dar-lhe-ei que se alimente da árvore da vida, que se encontra no paraíso de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus promete vida a quem ouve e vence."
+        "ref": "Gênesis 2:9",
+        "text": "E o Senhor Deus fez surgir da terra toda árvore que era agradável à vista e boa para a alimentação; e também a árvore da vida no meio do jardim, bem como a árvore do conhecimento do bem e do mal."
       },
       "options": [
         {
           "id": "a",
-          "text": "Riqueza sem perseverança"
+          "text": "Vencer: a promessa é para quem vence"
         },
         {
           "id": "b",
-          "text": "Fuga de toda provação"
+          "text": "Árvore: a árvore da vida nos dois versos"
         },
         {
           "id": "c",
-          "text": "Vida ao que vence"
+          "text": "Paraíso: o lugar da promessa em Apocalipse"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Ao que vencer, dar-lhe-ei que se alimente da árvore da vida",
-      "feedbackCorrect": "Quem ouve e vence recebe da árvore da vida no paraíso de Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "árvore da vida",
+      "feedbackCorrect": "Árvore aparece nos dois versos: a árvore da vida volta ao jardim da promessa.",
       "feedbackWrong": {
-        "a": "A promessa é vida no paraíso, não riqueza imediata.",
-        "b": "Esmirna ainda sofreria; a promessa não é fuga da provação."
+        "a": "Vencer aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos.",
+        "c": "Paraíso aparece só em Apocalipse 2:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que é dado ao vencedor.",
-      "learningObjective": "Ligar Apocalipse 2:7 à promessa de vida.",
+      "hint": "Veja qual árvore Deus promete e onde ela estava.",
+      "learningObjective": "Ligar a árvore da vida de Apocalipse ao jardim do começo.",
       "evidence": [
-        "Apocalipse 2:7"
-      ]
+        "Apocalipse 2:7",
+        "Gênesis 2:9"
+      ],
+      "link": {
+        "a": [
+          "árvore",
+          "vencer",
+          "paraíso de Deus"
+        ],
+        "b": [
+          "árvore",
+          "agradável à vista",
+          "surgir da terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A árvore do jardim do começo é a mesma que o vencedor come em Apocalipse."
+      }
     },
     {
       "id": "apocalipse-cam-apo-01-cartas-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Apocalipse 2:10",
         "Tiago 1:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Seja fiel",
+          "prisão",
+          "dez dias"
+        ],
+        "b": [
+          "perseverança",
+          "receberá",
+          "prometeu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser fiel e perseverar na prova leva à coroa, como diz Tiago."
+      }
     },
     {
       "id": "apocalipse-pro-apo-01-cartas-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Apocalipse 2:7",
         "Apocalipse 22:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se alimente",
+          "ouvidos",
+          "Espírito"
+        ],
+        "b": [
+          "doze frutos",
+          "sua praça",
+          "cura das nações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de se alimentar da árvore se cumpre: ela dá fruto todo mês na cidade.",
+        "ask": true
+      }
     }
   ]
 }

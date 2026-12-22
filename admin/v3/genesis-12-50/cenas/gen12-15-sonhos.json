@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 37:11 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 37:11 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 37:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 37:11 a Gênesis 26:14?",
+      "prompt": "Que palavra liga Gênesis 37:11 a Gênesis 26:14?",
+      "cue": "Que palavra liga Gênesis 37:11 a Gênesis 26:14?",
       "verseRef": "Gênesis 37:11",
       "passageText": "Seus irmãos, portanto, o invejavam, mas seu pai ponderava a respeito disso em seu coração.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Seus irmãos, portanto, o invejavam, mas seu pai ponderava a respeito disso em seu coração."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "José conta sonhos que deixam os irmãos entre ódio e inveja."
+        "ref": "Gênesis 26:14",
+        "text": "E ele possuía rebanhos de ovelhas, bois e um grande número de servos, de maneira que os filisteus lhe tinham inveja."
       },
       "options": [
         {
           "id": "a",
-          "text": "Os irmãos esquecem os sonhos"
+          "text": "Pai: Jacó pondera isso no coração"
         },
         {
           "id": "b",
-          "text": "O pai guarda aquilo no coração"
+          "text": "Invejar: os irmãos e os filisteus sentem inveja"
         },
         {
           "id": "c",
-          "text": "Jacó proíbe José de sonhar"
+          "text": "Coração: o pai guarda isso no coração"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "seu pai ponderava a respeito disso em seu coração",
-      "feedbackCorrect": "Enquanto os irmãos invejam, o pai de José pondera sobre os sonhos no coração.",
+      "evidenceSpan": "Seus irmãos, portanto, o invejavam",
+      "feedbackCorrect": "Inveja aparece nos dois textos: os irmãos de José e os filisteus com Isaque.",
       "feedbackWrong": {
-        "a": "A inveja mostra que eles não esquecem os sonhos contados.",
-        "c": "Nenhuma proibição de sonhar é dada por Jacó a José."
+        "a": "Pai está só em Gênesis 37:11. Procure a palavra que está nos dois textos.",
+        "c": "Coração está só em Gênesis 37:11. Procure a palavra que está nos dois textos."
       },
-      "hint": "Compare a reação do pai com a dos irmãos.",
-      "learningObjective": "Ligar os sonhos à reação diferente do pai.",
+      "hint": "Procure o sentimento de quem vê outro prosperar.",
+      "learningObjective": "Ligar a inveja dos irmãos à inveja dos filisteus.",
       "evidence": [
-        "Gênesis 37:11"
-      ]
+        "Gênesis 37:11",
+        "Gênesis 26:14"
+      ],
+      "link": {
+        "a": [
+          "invejavam",
+          "seu pai",
+          "coração"
+        ],
+        "b": [
+          "tinham inveja",
+          "rebanhos de ovelhas",
+          "servos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos mostram inveja diante de quem prospera; é a mesma reação."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-15-sonhos-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Gênesis 37:7",
         "Gênesis 42:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se inclinavam",
+          "meu feixe",
+          "se levantou"
+        ],
+        "b": [
+          "se prostraram",
+          "vendia a todos",
+          "rosto em terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os feixes que se inclinam são os irmãos que se prostram diante de José."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-15-sonhos-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Gênesis 37:28",
         "Salmos 105:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "venderam",
+          "vinte siclos",
+          "cisterna"
+        ],
+        "b": [
+          "enviou um homem",
+          "à frente deles",
+          "José"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os irmãos venderam José, mas o salmo diz que Deus enviou um homem adiante deles.",
+        "ask": true
+      }
     }
   ]
 }

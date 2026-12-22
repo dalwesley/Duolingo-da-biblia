@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 15:6 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 15:6 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 15:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 15:6 a Atos 16:31?",
+      "prompt": "Que palavra liga Gênesis 15:6 a Atos 16:31?",
+      "cue": "Que palavra liga Gênesis 15:6 a Atos 16:31?",
       "verseRef": "Gênesis 15:6",
       "passageText": "E ele creu no Senhor, e isso lhe foi imputado como justiça.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Abrão não tem filhos, mas Deus promete uma descendência incontável."
+        "ref": "Atos 16:31",
+        "text": "Creia no Senhor Jesus e você será salvo, você e sua família."
       },
       "options": [
         {
           "id": "a",
-          "text": "Abrão crê na promessa de Deus"
+          "text": "Imputado: Deus conta a fé como justiça"
         },
         {
           "id": "b",
-          "text": "Abrão desiste de ter herdeiro"
+          "text": "Senhor: o mesmo nome nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus troca o herdeiro prometido"
+          "text": "Justiça: a fé contada como justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E ele creu no Senhor",
-      "feedbackCorrect": "Sem ver o filho, Abrão crê na palavra de Deus sobre sua descendência.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ele creu no Senhor",
+      "feedbackCorrect": "Senhor aparece nos dois versos: Abrão e quem ouve Atos são chamados a confiar nele.",
       "feedbackWrong": {
-        "b": "Ele não desiste; sua resposta à promessa é crer.",
-        "c": "Deus mantém que o herdeiro nascerá do próprio Abrão."
+        "a": "Imputado está só em Gênesis 15:6. Procure a palavra que está nos dois versos.",
+        "c": "Justiça está só em Gênesis 15:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a resposta de Abrão à promessa.",
-      "learningObjective": "Ligar a promessa das estrelas à fé de Abrão.",
+      "hint": "Veja a quem a fé se dirige nos dois versos.",
+      "learningObjective": "Ligar a fé de Abrão ao Senhor em quem se crê.",
       "evidence": [
-        "Gênesis 15:6"
-      ]
+        "Gênesis 15:6",
+        "Atos 16:31"
+      ],
+      "link": {
+        "a": [
+          "Senhor",
+          "imputado",
+          "ele creu"
+        ],
+        "b": [
+          "Senhor",
+          "família",
+          "salvo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Abrão creu no Senhor, e Atos chama a crer no Senhor Jesus: a fé se dirige ao mesmo Senhor."
+      }
     },
     {
       "id": "genesis-12-50-cam-gen12-04-alianca-estrelas-01",
@@ -624,9 +642,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 15:6 a Romanos 4:3?",
-      "prompt": "O que liga Gênesis 15:6 a Romanos 4:3?",
-      "cue": "O que liga Gênesis 15:6 a Romanos 4:3?",
+      "question": "O que liga Gênesis 15:6 a Romanos 4:5?",
+      "prompt": "O que liga Gênesis 15:6 a Romanos 4:5?",
+      "cue": "O que liga Gênesis 15:6 a Romanos 4:5?",
       "verseRef": "Gênesis 15:6",
       "passageText": "E ele creu no Senhor, e isso lhe foi imputado como justiça.",
       "passageA": {
@@ -634,8 +652,8 @@
         "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
       },
       "passageB": {
-        "ref": "Romanos 4:3",
-        "text": "Pois o que diz a Escritura? Abraão creu em Deus, e isso lhe foi imputado como justiça."
+        "ref": "Romanos 4:5",
+        "text": "Mas, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça."
       },
       "options": [
         {
@@ -653,18 +671,35 @@
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "E ele creu no Senhor",
-      "feedbackCorrect": "Paulo cita este versículo para mostrar Abrão justificado por crer em Deus.",
+      "evidenceSpan": "isso lhe foi imputado como justiça",
+      "feedbackCorrect": "Paulo repete a ideia de Gênesis: a fé é contada como justiça, sem depender de obras.",
       "feedbackWrong": {
         "b": "O herdeiro prometido nasce de Abrão, não é o servo da casa.",
-        "c": "Paulo usa Abrão justamente contra a justiça pelas obras."
+        "c": "Romanos fala de quem não trabalha: a justiça vem de crer, não de obras."
       },
-      "hint": "Compare a frase citada nos dois textos.",
+      "hint": "Compare o que é contado como justiça nos dois textos.",
       "learningObjective": "Relacionar a fé de Abrão à justificação em Paulo.",
       "evidence": [
         "Gênesis 15:6",
-        "Romanos 4:3"
-      ]
+        "Romanos 4:5"
+      ],
+      "link": {
+        "a": [
+          "imputado",
+          "no Senhor",
+          "ele creu"
+        ],
+        "b": [
+          "atribuída",
+          "não trabalha",
+          "o ímpio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gênesis diz que a fé foi imputada como justiça; Romanos diz que lhe é atribuída."
+      }
     },
     {
       "id": "genesis-12-50-pro-gen12-04-alianca-estrelas-01",
@@ -879,9 +914,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 15:6 a Gálatas 3:6?",
-      "prompt": "O que liga Gênesis 15:6 a Gálatas 3:6?",
-      "cue": "O que liga Gênesis 15:6 a Gálatas 3:6?",
+      "question": "O que liga Gênesis 15:6 a Romanos 4:24?",
+      "prompt": "O que liga Gênesis 15:6 a Romanos 4:24?",
+      "cue": "O que liga Gênesis 15:6 a Romanos 4:24?",
       "verseRef": "Gênesis 15:6",
       "passageText": "E ele creu no Senhor, e isso lhe foi imputado como justiça.",
       "passageA": {
@@ -889,8 +924,8 @@
         "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
       },
       "passageB": {
-        "ref": "Gálatas 3:6",
-        "text": "Assim como Abraão creu em Deus, e essa fé lhe foi imputada justiça."
+        "ref": "Romanos 4:24",
+        "text": "Mas também por nós, a quem será atribuído, a saber, a nós que cremos naquele que ressuscitou dos mortos a Jesus, nosso Senhor."
       },
       "options": [
         {
@@ -903,23 +938,41 @@
         },
         {
           "id": "c",
-          "text": "Justificado por crer em Deus"
+          "text": "A mesma fé, agora a nossa"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "isso lhe foi imputado como justiça",
-      "feedbackCorrect": "Paulo em Gálatas retoma Abrão como quem foi justificado por crer em Deus.",
+      "feedbackCorrect": "Paulo diz que o que foi contado a Abrão também será contado a nós que cremos.",
       "feedbackWrong": {
-        "a": "O pacto das metades é de Gênesis, não o ponto de Gálatas.",
-        "b": "As estrelas são a imagem da promessa, não o tema de Gálatas aqui."
+        "a": "O pacto das metades é de Gênesis, não o ponto de Romanos aqui.",
+        "b": "As estrelas são a imagem da promessa, não o tema de Romanos aqui."
       },
-      "hint": "Veja como Paulo apresenta Abrão aos gálatas.",
-      "learningObjective": "Ligar a fé de Abrão à justificação em Gálatas.",
+      "hint": "Veja a quem mais Paulo diz que a fé é contada.",
+      "learningObjective": "Ligar a fé de Abrão à fé dos que creem hoje.",
       "evidence": [
         "Gênesis 15:6",
-        "Gálatas 3:6"
-      ]
+        "Romanos 4:24"
+      ],
+      "link": {
+        "a": [
+          "ele creu",
+          "como justiça",
+          "isso lhe foi"
+        ],
+        "b": [
+          "nós que cremos",
+          "ressuscitou dos mortos",
+          "nosso Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fé de Abrão foi contada como justiça, e Paulo diz que o mesmo vale para nós que cremos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 5:24 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 5:24 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 5:24 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 5:24 a 1 João 4:20?",
+      "prompt": "Que palavra liga Mateus 5:24 a 1 João 4:20?",
+      "cue": "Que palavra liga Mateus 5:24 a 1 João 4:20?",
       "verseRef": "Mateus 5:23–24",
       "passageText": "Portanto, se ao trazeres a tua oferta ao altar te lembrares de que teu irmão possui algo contra ti, Deixe sua oferta diante do altar, vá primeiro reconciliar-se com seu irmão; depois retorne e apresente sua oferta.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Deixe sua oferta diante do altar, vá primeiro reconciliar-se com seu irmão; depois retorne e apresente sua oferta."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Para Jesus, adorar a Deus e guardar ira contra o irmão não caminham juntos."
+        "ref": "1 João 4:20",
+        "text": "Se alguém diz: \"Eu amo a Deus, mas odeia seu irmão\", é um mentiroso; pois quem não ama seu irmão, a quem vê, não pode amar a Deus, a quem não vê."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oferta substitui a reconciliação"
+          "text": "Altar: só aparece em Mateus 5:24"
         },
         {
           "id": "b",
-          "text": "Reconciliar vem antes de ofertar"
+          "text": "Irmão: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Coração não importa no altar"
+          "text": "Oferta: só aparece em Mateus 5:24"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "primeiro reconciliar-se com seu irmão",
-      "feedbackCorrect": "O altar não é atalho para fugir da conversa que restaura a relação.",
+      "evidenceSpan": "reconciliar-se com seu irmão",
+      "feedbackCorrect": "Irmão aparece nos dois versos: quem não ama o irmão não pode amar a Deus.",
       "feedbackWrong": {
-        "a": "Jesus manda pausar a oferta justamente por causa do irmão.",
-        "c": "É o coração com o irmão que interrompe a oferta aqui."
+        "a": "Altar está só em Mateus 5:24. Procure a palavra que está nos dois versos.",
+        "c": "Oferta está só em Mateus 5:24. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a ordem dada por Jesus no versículo.",
-      "learningObjective": "Ligar adoração e reconciliação prévia.",
+      "hint": "Pense em quem você precisa procurar antes de ofertar.",
+      "learningObjective": "Ligar a reconciliação com o irmão ao amor a Deus.",
       "evidence": [
-        "Mateus 5:23–24"
-      ]
+        "Mateus 5:24",
+        "1 João 4:20"
+      ],
+      "link": {
+        "a": [
+          "oferta",
+          "altar",
+          "irmão"
+        ],
+        "b": [
+          "seu irmão",
+          "a Deus",
+          "a quem vê"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Quem não ama o irmão não ama a Deus; por isso a reconciliação vem antes da oferta."
+      }
     },
     {
       "id": "sermao-do-monte-cam-sm-13-ira-e-reconciliacao-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Mateus 5:22",
         "Efésios 4:26"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sem motivo",
+          "Insensato",
+          "conselho"
+        ],
+        "b": [
+          "não pequem",
+          "o sol",
+          "não deixem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus condena a ira sem motivo; Paulo diz que a ira não deve levar ao pecado."
+      }
     },
     {
       "id": "sermao-do-monte-pro-sm-13-ira-e-reconciliacao-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Mateus 5:21–22",
         "Tiago 1:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sujeito a julgamento",
+          "Insensato",
+          "conselho"
+        ],
+        "b": [
+          "gera a justiça",
+          "vem de Deus",
+          "do homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ira sob julgamento não gera a justiça que vem de Deus, diz Tiago.",
+        "ask": true
+      }
     }
   ]
 }
