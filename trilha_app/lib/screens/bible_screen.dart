@@ -29,7 +29,6 @@ import '../widgets/ui_primitives.dart';
 import 'bible_reader_screen.dart';
 import 'coming_soon_screen.dart';
 import 'memory_screen.dart';
-import '../models/steps_rules.g.dart';
 import 'reading_plans_screen.dart';
 
 export 'bible_reader_screen.dart' show BibleReaderScreen;
@@ -754,21 +753,19 @@ class _BibleLibrary extends StatelessWidget {
   }
 }
 
-/// Memorizar: cartões de versículos. Mostra quanto rende hoje (o 1º
-/// baralho do dia paga 8 + 4 por carta firme, até 10 cartas).
+/// Memorizar: a escada dos versículos. Mostra quanto o próximo baralho
+/// ainda rende hoje (cada versículo paga; teto do dia em StepsRules).
 class _MemoryRow extends StatelessWidget {
   const _MemoryRow();
-
-  static const maxSteps =
-      StepsRules.bonusesMemoryDeckBase +
-      StepsRules.bonusesMemoryDeckPerKnown * MemoryScreen.maxDeck;
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    final paid = context.select(
-      (ProgressService p) => p.memoryRewardClaimedToday,
+    final maxSteps = context.select(
+      (ProgressService p) =>
+          math.min(MemoryDeckPlan.build(p).maxSteps, p.memoryStepsLeftToday),
     );
+    final paid = maxSteps <= 0;
     final due = context.select(
       (ProgressService p) => MemoryDeckPlan.dueCount(p),
     );

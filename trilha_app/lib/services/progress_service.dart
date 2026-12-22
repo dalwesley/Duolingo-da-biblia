@@ -1930,9 +1930,10 @@ class ProgressService extends ChangeNotifier {
       streakFreezeAvailable = false;
       streakFreezeWeek = thisWeek;
     } else {
-      final gapSunday = addCivilDays(DateTime.parse(gapWeek), 6)
-          .toIso8601String()
-          .substring(0, 10);
+      final gapSunday = addCivilDays(
+        DateTime.parse(gapWeek),
+        6,
+      ).toIso8601String().substring(0, 10);
       final usedThen = frozenDates.any(
         (d) => d.compareTo(gapWeek) >= 0 && d.compareTo(gapSunday) <= 0,
       );
@@ -2071,7 +2072,56 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool get memoryRewardClaimedToday => memoryRewardDay == _todayKey();
+  /// Já fechou um baralho do Memorizar hoje (a Hoje recolhe a entrada).
+  bool get memoryDeckDoneToday => memoryRewardDay == _todayKey();
+
+  /// Prefixo dos versículos do Memorizar no `sceneLog` (ver caravan.js):
+  /// "memory:YYYY-MM-DD:n" = { d, s, m (1 = ficou firme agora) }.
+  static const memoryLogPrefix = 'memory:';
+
+  /// Versículos do Memorizar pagos hoje e a soma dos passos deles.
+  ({int verses, int steps}) _memoryPaidToday() {
+    final today = _todayKey();
+    var verses = 0;
+    var steps = 0;
+    for (final e in sceneLog.entries) {
+      if (e.key.startsWith(memoryLogPrefix) && e.value['d'] == today) {
+        verses++;
+        steps += (e.value['s'] as num?)?.toInt() ?? 0;
+      }
+    }
+    return (verses: verses, steps: steps);
+  }
+
+  /// Passos que o Memorizar ainda paga hoje: até [StepsRules.memoryPaidPerDay]
+  /// nos primeiros [StepsRules.memoryVersesPerDay] versículos (caravan.js).
+  int get memoryStepsLeftToday {
+    final paid = _memoryPaidToday();
+    if (paid.verses >= StepsRules.memoryVersesPerDay) return 0;
+    return (StepsRules.memoryPaidPerDay - paid.steps).clamp(
+      0,
+      StepsRules.memoryPaidPerDay,
+    );
+  }
+
+  /// Passos de um versículo: novo (nível 0 antes) ou revisão, firmou ou
+  /// não; [firm] = chegou a firme agora pela primeira vez.
+  static int memoryVerseSteps({
+    required bool fresh,
+    required bool passed,
+    bool firm = false,
+  }) =>
+      (fresh
+          ? (passed ? StepsRules.memoryPerNewPass : StepsRules.memoryPerNewTry)
+          : (passed
+                ? StepsRules.memoryPerReviewPass
+                : StepsRules.memoryPerReviewTry)) +
+      (firm ? StepsRules.memoryFirmBonus : 0);
+
+  /// Entrada de cena no `sceneLog` (nem revisão nem Memorizar): só ela
+  /// conta cena do dia, ritmo e constância.
+  static bool _isSceneLogKey(String key) =>
+      !key.startsWith(reviewLogPrefix) && !key.startsWith(memoryLogPrefix);
 
   /// Prefixo das sessões de revisar erros no `sceneLog` (ver caravan.js):
   /// "review:YYYY-MM-DD:n" = { d, c (acertos pagos), s }.
@@ -2154,15 +2204,10 @@ class ProgressService extends ChangeNotifier {
         StepsRules.replayPaidPerDay,
       );
 
-  /// Passos do treino de memória — só o primeiro baralho do dia rende.
-  /// Retorna os passos concedidos (0 se já rendeu hoje).
-  Future<int> claimMemoryDeckSteps(int amount) async {
-    if (amount <= 0 || memoryRewardClaimedToday) return 0;
+  /// Fim de um baralho do Memorizar (os passos já foram por versículo).
+  Future<void> finishMemoryDeck() async {
     memoryRewardDay = _todayKey();
-    _gainSteps(amount);
     await _save();
-    notifyListeners();
-    return amount;
   }
 
   /// Concede o bônus de referral ao host uma única vez por [code] de companhia.
@@ -2390,9 +2435,7 @@ class ProgressService extends ChangeNotifier {
   static String _monthBefore(String month) {
     final y = int.parse(month.substring(0, 4));
     final m = int.parse(month.substring(5, 7));
-    return m == 1
-        ? '${y - 1}-12'
-        : '$y-${(m - 1).toString().padLeft(2, '0')}';
+    return m == 1 ? '${y - 1}-12' : '$y-${(m - 1).toString().padLeft(2, '0')}';
   }
 
   /// Guarda onde a leitura parou — a aba Bíblia abre o "Continuar" aqui.
@@ -2845,7 +2888,13 @@ class ProgressService extends ChangeNotifier {
   /// Fecha uma passada da escada: sobe ou desce o nível e marca a próxima
   /// revisão. Firme (nível 5) entra em [memoryMastered] e fica lá — é o
   /// "versos guardados" das medalhas e do ano.
-  Future<int> recordMemoryLadder(String id, {required bool passed}) async {
+  ///
+  /// Paga o versículo (até o teto do dia) no ranking, como revisar erros, e
+  /// segura a sequência. Devolve o nível novo e os passos pagos.
+  Future<({int level, int steps})> recordMemoryLadder(
+    String id, {
+    required bool passed,
+  }) async {
     final level = memoryScore(id);
     final next = MemoryLadder.nextLevel(level, passed: passed);
     final days = MemoryLadder.intervalDays(level, next, passed: passed);
@@ -2854,12 +2903,31 @@ class ProgressService extends ChangeNotifier {
       id: next,
       '$_memoryDuePrefix$id': MemoryLadder.today() + days,
     };
-    if (next >= MemoryLadder.maxLevel && !memoryMastered.contains(id)) {
-      memoryMastered = [...memoryMastered, id];
+    final firm = next >= MemoryLadder.maxLevel && !memoryMastered.contains(id);
+    if (firm) memoryMastered = [...memoryMastered, id];
+
+    final pay = math.min(
+      memoryVerseSteps(fresh: level == 0, passed: passed, firm: firm),
+      memoryStepsLeftToday,
+    );
+    if (pay > 0) {
+      final today = _todayKey();
+      _gainDayRuleSteps(pay);
+      final n =
+          sceneLog.keys
+              .where((k) => k.startsWith('$memoryLogPrefix$today:'))
+              .length +
+          1;
+      sceneLog = _pruneSceneLog({
+        ...sceneLog,
+        '$memoryLogPrefix$today:$n': {'d': today, 's': pay, if (firm) 'm': 1},
+      });
     }
+    // Memorizar segura a sequência (não conta cena nem dia de constância).
+    _recordSession();
     await _save();
     notifyListeners();
-    return next;
+    return (level: next, steps: pay);
   }
 
   /// Persiste espelho local; a nuvem segue via listeners (MainShell / saveNow).
@@ -3489,7 +3557,7 @@ class ProgressService extends ChangeNotifier {
 
   /// Cenas novas registradas no dia [day] (sem as sessões de revisão).
   int _scenesOn(String day) => sceneLog.entries
-      .where((e) => !e.key.startsWith(reviewLogPrefix) && e.value['d'] == day)
+      .where((e) => _isSceneLogKey(e.key) && e.value['d'] == day)
       .length;
 
   /// Ritmo da pessoa: quantas cenas novas ela costuma fazer num dia (a
@@ -3500,7 +3568,7 @@ class ProgressService extends ChangeNotifier {
     final today = _todayKey();
     final perDay = <String, int>{};
     for (final e in sceneLog.entries) {
-      if (e.key.startsWith(reviewLogPrefix)) continue;
+      if (!_isSceneLogKey(e.key)) continue;
       final d = e.value['d'];
       if (d is! String || d == today) continue;
       perDay[d] = (perDay[d] ?? 0) + 1;
@@ -3523,7 +3591,7 @@ class ProgressService extends ChangeNotifier {
     final month = today.substring(0, 7);
     final days = {
       for (final e in sceneLog.entries)
-        if (!e.key.startsWith(reviewLogPrefix) && e.value['d'] is String)
+        if (_isSceneLogKey(e.key) && e.value['d'] is String)
           e.value['d'] as String,
     };
     var run = 0;

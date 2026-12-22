@@ -216,7 +216,7 @@ function recordBacking(cfg, { scenes, legacy } = {}, { day, startMs, doneMs, use
   let fallback = null;
   for (const [key, e] of Object.entries(isObj(scenes) ? scenes : {})) {
     if (!isObj(e) || (e.x && e.x !== 'date')) continue;
-    if (key.startsWith('fornalha:') || key.startsWith('review:')) continue;
+    if (key.startsWith('fornalha:') || key.startsWith('review:') || key.startsWith('memory:')) continue;
     const slug = slugOfKey(key);
     if (slug === dayKey) return key;
     if (/:d\d{2}$/.test(slug)) continue;

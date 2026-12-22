@@ -424,6 +424,10 @@ async function activity(db, uid, push, safe) {
       push(at, 'fornalha', 'Jogou a Fornalha', { detail: `+${e.s || 0} passos`, timed });
       continue;
     }
+    if (key.startsWith('memory:')) {
+      push(at, 'scene', 'Memorizou versículo', { detail: `+${e.s || 0} passos${e.m ? ' · firme' : ''}`, timed });
+      continue;
+    }
     if (key.startsWith('review:')) {
       push(at, 'scene', 'Revisou erros', { detail: `${e.c || 0} acerto(s) · +${e.s || 0} passos`, timed });
       continue;

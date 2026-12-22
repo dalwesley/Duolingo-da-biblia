@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import '../models/steps_rules.g.dart';
 import '../services/progress_service.dart';
 import 'memory_verses.dart';
 
@@ -180,6 +181,11 @@ class MemoryDeckPlan {
   const MemoryDeckPlan(this.reviews, this.fresh);
 
   bool get isEmpty => reviews.isEmpty && fresh.isEmpty;
+
+  /// O máximo que o baralho paga se tudo firmar (sem o bônus de firme).
+  int get maxSteps =>
+      reviews.length * StepsRules.memoryPerReviewPass +
+      fresh.length * StepsRules.memoryPerNewPass;
 
   /// Id do favorito na memória (o mesmo formato do baralho antigo).
   static String bookmarkId(String abbrev, int chapter, int verse) =>

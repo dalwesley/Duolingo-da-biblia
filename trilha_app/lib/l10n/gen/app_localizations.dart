@@ -11115,17 +11115,17 @@ abstract class AppLocalizations {
   /// **'Tudo em dia'**
   String get memoryCaughtUpTitle;
 
+  /// No description provided for @memoryDoneCapReached.
+  ///
+  /// In pt, this message translates to:
+  /// **'Os passos do Memorizar de hoje já foram todos. Amanhã rende de novo.'**
+  String get memoryDoneCapReached;
+
   /// No description provided for @memoryDoneNext.
   ///
   /// In pt, this message translates to:
   /// **'{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}'**
   String memoryDoneNext(int count);
-
-  /// No description provided for @memoryDoneOncePerDay.
-  ///
-  /// In pt, this message translates to:
-  /// **'Os passos do Memorizar contam no primeiro baralho do dia.'**
-  String get memoryDoneOncePerDay;
 
   /// No description provided for @memoryDoneSummary.
   ///

@@ -24,7 +24,8 @@
  * [DAILY_SCENE_CAP]). O dia com pelo menos uma cena nova rende o prêmio de
  * constância: 10 × dias seguidos com cena no mês, sem teto, zerando no dia
  * 1. Revisar erros (`review:` no `sceneLog`) paga os 12 primeiros acertos do
- * dia. Prêmio e revisão vão para o pódio do modo principal.
+ * dia. Memorizar (`memory:`, um versículo por entrada) paga até 240 passos
+ * no dia. Prêmio, revisão e Memorizar vão para o pódio do modo principal.
  */
 
 /** Números da conta de passos (fonte única, gerada também para o app). */
@@ -430,6 +431,26 @@ function judgeReview(entry, { today, nowMs }) {
 }
 
 /**
+ * Avalia um versículo do Memorizar ("memory:YYYY-MM-DD:n"): s = passos que
+ * o app deu, m = 1 quando o verso ficou firme agora (bônus). O teto do dia
+ * é aplicado na soma do mês, juntando os versos do dia.
+ */
+function judgeMemory(entry, { today, nowMs }) {
+  const e = entry && typeof entry === 'object' ? entry : {};
+  const d = isDay(e.d) ? e.d : null;
+  const out = { d: today, s: 0, at: nowMs };
+  if (!d || d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
+    return { ...out, x: 'date', ...(d ? { cd: d } : {}) };
+  }
+  out.d = d;
+  const m = e.m == null ? 0 : e.m;
+  if (!isInt(m, 0, 1) || !isInt(e.s, 0, 100000)) return { ...out, x: 'shape' };
+  const { perNewPass, firmBonus } = STEPS_RULES.memory;
+  const cap = perNewPass + m * firmBonus;
+  return { ...out, s: Math.min(e.s, cap), ...(m ? { m } : {}) };
+}
+
+/**
  * Junta as entradas novas de [log] ao [record] do servidor.
  * Devolve o registro novo (podado) e os meses que ganharam entrada.
  */
@@ -446,7 +467,9 @@ function acceptLog(record, log, { nowMs, index }) {
       if (key.length > MAX_LOG_KEY) continue;
       const judged = isReviewKey(key)
         ? judgeReview(log[key], { today, nowMs })
-        : judgeEntry(key, log[key], { today, index, nowMs });
+        : isMemoryKey(key)
+          ? judgeMemory(log[key], { today, nowMs })
+          : judgeEntry(key, log[key], { today, index, nowMs });
       if (judged.x && ++rejected > MAX_REJECTED_PER_SAVE) continue;
       next[key] = judged;
       if (liveMonth(judged.d.slice(0, 7), nowMs)) months.add(judged.d.slice(0, 7));
@@ -486,13 +509,14 @@ function mainModeOf(modeScenes) {
  * [dayCap], todas cheias. Os passos saem também por
  * modo (pódio por modo). Dias = dias com cena ou Fornalha, juntando o
  * registro e `missionCompletedOn` (builds antigos não gravam o registro).
- * Prêmio de constância e revisão de erros (de [DAY_RULES_FROM]) somam no
- * total e no pódio do modo principal.
+ * Prêmio de constância, revisão de erros e Memorizar (de [DAY_RULES_FROM])
+ * somam no total e no pódio do modo principal.
  */
 function monthTotals(record, completedOn, month) {
   const byDay = {};
   const fornalha = [];
   const reviews = {};
+  const memories = {};
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
     if (e.x) continue;
@@ -502,6 +526,10 @@ function monthTotals(record, completedOn, month) {
     }
     if (isReviewKey(key)) {
       (reviews[e.d] ||= []).push({ key, at: e.at || 0, c: e.c || 0, s: e.s || 0 });
+      continue;
+    }
+    if (isMemoryKey(key)) {
+      (memories[e.d] ||= []).push({ key, at: e.at || 0, s: e.s || 0 });
       continue;
     }
     (byDay[e.d] ||= []).push({
@@ -555,8 +583,19 @@ function monthTotals(record, completedOn, month) {
     }
   }
   toMain(review);
+  // Memorizar: os primeiros versesPerDay versos do dia, até paidPerDay passos.
+  let memory = 0;
+  for (const [day, list] of Object.entries(memories)) {
+    if (day < DAY_RULES_FROM) continue;
+    list.sort((a, b) => a.at - b.at || (a.key < b.key ? -1 : 1));
+    const sum = list
+      .slice(0, STEPS_RULES.memory.versesPerDay)
+      .reduce((n, e) => n + e.s, 0);
+    memory += Math.min(sum, STEPS_RULES.memory.paidPerDay);
+  }
+  toMain(memory);
   for (const day of legacyDays(record, completedOn, month)) days.add(day);
-  return { steps, days: days.size, modeSteps, modeScenes, mainMode, prize, review };
+  return { steps, days: days.size, modeSteps, modeScenes, mainMode, prize, review, memory };
 }
 
 /**
@@ -587,9 +626,15 @@ function isReviewKey(key) {
   return typeof key === 'string' && key.startsWith(REVIEW_PREFIX);
 }
 
-/** Entrada que é cena (nem Fornalha nem revisão). */
+/** Versículo do Memorizar no registro: "memory:YYYY-MM-DD:n". */
+const MEMORY_PREFIX = 'memory:';
+function isMemoryKey(key) {
+  return typeof key === 'string' && key.startsWith(MEMORY_PREFIX);
+}
+
+/** Entrada que é cena (nem Fornalha, nem revisão, nem Memorizar). */
 function isSceneKey(key) {
-  return !isFornalhaKey(key) && !isReviewKey(key);
+  return !isFornalhaKey(key) && !isReviewKey(key) && !isMemoryKey(key);
 }
 
 /**
@@ -637,6 +682,7 @@ function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue, { of
     mainMode: t.mainMode,
     prize: t.prize,
     review: t.review,
+    memory: t.memory,
     // Dias com cena: o filtro Companhia cruza os dias dos dois da dupla.
     sceneDays: sceneDayList(record, completedOn, month),
     updatedAt: FieldValue.serverTimestamp(),
@@ -783,8 +829,10 @@ module.exports = {
   dayCap,
   constancyPrize,
   judgeReview,
+  judgeMemory,
   REVIEW_PREFIX,
   isReviewKey,
+  isMemoryKey,
   isSceneKey,
   scenesByMonth,
   monthScenes,

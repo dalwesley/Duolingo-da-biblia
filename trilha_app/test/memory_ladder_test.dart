@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:trilha_app/data/memory_ladder.dart';
 import 'package:trilha_app/data/memory_verses.dart';
+import 'package:trilha_app/models/steps_rules.g.dart';
 import 'package:trilha_app/services/progress_service.dart';
 
 void main() {
@@ -124,13 +125,63 @@ void main() {
     test('recordMemoryLadder sets level, due date and keeps firm', () async {
       final p = ProgressService()..memoryScores = {'fp4_13': 4};
       final today = MemoryLadder.today();
-      expect(await p.recordMemoryLadder('fp4_13', passed: true), 5);
+      expect((await p.recordMemoryLadder('fp4_13', passed: true)).level, 5);
       expect(p.memoryDueDay('fp4_13'), today + 30);
       expect(p.memoryMastered, contains('fp4_13'));
-      expect(await p.recordMemoryLadder('fp4_13', passed: false), 4);
+      expect((await p.recordMemoryLadder('fp4_13', passed: false)).level, 4);
       expect(p.memoryDueDay('fp4_13'), today + 1);
       // Firme fica guardado (medalhas e retrospectiva).
       expect(p.memoryMastered, contains('fp4_13'));
+    });
+  });
+
+  group('steps', () {
+    setUp(() => SharedPreferences.setMockInitialValues({}));
+
+    int memoryEntries(ProgressService p) => p.sceneLog.keys
+        .where((k) => k.startsWith(ProgressService.memoryLogPrefix))
+        .length;
+
+    test(
+      'each verse pays by kind, logs for the ranking, holds the streak',
+      () async {
+        final p = ProgressService()..memoryScores = {'fp4_13': 4, 'jo3_16': 2};
+        final before = p.steps;
+
+        final fresh = await p.recordMemoryLadder('sl119_105', passed: true);
+        expect(fresh.steps, StepsRules.memoryPerNewPass);
+        final firm = await p.recordMemoryLadder('fp4_13', passed: true);
+        expect(
+          firm.steps,
+          StepsRules.memoryPerReviewPass + StepsRules.memoryFirmBonus,
+        );
+        final slip = await p.recordMemoryLadder('jo3_16', passed: false);
+        expect(slip.steps, StepsRules.memoryPerReviewTry);
+
+        expect(p.steps - before, fresh.steps + firm.steps + slip.steps);
+        expect(memoryEntries(p), 3);
+        final firmEntry = p.sceneLog.values.firstWhere((e) => e['m'] == 1);
+        expect(firmEntry['s'], firm.steps);
+        // Memorizar não é cena: nada de cena do dia nem de ritmo.
+        expect(p.scenesToday, 0);
+        // Segura a sequência.
+        expect(p.streak, 1);
+        expect(p.walkedToday, isTrue);
+      },
+    );
+
+    test('stops paying at the daily cap and the verse cap', () async {
+      final p = ProgressService();
+      var paid = 0;
+      for (var i = 0; i < StepsRules.memoryVersesPerDay + 4; i++) {
+        paid += (await p.recordMemoryLadder('bm:jo:1:$i', passed: true)).steps;
+      }
+      expect(paid, StepsRules.memoryPaidPerDay);
+      expect(p.memoryStepsLeftToday, 0);
+      expect(
+        memoryEntries(p),
+        lessThanOrEqualTo(StepsRules.memoryVersesPerDay),
+      );
     });
   });
 }

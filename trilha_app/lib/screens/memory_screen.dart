@@ -25,7 +25,6 @@ import '../widgets/stage_plate.dart';
 import '../widgets/stage_tag.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
-import '../models/steps_rules.g.dart';
 
 /// Memorizar — o versículo perde palavras até sumir ([MemoryLadder]),
 /// com revisão espaçada: revisões vencidas primeiro, depois versos novos.
@@ -355,7 +354,9 @@ class _MemoryScreenState extends State<MemoryScreen>
   Future<void> _finishVerse({required bool passed}) async {
     final progress = context.read<ProgressService>();
     if (!_practice) {
-      await progress.recordMemoryLadder(_current.id, passed: passed);
+      // Cada versículo paga na hora (ranking e sequência; ProgressService).
+      final r = await progress.recordMemoryLadder(_current.id, passed: passed);
+      _earned += r.steps;
     }
     if (!mounted) return;
     if (passed) {
@@ -373,13 +374,7 @@ class _MemoryScreenState extends State<MemoryScreen>
     }
 
     TtsService.instance.stop();
-    if (!_practice) {
-      // Passos só pelo que foi conferido: base + cada verso que firmou.
-      _earned = await progress.claimMemoryDeckSteps(
-        StepsRules.bonusesMemoryDeckBase +
-            _passed * StepsRules.bonusesMemoryDeckPerKnown,
-      );
-    }
+    if (!_practice) await progress.finishMemoryDeck();
     if (!mounted) return;
     _pulse.stop();
     setState(() {
@@ -560,6 +555,7 @@ class _MemoryScreenState extends State<MemoryScreen>
             index: _index,
             results: _results,
             trackColor: appearance.progressTrack,
+            earned: _earned,
           ),
           const SizedBox(height: AppSpace.md),
           // O pedido do degrau na fala do Anan, como em todo gesto da cena.
@@ -620,10 +616,14 @@ class _ProgressHeader extends StatelessWidget {
   final List<bool?> results;
   final Color trackColor;
 
+  /// Passos já pagos no baralho (cada versículo paga ao fechar).
+  final int earned;
+
   const _ProgressHeader({
     required this.index,
     required this.results,
     required this.trackColor,
+    this.earned = 0,
   });
 
   @override
@@ -635,6 +635,19 @@ class _ProgressHeader extends StatelessWidget {
           children: [
             SectionLabel(context.l10n.memoryCard),
             const Spacer(),
+            // Passos sempre à vista: o total sobe a cada versículo pago.
+            AnimatedSwitcher(
+              duration: AppMotion.standard,
+              transitionBuilder: (child, anim) =>
+                  ScaleTransition(scale: anim, child: child),
+              child: earned > 0
+                  ? Padding(
+                      key: ValueKey(earned),
+                      padding: const EdgeInsets.only(right: AppSpace.sm),
+                      child: StepsReward(steps: earned, solid: false),
+                    )
+                  : const SizedBox.shrink(),
+            ),
             Text(
               '${index + 1}  ·  ${results.length}',
               style: AppTypography.label(
@@ -1475,7 +1488,7 @@ class _DonePane extends StatelessWidget {
             StepsReward(steps: earned)
           else
             Text(
-              context.l10n.memoryDoneOncePerDay,
+              context.l10n.memoryDoneCapReached,
               textAlign: TextAlign.center,
               style: AppTypography.body(size: 13, color: a.textFaint),
             ),

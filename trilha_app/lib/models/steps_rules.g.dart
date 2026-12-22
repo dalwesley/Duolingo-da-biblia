@@ -18,6 +18,13 @@ abstract final class StepsRules {
   static const constancyPerDay = 10;
   static const reviewPerRight = 10;
   static const reviewPaidPerDay = 12;
+  static const memoryPerNewPass = 30;
+  static const memoryPerNewTry = 10;
+  static const memoryPerReviewPass = 15;
+  static const memoryPerReviewTry = 5;
+  static const memoryFirmBonus = 50;
+  static const memoryPaidPerDay = 160;
+  static const memoryVersesPerDay = 16;
   static const replayFactor = 0.35;
   static const replayMin = 5;
   static const replayPaidPerDay = 3;
@@ -42,6 +49,4 @@ abstract final class StepsRules {
   static const companionCordMilestone365 = 1000;
   static const companionCordRepairsPerMonth = 1;
   static const bonusesLeaguePromotion = 50;
-  static const bonusesMemoryDeckBase = 8;
-  static const bonusesMemoryDeckPerKnown = 4;
 }

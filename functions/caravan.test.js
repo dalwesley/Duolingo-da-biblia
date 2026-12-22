@@ -418,6 +418,51 @@ test('acceptLog sends review keys to judgeReview, keeps k and o, drops g', () =>
   assert.deepEqual(record['review:2027-01-05:1'], { d: '2027-01-05', c: 3, s: 30, at: nowMs });
 });
 
+test('judgeMemory caps a verse at a new pass, plus the firm bonus', () => {
+  const opts = { today: '2027-01-05', nowMs: 1 };
+  const { perNewPass, firmBonus } = require('./steps_rules.json').memory;
+  assert.deepEqual(C.judgeMemory({ d: '2027-01-05', s: 999 }, opts), { d: '2027-01-05', s: perNewPass, at: 1 });
+  assert.deepEqual(
+    C.judgeMemory({ d: '2027-01-05', s: 999, m: 1 }, opts),
+    { d: '2027-01-05', s: perNewPass + firmBonus, at: 1, m: 1 },
+  );
+  assert.equal(C.judgeMemory({ d: '2027-01-05', s: 10, m: 2 }, opts).x, 'shape');
+  assert.equal(C.judgeMemory({ d: '2027-01-05', s: -1 }, opts).x, 'shape');
+  assert.equal(C.judgeMemory({ d: '2020-01-01', s: 10 }, opts).x, 'date');
+});
+
+test('memory: daily cap across verses, main-mode podium, not a scene nor a day', () => {
+  const cap = require('./steps_rules.json').memory.paidPerDay;
+  const record = { 'a@profundezas': { d: '2027-01-05', s: 200, k: 200, at: 1 } };
+  for (let n = 1; n <= 12; n++) record[`memory:2027-01-05:${n}`] = { d: '2027-01-05', s: 30, at: 1 + n };
+  record['memory:2027-01-07:1'] = { d: '2027-01-07', s: 15, at: 50 };
+  record['memory:2026-12-30:1'] = { d: '2026-12-30', s: 30, at: 60 }; // antes das regras do dia
+  const t = C.monthTotals(record, {}, '2027-01');
+  assert.equal(t.memory, Math.min(12 * 30, cap) + 15);
+  assert.equal(t.modeSteps.profundezas, 200 + t.prize + t.memory);
+  assert.equal(t.days, 1); // Memorizar não é dia de cena
+  assert.equal(C.monthScenes(record, {}, '2027-01'), 1);
+  assert.equal(C.isSceneKey('memory:2027-01-05:1'), false);
+  assert.equal(C.monthTotals(record, {}, '2026-12').memory, 0);
+});
+
+test('memory: only the first versesPerDay verses of a day pay', () => {
+  const { versesPerDay } = require('./steps_rules.json').memory;
+  const record = {};
+  for (let n = 1; n <= versesPerDay + 4; n++) {
+    record[`memory:2027-01-05:${n}`] = { d: '2027-01-05', s: 5, at: n };
+  }
+  assert.equal(C.monthTotals(record, {}, '2027-01').memory, versesPerDay * 5);
+});
+
+test('acceptLog sends memory keys to judgeMemory', () => {
+  const nowMs = Date.parse('2027-01-05T15:00:00Z');
+  const { record } = C.acceptLog({}, { 'memory:2027-01-05:1': { d: '2027-01-05', s: 15 } }, {
+    nowMs, index: { steps: {}, multipliers: { semente: 1 } },
+  });
+  assert.deepEqual(record['memory:2027-01-05:1'], { d: '2027-01-05', s: 15, at: nowMs });
+});
+
 test('judgeEntry refuses scenes outside the catalog and too many questions', () => {
   const ctx = { today: '2026-12-02', index: INDEX, nowMs: NOW };
   assert.equal(C.judgeEntry('inventada@profundezas', { d: '2026-12-02', c: 5, t: 5, s: 80 }, ctx).x, 'slug');

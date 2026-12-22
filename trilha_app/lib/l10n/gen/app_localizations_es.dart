@@ -7236,6 +7236,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get memoryCaughtUpTitle => 'Todo al día';
 
   @override
+  String get memoryDoneCapReached =>
+      'Los pasos de Memorizar de hoy ya se dieron todos. Mañana rinde de nuevo.';
+
+  @override
   String memoryDoneNext(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -7246,10 +7250,6 @@ class AppLocalizationsEs extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get memoryDoneOncePerDay =>
-      'Los pasos de Memorizar cuentan en el primer mazo del día.';
 
   @override
   String memoryDoneSummary(int known, int learning) {

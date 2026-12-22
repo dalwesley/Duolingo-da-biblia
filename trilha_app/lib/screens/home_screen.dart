@@ -1251,6 +1251,9 @@ class _HomeScreenState extends State<HomeScreen>
         : null;
     final mistakes = progress.mistakeQuestionIds.length;
     final memoryDue = MemoryDeckPlan.dueCount(progress);
+    final memorySteps = MemoryDeckPlan.build(
+      progress,
+    ).maxSteps.clamp(0, progress.memoryStepsLeftToday);
     final reviewScenes = progress.weeklyReviewReady
         ? progress
               .missionsCompletedInWeek(progress.weeklyReviewWeekKey())
@@ -1356,8 +1359,10 @@ class _HomeScreenState extends State<HomeScreen>
             context,
           ).push(MaterialPageRoute(builder: (_) => const PracticeScreen())),
         ),
-      // Memorizar: o baralho do dia rende passos (até +40).
-      if (!progress.memoryRewardClaimedToday && !GuestGate.isGuest(context))
+      // Memorizar: cada versículo do baralho paga (até o teto do dia).
+      if (!progress.memoryDeckDoneToday &&
+          memorySteps > 0 &&
+          !GuestGate.isGuest(context))
         HomePathItem(
           id: 'memory',
           glyph: CinematicGlyph.book,
@@ -1366,10 +1371,7 @@ class _HomeScreenState extends State<HomeScreen>
           caption: memoryDue > 0
               ? l10n.memoryEntryDue(memoryDue)
               : l10n.memoryEntrySubtitle,
-          steps: l10n.memoryEntryReward(
-            StepsRules.bonusesMemoryDeckBase +
-                MemoryScreen.maxDeck * StepsRules.bonusesMemoryDeckPerKnown,
-          ),
+          steps: l10n.memoryEntryReward(memorySteps),
           color: AppRoles.presence,
           onTap: () => Navigator.of(
             context,
@@ -1547,7 +1549,7 @@ class _HomeScreenState extends State<HomeScreen>
           seasonDays: p.seasonWalkDays.values.fold(0, (n, d) => n + d.length),
           scenesToday: p.scenesToday,
           reviewLeft: p.reviewAnswersLeftToday,
-          memoryDone: p.memoryRewardClaimedToday,
+          memoryDone: p.memoryDeckDoneToday,
         ),
       );
     }

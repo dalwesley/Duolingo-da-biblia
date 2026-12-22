@@ -5149,6 +5149,7 @@
     }
   },
   "memoryCaughtUpTitle": "Tudo em dia",
+  "memoryDoneCapReached": "Os passos do Memorizar de hoje já foram todos. Amanhã rende de novo.",
   "memoryDoneNext": "{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}",
   "@memoryDoneNext": {
     "placeholders": {
@@ -5157,7 +5158,6 @@
       }
     }
   },
-  "memoryDoneOncePerDay": "Os passos do Memorizar contam no primeiro baralho do dia.",
   "memoryDoneSummary": "{known} firmes · {learning} em progresso",
   "@memoryDoneSummary": {
     "placeholders": {
