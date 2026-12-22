@@ -9,9 +9,13 @@
 
 const STOP = new Set(
   (
-    'a o e é de da do das dos em no na nos nas um uma uns umas que se por para com ' +
+    'a o os as e é de da do das dos em no na nos nas um uma uns umas que se por para com ' +
     'ao aos à às ou mas como mais não nem lhe lhes me te nos vos seu sua seus suas ' +
-    'meu minha teu tua ele ela eles elas eu tu isso isto aquele aquela este esta lo la los las'
+    'meu minha teu tua ele ela eles elas eu tu isso isto aquele aquela este esta lo la los las ' +
+    // Pronomes e advérbios soltos: ninguém escolhe, então não servem de distrator.
+    'você vocês nós vós mim ti si comigo contigo consigo conosco dele dela deles delas ' +
+    'nosso nossa nossos nossas vosso vossa vossos vossas aquilo aqui ali lá então pois também ' +
+    'mesmo mesma mesmos mesmas todo toda todos todas assim'
   ).split(' '),
 );
 
@@ -125,6 +129,11 @@ function checkLink(q, mode, { where, err, warn, passageText, verseCount }) {
   // errado pode ecoar pela raiz (viraria segunda resposta).
   const right = sameRoot(link.a[i], link.b[j]);
   if (mode === 'semente' && !right) err(`${where}: Observação liga pela mesma raiz ("${link.a[i]}" × "${link.b[j]}")`);
+  // Compreensão e Interpretação ligam pela ideia, não pelo eco: com a mesma
+  // palavra dos dois lados, o par vira Observação. Na Interpretação o eco às
+  // vezes é o ponto (Sou eu × EU SOU), então lá é só aviso.
+  if (right && mode === 'caminhada') err(`${where}: Compreensão liga pela ideia, não pela mesma raiz ("${link.a[i]}" × "${link.b[j]}")`);
+  if (right && mode === 'profundezas') warn(`${where}: par certo ecoa pela raiz ("${link.a[i]}" × "${link.b[j]}"); confira se a ligação é de sentido`);
   for (let x = 0; x < link.a.length; x++) {
     for (let y = 0; y < link.b.length; y++) {
       if (x === i && y === j) continue;

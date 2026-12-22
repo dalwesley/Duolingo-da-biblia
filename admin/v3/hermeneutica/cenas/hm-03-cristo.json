@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 24:27 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 24:27 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 24:27 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
+      "prompt": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
+      "cue": "Que palavra liga Lucas 24:27 a Romanos 15:4?",
       "verseRef": "Lucas 24:27",
       "passageText": "E, começando por Moisés e por todos os profetas, explicou-lhes o que a seu respeito estava escrito em todas as Escrituras.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E, começando por Moisés e por todos os profetas, explicou-lhes o que a seu respeito estava escrito em todas as Escrituras."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus ajudou discípulos tristes a entender as Escrituras."
+        "ref": "Romanos 15:4",
+        "text": "Pois tudo o que foi escrito no passado foi escrito para nosso ensino, a fim de que, pela paciência e pelo consolo das Escrituras, tenhamos esperança."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escrituras ficam fechadas"
+          "text": "Moisés: aparece só em Lucas 24:27"
         },
         {
           "id": "b",
-          "text": "Discípulos dispensam explicação"
+          "text": "Escrituras: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jesus explica as Escrituras"
+          "text": "Profetas: aparecem só em Lucas 24:27"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "explicou-lhes o que a seu respeito estava escrito em todas as Escrituras",
-      "feedbackCorrect": "No caminho, Jesus abre as Escrituras para discípulos que não entendiam.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "em todas as Escrituras",
+      "feedbackCorrect": "Escrituras aparece nos dois versos: Jesus as explica e elas dão consolo e esperança.",
       "feedbackWrong": {
-        "a": "Jesus abriu o sentido do texto, não o deixou fechado.",
-        "b": "Eles precisavam justamente da explicação de Jesus."
+        "a": "Moisés está só em Lucas 24:27. Procure a palavra que está nos dois versos.",
+        "c": "Profetas está só em Lucas 24:27. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Jesus fez pelos discípulos no versículo.",
-      "learningObjective": "Ligar Lucas 24:27 à explicação das Escrituras.",
+      "hint": "Compare o que os dois versos dizem sobre o que está escrito.",
+      "learningObjective": "Ligar as Escrituras que Jesus explicou às Escrituras que dão esperança.",
       "evidence": [
-        "Lucas 24:27"
-      ]
+        "Lucas 24:27",
+        "Romanos 15:4"
+      ],
+      "link": {
+        "a": [
+          "Escrituras",
+          "Moisés",
+          "profetas"
+        ],
+        "b": [
+          "Escrituras",
+          "consolo",
+          "esperança"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As Escrituras que Jesus explicou são as que Romanos diz dar consolo e esperança."
+      }
     },
     {
       "id": "hermeneutica-cam-hm-03-cristo-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Lucas 24:27",
         "João 5:39"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a seu respeito",
+          "Moisés",
+          "todos os profetas"
+        ],
+        "b": [
+          "testemunham de mim",
+          "vida eterna",
+          "examinam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O que Moisés e os profetas escreveram fala de Jesus, como diz João 5:39."
+      }
     },
     {
       "id": "hermeneutica-pro-hm-03-cristo-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Lucas 24:27",
         "Atos 8:35"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a seu respeito",
+          "Moisés",
+          "profetas"
+        ],
+        "b": [
+          "anunciou-lhe a Jesus",
+          "Filipe",
+          "abriu a boca"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lucas diz que Jesus explicou as Escrituras a seu respeito; Filipe anunciou Jesus por elas.",
+        "ask": true
+      }
     }
   ]
 }

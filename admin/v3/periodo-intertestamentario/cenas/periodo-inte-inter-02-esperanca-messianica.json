@@ -349,9 +349,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Malaquias 4:4 comunica que se liga a este contexto?",
-      "prompt": "O que Malaquias 4:4 comunica que se liga a este contexto?",
-      "cue": "O que Malaquias 4:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
+      "prompt": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
+      "cue": "Que palavra liga Malaquias 4:4 a Neemias 8:1?",
       "verseRef": "Malaquias 4:4",
       "passageText": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos.",
       "passageA": {
@@ -359,36 +359,54 @@
         "text": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo guarda a palavra dada por Deus enquanto espera."
+        "ref": "Neemias 8:1",
+        "text": "E, quando chegou o sétimo mês, e os filhos de Israel estavam em suas cidades, todo o povo se ajuntou como um só homem na praça, diante da Porta das Águas, e disseram a Esdras, o escriba, que trouxesse o Livro da Lei de Moisés, que o SENHOR tinha prescrito a Israel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Trocar a Lei por outra"
+          "text": "Horebe: onde a Lei foi dada"
         },
         {
           "id": "b",
-          "text": "Esquecer a Lei de Moisés"
+          "text": "Lei de Moisés: a mesma Lei nos dois versos"
         },
         {
           "id": "c",
-          "text": "Guardar a Lei enquanto espera"
+          "text": "Servo: quem recebeu a Lei de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembrem-se da Lei de Moisés",
-      "feedbackCorrect": "Enquanto o Dia não vem, o povo lembra e guarda a Lei.",
+      "feedbackCorrect": "Lei de Moisés aparece nos dois versos: o povo ouve a mesma Lei.",
       "feedbackWrong": {
-        "a": "Nenhuma outra lei é posta no lugar da de Moisés.",
-        "b": "O verbo do texto é lembrar, e não esquecer."
+        "a": "Horebe está só em Malaquias 4:4. Procure a palavra que está nos dois versos.",
+        "c": "Servo está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo que abre o versículo.",
-      "learningObjective": "Ligar Malaquias 4:4 à guarda da Lei na espera.",
+      "hint": "Veja o que o povo deve lembrar e o que ele ouve na praça.",
+      "learningObjective": "Ligar o chamado a lembrar a Lei ao povo que a ouve em Neemias.",
       "evidence": [
-        "Malaquias 4:4"
-      ]
+        "Malaquias 4:4",
+        "Neemias 8:1"
+      ],
+      "link": {
+        "a": [
+          "Lei de Moisés",
+          "Horebe",
+          "meu servo"
+        ],
+        "b": [
+          "Lei de Moisés",
+          "Porta das Águas",
+          "ajuntou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A Lei que Malaquias manda lembrar é a mesma que o povo ouve em Neemias."
+      }
     },
     {
       "id": "periodo-intertestamentario-cam-periodo-inte-inter-02-esperanca-messianica-01",
@@ -642,7 +660,24 @@
       "evidence": [
         "Malaquias 4:5",
         "Lucas 1:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "profeta Elias",
+          "grande e terrível",
+          "Dia do SENHOR"
+        ],
+        "b": [
+          "converter os corações",
+          "prudência dos justos",
+          "aos filhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Elias, o profeta enviado, faz os corações voltarem uns aos outros."
+      }
     },
     {
       "id": "periodo-intertestamentario-pro-periodo-inte-inter-02-esperanca-messianica-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Malaquias 4:5",
         "Mateus 11:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "envio",
+          "grande e terrível",
+          "Dia do SENHOR"
+        ],
+        "b": [
+          "Elias",
+          "estiverem prontos",
+          "reconhecer"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus diz que envia Elias, e Jesus diz que João é esse Elias.",
+        "ask": true
+      }
     }
   ]
 }

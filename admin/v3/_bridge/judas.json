@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "judas"
+  ],
+  "questions": {
+    "judas-sem-jd-01-06": {
+      "question": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+      "passageB": {
+        "ref": "Gálatas 1:23",
+        "text": "Mas apenas ouviam dizer: Aquele que antes nos perseguia, agora prega a fé que outrora procurava destruir."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Fé: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "b",
+          "text": "Santos: os fiéis chamados por Deus"
+        },
+        {
+          "id": "c",
+          "text": "Exortar: Judas pede ânimo à igreja"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "A fé aparece nos dois versos: a fé que Judas defende é a que Paulo antes combatia.",
+      "feedbackWrong": {
+        "b": "Santos está só em Judas 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Exortar está só em Judas 1:3. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar a fé defendida por Judas à fé que Paulo prega.",
+      "evidence": [
+        "Judas 1:3",
+        "Gálatas 1:23"
+      ],
+      "evidenceSpan": "pela fé que foi entregue",
+      "link": {
+        "a": [
+          "fé",
+          "santos",
+          "exortá-los"
+        ],
+        "b": [
+          "fé",
+          "prega",
+          "destruir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fé que Judas manda defender é a que Paulo antes combatia e agora prega."
+      }
+    },
+    "judas-cam-jd-01-06": {
+      "link": {
+        "a": [
+          "graça",
+          "libertinagem",
+          "Soberano"
+        ],
+        "b": [
+          "ensinando-nos",
+          "todos os homens",
+          "século"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas diz que a graça não é licença; Tito diz que a graça ensina a viver com piedade."
+      }
+    },
+    "judas-pro-jd-01-06": {
+      "link": {
+        "a": [
+          "batalhar",
+          "salvação comum",
+          "santos"
+        ],
+        "b": [
+          "combate",
+          "completei",
+          "guardei a fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas manda lutar pela fé; Paulo diz que lutou e guardou a fé até o fim.",
+        "ask": true
+      }
+    },
+    "judas-sem-jd-02-06": {
+      "question": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
+      "passageB": {
+        "ref": "1 Coríntios 14:4",
+        "text": "Aquele que fala em línguas estranhas edifica a si mesmo, mas o que profetiza edifica a igreja."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Edificando: a mesma raiz nos dois versos"
+        },
+        {
+          "id": "b",
+          "text": "Orando: a oração no Espírito em Judas"
+        },
+        {
+          "id": "c",
+          "text": "Línguas: Paulo fala de línguas estranhas"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "Edificando e edifica têm a mesma raiz: os dois versos falam de edificar.",
+      "feedbackWrong": {
+        "b": "Orando está só em Judas 1:20. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Línguas está só em 1 Coríntios 14:4. Procure a palavra da mesma raiz nos dois versos."
+      },
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar edificar a fé e a igreja em Judas e em Paulo.",
+      "evidence": [
+        "Judas 1:20",
+        "1 Coríntios 14:4"
+      ],
+      "evidenceSpan": "edificando-se na sua fé santíssima",
+      "link": {
+        "a": [
+          "edificando-se",
+          "orando",
+          "Espírito Santo"
+        ],
+        "b": [
+          "edifica",
+          "línguas estranhas",
+          "profetiza"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de edificar: a fé se fortalece, e a igreja é edificada."
+      }
+    },
+    "judas-cam-jd-02-06": {
+      "link": {
+        "a": [
+          "Mantenham-se",
+          "aguardando",
+          "vida eterna"
+        ],
+        "b": [
+          "permaneçam",
+          "o Pai",
+          "amei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas e Jesus pedem o mesmo: ficar firme no amor de Deus."
+      }
+    },
+    "judas-pro-jd-02-06": {
+      "link": {
+        "a": [
+          "tropeços",
+          "poderoso",
+          "vos apresentar"
+        ],
+        "b": [
+          "salvação",
+          "pela fé",
+          "último tempo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas promete guardar de tropeços; Pedro diz que essa guarda leva à salvação.",
+        "ask": true
+      }
+    },
+    "judas-sem-jd-boss-06": {
+      "pairs": [
+        {
+          "left": "Judas",
+          "right": "Servo de Jesus Cristo",
+          "ref": "Judas 1:1"
+        },
+        {
+          "left": "Homens ímpios",
+          "right": "Transformam a graça em libertinagem",
+          "ref": "Judas 1:4"
+        },
+        {
+          "left": "Fé",
+          "right": "Entregue uma vez por todas",
+          "ref": "Judas 1:3"
+        }
+      ]
+    },
+    "judas-cam-jd-boss-06": {
+      "pairs": [
+        {
+          "left": "Espírito Santo",
+          "right": "Oração que edifica a fé",
+          "ref": "Judas 1:20"
+        },
+        {
+          "left": "Misericórdia",
+          "right": "Espera a vida eterna",
+          "ref": "Judas 1:21"
+        },
+        {
+          "left": "Graça de Deus",
+          "right": "Ensina vida sensata, justa e piedosa",
+          "ref": "Tito 2:12"
+        }
+      ]
+    },
+    "judas-pro-jd-boss-06": {
+      "pairs": [
+        {
+          "left": "Judas",
+          "right": "Servo de Jesus Cristo",
+          "ref": "Judas 1:1"
+        },
+        {
+          "left": "Deus",
+          "right": "Poderoso para guardar de tropeços",
+          "ref": "Judas 1:24"
+        },
+        {
+          "left": "Homens ímpios",
+          "right": "Negam o único Soberano",
+          "ref": "Judas 1:4"
+        },
+        {
+          "left": "Salvação",
+          "right": "Prestes a se revelar",
+          "ref": "1 Pedro 1:5"
+        }
+      ]
+    }
+  }
+}

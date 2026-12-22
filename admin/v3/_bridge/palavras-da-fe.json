@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "palavras-da-fe"
+  ],
+  "questions": {
+    "palavras-da-fe-sem-pf-01-06": {
+      "question": "Que palavra liga Efésios 2:8 a Romanos 3:24?",
+      "passageB": {
+        "ref": "Romanos 3:24",
+        "text": "sendo justificados gratuitamente, por sua graça, através da redenção que há em Cristo Jesus"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Fé: o dom chega pela fé"
+        },
+        {
+          "id": "b",
+          "text": "Graça: o favor de Deus nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Redenção: o que Cristo Jesus realiza em Romanos"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Graça aparece nos dois versos: é o favor de Deus que salva.",
+      "feedbackWrong": {
+        "a": "Fé está só em Efésios 2:8. Procure a palavra que está nos dois.",
+        "c": "Redenção está só em Romanos 3:24. Procure a palavra que está nos dois."
+      },
+      "hint": "Procure a palavra que mostra de onde vem a salvação.",
+      "learningObjective": "Ver a graça como fonte da salvação em dois textos.",
+      "evidence": [
+        "Efésios 2:8",
+        "Romanos 3:24"
+      ],
+      "evidenceSpan": "pela graça vocês são salvos",
+      "link": {
+        "a": [
+          "graça",
+          "dom de Deus",
+          "fé"
+        ],
+        "b": [
+          "graça",
+          "redenção",
+          "Cristo Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A graça que salva em Efésios é a mesma que justifica em Romanos."
+      }
+    },
+    "palavras-da-fe-cam-pf-01-06": {
+      "link": {
+        "a": [
+          "dom de Deus",
+          "fé",
+          "salvos"
+        ],
+        "b": [
+          "favor",
+          "salário",
+          "dívida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Dom de Deus e favor dizem o mesmo: algo recebido de graça, não ganho com trabalho."
+      }
+    },
+    "palavras-da-fe-pro-pf-01-06": {
+      "link": {
+        "a": [
+          "obras",
+          "resultado",
+          "glorie"
+        ],
+        "b": [
+          "preparou",
+          "andássemos",
+          "criados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus preparou as boas obras antes: elas vêm dele, não pagam a salvação.",
+        "ask": true
+      }
+    },
+    "palavras-da-fe-sem-pf-07-06": {
+      "question": "Que palavra liga Romanos 5:1 a Filipenses 4:7?",
+      "passageB": {
+        "ref": "Filipenses 4:7",
+        "text": "E a paz de Deus, que ultrapassa toda compreensão, protegerá o seu coração e a sua mente em Cristo Jesus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Fé: é o meio pelo qual temos paz"
+        },
+        {
+          "id": "b",
+          "text": "Compreensão: a paz vai além do entendimento"
+        },
+        {
+          "id": "c",
+          "text": "Paz: a mesma palavra nos dois versos"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "A palavra paz aparece nos dois versos, com o mesmo sentido.",
+      "feedbackWrong": {
+        "a": "Fé está só em Romanos 5:1. Procure a palavra que está nos dois.",
+        "b": "Compreensão está só em Filipenses 4:7. Procure a palavra que está nos dois."
+      },
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ver que a paz de Deus é tema de mais de um texto.",
+      "evidence": [
+        "Romanos 5:1",
+        "Filipenses 4:7"
+      ],
+      "evidenceSpan": "temos paz com Deus",
+      "link": {
+        "a": [
+          "fé",
+          "paz",
+          "Justificados"
+        ],
+        "b": [
+          "paz",
+          "compreensão",
+          "protegerá"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Romanos fala da paz com Deus; Filipenses, da paz de Deus no coração."
+      }
+    },
+    "palavras-da-fe-cam-pf-07-06": {
+      "link": {
+        "a": [
+          "não decepciona",
+          "amor de Deus",
+          "Espírito Santo"
+        ],
+        "b": [
+          "segura e firme",
+          "além do véu",
+          "penetra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Romanos diz que a esperança não decepciona; Hebreus, que é firme como âncora."
+      }
+    },
+    "palavras-da-fe-pro-pf-07-06": {
+      "link": {
+        "a": [
+          "paz com Deus",
+          "mediante a fé",
+          "Senhor Jesus Cristo"
+        ],
+        "b": [
+          "efeito da justiça",
+          "eternamente",
+          "fruto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Isaías diz que a paz é efeito da justiça; Romanos, que a fé traz paz.",
+        "ask": true
+      }
+    },
+    "palavras-da-fe-sem-pf-boss-06": {
+      "pairs": [
+        {
+          "left": "Graça",
+          "right": "Favor que ninguém merece",
+          "ref": "Efésios 2:8"
+        },
+        {
+          "left": "Esperança",
+          "right": "Âncora firme da alma",
+          "ref": "Hebreus 6:19"
+        },
+        {
+          "left": "Paz",
+          "right": "Repouso e segurança para sempre",
+          "ref": "Isaías 32:17"
+        }
+      ]
+    },
+    "palavras-da-fe-cam-pf-boss-06": {
+      "pairs": [
+        {
+          "left": "Misericórdia",
+          "right": "Salva sem as obras de justiça",
+          "ref": "Tito 3:5"
+        },
+        {
+          "left": "Espírito Santo",
+          "right": "Derrama o amor de Deus",
+          "ref": "Romanos 5:5"
+        },
+        {
+          "left": "Esperança",
+          "right": "Não decepciona",
+          "ref": "Romanos 5:5"
+        }
+      ]
+    },
+    "palavras-da-fe-pro-pf-boss-06": {
+      "pairs": [
+        {
+          "left": "Graça",
+          "right": "Presente, não salário devido",
+          "ref": "Romanos 4:4"
+        },
+        {
+          "left": "Misericórdia",
+          "right": "Compaixão que nos salvou",
+          "ref": "Tito 3:5"
+        },
+        {
+          "left": "Paz",
+          "right": "Efeito da justiça",
+          "ref": "Isaías 32:17"
+        },
+        {
+          "left": "Esperança",
+          "right": "Âncora firme da alma",
+          "ref": "Hebreus 6:19"
+        }
+      ]
+    }
+  }
+}

@@ -370,9 +370,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Neemias 4:9 comunica que se liga a este contexto?",
-      "prompt": "O que Neemias 4:9 comunica que se liga a este contexto?",
-      "cue": "O que Neemias 4:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
+      "prompt": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
+      "cue": "Que palavra liga Neemias 4:9 a Mateus 26:41?",
       "verseRef": "Neemias 4:9",
       "passageText": "Contudo, nós oramos ao nosso Deus e, como proteção, estabelecemos uma vigilância contra eles, dia e noite.",
       "passageA": {
@@ -380,36 +380,54 @@
         "text": "Contudo, nós oramos ao nosso Deus e, como proteção, estabelecemos uma vigilância contra eles, dia e noite."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Inimigos se juntam para atacar Jerusalém e provocar confusão."
+        "ref": "Mateus 26:41",
+        "text": "Vigiem e orem para que não entrem em tentação; o espírito, de fato, está pronto, mas a carne é fraca."
       },
       "options": [
         {
           "id": "a",
-          "text": "Orar e vigiar juntos"
+          "text": "Carne: a fraqueza humana, só em Mateus"
         },
         {
           "id": "b",
-          "text": "Fugir da cidade"
+          "text": "Vigilância: a mesma raiz de Vigiem nos dois versos"
         },
         {
           "id": "c",
-          "text": "Parar a obra"
+          "text": "Dia e noite: só em Neemias 4:9"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "nós oramos ao nosso Deus",
-      "feedbackCorrect": "A resposta do povo une oração a Deus e vigilância prática.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "estabelecemos uma vigilância contra eles",
+      "feedbackCorrect": "Vigilância e Vigiem têm a mesma raiz: orar e vigiar andam juntos.",
       "feedbackWrong": {
-        "b": "O povo fica, vigia e continua edificando.",
-        "c": "A obra continua mesmo sob ameaça de ataque."
+        "a": "Carne está só em Mateus 26:41. Procure a palavra que aparece nos dois versos.",
+        "c": "Dia e noite está só em Neemias 4:9. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja as duas ações do povo.",
-      "learningObjective": "Ligar Neemias 4:9 à resposta do povo à ameaça.",
+      "hint": "Veja o que Jesus manda fazer junto com a oração.",
+      "learningObjective": "Ligar a vigilância do povo de Neemias ao vigiar e orar de Jesus.",
       "evidence": [
-        "Neemias 4:9"
-      ]
+        "Neemias 4:9",
+        "Mateus 26:41"
+      ],
+      "link": {
+        "a": [
+          "vigilância",
+          "oramos",
+          "dia e noite"
+        ],
+        "b": [
+          "Vigiem",
+          "carne é fraca",
+          "em tentação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Neemias e Jesus pedem a mesma vigilância unida à oração contra a tentação."
+      }
     },
     {
       "id": "neemias-cam-neemias-muros-02-edificar-sob-oposica-01",
@@ -624,9 +642,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Neemias 4:20 a Êxodo 14:14?",
-      "prompt": "O que liga Neemias 4:20 a Êxodo 14:14?",
-      "cue": "O que liga Neemias 4:20 a Êxodo 14:14?",
+      "question": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
+      "prompt": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
+      "cue": "O que liga Neemias 4:20 a 2 Crônicas 20:15?",
       "verseRef": "Neemias 4:20",
       "passageText": "No lugar onde ouvirdes o som da trombeta, ali acorrei para estarmos juntos; o nosso Deus lutará por nós.",
       "passageA": {
@@ -634,8 +652,8 @@
         "text": "No lugar onde ouvirdes o som da trombeta, ali acorrei para estarmos juntos; o nosso Deus lutará por nós."
       },
       "passageB": {
-        "ref": "Êxodo 14:14",
-        "text": "O Senhor lutará por vocês, e vocês se calarão."
+        "ref": "2 Crônicas 20:15",
+        "text": "E disse: Ouçam, todos os habitantes de Judá e vocês, moradores de Jerusalém, e você, ó rei Josafá: assim diz o SENHOR: Não temam, nem se assustem por causa dessa grande multidão; pois a batalha não pertence a vocês, mas a Deus."
       },
       "options": [
         {
@@ -654,17 +672,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "o nosso Deus lutará por nós",
-      "feedbackCorrect": "Nos dois momentos, o povo confia que Deus mesmo luta por ele.",
+      "feedbackCorrect": "Nos dois momentos, o povo ouve que a batalha é de Deus, e ele mesmo luta.",
       "feedbackWrong": {
-        "a": "Êxodo e Neemias mostram Deus presente na luta.",
-        "c": "Neemias afirma o contrário ao reunir o povo."
+        "a": "Neemias e 2 Crônicas mostram Deus presente na luta.",
+        "c": "Os dois textos dizem que a batalha pertence a Deus, não só ao povo."
       },
       "hint": "Compare quem luta nos dois textos.",
-      "learningObjective": "Relacionar a confiança de Neemias à do Êxodo.",
+      "learningObjective": "Relacionar a confiança de Neemias à de 2 Crônicas 20.",
       "evidence": [
         "Neemias 4:20",
-        "Êxodo 14:14"
-      ]
+        "2 Crônicas 20:15"
+      ],
+      "link": {
+        "a": [
+          "lutará por nós",
+          "ali acorrei",
+          "estarmos juntos"
+        ],
+        "b": [
+          "a batalha",
+          "Não temam",
+          "Josafá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Neemias diz que Deus luta por nós; 2 Crônicas diz que a batalha é de Deus, não do povo."
+      }
     },
     {
       "id": "neemias-pro-neemias-muros-02-edificar-sob-oposica-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Neemias 4:9",
         "Salmos 127:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vigilância",
+          "oramos",
+          "dia e noite"
+        ],
+        "b": [
+          "em vão",
+          "edificar a casa",
+          "trabalham"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vigiar sem o Senhor é em vão, como diz o salmo: só o Senhor sustenta a obra.",
+        "ask": true
+      }
     }
   ]
 }

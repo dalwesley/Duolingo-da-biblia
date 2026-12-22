@@ -361,9 +361,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
-      "cue": "O que 2 Pedro 1:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
+      "prompt": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
+      "cue": "Que palavra liga 2 Pedro 1:19 a Hebreus 4:12?",
       "verseRef": "2 Pedro 1:19",
       "passageText": "Temos, com certeza, a palavra profética confirmada, à qual é bom que prestemos atenção, como a uma candeia que brilha em lugar tenebroso, até que o dia clareie e a estrela da alva nasça em nossos corações.",
       "passageA": {
@@ -371,36 +371,54 @@
         "text": "Temos, com certeza, a palavra profética confirmada, à qual é bom que prestemos atenção, como a uma candeia que brilha em lugar tenebroso, até que o dia clareie e a estrela da alva nasça em nossos corações."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A palavra de Deus merece atenção cuidadosa de quem a ouve."
+        "ref": "Hebreus 4:12",
+        "text": "Porque a palavra de Deus é viva e eficaz, e mais cortante do que qualquer espada de dois gumes, e penetra até ao ponto de dividir alma e espírito, juntas e medulas, e é apta para discernir os pensamentos e propósitos do coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ouvir sem qualquer atenção"
+          "text": "Candeia: aparece só em 2 Pedro 1:19"
         },
         {
           "id": "b",
-          "text": "Prestar atenção à palavra"
+          "text": "Palavra: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ignorar a palavra profética"
+          "text": "Atenção: aparece só em 2 Pedro 1:19"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "à qual é bom que prestemos atenção",
-      "feedbackCorrect": "Pedro diz que é bom prestar atenção à palavra profética.",
+      "evidenceSpan": "a palavra profética confirmada",
+      "feedbackCorrect": "Palavra aparece nos dois versos: Pedro fala da palavra profética, Hebreus da palavra viva de Deus.",
       "feedbackWrong": {
-        "a": "A candeia pede atenção de quem está no escuro.",
-        "c": "Pedro recomenda o contrário: atenção cuidadosa à palavra."
+        "a": "Candeia está só em 2 Pedro 1:19. Procure a palavra que está nos dois versos.",
+        "c": "Atenção está só em 2 Pedro 1:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Pedro diz ser bom fazer.",
-      "learningObjective": "Ligar 2 Pedro 1:19 à atenção devida à palavra.",
+      "hint": "Compare o que os dois versos dizem sobre a mensagem de Deus.",
+      "learningObjective": "Ligar a palavra profética de Pedro à palavra de Deus viva e eficaz em Hebreus.",
       "evidence": [
-        "2 Pedro 1:19"
-      ]
+        "2 Pedro 1:19",
+        "Hebreus 4:12"
+      ],
+      "link": {
+        "a": [
+          "palavra",
+          "lugar tenebroso",
+          "prestemos atenção"
+        ],
+        "b": [
+          "palavra",
+          "viva",
+          "eficaz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra aparece nos dois: a profética que Pedro manda ouvir e a de Deus, viva e eficaz."
+      }
     },
     {
       "id": "hermeneutica-cam-hm-02-contexto-01",
@@ -654,7 +672,24 @@
       "evidence": [
         "2 Pedro 1:19",
         "Salmos 119:105"
-      ]
+      ],
+      "link": {
+        "a": [
+          "candeia",
+          "prestemos atenção",
+          "corações"
+        ],
+        "b": [
+          "lâmpada",
+          "pés",
+          "meu caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A candeia de Pedro é a lâmpada do salmo: a palavra ilumina quem a ouve."
+      }
     },
     {
       "id": "hermeneutica-pro-hm-02-contexto-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "2 Pedro 1:21",
         "2 Timóteo 3:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vontade humana",
+          "homens santos",
+          "falaram"
+        ],
+        "b": [
+          "inspirada",
+          "útil",
+          "instrução"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Profecia não nasce da vontade humana: a Escritura é inspirada por Deus, diz Paulo.",
+        "ask": true
+      }
     }
   ]
 }

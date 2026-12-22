@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 15:5 comunica que se liga a este contexto?",
-      "prompt": "O que João 15:5 comunica que se liga a este contexto?",
-      "cue": "O que João 15:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 15:5 a Romanos 7:4?",
+      "prompt": "Que palavra liga João 15:5 a Romanos 7:4?",
+      "cue": "Que palavra liga João 15:5 a Romanos 7:4?",
       "verseRef": "João 15:4–5",
       "passageText": "Permaneçam em mim, e eu permanecerei em vocês. Assim como o ramo não pode produzir fruto por si mesmo, se não permanecer na videira, também vocês não podem dar fruto, se não permanecerem em mim. Eu sou a videira, vocês são os ramos. Aquele que permanece em mim, e eu nele, esse dá muito fruto; pois sem mim nada podem fazer.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Eu sou a videira, vocês são os ramos. Aquele que permanece em mim, e eu nele, esse dá muito fruto; pois sem mim nada podem fazer."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O discípulo ligado a Jesus produz fruto para a glória do Pai."
+        "ref": "Romanos 7:4",
+        "text": "Assim, meus irmãos, vocês também morreram em relação à lei, por meio do corpo de Cristo, para pertencerem a outro, aquele que ressuscitou dentre os mortos, a fim de que possamos produzir frutos para Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ramo sozinho se basta"
+          "text": "Videira: a planta que sustenta os ramos"
         },
         {
           "id": "b",
-          "text": "Fruto sem nenhuma ligação"
+          "text": "Fruto: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ramo ligado produz fruto"
+          "text": "Amor: o amor que Deus dá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Aquele que permanece em mim, e eu nele, esse dá muito fruto",
-      "feedbackCorrect": "O fruto aparece onde há ligação contínua com Jesus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "esse dá muito fruto",
+      "feedbackCorrect": "Fruto aparece nos dois versos: o ramo ligado à videira produz fruto para Deus.",
       "feedbackWrong": {
-        "a": "Sem Jesus nada podem fazer, diz o mesmo versículo.",
-        "b": "O fruto nasce da ligação, não da falta dela."
+        "a": "Videira está só em João 15:5. Procure a palavra que está nos dois versos.",
+        "c": "Amor não está nos dois versos. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de onde vem o fruto.",
-      "learningObjective": "Ligar João 15:5 à ligação que produz fruto.",
+      "hint": "Quem permanece em Jesus, o que produz?",
+      "learningObjective": "Ligar o fruto do ramo ligado à videira ao fruto que se produz para Deus.",
       "evidence": [
-        "João 15:5"
-      ]
+        "João 15:5",
+        "Romanos 7:4"
+      ],
+      "link": {
+        "a": [
+          "fruto",
+          "videira",
+          "ramos"
+        ],
+        "b": [
+          "frutos",
+          "morreram",
+          "ressuscitou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Fruto aparece nos dois: o ramo ligado à videira produz fruto para Deus."
+      }
     },
     {
       "id": "vida-crista-cam-vd-03-frutos-01",
@@ -600,9 +618,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga João 15:7 a João 8:31?",
-      "prompt": "O que liga João 15:7 a João 8:31?",
-      "cue": "O que liga João 15:7 a João 8:31?",
+      "question": "O que liga João 15:7 a João 14:23?",
+      "prompt": "O que liga João 15:7 a João 14:23?",
+      "cue": "O que liga João 15:7 a João 14:23?",
       "verseRef": "João 15:7",
       "passageText": "Se vocês permanecerem em mim, e as minhas palavras permanecerem em vocês, pedirão o que desejarem, e isso lhes será feito.",
       "passageA": {
@@ -610,8 +628,8 @@
         "text": "Se vocês permanecerem em mim, e as minhas palavras permanecerem em vocês, pedirão o que desejarem, e isso lhes será feito."
       },
       "passageB": {
-        "ref": "João 8:31",
-        "text": "Jesus dizia, portanto, aos judeus que haviam crido nele: Se vós permanecerdes na minha palavra, verdadeiramente sereis meus discípulos;"
+        "ref": "João 14:23",
+        "text": "Jesus respondeu: \"Se alguém me ama, guardará a minha palavra; e meu Pai o amará, e viremos para ele e faremos nele a nossa morada.\""
       },
       "options": [
         {
@@ -639,8 +657,25 @@
       "learningObjective": "Relacionar permanecer em Jesus e em sua palavra.",
       "evidence": [
         "João 15:7",
-        "João 8:31"
-      ]
+        "João 14:23"
+      ],
+      "link": {
+        "a": [
+          "as minhas palavras",
+          "pedirão",
+          "desejarem"
+        ],
+        "b": [
+          "guardará",
+          "viremos",
+          "meu Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Permanecer nas palavras de Jesus é guardar a sua palavra, como diz João 14:23."
+      }
     },
     {
       "id": "vida-crista-pro-vd-03-frutos-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "João 15:8",
         "Gálatas 5:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "meu Pai",
+          "glorificado",
+          "tornarão"
+        ],
+        "b": [
+          "Espírito",
+          "paz",
+          "autocontrole"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Pai é glorificado no fruto, e o fruto é do Espírito de Deus.",
+        "ask": true
+      }
     }
   ]
 }

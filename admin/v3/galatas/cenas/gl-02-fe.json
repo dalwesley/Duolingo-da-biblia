@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 3:9 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 3:9 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 3:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
+      "prompt": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
+      "cue": "Que palavra liga Gálatas 3:9 a Gênesis 18:18?",
       "verseRef": "Gálatas 3:9",
       "passageText": "Assim, os que são da fé são abençoados com o crente Abraão.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Assim, os que são da fé são abençoados com o crente Abraão."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem crê é abençoado junto com Abraão, que creu."
+        "ref": "Gênesis 18:18",
+        "text": "Visto que Abraão certamente se tornará uma grande e poderosa nação, e através dele serão benditas todas as nações da terra."
       },
       "options": [
         {
           "id": "a",
-          "text": "A bênção vem pelas obras"
+          "text": "Fé: aparece só em Gálatas 3:9"
         },
         {
           "id": "b",
-          "text": "A bênção vem pelo sangue"
+          "text": "Abraão: o mesmo nome nos dois versos"
         },
         {
           "id": "c",
-          "text": "A bênção vem pela fé"
+          "text": "Poderosa: aparece só em Gênesis 18:18"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "os que são da fé são abençoados",
-      "feedbackCorrect": "A ligação com Abraão é pela fé, como ele mesmo creu.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "com o crente Abraão",
+      "feedbackCorrect": "Abraão aparece nos dois versos: a bênção de Abraão alcança as nações.",
       "feedbackWrong": {
-        "a": "Depender das obras da lei é o caminho oposto ao da fé.",
-        "b": "Paulo não limita a bênção aos descendentes de sangue."
+        "a": "Fé está só em Gálatas 3:9. Procure o nome que está nos dois versos.",
+        "c": "Poderosa está só em Gênesis 18:18. Procure o nome que está nos dois versos."
       },
-      "hint": "Veja o que os abençoados têm em comum com Abraão.",
-      "learningObjective": "Ligar Gálatas 3:9 à bênção recebida pela fé.",
+      "hint": "Veja de quem vem a bênção.",
+      "learningObjective": "Ligar a bênção pela fé ao nome de Abraão na promessa.",
       "evidence": [
-        "Gálatas 3:9"
-      ]
+        "Gálatas 3:9",
+        "Gênesis 18:18"
+      ],
+      "link": {
+        "a": [
+          "fé",
+          "abençoados",
+          "Abraão"
+        ],
+        "b": [
+          "Abraão",
+          "poderosa",
+          "terra"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A bênção de Abraão alcança as nações: quem crê recebe a promessa feita a Abraão."
+      }
     },
     {
       "id": "galatas-cam-gl-02-fe-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Gálatas 3:11",
         "Habacuque 2:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ninguém é justificado",
+          "pela lei",
+          "diante de Deus"
+        ],
+        "b": [
+          "sua fé",
+          "alma",
+          "afastará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pela lei ninguém é justificado; o justo vive pela fé, como diz Habacuque."
+      }
     },
     {
       "id": "galatas-pro-gl-02-fe-01",
@@ -887,7 +922,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão creu e foi abençoado"
+          "text": "Abraão creu e foi aceito"
         },
         {
           "id": "b",
@@ -911,7 +946,25 @@
       "evidence": [
         "Gálatas 3:8",
         "Romanos 4:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "justificaria",
+          "gentios",
+          "todos os povos"
+        ],
+        "b": [
+          "foi imputado",
+          "Escritura",
+          "o que diz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus justificaria pela fé; Romanos mostra Abraão que creu e teve isso imputado como justiça.",
+        "ask": true
+      }
     }
   ]
 }

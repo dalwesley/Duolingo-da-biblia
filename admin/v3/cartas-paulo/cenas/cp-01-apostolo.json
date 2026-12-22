@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 9:15 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 9:15 comunica que se liga a este contexto?",
-      "cue": "O que Atos 9:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 9:15 a Efésios 1:4?",
+      "prompt": "Que palavra liga Atos 9:15 a Efésios 1:4?",
+      "cue": "Que palavra liga Atos 9:15 a Efésios 1:4?",
       "verseRef": "Atos 9:15",
       "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo foi alcançado por Cristo e enviado para anunciar o evangelho entre os povos."
+        "ref": "Efésios 1:4",
+        "text": "Assim como nos escolheu nele antes da fundação do mundo, para que fôssemos santos e irrepreensíveis diante dele em amor"
       },
       "options": [
         {
           "id": "a",
-          "text": "Chamado para perseguir cristãos"
+          "text": "Reis: Paulo prega diante de reis"
         },
         {
           "id": "b",
-          "text": "Enviado aos gentios e reis"
+          "text": "Gentios: Paulo vai só aos judeus"
         },
         {
           "id": "c",
-          "text": "Enviado apenas a Jerusalém"
+          "text": "Escolhido: Deus escolheu Paulo para a missão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "para levar o meu nome diante dos gentios, dos reis",
-      "feedbackCorrect": "O Senhor envia Saulo a gentios, reis e filhos de Israel.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "um instrumento escolhido",
+      "feedbackCorrect": "Escolhido aparece nos dois textos: Deus escolhe e envia.",
       "feedbackWrong": {
-        "a": "Perseguir era o passado de Saulo; agora ele é enviado a anunciar.",
-        "c": "A missão alcança gentios e reis, não só uma cidade."
+        "a": "Reis está só em Atos 9:15. Procure a palavra que está nos dois textos.",
+        "b": "Gentios está só em Atos 9:15. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja diante de quem Saulo levaria o nome.",
-      "learningObjective": "Ligar Atos 9:15 à missão entre os povos.",
+      "hint": "Quem Deus escolhe?",
+      "learningObjective": "Ligar o envio de Paulo à escolha de Deus.",
       "evidence": [
-        "Atos 9:15"
-      ]
+        "Atos 9:15",
+        "Efésios 1:4"
+      ],
+      "link": {
+        "a": [
+          "instrumento escolhido",
+          "gentios",
+          "reis"
+        ],
+        "b": [
+          "escolheu",
+          "santos",
+          "irrepreensíveis"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atos 9:15 chama Paulo de instrumento escolhido; Efésios 1:4 diz que Deus escolheu."
+      }
     },
     {
       "id": "cartas-paulo-cam-cp-01-apostolo-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 9:20",
         "Atos 9:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pregava a Jesus",
+          "nas sinagogas",
+          "Filho de Deus"
+        ],
+        "b": [
+          "meu nome",
+          "gentios",
+          "instrumento escolhido"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo começa a pregar Jesus; Atos 9:15 diz que ele deve levar o nome de Cristo."
+      }
     },
     {
       "id": "cartas-paulo-pro-cp-01-apostolo-01",
@@ -865,9 +900,9 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Atos 9:15 a Gálatas 1:15?",
-      "prompt": "O que liga Atos 9:15 a Gálatas 1:15?",
-      "cue": "O que liga Atos 9:15 a Gálatas 1:15?",
+      "question": "O que liga Atos 9:15 a Romanos 15:16?",
+      "prompt": "O que liga Atos 9:15 a Romanos 15:16?",
+      "cue": "O que liga Atos 9:15 a Romanos 15:16?",
       "verseRef": "Atos 9:15",
       "passageText": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel.",
       "passageA": {
@@ -875,8 +910,8 @@
         "text": "Disse-lhe, porém, o Senhor: Vai, pois este é um instrumento escolhido para levar o meu nome diante dos gentios, dos reis e também dos filhos de Israel."
       },
       "passageB": {
-        "ref": "Gálatas 1:15",
-        "text": "Mas, quando agradou a Deus, que me separou desde o ventre de minha mãe e me chamou pela sua graça, aprouve"
+        "ref": "Romanos 15:16",
+        "text": "Para que eu seja ministro de Cristo Jesus entre os gentios, no sagrado encargo de proclamar o evangelho de Deus, a fim de que a oferta deles seja aceitável, santificada pelo Espírito Santo."
       },
       "options": [
         {
@@ -895,17 +930,35 @@
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "para levar o meu nome diante dos gentios",
-      "feedbackCorrect": "Paulo relê o próprio chamado como graça de Deus para anunciar Cristo.",
+      "feedbackCorrect": "Paulo vê o chamado de Atos cumprido: ministro de Cristo entre os gentios.",
       "feedbackWrong": {
-        "a": "Nos dois textos, quem chama e separa é Deus.",
+        "a": "Em Atos 9:15 é o Senhor quem escolhe Paulo, não os apóstolos.",
         "b": "O alcance inclui gentios e reis, não uma só cidade."
       },
-      "hint": "Veja para quem Paulo diz que foi separado.",
-      "learningObjective": "Ligar o chamado de Atos à leitura que Paulo faz dele.",
+      "hint": "Veja entre quem Paulo diz ser ministro de Cristo.",
+      "learningObjective": "Ligar o chamado de Atos ao serviço que Paulo descreve em Romanos.",
       "evidence": [
         "Atos 9:15",
-        "Gálatas 1:15"
-      ]
+        "Romanos 15:16"
+      ],
+      "link": {
+        "a": [
+          "instrumento escolhido",
+          "reis",
+          "filhos de Israel"
+        ],
+        "b": [
+          "ministro de Cristo",
+          "oferta",
+          "santificada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atos 9:15 escolhe Paulo como instrumento; Romanos 15:16 o mostra ministro de Cristo entre os gentios.",
+        "ask": true
+      }
     }
   ]
 }

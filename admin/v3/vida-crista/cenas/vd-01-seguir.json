@@ -339,9 +339,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 8:34 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 8:34 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 8:34 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 8:34 a Mateus 10:38?",
+      "prompt": "Que palavra liga Marcos 8:34 a Mateus 10:38?",
+      "cue": "Que palavra liga Marcos 8:34 a Mateus 10:38?",
       "verseRef": "Marcos 8:34",
       "passageText": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me.",
       "passageA": {
@@ -349,36 +349,54 @@
         "text": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus chama pessoas comuns a ir após ele, e não só os discípulos mais próximos."
+        "ref": "Mateus 10:38",
+        "text": "E aquele que não toma a sua cruz e vem após mim não é digno de mim."
       },
       "options": [
         {
           "id": "a",
-          "text": "A multidão dispensa os discípulos"
+          "text": "Multidão: o povo que ouve Jesus"
         },
         {
           "id": "b",
-          "text": "O chamado alcança a multidão"
+          "text": "Cruz: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Só os discípulos são chamados"
+          "text": "Digno: quem merece seguir Jesus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "convocando a multidão e os seus discípulos",
-      "feedbackCorrect": "Jesus convoca a multidão junto com os discípulos para ouvir o chamado.",
+      "evidenceSpan": "tome a sua cruz",
+      "feedbackCorrect": "Cruz aparece nos dois versos: seguir Jesus é tomar a sua cruz.",
       "feedbackWrong": {
-        "a": "Multidão e discípulos ouvem juntos; ninguém é dispensado.",
-        "c": "A multidão também é convocada, não só os discípulos."
+        "a": "Multidão está só em Marcos 8:34. Procure a palavra que está nos dois versos.",
+        "c": "Digno está só em Mateus 10:38. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem Jesus convoca.",
-      "learningObjective": "Ligar Marcos 8:34 ao alcance do chamado de Jesus.",
+      "hint": "Pense no que quem segue Jesus carrega.",
+      "learningObjective": "Ligar o chamado à multidão ao preço de seguir Jesus.",
       "evidence": [
-        "Marcos 8:34"
-      ]
+        "Marcos 8:34",
+        "Mateus 10:38"
+      ],
+      "link": {
+        "a": [
+          "cruz",
+          "multidão",
+          "convocando"
+        ],
+        "b": [
+          "cruz",
+          "digno",
+          "toma"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cruz aparece nos dois: seguir Jesus é tomar a cruz, diz Mateus."
+      }
     },
     {
       "id": "vida-crista-cam-vd-01-seguir-01",
@@ -632,7 +650,24 @@
       "evidence": [
         "Marcos 8:34",
         "Mateus 16:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "siga-me",
+          "cruz",
+          "multidão"
+        ],
+        "b": [
+          "vir após mim",
+          "Jesus",
+          "discípulos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Seguir é vir após Jesus: o mesmo chamado está em Mateus 16:24."
+      }
     },
     {
       "id": "vida-crista-pro-vd-01-seguir-01",
@@ -888,7 +923,25 @@
       "evidence": [
         "Marcos 8:35",
         "João 12:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "perderá",
+          "evangelho",
+          "causa"
+        ],
+        "b": [
+          "preservará",
+          "eterna",
+          "neste mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Perder a vida por causa de Jesus é o que a preserva, diz João 12:25.",
+        "ask": true
+      }
     }
   ]
 }

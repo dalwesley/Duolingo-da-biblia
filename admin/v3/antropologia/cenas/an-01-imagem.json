@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:28 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:28 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:28 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:28 a Gênesis 9:1?",
+      "prompt": "Que palavra liga Gênesis 1:28 a Gênesis 9:1?",
+      "cue": "Que palavra liga Gênesis 1:28 a Gênesis 9:1?",
       "verseRef": "Gênesis 1:28",
       "passageText": "E Deus os abençoou e lhes disse: \"Sejam fecundos, multipliquem-se, encham a terra e a sujeitem; dominem sobre os peixes do mar, sobre as aves do céu e sobre todos os seres que rastejam pela terra.\"",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E Deus os abençoou e lhes disse: \"Sejam fecundos, multipliquem-se, encham a terra e a sujeitem; dominem sobre os peixes do mar, sobre as aves do céu e sobre todos os seres que rastejam pela terra.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus abençoa o homem e a mulher que ele criou."
+        "ref": "Gênesis 9:1",
+        "text": "E Deus abençoou a Noé e a seus filhos, dizendo: \"Sejam fecundos, multipliquem-se e encham a terra.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Só um deles recebe bênção"
+          "text": "Peixes: aparece só em Gênesis 1:28"
         },
         {
           "id": "b",
-          "text": "Deus abandona quem ele criou"
+          "text": "Fecundos: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus abençoa quem ele criou"
+          "text": "Noé: aparece só em Gênesis 9:1"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Deus os abençoou",
-      "feedbackCorrect": "Logo depois de criar, Deus abençoa o homem e a mulher.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Sejam fecundos",
+      "feedbackCorrect": "Fecundos aparece nos dois versos: Deus manda que a vida se multiplique.",
       "feedbackWrong": {
-        "a": "O texto diz que Deus os abençoou, falando aos dois.",
-        "b": "Deus não abandona; ele abençoa e fala com os dois."
+        "a": "Peixes está só em Gênesis 1:28. Procure a palavra que está nos dois versos.",
+        "c": "Noé está só em Gênesis 9:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a primeira ação de Deus no versículo.",
-      "learningObjective": "Ligar a criação à bênção de Deus sobre homem e mulher.",
+      "hint": "Veja o que Deus pede ao casal e depois a Noé.",
+      "learningObjective": "Ligar a bênção do início da criação à bênção depois do dilúvio.",
       "evidence": [
-        "Gênesis 1:28"
-      ]
+        "Gênesis 1:28",
+        "Gênesis 9:1"
+      ],
+      "link": {
+        "a": [
+          "fecundos",
+          "sujeitem",
+          "peixes"
+        ],
+        "b": [
+          "fecundos",
+          "Noé",
+          "filhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos pedem que a vida seja fecunda: Deus abençoa e manda multiplicar."
+      }
     },
     {
       "id": "antropologia-cam-an-01-imagem-01",
@@ -629,7 +647,7 @@
         },
         {
           "id": "b",
-          "text": "A imagem permanece depois da queda"
+          "text": "A imagem protege a vida humana"
         },
         {
           "id": "c",
@@ -639,17 +657,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "à imagem de Deus o criou",
-      "feedbackCorrect": "Mesmo depois da queda, Deus ainda fala do homem feito à sua imagem.",
+      "feedbackCorrect": "Gênesis 9 usa a imagem de Deus como motivo para proteger a vida do homem.",
       "feedbackWrong": {
         "a": "Gênesis 9 ainda chama o ser humano de feito à imagem de Deus.",
         "c": "Gênesis 9 fala do homem em geral, não só de reis."
       },
       "hint": "Veja o motivo dado no segundo texto.",
-      "learningObjective": "Relacionar a imagem de Deus antes e depois da queda.",
+      "learningObjective": "Relacionar a imagem de Deus à proteção da vida humana.",
       "evidence": [
         "Gênesis 1:27",
         "Gênesis 9:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "à imagem",
+          "criou",
+          "mulher"
+        ],
+        "b": [
+          "sangue",
+          "derramado",
+          "pelo homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Por ser feito à imagem de Deus, o homem tem sangue precioso: quem o derrama responde."
+      }
     },
     {
       "id": "antropologia-pro-an-01-imagem-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Gênesis 1:26",
         "Tiago 3:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nossa semelhança",
+          "domínio",
+          "Façamos"
+        ],
+        "b": [
+          "amaldiçoamos os homens",
+          "bendizemos",
+          "Senhor e Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem foi feito à nossa semelhança não deve ser amaldiçoado: a fala respeita a pessoa.",
+        "ask": true
+      }
     }
   ]
 }

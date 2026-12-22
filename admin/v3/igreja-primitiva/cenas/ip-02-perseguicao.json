@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 4:29 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 4:29 comunica que se liga a este contexto?",
-      "cue": "O que Atos 4:29 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
+      "prompt": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
+      "cue": "Que palavra liga Atos 4:29 a 1 Tessalonicenses 2:13?",
       "verseRef": "Atos 4:29",
       "passageText": "Agora, Senhor, olha para as suas ameaças e concede aos teus servos que anunciem com toda a intrepidez a tua palavra.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Agora, Senhor, olha para as suas ameaças e concede aos teus servos que anunciem com toda a intrepidez a tua palavra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A igreja enfrentava ameaças por anunciar Jesus."
+        "ref": "1 Tessalonicenses 2:13",
+        "text": "Por isso, sempre damos graças a Deus, pois, ao receberem de nós a palavra da pregação de Deus, vocês a acolheram não como palavra de homens, mas, como em verdade é, a palavra de Deus, que, com efeito, está operando eficazmente em vocês, os que credes."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oração por ousadia"
+          "text": "Ameaças: aparecem só em Atos 4:29"
         },
         {
           "id": "b",
-          "text": "Fuga das ameaças"
+          "text": "Palavra: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Silêncio diante do medo"
+          "text": "Intrepidez: aparece só em Atos 4:29"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "concede aos teus servos que anunciem com toda a intrepidez",
-      "feedbackCorrect": "Diante da ameaça, o pedido é coragem para continuar anunciando.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "a tua palavra",
+      "feedbackCorrect": "Palavra aparece nos dois versos: a igreja pede ousadia para falar a palavra de Deus.",
       "feedbackWrong": {
-        "b": "Eles não pedem fuga, mas ousadia para falar.",
-        "c": "O pedido é anunciar, e não calar por medo."
+        "a": "Ameaças estão só em Atos 4:29. Procure a palavra que está nos dois versos.",
+        "c": "Intrepidez está só em Atos 4:29. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que os servos pedem para fazer.",
-      "learningObjective": "Ligar Atos 4:29 à oração por ousadia sob ameaça.",
+      "hint": "Veja o que a igreja pede a Deus.",
+      "learningObjective": "Ligar o pedido de ousadia à palavra de Deus que opera em quem crê.",
       "evidence": [
-        "Atos 4:29"
-      ]
+        "Atos 4:29",
+        "1 Tessalonicenses 2:13"
+      ],
+      "link": {
+        "a": [
+          "palavra",
+          "ameaças",
+          "intrepidez"
+        ],
+        "b": [
+          "palavra",
+          "operando",
+          "credes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra de Deus opera em quem crê; a igreja pede coragem para anunciá-la."
+      }
     },
     {
       "id": "igreja-primitiva-cam-ip-02-perseguicao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Atos 4:26",
         "Salmos 2:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se reuniram",
+          "seu Ungido",
+          "terra"
+        ],
+        "b": [
+          "conspiram",
+          "dizendo",
+          "príncipes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Reis e autoridades se reúnem para conspirar contra o Ungido, como o salmo diz."
+      }
     },
     {
       "id": "igreja-primitiva-pro-ip-02-perseguicao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Atos 4:29",
         "Efésios 6:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "concede",
+          "ameaças",
+          "servos"
+        ],
+        "b": [
+          "seja dada",
+          "minha boca",
+          "mistério do evangelho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pedir que Deus conceda é pedir que a palavra seja dada, como Paulo pede em Efésios.",
+        "ask": true
+      }
     }
   ]
 }

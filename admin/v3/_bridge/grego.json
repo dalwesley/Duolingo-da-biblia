@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "grego"
+  ],
+  "questions": {
+    "grego-sem-gr-01-novo-06": {
+      "question": "Que palavra liga João 1:14 a Hebreus 1:3?",
+      "passageB": {
+        "ref": "Hebreus 1:3",
+        "text": "Ele é o resplendor da sua glória e a expressão exata do seu Ser, sustentando todas as coisas pela palavra do seu poder, depois de ter feito a purificação dos pecados, assentou-se à direita da Majestade, nas alturas."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Carne: o Verbo se fez carne em João"
+        },
+        {
+          "id": "b",
+          "text": "Glória: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Assentou: o Filho se assenta à direita"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Glória aparece nos dois versos: o Verbo mostra a glória de Deus, e o Filho é o resplendor dessa glória.",
+      "feedbackWrong": {
+        "a": "Carne está só em João 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Assentou está só em Hebreus 1:3. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que os discípulos viram no Verbo.",
+      "learningObjective": "Ligar a glória do Verbo à glória do Filho em Hebreus.",
+      "evidence": [
+        "João 1:14",
+        "Hebreus 1:3"
+      ],
+      "evidenceSpan": "vimos a sua glória",
+      "link": {
+        "a": [
+          "glória",
+          "carne",
+          "graça"
+        ],
+        "b": [
+          "glória",
+          "assentou-se",
+          "purificação dos pecados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A glória que os discípulos viram no Verbo é a glória do Filho, o resplendor de Deus."
+      }
+    },
+    "grego-cam-gr-01-novo-06": {
+      "link": {
+        "a": [
+          "filhos de Deus",
+          "poder",
+          "creem"
+        ],
+        "b": [
+          "espírito de adoção",
+          "Aba, Pai",
+          "clamamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem recebe Cristo vira filho de Deus, e o espírito de adoção confirma isso."
+      }
+    },
+    "grego-pro-gr-01-novo-06": {
+      "link": {
+        "a": [
+          "se fez carne",
+          "graça",
+          "verdade"
+        ],
+        "b": [
+          "era Deus",
+          "No princípio",
+          "estava com"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Verbo que era Deus se fez carne: o eterno entrou na nossa história.",
+        "ask": true
+      }
+    },
+    "grego-sem-gr-02-evangelho-06": {
+      "question": "Que palavra liga Romanos 1:15 a 2 Timóteo 1:8?",
+      "passageB": {
+        "ref": "2 Timóteo 1:8",
+        "text": "Portanto, não te envergonhes do testemunho de nosso Senhor, nem de mim, que sou seu prisioneiro; ao contrário, participa comigo das aflições do evangelho, segundo o poder de Deus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Roma: Paulo quer ir a Roma"
+        },
+        {
+          "id": "b",
+          "text": "Evangelho: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Aflições: sofrer junto com o evangelho"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Evangelho aparece nos dois versos: é a boa notícia que Paulo quer anunciar e que Jesus manda crer.",
+      "feedbackWrong": {
+        "a": "Roma está só em Romanos 1:15. Procure a palavra que está nos dois versos.",
+        "c": "Aflições está só em 2 Timóteo 1:8. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja qual é a boa notícia.",
+      "learningObjective": "Ligar o anúncio de Paulo ao evangelho que Jesus pregou.",
+      "evidence": [
+        "Romanos 1:15",
+        "2 Timóteo 1:8"
+      ],
+      "evidenceSpan": "anunciar o evangelho",
+      "link": {
+        "a": [
+          "evangelho",
+          "anunciar",
+          "Roma"
+        ],
+        "b": [
+          "evangelho",
+          "poder de Deus",
+          "aflições"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo quer anunciar a mesma boa notícia pela qual Timóteo sofre junto com ele."
+      }
+    },
+    "grego-cam-gr-02-evangelho-06": {
+      "link": {
+        "a": [
+          "poder",
+          "não me envergonho",
+          "judeu"
+        ],
+        "b": [
+          "reino",
+          "tempo está cumprido",
+          "próximo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O evangelho é poder de Deus, e Jesus anuncia que o reino de Deus está próximo."
+      }
+    },
+    "grego-pro-gr-02-evangelho-06": {
+      "link": {
+        "a": [
+          "como está escrito",
+          "revelada",
+          "fé em fé"
+        ],
+        "b": [
+          "o justo",
+          "soberbo",
+          "se afastará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo cita Habacuque: o justo viverá pela fé, como está escrito.",
+        "ask": true
+      }
+    },
+    "grego-sem-gr-boss-06": {
+      "pairs": [
+        {
+          "left": "Verbo",
+          "right": "Habitou entre nós",
+          "ref": "João 1:14"
+        },
+        {
+          "left": "Paulo",
+          "right": "Não se envergonha do evangelho",
+          "ref": "Romanos 1:16"
+        },
+        {
+          "left": "Justo",
+          "right": "Vive pela fé",
+          "ref": "Romanos 1:17"
+        }
+      ]
+    },
+    "grego-cam-gr-boss-06": {
+      "pairs": [
+        {
+          "left": "Verbo",
+          "right": "Cheio de graça e de verdade",
+          "ref": "João 1:14"
+        },
+        {
+          "left": "Paulo",
+          "right": "Poder de Deus para salvação",
+          "ref": "Romanos 1:16"
+        },
+        {
+          "left": "Justo",
+          "right": "Vive pela sua fé",
+          "ref": "Habacuque 2:4"
+        }
+      ]
+    },
+    "grego-pro-gr-boss-06": {
+      "pairs": [
+        {
+          "left": "Verbo",
+          "right": "Se fez carne e habitou",
+          "ref": "João 1:14"
+        },
+        {
+          "left": "Paulo",
+          "right": "Não se envergonha do evangelho",
+          "ref": "Romanos 1:16"
+        },
+        {
+          "left": "Soberbo",
+          "right": "Alma não é reta",
+          "ref": "Habacuque 2:4"
+        },
+        {
+          "left": "Justo",
+          "right": "Vive pela fé",
+          "ref": "Romanos 1:17"
+        }
+      ]
+    }
+  }
+}

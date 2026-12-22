@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Sofonias 3:15 comunica que se liga a este contexto?",
-      "prompt": "O que Sofonias 3:15 comunica que se liga a este contexto?",
-      "cue": "O que Sofonias 3:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
+      "prompt": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
+      "cue": "Que palavra liga Sofonias 3:15 a Isaías 44:6?",
       "verseRef": "Sofonias 3:15",
       "passageText": "O Senhor afastou as sentenças que eram contra você e lançou fora o seu inimigo. O Senhor, o Rei de Israel, está no meio de você; você não verá mais mal algum.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "O Senhor afastou as sentenças que eram contra você e lançou fora o seu inimigo. O Senhor, o Rei de Israel, está no meio de você; você não verá mais mal algum."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo pode cantar porque Deus removeu o que o condenava."
+        "ref": "Isaías 44:6",
+        "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "O medo deve continuar"
+          "text": "Lançou fora: Deus afasta o inimigo"
         },
         {
           "id": "b",
-          "text": "Deus lançou fora o inimigo"
+          "text": "Rei de Israel: o mesmo título nos dois versos"
         },
         {
           "id": "c",
-          "text": "O povo continua condenado"
+          "text": "No meio: Deus está entre o povo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "lançou fora o seu inimigo",
-      "feedbackCorrect": "Sem sentenças e sem inimigo, o povo tem motivo para cantar.",
+      "evidenceSpan": "O Senhor, o Rei de Israel",
+      "feedbackCorrect": "Rei de Israel aparece nos dois versos: o Senhor reina sobre o seu povo.",
       "feedbackWrong": {
-        "a": "No versículo seguinte, o povo ouve para não temer.",
-        "c": "O texto diz que o Senhor afastou as sentenças contra o povo."
+        "a": "Lançou fora está só em Sofonias 3:15. Procure o título que está nos dois versos.",
+        "c": "No meio está só em Sofonias 3:15. Procure o título que está nos dois versos."
       },
-      "hint": "Veja o que Deus fez com quem acusava.",
-      "learningObjective": "Ligar Sofonias 3:15 ao motivo do canto.",
+      "hint": "Veja quem o profeta chama de rei.",
+      "learningObjective": "Ligar o Senhor, Rei de Israel, de Sofonias ao mesmo título em Isaías.",
       "evidence": [
-        "Sofonias 3:15"
-      ]
+        "Sofonias 3:15",
+        "Isaías 44:6"
+      ],
+      "link": {
+        "a": [
+          "Rei de Israel",
+          "afastou as sentenças",
+          "lançou fora"
+        ],
+        "b": [
+          "Rei de Israel",
+          "não há Deus",
+          "o Primeiro"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Rei de Israel de Sofonias é o mesmo Senhor que diz não haver outro Deus."
+      }
     },
     {
       "id": "sofonias-cam-sofonias-sofonias-02-o-senhor-se-alegra-p-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Sofonias 3:17",
         "Isaías 12:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "regozijando-se em ti",
+          "poderoso para salvar",
+          "seu amor"
+        ],
+        "b": [
+          "exulta e canta",
+          "Santo de Israel",
+          "habitante de Sião"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus se regozija com júbilo, e o povo responde exultando e cantando."
+      }
     },
     {
       "id": "sofonias-pro-sofonias-sofonias-02-o-senhor-se-alegra-p-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "Sofonias 3:17",
         "Isaías 62:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "seu amor",
+          "poderoso para salvar",
+          "no meio"
+        ],
+        "b": [
+          "noivo",
+          "teus filhos",
+          "se unirão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amor de Deus pelo povo é como a alegria de um noivo pela noiva.",
+        "ask": true
+      }
     }
   ]
 }

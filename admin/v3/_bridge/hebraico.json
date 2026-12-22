@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "hebraico"
+  ],
+  "questions": {
+    "hebraico-sem-hb-01-antigo-06": {
+      "question": "Que palavra liga Deuteronômio 6:4 a Isaías 44:6?",
+      "passageB": {
+        "ref": "Isaías 44:6",
+        "text": "Assim diz o Senhor, Rei de Israel, seu Redentor, o Senhor dos Exércitos: Eu sou o Primeiro e o Último, e além de mim não há Deus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Único: o Senhor é único, só em Deuteronômio"
+        },
+        {
+          "id": "b",
+          "text": "Israel: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Primeiro: o Primeiro e o Último, só em Isaías"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Israel aparece nos dois versos: o Senhor é o Deus de Israel, o único.",
+      "feedbackWrong": {
+        "a": "Único está só em Deuteronômio 6:4. Procure a palavra que está nos dois versos.",
+        "c": "Primeiro está só em Isaías 44:6. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja a quem o Senhor fala.",
+      "learningObjective": "Ligar a confissão de Deuteronômio ao Deus de Israel em Isaías.",
+      "evidence": [
+        "Deuteronômio 6:4",
+        "Isaías 44:6"
+      ],
+      "evidenceSpan": "Ouve, Israel",
+      "link": {
+        "a": [
+          "Israel",
+          "Ouve",
+          "único"
+        ],
+        "b": [
+          "Israel",
+          "Primeiro",
+          "Redentor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Deus que Israel deve ouvir é o mesmo Senhor que se diz o Redentor de Israel."
+      }
+    },
+    "hebraico-cam-hb-01-antigo-06": {
+      "link": {
+        "a": [
+          "Ouve",
+          "nosso Deus",
+          "único"
+        ],
+        "b": [
+          "Escuta",
+          "principal",
+          "mandamentos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus repete Moisés: Ouve e Escuta são a mesma ordem, pois o Senhor é o único."
+      }
+    },
+    "hebraico-pro-hb-01-antigo-06": {
+      "link": {
+        "a": [
+          "Amarás",
+          "o Senhor",
+          "teu Deus"
+        ],
+        "b": [
+          "primeiro mandamento",
+          "entendimento",
+          "forças"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Moisés manda amar a Deus, e Jesus diz que esse é o primeiro mandamento.",
+        "ask": true
+      }
+    },
+    "hebraico-sem-hb-02-nomes-06": {
+      "question": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
+      "passageB": {
+        "ref": "Malaquias 4:4",
+        "text": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "EU SOU: Deus fala de si, só em Êxodo"
+        },
+        {
+          "id": "b",
+          "text": "Moisés: o mesmo nome nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Lei: a lei dada em Horebe, só em Malaquias"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Moisés aparece nos dois versos: é o servo a quem Deus confiou a sua lei.",
+      "feedbackWrong": {
+        "a": "EU SOU está só em Êxodo 3:14. Procure a palavra que está nos dois versos.",
+        "c": "Lei está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja quem Deus envia ao povo.",
+      "learningObjective": "Ligar o envio de Moisés à lembrança da lei em Malaquias.",
+      "evidence": [
+        "Êxodo 3:14",
+        "Malaquias 4:4"
+      ],
+      "evidenceSpan": "me enviou a vocês",
+      "link": {
+        "a": [
+          "Moisés",
+          "EU SOU",
+          "me enviou"
+        ],
+        "b": [
+          "Moisés",
+          "servo",
+          "Lei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus envia Moisés, o seu servo, e o povo deve lembrar a lei que ele deixou."
+      }
+    },
+    "hebraico-cam-hb-02-nomes-06": {
+      "link": {
+        "a": [
+          "serei lembrado",
+          "me enviou",
+          "filhos de Israel"
+        ],
+        "b": [
+          "tua memória",
+          "ó Senhor",
+          "Teu nome"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus será lembrado de geração em geração, e o salmo diz que a sua memória perdura."
+      }
+    },
+    "hebraico-pro-hb-02-nomes-06": {
+      "link": {
+        "a": [
+          "Deus disse",
+          "Moisés",
+          "filhos de Israel"
+        ],
+        "b": [
+          "Jesus",
+          "Abraão",
+          "antes que"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus fala a Moisés com o nome EU SOU; Jesus fala de si com esse mesmo nome.",
+        "ask": true
+      }
+    },
+    "hebraico-sem-hb-boss-06": {
+      "pairs": [
+        {
+          "left": "Moisés",
+          "right": "Recebe o nome EU SOU",
+          "ref": "Êxodo 3:14"
+        },
+        {
+          "left": "Israel",
+          "right": "O Senhor é o único",
+          "ref": "Deuteronômio 6:4"
+        },
+        {
+          "left": "Jesus",
+          "right": "Antes que Abraão existisse",
+          "ref": "João 8:58"
+        }
+      ]
+    },
+    "hebraico-cam-hb-boss-06": {
+      "pairs": [
+        {
+          "left": "Moisés",
+          "right": "Enviado aos filhos de Israel",
+          "ref": "Êxodo 3:15"
+        },
+        {
+          "left": "Jesus",
+          "right": "Antes que Abraão existisse",
+          "ref": "João 8:58"
+        },
+        {
+          "left": "Nome",
+          "right": "Subsiste eternamente",
+          "ref": "Salmos 135:13"
+        }
+      ]
+    },
+    "hebraico-pro-hb-boss-06": {
+      "pairs": [
+        {
+          "left": "Moisés",
+          "right": "Recebe o nome EU SOU",
+          "ref": "Êxodo 3:14"
+        },
+        {
+          "left": "Israel",
+          "right": "O Senhor é o único",
+          "ref": "Deuteronômio 6:4"
+        },
+        {
+          "left": "Jesus",
+          "right": "Antes que Abraão existisse",
+          "ref": "João 8:58"
+        },
+        {
+          "left": "Mandamento",
+          "right": "Amar de todo o coração",
+          "ref": "Deuteronômio 6:5"
+        }
+      ]
+    }
+  }
+}

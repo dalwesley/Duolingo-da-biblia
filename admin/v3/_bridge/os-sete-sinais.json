@@ -1,0 +1,429 @@
+{
+  "trails": [
+    "os-sete-sinais"
+  ],
+  "questions": {
+    "os-sete-sinais-sem-sinais-02-06": {
+      "question": "Que palavra liga João 4:49 a João 4:47?",
+      "passageB": {
+        "ref": "João 4:47",
+        "text": "Ouvindo que Jesus viera da Judeia para a Galileia, ele foi ao encontro de Jesus e lhe implorou que descesse e curasse seu filho, que estava à morte."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Morra: o filho já tinha morrido"
+        },
+        {
+          "id": "b",
+          "text": "Desça: o pai quer Jesus em casa"
+        },
+        {
+          "id": "c",
+          "text": "Pediu: o pai manda outro pedir por ele"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "O pai pede que Jesus desça até a casa do filho, nos dois versos.",
+      "feedbackWrong": {
+        "a": "Em 4:47 o filho está à morte, ainda não morreu. Procure a palavra que está nos dois versos.",
+        "c": "Em 4:47 o próprio pai vai ao encontro de Jesus, ninguém pede por ele."
+      },
+      "hint": "Veja o que o pai quer que Jesus faça.",
+      "learningObjective": "Ligar o pedido do oficial ao que ele disse antes a Jesus.",
+      "evidence": [
+        "João 4:49",
+        "João 4:47"
+      ],
+      "evidenceSpan": "desça antes que meu filho morra",
+      "link": {
+        "a": [
+          "pediu",
+          "desça",
+          "morra"
+        ],
+        "b": [
+          "implorou",
+          "descesse",
+          "curasse"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "O pai pede duas vezes que Jesus desça até o filho doente, em Cafarnaum."
+      }
+    },
+    "os-sete-sinais-cam-sinais-02-06": {
+      "link": {
+        "a": [
+          "segundo",
+          "Judeia",
+          "Galileia"
+        ],
+        "b": [
+          "início",
+          "Caná",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João conta os sinais em ordem: o de Caná foi o início, e este é o segundo."
+      }
+    },
+    "os-sete-sinais-pro-sinais-02-06": {
+      "link": {
+        "a": [
+          "homem",
+          "teu filho vive",
+          "partiu"
+        ],
+        "b": [
+          "enviou",
+          "os sarou",
+          "sua palavra"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "O salmo diz que a palavra enviada sara; Jesus fala e o filho vive, à distância.",
+        "ask": true
+      }
+    },
+    "os-sete-sinais-sem-sinais-04-06": {
+      "question": "Que palavra liga João 6:9 a João 6:11?",
+      "passageB": {
+        "ref": "João 6:11",
+        "text": "E Jesus pegou os pães, deu graças e os distribuiu entre os discípulos, que por sua vez os repartiram entre os que estavam assentados. Também repartiu dos peixes na medida em que desejavam."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Cevada: Jesus parte o pão de cevada"
+        },
+        {
+          "id": "b",
+          "text": "Graças: o rapaz agradece a Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Pães: os cinco pães passam pelas mãos de Jesus"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "Os pães do rapaz, tão poucos, são os mesmos que Jesus pega e reparte.",
+      "feedbackWrong": {
+        "a": "A cevada aparece só em João 6:9. Procure a palavra que está nos dois versos.",
+        "b": "Em 6:11 quem dá graças é Jesus, e o rapaz não fala."
+      },
+      "hint": "Veja o que Jesus pega nas mãos no verso 11.",
+      "learningObjective": "Ligar os pães do rapaz aos pães que Jesus reparte.",
+      "evidence": [
+        "João 6:9",
+        "João 6:11"
+      ],
+      "evidenceSpan": "cinco pães de cevada e dois peixinhos",
+      "link": {
+        "a": [
+          "pães",
+          "rapaz",
+          "tanta gente"
+        ],
+        "b": [
+          "pães",
+          "deu graças",
+          "discípulos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os poucos pães do rapaz são os que Jesus pega, abençoa e manda repartir."
+      }
+    },
+    "os-sete-sinais-cam-sinais-04-06": {
+      "link": {
+        "a": [
+          "doze cestos",
+          "pedaços",
+          "cinco pães"
+        ],
+        "b": [
+          "colocou",
+          "comeram",
+          "ainda sobrou"
+        ],
+        "answer": [
+          0,
+          2
+        ],
+        "why": "Os doze cestos cheios mostram o que \"ainda sobrou\": Deus dá mais do que falta."
+      }
+    },
+    "os-sete-sinais-pro-sinais-04-06": {
+      "link": {
+        "a": [
+          "sinal",
+          "fizera",
+          "deveria vir"
+        ],
+        "b": [
+          "levantará",
+          "irmãos",
+          "ouvirão"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Moisés prometeu um profeta que se levantaria; o povo vê o sinal e o reconhece.",
+        "ask": true
+      }
+    },
+    "os-sete-sinais-sem-sinais-05-06": {
+      "question": "Que palavra liga João 6:19 a Mateus 14:25?",
+      "passageB": {
+        "ref": "Mateus 14:25",
+        "text": "Nas primeiras horas da madrugada, Jesus se aproximou deles, caminhando sobre o mar."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Barco: Jesus já estava dentro do barco"
+        },
+        {
+          "id": "b",
+          "text": "Caminhando: Jesus anda sobre o mar"
+        },
+        {
+          "id": "c",
+          "text": "Temor: os discípulos riem ao ver Jesus"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Nos dois relatos, Jesus vem até os discípulos caminhando sobre o mar.",
+      "feedbackWrong": {
+        "a": "O barco aparece só em João 6:19, e Jesus está fora dele. Procure a palavra dos dois versos.",
+        "c": "O temor aparece só em João 6:19, e os discípulos não riem: sentem medo."
+      },
+      "hint": "Veja como Jesus se move em relação ao mar.",
+      "learningObjective": "Ligar os dois relatos de Jesus caminhando sobre o mar.",
+      "evidence": [
+        "João 6:19",
+        "Mateus 14:25"
+      ],
+      "evidenceSpan": "viram Jesus caminhando sobre o mar",
+      "link": {
+        "a": [
+          "caminhando",
+          "barco",
+          "temor"
+        ],
+        "b": [
+          "caminhando",
+          "madrugada",
+          "aproximou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois relatos mostram Jesus caminhando sobre o mar na direção dos discípulos."
+      }
+    },
+    "os-sete-sinais-cam-sinais-05-06": {
+      "link": {
+        "a": [
+          "quilômetros",
+          "Jesus",
+          "temor"
+        ],
+        "b": [
+          "Ele é quem",
+          "estende os céus",
+          "profundezas"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Jó diz que só Deus pisa as ondas do mar; João vê Jesus fazendo isso, diante do barco."
+      }
+    },
+    "os-sete-sinais-pro-sinais-05-06": {
+      "link": {
+        "a": [
+          "disse",
+          "Sou eu",
+          "temais"
+        ],
+        "b": [
+          "Moisés",
+          "EU SOU",
+          "Israel"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Jesus usa as palavras com que Deus se apresentou a Moisés e manda não ter medo.",
+        "ask": true
+      }
+    },
+    "os-sete-sinais-sem-sinais-07-06": {
+      "question": "Que palavra liga João 11:40 a João 11:15?",
+      "passageB": {
+        "ref": "João 11:15",
+        "text": "E estou contente por causa de vocês, pois não estive lá, para que vocês possam crer. Mas vamos até ele."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Glória: os dois versos falam da glória de Deus"
+        },
+        {
+          "id": "b",
+          "text": "Contente: Marta está contente com Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Crer: Jesus quer que creiam antes do sinal"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "Nos dois versos, Jesus quer que creiam, mesmo antes de ver o sinal.",
+      "feedbackWrong": {
+        "a": "A glória aparece só em João 11:40. Procure a palavra que está nos dois versos.",
+        "b": "Em 11:15 quem está contente é Jesus, e é por causa dos discípulos."
+      },
+      "hint": "Veja o que Jesus quer que eles façam.",
+      "learningObjective": "Ligar o pedido de fé a Marta ao que Jesus disse aos discípulos.",
+      "evidence": [
+        "João 11:40",
+        "João 11:15"
+      ],
+      "evidenceSpan": "se creres, verás a glória de Deus",
+      "link": {
+        "a": [
+          "respondeu",
+          "creres",
+          "glória"
+        ],
+        "b": [
+          "contente",
+          "crer",
+          "vamos"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Jesus pede fé antes de agir: crer vem primeiro, e depois se vê o sinal."
+      }
+    },
+    "os-sete-sinais-cam-sinais-07-06": {
+      "link": {
+        "a": [
+          "clamou",
+          "em alta voz",
+          "vem para fora"
+        ],
+        "b": [
+          "ressurreição",
+          "crê",
+          "Eu sou"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A voz que chama Lázaro para fora é a ressurreição prometida a quem crê em Jesus."
+      }
+    },
+    "os-sete-sinais-pro-sinais-07-06": {
+      "link": {
+        "a": [
+          "clamou",
+          "alta voz",
+          "vem para fora"
+        ],
+        "b": [
+          "Destruirá a morte",
+          "lágrimas",
+          "opróbrio"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A morte que Isaías promete destruir recua quando Jesus chama Lázaro para fora.",
+        "ask": true
+      }
+    },
+    "os-sete-sinais-sem-sinais-boss-06": {
+      "pairs": [
+        {
+          "left": "Caná",
+          "right": "Água vira vinho",
+          "ref": "João 2:9"
+        },
+        {
+          "left": "Filipe",
+          "right": "Calcula duzentos denários de pão",
+          "ref": "João 6:7"
+        },
+        {
+          "left": "Siloé",
+          "right": "Tanque que significa Enviado",
+          "ref": "João 9:7"
+        }
+      ]
+    },
+    "os-sete-sinais-cam-sinais-boss-06": {
+      "pairs": [
+        {
+          "left": "André",
+          "right": "Mostra o rapaz com cinco pães",
+          "ref": "João 6:9"
+        },
+        {
+          "left": "Oficial do rei",
+          "right": "Crê na palavra e parte",
+          "ref": "João 4:50"
+        },
+        {
+          "left": "Lázaro",
+          "right": "Sai com as mãos atadas",
+          "ref": "João 11:44"
+        }
+      ]
+    },
+    "os-sete-sinais-pro-sinais-boss-06": {
+      "pairs": [
+        {
+          "left": "Betesda",
+          "right": "Tanque com cinco pavilhões",
+          "ref": "João 5:2"
+        },
+        {
+          "left": "Marta",
+          "right": "Diz que já exala mau odor",
+          "ref": "João 11:39"
+        },
+        {
+          "left": "Cego de nascença",
+          "right": "Recebe lodo nos olhos",
+          "ref": "João 9:6"
+        },
+        {
+          "left": "Oficial do rei",
+          "right": "Sua casa inteira passa a crer",
+          "ref": "João 4:53"
+        }
+      ]
+    }
+  }
+}

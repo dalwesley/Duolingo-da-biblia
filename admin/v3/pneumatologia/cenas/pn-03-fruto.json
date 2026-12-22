@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 5:25 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 5:25 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 5:25 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
+      "prompt": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
+      "cue": "Que palavra liga Gálatas 5:25 a Romanos 14:8?",
       "verseRef": "Gálatas 5:25",
       "passageText": "Se vivemos no Espírito, andemos também pelo Espírito.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Se vivemos no Espírito, andemos também pelo Espírito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo fala de uma vida que começa e continua guiada pelo Espírito."
+        "ref": "Romanos 14:8",
+        "text": "Pois, se vivemos, vivemos para o Senhor; e se morremos, morremos para o Senhor. Assim, tanto na vida como na morte, somos do Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Viver pede andar pelo Espírito"
+          "text": "Vivemos: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Viver dispensa andar guiado"
+          "text": "Andemos: aparece só em Gálatas 5:25"
         },
         {
           "id": "c",
-          "text": "Espírito só aparece no começo"
+          "text": "Espírito: aparece só em Gálatas 5:25"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "andemos também pelo Espírito",
-      "feedbackCorrect": "Quem vive no Espírito é chamado a andar por ele cada dia.",
+      "evidenceSpan": "Se vivemos no Espírito",
+      "feedbackCorrect": "Vivemos aparece nos dois versos: quem vive, vive para o Senhor.",
       "feedbackWrong": {
-        "b": "Paulo junta viver e andar, não os separa.",
-        "c": "O chamado é continuar andando, não só começar."
+        "b": "Andemos está só em Gálatas 5:25. Procure a palavra que está nos dois versos.",
+        "c": "Espírito está só em Gálatas 5:25. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o segundo verbo que Paulo liga ao Espírito.",
-      "learningObjective": "Ligar Gálatas 5:25 à vida diária guiada pelo Espírito.",
+      "hint": "Veja a palavra que Paulo repete para falar da vida.",
+      "learningObjective": "Ligar a vida no Espírito à vida para o Senhor.",
       "evidence": [
-        "Gálatas 5:25"
-      ]
+        "Gálatas 5:25",
+        "Romanos 14:8"
+      ],
+      "link": {
+        "a": [
+          "vivemos",
+          "andemos",
+          "pelo Espírito"
+        ],
+        "b": [
+          "vivemos",
+          "morremos",
+          "somos do Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem vive no Espírito vive para o Senhor, na vida e na morte."
+      }
     },
     {
       "id": "pneumatologia-cam-pn-03-fruto-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Gálatas 5:25",
         "Romanos 8:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "andemos",
+          "vivemos",
+          "Espírito"
+        ],
+        "b": [
+          "conduzidos",
+          "filhos",
+          "Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Andar pelo Espírito é ser conduzido por ele: a mesma vida, com outras palavras."
+      }
     },
     {
       "id": "pneumatologia-pro-pn-03-fruto-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Gálatas 5:22",
         "João 15:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fruto do Espírito",
+          "mansidão",
+          "autocontrole"
+        ],
+        "b": [
+          "permanece em mim",
+          "sem mim nada",
+          "videira"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O fruto do Espírito vem de permanecer em Cristo, como o ramo que dá fruto na videira.",
+        "ask": true
+      }
     }
   ]
 }

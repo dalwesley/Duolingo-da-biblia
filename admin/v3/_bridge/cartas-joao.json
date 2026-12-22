@@ -1,0 +1,339 @@
+{
+  "trails": [
+    "cartas-joao"
+  ],
+  "questions": {
+    "cartas-joao-sem-cj-01-06": {
+      "question": "Que palavra liga 1 João 1:5 a João 12:46?",
+      "passageB": {
+        "ref": "João 12:46",
+        "text": "Eu sou a luz que vim ao mundo, para que todo aquele que crê em mim não permaneça nas trevas."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Mensagem: aparece só em 1 João 1:5"
+        },
+        {
+          "id": "b",
+          "text": "Trevas: a palavra que está nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Anunciamos: aparece só em 1 João 1:5"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Treva e trevas aparecem nos dois versos: em Deus e em Jesus não há escuridão.",
+      "feedbackWrong": {
+        "a": "Mensagem está só em 1 João 1:5. Procure a palavra que está nos dois versos.",
+        "c": "Anunciamos está só em 1 João 1:5. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Procure o que a luz de Deus afasta.",
+      "learningObjective": "Ligar a luz sem trevas de Deus à luz que Jesus traz ao mundo.",
+      "evidence": [
+        "1 João 1:5",
+        "João 12:46"
+      ],
+      "evidenceSpan": "nele não há treva nenhuma",
+      "link": {
+        "a": [
+          "treva",
+          "mensagem",
+          "anunciamos"
+        ],
+        "b": [
+          "trevas",
+          "todo aquele",
+          "vim ao mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam da escuridão que a luz de Deus e de Jesus afasta."
+      }
+    },
+    "cartas-joao-cam-cj-01-06": {
+      "link": {
+        "a": [
+          "treva nenhuma",
+          "mensagem",
+          "anunciamos"
+        ],
+        "b": [
+          "luz do mundo",
+          "vida",
+          "segue"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em Deus não há treva; Jesus diz Eu sou a luz: o que João anuncia, Jesus declara."
+      }
+    },
+    "cartas-joao-pro-cj-01-06": {
+      "link": {
+        "a": [
+          "andarmos",
+          "comunhão",
+          "purifica"
+        ],
+        "b": [
+          "éreis trevas",
+          "anteriormente",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem antes era trevas agora anda na luz: a ponte vai do escuro à claridade.",
+        "ask": true
+      }
+    },
+    "cartas-joao-sem-cj-02-06": {
+      "question": "Que frase liga 1 João 4:8 a 1 João 4:16?",
+      "passageB": {
+        "ref": "1 João 4:16",
+        "text": "Nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor; e aquele que permanece no amor permanece em Deus, e Deus nele."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Não ama: aparece só em 1 João 4:8"
+        },
+        {
+          "id": "b",
+          "text": "Deus é amor: frase presente nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Permanece: aparece só em 1 João 4:16"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Deus é amor aparece nos dois versos: quem conhece a Deus vive nesse amor.",
+      "feedbackWrong": {
+        "a": "Não ama está só em 1 João 4:8. Procure a frase que está nos dois versos.",
+        "c": "Permanece está só em 1 João 4:16. Procure a frase que está nos dois versos."
+      },
+      "hint": "Procure a palavra que define Deus nos dois versos.",
+      "learningObjective": "Ligar a frase Deus é amor ao amor que vem dele.",
+      "evidence": [
+        "1 João 4:8",
+        "1 João 4:16"
+      ],
+      "evidenceSpan": "Deus é amor",
+      "link": {
+        "a": [
+          "Deus é amor",
+          "não ama",
+          "conhece"
+        ],
+        "b": [
+          "Deus é amor",
+          "cremos",
+          "permanece"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A frase Deus é amor se repete nos dois versos: é a base de conhecer e permanecer."
+      }
+    },
+    "cartas-joao-cam-cj-02-06": {
+      "link": {
+        "a": [
+          "enviou",
+          "propiciação",
+          "consiste"
+        ],
+        "b": [
+          "deu",
+          "vida eterna",
+          "não pereça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Enviar o Filho e dar o Filho são o mesmo gesto de amor de Deus pelo mundo."
+      }
+    },
+    "cartas-joao-pro-cj-02-06": {
+      "link": {
+        "a": [
+          "amemo-nos",
+          "nascido de Deus",
+          "conhece"
+        ],
+        "b": [
+          "morrido por nós",
+          "demonstra",
+          "pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amamos porque Cristo morreu por nós: o amor se prova na cruz.",
+        "ask": true
+      }
+    },
+    "cartas-joao-sem-cj-03-06": {
+      "question": "Que palavra liga 2 João 1:6 a 1 João 5:3?",
+      "passageB": {
+        "ref": "1 João 5:3",
+        "text": "Pois este é o amor de Deus: que guardemos os seus mandamentos; e os seus mandamentos não são pesados."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Andeis: aparece só em 2 João 1:6"
+        },
+        {
+          "id": "b",
+          "text": "Mandamentos: a palavra que está nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Pesados: aparece só em 1 João 5:3"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Mandamentos aparece nos dois versos: amar é viver como Deus mandou.",
+      "feedbackWrong": {
+        "a": "Andeis está só em 2 João 1:6. Procure a palavra que está nos dois versos.",
+        "c": "Pesados está só em 1 João 5:3. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que o amor pede de quem ama.",
+      "learningObjective": "Ligar o amor que anda nos mandamentos ao amor que os guarda.",
+      "evidence": [
+        "2 João 1:6",
+        "1 João 5:3"
+      ],
+      "evidenceSpan": "segundo os seus mandamentos",
+      "link": {
+        "a": [
+          "mandamentos",
+          "princípio",
+          "andeis"
+        ],
+        "b": [
+          "mandamentos",
+          "pesados",
+          "guardemos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amor é este: obedecer aos mandamentos, que não são pesados para quem ama."
+      }
+    },
+    "cartas-joao-cam-cj-03-06": {
+      "link": {
+        "a": [
+          "andemos",
+          "princípio",
+          "ouvistes"
+        ],
+        "b": [
+          "guardareis",
+          "me amais",
+          "meus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Andar segundo os mandamentos é o mesmo que guardá-los, como João 14:15 diz."
+      }
+    },
+    "cartas-joao-pro-cj-03-06": {
+      "link": {
+        "a": [
+          "persevera",
+          "não tem Deus",
+          "desvia"
+        ],
+        "b": [
+          "confessa o Filho",
+          "nega",
+          "Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem persevera na doutrina confessa o Filho e tem também o Pai.",
+        "ask": true
+      }
+    },
+    "cartas-joao-sem-cj-boss-06": {
+      "pairs": [
+        {
+          "left": "Sangue de Jesus",
+          "right": "Purifica de todo pecado",
+          "ref": "1 João 1:7"
+        },
+        {
+          "left": "Mundo",
+          "right": "Deus o amou de tal maneira",
+          "ref": "João 3:16"
+        },
+        {
+          "left": "Filho",
+          "right": "Quem o confessa tem o Pai",
+          "ref": "1 João 2:23"
+        }
+      ]
+    },
+    "cartas-joao-cam-cj-boss-06": {
+      "pairs": [
+        {
+          "left": "Trevas",
+          "right": "Nele não há nenhuma",
+          "ref": "1 João 1:5"
+        },
+        {
+          "left": "Mundo",
+          "right": "Deus o amou de tal maneira",
+          "ref": "João 3:16"
+        },
+        {
+          "left": "Mandamentos",
+          "right": "Não são pesados",
+          "ref": "1 João 5:3"
+        }
+      ]
+    },
+    "cartas-joao-pro-cj-boss-06": {
+      "pairs": [
+        {
+          "left": "Sangue de Jesus",
+          "right": "Purifica de todo pecado",
+          "ref": "1 João 1:7"
+        },
+        {
+          "left": "Filho",
+          "right": "Enviado como propiciação",
+          "ref": "1 João 4:10"
+        },
+        {
+          "left": "Mundo",
+          "right": "Deus o amou de tal maneira",
+          "ref": "João 3:16"
+        },
+        {
+          "left": "Pai",
+          "right": "Tem-no quem confessa o Filho",
+          "ref": "1 João 2:23"
+        }
+      ]
+    }
+  }
+}

@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Colossenses 2:10 comunica que se liga a este contexto?",
-      "prompt": "O que Colossenses 2:10 comunica que se liga a este contexto?",
-      "cue": "O que Colossenses 2:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Colossenses 2:10 a Efésios 1:21?",
+      "prompt": "Que palavra liga Colossenses 2:10 a Efésios 1:21?",
+      "cue": "Que palavra liga Colossenses 2:10 a Efésios 1:21?",
       "verseRef": "Colossenses 2:10",
       "passageText": "E nele vocês estão completos. Ele é o cabeça de todo principado e potestade.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "E nele vocês estão completos. Ele é o cabeça de todo principado e potestade."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem está em Cristo não precisa buscar fora dele o que falta."
+        "ref": "Efésios 1:21",
+        "text": "Acima de todo principado, potestade, poder e domínio, e de todo nome que se menciona não só neste século, mas também no vindouro;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Completos somente em Cristo"
+          "text": "Completos: aparece só em Colossenses 2:10"
         },
         {
           "id": "b",
-          "text": "Falta sempre outro mediador"
+          "text": "Principado: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cristo completa só uma parte"
+          "text": "Poder: aparece só em Efésios 1:21"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "nele vocês estão completos",
-      "feedbackCorrect": "Nele vocês estão completos: a busca por completude termina em Cristo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Ele é o cabeça de todo principado",
+      "feedbackCorrect": "Principado aparece nos dois versos: Cristo está acima de todo poder e domínio.",
       "feedbackWrong": {
-        "b": "Se estão completos nele, não falta outro mediador.",
-        "c": "A completude nele é inteira, não uma parte."
+        "a": "Completos está só em Colossenses 2:10. Procure a palavra que está nos dois versos.",
+        "c": "Poder está só em Efésios 1:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como os crentes estão nele.",
-      "learningObjective": "Ligar Colossenses 2:10 à completude em Cristo.",
+      "hint": "Procure o nome de autoridade que aparece nos dois versos.",
+      "learningObjective": "Ligar a completude em Cristo à supremacia de Cristo sobre todo poder.",
       "evidence": [
-        "Colossenses 2:10"
-      ]
+        "Colossenses 2:10",
+        "Efésios 1:21"
+      ],
+      "link": {
+        "a": [
+          "principado",
+          "completos",
+          "potestade"
+        ],
+        "b": [
+          "principado",
+          "poder",
+          "domínio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Principado aparece nos dois versos: Cristo, que é cabeça, está acima de todo poder."
+      }
     },
     {
       "id": "colossenses-cam-cl-02-plenitude-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Colossenses 2:9",
         "João 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda a plenitude",
+          "habita",
+          "corpórea"
+        ],
+        "b": [
+          "graça sobre graça",
+          "recebido",
+          "todos nós"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A plenitude de Deus em Cristo transborda em graça para quem recebe dele."
+      }
     },
     {
       "id": "colossenses-pro-cl-02-plenitude-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Colossenses 2:10",
         "Efésios 1:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "completos",
+          "principado",
+          "potestade"
+        ],
+        "b": [
+          "preenche",
+          "totalidade",
+          "corpo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estar completo em Cristo é ser preenchido por aquele que enche tudo.",
+        "ask": true
+      }
     }
   ]
 }

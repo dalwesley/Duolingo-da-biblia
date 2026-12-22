@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 3:24 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 3:24 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 3:24 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 3:24 a Efésios 1:7?",
+      "prompt": "Que palavra liga Romanos 3:24 a Efésios 1:7?",
+      "cue": "Que palavra liga Romanos 3:24 a Efésios 1:7?",
       "verseRef": "Romanos 3:24",
       "passageText": "sendo justificados gratuitamente, por sua graça, através da redenção que há em Cristo Jesus",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "sendo justificados gratuitamente, por sua graça, através da redenção que há em Cristo Jesus"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem crê não compra o perdão de Deus."
+        "ref": "Efésios 1:7",
+        "text": "Nele temos a redenção, pelo seu sangue, a remissão dos pecados, segundo a riqueza da sua graça."
       },
       "options": [
         {
           "id": "a",
-          "text": "A justificação é presente gratuito"
+          "text": "Justificados: aparece só em Romanos 3:24"
         },
         {
           "id": "b",
-          "text": "Deus recebe pagamento humano"
+          "text": "Redenção: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "O perdão é comprado com obras"
+          "text": "Riqueza: aparece só em Efésios 1:7"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "justificados gratuitamente, por sua graça",
-      "feedbackCorrect": "A justificação não se compra; Deus a dá por sua graça.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "através da redenção que há em Cristo Jesus",
+      "feedbackCorrect": "Redenção aparece nos dois versos: a salvação vem da graça, pelo sangue de Cristo.",
       "feedbackWrong": {
-        "b": "Ninguém paga a Deus; a redenção está em Cristo Jesus.",
-        "c": "O texto diz gratuitamente, não mediante compra com obras."
+        "a": "Justificados está só em Romanos 3:24. Procure a palavra que está nos dois versos.",
+        "c": "Riqueza está só em Efésios 1:7. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como a justificação é descrita no versículo.",
-      "learningObjective": "Ligar a justificação gratuita à graça de Deus.",
+      "hint": "Procure o que nos liberta, nos dois versos.",
+      "learningObjective": "Ligar a justificação pela graça à redenção que está em Cristo.",
       "evidence": [
-        "Romanos 3:24"
-      ]
+        "Romanos 3:24",
+        "Efésios 1:7"
+      ],
+      "link": {
+        "a": [
+          "redenção",
+          "justificados",
+          "gratuitamente"
+        ],
+        "b": [
+          "redenção",
+          "remissão dos pecados",
+          "riqueza"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A redenção vem do sangue de Cristo e da graça de Deus, e não de obras humanas."
+      }
     },
     {
       "id": "antropologia-cam-an-02-queda-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Romanos 3:23",
         "Romanos 5:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todos pecaram",
+          "carecem da glória",
+          "Deus"
+        ],
+        "b": [
+          "entrou no mundo",
+          "morte passou",
+          "um só homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Todos pecaram: o pecado que entrou no mundo alcançou toda a humanidade."
+      }
     },
     {
       "id": "antropologia-pro-an-02-queda-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Romanos 3:24",
         "Romanos 5:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "redenção",
+          "gratuitamente",
+          "graça"
+        ],
+        "b": [
+          "morrido por nós",
+          "demonstra",
+          "pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A redenção se cumpre quando Cristo morre por nós, ainda pecadores.",
+        "ask": true
+      }
     }
   ]
 }

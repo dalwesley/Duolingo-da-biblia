@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Eclesiastes 1:2 comunica que se liga a este contexto?",
-      "prompt": "O que Eclesiastes 1:2 comunica que se liga a este contexto?",
-      "cue": "O que Eclesiastes 1:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Eclesiastes 1:2 a Salmos 144:4?",
+      "prompt": "Que palavra liga Eclesiastes 1:2 a Salmos 144:4?",
+      "cue": "Que palavra liga Eclesiastes 1:2 a Salmos 144:4?",
       "verseRef": "Eclesiastes 1:2",
       "passageText": "Vaidade de vaidades, diz o Pregador; vaidade de vaidades, tudo é vaidade!",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Vaidade de vaidades, diz o Pregador; vaidade de vaidades, tudo é vaidade!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Pregador resume a vida debaixo do sol antes de iniciar sua busca."
+        "ref": "Salmos 144:4",
+        "text": "O homem é como a vaidade; seus dias são como a sombra que passa."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tudo permanece para sempre"
+          "text": "Pregador: só aparece em Eclesiastes 1:2"
         },
         {
           "id": "b",
-          "text": "Tudo passa como vapor"
+          "text": "Vaidade: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Nada precisa ser buscado"
+          "text": "Sombra: só aparece em Salmos 144:4"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "tudo é vaidade",
-      "feedbackCorrect": "Vaidade aponta para o que passa e não se deixa reter.",
+      "evidenceSpan": "vaidade de vaidades",
+      "feedbackCorrect": "Vaidade aparece nos dois versos: a vida do homem passa como uma sombra.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário sobre as coisas debaixo do sol.",
-        "c": "Depois dessa conclusão, o Pregador ainda inicia sua busca."
+        "a": "Pregador está só em Eclesiastes 1:2. Procure a palavra que está nos dois versos.",
+        "c": "Sombra está só em Salmos 144:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o sentido da palavra repetida.",
-      "learningObjective": "Ligar Eclesiastes 1:2 à brevidade da vida debaixo do sol.",
+      "hint": "Veja o que o homem é, nos dois versos.",
+      "learningObjective": "Ligar a vaidade de Eclesiastes à fragilidade humana do salmo.",
       "evidence": [
-        "Eclesiastes 1:2"
-      ]
+        "Eclesiastes 1:2",
+        "Salmos 144:4"
+      ],
+      "link": {
+        "a": [
+          "vaidade",
+          "Pregador",
+          "tudo"
+        ],
+        "b": [
+          "vaidade",
+          "dias",
+          "sombra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A vaidade aparece nos dois: a vida do homem é vaidade que passa."
+      }
     },
     {
       "id": "eclesiastes-cam-eclesiastes-sol-01-vaidade-de-vaidades-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Eclesiastes 1:2",
         "Tiago 4:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vaidade",
+          "Pregador",
+          "tudo"
+        ],
+        "b": [
+          "névoa",
+          "amanhã",
+          "ocorrerá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Vaidade e névoa são a mesma ideia: a vida passa como algo que logo some."
+      }
     },
     {
       "id": "eclesiastes-pro-eclesiastes-sol-01-vaidade-de-vaidades-01",
@@ -924,7 +959,25 @@
       "evidence": [
         "Eclesiastes 1:2",
         "2 Coríntios 4:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vaidade",
+          "Pregador",
+          "tudo"
+        ],
+        "b": [
+          "eternas",
+          "olhos",
+          "fixamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O que passa é vaidade; Paulo contrasta com o que é eterno e invisível.",
+        "ask": true
+      }
     }
   ]
 }

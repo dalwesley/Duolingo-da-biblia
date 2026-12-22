@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Malaquias 1:2 comunica que se liga a este contexto?",
-      "prompt": "O que Malaquias 1:2 comunica que se liga a este contexto?",
-      "cue": "O que Malaquias 1:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Malaquias 1:2 a João 15:9?",
+      "prompt": "Que palavra liga Malaquias 1:2 a João 15:9?",
+      "cue": "Que palavra liga Malaquias 1:2 a João 15:9?",
       "verseRef": "Malaquias 1:2–3",
       "passageText": "Eu os amei, diz o Senhor; mas vocês perguntam: \"Em que nos amaste? Não foi Esaú irmão de Jacó?\" —diz o Senhor; entretanto, amei a Jacó; E aborreci Esaú; fiz dos seus montes uma desolação e entreguei a sua herança aos chacais do deserto.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Eu os amei, diz o Senhor; mas vocês perguntam: \"Em que nos amaste? Não foi Esaú irmão de Jacó?\" —diz o Senhor; entretanto, amei a Jacó;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo duvida do amor que Deus declarou por ele."
+        "ref": "João 15:9",
+        "text": "Assim como o Pai me amou, assim também eu os amei; permaneçam no meu amor."
       },
       "options": [
         {
           "id": "a",
-          "text": "O povo encerra a conversa"
+          "text": "Amei: o mesmo verbo nos dois versos"
         },
         {
           "id": "b",
-          "text": "O amor depende do povo"
+          "text": "Esaú: o irmão de Jacó em Malaquias"
         },
         {
           "id": "c",
-          "text": "Deus afirma seu amor"
+          "text": "Permaneçam: Jesus pede que fiquem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu os amei, diz o Senhor",
-      "feedbackCorrect": "Antes da dúvida do povo, o Senhor já declarou o seu amor.",
+      "feedbackCorrect": "Amei aparece nos dois versos: Deus declara o seu amor em Malaquias e em João.",
       "feedbackWrong": {
-        "a": "O povo pergunta, e Deus continua falando com ele.",
-        "b": "Quem afirma o amor é Deus, não o povo."
+        "b": "Esaú está só em Malaquias 1:2. Procure a palavra que está nos dois versos.",
+        "c": "Permaneçam está só em João 15:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem fala primeiro no versículo.",
-      "learningObjective": "Ligar Malaquias 1:2 à afirmação do amor de Deus.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar a declaração de amor de Deus em Malaquias e em João.",
       "evidence": [
-        "Malaquias 1:2"
-      ]
+        "Malaquias 1:2",
+        "João 15:9"
+      ],
+      "link": {
+        "a": [
+          "Eu os amei",
+          "perguntam",
+          "Esaú"
+        ],
+        "b": [
+          "eu os amei",
+          "permaneçam",
+          "o Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos dizem eu os amei: Deus declara o seu amor ao povo."
+      }
     },
     {
       "id": "malaquias-cam-malaquias-malaquias-01-eu-vos-tenho-amado-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Malaquias 1:2",
         "Romanos 9:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Esaú",
+          "perguntam",
+          "diz o Senhor"
+        ],
+        "b": [
+          "aborreci",
+          "Amei",
+          "Como está escrito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Malaquias fala de Esaú; Paulo cita o texto: Deus amou Jacó e aborreceu Esaú."
+      }
     },
     {
       "id": "malaquias-pro-malaquias-malaquias-01-eu-vos-tenho-amado-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Malaquias 1:2",
         "Gênesis 25:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Esaú",
+          "perguntam",
+          "nos amaste"
+        ],
+        "b": [
+          "mais velho",
+          "ventre",
+          "dividirão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esaú é o mais velho que serviria ao mais jovem: a escolha de Deus vem desde Gênesis.",
+        "ask": true
+      }
     }
   ]
 }

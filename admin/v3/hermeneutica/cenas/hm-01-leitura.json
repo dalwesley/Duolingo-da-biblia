@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Neemias 8:8 comunica que se liga a este contexto?",
-      "prompt": "O que Neemias 8:8 comunica que se liga a este contexto?",
-      "cue": "O que Neemias 8:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Neemias 8:8 a Josué 1:8?",
+      "prompt": "Que palavra liga Neemias 8:8 a Josué 1:8?",
+      "cue": "Que palavra liga Neemias 8:8 a Josué 1:8?",
       "verseRef": "Neemias 8:8",
       "passageText": "E leram no Livro, na Lei de Deus; e, dando explicações e declarações, faziam com que todos compreendessem o que estava sendo lido.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "E leram no Livro, na Lei de Deus; e, dando explicações e declarações, faziam com que todos compreendessem o que estava sendo lido."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo precisava entender a Lei que estava ouvindo."
+        "ref": "Josué 1:8",
+        "text": "Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
       },
       "options": [
         {
           "id": "a",
-          "text": "Leitura sem qualquer explicação"
+          "text": "Explicações: aparece só em Neemias 8:8"
         },
         {
           "id": "b",
-          "text": "Explicar até o povo compreender"
+          "text": "Livro: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ouvir sem prestar atenção"
+          "text": "Medita: o verbo aparece só em Josué 1:8"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "faziam com que todos compreendessem o que estava sendo lido",
-      "feedbackCorrect": "A leitura era explicada até que todos compreendessem o que ouviam.",
+      "evidenceSpan": "no Livro, na Lei de Deus",
+      "feedbackCorrect": "Livro aparece nos dois versos: o povo ouve o Livro da Lei, e Josué manda meditar nele.",
       "feedbackWrong": {
-        "a": "O texto mostra explicação junto da leitura, não leitura sozinha.",
-        "c": "O alvo era que o povo compreendesse, não ouvisse distraído."
+        "a": "Explicações está só em Neemias 8:8. Procure a palavra que está nos dois versos.",
+        "c": "Medita está só em Josué 1:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resultado da explicação no fim do versículo.",
-      "learningObjective": "Ligar Neemias 8:8 à necessidade de compreender a leitura.",
+      "hint": "Veja qual livro o povo ouve.",
+      "learningObjective": "Ligar a leitura pública da Lei ao chamado a meditar nela.",
       "evidence": [
-        "Neemias 8:8"
-      ]
+        "Neemias 8:8",
+        "Josué 1:8"
+      ],
+      "link": {
+        "a": [
+          "Livro",
+          "explicações",
+          "compreendessem"
+        ],
+        "b": [
+          "Livro",
+          "medita",
+          "escrito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo ouvia o Livro da Lei; Josué manda meditar nele, como Neemias explicava."
+      }
     },
     {
       "id": "hermeneutica-cam-hm-01-leitura-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Neemias 8:8",
         "Atos 8:30"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dando explicações",
+          "Lei de Deus",
+          "Livro"
+        ],
+        "b": [
+          "Compreendes",
+          "correndo Filipe",
+          "ouviu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem explica o texto ajuda a entender; Filipe pergunta se o leitor compreende o que lê."
+      }
     },
     {
       "id": "hermeneutica-pro-hm-01-leitura-01",
@@ -919,7 +954,25 @@
       "evidence": [
         "Neemias 8:8",
         "Salmos 119:105"
-      ]
+      ],
+      "link": {
+        "a": [
+          "compreendessem",
+          "Livro",
+          "leram"
+        ],
+        "b": [
+          "luz",
+          "pés",
+          "meu caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Compreender a palavra é andar na luz: o salmo diz que ela ilumina o caminho.",
+        "ask": true
+      }
     }
   ]
 }

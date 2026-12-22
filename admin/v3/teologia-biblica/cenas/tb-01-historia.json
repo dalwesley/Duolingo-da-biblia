@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 24:44 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 24:44 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 24:44 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
+      "prompt": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
+      "cue": "Que palavra liga Lucas 24:44 a Romanos 3:21?",
       "verseRef": "Lucas 24:44–45",
       "passageText": "E disse-lhes: Estas são as palavras que lhes falei enquanto ainda estava com vocês: É indispensável que se cumpra tudo o que a meu respeito está escrito na Lei de Moisés, nos Profetas e nos Salmos. Então, lhes abriu o entendimento para que pudessem compreender as Escrituras.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "E disse-lhes: Estas são as palavras que lhes falei enquanto ainda estava com vocês: É indispensável que se cumpra tudo o que a meu respeito está escrito na Lei de Moisés, nos Profetas e nos Salmos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de morrer, Jesus já tinha falado aos discípulos sobre si."
+        "ref": "Romanos 3:21",
+        "text": "Mas agora a justiça de Deus, testemunhada pela lei e pelos profetas, se manifestou de forma independente da lei."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escrituras sem ligação com Jesus"
+          "text": "Cumpra: tudo precisa se cumprir, em Lucas"
         },
         {
           "id": "b",
-          "text": "Tudo aponta para Jesus"
+          "text": "Profetas: aparecem nos dois versos"
         },
         {
           "id": "c",
-          "text": "Palavras esquecidas sem cumprimento"
+          "text": "Manifestou: Deus se mostra de forma nova"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "tudo o que a meu respeito está escrito",
-      "feedbackCorrect": "Tudo o que está escrito a respeito dele deve se cumprir.",
+      "evidenceSpan": "nos Profetas e nos Salmos",
+      "feedbackCorrect": "Profetas aparece nos dois versos: a lei e os profetas são testemunhas.",
       "feedbackWrong": {
-        "a": "O texto liga as Escrituras diretamente a Jesus.",
-        "c": "Jesus diz que suas palavras se cumprirão, não serão esquecidas."
+        "a": "Cumpra está só em Lucas 24:44. Procure a palavra que está nos dois versos.",
+        "c": "Manifestou está só em Romanos 3:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a respeito de quem tudo foi escrito.",
-      "learningObjective": "Ligar Lucas 24:44 à pessoa de Jesus.",
+      "hint": "Veja quem dá testemunho junto com a lei.",
+      "learningObjective": "Ligar o testemunho da lei e dos profetas nos dois textos.",
       "evidence": [
-        "Lucas 24:44–45"
-      ]
+        "Lucas 24:44",
+        "Romanos 3:21"
+      ],
+      "link": {
+        "a": [
+          "Profetas",
+          "cumpra",
+          "escrito"
+        ],
+        "b": [
+          "profetas",
+          "justiça de Deus",
+          "manifestou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos citam os profetas junto com a lei, como testemunhas do que Deus faz."
+      }
     },
     {
       "id": "teologia-biblica-cam-tb-01-historia-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Lucas 24:46",
         "1 Coríntios 15:3–4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sofresse",
+          "necessário",
+          "terceiro dia"
+        ],
+        "b": [
+          "por nossos pecados",
+          "Entreguei",
+          "foi sepultado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Lucas diz que o Cristo devia sofrer; Paulo, que ele morreu pelos nossos pecados."
+      }
     },
     {
       "id": "teologia-biblica-pro-tb-01-historia-01",
@@ -899,7 +934,25 @@
       "evidence": [
         "Lucas 24:44",
         "Lucas 24:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a meu respeito",
+          "indispensável",
+          "ainda estava"
+        ],
+        "b": [
+          "explicou-lhes",
+          "começando por Moisés",
+          "todos os profetas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus diz que tudo está escrito a seu respeito, e depois ele mesmo explica isso.",
+        "ask": true
+      }
     }
   ]
 }

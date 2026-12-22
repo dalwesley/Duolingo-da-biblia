@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:1 a Isaías 45:18?",
+      "prompt": "Que palavra liga Gênesis 1:1 a Isaías 45:18?",
+      "cue": "Que palavra liga Gênesis 1:1 a Isaías 45:18?",
       "verseRef": "Gênesis 1:1",
       "passageText": "No princípio, Deus criou os céus e a terra.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "No princípio, Deus criou os céus e a terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de qualquer coisa existir, já havia Deus."
+        "ref": "Isaías 45:18",
+        "text": "Porque assim diz o Senhor, que criou os céus, o Deus que formou a terra e a estabeleceu; não a criou para ser um caos, mas para que fosse habitada: Eu sou o Senhor, e não há outro."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus existe antes de tudo"
+          "text": "Princípio: só aparece em Gênesis 1:1"
         },
         {
           "id": "b",
-          "text": "O mundo começa por acaso"
+          "text": "Criou: Deus cria nos dois versos"
         },
         {
           "id": "c",
-          "text": "A terra sempre existiu"
+          "text": "Caos: só aparece em Isaías 45:18"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "No princípio, Deus criou",
-      "feedbackCorrect": "\"No princípio, Deus\": ele já está lá quando tudo começa.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deus criou os céus e a terra",
+      "feedbackCorrect": "Criou aparece nos dois versos: o Senhor é quem criou os céus e a terra.",
       "feedbackWrong": {
-        "b": "O texto dá um autor ao começo: Deus criou.",
-        "c": "A terra tem começo; só Deus está antes dele."
+        "a": "Princípio está só em Gênesis 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Caos está só em Isaías 45:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem já está presente no princípio.",
-      "learningObjective": "Ligar Gênesis 1:1 à ideia de que Deus precede tudo.",
+      "hint": "Veja quem faz a criação nos dois versos.",
+      "learningObjective": "Ligar a criação de Gênesis 1:1 ao Senhor que criou, em Isaías 45:18.",
       "evidence": [
-        "Gênesis 1:1"
-      ]
+        "Gênesis 1:1",
+        "Isaías 45:18"
+      ],
+      "link": {
+        "a": [
+          "criou",
+          "princípio",
+          "céus"
+        ],
+        "b": [
+          "criou",
+          "Senhor",
+          "habitada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus criou no princípio, e Isaías diz que o Senhor criou os céus."
+      }
     },
     {
       "id": "doutrina-de-deus-cam-dd-01-criador-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Gênesis 1:3",
         "Salmos 33:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Disse Deus",
+          "luz",
+          "haja"
+        ],
+        "b": [
+          "ele falou",
+          "tudo se fez",
+          "passou a existir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Disse Deus e ele falou: a mesma ideia, Deus cria pela palavra."
+      }
     },
     {
       "id": "doutrina-de-deus-pro-dd-01-criador-01",
@@ -901,7 +936,25 @@
       "evidence": [
         "Gênesis 1:1",
         "João 1:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "criou",
+          "céus",
+          "princípio"
+        ],
+        "b": [
+          "por meio dele",
+          "sem ele",
+          "nada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gênesis diz que Deus criou; João diz que tudo foi feito por meio dele.",
+        "ask": true
+      }
     }
   ]
 }

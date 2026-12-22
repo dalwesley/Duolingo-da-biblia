@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 1:17 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 1:17 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 1:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 1:17 a Hebreus 11:6?",
+      "prompt": "Que palavra liga Romanos 1:17 a Hebreus 11:6?",
+      "cue": "Que palavra liga Romanos 1:17 a Hebreus 11:6?",
       "verseRef": "Romanos 1:17",
       "passageText": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\"",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem é justo diante de Deus vive confiando nele."
+        "ref": "Hebreus 11:6",
+        "text": "Sem fé é impossível agradar a Deus, pois é necessário que aquele que se aproxima d'Ele creia que Ele existe e que se torna o galardoador dos que O buscam."
       },
       "options": [
         {
           "id": "a",
-          "text": "Confiar nas próprias forças"
+          "text": "Fé: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Viver sem precisar crer"
+          "text": "Justiça: aparece só em Romanos 1:17"
         },
         {
           "id": "c",
-          "text": "Viver confiando em Deus"
+          "text": "Revelada: aparece só em Romanos 1:17"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "\"O justo viverá pela fé.\"",
-      "feedbackCorrect": "Viver pela fé é viver confiando em Deus, e não em si mesmo.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "de fé em fé",
+      "feedbackCorrect": "Fé aparece nos dois versos: sem fé não há vida diante de Deus.",
       "feedbackWrong": {
-        "a": "A confiança do justo está em Deus, não nas próprias forças.",
-        "b": "O texto liga a vida do justo justamente ao crer."
+        "b": "Justiça está só em Romanos 1:17. Procure a palavra que está nos dois versos.",
+        "c": "Revelada está só em Romanos 1:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como a citação diz que o justo vive.",
-      "learningObjective": "Ligar viver pela fé a confiar em Deus.",
+      "hint": "Veja o que Deus espera de quem se aproxima dele.",
+      "learningObjective": "Ligar a justiça que vem pela fé à fé que agrada a Deus.",
       "evidence": [
-        "Romanos 1:17"
-      ]
+        "Romanos 1:17",
+        "Hebreus 11:6"
+      ],
+      "link": {
+        "a": [
+          "fé",
+          "justiça de Deus",
+          "revelada"
+        ],
+        "b": [
+          "fé",
+          "impossível",
+          "galardoador"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fé é o caminho pelo qual a justiça de Deus chega e agrada a Deus."
+      }
     },
     {
       "id": "reforma-cam-rf-03-legado-01",
@@ -600,9 +618,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Romanos 1:17 a Habacuque 2:4?",
-      "prompt": "O que liga Romanos 1:17 a Habacuque 2:4?",
-      "cue": "O que liga Romanos 1:17 a Habacuque 2:4?",
+      "question": "O que liga Romanos 1:17 a Gênesis 15:6?",
+      "prompt": "O que liga Romanos 1:17 a Gênesis 15:6?",
+      "cue": "O que liga Romanos 1:17 a Gênesis 15:6?",
       "verseRef": "Romanos 1:17",
       "passageText": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\"",
       "passageA": {
@@ -610,8 +628,8 @@
         "text": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\""
       },
       "passageB": {
-        "ref": "Habacuque 2:4",
-        "text": "Eis que o soberbo se afastará; sua alma não é reta nele; mas o justo viverá pela sua fé."
+        "ref": "Gênesis 15:6",
+        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
       },
       "options": [
         {
@@ -640,7 +658,24 @@
       "evidence": [
         "Romanos 1:17",
         "Habacuque 2:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "fé em fé",
+          "revelada",
+          "o justo"
+        ],
+        "b": [
+          "creu",
+          "imputado",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A justiça vem de fé em fé, como Abrão: creu no Senhor e isso lhe foi contado como justiça."
+      }
     },
     {
       "id": "reforma-pro-rf-03-legado-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Romanos 1:16",
         "Gálatas 3:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aquele que crê",
+          "poder",
+          "envergonho"
+        ],
+        "b": [
+          "justificado",
+          "pela lei",
+          "diante de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem crê é justificado, e a lei não justifica diante de Deus, como diz Paulo.",
+        "ask": true
+      }
     }
   ]
 }

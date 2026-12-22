@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Judas 1:20 comunica que se liga a este contexto?",
-      "prompt": "O que Judas 1:20 comunica que se liga a este contexto?",
-      "cue": "O que Judas 1:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
+      "prompt": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
+      "cue": "Que palavra liga Judas 1:20 a 1 Coríntios 14:4?",
       "verseRef": "Judas 1:20",
       "passageText": "Mas vocês, amados, edificando-se na sua fé santíssima, orando no Espírito Santo,",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Mas vocês, amados, edificando-se na sua fé santíssima, orando no Espírito Santo,"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os amados se fortalecem orando no Espírito Santo."
+        "ref": "1 Coríntios 14:4",
+        "text": "Aquele que fala em línguas estranhas edifica a si mesmo, mas o que profetiza edifica a igreja."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fortalecer-se orando no Espírito"
+          "text": "Edificando: a mesma raiz nos dois versos"
         },
         {
           "id": "b",
-          "text": "Isolar-se de quem duvida"
+          "text": "Orando: a oração no Espírito em Judas"
         },
         {
           "id": "c",
-          "text": "Desistir da fé recebida"
+          "text": "Línguas: Paulo fala de línguas estranhas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "edificando-se na sua fé santíssima, orando no Espírito Santo",
-      "feedbackCorrect": "Edificar-se na fé acontece orando no Espírito Santo.",
+      "evidenceSpan": "edificando-se na sua fé santíssima",
+      "feedbackCorrect": "Edificando e edifica têm a mesma raiz: os dois versos falam de edificar.",
       "feedbackWrong": {
-        "b": "O texto seguinte manda ter compaixão de quem duvida.",
-        "c": "O chamado é edificar-se na fé, e não desistir dela."
+        "b": "Orando está só em Judas 1:20. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Línguas está só em 1 Coríntios 14:4. Procure a palavra da mesma raiz nos dois versos."
       },
-      "hint": "Veja o que acompanha edificar-se na fé.",
-      "learningObjective": "Ligar Judas 1:20 ao fortalecimento pela oração.",
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar edificar a fé e a igreja em Judas e em Paulo.",
       "evidence": [
-        "Judas 1:20"
-      ]
+        "Judas 1:20",
+        "1 Coríntios 14:4"
+      ],
+      "link": {
+        "a": [
+          "edificando-se",
+          "orando",
+          "Espírito Santo"
+        ],
+        "b": [
+          "edifica",
+          "línguas estranhas",
+          "profetiza"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de edificar: a fé se fortalece, e a igreja é edificada."
+      }
     },
     {
       "id": "judas-cam-jd-02-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Judas 1:21",
         "João 15:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Mantenham-se",
+          "aguardando",
+          "vida eterna"
+        ],
+        "b": [
+          "permaneçam",
+          "o Pai",
+          "amei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas e Jesus pedem o mesmo: ficar firme no amor de Deus."
+      }
     },
     {
       "id": "judas-pro-jd-02-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Judas 1:24",
         "1 Pedro 1:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tropeços",
+          "poderoso",
+          "vos apresentar"
+        ],
+        "b": [
+          "salvação",
+          "pela fé",
+          "último tempo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas promete guardar de tropeços; Pedro diz que essa guarda leva à salvação.",
+        "ask": true
+      }
     }
   ]
 }

@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jeremias 1:8 comunica que se liga a este contexto?",
-      "prompt": "O que Jeremias 1:8 comunica que se liga a este contexto?",
-      "cue": "O que Jeremias 1:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
+      "prompt": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
+      "cue": "Que palavra liga Jeremias 1:8 a Isaías 41:10?",
       "verseRef": "Jeremias 1:8",
       "passageText": "Não temas diante deles, pois estou contigo para te livrar, diz o Senhor.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "Não temas diante deles, pois estou contigo para te livrar, diz o Senhor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A segurança verdadeira não está numa frase repetida sobre o templo."
+        "ref": "Isaías 41:10",
+        "text": "Não temas, pois estou contigo; não te assombres, pois eu sou o teu Deus; eu te fortaleço, te ajudo e te sustento com a minha mão direita fiel."
       },
       "options": [
         {
           "id": "a",
-          "text": "Repetir protege sempre"
+          "text": "Livrar: Deus livra quem teme, só em Jeremias"
         },
         {
           "id": "b",
-          "text": "Deus presente é a segurança"
+          "text": "Temas: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Temer é proibido sem motivo"
+          "text": "Fortaleço: Deus fortalece só em Isaías"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "pois estou contigo para te livrar",
-      "feedbackCorrect": "Contra a frase-garantia, Deus promete sua presença com quem envia.",
+      "feedbackCorrect": "Temas aparece nos dois versos: a segurança vem da presença de Deus, não de uma frase repetida.",
       "feedbackWrong": {
-        "a": "O aviso de 7:4 manda não confiar na repetição enganosa.",
-        "c": "Há motivo para a ordem: a presença de Deus com Jeremias."
+        "a": "Livrar está só em Jeremias 1:8. Procure a palavra que aparece nos dois versos.",
+        "c": "Fortaleço está só em Isaías 41:10. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja a promessa que acompanha a ordem de não temer.",
-      "learningObjective": "Ligar Jeremias 1:8 à segurança na presença de Deus.",
+      "hint": "Veja quem está com quem o texto fala.",
+      "learningObjective": "Ligar a presença de Deus, e não uma frase repetida, à segurança do povo.",
       "evidence": [
-        "Jeremias 1:8"
-      ]
+        "Jeremias 1:8",
+        "Isaías 41:10"
+      ],
+      "link": {
+        "a": [
+          "temas",
+          "livrar",
+          "diante deles"
+        ],
+        "b": [
+          "temas",
+          "fortaleço",
+          "mão direita"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos começam com Não temas: a presença de Deus, não o templo, dá segurança."
+      }
     },
     {
       "id": "jeremias-cam-jeremias-chamado-je-02-templo-nao-salva-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "Jeremias 7:4",
         "Miquéias 3:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Templo do Senhor",
+          "Não confiem",
+          "palavras enganosas"
+        ],
+        "b": [
+          "meio de nós",
+          "líderes",
+          "sentenças"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo confia no Templo do Senhor e em dizer que o Senhor está no meio deles: falsa segurança."
+      }
     },
     {
       "id": "jeremias-pro-jeremias-chamado-je-02-templo-nao-salva-01",
@@ -904,7 +939,25 @@
       "evidence": [
         "Jeremias 7:4",
         "Mateus 21:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Templo do Senhor",
+          "palavras enganosas",
+          "Não confiem"
+        ],
+        "b": [
+          "covil de salteadores",
+          "transformais",
+          "Está escrito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O templo chamado do Senhor virou covil, como Jeremias denunciou e Jesus repetiu.",
+        "ask": true
+      }
     }
   ]
 }

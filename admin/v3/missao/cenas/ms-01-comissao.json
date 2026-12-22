@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 28:20 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 28:20 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 28:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 28:20 a João 14:16?",
+      "prompt": "Que palavra liga Mateus 28:20 a João 14:16?",
+      "cue": "Que palavra liga Mateus 28:20 a João 14:16?",
       "verseRef": "Mateus 28:20",
       "passageText": "Ensinando-os a observar tudo o que vos ordenei; e eis que estou convosco todos os dias até a consumação do século. Amém.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Ensinando-os a observar tudo o que vos ordenei; e eis que estou convosco todos os dias até a consumação do século. Amém."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus não deixa sua igreja sozinha na tarefa que lhe deu."
+        "ref": "João 14:16",
+        "text": "E eu pedirei ao Pai, e Ele vos dará outro Consolador, para que esteja convosco para sempre."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus está com eles sempre"
+          "text": "Ordenei: Jesus manda obedecer, só em Mateus"
         },
         {
           "id": "b",
-          "text": "Jesus abandona os discípulos"
+          "text": "Convosco: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A tarefa termina na Galileia"
+          "text": "Consolador: o Espírito, só em João"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "estou convosco todos os dias",
-      "feedbackCorrect": "Jesus promete estar com os seus todos os dias, até o fim.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "eis que estou convosco todos os dias",
+      "feedbackCorrect": "Convosco aparece nos dois versos: Jesus fica com os seus.",
       "feedbackWrong": {
-        "b": "É o contrário: ele promete ficar com eles todos os dias.",
-        "c": "O envio alcança todas as nações, não termina na Galileia."
+        "a": "Ordenei está só em Mateus 28:20. Procure a palavra que aparece nos dois versos.",
+        "c": "Consolador está só em João 14:16. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja a promessa no fim do versículo.",
-      "learningObjective": "Ligar Mateus 28:20 à presença contínua de Jesus.",
+      "hint": "Veja com quem Jesus promete estar.",
+      "learningObjective": "Ligar a promessa de presença de Jesus na missão ao Consolador de João.",
       "evidence": [
-        "Mateus 28:20"
-      ]
+        "Mateus 28:20",
+        "João 14:16"
+      ],
+      "link": {
+        "a": [
+          "convosco",
+          "todos os dias",
+          "vos ordenei"
+        ],
+        "b": [
+          "convosco",
+          "outro Consolador",
+          "para sempre"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus promete ficar convosco na missão, e João diz que o Consolador fica convosco para sempre."
+      }
     },
     {
       "id": "missao-cam-ms-01-comissao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Mateus 28:19",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as nações",
+          "batizando-os",
+          "nome do Pai"
+        ],
+        "b": [
+          "confins da terra",
+          "minhas testemunhas",
+          "Jerusalém"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mateus manda ir a todas as nações; Atos leva o testemunho até os confins da terra."
+      }
     },
     {
       "id": "missao-pro-ms-01-comissao-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Mateus 28:19",
         "Gênesis 12:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nações",
+          "façam discípulos",
+          "batizando-os"
+        ],
+        "b": [
+          "famílias da terra",
+          "Abençoarei",
+          "amaldiçoarei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus prometeu bênção a todas as famílias; Mateus manda ir às nações, cumprindo essa promessa.",
+        "ask": true
+      }
     }
   ]
 }

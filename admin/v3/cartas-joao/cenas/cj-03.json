@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 João 1:6 comunica que se liga a este contexto?",
-      "prompt": "O que 2 João 1:6 comunica que se liga a este contexto?",
-      "cue": "O que 2 João 1:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 João 1:6 a 1 João 5:3?",
+      "prompt": "Que palavra liga 2 João 1:6 a 1 João 5:3?",
+      "cue": "Que palavra liga 2 João 1:6 a 1 João 5:3?",
       "verseRef": "2 João 1:6",
       "passageText": "E o amor é este: que andemos segundo os seus mandamentos. Este é o mandamento, como ouvistes desde o princípio, que andeis nesse amor.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E o amor é este: que andemos segundo os seus mandamentos. Este é o mandamento, como ouvistes desde o princípio, que andeis nesse amor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Amar é viver como Deus mandou, e não só sentir."
+        "ref": "1 João 5:3",
+        "text": "Pois este é o amor de Deus: que guardemos os seus mandamentos; e os seus mandamentos não são pesados."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sentimento sem caminho"
+          "text": "Andeis: aparece só em 2 João 1:6"
         },
         {
           "id": "b",
-          "text": "Mandamentos sem amor"
+          "text": "Mandamentos: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Amor que obedece a Deus"
+          "text": "Pesados: aparece só em 1 João 5:3"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "que andemos segundo os seus mandamentos",
-      "feedbackCorrect": "No texto, amor e obediência caminham na mesma frase.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "segundo os seus mandamentos",
+      "feedbackCorrect": "Mandamentos aparece nos dois versos: amar é viver como Deus mandou.",
       "feedbackWrong": {
-        "a": "O versículo dá um caminho concreto ao amor.",
-        "b": "Os mandamentos aparecem dentro da definição de amor."
+        "a": "Andeis está só em 2 João 1:6. Procure a palavra que está nos dois versos.",
+        "c": "Pesados está só em 1 João 5:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como o versículo define o amor.",
-      "learningObjective": "Ligar 2 João 1:6 ao amor que obedece.",
+      "hint": "Veja o que o amor pede de quem ama.",
+      "learningObjective": "Ligar o amor que anda nos mandamentos ao amor que os guarda.",
       "evidence": [
-        "2 João 1:6"
-      ]
+        "2 João 1:6",
+        "1 João 5:3"
+      ],
+      "link": {
+        "a": [
+          "mandamentos",
+          "princípio",
+          "andeis"
+        ],
+        "b": [
+          "mandamentos",
+          "pesados",
+          "guardemos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O amor é este: obedecer aos mandamentos, que não são pesados para quem ama."
+      }
     },
     {
       "id": "cartas-joao-cam-cj-03-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "2 João 1:6",
         "João 14:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "andemos",
+          "princípio",
+          "ouvistes"
+        ],
+        "b": [
+          "guardareis",
+          "me amais",
+          "meus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Andar segundo os mandamentos é o mesmo que guardá-los, como João 14:15 diz."
+      }
     },
     {
       "id": "cartas-joao-pro-cj-03-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "2 João 1:9",
         "1 João 2:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "persevera",
+          "não tem Deus",
+          "desvia"
+        ],
+        "b": [
+          "confessa o Filho",
+          "nega",
+          "Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem persevera na doutrina confessa o Filho e tem também o Pai.",
+        "ask": true
+      }
     }
   ]
 }

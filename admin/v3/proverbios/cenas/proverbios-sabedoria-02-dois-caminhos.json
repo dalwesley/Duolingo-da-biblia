@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Provérbios 4:18 comunica que se liga a este contexto?",
-      "prompt": "O que Provérbios 4:18 comunica que se liga a este contexto?",
-      "cue": "O que Provérbios 4:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
+      "prompt": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
+      "cue": "Que palavra liga Provérbios 4:18 a Salmos 119:105?",
       "verseRef": "Provérbios 4:18",
       "passageText": "Mas a senda dos justos é como a luz da aurora, que vai brilhando mais até se tornar um dia perfeito.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Mas a senda dos justos é como a luz da aurora, que vai brilhando mais até se tornar um dia perfeito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem anda com Deus vive com clareza crescente, e não no escuro."
+        "ref": "Salmos 119:105",
+        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
       },
       "options": [
         {
           "id": "a",
-          "text": "O justo tropeça sem ver"
+          "text": "Luz: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Andar justo ganha luz"
+          "text": "Senda: aparece só em Provérbios 4:18"
         },
         {
           "id": "c",
-          "text": "Andar justo fica escuro"
+          "text": "Dia: aparece só em Provérbios 4:18"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "a senda dos justos é como a luz da aurora",
-      "feedbackCorrect": "A senda justa é descrita como luz que só aumenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "como a luz da aurora",
+      "feedbackCorrect": "Luz aparece nos dois versos: quem anda com Deus vê o caminho.",
       "feedbackWrong": {
-        "a": "Tropeçar sem ver acontece com quem anda na escuridão.",
-        "c": "Escuro é a marca do outro caminho, em 4:19."
+        "b": "Senda está só em Provérbios 4:18. Procure a palavra que está nos dois versos.",
+        "c": "Dia está só em Provérbios 4:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a imagem usada para a senda justa.",
-      "learningObjective": "Ligar Provérbios 4:18 à clareza de quem anda com Deus.",
+      "hint": "Veja o que ilumina o caminho de quem anda com Deus.",
+      "learningObjective": "Ligar a luz crescente do justo à palavra que ilumina o caminho.",
       "evidence": [
-        "Provérbios 4:18"
-      ]
+        "Provérbios 4:18",
+        "Salmos 119:105"
+      ],
+      "link": {
+        "a": [
+          "luz da aurora",
+          "dia perfeito",
+          "senda dos justos"
+        ],
+        "b": [
+          "luz",
+          "tua palavra",
+          "meus pés"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A luz do justo cresce, como a palavra de Deus que ilumina cada passo do caminho."
+      }
     },
     {
       "id": "proverbios-cam-proverbios-sabedoria-02-dois-caminhos-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Provérbios 4:19",
         "Salmos 1:6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tropeçar",
+          "escuridão",
+          "não sabem"
+        ],
+        "b": [
+          "destruído",
+          "caminho dos justos",
+          "o Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tropeçar no escuro e ser destruído são o fim do caminho dos ímpios."
+      }
     },
     {
       "id": "proverbios-pro-proverbios-sabedoria-02-dois-caminhos-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Provérbios 4:18",
         "João 8:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "senda dos justos",
+          "dia perfeito",
+          "aurora"
+        ],
+        "b": [
+          "quem me segue",
+          "trevas",
+          "vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A senda dos justos leva a quem segue a Jesus, a luz que tira do escuro.",
+        "ask": true
+      }
     }
   ]
 }

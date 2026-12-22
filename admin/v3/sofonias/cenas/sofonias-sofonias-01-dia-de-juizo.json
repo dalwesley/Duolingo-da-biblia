@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Sofonias 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que Sofonias 1:14 comunica que se liga a este contexto?",
-      "cue": "O que Sofonias 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
+      "prompt": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
+      "cue": "Que palavra liga Sofonias 1:14 a Joel 2:11?",
       "verseRef": "Sofonias 1:14",
       "passageText": "O grande Dia do Senhor está próximo, muito próximo, e se apressa rapidamente. Atenção! O Dia do Senhor é amargo, e nele clama até o homem poderoso.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "O grande Dia do Senhor está próximo, muito próximo, e se apressa rapidamente. Atenção! O Dia do Senhor é amargo, e nele clama até o homem poderoso."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Dia do Senhor não está longe e exige atenção agora."
+        "ref": "Joel 2:11",
+        "text": "E o Senhor levanta a sua voz diante do seu exército, pois muitíssimo grande é o seu arraial; porque é poderoso quem executa a sua palavra. Grande é o Dia do Senhor e mui terrível! Quem o poderá suportar?"
       },
       "options": [
         {
           "id": "a",
-          "text": "O dia está muito próximo"
+          "text": "Amargo: o dia é só sofrimento nos dois versos"
         },
         {
           "id": "b",
-          "text": "O dia nunca chegará"
+          "text": "Dia do Senhor: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "Só os fracos temem"
+          "text": "Rapidamente: o dia chega depressa nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "está próximo, muito próximo",
-      "feedbackCorrect": "A repetição da proximidade torna o aviso urgente para quem ouve.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "O Dia do Senhor é amargo",
+      "feedbackCorrect": "Dia do Senhor aparece nos dois versos: é o mesmo dia de juízo.",
       "feedbackWrong": {
-        "b": "O texto afirma o contrário, pois o dia se apressa.",
-        "c": "O texto diz que até o homem poderoso clama naquele dia."
+        "a": "Amargo está só em Sofonias 1:14. Procure a expressão que está nos dois versos.",
+        "c": "Rapidamente está só em Sofonias 1:14. Procure a expressão que está nos dois versos."
       },
-      "hint": "Repare na repetição sobre a distância do dia.",
-      "learningObjective": "Ligar Sofonias 1:14 à urgência do aviso.",
+      "hint": "Veja como Sofonias chama o dia que se aproxima.",
+      "learningObjective": "Ligar o Dia do Senhor de Sofonias ao dia terrível de Joel.",
       "evidence": [
-        "Sofonias 1:14"
-      ]
+        "Sofonias 1:14",
+        "Joel 2:11"
+      ],
+      "link": {
+        "a": [
+          "Dia do Senhor",
+          "amargo",
+          "clama"
+        ],
+        "b": [
+          "Dia do Senhor",
+          "suportar",
+          "quem o poderá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Dia do Senhor é o mesmo dia em Sofonias 1 e em Joel 2."
+      }
     },
     {
       "id": "sofonias-cam-sofonias-sofonias-01-dia-de-juizo-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Sofonias 1:14",
         "Joel 2:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se apressa rapidamente",
+          "homem poderoso",
+          "amargo"
+        ],
+        "b": [
+          "já está próximo",
+          "monte santo",
+          "habitantes da terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sofonias diz que o dia se apressa, e Joel diz que ele já está perto."
+      }
     },
     {
       "id": "sofonias-pro-sofonias-sofonias-01-dia-de-juizo-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Sofonias 1:14",
         "Amós 5:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "amargo",
+          "homem poderoso",
+          "muito próximo"
+        ],
+        "b": [
+          "dia de trevas",
+          "Para que serve",
+          "desejam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sofonias diz que o dia é amargo; Amós diz que ele pode ser de trevas.",
+        "ask": true
+      }
     }
   ]
 }

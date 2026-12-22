@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Pedro 2:21 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Pedro 2:21 comunica que se liga a este contexto?",
-      "cue": "O que 1 Pedro 2:21 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Pedro 2:21 a João 13:15?",
+      "prompt": "Que palavra liga 1 Pedro 2:21 a João 13:15?",
+      "cue": "Que palavra liga 1 Pedro 2:21 a João 13:15?",
       "verseRef": "1 Pedro 2:21",
       "passageText": "Porque para isso vocês foram chamados; pois também Cristo sofreu em nosso lugar, deixando-nos um exemplo, para que sigamos os seus passos.",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "Porque para isso vocês foram chamados; pois também Cristo sofreu em nosso lugar, deixando-nos um exemplo, para que sigamos os seus passos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Crentes chamados a seguir Cristo quando sofrem fazendo o bem."
+        "ref": "João 13:15",
+        "text": "Porque eu vos dei o exemplo, para que, assim como eu vos fiz, façam vocês também."
       },
       "options": [
         {
           "id": "a",
-          "text": "Reviver insultos recebidos"
+          "text": "Exemplo: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Seguir os passos de Cristo"
+          "text": "Sofreu: aparece só em 1 Pedro 2:21"
         },
         {
           "id": "c",
-          "text": "Evitar todo chamado de Deus"
+          "text": "Passos: seguir os passos aparece só em Pedro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "para que sigamos os seus passos",
-      "feedbackCorrect": "O chamado do crente é andar no mesmo caminho de Cristo.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "deixando-nos um exemplo",
+      "feedbackCorrect": "Exemplo aparece nos dois versos: Jesus serve de modelo para quem o segue.",
       "feedbackWrong": {
-        "a": "Cristo não revidava; seguir seus passos é o contrário disso.",
-        "c": "O texto afirma um chamado, não uma fuga dele."
+        "b": "Sofreu está só em 1 Pedro 2:21. Procure a palavra que está nos dois versos.",
+        "c": "Passos está só em 1 Pedro 2:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a finalidade do exemplo deixado.",
-      "learningObjective": "Ligar o exemplo de Cristo ao chamado do crente.",
+      "hint": "Veja o que Cristo deixou para quem o segue.",
+      "learningObjective": "Ligar o exemplo de Cristo ao gesto de Jesus na última ceia.",
       "evidence": [
-        "1 Pedro 2:21"
-      ]
+        "1 Pedro 2:21",
+        "João 13:15"
+      ],
+      "link": {
+        "a": [
+          "exemplo",
+          "sofreu",
+          "seus passos"
+        ],
+        "b": [
+          "exemplo",
+          "vos fiz",
+          "façam vocês também"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus deixa o exemplo de servir, e Pedro manda seguir os passos dele."
+      }
     },
     {
       "id": "pedro-cam-pd-02-01",
@@ -596,9 +614,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga 1 Pedro 2:23 a Isaías 53:9?",
-      "prompt": "O que liga 1 Pedro 2:23 a Isaías 53:9?",
-      "cue": "O que liga 1 Pedro 2:23 a Isaías 53:9?",
+      "question": "O que liga 1 Pedro 2:23 a Isaías 53:7?",
+      "prompt": "O que liga 1 Pedro 2:23 a Isaías 53:7?",
+      "cue": "O que liga 1 Pedro 2:23 a Isaías 53:7?",
       "verseRef": "1 Pedro 2:23",
       "passageText": "Quando o insultavam, não revidava com insulto; e, ao sofrer, não fazia ameaças, mas entregava-se àquele que julga com justiça.",
       "passageA": {
@@ -606,8 +624,8 @@
         "text": "Quando o insultavam, não revidava com insulto; e, ao sofrer, não fazia ameaças, mas entregava-se àquele que julga com justiça."
       },
       "passageB": {
-        "ref": "Isaías 53:9",
-        "text": "E designaram sua sepultura entre os ímpios, mas na sua morte esteve com o rico, pois nunca praticou injustiça, nem houve dolo em sua boca."
+        "ref": "Isaías 53:7",
+        "text": "Ele foi oprimido e humilhado, mas não abriu a boca; como cordeiro foi levado ao matadouro; e, como a ovelha muda diante dos seus tosquiadores, assim não abriu a boca."
       },
       "options": [
         {
@@ -636,7 +654,24 @@
       "evidence": [
         "1 Pedro 2:23",
         "Isaías 53:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ameaças",
+          "julga com justiça",
+          "entregava-se"
+        ],
+        "b": [
+          "ovelha muda",
+          "tosquiadores",
+          "cordeiro"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cristo sofreu calado, como o servo de Isaías: sem ameaçar nem revidar."
+      }
     },
     {
       "id": "pedro-pro-pd-02-01",
@@ -890,7 +925,25 @@
       "evidence": [
         "1 Pedro 2:24",
         "Isaías 53:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "por suas chagas",
+          "justiça",
+          "mortos"
+        ],
+        "b": [
+          "pelas suas feridas",
+          "trouxe paz",
+          "moído"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Isaías prometeu a cura pelas feridas; Pedro mostra que ela veio pelas chagas.",
+        "ask": true
+      }
     }
   ]
 }

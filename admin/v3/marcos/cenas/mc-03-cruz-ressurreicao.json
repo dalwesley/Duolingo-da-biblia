@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 16:6 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 16:6 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 16:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
+      "prompt": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
+      "cue": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
       "verseRef": "Marcos 16:6",
       "passageText": "Mas ele lhes disse: Não fiquem assustadas; vocês buscam a Jesus, o Nazareno, que foi crucificado; ele ressuscitou, não está mais aqui; vejam o lugar onde o haviam colocado.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Mas ele lhes disse: Não fiquem assustadas; vocês buscam a Jesus, o Nazareno, que foi crucificado; ele ressuscitou, não está mais aqui; vejam o lugar onde o haviam colocado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A morte de Jesus não é o fim da história."
+        "ref": "Lucas 24:6",
+        "text": "Ele não está aqui; mas ressuscitou. Lembrai-vos de como vos preveniu, enquanto ainda estava na Galileia."
       },
       "options": [
         {
           "id": "a",
-          "text": "A cruz foi só ilusão"
+          "text": "Crucificado: Jesus foi morto na cruz"
         },
         {
           "id": "b",
-          "text": "Jesus continua no túmulo"
+          "text": "Ressuscitou: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A morte não venceu Jesus"
+          "text": "Galileia: Jesus está na Galileia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele ressuscitou, não está mais aqui",
-      "feedbackCorrect": "O crucificado ressuscitou: a morte não o reteve.",
+      "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus não está mais no túmulo.",
       "feedbackWrong": {
-        "a": "A cruz foi real; a vitória vem depois dela.",
-        "b": "O jovem diz que ele não está mais ali."
+        "a": "Crucificado está só em Marcos 16:6. Procure a palavra que está nos dois versos.",
+        "c": "Galileia está só em Lucas 24:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o anúncio sobre onde Jesus está.",
-      "learningObjective": "Ligar Marcos 16:6 à vitória sobre a morte.",
+      "hint": "Veja o que Jesus fez depois da morte.",
+      "learningObjective": "Ligar o anúncio da ressurreição nos dois evangelhos.",
       "evidence": [
-        "Marcos 16:6"
-      ]
+        "Marcos 16:6",
+        "Lucas 24:6"
+      ],
+      "link": {
+        "a": [
+          "ressuscitou",
+          "crucificado",
+          "vejam o lugar"
+        ],
+        "b": [
+          "ressuscitou",
+          "Lembrai-vos",
+          "Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ressurreição é a palavra comum: o túmulo fica vazio nos dois relatos."
+      }
     },
     {
       "id": "marcos-cam-mc-03-cruz-ressurreicao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Marcos 16:6",
         "Marcos 8:31"
-      ]
+      ],
+      "link": {
+        "a": [
+          "crucificado",
+          "vocês buscam",
+          "vejam o lugar"
+        ],
+        "b": [
+          "fosse morto",
+          "três dias",
+          "anciãos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Crucificado e morto são a mesma ideia: Jesus já tinha dito que morreria."
+      }
     },
     {
       "id": "marcos-pro-mc-03-cruz-ressurreicao-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Marcos 16:7",
         "Marcos 14:28"
-      ]
+      ],
+      "link": {
+        "a": [
+          "lhes disse",
+          "digam",
+          "Pedro"
+        ],
+        "b": [
+          "irei à frente",
+          "ressurreição",
+          "Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O 'conforme ele lhes disse' de Marcos 16:7 aponta de volta à promessa de ir à frente.",
+        "ask": true
+      }
     }
   ]
 }

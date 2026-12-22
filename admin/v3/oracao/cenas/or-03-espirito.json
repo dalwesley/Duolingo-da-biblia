@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 8:27 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 8:27 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 8:27 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 8:27 a Mateus 6:10?",
+      "prompt": "Que palavra liga Romanos 8:27 a Mateus 6:10?",
+      "cue": "Que palavra liga Romanos 8:27 a Mateus 6:10?",
       "verseRef": "Romanos 8:27",
       "passageText": "E aquele que examina os corações conhece o propósito do Espírito, pois Ele intercede pelos santos de acordo com a vontade de Deus.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "E aquele que examina os corações conhece o propósito do Espírito, pois Ele intercede pelos santos de acordo com a vontade de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Crentes fracos e sem palavras certas continuam sendo ouvidos por Deus em oração."
+        "ref": "Mateus 6:10",
+        "text": "Venha o teu reino; que a tua vontade seja feita, assim na terra como no céu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus sem conhecer nosso interior"
+          "text": "Corações: Deus examina o interior, só em Romanos"
         },
         {
           "id": "b",
-          "text": "Intercessão segundo a vontade dele"
+          "text": "Vontade: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Oração só de quem sabe falar"
+          "text": "Terra: o céu e a terra, só em Mateus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "intercede pelos santos de acordo com a vontade de Deus",
-      "feedbackCorrect": "Ele intercede pelos santos do jeito de Deus, não do nosso.",
+      "evidenceSpan": "de acordo com a vontade de Deus",
+      "feedbackCorrect": "Vontade aparece nos dois versos: o Espírito intercede segundo a vontade de Deus.",
       "feedbackWrong": {
-        "a": "Ele examina corações: conhece tudo em nós.",
-        "c": "Justamente quem não sabe orar é auxiliado aqui."
+        "a": "Corações está só em Romanos 8:27. Procure a palavra que aparece nos dois versos.",
+        "c": "Terra está só em Mateus 6:10. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja a medida da intercessão no fim.",
-      "learningObjective": "Ligar Romanos 8:27 à intercessão segundo Deus.",
+      "hint": "Veja o que a oração deve buscar: a vontade de quem?",
+      "learningObjective": "Ligar a intercessão do Espírito à oração que pede a vontade de Deus.",
       "evidence": [
-        "Romanos 8:27"
-      ]
+        "Romanos 8:27",
+        "Mateus 6:10"
+      ],
+      "link": {
+        "a": [
+          "vontade de Deus",
+          "examina os corações",
+          "intercede"
+        ],
+        "b": [
+          "vontade",
+          "seja feita",
+          "assim na terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito intercede segundo a vontade de Deus, como o Pai Nosso pede que ela seja feita."
+      }
     },
     {
       "id": "oracao-cam-or-03-espirito-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Romanos 8:26",
         "João 14:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "auxilia",
+          "em nossas fraquezas",
+          "gemidos inexprimíveis"
+        ],
+        "b": [
+          "outro Consolador",
+          "para sempre",
+          "pedirei ao Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito auxilia na fraqueza, e João diz que o Consolador fica com os discípulos para sempre."
+      }
     },
     {
       "id": "oracao-pro-or-03-espirito-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Romanos 8:27",
         "Romanos 8:34"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Espírito",
+          "pelos santos",
+          "examina os corações"
+        ],
+        "b": [
+          "Cristo Jesus",
+          "à direita",
+          "nos condenar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Espírito e Cristo intercedem pelos santos: o mesmo cuidado de Deus sustenta quem ora.",
+        "ask": true
+      }
     }
   ]
 }

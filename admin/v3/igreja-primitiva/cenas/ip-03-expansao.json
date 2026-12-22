@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 8:4 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 8:4 comunica que se liga a este contexto?",
-      "cue": "O que Atos 8:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 8:4 a Atos 11:19?",
+      "prompt": "Que palavra liga Atos 8:4 a Atos 11:19?",
+      "cue": "Que palavra liga Atos 8:4 a Atos 11:19?",
       "verseRef": "Atos 8:4",
       "passageText": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Os que estavam dispersos percorriam todas as regiões, proclamando a palavra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Crentes dispersos pela perseguição chegaram a novas regiões."
+        "ref": "Atos 11:19",
+        "text": "Os que foram dispersos pela tribulação que sobreveio a Estêvão se espalharam pela Fenícia, Chipre e Antioquia, não anunciando a palavra a ninguém, senão somente aos judeus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Proclamação por onde passavam"
+          "text": "Proclamando: aparece só em Atos 8:4"
         },
         {
           "id": "b",
-          "text": "Silêncio em cada região"
+          "text": "Dispersos: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Volta imediata a Jerusalém"
+          "text": "Judeus: aparecem só em Atos 11:19"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "proclamando a palavra",
-      "feedbackCorrect": "Por onde passavam, os dispersos anunciavam a palavra.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Os que estavam dispersos",
+      "feedbackCorrect": "Dispersos aparece nos dois versos: a perseguição espalhou os crentes, e a palavra chegou a novos lugares.",
       "feedbackWrong": {
-        "b": "O texto destaca justamente que eles falavam.",
-        "c": "Eles percorriam regiões anunciando, e não voltando."
+        "a": "Proclamando está só em Atos 8:4. Procure a palavra que está nos dois versos.",
+        "c": "Judeus estão só em Atos 11:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que faziam ao percorrer as regiões.",
-      "learningObjective": "Ligar Atos 8:4 à proclamação durante a dispersão.",
+      "hint": "Veja o que a perseguição fez com os crentes.",
+      "learningObjective": "Ligar a dispersão dos crentes pela perseguição à expansão da palavra.",
       "evidence": [
-        "Atos 8:4"
-      ]
+        "Atos 8:4",
+        "Atos 11:19"
+      ],
+      "link": {
+        "a": [
+          "dispersos",
+          "proclamando",
+          "percorriam"
+        ],
+        "b": [
+          "dispersos",
+          "Antioquia",
+          "judeus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A dispersão levou a pregação de região em região, até Antioquia."
+      }
     },
     {
       "id": "igreja-primitiva-cam-ip-03-expansao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Atos 8:5",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "anunciou a Cristo",
+          "desceu à cidade",
+          "Samaria"
+        ],
+        "b": [
+          "minhas testemunhas",
+          "poder",
+          "Espírito Santo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Anunciar a Cristo é ser testemunha: a missão de Atos 1:8 chega a Samaria."
+      }
     },
     {
       "id": "igreja-primitiva-pro-ip-03-expansao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Atos 11:20",
         "Mateus 28:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "aos gregos",
+          "Chipre",
+          "Cirene"
+        ],
+        "b": [
+          "todas as nações",
+          "batizando-os",
+          "Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O evangelho que chegou aos gregos é o mesmo enviado a todas as nações.",
+        "ask": true
+      }
     }
   ]
 }

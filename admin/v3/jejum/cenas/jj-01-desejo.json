@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 4:4 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 4:4 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 4:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
+      "prompt": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
+      "cue": "Que palavra liga Mateus 4:4 a Hebreus 4:12?",
       "verseRef": "Mateus 4:4",
       "passageText": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus responde ao tentador confiando no que está escrito."
+        "ref": "Hebreus 4:12",
+        "text": "Porque a palavra de Deus é viva e eficaz, e mais cortante do que qualquer espada de dois gumes, e penetra até ao ponto de dividir alma e espírito, juntas e medulas, e é apta para discernir os pensamentos e propósitos do coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Buscar alimento a qualquer custo"
+          "text": "Pão: aparece só em Mateus 4:4"
         },
         {
           "id": "b",
-          "text": "Viver da palavra de Deus"
+          "text": "Palavra: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Provar poder diante do tentador"
+          "text": "Espada: aparece só em Hebreus 4:12"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Não só de pão viverá o homem",
-      "feedbackCorrect": "Jesus aponta a palavra de Deus como fonte de vida, acima do alimento.",
+      "evidenceSpan": "de toda palavra que procede da boca de Deus",
+      "feedbackCorrect": "Palavra aparece nos dois versos: a palavra de Deus sustenta e age sobre quem a ouve.",
       "feedbackWrong": {
-        "a": "Jesus recusa transformar pedras só para matar a fome.",
-        "c": "Ele não faz a prova de poder que o tentador pede."
+        "a": "Pão está só em Mateus 4:4. Procure a palavra que está nos dois versos.",
+        "c": "Espada está só em Hebreus 4:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a fonte de vida citada por Jesus.",
-      "learningObjective": "Ligar Mateus 4:4 à confiança na palavra de Deus.",
+      "hint": "Veja o que a palavra de Deus faz com quem a ouve.",
+      "learningObjective": "Ligar a vida que vem da palavra de Deus ao poder dessa palavra em Hebreus.",
       "evidence": [
-        "Mateus 4:4"
-      ]
+        "Mateus 4:4",
+        "Hebreus 4:12"
+      ],
+      "link": {
+        "a": [
+          "palavra",
+          "pão",
+          "boca"
+        ],
+        "b": [
+          "palavra",
+          "viva",
+          "eficaz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra de Deus sustenta a vida, e Hebreus diz que ela é viva e eficaz."
+      }
     },
     {
       "id": "jejum-cam-jj-01-desejo-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Mateus 4:4",
         "Deuteronômio 8:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Está escrito",
+          "respondeu",
+          "toda palavra"
+        ],
+        "b": [
+          "humilhou",
+          "maná",
+          "tudo"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Jesus cita Deuteronômio: o homem vive de tudo o que procede da boca de Deus."
+      }
     },
     {
       "id": "jejum-pro-jj-01-desejo-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Mateus 4:4",
         "João 6:35"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda palavra",
+          "respondeu",
+          "boca de Deus"
+        ],
+        "b": [
+          "pão da vida",
+          "jamais terá sede",
+          "se aproxima"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra que sustenta o homem se cumpre em Jesus: Eu sou o pão da vida.",
+        "ask": true
+      }
     }
   ]
 }

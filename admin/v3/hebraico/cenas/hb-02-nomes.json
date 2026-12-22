@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-      "prompt": "O que Êxodo 3:14 comunica que se liga a este contexto?",
-      "cue": "O que Êxodo 3:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
+      "prompt": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
+      "cue": "Que palavra liga Êxodo 3:14 a Malaquias 4:4?",
       "verseRef": "Êxodo 3:14",
       "passageText": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E Deus disse a Moisés: “EU SOU O QUE SOU.” E acrescentou: “Assim dirás aos filhos de Israel: ‘EU SOU me enviou a vocês.’”"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus se dá a conhecer a Moisés antes de enviar Moisés a Israel."
+        "ref": "Malaquias 4:4",
+        "text": "Lembrem-se da Lei de Moisés, meu servo, que lhe prescrevi em Horebe para todo o Israel, ou seja, estatutos e juízos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Moisés inventa um nome"
+          "text": "EU SOU: Deus fala de si, só em Êxodo"
         },
         {
           "id": "b",
-          "text": "Deus se revela a Moisés"
+          "text": "Moisés: o mesmo nome nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus se esconde de Moisés"
+          "text": "Lei: a lei dada em Horebe, só em Malaquias"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E Deus disse a Moisés",
-      "feedbackCorrect": "Antes da missão, Deus se apresenta pessoalmente a Moisés.",
+      "evidenceSpan": "me enviou a vocês",
+      "feedbackCorrect": "Moisés aparece nos dois versos: é o servo a quem Deus confiou a sua lei.",
       "feedbackWrong": {
-        "a": "Quem diz o nome é Deus, não Moisés.",
-        "c": "Deus fala e se apresenta, em vez de se esconder."
+        "a": "EU SOU está só em Êxodo 3:14. Procure a palavra que está nos dois versos.",
+        "c": "Lei está só em Malaquias 4:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem fala e quem escuta.",
-      "learningObjective": "Ligar o versículo à revelação de Deus.",
+      "hint": "Veja quem Deus envia ao povo.",
+      "learningObjective": "Ligar o envio de Moisés à lembrança da lei em Malaquias.",
       "evidence": [
-        "Êxodo 3:14"
-      ]
+        "Êxodo 3:14",
+        "Malaquias 4:4"
+      ],
+      "link": {
+        "a": [
+          "Moisés",
+          "EU SOU",
+          "me enviou"
+        ],
+        "b": [
+          "Moisés",
+          "servo",
+          "Lei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus envia Moisés, o seu servo, e o povo deve lembrar a lei que ele deixou."
+      }
     },
     {
       "id": "hebraico-cam-hb-02-nomes-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Êxodo 3:15",
         "Salmos 135:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "serei lembrado",
+          "me enviou",
+          "filhos de Israel"
+        ],
+        "b": [
+          "tua memória",
+          "ó Senhor",
+          "Teu nome"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus será lembrado de geração em geração, e o salmo diz que a sua memória perdura."
+      }
     },
     {
       "id": "hebraico-pro-hb-02-nomes-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Êxodo 3:14",
         "João 8:58"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Deus disse",
+          "Moisés",
+          "filhos de Israel"
+        ],
+        "b": [
+          "Jesus",
+          "Abraão",
+          "antes que"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus fala a Moisés com o nome EU SOU; Jesus fala de si com esse mesmo nome.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Filipenses 2:11 comunica que se liga a este contexto?",
-      "prompt": "O que Filipenses 2:11 comunica que se liga a este contexto?",
-      "cue": "O que Filipenses 2:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Filipenses 2:11 a Romanos 10:9?",
+      "prompt": "Que palavra liga Filipenses 2:11 a Romanos 10:9?",
+      "cue": "Que palavra liga Filipenses 2:11 a Romanos 10:9?",
       "verseRef": "Filipenses 2:11",
       "passageText": "E toda língua confesse que Jesus Cristo é Senhor, para a glória de Deus Pai.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E toda língua confesse que Jesus Cristo é Senhor, para a glória de Deus Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus crucificado é reconhecido como Senhor por todos."
+        "ref": "Romanos 10:9",
+        "text": "Se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus foi esquecido"
+          "text": "Glória: aparece só em Filipenses 2:11"
         },
         {
           "id": "b",
-          "text": "A cruz foi o fim"
+          "text": "Confessar: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jesus Cristo é Senhor"
+          "text": "Salvo: aparece só em Romanos 10:9"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda língua confesse que Jesus Cristo é Senhor",
-      "feedbackCorrect": "Toda língua confessará quem ele é, para a glória do Pai.",
+      "feedbackCorrect": "Confessar aparece nos dois versos: toda língua e toda boca confessam Jesus como Senhor.",
       "feedbackWrong": {
-        "a": "O texto fala de confissão de todos, não de esquecimento.",
-        "b": "A cruz leva à exaltação e à confissão, não ao fim."
+        "a": "Glória está só em Filipenses 2:11. Procure a palavra que está nos dois versos.",
+        "c": "Salvo está só em Romanos 10:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que toda língua confessa.",
-      "learningObjective": "Ligar Filipenses 2:11 ao senhorio de Jesus.",
+      "hint": "Procure o que a boca faz, nos dois versos.",
+      "learningObjective": "Ligar a confissão de Jesus como Senhor ao crer que traz salvação.",
       "evidence": [
-        "Filipenses 2:11"
-      ]
+        "Filipenses 2:11",
+        "Romanos 10:9"
+      ],
+      "link": {
+        "a": [
+          "confesse",
+          "glória",
+          "toda língua"
+        ],
+        "b": [
+          "confessar",
+          "crer",
+          "salvo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Confessar: toda língua e a boca de quem crê confessam Jesus como Senhor."
+      }
     },
     {
       "id": "cristologia-cam-cr-03-senhor-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Filipenses 2:9",
         "Atos 2:36"
-      ]
+      ],
+      "link": {
+        "a": [
+          "exaltou",
+          "o nome",
+          "acima"
+        ],
+        "b": [
+          "tornou Senhor",
+          "crucificaram",
+          "casa de Israel"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus exaltou e fez Senhor: o nome de Jesus se levanta acima de tudo."
+      }
     },
     {
       "id": "cristologia-pro-cr-03-senhor-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Filipenses 2:10",
         "Isaías 45:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nome de Jesus",
+          "céus",
+          "debaixo da terra"
+        ],
+        "b": [
+          "Diante de mim",
+          "toda língua",
+          "jurará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Diante de Deus todo joelho se dobra: o nome de Jesus pede o mesmo gesto.",
+        "ask": true
+      }
     }
   ]
 }

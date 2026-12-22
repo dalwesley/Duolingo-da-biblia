@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "linguas-originais"
+  ],
+  "questions": {
+    "linguas-originais-sem-lo-01-biblia-06": {
+      "question": "Que palavra liga João 19:20 a 2 Coríntios 3:2?",
+      "passageB": {
+        "ref": "2 Coríntios 3:2",
+        "text": "Vocês são a nossa carta, escrita em nosso coração, conhecida e lida por todos os homens."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Escrito: a mesma raiz nos dois versos"
+        },
+        {
+          "id": "b",
+          "text": "Hebraico: a língua do título em João"
+        },
+        {
+          "id": "c",
+          "text": "Carta: a comunidade como carta de Cristo"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "Escrito e escrita têm a mesma raiz: o título e a carta de Cristo são escritos para serem lidos.",
+      "feedbackWrong": {
+        "b": "Hebraico está só em João 19:20. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Carta está só em 2 Coríntios 3:2. Procure a palavra da mesma raiz nos dois versos."
+      },
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar a escrita do título à carta escrita em Coríntios.",
+      "evidence": [
+        "João 19:20",
+        "2 Coríntios 3:2"
+      ],
+      "evidenceSpan": "estava escrito em hebraico",
+      "link": {
+        "a": [
+          "escrito",
+          "hebraico",
+          "muitos judeus"
+        ],
+        "b": [
+          "escrita",
+          "conhecida",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de escrita: o título e a carta de Cristo foram escritos para serem lidos."
+      }
+    },
+    "linguas-originais-cam-lo-01-biblia-06": {
+      "link": {
+        "a": [
+          "letras gregas",
+          "Rei dos Judeus",
+          "inscrição"
+        ],
+        "b": [
+          "compreendessem",
+          "Lei de Deus",
+          "explicações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Letras em três línguas e explicações em Neemias: a palavra chega ao povo para ser entendida."
+      }
+    },
+    "linguas-originais-pro-lo-01-biblia-06": {
+      "link": {
+        "a": [
+          "gregas",
+          "Rei dos Judeus",
+          "inscrição"
+        ],
+        "b": [
+          "própria língua materna",
+          "Como então",
+          "ouvimos falar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Três línguas escritas na cruz preparam o que Atos mostra: cada povo ouve na sua.",
+        "ask": true
+      }
+    },
+    "linguas-originais-sem-lo-02-traducao-06": {
+      "question": "Que palavra liga 1 Coríntios 14:9 a Atos 2:6?",
+      "passageB": {
+        "ref": "Atos 2:6",
+        "text": "E, quando aquela voz foi ouvida, a multidão se reuniu e ficou cheia de perplexidade, pois cada um os ouvia falar em sua própria língua."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Falar: a mesma raiz nos dois versos"
+        },
+        {
+          "id": "b",
+          "text": "Ar: o vento que leva a fala"
+        },
+        {
+          "id": "c",
+          "text": "Perplexidade: a multidão se espanta em Atos"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "Falando e falar têm a mesma raiz: Paulo fala de fala sem sentido; Atos, de fala entendida.",
+      "feedbackWrong": {
+        "b": "Ar está só em 1 Coríntios 14:9. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Perplexidade está só em Atos 2:6. Procure a palavra da mesma raiz nos dois versos."
+      },
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar a fala sem sentido à fala entendida.",
+      "evidence": [
+        "1 Coríntios 14:9",
+        "Atos 2:6"
+      ],
+      "evidenceSpan": "falando ao ar",
+      "link": {
+        "a": [
+          "falando ao ar",
+          "compreensíveis",
+          "entendido"
+        ],
+        "b": [
+          "falar",
+          "cada um",
+          "perplexidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos usam falar: Paulo fala de fala sem sentido; Atos, de fala entendida."
+      }
+    },
+    "linguas-originais-cam-lo-02-traducao-06": {
+      "link": {
+        "a": [
+          "estrangeiro",
+          "entender",
+          "quem fala"
+        ],
+        "b": [
+          "compreendessem",
+          "Livro",
+          "Lei de Deus"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Paulo pede entender a voz; em Neemias o povo é ajudado a compreender o que lê."
+      }
+    },
+    "linguas-originais-pro-lo-02-traducao-06": {
+      "link": {
+        "a": [
+          "palavras compreensíveis",
+          "falando ao ar",
+          "dizeis"
+        ],
+        "b": [
+          "língua materna",
+          "cada um",
+          "ouvimos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo pede palavras que se entendam; em Atos, cada povo ouve na sua própria língua.",
+        "ask": true
+      }
+    },
+    "linguas-originais-sem-lo-boss-06": {
+      "pairs": [
+        {
+          "left": "Jesus",
+          "right": "Crucificado perto da cidade",
+          "ref": "João 19:20"
+        },
+        {
+          "left": "Inscrição",
+          "right": "Em hebraico, latim e grego",
+          "ref": "João 19:20"
+        },
+        {
+          "left": "Palavras confusas",
+          "right": "É falar ao ar",
+          "ref": "1 Coríntios 14:9"
+        }
+      ]
+    },
+    "linguas-originais-cam-lo-boss-06": {
+      "pairs": [
+        {
+          "left": "Judeus",
+          "right": "Leram este título",
+          "ref": "João 19:20"
+        },
+        {
+          "left": "Livro",
+          "right": "Explicações e declarações",
+          "ref": "Neemias 8:8"
+        },
+        {
+          "left": "Estrangeiro",
+          "right": "Quem não entende, fica distante",
+          "ref": "1 Coríntios 14:11"
+        }
+      ]
+    },
+    "linguas-originais-pro-lo-boss-06": {
+      "pairs": [
+        {
+          "left": "Jesus",
+          "right": "Crucificado perto da cidade",
+          "ref": "João 19:20"
+        },
+        {
+          "left": "Inscrição",
+          "right": "Letras gregas, romanas e hebraicas",
+          "ref": "Lucas 23:38"
+        },
+        {
+          "left": "Multidão",
+          "right": "Cheia de perplexidade",
+          "ref": "Atos 2:6"
+        },
+        {
+          "left": "Quem fala",
+          "right": "Precisa ser entendido",
+          "ref": "1 Coríntios 14:9"
+        }
+      ]
+    }
+  }
+}

@@ -360,9 +360,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Zacarias 9:10 comunica que se liga a este contexto?",
-      "prompt": "O que Zacarias 9:10 comunica que se liga a este contexto?",
-      "cue": "O que Zacarias 9:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Zacarias 9:10 a Gênesis 15:18?",
+      "prompt": "Que palavra liga Zacarias 9:10 a Gênesis 15:18?",
+      "cue": "Que palavra liga Zacarias 9:10 a Gênesis 15:18?",
       "verseRef": "Zacarias 9:10",
       "passageText": "E destruirei os carros de Efraim e os cavalos de Jerusalém; além disso, o arco de guerra será destruído e Ele anunciará paz às nações; o Seu domínio se estenderá de mar a mar e desde o Eufrates até as extremidades da terra.",
       "passageA": {
@@ -370,36 +370,54 @@
         "text": "E destruirei os carros de Efraim e os cavalos de Jerusalém; além disso, o arco de guerra será destruído e Ele anunciará paz às nações; o Seu domínio se estenderá de mar a mar e desde o Eufrates até as extremidades da terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O reinado desse Rei alcança povos além de Sião."
+        "ref": "Gênesis 15:18",
+        "text": "Naquele dia, o Senhor estabeleceu um pacto com Abrão, dizendo: À tua descendência dei esta terra, desde o rio do Egito até o grande rio Eufrates."
       },
       "options": [
         {
           "id": "a",
-          "text": "A paz chega às nações"
+          "text": "Efraim: o reino do norte nos dois versos"
         },
         {
           "id": "b",
-          "text": "As nações ficam sem anúncio"
+          "text": "Eufrates: o mesmo rio nos dois versos"
         },
         {
           "id": "c",
-          "text": "A guerra domina as nações"
+          "text": "Paz: a promessa de paz nos dois versos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Ele anunciará paz às nações",
-      "feedbackCorrect": "O Rei anuncia paz às nações, não só a Sião.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "desde o Eufrates",
+      "feedbackCorrect": "Eufrates aparece nos dois versos: é o rio que marca o limite da terra.",
       "feedbackWrong": {
-        "b": "Há anúncio claro, e ele é de paz.",
-        "c": "As armas são destruídas; o anúncio não é de guerra."
+        "a": "Efraim está só em Zacarias 9:10. Procure o nome que está nos dois versos.",
+        "c": "Paz está só em Zacarias 9:10. Procure o nome que está nos dois versos."
       },
-      "hint": "Veja o que o Rei anuncia no fim do versículo.",
-      "learningObjective": "Ligar Zacarias 9:10 ao alcance do reinado do Rei.",
+      "hint": "Veja até onde a terra chega nos dois textos.",
+      "learningObjective": "Ligar o domínio do Rei de Zacarias ao limite da terra prometida em Gênesis.",
       "evidence": [
-        "Zacarias 9:10"
-      ]
+        "Zacarias 9:10",
+        "Gênesis 15:18"
+      ],
+      "link": {
+        "a": [
+          "Eufrates",
+          "carros de Efraim",
+          "paz às nações"
+        ],
+        "b": [
+          "Eufrates",
+          "Egito",
+          "grande rio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mesmo rio Eufrates marca o limite da terra prometida, como em Gênesis."
+      }
     },
     {
       "id": "zacarias-cam-zacarias-zacarias-02-rei-no-jumentinho-01",
@@ -653,7 +671,24 @@
       "evidence": [
         "Zacarias 9:10",
         "Salmos 72:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "extremidades",
+          "carros de Efraim",
+          "paz às nações"
+        ],
+        "b": [
+          "confins",
+          "Dominará",
+          "rio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O domínio do rei chega às extremidades, como os confins do Salmo 72."
+      }
     },
     {
       "id": "zacarias-pro-zacarias-zacarias-02-rei-no-jumentinho-01",
@@ -908,7 +943,25 @@
       "evidence": [
         "Zacarias 9:9",
         "Mateus 21:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "justo e salvador",
+          "Alegra-te muito",
+          "exulta"
+        ],
+        "b": [
+          "Rei",
+          "Diga à filha",
+          "animal de carga"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Zacarias anuncia um Rei justo e salvador, e Mateus mostra o Rei que chega.",
+        "ask": true
+      }
     }
   ]
 }

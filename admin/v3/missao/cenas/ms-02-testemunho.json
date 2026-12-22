@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 1:5 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 1:5 comunica que se liga a este contexto?",
-      "cue": "O que Atos 1:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 1:5 a Mateus 3:11?",
+      "prompt": "Que palavra liga Atos 1:5 a Mateus 3:11?",
+      "cue": "Que palavra liga Atos 1:5 a Mateus 3:11?",
       "verseRef": "Atos 1:5",
       "passageText": "Pois, na verdade, João batizou com água, mas vocês serão batizados com o Espírito Santo não muito depois destes dias.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Pois, na verdade, João batizou com água, mas vocês serão batizados com o Espírito Santo não muito depois destes dias."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes do envio, Jesus anuncia um batismo maior que o de João."
+        "ref": "Mateus 3:11",
+        "text": "Eu, de fato, vos batizo com água, para arrependimento; mas aquele que vem após mim é mais poderoso do que eu, e eu não sou digno de levar as suas sandálias. Ele vos batizará com o Espírito Santo e com fogo."
       },
       "options": [
         {
           "id": "a",
-          "text": "João encerra a história"
+          "text": "João: ele batiza, só em Atos 1:5"
         },
         {
           "id": "b",
-          "text": "Nada novo vai acontecer"
+          "text": "Batizou: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Um batismo maior vem"
+          "text": "Fogo: o batismo vem com fogo, só em Mateus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "vocês serão batizados com o Espírito Santo",
-      "feedbackCorrect": "Depois da água de João, Jesus promete o batismo com o Espírito Santo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "João batizou com água",
+      "feedbackCorrect": "Batizou e batizará têm a mesma raiz: um batismo maior vem depois de João.",
       "feedbackWrong": {
-        "a": "João prepara; Jesus anuncia algo maior que ainda viria.",
-        "b": "Jesus promete algo novo para poucos dias depois."
+        "a": "João está só em Atos 1:5. Procure a palavra que aparece nos dois versos.",
+        "c": "Fogo está só em Mateus 3:11. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Compare os dois batismos do versículo.",
-      "learningObjective": "Ligar Atos 1:5 à promessa do Espírito Santo.",
+      "hint": "Compare o batismo de João com o que vem depois dele.",
+      "learningObjective": "Ligar o batismo de João ao batismo maior que Jesus anuncia.",
       "evidence": [
-        "Atos 1:5"
-      ]
+        "Atos 1:5",
+        "Mateus 3:11"
+      ],
+      "link": {
+        "a": [
+          "batizou",
+          "destes dias",
+          "João"
+        ],
+        "b": [
+          "batizará",
+          "fogo",
+          "Espírito Santo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João batizou com água, e o texto de Mateus diz que aquele que vem batizará com fogo."
+      }
     },
     {
       "id": "missao-cam-ms-02-testemunho-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Atos 1:8",
         "Mateus 28:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "confins da terra",
+          "minhas testemunhas",
+          "Jerusalém"
+        ],
+        "b": [
+          "todas as nações",
+          "batizando-os",
+          "nome do Pai"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atos leva o testemunho aos confins da terra; Mateus manda fazer discípulos de todas as nações."
+      }
     },
     {
       "id": "missao-pro-ms-02-testemunho-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Atos 1:8",
         "Marcos 5:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Jerusalém",
+          "poder",
+          "confins da terra"
+        ],
+        "b": [
+          "para tua casa",
+          "não lho permitiu",
+          "compaixão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A testemunha começa onde vive, em Jerusalém, como o homem curado que volta para casa.",
+        "ask": true
+      }
     }
   ]
 }

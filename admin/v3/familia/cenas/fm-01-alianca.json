@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 5:28 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 5:28 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 5:28 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
+      "prompt": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
+      "cue": "Que palavra liga Efésios 5:28 a Colossenses 3:19?",
       "verseRef": "Efésios 5:28",
       "passageText": "Assim também os maridos devem amar a suas próprias esposas como a si mesmos. Quem ama a esposa, ama a si mesmo.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Assim também os maridos devem amar a suas próprias esposas como a si mesmos. Quem ama a esposa, ama a si mesmo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Em casa, cuidar do outro é também cuidar de quem Deus uniu a você."
+        "ref": "Colossenses 3:19",
+        "text": "Maridos, amem suas esposas e não as tratem com amargura."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cuidar apenas de si mesmo"
+          "text": "Mesmos: a palavra só está em Efésios"
         },
         {
           "id": "b",
-          "text": "Ignorar quem está ao lado"
+          "text": "Esposas: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cuidar do outro como de si"
+          "text": "Amargura: a palavra só está em Colossenses"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Quem ama a esposa, ama a si mesmo",
-      "feedbackCorrect": "Quem ama a esposa ama a si mesmo; o cuidado com o outro volta ao próprio casal.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "amar a suas próprias esposas",
+      "feedbackCorrect": "Esposas aparece nos dois versos: o marido deve amar a esposa.",
       "feedbackWrong": {
-        "a": "O texto não separa o marido da esposa; quem ama um, ama o outro.",
-        "b": "Ignorar é o contrário de amar como a si mesmo."
+        "a": "Mesmos está só em Efésios 5:28. Procure a palavra que está nos dois versos.",
+        "c": "Amargura está só em Colossenses 3:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a ligação entre amar a esposa e amar a si.",
-      "learningObjective": "Ligar Efésios 5:28 ao cuidado mútuo no casamento.",
+      "hint": "Veja como o marido deve tratar a esposa.",
+      "learningObjective": "Ligar o amor do marido à esposa nos dois textos.",
       "evidence": [
-        "Efésios 5:28"
-      ]
+        "Efésios 5:28",
+        "Colossenses 3:19"
+      ],
+      "link": {
+        "a": [
+          "esposas",
+          "próprias",
+          "si mesmos"
+        ],
+        "b": [
+          "esposas",
+          "amargura",
+          "tratem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam dos maridos e de suas esposas: amar, sem amargura."
+      }
     },
     {
       "id": "familia-cam-fm-01-alianca-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Efésios 5:31",
         "Gênesis 2:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se unirá",
+          "deixará",
+          "seu pai"
+        ],
+        "b": [
+          "uma só carne",
+          "o homem",
+          "Portanto"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Unir-se à mulher é o que faz os dois se tornarem uma só carne."
+      }
     },
     {
       "id": "familia-pro-fm-01-alianca-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Efésios 5:29",
         "1 Pedro 3:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cuida dela",
+          "igreja",
+          "Cristo"
+        ],
+        "b": [
+          "com discernimento",
+          "vida comum",
+          "orações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cuidar como Cristo cuida da igreja pede discernimento, como ensina Pedro.",
+        "ask": true
+      }
     }
   ]
 }

@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 3:16 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 3:16 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 3:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
+      "prompt": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
+      "cue": "Que palavra liga Gálatas 3:16 a Romanos 4:13?",
       "verseRef": "Gálatas 3:16",
       "passageText": "Ora, as promessas foram feitas a Abraão e à sua descendência. Não diz: \"E às descendências, como se estivesse falando de muitos, mas sim de uma só: E à tua descendência, que é Cristo.\"",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Ora, as promessas foram feitas a Abraão e à sua descendência. Não diz: \"E às descendências, como se estivesse falando de muitos, mas sim de uma só: E à tua descendência, que é Cristo.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus fez promessas a Abraão muito antes de Jesus nascer."
+        "ref": "Romanos 4:13",
+        "text": "Pois a promessa de que ele seria herdeiro do mundo não foi feita pela lei a Abraão nem à sua descendência mas sim mediante a justiça da fé."
       },
       "options": [
         {
           "id": "a",
-          "text": "A promessa aponta para Cristo"
+          "text": "Muitos: Deus fala de muitos povos"
         },
         {
           "id": "b",
-          "text": "Promessa sem destino certo"
+          "text": "Promessa: a promessa aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Abraão maior que seu descendente"
+          "text": "Lei: a lei é o caminho da promessa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E à tua descendência, que é Cristo",
-      "feedbackCorrect": "Paulo lê a promessa antiga apontando para Cristo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "as promessas foram feitas a Abraão",
+      "feedbackCorrect": "Promessa aparece nos dois versos: Deus fez promessas a Abraão, e elas apontam para Cristo.",
       "feedbackWrong": {
-        "b": "A promessa tem destino nomeado no fim do versículo.",
-        "c": "O foco de Paulo é o descendente prometido, Cristo."
+        "a": "Muitos está só em Gálatas 3:16. Procure a palavra que está nos dois versos.",
+        "c": "Lei está só em Romanos 4:13. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem o fim do versículo nomeia.",
-      "learningObjective": "Ligar a promessa a Abraão à pessoa de Cristo.",
+      "hint": "Veja o que Deus fez a Abraão e à sua descendência.",
+      "learningObjective": "Ligar a promessa feita a Abraão ao Cristo da descendência.",
       "evidence": [
-        "Gálatas 3:16"
-      ]
+        "Gálatas 3:16",
+        "Romanos 4:13"
+      ],
+      "link": {
+        "a": [
+          "promessas",
+          "Cristo",
+          "muitos"
+        ],
+        "b": [
+          "promessa",
+          "justiça da fé",
+          "lei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As duas cartas falam da promessa feita a Abraão, que não vem pela lei."
+      }
     },
     {
       "id": "teologia-biblica-cam-tb-02-promessa-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Gálatas 3:14",
         "Gênesis 12:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "gentios",
+          "Espírito prometido",
+          "pela fé"
+        ],
+        "b": [
+          "famílias da terra",
+          "amaldiçoarei",
+          "te abençoarem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gálatas diz que a bênção chega aos gentios; Gênesis, às famílias da terra."
+      }
     },
     {
       "id": "teologia-biblica-pro-tb-02-promessa-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "Gálatas 3:16",
         "2 Coríntios 1:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Cristo",
+          "Abraão",
+          "muitos"
+        ],
+        "b": [
+          "se cumprem nele",
+          "declaramos",
+          "sim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gálatas aponta Cristo como a descendência; Coríntios, que as promessas se cumprem nele.",
+        "ask": true
+      }
     }
   ]
 }

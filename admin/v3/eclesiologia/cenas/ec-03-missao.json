@@ -338,9 +338,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 28:19 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 28:19 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 28:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
+      "prompt": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
+      "cue": "Que palavra liga Mateus 28:19 a Romanos 1:5?",
       "verseRef": "Mateus 28:19",
       "passageText": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;",
       "passageA": {
@@ -348,36 +348,54 @@
         "text": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus envia seus discípulos para além do próprio povo."
+        "ref": "Romanos 1:5",
+        "text": "Por meio dele, recebemos a graça e o apostolado por amor do seu nome, para a obediência da fé entre todas as nações"
       },
       "options": [
         {
           "id": "a",
-          "text": "Missão só para um povo"
+          "text": "Discípulos: só aparece em Mateus 28:19"
         },
         {
           "id": "b",
-          "text": "Ficar apenas na Galileia"
+          "text": "Nações: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Discípulos de todas as nações"
+          "text": "Graça: só aparece em Romanos 1:5"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "façam discípulos de todas as nações",
-      "feedbackCorrect": "O envio ultrapassa fronteiras: o alvo são todas as nações.",
+      "feedbackCorrect": "Nações aparecem nos dois versos: o envio alcança todas as nações, como diz Paulo.",
       "feedbackWrong": {
-        "a": "O texto alarga o alvo para todas as nações.",
-        "b": "A Galileia é o ponto de encontro, não o limite do envio."
+        "a": "Discípulos está só em Mateus 28:19. Procure a palavra que está nos dois versos.",
+        "c": "Graça está só em Romanos 1:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o destino citado por Jesus.",
-      "learningObjective": "Ligar o envio ao alcance de todas as nações.",
+      "hint": "Veja até onde o envio alcança.",
+      "learningObjective": "Ligar o envio de Mateus 28 ao alcance de todas as nações em Romanos 1.",
       "evidence": [
-        "Mateus 28:19"
-      ]
+        "Mateus 28:19",
+        "Romanos 1:5"
+      ],
+      "link": {
+        "a": [
+          "nações",
+          "discípulos",
+          "nome"
+        ],
+        "b": [
+          "nações",
+          "graça",
+          "obediência"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nações aparecem nos dois: o envio de Jesus e a fé de Paulo alcançam todas."
+      }
     },
     {
       "id": "eclesiologia-cam-ec-03-missao-01",
@@ -631,7 +649,24 @@
       "evidence": [
         "Mateus 28:19",
         "Atos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as nações",
+          "discípulos",
+          "vão"
+        ],
+        "b": [
+          "confins da terra",
+          "poder",
+          "recebereis"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Todas as nações e os confins da terra: o mesmo alcance do envio dos discípulos."
+      }
     },
     {
       "id": "eclesiologia-pro-ec-03-missao-01",
@@ -885,7 +920,25 @@
       "evidence": [
         "Mateus 28:20",
         "Mateus 1:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estou convosco",
+          "observar",
+          "ordenei"
+        ],
+        "b": [
+          "Deus conosco",
+          "virgem",
+          "filho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus promete estar com os discípulos; em Mateus 1:23 o nome Emanuel é Deus conosco.",
+        "ask": true
+      }
     }
   ]
 }

@@ -375,9 +375,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Neemias 8:10 comunica que se liga a este contexto?",
-      "prompt": "O que Neemias 8:10 comunica que se liga a este contexto?",
-      "cue": "O que Neemias 8:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
+      "prompt": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
+      "cue": "Que palavra liga Neemias 8:10 a Gálatas 5:22?",
       "verseRef": "Neemias 8:10",
       "passageText": "Disse-lhes ainda: Vão, comam carnes gordas e bebam bebidas doces, e enviem porções àqueles que não têm nada preparado; porque este dia é consagrado ao nosso Senhor. Portanto, não se entristeçam, pois a alegria do Senhor é a sua força.",
       "passageA": {
@@ -385,36 +385,54 @@
         "text": "Disse-lhes ainda: Vão, comam carnes gordas e bebam bebidas doces, e enviem porções àqueles que não têm nada preparado; porque este dia é consagrado ao nosso Senhor. Portanto, não se entristeçam, pois a alegria do Senhor é a sua força."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo chorava ao ouvir a Lei e é chamado a celebrar naquele dia."
+        "ref": "Gálatas 5:22",
+        "text": "Mas o fruto do Espírito é amor, alegria, paz, longanimidade, benignidade, bondade, fidelidade, mansidão e autocontrole."
       },
       "options": [
         {
           "id": "a",
-          "text": "A tristeza é o fim"
+          "text": "Entristeçam: a tristeza, só em Neemias"
         },
         {
           "id": "b",
-          "text": "Chorar dispensa obedecer"
+          "text": "Alegria: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A alegria do Senhor é força"
+          "text": "Consagrado: dia dedicado, só em Neemias"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alegria do Senhor é a sua força",
-      "feedbackCorrect": "No dia consagrado, a alegria que vem do Senhor fortalece o povo.",
+      "feedbackCorrect": "Alegria aparece nos dois versos: a alegria do Senhor é força e também fruto do Espírito.",
       "feedbackWrong": {
-        "a": "Os líderes pedem que não se entristeçam naquele dia.",
-        "b": "Entender a Lei leva também a praticá-la, como nas cabanas."
+        "a": "Entristeçam está só em Neemias 8:10. Procure a palavra que aparece nos dois versos.",
+        "c": "Consagrado está só em Neemias 8:10. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja o que fortalece o povo.",
-      "learningObjective": "Ligar Neemias 8:10 à força que vem da alegria em Deus.",
+      "hint": "Veja o que o Senhor dá ao povo que ouve a Lei.",
+      "learningObjective": "Ligar a alegria do Senhor, que dá força, ao fruto do Espírito.",
       "evidence": [
-        "Neemias 8:10"
-      ]
+        "Neemias 8:10",
+        "Gálatas 5:22"
+      ],
+      "link": {
+        "a": [
+          "alegria",
+          "não se entristeçam",
+          "consagrado"
+        ],
+        "b": [
+          "alegria",
+          "mansidão",
+          "autocontrole"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A alegria que vem do Senhor é a mesma que Gálatas lista como fruto do Espírito."
+      }
     },
     {
       "id": "neemias-cam-neemias-renovacao-01-leitura-da-lei-01",
@@ -668,7 +686,24 @@
       "evidence": [
         "Neemias 8:8",
         "Salmos 119:105"
-      ]
+      ],
+      "link": {
+        "a": [
+          "explicações",
+          "leram no Livro",
+          "Lei de Deus"
+        ],
+        "b": [
+          "lâmpada",
+          "meus pés",
+          "meu caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esdras explica a Lei, e o salmo diz que a palavra de Deus é lâmpada para o caminho."
+      }
     },
     {
       "id": "neemias-pro-neemias-renovacao-01-leitura-da-lei-01",
@@ -923,7 +958,25 @@
       "evidence": [
         "Neemias 8:18",
         "Josué 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "leu no Livro",
+          "assembleia solene",
+          "Esdras"
+        ],
+        "b": [
+          "medita nele",
+          "bem-sucedido",
+          "o teu caminho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esdras lê a Lei, e Josué manda meditar nela: ler e meditar andam juntos.",
+        "ask": true
+      }
     }
   ]
 }

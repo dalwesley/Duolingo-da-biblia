@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ageu 2:4 comunica que se liga a este contexto?",
-      "prompt": "O que Ageu 2:4 comunica que se liga a este contexto?",
-      "cue": "O que Ageu 2:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ageu 2:4 a Josué 1:9?",
+      "prompt": "Que palavra liga Ageu 2:4 a Josué 1:9?",
+      "cue": "Que palavra liga Ageu 2:4 a Josué 1:9?",
       "verseRef": "Ageu 2:4–5",
       "passageText": "Esforça-te, Zorobabel, diz o SENHOR; e sê forte, Josué, filho de Jozadaque, o sumo sacerdote; e esforçai-vos, todo o povo da terra, diz o SENHOR, e trabalhai; porque eu sou convosco, diz o SENHOR dos Exércitos. Segundo a palavra da aliança que fiz com vocês, quando saíram do Egito, o meu Espírito permanece no meio de vocês; não tenham medo.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Esforça-te, Zorobabel, diz o SENHOR; e sê forte, Josué, filho de Jozadaque, o sumo sacerdote; e esforçai-vos, todo o povo da terra, diz o SENHOR, e trabalhai; porque eu sou convosco, diz o SENHOR dos Exércitos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo desanimado é chamado a trabalhar porque Deus está com ele."
+        "ref": "Josué 1:9",
+        "text": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes; porque o Senhor, teu Deus, está contigo por onde quer que andares."
       },
       "options": [
         {
           "id": "a",
-          "text": "A obra já terminou"
+          "text": "Trabalhai: o povo é chamado à obra"
         },
         {
           "id": "b",
-          "text": "Deus está com quem trabalha"
+          "text": "Zorobabel: o líder do povo foi chamado"
         },
         {
           "id": "c",
-          "text": "O povo trabalha sozinho"
+          "text": "Forte: Deus manda ser forte, como a Josué"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "porque eu sou convosco, diz o SENHOR dos Exércitos",
-      "feedbackCorrect": "O motivo do esforço é a presença prometida de Deus.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "e sê forte, Josué",
+      "feedbackCorrect": "Sê forte aparece nos dois textos: Deus dá a mesma ordem a Josué.",
       "feedbackWrong": {
-        "a": "A obra ainda estava em andamento e pedia esforço.",
-        "c": "Deus promete estar junto, não deixar o povo só."
+        "a": "Trabalhai está só em Ageu 2:4. Procure a palavra que está nos dois textos.",
+        "b": "Zorobabel está só em Ageu 2:4. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja o motivo dado para trabalhar.",
-      "learningObjective": "Ligar Ageu 2:4 à presença de Deus com o povo.",
+      "hint": "Procure uma ordem que se repete.",
+      "learningObjective": "Ligar a ordem de Deus a Zorobabel e Josué à ordem dada a Josué.",
       "evidence": [
-        "Ageu 2:4"
-      ]
+        "Ageu 2:4",
+        "Josué 1:9"
+      ],
+      "link": {
+        "a": [
+          "sê forte",
+          "trabalhai",
+          "eu sou convosco"
+        ],
+        "b": [
+          "Sê forte",
+          "não temas",
+          "andares"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ageu 2:4 e Josué 1:9 trazem a mesma ordem: ser forte diante da obra."
+      }
     },
     {
       "id": "ageu-cam-ageu-ageu-02-eu-estou-convosco-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Ageu 2:6",
         "Hebreus 12:26"
-      ]
+      ],
+      "link": {
+        "a": [
+          "farei abalar",
+          "o mar",
+          "em breve"
+        ],
+        "b": [
+          "estremecer",
+          "a voz",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ageu diz que Deus vai abalar; Hebreus diz que ele fará estremecer."
+      }
     },
     {
       "id": "ageu-pro-ageu-ageu-02-eu-estou-convosco-01",
@@ -913,7 +948,25 @@
       "evidence": [
         "Ageu 2:9",
         "João 14:27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "darei",
+          "glória",
+          "maior"
+        ],
+        "b": [
+          "lhes dou",
+          "turbe",
+          "mundo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ageu promete a paz de Deus neste lugar; João mostra a paz que Jesus dá.",
+        "ask": true
+      }
     }
   ]
 }

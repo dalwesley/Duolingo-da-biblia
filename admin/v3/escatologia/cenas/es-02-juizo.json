@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
-      "cue": "O que 2 Coríntios 5:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
+      "prompt": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
+      "cue": "Que palavra liga 2 Coríntios 5:9 a Colossenses 1:10?",
       "verseRef": "2 Coríntios 5:9",
       "passageText": "Por isso, nos esforçamos sempre para agradá-lo tanto na presença quanto na ausência.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Por isso, nos esforçamos sempre para agradá-lo tanto na presença quanto na ausência."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo vive por fé e deseja estar com o Senhor."
+        "ref": "Colossenses 1:10",
+        "text": "Para que andem de maneira digna do Senhor, agradando-Lhe em tudo, frutificando em toda boa obra e crescendo no pleno conhecimento de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Viver só pelo que vê"
+          "text": "Presença: a palavra só está em 2 Coríntios"
         },
         {
           "id": "b",
-          "text": "Viver sem se importar"
+          "text": "Agradar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Buscar agradar ao Senhor"
+          "text": "Obra: a palavra só está em Colossenses"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "nos esforçamos sempre para agradá-lo",
-      "feedbackCorrect": "Quem deseja estar com o Senhor se esforça para agradá-lo já agora.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "para agradá-lo tanto na presença",
+      "feedbackCorrect": "Agradar aparece nos dois versos: quem vive para o Senhor busca agradá-lo em tudo.",
       "feedbackWrong": {
-        "a": "O versículo 7 diz que andamos por fé, não pelo que vemos.",
-        "b": "Paulo fala de esforço constante, não de descuido."
+        "a": "Presença está só em 2 Coríntios 5:9. Procure a palavra que está nos dois versos.",
+        "c": "Obra está só em Colossenses 1:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o esforço que Paulo descreve.",
-      "learningObjective": "Ligar a vida pela fé ao desejo de agradar a Deus.",
+      "hint": "Veja o que Paulo quer fazer, esteja ele presente ou não.",
+      "learningObjective": "Ligar o desejo de agradar ao Senhor nos dois textos de Paulo.",
       "evidence": [
-        "2 Coríntios 5:9"
-      ]
+        "2 Coríntios 5:9",
+        "Colossenses 1:10"
+      ],
+      "link": {
+        "a": [
+          "agradá-lo",
+          "presença",
+          "ausência"
+        ],
+        "b": [
+          "agradando-Lhe",
+          "boa obra",
+          "conhecimento de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos pedem agradar ao Senhor em tudo, presente ou ausente."
+      }
     },
     {
       "id": "escatologia-cam-es-02-juizo-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "2 Coríntios 5:10",
         "João 5:28–29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tribunal de Cristo",
+          "receba",
+          "comparecer"
+        ],
+        "b": [
+          "para o juízo",
+          "túmulos",
+          "sua voz"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O tribunal de Cristo é o mesmo juízo: cada um presta contas a Deus."
+      }
     },
     {
       "id": "escatologia-pro-es-02-juizo-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "2 Coríntios 5:9–10",
         "Romanos 14:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tribunal de Cristo",
+          "praticou",
+          "meio do corpo"
+        ],
+        "b": [
+          "dará conta",
+          "de si mesmo",
+          "cada um"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Diante do tribunal de Cristo, cada um dará conta do que fez.",
+        "ask": true
+      }
     }
   ]
 }

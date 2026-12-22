@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-      "cue": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Timóteo 3:16 a João 5:39?",
+      "prompt": "Que palavra liga 2 Timóteo 3:16 a João 5:39?",
+      "cue": "Que palavra liga 2 Timóteo 3:16 a João 5:39?",
       "verseRef": "2 Timóteo 3:16",
       "passageText": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus fala por meio da Escritura para ensinar o seu povo."
+        "ref": "João 5:39",
+        "text": "Vocês examinam as Escrituras, pois julgam ter nelas a vida eterna, e são elas mesmas que testemunham de mim."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus deixou sua palavra"
+          "text": "Escritura: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "A palavra veio dos homens"
+          "text": "Repreensão: aparece só em 2 Timóteo 3:16"
         },
         {
           "id": "c",
-          "text": "O ensino dispensa Deus"
+          "text": "Instrução: aparece só em 2 Timóteo 3:16"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
-      "feedbackCorrect": "Se a Escritura é inspirada por Deus, é ele quem fala nela ao seu povo.",
+      "feedbackCorrect": "Escritura aparece nos dois versos: a Palavra escrita dá vida e aponta para Cristo.",
       "feedbackWrong": {
-        "b": "O texto atribui a Escritura a Deus, não só a esforço humano.",
-        "c": "O ensino do povo de Deus nasce justamente da palavra dele."
+        "b": "Repreensão está só em 2 Timóteo 3:16. Procure a palavra que está nos dois versos.",
+        "c": "Instrução está só em 2 Timóteo 3:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de quem o versículo diz que a Escritura vem.",
-      "learningObjective": "Ligar a inspiração da Escritura ao ensino de Deus ao seu povo.",
+      "hint": "Veja o que Paulo chama de sagrado e útil.",
+      "learningObjective": "Ligar a inspiração das Escrituras à vida que elas dão.",
       "evidence": [
-        "2 Timóteo 3:16"
-      ]
+        "2 Timóteo 3:16",
+        "João 5:39"
+      ],
+      "link": {
+        "a": [
+          "Escritura",
+          "inspirada por Deus",
+          "instrução na justiça"
+        ],
+        "b": [
+          "Escrituras",
+          "vida eterna",
+          "testemunham de mim"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra Escritura está nos dois: inspirada por Deus e testemunha de Cristo."
+      }
     },
     {
       "id": "reforma-cam-rf-01-escritura-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "2 Timóteo 3:15",
         "Salmos 19:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sagradas letras",
+          "tornar-te sábio",
+          "pela fé"
+        ],
+        "b": [
+          "lei do SENHOR",
+          "é perfeita",
+          "verdadeiro"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Sagradas letras e lei do Senhor são a mesma Palavra, em dois livros diferentes."
+      }
     },
     {
       "id": "reforma-pro-rf-01-escritura-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "2 Timóteo 3:16",
         "Hebreus 4:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "inspirada por Deus",
+          "repreensão",
+          "instrução"
+        ],
+        "b": [
+          "viva e eficaz",
+          "penetra até",
+          "mais cortante"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A Escritura inspirada por Deus é viva e eficaz: ela corrige e penetra o coração.",
+        "ask": true
+      }
     }
   ]
 }

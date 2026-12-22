@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 8:34 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 8:34 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 8:34 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
+      "prompt": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
+      "cue": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
       "verseRef": "Marcos 8:34",
       "passageText": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E, convocando a multidão e os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Seguir Jesus inclui negar a si mesmo."
+        "ref": "Lucas 14:27",
+        "text": "E aquele que não tomar a sua cruz e não me seguir não pode ser meu discípulo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Buscar a própria glória"
+          "text": "Negar: negue-se a si mesmo, em ambos"
         },
         {
           "id": "b",
-          "text": "Negar a si mesmo"
+          "text": "Cruz: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Evitar qualquer perda"
+          "text": "Multidão: Jesus fala à multidão em Lucas"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "negue-se a si mesmo, tome a sua cruz e siga-me",
-      "feedbackCorrect": "O primeiro passo do chamado é negar a si mesmo.",
+      "evidenceSpan": "tome a sua cruz e siga-me",
+      "feedbackCorrect": "A cruz aparece nos dois versos: seguir Jesus é tomar a própria cruz.",
       "feedbackWrong": {
-        "a": "Jesus pede o contrário de buscar a própria glória.",
-        "c": "O caminho inclui perda por causa de Jesus."
+        "a": "Negar está só em Marcos 8:34. Procure a palavra que está nos dois versos.",
+        "c": "Multidão está só em Marcos 8:34. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o primeiro pedido do versículo.",
-      "learningObjective": "Ligar Marcos 8:34 à renúncia de si mesmo.",
+      "hint": "Veja o que o discípulo precisa carregar.",
+      "learningObjective": "Ligar o chamado a tomar a cruz nos dois evangelhos.",
       "evidence": [
-        "Marcos 8:34"
-      ]
+        "Marcos 8:34",
+        "Lucas 14:27"
+      ],
+      "link": {
+        "a": [
+          "cruz",
+          "negue-se",
+          "convocando a multidão"
+        ],
+        "b": [
+          "cruz",
+          "não pode ser",
+          "meu discípulo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cruz que o discípulo toma em Marcos é a mesma que Lucas diz carregar."
+      }
     },
     {
       "id": "marcos-cam-mc-02-caminho-cruz-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Marcos 8:34",
         "Marcos 10:45"
-      ]
+      ],
+      "link": {
+        "a": [
+          "negue-se",
+          "convocando a multidão",
+          "vir após mim"
+        ],
+        "b": [
+          "para servir",
+          "Filho do Homem",
+          "muitos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Negar-se é viver para os outros, como o Filho do Homem, que veio para servir."
+      }
     },
     {
       "id": "marcos-pro-mc-02-caminho-cruz-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Marcos 8:35",
         "João 12:24"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quem perder",
+          "minha causa",
+          "pelo evangelho"
+        ],
+        "b": [
+          "abundantes frutos",
+          "permanecerá só",
+          "em verdade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem perde a vida por Jesus dá fruto, como o grão que morre e produz muito.",
+        "ask": true
+      }
     }
   ]
 }

@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
-      "cue": "O que 1 Coríntios 12:12 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
+      "prompt": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
+      "cue": "Que palavra liga 1 Coríntios 12:12 a Colossenses 1:18?",
       "verseRef": "1 Coríntios 12:12",
       "passageText": "Pois assim como o corpo é um e tem muitos membros, e todos os membros, sendo muitos, constituem um só corpo, assim também é Cristo.",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "Pois assim como o corpo é um e tem muitos membros, e todos os membros, sendo muitos, constituem um só corpo, assim também é Cristo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Pessoas diferentes passam a pertencer umas às outras em Cristo."
+        "ref": "Colossenses 1:18",
+        "text": "Ele é a cabeça do corpo, que é a igreja; ele é o princípio, o primogênito dentre os mortos, para que tenha a primazia sobre todas as coisas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só um membro importa"
+          "text": "Membros: só aparece em 1 Coríntios 12:12"
         },
         {
           "id": "b",
-          "text": "Um só corpo, muitos membros"
+          "text": "Corpo: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cada membro vive sozinho"
+          "text": "Mortos: só aparece em Colossenses 1:18"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "constituem um só corpo",
-      "feedbackCorrect": "Muitos diferentes, um só todo: é a imagem que Paulo usa para Cristo e os seus.",
+      "feedbackCorrect": "Corpo aparece nos dois versos: a igreja é um só corpo, e Cristo é a cabeça.",
       "feedbackWrong": {
-        "a": "Todos os membros formam o corpo; nenhum é descartado.",
-        "c": "O texto liga os membros uns aos outros, em vez de isolá-los."
+        "a": "Membros está só em 1 Coríntios 12:12. Procure a palavra que está nos dois versos.",
+        "c": "Mortos está só em Colossenses 1:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resultado dos muitos membros.",
-      "learningObjective": "Ligar a comparação do corpo à vida comum em Cristo.",
+      "hint": "Veja o que forma um só conjunto, nos dois versos.",
+      "learningObjective": "Ligar o corpo de 1 Coríntios 12 à igreja de Colossenses 1.",
       "evidence": [
-        "1 Coríntios 12:12"
-      ]
+        "1 Coríntios 12:12",
+        "Colossenses 1:18"
+      ],
+      "link": {
+        "a": [
+          "corpo",
+          "muitos",
+          "constituem"
+        ],
+        "b": [
+          "corpo",
+          "mortos",
+          "primazia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Corpo aparece nos dois versos: muitos membros formam um só corpo, com Cristo à frente."
+      }
     },
     {
       "id": "eclesiologia-cam-ec-01-corpo-01",
@@ -636,7 +654,24 @@
       "evidence": [
         "1 Coríntios 12:12",
         "Romanos 12:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "constituem",
+          "Cristo",
+          "muitos"
+        ],
+        "b": [
+          "formamos",
+          "uns dos outros",
+          "somos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Constituir é formar: somos muitos, mas formamos um só corpo em Cristo."
+      }
     },
     {
       "id": "eclesiologia-pro-ec-01-corpo-01",
@@ -890,7 +925,25 @@
       "evidence": [
         "1 Coríntios 12:13",
         "Efésios 4:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "judeus",
+          "escravos",
+          "gregos"
+        ],
+        "b": [
+          "um só Espírito",
+          "única esperança",
+          "vocação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judeus e gregos são diferentes, mas um só Espírito os une no mesmo corpo.",
+        "ask": true
+      }
     }
   ]
 }

@@ -349,9 +349,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 13:2 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 13:2 comunica que se liga a este contexto?",
-      "cue": "O que Atos 13:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 13:2 a Romanos 12:11?",
+      "prompt": "Que palavra liga Atos 13:2 a Romanos 12:11?",
+      "cue": "Que palavra liga Atos 13:2 a Romanos 12:11?",
       "verseRef": "Atos 13:2–3",
       "passageText": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\" Então, jejuando e orando, impuseram as mãos sobre eles e os despediram.",
       "passageA": {
@@ -359,36 +359,54 @@
         "text": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo falou: \"Separem-me, agora, Barnabé e Saulo, para a obra a que os tenho chamado.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A igreja de Antioquia servia ao Senhor reunida."
+        "ref": "Romanos 12:11",
+        "text": "Não sejam negligentes no zelo; sejam fervorosos de espírito, servindo ao Senhor;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Serviço e jejum juntos"
+          "text": "Jejuavam: o verbo aparece só em Atos 13:2"
         },
         {
           "id": "b",
-          "text": "Jejum longe da igreja"
+          "text": "Servir: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Envio sem ouvir Deus"
+          "text": "Separem: o verbo aparece só em Atos 13:2"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Enquanto serviam ao Senhor e jejuavam",
-      "feedbackCorrect": "Na cena, servir ao Senhor e jejuar acontecem juntos na igreja.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Enquanto serviam ao Senhor",
+      "feedbackCorrect": "Servir aparece nos dois versos: a igreja serve ao Senhor com fervor e jejum.",
       "feedbackWrong": {
-        "b": "O jejum aqui é da igreja reunida, não isolado dela.",
-        "c": "O envio nasce justamente de ouvir o Espírito falando."
+        "a": "Jejuavam está só em Atos 13:2. Procure a palavra que está nos dois versos.",
+        "c": "Separem está só em Atos 13:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja as duas ações da igreja no versículo.",
-      "learningObjective": "Ligar Atos 13:2 ao serviço e jejum da igreja.",
+      "hint": "Veja o que a igreja fazia enquanto jejuava.",
+      "learningObjective": "Ligar o serviço ao Senhor, no jejum de Antioquia, ao chamado a servir com fervor.",
       "evidence": [
-        "Atos 13:2–3"
-      ]
+        "Atos 13:2",
+        "Romanos 12:11"
+      ],
+      "link": {
+        "a": [
+          "serviam",
+          "jejuavam",
+          "Barnabé"
+        ],
+        "b": [
+          "servindo",
+          "fervorosos",
+          "negligentes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A igreja servia ao Senhor, e Romanos manda servir ao Senhor com fervor."
+      }
     },
     {
       "id": "jejum-cam-jj-03-oracao-01",
@@ -642,7 +660,24 @@
       "evidence": [
         "Atos 13:3",
         "Atos 14:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "despediram",
+          "jejuando",
+          "mãos"
+        ],
+        "b": [
+          "encomendaram",
+          "igreja",
+          "crido"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Despedir com oração e jejum é entregar a obra ao Senhor em quem se crê."
+      }
     },
     {
       "id": "jejum-pro-jj-03-oracao-01",
@@ -897,7 +932,25 @@
       "evidence": [
         "Atos 13:2",
         "Mateus 6:18"
-      ]
+      ],
+      "link": {
+        "a": [
+          "serviam ao Senhor",
+          "Separem-me",
+          "Espírito Santo"
+        ],
+        "b": [
+          "ao seu Pai",
+          "em secreto",
+          "recompensará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Servir ao Senhor é jejum dirigido ao Pai, que vê em secreto e recompensa.",
+        "ask": true
+      }
     }
   ]
 }

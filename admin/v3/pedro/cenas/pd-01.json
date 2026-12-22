@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Pedro 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Pedro 1:3 comunica que se liga a este contexto?",
-      "cue": "O que 1 Pedro 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Pedro 1:3 a Tito 3:5?",
+      "prompt": "Que palavra liga 1 Pedro 1:3 a Tito 3:5?",
+      "cue": "Que palavra liga 1 Pedro 1:3 a Tito 3:5?",
       "verseRef": "1 Pedro 1:3",
       "passageText": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que, segundo a sua muita misericórdia, nos regenerou para uma viva esperança, mediante a ressurreição de Jesus Cristo dentre os mortos.",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que, segundo a sua muita misericórdia, nos regenerou para uma viva esperança, mediante a ressurreição de Jesus Cristo dentre os mortos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus nos deu nova vida por sua misericórdia."
+        "ref": "Tito 3:5",
+        "text": "não por meio das obras de justiça que realizamos, mas segundo a sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Herança comprada por nós"
+          "text": "Misericórdia: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Salvação sem a ressurreição"
+          "text": "Esperança: aparece só em 1 Pedro 1:3"
         },
         {
           "id": "c",
-          "text": "Esperança nascida da ressurreição"
+          "text": "Ressurreição: aparece só em 1 Pedro 1:3"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "nos regenerou para uma viva esperança",
-      "feedbackCorrect": "A nova vida gera esperança porque Jesus ressuscitou dentre os mortos.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "segundo a sua muita misericórdia",
+      "feedbackCorrect": "Misericórdia aparece nos dois versos: é o favor de Deus que dá vida nova.",
       "feedbackWrong": {
-        "a": "A herança é presente da misericórdia de Deus, não compra humana.",
-        "b": "Pedro liga a esperança justamente à ressurreição de Jesus."
+        "b": "Esperança está só em 1 Pedro 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Ressurreição está só em 1 Pedro 1:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o meio pelo qual fomos regenerados.",
-      "learningObjective": "Ligar a nova vida à esperança da ressurreição.",
+      "hint": "Veja a palavra que Pedro usa para falar do favor de Deus.",
+      "learningObjective": "Reconhecer a misericórdia de Deus como fonte da vida nova.",
       "evidence": [
-        "1 Pedro 1:3"
-      ]
+        "1 Pedro 1:3",
+        "Tito 3:5"
+      ],
+      "link": {
+        "a": [
+          "misericórdia",
+          "viva esperança",
+          "dentre os mortos"
+        ],
+        "b": [
+          "misericórdia",
+          "Espírito Santo",
+          "obras de justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A misericórdia de Deus dá vida nova, como diz Pedro e como diz Tito."
+      }
     },
     {
       "id": "pedro-cam-pd-01-01",
@@ -596,9 +614,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga 1 Pedro 1:4 a Romanos 6:4?",
-      "prompt": "O que liga 1 Pedro 1:4 a Romanos 6:4?",
-      "cue": "O que liga 1 Pedro 1:4 a Romanos 6:4?",
+      "question": "O que liga 1 Pedro 1:4 a Mateus 6:20?",
+      "prompt": "O que liga 1 Pedro 1:4 a Mateus 6:20?",
+      "cue": "O que liga 1 Pedro 1:4 a Mateus 6:20?",
       "verseRef": "1 Pedro 1:4",
       "passageText": "Para uma herança incorruptível, sem mácula e imarcescível, reservada nos céus para vocês.",
       "passageA": {
@@ -606,37 +624,54 @@
         "text": "Para uma herança incorruptível, sem mácula e imarcescível, reservada nos céus para vocês."
       },
       "passageB": {
-        "ref": "Romanos 6:4",
-        "text": "Portanto, fomos sepultados com ele na morte pelo batismo, a fim de que, assim como Cristo foi ressuscitado dentre os mortos pela glória do Pai, também andemos nós em novidade de vida."
+        "ref": "Mateus 6:20",
+        "text": "Mas ajuntem para vocês tesouros no céu, onde nem a traça nem a ferrugem corroem e onde os ladrões não cavam nem roubam."
       },
       "options": [
         {
           "id": "a",
-          "text": "Herança sem nova vida"
+          "text": "Ladrão: a herança pode ser roubada"
         },
         {
           "id": "b",
-          "text": "Nova vida após a ressurreição"
+          "text": "Tesouro: guardado no céu"
         },
         {
           "id": "c",
-          "text": "Ressurreição sem esperança futura"
+          "text": "Ferrugem: a herança se estraga"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "reservada nos céus para vocês",
-      "feedbackCorrect": "A ressurreição de Cristo abre vida nova agora e herança futura.",
+      "feedbackCorrect": "Herança reservada no céu e tesouro guardado no céu: a mesma ideia, com outras palavras.",
       "feedbackWrong": {
-        "a": "Em Romanos, a ressurreição chama a andar em novidade de vida.",
-        "c": "Pedro liga a ressurreição justamente à esperança e à herança."
+        "a": "Ladrão está só em Mateus 6:20. Pedro fala de uma herança reservada, que ninguém tira.",
+        "c": "Ferrugem está só em Mateus 6:20. Pedro fala de uma herança que não se estraga."
       },
-      "hint": "Compare o que a ressurreição produz nos dois textos.",
-      "learningObjective": "Relacionar ressurreição, vida nova e herança futura.",
+      "hint": "Veja onde a herança é guardada.",
+      "learningObjective": "Ligar a herança reservada nos céus ao tesouro que não se perde.",
       "evidence": [
         "1 Pedro 1:4",
         "Romanos 6:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "reservada nos céus",
+          "sem mácula",
+          "imarcescível"
+        ],
+        "b": [
+          "tesouros no céu",
+          "os ladrões",
+          "ajuntem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A herança reservada nos céus e o tesouro no céu são o mesmo bem guardado com Deus."
+      }
     },
     {
       "id": "pedro-pro-pd-01-01",
@@ -890,7 +925,25 @@
       "evidence": [
         "1 Pedro 1:3",
         "João 3:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nos regenerou",
+          "viva esperança",
+          "muita misericórdia"
+        ],
+        "b": [
+          "nascer de novo",
+          "reino de Deus",
+          "não pode ver"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pedro diz que Deus nos regenerou; Jesus diz que é preciso nascer de novo.",
+        "ask": true
+      }
     }
   ]
 }

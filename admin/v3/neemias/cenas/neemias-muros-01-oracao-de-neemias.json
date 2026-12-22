@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Neemias 1:5 comunica que se liga a este contexto?",
-      "prompt": "O que Neemias 1:5 comunica que se liga a este contexto?",
-      "cue": "O que Neemias 1:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
+      "prompt": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
+      "cue": "Que palavra liga Neemias 1:5 a Êxodo 20:6?",
       "verseRef": "Neemias 1:5",
       "passageText": "E disse: Ah, Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te amam e guardam os teus mandamentos!",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "E disse: Ah, Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te amam e guardam os teus mandamentos!"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Neemias ora lembrando quem Deus é antes de pedir ajuda."
+        "ref": "Êxodo 20:6",
+        "text": "E demonstrando amor e fidelidade a milhares de gerações daqueles que me amam e guardam os meus mandamentos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só sacerdotes podem orar"
+          "text": "Aliança: Deus guarda a aliança, só em Neemias"
         },
         {
           "id": "b",
-          "text": "Deus guarda a aliança"
+          "text": "Mandamentos: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus esqueceu Jerusalém"
+          "text": "Deus dos céus: só em Neemias 1:5"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "que guardas a aliança e a misericórdia",
-      "feedbackCorrect": "A oração começa na fidelidade de Deus à aliança.",
+      "evidenceSpan": "e guardam os teus mandamentos",
+      "feedbackCorrect": "Mandamentos aparece nos dois versos: quem ora pede a Deus com obediência aos mandamentos.",
       "feedbackWrong": {
-        "a": "Quem ora aqui é um copeiro, não um sacerdote.",
-        "c": "Neemias ora justamente porque Deus não esqueceu seu povo."
+        "a": "Aliança está só em Neemias 1:5. Procure a palavra que aparece nos dois versos.",
+        "c": "Deus dos céus está só em Neemias 1:5. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja o que Deus guarda.",
-      "learningObjective": "Ligar Neemias 1:5 à fidelidade de Deus.",
+      "hint": "Veja o que quem ama a Deus faz com os mandamentos.",
+      "learningObjective": "Ligar a oração de Neemias à promessa de Deus para quem guarda os mandamentos.",
       "evidence": [
-        "Neemias 1:5"
-      ]
+        "Neemias 1:5",
+        "Êxodo 20:6"
+      ],
+      "link": {
+        "a": [
+          "mandamentos",
+          "Deus dos céus",
+          "aliança"
+        ],
+        "b": [
+          "mandamentos",
+          "milhares",
+          "amam"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Neemias ora a Deus que guarda a aliança para quem guarda os mandamentos, como em Êxodo."
+      }
     },
     {
       "id": "neemias-cam-neemias-muros-01-oracao-de-neemias-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Neemias 1:9",
         "Deuteronômio 30:2–3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "os trarei",
+          "mandamentos",
+          "meu nome"
+        ],
+        "b": [
+          "reunirá novamente",
+          "tua alma",
+          "terá compaixão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus promete trazer de volta quem retorna, e Deuteronômio diz que ele o reunirá de novo."
+      }
     },
     {
       "id": "neemias-pro-neemias-muros-01-oracao-de-neemias-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Neemias 1:5",
         "Daniel 9:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "temível",
+          "aliança",
+          "mandamentos"
+        ],
+        "b": [
+          "confessei",
+          "Orei ao Senhor",
+          "meu Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Neemias louva a Deus grande e temível, e Daniel confessa o pecado: a oração junta os dois.",
+        "ask": true
+      }
     }
   ]
 }

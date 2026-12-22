@@ -349,9 +349,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Judas 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Judas 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Judas 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+      "prompt": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+      "cue": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
       "verseRef": "Judas 1:3",
       "passageText": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos.",
       "passageA": {
@@ -359,36 +359,54 @@
         "text": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ao longo dos séculos, a igreja resumiu e guardou a fé recebida diante de erros."
+        "ref": "Gálatas 1:23",
+        "text": "Mas apenas ouviam dizer: Aquele que antes nos perseguia, agora prega a fé que outrora procurava destruir."
       },
       "options": [
         {
           "id": "a",
-          "text": "Guardar a fé recebida"
+          "text": "Santos: só aparece em Judas"
         },
         {
           "id": "b",
-          "text": "Inventar uma fé nova"
+          "text": "Fé: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Abandonar a fé antiga"
+          "text": "Destruir: Paulo procurava destruir, só em Gálatas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "batalhar diligentemente pela fé",
-      "feedbackCorrect": "Guardar a fé recebida é o chamado que atravessa os séculos.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "pela fé que foi entregue",
+      "feedbackCorrect": "Fé aparece nos dois versos: a fé recebida é guardada, não destruída.",
       "feedbackWrong": {
-        "b": "A fé foi entregue; não cabe à igreja inventar outra.",
-        "c": "O chamado é o contrário de abandonar a fé."
+        "a": "Santos está só em Judas 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Destruir está só em Gálatas 1:23. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que Judas pede aos leitores.",
-      "learningObjective": "Ligar Judas 1:3 ao cuidado da igreja com a fé.",
+      "hint": "Veja qual fé é entregue e qual é combatida.",
+      "learningObjective": "Ligar a fé entregue aos santos à fé que Gálatas diz ser anunciada.",
       "evidence": [
-        "Judas 1:3"
-      ]
+        "Judas 1:3",
+        "Gálatas 1:23"
+      ],
+      "link": {
+        "a": [
+          "fé",
+          "santos",
+          "salvação comum"
+        ],
+        "b": [
+          "fé",
+          "perseguia",
+          "destruir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fé que Judas manda guardar é a mesma fé que Paulo deixou de destruir."
+      }
     },
     {
       "id": "historia-igreja-cam-hi-02-credos-01",
@@ -642,7 +660,24 @@
       "evidence": [
         "Judas 1:3",
         "Atos 2:42"
-      ]
+      ],
+      "link": {
+        "a": [
+          "batalhar",
+          "escrever",
+          "vez por todas"
+        ],
+        "b": [
+          "perseveravam",
+          "doutrina dos apóstolos",
+          "comunhão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Batalhar pela fé recebida é perseverar no ensino dos apóstolos."
+      }
     },
     {
       "id": "historia-igreja-pro-hi-02-credos-01",
@@ -898,7 +933,25 @@
       "evidence": [
         "Judas 1:3",
         "2 Timóteo 4:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "batalhar",
+          "salvação comum",
+          "aos santos"
+        ],
+        "b": [
+          "bom combate",
+          "corrida",
+          "completei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo diz que travou o bom combate: o que Judas pediu, Paulo cumpriu.",
+        "ask": true
+      }
     }
   ]
 }

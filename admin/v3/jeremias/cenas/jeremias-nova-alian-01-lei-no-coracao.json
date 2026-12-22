@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jeremias 31:33 comunica que se liga a este contexto?",
-      "prompt": "O que Jeremias 31:33 comunica que se liga a este contexto?",
-      "cue": "O que Jeremias 31:33 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
+      "prompt": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
+      "cue": "Que palavra liga Jeremias 31:33 a Salmos 40:8?",
       "verseRef": "Jeremias 31:33–34",
       "passageText": "Mas este é o pacto que firmarei com a casa de Israel depois daqueles dias, diz o Senhor: na mente, imprimirei as minhas leis e também as inscreverei no coração; serei o seu Deus, e eles serão o meu povo. E ninguém ensinará mais ao seu próximo, nem alguém ao seu irmão, dizendo: \"Conheça o Senhor\", porque todos me conhecerão, desde o menor até o maior deles, diz o Senhor; pois perdoarei suas iniquidades e não me lembrarei mais dos seus pecados.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Mas este é o pacto que firmarei com a casa de Israel depois daqueles dias, diz o Senhor: na mente, imprimirei as minhas leis e também as inscreverei no coração; serei o seu Deus, e eles serão o meu povo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A aliança nova de Deus é escrita por dentro do povo."
+        "ref": "Salmos 40:8",
+        "text": "Agradável é para mim fazer a tua vontade, ó Deus meu; de fato, a tua lei habita no meu coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "A lei fica só fora"
+          "text": "Casa: a casa de Israel recebe a promessa"
         },
         {
           "id": "b",
-          "text": "Deus escreve por dentro"
+          "text": "Coração: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Cada um inventa sua lei"
+          "text": "Povo: Deus é o Deus do seu povo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "também as inscreverei no coração",
-      "feedbackCorrect": "Mente e coração mostram uma aliança que Deus grava por dentro.",
+      "feedbackCorrect": "Coração aparece nos dois versos: a lei de Deus fica por dentro do povo.",
       "feedbackWrong": {
-        "a": "O texto fala justamente de mente e de interior, não só de fora.",
-        "c": "São as leis de Deus, não regras inventadas por cada um."
+        "a": "Casa está só em Jeremias 31:33. Procure a palavra que aparece nos dois versos.",
+        "c": "Povo está só em Jeremias 31:33. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja os dois lugares interiores citados.",
-      "learningObjective": "Ligar Jeremias 31:33 à aliança escrita por dentro.",
+      "hint": "Onde a lei de Deus fica, segundo os dois textos?",
+      "learningObjective": "Ligar a lei escrita por dentro, em Jeremias, à lei no coração do salmista.",
       "evidence": [
-        "Jeremias 31:33–34"
-      ]
+        "Jeremias 31:33",
+        "Salmos 40:8"
+      ],
+      "link": {
+        "a": [
+          "coração",
+          "casa de Israel",
+          "povo"
+        ],
+        "b": [
+          "coração",
+          "vontade",
+          "Deus meu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos dizem que a lei de Deus fica no coração, e não só fora do povo."
+      }
     },
     {
       "id": "jeremias-cam-jeremias-nova-alian-01-lei-no-coracao-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Jeremias 31:33",
         "Hebreus 8:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pacto",
+          "leis",
+          "casa de Israel"
+        ],
+        "b": [
+          "aliança",
+          "corações",
+          "Deus deles"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias fala do pacto novo, e Hebreus chama o mesmo pacto de aliança: a mesma promessa."
+      }
     },
     {
       "id": "jeremias-pro-jeremias-nova-alian-01-lei-no-coracao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Jeremias 31:33",
         "Ezequiel 36:26"
-      ]
+      ],
+      "link": {
+        "a": [
+          "minhas leis",
+          "casa de Israel",
+          "depois daqueles dias"
+        ],
+        "b": [
+          "espírito novo",
+          "tirarei deles",
+          "lhes darei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias promete leis escritas por dentro; Ezequiel mostra Deus renovando o povo por dentro.",
+        "ask": true
+      }
     }
   ]
 }

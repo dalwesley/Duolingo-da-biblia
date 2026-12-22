@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 1:6 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 1:6 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 1:6 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
+      "prompt": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
+      "cue": "Que palavra liga Gálatas 1:6 a Romanos 8:30?",
       "verseRef": "Gálatas 1:6",
       "passageText": "Estou surpreso de que vocês tenham se afastado tão rapidamente daquele que os chamou na graça de Cristo para seguir um outro evangelho.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Estou surpreso de que vocês tenham se afastado tão rapidamente daquele que os chamou na graça de Cristo para seguir um outro evangelho."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Os gálatas estavam deixando rapidamente quem os chamou pelo favor de Cristo."
+        "ref": "Romanos 8:30",
+        "text": "E aos que predestinou, a esses também chamou; e aos que chamou, a esses também justificou; e aos que justificou, a esses também glorificou."
       },
       "options": [
         {
           "id": "a",
-          "text": "Firmeza dos gálatas na fé"
+          "text": "Graça: a graça de Cristo foi trocada"
         },
         {
           "id": "b",
-          "text": "Paulo aprova a mudança"
+          "text": "Evangelho: uma mensagem diferente"
         },
         {
           "id": "c",
-          "text": "Afastamento rápido do evangelho"
+          "text": "Chamou: Deus chama, e os gálatas se afastam"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "tenham se afastado tão rapidamente",
-      "feedbackCorrect": "A surpresa de Paulo é com a velocidade da troca de mensagem.",
+      "evidenceSpan": "daquele que os chamou",
+      "feedbackCorrect": "Chamou aparece nos dois textos: Deus chama, e os gálatas deixam quem os chamou.",
       "feedbackWrong": {
-        "a": "O problema é justamente a falta de firmeza dos gálatas.",
-        "b": "Paulo está surpreso e corrige; ele não aprova a troca."
+        "a": "Graça está só em Gálatas 1:6. Procure a palavra que está nos dois textos.",
+        "b": "Evangelho está só em Gálatas 1:6. Procure a palavra que está nos dois textos."
       },
-      "hint": "Veja a velocidade com que eles mudaram.",
-      "learningObjective": "Ligar Gálatas 1:6 ao afastamento rápido dos gálatas.",
+      "hint": "Quem chamou os gálatas?",
+      "learningObjective": "Ligar o chamado de Deus ao afastamento dos gálatas.",
       "evidence": [
-        "Gálatas 1:6"
-      ]
+        "Gálatas 1:6",
+        "Romanos 8:30"
+      ],
+      "link": {
+        "a": [
+          "os chamou",
+          "graça de Cristo",
+          "outro evangelho"
+        ],
+        "b": [
+          "chamou",
+          "justificou",
+          "glorificou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gálatas 1:6 fala de quem os chamou; Romanos 8:30 mostra o chamado de Deus."
+      }
     },
     {
       "id": "cartas-paulo-cam-cp-02-evangelho-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Gálatas 1:8",
         "1 Coríntios 15:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "anunciado",
+          "anjo",
+          "anátema"
+        ],
+        "b": [
+          "Entreguei",
+          "recebi",
+          "pecados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo diz que anunciou o evangelho; em 1 Coríntios ele diz que entregou o que recebeu."
+      }
     },
     {
       "id": "cartas-paulo-pro-cp-02-evangelho-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "1 Coríntios 15:3",
         "Romanos 5:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Cristo morreu",
+          "conforme as Escrituras",
+          "Entreguei"
+        ],
+        "b": [
+          "seu próprio amor",
+          "Deus demonstra",
+          "pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A morte de Cristo em 1 Coríntios é a prova do amor próprio de Deus em Romanos.",
+        "ask": true
+      }
     }
   ]
 }

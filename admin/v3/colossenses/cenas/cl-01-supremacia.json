@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Colossenses 1:15 comunica que se liga a este contexto?",
-      "prompt": "O que Colossenses 1:15 comunica que se liga a este contexto?",
-      "cue": "O que Colossenses 1:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Colossenses 1:15 a 1 Timóteo 1:17?",
+      "prompt": "Que palavra liga Colossenses 1:15 a 1 Timóteo 1:17?",
+      "cue": "Que palavra liga Colossenses 1:15 a 1 Timóteo 1:17?",
       "verseRef": "Colossenses 1:15",
       "passageText": "Ele é a representação do Deus invisível, o primogênito de toda a criação;",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Ele é a representação do Deus invisível, o primogênito de toda a criação;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus não pode ser visto, mas pode ser conhecido."
+        "ref": "1 Timóteo 1:17",
+        "text": "Agora, ao Rei eterno, imortal, invisível, ao único Deus, sejam honra e glória pelos séculos dos séculos. Amém!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Anjos revelam Deus plenamente"
+          "text": "Representação: aparece só em Colossenses 1:15"
         },
         {
           "id": "b",
-          "text": "Cristo revela Deus invisível"
+          "text": "Invisível: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus permanece totalmente oculto"
+          "text": "Glória: aparece só em 1 Timóteo 1:17"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Ele é a representação do Deus invisível",
-      "feedbackCorrect": "Cristo é a representação do Deus invisível: nele, Deus se deixa conhecer.",
+      "evidenceSpan": "representação do Deus invisível",
+      "feedbackCorrect": "Invisível aparece nos dois versos: o Deus que ninguém vê se mostra em Cristo.",
       "feedbackWrong": {
-        "a": "Quem representa Deus aqui é Cristo, não anjos.",
-        "c": "Deus é invisível, mas se revela em Cristo, sua representação."
+        "a": "Representação está só em Colossenses 1:15. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em 1 Timóteo 1:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem representa Deus no versículo.",
-      "learningObjective": "Ligar Colossenses 1:15 à revelação de Deus em Cristo.",
+      "hint": "Procure como Deus se apresenta nos dois versos.",
+      "learningObjective": "Ligar a imagem de Cristo como revelação de Deus ao louvor ao Rei invisível.",
       "evidence": [
-        "Colossenses 1:15"
-      ]
+        "Colossenses 1:15",
+        "1 Timóteo 1:17"
+      ],
+      "link": {
+        "a": [
+          "invisível",
+          "representação",
+          "primogênito"
+        ],
+        "b": [
+          "invisível",
+          "Rei eterno",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Deus invisível é o Rei eterno, e Cristo é a sua representação visível."
+      }
     },
     {
       "id": "colossenses-cam-cl-01-supremacia-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Colossenses 1:16",
         "João 1:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "criadas",
+          "visíveis",
+          "céus"
+        ],
+        "b": [
+          "feitas",
+          "sem ele",
+          "nada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Criadas e feitas dizem o mesmo: Cristo é o meio de toda a criação, como João 1:3."
+      }
     },
     {
       "id": "colossenses-pro-cl-01-supremacia-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Colossenses 1:18",
         "Efésios 1:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cabeça",
+          "primogênito",
+          "princípio"
+        ],
+        "b": [
+          "igreja",
+          "seus pés",
+          "colocou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cabeça governa o corpo, que é a igreja; por isso Cristo governa a igreja.",
+        "ask": true
+      }
     }
   ]
 }

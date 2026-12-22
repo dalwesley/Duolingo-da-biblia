@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que João 1:3 comunica que se liga a este contexto?",
-      "cue": "O que João 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 1:3 a João 1:10?",
+      "prompt": "Que palavra liga João 1:3 a João 1:10?",
+      "cue": "Que palavra liga João 1:3 a João 1:10?",
       "verseRef": "João 1:3",
       "passageText": "Todas as coisas foram feitas por meio dele, e, sem ele, nada do que foi feito se fez.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Todas as coisas foram feitas por meio dele, e, sem ele, nada do que foi feito se fez."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de tudo existir, Deus fez todas as coisas por meio do Verbo."
+        "ref": "João 1:10",
+        "text": "Estava no mundo, e o mundo foi feito por meio dele; no entanto, o mundo não o conheceu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Homens criaram todas as coisas"
+          "text": "Sem ele: aparece só em João 1:3"
         },
         {
           "id": "b",
-          "text": "Tudo foi feito por ele"
+          "text": "Feito: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "O mundo surgiu sozinho"
+          "text": "Conheceu: aparece só em João 1:10"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Todas as coisas foram feitas por meio dele",
-      "feedbackCorrect": "Nada ficou fora: tudo foi feito por meio dele.",
+      "feedbackCorrect": "Feito aparece nos dois versos: tudo foi feito por meio dele, o Verbo.",
       "feedbackWrong": {
-        "a": "Os homens recebem a luz; não fazem todas as coisas.",
-        "c": "Sem ele, nada do que foi feito se fez."
+        "a": "Sem ele está só em João 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Conheceu está só em João 1:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o alcance no começo do versículo.",
-      "learningObjective": "Ligar João 1:3 à criação de todas as coisas.",
+      "hint": "Procure o que aconteceu com as coisas, nos dois versos.",
+      "learningObjective": "Ligar o Verbo que fez todas as coisas ao mundo que foi feito por ele.",
       "evidence": [
-        "João 1:3"
-      ]
+        "João 1:3",
+        "João 1:10"
+      ],
+      "link": {
+        "a": [
+          "feitas",
+          "sem ele",
+          "nada"
+        ],
+        "b": [
+          "feito",
+          "mundo",
+          "conheceu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O mundo foi feito por ele, como todas as coisas foram feitas por meio dele."
+      }
     },
     {
       "id": "cristologia-cam-cr-01-deus-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "João 1:3",
         "Gênesis 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "feitas",
+          "sem ele",
+          "nada"
+        ],
+        "b": [
+          "criou",
+          "céus",
+          "princípio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Foi feito por meio dele, e Deus criou tudo no princípio: é o mesmo gesto criador."
+      }
     },
     {
       "id": "cristologia-pro-cr-01-deus-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "João 1:1",
         "Colossenses 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Verbo",
+          "estava com Deus",
+          "No princípio"
+        ],
+        "b": [
+          "criadas",
+          "visíveis",
+          "tronos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Verbo, que era Deus, é quem cria todas as coisas, como diz Colossenses.",
+        "ask": true
+      }
     }
   ]
 }

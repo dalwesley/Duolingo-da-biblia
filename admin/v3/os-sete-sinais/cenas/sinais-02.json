@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "Diante disso, o que João 4:49 mostra?",
-      "prompt": "Diante disso, o que João 4:49 mostra?",
-      "cue": "Diante disso, o que João 4:49 mostra?",
+      "question": "Que palavra liga João 4:49 a João 4:47?",
+      "prompt": "Que palavra liga João 4:49 a João 4:47?",
+      "cue": "Que palavra liga João 4:49 a João 4:47?",
       "verseRef": "João 4:49",
       "passageText": "O oficial pediu-lhe: Senhor, desça antes que meu filho morra.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "O oficial pediu-lhe: Senhor, desça antes que meu filho morra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O filho do oficial estava em Cafarnaum, longe de Caná, onde Jesus estava."
+        "ref": "João 4:47",
+        "text": "Ouvindo que Jesus viera da Judeia para a Galileia, ele foi ao encontro de Jesus e lhe implorou que descesse e curasse seu filho, que estava à morte."
       },
       "options": [
         {
           "id": "a",
-          "text": "O pai pede que Jesus cure de longe"
+          "text": "Morra: o filho já tinha morrido"
         },
         {
           "id": "b",
-          "text": "O pai pensa que Jesus precisa estar lá"
+          "text": "Desça: o pai quer Jesus em casa"
         },
         {
           "id": "c",
-          "text": "O pai desiste de pedir ajuda a Jesus"
+          "text": "Pediu: o pai manda outro pedir por ele"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "desça antes que meu filho morra",
-      "feedbackCorrect": "O pai pede que Jesus desça: acha que precisa ir até o menino.",
+      "feedbackCorrect": "O pai pede que Jesus desça até a casa do filho, nos dois versos.",
       "feedbackWrong": {
-        "a": "Ele pede que Jesus desça até Cafarnaum.",
-        "c": "Ele insiste: Senhor, desça antes que meu filho morra."
+        "a": "Em 4:47 o filho está à morte, ainda não morreu. Procure a palavra que está nos dois versos.",
+        "c": "Em 4:47 o próprio pai vai ao encontro de Jesus, ninguém pede por ele."
       },
-      "hint": "Veja o verbo que o pai usa para pedir.",
-      "learningObjective": "Ligar o pedido do pai à distância.",
+      "hint": "Veja o que o pai quer que Jesus faça.",
+      "learningObjective": "Ligar o pedido do oficial ao que ele disse antes a Jesus.",
       "evidence": [
-        "João 4:49"
-      ]
+        "João 4:49",
+        "João 4:47"
+      ],
+      "link": {
+        "a": [
+          "pediu",
+          "desça",
+          "morra"
+        ],
+        "b": [
+          "implorou",
+          "descesse",
+          "curasse"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "O pai pede duas vezes que Jesus desça até o filho doente, em Cafarnaum."
+      }
     },
     {
       "id": "os-sete-sinais-cam-sinais-02-01",
@@ -649,7 +667,24 @@
       "learningObjective": "Ligar os dois primeiros sinais de João.",
       "evidence": [
         "João 4:54"
-      ]
+      ],
+      "link": {
+        "a": [
+          "segundo",
+          "Judeia",
+          "Galileia"
+        ],
+        "b": [
+          "início",
+          "Caná",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João conta os sinais em ordem: o de Caná foi o início, e este é o segundo."
+      }
     },
     {
       "id": "os-sete-sinais-pro-sinais-02-01",
@@ -907,7 +942,25 @@
       "learningObjective": "Ligar a cura à palavra de Deus.",
       "evidence": [
         "João 4:50"
-      ]
+      ],
+      "link": {
+        "a": [
+          "homem",
+          "teu filho vive",
+          "partiu"
+        ],
+        "b": [
+          "enviou",
+          "os sarou",
+          "sua palavra"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "O salmo diz que a palavra enviada sara; Jesus fala e o filho vive, à distância.",
+        "ask": true
+      }
     }
   ]
 }

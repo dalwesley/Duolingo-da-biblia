@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 6:10 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 6:10 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 6:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 6:10 a Mateus 6:33?",
+      "prompt": "Que palavra liga Mateus 6:10 a Mateus 6:33?",
+      "cue": "Que palavra liga Mateus 6:10 a Mateus 6:33?",
       "verseRef": "Mateus 6:10",
       "passageText": "Venha o teu reino; que a tua vontade seja feita, assim na terra como no céu.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Venha o teu reino; que a tua vontade seja feita, assim na terra como no céu."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus ensina os discípulos a orar começando por Deus, antes de apresentarem suas necessidades."
+        "ref": "Mateus 6:33",
+        "text": "Busquem, pois, em primeiro lugar, o reino de Deus e a sua justiça, e todas essas coisas lhes serão acrescentadas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Reino antes das necessidades"
+          "text": "Vontade: a vontade de Deus, só em 6:10"
         },
         {
           "id": "b",
-          "text": "Começa pedindo coisas urgentes"
+          "text": "Reino: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Necessidades antes do reino"
+          "text": "Primeiro: buscar em primeiro lugar, só em 6:33"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Venha o teu reino",
-      "feedbackCorrect": "Reino e vontade dele vêm antes de pão, perdão e livramento.",
+      "feedbackCorrect": "Reino aparece nos dois versos: a oração começa pelo reino de Deus.",
       "feedbackWrong": {
-        "b": "Os pedidos urgentes vêm na segunda metade da oração.",
-        "c": "A ordem é inversa: Deus e o reino vêm primeiro."
+        "a": "Vontade está só em Mateus 6:10. Procure a palavra que aparece nos dois versos.",
+        "c": "Primeiro está só em Mateus 6:33. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja o que é pedido neste versículo.",
-      "learningObjective": "Ligar Mateus 6:10 à prioridade do reino.",
+      "hint": "Veja o que a oração coloca em primeiro lugar.",
+      "learningObjective": "Ligar o pedido pelo reino de Deus, no Pai Nosso, à busca do reino em Mateus 6:33.",
       "evidence": [
-        "Mateus 6:10"
-      ]
+        "Mateus 6:10",
+        "Mateus 6:33"
+      ],
+      "link": {
+        "a": [
+          "reino",
+          "vontade",
+          "assim na terra"
+        ],
+        "b": [
+          "reino",
+          "em primeiro lugar",
+          "todas essas coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Pai Nosso pede o reino primeiro, e Mateus 6:33 manda buscar o reino em primeiro lugar."
+      }
     },
     {
       "id": "oracao-cam-or-01-pai-nosso-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Mateus 6:9",
         "Salmos 103:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Pai nosso",
+          "santificado seja",
+          "desta forma"
+        ],
+        "b": [
+          "se compadece",
+          "que o temem",
+          "o Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus ensina a chamar Deus de Pai nosso, e o salmo mostra esse Pai se compadecendo dos filhos."
+      }
     },
     {
       "id": "oracao-pro-or-01-pai-nosso-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Mateus 6:9",
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Pai nosso",
+          "santificado seja",
+          "estás nos céus"
+        ],
+        "b": [
+          "espírito de adoção",
+          "viver com medo",
+          "escravidão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem ora Pai nosso fala como filho adotado: o espírito de adoção leva a clamar Aba, Pai.",
+        "ask": true
+      }
     }
   ]
 }

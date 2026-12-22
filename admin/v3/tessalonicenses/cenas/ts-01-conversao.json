@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Tessalonicenses 1:9 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Tessalonicenses 1:9 comunica que se liga a este contexto?",
-      "cue": "O que 1 Tessalonicenses 1:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Tessalonicenses 1:9 a 1 Coríntios 12:2?",
+      "prompt": "Que palavra liga 1 Tessalonicenses 1:9 a 1 Coríntios 12:2?",
+      "cue": "Que palavra liga 1 Tessalonicenses 1:9 a 1 Coríntios 12:2?",
       "verseRef": "1 Tessalonicenses 1:9",
       "passageText": "Porque eles mesmos proclamam a respeito de nós, qual foi a repercussão da nossa entrada entre vocês e como, abandonando os ídolos, vocês se converteram a Deus, para servir ao Deus vivo e verdadeiro.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque eles mesmos proclamam a respeito de nós, qual foi a repercussão da nossa entrada entre vocês e como, abandonando os ídolos, vocês se converteram a Deus, para servir ao Deus vivo e verdadeiro."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deixar os ídolos para servir ao Deus vivo e verdadeiro."
+        "ref": "1 Coríntios 12:2",
+        "text": "Vocês sabem que, outrora, sendo gentios, deixavam-se conduzir a ídolos mudos, conforme eram guiados."
       },
       "options": [
         {
           "id": "a",
-          "text": "Troca de costumes sem Deus"
+          "text": "Servir: servir a Deus, em Tessalonicenses"
         },
         {
           "id": "b",
-          "text": "Fuga de toda vida comum"
+          "text": "Ídolos: aparecem nos dois versos"
         },
         {
           "id": "c",
-          "text": "Conversão para servir a Deus"
+          "text": "Guiados: quem é guiado por Deus, em Coríntios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "vocês se converteram a Deus, para servir ao Deus vivo e verdadeiro",
-      "feedbackCorrect": "A conversão deles tem direção: deixar ídolos e servir a Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "abandonando os ídolos",
+      "feedbackCorrect": "Ídolos aparece nos dois versos: os dois textos falam de quem deixa os ídolos.",
       "feedbackWrong": {
-        "a": "Não é só costume: eles se voltam para o Deus vivo.",
-        "b": "Eles não fogem da vida; passam a servir a Deus nela."
+        "a": "Servir está só em 1 Tessalonicenses 1:9. Procure a palavra que está nos dois versos.",
+        "c": "Guiados está só em 1 Coríntios 12:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o movimento de deixar e servir.",
-      "learningObjective": "Ligar a conversão ao serviço ao Deus vivo.",
+      "hint": "Veja o que os gentios deixavam para trás.",
+      "learningObjective": "Ligar a conversão dos tessalonicenses ao abandono dos ídolos.",
       "evidence": [
-        "1 Tessalonicenses 1:9"
-      ]
+        "1 Tessalonicenses 1:9",
+        "1 Coríntios 12:2"
+      ],
+      "link": {
+        "a": [
+          "ídolos",
+          "servir",
+          "vivo"
+        ],
+        "b": [
+          "ídolos",
+          "guiados",
+          "mudos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam de quem deixa os ídolos, que Paulo chama de mudos."
+      }
     },
     {
       "id": "tessalonicenses-cam-ts-01-conversao-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "1 Tessalonicenses 1:7",
         "Romanos 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Macedônia",
+          "tornaram",
+          "crentes"
+        ],
+        "b": [
+          "todo o mundo",
+          "graças",
+          "Jesus Cristo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em 1 Tessalonicenses o exemplo alcança duas províncias; em Romanos a fé é falada no mundo inteiro."
+      }
     },
     {
       "id": "tessalonicenses-pro-ts-01-conversao-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "1 Tessalonicenses 1:6",
         "1 Coríntios 11:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "imitadores",
+          "tribulação",
+          "alegria"
+        ],
+        "b": [
+          "sou de Cristo",
+          "assim como",
+          "também"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os tessalonicenses imitam o Senhor; Paulo manda imitá-lo porque ele pertence a Cristo.",
+        "ask": true
+      }
     }
   ]
 }

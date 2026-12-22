@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 5:8 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 5:8 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 5:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 5:8 a Efésios 2:4–5?",
+      "prompt": "Que palavra liga Romanos 5:8 a Efésios 2:4–5?",
+      "cue": "Que palavra liga Romanos 5:8 a Efésios 2:4–5?",
       "verseRef": "Romanos 5:8–9",
       "passageText": "Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores. Muito mais agora, sendo justificados pelo seu sangue, seremos por ele salvos da ira.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus amou pecadores antes de qualquer mudança deles."
+        "ref": "Efésios 2:4–5",
+        "text": "Mas Deus, sendo imensamente rico em misericórdia, por causa do grande amor com que nos amou, Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Amor depois da melhora"
+          "text": "Pecadores: o pecado impede o amor de Deus"
         },
         {
           "id": "b",
-          "text": "Amor apenas por justos"
+          "text": "Amor: o amor de Deus aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Amor antes da melhora"
+          "text": "Vida: Deus dá vida só depois da mudança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "sendo nós ainda pecadores",
-      "feedbackCorrect": "O amor de Deus chega antes da melhora: ainda pecadores.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deus demonstra o seu próprio amor por nós",
+      "feedbackCorrect": "Amor aparece nos dois versos: Deus ama antes de qualquer mudança nossa.",
       "feedbackWrong": {
-        "a": "Cristo morreu sendo nós ainda pecadores.",
-        "b": "Os justos não são o alvo descrito neste versículo."
+        "a": "Pecadores está só em Romanos 5:8. Procure a palavra que está nos dois versos.",
+        "c": "Vida está só em Efésios 2:4–5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja nossa condição quando Cristo morreu.",
-      "learningObjective": "Ligar Romanos 5:8 ao amor que precede a mudança.",
+      "hint": "Veja quem começa o amor: nós ou Deus.",
+      "learningObjective": "Ligar o amor que vem antes da mudança nos dois textos.",
       "evidence": [
-        "Romanos 5:8"
-      ]
+        "Romanos 5:8",
+        "Efésios 2:4–5"
+      ],
+      "link": {
+        "a": [
+          "amor",
+          "pecadores",
+          "demonstra"
+        ],
+        "b": [
+          "amor",
+          "rico em misericórdia",
+          "nos deu vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos mostram o amor de Deus antes de qualquer mudança nossa."
+      }
     },
     {
       "id": "soteriologia-cam-so-02-cruz-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "Romanos 5:8",
         "João 3:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "morrido por nós",
+          "pecadores",
+          "próprio"
+        ],
+        "b": [
+          "seu Filho unigênito",
+          "vida eterna",
+          "crê"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Romanos diz que Cristo morreu por nós; João, que Deus entregou o seu Filho."
+      }
     },
     {
       "id": "soteriologia-pro-so-02-cruz-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "Romanos 5:10",
         "1 João 4:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quando éramos inimigos",
+          "seremos salvos",
+          "agora"
+        ],
+        "b": [
+          "Ele nos amou",
+          "propiciação",
+          "enviou Seu Filho"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Éramos inimigos e Deus amou primeiro: a iniciativa é dele, não nossa.",
+        "ask": true
+      }
     }
   ]
 }

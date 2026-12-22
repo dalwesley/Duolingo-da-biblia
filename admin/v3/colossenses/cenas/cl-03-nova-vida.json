@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Colossenses 3:1 comunica que se liga a este contexto?",
-      "prompt": "O que Colossenses 3:1 comunica que se liga a este contexto?",
-      "cue": "O que Colossenses 3:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Colossenses 3:1 a Efésios 2:6?",
+      "prompt": "Que palavra liga Colossenses 3:1 a Efésios 2:6?",
+      "cue": "Que palavra liga Colossenses 3:1 a Efésios 2:6?",
       "verseRef": "Colossenses 3:1",
       "passageText": "Portanto, se já fostes ressuscitados com Cristo, buscai as coisas que estão em cima, onde Cristo vive, assentado à direita de Deus.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Portanto, se já fostes ressuscitados com Cristo, buscai as coisas que estão em cima, onde Cristo vive, assentado à direita de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem foi ressuscitado com Cristo vive voltado para ele."
+        "ref": "Efésios 2:6",
+        "text": "E nos ressuscitou juntamente com Ele, e nos fez assentar nos lugares celestiais em Cristo Jesus;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Buscar só coisas da terra"
+          "text": "Buscai: aparece só em Colossenses 3:1"
         },
         {
           "id": "b",
-          "text": "Buscar Cristo no alto"
+          "text": "Ressuscitados: o verbo de ressurreição nos dois versos"
         },
         {
           "id": "c",
-          "text": "Viver sem olhar Cristo"
+          "text": "Celestiais: aparece só em Efésios 2:6"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "buscai as coisas que estão em cima",
-      "feedbackCorrect": "Ressuscitados com Cristo buscam as coisas em cima, onde ele vive.",
+      "evidenceSpan": "se já fostes ressuscitados com Cristo",
+      "feedbackCorrect": "Ressuscitados aparece nos dois versos: quem foi levantado com Cristo vive voltado para o alto.",
       "feedbackWrong": {
-        "a": "O texto manda buscar o alto, e não só a terra.",
-        "c": "A nova vida é voltada para Cristo, não sem olhar para ele."
+        "a": "Buscai está só em Colossenses 3:1. Procure a palavra que está nos dois versos.",
+        "c": "Celestiais está só em Efésios 2:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ressuscitados devem buscar.",
-      "learningObjective": "Ligar Colossenses 3:1 à vida voltada para Cristo.",
+      "hint": "Procure o que aconteceu com quem está em Cristo.",
+      "learningObjective": "Ligar a ressurreição com Cristo à vida voltada para o alto.",
       "evidence": [
-        "Colossenses 3:1"
-      ]
+        "Colossenses 3:1",
+        "Efésios 2:6"
+      ],
+      "link": {
+        "a": [
+          "ressuscitados",
+          "buscai",
+          "em cima"
+        ],
+        "b": [
+          "ressuscitou",
+          "celestiais",
+          "Cristo Jesus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem foi ressuscitado com Cristo já vive ligado a ele nos lugares celestiais."
+      }
     },
     {
       "id": "colossenses-cam-cl-03-nova-vida-01",
@@ -621,7 +639,7 @@
         },
         {
           "id": "b",
-          "text": "Mortos para o pecado"
+          "text": "Morrer com Cristo, viver para Deus"
         },
         {
           "id": "c",
@@ -631,17 +649,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Porque já morrestes",
-      "feedbackCorrect": "Nos dois textos, quem está em Cristo se considera morto para a vida antiga.",
+      "feedbackCorrect": "Nos dois textos, quem está em Cristo morreu para a vida antiga e vive para Deus.",
       "feedbackWrong": {
         "a": "Romanos manda considerar-se morto para o pecado, não vivo para ele.",
         "c": "A vida oculta é com Cristo em Deus, não longe dele."
       },
-      "hint": "Veja como Romanos manda o crente se considerar.",
+      "hint": "Veja como Romanos manda o crente viver.",
       "learningObjective": "Relacionar a morte com Cristo em Paulo.",
       "evidence": [
         "Colossenses 3:3",
         "Romanos 6:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "já morrestes",
+          "oculta",
+          "juntamente"
+        ],
+        "b": [
+          "vivos para Deus",
+          "nosso Senhor",
+          "considerem-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem morreu com Cristo já vive para Deus: a vida antiga acabou e a nova está em Deus."
+      }
     },
     {
       "id": "colossenses-pro-cl-03-nova-vida-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Colossenses 3:4",
         "Gálatas 2:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nossa vida",
+          "se manifestar",
+          "em glória"
+        ],
+        "b": [
+          "vive em mim",
+          "me amou",
+          "Filho de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cristo é a nossa vida e se manifestará; Gálatas diz que ele vive em quem crê.",
+        "ask": true
+      }
     }
   ]
 }

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Tessalonicenses 4:3 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Tessalonicenses 4:3 comunica que se liga a este contexto?",
-      "cue": "O que 1 Tessalonicenses 4:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Tessalonicenses 4:3 a Hebreus 12:14?",
+      "prompt": "Que palavra liga 1 Tessalonicenses 4:3 a Hebreus 12:14?",
+      "cue": "Que palavra liga 1 Tessalonicenses 4:3 a Hebreus 12:14?",
       "verseRef": "1 Tessalonicenses 4:3",
       "passageText": "Porque esta é a vontade de Deus: a santificação de vocês, que vocês se abstenham da prostituição;",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque esta é a vontade de Deus: a santificação de vocês, que vocês se abstenham da prostituição;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A vontade de Deus para a vida deles é a santificação."
+        "ref": "Hebreus 12:14",
+        "text": "Segui a paz com todos e a santificação, sem a qual ninguém verá o Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Seguir todo desejo"
+          "text": "Paz: a paz com todos, só em Hebreus"
         },
         {
           "id": "b",
-          "text": "Viver de modo santo"
+          "text": "Santificação: aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Viver sem nenhuma direção"
+          "text": "Vontade: a vontade de Deus, só em Tessalonicenses"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "esta é a vontade de Deus: a santificação de vocês",
-      "feedbackCorrect": "A santificação é apresentada como a própria vontade de Deus.",
+      "evidenceSpan": "a santificação de vocês",
+      "feedbackCorrect": "Santificação aparece nos dois versos: os dois textos pedem uma vida santa.",
       "feedbackWrong": {
-        "a": "O texto pede distância da prostituição, não entrega ao desejo.",
-        "c": "Há uma direção clara: a vontade de Deus para eles."
+        "a": "Paz está só em Hebreus 12:14. Procure a palavra que está nos dois versos.",
+        "c": "Vontade está só em 1 Tessalonicenses 4:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o nome dado à vontade de Deus.",
-      "learningObjective": "Ligar a vontade de Deus à vida santa.",
+      "hint": "Veja o que a pessoa precisa buscar para ver o Senhor.",
+      "learningObjective": "Ligar a santificação pedida em Tessalonicenses à santificação de Hebreus.",
       "evidence": [
-        "1 Tessalonicenses 4:3"
-      ]
+        "1 Tessalonicenses 4:3",
+        "Hebreus 12:14"
+      ],
+      "link": {
+        "a": [
+          "santificação",
+          "vontade de Deus",
+          "abstenham"
+        ],
+        "b": [
+          "santificação",
+          "paz",
+          "ninguém verá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo chama a santificação de vontade de Deus; Hebreus diz que sem ela ninguém verá o Senhor."
+      }
     },
     {
       "id": "tessalonicenses-cam-ts-02-santidade-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "1 Tessalonicenses 4:4",
         "Romanos 12:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "honra",
+          "dominar",
+          "saiba"
+        ],
+        "b": [
+          "aceitável a Deus",
+          "culto racional",
+          "misericórdias"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo pede que o corpo seja dominado com honra; Romanos, que seja oferecido a Deus."
+      }
     },
     {
       "id": "tessalonicenses-pro-ts-02-santidade-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "1 Tessalonicenses 4:3",
         "1 Pedro 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vontade de Deus",
+          "abstenham",
+          "esta é"
+        ],
+        "b": [
+          "santos",
+          "Sede",
+          "sou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo pede santidade como vontade de Deus; Pedro manda ser santos porque Deus é santo.",
+        "ask": true
+      }
     }
   ]
 }

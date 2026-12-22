@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 2:10 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 2:10 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 2:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 2:10 a Tiago 2:24?",
+      "prompt": "Que palavra liga Efésios 2:10 a Tiago 2:24?",
+      "cue": "Que palavra liga Efésios 2:10 a Tiago 2:24?",
       "verseRef": "Efésios 2:10",
       "passageText": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas.",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus nos refaz em Cristo para uma vida de boas obras."
+        "ref": "Tiago 2:24",
+        "text": "Vejam, portanto, que uma pessoa é justificada pelas obras e não somente pela fé."
       },
       "options": [
         {
           "id": "a",
-          "text": "Obras sem qualquer valor"
+          "text": "Obras: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Salvos pelas nossas obras"
+          "text": "Criados: aparece só em Efésios 2:10"
         },
         {
           "id": "c",
-          "text": "Criados para boas obras"
+          "text": "Preparou: aparece só em Efésios 2:10"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "criados em Cristo Jesus para boas obras",
-      "feedbackCorrect": "Deus nos cria de novo em Cristo com um destino, as boas obras.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "boas obras",
+      "feedbackCorrect": "Obras aparece nos dois versos: a pergunta é o que a fé produz na vida de quem crê.",
       "feedbackWrong": {
-        "a": "O texto valoriza as obras como caminho preparado por Deus.",
-        "b": "As obras são o destino de quem foi salvo, não o preço pago."
+        "b": "Criados está só em Efésios 2:10. Procure a palavra que está nos dois versos.",
+        "c": "Preparou está só em Efésios 2:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para que fomos criados em Cristo.",
-      "learningObjective": "Ligar a nova criação em Cristo às boas obras.",
+      "hint": "Veja o que Deus preparou para quem é salvo.",
+      "learningObjective": "Distinguir a obra de Deus da resposta da fé nas boas obras.",
       "evidence": [
-        "Efésios 2:10"
-      ]
+        "Efésios 2:10",
+        "Tiago 2:24"
+      ],
+      "link": {
+        "a": [
+          "obras",
+          "criados",
+          "preparou"
+        ],
+        "b": [
+          "obras",
+          "justificada",
+          "somente pela fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra obras aparece nos dois textos, e cada um fala do papel dela na fé."
+      }
     },
     {
       "id": "reforma-cam-rf-02-fe-graca-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "Efésios 2:8",
         "Tito 3:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dom de Deus",
+          "vem de vocês",
+          "fé"
+        ],
+        "b": [
+          "misericórdia",
+          "nos salvou",
+          "lavar regenerador"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O dom de Deus é a misericórdia que salva, não algo que vem de nós."
+      }
     },
     {
       "id": "reforma-pro-rf-02-fe-graca-01",
@@ -902,7 +937,25 @@
       "evidence": [
         "Efésios 2:10",
         "Mateus 5:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "boas obras",
+          "criados em Cristo",
+          "preparou"
+        ],
+        "b": [
+          "glorifiquem",
+          "dos homens",
+          "nos céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As boas obras que Deus preparou fazem o Pai ser glorificado.",
+        "ask": true
+      }
     }
   ]
 }

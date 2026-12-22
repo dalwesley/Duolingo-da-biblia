@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 19:20 comunica que se liga a este contexto?",
-      "prompt": "O que João 19:20 comunica que se liga a este contexto?",
-      "cue": "O que João 19:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 19:20 a 2 Coríntios 3:2?",
+      "prompt": "Que palavra liga João 19:20 a 2 Coríntios 3:2?",
+      "cue": "Que palavra liga João 19:20 a 2 Coríntios 3:2?",
       "verseRef": "João 19:20",
       "passageText": "E muitos judeus leram este título, pois o lugar onde Jesus foi crucificado era próximo da cidade; e estava escrito em hebraico, latim e grego.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "E muitos judeus leram este título, pois o lugar onde Jesus foi crucificado era próximo da cidade; e estava escrito em hebraico, latim e grego."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na cruz, gente de culturas diferentes podia ler sobre Jesus."
+        "ref": "2 Coríntios 3:2",
+        "text": "Vocês são a nossa carta, escrita em nosso coração, conhecida e lida por todos os homens."
       },
       "options": [
         {
           "id": "a",
-          "text": "Escrita só para romanos"
+          "text": "Escrito: a mesma raiz nos dois versos"
         },
         {
           "id": "b",
-          "text": "Escrita para muitos lerem"
+          "text": "Hebraico: a língua do título em João"
         },
         {
           "id": "c",
-          "text": "Escrita para ninguém ler"
+          "text": "Carta: a comunidade como carta de Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "muitos judeus leram este título",
-      "feedbackCorrect": "João destaca que muitos leram o título exposto perto da cidade.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "estava escrito em hebraico",
+      "feedbackCorrect": "Escrito e escrita têm a mesma raiz: o título e a carta de Cristo são escritos para serem lidos.",
       "feedbackWrong": {
-        "a": "O título estava em três línguas, não só na dos romanos.",
-        "c": "João diz que muitos leram, não que ninguém leu."
+        "b": "Hebraico está só em João 19:20. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Carta está só em 2 Coríntios 3:2. Procure a palavra da mesma raiz nos dois versos."
       },
-      "hint": "Veja quem lê no começo do versículo.",
-      "learningObjective": "Ligar João 19:20 à leitura por muitas pessoas.",
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar a escrita do título à carta escrita em Coríntios.",
       "evidence": [
-        "João 19:20"
-      ]
+        "João 19:20",
+        "2 Coríntios 3:2"
+      ],
+      "link": {
+        "a": [
+          "escrito",
+          "hebraico",
+          "muitos judeus"
+        ],
+        "b": [
+          "escrita",
+          "conhecida",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de escrita: o título e a carta de Cristo foram escritos para serem lidos."
+      }
     },
     {
       "id": "linguas-originais-cam-lo-01-biblia-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Lucas 23:38",
         "Neemias 8:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "letras gregas",
+          "Rei dos Judeus",
+          "inscrição"
+        ],
+        "b": [
+          "compreendessem",
+          "Lei de Deus",
+          "explicações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Letras em três línguas e explicações em Neemias: a palavra chega ao povo para ser entendida."
+      }
     },
     {
       "id": "linguas-originais-pro-lo-01-biblia-01",
@@ -901,7 +936,25 @@
       "evidence": [
         "Lucas 23:38",
         "Atos 2:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "gregas",
+          "Rei dos Judeus",
+          "inscrição"
+        ],
+        "b": [
+          "própria língua materna",
+          "Como então",
+          "ouvimos falar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Três línguas escritas na cruz preparam o que Atos mostra: cada povo ouve na sua.",
+        "ask": true
+      }
     }
   ]
 }

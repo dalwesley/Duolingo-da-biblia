@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Romanos 1:15 comunica que se liga a este contexto?",
-      "prompt": "O que Romanos 1:15 comunica que se liga a este contexto?",
-      "cue": "O que Romanos 1:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Romanos 1:15 a 2 Timóteo 1:8?",
+      "prompt": "Que palavra liga Romanos 1:15 a 2 Timóteo 1:8?",
+      "cue": "Que palavra liga Romanos 1:15 a 2 Timóteo 1:8?",
       "verseRef": "Romanos 1:15",
       "passageText": "Por isso, estou preparado para anunciar o evangelho também a vocês que estão em Roma.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Por isso, estou preparado para anunciar o evangelho também a vocês que estão em Roma."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo, devedor a todos, quer anunciar o evangelho também em Roma."
+        "ref": "2 Timóteo 1:8",
+        "text": "Portanto, não te envergonhes do testemunho de nosso Senhor, nem de mim, que sou seu prisioneiro; ao contrário, participa comigo das aflições do evangelho, segundo o poder de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pronto para anunciar em Roma"
+          "text": "Roma: Paulo quer ir a Roma"
         },
         {
           "id": "b",
-          "text": "Evangelho só para os sábios"
+          "text": "Evangelho: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Paulo desiste de ir a Roma"
+          "text": "Aflições: sofrer junto com o evangelho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "estou preparado para anunciar o evangelho",
-      "feedbackCorrect": "Paulo está preparado para anunciar o evangelho também em Roma.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "anunciar o evangelho",
+      "feedbackCorrect": "Evangelho aparece nos dois versos: é a boa notícia que Paulo quer anunciar e que Jesus manda crer.",
       "feedbackWrong": {
-        "b": "Em Romanos 1:14 ele inclui sábios e ignorantes.",
-        "c": "Paulo se diz preparado, não desistindo da ida."
+        "a": "Roma está só em Romanos 1:15. Procure a palavra que está nos dois versos.",
+        "c": "Aflições está só em 2 Timóteo 1:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a prontidão de Paulo no versículo.",
-      "learningObjective": "Ligar Romanos 1:15 à prontidão de Paulo para Roma.",
+      "hint": "Veja qual é a boa notícia.",
+      "learningObjective": "Ligar o anúncio de Paulo ao evangelho que Jesus pregou.",
       "evidence": [
-        "Romanos 1:15"
-      ]
+        "Romanos 1:15",
+        "2 Timóteo 1:8"
+      ],
+      "link": {
+        "a": [
+          "evangelho",
+          "anunciar",
+          "Roma"
+        ],
+        "b": [
+          "evangelho",
+          "poder de Deus",
+          "aflições"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo quer anunciar a mesma boa notícia pela qual Timóteo sofre junto com ele."
+      }
     },
     {
       "id": "grego-cam-gr-02-evangelho-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Romanos 1:16",
         "Marcos 1:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "poder",
+          "não me envergonho",
+          "judeu"
+        ],
+        "b": [
+          "reino",
+          "tempo está cumprido",
+          "próximo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O evangelho é poder de Deus, e Jesus anuncia que o reino de Deus está próximo."
+      }
     },
     {
       "id": "grego-pro-gr-02-evangelho-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "Romanos 1:17",
         "Habacuque 2:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "como está escrito",
+          "revelada",
+          "fé em fé"
+        ],
+        "b": [
+          "o justo",
+          "soberbo",
+          "se afastará"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo cita Habacuque: o justo viverá pela fé, como está escrito.",
+        "ask": true
+      }
     }
   ]
 }

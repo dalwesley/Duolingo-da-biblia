@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "Diante disso, o que João 6:19 mostra?",
-      "prompt": "Diante disso, o que João 6:19 mostra?",
-      "cue": "Diante disso, o que João 6:19 mostra?",
+      "question": "Que palavra liga João 6:19 a Mateus 14:25?",
+      "prompt": "Que palavra liga João 6:19 a Mateus 14:25?",
+      "cue": "Que palavra liga João 6:19 a Mateus 14:25?",
       "verseRef": "João 6:19",
       "passageText": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "E, tendo navegado cerca de cinco a seis quilômetros, viram Jesus caminhando sobre o mar, aproximando-se do barco; e sentiram grande temor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na Bíblia, o mar fundo e agitado é lugar de perigo que só Deus domina."
+        "ref": "Mateus 14:25",
+        "text": "Nas primeiras horas da madrugada, Jesus se aproximou deles, caminhando sobre o mar."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus anda por cima do que ameaça os discípulos"
+          "text": "Barco: Jesus já estava dentro do barco"
         },
         {
           "id": "b",
-          "text": "Jesus mostra que o mar estava calmo"
+          "text": "Caminhando: Jesus anda sobre o mar"
         },
         {
           "id": "c",
-          "text": "Os discípulos pedem que Jesus venha nadando"
+          "text": "Temor: os discípulos riem ao ver Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "viram Jesus caminhando sobre o mar",
-      "feedbackCorrect": "O mar que assusta os discípulos está debaixo dos pés de Jesus.",
+      "feedbackCorrect": "Nos dois relatos, Jesus vem até os discípulos caminhando sobre o mar.",
       "feedbackWrong": {
-        "b": "O mar estava agitado (6:18); Jesus anda sobre ele assim mesmo.",
-        "c": "Eles não pedem nada: veem Jesus e têm medo."
+        "a": "O barco aparece só em João 6:19, e Jesus está fora dele. Procure a palavra dos dois versos.",
+        "c": "O temor aparece só em João 6:19, e os discípulos não riem: sentem medo."
       },
-      "hint": "Compare o mar agitado com o modo como Jesus vem.",
-      "learningObjective": "Ligar o sinal ao domínio de Deus sobre o mar.",
+      "hint": "Veja como Jesus se move em relação ao mar.",
+      "learningObjective": "Ligar os dois relatos de Jesus caminhando sobre o mar.",
       "evidence": [
-        "João 6:19"
-      ]
+        "João 6:19",
+        "Mateus 14:25"
+      ],
+      "link": {
+        "a": [
+          "caminhando",
+          "barco",
+          "temor"
+        ],
+        "b": [
+          "caminhando",
+          "madrugada",
+          "aproximou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois relatos mostram Jesus caminhando sobre o mar na direção dos discípulos."
+      }
     },
     {
       "id": "os-sete-sinais-cam-sinais-05-01",
@@ -649,7 +667,24 @@
       "learningObjective": "Ligar o sinal a quem Deus é.",
       "evidence": [
         "João 6:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quilômetros",
+          "Jesus",
+          "temor"
+        ],
+        "b": [
+          "Ele é quem",
+          "estende os céus",
+          "profundezas"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Jó diz que só Deus pisa as ondas do mar; João vê Jesus fazendo isso, diante do barco."
+      }
     },
     {
       "id": "os-sete-sinais-pro-sinais-05-01",
@@ -907,7 +942,25 @@
       "learningObjective": "Ligar o sinal ao nome de Deus.",
       "evidence": [
         "João 6:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "disse",
+          "Sou eu",
+          "temais"
+        ],
+        "b": [
+          "Moisés",
+          "EU SOU",
+          "Israel"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Jesus usa as palavras com que Deus se apresentou a Moisés e manda não ter medo.",
+        "ask": true
+      }
     }
   ]
 }

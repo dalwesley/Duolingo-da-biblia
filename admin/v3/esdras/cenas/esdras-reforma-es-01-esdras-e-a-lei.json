@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Esdras 7:25 comunica que se liga a este contexto?",
-      "prompt": "O que Esdras 7:25 comunica que se liga a este contexto?",
-      "cue": "O que Esdras 7:25 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
+      "prompt": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
+      "cue": "Que palavra liga Esdras 7:25 a Deuteronômio 4:1?",
       "verseRef": "Esdras 7:25",
       "passageText": "E tu, Esdras, de acordo com a sabedoria do teu Deus que possuis, nomeia magistrados e juízes que julguem todo o povo que está dalém do rio, a todos os que sabem as leis do teu Deus; e aos que não as sabem, que lhes sejam ensinadas.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E tu, Esdras, de acordo com a sabedoria do teu Deus que possuis, nomeia magistrados e juízes que julguem todo o povo que está dalém do rio, a todos os que sabem as leis do teu Deus; e aos que não as sabem, que lhes sejam ensinadas."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois do retorno, Israel precisa reaprender a viver pela Lei de Deus."
+        "ref": "Deuteronômio 4:1",
+        "text": "Agora, pois, ó Israel, ouve os estatutos e os juízos que eu vos ensino, para que os cumpram e vivam e entrem e possuam a terra que o Senhor, Deus de vossos pais, vos dá."
       },
       "options": [
         {
           "id": "a",
-          "text": "Esquecer a Lei antiga"
+          "text": "Magistrados: a palavra só está em Esdras"
         },
         {
           "id": "b",
-          "text": "Lei ensinada a quem não sabe"
+          "text": "Ensinar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ensinar sem conhecer nada"
+          "text": "Estatutos: a palavra só está em Deuteronômio"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "e aos que não as sabem, que lhes sejam ensinadas",
-      "feedbackCorrect": "O rei manda ensinar a Lei a quem não a conhece: o povo vai reaprender.",
+      "evidenceSpan": "que lhes sejam ensinadas",
+      "feedbackCorrect": "Ensinar aparece nos dois versos: a Lei precisa ser ensinada, e Deus manda ensinar.",
       "feedbackWrong": {
-        "a": "A Lei antiga volta ao centro da vida do povo.",
-        "c": "O texto pede que a Lei seja ensinada, não um ensino vazio."
+        "a": "Magistrados está só em Esdras 7:25. Procure a palavra que está nos dois versos.",
+        "c": "Estatutos está só em Deuteronômio 4:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que deve acontecer com quem não sabe as leis.",
-      "learningObjective": "Ligar Esdras 7:10 ao reaprendizado do povo.",
+      "hint": "Veja quem ainda não sabe a Lei.",
+      "learningObjective": "Ligar o ensino da Lei a quem não a conhece, nos dois textos.",
       "evidence": [
-        "Esdras 7:25"
-      ]
+        "Esdras 7:25",
+        "Deuteronômio 4:1"
+      ],
+      "link": {
+        "a": [
+          "ensinadas",
+          "nomeia magistrados",
+          "sabedoria"
+        ],
+        "b": [
+          "ensino",
+          "estatutos",
+          "cumpram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos mandam ensinar a Lei de Deus ao povo que a desconhece."
+      }
     },
     {
       "id": "esdras-cam-esdras-reforma-es-01-esdras-e-a-lei-01",
@@ -650,12 +668,29 @@
         "a": "Séculos depois, Esdras retoma a mesma Lei de Josué.",
         "b": "Nos dois textos, conhecer a Lei mira a prática."
       },
-      "hint": "Compare a finalidade do estudo nos dois textos.",
+      "hint": "Compare a finalidade da Lei nos dois textos.",
       "learningObjective": "Relacionar Esdras e Josué no estudo que leva à prática.",
       "evidence": [
         "Esdras 7:10",
         "Josué 1:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cumpri-la",
+          "disposto o coração",
+          "ensinar em Israel"
+        ],
+        "b": [
+          "fazer segundo tudo",
+          "medita nele",
+          "bem-sucedido"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cumprir a Lei é o que Josué manda: meditar nela para fazer o que está escrito."
+      }
     },
     {
       "id": "esdras-pro-esdras-reforma-es-01-esdras-e-a-lei-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Esdras 7:10",
         "Neemias 8:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "ensinar em Israel",
+          "disposto o coração",
+          "do Senhor"
+        ],
+        "b": [
+          "leu no livro",
+          "ouvidos de todo",
+          "Porta das Águas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esdras queria ensinar Israel, e Neemias mostra o livro lido ao povo.",
+        "ask": true
+      }
     }
   ]
 }

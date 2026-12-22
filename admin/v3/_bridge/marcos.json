@@ -1,0 +1,339 @@
+{
+  "trails": [
+    "marcos"
+  ],
+  "questions": {
+    "marcos-sem-mc-01-servo-autoridade-06": {
+      "question": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
+      "passageB": {
+        "ref": "Mateus 4:12",
+        "text": "Jesus, ao ouvir que João fora preso, retirou-se para a Galileia;"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Evangelho: Jesus prega a boa notícia de Deus"
+        },
+        {
+          "id": "b",
+          "text": "Preso: João é preso nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Pregando: Jesus começa a pregar"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Preso aparece nos dois versos: João é preso, e Jesus começa a pregar.",
+      "feedbackWrong": {
+        "a": "Evangelho está só em Marcos 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Pregando está só em Marcos 1:14. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que acontece com João.",
+      "learningObjective": "Ligar a prisão de João ao início do ministério de Jesus.",
+      "evidence": [
+        "Marcos 1:14",
+        "Mateus 4:12"
+      ],
+      "evidenceSpan": "Depois que João foi preso",
+      "link": {
+        "a": [
+          "preso",
+          "pregando",
+          "evangelho de Deus"
+        ],
+        "b": [
+          "preso",
+          "retirou-se",
+          "ouvir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João é preso nos dois versos; a prisão dele abre o caminho de Jesus."
+      }
+    },
+    "marcos-cam-mc-01-servo-autoridade-06": {
+      "link": {
+        "a": [
+          "de Deus",
+          "creiam",
+          "tempo está cumprido"
+        ],
+        "b": [
+          "dos céus",
+          "pregar",
+          "dizer"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Marcos diz reino de Deus e Mateus, reino dos céus: é o mesmo reino que se aproxima."
+      }
+    },
+    "marcos-pro-mc-01-servo-autoridade-06": {
+      "link": {
+        "a": [
+          "Venham após mim",
+          "tornarei",
+          "pescadores"
+        ],
+        "b": [
+          "para servir",
+          "muitos",
+          "não veio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Seguir a Jesus é servir, como o Filho do Homem, que veio para servir.",
+        "ask": true
+      }
+    },
+    "marcos-sem-mc-02-caminho-cruz-06": {
+      "question": "Que palavra liga Marcos 8:34 a Lucas 14:27?",
+      "passageB": {
+        "ref": "Lucas 14:27",
+        "text": "E aquele que não tomar a sua cruz e não me seguir não pode ser meu discípulo."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Negar: negue-se a si mesmo, em ambos"
+        },
+        {
+          "id": "b",
+          "text": "Cruz: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Multidão: Jesus fala à multidão em Lucas"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "A cruz aparece nos dois versos: seguir Jesus é tomar a própria cruz.",
+      "feedbackWrong": {
+        "a": "Negar está só em Marcos 8:34. Procure a palavra que está nos dois versos.",
+        "c": "Multidão está só em Marcos 8:34. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que o discípulo precisa carregar.",
+      "learningObjective": "Ligar o chamado a tomar a cruz nos dois evangelhos.",
+      "evidence": [
+        "Marcos 8:34",
+        "Lucas 14:27"
+      ],
+      "evidenceSpan": "tome a sua cruz e siga-me",
+      "link": {
+        "a": [
+          "cruz",
+          "negue-se",
+          "convocando a multidão"
+        ],
+        "b": [
+          "cruz",
+          "não pode ser",
+          "meu discípulo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A cruz que o discípulo toma em Marcos é a mesma que Lucas diz carregar."
+      }
+    },
+    "marcos-cam-mc-02-caminho-cruz-06": {
+      "link": {
+        "a": [
+          "negue-se",
+          "convocando a multidão",
+          "vir após mim"
+        ],
+        "b": [
+          "para servir",
+          "Filho do Homem",
+          "muitos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Negar-se é viver para os outros, como o Filho do Homem, que veio para servir."
+      }
+    },
+    "marcos-pro-mc-02-caminho-cruz-06": {
+      "link": {
+        "a": [
+          "quem perder",
+          "minha causa",
+          "pelo evangelho"
+        ],
+        "b": [
+          "abundantes frutos",
+          "permanecerá só",
+          "em verdade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem perde a vida por Jesus dá fruto, como o grão que morre e produz muito.",
+        "ask": true
+      }
+    },
+    "marcos-sem-mc-03-cruz-ressurreicao-06": {
+      "question": "Que palavra liga Marcos 16:6 a Lucas 24:6?",
+      "passageB": {
+        "ref": "Lucas 24:6",
+        "text": "Ele não está aqui; mas ressuscitou. Lembrai-vos de como vos preveniu, enquanto ainda estava na Galileia."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Crucificado: Jesus foi morto na cruz"
+        },
+        {
+          "id": "b",
+          "text": "Ressuscitou: a mesma palavra nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Galileia: Jesus está na Galileia"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Ressuscitou aparece nos dois versos: Jesus não está mais no túmulo.",
+      "feedbackWrong": {
+        "a": "Crucificado está só em Marcos 16:6. Procure a palavra que está nos dois versos.",
+        "c": "Galileia está só em Lucas 24:6. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Veja o que Jesus fez depois da morte.",
+      "learningObjective": "Ligar o anúncio da ressurreição nos dois evangelhos.",
+      "evidence": [
+        "Marcos 16:6",
+        "Lucas 24:6"
+      ],
+      "evidenceSpan": "ele ressuscitou, não está mais aqui",
+      "link": {
+        "a": [
+          "ressuscitou",
+          "crucificado",
+          "vejam o lugar"
+        ],
+        "b": [
+          "ressuscitou",
+          "Lembrai-vos",
+          "Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A ressurreição é a palavra comum: o túmulo fica vazio nos dois relatos."
+      }
+    },
+    "marcos-cam-mc-03-cruz-ressurreicao-06": {
+      "link": {
+        "a": [
+          "crucificado",
+          "vocês buscam",
+          "vejam o lugar"
+        ],
+        "b": [
+          "fosse morto",
+          "três dias",
+          "anciãos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Crucificado e morto são a mesma ideia: Jesus já tinha dito que morreria."
+      }
+    },
+    "marcos-pro-mc-03-cruz-ressurreicao-06": {
+      "link": {
+        "a": [
+          "lhes disse",
+          "digam",
+          "Pedro"
+        ],
+        "b": [
+          "irei à frente",
+          "ressurreição",
+          "Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O 'conforme ele lhes disse' de Marcos 16:7 aponta de volta à promessa de ir à frente.",
+        "ask": true
+      }
+    },
+    "marcos-sem-mc-boss-revisao-06": {
+      "pairs": [
+        {
+          "left": "João",
+          "right": "Foi preso antes do anúncio",
+          "ref": "Marcos 1:14"
+        },
+        {
+          "left": "Pedro",
+          "right": "Recebe o recado da ressurreição",
+          "ref": "Marcos 16:7"
+        },
+        {
+          "left": "Jesus",
+          "right": "Ensina a negar-se e seguir",
+          "ref": "Marcos 8:34"
+        }
+      ]
+    },
+    "marcos-cam-mc-boss-revisao-06": {
+      "pairs": [
+        {
+          "left": "Filho do Homem",
+          "right": "Veio para servir, não ser servido",
+          "ref": "Marcos 10:45"
+        },
+        {
+          "left": "Galileia",
+          "right": "Lugar do encontro prometido",
+          "ref": "Marcos 16:7"
+        },
+        {
+          "left": "Cruz",
+          "right": "Carregar e seguir a Jesus",
+          "ref": "Marcos 8:34"
+        }
+      ]
+    },
+    "marcos-pro-mc-boss-revisao-06": {
+      "pairs": [
+        {
+          "left": "Galileia",
+          "right": "Lugar do encontro prometido",
+          "ref": "Marcos 16:7"
+        },
+        {
+          "left": "Pedro",
+          "right": "Citado pelo nome no recado",
+          "ref": "Marcos 16:7"
+        },
+        {
+          "left": "Ressurreição",
+          "right": "Anunciada, e depois cumprida",
+          "ref": "Marcos 8:31"
+        },
+        {
+          "left": "Filho do Homem",
+          "right": "Dá a vida em resgate",
+          "ref": "Marcos 10:45"
+        }
+      ]
+    }
+  }
+}

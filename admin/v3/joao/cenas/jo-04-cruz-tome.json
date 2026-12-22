@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 19:30 comunica que se liga a este contexto?",
-      "prompt": "O que João 19:30 comunica que se liga a este contexto?",
-      "cue": "O que João 19:30 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 19:30 a Hebreus 12:2?",
+      "prompt": "Que palavra liga João 19:30 a Hebreus 12:2?",
+      "cue": "Que palavra liga João 19:30 a Hebreus 12:2?",
       "verseRef": "João 19:30",
       "passageText": "E, quando Jesus tomou o vinagre, disse: \"Está consumado!\" E, inclinando a cabeça, rendeu o espírito.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "E, quando Jesus tomou o vinagre, disse: \"Está consumado!\" E, inclinando a cabeça, rendeu o espírito."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na cruz, Jesus completa o que veio fazer e entrega a vida."
+        "ref": "Hebreus 12:2",
+        "text": "Olhando firmemente para Jesus, o autor e consumador da fé, que, pela alegria que lhe estava proposta, suportou a cruz, não fazendo caso da ignomínia, e está assentado à direita do trono de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "A obra de Jesus se completa"
+          "text": "Inclinando: Jesus inclina a cabeça nos dois"
         },
         {
           "id": "b",
-          "text": "Jesus desiste de sua missão"
+          "text": "Consumado: a mesma raiz em consumador"
         },
         {
           "id": "c",
-          "text": "A cruz interrompe o plano"
+          "text": "Direita: Jesus está à direita de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Está consumado",
-      "feedbackCorrect": "Na cruz Jesus completa sua obra e então rende o espírito.",
+      "feedbackCorrect": "Consumado e consumador vêm da mesma raiz: Jesus completa a obra da fé.",
       "feedbackWrong": {
-        "b": "Ele não desiste; declara a obra consumada e se entrega.",
-        "c": "A cruz não interrompe; nela a obra chega ao cumprimento."
+        "a": "Inclinando está só em João 19:30. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Direita está só em Hebreus 12:2. Procure a palavra da mesma raiz nos dois versos."
       },
-      "hint": "Ouça a declaração de Jesus na cruz.",
-      "learningObjective": "Ligar João 19:30 à obra completa de Jesus.",
+      "hint": "Veja a palavra que mostra o fim da obra de Jesus.",
+      "learningObjective": "Ligar a obra consumada na cruz à fé que Jesus completa.",
       "evidence": [
-        "João 19:30"
-      ]
+        "João 19:30",
+        "Hebreus 12:2"
+      ],
+      "link": {
+        "a": [
+          "consumado",
+          "inclinando a cabeça",
+          "rendeu o espírito"
+        ],
+        "b": [
+          "consumador",
+          "direita do trono",
+          "alegria"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Consumado e consumador vêm da mesma raiz: Jesus termina a obra que começou."
+      }
     },
     {
       "id": "joao-cam-jo-04-cruz-tome-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "João 19:28",
         "Salmos 69:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Tenho sede",
+          "cumprisse a Escritura",
+          "tudo estava consumado"
+        ],
+        "b": [
+          "para beber",
+          "Deram-me",
+          "como alimento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ter sede e pedir de beber é a mesma necessidade, dita de outro jeito nos dois versos."
+      }
     },
     {
       "id": "joao-pro-jo-04-cruz-tome-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "João 19:33",
         "Êxodo 12:46"
-      ]
+      ],
+      "link": {
+        "a": [
+          "quebraram as pernas",
+          "estava morto",
+          "perceberem"
+        ],
+        "b": [
+          "nenhum osso",
+          "uma só casa",
+          "carne para fora"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A regra de não quebrar osso do cordeiro se cumpre: as pernas de Jesus ficam inteiras.",
+        "ask": true
+      }
     }
   ]
 }

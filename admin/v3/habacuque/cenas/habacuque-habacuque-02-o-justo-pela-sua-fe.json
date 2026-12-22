@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Habacuque 2:4 comunica que se liga a este contexto?",
-      "prompt": "O que Habacuque 2:4 comunica que se liga a este contexto?",
-      "cue": "O que Habacuque 2:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Habacuque 2:4 a Provérbios 16:18?",
+      "prompt": "Que palavra liga Habacuque 2:4 a Provérbios 16:18?",
+      "cue": "Que palavra liga Habacuque 2:4 a Provérbios 16:18?",
       "verseRef": "Habacuque 2:3–4",
       "passageText": "Porque a visão ainda está para cumprir-se no tempo determinado; ela se apressa para o fim e não falhará. Se tardar, espera-o, pois certamente virá, não tardará. Eis que o soberbo se afastará; sua alma não é reta nele; mas o justo viverá pela sua fé.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "Eis que o soberbo se afastará; sua alma não é reta nele; mas o justo viverá pela sua fé."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus contrasta o soberbo com quem confia nele e permanece firme."
+        "ref": "Provérbios 16:18",
+        "text": "A soberba precede a ruína, e a altivez do espírito, a queda."
       },
       "options": [
         {
           "id": "a",
-          "text": "O justo confia em Deus"
+          "text": "Justo: o justo só aparece em Habacuque"
         },
         {
           "id": "b",
-          "text": "A fé não sustenta ninguém"
+          "text": "Soberba: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "O soberbo viverá para sempre"
+          "text": "Queda: a queda só aparece em Provérbios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "o justo viverá pela sua fé",
-      "feedbackCorrect": "O centro da cena é o justo que vive apoiado na confiança em Deus.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o soberbo se afastará",
+      "feedbackCorrect": "Soberbo e soberba têm a mesma raiz: o orgulho é o que Deus afasta.",
       "feedbackWrong": {
-        "b": "O texto afirma justamente que o justo viverá pela sua fé.",
-        "c": "O soberbo se afastará; a vida prometida é a do justo."
+        "a": "Justo está só em Habacuque 2:4. Procure a palavra que está nos dois versos.",
+        "c": "Queda está só em Provérbios 16:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem permanece firme na cena.",
-      "learningObjective": "Ligar Habacuque 2:4 à confiança que sustenta o justo.",
+      "hint": "Veja o que a pessoa orgulhosa faz.",
+      "learningObjective": "Ligar o soberbo de Habacuque ao orgulho que Provérbios condena.",
       "evidence": [
-        "Habacuque 2:4"
-      ]
+        "Habacuque 2:4",
+        "Provérbios 16:18"
+      ],
+      "link": {
+        "a": [
+          "soberbo",
+          "justo",
+          "alma"
+        ],
+        "b": [
+          "soberba",
+          "ruína",
+          "queda"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O soberbo de Habacuque e a soberba de Provérbios têm a mesma raiz."
+      }
     },
     {
       "id": "habacuque-cam-habacuque-habacuque-02-o-justo-pela-sua-fe-01",
@@ -619,9 +637,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Habacuque 2:4 a Romanos 1:17?",
-      "prompt": "O que liga Habacuque 2:4 a Romanos 1:17?",
-      "cue": "O que liga Habacuque 2:4 a Romanos 1:17?",
+      "question": "O que liga Habacuque 2:4 a Apocalipse 2:10?",
+      "prompt": "O que liga Habacuque 2:4 a Apocalipse 2:10?",
+      "cue": "O que liga Habacuque 2:4 a Apocalipse 2:10?",
       "verseRef": "Habacuque 2:4",
       "passageText": "Eis que o soberbo se afastará; sua alma não é reta nele; mas o justo viverá pela sua fé.",
       "passageA": {
@@ -629,8 +647,8 @@
         "text": "Eis que o soberbo se afastará; sua alma não é reta nele; mas o justo viverá pela sua fé."
       },
       "passageB": {
-        "ref": "Romanos 1:17",
-        "text": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\""
+        "ref": "Apocalipse 2:10",
+        "text": "Não tema as coisas que você ainda vai sofrer. Eis que o diabo está prestes a lançar em prisão alguns de vocês, para que sejam provados. E vocês terão uma tribulação de dez dias. Seja fiel até a morte, e eu lhe darei a coroa da vida."
       },
       "options": [
         {
@@ -639,27 +657,44 @@
         },
         {
           "id": "b",
-          "text": "O soberbo viverá pela força"
+          "text": "O soberbo ganha a coroa"
         },
         {
           "id": "c",
-          "text": "O justo viverá pela fé"
+          "text": "Viver pela fé é permanecer fiel"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "o justo viverá pela sua fé",
-      "feedbackCorrect": "Paulo cita Habacuque; a mesma frase sustenta o justo nos dois textos.",
+      "feedbackCorrect": "Habacuque diz que o justo vive pela sua fé, e Apocalipse pede fidelidade até a morte.",
       "feedbackWrong": {
         "a": "Em Habacuque, viver pela fé é permanecer fiel enquanto se espera.",
-        "b": "Nos dois textos, quem vive é o justo que confia, não o soberbo."
+        "b": "A coroa da vida é promessa ao fiel, não ao soberbo."
       },
-      "hint": "Veja a frase que Paulo cita de Habacuque.",
-      "learningObjective": "Relacionar Habacuque 2:4 com a citação de Paulo em Romanos.",
+      "hint": "Veja o que Apocalipse pede a quem sofre.",
+      "learningObjective": "Relacionar a fé de Habacuque 2:4 com a fidelidade pedida em Apocalipse 2:10.",
       "evidence": [
         "Habacuque 2:4",
-        "Romanos 1:17"
-      ]
+        "Apocalipse 2:10"
+      ],
+      "link": {
+        "a": [
+          "sua fé",
+          "soberbo",
+          "se afastará"
+        ],
+        "b": [
+          "fiel",
+          "dez dias",
+          "prisão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Viver pela fé é ser fiel até a morte, como pede Apocalipse."
+      }
     },
     {
       "id": "habacuque-pro-habacuque-habacuque-02-o-justo-pela-sua-fe-01",
@@ -915,7 +950,25 @@
       "evidence": [
         "Habacuque 2:4",
         "Hebreus 10:38"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se afastará",
+          "sua alma",
+          "não é reta"
+        ],
+        "b": [
+          "retroceder",
+          "o justo",
+          "viverá pela fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem se afasta é quem retrocede; o justo, pela fé, permanece firme.",
+        "ask": true
+      }
     }
   ]
 }

@@ -348,9 +348,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Daniel 8:20 comunica que se liga a este contexto?",
-      "prompt": "O que Daniel 8:20 comunica que se liga a este contexto?",
-      "cue": "O que Daniel 8:20 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
+      "prompt": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
+      "cue": "Que palavra liga Daniel 8:20 a Daniel 7:17?",
       "verseRef": "Daniel 8:20",
       "passageText": "O carneiro que você viu com dois chifres representa os reis da Média e da Pérsia.",
       "passageA": {
@@ -358,36 +358,54 @@
         "text": "O carneiro que você viu com dois chifres representa os reis da Média e da Pérsia."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Um império vem depois do outro na visão de Daniel."
+        "ref": "Daniel 7:17",
+        "text": "Esses grandes animais, que são quatro, são quatro reis que se levantarão da terra."
       },
       "options": [
         {
           "id": "a",
-          "text": "Daniel governa os impérios"
+          "text": "Carneiro: o animal da visão de Daniel 8"
         },
         {
           "id": "b",
-          "text": "O tempo corre sem rumo"
+          "text": "Reis: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Reinos se sucedem na história"
+          "text": "Chifres: símbolo de força nos dois versos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "representa os reis da Média e da Pérsia",
-      "feedbackCorrect": "Um carneiro e depois um bode mostram povos que se sucedem.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "reis da Média e da Pérsia",
+      "feedbackCorrect": "Reis aparece nos dois versos: são reinos que se levantam e se sucedem.",
       "feedbackWrong": {
-        "a": "Daniel recebe a visão; quem ele vê são reis e reinos.",
-        "b": "A visão dá uma sequência de reinos, e não um tempo sem rumo."
+        "a": "Carneiro está só em Daniel 8:20. Procure a palavra que está nos dois versos.",
+        "c": "Chifres está só em Daniel 8:20. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quantos povos a explicação nomeia em sequência.",
-      "learningObjective": "Ligar Daniel 8:20 à sucessão de reinos na visão.",
+      "hint": "Conte quantos reis aparecem em cada visão.",
+      "learningObjective": "Ligar os reis de Daniel 8 aos reis de Daniel 7.",
       "evidence": [
-        "Daniel 8:20"
-      ]
+        "Daniel 8:20",
+        "Daniel 7:17"
+      ],
+      "link": {
+        "a": [
+          "carneiro",
+          "dois chifres",
+          "reis"
+        ],
+        "b": [
+          "quatro reis",
+          "levantarão",
+          "terra"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Os reis de Daniel 8 e os reis de Daniel 7 são reinos que se sucedem."
+      }
     },
     {
       "id": "periodo-intertestamentario-cam-periodo-inte-inter-01-imperios-em-cena-01",
@@ -641,7 +659,24 @@
       "evidence": [
         "Daniel 8:21",
         "Daniel 2:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "bode peludo",
+          "chifre grande",
+          "rei da Grécia"
+        ],
+        "b": [
+          "sábios",
+          "dá sabedoria",
+          "estabelece os reis"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "O rei da Grécia surge porque Deus estabelece reis, diz Daniel 2:21."
+      }
     },
     {
       "id": "periodo-intertestamentario-pro-periodo-inte-inter-01-imperios-em-cena-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Daniel 8:21",
         "Daniel 2:44"
-      ]
+      ],
+      "link": {
+        "a": [
+          "bode peludo",
+          "primeiro rei",
+          "chifre grande"
+        ],
+        "b": [
+          "subsistirá para sempre",
+          "Deus do céu",
+          "outro povo"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "O primeiro rei passa, mas o reino de Deus subsistirá para sempre.",
+        "ask": true
+      }
     }
   ]
 }

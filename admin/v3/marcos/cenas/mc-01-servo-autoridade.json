@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Marcos 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que Marcos 1:14 comunica que se liga a este contexto?",
-      "cue": "O que Marcos 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
+      "prompt": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
+      "cue": "Que palavra liga Marcos 1:14 a Mateus 4:12?",
       "verseRef": "Marcos 1:14",
       "passageText": "Depois que João foi preso, Jesus foi para a Galileia, pregando o evangelho de Deus.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Depois que João foi preso, Jesus foi para a Galileia, pregando o evangelho de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus começa a anunciar depois que João é preso."
+        "ref": "Mateus 4:12",
+        "text": "Jesus, ao ouvir que João fora preso, retirou-se para a Galileia;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus começa seu anúncio público"
+          "text": "Evangelho: Jesus prega a boa notícia de Deus"
         },
         {
           "id": "b",
-          "text": "A Galileia dispensa o evangelho"
+          "text": "Preso: João é preso nos dois versos"
         },
         {
           "id": "c",
-          "text": "João continua pregando livre"
+          "text": "Pregando: Jesus começa a pregar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Jesus foi para a Galileia, pregando o evangelho de Deus",
-      "feedbackCorrect": "Depois da prisão de João, Jesus vai à Galileia pregar.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Depois que João foi preso",
+      "feedbackCorrect": "Preso aparece nos dois versos: João é preso, e Jesus começa a pregar.",
       "feedbackWrong": {
-        "b": "É justamente à Galileia que Jesus leva o evangelho.",
-        "c": "João foi preso; quem prega agora é Jesus."
+        "a": "Evangelho está só em Marcos 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Pregando está só em Marcos 1:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem prega e onde, nesse versículo.",
-      "learningObjective": "Ligar Marcos 1:14 ao começo do anúncio de Jesus.",
+      "hint": "Veja o que acontece com João.",
+      "learningObjective": "Ligar a prisão de João ao início do ministério de Jesus.",
       "evidence": [
-        "Marcos 1:14"
-      ]
+        "Marcos 1:14",
+        "Mateus 4:12"
+      ],
+      "link": {
+        "a": [
+          "preso",
+          "pregando",
+          "evangelho de Deus"
+        ],
+        "b": [
+          "preso",
+          "retirou-se",
+          "ouvir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João é preso nos dois versos; a prisão dele abre o caminho de Jesus."
+      }
     },
     {
       "id": "marcos-cam-mc-01-servo-autoridade-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Marcos 1:15",
         "Mateus 4:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "de Deus",
+          "creiam",
+          "tempo está cumprido"
+        ],
+        "b": [
+          "dos céus",
+          "pregar",
+          "dizer"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Marcos diz reino de Deus e Mateus, reino dos céus: é o mesmo reino que se aproxima."
+      }
     },
     {
       "id": "marcos-pro-mc-01-servo-autoridade-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Marcos 1:17",
         "Marcos 10:45"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Venham após mim",
+          "tornarei",
+          "pescadores"
+        ],
+        "b": [
+          "para servir",
+          "muitos",
+          "não veio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Seguir a Jesus é servir, como o Filho do Homem, que veio para servir.",
+        "ask": true
+      }
     }
   ]
 }

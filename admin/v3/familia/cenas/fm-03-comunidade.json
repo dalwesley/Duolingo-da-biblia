@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 6:10 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 6:10 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 6:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
+      "prompt": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
+      "cue": "Que palavra liga Gálatas 6:10 a Efésios 3:15?",
       "verseRef": "Gálatas 6:10",
       "passageText": "Assim, enquanto tivermos a oportunidade, façamos o bem a todos, mas principalmente aos que pertencem à família da fé.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Assim, enquanto tivermos a oportunidade, façamos o bem a todos, mas principalmente aos que pertencem à família da fé."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Fazer o bem alcança todos, com cuidado especial pela família da fé."
+        "ref": "Efésios 3:15",
+        "text": "Do qual toda a família recebe o nome tanto no céu como sobre a terra."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fazer o bem a todos"
+          "text": "Bem: a palavra só está em Gálatas"
         },
         {
           "id": "b",
-          "text": "Fazer o bem por obrigação"
+          "text": "Família: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Fazer o bem só a si"
+          "text": "Nome: a palavra só está em Efésios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "façamos o bem a todos",
-      "feedbackCorrect": "O bem alcança todos, com atenção principal à família da fé.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "à família da fé",
+      "feedbackCorrect": "Família aparece nos dois versos: o bem começa dentro da família de Deus.",
       "feedbackWrong": {
-        "b": "O foco do texto é o alcance do bem, não fazê-lo por obrigação.",
-        "c": "O texto abre o bem para todos, não só para si mesmo."
+        "a": "Bem está só em Gálatas 6:10. Procure a palavra que está nos dois versos.",
+        "c": "Nome está só em Efésios 3:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a quem o bem deve alcançar.",
-      "learningObjective": "Ligar Gálatas 6:10 ao bem feito a todos.",
+      "hint": "Veja a família que Deus forma, no céu e na terra.",
+      "learningObjective": "Ligar o cuidado com a família da fé à família que Deus forma.",
       "evidence": [
-        "Gálatas 6:10"
-      ]
+        "Gálatas 6:10",
+        "Efésios 3:15"
+      ],
+      "link": {
+        "a": [
+          "família",
+          "façamos o bem",
+          "oportunidade"
+        ],
+        "b": [
+          "família",
+          "nome",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gálatas e Efésios falam da família de Deus: o bem começa dentro dela."
+      }
     },
     {
       "id": "familia-cam-fm-03-comunidade-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Gálatas 6:1",
         "Tiago 5:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "restaurá-lo",
+          "brandura",
+          "tentados"
+        ],
+        "b": [
+          "converter um pecador",
+          "cobrirá uma multidão",
+          "da morte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Restaurar quem caiu é o mesmo que converter o pecador do caminho errado."
+      }
     },
     {
       "id": "familia-pro-fm-03-comunidade-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Gálatas 6:2",
         "Romanos 15:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "cargas",
+          "lei de Cristo",
+          "cumprindo"
+        ],
+        "b": [
+          "fraquezas",
+          "somos fortes",
+          "nos agradar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Levar as cargas é suportar as fraquezas dos outros, como a lei de Cristo pede.",
+        "ask": true
+      }
     }
   ]
 }

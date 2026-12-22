@@ -343,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 2:42 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 2:42 comunica que se liga a este contexto?",
-      "cue": "O que Atos 2:42 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
+      "prompt": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
+      "cue": "Que palavra liga Atos 2:42 a 1 Timóteo 4:16?",
       "verseRef": "Atos 2:42–43",
       "passageText": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações. Em cada alma havia temor; e muitos prodígios e sinais eram feitos por intermédio dos apóstolos.",
       "passageA": {
@@ -353,36 +353,54 @@
         "text": "E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Crentes aprendem, partilham a mesa e oram juntos com perseverança."
+        "ref": "1 Timóteo 4:16",
+        "text": "Cuide de si mesmo e da doutrina; persista nesses deveres, pois, fazendo assim, salvará a si mesmo e aos que o ouvem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fé sem ensino nem oração"
+          "text": "Comunhão: só aparece em Atos 2:42"
         },
         {
           "id": "b",
-          "text": "Perseverança na vida comum"
+          "text": "Doutrina: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Encontros raros e isolados"
+          "text": "Deveres: só aparece em 1 Timóteo 4:16"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E perseveravam na doutrina dos apóstolos e na comunhão",
-      "feedbackCorrect": "Perseverar é continuar: ensino, mesa e oração fazem parte da rotina comum.",
+      "evidenceSpan": "perseveravam na doutrina dos apóstolos",
+      "feedbackCorrect": "Doutrina aparece nos dois versos: guardar o ensino com perseverança.",
       "feedbackWrong": {
-        "a": "Ensino e oração estão no centro do versículo.",
-        "c": "Perseverar é o contrário de encontros raros e isolados."
+        "a": "Comunhão está só em Atos 2:42. Procure a palavra que está nos dois versos.",
+        "c": "Deveres está só em 1 Timóteo 4:16. Procure a palavra que está nos dois versos."
       },
-      "hint": "Repare no verbo que abre o versículo.",
-      "learningObjective": "Ligar Atos 2:42 à perseverança na vida comum.",
+      "hint": "Veja o que a igreja guarda com perseverança.",
+      "learningObjective": "Ligar a perseverança no ensino de Atos 2 ao cuidado com a doutrina em 1 Timóteo.",
       "evidence": [
-        "Atos 2:42"
-      ]
+        "Atos 2:42",
+        "1 Timóteo 4:16"
+      ],
+      "link": {
+        "a": [
+          "doutrina",
+          "comunhão",
+          "orações"
+        ],
+        "b": [
+          "doutrina",
+          "persista",
+          "deveres"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Doutrina aparece nos dois: o ensino é guardado com perseverança, na igreja."
+      }
     },
     {
       "id": "eclesiologia-cam-ec-02-reuniao-01",
@@ -636,7 +654,24 @@
       "evidence": [
         "Atos 2:42",
         "Hebreus 10:25"
-      ]
+      ],
+      "link": {
+        "a": [
+          "comunhão",
+          "apóstolos",
+          "orações"
+        ],
+        "b": [
+          "reunir",
+          "exortemo-nos",
+          "Dia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Comunhão e reunir-se são a mesma vida junta, que Hebreus pede não abandonar."
+      }
     },
     {
       "id": "eclesiologia-pro-ec-02-reuniao-01",
@@ -890,7 +925,25 @@
       "evidence": [
         "Atos 2:44",
         "Atos 4:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "em comum",
+          "criam",
+          "estavam juntos"
+        ],
+        "b": [
+          "exclusivamente sua",
+          "considerava",
+          "coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tudo em comum é o contrário de nada exclusivamente sua; a partilha une o grupo.",
+        "ask": true
+      }
     }
   ]
 }

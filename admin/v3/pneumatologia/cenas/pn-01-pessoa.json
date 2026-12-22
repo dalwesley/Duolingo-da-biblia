@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 5:4 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 5:4 comunica que se liga a este contexto?",
-      "cue": "O que Atos 5:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 5:4 a Salmos 139:23?",
+      "prompt": "Que palavra liga Atos 5:4 a Salmos 139:23?",
+      "cue": "Que palavra liga Atos 5:4 a Salmos 139:23?",
       "verseRef": "Atos 5:4",
       "passageText": "Não estava ela em seu poder após a venda? E, ao ser vendida, não estaria à sua disposição? Por que você concebeu esse desígnio em seu coração? Você não mentiu aos homens, mas a Deus.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Não estava ela em seu poder após a venda? E, ao ser vendida, não estaria à sua disposição? Por que você concebeu esse desígnio em seu coração? Você não mentiu aos homens, mas a Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Pedro confronta Ananias por enganar a igreja com uma oferta parcial."
+        "ref": "Salmos 139:23",
+        "text": "Sonda-me, ó Deus, e conhece o meu coração; prova-me e conhece os meus pensamentos;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Mentira ao Espírito atinge Deus"
+          "text": "Coração: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus não vê o coração"
+          "text": "Poder: aparece só em Atos 5:4"
         },
         {
           "id": "c",
-          "text": "Ananias mentiu só aos homens"
+          "text": "Mentira: aparece só em Atos 5:4"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Você não mentiu aos homens, mas a Deus",
-      "feedbackCorrect": "Para Pedro, mentir ao Espírito é mentir ao próprio Deus.",
+      "evidenceSpan": "em seu coração",
+      "feedbackCorrect": "Coração aparece nos dois versos: Deus vê o que está dentro da pessoa.",
       "feedbackWrong": {
-        "b": "Pedro expõe o que estava escondido no coração dele.",
-        "c": "Pedro diz exatamente o contrário no fim do versículo."
+        "b": "Poder está só em Atos 5:4. Procure a palavra que está nos dois versos.",
+        "c": "Mentira está só em Atos 5:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare os dois destinos da mentira no versículo.",
-      "learningObjective": "Ligar Atos 5:4 à ideia de que mentir ao Espírito é mentir a Deus.",
+      "hint": "Veja onde Ananias concebeu o plano.",
+      "learningObjective": "Ligar o plano escondido no coração à busca de Deus.",
       "evidence": [
-        "Atos 5:4"
-      ]
+        "Atos 5:4",
+        "Salmos 139:23"
+      ],
+      "link": {
+        "a": [
+          "coração",
+          "mentiu aos homens",
+          "em seu poder"
+        ],
+        "b": [
+          "coração",
+          "conhece",
+          "pensamentos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus conhece o coração, e Pedro mostra que nada ficou escondido no de Ananias."
+      }
     },
     {
       "id": "pneumatologia-cam-pn-01-pessoa-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Atos 5:3",
         "João 14:26"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Espírito Santo",
+          "Satanás",
+          "coração"
+        ],
+        "b": [
+          "o Consolador",
+          "vos lembrará",
+          "todas as coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Consolador de João 14 é o Espírito Santo de Atos 5: a mesma pessoa, com outro nome."
+      }
     },
     {
       "id": "pneumatologia-pro-pn-01-pessoa-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Atos 5:4",
         "Mateus 28:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "a Deus",
+          "em seu poder",
+          "em seu coração"
+        ],
+        "b": [
+          "Espírito Santo",
+          "batizando-os",
+          "todas as nações"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Atos chama de Deus a quem se mente; Mateus põe o Espírito Santo com o Pai e o Filho.",
+        "ask": true
+      }
     }
   ]
 }

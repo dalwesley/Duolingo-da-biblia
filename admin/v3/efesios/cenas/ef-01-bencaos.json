@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
+      "prompt": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
+      "cue": "Que palavra liga Efésios 1:3 a Gênesis 12:2?",
       "verseRef": "Efésios 1:3",
       "passageText": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos tem abençoado com toda sorte de bênção espiritual nas regiões celestiais em Cristo.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos tem abençoado com toda sorte de bênção espiritual nas regiões celestiais em Cristo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus já nos deu em Cristo tudo o que importa para a vida com ele."
+        "ref": "Gênesis 12:2",
+        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Toda bênção em Cristo"
+          "text": "Celestiais: só aparece em Efésios 1:3"
         },
         {
           "id": "b",
-          "text": "Bênçãos só no futuro"
+          "text": "Bênção: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Bênçãos por nosso mérito"
+          "text": "Nação: só aparece em Gênesis 12:2"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "nos tem abençoado com toda sorte de bênção espiritual",
-      "feedbackCorrect": "Paulo diz que Deus já nos abençoou com toda bênção em Cristo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "bênção espiritual",
+      "feedbackCorrect": "Bênção aparece nos dois versos: Deus abençoa em Cristo, e Abraão é feito bênção.",
       "feedbackWrong": {
-        "b": "O verbo está no passado, Deus já nos abençoou em Cristo.",
-        "c": "A bênção é dada em Cristo, não comprada por nosso mérito."
+        "a": "Celestiais está só em Efésios 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Nação está só em Gênesis 12:2. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja com o que Deus já nos abençoou.",
-      "learningObjective": "Ligar Efésios 1:3 à bênção completa dada em Cristo.",
+      "hint": "Veja o que Deus faz com quem ele abençoa.",
+      "learningObjective": "Ligar a bênção espiritual de Efésios à bênção prometida a Abraão.",
       "evidence": [
-        "Efésios 1:3"
-      ]
+        "Efésios 1:3",
+        "Gênesis 12:2"
+      ],
+      "link": {
+        "a": [
+          "bênção",
+          "toda sorte",
+          "celestiais"
+        ],
+        "b": [
+          "bênção",
+          "grande nação",
+          "nome"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Bênção aparece nos dois: Deus abençoa em Cristo, e Abraão é feito bênção."
+      }
     },
     {
       "id": "efesios-cam-ef-01-bencaos-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Efésios 1:7",
         "Colossenses 1:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "redenção",
+          "sangue",
+          "riqueza"
+        ],
+        "b": [
+          "remissão",
+          "temos",
+          "Em quem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Redenção e remissão dizem a mesma libertação: perdão pago pelo sangue de Cristo."
+      }
     },
     {
       "id": "efesios-pro-ef-01-bencaos-01",
@@ -911,7 +946,25 @@
       "evidence": [
         "Efésios 1:5",
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "adoção",
+          "predestinou",
+          "vontade"
+        ],
+        "b": [
+          "clamamos",
+          "voltarem a viver",
+          "medo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A adoção de Efésios se vê no clamor de Romanos: quem é filho clama Pai.",
+        "ask": true
+      }
     }
   ]
 }

@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Timóteo 2:3 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Timóteo 2:3 comunica que se liga a este contexto?",
-      "cue": "O que 2 Timóteo 2:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Timóteo 2:3 a 2 Timóteo 1:8?",
+      "prompt": "Que palavra liga 2 Timóteo 2:3 a 2 Timóteo 1:8?",
+      "cue": "Que palavra liga 2 Timóteo 2:3 a 2 Timóteo 1:8?",
       "verseRef": "2 Timóteo 2:3",
       "passageText": "Participa, portanto, das aflições como um bom soldado de Cristo Jesus.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Participa, portanto, das aflições como um bom soldado de Cristo Jesus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Seguir a Cristo também envolve enfrentar dificuldades."
+        "ref": "2 Timóteo 1:8",
+        "text": "Portanto, não te envergonhes do testemunho de nosso Senhor, nem de mim, que sou seu prisioneiro; ao contrário, participa comigo das aflições do evangelho, segundo o poder de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fugir de toda dificuldade"
+          "text": "Soldado: Paulo chama Timóteo de soldado, só em 2:3"
         },
         {
           "id": "b",
-          "text": "Servir só quando é fácil"
+          "text": "Aflições: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Sofrer como bom soldado"
+          "text": "Testemunho: Timóteo deve dar testemunho, só em 1:8"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Participa, portanto, das aflições como um bom soldado",
-      "feedbackCorrect": "Paulo não esconde o custo: o discípulo partilha das aflições.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Participa, portanto, das aflições",
+      "feedbackCorrect": "Aflições aparece nos dois versos: seguir Jesus é participar do sofrimento pelo evangelho.",
       "feedbackWrong": {
-        "a": "O texto manda participar das aflições, não fugir delas.",
-        "b": "O bom soldado continua fiel também no tempo difícil."
+        "a": "Soldado está só em 2 Timóteo 2:3. Procure a palavra que aparece nos dois versos.",
+        "c": "Testemunho está só em 2 Timóteo 1:8. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja o que o soldado aceita partilhar.",
-      "learningObjective": "Ligar 2 Timóteo 2:3 ao custo do discipulado.",
+      "hint": "Veja o que o discípulo precisa suportar.",
+      "learningObjective": "Ligar o chamado a sofrer com Cristo à participação nas aflições do evangelho.",
       "evidence": [
-        "2 Timóteo 2:3"
-      ]
+        "2 Timóteo 2:3",
+        "2 Timóteo 1:8"
+      ],
+      "link": {
+        "a": [
+          "aflições",
+          "bom soldado",
+          "Cristo Jesus"
+        ],
+        "b": [
+          "aflições",
+          "testemunho",
+          "poder de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As aflições são a mesma coisa nos dois textos: sofrer pelo evangelho faz parte de seguir a Cristo."
+      }
     },
     {
       "id": "missao-cam-ms-03-discipular-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "2 Timóteo 2:2",
         "Mateus 28:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "instruir a outros",
+          "homens fiéis",
+          "muitas testemunhas"
+        ],
+        "b": [
+          "Ensinando-os",
+          "vos ordenei",
+          "estou convosco"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo manda confiar o ensino a outros, e Jesus manda ensinar tudo o que ele ordenou."
+      }
     },
     {
       "id": "missao-pro-ms-03-discipular-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "2 Timóteo 2:2",
         "1 Coríntios 3:6–7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "instruir a outros",
+          "muitas testemunhas",
+          "ouviste"
+        ],
+        "b": [
+          "Apolo regou",
+          "Deus",
+          "concede"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Instruir outros é como regar: quem ensina serve, mas o crescimento é dado por Deus.",
+        "ask": true
+      }
     }
   ]
 }

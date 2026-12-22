@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Tito 2:14 comunica que se liga a este contexto?",
-      "prompt": "O que Tito 2:14 comunica que se liga a este contexto?",
-      "cue": "O que Tito 2:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Tito 2:14 a Efésios 2:10?",
+      "prompt": "Que palavra liga Tito 2:14 a Efésios 2:10?",
+      "cue": "Que palavra liga Tito 2:14 a Efésios 2:10?",
       "verseRef": "Tito 2:14",
       "passageText": "Ele se entregou por nós, a fim de nos redimir de toda a iniquidade e purificar para si mesmo um povo exclusivo, fervoroso em boas obras.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Ele se entregou por nós, a fim de nos redimir de toda a iniquidade e purificar para si mesmo um povo exclusivo, fervoroso em boas obras."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Cristo formou um povo marcado pelo zelo em fazer o bem."
+        "ref": "Efésios 2:10",
+        "text": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo fervoroso em boas obras"
+          "text": "Iniquidade: o pecado que Cristo perdoa"
         },
         {
           "id": "b",
-          "text": "Povo parado sem fazer nada"
+          "text": "Boas obras: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "Povo salvo pelas próprias obras"
+          "text": "Cristo: o Senhor que forma o povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fervoroso em boas obras",
-      "feedbackCorrect": "O povo purificado por Cristo é reconhecido pelo fervor em boas obras.",
+      "feedbackCorrect": "Boas obras aparece nos dois versos: é o que o povo de Deus faz.",
       "feedbackWrong": {
-        "b": "O povo de Cristo é fervoroso, não parado.",
-        "c": "Cristo se entregou pelo povo; as obras são fruto, não preço."
+        "a": "Iniquidade está só em Tito 2:14. Procure a expressão que está nos dois versos.",
+        "c": "Cristo está só em Efésios 2:10. Procure a expressão que está nos dois versos."
       },
-      "hint": "Veja o fim do versículo.",
-      "learningObjective": "Ligar Tito 2:14 ao zelo do povo de Cristo.",
+      "hint": "Veja o que o povo fervoroso faz.",
+      "learningObjective": "Ligar o povo fervoroso em boas obras de Tito às boas obras de Efésios.",
       "evidence": [
-        "Tito 2:14"
-      ]
+        "Tito 2:14",
+        "Efésios 2:10"
+      ],
+      "link": {
+        "a": [
+          "boas obras",
+          "toda a iniquidade",
+          "fervoroso"
+        ],
+        "b": [
+          "boas obras",
+          "Cristo Jesus",
+          "preparou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Boas obras são o que Deus preparou para o povo que Cristo forma."
+      }
     },
     {
       "id": "tito-cam-tt-02-graca-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Tito 2:11",
         "Efésios 2:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todos os homens",
+          "salvadora",
+          "graça de Deus"
+        ],
+        "b": [
+          "é um dom",
+          "fé",
+          "isto não vem"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A graça de Deus que salva é, em Efésios, um dom: não vem de nós."
+      }
     },
     {
       "id": "tito-pro-tt-02-graca-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Tito 2:14",
         "1 Pedro 2:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "para si mesmo",
+          "toda a iniquidade",
+          "boas obras"
+        ],
+        "b": [
+          "propriedade",
+          "sacerdócio real",
+          "nação santa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser um povo para si mesmo é pertencer a Deus, como diz Pedro.",
+        "ask": true
+      }
     }
   ]
 }

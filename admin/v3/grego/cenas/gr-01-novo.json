@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-      "cue": "O que João 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 1:14 a Hebreus 1:3?",
+      "prompt": "Que palavra liga João 1:14 a Hebreus 1:3?",
+      "cue": "Que palavra liga João 1:14 a Hebreus 1:3?",
       "verseRef": "João 1:14",
       "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Verbo não ficou distante, mas veio habitar entre as pessoas."
+        "ref": "Hebreus 1:3",
+        "text": "Ele é o resplendor da sua glória e a expressão exata do seu Ser, sustentando todas as coisas pela palavra do seu poder, depois de ter feito a purificação dos pecados, assentou-se à direita da Majestade, nas alturas."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Verbo habita entre nós"
+          "text": "Carne: o Verbo se fez carne em João"
         },
         {
           "id": "b",
-          "text": "Um Deus distante do povo"
+          "text": "Glória: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "A lei dada por Moisés"
+          "text": "Assentou: o Filho se assenta à direita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "habitou entre nós",
-      "feedbackCorrect": "O Verbo se fez carne e habitou entre nós, não longe de nós.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "vimos a sua glória",
+      "feedbackCorrect": "Glória aparece nos dois versos: o Verbo mostra a glória de Deus, e o Filho é o resplendor dessa glória.",
       "feedbackWrong": {
-        "b": "O texto mostra proximidade, não distância.",
-        "c": "A lei por Moisés aparece em João 1:17, não neste versículo."
+        "a": "Carne está só em João 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Assentou está só em Hebreus 1:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde o Verbo habitou.",
-      "learningObjective": "Ligar João 1:14 à presença do Verbo entre nós.",
+      "hint": "Veja o que os discípulos viram no Verbo.",
+      "learningObjective": "Ligar a glória do Verbo à glória do Filho em Hebreus.",
       "evidence": [
-        "João 1:14"
-      ]
+        "João 1:14",
+        "Hebreus 1:3"
+      ],
+      "link": {
+        "a": [
+          "glória",
+          "carne",
+          "graça"
+        ],
+        "b": [
+          "glória",
+          "assentou-se",
+          "purificação dos pecados"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A glória que os discípulos viram no Verbo é a glória do Filho, o resplendor de Deus."
+      }
     },
     {
       "id": "grego-cam-gr-01-novo-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "João 1:12",
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "filhos de Deus",
+          "poder",
+          "creem"
+        ],
+        "b": [
+          "espírito de adoção",
+          "Aba, Pai",
+          "clamamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem recebe Cristo vira filho de Deus, e o espírito de adoção confirma isso."
+      }
     },
     {
       "id": "grego-pro-gr-01-novo-01",
@@ -909,7 +944,25 @@
       "evidence": [
         "João 1:14",
         "João 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se fez carne",
+          "graça",
+          "verdade"
+        ],
+        "b": [
+          "era Deus",
+          "No princípio",
+          "estava com"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Verbo que era Deus se fez carne: o eterno entrou na nossa história.",
+        "ask": true
+      }
     }
   ]
 }

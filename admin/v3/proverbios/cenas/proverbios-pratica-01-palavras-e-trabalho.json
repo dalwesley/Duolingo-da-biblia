@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Provérbios 10:19 comunica que se liga a este contexto?",
-      "prompt": "O que Provérbios 10:19 comunica que se liga a este contexto?",
-      "cue": "O que Provérbios 10:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
+      "prompt": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
+      "cue": "Que palavra liga Provérbios 10:19 a Salmos 141:3?",
       "verseRef": "Provérbios 10:19",
       "passageText": "Quando há muita fala, não faltam transgressões, mas quem modera os lábios é prudente.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "Quando há muita fala, não faltam transgressões, mas quem modera os lábios é prudente."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Falar sem freio abre espaço para pecar; medir as palavras protege a vida."
+        "ref": "Salmos 141:3",
+        "text": "Senhor, estabelece uma guarda à minha boca; vigia a porta dos meus lábios."
       },
       "options": [
         {
           "id": "a",
-          "text": "Calúnia alimenta quem ouve"
+          "text": "Lábios: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Falar muito evita pecar"
+          "text": "Fala: aparece só em Provérbios 10:19"
         },
         {
           "id": "c",
-          "text": "Moderar a boca é prudência"
+          "text": "Transgressões: aparece só em Provérbios 10:19"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quem modera os lábios é prudente",
-      "feedbackCorrect": "A prudência aparece justamente em pôr freio na fala.",
+      "feedbackCorrect": "Lábios aparece nos dois versos: guardar a boca é guardar os lábios.",
       "feedbackWrong": {
-        "a": "Calúnia é marca do insensato, não alimento para ninguém (10:18).",
-        "b": "O texto diz o contrário: muita fala traz transgressões."
+        "b": "Fala está só em Provérbios 10:19. Procure a palavra que está nos dois versos.",
+        "c": "Transgressões está só em Provérbios 10:19. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o nome dado a quem mede a fala.",
-      "learningObjective": "Ligar Provérbios 10:19 à prudência na fala.",
+      "hint": "Veja a parte do corpo que modera as palavras.",
+      "learningObjective": "Ligar o cuidado com a fala à oração por uma guarda na boca.",
       "evidence": [
-        "Provérbios 10:19"
-      ]
+        "Provérbios 10:19",
+        "Salmos 141:3"
+      ],
+      "link": {
+        "a": [
+          "lábios",
+          "transgressões",
+          "não faltam"
+        ],
+        "b": [
+          "lábios",
+          "vigia a porta",
+          "estabelece uma guarda"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos pedem cuidado com os lábios, que guardam a boca contra o erro."
+      }
     },
     {
       "id": "proverbios-cam-proverbios-pratica-01-palavras-e-trabalho-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Provérbios 10:19",
         "Tiago 1:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "modera os lábios",
+          "transgressões",
+          "não faltam"
+        ],
+        "b": [
+          "tardio para falar",
+          "pronto para ouvir",
+          "para se irar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem modera a boca é tardio para falar, como ensina Tiago: ouvir primeiro."
+      }
     },
     {
       "id": "proverbios-pro-proverbios-pratica-01-palavras-e-trabalho-01",
@@ -920,7 +955,25 @@
       "evidence": [
         "Provérbios 10:21",
         "Efésios 4:29"
-      ]
+      ],
+      "link": {
+        "a": [
+          "apascentam",
+          "perecem",
+          "falta de senso"
+        ],
+        "b": [
+          "útil para edificação",
+          "transmita graça",
+          "palavra torpe"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os lábios do justo apascentam muitos; a palavra útil para edificação faz o mesmo.",
+        "ask": true
+      }
     }
   ]
 }

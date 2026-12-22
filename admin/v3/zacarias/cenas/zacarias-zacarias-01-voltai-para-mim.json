@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Zacarias 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Zacarias 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Zacarias 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Zacarias 1:3 a Ageu 1:5?",
+      "prompt": "Que palavra liga Zacarias 1:3 a Ageu 1:5?",
+      "cue": "Que palavra liga Zacarias 1:3 a Ageu 1:5?",
       "verseRef": "Zacarias 1:3",
       "passageText": "Portanto, diga-lhes: Assim diz o Senhor dos Exércitos: Tornai-vos para mim, diz o Senhor dos Exércitos, e eu me tornarei a vocês, diz o Senhor dos Exércitos.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "Portanto, diga-lhes: Assim diz o Senhor dos Exércitos: Tornai-vos para mim, diz o Senhor dos Exércitos, e eu me tornarei a vocês, diz o Senhor dos Exércitos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus promete aproximar-se de quem se volta para ele."
+        "ref": "Ageu 1:5",
+        "text": "Agora, pois, assim diz o Senhor dos Exércitos: Considerai os vossos caminhos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Voltar traz Deus para perto"
+          "text": "Tornar: Deus se torna a vocês nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus se afasta do povo"
+          "text": "Senhor dos Exércitos: o mesmo título nos dois versos"
         },
         {
           "id": "c",
-          "text": "O povo volta sozinho"
+          "text": "Caminhos: o jeito de viver do povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "e eu me tornarei a vocês",
-      "feedbackCorrect": "A volta do povo encontra a promessa de Deus voltar-se para ele.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Assim diz o Senhor dos Exércitos",
+      "feedbackCorrect": "Senhor dos Exércitos aparece nos dois versos: é o mesmo título de Deus.",
       "feedbackWrong": {
-        "b": "A promessa é o contrário: Deus se torna para o povo.",
-        "c": "O povo não fica sozinho; Deus promete voltar-se para ele."
+        "a": "Tornar está só em Zacarias 1:3. Procure o título que está nos dois versos.",
+        "c": "Caminhos está só em Ageu 1:5. Procure o título que está nos dois versos."
       },
-      "hint": "Veja a promessa que segue o chamado.",
-      "learningObjective": "Ligar o chamado de 1:3 à promessa de proximidade de Deus.",
+      "hint": "Veja quem fala nas duas mensagens.",
+      "learningObjective": "Ligar a fala do Senhor dos Exércitos em Zacarias à mesma fala em Ageu.",
       "evidence": [
-        "Zacarias 1:3"
-      ]
+        "Zacarias 1:3",
+        "Ageu 1:5"
+      ],
+      "link": {
+        "a": [
+          "Senhor dos Exércitos",
+          "me tornarei",
+          "diga-lhes"
+        ],
+        "b": [
+          "Senhor dos Exércitos",
+          "Considerai",
+          "vossos caminhos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Senhor dos Exércitos chama o povo a voltar, e Ageu o chama a olhar os caminhos."
+      }
     },
     {
       "id": "zacarias-cam-zacarias-zacarias-01-voltai-para-mim-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "Zacarias 9:12",
         "Malaquias 3:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Voltem-se",
+          "presos de esperança",
+          "em dobro"
+        ],
+        "b": [
+          "Retornem para mim",
+          "Senhor dos Exércitos",
+          "obedeceram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Voltar para Deus é retornar a ele, e Deus responde a quem retorna."
+      }
     },
     {
       "id": "zacarias-pro-zacarias-zacarias-01-voltai-para-mim-01",
@@ -904,7 +939,25 @@
       "evidence": [
         "Zacarias 1:3",
         "Isaías 55:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "me tornarei",
+          "diga-lhes",
+          "Senhor dos Exércitos"
+        ],
+        "b": [
+          "se compadecerá",
+          "o perverso",
+          "seus pensamentos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus se volta para quem volta, e tem compaixão, como diz Isaías.",
+        "ask": true
+      }
     }
   ]
 }

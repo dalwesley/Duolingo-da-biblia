@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 João 4:8 comunica que se liga a este contexto?",
-      "prompt": "O que 1 João 4:8 comunica que se liga a este contexto?",
-      "cue": "O que 1 João 4:8 comunica que se liga a este contexto?",
+      "question": "Que frase liga 1 João 4:8 a 1 João 4:16?",
+      "prompt": "Que frase liga 1 João 4:8 a 1 João 4:16?",
+      "cue": "Que frase liga 1 João 4:8 a 1 João 4:16?",
       "verseRef": "1 João 4:8",
       "passageText": "Aquele que não ama não conhece a Deus, pois Deus é amor.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "Aquele que não ama não conhece a Deus, pois Deus é amor."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus é a fonte de todo amor verdadeiro."
+        "ref": "1 João 4:16",
+        "text": "Nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor; e aquele que permanece no amor permanece em Deus, e Deus nele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus é a fonte do amor"
+          "text": "Não ama: aparece só em 1 João 4:8"
         },
         {
           "id": "b",
-          "text": "Amor nasce do esforço humano"
+          "text": "Deus é amor: frase presente nos dois versos"
         },
         {
           "id": "c",
-          "text": "Conhecer dispensa amar"
+          "text": "Permanece: aparece só em 1 João 4:16"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "pois Deus é amor",
-      "feedbackCorrect": "Se Deus é assim, todo amor verdadeiro começa nele.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deus é amor",
+      "feedbackCorrect": "Deus é amor aparece nos dois versos: quem conhece a Deus vive nesse amor.",
       "feedbackWrong": {
-        "b": "A fonte apontada é Deus, não o esforço humano.",
-        "c": "Quem não ama, diz o texto, não conhece a Deus."
+        "a": "Não ama está só em 1 João 4:8. Procure a frase que está nos dois versos.",
+        "c": "Permanece está só em 1 João 4:16. Procure a frase que está nos dois versos."
       },
-      "hint": "Veja o que o versículo afirma sobre Deus.",
-      "learningObjective": "Ligar 1 João 4:8 à fonte do amor.",
+      "hint": "Procure a palavra que define Deus nos dois versos.",
+      "learningObjective": "Ligar a frase Deus é amor ao amor que vem dele.",
       "evidence": [
-        "1 João 4:8"
-      ]
+        "1 João 4:8",
+        "1 João 4:16"
+      ],
+      "link": {
+        "a": [
+          "Deus é amor",
+          "não ama",
+          "conhece"
+        ],
+        "b": [
+          "Deus é amor",
+          "cremos",
+          "permanece"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A frase Deus é amor se repete nos dois versos: é a base de conhecer e permanecer."
+      }
     },
     {
       "id": "cartas-joao-cam-cj-02-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "1 João 4:10",
         "João 3:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "enviou",
+          "propiciação",
+          "consiste"
+        ],
+        "b": [
+          "deu",
+          "vida eterna",
+          "não pereça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Enviar o Filho e dar o Filho são o mesmo gesto de amor de Deus pelo mundo."
+      }
     },
     {
       "id": "cartas-joao-pro-cj-02-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "1 João 4:7",
         "Romanos 5:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "amemo-nos",
+          "nascido de Deus",
+          "conhece"
+        ],
+        "b": [
+          "morrido por nós",
+          "demonstra",
+          "pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amamos porque Cristo morreu por nós: o amor se prova na cruz.",
+        "ask": true
+      }
     }
   ]
 }

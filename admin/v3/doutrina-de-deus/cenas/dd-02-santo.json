@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Isaías 6:3 comunica que se liga a este contexto?",
-      "prompt": "O que Isaías 6:3 comunica que se liga a este contexto?",
-      "cue": "O que Isaías 6:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Isaías 6:3 a Salmos 99:9?",
+      "prompt": "Que palavra liga Isaías 6:3 a Salmos 99:9?",
+      "cue": "Que palavra liga Isaías 6:3 a Salmos 99:9?",
       "verseRef": "Isaías 6:3",
       "passageText": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E proclamavam uns aos outros, dizendo: Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está repleta da sua glória."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "No templo, seres celestiais proclamam quem Deus é."
+        "ref": "Salmos 99:9",
+        "text": "Exaltai ao Senhor, nosso Deus, e prostrai-vos diante do seu monte santo, pois santo é o Senhor, nosso Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "O templo está vazio e silencioso"
+          "text": "Glória: só aparece em Isaías 6:3"
         },
         {
           "id": "b",
-          "text": "Deus é santo e glorioso"
+          "text": "Santo: o Senhor é santo nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus é comum e sem glória"
+          "text": "Monte: só aparece em Salmos 99:9"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
-      "feedbackCorrect": "O clamor dos serafins apresenta um Deus santo, cuja glória enche a terra.",
+      "evidenceSpan": "santo é o SENHOR dos Exércitos",
+      "feedbackCorrect": "Santo aparece nos dois versos: o Senhor é santo, e o povo se prostra diante dele.",
       "feedbackWrong": {
-        "a": "O templo está cheio de vozes, fumaça e presença.",
-        "c": "A proclamação repetida mostra o contrário: ele é três vezes santo."
+        "a": "Glória está só em Isaías 6:3. Procure a palavra que está nos dois versos.",
+        "c": "Monte está só em Salmos 99:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que os serafins repetem sobre o Senhor.",
-      "learningObjective": "Ligar Isaías 6:3 à santidade e glória de Deus.",
+      "hint": "Veja como o Senhor é descrito nos dois versos.",
+      "learningObjective": "Ligar a santidade do Senhor cantada em Isaías e no salmo.",
       "evidence": [
-        "Isaías 6:3"
-      ]
+        "Isaías 6:3",
+        "Salmos 99:9"
+      ],
+      "link": {
+        "a": [
+          "Santo",
+          "glória",
+          "proclamavam"
+        ],
+        "b": [
+          "santo",
+          "prostrai-vos",
+          "monte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos chamam o Senhor de santo: é o mesmo Deus santo."
+      }
     },
     {
       "id": "doutrina-de-deus-cam-dd-02-santo-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Isaías 6:3",
         "Apocalipse 4:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "uns aos outros",
+          "toda a terra",
+          "glória"
+        ],
+        "b": [
+          "proclamando",
+          "seis asas",
+          "noite"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nos dois versos, seres proclamam em voz alta a mesma santidade de Deus."
+      }
     },
     {
       "id": "doutrina-de-deus-pro-dd-02-santo-01",
@@ -912,7 +947,25 @@
       "evidence": [
         "Isaías 6:3",
         "1 Pedro 1:16"
-      ]
+      ],
+      "link": {
+        "a": [
+          "SENHOR dos Exércitos",
+          "toda a terra",
+          "glória"
+        ],
+        "b": [
+          "pois eu sou",
+          "Sede",
+          "santos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem é santo pede que o povo seja santo; o motivo é a santidade do Senhor.",
+        "ask": true
+      }
     }
   ]
 }

@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Ageu 1:4 comunica que se liga a este contexto?",
-      "prompt": "O que Ageu 1:4 comunica que se liga a este contexto?",
-      "cue": "O que Ageu 1:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
+      "prompt": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
+      "cue": "Que palavra liga Ageu 1:4 a Gênesis 28:17?",
       "verseRef": "Ageu 1:3–4",
       "passageText": "Veio, portanto, a palavra do Senhor por meio do profeta Ageu dizendo É tempo de vocês habitar em casas apaineladas, enquanto esta casa permanece em ruínas?",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "É tempo de vocês habitar em casas apaineladas, enquanto esta casa permanece em ruínas?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O povo cuidava das próprias casas e adiava a casa do Senhor."
+        "ref": "Gênesis 28:17",
+        "text": "E, temendo, disse: Quão temível é este lugar! Este não é outro senão a Casa de Deus; este é o portal dos céus."
       },
       "options": [
         {
           "id": "a",
-          "text": "O templo já reconstruído"
+          "text": "Habitar: o povo queria morar em casas bonitas"
         },
         {
           "id": "b",
-          "text": "A casa de Deus primeiro"
+          "text": "Ruínas: a casa de Deus estava destruída"
         },
         {
           "id": "c",
-          "text": "Prioridade dada à própria casa"
+          "text": "Casa: a mesma palavra, a casa de Deus"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "habitar em casas apaineladas, enquanto esta casa permanece em ruínas",
-      "feedbackCorrect": "O povo já tinha cuidado de si, mas deixava a casa do Senhor para depois.",
+      "evidenceSpan": "enquanto esta casa permanece em ruínas",
+      "feedbackCorrect": "Casa aparece nos dois textos: a casa do Senhor em ruínas e a Casa de Deus.",
       "feedbackWrong": {
-        "a": "A casa do Senhor ainda estava em ruínas.",
-        "b": "Era o contrário: a própria casa vinha primeiro."
+        "a": "Habitar está só em Ageu 1:4. Procure a palavra que está nos dois textos.",
+        "b": "Ruínas está só em Ageu 1:4. Procure a palavra que está nos dois textos."
       },
-      "hint": "Compare quem já tinha casa pronta.",
-      "learningObjective": "Ligar Ageu 1:4 à prioridade dada à própria casa.",
+      "hint": "Veja de qual casa cada texto fala.",
+      "learningObjective": "Ligar a casa do Senhor em ruínas à Casa de Deus.",
       "evidence": [
-        "Ageu 1:4"
-      ]
+        "Ageu 1:4",
+        "Gênesis 28:17"
+      ],
+      "link": {
+        "a": [
+          "esta casa",
+          "ruínas",
+          "habitar"
+        ],
+        "b": [
+          "Casa de Deus",
+          "temível",
+          "portal dos céus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ageu 1:4 fala da casa do Senhor em ruínas; Gênesis 28:17 chama o lugar de Casa de Deus."
+      }
     },
     {
       "id": "ageu-cam-ageu-ageu-01-casas-forradas-templ-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Ageu 1:8",
         "Mateus 6:33"
-      ]
+      ],
+      "link": {
+        "a": [
+          "construam a casa",
+          "tragam madeira",
+          "dela me agradarei"
+        ],
+        "b": [
+          "reino de Deus",
+          "justiça",
+          "serão acrescentadas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Construir a casa de Deus é buscar primeiro o reino de Deus: a mesma prioridade."
+      }
     },
     {
       "id": "ageu-pro-ageu-ageu-01-casas-forradas-templ-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Ageu 1:8",
         "Salmos 127:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "construam a casa",
+          "tragam madeira",
+          "dela me agradarei"
+        ],
+        "b": [
+          "Senhor não edificar",
+          "guardar a cidade",
+          "sentinela"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ageu manda construir; o Salmo diz que, sem o Senhor edificar, a obra é vã.",
+        "ask": true
+      }
     }
   ]
 }

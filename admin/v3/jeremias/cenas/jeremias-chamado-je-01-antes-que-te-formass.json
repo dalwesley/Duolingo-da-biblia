@@ -357,9 +357,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Jeremias 1:5 comunica que se liga a este contexto?",
-      "prompt": "O que Jeremias 1:5 comunica que se liga a este contexto?",
-      "cue": "O que Jeremias 1:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
+      "prompt": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
+      "cue": "Que palavra liga Jeremias 1:5 a Salmos 139:13?",
       "verseRef": "Jeremias 1:4–5",
       "passageText": "Veio a mim, portanto, a palavra do SENHOR, dizendo: Antes que eu te formasse no ventre, eu te conheci, e antes que saísses da madre, te consagrei e te constituí profeta às nações.",
       "passageA": {
@@ -367,36 +367,54 @@
         "text": "Antes que eu te formasse no ventre, eu te conheci, e antes que saísses da madre, te consagrei e te constituí profeta às nações."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O chamado de Jeremias começa antes do seu nascimento."
+        "ref": "Salmos 139:13",
+        "text": "Pois tu formaste o meu interior, teceste-me no ventre da minha mãe."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só adultos podem servir"
+          "text": "Conheci: Deus conhece antes do nascimento"
         },
         {
           "id": "b",
-          "text": "Jeremias escolhe ser profeta"
+          "text": "Formasse: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus chama antes do nascimento"
+          "text": "Profeta: Jeremias é chamado profeta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Antes que eu te formasse no ventre, eu te conheci",
-      "feedbackCorrect": "Deus conhece e consagra Jeremias antes que ele nasça ou fale.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Antes que eu te formasse no ventre",
+      "feedbackCorrect": "Formasse e formaste têm a mesma raiz: Deus forma a pessoa antes do nascimento.",
       "feedbackWrong": {
-        "a": "O próprio Jeremias se diz criança, e mesmo assim é enviado.",
-        "b": "Quem constitui Jeremias é Deus, não ele mesmo."
+        "a": "Conheci está só em Jeremias 1:5. Procure a palavra que aparece nos dois versos.",
+        "c": "Profeta está só em Jeremias 1:5. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja quem age antes de Jeremias nascer.",
-      "learningObjective": "Ligar Jeremias 1:5 à iniciativa de Deus no chamado.",
+      "hint": "Veja quem formou a pessoa antes de nascer.",
+      "learningObjective": "Ligar a formação de Jeremias no ventre ao cuidado de Deus no salmo.",
       "evidence": [
-        "Jeremias 1:4–5"
-      ]
+        "Jeremias 1:5",
+        "Salmos 139:13"
+      ],
+      "link": {
+        "a": [
+          "formasse",
+          "conheci",
+          "profeta às nações"
+        ],
+        "b": [
+          "formaste",
+          "minha mãe",
+          "meu interior"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias foi formado antes do nascimento, e o salmo diz que Deus também o formou no ventre."
+      }
     },
     {
       "id": "jeremias-cam-jeremias-chamado-je-01-antes-que-te-formass-01",
@@ -650,7 +668,24 @@
       "evidence": [
         "Jeremias 1:6",
         "Êxodo 4:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não sei falar",
+          "uma criança",
+          "Senhor Deus"
+        ],
+        "b": [
+          "lento de língua",
+          "Moisés",
+          "teu servo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jeremias e Moisés alegam o mesmo: não sabem falar direito, e Deus os chama mesmo assim."
+      }
     },
     {
       "id": "jeremias-pro-jeremias-chamado-je-01-antes-que-te-formass-01",
@@ -904,7 +939,25 @@
       "evidence": [
         "Jeremias 1:8",
         "Mateus 28:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Não temas",
+          "livrar",
+          "diz o Senhor"
+        ],
+        "b": [
+          "estou convosco",
+          "vos ordenei",
+          "consumação do século"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A promessa de Jeremias, Não temas, se cumpre no envio: Deus fica com quem envia.",
+        "ask": true
+      }
     }
   ]
 }

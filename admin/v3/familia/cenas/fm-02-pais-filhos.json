@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 6:2 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 6:2 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 6:2 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
+      "prompt": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
+      "cue": "Que palavra liga Efésios 6:2 a Provérbios 1:8?",
       "verseRef": "Efésios 6:2",
       "passageText": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Em casa, honrar pai e mãe faz parte da vida com Deus."
+        "ref": "Provérbios 1:8",
+        "text": "Filho meu, ouça o ensino de seu pai e não abandone a instrução de sua mãe."
       },
       "options": [
         {
           "id": "a",
-          "text": "Viver longe dos pais"
+          "text": "Promessa: a palavra só está em Efésios"
         },
         {
           "id": "b",
-          "text": "Ignorar pai e mãe"
+          "text": "Mãe: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Honrar pai e mãe"
+          "text": "Instrução: a palavra só está em Provérbios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Honra teu pai e tua mãe",
-      "feedbackCorrect": "O mandamento de honrar pai e mãe atravessa a vida da família com Deus.",
+      "feedbackCorrect": "Mãe aparece nos dois versos: honrar a mãe é ouvir o que ela ensina.",
       "feedbackWrong": {
-        "a": "O contexto fala de honra em casa, não de distância.",
-        "b": "Ignorar é o contrário de honrar pai e mãe."
+        "a": "Promessa está só em Efésios 6:2. Procure a palavra que está nos dois versos.",
+        "c": "Instrução está só em Provérbios 1:8. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo que abre o mandamento.",
-      "learningObjective": "Ligar Efésios 6:2 à honra aos pais em casa.",
+      "hint": "Veja de quem o filho deve ouvir o ensino.",
+      "learningObjective": "Ligar o respeito aos pais ao ensino que vem deles.",
       "evidence": [
-        "Efésios 6:2"
-      ]
+        "Efésios 6:2",
+        "Provérbios 1:8"
+      ],
+      "link": {
+        "a": [
+          "mãe",
+          "promessa",
+          "primeiro mandamento"
+        ],
+        "b": [
+          "mãe",
+          "ensino",
+          "abandone"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos põem a mãe junto ao pai: ouvir o ensino dela é honrá-la."
+      }
     },
     {
       "id": "familia-cam-fm-02-pais-filhos-01",
@@ -611,9 +629,9 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Efésios 6:2 a Êxodo 20:12?",
-      "prompt": "O que liga Efésios 6:2 a Êxodo 20:12?",
-      "cue": "O que liga Efésios 6:2 a Êxodo 20:12?",
+      "question": "O que liga Efésios 6:2 a Colossenses 3:20?",
+      "prompt": "O que liga Efésios 6:2 a Colossenses 3:20?",
+      "cue": "O que liga Efésios 6:2 a Colossenses 3:20?",
       "verseRef": "Efésios 6:2",
       "passageText": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa.",
       "passageA": {
@@ -621,8 +639,8 @@
         "text": "Honra teu pai e tua mãe, que é o primeiro mandamento com promessa."
       },
       "passageB": {
-        "ref": "Êxodo 20:12",
-        "text": "Honra teu pai e tua mãe, para que se prolonguem os teus dias na terra que o Senhor, teu Deus, te dá."
+        "ref": "Colossenses 3:20",
+        "text": "Filhos, em tudo, obedeçam a seus pais; pois isso é agradável ao Senhor."
       },
       "options": [
         {
@@ -631,27 +649,44 @@
         },
         {
           "id": "b",
-          "text": "Honrar pai e mãe"
+          "text": "Honrar é obedecer aos pais"
         },
         {
           "id": "c",
-          "text": "Honrar somente a mãe"
+          "text": "Obedecer só quando convém"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Honra teu pai e tua mãe",
-      "feedbackCorrect": "Paulo cita o mandamento de Êxodo; honrar pai e mãe continua valendo.",
+      "feedbackCorrect": "Paulo repete o mesmo ensino: honrar pai e mãe é obedecer a eles, e isso agrada ao Senhor.",
       "feedbackWrong": {
         "a": "Esquecer os pais é o contrário de honrá-los.",
         "c": "Os dois textos falam de pai e mãe, não só da mãe."
       },
-      "hint": "Compare o mandamento nos dois trechos.",
+      "hint": "Compare o que se pede aos filhos nos dois trechos.",
       "learningObjective": "Relacionar Efésios 6:2 ao mandamento de Êxodo.",
       "evidence": [
         "Efésios 6:2",
         "Êxodo 20:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Honra teu pai",
+          "promessa",
+          "primeiro mandamento"
+        ],
+        "b": [
+          "obedeçam",
+          "em tudo",
+          "agradável"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Honrar pai e mãe é obedecer a eles, e isso agrada ao Senhor."
+      }
     },
     {
       "id": "familia-pro-fm-02-pais-filhos-01",
@@ -906,7 +941,25 @@
       "evidence": [
         "Efésios 6:4",
         "Colossenses 3:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "provoquem",
+          "na disciplina",
+          "admoestação"
+        ],
+        "b": [
+          "não se desanimem",
+          "os seus filhos",
+          "Pais"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Provocar os filhos leva ao desânimo, e Colossenses avisa os pais disso.",
+        "ask": true
+      }
     }
   ]
 }

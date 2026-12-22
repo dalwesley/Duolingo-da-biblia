@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Naum 1:7 comunica que se liga a este contexto?",
-      "prompt": "O que Naum 1:7 comunica que se liga a este contexto?",
-      "cue": "O que Naum 1:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Naum 1:7 a Salmos 9:9?",
+      "prompt": "Que palavra liga Naum 1:7 a Salmos 9:9?",
+      "cue": "Que palavra liga Naum 1:7 a Salmos 9:9?",
       "verseRef": "Naum 1:7",
       "passageText": "O Senhor é bom, é fortaleza no dia da angústia e conhece os que nele se refugiam.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "O Senhor é bom, é fortaleza no dia da angústia e conhece os que nele se refugiam."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Judá vive dias de aperto sob a opressão assíria."
+        "ref": "Salmos 9:9",
+        "text": "O Senhor é também um alto refúgio para os oprimidos, um abrigo nas horas de angústia."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Senhor protege quem confia"
+          "text": "Refúgio: a mesma raiz de refugiam nos dois versos"
         },
         {
           "id": "b",
-          "text": "Deus abandona quem sofre"
+          "text": "Oprimidos: quem sofre opressão em Salmos"
         },
         {
           "id": "c",
-          "text": "A força humana basta"
+          "text": "Fortaleza: força que Deus dá aos fiéis"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "é fortaleza no dia da angústia",
-      "feedbackCorrect": "Na angústia, o Senhor é fortaleza de quem nele se refugia.",
+      "evidenceSpan": "os que nele se refugiam",
+      "feedbackCorrect": "Refúgio e refugiam têm a mesma raiz: quem se refugia no Senhor é abrigado.",
       "feedbackWrong": {
-        "b": "O versículo diz o contrário sobre quem se refugia nele.",
-        "c": "A proteção vem do Senhor, e não da força do povo."
+        "b": "Oprimidos está só em Salmos 9:9. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Fortaleza está só em Naum 1:7. Procure a palavra da mesma raiz nos dois versos."
       },
-      "hint": "Veja a promessa feita a quem confia.",
-      "learningObjective": "Ligar Naum 1:7 ao refúgio em dias difíceis.",
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar o refúgio no Senhor em Naum e em Salmos.",
       "evidence": [
-        "Naum 1:7"
-      ]
+        "Naum 1:7",
+        "Salmos 9:9"
+      ],
+      "link": {
+        "a": [
+          "se refugiam",
+          "conhece",
+          "é bom"
+        ],
+        "b": [
+          "refúgio",
+          "oprimidos",
+          "horas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de refúgio: quem se refugia no Senhor é abrigado no aperto."
+      }
     },
     {
       "id": "naum-cam-naum-naum-01-o-senhor-e-bom-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Naum 1:7",
         "Salmos 46:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dia da angústia",
+          "conhece",
+          "é bom"
+        ],
+        "b": [
+          "tribulações",
+          "Deus",
+          "nosso refúgio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Aperto e tribulações são a mesma dor: Deus socorre quem está na aflição."
+      }
     },
     {
       "id": "naum-pro-naum-naum-01-o-senhor-e-bom-01",
@@ -896,7 +931,25 @@
       "evidence": [
         "Naum 1:7",
         "Jonas 3:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "é bom",
+          "fortaleza",
+          "dia da angústia"
+        ],
+        "b": [
+          "se arrependeu",
+          "viu as obras",
+          "se converteram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Naum diz que o Senhor é bom; Jonas mostra Deus se arrependendo do mal que faria.",
+        "ask": true
+      }
     }
   ]
 }

@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 1:14 comunica que se liga a este contexto?",
-      "prompt": "O que João 1:14 comunica que se liga a este contexto?",
-      "cue": "O que João 1:14 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 1:14 a João 1:1?",
+      "prompt": "Que palavra liga João 1:14 a João 1:1?",
+      "cue": "Que palavra liga João 1:14 a João 1:1?",
       "verseRef": "João 1:14",
       "passageText": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus se faz presente entre os seres humanos em Jesus."
+        "ref": "João 1:1",
+        "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Verbo se fez carne"
+          "text": "Graça: cheio de graça nos dois versos"
         },
         {
           "id": "b",
-          "text": "A lei basta por si"
+          "text": "Verbo: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus se afasta dos humanos"
+          "text": "Glória: vimos a glória do Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "o Verbo se fez carne e habitou entre nós",
-      "feedbackCorrect": "O Verbo se fez carne e habitou entre nós, presente no meio humano.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "E o Verbo se fez carne",
+      "feedbackCorrect": "Verbo aparece nos dois versos: o mesmo que estava com Deus se fez carne.",
       "feedbackWrong": {
-        "b": "O centro aqui é o Verbo presente, e não a lei sozinha.",
-        "c": "O texto mostra Deus presente entre nós, e não afastado."
+        "a": "Graça está só em João 1:14. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em João 1:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o Verbo se tornou.",
-      "learningObjective": "Ligar João 1:14 à presença de Deus em Jesus.",
+      "hint": "Veja quem é o Verbo no princípio.",
+      "learningObjective": "Ligar o Verbo de João 1:1 ao Verbo que se fez carne.",
       "evidence": [
-        "João 1:14"
-      ]
+        "João 1:14",
+        "João 1:1"
+      ],
+      "link": {
+        "a": [
+          "Verbo",
+          "cheio de graça",
+          "sua glória"
+        ],
+        "b": [
+          "Verbo",
+          "princípio",
+          "estava com Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Verbo do princípio é o mesmo que se fez carne, e João diz que ele era Deus."
+      }
     },
     {
       "id": "joao-cam-jo-01-verbo-sinais-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "João 1:12",
         "João 20:31"
-      ]
+      ],
+      "link": {
+        "a": [
+          "receberam",
+          "poder",
+          "a todos quantos"
+        ],
+        "b": [
+          "creiam",
+          "Estes foram escritos",
+          "tenham vida"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Receber Jesus é crer nele: João 1:12 e 20:31 chamam de dois modos o mesmo ato."
+      }
     },
     {
       "id": "joao-pro-jo-01-verbo-sinais-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "João 1:14",
         "Gênesis 1:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "o Verbo",
+          "glória",
+          "cheio de graça"
+        ],
+        "b": [
+          "princípio",
+          "os céus",
+          "terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Verbo que se fez carne já existia no princípio, quando Deus criou os céus e a terra.",
+        "ask": true
+      }
     }
   ]
 }

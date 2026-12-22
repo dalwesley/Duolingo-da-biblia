@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Mateus 28:19 comunica que se liga a este contexto?",
-      "prompt": "O que Mateus 28:19 comunica que se liga a este contexto?",
-      "cue": "O que Mateus 28:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Mateus 28:19 a Gálatas 4:6?",
+      "prompt": "Que palavra liga Mateus 28:19 a Gálatas 4:6?",
+      "cue": "Que palavra liga Mateus 28:19 a Gálatas 4:6?",
       "verseRef": "Mateus 28:19",
       "passageText": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus ressuscitado envia os onze a todas as nações."
+        "ref": "Gálatas 4:6",
+        "text": "E, por serem filhos, Deus enviou ao nosso coração o Espírito de seu Filho, que clama: Aba, Pai!"
       },
       "options": [
         {
           "id": "a",
-          "text": "Um envio a todas as nações"
+          "text": "Nações: só aparece em Mateus 28:19"
         },
         {
           "id": "b",
-          "text": "Um envio só para um povo"
+          "text": "Filho: o Filho aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Um fim para a missão"
+          "text": "Coração: só aparece em Gálatas 4:6"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "façam discípulos de todas as nações",
-      "feedbackCorrect": "O envio de Jesus alcança todas as nações, sem ficar em um só povo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "em nome do Pai, do Filho e do Espírito Santo",
+      "feedbackCorrect": "Filho aparece nos dois versos: batizar em seu nome, e o Espírito de seu Filho.",
       "feedbackWrong": {
-        "b": "O alcance é de todas as nações, não de um povo só.",
-        "c": "É um começo de missão, não o fim dela."
+        "a": "Nações está só em Mateus 28:19. Procure a palavra que está nos dois versos.",
+        "c": "Coração está só em Gálatas 4:6. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja até onde vai o envio de Jesus.",
-      "learningObjective": "Ligar Mateus 28:19 ao alcance universal do envio.",
+      "hint": "Veja de quem é o nome do batismo.",
+      "learningObjective": "Ligar o nome do Filho no envio aos discípulos à filiação de Gálatas.",
       "evidence": [
-        "Mateus 28:19"
-      ]
+        "Mateus 28:19",
+        "Gálatas 4:6"
+      ],
+      "link": {
+        "a": [
+          "Filho",
+          "discípulos",
+          "nações"
+        ],
+        "b": [
+          "Filho",
+          "enviou",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam do Filho: o batismo em seu nome e o Espírito de seu Filho."
+      }
     },
     {
       "id": "doutrina-de-deus-cam-dd-03-trino-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Mateus 28:19",
         "Mateus 3:16–17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Espírito Santo",
+          "discípulos",
+          "nações"
+        ],
+        "b": [
+          "pomba",
+          "voz dos céus",
+          "água"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O Espírito Santo, do envio, desce como pomba sobre Jesus: Pai, Filho e Espírito juntos."
+      }
     },
     {
       "id": "doutrina-de-deus-pro-dd-03-trino-01",
@@ -900,7 +935,25 @@
       "evidence": [
         "Mateus 28:19",
         "Efésios 4:5–6"
-      ]
+      ],
+      "link": {
+        "a": [
+          "todas as nações",
+          "discípulos",
+          "vão"
+        ],
+        "b": [
+          "Um só Deus",
+          "único batismo",
+          "Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Todas as nações são chamadas, mas há um só Deus e Pai de todos.",
+        "ask": true
+      }
     }
   ]
 }

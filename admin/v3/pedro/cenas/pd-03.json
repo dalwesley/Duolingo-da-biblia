@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Pedro 3:9 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Pedro 3:9 comunica que se liga a este contexto?",
-      "cue": "O que 2 Pedro 3:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Pedro 3:9 a João 3:16?",
+      "prompt": "Que palavra liga 2 Pedro 3:9 a João 3:16?",
+      "cue": "Que palavra liga 2 Pedro 3:9 a João 3:16?",
       "verseRef": "2 Pedro 3:9–10",
       "passageText": "O Senhor não retarda em cumprir a sua promessa, como alguns julgam demorada; pelo contrário, é longânimo convosco, não desejando que ninguém pereça, senão que todos cheguem ao arrependimento. Mas o dia do Senhor virá como um ladrão à noite; naquele dia, os céus passarão com estrepitoso estrondo, e os elementos se desfarão; a terra e as obras que nela existem serão atingidas.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "O Senhor não retarda em cumprir a sua promessa, como alguns julgam demorada; pelo contrário, é longânimo convosco, não desejando que ninguém pereça, senão que todos cheguem ao arrependimento."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus espera com paciência para que pessoas se arrependam."
+        "ref": "João 3:16",
+        "text": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
       },
       "options": [
         {
           "id": "a",
-          "text": "Promessa esquecida por Deus"
+          "text": "Pereça: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Paciência que chama ao arrependimento"
+          "text": "Promessa: aparece só em 2 Pedro 3:9"
         },
         {
           "id": "c",
-          "text": "Demora sem qualquer propósito"
+          "text": "Arrependimento: aparece só em 2 Pedro 3:9"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "é longânimo convosco",
-      "feedbackCorrect": "A espera de Deus tem propósito: que todos cheguem ao arrependimento.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "não desejando que ninguém pereça",
+      "feedbackCorrect": "Pereça aparece nos dois versos: Deus não quer que ninguém se perca.",
       "feedbackWrong": {
-        "a": "Pedro diz que Deus não retarda nem esquece a promessa.",
-        "c": "A demora tem um propósito claro no fim do versículo."
+        "b": "Promessa está só em 2 Pedro 3:9. Procure a palavra que está nos dois versos.",
+        "c": "Arrependimento está só em 2 Pedro 3:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o desejo de Deus no fim do versículo.",
-      "learningObjective": "Ligar a paciência de Deus ao arrependimento.",
+      "hint": "Veja o que Deus não quer que aconteça com ninguém.",
+      "learningObjective": "Ligar a paciência de Deus ao amor que dá vida eterna.",
       "evidence": [
-        "2 Pedro 3:9"
-      ]
+        "2 Pedro 3:9",
+        "João 3:16"
+      ],
+      "link": {
+        "a": [
+          "ninguém pereça",
+          "promessa",
+          "arrependimento"
+        ],
+        "b": [
+          "não pereça",
+          "vida eterna",
+          "unigênito"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nos dois versos, Deus não quer que ninguém pereça, e dá vida eterna."
+      }
     },
     {
       "id": "pedro-cam-pd-03-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "2 Pedro 3:8",
         "Salmos 90:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "para o Senhor",
+          "Amados",
+          "não devem esquecer"
+        ],
+        "b": [
+          "aos teus olhos",
+          "vigília da noite",
+          "dia de ontem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Para o Senhor, o tempo se mede de outro jeito, como o salmo diz aos olhos de Deus."
+      }
     },
     {
       "id": "pedro-pro-pd-03-01",
@@ -903,7 +938,25 @@
       "evidence": [
         "2 Pedro 3:13",
         "Apocalipse 21:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "promessa",
+          "habita a justiça",
+          "esperamos"
+        ],
+        "b": [
+          "Vi um novo",
+          "o mar",
+          "passaram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Pedro espera o que Deus prometeu; João conta que viu o novo céu e a nova terra.",
+        "ask": true
+      }
     }
   ]
 }

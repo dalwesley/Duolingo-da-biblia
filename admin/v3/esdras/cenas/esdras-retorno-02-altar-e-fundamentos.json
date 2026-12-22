@@ -356,9 +356,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Esdras 3:11 comunica que se liga a este contexto?",
-      "prompt": "O que Esdras 3:11 comunica que se liga a este contexto?",
-      "cue": "O que Esdras 3:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
+      "prompt": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
+      "cue": "Que palavra liga Esdras 3:11 a Zacarias 4:9?",
       "verseRef": "Esdras 3:11",
       "passageText": "E cantavam alternadamente, louvando e rendendo graças ao Senhor, reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel. E todo o povo se alegrava com grandes gritos de júbilo ao louvarem ao Senhor pela fundação do seu templo.",
       "passageA": {
@@ -366,36 +366,54 @@
         "text": "E cantavam alternadamente, louvando e rendendo graças ao Senhor, reconhecendo que Ele é bom, pois a sua misericórdia é eterna sobre Israel. E todo o povo se alegrava com grandes gritos de júbilo ao louvarem ao Senhor pela fundação do seu templo."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem volta do exílio recomeça a reconstrução adorando a Deus sobre os alicerces."
+        "ref": "Zacarias 4:9",
+        "text": "As mãos de Zorobabel lançaram os fundamentos desta casa, elas a completarão para que saibam que o Senhor dos Exércitos é quem me enviou a vocês."
       },
       "options": [
         {
           "id": "a",
-          "text": "Adiar a adoração para depois"
+          "text": "Louvando: a palavra só está em Esdras"
         },
         {
           "id": "b",
-          "text": "Começar adorando ao reconstruir"
+          "text": "Fundação: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Reconstruir sem celebrar nada"
+          "text": "Zorobabel: a palavra só está em Zacarias"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E cantavam alternadamente, louvando e rendendo graças ao Senhor",
-      "feedbackCorrect": "A reconstrução começa com louvor sobre a base recém-lançada.",
+      "evidenceSpan": "pela fundação do seu templo",
+      "feedbackCorrect": "Fundação aparece nos dois versos: a casa de Deus começa pelos alicerces.",
       "feedbackWrong": {
-        "a": "O louvor acontece já na fundação, e não no fim da obra.",
-        "c": "A cena é marcada por canto e gritos de alegria."
+        "a": "Louvando está só em Esdras 3:11. Procure a palavra que está nos dois versos.",
+        "c": "Zorobabel está só em Zacarias 4:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que o povo faz sobre a base nova.",
-      "learningObjective": "Ligar Esdras 3:11 ao recomeço pela adoração.",
+      "hint": "Veja o que se lança antes de levantar a casa.",
+      "learningObjective": "Ligar os alicerces do templo que voltam a ser lançados.",
       "evidence": [
-        "Esdras 3:11"
-      ]
+        "Esdras 3:11",
+        "Zacarias 4:9"
+      ],
+      "link": {
+        "a": [
+          "fundação",
+          "louvando",
+          "misericórdia"
+        ],
+        "b": [
+          "fundamentos",
+          "Zorobabel",
+          "completarão"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam dos alicerces da casa de Deus, lançados e completados."
+      }
     },
     {
       "id": "esdras-cam-esdras-retorno-02-altar-e-fundamentos-01",
@@ -649,7 +667,24 @@
       "evidence": [
         "Esdras 3:11",
         "Salmos 136:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "eterna",
+          "gritos de júbilo",
+          "se alegrava"
+        ],
+        "b": [
+          "para sempre",
+          "ele é bom",
+          "ao Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A misericórdia eterna de Esdras é a mesma que dura para sempre no Salmo."
+      }
     },
     {
       "id": "esdras-pro-esdras-retorno-02-altar-e-fundamentos-01",
@@ -904,7 +939,25 @@
       "evidence": [
         "Esdras 3:11",
         "1 Coríntios 3:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "do seu templo",
+          "louvando",
+          "gritos de júbilo"
+        ],
+        "b": [
+          "Jesus Cristo",
+          "ninguém pode",
+          "já foi estabelecido"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O templo de Esdras é sombra: o fundamento verdadeiro é Cristo, que permanece.",
+        "ask": true
+      }
     }
   ]
 }

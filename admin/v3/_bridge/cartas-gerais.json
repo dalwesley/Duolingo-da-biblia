@@ -1,0 +1,249 @@
+{
+  "trails": [
+    "cartas-gerais"
+  ],
+  "questions": {
+    "cartas-gerais-sem-cg-01-06": {
+      "question": "Que palavra liga 1 Pedro 2:9 a Apocalipse 1:6?",
+      "passageB": {
+        "ref": "Apocalipse 1:6",
+        "text": "E nos constituiu reino e sacerdotes para Deus, seu Pai; a ele sejam a glória e o domínio pelos séculos dos séculos. Amém!"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Nação: o povo é uma nação santa"
+        },
+        {
+          "id": "b",
+          "text": "Propriedade: o povo pertence a Deus"
+        },
+        {
+          "id": "c",
+          "text": "Sacerdócio: povo que serve como sacerdotes"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "Sacerdócio aparece nos dois textos como sacerdotes: o povo recebe a mesma função.",
+      "feedbackWrong": {
+        "a": "Nação está só em 1 Pedro 2:9. Procure a palavra que está nos dois textos.",
+        "b": "Propriedade está só em 1 Pedro 2:9. Procure a palavra que está nos dois textos."
+      },
+      "hint": "Veja qual função Deus dá ao povo.",
+      "learningObjective": "Ligar o sacerdócio do povo de Deus ao reino de sacerdotes.",
+      "evidence": [
+        "1 Pedro 2:9",
+        "Apocalipse 1:6"
+      ],
+      "evidenceSpan": "o sacerdócio real",
+      "link": {
+        "a": [
+          "sacerdócio real",
+          "nação santa",
+          "propriedade exclusiva"
+        ],
+        "b": [
+          "sacerdotes",
+          "glória",
+          "domínio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "1 Pedro 2:9 chama o povo de sacerdócio real; Apocalipse 1:6 fala de reino e sacerdotes."
+      }
+    },
+    "cartas-gerais-cam-cg-01-06": {
+      "link": {
+        "a": [
+          "propriedade exclusiva",
+          "trevas",
+          "maravilhosa luz"
+        ],
+        "b": [
+          "reino de sacerdotes",
+          "falará",
+          "palavras"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O povo exclusivo de Deus em Pedro é o reino de sacerdotes de Êxodo: gente separada para Deus."
+      }
+    },
+    "cartas-gerais-pro-cg-01-06": {
+      "link": {
+        "a": [
+          "ponho",
+          "decepcionado",
+          "eleita"
+        ],
+        "b": [
+          "coloco",
+          "aquele que crer",
+          "firmemente assentada"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Isaías promete que Deus coloca a pedra; Pedro mostra Deus pondo a pedra em Sião.",
+        "ask": true
+      }
+    },
+    "cartas-gerais-sem-cg-02-06": {
+      "question": "Que palavra liga Tiago 1:22 a Mateus 13:23?",
+      "passageB": {
+        "ref": "Mateus 13:23",
+        "text": "Mas o que foi semeado em boa terra é aquele que ouve a palavra e a compreende; esse frutifica e produz a cem, a sessenta e a trinta por um."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvintes: os que apenas escutam"
+        },
+        {
+          "id": "b",
+          "text": "Enganados: quem se engana a si mesmo"
+        },
+        {
+          "id": "c",
+          "text": "Palavra: a palavra ouvida e compreendida"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "Palavra aparece nos dois textos: é ouvida e compreendida, e dá fruto.",
+      "feedbackWrong": {
+        "a": "Ouvintes está só em Tiago 1:22. Procure a palavra que está nos dois textos.",
+        "b": "Enganados está só em Tiago 1:22. Procure a palavra que está nos dois textos."
+      },
+      "hint": "Procure o que se ouve.",
+      "learningObjective": "Ligar a palavra que se ouve à palavra que se compreende.",
+      "evidence": [
+        "Tiago 1:22",
+        "Mateus 13:23"
+      ],
+      "evidenceSpan": "praticantes da palavra",
+      "link": {
+        "a": [
+          "palavra",
+          "somente ouvintes",
+          "enganando-se"
+        ],
+        "b": [
+          "palavra",
+          "compreende",
+          "frutifica"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tiago manda praticar a palavra; Mateus mostra a palavra ouvida e compreendida."
+      }
+    },
+    "cartas-gerais-cam-cg-02-06": {
+      "link": {
+        "a": [
+          "somente ouvintes",
+          "enganando-se",
+          "palavra"
+        ],
+        "b": [
+          "coloca em prática",
+          "sobre a rocha",
+          "sua casa"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tiago diz que só ouvir não basta; Mateus fala de quem ouve e coloca em prática."
+      }
+    },
+    "cartas-gerais-pro-cg-02-06": {
+      "link": {
+        "a": [
+          "observa atentamente",
+          "liberdade",
+          "bem-aventurado"
+        ],
+        "b": [
+          "guardam",
+          "ouvem",
+          "palavra de Deus"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tiago diz que observa a lei; Lucas diz que feliz é quem guarda a palavra.",
+        "ask": true
+      }
+    },
+    "cartas-gerais-sem-cg-boss-06": {
+      "pairs": [
+        {
+          "left": "Peregrinos",
+          "right": "Abster-se das paixões carnais",
+          "ref": "1 Pedro 2:11"
+        },
+        {
+          "left": "Tiago",
+          "right": "Sejam praticantes da palavra",
+          "ref": "Tiago 1:22"
+        },
+        {
+          "left": "Sião",
+          "right": "Pedra angular e preciosa",
+          "ref": "1 Pedro 2:6"
+        }
+      ]
+    },
+    "cartas-gerais-cam-cg-boss-06": {
+      "pairs": [
+        {
+          "left": "Só ouvir",
+          "right": "Engana a si mesmo",
+          "ref": "Tiago 1:22"
+        },
+        {
+          "left": "Homem prudente",
+          "right": "Ouve e pratica as palavras",
+          "ref": "Mateus 7:24"
+        },
+        {
+          "left": "Casa",
+          "right": "Edificada sobre a rocha",
+          "ref": "Mateus 7:24"
+        }
+      ]
+    },
+    "cartas-gerais-pro-cg-boss-06": {
+      "pairs": [
+        {
+          "left": "Israel",
+          "right": "Reino de sacerdotes",
+          "ref": "Êxodo 19:6"
+        },
+        {
+          "left": "Trevas",
+          "right": "Chamou para a sua luz",
+          "ref": "1 Pedro 2:9"
+        },
+        {
+          "left": "Sião",
+          "right": "Lugar da pedra angular",
+          "ref": "1 Pedro 2:6"
+        },
+        {
+          "left": "Quem crê",
+          "right": "Não será decepcionado",
+          "ref": "1 Pedro 2:6"
+        }
+      ]
+    }
+  }
+}

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Tiago 2:17 comunica que se liga a este contexto?",
-      "prompt": "O que Tiago 2:17 comunica que se liga a este contexto?",
-      "cue": "O que Tiago 2:17 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Tiago 2:17 a Romanos 1:17?",
+      "prompt": "Que palavra liga Tiago 2:17 a Romanos 1:17?",
+      "cue": "Que palavra liga Tiago 2:17 a Romanos 1:17?",
       "verseRef": "Tiago 2:17",
       "passageText": "Assim também a fé, se não tiver obras, está morta por si só.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Assim também a fé, se não tiver obras, está morta por si só."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Uma fé verdadeira aparece em ajuda concreta a quem precisa."
+        "ref": "Romanos 1:17",
+        "text": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\""
       },
       "options": [
         {
           "id": "a",
-          "text": "Fé viva gera obras"
+          "text": "Obras: a fé se prova nelas"
         },
         {
           "id": "b",
-          "text": "Obras substituem a fé"
+          "text": "Fé: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Palavras bastam sem agir"
+          "text": "Justiça: Deus revela a sua justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "está morta por si só",
-      "feedbackCorrect": "Sem esse fruto, Tiago chama a fé de morta; com ele, ela se mostra viva.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "a fé, se não tiver obras",
+      "feedbackCorrect": "Fé aparece nos dois versos: Tiago fala de fé com obras, e Romanos de fé que faz viver.",
       "feedbackWrong": {
-        "b": "As ações mostram a fé; não ocupam o lugar dela.",
-        "c": "O caso do necessitado mostra que só palavras não beneficiam."
+        "a": "Obras está só em Tiago 2:17. Procure a palavra que está nos dois versos.",
+        "c": "Justiça está só em Romanos 1:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no fruto que essa fé produz.",
-      "learningObjective": "Ligar Tiago 2:17 à fé que aparece em ajuda concreta.",
+      "hint": "Pense no que a fé precisa ter para estar viva.",
+      "learningObjective": "Ligar a fé viva de Tiago à fé que faz viver em Romanos.",
       "evidence": [
-        "Tiago 2:17"
-      ]
+        "Tiago 2:17",
+        "Romanos 1:17"
+      ],
+      "link": {
+        "a": [
+          "fé",
+          "obras",
+          "morta"
+        ],
+        "b": [
+          "fé",
+          "justiça",
+          "viverá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Fé está nos dois: em Tiago, a fé que tem obras; em Romanos, o justo que vive pela fé."
+      }
     },
     {
       "id": "tiago-cam-tg-01-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Tiago 2:17",
         "Mateus 7:21"
-      ]
+      ],
+      "link": {
+        "a": [
+          "obras",
+          "morta",
+          "por si só"
+        ],
+        "b": [
+          "vontade",
+          "chama",
+          "Senhor, Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Obras é praticar a vontade do Pai, como diz Jesus em Mateus 7:21."
+      }
     },
     {
       "id": "tiago-pro-tg-01-01",
@@ -907,7 +942,25 @@
       "evidence": [
         "Tiago 2:18",
         "Efésios 2:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Você tem fé",
+          "mostrarei",
+          "obras"
+        ],
+        "b": [
+          "criados",
+          "preparou",
+          "andássemos"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "As obras são as que Deus preparou de antemão, como diz Efésios 2:10.",
+        "ask": true
+      }
     }
   ]
 }

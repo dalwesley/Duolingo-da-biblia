@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Tito 1:9 comunica que se liga a este contexto?",
-      "prompt": "O que Tito 1:9 comunica que se liga a este contexto?",
-      "cue": "O que Tito 1:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Tito 1:9 a 1 Timóteo 1:15?",
+      "prompt": "Que palavra liga Tito 1:9 a 1 Timóteo 1:15?",
+      "cue": "Que palavra liga Tito 1:9 a 1 Timóteo 1:15?",
       "verseRef": "Tito 1:9",
       "passageText": "Mantendo-se apegado à palavra fiel, que é segundo a doutrina, de modo a ter poder tanto para exortar pela sã doutrina como para convencer os que se opõem",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Mantendo-se apegado à palavra fiel, que é segundo a doutrina, de modo a ter poder tanto para exortar pela sã doutrina como para convencer os que se opõem"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A igreja precisa de líderes que ensinem a verdade e corrijam o erro."
+        "ref": "1 Timóteo 1:15",
+        "text": "Esta é uma palavra fiel e digna de toda aceitação: Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o principal."
       },
       "options": [
         {
           "id": "a",
-          "text": "Só administrar as reuniões"
+          "text": "Doutrina: o ensino sadio nos dois versos"
         },
         {
           "id": "b",
-          "text": "Evitar qualquer oposição"
+          "text": "Palavra fiel: a mesma expressão nos dois versos"
         },
         {
           "id": "c",
-          "text": "Ensinar e corrigir com a palavra"
+          "text": "Convencer: Paulo convence os que se opõem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "tanto para exortar pela sã doutrina como para convencer os que se opõem",
-      "feedbackCorrect": "Apegado à palavra, o líder exorta pela sã doutrina e convence quem se opõe.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "palavra fiel",
+      "feedbackCorrect": "Palavra fiel aparece nos dois versos: é uma palavra que se pode confiar.",
       "feedbackWrong": {
-        "a": "Administrar não é o foco: o texto fala de exortar e convencer.",
-        "b": "O texto não evita a oposição; prepara para responder a ela."
+        "a": "Doutrina está só em Tito 1:9. Procure a expressão que está nos dois versos.",
+        "c": "Convencer está só em Tito 1:9. Procure a expressão que está nos dois versos."
       },
-      "hint": "Veja as duas tarefas no fim do versículo.",
-      "learningObjective": "Ligar Tito 1:9 ao ensino que corrige o erro.",
+      "hint": "Procure a expressão que Tito usa para falar de uma palavra confiável.",
+      "learningObjective": "Ligar a palavra fiel de Tito à palavra fiel de Paulo a Timóteo.",
       "evidence": [
-        "Tito 1:9"
-      ]
+        "Tito 1:9",
+        "1 Timóteo 1:15"
+      ],
+      "link": {
+        "a": [
+          "palavra fiel",
+          "sã doutrina",
+          "convencer"
+        ],
+        "b": [
+          "palavra fiel",
+          "ao mundo",
+          "salvar os pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A palavra fiel de Tito é a mesma que merece aceitação em 1 Timóteo."
+      }
     },
     {
       "id": "tito-cam-tt-01-lideres-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Tito 1:8",
         "1 Timóteo 3:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "domínio de si",
+          "que é bom",
+          "justo"
+        ],
+        "b": [
+          "moderado",
+          "apto para ensinar",
+          "uma só mulher"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ter domínio de si é ser moderado, como pede a lista de 1 Timóteo 3."
+      }
     },
     {
       "id": "tito-pro-tt-01-lideres-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Tito 1:9",
         "2 Timóteo 4:2"
-      ]
+      ],
+      "link": {
+        "a": [
+          "que se opõem",
+          "sã doutrina",
+          "ter poder"
+        ],
+        "b": [
+          "repreende",
+          "fora de tempo",
+          "longanimidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem se opõe é corrigido com firmeza, como manda Paulo a Timóteo.",
+        "ask": true
+      }
     }
   ]
 }

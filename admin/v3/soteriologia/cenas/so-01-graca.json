@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 2:8 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 2:8 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 2:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 2:8 a 2 Timóteo 1:9?",
+      "prompt": "Que palavra liga Efésios 2:8 a 2 Timóteo 1:9?",
+      "cue": "Que palavra liga Efésios 2:8 a 2 Timóteo 1:9?",
       "verseRef": "Efésios 2:8",
       "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A salvação é presente de Deus, não conquista do nosso esforço."
+        "ref": "2 Timóteo 1:9",
+        "text": "Ele nos salvou e nos chamou com uma vocação santa; não conforme as nossas obras, mas de acordo com o seu próprio propósito e graça, que nos foi concedida em Cristo Jesus, antes dos tempos eternos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Prêmio por boas obras"
+          "text": "Fé: o que Efésios pede de quem crê"
         },
         {
           "id": "b",
-          "text": "Presente recebido pela fé"
+          "text": "Graça: a graça aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Salvação comprada pelo esforço"
+          "text": "Propósito: Deus age segundo o seu propósito"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "é um dom de Deus",
-      "feedbackCorrect": "É dom de Deus, recebido pela fé, e não conquista humana.",
+      "evidenceSpan": "pela graça vocês são salvos",
+      "feedbackCorrect": "Graça aparece nos dois versos: a salvação vem da graça de Deus, não do esforço.",
       "feedbackWrong": {
-        "a": "Efésios 2:9 nega que seja prêmio por obras.",
-        "c": "O texto diz que isto não vem de vocês."
+        "a": "Fé está só em Efésios 2:8. Procure a palavra que está nos dois versos.",
+        "c": "Propósito está só em 2 Timóteo 1:9. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja como Paulo chama a salvação.",
-      "learningObjective": "Ligar Efésios 2:8 à salvação como presente.",
+      "hint": "Veja o que Deus dá, e não o que a pessoa faz.",
+      "learningObjective": "Ligar a salvação pela graça ao chamado de 2 Timóteo.",
       "evidence": [
-        "Efésios 2:8"
-      ]
+        "Efésios 2:8",
+        "2 Timóteo 1:9"
+      ],
+      "link": {
+        "a": [
+          "graça",
+          "fé",
+          "salvos"
+        ],
+        "b": [
+          "graça",
+          "propósito",
+          "tempos eternos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As duas cartas falam da mesma graça: a salvação vem do que Deus dá."
+      }
     },
     {
       "id": "soteriologia-cam-so-01-graca-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Efésios 2:8",
         "Tito 3:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dom de Deus",
+          "fé",
+          "salvos"
+        ],
+        "b": [
+          "misericórdia",
+          "renovador",
+          "realizamos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Efésios chama a salvação de dom de Deus; Tito diz que ela vem da misericórdia dele."
+      }
     },
     {
       "id": "soteriologia-pro-so-01-graca-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Efésios 2:10",
         "Tiago 2:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "andássemos",
+          "de antemão",
+          "boas obras"
+        ],
+        "b": [
+          "fé",
+          "por si só",
+          "morta"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Efésios diz que somos feitos para boas obras; Tiago, que fé sem obras morre.",
+        "ask": true
+      }
     }
   ]
 }

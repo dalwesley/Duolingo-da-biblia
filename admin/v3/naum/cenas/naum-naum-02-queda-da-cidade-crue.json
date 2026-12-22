@@ -347,9 +347,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Naum 1:8 comunica que se liga a este contexto?",
-      "prompt": "O que Naum 1:8 comunica que se liga a este contexto?",
-      "cue": "O que Naum 1:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Naum 1:8 a Mateus 8:12?",
+      "prompt": "Que palavra liga Naum 1:8 a Mateus 8:12?",
+      "cue": "Que palavra liga Naum 1:8 a Mateus 8:12?",
       "verseRef": "Naum 1:8",
       "passageText": "Com uma inundação transbordante, Ele acabará de uma vez com o lugar desta cidade; e as trevas perseguirão os seus inimigos.",
       "passageA": {
@@ -357,36 +357,54 @@
         "text": "Com uma inundação transbordante, Ele acabará de uma vez com o lugar desta cidade; e as trevas perseguirão os seus inimigos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A cidade opressora chega ao fim anunciado por Deus."
+        "ref": "Mateus 8:12",
+        "text": "E os filhos do reino serão lançados nas trevas exteriores; ali haverá choro e ranger de dentes."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cidade sem fim anunciado"
+          "text": "Trevas: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Opressão para sempre garantida"
+          "text": "Inimigos: os que se opõem a Deus em Mateus"
         },
         {
           "id": "c",
-          "text": "Fim anunciado da opressora"
+          "text": "Choro: o pranto dos que são julgados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Ele acabará de uma vez com o lugar desta cidade",
-      "feedbackCorrect": "De uma vez, o Senhor acabará com o lugar da cidade.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "as trevas perseguirão",
+      "feedbackCorrect": "Trevas aparece nos dois versos: o castigo da cidade e dos que são lançados fora.",
       "feedbackWrong": {
-        "a": "O anúncio é justamente de fim para a cidade.",
-        "b": "A garantia do livro é o contrário disso."
+        "b": "Inimigos está só em Naum 1:8. Procure a palavra que está nos dois versos.",
+        "c": "Choro está só em Mateus 8:12. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o verbo principal do versículo.",
-      "learningObjective": "Ligar Naum 1:8 ao fim da cidade opressora.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar o castigo das trevas em Naum e em Mateus.",
       "evidence": [
-        "Naum 1:8"
-      ]
+        "Naum 1:8",
+        "Mateus 8:12"
+      ],
+      "link": {
+        "a": [
+          "trevas",
+          "inimigos",
+          "inundação transbordante"
+        ],
+        "b": [
+          "trevas",
+          "choro",
+          "filhos do reino"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Trevas aparece nos dois versos: o castigo de quem se opõe a Deus é o mesmo."
+      }
     },
     {
       "id": "naum-cam-naum-naum-02-queda-da-cidade-crue-01",
@@ -640,7 +658,24 @@
       "evidence": [
         "Naum 3:1",
         "Jonas 3:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Ai da cidade",
+          "cheia de mentiras",
+          "roubo"
+        ],
+        "b": [
+          "não o fez",
+          "se converteram",
+          "viu as obras"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Em Jonas Deus não castigou Nínive; em Naum, a cidade volta ao mal e recebe o Ai."
+      }
     },
     {
       "id": "naum-pro-naum-naum-02-queda-da-cidade-crue-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "Naum 1:8",
         "Jonas 3:7–8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "acabará",
+          "inundação transbordante",
+          "inimigos"
+        ],
+        "b": [
+          "se converterá",
+          "pano de saco",
+          "mandado do rei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Naum anuncia o fim da cidade; Jonas mostra que antes ela foi chamada a se converter.",
+        "ask": true
+      }
     }
   ]
 }

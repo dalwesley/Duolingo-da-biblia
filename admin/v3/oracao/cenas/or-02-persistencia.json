@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 18:3 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 18:3 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 18:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 18:3 a Isaías 1:17?",
+      "prompt": "Que palavra liga Lucas 18:3 a Isaías 1:17?",
+      "cue": "Que palavra liga Lucas 18:3 a Isaías 1:17?",
       "verseRef": "Lucas 18:3",
       "passageText": "Havia também, naquela mesma cidade, uma viúva que veio até ele, dizendo: Julga a minha causa contra o meu adversário.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "Havia também, naquela mesma cidade, uma viúva que veio até ele, dizendo: Julga a minha causa contra o meu adversário."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus contou a parábola para ensinar sobre a necessidade de orar sempre e nunca desanimar."
+        "ref": "Isaías 1:17",
+        "text": "Aprendam a fazer o bem; busquem a justiça; repreendam o opressor; defendam o direito do órfão; pleiteiem a causa das viúvas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Desistência na primeira porta fechada"
+          "text": "Julga: o juiz decide a causa, só em Lucas"
         },
         {
           "id": "b",
-          "text": "Silêncio de quem aceitou tudo"
+          "text": "Viúva: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Insistência que não desiste"
+          "text": "Adversário: o inimigo da viúva, só em Lucas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma viúva que veio até ele",
-      "feedbackCorrect": "Ela volta ao juiz de novo: é o retrato de não desanimar.",
+      "feedbackCorrect": "Viúva e viúvas têm a mesma raiz: Deus defende quem não tem quem o defenda.",
       "feedbackWrong": {
-        "a": "Ela faz o oposto: ela não para de voltar.",
-        "b": "Ela fala e pede, não se cala diante da injustiça."
+        "a": "Julga está só em Lucas 18:3. Procure a palavra que aparece nos dois versos.",
+        "c": "Adversário está só em Lucas 18:3. Procure a palavra que aparece nos dois versos."
       },
-      "hint": "Veja o que a viúva faz repetidamente.",
-      "learningObjective": "Ligar a viúva ao ensino sobre persistir.",
+      "hint": "Veja quem a Lei manda defender.",
+      "learningObjective": "Ligar a viúva que insiste em Lucas à defesa das viúvas em Isaías.",
       "evidence": [
-        "Lucas 18:3"
-      ]
+        "Lucas 18:3",
+        "Isaías 1:17"
+      ],
+      "link": {
+        "a": [
+          "viúva",
+          "adversário",
+          "Julga"
+        ],
+        "b": [
+          "viúvas",
+          "aprendam",
+          "fazer o bem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A viúva de Lucas insiste, e Isaías manda defender a causa das viúvas: a mesma defesa."
+      }
     },
     {
       "id": "oracao-cam-or-02-persistencia-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Lucas 18:3",
         "Lucas 11:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "veio até ele",
+          "cidade",
+          "adversário"
+        ],
+        "b": [
+          "batam",
+          "encontrarão",
+          "será-lhes dado"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A viúva vem insistente, e Jesus ensina a bater para que a porta se abra."
+      }
     },
     {
       "id": "oracao-pro-or-02-persistencia-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Lucas 18:7",
         "Salmos 88:1"
-      ]
+      ],
+      "link": {
+        "a": [
+          "pareça demorado",
+          "não fará justiça",
+          "escolhidos"
+        ],
+        "b": [
+          "clamo a Ti",
+          "Ó Senhor",
+          "da minha salvação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mesmo quando Deus parece demorar, quem é dele continua clamando, como o salmista a Deus.",
+        "ask": true
+      }
     }
   ]
 }

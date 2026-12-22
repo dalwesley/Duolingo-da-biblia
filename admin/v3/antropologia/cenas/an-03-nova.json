@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Efésios 2:10 comunica que se liga a este contexto?",
-      "prompt": "O que Efésios 2:10 comunica que se liga a este contexto?",
-      "cue": "O que Efésios 2:10 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Efésios 2:10 a Tito 3:8?",
+      "prompt": "Que palavra liga Efésios 2:10 a Tito 3:8?",
+      "cue": "Que palavra liga Efésios 2:10 a Tito 3:8?",
       "verseRef": "Efésios 2:10",
       "passageText": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus preparou boas obras para o seu povo viver nelas."
+        "ref": "Tito 3:8",
+        "text": "Fiel é a palavra, e quero que você afirme isso com confiança, para que os que creem em Deus se empenhem na prática de boas obras; essas coisas são excelentes e proveitosas para os homens."
       },
       "options": [
         {
           "id": "a",
-          "text": "Criados para boas obras"
+          "text": "Criados: aparece só em Efésios 2:10"
         },
         {
           "id": "b",
-          "text": "Salvos pelas próprias obras"
+          "text": "Obras: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Livres de qualquer prática"
+          "text": "Cristo Jesus: aparece só em Efésios 2:10"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "criados em Cristo Jesus para boas obras",
-      "feedbackCorrect": "Somos obra de Deus, criados em Cristo com esse propósito.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "para boas obras",
+      "feedbackCorrect": "Obras aparece nos dois versos: fomos criados em Cristo para viver o bem.",
       "feedbackWrong": {
-        "b": "As obras são o propósito, não o preço da salvação.",
-        "c": "O propósito inclui prática preparada por Deus."
+        "a": "Criados está só em Efésios 2:10. Procure a palavra que está nos dois versos.",
+        "c": "Cristo Jesus está só em Efésios 2:10. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja para que somos criados em Cristo.",
-      "learningObjective": "Ligar a nova criação ao propósito das boas obras.",
+      "hint": "Veja para que fomos criados, nos dois versos.",
+      "learningObjective": "Ligar a criação para boas obras ao ensino prático de Tito.",
       "evidence": [
-        "Efésios 2:10"
-      ]
+        "Efésios 2:10",
+        "Tito 3:8"
+      ],
+      "link": {
+        "a": [
+          "obras",
+          "criados",
+          "Cristo Jesus"
+        ],
+        "b": [
+          "obras",
+          "excelentes",
+          "proveitosas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "As obras são o fim para o qual fomos criados, diz Efésios, e Tito repete."
+      }
     },
     {
       "id": "antropologia-cam-an-03-nova-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "Efésios 2:10",
         "Tito 3:5"
-      ]
+      ],
+      "link": {
+        "a": [
+          "obra de Deus",
+          "Cristo Jesus",
+          "andássemos"
+        ],
+        "b": [
+          "misericórdia",
+          "justiça",
+          "lavar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A obra é de Deus, e Tito diz que ele salva por misericórdia, não por obras nossas."
+      }
     },
     {
       "id": "antropologia-pro-an-03-nova-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Efésios 2:10",
         "2 Coríntios 5:17"
-      ]
+      ],
+      "link": {
+        "a": [
+          "obra de Deus",
+          "preparou",
+          "Cristo Jesus"
+        ],
+        "b": [
+          "nova criação",
+          "coisas antigas",
+          "passaram"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Somos obra de Deus, e em Cristo somos nova criação: a obra se refaz por inteiro.",
+        "ask": true
+      }
     }
   ]
 }

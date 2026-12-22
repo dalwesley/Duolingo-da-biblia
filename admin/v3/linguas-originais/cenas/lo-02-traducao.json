@@ -362,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Coríntios 14:9 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Coríntios 14:9 comunica que se liga a este contexto?",
-      "cue": "O que 1 Coríntios 14:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 1 Coríntios 14:9 a Atos 2:6?",
+      "prompt": "Que palavra liga 1 Coríntios 14:9 a Atos 2:6?",
+      "cue": "Que palavra liga 1 Coríntios 14:9 a Atos 2:6?",
       "verseRef": "1 Coríntios 14:9",
       "passageText": "Assim também vós, se, com a língua, não disserdes palavras compreensíveis, como será entendido o que dizeis? Estareis como que falando ao ar.",
       "passageA": {
@@ -372,36 +372,54 @@
         "text": "Assim também vós, se, com a língua, não disserdes palavras compreensíveis, como será entendido o que dizeis? Estareis como que falando ao ar."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Falar bem é fazer o outro entender, e não só emitir sons."
+        "ref": "Atos 2:6",
+        "text": "E, quando aquela voz foi ouvida, a multidão se reuniu e ficou cheia de perplexidade, pois cada um os ouvia falar em sua própria língua."
       },
       "options": [
         {
           "id": "a",
-          "text": "Entender é o alvo da fala"
+          "text": "Falar: a mesma raiz nos dois versos"
         },
         {
           "id": "b",
-          "text": "Falar sem sentido edifica"
+          "text": "Ar: o vento que leva a fala"
         },
         {
           "id": "c",
-          "text": "Som bonito basta sempre"
+          "text": "Perplexidade: a multidão se espanta em Atos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "como será entendido o que dizeis",
-      "feedbackCorrect": "Para Paulo, a fala só cumpre seu papel quando é entendida.",
+      "evidenceSpan": "falando ao ar",
+      "feedbackCorrect": "Falando e falar têm a mesma raiz: Paulo fala de fala sem sentido; Atos, de fala entendida.",
       "feedbackWrong": {
-        "b": "Sem entendimento, Paulo compara a fala a falar ao ar.",
-        "c": "Paulo pergunta como será entendido, não elogia só o som."
+        "b": "Ar está só em 1 Coríntios 14:9. Procure a palavra da mesma raiz nos dois versos.",
+        "c": "Perplexidade está só em Atos 2:6. Procure a palavra da mesma raiz nos dois versos."
       },
-      "hint": "Veja a pergunta central do versículo.",
-      "learningObjective": "Ligar 1 Coríntios 14:9 ao alvo de ser entendido.",
+      "hint": "Procure a palavra da mesma raiz nos dois versos.",
+      "learningObjective": "Ligar a fala sem sentido à fala entendida.",
       "evidence": [
-        "1 Coríntios 14:9"
-      ]
+        "1 Coríntios 14:9",
+        "Atos 2:6"
+      ],
+      "link": {
+        "a": [
+          "falando ao ar",
+          "compreensíveis",
+          "entendido"
+        ],
+        "b": [
+          "falar",
+          "cada um",
+          "perplexidade"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos usam falar: Paulo fala de fala sem sentido; Atos, de fala entendida."
+      }
     },
     {
       "id": "linguas-originais-cam-lo-02-traducao-01",
@@ -655,7 +673,24 @@
       "evidence": [
         "1 Coríntios 14:11",
         "Neemias 8:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estrangeiro",
+          "entender",
+          "quem fala"
+        ],
+        "b": [
+          "compreendessem",
+          "Livro",
+          "Lei de Deus"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Paulo pede entender a voz; em Neemias o povo é ajudado a compreender o que lê."
+      }
     },
     {
       "id": "linguas-originais-pro-lo-02-traducao-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "1 Coríntios 14:9",
         "Atos 2:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "palavras compreensíveis",
+          "falando ao ar",
+          "dizeis"
+        ],
+        "b": [
+          "língua materna",
+          "cada um",
+          "ouvimos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo pede palavras que se entendam; em Atos, cada povo ouve na sua própria língua.",
+        "ask": true
+      }
     }
   ]
 }

@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-      "prompt": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
-      "cue": "O que Apocalipse 21:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Apocalipse 21:3 a João 1:14?",
+      "prompt": "Que palavra liga Apocalipse 21:3 a João 1:14?",
+      "cue": "Que palavra liga Apocalipse 21:3 a João 1:14?",
       "verseRef": "Apocalipse 21:3",
       "passageText": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "E ouvi uma grande voz que vinha do trono, dizendo: Eis o tabernáculo de Deus com os homens. Ele habitará com eles, e eles serão o Seu povo. Deus mesmo estará com eles e será o Deus deles."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus promete estar com seu povo na nova criação."
+        "ref": "João 1:14",
+        "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus morará com seu povo"
+          "text": "Trono: a palavra só está em Apocalipse"
         },
         {
           "id": "b",
-          "text": "Deus ficará bem longe"
+          "text": "Habitar: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "O povo ficará sem Deus"
+          "text": "Glória: a palavra só está em João"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Ele habitará com eles, e eles serão o Seu povo",
-      "feedbackCorrect": "A voz do trono anuncia a morada de Deus com os homens.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Ele habitará com eles",
+      "feedbackCorrect": "Habitar aparece nos dois versos: Deus escolhe morar com o seu povo.",
       "feedbackWrong": {
-        "b": "O anúncio é de presença com eles, não de distância.",
-        "c": "Ele será o Deus deles, presente no meio do povo."
+        "a": "Trono está só em Apocalipse 21:3. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em João 1:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja onde Deus estará na nova criação.",
-      "learningObjective": "Ligar Apocalipse 21:3 à presença de Deus.",
+      "hint": "Veja onde Deus escolhe morar com o povo.",
+      "learningObjective": "Ligar a morada de Deus com o povo à encarnação do Verbo.",
       "evidence": [
-        "Apocalipse 21:3"
-      ]
+        "Apocalipse 21:3",
+        "João 1:14"
+      ],
+      "link": {
+        "a": [
+          "habitará",
+          "trono",
+          "povo"
+        ],
+        "b": [
+          "habitou",
+          "Verbo",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam de Deus morando com os seus: no povo e em Jesus."
+      }
     },
     {
       "id": "escatologia-cam-es-03-novo-01",
@@ -636,7 +654,7 @@
         },
         {
           "id": "b",
-          "text": "Deus acabará com o choro"
+          "text": "Deus acaba com o choro"
         },
         {
           "id": "c",
@@ -646,17 +664,34 @@
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "E Deus enxugará de seus olhos toda lágrima",
-      "feedbackCorrect": "Isaías já anunciava Deus acabando com o choro do seu povo.",
+      "feedbackCorrect": "Isaías já anunciava Deus destruindo a morte e enxugando o choro do seu povo.",
       "feedbackWrong": {
         "a": "Os dois textos anunciam justamente o fim do choro.",
         "c": "Nos dois textos quem age para consolar é Deus."
       },
-      "hint": "Compare quem age sobre os olhos nos dois.",
+      "hint": "Compare o que Deus faz com a morte nos dois textos.",
       "learningObjective": "Relacionar a promessa de Isaías ao seu cumprimento.",
       "evidence": [
         "Apocalipse 21:3–4",
         "Isaías 25:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "não existirá mais",
+          "luto",
+          "de seus olhos"
+        ],
+        "b": [
+          "Destruirá",
+          "o Senhor falou",
+          "toda a terra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nos dois versos Deus acaba com a morte, e com ela o choro e a dor."
+      }
     },
     {
       "id": "escatologia-pro-es-03-novo-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Apocalipse 21:1",
         "2 Pedro 3:13"
-      ]
+      ],
+      "link": {
+        "a": [
+          "um novo céu",
+          "o mar",
+          "passaram"
+        ],
+        "b": [
+          "a sua promessa",
+          "esperamos",
+          "habita a justiça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O novo céu que João viu é o que Pedro diz que Deus prometeu.",
+        "ask": true
+      }
     }
   ]
 }

@@ -353,9 +353,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que João 3:3 comunica que se liga a este contexto?",
-      "prompt": "O que João 3:3 comunica que se liga a este contexto?",
-      "cue": "O que João 3:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga João 3:3 a Romanos 14:17?",
+      "prompt": "Que palavra liga João 3:3 a Romanos 14:17?",
+      "cue": "Que palavra liga João 3:3 a Romanos 14:17?",
       "verseRef": "João 3:3",
       "passageText": "Jesus respondeu: \"Em verdade, em verdade te digo que, se alguém não nascer de novo, não pode ver o reino de Deus.\"",
       "passageA": {
@@ -363,36 +363,54 @@
         "text": "Jesus respondeu: \"Em verdade, em verdade te digo que, se alguém não nascer de novo, não pode ver o reino de Deus.\""
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O Espírito dá nova vida a quem crê em Jesus."
+        "ref": "Romanos 14:17",
+        "text": "Porque o Reino de Deus não se resume a comida ou bebida, mas sim a justiça, a paz e a alegria no Espírito Santo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Receber vida nova"
+          "text": "Nascer: nascer de novo aparece em Romanos"
         },
         {
           "id": "b",
-          "text": "Melhorar a vida antiga"
+          "text": "Reino: o Reino de Deus aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Voltar ao ventre materno"
+          "text": "Comida: comer e beber dá entrada no reino"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "se alguém não nascer de novo",
-      "feedbackCorrect": "Nascer de novo é receber vida nova, não só melhorar a antiga.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não pode ver o reino de Deus",
+      "feedbackCorrect": "Reino de Deus aparece nos dois versos: os dois textos falam do mesmo reino.",
       "feedbackWrong": {
-        "b": "Jesus fala de nascer, não apenas de melhorar.",
-        "c": "Essa foi a leitura literal de Nicodemos."
+        "a": "Nascer está só em João 3:3. Procure a palavra que está nos dois versos.",
+        "c": "Comida está só em Romanos 14:17. Procure a palavra que está nos dois versos."
       },
-      "hint": "Pense no que nasce de novo.",
-      "learningObjective": "Ligar João 3:3 à vida nova dada por Deus.",
+      "hint": "Veja o que Jesus diz que é preciso para ver o lugar.",
+      "learningObjective": "Ligar o reino de Deus ao novo nascimento de João 3.",
       "evidence": [
-        "João 3:3"
-      ]
+        "João 3:3",
+        "Romanos 14:17"
+      ],
+      "link": {
+        "a": [
+          "reino de Deus",
+          "nascer de novo",
+          "ver"
+        ],
+        "b": [
+          "Reino de Deus",
+          "comida ou bebida",
+          "alegria"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam do reino de Deus: João liga o reino a nascer de novo."
+      }
     },
     {
       "id": "soteriologia-cam-so-03-nascimento-01",
@@ -646,7 +664,24 @@
       "evidence": [
         "João 3:5",
         "Ezequiel 36:26–27"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nascer da água",
+          "reino de Deus",
+          "entrar"
+        ],
+        "b": [
+          "coração novo",
+          "estatutos",
+          "juízos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João fala de nascer da água e do Espírito; Ezequiel promete o coração novo."
+      }
     },
     {
       "id": "soteriologia-pro-so-03-nascimento-01",
@@ -902,7 +937,25 @@
       "evidence": [
         "João 3:3",
         "1 Pedro 1:23"
-      ]
+      ],
+      "link": {
+        "a": [
+          "nascer de novo",
+          "não pode ver",
+          "reino de Deus"
+        ],
+        "b": [
+          "regenerados",
+          "vive",
+          "corruptível"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Nascer de novo e ser regenerado: a mesma vida nova, dita de dois modos.",
+        "ask": true
+      }
     }
   ]
 }

@@ -348,9 +348,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
-      "cue": "O que 2 Timóteo 3:16 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
+      "prompt": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
+      "cue": "Que palavra liga 2 Timóteo 3:16 a 2 Pedro 1:20–21?",
       "verseRef": "2 Timóteo 3:16",
       "passageText": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;",
       "passageA": {
@@ -358,36 +358,54 @@
         "text": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça;"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A Escritura ensina, corrige e prepara quem serve a Deus."
+        "ref": "2 Pedro 1:20–21",
+        "text": "Sabendo, antes de tudo, que nenhuma profecia das Escrituras provém de interpretação privada. Porque a profecia nunca foi produzida pela vontade humana; ao contrário, homens santos de Deus falaram movidos pelo Espírito Santo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Palavras humanas sem autor divino"
+          "text": "Ensino: a Escritura ensina e corrige"
         },
         {
           "id": "b",
-          "text": "Deus fala e forma seu povo"
+          "text": "Escritura: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Um livro só de regras antigas"
+          "text": "Santos: homens santos falam em Pedro"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
-      "feedbackCorrect": "Ela vem de Deus e forma quem a recebe.",
+      "feedbackCorrect": "Escritura aparece nos dois versos: a Bíblia é palavra inspirada por Deus.",
       "feedbackWrong": {
-        "a": "O texto atribui sua origem a Deus, não só a humanos.",
-        "c": "Ela ensina e corrige para a vida, não só guarda regras."
+        "a": "Ensino está só em 2 Timóteo 3:16. Procure a palavra que está nos dois versos.",
+        "c": "Santos está só em 2 Pedro 1:21. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de quem ela vem e o que faz.",
-      "learningObjective": "Ligar a origem da Escritura à sua função formativa.",
+      "hint": "Veja de onde vem a profecia, segundo Pedro.",
+      "learningObjective": "Ligar a Escritura inspirada por Deus à palavra que Pedro chama de profecia.",
       "evidence": [
-        "2 Timóteo 3:16"
-      ]
+        "2 Timóteo 3:16",
+        "2 Pedro 1:20–21"
+      ],
+      "link": {
+        "a": [
+          "Escritura",
+          "ensino",
+          "correção"
+        ],
+        "b": [
+          "Escrituras",
+          "movidos",
+          "santos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam da Escritura como palavra que vem de Deus, não da vontade humana."
+      }
     },
     {
       "id": "teologia-sistematica-cam-ts-01-todo-01",
@@ -641,7 +659,24 @@
       "evidence": [
         "2 Timóteo 3:16",
         "Salmos 119:105"
-      ]
+      ],
+      "link": {
+        "a": [
+          "instrução",
+          "justiça",
+          "repreensão"
+        ],
+        "b": [
+          "lâmpada",
+          "meus pés",
+          "A tua palavra"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo diz que a Escritura instrui; o salmo diz que a palavra é lâmpada no caminho."
+      }
     },
     {
       "id": "teologia-sistematica-pro-ts-01-todo-01",
@@ -895,7 +930,25 @@
       "evidence": [
         "2 Timóteo 3:17",
         "Tiago 1:22"
-      ]
+      ],
+      "link": {
+        "a": [
+          "toda boa obra",
+          "perfeito",
+          "preparado"
+        ],
+        "b": [
+          "praticantes",
+          "ouvintes",
+          "enganando-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tiago diz que quem só ouve se engana; Paulo diz que a palavra leva à boa obra.",
+        "ask": true
+      }
     }
   ]
 }

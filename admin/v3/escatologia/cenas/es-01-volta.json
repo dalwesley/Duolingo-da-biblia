@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Atos 1:11 comunica que se liga a este contexto?",
-      "prompt": "O que Atos 1:11 comunica que se liga a este contexto?",
-      "cue": "O que Atos 1:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Atos 1:11 a Lucas 24:51?",
+      "prompt": "Que palavra liga Atos 1:11 a Lucas 24:51?",
+      "cue": "Que palavra liga Atos 1:11 a Lucas 24:51?",
       "verseRef": "Atos 1:11",
       "passageText": "Homens da Galileia, por que vocês estão olhando para o céu? Esse Jesus que foi elevado entre vocês voltará da mesma maneira como o viram subir.",
       "passageA": {
@@ -377,36 +377,54 @@
         "text": "Homens da Galileia, por que vocês estão olhando para o céu? Esse Jesus que foi elevado entre vocês voltará da mesma maneira como o viram subir."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus subiu ao céu diante dos discípulos que olhavam."
+        "ref": "Lucas 24:51",
+        "text": "E aconteceu que, enquanto os abençoava, Ele se afastou deles, sendo elevado ao céu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Jesus nunca mais voltará"
+          "text": "Olhando: os homens olham para o céu"
         },
         {
           "id": "b",
-          "text": "Os discípulos subiriam sozinhos"
+          "text": "Elevado: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Jesus voltará como subiu"
+          "text": "Abençoava: Jesus abençoa os discípulos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "voltará da mesma maneira como o viram subir",
-      "feedbackCorrect": "A promessa liga a volta futura ao modo da subida que eles viram.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "foi elevado entre vocês",
+      "feedbackCorrect": "Elevado aparece nos dois versos: Jesus sobe ao céu diante dos discípulos.",
       "feedbackWrong": {
-        "a": "O anúncio afirma justamente o contrário disso.",
-        "b": "Quem subiu foi Jesus; os discípulos ficam e ouvem a promessa."
+        "a": "Olhando está só em Atos 1:11. Procure a palavra que está nos dois versos.",
+        "c": "Abençoava está só em Lucas 24:51. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare a volta anunciada com a subida vista.",
-      "learningObjective": "Ligar a subida de Jesus à promessa da volta.",
+      "hint": "Veja como Jesus sai da vista dos discípulos.",
+      "learningObjective": "Ligar a subida de Jesus nos dois relatos.",
       "evidence": [
-        "Atos 1:11"
-      ]
+        "Atos 1:11",
+        "Lucas 24:51"
+      ],
+      "link": {
+        "a": [
+          "elevado",
+          "olhando",
+          "Homens da Galileia"
+        ],
+        "b": [
+          "elevado",
+          "abençoava",
+          "afastou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois relatos dizem que Jesus foi elevado ao céu diante dos discípulos."
+      }
     },
     {
       "id": "escatologia-cam-es-01-volta-01",
@@ -660,7 +678,24 @@
       "evidence": [
         "Atos 1:11",
         "João 14:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "voltará",
+          "olhando",
+          "viram"
+        ],
+        "b": [
+          "receberei para mim",
+          "preparar um lugar",
+          "onde eu estiver"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Voltar e receber os seus é o que Jesus promete em João 14:3."
+      }
     },
     {
       "id": "escatologia-pro-es-01-volta-01",
@@ -916,7 +951,25 @@
       "evidence": [
         "Atos 1:11",
         "Mateus 24:42"
-      ]
+      ],
+      "link": {
+        "a": [
+          "voltará",
+          "subir",
+          "Homens da Galileia"
+        ],
+        "b": [
+          "vigilantes",
+          "em que dia",
+          "não sabem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A volta prometida em Atos é a razão da vigilância pedida em Mateus.",
+        "ask": true
+      }
     }
   ]
 }

@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Tessalonicenses 2:1 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Tessalonicenses 2:1 comunica que se liga a este contexto?",
-      "cue": "O que 2 Tessalonicenses 2:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga 2 Tessalonicenses 2:1 a 1 Coríntios 15:23?",
+      "prompt": "Que palavra liga 2 Tessalonicenses 2:1 a 1 Coríntios 15:23?",
+      "cue": "Que palavra liga 2 Tessalonicenses 2:1 a 1 Coríntios 15:23?",
       "verseRef": "2 Tessalonicenses 2:1",
       "passageText": "Irmãos, a respeito da vinda de nosso Senhor Jesus Cristo e da nossa reunião com Ele, nós vos exortamos",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Irmãos, a respeito da vinda de nosso Senhor Jesus Cristo e da nossa reunião com Ele, nós vos exortamos"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo fala da vinda de Jesus e da reunião do seu povo com ele."
+        "ref": "1 Coríntios 15:23",
+        "text": "Mas cada um na sua própria ordem: Cristo, como primícias; depois, os que são de Cristo, na sua vinda."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cada um espera sozinho"
+          "text": "Reunião: o povo se reúne, só em Tessalonicenses"
         },
         {
           "id": "b",
-          "text": "A reunião dispensa Jesus"
+          "text": "Vinda: a palavra aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "A vinda reúne o povo"
+          "text": "Ordem: cada um na sua ordem, em Coríntios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "da nossa reunião com Ele",
-      "feedbackCorrect": "A vinda do Senhor e a reunião com ele vêm juntas no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "a respeito da vinda de nosso Senhor Jesus Cristo",
+      "feedbackCorrect": "Vinda aparece nos dois versos: a vinda de Cristo é o ponto em comum.",
       "feedbackWrong": {
-        "a": "A reunião é do povo junto, com ele, não isolada.",
-        "b": "Sem o Senhor que vem, não há reunião do povo dele."
+        "a": "Reunião está só em 2 Tessalonicenses 2:1. Procure a palavra que está nos dois versos.",
+        "c": "Ordem está só em 1 Coríntios 15:23. Procure a palavra que está nos dois versos."
       },
-      "hint": "Junte os dois temas do versículo.",
-      "learningObjective": "Ligar a vinda de Jesus à reunião com ele.",
+      "hint": "Veja quem vem depois de Cristo, segundo Coríntios.",
+      "learningObjective": "Ligar a vinda de Cristo à reunião do seu povo.",
       "evidence": [
-        "2 Tessalonicenses 2:1"
-      ]
+        "2 Tessalonicenses 2:1",
+        "1 Coríntios 15:23"
+      ],
+      "link": {
+        "a": [
+          "vinda",
+          "reunião",
+          "exortamos"
+        ],
+        "b": [
+          "vinda",
+          "primícias",
+          "ordem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam da vinda de Cristo e do povo que é dele, reunido nessa vinda."
+      }
     },
     {
       "id": "tessalonicenses-cam-ts-03-dia-senhor-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "2 Tessalonicenses 2:3",
         "Mateus 24:4"
-      ]
+      ],
+      "link": {
+        "a": [
+          "engane",
+          "aquele dia",
+          "homem"
+        ],
+        "b": [
+          "Tomem cuidado",
+          "respondendo",
+          "disse-lhes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo manda não se deixar enganar; Jesus manda tomar cuidado com o engano."
+      }
     },
     {
       "id": "tessalonicenses-pro-ts-03-dia-senhor-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "2 Tessalonicenses 2:1",
         "Atos 1:11"
-      ]
+      ],
+      "link": {
+        "a": [
+          "vinda",
+          "reunião",
+          "exortamos"
+        ],
+        "b": [
+          "voltará",
+          "olhando",
+          "Galileia"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo fala da vinda do Senhor; Atos diz que Jesus voltará do mesmo modo.",
+        "ask": true
+      }
     }
   ]
 }

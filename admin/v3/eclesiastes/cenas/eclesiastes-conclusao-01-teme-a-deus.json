@@ -371,9 +371,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Eclesiastes 12:13 comunica que se liga a este contexto?",
-      "prompt": "O que Eclesiastes 12:13 comunica que se liga a este contexto?",
-      "cue": "O que Eclesiastes 12:13 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Eclesiastes 12:13 a Salmos 119:4?",
+      "prompt": "Que palavra liga Eclesiastes 12:13 a Salmos 119:4?",
+      "cue": "Que palavra liga Eclesiastes 12:13 a Salmos 119:4?",
       "verseRef": "Eclesiastes 12:13",
       "passageText": "O essencial, após tudo o que se tem ouvido, é: tema a Deus e guarde os seus mandamentos, pois este é o dever de todo homem.",
       "passageA": {
@@ -381,36 +381,54 @@
         "text": "O essencial, após tudo o que se tem ouvido, é: tema a Deus e guarde os seus mandamentos, pois este é o dever de todo homem."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Depois de tudo o que se ouviu, o livro resume o dever humano."
+        "ref": "Salmos 119:4",
+        "text": "Tu ordenaste os teus mandamentos, para que os cumpríssemos fielmente."
       },
       "options": [
         {
           "id": "a",
-          "text": "Estudar até se cansar"
+          "text": "Ouvido: só aparece em Eclesiastes 12:13"
         },
         {
           "id": "b",
-          "text": "Produzir livros sem limite"
+          "text": "Mandamentos: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Temer a Deus e obedecer"
+          "text": "Fielmente: só aparece em Salmos 119:4"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "tema a Deus e guarde os seus mandamentos",
-      "feedbackCorrect": "Após tudo, o essencial é temer a Deus e guardar seus mandamentos.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "guarde os seus mandamentos",
+      "feedbackCorrect": "Mandamentos aparece nos dois versos: o povo guarda o que Deus ordena.",
       "feedbackWrong": {
-        "a": "Estudar muito é fardo; o essencial é temer a Deus.",
-        "b": "Livros sem fim são advertência de 12:12, não o essencial."
+        "a": "Ouvido está só em Eclesiastes 12:13. Procure a palavra que está nos dois versos.",
+        "c": "Fielmente está só em Salmos 119:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o resumo após tudo o que se ouviu.",
-      "learningObjective": "Ligar Eclesiastes 12:13 ao dever de temer a Deus.",
+      "hint": "Veja o que Deus ordena nos dois versos.",
+      "learningObjective": "Ligar o dever de temer a Deus e guardar os mandamentos ao salmo.",
       "evidence": [
-        "Eclesiastes 12:13"
-      ]
+        "Eclesiastes 12:13",
+        "Salmos 119:4"
+      ],
+      "link": {
+        "a": [
+          "mandamentos",
+          "ouvido",
+          "homem"
+        ],
+        "b": [
+          "mandamentos",
+          "fielmente",
+          "ordenaste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Mandamentos aparece nos dois versos: guardar a lei de Deus é o dever humano."
+      }
     },
     {
       "id": "eclesiastes-cam-eclesiastes-conclusao-01-teme-a-deus-01",
@@ -664,7 +682,24 @@
       "evidence": [
         "Eclesiastes 12:13",
         "Deuteronômio 10:12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dever",
+          "ouvido",
+          "homem"
+        ],
+        "b": [
+          "requer",
+          "caminhos",
+          "coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O dever do homem em Eclesiastes é o que Deus requer em Deuteronômio."
+      }
     },
     {
       "id": "eclesiastes-pro-eclesiastes-conclusao-01-teme-a-deus-01",
@@ -918,7 +953,25 @@
       "evidence": [
         "Eclesiastes 12:13",
         "Salmos 111:10"
-      ]
+      ],
+      "link": {
+        "a": [
+          "tema a Deus",
+          "dever",
+          "ouvido"
+        ],
+        "b": [
+          "princípio",
+          "para sempre",
+          "louvor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Temer a Deus é o começo da sabedoria, como diz o salmo.",
+        "ask": true
+      }
     }
   ]
 }

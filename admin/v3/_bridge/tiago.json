@@ -1,0 +1,339 @@
+{
+  "trails": [
+    "tiago"
+  ],
+  "questions": {
+    "tiago-sem-tg-01-06": {
+      "question": "Que palavra liga Tiago 2:17 a Romanos 1:17?",
+      "passageB": {
+        "ref": "Romanos 1:17",
+        "text": "Porque nele é revelada a justiça de Deus, de fé em fé, como está escrito: \"O justo viverá pela fé.\""
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Obras: a fé se prova nelas"
+        },
+        {
+          "id": "b",
+          "text": "Fé: a palavra que está nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Justiça: Deus revela a sua justiça"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Fé aparece nos dois versos: Tiago fala de fé com obras, e Romanos de fé que faz viver.",
+      "feedbackWrong": {
+        "a": "Obras está só em Tiago 2:17. Procure a palavra que está nos dois versos.",
+        "c": "Justiça está só em Romanos 1:17. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Pense no que a fé precisa ter para estar viva.",
+      "learningObjective": "Ligar a fé viva de Tiago à fé que faz viver em Romanos.",
+      "evidence": [
+        "Tiago 2:17",
+        "Romanos 1:17"
+      ],
+      "evidenceSpan": "a fé, se não tiver obras",
+      "link": {
+        "a": [
+          "fé",
+          "obras",
+          "morta"
+        ],
+        "b": [
+          "fé",
+          "justiça",
+          "viverá"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Fé está nos dois: em Tiago, a fé que tem obras; em Romanos, o justo que vive pela fé."
+      }
+    },
+    "tiago-cam-tg-01-06": {
+      "link": {
+        "a": [
+          "obras",
+          "morta",
+          "por si só"
+        ],
+        "b": [
+          "vontade",
+          "chama",
+          "Senhor, Senhor"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Obras é praticar a vontade do Pai, como diz Jesus em Mateus 7:21."
+      }
+    },
+    "tiago-pro-tg-01-06": {
+      "link": {
+        "a": [
+          "Você tem fé",
+          "mostrarei",
+          "obras"
+        ],
+        "b": [
+          "criados",
+          "preparou",
+          "andássemos"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "As obras são as que Deus preparou de antemão, como diz Efésios 2:10.",
+        "ask": true
+      }
+    },
+    "tiago-sem-tg-02-06": {
+      "question": "Que palavra liga Tiago 3:10 a Mateus 15:11?",
+      "passageB": {
+        "ref": "Mateus 15:11",
+        "text": "O que contamina o homem não é o que entra pela boca, mas o que sai da boca; isto, sim, contamina o homem."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Bênção: a palavra que abençoa a Deus"
+        },
+        {
+          "id": "b",
+          "text": "Boca: a palavra que liga os dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Homem: a pessoa que fala com a boca"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Boca aparece nos dois versos: Tiago e Jesus falam do que sai da boca.",
+      "feedbackWrong": {
+        "a": "Bênção está só em Tiago 3:10. Procure a palavra que está nos dois versos.",
+        "c": "Homem está só em Mateus 15:11. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Pense no que sai da boca.",
+      "learningObjective": "Ligar a boca que abençoa e amaldiçoa às palavras que contaminam.",
+      "evidence": [
+        "Tiago 3:10",
+        "Mateus 15:11"
+      ],
+      "evidenceSpan": "Da mesma boca procedem",
+      "link": {
+        "a": [
+          "boca",
+          "bênção",
+          "maldição"
+        ],
+        "b": [
+          "boca",
+          "contamina",
+          "homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Boca aparece nos dois: Tiago fala do que sai dela, e Jesus também."
+      }
+    },
+    "tiago-cam-tg-02-06": {
+      "link": {
+        "a": [
+          "amaldiçoamos",
+          "semelhança de Deus",
+          "Pai"
+        ],
+        "b": [
+          "morte",
+          "comerá",
+          "poder"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Amaldiçoar traz morte: a língua tem poder sobre a vida e a morte."
+      }
+    },
+    "tiago-pro-tg-02-06": {
+      "link": {
+        "a": [
+          "boas ações",
+          "mansidão",
+          "entendido"
+        ],
+        "b": [
+          "edificação",
+          "necessidade",
+          "ouvem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Boas ações e palavras úteis edificam, como Tiago e Paulo ensinam.",
+        "ask": true
+      }
+    },
+    "tiago-sem-tg-03-06": {
+      "question": "Que palavra liga Tiago 5:16 a 1 João 1:9?",
+      "passageB": {
+        "ref": "1 João 1:9",
+        "text": "Se confessarmos os nossos pecados, Ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Súplica: o justo ora por outros"
+        },
+        {
+          "id": "b",
+          "text": "Confessar: a falta confessada nos dois versos"
+        },
+        {
+          "id": "c",
+          "text": "Eficácia: a oração que produz efeito"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "Confessar aparece nos dois versos: quem confessa a falta é perdoado.",
+      "feedbackWrong": {
+        "a": "Súplica está só em Tiago 5:16. Procure a palavra que está nos dois versos.",
+        "c": "Eficácia está só em Tiago 5:16. Procure a palavra que está nos dois versos."
+      },
+      "hint": "Pense no que se faz antes de pedir perdão.",
+      "learningObjective": "Ligar a confissão de Tiago ao perdão de 1 João.",
+      "evidence": [
+        "Tiago 5:16",
+        "1 João 1:9"
+      ],
+      "evidenceSpan": "Confessem as suas transgressões",
+      "link": {
+        "a": [
+          "confessem",
+          "súplica",
+          "eficácia"
+        ],
+        "b": [
+          "confessarmos",
+          "fiel",
+          "perdoar"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Confessar a falta aparece nos dois: Tiago pede confissão, e João diz que Deus perdoa."
+      }
+    },
+    "tiago-cam-tg-03-06": {
+      "link": {
+        "a": [
+          "orou de novo",
+          "deu chuva",
+          "frutos"
+        ],
+        "b": [
+          "nuvens e vento",
+          "Acabe",
+          "Jezreel"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Em Reis, nuvens e vento trazem a chuva que Tiago diz que o céu deu."
+      }
+    },
+    "tiago-pro-tg-03-06": {
+      "link": {
+        "a": [
+          "eficácia",
+          "confessem",
+          "transgressões"
+        ],
+        "b": [
+          "recebereis",
+          "crendo",
+          "pedirdes"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A súplica do justo é eficaz, e Jesus promete: o que se pede crendo, recebereis.",
+        "ask": true
+      }
+    },
+    "tiago-sem-tg-boss-06": {
+      "pairs": [
+        {
+          "left": "Elias",
+          "right": "Orou para não chover",
+          "ref": "Tiago 5:17"
+        },
+        {
+          "left": "Abraão",
+          "right": "Ofereceu seu filho no altar",
+          "ref": "Tiago 2:21"
+        },
+        {
+          "left": "Reino dos céus",
+          "right": "Entra quem pratica a vontade",
+          "ref": "Mateus 7:21"
+        }
+      ]
+    },
+    "tiago-cam-tg-boss-06": {
+      "pairs": [
+        {
+          "left": "A língua",
+          "right": "Morte e vida estão no poder",
+          "ref": "Provérbios 18:21"
+        },
+        {
+          "left": "Elias",
+          "right": "Orou de novo",
+          "ref": "Tiago 5:18"
+        },
+        {
+          "left": "Acabe",
+          "right": "Subiu ao carro para Jezreel",
+          "ref": "1 Reis 18:45"
+        }
+      ]
+    },
+    "tiago-pro-tg-boss-06": {
+      "pairs": [
+        {
+          "left": "Abraão",
+          "right": "Creu em Deus, foi chamado amigo",
+          "ref": "Tiago 2:23"
+        },
+        {
+          "left": "Fagulha",
+          "right": "Incita um imenso incêndio",
+          "ref": "Tiago 3:5"
+        },
+        {
+          "left": "Figueira",
+          "right": "Não dá azeitonas",
+          "ref": "Tiago 3:12"
+        },
+        {
+          "left": "Boca",
+          "right": "Bênção e maldição juntas",
+          "ref": "Tiago 3:10"
+        }
+      ]
+    }
+  }
+}

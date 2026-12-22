@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "Diante disso, o que Romanos 8:15 mostra?",
-      "prompt": "Diante disso, o que Romanos 8:15 mostra?",
-      "cue": "Diante disso, o que Romanos 8:15 mostra?",
+      "question": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
+      "prompt": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
+      "cue": "Que palavra liga Romanos 8:15 a Gálatas 5:1?",
       "verseRef": "Romanos 8:15",
       "passageText": "Pois vocês não receberam um espírito de escravidão, para voltarem a viver com medo, mas receberam o espírito de adoção, pelo qual clamamos: Aba, Pai.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Pois vocês não receberam um espírito de escravidão, para voltarem a viver com medo, mas receberam o espírito de adoção, pelo qual clamamos: Aba, Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na casa romana, o escravo servia com medo do senhor; o filho falava com o pai com confiança."
+        "ref": "Gálatas 5:1",
+        "text": "Permanecei, portanto, firmes na liberdade com que Cristo nos libertou e não vos sujeiteis novamente ao jugo da escravidão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus quer servos que obedeçam com medo"
+          "text": "Medo: viver com medo como escravos"
         },
         {
           "id": "b",
-          "text": "Só Jesus pode chamar Deus de Pai"
+          "text": "Escravidão: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Deus nos recebe como filhos, não como escravos"
+          "text": "Clamamos: o povo grita por libertação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "receberam o espírito de adoção",
-      "feedbackCorrect": "Não espírito de escravidão, mas de adoção: falamos com Deus como filhos.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "um espírito de escravidão",
+      "feedbackCorrect": "A escravidão aparece nos dois versos: quem vive nela tem medo, e Cristo liberta.",
       "feedbackWrong": {
-        "a": "Paulo diz que não voltamos a viver com medo.",
-        "b": "Paulo diz \"clamamos\": nós também chamamos Aba, Pai."
+        "a": "Medo está só em Romanos 8:15. Procure a palavra que está nos dois versos.",
+        "c": "Clamamos está só em Romanos 8:15. Procure a palavra que está nos dois versos."
       },
-      "hint": "Compare escravidão e adoção no verso.",
-      "learningObjective": "Ligar o espírito de adoção à vida de filho.",
+      "hint": "Veja do que os cristãos foram libertados.",
+      "learningObjective": "Ligar a escravidão do medo à liberdade que Cristo dá.",
       "evidence": [
-        "Romanos 8:15"
-      ]
+        "Romanos 8:15",
+        "Gálatas 5:1"
+      ],
+      "link": {
+        "a": [
+          "escravidão",
+          "com medo",
+          "clamamos"
+        ],
+        "b": [
+          "escravidão",
+          "Permanecei",
+          "Cristo"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois versos falam da escravidão, que já não é o lugar dos filhos."
+      }
     },
     {
       "id": "os-nomes-de-deus-cam-nomes-07-01",
@@ -650,7 +668,24 @@
       "learningObjective": "Ligar a nossa oração à oração de Jesus.",
       "evidence": [
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "espírito de adoção",
+          "escravidão",
+          "receberam"
+        ],
+        "b": [
+          "Abba",
+          "tudo é possível",
+          "este cálice"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem recebe o espírito de adoção pode clamar a Deus como Pai, como Jesus ora."
+      }
     },
     {
       "id": "os-nomes-de-deus-pro-nomes-07-01",
@@ -908,7 +943,25 @@
       "learningObjective": "Ligar o clamor de filho ao Espírito de Jesus.",
       "evidence": [
         "Romanos 8:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "escravidão",
+          "clamamos",
+          "voltarem a viver"
+        ],
+        "b": [
+          "por serem filhos",
+          "enviou",
+          "ao nosso coração"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo contrasta a escravidão do medo com a filiação que Deus dá.",
+        "ask": true
+      }
     }
   ]
 }

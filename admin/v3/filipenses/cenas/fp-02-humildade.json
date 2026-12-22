@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Filipenses 2:5 comunica que se liga a este contexto?",
-      "prompt": "O que Filipenses 2:5 comunica que se liga a este contexto?",
-      "cue": "O que Filipenses 2:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
+      "prompt": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
+      "cue": "Que palavra liga Filipenses 2:5 a Romanos 15:5?",
       "verseRef": "Filipenses 2:5",
       "passageText": "Tenham em vocês o mesmo sentimento que existia em Cristo Jesus.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Tenham em vocês o mesmo sentimento que existia em Cristo Jesus."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo pede que a igreja abandone rivalidade e vaidade e cuide uns dos outros."
+        "ref": "Romanos 15:5",
+        "text": "Que o Deus da paciência e da consolação vos conceda o mesmo sentir uns para com os outros, segundo Cristo Jesus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Distância segura dos outros"
+          "text": "Existia: a palavra só está em Filipenses"
         },
         {
           "id": "b",
-          "text": "Mesma mente de Cristo"
+          "text": "Sentimento: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Orgulho que vence debates"
+          "text": "Paciência: a palavra só está em Romanos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "o mesmo sentimento que existia em Cristo Jesus",
-      "feedbackCorrect": "O remédio da rivalidade é ter o sentimento de Cristo.",
+      "evidenceSpan": "o mesmo sentimento que existia",
+      "feedbackCorrect": "Sentimento e sentir têm a mesma raiz: a mesma mente que estava em Cristo Jesus.",
       "feedbackWrong": {
-        "a": "Cristo se aproximou e serviu; não se distanciou.",
-        "c": "Rivalidade e vaidade são o problema, não o remédio."
+        "a": "Existia está só em Filipenses 2:5. Procure a palavra que está nos dois versos.",
+        "c": "Paciência está só em Romanos 15:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja de quem é o sentimento pedido.",
-      "learningObjective": "Ligar a vida da igreja ao sentimento de Cristo.",
+      "hint": "Veja o que a igreja deve ter em comum, segundo Cristo Jesus.",
+      "learningObjective": "Ligar a mesma mente de Cristo ao sentir que Deus dá à igreja.",
       "evidence": [
-        "Filipenses 2:5"
-      ]
+        "Filipenses 2:5",
+        "Romanos 15:5"
+      ],
+      "link": {
+        "a": [
+          "sentimento",
+          "existia",
+          "Cristo Jesus"
+        ],
+        "b": [
+          "sentir",
+          "paciência",
+          "consolação"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos pedem o mesmo sentir uns para com os outros, como Cristo."
+      }
     },
     {
       "id": "filipenses-cam-fp-02-humildade-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Filipenses 2:7",
         "Marcos 10:45"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se esvaziou",
+          "semelhança",
+          "assumindo"
+        ],
+        "b": [
+          "para servir",
+          "muitos",
+          "não veio"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Esvaziar-se assumindo forma de servo é o mesmo que vir para servir."
+      }
     },
     {
       "id": "filipenses-pro-fp-02-humildade-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Filipenses 2:7",
         "João 1:14"
-      ]
+      ],
+      "link": {
+        "a": [
+          "semelhança",
+          "forma de servo",
+          "a si mesmo"
+        ],
+        "b": [
+          "se fez carne",
+          "habitou entre nós",
+          "cheio de graça"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A semelhança de homens que Paulo descreve é o Verbo feito carne em João.",
+        "ask": true
+      }
     }
   ]
 }

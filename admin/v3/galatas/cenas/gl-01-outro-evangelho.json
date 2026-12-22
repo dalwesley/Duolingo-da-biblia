@@ -366,9 +366,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gálatas 1:4 comunica que se liga a este contexto?",
-      "prompt": "O que Gálatas 1:4 comunica que se liga a este contexto?",
-      "cue": "O que Gálatas 1:4 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
+      "prompt": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
+      "cue": "Que palavra liga Gálatas 1:4 a Romanos 8:32?",
       "verseRef": "Gálatas 1:4",
       "passageText": "O qual se entregou a si mesmo pelos nossos pecados, para nos desarraigar deste mundo perverso, conforme a vontade de Deus, nosso Pai.",
       "passageA": {
@@ -376,36 +376,54 @@
         "text": "O qual se entregou a si mesmo pelos nossos pecados, para nos desarraigar deste mundo perverso, conforme a vontade de Deus, nosso Pai."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Cristo se entregou para nos libertar deste mundo perverso."
+        "ref": "Romanos 8:32",
+        "text": "Aquele que nem mesmo a seu próprio Filho poupou, mas o entregou por todos nós, não nos dará também, graciosamente, com ele, todas as coisas?"
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus abandona o mundo mau"
+          "text": "Mundo: o mundo perverso aparece só em Gálatas 1:4"
         },
         {
           "id": "b",
-          "text": "Cristo se entrega por nós"
+          "text": "Entregou: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Salvação depende do nosso esforço"
+          "text": "Pecados: os pecados aparecem só em Gálatas 1:4"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "se entregou a si mesmo pelos nossos pecados",
-      "feedbackCorrect": "Cristo se entregou por nós para nos tirar deste mundo perverso.",
+      "evidenceSpan": "se entregou a si mesmo",
+      "feedbackCorrect": "Entregou aparece nos dois versos: Cristo se entregou, e Deus entregou o Filho por nós.",
       "feedbackWrong": {
-        "a": "Deus não abandona; ele envia Cristo que se entrega.",
-        "c": "Quem age é Cristo, que se entrega; não o nosso esforço."
+        "a": "Mundo está só em Gálatas 1:4. Procure a palavra que está nos dois versos.",
+        "c": "Pecados está só em Gálatas 1:4. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quem se entrega no versículo.",
-      "learningObjective": "Ligar Gálatas 1:4 à entrega de Cristo por nós.",
+      "hint": "Veja quem foi entregue por nós.",
+      "learningObjective": "Ligar a entrega de Cristo pelos nossos pecados à entrega do Filho em Romanos.",
       "evidence": [
-        "Gálatas 1:4"
-      ]
+        "Gálatas 1:4",
+        "Romanos 8:32"
+      ],
+      "link": {
+        "a": [
+          "entregou",
+          "pecados",
+          "mundo perverso"
+        ],
+        "b": [
+          "entregou",
+          "Filho",
+          "todas as coisas"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cristo se entregou, e Romanos diz que Deus entregou o Filho por todos nós."
+      }
     },
     {
       "id": "galatas-cam-gl-01-outro-evangelho-01",
@@ -659,7 +677,24 @@
       "evidence": [
         "Gálatas 1:11",
         "1 Coríntios 15:3"
-      ]
+      ],
+      "link": {
+        "a": [
+          "origem humana",
+          "anunciei",
+          "irmãos"
+        ],
+        "b": [
+          "recebi",
+          "por nossos pecados",
+          "Escrituras"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Paulo não inventou o evangelho: ele recebeu a mensagem e a transmitiu aos coríntios."
+      }
     },
     {
       "id": "galatas-pro-gl-01-outro-evangelho-01",
@@ -914,7 +949,25 @@
       "evidence": [
         "Gálatas 1:4",
         "Romanos 5:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "se entregou",
+          "desarraigar",
+          "nosso Pai"
+        ],
+        "b": [
+          "morrido por nós",
+          "demonstra",
+          "ainda pecadores"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Entregar-se por nós é o amor de Cristo, que morreu por nós, diz Romanos.",
+        "ask": true
+      }
     }
   ]
 }

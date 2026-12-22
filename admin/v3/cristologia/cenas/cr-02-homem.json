@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Hebreus 2:18 comunica que se liga a este contexto?",
-      "prompt": "O que Hebreus 2:18 comunica que se liga a este contexto?",
-      "cue": "O que Hebreus 2:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Hebreus 2:18 a Mateus 26:41?",
+      "prompt": "Que palavra liga Hebreus 2:18 a Mateus 26:41?",
+      "cue": "Que palavra liga Hebreus 2:18 a Mateus 26:41?",
       "verseRef": "Hebreus 2:18",
       "passageText": "Porque, naquilo que ele mesmo sofreu e foi tentado, é poderoso para socorrer os que estão sendo tentados.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Porque, naquilo que ele mesmo sofreu e foi tentado, é poderoso para socorrer os que estão sendo tentados."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Quem sofre tentação pode ser socorrido por Jesus."
+        "ref": "Mateus 26:41",
+        "text": "Vigiem e orem para que não entrem em tentação; o espírito, de fato, está pronto, mas a carne é fraca."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ele socorre os tentados"
+          "text": "Socorrer: aparece só em Hebreus 2:18"
         },
         {
           "id": "b",
-          "text": "Ele ignora quem sofre"
+          "text": "Tentação: a palavra que está nos dois versos"
         },
         {
           "id": "c",
-          "text": "Tentação mostra abandono total"
+          "text": "Carne: aparece só em Mateus 26:41"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "é poderoso para socorrer os que estão sendo tentados",
-      "feedbackCorrect": "Quem está sendo provado encontra nele socorro real.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "foi tentado",
+      "feedbackCorrect": "Tentação aparece nos dois versos: quem foi tentado pode socorrer quem é tentado.",
       "feedbackWrong": {
-        "b": "O texto afirma o contrário: ele é poderoso para socorrer.",
-        "c": "A prova é justamente onde o socorro dele chega."
+        "a": "Socorrer está só em Hebreus 2:18. Procure a palavra que está nos dois versos.",
+        "c": "Carne está só em Mateus 26:41. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ele pode fazer no fim do versículo.",
-      "learningObjective": "Ligar Hebreus 2:18 ao socorro na tentação.",
+      "hint": "Procure o que a pessoa enfrenta, nos dois versos.",
+      "learningObjective": "Ligar Jesus tentado que socorre à oração contra a tentação.",
       "evidence": [
-        "Hebreus 2:18"
-      ]
+        "Hebreus 2:18",
+        "Mateus 26:41"
+      ],
+      "link": {
+        "a": [
+          "tentados",
+          "socorrer",
+          "poderoso"
+        ],
+        "b": [
+          "tentação",
+          "vigiem",
+          "carne"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus sofreu a tentação e por isso socorre quem a enfrenta."
+      }
     },
     {
       "id": "cristologia-cam-cr-02-homem-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Hebreus 2:17",
         "Filipenses 2:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "seus irmãos",
+          "sumo sacerdote",
+          "misericordioso"
+        ],
+        "b": [
+          "semelhança de homens",
+          "forma de servo",
+          "se esvaziou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Ser irmão de nós e tomar a forma de homem: Jesus se fez um de nós."
+      }
     },
     {
       "id": "cristologia-pro-cr-02-homem-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Hebreus 2:18",
         "Hebreus 4:15"
-      ]
+      ],
+      "link": {
+        "a": [
+          "sofreu",
+          "poderoso",
+          "socorrer"
+        ],
+        "b": [
+          "fraquezas",
+          "sem pecado",
+          "sumo sacerdote"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Jesus sofreu a tentação e conhece as nossas fraquezas, por isso pode socorrer.",
+        "ask": true
+      }
     }
   ]
 }

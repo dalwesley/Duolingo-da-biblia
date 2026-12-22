@@ -334,9 +334,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Lucas 9:23 comunica que se liga a este contexto?",
-      "prompt": "O que Lucas 9:23 comunica que se liga a este contexto?",
-      "cue": "O que Lucas 9:23 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Lucas 9:23 a 1 Coríntios 1:18?",
+      "prompt": "Que palavra liga Lucas 9:23 a 1 Coríntios 1:18?",
+      "cue": "Que palavra liga Lucas 9:23 a 1 Coríntios 1:18?",
       "verseRef": "Lucas 9:23–24",
       "passageText": "E dizia a todos: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz todos os dias e siga-me. Pois aquele que quiser salvar a sua vida, perdê-la-á; mas quem perder a vida por minha causa, esse a salvará.",
       "passageA": {
@@ -344,36 +344,54 @@
         "text": "E dizia a todos: Se alguém quiser vir após mim, negue-se a si mesmo, tome a sua cruz todos os dias e siga-me."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Jesus fala a todos, e não só a um grupo fechado de seguidores."
+        "ref": "1 Coríntios 1:18",
+        "text": "Certamente, a mensagem da cruz é loucura para os que se perdem, mas para nós, que somos salvos, ela é o poder de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Chamado só para Pedro"
+          "text": "Negue-se: o gesto de quem segue Jesus"
         },
         {
           "id": "b",
-          "text": "Chamado aberto a todos"
+          "text": "Cruz: a palavra que aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Chamado sem seguidores"
+          "text": "Loucura: a mensagem vista como absurda"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E dizia a todos",
-      "feedbackCorrect": "Jesus dizia o chamado a todos, sem fechar o grupo dos que ouvem.",
+      "evidenceSpan": "tome a sua cruz",
+      "feedbackCorrect": "Cruz aparece nos dois versos: o chamado de Jesus e a mensagem da cruz.",
       "feedbackWrong": {
-        "a": "Pedro aparece antes no capítulo, mas o chamado é dito a todos.",
-        "c": "O chamado convida seguidores, não os dispensa."
+        "a": "Negue-se está só em Lucas 9:23. Procure a palavra que está nos dois versos.",
+        "c": "Loucura está só em 1 Coríntios 1:18. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a quem Jesus dizia isso.",
-      "learningObjective": "Ligar Lucas 9:23 ao alcance aberto do chamado.",
+      "hint": "Veja o que Jesus pede a cada dia.",
+      "learningObjective": "Ligar o chamado diário de Lucas à mensagem da cruz em Coríntios.",
       "evidence": [
-        "Lucas 9:23"
-      ]
+        "Lucas 9:23",
+        "1 Coríntios 1:18"
+      ],
+      "link": {
+        "a": [
+          "cruz",
+          "negue-se",
+          "dizia"
+        ],
+        "b": [
+          "cruz",
+          "loucura",
+          "salvos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cruz aparece nos dois: o chamado diário de Jesus e a palavra da cruz."
+      }
     },
     {
       "id": "vida-crista-cam-vd-02-negacao-01",
@@ -627,7 +645,24 @@
       "evidence": [
         "Lucas 9:23",
         "Marcos 8:34"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dizia a todos",
+          "todos os dias",
+          "quiser"
+        ],
+        "b": [
+          "convocando a multidão",
+          "discípulos",
+          "negue-se"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Dizer a todos e convocar a multidão é o mesmo chamado de Jesus."
+      }
     },
     {
       "id": "vida-crista-pro-vd-02-negacao-01",
@@ -883,7 +918,25 @@
       "evidence": [
         "Lucas 9:23",
         "Gálatas 2:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "negue-se",
+          "cruz",
+          "todos os dias"
+        ],
+        "b": [
+          "vive em mim",
+          "Filho de Deus",
+          "pela fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Negar-se é deixar de viver por si, pois Cristo vive em quem crê.",
+        "ask": true
+      }
     }
   ]
 }

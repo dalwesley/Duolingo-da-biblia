@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Filipenses 1:18 comunica que se liga a este contexto?",
-      "prompt": "O que Filipenses 1:18 comunica que se liga a este contexto?",
-      "cue": "O que Filipenses 1:18 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Filipenses 1:18 a João 1:14?",
+      "prompt": "Que palavra liga Filipenses 1:18 a João 1:14?",
+      "cue": "Que palavra liga Filipenses 1:18 a João 1:14?",
       "verseRef": "Filipenses 1:18",
       "passageText": "Mas o que isso importa? Desde que Cristo seja proclamado de qualquer modo, seja por pretexto ou por verdade, nisso me alegro, e sempre continuarei a me alegrar.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Mas o que isso importa? Desde que Cristo seja proclamado de qualquer modo, seja por pretexto ou por verdade, nisso me alegro, e sempre continuarei a me alegrar."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Paulo está preso, sem saber se viverá, enquanto outros pregam Cristo até por motivos tortos."
+        "ref": "João 1:14",
+        "text": "E o Verbo se fez carne e habitou entre nós, cheio de graça e de verdade, e vimos a sua glória, glória como do unigênito do Pai."
       },
       "options": [
         {
           "id": "a",
-          "text": "Alegria enquanto Cristo é proclamado"
+          "text": "Pretexto: a palavra só está em Filipenses"
         },
         {
           "id": "b",
-          "text": "Raiva de quem prega diferente"
+          "text": "Verdade: a mesma palavra nos dois versos"
         },
         {
           "id": "c",
-          "text": "Tristeza pelo fim do evangelho"
+          "text": "Glória: a palavra só está em João"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "nisso me alegro",
-      "feedbackCorrect": "Mesmo preso, ele se alegra: o anúncio continua andando.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "seja por pretexto ou por verdade",
+      "feedbackCorrect": "Verdade aparece nos dois versos: Cristo anunciado de verdade, cheio de graça e de verdade.",
       "feedbackWrong": {
-        "b": "Ele não se ira: ele diz que continuará a se alegrar.",
-        "c": "O evangelho avança; não há fim anunciado aqui."
+        "a": "Pretexto está só em Filipenses 1:18. Procure a palavra que está nos dois versos.",
+        "c": "Glória está só em João 1:14. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a reação dele ao anúncio de Cristo.",
-      "learningObjective": "Ligar a alegria de Paulo à proclamação de Cristo.",
+      "hint": "Veja o que Paulo diz sobre os motivos de quem prega Cristo.",
+      "learningObjective": "Ligar a verdade de Cristo proclamado à verdade que veio com o Verbo.",
       "evidence": [
-        "Filipenses 1:18"
-      ]
+        "Filipenses 1:18",
+        "João 1:14"
+      ],
+      "link": {
+        "a": [
+          "verdade",
+          "pretexto",
+          "proclamado"
+        ],
+        "b": [
+          "verdade",
+          "graça",
+          "glória"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos falam de verdade: Cristo é anunciado, e veio cheio de verdade."
+      }
     },
     {
       "id": "filipenses-cam-fp-01-alegria-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Filipenses 1:23",
         "2 Coríntios 5:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "estar com Cristo",
+          "incomparavelmente melhor",
+          "partir"
+        ],
+        "b": [
+          "com o Senhor",
+          "plena confiança",
+          "temos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estar com Cristo e habitar com o Senhor é o mesmo desejo, dito de outro jeito."
+      }
     },
     {
       "id": "filipenses-pro-fp-01-alegria-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Filipenses 1:20",
         "Gálatas 2:20"
-      ]
+      ],
+      "link": {
+        "a": [
+          "Cristo engrandecido",
+          "ousadia",
+          "envergonhado"
+        ],
+        "b": [
+          "vive em mim",
+          "crucificado",
+          "não sou eu"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Cristo engrandecido no corpo de Paulo é Cristo vivendo nele.",
+        "ask": true
+      }
     }
   ]
 }

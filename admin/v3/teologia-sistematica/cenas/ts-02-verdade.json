@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Tito 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Tito 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Tito 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
+      "prompt": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
+      "cue": "Que palavra liga Tito 1:1 a 1 Timóteo 2:4?",
       "verseRef": "Tito 1:1",
       "passageText": "Paulo, servo de Deus e apóstolo de Jesus Cristo, com o propósito de promover a fé dos eleitos de Deus e o pleno conhecimento da verdade de acordo com a piedade.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "Paulo, servo de Deus e apóstolo de Jesus Cristo, com o propósito de promover a fé dos eleitos de Deus e o pleno conhecimento da verdade de acordo com a piedade."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Conhecer a verdade de Deus muda o modo de viver."
+        "ref": "1 Timóteo 2:4",
+        "text": "Ele anseia que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade."
       },
       "options": [
         {
           "id": "a",
-          "text": "Verdade só para debates"
+          "text": "Paulo: Paulo escreve a Timóteo, em Tito"
         },
         {
           "id": "b",
-          "text": "Ideias sem vida prática"
+          "text": "Verdade: a verdade aparece nos dois versos"
         },
         {
           "id": "c",
-          "text": "Verdade vivida com piedade"
+          "text": "Apóstolo: o apóstolo é o que anseia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "conhecimento da verdade de acordo com a piedade",
-      "feedbackCorrect": "No texto, conhecer a verdade e viver diante de Deus andam juntos.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o pleno conhecimento da verdade",
+      "feedbackCorrect": "Verdade aparece nos dois versos: o pleno conhecimento da verdade é o alvo.",
       "feedbackWrong": {
-        "a": "Paulo liga a verdade à piedade, não só à discussão.",
-        "b": "A verdade citada produz uma vida, não fica só na ideia."
+        "a": "Paulo está só em Tito 1:1. Procure a palavra que está nos dois versos.",
+        "c": "Apóstolo está só em Tito 1:1. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja a palavra final do versículo.",
-      "learningObjective": "Ligar conhecimento da verdade à vida piedosa.",
+      "hint": "Veja o que Deus quer que todos conheçam.",
+      "learningObjective": "Ligar o conhecimento da verdade nos dois textos.",
       "evidence": [
-        "Tito 1:1"
-      ]
+        "Tito 1:1",
+        "1 Timóteo 2:4"
+      ],
+      "link": {
+        "a": [
+          "verdade",
+          "Paulo",
+          "apóstolo"
+        ],
+        "b": [
+          "verdade",
+          "anseia",
+          "homens"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tito e Timóteo falam do mesmo conhecimento da verdade, que Deus quer para todos."
+      }
     },
     {
       "id": "teologia-sistematica-cam-ts-02-verdade-01",
@@ -645,7 +663,24 @@
       "evidence": [
         "Tito 1:1",
         "João 8:32"
-      ]
+      ],
+      "link": {
+        "a": [
+          "piedade",
+          "eleitos",
+          "Paulo"
+        ],
+        "b": [
+          "libertará",
+          "conhecereis",
+          "verdade vos"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tito liga a verdade à piedade; João diz que a verdade conhecida liberta."
+      }
     },
     {
       "id": "teologia-sistematica-pro-ts-02-verdade-01",
@@ -899,7 +934,25 @@
       "evidence": [
         "Tito 1:2",
         "Números 23:19"
-      ]
+      ],
+      "link": {
+        "a": [
+          "prometeu",
+          "vida",
+          "tempos eternos"
+        ],
+        "b": [
+          "o cumprirá",
+          "se arrependa",
+          "filho do homem"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Tito diz que Deus prometeu; Números pergunta se, tendo prometido, ele não vai cumprir.",
+        "ask": true
+      }
     }
   ]
 }

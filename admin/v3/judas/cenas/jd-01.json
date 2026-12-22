@@ -358,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Judas 1:3 comunica que se liga a este contexto?",
-      "prompt": "O que Judas 1:3 comunica que se liga a este contexto?",
-      "cue": "O que Judas 1:3 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+      "prompt": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
+      "cue": "Que palavra liga Judas 1:3 a Gálatas 1:23?",
       "verseRef": "Judas 1:3",
       "passageText": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos.",
       "passageA": {
@@ -368,36 +368,54 @@
         "text": "Amados, enquanto me esforçava para escrever a vocês sobre a nossa salvação comum, senti-me obrigado a exortá-los a batalhar diligentemente pela fé que foi entregue uma vez por todas aos santos."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A fé cristã foi entregue pelos apóstolos e não é reinventada."
+        "ref": "Gálatas 1:23",
+        "text": "Mas apenas ouviam dizer: Aquele que antes nos perseguia, agora prega a fé que outrora procurava destruir."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fé recebida, não inventada"
+          "text": "Fé: a mesma palavra nos dois versos"
         },
         {
           "id": "b",
-          "text": "Graça como desculpa"
+          "text": "Santos: os fiéis chamados por Deus"
         },
         {
           "id": "c",
-          "text": "Fé criada por cada geração"
+          "text": "Exortar: Judas pede ânimo à igreja"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "fé que foi entregue uma vez por todas aos santos",
-      "feedbackCorrect": "A fé foi entregue uma vez por todas, e não criada de novo.",
+      "evidenceSpan": "pela fé que foi entregue",
+      "feedbackCorrect": "A fé aparece nos dois versos: a fé que Judas defende é a que Paulo antes combatia.",
       "feedbackWrong": {
-        "b": "Essa é a distorção denunciada em Judas 1:4.",
-        "c": "O texto diz que ela foi entregue uma vez por todas."
+        "b": "Santos está só em Judas 1:3. Procure a palavra que está nos dois versos.",
+        "c": "Exortar está só em Judas 1:3. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja quantas vezes a entrega aconteceu.",
-      "learningObjective": "Ligar Judas 1:3 à fé recebida e não inventada.",
+      "hint": "Procure a palavra que aparece nos dois versos.",
+      "learningObjective": "Ligar a fé defendida por Judas à fé que Paulo prega.",
       "evidence": [
-        "Judas 1:3"
-      ]
+        "Judas 1:3",
+        "Gálatas 1:23"
+      ],
+      "link": {
+        "a": [
+          "fé",
+          "santos",
+          "exortá-los"
+        ],
+        "b": [
+          "fé",
+          "prega",
+          "destruir"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A fé que Judas manda defender é a que Paulo antes combatia e agora prega."
+      }
     },
     {
       "id": "judas-cam-jd-01-01",
@@ -651,7 +669,24 @@
       "evidence": [
         "Judas 1:4",
         "Tito 2:11–12"
-      ]
+      ],
+      "link": {
+        "a": [
+          "graça",
+          "libertinagem",
+          "Soberano"
+        ],
+        "b": [
+          "ensinando-nos",
+          "todos os homens",
+          "século"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas diz que a graça não é licença; Tito diz que a graça ensina a viver com piedade."
+      }
     },
     {
       "id": "judas-pro-jd-01-01",
@@ -905,7 +940,25 @@
       "evidence": [
         "Judas 1:3",
         "2 Timóteo 4:7"
-      ]
+      ],
+      "link": {
+        "a": [
+          "batalhar",
+          "salvação comum",
+          "santos"
+        ],
+        "b": [
+          "combate",
+          "completei",
+          "guardei a fé"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Judas manda lutar pela fé; Paulo diz que lutou e guardou a fé até o fim.",
+        "ask": true
+      }
     }
   ]
 }

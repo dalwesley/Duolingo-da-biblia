@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Filipenses 4:11 comunica que se liga a este contexto?",
-      "prompt": "O que Filipenses 4:11 comunica que se liga a este contexto?",
-      "cue": "O que Filipenses 4:11 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
+      "prompt": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
+      "cue": "Que palavra liga Filipenses 4:11 a Hebreus 13:5?",
       "verseRef": "Filipenses 4:11",
       "passageText": "Não digo isso por necessidade, pois aprendi a viver contente em toda e qualquer situação.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Não digo isso por necessidade, pois aprendi a viver contente em toda e qualquer situação."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Preso e dependente, Paulo recebe de novo a ajuda dos filipenses para suas necessidades."
+        "ref": "Hebreus 13:5",
+        "text": "Seja a sua vida sem avareza, contentando-se com o que têm; porque ele tem dito: De maneira alguma te deixarei, nunca jamais te abandonarei."
       },
       "options": [
         {
           "id": "a",
-          "text": "Vergonha de precisar de outros"
+          "text": "Necessidade: a palavra só está em Filipenses"
         },
         {
           "id": "b",
-          "text": "Desespero por causa da ajuda"
+          "text": "Contente: a mesma raiz nos dois versos"
         },
         {
           "id": "c",
-          "text": "Contentamento em toda situação"
+          "text": "Avareza: a palavra só está em Hebreus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "aprendi a viver contente em toda e qualquer situação",
-      "feedbackCorrect": "A ajuda alegra, mas o contentamento dele não depende dela.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "aprendi a viver contente",
+      "feedbackCorrect": "Contente e contentando-se têm a mesma raiz: viver satisfeito com o que se tem.",
       "feedbackWrong": {
-        "a": "Ele agradece abertamente, sem vergonha de receber.",
-        "b": "Ele se alegra com a ajuda, sem desespero algum."
+        "a": "Necessidade está só em Filipenses 4:11. Procure a palavra que está nos dois versos.",
+        "c": "Avareza está só em Hebreus 13:5. Procure a palavra que está nos dois versos."
       },
-      "hint": "Veja o que ele diz que aprendeu.",
-      "learningObjective": "Ligar Filipenses 4:11 ao contentamento aprendido.",
+      "hint": "Veja o que faz alguém viver contente, com pouco ou com muito.",
+      "learningObjective": "Ligar o contentamento de Paulo ao contentamento sem avareza de Hebreus.",
       "evidence": [
-        "Filipenses 4:11"
-      ]
+        "Filipenses 4:11",
+        "Hebreus 13:5"
+      ],
+      "link": {
+        "a": [
+          "contente",
+          "necessidade",
+          "situação"
+        ],
+        "b": [
+          "contentando-se",
+          "avareza",
+          "têm"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Os dois textos ensinam a viver contente com o que se tem, sem cobiça."
+      }
     },
     {
       "id": "filipenses-cam-fp-03-contentamento-01",
@@ -656,7 +674,24 @@
       "evidence": [
         "Filipenses 4:11",
         "1 Timóteo 6:8"
-      ]
+      ],
+      "link": {
+        "a": [
+          "contente",
+          "qualquer situação",
+          "aprendi"
+        ],
+        "b": [
+          "estar satisfeitos",
+          "vestuário",
+          "sustento"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Estar contente é estar satisfeito com o que se tem, como ensina Timóteo."
+      }
     },
     {
       "id": "filipenses-pro-fp-03-contentamento-01",
@@ -910,7 +945,25 @@
       "evidence": [
         "Filipenses 4:13",
         "2 Coríntios 12:9"
-      ]
+      ],
+      "link": {
+        "a": [
+          "dá força",
+          "todas as coisas",
+          "Posso"
+        ],
+        "b": [
+          "fraquezas",
+          "bom grado",
+          "me gloriarei"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A força que Deus dá aparece na fraqueza: Paulo se gloria nas suas fraquezas.",
+        "ask": true
+      }
     }
   ]
 }
