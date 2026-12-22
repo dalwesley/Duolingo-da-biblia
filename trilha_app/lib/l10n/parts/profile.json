@@ -261,6 +261,90 @@
     "en": "Card",
     "es": "Tarjeta"
   },
+  "memoryFrontHint": {
+    "pt": "Recite de cabeça. Depois, revele.",
+    "en": "Say it from memory. Then reveal.",
+    "es": "Recítalo de memoria. Luego, revela."
+  },
+  "memoryRungRead": {
+    "pt": "Leia com calma",
+    "en": "Read it slowly",
+    "es": "Léelo con calma"
+  },
+  "memoryRungFill": {
+    "pt": "Monte o versículo, palavra por palavra",
+    "en": "Build the verse, word by word",
+    "es": "Arma el versículo, palabra por palabra"
+  },
+  "memoryRungFew": {
+    "pt": "Agora, quase sem ajuda",
+    "en": "Now, with little help",
+    "es": "Ahora, casi sin ayuda"
+  },
+  "memoryRungInitials": {
+    "pt": "Só as iniciais",
+    "en": "Just the first letters",
+    "es": "Solo las iniciales"
+  },
+  "memoryListen": {
+    "pt": "Ouvir",
+    "en": "Listen",
+    "es": "Escuchar"
+  },
+  "memoryTagNew": {
+    "pt": "Verso novo",
+    "en": "New verse",
+    "es": "Versículo nuevo"
+  },
+  "memoryTagReview": {
+    "pt": "Revisão",
+    "en": "Review",
+    "es": "Repaso"
+  },
+  "memoryTagPractice": {
+    "pt": "Treino",
+    "en": "Practice",
+    "es": "Práctica"
+  },
+  "memoryCaughtUpTitle": {
+    "pt": "Tudo em dia",
+    "en": "All caught up",
+    "es": "Todo al día"
+  },
+  "memoryCaughtUpBody": {
+    "pt": "{days, plural, =0{Nenhum verso para revisar agora.} =1{Próxima revisão amanhã.} other{Próxima revisão em {days} dias.}}",
+    "en": "{days, plural, =0{No verses to review right now.} =1{Next review tomorrow.} other{Next review in {days} days.}}",
+    "es": "{days, plural, =0{Ningún versículo para repasar ahora.} =1{Próximo repaso mañana.} other{Próximo repaso en {days} días.}}",
+    "placeholders": {
+      "days": "int"
+    }
+  },
+  "memoryPractice": {
+    "pt": "Treinar mesmo assim",
+    "en": "Practice anyway",
+    "es": "Practicar igual"
+  },
+  "memoryPracticeNote": {
+    "pt": "Treino livre: não muda as revisões nem rende passos.",
+    "en": "Free practice: it does not change reviews or earn steps.",
+    "es": "Práctica libre: no cambia los repasos ni da pasos."
+  },
+  "memoryDoneNext": {
+    "pt": "{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}",
+    "en": "{count, plural, =0{Tomorrow: nothing to review} =1{Tomorrow: 1 verse to review} other{Tomorrow: {count} verses to review}}",
+    "es": "{count, plural, =0{Mañana: nada para repasar} =1{Mañana: 1 versículo para repasar} other{Mañana: {count} versículos para repasar}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "memoryEntryDue": {
+    "pt": "{count, plural, =1{1 verso para revisar hoje} other{{count} versos para revisar hoje}}",
+    "en": "{count, plural, =1{1 verse to review today} other{{count} verses to review today}}",
+    "es": "{count, plural, =1{1 versículo para repasar hoy} other{{count} versículos para repasar hoy}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
   "memoryNotYet": {
     "pt": "Ainda não",
     "en": "Not yet",

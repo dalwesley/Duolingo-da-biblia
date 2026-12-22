@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../data/memory_ladder.dart';
 import '../data/trail_repository.dart';
 import '../data/season_walk_catalog.dart';
 import '../data/trail_art.dart';
@@ -1249,6 +1250,7 @@ class _HomeScreenState extends State<HomeScreen>
           )
         : null;
     final mistakes = progress.mistakeQuestionIds.length;
+    final memoryDue = MemoryDeckPlan.dueCount(progress);
     final reviewScenes = progress.weeklyReviewReady
         ? progress
               .missionsCompletedInWeek(progress.weeklyReviewWeekKey())
@@ -1354,17 +1356,19 @@ class _HomeScreenState extends State<HomeScreen>
             context,
           ).push(MaterialPageRoute(builder: (_) => const PracticeScreen())),
         ),
-      // Memorizar: o baralho do dia rende passos (até +48).
+      // Memorizar: o baralho do dia rende passos (até +40).
       if (!progress.memoryRewardClaimedToday && !GuestGate.isGuest(context))
         HomePathItem(
           id: 'memory',
           glyph: CinematicGlyph.book,
           title: l10n.memoryTitle,
           art: 'assets/art/journey_sabedoria.jpg',
-          caption: l10n.memoryEntrySubtitle,
+          caption: memoryDue > 0
+              ? l10n.memoryEntryDue(memoryDue)
+              : l10n.memoryEntrySubtitle,
           steps: l10n.memoryEntryReward(
             StepsRules.bonusesMemoryDeckBase +
-                10 * StepsRules.bonusesMemoryDeckPerKnown,
+                MemoryScreen.maxDeck * StepsRules.bonusesMemoryDeckPerKnown,
           ),
           color: AppRoles.presence,
           onTap: () => Navigator.of(

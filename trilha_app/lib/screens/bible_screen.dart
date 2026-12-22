@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../data/memory_ladder.dart';
 import '../data/bible_canonical_groups.dart';
 import '../data/bible_chronology.dart';
 import '../data/reading_motives.dart';
@@ -768,6 +769,9 @@ class _MemoryRow extends StatelessWidget {
     final paid = context.select(
       (ProgressService p) => p.memoryRewardClaimedToday,
     );
+    final due = context.select(
+      (ProgressService p) => MemoryDeckPlan.dueCount(p),
+    );
     return InkWell(
       onTap: () {
         ActHaptics.tap();
@@ -801,7 +805,9 @@ class _MemoryRow extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    context.l10n.memoryEntrySubtitle,
+                    due > 0
+                        ? context.l10n.memoryEntryDue(due)
+                        : context.l10n.memoryEntrySubtitle,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: AppTypography.body(size: 12, color: a.textSecondary),

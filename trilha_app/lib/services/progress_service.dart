@@ -21,6 +21,7 @@ import '../utils/plus_access.dart';
 import '../utils/reading_growth.dart';
 import '../utils/season_walk_debug.dart';
 import '../utils/liturgical_calendar.dart';
+import '../data/memory_ladder.dart';
 import '../data/season_walk_catalog.dart';
 import '../utils/tomorrow_hook.dart';
 import '../utils/trail_progress.dart';
@@ -2821,22 +2822,44 @@ class ProgressService extends ChangeNotifier {
   bool isMemoryMastered(String id) =>
       memoryMastered.contains(id) || memoryScore(id) >= 5;
 
-  Future<void> recordMemoryReview(String id, {required bool knew}) async {
-    final current = memoryScore(id);
-    final next = knew ? (current + 1).clamp(0, 5) : (current - 1).clamp(0, 5);
-    memoryScores = {...memoryScores, id: next};
-    if (next >= 5) {
-      if (!memoryMastered.contains(id)) {
-        memoryMastered = [...memoryMastered, id];
-      }
-    } else {
-      memoryMastered = [
-        for (final m in memoryMastered)
-          if (m != id) m,
-      ];
+  /// Data da próxima revisão de cada versículo, no mesmo mapa da nota
+  /// (`memoryScores`, campo privado já sincronizado): chave `due:<id>`,
+  /// valor = dia corrido ([MemoryLadder.dayNumber]). Mesclar pelo maior
+  /// vale para os dois: nível mais alto e revisão mais adiante.
+  static const _memoryDuePrefix = 'due:';
+
+  int? memoryDueDay(String id) => memoryScores['$_memoryDuePrefix$id'];
+
+  /// Já passou pela escada (ou tem nota do baralho antigo).
+  bool memorySeen(String id) =>
+      memoryScores.containsKey(id) ||
+      memoryScores.containsKey('$_memoryDuePrefix$id');
+
+  /// Visto e com a revisão vencida. Nota antiga sem data: vence já.
+  bool isMemoryDue(String id, {required int today}) {
+    if (!memorySeen(id)) return false;
+    final due = memoryDueDay(id);
+    return due == null || due <= today;
+  }
+
+  /// Fecha uma passada da escada: sobe ou desce o nível e marca a próxima
+  /// revisão. Firme (nível 5) entra em [memoryMastered] e fica lá — é o
+  /// "versos guardados" das medalhas e do ano.
+  Future<int> recordMemoryLadder(String id, {required bool passed}) async {
+    final level = memoryScore(id);
+    final next = MemoryLadder.nextLevel(level, passed: passed);
+    final days = MemoryLadder.intervalDays(level, next, passed: passed);
+    memoryScores = {
+      ...memoryScores,
+      id: next,
+      '$_memoryDuePrefix$id': MemoryLadder.today() + days,
+    };
+    if (next >= MemoryLadder.maxLevel && !memoryMastered.contains(id)) {
+      memoryMastered = [...memoryMastered, id];
     }
     await _save();
     notifyListeners();
+    return next;
   }
 
   /// Persiste espelho local; a nuvem segue via listeners (MainShell / saveNow).

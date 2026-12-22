@@ -5128,6 +5128,23 @@
   "medalWordChapters25Title": "Leitor atento",
   "medalWordChapters3Title": "Palavra aberta",
   "memoryCard": "Carta",
+  "memoryCaughtUpBody": "{days, plural, =0{Nenhum verso para revisar agora.} =1{Próxima revisão amanhã.} other{Próxima revisão em {days} dias.}}",
+  "@memoryCaughtUpBody": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "memoryCaughtUpTitle": "Tudo em dia",
+  "memoryDoneNext": "{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}",
+  "@memoryDoneNext": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "memoryDoneOncePerDay": "Os passos do Memorizar contam no primeiro baralho do dia.",
   "memoryDoneSummary": "{known} firmes · {learning} em progresso",
   "@memoryDoneSummary": {
@@ -5142,6 +5159,14 @@
   },
   "memoryDoneTitle": "Sessão concluída",
   "memoryEntryDoneToday": "Feito hoje",
+  "memoryEntryDue": "{count, plural, =1{1 verso para revisar hoje} other{{count} versos para revisar hoje}}",
+  "@memoryEntryDue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "memoryEntryReward": "até +{steps}",
   "@memoryEntryReward": {
     "placeholders": {
@@ -5151,10 +5176,21 @@
     }
   },
   "memoryEntrySubtitle": "Versículos para guardar no coração",
+  "memoryFrontHint": "Recite de cabeça. Depois, revele.",
   "memoryKnown": "Já sei",
+  "memoryListen": "Ouvir",
   "memoryNotYet": "Ainda não",
+  "memoryPractice": "Treinar mesmo assim",
+  "memoryPracticeNote": "Treino livre: não muda as revisões nem rende passos.",
   "memoryReveal": "Revelar",
+  "memoryRungFew": "Agora, quase sem ajuda",
+  "memoryRungFill": "Monte o versículo, palavra por palavra",
+  "memoryRungInitials": "Só as iniciais",
+  "memoryRungRead": "Leia com calma",
   "memorySubtitle": "Fixe na memória",
+  "memoryTagNew": "Verso novo",
+  "memoryTagPractice": "Treino",
+  "memoryTagReview": "Revisão",
   "memoryTitle": "Memorizar",
   "modeBadgeCleared": "Concluída",
   "modeBadgeCurrent": "Atual",

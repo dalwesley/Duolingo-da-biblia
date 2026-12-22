@@ -7212,6 +7212,33 @@ class AppLocalizationsEs extends AppLocalizations {
   String get memoryCard => 'Tarjeta';
 
   @override
+  String memoryCaughtUpBody(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Próximo repaso en $days días.',
+      one: 'Próximo repaso mañana.',
+      zero: 'Ningún versículo para repasar ahora.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get memoryCaughtUpTitle => 'Todo al día';
+
+  @override
+  String memoryDoneNext(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Mañana: $count versículos para repasar',
+      one: 'Mañana: 1 versículo para repasar',
+      zero: 'Mañana: nada para repasar',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get memoryDoneOncePerDay =>
       'Los pasos de Memorizar cuentan en el primer mazo del día.';
 
@@ -7227,6 +7254,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get memoryEntryDoneToday => 'Hecho hoy';
 
   @override
+  String memoryEntryDue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count versículos para repasar hoy',
+      one: '1 versículo para repasar hoy',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String memoryEntryReward(int steps) {
     return 'hasta +$steps';
   }
@@ -7235,16 +7273,50 @@ class AppLocalizationsEs extends AppLocalizations {
   String get memoryEntrySubtitle => 'Versículos para guardar en el corazón';
 
   @override
+  String get memoryFrontHint => 'Recítalo de memoria. Luego, revela.';
+
+  @override
   String get memoryKnown => 'Ya lo sé';
+
+  @override
+  String get memoryListen => 'Escuchar';
 
   @override
   String get memoryNotYet => 'Todavía no';
 
   @override
+  String get memoryPractice => 'Practicar igual';
+
+  @override
+  String get memoryPracticeNote =>
+      'Práctica libre: no cambia los repasos ni da pasos.';
+
+  @override
   String get memoryReveal => 'Revelar';
 
   @override
+  String get memoryRungFew => 'Ahora, casi sin ayuda';
+
+  @override
+  String get memoryRungFill => 'Arma el versículo, palabra por palabra';
+
+  @override
+  String get memoryRungInitials => 'Solo las iniciales';
+
+  @override
+  String get memoryRungRead => 'Léelo con calma';
+
+  @override
   String get memorySubtitle => 'Grábalo en la memoria';
+
+  @override
+  String get memoryTagNew => 'Versículo nuevo';
+
+  @override
+  String get memoryTagPractice => 'Práctica';
+
+  @override
+  String get memoryTagReview => 'Repaso';
 
   @override
   String get memoryTitle => 'Memorizar';

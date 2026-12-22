@@ -7173,6 +7173,33 @@ class AppLocalizationsEn extends AppLocalizations {
   String get memoryCard => 'Card';
 
   @override
+  String memoryCaughtUpBody(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Next review in $days days.',
+      one: 'Next review tomorrow.',
+      zero: 'No verses to review right now.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get memoryCaughtUpTitle => 'All caught up';
+
+  @override
+  String memoryDoneNext(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Tomorrow: $count verses to review',
+      one: 'Tomorrow: 1 verse to review',
+      zero: 'Tomorrow: nothing to review',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get memoryDoneOncePerDay =>
       'Memorize steps count on the first deck of the day.';
 
@@ -7188,6 +7215,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get memoryEntryDoneToday => 'Done today';
 
   @override
+  String memoryEntryDue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count verses to review today',
+      one: '1 verse to review today',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String memoryEntryReward(int steps) {
     return 'up to +$steps';
   }
@@ -7196,16 +7234,50 @@ class AppLocalizationsEn extends AppLocalizations {
   String get memoryEntrySubtitle => 'Verses to keep in your heart';
 
   @override
+  String get memoryFrontHint => 'Say it from memory. Then reveal.';
+
+  @override
   String get memoryKnown => 'I know it';
+
+  @override
+  String get memoryListen => 'Listen';
 
   @override
   String get memoryNotYet => 'Not yet';
 
   @override
+  String get memoryPractice => 'Practice anyway';
+
+  @override
+  String get memoryPracticeNote =>
+      'Free practice: it does not change reviews or earn steps.';
+
+  @override
   String get memoryReveal => 'Reveal';
 
   @override
+  String get memoryRungFew => 'Now, with little help';
+
+  @override
+  String get memoryRungFill => 'Build the verse, word by word';
+
+  @override
+  String get memoryRungInitials => 'Just the first letters';
+
+  @override
+  String get memoryRungRead => 'Read it slowly';
+
+  @override
   String get memorySubtitle => 'Commit it to memory';
+
+  @override
+  String get memoryTagNew => 'New verse';
+
+  @override
+  String get memoryTagPractice => 'Practice';
+
+  @override
+  String get memoryTagReview => 'Review';
 
   @override
   String get memoryTitle => 'Memorize';

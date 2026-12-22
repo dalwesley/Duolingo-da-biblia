@@ -11085,6 +11085,24 @@ abstract class AppLocalizations {
   /// **'Carta'**
   String get memoryCard;
 
+  /// No description provided for @memoryCaughtUpBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'{days, plural, =0{Nenhum verso para revisar agora.} =1{Próxima revisão amanhã.} other{Próxima revisão em {days} dias.}}'**
+  String memoryCaughtUpBody(int days);
+
+  /// No description provided for @memoryCaughtUpTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tudo em dia'**
+  String get memoryCaughtUpTitle;
+
+  /// No description provided for @memoryDoneNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =0{Amanhã: nada para revisar} =1{Amanhã: 1 verso para revisar} other{Amanhã: {count} versos para revisar}}'**
+  String memoryDoneNext(int count);
+
   /// No description provided for @memoryDoneOncePerDay.
   ///
   /// In pt, this message translates to:
@@ -11109,6 +11127,12 @@ abstract class AppLocalizations {
   /// **'Feito hoje'**
   String get memoryEntryDoneToday;
 
+  /// No description provided for @memoryEntryDue.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 verso para revisar hoje} other{{count} versos para revisar hoje}}'**
+  String memoryEntryDue(int count);
+
   /// No description provided for @memoryEntryReward.
   ///
   /// In pt, this message translates to:
@@ -11121,11 +11145,23 @@ abstract class AppLocalizations {
   /// **'Versículos para guardar no coração'**
   String get memoryEntrySubtitle;
 
+  /// No description provided for @memoryFrontHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Recite de cabeça. Depois, revele.'**
+  String get memoryFrontHint;
+
   /// No description provided for @memoryKnown.
   ///
   /// In pt, this message translates to:
   /// **'Já sei'**
   String get memoryKnown;
+
+  /// No description provided for @memoryListen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ouvir'**
+  String get memoryListen;
 
   /// No description provided for @memoryNotYet.
   ///
@@ -11133,17 +11169,71 @@ abstract class AppLocalizations {
   /// **'Ainda não'**
   String get memoryNotYet;
 
+  /// No description provided for @memoryPractice.
+  ///
+  /// In pt, this message translates to:
+  /// **'Treinar mesmo assim'**
+  String get memoryPractice;
+
+  /// No description provided for @memoryPracticeNote.
+  ///
+  /// In pt, this message translates to:
+  /// **'Treino livre: não muda as revisões nem rende passos.'**
+  String get memoryPracticeNote;
+
   /// No description provided for @memoryReveal.
   ///
   /// In pt, this message translates to:
   /// **'Revelar'**
   String get memoryReveal;
 
+  /// No description provided for @memoryRungFew.
+  ///
+  /// In pt, this message translates to:
+  /// **'Agora, quase sem ajuda'**
+  String get memoryRungFew;
+
+  /// No description provided for @memoryRungFill.
+  ///
+  /// In pt, this message translates to:
+  /// **'Monte o versículo, palavra por palavra'**
+  String get memoryRungFill;
+
+  /// No description provided for @memoryRungInitials.
+  ///
+  /// In pt, this message translates to:
+  /// **'Só as iniciais'**
+  String get memoryRungInitials;
+
+  /// No description provided for @memoryRungRead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leia com calma'**
+  String get memoryRungRead;
+
   /// No description provided for @memorySubtitle.
   ///
   /// In pt, this message translates to:
   /// **'Fixe na memória'**
   String get memorySubtitle;
+
+  /// No description provided for @memoryTagNew.
+  ///
+  /// In pt, this message translates to:
+  /// **'Verso novo'**
+  String get memoryTagNew;
+
+  /// No description provided for @memoryTagPractice.
+  ///
+  /// In pt, this message translates to:
+  /// **'Treino'**
+  String get memoryTagPractice;
+
+  /// No description provided for @memoryTagReview.
+  ///
+  /// In pt, this message translates to:
+  /// **'Revisão'**
+  String get memoryTagReview;
 
   /// No description provided for @memoryTitle.
   ///
