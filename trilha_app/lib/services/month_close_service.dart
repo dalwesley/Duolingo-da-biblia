@@ -335,15 +335,18 @@ class MonthCloseService {
     }
   }
 
-  static String _openedKey(String month) => 'monthCloseOpened_$month';
+  /// Visto por conta: outra conta no mesmo aparelho ainda vê o resumo dela.
+  static String openedKey(String month, String uid) =>
+      'monthCloseOpened_${month}_$uid';
 
-  Future<bool> wasOpened(String month) async {
+  Future<bool> wasOpened(String month, String uid) async {
     final prefs = await SharedPreferences.getInstance();
-    return prefs.getBool(_openedKey(month)) ?? false;
+    return prefs.getBool(openedKey(month, uid)) ?? false;
   }
 
-  Future<void> markOpened(String month) async {
+  Future<void> markOpened(String month, String uid) async {
+    if (uid.isEmpty) return;
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(_openedKey(month), true);
+    await prefs.setBool(openedKey(month, uid), true);
   }
 }

@@ -68,6 +68,11 @@ class BibleReadingPlan {
   /// Teto do [history]: um ano e pouco basta para ritmo e calendário.
   static const historyCap = 400;
 
+  /// Última mudança feita pela pessoa (ms; 0 = gravado antes do campo).
+  /// No merge entre aparelhos vale o plano mais novo: encerrar num aparelho
+  /// não volta pelo outro que ainda tinha o plano ativo.
+  final int changedAt;
+
   bool get isGuided => guidedId != null;
 
   const BibleReadingPlan({
@@ -83,6 +88,7 @@ class BibleReadingPlan {
     this.motive,
     this.why,
     this.history = const [],
+    this.changedAt = 0,
   });
 
   static const inactive = BibleReadingPlan(
@@ -138,6 +144,7 @@ class BibleReadingPlan {
     String? why,
     bool clearWhy = false,
     List<String>? history,
+    int? changedAt,
   }) {
     return BibleReadingPlan(
       active: active ?? this.active,
@@ -154,7 +161,58 @@ class BibleReadingPlan {
       motive: motive ?? this.motive,
       why: clearWhy ? null : (why ?? this.why),
       history: history ?? this.history,
+      changedAt: changedAt ?? this.changedAt,
     );
+  }
+
+  /// O mesmo plano (mesmo começo, modo e guiado), visto em dois aparelhos.
+  bool samePlanAs(BibleReadingPlan o) =>
+      active &&
+      o.active &&
+      order == o.order &&
+      guidedId == o.guidedId &&
+      startedAt == o.startedAt;
+
+  /// Plano no merge com a nuvem. Com marca de algum lado, vale o mais
+  /// novo (sem marca conta como o mais velho), inclusive o encerrado;
+  /// sendo o mesmo plano, o avanço não volta (cursor, dias e histórico
+  /// ficam com o maior). Sem marca nos dois (versão antiga), a regra de
+  /// antes: ativo ganha de inativo e, no mesmo modo, o cursor mais
+  /// adiantado.
+  static BibleReadingPlan merge(
+    BibleReadingPlan local,
+    BibleReadingPlan remote,
+  ) {
+    if (local.changedAt > 0 || remote.changedAt > 0) {
+      final newer = remote.changedAt > local.changedAt ? remote : local;
+      final older = identical(newer, remote) ? local : remote;
+      if (!newer.samePlanAs(older)) return newer;
+      final history = {...older.history, ...newer.history}.toList()..sort();
+      final last = [newer.lastCompletedDay, older.lastCompletedDay]
+          .whereType<String>()
+          .fold<String?>(
+            null,
+            (a, b) => a == null || b.compareTo(a) > 0 ? b : a,
+          );
+      return newer.copyWith(
+        cursor: newer.cursor >= older.cursor ? newer.cursor : older.cursor,
+        completedDays: newer.completedDays >= older.completedDays
+            ? newer.completedDays
+            : older.completedDays,
+        lastCompletedDay: last,
+        history: history.length > historyCap
+            ? history.sublist(history.length - historyCap)
+            : history,
+      );
+    }
+    if (!local.active ||
+        (remote.active &&
+            remote.order == local.order &&
+            remote.guidedId == local.guidedId &&
+            remote.cursor >= local.cursor)) {
+      return remote;
+    }
+    return local;
   }
 
   /// Versão do formato salvo. Plano de versão anterior é lido como inativo:
@@ -176,6 +234,7 @@ class BibleReadingPlan {
     'motive': motive,
     'why': why,
     'history': history,
+    if (changedAt > 0) 'changedAt': changedAt,
   };
 
   static BibleReadingPlan fromMap(dynamic raw) {
@@ -205,6 +264,7 @@ class BibleReadingPlan {
                 if (d is String && d.length == 10) d,
             ]
           : const [],
+      changedAt: (raw['changedAt'] as num?)?.toInt() ?? 0,
     );
   }
 }

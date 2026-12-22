@@ -682,7 +682,7 @@ class _HomeScreenState extends State<HomeScreen>
     () async {
       try {
         final service = MonthCloseService.instance;
-        if (await service.wasOpened(month)) return;
+        if (await service.wasOpened(month, backend.uid ?? '')) return;
         final close = await service.fetch(month);
         if (close == null || close.isEmpty || !mounted || _autoSheetShown) {
           return;

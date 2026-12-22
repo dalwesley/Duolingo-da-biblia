@@ -40,6 +40,10 @@ class CompanionService extends ChangeNotifier {
   bool _loaded = false;
   bool _cloudSynced = false;
 
+  /// Progresso visto por último: o [refresh] não recebe o progresso, mas
+  /// a dupla que acabou precisa sair dele também (ver [_saveCodes]).
+  ProgressService? _progress;
+
   CompanionService(this.backend, [this.subscription]) {
     subscription?.addListener(_onSubscriptionChanged);
     ModerationService.instance.addListener(notifyListeners);
@@ -216,6 +220,21 @@ class CompanionService extends ChangeNotifier {
     _cloudSynced = false;
   }
 
+  /// Saída da conta: nada da dupla, dos convites ou do progresso da conta
+  /// que saiu fica na memória para a próxima.
+  void resetForLogout() {
+    _inviteSub?.cancel();
+    _inviteSub = null;
+    _inviteUid = null;
+    invites = const [];
+    companions = const [];
+    loading = false;
+    lastError = null;
+    _cloudSynced = false;
+    _progress = null;
+    notifyListeners();
+  }
+
   Future<void> init() async {
     await refresh();
     _loaded = true;
@@ -234,6 +253,7 @@ class CompanionService extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setStringList(_keyCodes, codes);
     if (progress != null) {
+      _progress = progress;
       await progress.setSyncedCompanionCodes(codes);
     }
   }
@@ -288,7 +308,16 @@ class CompanionService extends ChangeNotifier {
       }
       valid.add(code);
     }
-    if (valid.length != codes.length) await _saveCodes(valid);
+    // Sessão caiu no meio: o null do fetch não quer dizer dupla acabada.
+    if (valid.length != codes.length && backend.isActive) {
+      await _saveCodes(valid);
+      // Também no progresso: senão a união com a nuvem (e com o outro
+      // aparelho) devolve o código morto a cada abertura.
+      await _progress?.dropCompanionCodes([
+        for (final c in codes)
+          if (!valid.contains(c)) c,
+      ]);
+    }
     companions = out;
     loading = false;
     _cloudSynced = !failed;

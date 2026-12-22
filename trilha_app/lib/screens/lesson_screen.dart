@@ -272,6 +272,13 @@ class _LessonScreenState extends State<LessonScreen>
   /// A cena seguinte pede o Plus normalmente.
   bool _resumedMidScene = false;
 
+  /// A parada retomada começou com a cena livre do Peregrino+ (ver
+  /// [SceneCheckpoint.plusFreeAtStart]).
+  bool _resumedPlusFree = false;
+
+  /// Esta cena começou livre do Peregrino+ (vai na parada).
+  bool _plusFreeAtStart = false;
+
   bool get _skipTrailLock => widget.skipTrailLock || _resumedSkipLock;
   bool get _plusGateDone => widget.plusGateDone || _resumedPlusGate;
   bool get _fromSeasonWalk => widget.fromSeasonWalk || _resumedSeasonWalk;
@@ -302,6 +309,7 @@ class _LessonScreenState extends State<LessonScreen>
           plusGateDone: _plusGateDone,
           fromSeasonWalk: _fromSeasonWalk,
           fromGroup: _fromGroup,
+          plusFreeAtStart: _plusFreeAtStart,
         ),
       ),
     );
@@ -489,6 +497,7 @@ class _LessonScreenState extends State<LessonScreen>
         _resumedPlusGate = parked.plusGateDone;
         _resumedSeasonWalk = parked.fromSeasonWalk;
         _resumedGroup = parked.fromGroup;
+        _resumedPlusFree = parked.plusFreeAtStart;
         _resumedMidScene = true;
       }
     }
@@ -555,8 +564,15 @@ class _LessonScreenState extends State<LessonScreen>
         // qualquer caminho (mapa, Home, deep link, grupo, Travessia). Fica
         // de fora o que o fluxo já decidiu (Caminhada, [requiresPlus]), a
         // cena já feita, que sempre se pode repetir, e a cena parada no
-        // meio, que se pode terminar.
-        if (_resumedMidScene && !_plusGateDone) {
+        // meio que começou livre (a trilha virou Plus depois). A parada que
+        // passou pela trava com o Plus confere de novo: o Plus pode ter
+        // acabado.
+        final freeNow =
+            !PlusAccess.trailIsPlus(trail) ||
+            !PlusAccess.missionNeedsPlus(trail, widget.missionSlug);
+        final resumedFree = _resumedMidScene && _resumedPlusFree;
+        _plusFreeAtStart = freeNow || resumedFree;
+        if (resumedFree && !_plusGateDone) {
           PlusLog.log(
             'trava',
             'cena ${widget.missionSlug} parada no meio: termina sem a trava '
@@ -564,7 +580,7 @@ class _LessonScreenState extends State<LessonScreen>
           );
         }
         if (!_plusGateDone &&
-            !_resumedMidScene &&
+            !resumedFree &&
             !widget.requiresPlus &&
             !playedHere &&
             !await _plusAllows(trail, corner: corner, roomStudy: roomStudy)) {
@@ -712,6 +728,7 @@ class _LessonScreenState extends State<LessonScreen>
       _resumedGroup = false;
       _resumedSeasonWalk = false;
       _resumedMidScene = false;
+      _resumedPlusFree = false;
     }
 
     final hooks = await _resolveHooks(mission, acts: plan.acts);

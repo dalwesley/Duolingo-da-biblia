@@ -213,6 +213,22 @@ class BackendService extends ChangeNotifier {
   Future<void> _saveChain = Future<void>.value();
   int _saveGeneration = 0;
 
+  /// Exclusão da conta em andamento: nenhum save sai (o login de
+  /// confirmação deixa o app `inactive`, e o flush da casca recriaria
+  /// `users/{uid}` depois do delete).
+  bool _deleting = false;
+
+  /// Conta que sumiu da nuvem (excluída noutro aparelho): não grava mais.
+  String? _goneUid;
+
+  /// Grupo aberto agora no RoomService (ele se registra aqui). O save só
+  /// grava o membro no grupo que ainda estiver aberto na hora.
+  String? Function()? liveRoomCode;
+
+  /// Conta cujo `users/{uid}` este aparelho já viu na nuvem (ver
+  /// [_hydrateProgress]: doc sumido depois disso = conta excluída).
+  static const _keyCloudDocSeen = 'cloud_doc_seen_uid';
+
   bool get isActive => _available && _uid != null;
   bool get isFirebaseReady => _firebaseReady;
   bool get isInitializing => _initializing;
@@ -780,7 +796,9 @@ class BackendService extends ChangeNotifier {
           (!isGoogleSignedIn || defaultTargetPlatform == TargetPlatform.iOS);
       final uid = user.uid;
 
-      // Save pendente recriaria users/{uid} depois do delete.
+      // Save pendente recriaria users/{uid} depois do delete. O flag
+      // segura também o flush do `inactive` durante o login de confirmação.
+      _deleting = true;
       _debounce?.cancel();
       _saveGeneration++;
 
@@ -840,6 +858,9 @@ class BackendService extends ChangeNotifier {
       lastError = L10n.current.deleteAccountFailed;
       return AuthSignInResult(ok: false, error: lastError);
     } finally {
+      // Deu certo: a sessão já é nula (isActive falso). Falhou ou
+      // cancelou: a conta segue e volta a gravar.
+      _deleting = false;
       _googleBusy = false;
       notifyListeners();
     }
@@ -1149,6 +1170,10 @@ class BackendService extends ChangeNotifier {
       _authLog('saveNow skipped — cloud not hydrated yet');
       return false;
     }
+    if (_deleting || (_goneUid != null && _goneUid == _uid)) {
+      _authLog('saveNow skipped — account being deleted / gone');
+      return false;
+    }
 
     final generation = ++_saveGeneration;
     final completer = Completer<bool>();
@@ -1182,7 +1207,7 @@ class BackendService extends ChangeNotifier {
     LeagueService? league,
     required int generation,
   }) async {
-    if (!isActive || !progress.canPersistCloud) return false;
+    if (!isActive || !progress.canPersistCloud || _deleting) return false;
     if (generation != _saveGeneration) return false;
 
     // Evita gravar placeholder se a conta Google tem nome.
@@ -1194,13 +1219,14 @@ class BackendService extends ChangeNotifier {
     progress.bindCacheUid(_uid);
     await progress.persistLocalCache();
 
-    if (generation != _saveGeneration) return false;
+    if (generation != _saveGeneration || _deleting) return false;
 
     try {
       // 1) Progresso do usuário — nunca depende do ranking.
       // Timeout evita travar a cadeia _saveChain (e a aba Caravana) se a
       // rede/Firestore não responde.
       await _writeUserDocs(await _payload(progress, league: league));
+      unawaited(_markCloudDocSeen());
       if (generation != _saveGeneration) return false;
       lastCloudSaveAt = DateTime.now();
       // Não notifyListeners aqui — evita refresh em cascata (companions).
@@ -1281,7 +1307,11 @@ class BackendService extends ChangeNotifier {
         'updatedAt': FieldValue.serverTimestamp(),
       });
     }
-    final effectiveRoom = roomCode ?? progress.activeRoomCode;
+    // Só o grupo que o RoomService tem aberto agora. O código do progresso
+    // (ou o que quem agendou viu) pode ser velho (saída noutro aparelho,
+    // conta anterior) e recriaria o membro num grupo de que a pessoa saiu.
+    final live = liveRoomCode;
+    final effectiveRoom = live == null || roomCode == live() ? roomCode : null;
     if (effectiveRoom != null && effectiveRoom.isNotEmpty) {
       await _putRankingDoc('rooms/$effectiveRoom/members/$_uid', {
         ..._rankingPayload(
@@ -1422,6 +1452,8 @@ class BackendService extends ChangeNotifier {
       progress.markCloudNotReady();
       return hydrateFailed;
     }
+    // Quem era dono da memória antes deste hydrate (visitante adotado?).
+    final previousOwner = progress.cacheUid;
     progress.bindCacheUid(_uid);
     progress.markCloudNotReady();
     try {
@@ -1460,6 +1492,11 @@ class BackendService extends ChangeNotifier {
           'lastPlayed=${data['lastPlayedDate']} '
           'userName=${data['userName']}',
         );
+        // Visitante entrando numa conta com nuvem: a marca de "zerar" dele
+        // não decide contra a da conta.
+        if (previousOwner == ProgressService.guestCacheUid) {
+          progress.adoptCloudEpoch(data);
+        }
         await progress.applyFromCloud(data);
         BootClock.mark('hydrate: aplicou nuvem');
         // Se a nuvem veio vazia/atrasada, recupera espelho local mais rico (mesmo uid).
@@ -1491,6 +1528,7 @@ class BackendService extends ChangeNotifier {
         final restored = await progress.ensureUserNameFromAuth(userDisplayName);
         progress.markCloudHydrated();
         _hydratedUid = _uid;
+        unawaited(_markCloudDocSeen());
         _authLog(
           'hydrate ok steps=${progress.steps} streak=${progress.streak} '
           'missions=${progress.completedMissions.length} '
@@ -1502,6 +1540,16 @@ class BackendService extends ChangeNotifier {
         return hydrateFromCloud;
       }
 
+      // A nuvem desta conta já existiu (vista neste aparelho) e sumiu: a
+      // conta foi excluída noutro aparelho. Tratar como conta nova
+      // recriaria `users/{uid}` com o espelho local.
+      // Só com a resposta do servidor: leitura do cache (offline) dizendo
+      // "não existe" apagaria o espelho de uma conta viva.
+      if (await _cloudDocSeenBefore() && await _cloudDocGoneOnServer()) {
+        _authLog('hydrate: cloud doc gone for uid=$_uid — account deleted');
+        await _dropDeletedAccount(progress);
+        return hydrateFailed;
+      }
       _authLog('hydrate: no cloud doc — trying local cache / legacy');
       final local = await progress.readLocalCache(forUid: _uid);
       if (local != null) {
@@ -1569,6 +1617,88 @@ class BackendService extends ChangeNotifier {
     }
   }
 
+  Future<void> _markCloudDocSeen() async {
+    final uid = _uid;
+    if (uid == null) return;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      if (prefs.getString(_keyCloudDocSeen) == uid) return;
+      await prefs.setString(_keyCloudDocSeen, uid);
+    } catch (_) {
+      // Só marca; o pior caso é tratar como conta nova (como antes).
+    }
+  }
+
+  Future<bool> _cloudDocSeenBefore() async {
+    final uid = _uid;
+    if (uid == null) return false;
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString(_keyCloudDocSeen) == uid;
+  }
+
+  /// `users/{uid}` confirmado ausente no servidor (não no cache). Erro de
+  /// rede: false (não dá para saber; segue como antes).
+  Future<bool> _cloudDocGoneOnServer() async {
+    final uid = _uid;
+    if (uid == null) return false;
+    try {
+      final snap = await _db
+          .doc('users/$uid')
+          .get(const GetOptions(source: Source.server))
+          .timeout(const Duration(seconds: 10));
+      return !snap.exists && !snap.metadata.isFromCache;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// Conta excluída noutro aparelho: para de gravar, apaga o espelho dela
+  /// e sai da sessão (o token do Auth ainda vale até 1 h depois do delete).
+  Future<void> _dropDeletedAccount(ProgressService progress) async {
+    final uid = _uid;
+    _goneUid = uid;
+    _hydratedUid = null;
+    _debounce?.cancel();
+    _saveGeneration++;
+    progress.markCloudNotReady();
+    try {
+      await progress.clearLocalCache();
+      progress.bindCacheUid(null);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.remove(_keyCloudDocSeen);
+    } catch (e, st) {
+      quietError(e, st, 'sync:account-gone');
+    }
+    try {
+      if (_googleInitialized) await _google.signOut();
+    } catch (_) {}
+    try {
+      await FirebaseAuth.instance.signOut();
+    } catch (e) {
+      _authLog('account gone: signOut falhou: $e');
+    }
+    _applyUser(null);
+    unawaited(AnalyticsService.instance.setUserId(null));
+    notifyListeners();
+  }
+
+  /// Meu doc de membro em `rooms/{code}` existe no servidor? null = não
+  /// deu para saber (rede): quem chama não tira ninguém do grupo assim.
+  Future<bool?> roomMemberExists(String code) async {
+    if (!isActive) return null;
+    final normalized = code.trim().toUpperCase();
+    try {
+      final doc = await _db
+          .doc('rooms/$normalized/members/$_uid')
+          .get(const GetOptions(source: Source.server))
+          .timeout(const Duration(seconds: 10));
+      return doc.exists;
+    } catch (e) {
+      debugPrint('Falha ao conferir membro do grupo: $e');
+      return null;
+    }
+  }
+
   /// Cache local tem mais progresso que o estado atual (nuvem vazia/atrasada).
   bool _localCacheRicher(Map<String, dynamic> local, ProgressService progress) {
     final localSteps =
@@ -1597,6 +1727,7 @@ class BackendService extends ChangeNotifier {
   }) {
     if (!isActive) return;
     if (!progress.canPersistCloud) return;
+    if (_deleting) return;
     _debounce?.cancel();
     _debounce = Timer(const Duration(seconds: 2), () {
       saveNow(progress, week, roomCode: roomCode, league: league);

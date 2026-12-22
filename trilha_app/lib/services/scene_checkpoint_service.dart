@@ -41,6 +41,16 @@ class SceneCheckpoint {
   /// Aberta pelo grupo: conta no grupo, não na trilha de origem.
   final bool fromGroup;
 
+  /// A cena estava livre do Peregrino+ quando começou (trilha grátis ou
+  /// cena de amostra). Só assim a volta termina sem a trava, mesmo que a
+  /// trilha tenha virado Plus depois; quem passou pela trava com o Plus
+  /// (ou pela liberação de alguém) confere de novo ao voltar.
+  final bool plusFreeAtStart;
+
+  /// Conta que parou a cena (null = visitante ou parada antiga). Outra
+  /// conta no mesmo aparelho não retoma a cena dela.
+  final String? ownerUid;
+
   const SceneCheckpoint({
     required this.missionSlug,
     required this.difficulty,
@@ -59,6 +69,8 @@ class SceneCheckpoint {
     this.plusGateDone = false,
     this.fromSeasonWalk = false,
     this.fromGroup = false,
+    this.plusFreeAtStart = false,
+    this.ownerUid,
   });
 
   Map<String, dynamic> toJson() => {
@@ -79,6 +91,8 @@ class SceneCheckpoint {
     if (plusGateDone) 'g': true,
     if (fromSeasonWalk) 'w': true,
     if (fromGroup) 'k': true,
+    if (plusFreeAtStart) 'f': true,
+    if (ownerUid != null) 'u': ownerUid,
   };
 
   static SceneCheckpoint? fromJson(Map<String, dynamic> j) {
@@ -106,6 +120,8 @@ class SceneCheckpoint {
         plusGateDone: j['g'] == true,
         fromSeasonWalk: j['w'] == true,
         fromGroup: j['k'] == true,
+        plusFreeAtStart: j['f'] == true,
+        ownerUid: j['u'] as String?,
       );
     } catch (_) {
       return null;
@@ -123,6 +139,23 @@ class SceneCheckpointService {
 
   /// Fora do app por mais que isso: a folha da cena parada volta a valer.
   static const nudgeAfterAway = Duration(minutes: 30);
+
+  /// Conta logada agora (null = visitante). Trocável nos testes.
+  @visibleForTesting
+  String? Function() currentUid = _authUid;
+
+  static String? _authUid() {
+    try {
+      return FirebaseAuth.instance.currentUser?.uid;
+    } catch (_) {
+      return null; // Firebase ainda não subiu (ou teste).
+    }
+  }
+
+  /// A parada é desta conta? Visitante e parada antiga (sem dono) valem
+  /// para quem estiver: a conta nova adota o que o visitante andou.
+  static bool belongsTo(SceneCheckpoint cp, String? uid) =>
+      cp.ownerUid == null || cp.ownerUid == uid;
 
   /// Cena parada mais recente (ou null). Hoje e Explorar escutam.
   final ValueNotifier<SceneCheckpoint?> latest = ValueNotifier(null);
@@ -182,13 +215,30 @@ class SceneCheckpointService {
       await prefs.remove(_key(missionSlug));
       return null;
     }
+    // De outra conta: não retoma (nem apaga — a dona pode voltar).
+    if (!belongsTo(cp, currentUid())) return null;
     return cp;
   }
 
+  /// Grava com a conta atual como dona.
   Future<void> save(SceneCheckpoint cp) async {
+    final owned = SceneCheckpoint.fromJson({
+      ...cp.toJson(),
+      'u': ?currentUid(),
+    });
+    final entry = owned ?? cp;
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_key(cp.missionSlug), jsonEncode(cp.toJson()));
-    latest.value = cp;
+    await prefs.setString(_key(entry.missionSlug), jsonEncode(entry.toJson()));
+    latest.value = entry;
+  }
+
+  /// Saída da conta: as cenas paradas eram dela.
+  Future<void> clearAll() async {
+    final prefs = await SharedPreferences.getInstance();
+    for (final key in prefs.getKeys().toList()) {
+      if (key.startsWith(_prefix)) await prefs.remove(key);
+    }
+    latest.value = null;
   }
 
   Future<void> clear(String missionSlug) async {

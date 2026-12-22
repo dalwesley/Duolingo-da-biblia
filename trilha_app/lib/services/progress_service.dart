@@ -627,6 +627,11 @@ class ProgressService extends ChangeNotifier {
   List<String> companionCodes = [];
   String? activeRoomCode;
 
+  /// Quando [activeRoomCode] mudou neste ou noutro aparelho (ms). Sair do
+  /// grupo também marca: no merge vale o lado mais novo, então um aparelho
+  /// que ainda tinha o grupo não desfaz a saída feita no outro.
+  int activeRoomCodeAt = 0;
+
   /// Códigos de companhia cuja recompensa de referral já foi concedida ao host.
   List<String> claimedReferralRewards = [];
 
@@ -1010,6 +1015,18 @@ class ProgressService extends ChangeNotifier {
     if (!_postSceneQuiet) return;
     _postSceneQuiet = false;
     notifyListeners();
+  }
+
+  /// Dono atual do espelho local (uid, [guestCacheUid] ou null).
+  String? get cacheUid => _cacheUid;
+
+  /// Visitante entrando numa conta que já tem nuvem: a marca de "zerar"
+  /// do visitante não vale contra a nuvem da conta (marca dele mais nova
+  /// faria a nuvem ser ignorada e o andar do visitante gravado por cima;
+  /// mais velha zeraria o que ele andou). Fica com a marca da nuvem e o
+  /// merge junta os dois.
+  void adoptCloudEpoch(Map<String, dynamic> cloud) {
+    progressEpoch = (cloud['progressEpoch'] as num?)?.toInt() ?? 0;
   }
 
   /// Associa o espelho local à conta autenticada.
@@ -1685,8 +1702,12 @@ class ProgressService extends ChangeNotifier {
     _cloudReadyToPersist = false;
     _cancelPersist();
     _cacheUid = null;
+    // A marca de "zerar" era da conta que saiu: com ela, a nuvem da próxima
+    // conta (marca mais antiga) seria ignorada e o vazio gravado por cima.
+    progressEpoch = 0;
     companionCodes = [];
     activeRoomCode = null;
+    activeRoomCodeAt = 0;
     firstOpenDate = null;
     firstLessonDate = null;
     firstLessonTrailSlug = null;
@@ -2417,6 +2438,13 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Marca a mudança do plano (ver [BibleReadingPlan.changedAt]).
+  void _stampPlan() {
+    bibleReadingPlan = bibleReadingPlan.copyWith(
+      changedAt: DateTime.now().millisecondsSinceEpoch,
+    );
+  }
+
   Future<void> startBibleReadingPlan({
     required BibleReadingOrder order,
     required int minutesPerDay,
@@ -2441,6 +2469,7 @@ class ProgressService extends ChangeNotifier {
       startedAt: today,
       reminderHour: bibleReadingPlan.reminderHour,
     );
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -2462,6 +2491,7 @@ class ProgressService extends ChangeNotifier {
       guidedId: guidedId,
       reminderHour: bibleReadingPlan.reminderHour,
     );
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -2471,6 +2501,7 @@ class ProgressService extends ChangeNotifier {
     bibleReadingPlan = hour == null
         ? bibleReadingPlan.copyWith(clearReminder: true)
         : bibleReadingPlan.copyWith(reminderHour: hour.clamp(0, 23));
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -2490,6 +2521,7 @@ class ProgressService extends ChangeNotifier {
     final skipped = next - bibleReadingPlan.cursor;
     if (skipped <= 0) return 0;
     bibleReadingPlan = bibleReadingPlan.copyWith(cursor: next);
+    _stampPlan();
     await _save();
     notifyListeners();
     return skipped;
@@ -2503,6 +2535,7 @@ class ProgressService extends ChangeNotifier {
         BibleReadingPlan.maxMinutesPerDay,
       ),
     );
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -2548,6 +2581,7 @@ class ProgressService extends ChangeNotifier {
         guidedId: bibleReadingPlan.completedDays,
       };
     }
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -2564,12 +2598,14 @@ class ProgressService extends ChangeNotifier {
           : note.substring(0, math.min(note.length, 120)),
       clearWhy: why != null && note!.isEmpty,
     );
+    _stampPlan();
     await _save();
     notifyListeners();
   }
 
   Future<void> clearBibleReadingPlan() async {
     bibleReadingPlan = BibleReadingPlan.inactive;
+    _stampPlan();
     await _save();
     notifyListeners();
   }
@@ -4487,6 +4523,7 @@ class ProgressService extends ChangeNotifier {
       'missionReflections': missionReflections,
       'companionCodes': companionCodes,
       'activeRoomCode': activeRoomCode,
+      'activeRoomCodeAt': activeRoomCodeAt,
       'claimedReferralRewards': claimedReferralRewards,
       'claimedCornerRewards': claimedCornerRewards,
       'cornerDoubleWeek': cornerDoubleWeek,
@@ -4682,6 +4719,25 @@ class ProgressService extends ChangeNotifier {
       local;
 
   static int _maxInt(int a, int? b) => b != null && b > a ? b : a;
+
+  /// Grupo ativo no merge: vale o lado com a marca mais nova — inclusive
+  /// a saída (código vazio). Marcas iguais (ou doc sem marca, de versão
+  /// antiga): o código da nuvem, se houver, senão o local.
+  static ({String? code, int at}) mergeActiveRoom({
+    required String? local,
+    required int localAt,
+    required String? cloud,
+    required int cloudAt,
+  }) {
+    String? clean(String? c) {
+      final t = c?.trim().toUpperCase();
+      return t == null || t.isEmpty ? null : t;
+    }
+
+    if (cloudAt > localAt) return (code: clean(cloud), at: cloudAt);
+    if (localAt > cloudAt) return (code: clean(local), at: localAt);
+    return (code: clean(cloud) ?? clean(local), at: localAt);
+  }
 
   /// Aplica documento da nuvem (v1 parcial ou v2 completo) na memória da sessão.
   Future<void> applyFromCloud(Map<String, dynamic> data) async {
@@ -5261,16 +5317,10 @@ class ProgressService extends ChangeNotifier {
         ];
       }
       if (data.containsKey('bibleReadingPlan')) {
-        final remote = BibleReadingPlan.fromMap(data['bibleReadingPlan']);
-        // Mantém o plano local se estiver mais avançado no mesmo modo.
-        if (!bibleReadingPlan.active ||
-            (remote.active &&
-                remote.order == bibleReadingPlan.order &&
-                remote.guidedId == bibleReadingPlan.guidedId &&
-                remote.cursor >= bibleReadingPlan.cursor) ||
-            (remote.active && !bibleReadingPlan.active)) {
-          bibleReadingPlan = remote;
-        }
+        bibleReadingPlan = BibleReadingPlan.merge(
+          bibleReadingPlan,
+          BibleReadingPlan.fromMap(data['bibleReadingPlan']),
+        );
       }
       if (data.containsKey('guidedSampleDays')) {
         guidedSampleDays = _mergeIntMapsMax(
@@ -5365,11 +5415,16 @@ class ProgressService extends ChangeNotifier {
           _asStringList(data['companionCodes']),
         );
       }
-      if (data.containsKey('activeRoomCode')) {
-        final room = (data['activeRoomCode'] as String?)?.trim();
-        if (room != null && room.isNotEmpty) {
-          activeRoomCode = room;
-        }
+      if (data.containsKey('activeRoomCode') ||
+          data.containsKey('activeRoomCodeAt')) {
+        final room = mergeActiveRoom(
+          local: activeRoomCode,
+          localAt: activeRoomCodeAt,
+          cloud: data['activeRoomCode'] as String?,
+          cloudAt: (data['activeRoomCodeAt'] as num?)?.toInt() ?? 0,
+        );
+        activeRoomCode = room.code;
+        activeRoomCodeAt = room.at;
       }
       if (data.containsKey('firstOpenDate')) {
         final v = data['firstOpenDate'] as String?;
@@ -5817,6 +5872,20 @@ class ProgressService extends ChangeNotifier {
         : code.trim().toUpperCase();
     if (activeRoomCode == next) return;
     activeRoomCode = next;
+    activeRoomCodeAt = DateTime.now().millisecondsSinceEpoch;
+    await _save();
+  }
+
+  /// Duplas que acabaram (sem doc, encerradas ou de que saí): saem também
+  /// do progresso, senão a união com a nuvem as traz de volta.
+  Future<void> dropCompanionCodes(Iterable<String> dead) async {
+    final gone = {for (final c in dead) c.trim().toUpperCase()};
+    final kept = [
+      for (final c in companionCodes)
+        if (!gone.contains(c.trim().toUpperCase())) c,
+    ];
+    if (kept.length == companionCodes.length) return;
+    companionCodes = kept;
     await _save();
   }
 

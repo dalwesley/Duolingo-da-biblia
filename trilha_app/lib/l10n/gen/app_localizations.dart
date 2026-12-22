@@ -3388,6 +3388,12 @@ abstract class AppLocalizations {
   /// **'Entrar na Fornalha'**
   String get cornerFornalhaPlay;
 
+  /// No description provided for @cornerFornalhaPlayedAccept.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já jogou a Fornalha desse dia. O desafio vale só para quem aceita antes de jogar.'**
+  String get cornerFornalhaPlayedAccept;
+
   /// No description provided for @cornerFornalhaScore.
   ///
   /// In pt, this message translates to:

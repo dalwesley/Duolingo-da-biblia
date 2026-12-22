@@ -683,13 +683,23 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       final rooms = context.read<RoomService>();
       if (!backend.isActive) return;
 
-      await backend.pullLatestProgress(
-        progress,
-        league: league,
-        roomCode: rooms.activeCode,
-      );
+      // Sem o grupo no save do pull: se saí ou troquei de grupo noutro
+      // aparelho, ele recriaria meu membro no grupo antigo. O grupo entra
+      // no save reagendado depois de seguir a nuvem.
+      final pulled = await backend.pullLatestProgress(progress, league: league);
       if (!mounted) return;
       _lastResumeHydrateAt = DateTime.now();
+      await rooms.followCloudRoom(progress);
+      if (!mounted) return;
+      if (pulled == BackendService.hydrateFromCloud ||
+          pulled == BackendService.hydrateFromLegacy) {
+        backend.scheduleSave(
+          progress,
+          LeagueService.weekKey(),
+          roomCode: rooms.activeCode,
+          league: league,
+        );
+      }
 
       unawaited(_syncCompanionAndCelebrateReferral(progress));
       final cornerSvc = context.read<CornerService>();

@@ -57,8 +57,13 @@ class RoomService extends ChangeNotifier {
   StreamSubscription<QuerySnapshot<Map<String, dynamic>>>? _inviteSub;
   String? _listeningUid;
 
+  /// Conta dona do estado acima (grupo aberto, membros, convites).
+  String? _ownerUid;
+
   RoomService(this.backend) {
     ModerationService.instance.addListener(notifyListeners);
+    // O save confere na hora de gravar se o grupo ainda é este.
+    backend.liveRoomCode = () => activeRoom?.code;
   }
 
   bool get isLoaded => _loaded;
@@ -531,6 +536,57 @@ class RoomService extends ChangeNotifier {
     super.dispose();
   }
 
+  /// Zera o que é da conta (grupo aberto, membros, convites, piloto). Sem
+  /// isto, a próxima conta no mesmo aparelho herdava o grupo da anterior
+  /// e o save gravava `rooms/{grupo antigo}/members/{uid novo}`.
+  void _clearAccountState() {
+    _inviteSub?.cancel();
+    _inviteSub = null;
+    _listeningUid = null;
+    _invitesSeen = false;
+    invites = const [];
+    activeRoom = null;
+    members = const [];
+    closedRoom = null;
+    _progress = null;
+    nudgedToday = const {};
+    loading = false;
+    lastError = null;
+    loadFailed = false;
+    pilotLeader = false;
+    latestClosing = null;
+    _answers.clear();
+    _answersLoading.clear();
+    _ownerUid = null;
+  }
+
+  /// Saída da conta (o código salvo no aparelho sai junto).
+  Future<void> resetForLogout() async {
+    _clearAccountState();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.remove(_keyActiveCode);
+    notifyListeners();
+  }
+
+  /// Chamado a cada mudança da sessão. Outra conta entrou sem passar pelo
+  /// sair (troca direta): zera o estado da anterior. true = zerou (quem
+  /// chama não reabre o código salvo, que era da conta anterior).
+  bool syncOwner() {
+    final uid = backend.isActive ? backend.uid : null;
+    if (uid == null) return false;
+    final previous = _ownerUid;
+    _ownerUid = uid;
+    if (previous == null || previous == uid) return false;
+    _clearAccountState();
+    _ownerUid = uid;
+    unawaited(
+      SharedPreferences.getInstance().then((p) => p.remove(_keyActiveCode)),
+    );
+    // Roda dentro do update do Provider: notifica depois do build.
+    scheduleMicrotask(notifyListeners);
+    return true;
+  }
+
   Future<void> _loadPilot() async {
     if (!backend.isActive) return;
     final pilot = await backend.fetchGroupsPilot();
@@ -563,8 +619,58 @@ class RoomService extends ChangeNotifier {
     await openRoom(code);
   }
 
+  /// Outro aparelho trocou de grupo ou saiu depois deste: a marca
+  /// [ProgressService.activeRoomCodeAt] da nuvem venceu no merge e o
+  /// código do progresso já não bate com o deste aparelho. Segue o
+  /// progresso. true = tratou (saiu ou abriu o grupo da nuvem).
+  Future<bool> followCloudRoom(ProgressService progress) async {
+    _progress = progress;
+    if (progress.activeRoomCodeAt <= 0) return false;
+    String? clean(String? c) {
+      final t = c?.trim().toUpperCase();
+      return t == null || t.isEmpty ? null : t;
+    }
+
+    final target = clean(progress.activeRoomCode);
+    final prefs = await SharedPreferences.getInstance();
+    final local = clean(prefs.getString(_keyActiveCode)) ?? activeRoom?.code;
+    if (target == local) return false;
+    if (target != null && !backend.isActive) return false;
+    final previous = activeRoom?.code == local ? activeRoom : null;
+    // Larga o grupo antigo já na memória: um save no meio do caminho não
+    // repõe o membro nele (ver BackendService.liveRoomCode).
+    activeRoom = null;
+    members = const [];
+    nudgedToday = const {};
+    latestClosing = null;
+    lastError = null;
+    loadFailed = false;
+    await prefs.remove(_keyActiveCode);
+    // O save deste aparelho pode ter recriado meu membro no grupo antigo
+    // antes de saber da saída: tira de novo (a liderança já passou no
+    // aparelho que saiu; líder não sai por aqui).
+    if (local != null && backend.isActive) {
+      var room = previous;
+      try {
+        room ??= await backend.fetchRoom(local);
+      } catch (_) {
+        // Sem rede: o membro fantasma fica até a próxima saída.
+      }
+      if (room != null && !room.isOwner(backend.uid)) {
+        await backend.leaveRoom(local);
+      }
+    }
+    if (target == null) {
+      notifyListeners();
+      return true;
+    }
+    await openRoom(target, progress: progress);
+    return true;
+  }
+
   /// Aplica sala vinda da nuvem (troca de device).
   Future<void> applyCloudCode(String? code, {ProgressService? progress}) async {
+    if (progress != null && await followCloudRoom(progress)) return;
     final normalized = code?.trim().toUpperCase();
     if (normalized == null || normalized.isEmpty) return;
     final prefs = await SharedPreferences.getInstance();
@@ -750,19 +856,28 @@ class RoomService extends ChangeNotifier {
       return;
     }
     final fetched = results[0] as List<RoomMember>;
-    // Não estou na lista: o líder pode ter me tirado. Sem isso o placar do
-    // app tentaria me pôr de volta a cada sincronização.
-    if (!fetched.any((m) => m.isUser) && await _wasRemovedFrom(code)) {
-      if (activeRoom?.code != code) return;
-      activeRoom = null;
-      members = const [];
-      nudgedToday = const {};
-      latestClosing = null;
-      loading = false;
-      await _persistCode(null);
-      lastError = L10n.current.roomRemovedNotice;
-      notifyListeners();
-      return;
+    // Não estou na lista: o líder pode ter me tirado, ou saí do grupo em
+    // outro aparelho (o servidor também apaga o membro do grupo cheio).
+    // Sem isso o placar do app tentaria me pôr de volta a cada
+    // sincronização. O líder não sai assim: o save repõe o membro dele.
+    if (!fetched.any((m) => m.isUser) &&
+        !(activeRoom?.isOwner(backend.uid) ?? false)) {
+      final removed = await _wasRemovedFrom(code);
+      // Só com a leitura do servidor: lista vazia por falha de rede não
+      // tira ninguém do grupo.
+      final gone = removed || await backend.roomMemberExists(code) == false;
+      if (gone) {
+        if (activeRoom?.code != code) return;
+        activeRoom = null;
+        members = const [];
+        nudgedToday = const {};
+        latestClosing = null;
+        loading = false;
+        await _persistCode(null);
+        lastError = removed ? L10n.current.roomRemovedNotice : null;
+        notifyListeners();
+        return;
+      }
     }
     members = fetched;
     nudgedToday = results[1] as Set<String>;

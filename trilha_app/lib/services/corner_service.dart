@@ -44,6 +44,8 @@ class CornerService extends ChangeNotifier {
     _cloudSynced = false;
     mine = const [];
     lastError = null;
+    // Animação de aceite pendente era da sessão que caiu.
+    _acceptReveals.clear();
     notifyListeners();
   }
 
@@ -324,6 +326,18 @@ class CornerService extends ChangeNotifier {
       lastError = CornerCopy.busyAccept;
       notifyListeners();
       return false;
+    }
+    // Fornalha já jogada: as regras recusam o aceite (o placar do outro lado
+    // já era conhecido). Avisa antes de tentar.
+    final pending = mine.where((c) => c.id == id).firstOrNull;
+    final pendingDay = pending?.fornalhaDay;
+    if (pending != null && pending.isFornalha && pendingDay != null) {
+      final played = await FornalhaService.instance.myResult(pendingDay, _uid);
+      if (played != null) {
+        lastError = CornerCopy.fornalhaPlayedAccept;
+        notifyListeners();
+        return false;
+      }
     }
     // Quem aceita grava o próprio retrato — o outro lado passa a vê-lo.
     final ok = await _setStatus(

@@ -23,6 +23,8 @@ import '../services/medal_engagement_service.dart';
 import '../services/moderation_service.dart';
 import '../services/notification_service.dart';
 import '../services/progress_service.dart';
+import '../services/room_service.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../services/sound_service.dart';
 import '../services/family_service.dart';
 import '../services/subscription_service.dart';
@@ -1012,9 +1014,15 @@ class _SettingsScreenState extends State<SettingsScreen>
     await prefs.remove('companionCodes');
     await prefs.remove('activeRoomCode');
     if (!mounted) return;
-    context.read<CompanionService>().markCloudUnsynced();
+    // Grupo, dupla e Desafio abertos na memória eram da conta que saiu: o
+    // save da próxima gravaria o membro dela no grupo da anterior.
+    await context.read<RoomService>().resetForLogout();
+    if (!mounted) return;
+    context.read<CompanionService>().resetForLogout();
     if (!mounted) return;
     context.read<CornerService>().markCloudUnsynced();
+    // Cena parada no meio é da conta que saiu.
+    await SceneCheckpointService.instance.clearAll();
     if (!mounted) return;
     MedalEngagementService.instance.cancelPending();
     ScaffoldMessenger.of(context).clearSnackBars();

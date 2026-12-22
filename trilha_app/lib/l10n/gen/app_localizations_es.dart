@@ -2265,6 +2265,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cornerFornalhaPlay => 'Entrar al Horno';
 
   @override
+  String get cornerFornalhaPlayedAccept =>
+      'Ya jugaste la Fornalha de ese día. El desafío solo vale si aceptas antes de jugar.';
+
+  @override
   String cornerFornalhaScore(int mine, int theirs) {
     return 'Tú $mine × $theirs';
   }

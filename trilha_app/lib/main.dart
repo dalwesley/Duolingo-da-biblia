@@ -115,8 +115,10 @@ class TrilhaApp extends StatelessWidget {
           create: (ctx) => RoomService(ctx.read<BackendService>())..init(),
           update: (_, backend, previous) {
             final room = previous ?? RoomService(backend);
+            // Outra conta entrou: o grupo salvo era da anterior.
+            final switched = room.syncOwner();
             room.ensureInviteListener();
-            if (backend.isActive && !room.hasRoom) {
+            if (!switched && backend.isActive && !room.hasRoom) {
               room.syncIfNeeded();
             }
             return room;

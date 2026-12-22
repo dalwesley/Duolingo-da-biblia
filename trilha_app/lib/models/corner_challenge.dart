@@ -191,6 +191,7 @@ class CornerCopy {
   static String get pickBlockedOpen => _l.cornerPickBlockedOpen;
   static String get scoreMine => _l.cornerScoreMine;
   static String get busyAccept => _l.cornerBusyAccept;
+  static String get fornalhaPlayedAccept => _l.cornerFornalhaPlayedAccept;
   static String get sendFailed => _l.cornerSendFailed;
   static String get actionFailed => _l.cornerActionFailed;
   static String get differentMode => _l.cornerDifferentMode;

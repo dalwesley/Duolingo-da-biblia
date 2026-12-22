@@ -2264,6 +2264,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cornerFornalhaPlay => 'Enter the Furnace';
 
   @override
+  String get cornerFornalhaPlayedAccept =>
+      'You already played this day\'s Fornalha. The challenge only counts if you accept before playing.';
+
+  @override
   String cornerFornalhaScore(int mine, int theirs) {
     return 'You $mine × $theirs';
   }

@@ -146,7 +146,7 @@ Future<void> openMonthClose(
         ? loaded[2] as ({int scenes, int goal})?
         : null;
     nextGoal = goal?.goal;
-    unawaited(MonthCloseService.instance.markOpened(close.month));
+    unawaited(MonthCloseService.instance.markOpened(close.month, uid));
     unawaited(
       AnalyticsService.instance.logEvent('month_close_open', {
         'month': close.month,
@@ -174,7 +174,7 @@ Future<void> showMonthCloseSheet(BuildContext context, MonthClose close) async {
       monthAwardName(context, MonthAwardType.podium, place: close.placeOf(uid)),
     for (final t in close.titlesOf(uid)) monthAwardName(context, t.type),
   ];
-  unawaited(MonthCloseService.instance.markOpened(close.month));
+  unawaited(MonthCloseService.instance.markOpened(close.month, uid));
   final open = await showAppSheet<bool>(
     context,
     builder: (ctx) {
