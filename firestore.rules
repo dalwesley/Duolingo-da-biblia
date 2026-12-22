@@ -754,6 +754,12 @@ service cloud.firestore {
           && (resource != null
               || (!exists(/databases/$(database)/documents/rooms/$(code)/removed/$(uid))
                   && !bannedNow()))
+          // `uid` é do servidor (onRoomMemberCreate): igual ao doc e, uma
+          // vez gravado, fica (a exclusão de conta acha o grupo por ele).
+          && request.resource.data.get('uid', uid) == uid
+          && (resource == null
+              || !('uid' in resource.data)
+              || request.resource.data.get('uid', null) == uid)
           && (!('xp' in request.resource.data) || nonNegNum(request.resource.data.xp))
           && (!('steps' in request.resource.data) || nonNegNum(request.resource.data.steps))
           && (('xp' in request.resource.data) || ('steps' in request.resource.data))
@@ -936,6 +942,66 @@ service cloud.firestore {
                 <= request.resource.data[side + 'Total']));
     }
 
+    // Campos que um Desafio pode ter (app: corner_service.dart; servidor:
+    // verifiedAt, serverDeclined; builds antigos: forfeit).
+    function cornerKeys() {
+      return [
+        'challengerId', 'challengerName', 'challengerPhotoUrl',
+        'opponentId', 'opponentName', 'opponentPhotoUrl',
+        'participantIds', 'trailSlug', 'trailTitle', 'missionSlug',
+        'missionTitle', 'moduleTitle', 'mode', 'opponentTrailSlug',
+        'opponentTrailTitle', 'opponentMissionSlug', 'opponentMissionTitle',
+        'opponentModuleTitle', 'weekStart', 'status', 'kind', 'fornalhaDay',
+        'pairKey', 'revenge', 'createdAt', 'updatedAt', 'withdrawnBy',
+        'verifiedAt', 'serverDeclined', 'forfeit',
+        'challengerDoneAt', 'challengerCorrect', 'challengerTotal',
+        'challengerDaySteps', 'challengerBonus', 'challengerDays',
+        'opponentDoneAt', 'opponentCorrect', 'opponentTotal',
+        'opponentDaySteps', 'opponentBonus', 'opponentDays'
+      ];
+    }
+
+    // Tipos de cada lado na escrita: campo com tipo errado quebrava a lista
+    // de Desafios do outro no app.
+    function cornerSideShapeOk(side) {
+      return (request.resource.data.get(side + 'DoneAt', null) == null
+          || (request.resource.data[side + 'DoneAt'] is string
+              && request.resource.data[side + 'DoneAt'].size() <= 40))
+        && (request.resource.data.get(side + 'Bonus', null) == null
+          || (request.resource.data[side + 'Bonus'] is int
+              && request.resource.data[side + 'Bonus'] >= 0
+              && request.resource.data[side + 'Bonus'] <= 1000))
+        && (request.resource.data.get(side + 'Days', null) == null
+          || (request.resource.data[side + 'Days'] is list
+              && request.resource.data[side + 'Days'].size() <= 7))
+        && shortText(side + 'Name', 120)
+        && shortText(side + 'PhotoUrl', 2048);
+    }
+
+    // Nome, foto e cena de um lado: só o dono do lado muda.
+    function cornerIdentityOk() {
+      return (request.auth.uid == resource.data.challengerId
+          || !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+               'challengerName', 'challengerPhotoUrl', 'trailTitle',
+               'missionTitle', 'moduleTitle', 'mode'
+             ]))
+        && (request.auth.uid == resource.data.opponentId
+          || !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+               'opponentName', 'opponentPhotoUrl', 'opponentTrailSlug',
+               'opponentTrailTitle', 'opponentMissionSlug',
+               'opponentMissionTitle', 'opponentModuleTitle'
+             ]))
+        && shortText('trailTitle', 200) && shortText('missionTitle', 200)
+        && shortText('moduleTitle', 200) && shortText('mode', 40)
+        && shortText('opponentTrailSlug', 120) && shortText('opponentTrailTitle', 200)
+        && shortText('opponentMissionSlug', 160)
+        && shortText('opponentMissionTitle', 200)
+        && shortText('opponentModuleTitle', 200)
+        && request.resource.data.get('forfeit', false) is bool
+        && request.resource.data.get('serverDeclined', null)
+             == resource.data.get('serverDeclined', null);
+    }
+
     // O outro lado (não quem escreve) já se resolveu: chegou ou saiu.
     function cornerOtherResolved() {
       return request.auth.uid == resource.data.challengerId
@@ -1049,6 +1115,10 @@ service cloud.firestore {
            ]);
       allow update: if isSignedIn()
         && request.auth.uid in resource.data.participantIds
+        && request.resource.data.keys().hasOnly(cornerKeys())
+        && cornerSideShapeOk('challenger')
+        && cornerSideShapeOk('opponent')
+        && cornerIdentityOk()
         && request.resource.data.challengerId == resource.data.challengerId
         && request.resource.data.opponentId == resource.data.opponentId
         && request.resource.data.participantIds == resource.data.participantIds

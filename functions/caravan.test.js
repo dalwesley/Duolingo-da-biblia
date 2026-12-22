@@ -484,3 +484,25 @@ test('old builds map: only scenes of the catalog (or Caminhada days) count', () 
   // Sem índice carregado: aceita (quem lê carrega antes).
   assert.equal(C.catalogKnows('fake1'), true);
 });
+
+test('made-up mode and out-of-window dates do not make new scenes or far months', () => {
+  const index = { steps: { 'gn-1': 50 }, multipliers: { semente: 1, caminhada: 1.5, profundezas: 2 } };
+  const nowMs = Date.parse('2027-01-10T15:00:00Z');
+  const e = { d: '2027-01-10', c: 5, t: 5, s: 100, v: 2 };
+  const { record, months } = C.acceptLog({}, {
+    'gn-1@semente': e,
+    'gn-1@qualquer': e,
+    'gn-1@constructor': e,
+    'constructor@semente': e,
+    'gn-1@caminhada': { ...e, d: '2099-12-31' },
+  }, { nowMs, index });
+  assert.equal(record['gn-1@semente'].x, undefined);
+  assert.equal(record['gn-1@qualquer'].x, 'mode');
+  assert.equal(record['gn-1@constructor'].x, 'mode');
+  assert.equal(record['constructor@semente'].x, 'slug');
+  // Data fora da janela: fica no dia de hoje, a mandada só como nota.
+  assert.equal(record['gn-1@caminhada'].x, 'date');
+  assert.equal(record['gn-1@caminhada'].d, '2027-01-10');
+  assert.equal(record['gn-1@caminhada'].cd, '2099-12-31');
+  assert.deepEqual(months, ['2027-01']);
+});

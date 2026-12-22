@@ -37,6 +37,8 @@ const {
   closePendingInvites,
   fornalhaRefs,
   inviterPersonRef,
+  roomsOf,
+  answerRefsOf,
 } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
@@ -86,7 +88,7 @@ async function updateExisting(db, refs, patch) {
 }
 
 async function roomMemberRefs(db, uid) {
-  const rooms = await db.collection('rooms').listDocuments();
+  const rooms = await roomsOf(db, uid);
   return rooms.map((r) => r.collection('members').doc(uid));
 }
 
@@ -130,13 +132,7 @@ async function patchQuery(query, patch) {
 
 /** Respostas da pessoa nas perguntas do propósito dos grupos. */
 async function roomAnswerRefs(db, uid) {
-  const refs = [];
-  for (const room of await db.collection('rooms').listDocuments()) {
-    for (const day of await room.collection('answers').listDocuments()) {
-      refs.push(day.collection('by').doc(uid));
-    }
-  }
-  return refs;
+  return answerRefsOf(db, uid);
 }
 
 /**
@@ -499,8 +495,10 @@ async function moderate(deps, caller, input) {
     case 'rename': {
       const name = neutralName(uid);
       details.name = name;
-      Object.assign(details, await applyName(db, uid, name));
+      // Trava primeiro: se a troca em toda parte estourar o tempo, o nome
+      // antigo já não volta (enforceNameLock termina no próximo save).
       await stateRef.set({ nameLocked: name }, { merge: true });
+      Object.assign(details, await applyName(db, uid, name));
       await addNotice(db, uid, { kind: 'rename', name });
       break;
     }

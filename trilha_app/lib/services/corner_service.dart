@@ -130,7 +130,8 @@ class CornerService extends ChangeNotifier {
       // Convite pendente de quem eu bloqueei não aparece.
       final moderation = ModerationService.instance;
       mine = snap.docs
-          .map(_fromDoc)
+          .map(_tryFromDoc)
+          .nonNulls
           .where(
             (c) =>
                 !(c.status == CornerStatus.pending &&
@@ -714,6 +715,19 @@ class CornerService extends ChangeNotifier {
     if (!changed) return;
     mine = next;
     notifyListeners();
+  }
+
+  /// Um Desafio com campo de tipo errado (gravado de fora do app) fica de
+  /// fora; não esvazia a lista inteira.
+  static CornerChallenge? _tryFromDoc(
+    DocumentSnapshot<Map<String, dynamic>> doc,
+  ) {
+    try {
+      return _fromDoc(doc);
+    } catch (e) {
+      debugPrint('CornerService: desafio ${doc.id} ilegível: $e');
+      return null;
+    }
   }
 
   static CornerChallenge _fromDoc(DocumentSnapshot<Map<String, dynamic>> doc) {

@@ -172,7 +172,7 @@ const READ_DAY_CAP = 40;
 function chapterBook(key) {
   const m = /^([^:]+):(\d{1,3})$/.exec(String(key));
   if (!m) return null;
-  const total = BIBLE_CHAPTERS[m[1]];
+  const total = Object.prototype.hasOwnProperty.call(BIBLE_CHAPTERS, m[1]) ? BIBLE_CHAPTERS[m[1]] : null;
   const n = Number(m[2]);
   return Number.isInteger(total) && n >= 1 && n <= total ? m[1] : null;
 }
@@ -202,6 +202,79 @@ function readingOf(readOn, month) {
     if (book === null || n > perBook[book] || (n === perBook[book] && b < book)) book = b;
   }
   return { chapters, book };
+}
+
+// ---- Registro de leitura do servidor ---------------------------------------
+//
+// O mapa `bibleChapterReadOn` (capítulo → dia) é escrito pelo app. Sem
+// registro, quem gravasse a Bíblia toda espalhada em dias passados no fim do
+// mês levava o Guardião. Como as cenas (caravan.js LATE_DAYS), o servidor
+// guarda quando viu cada capítulo de cada mês (`users/{uid}/server/readLog`,
+// chave "capítulo|AAAA-MM"): chegado mais de LATE_DAYS dias depois do dia
+// marcado, fica `late` e não conta.
+
+/** Chave do registro de leitura: "gn:1|2026-12". */
+function readLogKey(chapter, month) {
+  return `${chapter}|${month}`;
+}
+
+/**
+ * Junta ao [log] as mudanças de leitura entre [before] e [after] (mapas
+ * capítulo → dia). Capítulo marcado ou com dia novo entra com a hora de
+ * agora (primeira vez no mês fica; repetir não muda). Capítulo desmarcado
+ * (ou movido de dia) sai do mês antigo. Devolve o log novo (podado: só mês
+ * anterior em diante) e os meses que mudaram.
+ */
+function acceptReads(log, before, after, nowMs) {
+  const today = caravan.brDay(nowMs);
+  const minDay = caravan.previousMonthStart(today);
+  const maxDay = caravan.addDays(today, caravan.DAYS_AHEAD);
+  const next = { ...(log || {}) };
+  const months = new Set();
+  const b = before && typeof before === 'object' ? before : {};
+  const a = after && typeof after === 'object' ? after : {};
+  for (const key of new Set([...Object.keys(b), ...Object.keys(a)])) {
+    if (b[key] === a[key] || !chapterBook(key)) continue;
+    const old = b[key];
+    if (caravan.isDay(old)) {
+      const k = readLogKey(key, old.slice(0, 7));
+      if (caravan.has(next, k) && next[k]?.d === old) {
+        delete next[k];
+        months.add(old.slice(0, 7));
+      }
+    }
+    const d = a[key];
+    if (!caravan.isDay(d) || d < minDay || d > maxDay) continue;
+    const k = readLogKey(key, d.slice(0, 7));
+    if (caravan.has(next, k)) continue;
+    const entry = { d, at: nowMs };
+    if (d < caravan.addDays(today, -caravan.LATE_DAYS)) entry.late = true;
+    next[k] = entry;
+    months.add(d.slice(0, 7));
+  }
+  const minMonth = minDay.slice(0, 7);
+  for (const k of Object.keys(next)) {
+    const month = k.slice(k.lastIndexOf('|') + 1);
+    if (month < minMonth) delete next[k];
+  }
+  return { log: next, months: [...months].filter((m) => caravan.liveMonth(m, nowMs)).sort() };
+}
+
+/** Mapa capítulo → dia de [month] no registro (só o que chegou a tempo). */
+function readMapOf(log, month) {
+  const out = {};
+  for (const [k, e] of Object.entries(log || {})) {
+    const at = k.lastIndexOf('|');
+    if (at <= 0 || k.slice(at + 1) !== month) continue;
+    if (!e || e.late || !caravan.isDay(e.d)) continue;
+    out[k.slice(0, at)] = e.d;
+  }
+  return out;
+}
+
+/** Leitura de [month] pelo registro do servidor ([readingOf] do mapa). */
+function readingFromLog(log, month) {
+  return readingOf(readMapOf(log, month), month);
 }
 
 /** Status de desafio que já foi aceito (convite pendente ou recusado não vale). */
@@ -619,7 +692,7 @@ async function loadInputs(db, month) {
     .select('userName', 'photoUrl', 'portraitStyle', 'caravanProfilePrefs.bible', 'settings.portraitStyle')
     .get();
   const uids = users.docs.map((d) => d.id);
-  const [privs, records, states] = await Promise.all([
+  const [privs, records, states, readLogs] = await Promise.all([
     getAllDocs(
       db,
       uids.map((uid) => db.doc(`users/${uid}/private/data`)),
@@ -627,6 +700,7 @@ async function loadInputs(db, month) {
     ),
     getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`)), ['scenes']),
     getAllDocs(db, uids.map((uid) => db.doc(`moderation/${uid}`)), ['state']),
+    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/readLog`)), ['chapters']),
   ]);
   const people = new Map();
   users.docs.forEach((doc, i) => {
@@ -637,7 +711,11 @@ async function loadInputs(db, month) {
       name: typeof pub.userName === 'string' ? pub.userName.trim() || null : null,
       record: records[i].data()?.scenes || {},
       completedOn: priv.missionCompletedOn || {},
-      readOn: priv.bibleChapterReadOn || {},
+      // Leitura pelo registro do servidor; sem registro (conta que não
+      // mexeu na leitura desde o registro existir), o mapa do app.
+      readOn: readLogs[i].exists
+        ? readMapOf(readLogs[i].data()?.chapters, month)
+        : priv.bibleChapterReadOn || {},
       bibleHidden: pub.caravanProfilePrefs?.bible === false,
       photo: typeof pub.photoUrl === 'string' ? pub.photoUrl.trim() || null : null,
       portrait:
@@ -769,6 +847,10 @@ module.exports = {
   sceneDays,
   fornalhaSteps,
   readingOf,
+  readLogKey,
+  acceptReads,
+  readMapOf,
+  readingFromLog,
   chapterBook,
   READ_DAY_CAP,
   challengesDone,

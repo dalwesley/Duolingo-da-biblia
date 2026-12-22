@@ -107,14 +107,12 @@ async function liveRoster(db, cfg) {
       guestJoinedMs: advent.msOf(x.guestJoinedAt),
     };
   });
-  const rooms = [];
-  for (const r of (await db.collection('rooms').get()).docs) {
-    const members = (await db.collection(`rooms/${r.id}/members`).get()).docs.map((m) => ({
-      uid: m.id,
-      joinedMs: advent.msOf(m.createTime),
-    }));
-    rooms.push({ code: r.id, name: r.get('name') || '', members });
-  }
+  const [memberRooms, roomDocs] = await Promise.all([
+    advent.roomMembers(db),
+    db.collection('rooms').select('name').get(),
+  ]);
+  const roomName = new Map(roomDocs.docs.map((r) => [r.id, r.get('name') || '']));
+  const rooms = memberRooms.map((r) => ({ ...r, name: roomName.get(r.code) || '' }));
   const roster = advent.buildRoster(cfg, { companies, rooms });
   const names = Object.fromEntries(rooms.map((r) => [r.code, r.name]));
   return { ...roster, roomNames: names };

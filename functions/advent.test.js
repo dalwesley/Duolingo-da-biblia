@@ -57,6 +57,35 @@ function fakeDb(seed = {}) {
       };
       return query;
     },
+    // Grupo de coleção: docs cujo pai imediato é [name], com ref.parent.parent.
+    collectionGroup: (name) => {
+      const query = {
+        select: () => query,
+        get: async () => ({
+          docs: [...store.keys()]
+            .filter((k) => {
+              const parts = k.split('/');
+              return parts.length >= 2 && parts.length % 2 === 0 && parts[parts.length - 2] === name;
+            })
+            .map((k) => {
+              const parts = k.split('/');
+              const roomPath = parts.slice(0, -2).join('/');
+              const roomParts = roomPath.split('/');
+              return {
+                ...snap(k),
+                ref: {
+                  path: k,
+                  parent: {
+                    id: name,
+                    parent: { id: roomParts[roomParts.length - 1], path: roomPath, parent: { id: roomParts[roomParts.length - 2] } },
+                  },
+                },
+              };
+            }),
+        }),
+      };
+      return query;
+    },
     batch: () => {
       const ops = [];
       return {

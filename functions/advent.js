@@ -184,6 +184,22 @@ function higherTier(a, b) {
  *   rooms: [{ code, members: [{ uid, joinedMs }] }]
  * Devolve { users: { uid: { pairs: [], groups: [] } }, groups: { code: [uids] } }.
  */
+/**
+ * Membros de cada grupo numa consulta só (grupo de coleção `members`):
+ * passar grupo por grupo ficava lento com muitos grupos.
+ * [{ code, members: [{ uid, joinedMs }] }]
+ */
+async function roomMembers(db) {
+  const byRoom = new Map();
+  for (const m of (await db.collectionGroup('members').select().get()).docs) {
+    const room = m.ref.parent.parent;
+    if (!room || room.parent.id !== 'rooms') continue;
+    if (!byRoom.has(room.id)) byRoom.set(room.id, []);
+    byRoom.get(room.id).push({ uid: m.id, joinedMs: msOf(m.createTime) });
+  }
+  return [...byRoom].map(([code, members]) => ({ code, members }));
+}
+
 function buildRoster(cfg, { companies, rooms }) {
   const users = {};
   const user = (uid) => (users[uid] ||= { pairs: [], groups: [] });
@@ -388,14 +404,7 @@ async function takeRosterIfDue(db, cfg, now, logger) {
       guestJoinedMs: msOf(x.guestJoinedAt),
     };
   });
-  const rooms = [];
-  for (const r of (await db.collection('rooms').get()).docs) {
-    const members = (await db.collection(`rooms/${r.id}/members`).get()).docs.map((m) => ({
-      uid: m.id,
-      joinedMs: msOf(m.createTime),
-    }));
-    rooms.push({ code: r.id, members });
-  }
+  const rooms = await roomMembers(db);
   const roster = buildRoster(cfg, { companies, rooms });
 
   let batch = db.batch();
@@ -452,6 +461,7 @@ module.exports = {
   monthsFor,
   higherTier,
   buildRoster,
+  roomMembers,
   msOf,
   onSceneDone,
   evaluate,

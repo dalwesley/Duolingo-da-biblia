@@ -74,7 +74,11 @@ async function rankingRefs(db, uid) {
  * fica — sem ela a pessoa voltaria pelo código depois de reativada.
  */
 async function leaveRooms(db, uid, { closeEmpty = false, keepRemoved = false } = {}) {
-  const rooms = await db.collection('rooms').listDocuments();
+  // Respostas e chamados que a pessoa deixou em qualquer grupo, mesmo nos
+  // que ela já tinha deixado (sair pelo app só apaga o membro).
+  await deleteRefs(db, await answerRefsOf(db, uid));
+  await deleteRefs(db, await sentNudgeRefsOf(db, uid));
+  const rooms = await roomsOf(db, uid);
   for (const room of rooms) {
     const member = room.collection('members').doc(uid);
     const [memberSnap, roomSnap] = await Promise.all([member.get(), room.get()]);
@@ -91,16 +95,80 @@ async function leaveRooms(db, uid, { closeEmpty = false, keepRemoved = false } =
 
     await member.delete();
     await room.collection('nudges').doc(uid).delete();
-    // Chamados que a pessoa mandou (com o nome dela) também saem.
-    const sent = await room.collection('nudges').where('fromId', '==', uid).get();
-    await Promise.all(sent.docs.map((d) => d.ref.delete()));
     if (!keepRemoved) await room.collection('removed').doc(uid).delete();
-    // Respostas às perguntas do propósito (answers/{planId_dia}/by/{uid}).
-    const answerDays = await room.collection('answers').listDocuments();
-    await Promise.all(
-      answerDays.map((day) => day.collection('by').doc(uid).delete()),
-    );
   }
+}
+
+/** Uma consulta por grupo de coleção; sem o índice (ou falha), null. */
+async function groupQuery(query) {
+  try {
+    return (await query.get()).docs;
+  } catch (_) {
+    return null;
+  }
+}
+
+/**
+ * Grupos da pessoa: os que ela lidera e os em que é membro (`uid` no doc
+ * de membro, gravado pelo servidor em onRoomMemberCreate). Sem o índice de
+ * grupo de coleção, passa grupo por grupo (lento com muitos grupos).
+ */
+async function roomsOf(db, uid) {
+  let owned = null;
+  let members = null;
+  try {
+    [owned, members] = await Promise.all([
+      groupQuery(db.collection('rooms').where('ownerId', '==', uid).select()),
+      groupQuery(db.collectionGroup('members').where('uid', '==', uid).select()),
+    ]);
+  } catch (_) {
+    // sem consulta (cliente de teste): grupo por grupo
+  }
+  if (owned == null || members == null) return db.collection('rooms').listDocuments();
+  const out = new Map();
+  for (const d of owned) out.set(d.ref.path, d.ref);
+  for (const d of members) {
+    const room = d.ref.parent.parent;
+    if (room && room.parent.id === 'rooms') out.set(room.path, room);
+  }
+  return [...out.values()];
+}
+
+/** Respostas da pessoa em qualquer grupo (`rooms/{code}/answers/{dia}/by/{uid}`). */
+async function answerRefsOf(db, uid) {
+  let docs = null;
+  try {
+    docs = await groupQuery(db.collectionGroup('by').where('uid', '==', uid).select());
+  } catch (_) {
+    // sem consulta de grupo de coleção: grupo por grupo
+  }
+  if (docs != null) {
+    return docs.map((d) => d.ref).filter((ref) => ref.path.startsWith('rooms/') && ref.id === uid);
+  }
+  const refs = [];
+  for (const room of await db.collection('rooms').listDocuments()) {
+    for (const day of await room.collection('answers').listDocuments()) {
+      refs.push(day.collection('by').doc(uid));
+    }
+  }
+  return refs;
+}
+
+/** Chamados que a pessoa mandou, em qualquer grupo (levam o nome dela). */
+async function sentNudgeRefsOf(db, uid) {
+  let docs = null;
+  try {
+    docs = await groupQuery(db.collectionGroup('nudges').where('fromId', '==', uid).select());
+  } catch (_) {
+    // sem consulta de grupo de coleção: grupo por grupo
+  }
+  if (docs != null) return docs.map((d) => d.ref).filter((ref) => ref.path.startsWith('rooms/'));
+  const refs = [];
+  for (const room of await db.collection('rooms').listDocuments()) {
+    const sent = await room.collection('nudges').where('fromId', '==', uid).get();
+    refs.push(...sent.docs.map((d) => d.ref));
+  }
+  return refs;
 }
 
 /**
@@ -402,6 +470,9 @@ module.exports = {
   deleteRefs,
   scrubMonthCloses,
   leaveRooms,
+  roomsOf,
+  answerRefsOf,
+  sentNudgeRefsOf,
   leaveCompanions,
   liveBoardRefs,
   closePendingInvites,

@@ -105,7 +105,7 @@ function isSeasonDaySlug(slug) {
   const m = /^(.+):d(\d{2})$/.exec(slug);
   if (!m) return false;
   const n = Number(m[2]);
-  const walk = SEASON_WALKS[m[1]];
+  const walk = has(SEASON_WALKS, m[1]) ? SEASON_WALKS[m[1]] : null;
   if (walk) return n >= 1 && n <= (walk.days || 0);
   return /^advento-\d{4}$/.test(m[1]) && n >= 1 && n <= MAX_ADVENT_DAYS;
 }
@@ -285,7 +285,21 @@ function maxSceneStepsV2(mode, correct, total) {
   const c = Math.min(Math.max(0, correct), total);
   const { perFirstTry, perLamp, bonusPerFirstTry } = STEPS_RULES.scene;
   const raw = perFirstTry * c + perLamp * total + Math.max(bonusPerFirstTry, bonusPerFirstTry * c);
-  return Math.round(raw * (MODE_MULTIPLIERS[mode] ?? 1));
+  return Math.round(raw * (has(MODE_MULTIPLIERS, mode) ? MODE_MULTIPLIERS[mode] : 1));
+}
+
+/** Chave própria do objeto (nunca `constructor`, `__proto__`...). */
+function has(obj, key) {
+  return obj != null && Object.prototype.hasOwnProperty.call(obj, key);
+}
+
+/**
+ * Modo da chave é de verdade: um dos três do pódio ou um id de
+ * `content_difficulties` (índice). Sem modo (trilha sem banco por
+ * dificuldade) também vale.
+ */
+function knownMode(mode, index) {
+  return mode == null || MODES.includes(mode) || has(index?.multipliers, mode);
 }
 
 function isInt(v, min, max) {
@@ -301,20 +315,24 @@ function judgeEntry(key, entry, { today, index, nowMs }) {
   const d = isDay(e.d) ? e.d : null;
   const out = { d: d || today, s: 0, at: nowMs };
   if (!d) return { ...out, x: 'date' };
+  // Data fora da janela: a entrada fica no dia de hoje (registro podado e
+  // mês vivo); a data mandada só como nota.
   if (d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
-    return { ...out, x: 'date' };
+    return { ...out, d: today, x: 'date', cd: d };
   }
   const { c, t, s } = e;
   if (!isInt(t, 0, MAX_TOTAL) || !isInt(c, 0, t) || !isInt(s, 0, 100000)) {
     return { ...out, x: 'shape' };
   }
   const { slug, mode } = parseKey(key);
+  // Modo inventado ("slug@qualquer") fazia da mesma cena várias novas.
+  if (!knownMode(mode, index)) return { ...out, d, x: 'mode' };
   // Cena fora do catálogo (nem dia de Caminhada conhecido) não existe:
   // quem manda isso inventou a cena.
-  if (!(slug in index.steps) && !isSeasonDaySlug(slug)) return { ...out, d, x: 'slug' };
+  if (!has(index.steps, slug) && !isSeasonDaySlug(slug)) return { ...out, d, x: 'slug' };
   if (d < addDays(today, -LATE_DAYS)) out.late = true;
-  const base = index.steps[slug] ?? DEFAULT_BASE_STEPS;
-  const multiplier = mode == null ? 1 : index.multipliers[mode] ?? 1;
+  const base = Number.isInteger(index.steps[slug]) ? index.steps[slug] : DEFAULT_BASE_STEPS;
+  const multiplier = mode == null || !has(index.multipliers, mode) ? 1 : index.multipliers[mode];
   // Entrada marcada `v: 2` vem da conta nova: só o teto novo. Sem marca
   // (builds antigos), o maior dos dois. Tirar a conta velha (e
   // DEFAULT_BASE_STEPS / xpReward) quando o minBuild passar dos builds que
@@ -340,10 +358,11 @@ const MAX_MODE_MULTIPLIER = Math.max(...Object.values(MODE_MULTIPLIERS));
 function judgeReview(entry, { today, nowMs }) {
   const e = entry && typeof entry === 'object' ? entry : {};
   const d = isDay(e.d) ? e.d : null;
-  const out = { d: d || today, s: 0, c: 0, at: nowMs };
+  const out = { d: today, s: 0, c: 0, at: nowMs };
   if (!d || d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
-    return { ...out, x: 'date' };
+    return { ...out, x: 'date', ...(d ? { cd: d } : {}) };
   }
+  out.d = d;
   const { perRight, paidPerDay } = STEPS_RULES.review;
   if (!isInt(e.c, 0, paidPerDay) || !isInt(e.s, 0, 100000)) return { ...out, x: 'shape' };
   const cap = Math.round(e.c * perRight * MAX_MODE_MULTIPLIER);
@@ -365,7 +384,7 @@ function acceptLog(record, log, { nowMs, index }) {
         ? judgeReview(log[key], { today, nowMs })
         : judgeEntry(key, log[key], { today, index, nowMs });
       next[key] = judged;
-      months.add(judged.d.slice(0, 7));
+      if (liveMonth(judged.d.slice(0, 7), nowMs)) months.add(judged.d.slice(0, 7));
     }
   }
   const oldest = addDays(today, -KEEP_DAYS);
@@ -631,7 +650,7 @@ function setIndexForTest(index) {
  */
 function catalogKnows(slug) {
   if (!indexCache) return true;
-  return slug in indexCache.steps || isSeasonDaySlug(slug);
+  return has(indexCache.steps, slug) || isSeasonDaySlug(slug);
 }
 
 // ---- Gravação ---------------------------------------------------------------
@@ -654,7 +673,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   // Cena publicada há pouco pode não estar no índice em memória: antes de
   // recusar uma cena por slug, recarrega o índice uma vez.
   if (index && newLogKeys(before?.sceneLog, after?.sceneLog).some((k) => (
-    isSceneKey(k) && !(parseKey(k).slug in index.steps) && !isSeasonDaySlug(parseKey(k).slug)
+    isSceneKey(k) && !has(index.steps, parseKey(k).slug) && !isSeasonDaySlug(parseKey(k).slug)
   ))) {
     indexCache = null;
     index = await loadIndex(db, nowMs);
@@ -679,6 +698,10 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 }
 
 module.exports = {
+  LATE_DAYS,
+  DAYS_AHEAD,
+  has,
+  knownMode,
   isDay,
   liveMonth,
   OFF_BOARD_STATES,

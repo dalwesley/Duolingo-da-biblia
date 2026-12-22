@@ -66,6 +66,13 @@ function fakeDb(seed = {}) {
     docs,
     doc,
     collection,
+    batch: () => {
+      const ops = [];
+      return {
+        delete: (ref) => ops.push(() => docs.delete(ref.path)),
+        commit: async () => ops.forEach((f) => f()),
+      };
+    },
     recursiveDelete: async (ref) => {
       for (const p of [...docs.keys()]) if (p === ref.path || p.startsWith(`${ref.path}/`)) docs.delete(p);
     },
@@ -211,4 +218,17 @@ test('leaveCompanions without scrubName (ban) keeps names', async () => {
   await A.leaveCompanions(db, 'u');
   assert.equal(db.docs.get('companies/H1').hostName, 'Uma');
   assert.equal(db.docs.get('companies/H1').endedBy, 'u');
+});
+
+test('leaveRooms (account deletion): answers in a group already left are deleted too', async () => {
+  const db = fakeDb({
+    'rooms/R1': { ownerId: 'z' },
+    'rooms/R1/members/z': { name: 'Zé' },
+    // A pessoa saiu do grupo (membro apagado), mas a resposta ficou.
+    'rooms/R1/answers/p_1/by/o': { uid: 'o', name: 'Ola', text: 'oi' },
+    'rooms/R1/answers/p_1/by/z': { uid: 'z', name: 'Zé', text: 'oi' },
+  });
+  await A.leaveRooms(db, 'o');
+  assert.equal(db.docs.has('rooms/R1/answers/p_1/by/o'), false);
+  assert.equal(db.docs.has('rooms/R1/answers/p_1/by/z'), true);
 });

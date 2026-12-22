@@ -254,7 +254,15 @@ exports.onRoomMemberDelete = functions.firestore
 exports.onRoomMemberCreate = functions.firestore
   .document('rooms/{code}/members/{uid}')
   .onCreate(async (snap, context) => {
-    const { code } = context.params;
+    const { code, uid } = context.params;
+    // `uid` no doc: a exclusão de conta e a moderação acham os grupos da
+    // pessoa numa consulta só (account.roomsOf), sem passar grupo por grupo.
+    // update, não set: membro que já saiu não volta como doc vazio.
+    try {
+      await snap.ref.update({ uid });
+    } catch (err) {
+      logger.info('membro sem uid (já saiu?)', { code, uid, err: err.message });
+    }
     try {
       await roomMemberJoined(snap, context);
     } finally {

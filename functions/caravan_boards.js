@@ -69,15 +69,29 @@ function cornerMonths(corner, nowMs = Date.now()) {
 
 // ---- Gravação ---------------------------------------------------------------
 
-/** Leitura salva: regrava `readers/{uid}` dos meses que mudaram. */
+/**
+ * Leitura salva: o servidor registra quando viu cada capítulo
+ * (`users/{uid}/server/readLog`, month_close.acceptReads) e regrava
+ * `readers/{uid}` dos meses que mudaram, contando só o que chegou a tempo.
+ */
 async function syncReading(db, uid, before, after, FieldValue, nowMs = Date.now()) {
-  const months = changedReadMonths(before, after, nowMs);
+  // Sem mudança no mapa: nada a registrar (o gatilho roda a cada save).
+  if (!changedReadKeys(before, after)) return [];
+  const logRef = db.doc(`users/${uid}/server/readLog`);
+  const { log, months } = await db.runTransaction(async (tx) => {
+    const snap = await tx.get(logRef);
+    const res = monthClose.acceptReads(snap.exists ? snap.data().chapters : {}, before, after, nowMs);
+    if (res.months.length || !snap.exists) {
+      tx.set(logRef, { chapters: res.log, updatedAt: FieldValue.serverTimestamp() });
+    }
+    return res;
+  });
   if (!months.length) return months;
   // Banido ou suspenso não volta ao placar (o fechamento também o tira).
   const off = await caravan.offBoards(db, uid);
   for (const month of months) {
     const ref = db.doc(`caravanScenes/${month}/readers/${uid}`);
-    const r = monthClose.readingOf(after, month);
+    const r = monthClose.readingFromLog(log, month);
     if (!off && r.chapters > 0) {
       await ref.set({ chapters: r.chapters, book: r.book, updatedAt: FieldValue.serverTimestamp() });
     } else {
@@ -85,6 +99,16 @@ async function syncReading(db, uid, before, after, FieldValue, nowMs = Date.now(
     }
   }
   return months;
+}
+
+/** Algum capítulo mudou de dia (ou foi marcado/desmarcado)? */
+function changedReadKeys(before, after) {
+  const b = before && typeof before === 'object' ? before : {};
+  const a = after && typeof after === 'object' ? after : {};
+  for (const k of new Set([...Object.keys(b), ...Object.keys(a)])) {
+    if (b[k] !== a[k]) return true;
+  }
+  return false;
 }
 
 /**

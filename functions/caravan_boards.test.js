@@ -48,11 +48,17 @@ function fakeDb(seed = {}) {
     };
   };
   // Último argumento pode ser { fieldMask }: fica de fora.
+  // Transação do fake: lê e grava direto.
+  const runTransaction = async (fn) =>
+    fn({
+      get: async (ref) => snap(ref.path),
+      set: (ref, data) => docs.set(ref.path, data),
+    });
   const getAll = async (...refs) => refs.filter((r) => r && r.path).map((r) => snap(r.path));
   // Índice do catálogo (caravan.loadIndex) já pronto.
   if (!docs.has('content_meta/catalog')) docs.set('content_meta/catalog', { version: 1 });
   if (!docs.has('content_meta/scene_steps')) docs.set('content_meta/scene_steps', { version: 1, steps: {} });
-  return { docs, doc, collection, getAll };
+  return { docs, doc, collection, getAll, runTransaction };
 }
 const FV = { serverTimestamp: () => 'ts' };
 // "Agora" dos testes: janeiro de 2027 (placar ao vivo mexe em dez e jan).
@@ -86,12 +92,15 @@ test('changedReadMonths only flags months whose count or book changed', () => {
 });
 
 test('syncReading writes chapters and book, deletes empty months', async () => {
-  const db = fakeDb({ 'caravanScenes/2026-12/readers/u1': { chapters: 1, book: 'gn' } });
+  const db = fakeDb({
+    'caravanScenes/2026-12/readers/u1': { chapters: 1, book: 'gn' },
+    'users/u1/server/readLog': { chapters: { 'gn:1|2026-12': { d: '2026-12-30', at: 1 } } },
+  });
   await B.syncReading(
     db,
     'u1',
     { 'gn:1': '2026-12-30' },
-    { 'gn:1': '2027-01-02', 'êx:1': '2027-01-02', 'êx:2': '2027-01-03', 'zz:1': '2027-01-03', 'gn:51': '2027-01-03' },
+    { 'gn:1': '2027-01-09', 'êx:1': '2027-01-09', 'êx:2': '2027-01-10', 'zz:1': '2027-01-10', 'gn:51': '2027-01-10' },
     FV,
     NOW,
   );
@@ -101,6 +110,25 @@ test('syncReading writes chapters and book, deletes empty months', async () => {
     book: 'êx',
     updatedAt: 'ts',
   });
+  const log = db.docs.get('users/u1/server/readLog').chapters;
+  assert.equal('gn:1|2026-12' in log, false);
+  assert.deepEqual(log['gn:1|2027-01'], { d: '2027-01-09', at: NOW });
+});
+
+test('reading marked days later does not count (Guardião needs reading on time)', async () => {
+  const db = fakeDb({});
+  // No fim do mês, a Bíblia "lida" em dias passados: chega atrasada.
+  const forged = {};
+  for (let i = 1; i <= 50; i++) forged[`sl:${i}`] = `2027-01-0${1 + (i % 5)}`;
+  forged['gn:1'] = '2027-01-10';
+  await B.syncReading(db, 'u1', {}, forged, FV, NOW);
+  assert.equal(db.docs.get('caravanScenes/2027-01/readers/u1').chapters, 1);
+  const log = db.docs.get('users/u1/server/readLog').chapters;
+  assert.equal(log['sl:1|2027-01'].late, true);
+  // Desmarcar e marcar de novo não apaga o atraso: chega de novo atrasado.
+  await B.syncReading(db, 'u1', forged, { 'gn:1': '2027-01-10' }, FV, NOW);
+  await B.syncReading(db, 'u1', { 'gn:1': '2027-01-10' }, forged, FV, NOW + 3600000);
+  assert.equal(db.docs.get('caravanScenes/2027-01/readers/u1').chapters, 1);
 });
 
 test('syncPairs counts days both walked, per active company', async () => {
@@ -212,7 +240,7 @@ test('banned people stay off the live boards', async () => {
   assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u1'), false);
   // O parceiro de quem foi suspenso também não ganha o Desafio por ele.
   assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u2'), false);
-  await B.syncReading(db, 'u1', {}, { 'gn:1': '2027-01-05', 'gn:2': '2027-01-05' }, FV, NOW);
+  await B.syncReading(db, 'u1', {}, { 'gn:1': '2027-01-09', 'gn:2': '2027-01-09' }, FV, NOW);
   assert.equal(db.docs.has('caravanScenes/2027-01/readers/u1'), false);
   await B.syncPairs(db, 'u2', ['2027-01'], FV);
   assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u2'), false);

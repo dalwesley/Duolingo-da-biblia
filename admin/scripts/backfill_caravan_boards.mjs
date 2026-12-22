@@ -46,9 +46,10 @@ for (const user of users) {
     }
     continue;
   }
-  const [priv, rec] = await Promise.all([
+  const [priv, rec, readLog] = await Promise.all([
     user.collection('private').doc('data').get(),
     user.collection('server').doc('sceneSteps').get(),
+    user.collection('server').doc('readLog').get(),
   ]);
   if (!priv.exists) continue;
   const p = priv.data();
@@ -72,7 +73,10 @@ for (const user of users) {
   }
   sceneDaysBy.set(user.id, caravan.sceneDayList(record, p.missionCompletedOn, month));
   playedBy.set(user.id, monthClose.playedAround(record, p.missionCompletedOn, month));
-  const r = monthClose.readingOf(p.bibleChapterReadOn, month);
+  // Leitura pelo registro do servidor (como o fechamento); sem registro, o mapa.
+  const r = readLog.exists
+    ? monthClose.readingFromLog(readLog.data().chapters, month)
+    : monthClose.readingOf(p.bibleChapterReadOn, month);
   const readerRef = db.doc(`caravanScenes/${month}/readers/${user.id}`);
   if (r.chapters > 0) {
     writes.push({
