@@ -375,6 +375,10 @@
     "palavras-da-fe": {
       "title": "Palabras de la fe",
       "description": "Gracia, fe, arrepentimiento, justificación, reconciliación, santificación, esperanza y amor: cada palabra en el texto donde brilla."
+    },
+    "o-espelho": {
+      "title": "La Biblia termina donde empezó",
+      "description": "Génesis y Apocalipsis son espejos: cielo y tierra, luz, río, árbol, novia, serpiente. El final devuelve lo que la caída quitó, y va más allá del Edén."
     }
   },
   "modules": {
@@ -812,6 +816,18 @@
     },
     "palavras-da-fe:1": {
       "title": "Cómo Dios nos transforma"
+    },
+    "o-espelho:0": {
+      "title": "La creación renovada"
+    },
+    "o-espelho:1": {
+      "title": "El jardín se vuelve ciudad"
+    },
+    "o-espelho:2": {
+      "title": "Lo que la caída quitó"
+    },
+    "o-espelho:3": {
+      "title": "Dios vuelve a habitar"
     }
   },
   "missions": {
@@ -4475,6 +4491,97 @@
       "hookNote": "En Tito 3:4–7, Pablo junta casi todas las palabras de esta ruta en cuatro versículos: bondad, misericordia, Espíritu, gracia, justificación y esperanza.",
       "centralInsight": "Todas las palabras de la fe empiezan en la misericordia de Dios",
       "objective": "Unir entre sí las palabras de la fe."
+    },
+    "esp-01": {
+      "title": "Cielos y tierra",
+      "intro": "La Biblia abre con Dios creando los cielos y la tierra. En la última visión de Juan, aparecen de nuevo el cielo y la tierra.",
+      "hookNote": "Génesis 1:1 empieza con cielos y tierra. Apocalipsis 21:1 termina con un cielo nuevo y una tierra nueva, como Isaías había anunciado (Is 65:17).",
+      "centralInsight": "El Dios que creó en el principio hace todo nuevo al final",
+      "objective": "Ver el primer y el último versículo de la historia como un par."
+    },
+    "esp-02": {
+      "title": "La luz",
+      "intro": "La primera palabra de Dios en la creación es luz. En la ciudad final, la luz viene de otro lugar.",
+      "hookNote": "En Génesis, Dios crea la luz y separa el día de la noche. Al final, la ciudad no necesita sol ni luna: la gloria de Dios es su luz (Is 60:19).",
+      "centralInsight": "En el principio Dios creó la luz; al final, él mismo es la luz",
+      "objective": "Comparar la luz creada con la luz de la ciudad de Dios."
+    },
+    "esp-03": {
+      "title": "Reinar",
+      "intro": "Dios hizo al ser humano a su imagen y le dio dominio. El último versículo de la visión vuelve a ese llamado.",
+      "hookNote": "En Génesis 1:28, el hombre y la mujer reciben la tierra para dominar. En Apocalipsis 22:5, los siervos de Dios reinan para siempre, como Daniel vio (Dn 7:27).",
+      "centralInsight": "El llamado a reinar, dado en la creación, se cumple para siempre",
+      "objective": "Unir el dominio de Génesis al reinado del final."
+    },
+    "esp-04": {
+      "title": "El río",
+      "intro": "Un río salía del Edén para regar el jardín. Al final, Juan ve otro río, y sale de un trono.",
+      "hookNote": "El río del Edén regaba el jardín. El río del final es agua de vida y brota del trono de Dios y del Cordero. Ezequiel vio aguas saliendo del templo (Ez 47:1).",
+      "centralInsight": "La vida que regaba el jardín ahora brota del trono de Dios",
+      "objective": "Ver de dónde viene el río al principio y al final."
+    },
+    "esp-05": {
+      "title": "Oro y piedras",
+      "intro": "Génesis menciona oro y piedras preciosas cerca del Edén. En la ciudad del final, están por todas partes.",
+      "hookNote": "El oro del Edén estaba en una tierra vecina, Havila. En la nueva Jerusalén, toda la ciudad es de oro puro, y los cimientos son piedras preciosas (Is 54:11–12).",
+      "centralInsight": "Lo que en el Edén estaba alrededor ahora es la ciudad misma",
+      "objective": "Comparar la riqueza del Edén con la de la ciudad final."
+    },
+    "esp-06": {
+      "title": "La novia",
+      "intro": "La historia humana empieza con una boda en el jardín. Termina con una ciudad vestida de novia.",
+      "hookNote": "Dios lleva la mujer a Adán, y los dos se vuelven una sola carne. Pablo dice que ese misterio habla de Cristo y de la iglesia (Ef 5:32). Al final, la novia es la esposa del Cordero.",
+      "centralInsight": "El primer matrimonio apunta a las bodas de Cristo con su pueblo",
+      "objective": "Unir el matrimonio del Edén con la novia del Cordero."
+    },
+    "esp-07": {
+      "title": "La serpiente",
+      "intro": "En el jardín, la serpiente engañó. Dios promete que su cabeza será herida. Al final, Juan ve a la serpiente antigua atada.",
+      "hookNote": "Génesis 3:15 promete que el descendiente de la mujer heriría la cabeza de la serpiente. Apocalipsis 20 llama al dragón la serpiente antigua y lo muestra vencido. Pablo dice que Dios aplastará a Satanás (Ro 16:20).",
+      "centralInsight": "La serpiente que engañó al principio es vencida al final",
+      "objective": "Seguir la promesa de Génesis 3:15 hasta el fin de la serpiente."
+    },
+    "esp-08": {
+      "title": "La maldición",
+      "intro": "Después de la caída, la tierra queda maldita, y el trabajo se vuelve fatiga. Al final, una frase corta lo deshace.",
+      "hookNote": "Génesis 3:17 dice: maldita es la tierra por tu causa. Apocalipsis 22:3 dice: nunca más habrá maldición, la misma promesa de Zacarías 14:11.",
+      "centralInsight": "La maldición que empezó en la caída termina ante el trono",
+      "objective": "Ver la maldición de Génesis 3 deshecha al final."
+    },
+    "esp-09": {
+      "title": "Muerte y dolor",
+      "intro": "La caída trajo dolor y un destino: volver al polvo. Al final, Dios hace un gesto personal con cada uno.",
+      "hookNote": "En Génesis 3 vienen el dolor y el polvo. En Apocalipsis 21:4, Dios enjuga toda lágrima, y la muerte no existirá más, como Isaías prometió (Is 25:8).",
+      "centralInsight": "El dolor y la muerte que entraron con la caída no existirán más",
+      "objective": "Comparar la sentencia de la caída con la promesa del final."
+    },
+    "esp-10": {
+      "title": "El árbol de la vida",
+      "intro": "En medio del Edén estaba el árbol de la vida. Después de la caída, quedó guardado. Al final, reaparece.",
+      "hookNote": "En Génesis 3:22, Dios aparta al hombre del árbol de la vida. En Apocalipsis 22:2, está en la plaza de la ciudad, da fruto cada mes y sus hojas sanan a las naciones (Ez 47:12).",
+      "centralInsight": "El árbol que quedó guardado ahora está abierto a las naciones",
+      "objective": "Ver el árbol de la vida cerrado al principio y abierto al final."
+    },
+    "esp-11": {
+      "title": "Las puertas",
+      "intro": "El Edén terminó con el camino cerrado por querubines y una espada. La ciudad del final tiene doce puertas.",
+      "hookNote": "En Génesis 3:24, querubines guardan la entrada. En Apocalipsis 21:25, las puertas nunca se cierran, como Isaías anunció (Is 60:11). Solo no entra lo que contamina (21:27).",
+      "centralInsight": "El camino cerrado en el Edén se abre en puertas que nunca se cierran",
+      "objective": "Comparar la salida del Edén con la entrada a la ciudad."
+    },
+    "esp-12": {
+      "title": "Dios con el hombre",
+      "intro": "En el jardín, Dios andaba y el hombre se escondía. Al final, una voz anuncia dónde Dios va a habitar.",
+      "hookNote": "En Génesis 3:8, Adán y la mujer se esconden de la presencia de Dios. En Apocalipsis 21:3, Dios habita con los hombres. En medio, Levítico promete: andaré entre ustedes (Lv 26:12).",
+      "centralInsight": "El hombre huyó de la presencia de Dios; al final, Dios viene a habitar con él",
+      "objective": "Ver la presencia perdida en el Edén y devuelta al final."
+    },
+    "esp-boss": {
+      "title": "Travesía: el espejo entero",
+      "intro": "Doce pares, del primer jardín a la última ciudad. Es hora de mirar el espejo entero.",
+      "hookNote": "Adán se escondió del rostro de Dios. Al final, los siervos de Dios verán su rostro (Ap 22:4). Es la vuelta completa al Edén, y más.",
+      "centralInsight": "El final devuelve el Edén y va más allá: Dios cara a cara con su pueblo",
+      "objective": "Juntar los doce pares y ver lo que el final supera."
     }
   }
 }
