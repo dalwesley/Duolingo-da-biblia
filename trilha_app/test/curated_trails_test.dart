@@ -256,4 +256,16 @@ void _secondTrailTests() {
     expect(PlusAccess.trailInPlus(people), isTrue);
     expect(TrailProgress.blockingTrail(people, [people], const []), isNull);
   });
+
+  test('Palavras da fé abre o cartão Temas bíblicos, no Plus', () {
+    final words = trail(
+      'palavras-da-fe',
+      ['pf-01', 'pf-02'],
+      category: 'temas-biblicos',
+      realm: 'novo-testamento',
+    );
+    expect(words.journey, TrailJourney.temasBiblicos);
+    expect(PlusAccess.trailInPlus(words), isTrue);
+    expect(TrailProgress.blockingTrail(words, [words], const []), isNull);
+  });
 }

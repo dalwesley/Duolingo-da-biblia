@@ -1,0 +1,2536 @@
+[
+  {
+    "id": "palavras-da-fe-sem-pf-01-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em Efésios 2:4, Deus age por causa do amor que nós tínhamos por ele",
+    "prompt": "Em Efésios 2:4, Deus age por causa do amor que nós tínhamos por ele",
+    "cue": "Em Efésios 2:4, Deus age por causa do amor que nós tínhamos por ele",
+    "verseRef": "Efésios 2:4",
+    "passageText": "Mas Deus, sendo imensamente rico em misericórdia, por causa do grande amor com que nos amou,",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "por causa do grande amor com que nos amou",
+    "feedbackCorrect": "O amor que move tudo é o de Deus por nós.",
+    "feedbackWrong": {
+      "true": "O verso fala do amor com que Deus nos amou, não do nosso por ele."
+    },
+    "hint": "Veja de quem é o amor no verso.",
+    "learningObjective": "Observar a causa da ação de Deus.",
+    "evidence": [
+      "Efésios 2:4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-01-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em Efésios 2:4, toque a palavra que diz do que Deus é imensamente rico.",
+    "prompt": "Em Efésios 2:4, toque a palavra que diz do que Deus é imensamente rico.",
+    "cue": "Em Efésios 2:4, toque a palavra que diz do que Deus é imensamente rico.",
+    "verseRef": "Efésios 2:4",
+    "passageText": "Mas Deus, sendo imensamente rico em misericórdia, por causa do grande amor com que nos amou,",
+    "options": [
+      {
+        "id": "a",
+        "text": "amor"
+      },
+      {
+        "id": "b",
+        "text": "Deus"
+      },
+      {
+        "id": "c",
+        "text": "misericórdia"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O amor aparece depois, como a causa; toque a riqueza de Deus.",
+      "b": "Deus é quem é rico; toque aquilo de que ele é rico."
+    },
+    "evidenceSpan": "imensamente rico em misericórdia",
+    "feedbackCorrect": "Rico em misericórdia: Deus tem de sobra para quem não merece.",
+    "hint": "É a compaixão por quem está em miséria.",
+    "learningObjective": "Observar a riqueza de Deus.",
+    "evidence": [
+      "Efésios 2:4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-01-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo Efésios 2:5, como estávamos quando Deus nos deu vida?",
+    "prompt": "Segundo Efésios 2:5, como estávamos quando Deus nos deu vida?",
+    "cue": "Segundo Efésios 2:5, como estávamos quando Deus nos deu vida?",
+    "verseRef": "Efésios 2:5",
+    "passageText": "Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrependidos e limpos"
+      },
+      {
+        "id": "b",
+        "text": "Mortos nas transgressões"
+      },
+      {
+        "id": "c",
+        "text": "Quase prontos para ele"
+      },
+      {
+        "id": "d",
+        "text": "Buscando a Deus com esforço"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "O verso diz que estávamos mortos em transgressões.",
+      "c": "Ninguém estava quase pronto: estávamos mortos.",
+      "d": "O verso não fala de busca: fala de morte."
+    },
+    "evidenceSpan": "Estando nós mortos em nossas transgressões",
+    "feedbackCorrect": "Mortos: Deus não ajudou quem já vivia, ele deu vida.",
+    "hint": "Pense no oposto de vida.",
+    "learningObjective": "Observar a condição de quem foi salvo.",
+    "evidence": [
+      "Efésios 2:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-01-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte Efésios 2:8 na ordem do texto.",
+    "prompt": "Monte Efésios 2:8 na ordem do texto.",
+    "cue": "Monte Efésios 2:8 na ordem do texto.",
+    "verseRef": "Efésios 2:8",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "é um dom de Deus"
+      },
+      {
+        "id": "b",
+        "text": "Porque pela graça vocês são salvos"
+      },
+      {
+        "id": "c",
+        "text": "por meio da fé"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "pela graça vocês são salvos",
+    "feedbackCorrect": "A graça salva, a fé recebe, e tudo é dom de Deus.",
+    "feedbackWrong": {
+      "default": "Paulo diz de onde vem a salvação, por onde chega e o que ela é."
+    },
+    "hint": "Paulo explica a salvação como um presente entregue.",
+    "learningObjective": "Reconhecer a sequência de Efésios 2:8.",
+    "evidence": [
+      "Efésios 2:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-01-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em Efésios 2:9, a salvação não é resultado de quê?",
+    "prompt": "Em Efésios 2:9, a salvação não é resultado de quê?",
+    "cue": "Em Efésios 2:9, a salvação não é resultado de quê?",
+    "verseRef": "Efésios 2:9",
+    "passageText": "não é resultado de obras, para que ninguém se glorie.",
+    "template": "não é resultado de ___, para que ninguém se glorie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "promessas"
+      },
+      {
+        "id": "b",
+        "text": "orações"
+      },
+      {
+        "id": "c",
+        "text": "obras"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Paulo não fala de promessas aqui; fala do que fazemos para merecer.",
+      "b": "Paulo não fala de orações aqui; fala do que fazemos para merecer."
+    },
+    "evidenceSpan": "obras",
+    "feedbackCorrect": "Não por obras: se fosse, alguém teria do que se gabar.",
+    "hint": "É o que alguém faz para merecer algo.",
+    "learningObjective": "Observar o que não produz a salvação.",
+    "evidence": [
+      "Efésios 2:9"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-01-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que Efésios 2:8 mostra?",
+    "prompt": "Diante disso, o que Efésios 2:8 mostra?",
+    "cue": "Diante disso, o que Efésios 2:8 mostra?",
+    "verseRef": "Efésios 2:8",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
+    "passageA": {
+      "ref": "Efésios 2:8",
+      "text": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Logo antes, Paulo lembrou que os leitores viviam longe de Deus, mortos nas transgressões."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus salva quem já era bom antes"
+      },
+      {
+        "id": "b",
+        "text": "A salvação é presente, não pagamento"
+      },
+      {
+        "id": "c",
+        "text": "A fé é o preço que nós pagamos"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "Os leitores estavam mortos, não bons.",
+      "c": "A fé recebe o dom; ela não paga nada."
+    },
+    "evidenceSpan": "é um dom de Deus",
+    "feedbackCorrect": "Quem estava morto não paga nada: recebe.",
+    "hint": "Pense no que é um dom.",
+    "learningObjective": "Ligar a salvação à graça.",
+    "evidence": [
+      "Efésios 2:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em Efésios 2:8, a fé é o meio pelo qual a salvação dada pela graça chega até nós",
+    "prompt": "Em Efésios 2:8, a fé é o meio pelo qual a salvação dada pela graça chega até nós",
+    "cue": "Em Efésios 2:8, a fé é o meio pelo qual a salvação dada pela graça chega até nós",
+    "verseRef": "Efésios 2:8",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "pela graça vocês são salvos, por meio da fé",
+    "feedbackCorrect": "A graça é a fonte; a fé é a mão que recebe.",
+    "feedbackWrong": {
+      "false": "Paulo diz \"por meio da fé\": a fé é o caminho por onde a graça chega."
+    },
+    "hint": "Veja a expressão \"por meio de\".",
+    "learningObjective": "Entender o papel da fé.",
+    "evidence": [
+      "Efésios 2:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em Efésios 2:6, toque onde Deus nos fez assentar.",
+    "prompt": "Em Efésios 2:6, toque onde Deus nos fez assentar.",
+    "cue": "Em Efésios 2:6, toque onde Deus nos fez assentar.",
+    "verseRef": "Efésios 2:6",
+    "passageText": "E nos ressuscitou juntamente com Ele, e nos fez assentar nos lugares celestiais em Cristo Jesus;",
+    "options": [
+      {
+        "id": "a",
+        "text": "lugares celestiais"
+      },
+      {
+        "id": "b",
+        "text": "ressuscitou"
+      },
+      {
+        "id": "c",
+        "text": "juntamente"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Ressuscitou diz o que Deus fez antes; toque o lugar.",
+      "c": "Juntamente diz com quem; toque o lugar."
+    },
+    "evidenceSpan": "nos fez assentar nos lugares celestiais",
+    "feedbackCorrect": "De mortos a assentados com Cristo: a graça muda o lugar.",
+    "hint": "É um lugar alto, junto de Cristo.",
+    "learningObjective": "Entender a nova posição de quem foi salvo.",
+    "evidence": [
+      "Efésios 2:6"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Em Efésios 2:4–5, o que leva Deus a dar vida a quem estava morto?",
+    "prompt": "Em Efésios 2:4–5, o que leva Deus a dar vida a quem estava morto?",
+    "cue": "Em Efésios 2:4–5, o que leva Deus a dar vida a quem estava morto?",
+    "verseRef": "Efésios 2:4–5",
+    "passageText": "Mas Deus, sendo imensamente rico em misericórdia, por causa do grande amor com que nos amou, Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A boa fama dos leitores"
+      },
+      {
+        "id": "b",
+        "text": "O esforço de quem o buscava"
+      },
+      {
+        "id": "c",
+        "text": "O amor dele, não o nosso valor"
+      },
+      {
+        "id": "d",
+        "text": "A promessa de mudar de vida"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Eles viviam nas transgressões; Deus age por amor.",
+      "b": "Mortos não se esforçam; Deus age por amor.",
+      "d": "Ninguém prometeu nada; Deus age por amor."
+    },
+    "evidenceSpan": "por causa do grande amor com que nos amou",
+    "feedbackCorrect": "A causa está em Deus: misericórdia e amor.",
+    "hint": "Procure a expressão \"por causa de\".",
+    "learningObjective": "Entender o motivo da graça.",
+    "evidence": [
+      "Efésios 2:4–5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha na ordem o que Efésios 2:5–6 conta.",
+    "prompt": "Ponha na ordem o que Efésios 2:5–6 conta.",
+    "cue": "Ponha na ordem o que Efésios 2:5–6 conta.",
+    "verseRef": "Efésios 2:5–6",
+    "passageText": "Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos. E nos ressuscitou juntamente com Ele, e nos fez assentar nos lugares celestiais em Cristo Jesus;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus nos deu vida com Cristo"
+      },
+      {
+        "id": "b",
+        "text": "Deus nos fez assentar com ele"
+      },
+      {
+        "id": "c",
+        "text": "Estávamos mortos nas transgressões"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "nos deu vida juntamente com Cristo",
+    "feedbackCorrect": "Da morte ao lugar de honra: tudo obra de Deus.",
+    "feedbackWrong": {
+      "default": "Primeiro a condição, depois o que Deus faz por quem estava nela."
+    },
+    "hint": "Pense no que Deus faz com quem não podia fazer nada.",
+    "learningObjective": "Entender a ação de Deus em sequência.",
+    "evidence": [
+      "Efésios 2:5–6"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em Efésios 2:7, a riqueza da graça se mostra por meio de quê?",
+    "prompt": "Em Efésios 2:7, a riqueza da graça se mostra por meio de quê?",
+    "cue": "Em Efésios 2:7, a riqueza da graça se mostra por meio de quê?",
+    "verseRef": "Efésios 2:7",
+    "passageText": "Para revelar, nos séculos futuros, a incomparável riqueza da sua graça, por sua bondade para conosco, em Cristo Jesus.",
+    "template": "Para revelar, nos séculos futuros, a incomparável riqueza da sua graça, por sua ___ para conosco, em Cristo Jesus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "bondade"
+      },
+      {
+        "id": "b",
+        "text": "glória"
+      },
+      {
+        "id": "c",
+        "text": "justiça"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "A glória não é a palavra do verso; ele fala do jeito gentil de Deus conosco.",
+      "c": "A justiça não é a palavra do verso; ele fala do jeito gentil de Deus conosco."
+    },
+    "evidenceSpan": "bondade",
+    "feedbackCorrect": "A graça aparece no jeito bom de Deus tratar a gente.",
+    "hint": "É o jeito gentil de Deus tratar quem não merece.",
+    "learningObjective": "Entender como a graça se mostra.",
+    "evidence": [
+      "Efésios 2:7"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-01-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como Efésios 2:8 e Romanos 4:4 se ligam?",
+    "prompt": "Como Efésios 2:8 e Romanos 4:4 se ligam?",
+    "cue": "Como Efésios 2:8 e Romanos 4:4 se ligam?",
+    "verseRef": "Efésios 2:8",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
+    "passageA": {
+      "ref": "Efésios 2:8",
+      "text": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus."
+    },
+    "passageB": {
+      "ref": "Romanos 4:4",
+      "text": "Agora, ao que trabalha, o salário não é visto como favor, mas como dívida."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Graça não é salário recebido"
+      },
+      {
+        "id": "b",
+        "text": "Quem trabalha merece a salvação"
+      },
+      {
+        "id": "c",
+        "text": "Fé é um tipo de trabalho"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Romanos 4:4 diz o contrário: salário é dívida, não favor.",
+      "c": "A fé recebe um dom; trabalho recebe salário."
+    },
+    "evidenceSpan": "é um dom de Deus",
+    "feedbackCorrect": "Salário se cobra; dom se recebe de mãos abertas.",
+    "hint": "Compare salário e presente.",
+    "learningObjective": "Ligar graça ao contraste com salário.",
+    "evidence": [
+      "Efésios 2:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em Efésios 2:9, salvação por obras daria a alguém motivo para se gloriar",
+    "prompt": "Em Efésios 2:9, salvação por obras daria a alguém motivo para se gloriar",
+    "cue": "Em Efésios 2:9, salvação por obras daria a alguém motivo para se gloriar",
+    "verseRef": "Efésios 2:9",
+    "passageText": "não é resultado de obras, para que ninguém se glorie.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "para que ninguém se glorie",
+    "feedbackCorrect": "Se fosse por obras, haveria do que se gabar; pela graça, não há.",
+    "feedbackWrong": {
+      "false": "Paulo exclui as obras justamente para que ninguém se glorie."
+    },
+    "hint": "Veja o \"para que\" no fim do verso.",
+    "learningObjective": "Interpretar o efeito da graça no orgulho.",
+    "evidence": [
+      "Efésios 2:9"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em Efésios 2:8, toque a palavra com que Paulo chama a salvação no fim do verso.",
+    "prompt": "Em Efésios 2:8, toque a palavra com que Paulo chama a salvação no fim do verso.",
+    "cue": "Em Efésios 2:8, toque a palavra com que Paulo chama a salvação no fim do verso.",
+    "verseRef": "Efésios 2:8",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "fé"
+      },
+      {
+        "id": "b",
+        "text": "dom"
+      },
+      {
+        "id": "c",
+        "text": "vocês"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "A fé é o meio; toque o nome que Paulo dá à salvação.",
+      "c": "Vocês são os que recebem; toque o nome da salvação."
+    },
+    "evidenceSpan": "é um dom de Deus",
+    "feedbackCorrect": "Dom: presente que só se recebe.",
+    "hint": "É algo que se ganha sem pagar.",
+    "learningObjective": "Interpretar a salvação como presente.",
+    "evidence": [
+      "Efésios 2:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Em Efésios 2:5, por que Paulo diz mortos, e não apenas fracos?",
+    "prompt": "Em Efésios 2:5, por que Paulo diz mortos, e não apenas fracos?",
+    "cue": "Em Efésios 2:5, por que Paulo diz mortos, e não apenas fracos?",
+    "verseRef": "Efésios 2:5",
+    "passageText": "Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Só os piores pecadores estavam mortos"
+      },
+      {
+        "id": "b",
+        "text": "Os leitores estavam doentes de verdade"
+      },
+      {
+        "id": "c",
+        "text": "Morto não ajuda na própria ressurreição"
+      },
+      {
+        "id": "d",
+        "text": "Paulo exagera para assustar os leitores"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O \"nós\" inclui o próprio Paulo.",
+      "b": "Paulo fala da vida com Deus, não do corpo.",
+      "d": "Paulo descreve a condição real, sem exagero."
+    },
+    "evidenceSpan": "Estando nós mortos em nossas transgressões",
+    "feedbackCorrect": "Fraco precisa de ajuda; morto precisa de vida nova.",
+    "hint": "Pense no que um morto consegue fazer.",
+    "learningObjective": "Interpretar a palavra \"mortos\".",
+    "evidence": [
+      "Efésios 2:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha na ordem o raciocínio de Efésios 2:8–9.",
+    "prompt": "Ponha na ordem o raciocínio de Efésios 2:8–9.",
+    "cue": "Ponha na ordem o raciocínio de Efésios 2:8–9.",
+    "verseRef": "Efésios 2:8–9",
+    "passageText": "Porque pela graça vocês são salvos, por meio da fé; e isto não vem de vocês; é um dom de Deus. não é resultado de obras, para que ninguém se glorie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ninguém tem do que se gloriar"
+      },
+      {
+        "id": "b",
+        "text": "A graça é a fonte da salvação"
+      },
+      {
+        "id": "c",
+        "text": "A fé é o meio de recebê-la"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "para que ninguém se glorie",
+    "feedbackCorrect": "De Deus vem tudo; por isso o orgulho não tem lugar.",
+    "feedbackWrong": {
+      "default": "Paulo vai de Deus à fé e daí ao orgulho que acaba."
+    },
+    "hint": "Pense no porquê que Paulo dá para excluir as obras.",
+    "learningObjective": "Interpretar a lógica de Efésios 2:8–9.",
+    "evidence": [
+      "Efésios 2:8–9"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em Efésios 2:5, o que Deus dá a quem estava morto?",
+    "prompt": "Em Efésios 2:5, o que Deus dá a quem estava morto?",
+    "cue": "Em Efésios 2:5, o que Deus dá a quem estava morto?",
+    "verseRef": "Efésios 2:5",
+    "passageText": "Estando nós mortos em nossas transgressões, nos deu vida juntamente com Cristo — pela graça sois salvos.",
+    "template": "Estando nós mortos em nossas transgressões, nos deu ___ juntamente com Cristo — pela graça sois salvos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "paz"
+      },
+      {
+        "id": "b",
+        "text": "vida"
+      },
+      {
+        "id": "c",
+        "text": "força"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "A paz não é a palavra do verso; o oposto de morto é outra coisa.",
+      "c": "A força não é a palavra do verso; morto precisa de outra coisa."
+    },
+    "evidenceSpan": "vida",
+    "feedbackCorrect": "A quem estava morto, Deus não dá conselho: dá vida.",
+    "hint": "É o oposto de morte.",
+    "learningObjective": "Interpretar o que a graça faz.",
+    "evidence": [
+      "Efésios 2:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-01-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-01",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como Efésios 2:9 e Efésios 2:10 se ligam?",
+    "prompt": "Como Efésios 2:9 e Efésios 2:10 se ligam?",
+    "cue": "Como Efésios 2:9 e Efésios 2:10 se ligam?",
+    "verseRef": "Efésios 2:9",
+    "passageText": "não é resultado de obras, para que ninguém se glorie.",
+    "passageA": {
+      "ref": "Efésios 2:9",
+      "text": "não é resultado de obras, para que ninguém se glorie."
+    },
+    "passageB": {
+      "ref": "Efésios 2:10",
+      "text": "Porque somos obra de Deus, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Obras pagam parte da salvação"
+      },
+      {
+        "id": "b",
+        "text": "Depois da graça, obras não importam"
+      },
+      {
+        "id": "c",
+        "text": "Obras são fruto, não raiz"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O verso 9 já disse: não é resultado de obras.",
+      "b": "O verso 10 diz que fomos criados para boas obras."
+    },
+    "evidenceSpan": "não é resultado de obras",
+    "feedbackCorrect": "As obras não compram a salvação; nascem dela.",
+    "hint": "Compare o que vem antes e depois da salvação.",
+    "learningObjective": "Interpretar o lugar das obras.",
+    "evidence": [
+      "Efésios 2:9"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em Romanos 5:1, a paz com Deus vem do nosso esforço para obedecer",
+    "prompt": "Em Romanos 5:1, a paz com Deus vem do nosso esforço para obedecer",
+    "cue": "Em Romanos 5:1, a paz com Deus vem do nosso esforço para obedecer",
+    "verseRef": "Romanos 5:1",
+    "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "Justificados, pois, mediante a fé",
+    "feedbackCorrect": "A paz vem de sermos justificados pela fé, por meio de Jesus.",
+    "feedbackWrong": {
+      "true": "Paulo diz \"mediante a fé\" e \"por meio de nosso Senhor Jesus Cristo\", não pelo esforço."
+    },
+    "hint": "Veja por meio de quem vem a paz.",
+    "learningObjective": "Observar a origem da paz com Deus.",
+    "evidence": [
+      "Romanos 5:1"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em Romanos 5:2, toque a palavra que diz em que nós estamos firmes.",
+    "prompt": "Em Romanos 5:2, toque a palavra que diz em que nós estamos firmes.",
+    "cue": "Em Romanos 5:2, toque a palavra que diz em que nós estamos firmes.",
+    "verseRef": "Romanos 5:2",
+    "passageText": "Por meio dele, também temos acesso pela fé a esta graça na qual estamos firmes; e nos gloriamos na esperança da glória de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "graça"
+      },
+      {
+        "id": "b",
+        "text": "acesso"
+      },
+      {
+        "id": "c",
+        "text": "glória"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Acesso é a entrada; toque aquilo em que estamos firmes.",
+      "c": "A glória é o que esperamos; toque aquilo em que já estamos firmes."
+    },
+    "evidenceSpan": "esta graça na qual estamos firmes",
+    "feedbackCorrect": "Firmes na graça: o chão de quem crê é o favor de Deus.",
+    "hint": "É o favor de Deus que ninguém merece.",
+    "learningObjective": "Observar onde o crente está firme.",
+    "evidence": [
+      "Romanos 5:2"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo Romanos 5:3, em que mais Paulo diz que nos gloriamos?",
+    "prompt": "Segundo Romanos 5:3, em que mais Paulo diz que nos gloriamos?",
+    "cue": "Segundo Romanos 5:3, em que mais Paulo diz que nos gloriamos?",
+    "verseRef": "Romanos 5:3",
+    "passageText": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz perseverança;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nas nossas boas obras"
+      },
+      {
+        "id": "b",
+        "text": "No sucesso de cada dia"
+      },
+      {
+        "id": "c",
+        "text": "Nas próprias tribulações"
+      },
+      {
+        "id": "d",
+        "text": "Na força do nosso corpo"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Paulo não se gloria em obras; ele fala de sofrimento.",
+      "b": "O verso fala de aperto, não de sucesso.",
+      "d": "O verso fala de tribulação, não de força."
+    },
+    "evidenceSpan": "nos gloriamos nas próprias tribulações",
+    "feedbackCorrect": "Até a tribulação vira motivo de alegria, porque leva a algum lugar.",
+    "hint": "É algo que ninguém costuma comemorar.",
+    "learningObjective": "Observar onde Paulo se gloria.",
+    "evidence": [
+      "Romanos 5:3"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte Romanos 5:3–4 na ordem do texto.",
+    "prompt": "Monte Romanos 5:3–4 na ordem do texto.",
+    "cue": "Monte Romanos 5:3–4 na ordem do texto.",
+    "verseRef": "Romanos 5:3–4",
+    "passageText": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz perseverança; E a perseverança, experiência; e a experiência, esperança.",
+    "options": [
+      {
+        "id": "a",
+        "text": "E a perseverança, experiência"
+      },
+      {
+        "id": "b",
+        "text": "e a experiência, esperança"
+      },
+      {
+        "id": "c",
+        "text": "a tribulação produz perseverança"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "a tribulação produz perseverança",
+    "feedbackCorrect": "Uma corrente: cada elo produz o seguinte e termina em esperança.",
+    "feedbackWrong": {
+      "default": "Cada palavra nasce da anterior, como elos de uma corrente."
+    },
+    "hint": "Veja que cada elo repete a palavra do elo anterior.",
+    "learningObjective": "Reconhecer a sequência de Romanos 5:3–4.",
+    "evidence": [
+      "Romanos 5:3–4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em Romanos 5:5, o que a esperança não faz?",
+    "prompt": "Em Romanos 5:5, o que a esperança não faz?",
+    "cue": "Em Romanos 5:5, o que a esperança não faz?",
+    "verseRef": "Romanos 5:5",
+    "passageText": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "template": "E a esperança não ___, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "decepciona"
+      },
+      {
+        "id": "b",
+        "text": "demora"
+      },
+      {
+        "id": "c",
+        "text": "acaba"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "O verso não fala de tempo; fala de não deixar a pessoa frustrada.",
+      "c": "O verso fala de não deixar a pessoa frustrada."
+    },
+    "evidenceSpan": "decepciona",
+    "feedbackCorrect": "A esperança não frustra quem espera, porque se apoia no amor de Deus.",
+    "hint": "É o que acontece quando se espera e nada vem.",
+    "learningObjective": "Observar o que Paulo diz da esperança.",
+    "evidence": [
+      "Romanos 5:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-07-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que Romanos 5:1 mostra?",
+    "prompt": "Diante disso, o que Romanos 5:1 mostra?",
+    "cue": "Diante disso, o que Romanos 5:1 mostra?",
+    "verseRef": "Romanos 5:1",
+    "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
+    "passageA": {
+      "ref": "Romanos 5:1",
+      "text": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Nos capítulos anteriores, Paulo mostrou que todos pecaram e que Abraão foi aceito por crer em Deus."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A paz vem depois de muito sofrimento"
+      },
+      {
+        "id": "b",
+        "text": "Só os judeus têm paz com Deus"
+      },
+      {
+        "id": "c",
+        "text": "A paz com Deus nasce da justificação"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "A paz vem de ser justificado, não do sofrimento.",
+      "b": "Paulo fala de todos os que creem, como Abraão."
+    },
+    "evidenceSpan": "temos paz com Deus",
+    "feedbackCorrect": "Quem foi declarado justo pela fé não está mais em guerra com Deus.",
+    "hint": "Pense no que vem antes da paz no verso.",
+    "learningObjective": "Ligar paz e justificação.",
+    "evidence": [
+      "Romanos 5:1"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em Romanos 5:3, Paulo se alegra na tribulação porque sabe aonde ela leva",
+    "prompt": "Em Romanos 5:3, Paulo se alegra na tribulação porque sabe aonde ela leva",
+    "cue": "Em Romanos 5:3, Paulo se alegra na tribulação porque sabe aonde ela leva",
+    "verseRef": "Romanos 5:3",
+    "passageText": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz perseverança;",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "sabendo que a tribulação produz perseverança",
+    "feedbackCorrect": "Ele não ama a dor; ele sabe o que Deus faz com ela.",
+    "feedbackWrong": {
+      "false": "Paulo diz \"sabendo que\": a alegria vem de saber o que a tribulação produz."
+    },
+    "hint": "Veja a palavra \"sabendo\".",
+    "learningObjective": "Entender o motivo da alegria na tribulação.",
+    "evidence": [
+      "Romanos 5:3"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em Romanos 5:5, toque quem derrama o amor de Deus em nossos corações.",
+    "prompt": "Em Romanos 5:5, toque quem derrama o amor de Deus em nossos corações.",
+    "cue": "Em Romanos 5:5, toque quem derrama o amor de Deus em nossos corações.",
+    "verseRef": "Romanos 5:5",
+    "passageText": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Espírito Santo"
+      },
+      {
+        "id": "b",
+        "text": "esperança"
+      },
+      {
+        "id": "c",
+        "text": "corações"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "A esperança é o que não decepciona; toque quem derrama o amor.",
+      "c": "Os corações recebem; toque quem derrama."
+    },
+    "evidenceSpan": "pelo Espírito Santo que nos foi concedido",
+    "feedbackCorrect": "O amor de Deus não fica longe: o Espírito o derrama dentro de nós.",
+    "hint": "É a pessoa que Deus nos deu.",
+    "learningObjective": "Entender quem traz o amor de Deus.",
+    "evidence": [
+      "Romanos 5:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Em Romanos 5:2, o que Paulo quer dizer com acesso a esta graça?",
+    "prompt": "Em Romanos 5:2, o que Paulo quer dizer com acesso a esta graça?",
+    "cue": "Em Romanos 5:2, o que Paulo quer dizer com acesso a esta graça?",
+    "verseRef": "Romanos 5:2",
+    "passageText": "Por meio dele, também temos acesso pela fé a esta graça na qual estamos firmes; e nos gloriamos na esperança da glória de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um prêmio por boa conduta"
+      },
+      {
+        "id": "b",
+        "text": "Um lugar só para os mais fortes"
+      },
+      {
+        "id": "c",
+        "text": "Licença para pecar sem culpa"
+      },
+      {
+        "id": "d",
+        "text": "Entrada livre diante de Deus"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswer": "d",
+    "feedbackWrong": {
+      "a": "O acesso é pela fé, não pela conduta.",
+      "b": "O acesso é pela fé, não pela força.",
+      "c": "Paulo fala de estar firme na graça, não de pecar."
+    },
+    "evidenceSpan": "temos acesso pela fé a esta graça",
+    "feedbackCorrect": "Por Jesus, a porta para Deus está aberta a quem crê.",
+    "hint": "Pense numa porta que antes estava fechada.",
+    "learningObjective": "Entender o acesso à graça.",
+    "evidence": [
+      "Romanos 5:2"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha na ordem o caminho de Romanos 5:3–4.",
+    "prompt": "Ponha na ordem o caminho de Romanos 5:3–4.",
+    "cue": "Ponha na ordem o caminho de Romanos 5:3–4.",
+    "verseRef": "Romanos 5:3–4",
+    "passageText": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz perseverança; E a perseverança, experiência; e a experiência, esperança.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fé provada firma a esperança"
+      },
+      {
+        "id": "b",
+        "text": "A dor ensina a aguentar firme"
+      },
+      {
+        "id": "c",
+        "text": "Quem aguenta ganha uma fé provada"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "a tribulação produz perseverança",
+    "feedbackCorrect": "O sofrimento não é o fim da linha: Deus o usa para firmar a esperança.",
+    "feedbackWrong": {
+      "default": "Cada etapa nasce da anterior."
+    },
+    "hint": "Pense no que um aperto bem atravessado deixa em quem passou por ele.",
+    "learningObjective": "Entender o caminho da tribulação à esperança.",
+    "evidence": [
+      "Romanos 5:3–4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em Romanos 5:1, o que os justificados têm com Deus?",
+    "prompt": "Em Romanos 5:1, o que os justificados têm com Deus?",
+    "cue": "Em Romanos 5:1, o que os justificados têm com Deus?",
+    "verseRef": "Romanos 5:1",
+    "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
+    "template": "Justificados, pois, mediante a fé, temos ___ com Deus por meio de nosso Senhor Jesus Cristo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "parte"
+      },
+      {
+        "id": "b",
+        "text": "paz"
+      },
+      {
+        "id": "c",
+        "text": "acordo"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "Parte não é a palavra do verso; ele fala do fim da inimizade.",
+      "c": "Acordo não é a palavra do verso; ele fala do fim da inimizade."
+    },
+    "evidenceSpan": "paz",
+    "feedbackCorrect": "Paz com Deus: a guerra acabou.",
+    "hint": "É o contrário de inimizade.",
+    "learningObjective": "Entender o fruto da justificação.",
+    "evidence": [
+      "Romanos 5:1"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-07-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como Romanos 5:5 e Hebreus 6:19 se ligam?",
+    "prompt": "Como Romanos 5:5 e Hebreus 6:19 se ligam?",
+    "cue": "Como Romanos 5:5 e Hebreus 6:19 se ligam?",
+    "verseRef": "Romanos 5:5",
+    "passageText": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "passageA": {
+      "ref": "Romanos 5:5",
+      "text": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido."
+    },
+    "passageB": {
+      "ref": "Hebreus 6:19",
+      "text": "Temos essa esperança como âncora da alma, segura e firme, e que penetra além do véu."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Esperança é só um desejo bom"
+      },
+      {
+        "id": "b",
+        "text": "Esperança some na tribulação"
+      },
+      {
+        "id": "c",
+        "text": "Esperança firme não engana ninguém"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Hebreus fala de âncora segura, não de desejo.",
+      "b": "Âncora firme é justamente o que segura na tempestade."
+    },
+    "evidenceSpan": "a esperança não decepciona",
+    "feedbackCorrect": "Âncora segura não solta: a esperança em Deus não engana.",
+    "hint": "Pense no que faz uma âncora.",
+    "learningObjective": "Ligar a esperança à firmeza.",
+    "evidence": [
+      "Romanos 5:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em Romanos 5:4, a esperança de Paulo é um otimismo que ignora o sofrimento",
+    "prompt": "Em Romanos 5:4, a esperança de Paulo é um otimismo que ignora o sofrimento",
+    "cue": "Em Romanos 5:4, a esperança de Paulo é um otimismo que ignora o sofrimento",
+    "verseRef": "Romanos 5:4",
+    "passageText": "E a perseverança, experiência; e a experiência, esperança.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "e a experiência, esperança",
+    "feedbackCorrect": "A esperança de Paulo nasce de atravessar a dor, não de fingir que ela não existe.",
+    "feedbackWrong": {
+      "true": "A esperança vem no fim de um caminho que passa pela tribulação (5:3–4)."
+    },
+    "hint": "Veja de onde a esperança vem nesse verso.",
+    "learningObjective": "Interpretar a natureza da esperança.",
+    "evidence": [
+      "Romanos 5:4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em Romanos 5:2, toque a palavra que diz de que é a esperança.",
+    "prompt": "Em Romanos 5:2, toque a palavra que diz de que é a esperança.",
+    "cue": "Em Romanos 5:2, toque a palavra que diz de que é a esperança.",
+    "verseRef": "Romanos 5:2",
+    "passageText": "Por meio dele, também temos acesso pela fé a esta graça na qual estamos firmes; e nos gloriamos na esperança da glória de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "glória"
+      },
+      {
+        "id": "b",
+        "text": "firmes"
+      },
+      {
+        "id": "c",
+        "text": "acesso"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Firmes diz como estamos na graça; toque o que esperamos.",
+      "c": "Acesso é a entrada; toque o que esperamos."
+    },
+    "evidenceSpan": "na esperança da glória de Deus",
+    "feedbackCorrect": "Esperamos ver a glória de Deus: o que ainda não se vê.",
+    "hint": "É o brilho da presença de Deus.",
+    "learningObjective": "Interpretar o objeto da esperança.",
+    "evidence": [
+      "Romanos 5:2"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Em Romanos 5:5, por que a esperança não decepciona?",
+    "prompt": "Em Romanos 5:5, por que a esperança não decepciona?",
+    "cue": "Em Romanos 5:5, por que a esperança não decepciona?",
+    "verseRef": "Romanos 5:5",
+    "passageText": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque Paulo nunca se frustrou"
+      },
+      {
+        "id": "b",
+        "text": "Porque nunca passaremos por dor"
+      },
+      {
+        "id": "c",
+        "text": "O amor de Deus já está em nós"
+      },
+      {
+        "id": "d",
+        "text": "Porque nós esperamos com força"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Paulo fala do amor de Deus, não da própria história.",
+      "b": "O verso 3 já falou de tribulações.",
+      "d": "A firmeza vem do amor de Deus, não da nossa força."
+    },
+    "evidenceSpan": "pois o amor de Deus é derramado em nossos corações",
+    "feedbackCorrect": "A esperança não é aposta: ela se apoia num amor que já chegou.",
+    "hint": "Veja o que vem depois do \"pois\".",
+    "learningObjective": "Interpretar a base da esperança.",
+    "evidence": [
+      "Romanos 5:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha na ordem o raciocínio de Romanos 5:1–2.",
+    "prompt": "Ponha na ordem o raciocínio de Romanos 5:1–2.",
+    "cue": "Ponha na ordem o raciocínio de Romanos 5:1–2.",
+    "verseRef": "Romanos 5:1–2",
+    "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo. Por meio dele, também temos acesso pela fé a esta graça na qual estamos firmes; e nos gloriamos na esperança da glória de Deus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agora temos paz e acesso à graça"
+      },
+      {
+        "id": "b",
+        "text": "Esperamos ver a glória de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Fomos declarados justos pela fé"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "Justificados, pois, mediante a fé",
+    "feedbackCorrect": "Do que Deus já fez ao que ele ainda vai mostrar.",
+    "feedbackWrong": {
+      "default": "Paulo vai do que já aconteceu ao que ainda vem."
+    },
+    "hint": "Pense no que a fé muda na relação com Deus agora e no que ela aguarda.",
+    "learningObjective": "Interpretar a lógica de Romanos 5:1–2.",
+    "evidence": [
+      "Romanos 5:1–2"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em Romanos 5:3, o que a tribulação produz?",
+    "prompt": "Em Romanos 5:3, o que a tribulação produz?",
+    "cue": "Em Romanos 5:3, o que a tribulação produz?",
+    "verseRef": "Romanos 5:3",
+    "passageText": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz perseverança;",
+    "template": "E não somente isto, mas também nos gloriamos nas próprias tribulações, sabendo que a tribulação produz ___;",
+    "options": [
+      {
+        "id": "a",
+        "text": "perseverança"
+      },
+      {
+        "id": "b",
+        "text": "fraqueza"
+      },
+      {
+        "id": "c",
+        "text": "amargura"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Fraqueza é o que se esperaria; Paulo diz outra coisa.",
+      "c": "Amargura é o que se esperaria; Paulo diz outra coisa."
+    },
+    "evidenceSpan": "perseverança",
+    "feedbackCorrect": "Nas mãos de Deus, o aperto produz firmeza.",
+    "hint": "É a capacidade de aguentar firme até o fim.",
+    "learningObjective": "Interpretar o fruto da tribulação.",
+    "evidence": [
+      "Romanos 5:3"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-07-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-07",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como Romanos 5:1 e Isaías 32:17 se ligam?",
+    "prompt": "Como Romanos 5:1 e Isaías 32:17 se ligam?",
+    "cue": "Como Romanos 5:1 e Isaías 32:17 se ligam?",
+    "verseRef": "Romanos 5:1",
+    "passageText": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
+    "passageA": {
+      "ref": "Romanos 5:1",
+      "text": "Justificados, pois, mediante a fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo."
+    },
+    "passageB": {
+      "ref": "Isaías 32:17",
+      "text": "O efeito da justiça será paz, e o fruto da justiça será repouso e segurança, eternamente."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Paz é fruto da justiça"
+      },
+      {
+        "id": "b",
+        "text": "Paz se conquista com esforço"
+      },
+      {
+        "id": "c",
+        "text": "Justiça e paz não se tocam"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "Em Romanos, a justiça vem pela fé, não pelo esforço.",
+      "c": "Isaías diz que o efeito da justiça é paz."
+    },
+    "evidenceSpan": "temos paz com Deus",
+    "feedbackCorrect": "Isaías anunciou: o fruto da justiça é paz. Em Cristo, isso chegou.",
+    "hint": "Compare o efeito da justiça nos dois textos.",
+    "learningObjective": "Ligar justiça e paz nos dois Testamentos.",
+    "evidence": [
+      "Romanos 5:1"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "true_false",
+    "skill": "observe",
+    "question": "Em Hebreus 11:8, Abraão parte depois de saber exatamente aonde ia",
+    "prompt": "Em Hebreus 11:8, Abraão parte depois de saber exatamente aonde ia",
+    "cue": "Em Hebreus 11:8, Abraão parte depois de saber exatamente aonde ia",
+    "verseRef": "Hebreus 11:8",
+    "passageText": "Pela fé, Abraão, quando foi chamado, obedeceu e partiu, indo para o lugar que deveria receber como herança; e saiu sem saber aonde ia.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "saiu sem saber aonde ia",
+    "feedbackCorrect": "Fé é obedecer antes de ver o mapa inteiro.",
+    "feedbackWrong": {
+      "true": "O verso diz que Abraão saiu sem saber aonde ia."
+    },
+    "hint": "Veja o fim do relato sobre a partida de Abraão.",
+    "learningObjective": "Observar a fé de Abraão.",
+    "evidence": [
+      "Hebreus 11:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em Tito 3:5, toque a palavra que diz segundo o quê Deus nos salvou.",
+    "prompt": "Em Tito 3:5, toque a palavra que diz segundo o quê Deus nos salvou.",
+    "cue": "Em Tito 3:5, toque a palavra que diz segundo o quê Deus nos salvou.",
+    "verseRef": "Tito 3:5",
+    "passageText": "não por meio das obras de justiça que realizamos, mas segundo a sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Espírito"
+      },
+      {
+        "id": "b",
+        "text": "justiça"
+      },
+      {
+        "id": "c",
+        "text": "misericórdia"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O Espírito lava e renova; toque segundo o quê Deus salvou.",
+      "b": "As obras de justiça são o que não salva; toque o que salva."
+    },
+    "evidenceSpan": "segundo a sua misericórdia",
+    "feedbackCorrect": "Misericórdia: Deus salva olhando para o coração dele, não para o nosso currículo.",
+    "hint": "É a compaixão que dá o que ninguém mereceu.",
+    "learningObjective": "Observar a base da salvação.",
+    "evidence": [
+      "Tito 3:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "choice",
+    "skill": "observe",
+    "question": "Segundo 2 Coríntios 7:10, o que a tristeza segundo Deus produz?",
+    "prompt": "Segundo 2 Coríntios 7:10, o que a tristeza segundo Deus produz?",
+    "cue": "Segundo 2 Coríntios 7:10, o que a tristeza segundo Deus produz?",
+    "verseRef": "2 Coríntios 7:10",
+    "passageText": "Porque a tristeza segundo Deus produz arrependimento para a salvação, que a ninguém traz pesar; mas a tristeza do mundo produz a morte.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vergonha diante dos outros"
+      },
+      {
+        "id": "b",
+        "text": "Arrependimento para a salvação"
+      },
+      {
+        "id": "c",
+        "text": "Medo de voltar a Deus"
+      },
+      {
+        "id": "d",
+        "text": "Pesar que nunca termina"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "O verso fala do que ela produz diante de Deus.",
+      "c": "Ela leva de volta a Deus, para a salvação.",
+      "d": "O verso diz que ela não traz pesar a ninguém."
+    },
+    "evidenceSpan": "produz arrependimento para a salvação",
+    "feedbackCorrect": "A tristeza que vem de Deus não afunda: faz voltar.",
+    "hint": "É a palavra da virada de rumo.",
+    "learningObjective": "Observar o fruto da tristeza segundo Deus.",
+    "evidence": [
+      "2 Coríntios 7:10"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte Tito 3:5 na ordem do texto.",
+    "prompt": "Monte Tito 3:5 na ordem do texto.",
+    "cue": "Monte Tito 3:5 na ordem do texto.",
+    "verseRef": "Tito 3:5",
+    "passageText": "não por meio das obras de justiça que realizamos, mas segundo a sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo;",
+    "options": [
+      {
+        "id": "a",
+        "text": "ele nos salvou"
+      },
+      {
+        "id": "b",
+        "text": "não por meio das obras de justiça que realizamos"
+      },
+      {
+        "id": "c",
+        "text": "mas segundo a sua misericórdia"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "segundo a sua misericórdia, ele nos salvou",
+    "feedbackCorrect": "Primeiro Paulo tira as obras; depois mostra a misericórdia que salva.",
+    "feedbackWrong": {
+      "default": "Paulo diz o que não salva, o que salva e quem age."
+    },
+    "hint": "Paulo descarta um caminho antes de mostrar o verdadeiro.",
+    "learningObjective": "Reconhecer a sequência de Tito 3:5.",
+    "evidence": [
+      "Tito 3:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "complete",
+    "skill": "observe",
+    "question": "Em 1 Coríntios 13:13, o que o amor é entre os três que permanecem?",
+    "prompt": "Em 1 Coríntios 13:13, o que o amor é entre os três que permanecem?",
+    "cue": "Em 1 Coríntios 13:13, o que o amor é entre os três que permanecem?",
+    "verseRef": "1 Coríntios 13:13",
+    "passageText": "Agora, permanecem essas três: a fé, a esperança e o amor; entretanto, o maior entre eles é o amor.",
+    "template": "Agora, permanecem essas três: a fé, a esperança e o amor; entretanto, o ___ entre eles é o amor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "último"
+      },
+      {
+        "id": "b",
+        "text": "maior"
+      },
+      {
+        "id": "c",
+        "text": "primeiro"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "Paulo não fala de ordem de chegada; fala de grandeza.",
+      "c": "Paulo não fala de ordem de chegada; fala de grandeza."
+    },
+    "evidenceSpan": "maior",
+    "feedbackCorrect": "Fé e esperança permanecem, mas o amor é o maior.",
+    "hint": "Pense em quem fica acima dos outros dois.",
+    "learningObjective": "Observar o lugar do amor.",
+    "evidence": [
+      "1 Coríntios 13:13"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "connect",
+    "skill": "observe",
+    "question": "Diante disso, o que 2 Coríntios 5:19 mostra?",
+    "prompt": "Diante disso, o que 2 Coríntios 5:19 mostra?",
+    "cue": "Diante disso, o que 2 Coríntios 5:19 mostra?",
+    "verseRef": "2 Coríntios 5:19",
+    "passageText": "Porque Deus estava em Cristo reconciliando consigo o mundo, não imputando a eles as transgressões deles; e nos confiou a palavra da reconciliação.",
+    "passageA": {
+      "ref": "2 Coríntios 5:19",
+      "text": "Porque Deus estava em Cristo reconciliando consigo o mundo, não imputando a eles as transgressões deles; e nos confiou a palavra da reconciliação."
+    },
+    "passageB": {
+      "ref": "Contexto",
+      "text": "Logo antes, Paulo disse que quem está em Cristo é nova criatura e que tudo isso vem de Deus."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus conta cada transgressão do mundo"
+      },
+      {
+        "id": "b",
+        "text": "O mundo procurou a Deus primeiro"
+      },
+      {
+        "id": "c",
+        "text": "Deus toma a iniciativa de fazer as pazes"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O verso diz o contrário: não imputando as transgressões.",
+      "b": "Quem está em ação no verso é Deus, em Cristo."
+    },
+    "evidenceSpan": "Deus estava em Cristo reconciliando consigo o mundo",
+    "feedbackCorrect": "O ofendido é quem vem fazer as pazes.",
+    "hint": "Veja quem é o sujeito da frase.",
+    "learningObjective": "Ligar reconciliação à iniciativa de Deus.",
+    "evidence": [
+      "2 Coríntios 5:19"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-07",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "find_in_text",
+    "skill": "observe",
+    "question": "Em Tito 3:7, toque o que nos tornamos depois de justificados.",
+    "prompt": "Em Tito 3:7, toque o que nos tornamos depois de justificados.",
+    "cue": "Em Tito 3:7, toque o que nos tornamos depois de justificados.",
+    "verseRef": "Tito 3:7",
+    "passageText": "Para que, justificados pela sua graça, nos tornemos seus herdeiros, de acordo com a esperança da vida eterna.",
+    "options": [
+      {
+        "id": "a",
+        "text": "vida"
+      },
+      {
+        "id": "b",
+        "text": "herdeiros"
+      },
+      {
+        "id": "c",
+        "text": "graça"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "A vida eterna é o que esperamos; toque o que nos tornamos.",
+      "c": "A graça é por onde fomos justificados; toque o que nos tornamos."
+    },
+    "evidenceSpan": "nos tornemos seus herdeiros",
+    "feedbackCorrect": "Herdeiros: da família de Deus, com direito à herança.",
+    "hint": "Pense em quem recebe o que o pai deixa.",
+    "learningObjective": "Observar o resultado da justificação.",
+    "evidence": [
+      "Tito 3:7"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-sem-pf-boss-08",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "semente",
+    "type": "order",
+    "skill": "observe",
+    "question": "Monte Gálatas 2:16 na ordem do texto.",
+    "prompt": "Monte Gálatas 2:16 na ordem do texto.",
+    "cue": "Monte Gálatas 2:16 na ordem do texto.",
+    "verseRef": "Gálatas 2:16",
+    "passageText": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada.",
+    "options": [
+      {
+        "id": "a",
+        "text": "mas sim pela fé em Cristo Jesus"
+      },
+      {
+        "id": "b",
+        "text": "nenhuma carne será justificada"
+      },
+      {
+        "id": "c",
+        "text": "o homem não é justificado por obras da lei"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "mas sim pela fé em Cristo Jesus",
+    "feedbackCorrect": "Paulo diz o caminho errado, o certo e fecha a porta das obras.",
+    "feedbackWrong": {
+      "default": "Paulo afirma, contrasta e conclui."
+    },
+    "hint": "Paulo repete a mesma ideia para não deixar dúvida.",
+    "learningObjective": "Reconhecer a sequência de Gálatas 2:16.",
+    "evidence": [
+      "Gálatas 2:16"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "true_false",
+    "skill": "understand",
+    "question": "Em Tito 3:6, Deus derrama o Espírito com fartura, e não aos poucos",
+    "prompt": "Em Tito 3:6, Deus derrama o Espírito com fartura, e não aos poucos",
+    "cue": "Em Tito 3:6, Deus derrama o Espírito com fartura, e não aos poucos",
+    "verseRef": "Tito 3:6",
+    "passageText": "Ele derramou sobre nós ricamente, por meio de Jesus Cristo, nosso Salvador.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "true",
+    "correctAnswer": "true",
+    "evidenceSpan": "Ele derramou sobre nós ricamente",
+    "feedbackCorrect": "Ricamente: Deus não economiza o Espírito.",
+    "feedbackWrong": {
+      "false": "O verso diz que ele derramou ricamente."
+    },
+    "hint": "Veja o advérbio que descreve o derramar.",
+    "learningObjective": "Entender a generosidade de Deus.",
+    "evidence": [
+      "Tito 3:6"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em 2 Coríntios 5:19, toque a palavra que diz o que Deus estava fazendo em Cristo.",
+    "prompt": "Em 2 Coríntios 5:19, toque a palavra que diz o que Deus estava fazendo em Cristo.",
+    "cue": "Em 2 Coríntios 5:19, toque a palavra que diz o que Deus estava fazendo em Cristo.",
+    "verseRef": "2 Coríntios 5:19",
+    "passageText": "Porque Deus estava em Cristo reconciliando consigo o mundo, não imputando a eles as transgressões deles; e nos confiou a palavra da reconciliação.",
+    "options": [
+      {
+        "id": "a",
+        "text": "imputando"
+      },
+      {
+        "id": "b",
+        "text": "confiou"
+      },
+      {
+        "id": "c",
+        "text": "reconciliando"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Imputar é o que Deus não fez com as transgressões.",
+      "b": "Confiou diz o que Deus nos deu depois."
+    },
+    "evidenceSpan": "Deus estava em Cristo reconciliando consigo o mundo",
+    "feedbackCorrect": "Reconciliar: fazer as pazes entre lados que estavam rompidos.",
+    "hint": "É fazer as pazes entre dois lados.",
+    "learningObjective": "Entender a obra de Deus em Cristo.",
+    "evidence": [
+      "2 Coríntios 5:19"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "choice",
+    "skill": "understand",
+    "question": "Em Tito 3:4, o que move Deus a salvar?",
+    "prompt": "Em Tito 3:4, o que move Deus a salvar?",
+    "cue": "Em Tito 3:4, o que move Deus a salvar?",
+    "verseRef": "Tito 3:4",
+    "passageText": "Mas quando se manifestaram a benignidade e o amor de Deus, nosso Salvador, para com todos os seres humanos,",
+    "options": [
+      {
+        "id": "a",
+        "text": "O medo de perder o mundo"
+      },
+      {
+        "id": "b",
+        "text": "A bondade que viu em nós"
+      },
+      {
+        "id": "c",
+        "text": "A bondade e o amor dele"
+      },
+      {
+        "id": "d",
+        "text": "O pedido dos seres humanos"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Deus age por amor, não por medo.",
+      "b": "O verso 3 mostra como vivíamos: não havia bondade em nós.",
+      "d": "O verso diz que Deus se manifestou, não que foi chamado."
+    },
+    "evidenceSpan": "a benignidade e o amor de Deus",
+    "feedbackCorrect": "A salvação começa no coração de Deus, não no nosso.",
+    "hint": "Veja de quem são a bondade e o amor no verso.",
+    "learningObjective": "Entender a origem da salvação.",
+    "evidence": [
+      "Tito 3:4"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha na ordem o que Tito 3:6–7 conta.",
+    "prompt": "Ponha na ordem o que Tito 3:6–7 conta.",
+    "cue": "Ponha na ordem o que Tito 3:6–7 conta.",
+    "verseRef": "Tito 3:6–7",
+    "passageText": "Ele derramou sobre nós ricamente, por meio de Jesus Cristo, nosso Salvador. Para que, justificados pela sua graça, nos tornemos seus herdeiros, de acordo com a esperança da vida eterna.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Somos justificados pela graça"
+      },
+      {
+        "id": "b",
+        "text": "Viramos herdeiros da vida eterna"
+      },
+      {
+        "id": "c",
+        "text": "O Espírito é derramado com fartura"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "nos tornemos seus herdeiros",
+    "feedbackCorrect": "Espírito, graça e herança: tudo vem de Deus.",
+    "feedbackWrong": {
+      "default": "O dom de Deus tem um propósito: o \"para que\" do verso 7."
+    },
+    "hint": "Note que em cada passo quem age é Deus.",
+    "learningObjective": "Entender a obra de Deus em sequência.",
+    "evidence": [
+      "Tito 3:6–7"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "complete",
+    "skill": "understand",
+    "question": "Em Tito 3:6, como Deus derramou o Espírito sobre nós?",
+    "prompt": "Em Tito 3:6, como Deus derramou o Espírito sobre nós?",
+    "cue": "Em Tito 3:6, como Deus derramou o Espírito sobre nós?",
+    "verseRef": "Tito 3:6",
+    "passageText": "Ele derramou sobre nós ricamente, por meio de Jesus Cristo, nosso Salvador.",
+    "template": "Ele derramou sobre nós ___, por meio de Jesus Cristo, nosso Salvador.",
+    "options": [
+      {
+        "id": "a",
+        "text": "lentamente"
+      },
+      {
+        "id": "b",
+        "text": "raramente"
+      },
+      {
+        "id": "c",
+        "text": "ricamente"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "O verso não fala de pressa; fala de quantidade.",
+      "b": "O verso não fala de frequência; fala de quantidade."
+    },
+    "evidenceSpan": "ricamente",
+    "feedbackCorrect": "Com fartura: Deus dá o Espírito sem medida.",
+    "hint": "Pense em quem dá sem economizar.",
+    "learningObjective": "Entender a medida do dom do Espírito.",
+    "evidence": [
+      "Tito 3:6"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "connect",
+    "skill": "understand",
+    "question": "Como Tito 3:7 e Romanos 8:24 se ligam?",
+    "prompt": "Como Tito 3:7 e Romanos 8:24 se ligam?",
+    "cue": "Como Tito 3:7 e Romanos 8:24 se ligam?",
+    "verseRef": "Tito 3:7",
+    "passageText": "Para que, justificados pela sua graça, nos tornemos seus herdeiros, de acordo com a esperança da vida eterna.",
+    "passageA": {
+      "ref": "Tito 3:7",
+      "text": "Para que, justificados pela sua graça, nos tornemos seus herdeiros, de acordo com a esperança da vida eterna."
+    },
+    "passageB": {
+      "ref": "Romanos 8:24",
+      "text": "Pois somos salvos na esperança. Mas a esperança que se vê não é esperança; pois o que alguém vê, como o espera?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A salvação dispensa a esperança"
+      },
+      {
+        "id": "b",
+        "text": "A esperança faz parte da salvação"
+      },
+      {
+        "id": "c",
+        "text": "Esperança vem só depois da morte"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "Paulo diz que somos salvos na esperança.",
+      "c": "Já somos salvos na esperança, agora."
+    },
+    "evidenceSpan": "de acordo com a esperança da vida eterna",
+    "feedbackCorrect": "Quem foi salvo vive esperando o que ainda não vê.",
+    "hint": "Veja a palavra que aparece nos dois textos.",
+    "learningObjective": "Ligar salvação e esperança.",
+    "evidence": [
+      "Tito 3:7"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-07",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "find_in_text",
+    "skill": "understand",
+    "question": "Em Hebreus 11:8, toque o que Abraão fez quando foi chamado.",
+    "prompt": "Em Hebreus 11:8, toque o que Abraão fez quando foi chamado.",
+    "cue": "Em Hebreus 11:8, toque o que Abraão fez quando foi chamado.",
+    "verseRef": "Hebreus 11:8",
+    "passageText": "Pela fé, Abraão, quando foi chamado, obedeceu e partiu, indo para o lugar que deveria receber como herança; e saiu sem saber aonde ia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "obedeceu"
+      },
+      {
+        "id": "b",
+        "text": "herança"
+      },
+      {
+        "id": "c",
+        "text": "lugar"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "A herança é o que ele ia receber; toque o que ele fez.",
+      "c": "O lugar é para onde ia; toque o que ele fez."
+    },
+    "evidenceSpan": "quando foi chamado, obedeceu e partiu",
+    "feedbackCorrect": "A fé de Abraão tem pés: ele obedece e sai.",
+    "hint": "É responder ao chamado fazendo o que foi pedido.",
+    "learningObjective": "Entender a fé como obediência.",
+    "evidence": [
+      "Hebreus 11:8"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-cam-pf-boss-08",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "caminhada",
+    "type": "order",
+    "skill": "understand",
+    "question": "Ponha na ordem o caminho de 2 Coríntios 7:10.",
+    "prompt": "Ponha na ordem o caminho de 2 Coríntios 7:10.",
+    "cue": "Ponha na ordem o caminho de 2 Coríntios 7:10.",
+    "verseRef": "2 Coríntios 7:10",
+    "passageText": "Porque a tristeza segundo Deus produz arrependimento para a salvação, que a ninguém traz pesar; mas a tristeza do mundo produz a morte.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O arrependimento leva à salvação"
+      },
+      {
+        "id": "b",
+        "text": "A tristeza vem diante de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Ela leva ao arrependimento"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "c",
+      "a"
+    ],
+    "correctAnswer": "b,c,a",
+    "evidenceSpan": "produz arrependimento para a salvação",
+    "feedbackCorrect": "A tristeza segundo Deus não para em si mesma: vira volta.",
+    "feedbackWrong": {
+      "default": "Uma coisa produz a outra."
+    },
+    "hint": "É uma tristeza que não termina nela mesma.",
+    "learningObjective": "Entender o caminho do arrependimento.",
+    "evidence": [
+      "2 Coríntios 7:10"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-01",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "true_false",
+    "skill": "interpret",
+    "question": "Em 1 Coríntios 13:13, o amor é o maior porque a fé e a esperança deixam de existir",
+    "prompt": "Em 1 Coríntios 13:13, o amor é o maior porque a fé e a esperança deixam de existir",
+    "cue": "Em 1 Coríntios 13:13, o amor é o maior porque a fé e a esperança deixam de existir",
+    "verseRef": "1 Coríntios 13:13",
+    "passageText": "Agora, permanecem essas três: a fé, a esperança e o amor; entretanto, o maior entre eles é o amor.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadeiro"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionId": "false",
+    "correctAnswer": "false",
+    "evidenceSpan": "permanecem essas três",
+    "feedbackCorrect": "Os três permanecem; o amor é o maior entre eles.",
+    "feedbackWrong": {
+      "true": "O verso diz que permanecem as três: fé, esperança e amor."
+    },
+    "hint": "Veja quantas coisas o verso diz que permanecem.",
+    "learningObjective": "Interpretar a relação entre fé, esperança e amor.",
+    "evidence": [
+      "1 Coríntios 13:13"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-02",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em Tito 3:5, toque a palavra que mostra que a salvação faz alguém nascer de novo.",
+    "prompt": "Em Tito 3:5, toque a palavra que mostra que a salvação faz alguém nascer de novo.",
+    "cue": "Em Tito 3:5, toque a palavra que mostra que a salvação faz alguém nascer de novo.",
+    "verseRef": "Tito 3:5",
+    "passageText": "não por meio das obras de justiça que realizamos, mas segundo a sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo;",
+    "options": [
+      {
+        "id": "a",
+        "text": "salvou"
+      },
+      {
+        "id": "b",
+        "text": "lavar"
+      },
+      {
+        "id": "c",
+        "text": "regenerador"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Salvou diz o que Deus fez; toque a palavra de nascer de novo.",
+      "b": "Lavar é a imagem; toque a palavra de nascer de novo."
+    },
+    "evidenceSpan": "pelo lavar regenerador e renovador do Espírito Santo",
+    "feedbackCorrect": "Regenerar é gerar de novo: a salvação é vida nova, não reforma.",
+    "hint": "Quer dizer gerar outra vez.",
+    "learningObjective": "Interpretar a salvação como novo nascimento.",
+    "evidence": [
+      "Tito 3:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-03",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "choice",
+    "skill": "interpret",
+    "question": "Em Gálatas 2:16, por que Paulo repete três vezes que obras da lei não justificam?",
+    "prompt": "Em Gálatas 2:16, por que Paulo repete três vezes que obras da lei não justificam?",
+    "cue": "Em Gálatas 2:16, por que Paulo repete três vezes que obras da lei não justificam?",
+    "verseRef": "Gálatas 2:16",
+    "passageText": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque a própria lei de Deus era má"
+      },
+      {
+        "id": "b",
+        "text": "Para firmar que só a fé justifica"
+      },
+      {
+        "id": "c",
+        "text": "Porque os gálatas nem conheciam a lei"
+      },
+      {
+        "id": "d",
+        "text": "Para dizer que obedecer não importa"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "feedbackWrong": {
+      "a": "Paulo não ataca a lei; diz que ela não justifica.",
+      "c": "Os gálatas estavam sendo pressionados a cumprir a lei.",
+      "d": "Paulo fala de como alguém é justificado, não de largar a obediência."
+    },
+    "evidenceSpan": "mas sim pela fé em Cristo Jesus",
+    "feedbackCorrect": "A repetição fecha a porta: ninguém é declarado justo pelo próprio esforço.",
+    "hint": "Pense no que a repetição faz num argumento.",
+    "learningObjective": "Interpretar a ênfase de Paulo.",
+    "evidence": [
+      "Gálatas 2:16"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-04",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha na ordem o raciocínio de Tito 3:4–5.",
+    "prompt": "Ponha na ordem o raciocínio de Tito 3:4–5.",
+    "cue": "Ponha na ordem o raciocínio de Tito 3:4–5.",
+    "verseRef": "Tito 3:4–5",
+    "passageText": "Mas quando se manifestaram a benignidade e o amor de Deus, nosso Salvador, para com todos os seres humanos, não por meio das obras de justiça que realizamos, mas segundo a sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus age só por misericórdia"
+      },
+      {
+        "id": "b",
+        "text": "Deus se mostra bom e amoroso"
+      },
+      {
+        "id": "c",
+        "text": "O Espírito faz tudo novo"
+      },
+      {
+        "id": "d",
+        "text": "Deus deixa de lado nossas obras"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctOrder": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "correctAnswer": "b,d,a,c",
+    "evidenceSpan": "segundo a sua misericórdia, ele nos salvou",
+    "feedbackCorrect": "Bondade, misericórdia e renovação: a salvação toda vem de Deus.",
+    "feedbackWrong": {
+      "default": "Note que todos os verbos têm Deus como sujeito."
+    },
+    "hint": "Siga a mão de Deus de quando ela aparece até quando renova.",
+    "learningObjective": "Interpretar a lógica de Tito 3:4–5.",
+    "evidence": [
+      "Tito 3:4–5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-05",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "complete",
+    "skill": "interpret",
+    "question": "Em 2 Coríntios 7:10, o que o arrependimento para a salvação não traz a ninguém?",
+    "prompt": "Em 2 Coríntios 7:10, o que o arrependimento para a salvação não traz a ninguém?",
+    "cue": "Em 2 Coríntios 7:10, o que o arrependimento para a salvação não traz a ninguém?",
+    "verseRef": "2 Coríntios 7:10",
+    "passageText": "Porque a tristeza segundo Deus produz arrependimento para a salvação, que a ninguém traz pesar; mas a tristeza do mundo produz a morte.",
+    "template": "Porque a tristeza segundo Deus produz arrependimento para a salvação, que a ninguém traz ___; mas a tristeza do mundo produz a morte.",
+    "options": [
+      {
+        "id": "a",
+        "text": "medo"
+      },
+      {
+        "id": "b",
+        "text": "culpa"
+      },
+      {
+        "id": "c",
+        "text": "pesar"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Medo não é a palavra do verso; ele fala de lamentar a decisão.",
+      "b": "Culpa não é a palavra do verso; ele fala de lamentar a decisão."
+    },
+    "evidenceSpan": "pesar",
+    "feedbackCorrect": "Quem volta para Deus não se arrepende de ter voltado.",
+    "hint": "É o lamento de quem se arrepende de uma escolha.",
+    "learningObjective": "Interpretar o fruto do arrependimento.",
+    "evidence": [
+      "2 Coríntios 7:10"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-06",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "connect",
+    "skill": "interpret",
+    "question": "Como 2 Coríntios 5:19 e Romanos 5:8 se ligam?",
+    "prompt": "Como 2 Coríntios 5:19 e Romanos 5:8 se ligam?",
+    "cue": "Como 2 Coríntios 5:19 e Romanos 5:8 se ligam?",
+    "verseRef": "2 Coríntios 5:19",
+    "passageText": "Porque Deus estava em Cristo reconciliando consigo o mundo, não imputando a eles as transgressões deles; e nos confiou a palavra da reconciliação.",
+    "passageA": {
+      "ref": "2 Coríntios 5:19",
+      "text": "Porque Deus estava em Cristo reconciliando consigo o mundo, não imputando a eles as transgressões deles; e nos confiou a palavra da reconciliação."
+    },
+    "passageB": {
+      "ref": "Romanos 5:8",
+      "text": "Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Deus espera que mudemos antes"
+      },
+      {
+        "id": "b",
+        "text": "Cristo morreu só pelos justos"
+      },
+      {
+        "id": "c",
+        "text": "Deus reconcilia ainda pecadores"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "feedbackWrong": {
+      "a": "Cristo morreu quando ainda éramos pecadores.",
+      "b": "Romanos 5:8 diz: sendo nós ainda pecadores."
+    },
+    "evidenceSpan": "não imputando a eles as transgressões deles",
+    "feedbackCorrect": "Deus não espera o inimigo mudar para fazer as pazes.",
+    "hint": "Veja como estávamos quando Cristo morreu.",
+    "learningObjective": "Ligar reconciliação e amor de Deus.",
+    "evidence": [
+      "2 Coríntios 5:19"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-07",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "find_in_text",
+    "skill": "interpret",
+    "question": "Em Romanos 5:5, toque o que Deus já colocou dentro de quem crê.",
+    "prompt": "Em Romanos 5:5, toque o que Deus já colocou dentro de quem crê.",
+    "cue": "Em Romanos 5:5, toque o que Deus já colocou dentro de quem crê.",
+    "verseRef": "Romanos 5:5",
+    "passageText": "E a esperança não decepciona, pois o amor de Deus é derramado em nossos corações pelo Espírito Santo que nos foi concedido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "amor"
+      },
+      {
+        "id": "b",
+        "text": "esperança"
+      },
+      {
+        "id": "c",
+        "text": "decepciona"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "feedbackWrong": {
+      "b": "A esperança é o que não decepciona; toque o que foi derramado.",
+      "c": "Decepciona é o que a esperança não faz; toque o que foi derramado."
+    },
+    "evidenceSpan": "o amor de Deus é derramado em nossos corações",
+    "feedbackCorrect": "O amor de Deus já está em nós: por isso a esperança se sustenta.",
+    "hint": "É o maior dos três de 1 Coríntios 13.",
+    "learningObjective": "Interpretar o dom que sustenta a esperança.",
+    "evidence": [
+      "Romanos 5:5"
+    ]
+  },
+  {
+    "id": "palavras-da-fe-pro-pf-boss-08",
+    "trail": "palavras-da-fe",
+    "section": "pf-boss",
+    "difficulty": "profundezas",
+    "type": "order",
+    "skill": "interpret",
+    "question": "Ponha na ordem o que 1 Coríntios 13:13 diz que permanece.",
+    "prompt": "Ponha na ordem o que 1 Coríntios 13:13 diz que permanece.",
+    "cue": "Ponha na ordem o que 1 Coríntios 13:13 diz que permanece.",
+    "verseRef": "1 Coríntios 13:13",
+    "passageText": "Agora, permanecem essas três: a fé, a esperança e o amor; entretanto, o maior entre eles é o amor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A esperança que aguarda a promessa"
+      },
+      {
+        "id": "b",
+        "text": "O amor, o maior dos três"
+      },
+      {
+        "id": "c",
+        "text": "A fé que confia em Deus"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctOrder": [
+      "c",
+      "a",
+      "b"
+    ],
+    "correctAnswer": "c,a,b",
+    "evidenceSpan": "a fé, a esperança e o amor",
+    "feedbackCorrect": "Fé, esperança e amor: as palavras da trilha numa frase só.",
+    "feedbackWrong": {
+      "default": "Siga a ordem em que Paulo nomeia o que permanece."
+    },
+    "hint": "Paulo guarda para o fim o que é maior.",
+    "learningObjective": "Interpretar o que permanece.",
+    "evidence": [
+      "1 Coríntios 13:13"
+    ]
+  }
+]

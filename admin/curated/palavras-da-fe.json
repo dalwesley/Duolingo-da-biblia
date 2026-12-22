@@ -1,0 +1,329 @@
+{
+  "slug": "palavras-da-fe",
+  "realm": "novo-testamento",
+  "category": "temas-biblicos",
+  "order": 0,
+  "color": "#5B6E9A",
+  "icon": "🗝️",
+  "title": {
+    "pt": "Palavras da fé",
+    "en": "Words of Faith",
+    "es": "Palabras de la fe"
+  },
+  "description": {
+    "pt": "Graça, fé, arrependimento, justificação, reconciliação, santificação, esperança e amor: cada palavra no texto onde ela brilha.",
+    "en": "Grace, faith, repentance, justification, reconciliation, sanctification, hope and love: each word in the text where it shines.",
+    "es": "Gracia, fe, arrepentimiento, justificación, reconciliación, santificación, esperanza y amor: cada palabra en el texto donde brilla."
+  },
+  "modules": [
+    {
+      "title": {
+        "pt": "Como Deus nos alcança",
+        "en": "How God reaches us",
+        "es": "Cómo Dios nos alcanza"
+      },
+      "icon": "🕊️",
+      "scenes": [
+        {
+          "slug": "pf-01",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Efésios 2:8"
+          },
+          "title": {
+            "pt": "Graça: o presente que salva",
+            "en": "Grace: the gift that saves",
+            "es": "Gracia: el regalo que salva"
+          },
+          "intro": {
+            "pt": "Paulo lembra os efésios de como viviam: mortos, longe de Deus. Então vêm duas palavras: mas Deus.",
+            "en": "Paul reminds the Ephesians how they used to live: dead, far from God. Then come two words: but God.",
+            "es": "Pablo recuerda a los efesios cómo vivían: muertos, lejos de Dios. Entonces llegan dos palabras: pero Dios."
+          },
+          "hookNote": {
+            "pt": "Graça é favor que ninguém merece. Paulo diz que a salvação é dom de Deus, não resultado de obras (2:8–9).",
+            "en": "Grace is favor no one deserves. Paul says salvation is God's gift, not the result of works (2:8–9).",
+            "es": "La gracia es un favor que nadie merece. Pablo dice que la salvación es don de Dios, no resultado de obras (2:8–9)."
+          },
+          "centralInsight": {
+            "pt": "A salvação é presente de Deus, não salário",
+            "en": "Salvation is God's gift, not a wage",
+            "es": "La salvación es regalo de Dios, no salario"
+          },
+          "objective": {
+            "pt": "Entender a graça como presente que salva.",
+            "en": "Understand grace as a gift that saves.",
+            "es": "Entender la gracia como un regalo que salva."
+          }
+        },
+        {
+          "slug": "pf-02",
+          "from": {
+            "trail": "hebreus-cap",
+            "section": "hbc-10-abraao-pela-fe"
+          },
+          "title": {
+            "pt": "Fé: sair sem saber aonde",
+            "en": "Faith: leaving without knowing where",
+            "es": "Fe: salir sin saber adónde"
+          },
+          "intro": {
+            "pt": "Fé não é só acreditar que Deus existe. Hebreus mostra a fé de Abraão andando.",
+            "en": "Faith is not just believing that God exists. Hebrews shows Abraham's faith on the move.",
+            "es": "La fe no es solo creer que Dios existe. Hebreos muestra la fe de Abraham en camino."
+          },
+          "hookNote": {
+            "pt": "Hebreus 11:1 define: a fé é a certeza do que se espera. Abraão vive isso: sai sem saber aonde vai e morre sem ver tudo cumprido (11:13).",
+            "en": "Hebrews 11:1 defines it: faith is the assurance of what is hoped for. Abraham lives it: he leaves without knowing where and dies without seeing it all fulfilled (11:13).",
+            "es": "Hebreos 11:1 la define: la fe es la certeza de lo que se espera. Abraham la vive: sale sin saber adónde va y muere sin verlo todo cumplido (11:13)."
+          },
+          "centralInsight": {
+            "pt": "Fé é confiar em Deus a ponto de obedecer sem ver",
+            "en": "Faith is trusting God enough to obey without seeing",
+            "es": "Fe es confiar en Dios hasta obedecer sin ver"
+          },
+          "objective": {
+            "pt": "Ver a fé como confiança que obedece.",
+            "en": "See faith as trust that obeys.",
+            "es": "Ver la fe como confianza que obedece."
+          }
+        },
+        {
+          "slug": "pf-03",
+          "from": {
+            "trail": "2corintios-cap",
+            "section": "c2c-07-tristeza-segundo-deus"
+          },
+          "title": {
+            "pt": "Arrependimento: a tristeza que faz voltar",
+            "en": "Repentance: the sorrow that turns you back",
+            "es": "Arrepentimiento: la tristeza que hace volver"
+          },
+          "intro": {
+            "pt": "Paulo escreveu uma carta dura aos coríntios. Agora conta o que ela produziu neles.",
+            "en": "Paul wrote a hard letter to the Corinthians. Now he tells what it produced in them.",
+            "es": "Pablo escribió una carta dura a los corintios. Ahora cuenta lo que produjo en ellos."
+          },
+          "hookNote": {
+            "pt": "Nem toda tristeza é arrependimento. Paulo separa duas: a que produz morte e a que faz voltar para Deus (7:10).",
+            "en": "Not all sorrow is repentance. Paul tells two apart: one that produces death and one that turns you back to God (7:10).",
+            "es": "No toda tristeza es arrepentimiento. Pablo distingue dos: la que produce muerte y la que hace volver a Dios (7:10)."
+          },
+          "centralInsight": {
+            "pt": "Arrependimento é a tristeza que vira volta para Deus",
+            "en": "Repentance is sorrow that turns back to God",
+            "es": "El arrepentimiento es la tristeza que se vuelve a Dios"
+          },
+          "objective": {
+            "pt": "Distinguir a tristeza segundo Deus da tristeza do mundo.",
+            "en": "Tell godly sorrow apart from worldly sorrow.",
+            "es": "Distinguir la tristeza según Dios de la tristeza del mundo."
+          }
+        },
+        {
+          "slug": "pf-04",
+          "from": {
+            "trail": "galatas-cap",
+            "section": "glc-02-justificados-pela-fe"
+          },
+          "title": {
+            "pt": "Justificação: declarados justos",
+            "en": "Justification: declared righteous",
+            "es": "Justificación: declarados justos"
+          },
+          "intro": {
+            "pt": "Em Antioquia, Pedro se afastou dos cristãos não judeus. Paulo o confronta e explica o que torna alguém justo diante de Deus.",
+            "en": "In Antioch, Peter drew back from the non-Jewish Christians. Paul confronts him and explains what makes someone righteous before God.",
+            "es": "En Antioquía, Pedro se apartó de los cristianos no judíos. Pablo lo confronta y explica qué hace a alguien justo ante Dios."
+          },
+          "hookNote": {
+            "pt": "Justificar é declarar justo, como num tribunal. Paulo repete: não por obras da lei, mas pela fé em Cristo (2:16).",
+            "en": "To justify is to declare righteous, as in a court. Paul repeats it: not by works of the law, but by faith in Christ (2:16).",
+            "es": "Justificar es declarar justo, como en un tribunal. Pablo lo repite: no por obras de la ley, sino por la fe en Cristo (2:16)."
+          },
+          "centralInsight": {
+            "pt": "Deus declara justo quem confia em Cristo",
+            "en": "God declares righteous whoever trusts in Christ",
+            "es": "Dios declara justo a quien confía en Cristo"
+          },
+          "objective": {
+            "pt": "Entender a justificação pela fé.",
+            "en": "Understand justification by faith.",
+            "es": "Entender la justificación por la fe."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Como Deus nos transforma",
+        "en": "How God transforms us",
+        "es": "Cómo Dios nos transforma"
+      },
+      "icon": "🌱",
+      "scenes": [
+        {
+          "slug": "pf-05",
+          "from": {
+            "trail": "2corintios-cap",
+            "section": "c2c-05-nova-criatura"
+          },
+          "title": {
+            "pt": "Reconciliação: Deus faz as pazes",
+            "en": "Reconciliation: God makes peace",
+            "es": "Reconciliación: Dios hace las paces"
+          },
+          "intro": {
+            "pt": "Paulo explica o que o move no ministério: o amor de Cristo, que morreu por todos.",
+            "en": "Paul explains what drives his ministry: the love of Christ, who died for all.",
+            "es": "Pablo explica lo que mueve su ministerio: el amor de Cristo, que murió por todos."
+          },
+          "hookNote": {
+            "pt": "Quem foi ofendido foi Deus, e é ele quem vem fazer as pazes: em Cristo, reconciliando consigo o mundo (5:19).",
+            "en": "God was the one offended, and he is the one who comes to make peace: in Christ, reconciling the world to himself (5:19).",
+            "es": "El ofendido fue Dios, y es él quien viene a hacer las paces: en Cristo, reconciliando consigo al mundo (5:19)."
+          },
+          "centralInsight": {
+            "pt": "Em Cristo, Deus faz as pazes com quem estava contra ele",
+            "en": "In Christ, God makes peace with those who were against him",
+            "es": "En Cristo, Dios hace las paces con quien estaba contra él"
+          },
+          "objective": {
+            "pt": "Ver a reconciliação como obra de Deus.",
+            "en": "See reconciliation as God's work.",
+            "es": "Ver la reconciliación como obra de Dios."
+          }
+        },
+        {
+          "slug": "pf-06",
+          "from": {
+            "trail": "1pedro-cap",
+            "section": "p1c-01-cingir-a-mente"
+          },
+          "title": {
+            "pt": "Santificação: santos como ele é santo",
+            "en": "Sanctification: holy as he is holy",
+            "es": "Santificación: santos como él es santo"
+          },
+          "intro": {
+            "pt": "Pedro escreve a cristãos espalhados e sofrendo. Já salvos, como devem viver agora?",
+            "en": "Peter writes to scattered, suffering Christians. Already saved, how should they live now?",
+            "es": "Pedro escribe a cristianos dispersos y que sufren. Ya salvados, ¿cómo deben vivir ahora?"
+          },
+          "hookNote": {
+            "pt": "Santo quer dizer separado para Deus. Pedro não pede isso para sermos salvos: fomos resgatados (1:18), por isso vivemos diferente.",
+            "en": "Holy means set apart for God. Peter does not ask this so that we may be saved: we were redeemed (1:18), so we live differently.",
+            "es": "Santo significa apartado para Dios. Pedro no lo pide para que seamos salvos: fuimos rescatados (1:18), por eso vivimos distinto."
+          },
+          "centralInsight": {
+            "pt": "Quem foi resgatado vive separado para Deus",
+            "en": "Whoever was redeemed lives set apart for God",
+            "es": "Quien fue rescatado vive apartado para Dios"
+          },
+          "objective": {
+            "pt": "Entender a santificação como vida de quem foi resgatado.",
+            "en": "Understand sanctification as the life of the redeemed.",
+            "es": "Entender la santificación como la vida de quien fue rescatado."
+          }
+        },
+        {
+          "slug": "pf-07",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Romanos 5:5"
+          },
+          "title": {
+            "pt": "Esperança: a que não decepciona",
+            "en": "Hope: the kind that does not disappoint",
+            "es": "Esperanza: la que no defrauda"
+          },
+          "intro": {
+            "pt": "Paulo acabou de mostrar que Deus justifica quem crê. Agora conta o que isso traz, até no sofrimento.",
+            "en": "Paul has just shown that God justifies whoever believes. Now he tells what that brings, even in suffering.",
+            "es": "Pablo acaba de mostrar que Dios justifica a quien cree. Ahora cuenta lo que eso trae, aun en el sufrimiento."
+          },
+          "hookNote": {
+            "pt": "A esperança da Bíblia não é torcida. Ela se apoia num amor que já chegou: derramado no coração pelo Espírito (5:5).",
+            "en": "Biblical hope is not wishful thinking. It rests on a love that has already arrived: poured into the heart by the Spirit (5:5).",
+            "es": "La esperanza de la Biblia no es un deseo. Se apoya en un amor que ya llegó: derramado en el corazón por el Espíritu (5:5)."
+          },
+          "centralInsight": {
+            "pt": "A esperança cristã se firma no amor que Deus já derramou",
+            "en": "Christian hope stands on the love God has already poured out",
+            "es": "La esperanza cristiana se afirma en el amor que Dios ya derramó"
+          },
+          "objective": {
+            "pt": "Ver de onde vem a esperança que não decepciona.",
+            "en": "See where the hope that does not disappoint comes from.",
+            "es": "Ver de dónde viene la esperanza que no defrauda."
+          }
+        },
+        {
+          "slug": "pf-08",
+          "from": {
+            "trail": "1corintios-cap",
+            "section": "coc-13-o-maior-e-o"
+          },
+          "title": {
+            "pt": "Amor: o maior dos três",
+            "en": "Love: the greatest of the three",
+            "es": "Amor: el mayor de los tres"
+          },
+          "intro": {
+            "pt": "Os coríntios disputavam quem tinha os melhores dons. Paulo mostra o que fica quando os dons passarem.",
+            "en": "The Corinthians argued over who had the best gifts. Paul shows what remains when the gifts pass away.",
+            "es": "Los corintios discutían quién tenía los mejores dones. Pablo muestra lo que queda cuando los dones pasen."
+          },
+          "hookNote": {
+            "pt": "Profecias e línguas vão acabar. Fé, esperança e amor permanecem, e o maior é o amor (13:13).",
+            "en": "Prophecies and tongues will end. Faith, hope and love remain, and the greatest is love (13:13).",
+            "es": "Las profecías y las lenguas acabarán. La fe, la esperanza y el amor permanecen, y el mayor es el amor (13:13)."
+          },
+          "centralInsight": {
+            "pt": "O amor permanece quando tudo o mais passa",
+            "en": "Love remains when everything else passes",
+            "es": "El amor permanece cuando todo lo demás pasa"
+          },
+          "objective": {
+            "pt": "Ver por que o amor é o maior.",
+            "en": "See why love is the greatest.",
+            "es": "Ver por qué el amor es el mayor."
+          }
+        },
+        {
+          "slug": "pf-boss",
+          "own": {
+            "type": "boss",
+            "hookRef": "Tito 3:5"
+          },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: as palavras numa frase só",
+            "en": "Crossing: the words in a single sentence",
+            "es": "Travesía: las palabras en una sola frase"
+          },
+          "intro": {
+            "pt": "Graça, fé, arrependimento, justificação, reconciliação, santificação, esperança e amor. Hora de juntar tudo.",
+            "en": "Grace, faith, repentance, justification, reconciliation, sanctification, hope and love. Time to bring it all together.",
+            "es": "Gracia, fe, arrepentimiento, justificación, reconciliación, santificación, esperanza y amor. Es hora de juntarlo todo."
+          },
+          "hookNote": {
+            "pt": "Em Tito 3:4–7, Paulo junta quase todas as palavras desta trilha em quatro versos: bondade, misericórdia, Espírito, graça, justificação e esperança.",
+            "en": "In Titus 3:4–7, Paul brings almost every word of this trail into four verses: kindness, mercy, Spirit, grace, justification and hope.",
+            "es": "En Tito 3:4–7, Pablo junta casi todas las palabras de esta ruta en cuatro versículos: bondad, misericordia, Espíritu, gracia, justificación y esperanza."
+          },
+          "centralInsight": {
+            "pt": "Todas as palavras da fé começam na misericórdia de Deus",
+            "en": "Every word of faith begins in God's mercy",
+            "es": "Todas las palabras de la fe empiezan en la misericordia de Dios"
+          },
+          "objective": {
+            "pt": "Ligar as palavras da fé entre si.",
+            "en": "Link the words of faith to one another.",
+            "es": "Unir entre sí las palabras de la fe."
+          }
+        }
+      ]
+    }
+  ]
+}
