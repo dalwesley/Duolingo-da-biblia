@@ -20,6 +20,7 @@ import '../services/medal_engagement_service.dart';
 import '../services/moderation_service.dart';
 import '../services/notification_service.dart';
 import '../services/progress_service.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../services/sound_service.dart';
 import '../services/family_service.dart';
 import '../services/subscription_service.dart';
@@ -1165,6 +1166,8 @@ class _SettingsScreenState extends State<SettingsScreen>
     final backend = context.read<BackendService>();
     final league = context.read<LeagueService>();
     await progress.resetProgress();
+    // Cena parada no meio era do progresso que saiu.
+    await SceneCheckpointService.instance.clearAll();
     // O reset notifica a casca e reagendaria a checagem da medalha.
     MedalEngagementService.instance.cancelPending();
     if (!mounted) return;

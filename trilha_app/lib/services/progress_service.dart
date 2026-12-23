@@ -983,6 +983,11 @@ class ProgressService extends ChangeNotifier {
   /// Vive em users/{uid}: quem não tem o check passa pelo guia uma vez.
   bool sceneGuideSeen = false;
 
+  /// Este aparelho zerou ([resetProgress] sem marca da nuvem): o `false`
+  /// sobe uma vez para a nuvem não devolver o guia como visto. Só na
+  /// memória; sem isso só o `true` sobe (aparelho que não viu não apaga).
+  bool _sceneGuideResetPending = false;
+
   /// "Rever o guia do Anan" em Configurações: mostra de novo na próxima cena,
   /// sem mexer no check da nuvem (só neste aparelho, até terminar ou pular).
   bool sceneGuideReplay = false;
@@ -1802,6 +1807,7 @@ class ProgressService extends ChangeNotifier {
     companionInviteOffered = false;
     strongTeachOffered = false;
     sceneGuideSeen = false;
+    _sceneGuideResetPending = false;
     pendingOpenFirstScene = false;
     nextSceneTitle = null;
     nextSceneTease = null;
@@ -4566,7 +4572,10 @@ class ProgressService extends ChangeNotifier {
       'missionsToday': missionsToday,
       'hasSeenOnboarding': hasSeenOnboarding,
       // Só o true sobe: um aparelho que ainda não viu nunca apaga o check.
-      if (sceneGuideSeen) 'sceneGuideSeen': true,
+      if (sceneGuideSeen)
+        'sceneGuideSeen': true
+      else if (_sceneGuideResetPending)
+        'sceneGuideSeen': false,
       'weeklyXp': weeklySteps,
       'weeklySteps': weeklySteps,
       'weeklyScenes': weeklyScenes,
@@ -6074,6 +6083,7 @@ class ProgressService extends ChangeNotifier {
   /// [epoch]: marca de outro aparelho que zerou (ver [progressEpoch]).
   Future<void> resetProgress({int? epoch}) async {
     progressEpoch = epoch ?? DateTime.now().millisecondsSinceEpoch;
+    _sceneGuideResetPending = epoch == null;
     sceneLastDoneOn = {};
     sceneLog = {};
     steps = 0;

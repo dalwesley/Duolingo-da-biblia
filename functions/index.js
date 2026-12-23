@@ -1381,9 +1381,20 @@ exports.onProgressScenes = functions.firestore
     // Cada parte no seu try: uma falha (registro de cenas grande demais,
     // disputa com a Fornalha) não pode deixar a leitura sem registro, que o
     // fechamento usa no Guardião.
+    // Marca do "Apagar progresso": o app novo grava também no privado; o
+    // antigo só no público (gravado logo depois deste doc — se ainda não
+    // chegou, o próximo save aplica).
+    let epoch = Number(after.progressEpoch) || 0;
+    if (typeof after.progressEpoch !== 'number') {
+      try {
+        epoch = Number((await db.doc(`users/${uid}`).get()).get('progressEpoch')) || 0;
+      } catch (err) {
+        logger.warn('marca do reset não lida', { uid, err: err.message });
+      }
+    }
     let months = [];
     try {
-      ({ months } = await caravan.syncProgress(db, uid, before, after, FieldValue));
+      ({ months } = await caravan.syncProgress(db, uid, before, after, FieldValue, Date.now(), { epoch }));
     } catch (err) {
       logger.error('registro de cenas da Caravana falhou', { uid, err });
     }

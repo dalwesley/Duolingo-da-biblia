@@ -34,4 +34,13 @@ void main() {
     expect(split.public['reflectionCount'], 2);
     expect(split.public['portraitStyle'], 'photo');
   });
+
+  test('reset mark goes to both docs (server trigger reads the private one)', () {
+    final split = BackendService.splitPayload({
+      'steps': 0,
+      'progressEpoch': 1766500000000,
+    });
+    expect(split.public['progressEpoch'], 1766500000000);
+    expect(split.private['progressEpoch'], 1766500000000);
+  });
 }

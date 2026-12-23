@@ -1022,6 +1022,11 @@ class BackendService extends ChangeNotifier {
     for (final e in full.entries) {
       (privateKeys.contains(e.key) ? private : public)[e.key] = e.value;
     }
+    // Marca do "Apagar progresso" nos dois: o gatilho do servidor
+    // (onProgressScenes) roda no privado e zera o registro da Caravana.
+    if (full['progressEpoch'] != null) {
+      private['progressEpoch'] = full['progressEpoch'];
+    }
     final reflections = full['missionReflections'];
     if (reflections is Map) public['reflectionCount'] = reflections.length;
     final settings = full['settings'];

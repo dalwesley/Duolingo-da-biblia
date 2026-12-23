@@ -770,14 +770,47 @@ function catalogKnows(slug) {
  * Progresso salvo: aceita as cenas novas do `sceneLog` e regrava os meses
  * afetados em `caravanScenes/{mês}/walkers/{uid}`.
  */
-async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now()) {
+/**
+ * "Apagar progresso" no app grava uma marca nova (`progressEpoch`, ms). O
+ * registro do servidor só cresce, então sem isto a linha do mês na Caravana
+ * (cenas, passos, dias, Fornalha) ficava cheia com a jornada zerada. Tira
+ * de [map] o que o servidor aceitou antes de [cutoffMs]; devolve o mapa e
+ * os meses vivos que perderam entrada.
+ */
+function dropBeforeReset(map, cutoffMs, nowMs = Date.now()) {
+  const kept = {};
+  const months = new Set();
+  for (const [key, e] of Object.entries(map && typeof map === 'object' ? map : {})) {
+    if (e && typeof e === 'object' && Number(e.at) >= cutoffMs) {
+      kept[key] = e;
+      continue;
+    }
+    const d = e && typeof e.d === 'string' ? e.d : '';
+    if (isDay(d) && liveMonth(d.slice(0, 7), nowMs)) months.add(d.slice(0, 7));
+  }
+  return { kept, months: [...months] };
+}
+
+/**
+ * [epoch]: marca do último "Apagar progresso" da conta (0 = nunca). Vale
+ * uma vez por marca (`users/{uid}/server/progressReset`). Corte no menor
+ * entre a marca e agora: relógio adiantado no aparelho não apaga as cenas
+ * jogadas depois do reset.
+ */
+async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now(), { epoch = 0 } = {}) {
   const sceneMonths = changedMonths(
     before?.missionCompletedOn,
     after?.missionCompletedOn,
     nowMs,
   );
   const hasNewLog = newLogKeys(before?.sceneLog, after?.sceneLog).length > 0;
-  if (sceneMonths.length === 0 && !hasNewLog) return { months: [] };
+  const resetRef = db.doc(`users/${uid}/server/progressReset`);
+  let resetPending = false;
+  if (Number.isFinite(epoch) && epoch > 0) {
+    const done = await resetRef.get();
+    resetPending = !done.exists || !(Number(done.data().epoch) >= epoch);
+  }
+  if (sceneMonths.length === 0 && !hasNewLog && !resetPending) return { months: [] };
 
   // Sempre: o mapa antigo (`missionCompletedOn`) só conta cena do catálogo.
   let index = await loadIndex(db, nowMs);
@@ -793,14 +826,30 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   const off = await offBoards(db, uid);
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(recordRef);
+    const resetSnap = resetPending ? await tx.get(resetRef) : null;
     let record = snap.exists ? snap.data().scenes || {} : {};
+    let oldLegacy = snap.exists ? snap.data().legacy : null;
+    const months = new Set(sceneMonths);
+    if (resetSnap && !(resetSnap.exists && Number(resetSnap.data().epoch) >= epoch)) {
+      const cutoff = Math.min(epoch, nowMs);
+      const scenes = dropBeforeReset(record, cutoff, nowMs);
+      const old = dropBeforeReset(oldLegacy, cutoff, nowMs);
+      record = scenes.kept;
+      oldLegacy = old.kept;
+      for (const m of [...scenes.months, ...old.months]) months.add(m);
+      // Linha que veio só do mapa antigo (sem entrada no registro) também
+      // é recontada: o mês de agora e o anterior.
+      const today = brDay(nowMs);
+      months.add(today.slice(0, 7));
+      months.add(previousMonthStart(today).slice(0, 7));
+      tx.set(resetRef, { epoch, appliedAt: FieldValue.serverTimestamp() });
+    }
     const legacy = acceptLegacy(
-      snap.exists ? snap.data().legacy : null,
+      oldLegacy,
       before?.missionCompletedOn,
       after?.missionCompletedOn,
       nowMs,
     );
-    const months = new Set(sceneMonths);
     if (hasNewLog) {
       const res = acceptLog(record, after.sceneLog, { nowMs, index });
       record = res.record;
@@ -822,6 +871,7 @@ module.exports = {
   knownMode,
   isDay,
   liveMonth,
+  dropBeforeReset,
   OFF_BOARD_STATES,
   offBoards,
   DAILY_SCENE_CAP,

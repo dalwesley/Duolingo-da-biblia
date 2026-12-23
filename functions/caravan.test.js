@@ -247,6 +247,58 @@ test('syncProgress records server steps with the daily cap', async () => {
   assert.equal(row2.mainMode, 'profundezas');
 });
 
+test('syncProgress drops the record before a progress reset, once per mark', async () => {
+  C.resetIndexCache();
+  const before = Date.parse('2026-12-01T15:00:00Z');
+  const resetAt = NOW - 60 * 1000;
+  const db = fakeDb({
+    'content_meta/catalog': { version: 7 },
+    'content_trails/t': { modules: [{ missions: [{ slug: 'a', xpReward: 50 }, { slug: 'b', xpReward: 50 }] }] },
+    'users/u1/server/sceneSteps': {
+      scenes: {
+        'a@semente': { d: '2026-12-01', s: 50, at: before },
+        'fornalha:2026-12-01': { d: '2026-12-01', s: 30, at: before },
+        'b@semente': { d: '2026-12-02', s: 50, at: NOW - 1000 }, // depois do reset
+      },
+      legacy: { a: { d: '2026-12-01', at: before } },
+    },
+    'caravanScenes/2026-12/walkers/u1': { scenes: 2, steps: 130, days: 2 },
+    'caravanScenes/2026-11/walkers/u1': { scenes: 1, steps: 50, days: 1 },
+  });
+  const old = { missionCompletedOn: { a: '2026-12-01' }, sceneLog: { 'a@semente': { d: '2026-12-01' } } };
+  const res = await C.syncProgress(db, 'u1', old, {}, FV, NOW, { epoch: resetAt });
+  assert.deepEqual(res.months, ['2026-11', '2026-12']);
+  const rec = db.docs.get('users/u1/server/sceneSteps');
+  assert.deepEqual(Object.keys(rec.scenes), ['b@semente']);
+  assert.deepEqual(rec.legacy, {});
+  assert.equal(db.docs.get('users/u1/server/progressReset').epoch, resetAt);
+  const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
+  assert.deepEqual([row.scenes, row.steps, row.days], [1, 50, 1]);
+  assert.equal(db.docs.has('caravanScenes/2026-11/walkers/u1'), false);
+
+  // Mesma marca de novo: nada muda (a cena nova fica).
+  const again = await C.syncProgress(db, 'u1', {}, {}, FV, NOW, { epoch: resetAt });
+  assert.deepEqual(again.months, []);
+  assert.deepEqual(Object.keys(db.docs.get('users/u1/server/sceneSteps').scenes), ['b@semente']);
+});
+
+test('dropBeforeReset keeps entries from the cut on and lists live months', () => {
+  const NOW_MS = Date.parse('2026-12-02T18:00:00Z');
+  const { kept, months } = C.dropBeforeReset(
+    {
+      a: { d: '2026-12-01', at: 10 },
+      b: { d: '2026-12-02', at: 30 },
+      c: { d: '2026-11-20', at: 5 },
+      d: { d: '2026-08-01', at: 5 }, // mês fora do placar
+      e: null,
+    },
+    20,
+    NOW_MS,
+  );
+  assert.deepEqual(Object.keys(kept), ['b']);
+  assert.deepEqual(months.sort(), ['2026-11', '2026-12']);
+});
+
 test('Fornalha steps join the total and the main-mode podium, and count days', () => {
   const record = {
     'a@caminhada': { d: '2026-12-01', s: 100, at: 1 },

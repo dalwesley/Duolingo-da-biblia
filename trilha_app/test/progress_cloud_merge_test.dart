@@ -85,6 +85,19 @@ void main() {
       expect(p.missionCompletedOn, isEmpty);
     });
 
+    test('reset neste aparelho sobe o guia da cena como não visto', () async {
+      final p = ProgressService();
+      p.sceneGuideSeen = true;
+      expect(p.toCloudMap()['sceneGuideSeen'], isTrue);
+      await p.resetProgress();
+      expect(p.toCloudMap()['sceneGuideSeen'], isFalse);
+
+      // Reset vindo da nuvem: este aparelho não apaga o check dos outros.
+      final q = ProgressService();
+      await q.resetProgress(epoch: 1000);
+      expect(q.toCloudMap().containsKey('sceneGuideSeen'), isFalse);
+    });
+
     test('reset feito em outro aparelho zera este antes de juntar', () async {
       final p = ProgressService();
       p.steps = 900;
