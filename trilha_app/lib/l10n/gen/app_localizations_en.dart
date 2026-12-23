@@ -15190,62 +15190,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weeklyReviewTodayPrev => 'Previous scene';
 
   @override
-  String get whatsNew110CompanionBody =>
-      'Both play the scene that day: +5 steps each. Milestones from 7 to 365 days pay up to +1,000.';
-
-  @override
-  String get whatsNew110CompanionTitle => 'Companion';
-
-  @override
-  String get whatsNew110DuelBody =>
-      'Challenge someone from your Caravan. Win and the day\'s steps double. Lose and you keep half.';
-
-  @override
-  String get whatsNew110DuelTitle => 'Furnace Challenge';
-
-  @override
-  String get whatsNew110FornalhaBody =>
-      '3 questions, +10 steps each. Sunday: 6 worth +20 and the fire question, up to +140.';
-
-  @override
-  String get whatsNew110FornalhaTitle => 'Furnace every day';
-
-  @override
-  String get whatsNew110InviteBody =>
-      'Someone joined through your link and played their first scene? +150 steps for you.';
-
-  @override
-  String get whatsNew110InviteTitle => 'Invites: +150 steps';
-
-  @override
-  String get whatsNew110JourneyBody =>
-      'Every step moves you from Eden to the New Jerusalem. See where you are on your Profile.';
-
-  @override
-  String get whatsNew110JourneyTitle => 'Journey: 26 stops';
-
-  @override
-  String get whatsNew110OriginalBody =>
-      'Tap underlined words to see the Hebrew or Greek behind them.';
-
-  @override
-  String get whatsNew110OriginalTitle => 'Original';
-
-  @override
-  String get whatsNew110SavedBody =>
-      'Left halfway? The scene picks up where you stopped.';
-
-  @override
-  String get whatsNew110SavedTitle => 'Scene saved';
-
-  @override
-  String get whatsNew110ScenesBody =>
-      '+10 per first-try answer. Understanding pays 1.5× and Interpretation 2×.';
-
-  @override
-  String get whatsNew110ScenesTitle => 'Scenes: 125 to 250 steps';
-
-  @override
   String get whatsNew111LampsBody =>
       'Every mistake puts one out, even on a retry. Each lamp still lit at the end of the scene is worth +5 steps.';
 
@@ -15258,6 +15202,41 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whatsNew111PlansTitle => 'Reading plans';
+
+  @override
+  String get whatsNew112AtlasBody =>
+      'In the Bible tab, see who\'s who and where it is, with a map. Or tap a verse while you read.';
+
+  @override
+  String get whatsNew112AtlasTitle => 'Atlas: people and places';
+
+  @override
+  String get whatsNew112GesturesBody =>
+      'Two new ways to answer: link the words in a scene and stamp the pairs in the Crossing.';
+
+  @override
+  String get whatsNew112GesturesTitle => 'Word bridge and Match pairs';
+
+  @override
+  String get whatsNew112MemoryBody =>
+      'Build the verse piece by piece. It comes back on the right day to settle in, and each review keeps your streak.';
+
+  @override
+  String get whatsNew112MemoryTitle => 'Memorize: up to +160 steps a day';
+
+  @override
+  String get whatsNew112MonthBody =>
+      'On the 2nd, the month becomes a story: podium, Steadfast and Keeper of each book. Boards for steps, days, reading and more.';
+
+  @override
+  String get whatsNew112MonthTitle => 'Month\'s end in the Caravan';
+
+  @override
+  String get whatsNew112ScenesBody =>
+      'No goal and no daily limit. The day\'s first scene still adds +10 for each day in a row this month.';
+
+  @override
+  String get whatsNew112ScenesTitle => 'Every new scene pays in full';
 
   @override
   String get whatsNewEyebrow => 'What\'s new';

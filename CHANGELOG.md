@@ -23,6 +23,38 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 - Trilhas `-cap` refeitas (rodadas até 5), conferidas, embaralhadas e validadas; `questions_v3`/`studies_v3` juntados para Rute, Ester, Esdras, Neemias, Gênesis, Números, Deuteronômio, Jeremias, 1 Samuel e Levítico
 - `admin/scripts/_v3_junk.mjs`: novas checagens de qualidade (dica genérica com palavra entre aspas, dica de Ordenar que lista as peças ou diz a última, dica que repete a pergunta, V/F que copia o versículo). Notas de correção para o Grok em `admin/v3/_grok`
 
+## [1.1.2] — não publicada (build 10102, Android e iOS)
+
+O servidor desta versão já está no ar (funções e regras publicadas entre 17 e 23/12). Depois da publicação, `minBuild` vai para 10102; daí em diante, `PUBLIC_KEY=false` em `functions/fornalha.js` e a lista de `users` só para admin (ver memória do projeto).
+
+### Added
+- Memorizar refeito ("Monte o versículo"): escada por versículo (ler com Ouvir, montar com um terço e dois terços das palavras escondidas, só iniciais, cartão de lembrar), revisão espaçada (1/3/7/14/30 dias, firme volta em 60) e tela final do Anan. Cada versículo paga ao fechar: novo 30 (firmou) ou 10 (aprendendo), revisão 15 ou 5, +50 na primeira vez que fica firme; teto de 160 passos e 16 versículos por dia. Conta no ranking e segura a sequência, mas não é dia caminhado (não conta para Companhia, Cordão, baú do grupo, Desafio nem medalhas)
+- Ponte de palavras (cenas) e Ligar pares (Travessias, selos carimbados em pergaminhos), novos gestos do Conectar. Remote Config `word_bridge_enabled` (padrão ligado); desligado, volta às fichas
+- Fim de mês da Caravana contado como história: procissão, calendário da meta, pódio que sobe, títulos carimbados (Constante, Guardião de {livro}), rostos, Anan em cada página e compartilhar por página
+- Placares da Caravana ao vivo: Passos, Dias, Leitura, Companhia e Desafio. Leitura conta só capítulos lidos com atenção
+- Folha "Trilha nova" na Home quando sai trilha com `announceAt` (sem versão do app por trilha); com várias, pergunta "Por qual você começa?"
+- Bíblia: gancho para a cena no leitor e leitura mais calma por padrão
+- Home: carrossel no topo e cartões por dia em "Ainda pelo caminho"
+
+### Changed
+- Passos sem meta e sem limite: toda cena nova vale 100%; a primeira cena do dia soma +10 × dias seguidos com cena nova no mês. Tarefas do dia e da semana saíram
+- Cena jogada pela Caminhada, grupo ou link conta só lá, nunca na trilha de origem
+- Meta da sequência passa para o próximo marco quando é alcançada
+- Abas segmentadas com 44 de altura (antes 52)
+- Novidades da versão: folha da 1.1.2 com Memorizar (até +160 passos por dia), Toda cena nova vale 100%, Ponte de palavras e Ligar pares (só com `word_bridge_enabled` ligado), Fim de mês na Caravana e Atlas; quem não viu a da 1.1.1 recebe Planos de leitura e Lâmpadas logo abaixo. As chaves da 1.1.0 saíram. O item do Atlas só vale se o Atlas entrar nesta versão (ainda fora do commit em 23/12)
+
+### Fixed
+- Sequência ao vivo, congelamento da semana e "descongelar"; nada de corrente de congelamentos
+- Fornalha: passos só depois que o servidor aceita, sem se perder com envio lento; chegada da Fornalha e "Não conferido"; conferência da chave
+- Desafio: aposta paga só com `verifiedAt`; nada de W.O. da Fornalha depois de cancelar
+- Grupo: liderança passa adiante quando quem lidera sai; remover membro; sala trocada em outro aparelho não deixa membro fantasma
+- Conta apagada ou trocada leva ao login e não mistura estado; cena guardada por conta
+- Entrar por "Já tenho conta" com conta que não terminou a introdução continua na escolha da dor
+- "Apagar progresso" também limpa o mês na Caravana e a cena parada
+- Placares mostram o nome real; capítulo marcado rápido explica por que não conta
+- Memorizar em dois aparelhos: chaves e níveis não se sobrepõem
+- Plus continua ativo quando o RevenueCat cai
+
 ## [1.1.1] — 2026-12-14 (build 10101, Android e iOS)
 
 Só app, sem deploy do servidor. Se a 1.1.0 não chegou às lojas, a 1.1.1 leva tudo dela (deploy do servidor e `backfill_brought_people.mjs` continuam valendo); depois da publicação, `minBuild` vai para 10101.

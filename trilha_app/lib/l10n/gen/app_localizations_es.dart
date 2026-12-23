@@ -15248,62 +15248,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get weeklyReviewTodayPrev => 'Escena anterior';
 
   @override
-  String get whatsNew110CompanionBody =>
-      'Los dos hacen la escena en el día: +5 pasos cada uno. Hitos de 7 a 365 días pagan hasta +1.000.';
-
-  @override
-  String get whatsNew110CompanionTitle => 'Compañía';
-
-  @override
-  String get whatsNew110DuelBody =>
-      'Desafía a alguien de tu Caravana. Si ganas, se duplican los pasos del día. Si pierdes, te quedas con la mitad.';
-
-  @override
-  String get whatsNew110DuelTitle => 'Desafío en el Horno';
-
-  @override
-  String get whatsNew110FornalhaBody =>
-      '3 preguntas, +10 pasos cada una. Domingo: 6 que valen +20 y la pregunta de fuego, hasta +140.';
-
-  @override
-  String get whatsNew110FornalhaTitle => 'Horno cada día';
-
-  @override
-  String get whatsNew110InviteBody =>
-      '¿Alguien entró por tu enlace e hizo su primera escena? +150 pasos para ti.';
-
-  @override
-  String get whatsNew110InviteTitle => 'Invitación: +150 pasos';
-
-  @override
-  String get whatsNew110JourneyBody =>
-      'Cada paso te lleva del Edén a la Nueva Jerusalén. Mira dónde estás en el Perfil.';
-
-  @override
-  String get whatsNew110JourneyTitle => 'Jornada: 26 paradas';
-
-  @override
-  String get whatsNew110OriginalBody =>
-      'Toca las palabras subrayadas para ver el hebreo o griego detrás.';
-
-  @override
-  String get whatsNew110OriginalTitle => 'Original';
-
-  @override
-  String get whatsNew110SavedBody =>
-      '¿Saliste a la mitad? La escena sigue donde te quedaste.';
-
-  @override
-  String get whatsNew110SavedTitle => 'Escena guardada';
-
-  @override
-  String get whatsNew110ScenesBody =>
-      '+10 por acierto a la primera. Comprensión paga 1,5× e Interpretación 2×.';
-
-  @override
-  String get whatsNew110ScenesTitle => 'Escenas: 125 a 250 pasos';
-
-  @override
   String get whatsNew111LampsBody =>
       'Cada error apaga una, incluso al intentar de nuevo. Cada lámpara encendida al final de la escena vale +5 pasos.';
 
@@ -15316,6 +15260,41 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get whatsNew111PlansTitle => 'Planes de lectura';
+
+  @override
+  String get whatsNew112AtlasBody =>
+      'En la pestaña Biblia, mira quién es quién y dónde queda, con mapa. O toca un versículo mientras lees.';
+
+  @override
+  String get whatsNew112AtlasTitle => 'Atlas: personas y lugares';
+
+  @override
+  String get whatsNew112GesturesBody =>
+      'Dos formas nuevas de responder: une las palabras en la escena y sella los pares en la Travesía.';
+
+  @override
+  String get whatsNew112GesturesTitle => 'Puente de palabras y Unir pares';
+
+  @override
+  String get whatsNew112MemoryBody =>
+      'Arma el versículo pieza por pieza. Vuelve el día justo para afirmarse, y cada repaso mantiene tu racha.';
+
+  @override
+  String get whatsNew112MemoryTitle => 'Memorizar: hasta +160 pasos al día';
+
+  @override
+  String get whatsNew112MonthBody =>
+      'El día 2, el mes se vuelve historia: podio, Constante y Guardián de cada libro. Tablas de pasos, días, lectura y más.';
+
+  @override
+  String get whatsNew112MonthTitle => 'Fin de mes en la Caravana';
+
+  @override
+  String get whatsNew112ScenesBody =>
+      'Sin meta y sin límite diario. La 1ª escena del día aún suma +10 por cada día seguido del mes.';
+
+  @override
+  String get whatsNew112ScenesTitle => 'Cada escena nueva vale 100%';
 
   @override
   String get whatsNewEyebrow => 'Novedades';

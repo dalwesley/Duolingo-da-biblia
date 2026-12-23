@@ -23,12 +23,12 @@ import 'ui_primitives.dart';
 class WhatsNew {
   WhatsNew._();
 
-  static const _release = '1.1.1';
+  static const _release = '1.1.2';
   static const _key = 'whats_new_seen';
 
-  /// Folha anterior. Quem não a viu (veio de 1.0.50 ou antes, ou a 1.1.0
-  /// nem chegou à loja) recebe as novidades dela depois das desta versão.
-  static const _previous = '1.1.0';
+  /// Folha anterior. Quem não a viu (veio de 1.1.0 ou antes) recebe as
+  /// novidades dela depois das desta versão.
+  static const _previous = '1.1.1';
 
   // Cada item: ícone, cor (ícone e cartão), título curto e uma linha.
   // Recompensa em passos sempre no título ou na linha.
@@ -39,71 +39,51 @@ class WhatsNew {
     required bool withPrevious,
     required RemoteConfigService rc,
   }) => [
-    // 1.1.1
+    // 1.1.2
     (
-      CinematicGlyph.book,
-      AppRoles.navBible,
-      l.whatsNew111PlansTitle,
-      l.whatsNew111PlansBody,
+      CinematicGlyph.seed,
+      AppRoles.presence,
+      l.whatsNew112MemoryTitle,
+      l.whatsNew112MemoryBody,
     ),
     (
-      CinematicGlyph.lamp,
-      AppRoles.lamp,
-      l.whatsNew111LampsTitle,
-      l.whatsNew111LampsBody,
+      CinematicGlyph.path,
+      AppRoles.reward,
+      l.whatsNew112ScenesTitle,
+      l.whatsNew112ScenesBody,
+    ),
+    if (rc.wordBridgeEnabled)
+      (
+        CinematicGlyph.link,
+        AppRoles.comprehension,
+        l.whatsNew112GesturesTitle,
+        l.whatsNew112GesturesBody,
+      ),
+    (
+      CinematicGlyph.podium,
+      AppRoles.navTogether,
+      l.whatsNew112MonthTitle,
+      l.whatsNew112MonthBody,
+    ),
+    (
+      CinematicGlyph.compass,
+      AppRoles.navBible,
+      l.whatsNew112AtlasTitle,
+      l.whatsNew112AtlasBody,
     ),
     if (withPrevious) ...[
-      // 1.1.0: o que dá passos, nome do recurso no título.
-      if (rc.fornalhaEnabled)
-        (
-          CinematicGlyph.flame,
-          AppRoles.streak,
-          l.whatsNew110FornalhaTitle,
-          l.whatsNew110FornalhaBody,
-        ),
-      if (rc.fornalhaEnabled && rc.challengeEnabled)
-        (
-          CinematicGlyph.target,
-          AppRoles.duel,
-          l.whatsNew110DuelTitle,
-          l.whatsNew110DuelBody,
-        ),
+      // 1.1.1
       (
-        CinematicGlyph.gem,
-        AppRoles.comprehension,
-        l.whatsNew110ScenesTitle,
-        l.whatsNew110ScenesBody,
-      ),
-      if (rc.companionEnabled)
-        (
-          CinematicGlyph.heart,
-          AppRoles.heart,
-          l.whatsNew110CompanionTitle,
-          l.whatsNew110CompanionBody,
-        ),
-      (
-        CinematicGlyph.share,
-        AppRoles.reward,
-        l.whatsNew110InviteTitle,
-        l.whatsNew110InviteBody,
+        CinematicGlyph.book,
+        AppRoles.navBible,
+        l.whatsNew111PlansTitle,
+        l.whatsNew111PlansBody,
       ),
       (
-        CinematicGlyph.mountain,
-        AppRoles.navTrails,
-        l.whatsNew110JourneyTitle,
-        l.whatsNew110JourneyBody,
-      ),
-      (
-        CinematicGlyph.bookmark,
-        AppRoles.success,
-        l.whatsNew110SavedTitle,
-        l.whatsNew110SavedBody,
-      ),
-      (
-        CinematicGlyph.scroll,
-        AppRoles.interpretation,
-        l.whatsNew110OriginalTitle,
-        l.whatsNew110OriginalBody,
+        CinematicGlyph.lamp,
+        AppRoles.lamp,
+        l.whatsNew111LampsTitle,
+        l.whatsNew111LampsBody,
       ),
     ],
   ];

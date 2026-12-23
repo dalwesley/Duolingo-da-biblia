@@ -23143,102 +23143,6 @@ abstract class AppLocalizations {
   /// **'Cena anterior'**
   String get weeklyReviewTodayPrev;
 
-  /// No description provided for @whatsNew110CompanionBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Cena feita pelos dois no dia: +5 passos para cada. Marcos de 7 a 365 dias pagam até +1.000.'**
-  String get whatsNew110CompanionBody;
-
-  /// No description provided for @whatsNew110CompanionTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Companhia'**
-  String get whatsNew110CompanionTitle;
-
-  /// No description provided for @whatsNew110DuelBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Desafie alguém da Caravana. Ganhou, dobra os passos do dia. Perdeu, fica com a metade.'**
-  String get whatsNew110DuelBody;
-
-  /// No description provided for @whatsNew110DuelTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Desafio na Fornalha'**
-  String get whatsNew110DuelTitle;
-
-  /// No description provided for @whatsNew110FornalhaBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'3 perguntas, +10 passos cada. Domingo: 6 valendo +20 e a pergunta de fogo, até +140.'**
-  String get whatsNew110FornalhaBody;
-
-  /// No description provided for @whatsNew110FornalhaTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Fornalha todo dia'**
-  String get whatsNew110FornalhaTitle;
-
-  /// No description provided for @whatsNew110InviteBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Alguém entrou pelo seu link e fez a primeira cena? +150 passos para você.'**
-  String get whatsNew110InviteBody;
-
-  /// No description provided for @whatsNew110InviteTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Convite: +150 passos'**
-  String get whatsNew110InviteTitle;
-
-  /// No description provided for @whatsNew110JourneyBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Cada passo te leva do Éden à Nova Jerusalém. Veja onde está no Perfil.'**
-  String get whatsNew110JourneyBody;
-
-  /// No description provided for @whatsNew110JourneyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Jornada: 26 paradas'**
-  String get whatsNew110JourneyTitle;
-
-  /// No description provided for @whatsNew110OriginalBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Toque nas palavras sublinhadas para ver o hebraico ou grego por trás.'**
-  String get whatsNew110OriginalBody;
-
-  /// No description provided for @whatsNew110OriginalTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Original'**
-  String get whatsNew110OriginalTitle;
-
-  /// No description provided for @whatsNew110SavedBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Saiu no meio? A cena continua de onde você parou.'**
-  String get whatsNew110SavedBody;
-
-  /// No description provided for @whatsNew110SavedTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Cena guardada'**
-  String get whatsNew110SavedTitle;
-
-  /// No description provided for @whatsNew110ScenesBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'+10 por acerto de primeira. Compreensão paga 1,5× e Interpretação 2×.'**
-  String get whatsNew110ScenesBody;
-
-  /// No description provided for @whatsNew110ScenesTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Cenas: 125 a 250 passos'**
-  String get whatsNew110ScenesTitle;
-
   /// No description provided for @whatsNew111LampsBody.
   ///
   /// In pt, this message translates to:
@@ -23262,6 +23166,66 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Planos de leitura'**
   String get whatsNew111PlansTitle;
+
+  /// No description provided for @whatsNew112AtlasBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Na aba Bíblia, veja quem é quem e onde fica, com mapa. Ou toque num versículo durante a leitura.'**
+  String get whatsNew112AtlasBody;
+
+  /// No description provided for @whatsNew112AtlasTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Atlas: pessoas e lugares'**
+  String get whatsNew112AtlasTitle;
+
+  /// No description provided for @whatsNew112GesturesBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dois jeitos novos de responder: ligue as palavras na cena e carimbe os pares na Travessia.'**
+  String get whatsNew112GesturesBody;
+
+  /// No description provided for @whatsNew112GesturesTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ponte de palavras e Ligar pares'**
+  String get whatsNew112GesturesTitle;
+
+  /// No description provided for @whatsNew112MemoryBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Monte o versículo peça por peça. Ele volta no dia certo para firmar, e cada revisão segura sua sequência.'**
+  String get whatsNew112MemoryBody;
+
+  /// No description provided for @whatsNew112MemoryTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Memorizar: até +160 passos por dia'**
+  String get whatsNew112MemoryTitle;
+
+  /// No description provided for @whatsNew112MonthBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro. Placares de passos, dias, leitura e mais.'**
+  String get whatsNew112MonthBody;
+
+  /// No description provided for @whatsNew112MonthTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fim de mês na Caravana'**
+  String get whatsNew112MonthTitle;
+
+  /// No description provided for @whatsNew112ScenesBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sem meta e sem limite por dia. A 1ª cena do dia ainda soma +10 por dia seguido no mês.'**
+  String get whatsNew112ScenesBody;
+
+  /// No description provided for @whatsNew112ScenesTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Toda cena nova vale 100%'**
+  String get whatsNew112ScenesTitle;
 
   /// No description provided for @whatsNewEyebrow.
   ///
