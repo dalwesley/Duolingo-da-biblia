@@ -1,0 +1,223 @@
+{
+  "atlasTitle": {
+    "pt": "Atlas",
+    "en": "Atlas",
+    "es": "Atlas",
+    "description": "Atlas da Bíblia: pessoas e lugares"
+  },
+  "atlasSubtitle": {
+    "pt": "Pessoas e lugares da Bíblia",
+    "en": "People and places of the Bible",
+    "es": "Personas y lugares de la Biblia"
+  },
+  "atlasPeople": {
+    "pt": "Personagens",
+    "en": "People",
+    "es": "Personajes"
+  },
+  "atlasPlaces": {
+    "pt": "Lugares",
+    "en": "Places",
+    "es": "Lugares"
+  },
+  "atlasPerson": {
+    "pt": "Pessoa",
+    "en": "Person",
+    "es": "Persona"
+  },
+  "atlasPlace": {
+    "pt": "Lugar",
+    "en": "Place",
+    "es": "Lugar"
+  },
+  "atlasWho": {
+    "pt": "Quem",
+    "en": "Who",
+    "es": "Quién"
+  },
+  "atlasWhere": {
+    "pt": "Onde",
+    "en": "Where",
+    "es": "Dónde"
+  },
+  "atlasWhen": {
+    "pt": "Quando",
+    "en": "When",
+    "es": "Cuándo"
+  },
+  "atlasPassageTitle": {
+    "pt": "Quem, onde e quando",
+    "en": "Who, where and when",
+    "es": "Quién, dónde y cuándo",
+    "description": "Folha do trecho: pessoas, lugares e época. Também é o botão na ajuda da cena"
+  },
+  "atlasPassageEmpty": {
+    "pt": "Este trecho não cita pessoas nem lugares pelo nome.",
+    "en": "This passage doesn't name any people or places.",
+    "es": "Este pasaje no nombra personas ni lugares."
+  },
+  "atlasOpen": {
+    "pt": "Abrir o Atlas",
+    "en": "Open the Atlas",
+    "es": "Abrir el Atlas"
+  },
+  "atlasAlsoCalled": {
+    "pt": "Também: {names}",
+    "en": "Also: {names}",
+    "es": "También: {names}",
+    "placeholders": {
+      "names": "String"
+    }
+  },
+  "atlasFamily": {
+    "pt": "Família",
+    "en": "Family",
+    "es": "Familia"
+  },
+  "atlasFather": {
+    "pt": "pai",
+    "en": "father",
+    "es": "padre"
+  },
+  "atlasMother": {
+    "pt": "mãe",
+    "en": "mother",
+    "es": "madre"
+  },
+  "atlasSibling": {
+    "pt": "irmão ou irmã",
+    "en": "sibling",
+    "es": "hermano o hermana"
+  },
+  "atlasPartner": {
+    "pt": "cônjuge",
+    "en": "spouse",
+    "es": "cónyuge"
+  },
+  "atlasChild": {
+    "pt": "filho ou filha",
+    "en": "child",
+    "es": "hijo o hija"
+  },
+  "atlasAppears": {
+    "pt": "{count, plural, =1{Aparece em 1 versículo} other{Aparece em {count} versículos}}",
+    "en": "{count, plural, =1{Appears in 1 verse} other{Appears in {count} verses}}",
+    "es": "{count, plural, =1{Aparece en 1 versículo} other{Aparece en {count} versículos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "atlasVersesShort": {
+    "pt": "{count} vers.",
+    "en": "{count} vv.",
+    "es": "{count} vers.",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "atlasMoreRefs": {
+    "pt": "+{count}",
+    "en": "+{count}",
+    "es": "+{count}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "atlasFound": {
+    "pt": "Você já encontrou nas cenas",
+    "en": "You've met them in scenes",
+    "es": "Ya los encontraste en escenas"
+  },
+  "atlasMostCited": {
+    "pt": "Mais citados",
+    "en": "Most mentioned",
+    "es": "Más citados"
+  },
+  "atlasSearchHint": {
+    "pt": "Buscar nome",
+    "en": "Search a name",
+    "es": "Buscar nombre"
+  },
+  "atlasNoResults": {
+    "pt": "Nenhum nome encontrado.",
+    "en": "No names found.",
+    "es": "No se encontró ningún nombre."
+  },
+  "atlasSoonRow": {
+    "pt": "Linha do tempo e mapas: em breve",
+    "en": "Timeline and maps: coming soon",
+    "es": "Línea del tiempo y mapas: muy pronto",
+    "description": "Última linha da tela Atlas; abre o aviso e a votação"
+  },
+  "atlasYearsBc": {
+    "pt": "c. {from}–{to} a.C.",
+    "en": "c. {from}–{to} BC",
+    "es": "c. {from}–{to} a. C.",
+    "placeholders": {
+      "from": "int",
+      "to": "int"
+    }
+  },
+  "atlasYearsAd": {
+    "pt": "c. {from}–{to} d.C.",
+    "en": "c. AD {from}–{to}",
+    "es": "c. {from}–{to} d. C.",
+    "placeholders": {
+      "from": "int",
+      "to": "int"
+    }
+  },
+  "atlasYearsCross": {
+    "pt": "c. {from} a.C.–{to} d.C.",
+    "en": "c. {from} BC–AD {to}",
+    "es": "c. {from} a. C.–{to} d. C.",
+    "placeholders": {
+      "from": "int",
+      "to": "int"
+    }
+  },
+  "atlasAttribution": {
+    "pt": "Dados: STEPBible (Tyndale House) e OpenBible.info, CC BY 4.0. Mapa: Natural Earth.",
+    "en": "Data: STEPBible (Tyndale House) and OpenBible.info, CC BY 4.0. Map: Natural Earth.",
+    "es": "Datos: STEPBible (Tyndale House) y OpenBible.info, CC BY 4.0. Mapa: Natural Earth."
+  },
+  "atlasVerseSection": {
+    "pt": "Pessoas e lugares",
+    "en": "People and places",
+    "es": "Personas y lugares",
+    "description": "Estudo do versículo: quem e onde o versículo nomeia (Atlas)"
+  },
+  "atlasReadMore": {
+    "pt": "Ler mais",
+    "en": "Read more",
+    "es": "Leer más"
+  },
+  "atlasReadLess": {
+    "pt": "Ler menos",
+    "en": "Show less",
+    "es": "Leer menos"
+  },
+  "atlasLinkedPeople": {
+    "pt": "Ligados a este lugar",
+    "en": "Linked to this place",
+    "es": "Vinculados a este lugar",
+    "description": "Ficha de lugar: quem fundou ou morou ali"
+  },
+  "atlasTogether": {
+    "pt": "Aparece junto com",
+    "en": "Appears together with",
+    "es": "Aparece junto con",
+    "description": "Ficha: quem e onde aparece nos mesmos versículos"
+  },
+  "atlasFirstMention": {
+    "pt": "Primeira menção",
+    "en": "First mention",
+    "es": "Primera mención"
+  },
+  "atlasPlacesOf": {
+    "pt": "Por onde passou",
+    "en": "Places in their story",
+    "es": "Lugares de su historia",
+    "description": "Ficha de pessoa: mini mapa dos lugares mais ligados a ela"
+  }
+}

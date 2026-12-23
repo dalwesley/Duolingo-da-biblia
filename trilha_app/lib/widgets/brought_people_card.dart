@@ -12,6 +12,7 @@ import '../services/referral_rewards_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
+import 'juntos_stage.dart';
 import 'profile_section.dart';
 import 'ui_primitives.dart';
 import 'user_avatar.dart';
@@ -71,6 +72,18 @@ class _BroughtPeopleCardState extends State<BroughtPeopleCard> {
     return null;
   }
 
+  /// Nome da medalha Convite do degrau [target] (Porta aberta, Casa cheia,
+  /// Pescador de gente).
+  String _medalName(int target) {
+    final l10n = context.l10n;
+    final i = PilgrimMedalCatalog.inviteTargets.indexOf(target);
+    return switch (i) {
+      0 => l10n.medalInvite1Title,
+      1 => l10n.medalInvite10Title,
+      _ => l10n.medalInvite100Title,
+    };
+  }
+
   String _via(String via) {
     final l10n = context.l10n;
     return switch (via) {
@@ -97,39 +110,74 @@ class _BroughtPeopleCardState extends State<BroughtPeopleCard> {
         final next = _nextTarget(count);
         final shown = _showAll ? people : people.take(_preview).toList();
 
+        final empty = count == 0;
+
         return ProfileSection(
           accent: AppRoles.navTogether,
           glyph: CinematicGlyph.people,
           title: l10n.broughtTitle,
-          caption: count == 0 ? l10n.broughtEmpty : l10n.broughtCount(count),
+          // Vazio: o convite fala no corpo, sem legenda que corta.
+          caption: empty ? null : l10n.broughtCount(count),
+          lit: empty,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              if (next != null) ...[
+              if (empty) ...[
                 Text(
-                  l10n.broughtNextMedal(count, next),
-                  style: AppTypography.body(size: 13, color: a.textSecondary),
+                  l10n.broughtPitchTitle,
+                  style: AppTypography.title(size: 17, color: a.text),
                 ),
-                const SizedBox(height: AppSpace.sm),
-                AppProgressBar(
-                  value: count / next,
-                  color: AppRoles.navTogether,
+                const SizedBox(height: AppSpace.xs),
+                Text(
+                  l10n.broughtPitch,
+                  style: AppTypography.body(size: 14, color: a.textSecondary),
                 ),
                 const SizedBox(height: AppSpace.md),
-              ],
-              for (final p in shown) _PersonRow(person: p, via: _via(p.via)),
-              if (!_showAll && people.length > _preview)
-                TextCta(
-                  label: l10n.broughtSeeAll(people.length),
-                  onTap: () => setState(() => _showAll = true),
+                // Recompensas sempre à vista: a medalha da primeira pessoa
+                // e o mês de Plus por quem assinar (qualquer convite).
+                StageSteps(
+                  steps: [
+                    (
+                      CinematicGlyph.door,
+                      _medalName(next ?? 1),
+                      AppRoles.navTogether,
+                    ),
+                    (
+                      CinematicGlyph.gift,
+                      l10n.broughtTilePlusTitle,
+                      AppRoles.reward,
+                    ),
+                  ],
+                  details: [
+                    l10n.broughtTileMedalDetail(next ?? 1),
+                    l10n.broughtTilePlusDetail,
+                  ],
                 ),
-              const SizedBox(height: AppSpace.sm),
-              // Recompensas sempre à vista: passos pela Companhia e o mês
-              // de Plus por quem assinar (qualquer convite).
-              Text(
-                l10n.referralInviteLine,
-                style: AppTypography.body(size: 13, color: AppRoles.reward),
-              ),
+              ] else ...[
+                if (next != null) ...[
+                  Text(
+                    l10n.broughtNextMedal(count, next, _medalName(next)),
+                    style: AppTypography.body(size: 13, color: a.textSecondary),
+                  ),
+                  const SizedBox(height: AppSpace.sm),
+                  AppProgressBar(
+                    value: count / next,
+                    color: AppRoles.navTogether,
+                  ),
+                  const SizedBox(height: AppSpace.md),
+                ],
+                for (final p in shown) _PersonRow(person: p, via: _via(p.via)),
+                if (!_showAll && people.length > _preview)
+                  TextCta(
+                    label: l10n.broughtSeeAll(people.length),
+                    onTap: () => setState(() => _showAll = true),
+                  ),
+                const SizedBox(height: AppSpace.sm),
+                Text(
+                  l10n.referralInviteLine,
+                  style: AppTypography.body(size: 13, color: AppRoles.reward),
+                ),
+              ],
               if (svc.earnedTotal > 0) ...[
                 const SizedBox(height: AppSpace.xs),
                 Text(

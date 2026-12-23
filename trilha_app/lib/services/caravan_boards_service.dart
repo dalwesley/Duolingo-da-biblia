@@ -40,6 +40,11 @@ class CaravanBoardsService {
 
   /// Placar de [type] em [month]. [mode] só para o pódio. Devolve as linhas
   /// em ordem, com lugar (empate divide o lugar) e a sua, mesmo fora do topo.
+  ///
+  /// Pódio: dois em 1º, o próximo é 3º, igual ao `podiumOf` do fechamento
+  /// (o prêmio é por lugar). Títulos (Dias, Leitura, Companhia, Desafio):
+  /// só o 1º leva, então o lugar é denso (três em 1º, o próximo é 2º) e a
+  /// prata e o bronze aparecem.
   Future<CaravanBoard> fetch(
     MonthAwardType type, {
     required String month,
@@ -50,11 +55,12 @@ class CaravanBoardsService {
     final ids = {for (final r in raw) ...r.uids};
     final people = await _people(ids);
     final rows = <CaravanBoardRow>[];
+    final dense = type != MonthAwardType.podium;
     int? lastValue;
     var place = 0;
     for (final (i, r) in raw.indexed) {
       if (r.value != lastValue) {
-        place = i + 1;
+        place = dense ? place + 1 : i + 1;
         lastValue = r.value;
       }
       rows.add(

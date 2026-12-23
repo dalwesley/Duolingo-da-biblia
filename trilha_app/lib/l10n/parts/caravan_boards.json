@@ -1,9 +1,29 @@
 {
-  "caravanBoardSteps": {"pt": "Passos", "en": "Steps", "es": "Pasos"},
-  "caravanBoardDays": {"pt": "Dias", "en": "Days", "es": "Días"},
-  "caravanBoardReading": {"pt": "Leitura", "en": "Reading", "es": "Lectura"},
-  "caravanBoardCompanion": {"pt": "Companhia", "en": "Company", "es": "Compañía"},
-  "caravanBoardChallenge": {"pt": "Desafio", "en": "Challenge", "es": "Desafío"},
+  "caravanBoardSteps": {
+    "pt": "Passos",
+    "en": "Steps",
+    "es": "Pasos"
+  },
+  "caravanBoardDays": {
+    "pt": "Dias",
+    "en": "Days",
+    "es": "Días"
+  },
+  "caravanBoardReading": {
+    "pt": "Leitura",
+    "en": "Reading",
+    "es": "Lectura"
+  },
+  "caravanBoardCompanion": {
+    "pt": "Companhia",
+    "en": "Company",
+    "es": "Compañía"
+  },
+  "caravanBoardChallenge": {
+    "pt": "Desafio",
+    "en": "Challenge",
+    "es": "Desafío"
+  },
   "caravanBoardPrizePodium": {
     "pt": "No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.",
     "en": "When the month closes, the top 3 of each mode reach the podium.",
@@ -13,27 +33,39 @@
     "pt": "No fechamento do mês, quem estiver na frente leva o título {title}.",
     "en": "When the month closes, whoever is ahead takes the title {title}.",
     "es": "Al cerrar el mes, quien vaya adelante se lleva el título {title}.",
-    "placeholders": {"title": "String"}
+    "placeholders": {
+      "title": "String"
+    }
   },
   "caravanBoardChapters": {
     "pt": "{count, plural, =1{1 capítulo} other{{count} capítulos}}",
     "en": "{count, plural, =1{1 chapter} other{{count} chapters}}",
     "es": "{count, plural, =1{1 capítulo} other{{count} capítulos}}",
-    "placeholders": {"count": "int"}
+    "placeholders": {
+      "count": "int"
+    }
   },
   "caravanBoardTogether": {
     "pt": "{count, plural, =1{1 dia juntos} other{{count} dias juntos}}",
     "en": "{count, plural, =1{1 day together} other{{count} days together}}",
     "es": "{count, plural, =1{1 día juntos} other{{count} días juntos}}",
-    "placeholders": {"count": "int"}
+    "placeholders": {
+      "count": "int"
+    }
   },
   "caravanBoardChallenges": {
     "pt": "{count, plural, =1{1 desafio} other{{count} desafios}}",
     "en": "{count, plural, =1{1 challenge} other{{count} challenges}}",
     "es": "{count, plural, =1{1 desafío} other{{count} desafíos}}",
-    "placeholders": {"count": "int"}
+    "placeholders": {
+      "count": "int"
+    }
   },
-  "caravanBoardBibleHidden": {"pt": "Leitura reservada", "en": "Reading kept private", "es": "Lectura reservada"},
+  "caravanBoardBibleHidden": {
+    "pt": "Leitura reservada",
+    "en": "Reading kept private",
+    "es": "Lectura reservada"
+  },
   "caravanBoardEmpty": {
     "pt": "Ninguém entrou neste placar ainda. O mês está aberto.",
     "en": "No one is on this board yet. The month is open.",
@@ -59,12 +91,88 @@
     "en": "You are not on this board yet.",
     "es": "Todavía no estás en este marcador."
   },
-  "caravanBoardCompanionCta": {"pt": "Chamar para a Companhia", "en": "Invite to walk together", "es": "Invitar a la Compañía"},
-  "caravanBoardChallengeCta": {"pt": "Desafiar alguém", "en": "Challenge someone", "es": "Desafiar a alguien"},
-  "caravanBoardReadingCta": {"pt": "Abrir a Bíblia", "en": "Open the Bible", "es": "Abrir la Biblia"},
+  "caravanBoardCompanionCta": {
+    "pt": "Chamar para a Companhia",
+    "en": "Invite to walk together",
+    "es": "Invitar a la Compañía"
+  },
+  "caravanBoardChallengeCta": {
+    "pt": "Desafiar alguém",
+    "en": "Challenge someone",
+    "es": "Desafiar a alguien"
+  },
+  "caravanBoardReadingCta": {
+    "pt": "Abrir a Bíblia",
+    "en": "Open the Bible",
+    "es": "Abrir la Biblia"
+  },
   "caravanBoardError": {
     "pt": "Não deu para carregar este placar.",
     "en": "Couldn't load this board.",
     "es": "No se pudo cargar este marcador."
+  },
+  "caravanBoardChaseSteps": {
+    "pt": "{count, plural, =1{1 passo até {name}} other{{count} passos até {name}}}",
+    "en": "{count, plural, =1{1 step to {name}} other{{count} steps to {name}}}",
+    "es": "{count, plural, =1{1 paso hasta {name}} other{{count} pasos hasta {name}}}",
+    "placeholders": {
+      "count": "int",
+      "name": "String"
+    }
+  },
+  "caravanBoardChaseDays": {
+    "pt": "{count, plural, =1{1 dia até {name}} other{{count} dias até {name}}}",
+    "en": "{count, plural, =1{1 day to {name}} other{{count} days to {name}}}",
+    "es": "{count, plural, =1{1 día hasta {name}} other{{count} días hasta {name}}}",
+    "placeholders": {
+      "count": "int",
+      "name": "String"
+    }
+  },
+  "caravanBoardChaseChapters": {
+    "pt": "{count, plural, =1{1 capítulo até {name}} other{{count} capítulos até {name}}}",
+    "en": "{count, plural, =1{1 chapter to {name}} other{{count} chapters to {name}}}",
+    "es": "{count, plural, =1{1 capítulo hasta {name}} other{{count} capítulos hasta {name}}}",
+    "placeholders": {
+      "count": "int",
+      "name": "String"
+    }
+  },
+  "caravanBoardChaseTogether": {
+    "pt": "{count, plural, =1{1 dia juntos até {name}} other{{count} dias juntos até {name}}}",
+    "en": "{count, plural, =1{1 day together to {name}} other{{count} days together to {name}}}",
+    "es": "{count, plural, =1{1 día juntos hasta {name}} other{{count} días juntos hasta {name}}}",
+    "placeholders": {
+      "count": "int",
+      "name": "String"
+    }
+  },
+  "caravanBoardChaseChallenges": {
+    "pt": "{count, plural, =1{1 desafio até {name}} other{{count} desafios até {name}}}",
+    "en": "{count, plural, =1{1 challenge to {name}} other{{count} challenges to {name}}}",
+    "es": "{count, plural, =1{1 desafío hasta {name}} other{{count} desafíos hasta {name}}}",
+    "placeholders": {
+      "count": "int",
+      "name": "String"
+    }
+  },
+  "caravanBoardLeading": {
+    "pt": "Você vai na frente",
+    "en": "You're in the lead",
+    "es": "Vas al frente"
+  },
+  "caravanBoardTiedLead": {
+    "pt": "Empate na frente: um dia a mais decide",
+    "en": "Tied for the lead: one more decides it",
+    "es": "Empate al frente: uno más lo decide"
+  },
+  "caravanBoardPairAnd": {
+    "pt": "{a} e {b}",
+    "en": "{a} & {b}",
+    "es": "{a} y {b}",
+    "placeholders": {
+      "a": "String",
+      "b": "String"
+    }
   }
 }

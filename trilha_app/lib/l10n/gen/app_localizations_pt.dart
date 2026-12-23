@@ -178,6 +178,142 @@ class AppLocalizationsPt extends AppLocalizations {
   String get appReportTitle => 'Relatar um problema';
 
   @override
+  String atlasAlsoCalled(String names) {
+    return 'Também: $names';
+  }
+
+  @override
+  String atlasAppears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Aparece em $count versículos',
+      one: 'Aparece em 1 versículo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get atlasAttribution =>
+      'Dados: STEPBible (Tyndale House) e OpenBible.info, CC BY 4.0. Mapa: Natural Earth.';
+
+  @override
+  String get atlasChild => 'filho ou filha';
+
+  @override
+  String get atlasFamily => 'Família';
+
+  @override
+  String get atlasFather => 'pai';
+
+  @override
+  String get atlasFirstMention => 'Primeira menção';
+
+  @override
+  String get atlasFound => 'Você já encontrou nas cenas';
+
+  @override
+  String get atlasLinkedPeople => 'Ligados a este lugar';
+
+  @override
+  String atlasMoreRefs(int count) {
+    return '+$count';
+  }
+
+  @override
+  String get atlasMostCited => 'Mais citados';
+
+  @override
+  String get atlasMother => 'mãe';
+
+  @override
+  String get atlasNoResults => 'Nenhum nome encontrado.';
+
+  @override
+  String get atlasOpen => 'Abrir o Atlas';
+
+  @override
+  String get atlasPartner => 'cônjuge';
+
+  @override
+  String get atlasPassageEmpty =>
+      'Este trecho não cita pessoas nem lugares pelo nome.';
+
+  @override
+  String get atlasPassageTitle => 'Quem, onde e quando';
+
+  @override
+  String get atlasPeople => 'Personagens';
+
+  @override
+  String get atlasPerson => 'Pessoa';
+
+  @override
+  String get atlasPlace => 'Lugar';
+
+  @override
+  String get atlasPlaces => 'Lugares';
+
+  @override
+  String get atlasPlacesOf => 'Por onde passou';
+
+  @override
+  String get atlasReadLess => 'Ler menos';
+
+  @override
+  String get atlasReadMore => 'Ler mais';
+
+  @override
+  String get atlasSearchHint => 'Buscar nome';
+
+  @override
+  String get atlasSibling => 'irmão ou irmã';
+
+  @override
+  String get atlasSoonRow => 'Linha do tempo e mapas: em breve';
+
+  @override
+  String get atlasSubtitle => 'Pessoas e lugares da Bíblia';
+
+  @override
+  String get atlasTitle => 'Atlas';
+
+  @override
+  String get atlasTogether => 'Aparece junto com';
+
+  @override
+  String get atlasVerseSection => 'Pessoas e lugares';
+
+  @override
+  String atlasVersesShort(int count) {
+    return '$count vers.';
+  }
+
+  @override
+  String get atlasWhen => 'Quando';
+
+  @override
+  String get atlasWhere => 'Onde';
+
+  @override
+  String get atlasWho => 'Quem';
+
+  @override
+  String atlasYearsAd(int from, int to) {
+    return 'c. $from–$to d.C.';
+  }
+
+  @override
+  String atlasYearsBc(int from, int to) {
+    return 'c. $from–$to a.C.';
+  }
+
+  @override
+  String atlasYearsCross(int from, int to) {
+    return 'c. $from a.C.–$to d.C.';
+  }
+
+  @override
   String get authAccountDisabled =>
       'Esta conta está suspensa ou inativa. Se acha que é um engano, fale com a equipe pelo site stway.com.br.';
 
@@ -514,13 +650,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bibleReaderStop => 'Parar';
 
   @override
-  String get bibleReaderStrongMarks => 'Palavras do original';
-
-  @override
-  String get bibleReaderStrongMarksBody =>
-      'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.';
-
-  @override
   String bibleReaderSubtitle(int chapter, String translation) {
     return 'Capítulo $chapter · $translation';
   }
@@ -628,9 +757,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String bibleShelfSemantics(int read, int total) {
-    return 'Estante da Bíblia: $read de $total capítulos lidos';
-  }
+  String get bibleTabRead => 'Lidos';
 
   @override
   String get bibleTabReading => 'Planos';
@@ -656,14 +783,19 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bibleVerseCompare => 'Comparar versões';
 
   @override
-  String get bibleVerseCompareDetail =>
-      'Português, inglês, espanhol e o original';
+  String get bibleVerseCompareShort => 'Comparar';
+
+  @override
+  String get bibleVerseCompareShortDetail => 'o versículo em outras versões';
 
   @override
   String get bibleVerseCopied => 'Versículo copiado';
 
   @override
   String get bibleVerseCopy => 'Copiar';
+
+  @override
+  String get bibleVerseCopyDetail => 'texto com a referência';
 
   @override
   String bibleVerseCount(int count) {
@@ -677,23 +809,91 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get bibleVerseDeepBody => 'O que está por trás destas palavras.';
+
+  @override
+  String get bibleVerseDeepTitle => 'Vá mais fundo';
+
+  @override
+  String get bibleVerseKeepBody => 'Guarde, anote ou copie este versículo.';
+
+  @override
+  String get bibleVerseKeepTitle => 'Fica com você';
+
+  @override
+  String get bibleVerseListenDetail => 'a voz lê daqui em diante';
+
+  @override
   String get bibleVerseListenFromHere => 'Ouvir daqui em diante';
 
   @override
-  String get bibleVerseListenFromHereDetail =>
-      'Leitura em voz alta, versículo a versículo';
+  String get bibleVerseListenShort => 'Ouvir';
 
   @override
   String get bibleVerseNote => 'Anotar';
 
   @override
+  String get bibleVerseNoteDetail => 'um tema e o que te falou';
+
+  @override
   String get bibleVerseNoted => 'Anotado';
+
+  @override
+  String get bibleVerseNotedDetail => 'toque para ver a nota';
+
+  @override
+  String get bibleVerseOriginal => 'No original';
+
+  @override
+  String get bibleVerseOriginalAll => 'Ver tudo';
+
+  @override
+  String get bibleVerseOriginalDetail => 'hebraico e grego, palavra a palavra';
+
+  @override
+  String bibleVersePeopleCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count nomes neste versículo',
+      one: '1 nome neste versículo',
+      zero: 'ninguém nomeado aqui',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bibleVersePeopleDetail => 'quem e onde o texto nomeia';
+
+  @override
+  String bibleVerseRefsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count passagens ligadas',
+      one: '1 passagem ligada',
+      zero: 'nenhuma ligada',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bibleVerseRefsDetail => 'outras passagens ligadas';
+
+  @override
+  String get bibleVerseRefsShort => 'Referências';
 
   @override
   String get bibleVerseSave => 'Guardar';
 
   @override
+  String get bibleVerseSaveDetail => 'volta nos seus guardados';
+
+  @override
   String get bibleVerseSaved => 'Guardado';
+
+  @override
+  String get bibleVerseSavedDetail => 'está nos seus guardados';
 
   @override
   String bibleVerseSemantics(int number, String text) {
@@ -701,11 +901,16 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get bibleVerseShareDetail => 'um card para enviar';
+
+  @override
   String get bibleVerseStudy => 'Ver no original';
 
   @override
-  String get bibleVerseStudyDetail =>
-      'Originais, Strong, concordância e referências';
+  String get bibleVerseVoiceBody => 'Em voz alta, em outra versão ou num card.';
+
+  @override
+  String get bibleVerseVoiceTitle => 'Ouça e leve adiante';
 
   @override
   String get bibleVoiceEnglish => 'inglês';
@@ -789,15 +994,11 @@ class AppLocalizationsPt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count pessoas novas chegaram pelo seu convite',
-      one: '1 pessoa nova chegou pelo seu convite',
+      other: '$count pessoas chegaram pelo seu convite',
+      one: '1 pessoa chegou pelo seu convite',
     );
     return '$_temp0';
   }
-
-  @override
-  String get broughtEmpty =>
-      'Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.';
 
   @override
   String get broughtInvite => 'Convidar alguém';
@@ -814,9 +1015,16 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String broughtNextMedal(int current, int target) {
-    return '$current de $target para a próxima medalha Convite';
+  String broughtNextMedal(int current, int target, String medal) {
+    return '$current de $target para a medalha $medal';
   }
+
+  @override
+  String get broughtPitch =>
+      'Chame alguém para caminhar na Palavra com você. Quem entrar pelo seu link aparece aqui.';
+
+  @override
+  String get broughtPitchTitle => 'Ninguém caminha sozinho';
 
   @override
   String get broughtPlusBadge => 'Assinou';
@@ -825,6 +1033,23 @@ class AppLocalizationsPt extends AppLocalizations {
   String broughtSeeAll(int count) {
     return 'Ver todos ($count)';
   }
+
+  @override
+  String broughtTileMedalDetail(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Medalha ao trazer $count pessoas',
+      one: 'Medalha ao trazer 1 pessoa',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get broughtTilePlusDetail => '1 mês grátis se a pessoa assinar';
+
+  @override
+  String get broughtTilePlusTitle => 'Peregrino+';
 
   @override
   String get broughtTitle => 'Quem você trouxe';
@@ -1019,6 +1244,61 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String caravanBoardChaseChallenges(int count, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count desafios até $name',
+      one: '1 desafio até $name',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String caravanBoardChaseChapters(int count, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count capítulos até $name',
+      one: '1 capítulo até $name',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String caravanBoardChaseDays(int count, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias até $name',
+      one: '1 dia até $name',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String caravanBoardChaseSteps(int count, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count passos até $name',
+      one: '1 passo até $name',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String caravanBoardChaseTogether(int count, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias juntos até $name',
+      one: '1 dia juntos até $name',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get caravanBoardCompanion => 'Companhia';
 
   @override
@@ -1047,6 +1327,14 @@ class AppLocalizationsPt extends AppLocalizations {
   String get caravanBoardError => 'Não deu para carregar este placar.';
 
   @override
+  String get caravanBoardLeading => 'Você vai na frente';
+
+  @override
+  String caravanBoardPairAnd(String a, String b) {
+    return '$a e $b';
+  }
+
+  @override
   String get caravanBoardPrizePodium =>
       'No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.';
 
@@ -1063,6 +1351,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get caravanBoardSteps => 'Passos';
+
+  @override
+  String get caravanBoardTiedLead => 'Empate na frente: um dia a mais decide';
 
   @override
   String caravanBoardTogether(int count) {
@@ -3245,22 +3536,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get exploreSoonBody =>
-      'Estamos pensando em ferramentas para ver quando, onde e com quem cada cena aconteceu. Marque o que você mais quer usar: isso decide o que vem primeiro.';
-
-  @override
-  String get exploreSoonEntryBadge => 'Em breve';
-
-  @override
-  String get exploreSoonEntryTitle =>
-      'Atlas: linha do tempo, lugares e personagens';
+      'Pessoas e lugares já estão no Atlas. Agora vêm a linha do tempo e os mapas. Marque o que você mais quer usar: isso decide o que vem primeiro.';
 
   @override
   String get exploreSoonItemAtlas =>
       'Mapas e lugares: cidades, viagens e onde cada cena aconteceu';
-
-  @override
-  String get exploreSoonItemCharacters =>
-      'Personagens: quem é quem, famílias e histórias';
 
   @override
   String get exploreSoonItemTimeline =>
@@ -3271,13 +3551,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get exploreSoonMeanwhile =>
-      'Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.';
+      'Enquanto isso, na Bíblia, toque num versículo e veja quem e onde ele cita, ou abra o Atlas para buscar um nome.';
 
   @override
   String get exploreSoonPickHeader => 'O que você quer usar?';
 
   @override
-  String get exploreSoonTitle => 'O Atlas da Bíblia está chegando';
+  String get exploreSoonTitle => 'Linha do tempo e mapas estão chegando';
 
   @override
   String get familyAllWalkedToday => 'A casa inteira caminhou hoje!';
@@ -5169,6 +5449,20 @@ class AppLocalizationsPt extends AppLocalizations {
   String get journeyPlusCtaDetail => 'com o Peregrino+';
 
   @override
+  String journeyReadDone(String ref) {
+    return 'Você já leu $ref';
+  }
+
+  @override
+  String get journeyReadLead =>
+      'Cada lugar tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.';
+
+  @override
+  String journeyReadRef(String ref) {
+    return 'Ler $ref';
+  }
+
+  @override
   String journeyScenesLeft(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -6237,9 +6531,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get lessonExitTitle => 'Sair da cena?';
-
-  @override
-  String get lessonExploreSoonCta => 'Onde e quando isso aconteceu?';
 
   @override
   String get lessonFactsLabel => 'O que o texto diz';
@@ -8947,11 +9238,6 @@ class AppLocalizationsPt extends AppLocalizations {
       'No princípio… havia trevas sobre a face do abismo.';
 
   @override
-  String onboardingDayOneOf(int goal) {
-    return 'Hoje  ·  dia 1 de $goal';
-  }
-
-  @override
   String get onboardingDemoAnswer => 'princípio';
 
   @override
@@ -8962,9 +9248,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get onboardingDemoAnswerPeace => 'descanso';
-
-  @override
-  String get onboardingDemoKicker => 'Experimente';
 
   @override
   String get onboardingDemoOthers => 'Deus|terra';
@@ -9021,6 +9304,9 @@ class AppLocalizationsPt extends AppLocalizations {
       'Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.';
 
   @override
+  String get onboardingDemoStart => 'Começar minha 1ª cena';
+
+  @override
   String get onboardingDemoVerse =>
       'No princípio, criou Deus os céus e a terra.';
 
@@ -9040,16 +9326,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingDemoWrong => 'Quase! Leia de novo com calma.';
 
   @override
-  String get onboardingFirstSceneMeta => 'Leia · responda · entenda  ·  ~3 min';
-
-  @override
-  String get onboardingFirstSceneTitle => 'Quem criou o mundo?';
-
-  @override
   String get onboardingHaveAccount => 'Já tenho conta';
-
-  @override
-  String get onboardingHolding => 'Firmando…';
 
   @override
   String get onboardingIntentHabitCaption => 'todo dia';
@@ -9076,19 +9353,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingIntentUnderstandTitle => 'Entender a Bíblia';
 
   @override
-  String onboardingLamps(int count) {
-    return '$count lâmpadas';
-  }
-
-  @override
   String get onboardingLetThereBeLight => 'E disse Deus: Haja luz.';
 
   @override
-  String get onboardingLightAnan =>
-      'Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.';
-
-  @override
-  String get onboardingLightLine => 'Todo caminho começa de onde você está.';
+  String get onboardingLightAnan => 'Eu sou o Anan. Vou caminhar com você.';
 
   @override
   String get onboardingLightRef => 'Salmo 119:105';
@@ -9119,11 +9387,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get onboardingPainHint =>
-      'Me conta o que mais pesa. Eu começo daí com você.';
+      'Escolha a que mais parece com você. A gente começa por aí.';
 
   @override
   String get onboardingPainHintAccountReady =>
-      'Sua conta está pronta. Me conta o que mais pesa, e eu começo daí com você.';
+      'Sua conta está pronta. Escolha a que mais parece com você, e a gente começa por aí.';
 
   @override
   String onboardingPainOpens(String trail) {
@@ -9135,7 +9403,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get onboardingPainPeaceDetail =>
-      'Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.';
+      'Palavra para os dias de ansiedade: cenas curtas para respirar e confiar a Ele o seu dia. Depois, o Sermão do Monte.';
 
   @override
   String get onboardingPainQuestion => 'E você, onde está hoje?';
@@ -9148,38 +9416,8 @@ class AppLocalizationsPt extends AppLocalizations {
       'Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.';
 
   @override
-  String get onboardingPathCommit => 'Segure para firmar 7 dias';
-
-  @override
-  String get onboardingPathPace => '1 cena por dia · ~3 min';
-
-  @override
-  String get onboardingPathTitle => 'Seu caminho';
-
-  @override
-  String get onboardingPathWhen => 'Quando você caminha?';
-
-  @override
-  String get onboardingReminderMorning => 'Um lembrete de manhã';
-
-  @override
-  String get onboardingReminderNight => 'Um lembrete à noite';
-
-  @override
-  String get onboardingReminderNoon => 'Um lembrete ao meio-dia';
-
-  @override
-  String get onboardingTouchHold => 'Toque e segure';
-
-  @override
-  String get onboardingTurnAnan => 'Vem, eu te mostro como funciona.';
-
-  @override
   String get onboardingTurnConfused =>
       'Aqui você lê respondendo, e cada erro vem explicado.';
-
-  @override
-  String get onboardingTurnCta => 'Experimentar agora';
 
   @override
   String get onboardingTurnFar =>
@@ -11112,6 +11350,9 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get plansMapEmpty => 'Leia um capítulo e ele acende aqui.';
+
+  @override
   String get plansMapTitle => 'Sua Bíblia';
 
   @override
@@ -12538,6 +12779,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get reminderNoon => 'Meio-dia';
+
+  @override
+  String reminderPathDay(int day, int goal) {
+    return 'Dia $day de $goal feito  ·  1 cena por dia';
+  }
+
+  @override
+  String get reminderPathEyebrow => 'Seu caminho';
 
   @override
   String get reminderPromptEyebrow => 'Até amanhã';
@@ -15241,6 +15490,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get whatsNew112GesturesTitle => 'Ponte de palavras e Ligar pares';
 
   @override
+  String get whatsNew112JourneyBody =>
+      'Cada parada da Jornada tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.';
+
+  @override
+  String get whatsNew112JourneyTitle => 'Jornada: leia onde aconteceu';
+
+  @override
   String get whatsNew112MemoryBody =>
       'Monte o versículo peça por peça. Ele volta no dia certo para firmar, e cada revisão segura sua sequência.';
 
@@ -15249,10 +15505,17 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNew112MonthBody =>
-      'No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro. Placares de passos, dias, leitura e mais.';
+      'Placares de passos, dias, leitura, Companhia e Desafio mostram quanto falta para alcançar quem vai na frente. No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro.';
 
   @override
-  String get whatsNew112MonthTitle => 'Fim de mês na Caravana';
+  String get whatsNew112MonthTitle => 'Caravana: placares e fim de mês';
+
+  @override
+  String get whatsNew112ReaderBody =>
+      'Só o texto na tela. Toque num versículo para guardar, ouvir, comparar ou ver o original. O que você lê acende na aba Lidos.';
+
+  @override
+  String get whatsNew112ReaderTitle => 'Leitor da Bíblia mais limpo';
 
   @override
   String get whatsNew112ScenesBody =>

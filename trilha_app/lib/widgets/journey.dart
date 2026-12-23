@@ -1,15 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../l10n/app_language.dart';
 import '../models/journey_stop.dart';
+import '../screens/journey_screen.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
-import 'app_sheet.dart';
 import 'cinematic_icon.dart';
 import 'set_piece.dart';
 import 'ui_primitives.dart';
@@ -32,8 +31,67 @@ CinematicGlyph journeyGlyph(JourneyStop stop) => switch (stop.placeIndex) {
   _ => CinematicGlyph.path,
 };
 
+/// Cena pintada de cada lugar, escolhida pelo lugar (não só pelo
+/// capítulo: Gn 11 casaria com Babel, Mt 4 com a tentação). Null = sem cena
+/// pintada daquele lugar; fica a pintura do livro.
+String? journeyScene(JourneyStop stop) => switch (stop.placeIndex) {
+  0 => 'gen-05-eden',
+  1 => 'gen-11-abraao',
+  2 => 'gen12-01-chamado',
+  3 => 'gen12-04-alianca-estrelas',
+  4 => 'gen12-12-betel',
+  5 => 'gen12-07-sodoma', // Manre, em Hebrom: os visitantes à porta da tenda
+  6 => 'gen12-08-isaque-nasce',
+  7 => 'gen12-17-farao',
+  8 => 'exo-05-mar',
+  9 => 'exo-07-sinai',
+  10 => 'josue-entrada-03-o-jordao',
+  11 => 'josue-conquista-01-jerico',
+  12 => 'samuel-samuel-01-o-chamado-de-samuel', // o templo em Siló
+  13 => 'samuel-davi-02-davi-e-golias',
+  14 => 'reis-dividido-02-elias-no-carmelo',
+  15 => 'jonas-ninive-01-a-cidade-se-arrepend',
+  16 => 'daniel-palacio-03-a-cova-dos-leoes',
+  17 => 'lc-01-salvador-humilde',
+  19 => 'mc-01-servo-autoridade', // a sinagoga de Cafarnaum (Mc 1.21)
+  21 => 'mc-03-cruz-ressurreicao',
+  22 => 'ato-07-missoes',
+  23 => 'ato-08-roma',
+  24 => 'apo-04-visao',
+  25 => 'apo-03-novo',
+  _ => null,
+};
+
+/// Pintura do lugar para quem já jogou a cena dele; senão, a do livro.
+/// A pintura de cena é postal: só aparece inteira depois da cena.
+String journeyArtFor(JourneyStop stop, ProgressService progress) {
+  final scene = journeyScene(stop);
+  if (scene != null && progress.sceneRevealed(scene)) {
+    return 'assets/art/scene_$scene.jpg';
+  }
+  return journeyArt(stop);
+}
+
+/// Pintura do livro onde o lugar acontece (sempre à mostra).
+String journeyArt(JourneyStop stop) => switch (stop.placeIndex) {
+  0 || 1 => 'assets/art/trail_genesis-1-11.jpg',
+  < 8 => 'assets/art/trail_genesis-12-50.jpg',
+  8 || 9 => 'assets/art/trail_exodo.jpg',
+  10 || 11 => 'assets/art/trail_josue.jpg',
+  12 || 13 => 'assets/art/trail_samuel.jpg',
+  14 => 'assets/art/trail_reis.jpg',
+  15 => 'assets/art/trail_jonas.jpg',
+  16 => 'assets/art/trail_daniel.jpg',
+  17 || 19 => 'assets/art/trail_mateus.jpg',
+  18 => 'assets/art/trail_lucas.jpg',
+  20 => 'assets/art/trail_marcos.jpg',
+  21 => 'assets/art/trail_joao.jpg',
+  22 || 23 => 'assets/art/trail_atos.jpg',
+  _ => 'assets/art/trail_apocalipse.jpg',
+};
+
 /// Faixa da jornada no Perfil: lugar atual, barra até a
-/// próxima parada. Toque abre a folha com todas as paradas.
+/// próxima parada. Toque abre a tela da jornada com todas as paradas.
 ///
 /// A barra cresce animada quando os passos mudam (volta da cena).
 class JourneyStrip extends StatelessWidget {
@@ -52,10 +110,10 @@ class JourneyStrip extends StatelessWidget {
           '${l10n.journeyEyebrow}: ${stop.label}. '
           '${l10n.journeyNext(next.label, stop.remaining(steps))}',
       child: ActPress(
-        onTap: () => showJourneySheet(context),
+        onTap: () => JourneyScreen.open(context),
         child: Row(
           children: [
-            _StopMedallion(stop: stop, size: 34, lit: true),
+            JourneyMedallion(stop: stop, size: 34, lit: true),
             const SizedBox(width: 10),
             Expanded(
               child: Column(
@@ -130,13 +188,14 @@ class JourneyStrip extends StatelessWidget {
 }
 
 /// Disco do lugar: aceso (alcançado), atual (com brilho) ou à frente.
-class _StopMedallion extends StatelessWidget {
+class JourneyMedallion extends StatelessWidget {
   final JourneyStop stop;
   final double size;
   final bool lit;
   final bool current;
 
-  const _StopMedallion({
+  const JourneyMedallion({
+    super.key,
     required this.stop,
     required this.size,
     required this.lit,
@@ -173,221 +232,6 @@ class _StopMedallion extends StatelessWidget {
         accent: tone,
         glowing: false,
         framed: false,
-      ),
-    );
-  }
-}
-
-/// Folha com as paradas: as alcançadas acesas, a atual com "Você está
-/// aqui" e a barra, as próximas apagadas com quantos passos faltam.
-Future<void> showJourneySheet(BuildContext context) {
-  ActHaptics.tap();
-  return showAppSheet<void>(context, builder: (_) => const _JourneySheet());
-}
-
-class _JourneySheet extends StatefulWidget {
-  const _JourneySheet();
-
-  @override
-  State<_JourneySheet> createState() => _JourneySheetState();
-}
-
-class _JourneySheetState extends State<_JourneySheet> {
-  final _currentKey = GlobalKey();
-
-  @override
-  void initState() {
-    super.initState();
-    // Depois que a folha sobe: no primeiro quadro ela ainda está fora da
-    // tela e a lista não rola.
-    Future<void>.delayed(AppMotion.gentle, () {
-      if (!mounted) return;
-      final ctx = _currentKey.currentContext;
-      if (ctx != null && ctx.mounted) {
-        Scrollable.ensureVisible(
-          ctx,
-          alignment: 0.4,
-          duration: AppMotion.gentle,
-          curve: AppMotion.settle,
-        );
-      }
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final a = Appearance.of(context);
-    final steps = context.select((ProgressService p) => p.steps);
-    final here = JourneyStop.forSteps(steps);
-    final last = here.number > JourneyStop.placeCount
-        ? here.number + 1
-        : JourneyStop.placeCount;
-    final fmt = NumberFormat.decimalPattern(l10n.localeName);
-    final height = MediaQuery.sizeOf(context).height * 0.78;
-
-    return AppSheetPanel(
-      tint: AppRoles.reward,
-      child: SizedBox(
-        height: height,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              l10n.journeyEyebrow.toUpperCase(),
-              style: AppTypography.label(
-                size: 10,
-                letterSpacing: 1.6,
-                color: a.textSecondary,
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              l10n.journeySheetTitle,
-              style: AppTypography.display(size: 24, color: a.text),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              l10n.journeySheetLead,
-              style: AppTypography.body(size: 13, color: a.textSecondary),
-            ),
-            const SizedBox(height: AppSpace.md),
-            Expanded(
-              child: ListView.builder(
-                padding: EdgeInsets.zero,
-                itemCount: last,
-                itemBuilder: (context, i) {
-                  final stop = JourneyStop.byNumber(i + 1);
-                  final reached = stop.number <= here.number;
-                  final current = stop.number == here.number;
-                  return _StopRow(
-                    key: current ? _currentKey : null,
-                    stop: stop,
-                    reached: reached,
-                    current: current,
-                    isFirst: i == 0,
-                    isLast: i == last - 1,
-                    progress: current ? here.progress(steps) : null,
-                    trailing: current
-                        ? l10n.journeyHere
-                        : l10n.journeyAt(fmt.format(stop.from)),
-                  );
-                },
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _StopRow extends StatelessWidget {
-  final JourneyStop stop;
-  final bool reached;
-  final bool current;
-  final bool isFirst;
-  final bool isLast;
-  final double? progress;
-  final String trailing;
-
-  const _StopRow({
-    super.key,
-    required this.stop,
-    required this.reached,
-    required this.current,
-    required this.isFirst,
-    required this.isLast,
-    required this.trailing,
-    this.progress,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final rail = reached ? AppRoles.reward : a.textFaint.withValues(alpha: 0.4);
-    // Trilho abaixo do atual fica apagado (ainda não andou).
-    final railBelow = reached && !current
-        ? AppRoles.reward
-        : a.textFaint.withValues(alpha: 0.4);
-    return IntrinsicHeight(
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          SizedBox(
-            width: 40,
-            child: Column(
-              children: [
-                Container(
-                  width: 2,
-                  height: 10,
-                  color: isFirst ? Colors.transparent : rail,
-                ),
-                _StopMedallion(
-                  stop: stop,
-                  size: current ? 40 : 32,
-                  lit: reached,
-                  current: current,
-                ),
-                Expanded(
-                  child: Container(
-                    width: 2,
-                    color: isLast ? Colors.transparent : railBelow,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Padding(
-              padding: const EdgeInsets.only(top: 12, bottom: 12),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          stop.label,
-                          style: AppTypography.display(
-                            size: current ? 20 : 16,
-                            height: 1.05,
-                            color: reached ? a.text : a.textSecondary,
-                          ),
-                        ),
-                      ),
-                      Text(
-                        trailing,
-                        style: AppTypography.body(
-                          size: 11,
-                          weight: FontWeight.w700,
-                          color: current ? AppRoles.reward : a.textFaint,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    stop.line,
-                    style: AppTypography.body(
-                      size: 12,
-                      color: reached ? a.textSecondary : a.textFaint,
-                    ),
-                  ),
-                  if (progress != null) ...[
-                    const SizedBox(height: 8),
-                    AppProgressBar(
-                      value: progress!,
-                      color: AppRoles.reward,
-                      height: 5,
-                    ),
-                  ],
-                ],
-              ),
-            ),
-          ),
-        ],
       ),
     );
   }
@@ -436,6 +280,7 @@ SetPiece journeySetPiece(BuildContext context, JourneyStop stop) {
     title: stop.label,
     line: stop.line,
     glyph: journeyGlyph(stop),
+    art: journeyArtFor(stop, context.read<ProgressService>()),
     light: AppRoles.reward,
     cta: l10n.commonContinue,
     sound: SetPieceSound.complete,

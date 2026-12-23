@@ -322,6 +322,234 @@ abstract class AppLocalizations {
   /// **'Relatar um problema'**
   String get appReportTitle;
 
+  /// No description provided for @atlasAlsoCalled.
+  ///
+  /// In pt, this message translates to:
+  /// **'Também: {names}'**
+  String atlasAlsoCalled(String names);
+
+  /// No description provided for @atlasAppears.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Aparece em 1 versículo} other{Aparece em {count} versículos}}'**
+  String atlasAppears(int count);
+
+  /// No description provided for @atlasAttribution.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dados: STEPBible (Tyndale House) e OpenBible.info, CC BY 4.0. Mapa: Natural Earth.'**
+  String get atlasAttribution;
+
+  /// No description provided for @atlasChild.
+  ///
+  /// In pt, this message translates to:
+  /// **'filho ou filha'**
+  String get atlasChild;
+
+  /// No description provided for @atlasFamily.
+  ///
+  /// In pt, this message translates to:
+  /// **'Família'**
+  String get atlasFamily;
+
+  /// No description provided for @atlasFather.
+  ///
+  /// In pt, this message translates to:
+  /// **'pai'**
+  String get atlasFather;
+
+  /// No description provided for @atlasFirstMention.
+  ///
+  /// In pt, this message translates to:
+  /// **'Primeira menção'**
+  String get atlasFirstMention;
+
+  /// No description provided for @atlasFound.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já encontrou nas cenas'**
+  String get atlasFound;
+
+  /// Ficha de lugar: quem fundou ou morou ali
+  ///
+  /// In pt, this message translates to:
+  /// **'Ligados a este lugar'**
+  String get atlasLinkedPeople;
+
+  /// No description provided for @atlasMoreRefs.
+  ///
+  /// In pt, this message translates to:
+  /// **'+{count}'**
+  String atlasMoreRefs(int count);
+
+  /// No description provided for @atlasMostCited.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mais citados'**
+  String get atlasMostCited;
+
+  /// No description provided for @atlasMother.
+  ///
+  /// In pt, this message translates to:
+  /// **'mãe'**
+  String get atlasMother;
+
+  /// No description provided for @atlasNoResults.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nenhum nome encontrado.'**
+  String get atlasNoResults;
+
+  /// No description provided for @atlasOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Abrir o Atlas'**
+  String get atlasOpen;
+
+  /// No description provided for @atlasPartner.
+  ///
+  /// In pt, this message translates to:
+  /// **'cônjuge'**
+  String get atlasPartner;
+
+  /// No description provided for @atlasPassageEmpty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este trecho não cita pessoas nem lugares pelo nome.'**
+  String get atlasPassageEmpty;
+
+  /// Folha do trecho: pessoas, lugares e época. Também é o botão na ajuda da cena
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem, onde e quando'**
+  String get atlasPassageTitle;
+
+  /// No description provided for @atlasPeople.
+  ///
+  /// In pt, this message translates to:
+  /// **'Personagens'**
+  String get atlasPeople;
+
+  /// No description provided for @atlasPerson.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pessoa'**
+  String get atlasPerson;
+
+  /// No description provided for @atlasPlace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lugar'**
+  String get atlasPlace;
+
+  /// No description provided for @atlasPlaces.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lugares'**
+  String get atlasPlaces;
+
+  /// Ficha de pessoa: mini mapa dos lugares mais ligados a ela
+  ///
+  /// In pt, this message translates to:
+  /// **'Por onde passou'**
+  String get atlasPlacesOf;
+
+  /// No description provided for @atlasReadLess.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler menos'**
+  String get atlasReadLess;
+
+  /// No description provided for @atlasReadMore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler mais'**
+  String get atlasReadMore;
+
+  /// No description provided for @atlasSearchHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Buscar nome'**
+  String get atlasSearchHint;
+
+  /// No description provided for @atlasSibling.
+  ///
+  /// In pt, this message translates to:
+  /// **'irmão ou irmã'**
+  String get atlasSibling;
+
+  /// Última linha da tela Atlas; abre o aviso e a votação
+  ///
+  /// In pt, this message translates to:
+  /// **'Linha do tempo e mapas: em breve'**
+  String get atlasSoonRow;
+
+  /// No description provided for @atlasSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pessoas e lugares da Bíblia'**
+  String get atlasSubtitle;
+
+  /// Atlas da Bíblia: pessoas e lugares
+  ///
+  /// In pt, this message translates to:
+  /// **'Atlas'**
+  String get atlasTitle;
+
+  /// Ficha: quem e onde aparece nos mesmos versículos
+  ///
+  /// In pt, this message translates to:
+  /// **'Aparece junto com'**
+  String get atlasTogether;
+
+  /// Estudo do versículo: quem e onde o versículo nomeia (Atlas)
+  ///
+  /// In pt, this message translates to:
+  /// **'Pessoas e lugares'**
+  String get atlasVerseSection;
+
+  /// No description provided for @atlasVersesShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} vers.'**
+  String atlasVersesShort(int count);
+
+  /// No description provided for @atlasWhen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quando'**
+  String get atlasWhen;
+
+  /// No description provided for @atlasWhere.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde'**
+  String get atlasWhere;
+
+  /// No description provided for @atlasWho.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem'**
+  String get atlasWho;
+
+  /// No description provided for @atlasYearsAd.
+  ///
+  /// In pt, this message translates to:
+  /// **'c. {from}–{to} d.C.'**
+  String atlasYearsAd(int from, int to);
+
+  /// No description provided for @atlasYearsBc.
+  ///
+  /// In pt, this message translates to:
+  /// **'c. {from}–{to} a.C.'**
+  String atlasYearsBc(int from, int to);
+
+  /// No description provided for @atlasYearsCross.
+  ///
+  /// In pt, this message translates to:
+  /// **'c. {from} a.C.–{to} d.C.'**
+  String atlasYearsCross(int from, int to);
+
   /// No description provided for @authAccountDisabled.
   ///
   /// In pt, this message translates to:
@@ -856,18 +1084,6 @@ abstract class AppLocalizations {
   /// **'Parar'**
   String get bibleReaderStop;
 
-  /// No description provided for @bibleReaderStrongMarks.
-  ///
-  /// In pt, this message translates to:
-  /// **'Palavras do original'**
-  String get bibleReaderStrongMarks;
-
-  /// No description provided for @bibleReaderStrongMarksBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.'**
-  String get bibleReaderStrongMarksBody;
-
   /// No description provided for @bibleReaderSubtitle.
   ///
   /// In pt, this message translates to:
@@ -1030,11 +1246,11 @@ abstract class AppLocalizations {
   /// **'{read} de {total} capítulos'**
   String bibleShelfChapters(int read, int total);
 
-  /// No description provided for @bibleShelfSemantics.
+  /// No description provided for @bibleTabRead.
   ///
   /// In pt, this message translates to:
-  /// **'Estante da Bíblia: {read} de {total} capítulos lidos'**
-  String bibleShelfSemantics(int read, int total);
+  /// **'Lidos'**
+  String get bibleTabRead;
 
   /// No description provided for @bibleTabReading.
   ///
@@ -1078,11 +1294,17 @@ abstract class AppLocalizations {
   /// **'Comparar versões'**
   String get bibleVerseCompare;
 
-  /// No description provided for @bibleVerseCompareDetail.
+  /// No description provided for @bibleVerseCompareShort.
   ///
   /// In pt, this message translates to:
-  /// **'Português, inglês, espanhol e o original'**
-  String get bibleVerseCompareDetail;
+  /// **'Comparar'**
+  String get bibleVerseCompareShort;
+
+  /// No description provided for @bibleVerseCompareShortDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'o versículo em outras versões'**
+  String get bibleVerseCompareShortDetail;
 
   /// No description provided for @bibleVerseCopied.
   ///
@@ -1096,11 +1318,47 @@ abstract class AppLocalizations {
   /// **'Copiar'**
   String get bibleVerseCopy;
 
+  /// No description provided for @bibleVerseCopyDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'texto com a referência'**
+  String get bibleVerseCopyDetail;
+
   /// No description provided for @bibleVerseCount.
   ///
   /// In pt, this message translates to:
   /// **'{count, plural, =1{1 versículo} other{{count} versículos}}'**
   String bibleVerseCount(int count);
+
+  /// No description provided for @bibleVerseDeepBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que está por trás destas palavras.'**
+  String get bibleVerseDeepBody;
+
+  /// Folha do versículo: grupo Original/Pessoas e lugares/Referências
+  ///
+  /// In pt, this message translates to:
+  /// **'Vá mais fundo'**
+  String get bibleVerseDeepTitle;
+
+  /// No description provided for @bibleVerseKeepBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Guarde, anote ou copie este versículo.'**
+  String get bibleVerseKeepBody;
+
+  /// Folha do versículo: grupo Guardar/Anotar/Copiar
+  ///
+  /// In pt, this message translates to:
+  /// **'Fica com você'**
+  String get bibleVerseKeepTitle;
+
+  /// No description provided for @bibleVerseListenDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'a voz lê daqui em diante'**
+  String get bibleVerseListenDetail;
 
   /// No description provided for @bibleVerseListenFromHere.
   ///
@@ -1108,11 +1366,11 @@ abstract class AppLocalizations {
   /// **'Ouvir daqui em diante'**
   String get bibleVerseListenFromHere;
 
-  /// No description provided for @bibleVerseListenFromHereDetail.
+  /// No description provided for @bibleVerseListenShort.
   ///
   /// In pt, this message translates to:
-  /// **'Leitura em voz alta, versículo a versículo'**
-  String get bibleVerseListenFromHereDetail;
+  /// **'Ouvir'**
+  String get bibleVerseListenShort;
 
   /// No description provided for @bibleVerseNote.
   ///
@@ -1120,11 +1378,71 @@ abstract class AppLocalizations {
   /// **'Anotar'**
   String get bibleVerseNote;
 
+  /// No description provided for @bibleVerseNoteDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'um tema e o que te falou'**
+  String get bibleVerseNoteDetail;
+
   /// No description provided for @bibleVerseNoted.
   ///
   /// In pt, this message translates to:
   /// **'Anotado'**
   String get bibleVerseNoted;
+
+  /// No description provided for @bibleVerseNotedDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'toque para ver a nota'**
+  String get bibleVerseNotedDetail;
+
+  /// Folha do versículo: palavras do versículo ligadas ao hebraico/grego
+  ///
+  /// In pt, this message translates to:
+  /// **'No original'**
+  String get bibleVerseOriginal;
+
+  /// Folha do versículo: abre o original completo do versículo
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver tudo'**
+  String get bibleVerseOriginalAll;
+
+  /// No description provided for @bibleVerseOriginalDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'hebraico e grego, palavra a palavra'**
+  String get bibleVerseOriginalDetail;
+
+  /// No description provided for @bibleVersePeopleCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =0{ninguém nomeado aqui} =1{1 nome neste versículo} other{{count} nomes neste versículo}}'**
+  String bibleVersePeopleCount(int count);
+
+  /// No description provided for @bibleVersePeopleDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'quem e onde o texto nomeia'**
+  String get bibleVersePeopleDetail;
+
+  /// No description provided for @bibleVerseRefsCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =0{nenhuma ligada} =1{1 passagem ligada} other{{count} passagens ligadas}}'**
+  String bibleVerseRefsCount(int count);
+
+  /// No description provided for @bibleVerseRefsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'outras passagens ligadas'**
+  String get bibleVerseRefsDetail;
+
+  /// No description provided for @bibleVerseRefsShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'Referências'**
+  String get bibleVerseRefsShort;
 
   /// No description provided for @bibleVerseSave.
   ///
@@ -1132,11 +1450,23 @@ abstract class AppLocalizations {
   /// **'Guardar'**
   String get bibleVerseSave;
 
+  /// No description provided for @bibleVerseSaveDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'volta nos seus guardados'**
+  String get bibleVerseSaveDetail;
+
   /// No description provided for @bibleVerseSaved.
   ///
   /// In pt, this message translates to:
   /// **'Guardado'**
   String get bibleVerseSaved;
+
+  /// No description provided for @bibleVerseSavedDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'está nos seus guardados'**
+  String get bibleVerseSavedDetail;
 
   /// No description provided for @bibleVerseSemantics.
   ///
@@ -1144,17 +1474,29 @@ abstract class AppLocalizations {
   /// **'Versículo {number}. {text}'**
   String bibleVerseSemantics(int number, String text);
 
+  /// No description provided for @bibleVerseShareDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'um card para enviar'**
+  String get bibleVerseShareDetail;
+
   /// No description provided for @bibleVerseStudy.
   ///
   /// In pt, this message translates to:
   /// **'Ver no original'**
   String get bibleVerseStudy;
 
-  /// No description provided for @bibleVerseStudyDetail.
+  /// No description provided for @bibleVerseVoiceBody.
   ///
   /// In pt, this message translates to:
-  /// **'Originais, Strong, concordância e referências'**
-  String get bibleVerseStudyDetail;
+  /// **'Em voz alta, em outra versão ou num card.'**
+  String get bibleVerseVoiceBody;
+
+  /// Folha do versículo: grupo Ouvir/Comparar/Compartilhar
+  ///
+  /// In pt, this message translates to:
+  /// **'Ouça e leve adiante'**
+  String get bibleVerseVoiceTitle;
 
   /// No description provided for @bibleVoiceEnglish.
   ///
@@ -1273,14 +1615,8 @@ abstract class AppLocalizations {
   /// No description provided for @broughtCount.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}'**
+  /// **'{count, plural, =1{1 pessoa chegou pelo seu convite} other{{count} pessoas chegaram pelo seu convite}}'**
   String broughtCount(int count);
-
-  /// No description provided for @broughtEmpty.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.'**
-  String get broughtEmpty;
 
   /// No description provided for @broughtInvite.
   ///
@@ -1297,8 +1633,20 @@ abstract class AppLocalizations {
   /// No description provided for @broughtNextMedal.
   ///
   /// In pt, this message translates to:
-  /// **'{current} de {target} para a próxima medalha Convite'**
-  String broughtNextMedal(int current, int target);
+  /// **'{current} de {target} para a medalha {medal}'**
+  String broughtNextMedal(int current, int target, String medal);
+
+  /// No description provided for @broughtPitch.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chame alguém para caminhar na Palavra com você. Quem entrar pelo seu link aparece aqui.'**
+  String get broughtPitch;
+
+  /// No description provided for @broughtPitchTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém caminha sozinho'**
+  String get broughtPitchTitle;
 
   /// No description provided for @broughtPlusBadge.
   ///
@@ -1311,6 +1659,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ver todos ({count})'**
   String broughtSeeAll(int count);
+
+  /// No description provided for @broughtTileMedalDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Medalha ao trazer 1 pessoa} other{Medalha ao trazer {count} pessoas}}'**
+  String broughtTileMedalDetail(int count);
+
+  /// No description provided for @broughtTilePlusDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'1 mês grátis se a pessoa assinar'**
+  String get broughtTilePlusDetail;
+
+  /// No description provided for @broughtTilePlusTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+'**
+  String get broughtTilePlusTitle;
 
   /// No description provided for @broughtTitle.
   ///
@@ -1576,6 +1942,36 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 capítulo} other{{count} capítulos}}'**
   String caravanBoardChapters(int count);
 
+  /// No description provided for @caravanBoardChaseChallenges.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 desafio até {name}} other{{count} desafios até {name}}}'**
+  String caravanBoardChaseChallenges(int count, String name);
+
+  /// No description provided for @caravanBoardChaseChapters.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 capítulo até {name}} other{{count} capítulos até {name}}}'**
+  String caravanBoardChaseChapters(int count, String name);
+
+  /// No description provided for @caravanBoardChaseDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia até {name}} other{{count} dias até {name}}}'**
+  String caravanBoardChaseDays(int count, String name);
+
+  /// No description provided for @caravanBoardChaseSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 passo até {name}} other{{count} passos até {name}}}'**
+  String caravanBoardChaseSteps(int count, String name);
+
+  /// No description provided for @caravanBoardChaseTogether.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia juntos até {name}} other{{count} dias juntos até {name}}}'**
+  String caravanBoardChaseTogether(int count, String name);
+
   /// No description provided for @caravanBoardCompanion.
   ///
   /// In pt, this message translates to:
@@ -1624,6 +2020,18 @@ abstract class AppLocalizations {
   /// **'Não deu para carregar este placar.'**
   String get caravanBoardError;
 
+  /// No description provided for @caravanBoardLeading.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você vai na frente'**
+  String get caravanBoardLeading;
+
+  /// No description provided for @caravanBoardPairAnd.
+  ///
+  /// In pt, this message translates to:
+  /// **'{a} e {b}'**
+  String caravanBoardPairAnd(String a, String b);
+
   /// No description provided for @caravanBoardPrizePodium.
   ///
   /// In pt, this message translates to:
@@ -1653,6 +2061,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Passos'**
   String get caravanBoardSteps;
+
+  /// No description provided for @caravanBoardTiedLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Empate na frente: um dia a mais decide'**
+  String get caravanBoardTiedLead;
 
   /// No description provided for @caravanBoardTogether.
   ///
@@ -4975,32 +5389,14 @@ abstract class AppLocalizations {
   /// No description provided for @exploreSoonBody.
   ///
   /// In pt, this message translates to:
-  /// **'Estamos pensando em ferramentas para ver quando, onde e com quem cada cena aconteceu. Marque o que você mais quer usar: isso decide o que vem primeiro.'**
+  /// **'Pessoas e lugares já estão no Atlas. Agora vêm a linha do tempo e os mapas. Marque o que você mais quer usar: isso decide o que vem primeiro.'**
   String get exploreSoonBody;
-
-  /// No description provided for @exploreSoonEntryBadge.
-  ///
-  /// In pt, this message translates to:
-  /// **'Em breve'**
-  String get exploreSoonEntryBadge;
-
-  /// No description provided for @exploreSoonEntryTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Atlas: linha do tempo, lugares e personagens'**
-  String get exploreSoonEntryTitle;
 
   /// No description provided for @exploreSoonItemAtlas.
   ///
   /// In pt, this message translates to:
   /// **'Mapas e lugares: cidades, viagens e onde cada cena aconteceu'**
   String get exploreSoonItemAtlas;
-
-  /// No description provided for @exploreSoonItemCharacters.
-  ///
-  /// In pt, this message translates to:
-  /// **'Personagens: quem é quem, famílias e histórias'**
-  String get exploreSoonItemCharacters;
 
   /// No description provided for @exploreSoonItemTimeline.
   ///
@@ -5017,7 +5413,7 @@ abstract class AppLocalizations {
   /// No description provided for @exploreSoonMeanwhile.
   ///
   /// In pt, this message translates to:
-  /// **'Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.'**
+  /// **'Enquanto isso, na Bíblia, toque num versículo e veja quem e onde ele cita, ou abra o Atlas para buscar um nome.'**
   String get exploreSoonMeanwhile;
 
   /// No description provided for @exploreSoonPickHeader.
@@ -5029,7 +5425,7 @@ abstract class AppLocalizations {
   /// No description provided for @exploreSoonTitle.
   ///
   /// In pt, this message translates to:
-  /// **'O Atlas da Bíblia está chegando'**
+  /// **'Linha do tempo e mapas estão chegando'**
   String get exploreSoonTitle;
 
   /// No description provided for @familyAllWalkedToday.
@@ -8056,6 +8452,24 @@ abstract class AppLocalizations {
   /// **'com o Peregrino+'**
   String get journeyPlusCtaDetail;
 
+  /// No description provided for @journeyReadDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já leu {ref}'**
+  String journeyReadDone(String ref);
+
+  /// No description provided for @journeyReadLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada lugar tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.'**
+  String get journeyReadLead;
+
+  /// No description provided for @journeyReadRef.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler {ref}'**
+  String journeyReadRef(String ref);
+
   /// No description provided for @journeyScenesLeft.
   ///
   /// In pt, this message translates to:
@@ -9734,12 +10148,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sair da cena?'**
   String get lessonExitTitle;
-
-  /// No description provided for @lessonExploreSoonCta.
-  ///
-  /// In pt, this message translates to:
-  /// **'Onde e quando isso aconteceu?'**
-  String get lessonExploreSoonCta;
 
   /// No description provided for @lessonFactsLabel.
   ///
@@ -13790,12 +14198,6 @@ abstract class AppLocalizations {
   /// **'No princípio… havia trevas sobre a face do abismo.'**
   String get onboardingDarkVerse;
 
-  /// No description provided for @onboardingDayOneOf.
-  ///
-  /// In pt, this message translates to:
-  /// **'Hoje  ·  dia 1 de {goal}'**
-  String onboardingDayOneOf(int goal);
-
   /// No description provided for @onboardingDemoAnswer.
   ///
   /// In pt, this message translates to:
@@ -13819,12 +14221,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'descanso'**
   String get onboardingDemoAnswerPeace;
-
-  /// No description provided for @onboardingDemoKicker.
-  ///
-  /// In pt, this message translates to:
-  /// **'Experimente'**
-  String get onboardingDemoKicker;
 
   /// No description provided for @onboardingDemoOthers.
   ///
@@ -13922,6 +14318,12 @@ abstract class AppLocalizations {
   /// **'Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.'**
   String get onboardingDemoRightPeace;
 
+  /// Botão do acerto na demonstração do onboarding: abre a 1ª cena
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar minha 1ª cena'**
+  String get onboardingDemoStart;
+
   /// No description provided for @onboardingDemoVerse.
   ///
   /// In pt, this message translates to:
@@ -13952,29 +14354,11 @@ abstract class AppLocalizations {
   /// **'Quase! Leia de novo com calma.'**
   String get onboardingDemoWrong;
 
-  /// No description provided for @onboardingFirstSceneMeta.
-  ///
-  /// In pt, this message translates to:
-  /// **'Leia · responda · entenda  ·  ~3 min'**
-  String get onboardingFirstSceneMeta;
-
-  /// No description provided for @onboardingFirstSceneTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quem criou o mundo?'**
-  String get onboardingFirstSceneTitle;
-
   /// Link no 1º passo do onboarding para quem reinstalou entrar direto
   ///
   /// In pt, this message translates to:
   /// **'Já tenho conta'**
   String get onboardingHaveAccount;
-
-  /// No description provided for @onboardingHolding.
-  ///
-  /// In pt, this message translates to:
-  /// **'Firmando…'**
-  String get onboardingHolding;
 
   /// No description provided for @onboardingIntentHabitCaption.
   ///
@@ -14024,12 +14408,6 @@ abstract class AppLocalizations {
   /// **'Entender a Bíblia'**
   String get onboardingIntentUnderstandTitle;
 
-  /// Selo da primeira cena: quantas lâmpadas (vidas) ela tem
-  ///
-  /// In pt, this message translates to:
-  /// **'{count} lâmpadas'**
-  String onboardingLamps(int count);
-
   /// No description provided for @onboardingLetThereBeLight.
   ///
   /// In pt, this message translates to:
@@ -14039,14 +14417,8 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingLightAnan.
   ///
   /// In pt, this message translates to:
-  /// **'Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.'**
+  /// **'Eu sou o Anan. Vou caminhar com você.'**
   String get onboardingLightAnan;
-
-  /// No description provided for @onboardingLightLine.
-  ///
-  /// In pt, this message translates to:
-  /// **'Todo caminho começa de onde você está.'**
-  String get onboardingLightLine;
 
   /// No description provided for @onboardingLightRef.
   ///
@@ -14099,13 +14471,13 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingPainHint.
   ///
   /// In pt, this message translates to:
-  /// **'Me conta o que mais pesa. Eu começo daí com você.'**
+  /// **'Escolha a que mais parece com você. A gente começa por aí.'**
   String get onboardingPainHint;
 
   /// Dica na escolha da dor quando a pessoa entrou pelo login antes de fazer a introdução (conta nova)
   ///
   /// In pt, this message translates to:
-  /// **'Sua conta está pronta. Me conta o que mais pesa, e eu começo daí com você.'**
+  /// **'Sua conta está pronta. Escolha a que mais parece com você, e a gente começa por aí.'**
   String get onboardingPainHintAccountReady;
 
   /// No description provided for @onboardingPainOpens.
@@ -14123,7 +14495,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingPainPeaceDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.'**
+  /// **'Palavra para os dias de ansiedade: cenas curtas para respirar e confiar a Ele o seu dia. Depois, o Sermão do Monte.'**
   String get onboardingPainPeaceDetail;
 
   /// No description provided for @onboardingPainQuestion.
@@ -14144,71 +14516,11 @@ abstract class AppLocalizations {
   /// **'Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.'**
   String get onboardingPainStopsDetail;
 
-  /// No description provided for @onboardingPathCommit.
-  ///
-  /// In pt, this message translates to:
-  /// **'Segure para firmar 7 dias'**
-  String get onboardingPathCommit;
-
-  /// No description provided for @onboardingPathPace.
-  ///
-  /// In pt, this message translates to:
-  /// **'1 cena por dia · ~3 min'**
-  String get onboardingPathPace;
-
-  /// No description provided for @onboardingPathTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Seu caminho'**
-  String get onboardingPathTitle;
-
-  /// No description provided for @onboardingPathWhen.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quando você caminha?'**
-  String get onboardingPathWhen;
-
-  /// No description provided for @onboardingReminderMorning.
-  ///
-  /// In pt, this message translates to:
-  /// **'Um lembrete de manhã'**
-  String get onboardingReminderMorning;
-
-  /// No description provided for @onboardingReminderNight.
-  ///
-  /// In pt, this message translates to:
-  /// **'Um lembrete à noite'**
-  String get onboardingReminderNight;
-
-  /// No description provided for @onboardingReminderNoon.
-  ///
-  /// In pt, this message translates to:
-  /// **'Um lembrete ao meio-dia'**
-  String get onboardingReminderNoon;
-
-  /// No description provided for @onboardingTouchHold.
-  ///
-  /// In pt, this message translates to:
-  /// **'Toque e segure'**
-  String get onboardingTouchHold;
-
-  /// No description provided for @onboardingTurnAnan.
-  ///
-  /// In pt, this message translates to:
-  /// **'Vem, eu te mostro como funciona.'**
-  String get onboardingTurnAnan;
-
   /// No description provided for @onboardingTurnConfused.
   ///
   /// In pt, this message translates to:
   /// **'Aqui você lê respondendo, e cada erro vem explicado.'**
   String get onboardingTurnConfused;
-
-  /// No description provided for @onboardingTurnCta.
-  ///
-  /// In pt, this message translates to:
-  /// **'Experimentar agora'**
-  String get onboardingTurnCta;
 
   /// No description provided for @onboardingTurnFar.
   ///
@@ -16886,6 +17198,12 @@ abstract class AppLocalizations {
   /// **'{read} de {total} capítulos lidos'**
   String plansMapCount(int read, int total);
 
+  /// No description provided for @plansMapEmpty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leia um capítulo e ele acende aqui.'**
+  String get plansMapEmpty;
+
   /// No description provided for @plansMapTitle.
   ///
   /// In pt, this message translates to:
@@ -19003,6 +19321,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Meio-dia'**
   String get reminderNoon;
+
+  /// No description provided for @reminderPathDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dia {day} de {goal} feito  ·  1 cena por dia'**
+  String reminderPathDay(int day, int goal);
+
+  /// Rótulo da folha de lembrete depois da 1ª cena (firmar 7 dias)
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu caminho'**
+  String get reminderPathEyebrow;
 
   /// Rótulo da folha de lembrete ao sair da 1ª cena
   ///
@@ -23191,6 +23521,18 @@ abstract class AppLocalizations {
   /// **'Ponte de palavras e Ligar pares'**
   String get whatsNew112GesturesTitle;
 
+  /// No description provided for @whatsNew112JourneyBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada parada da Jornada tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.'**
+  String get whatsNew112JourneyBody;
+
+  /// No description provided for @whatsNew112JourneyTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jornada: leia onde aconteceu'**
+  String get whatsNew112JourneyTitle;
+
   /// No description provided for @whatsNew112MemoryBody.
   ///
   /// In pt, this message translates to:
@@ -23206,14 +23548,26 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew112MonthBody.
   ///
   /// In pt, this message translates to:
-  /// **'No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro. Placares de passos, dias, leitura e mais.'**
+  /// **'Placares de passos, dias, leitura, Companhia e Desafio mostram quanto falta para alcançar quem vai na frente. No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro.'**
   String get whatsNew112MonthBody;
 
   /// No description provided for @whatsNew112MonthTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Fim de mês na Caravana'**
+  /// **'Caravana: placares e fim de mês'**
   String get whatsNew112MonthTitle;
+
+  /// No description provided for @whatsNew112ReaderBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Só o texto na tela. Toque num versículo para guardar, ouvir, comparar ou ver o original. O que você lê acende na aba Lidos.'**
+  String get whatsNew112ReaderBody;
+
+  /// No description provided for @whatsNew112ReaderTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leitor da Bíblia mais limpo'**
+  String get whatsNew112ReaderTitle;
 
   /// No description provided for @whatsNew112ScenesBody.
   ///

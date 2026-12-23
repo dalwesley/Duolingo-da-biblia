@@ -1,14 +1,13 @@
 import 'dart:async';
-import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../data/memory_ladder.dart';
 import '../data/bible_canonical_groups.dart';
 import '../data/bible_chronology.dart';
 import '../data/reading_motives.dart';
 import '../l10n/app_language.dart';
 import '../models/bible_reading_plan.dart';
+import '../services/analytics_service.dart';
 import '../services/bible_service.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
@@ -23,12 +22,12 @@ import '../widgets/cinematic_icon.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/app_segmented_tabs.dart';
 import '../widgets/bible_continue_hero.dart';
+import '../widgets/bible_map.dart';
 import '../widgets/shell_tab_scope.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import 'bible_reader_screen.dart';
-import 'coming_soon_screen.dart';
-import 'memory_screen.dart';
+import 'atlas_screen.dart';
 import 'reading_plans_screen.dart';
 
 export 'bible_reader_screen.dart' show BibleReaderScreen;
@@ -126,7 +125,7 @@ class _BibleScreenState extends State<BibleScreen> with ShellTabFreezeMixin {
   Timer? _searchDebounce;
   int _searchGen = 0;
 
-  /// 0 = livros. 1 = plano e tempo litúrgico.
+  /// 0 = livros. 1 = plano e tempo litúrgico. 2 = capítulos lidos (mapa).
   late int _pane = widget.plansVisit > 0 ? 1 : 0;
 
   /// Seções fechadas: ot, nt, era:…, letra:…
@@ -396,7 +395,15 @@ class _BibleScreenState extends State<BibleScreen> with ShellTabFreezeMixin {
       topBar: _rootTopBar(),
       books: books,
       pane: _pane,
-      onPane: (i) => setState(() => _pane = i),
+      onPane: (i) {
+        if (i == 2) AnalyticsService.instance.logEvent('bible_map_open');
+        if (i == 3) {
+          AnalyticsService.instance.logEvent('atlas_open', {
+            'source': 'bible_tab',
+          });
+        }
+        setState(() => _pane = i);
+      },
       onOpenReference: _openReference,
       onOpenBook: _openBook,
       closedSections: _closedSections,
@@ -453,8 +460,11 @@ class _BibleLibrary extends StatelessWidget {
         final side = AppSpace.screen + contentGutterOf(constraints.maxWidth);
         final fixed = topBarStaysFixed(topBar);
         final library = <Widget>[
+          // Quatro abas, igual a Juntos: a ativa cresce com o nome, as
+          // outras ficam no ícone.
           AppSegmentedTabs.bar(
             index: pane,
+            compact: true,
             onChanged: (i) {
               if (i == pane) return;
               ActHaptics.tap();
@@ -473,6 +483,18 @@ class _BibleLibrary extends StatelessWidget {
                 mark: null,
                 alert: planDue,
               ),
+              (
+                label: context.l10n.bibleTabRead,
+                glyph: CinematicGlyph.library,
+                mark: null,
+                alert: false,
+              ),
+              (
+                label: context.l10n.atlasTitle,
+                glyph: CinematicGlyph.compass,
+                mark: null,
+                alert: false,
+              ),
             ],
           ),
           if (booksPane) ...[
@@ -489,19 +511,15 @@ class _BibleLibrary extends StatelessWidget {
               ),
             ),
             const SizedBox(height: AppSpace.md),
-            // Atlas em uma linha só; a estante mora em cada testamento.
-            GlassCard(
-              padding: const EdgeInsets.symmetric(horizontal: AppSpace.lg),
-              child: const Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [_MemoryRow(), ListDivider(), _ExploreSoonRow()],
-              ),
-            ),
-            const SizedBox(height: AppSpace.md),
             _OrderChips(order: order),
           ],
           const SizedBox(height: AppSpace.md),
-          ...booksPane ? _bookList(context, order) : _readingList(),
+          ...switch (pane) {
+            0 => _bookList(context, order),
+            1 => _readingList(),
+            2 => [BibleMapPane(books: books)],
+            _ => const [AtlasPane()],
+          },
         ];
         // Voltar (Bíblia aberta por cima) fica preso. Na aba, a barra sobe.
         if (fixed) {
@@ -618,8 +636,6 @@ class _BibleLibrary extends StatelessWidget {
       return n + (end - g.startIndex + 1);
     });
     final motion = MediaQuery.disableAnimationsOf(context);
-    final start = nt ? otEnd : 0;
-    final end = nt ? books.length : math.min(otEnd, books.length);
     return Padding(
       // Mesmo respiro entre todos os blocos da aba (AppSpace.md).
       padding: EdgeInsets.only(top: nt ? AppSpace.sm : 0),
@@ -663,8 +679,6 @@ class _BibleLibrary extends StatelessWidget {
                   );
                 },
               ),
-              // Estante do testamento: fica visível mesmo fechado.
-              _BibleShelf(books: books, start: start, end: end),
               AnimatedSize(
                 duration: motion
                     ? Duration.zero
@@ -750,253 +764,6 @@ class _BibleLibrary extends StatelessWidget {
       for (final l in letters)
         ..._group('letra:$l', l, byLetter[l]!, first: l == letters.first),
     ];
-  }
-}
-
-/// Memorizar: a escada dos versículos. Mostra quanto o próximo baralho
-/// ainda rende hoje (cada versículo paga; teto do dia em StepsRules).
-class _MemoryRow extends StatelessWidget {
-  const _MemoryRow();
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final maxSteps = context.select(
-      (ProgressService p) =>
-          math.min(MemoryDeckPlan.build(p).maxSteps, p.memoryStepsLeftToday),
-    );
-    final paid = maxSteps <= 0;
-    final due = context.select(
-      (ProgressService p) => MemoryDeckPlan.dueCount(p),
-    );
-    return InkWell(
-      onTap: () {
-        ActHaptics.tap();
-        Navigator.of(
-          context,
-        ).push(MaterialPageRoute(builder: (_) => const MemoryScreen()));
-      },
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: AppSpace.md),
-        child: Row(
-          children: [
-            CinematicIcon(
-              glyph: CinematicGlyph.spark,
-              size: AppMetrics.iconSm,
-              accent: a.place,
-              framed: false,
-            ),
-            const SizedBox(width: AppSpace.sm),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    context.l10n.memoryTitle,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppTypography.body(
-                      size: 14,
-                      weight: FontWeight.w700,
-                      color: a.text,
-                    ),
-                  ),
-                  Text(
-                    due > 0
-                        ? context.l10n.memoryEntryDue(due)
-                        : context.l10n.memoryEntrySubtitle,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppTypography.body(size: 12, color: a.textSecondary),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(width: AppSpace.sm),
-            if (paid)
-              Text(
-                context.l10n.memoryEntryDoneToday,
-                style: AppTypography.body(size: 12, color: a.textFaint),
-              )
-            else
-              StepsReward(
-                steps: maxSteps,
-                label: context.l10n.memoryEntryReward(maxSteps),
-                solid: false,
-              ),
-            const SizedBox(width: 2),
-            ListChevron(color: a.textFaint, size: 16),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// Linha do tempo, mapas e personagens ainda não existem: a linha abre o
-/// aviso e mede qual ferramenta interessa.
-class _ExploreSoonRow extends StatelessWidget {
-  const _ExploreSoonRow();
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    // Rodapé da estante: uma linha só, sem card próprio.
-    return InkWell(
-      onTap: () {
-        ActHaptics.tap();
-        openComingSoon(context, ComingSoonFeature.explore, source: 'bible');
-      },
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: AppSpace.md),
-        child: Row(
-          children: [
-            CinematicIcon(
-              glyph: CinematicGlyph.hourglass,
-              size: AppMetrics.iconSm,
-              accent: a.place,
-              framed: false,
-            ),
-            const SizedBox(width: AppSpace.sm),
-            Expanded(
-              child: Text(
-                context.l10n.exploreSoonEntryTitle,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: AppTypography.body(size: 13, color: a.textSecondary),
-              ),
-            ),
-            const SizedBox(width: AppSpace.sm),
-            Text(
-              context.l10n.exploreSoonEntryBadge.toUpperCase(),
-              style: AppTypography.body(
-                size: 10,
-                weight: FontWeight.w800,
-                color: AppRoles.reward,
-              ),
-            ),
-            const SizedBox(width: 2),
-            ListChevron(color: a.textFaint, size: 16),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// Estante de um testamento: uma lombada por livro, na cor do gênero, altura
-/// pelo tamanho do livro. O que já foi lido acende de baixo para cima.
-class _BibleShelf extends StatelessWidget {
-  final List<BibleBook> books;
-
-  /// Livros [start, end) do cânon.
-  final int start;
-  final int end;
-
-  const _BibleShelf({
-    required this.books,
-    required this.start,
-    required this.end,
-  });
-
-  static const _minSpine = 10.0;
-  static const _maxSpine = 30.0;
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final progress = context.watch<ProgressService>();
-    final maxChapters = books.fold<int>(
-      1,
-      (m, b) => math.max(m, b.chapters.length),
-    );
-    var total = 0;
-    var read = 0;
-    final spines = <Widget>[];
-    for (var i = start; i < end; i++) {
-      final b = books[i];
-      final count = b.chapters.length;
-      final done = progress
-          .readChaptersInBook(b.abbrev)
-          .clamp(0, count)
-          .toInt();
-      total += count;
-      read += done;
-      final hue = BibleCanonicalGroups.toneOf(i) ?? a.place;
-      final tone = a.onDark ? hue : a.ink(hue);
-      // Raiz: Salmos (150) não engole Obadias (1).
-      final height =
-          _minSpine + (_maxSpine - _minSpine) * math.sqrt(count / maxChapters);
-      spines.add(
-        Expanded(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 0.6),
-            child: Container(
-              height: height,
-              alignment: Alignment.bottomCenter,
-              decoration: BoxDecoration(
-                color: tone.withValues(alpha: a.onDark ? 0.55 : 0.45),
-                borderRadius: const BorderRadius.vertical(
-                  top: Radius.circular(2),
-                ),
-              ),
-              child: done == 0
-                  ? null
-                  : FractionallySizedBox(
-                      heightFactor: count == 0 ? 0 : done / count,
-                      widthFactor: 1,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          color: tone,
-                          borderRadius: const BorderRadius.vertical(
-                            top: Radius.circular(2),
-                          ),
-                          boxShadow: [
-                            BoxShadow(
-                              color: tone.withValues(alpha: 0.5),
-                              blurRadius: 6,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-            ),
-          ),
-        ),
-      );
-    }
-
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpace.lg,
-        0,
-        AppSpace.lg,
-        AppSpace.md,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Semantics(
-            label: context.l10n.bibleShelfSemantics(read, total),
-            excludeSemantics: true,
-            child: SizedBox(
-              height: _maxSpine,
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: spines,
-              ),
-            ),
-          ),
-          Container(
-            height: 2,
-            decoration: BoxDecoration(
-              color: a.divider,
-              borderRadius: BorderRadius.circular(AppRadii.hair),
-            ),
-          ),
-        ],
-      ),
-    );
   }
 }
 

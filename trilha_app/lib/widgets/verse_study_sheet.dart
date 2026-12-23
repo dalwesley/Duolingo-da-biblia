@@ -20,6 +20,7 @@ import '../utils/strong_text.dart';
 import '../utils/study_gloss.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
+import 'atlas_sheets.dart';
 import 'cinematic_icon.dart';
 import 'app_segmented_tabs.dart';
 import 'ui_primitives.dart';
@@ -625,6 +626,12 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
                                 )
                               else if (study.tokens.isNotEmpty)
                                 const _EmptyStudyHint(),
+                              AtlasVerseSection(
+                                bookIndex: widget.bookIndex,
+                                chapter: widget.chapter,
+                                verse: widget.verse,
+                                source: 'verse_study',
+                              ),
                               if (_selected == null &&
                                   study.crossRefs.isNotEmpty) ...[
                                 const SizedBox(height: 18),

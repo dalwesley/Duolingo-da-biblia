@@ -71,6 +71,40 @@ class JourneyStop {
   /// Nome com o número quando a jornada já passou do último lugar.
   String get label => beyondEnd ? '$name · $number' : name;
 
+  /// Capítulo onde o lugar acontece na Bíblia (sigla PT minúscula, como em
+  /// `BibleCanonicalGroups.abbrevs` e nas chaves de capítulos lidos). A jornada anda por passos; ler o capítulo acende ele
+  /// no mapa da aba Lidos — a ponte entre as duas, sem misturar as medidas.
+  ({String abbrev, int chapter}) get reading => _readings[placeIndex];
+
+  static const _readings = <({String abbrev, int chapter})>[
+    (abbrev: 'gn', chapter: 2), // Éden
+    (abbrev: 'gn', chapter: 11), // Ur (11.31)
+    (abbrev: 'gn', chapter: 12), // Harã (12.1-4)
+    (abbrev: 'gn', chapter: 12), // Siquém (12.6-7)
+    (abbrev: 'gn', chapter: 28), // Betel
+    (abbrev: 'gn', chapter: 13), // Hebrom (13.18)
+    (abbrev: 'gn', chapter: 21), // Berseba (21.33)
+    (abbrev: 'gn', chapter: 41), // Egito
+    (abbrev: 'êx', chapter: 14), // Mar Vermelho
+    (abbrev: 'êx', chapter: 20), // Sinai
+    (abbrev: 'js', chapter: 3), // Jordão
+    (abbrev: 'js', chapter: 6), // Jericó
+    (abbrev: '1sm', chapter: 1), // Siló
+    (abbrev: '1sm', chapter: 17), // Vale de Elá
+    (abbrev: '1rs', chapter: 18), // Carmelo
+    (abbrev: 'jn', chapter: 3), // Nínive
+    (abbrev: 'dn', chapter: 6), // Babilônia
+    (abbrev: 'mt', chapter: 2), // Belém
+    (abbrev: 'lc', chapter: 2), // Nazaré (2.39-52)
+    (abbrev: 'mt', chapter: 4), // Cafarnaum (4.13)
+    (abbrev: 'mc', chapter: 14), // Getsêmani
+    (abbrev: 'jo', chapter: 20), // Jerusalém (túmulo vazio)
+    (abbrev: 'at', chapter: 11), // Antioquia
+    (abbrev: 'at', chapter: 28), // Roma
+    (abbrev: 'ap', chapter: 1), // Patmos
+    (abbrev: 'ap', chapter: 21), // Nova Jerusalém
+  ];
+
   static (String, String) _place(AppLocalizations l, int i) => switch (i) {
     0 => (l.journeyPlaceEden, l.journeyLineEden),
     1 => (l.journeyPlaceUr, l.journeyLineUr),

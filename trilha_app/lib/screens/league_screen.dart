@@ -3062,16 +3062,23 @@ class _LeagueScreenState extends State<LeagueScreen>
   }
 }
 
-/// Chips do placar da Caravana: um por prêmio do fechamento do mês.
+/// Placar da Caravana: um trilho com os cinco prêmios do fechamento do mês,
+/// ícone sobre o nome, todos à vista (sem rolar nem cortar o último). Fundo
+/// sólido na cor do card: a arte não atravessa o texto. A pílula desliza
+/// até a escolhida e pega o tom do prêmio.
 class _AwardFilter extends StatelessWidget {
   final MonthAwardType selected;
   final ValueChanged<MonthAwardType> onChanged;
 
   const _AwardFilter({required this.selected, required this.onChanged});
 
+  static const double _height = 60;
+  static const double _inset = 4;
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final a = Appearance.of(context);
     final items = [
       (MonthAwardType.podium, l10n.caravanBoardSteps),
       (MonthAwardType.constante, l10n.caravanBoardDays),
@@ -3079,26 +3086,132 @@ class _AwardFilter extends StatelessWidget {
       (MonthAwardType.companheiro, l10n.caravanBoardCompanion),
       (MonthAwardType.desafiante, l10n.caravanBoardChallenge),
     ];
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      clipBehavior: Clip.none,
-      child: Row(
-        children: [
-          for (final (i, (type, label)) in items.indexed) ...[
-            if (i > 0) const SizedBox(width: AppSpace.sm),
-            CaravanFilterPill(
-              label: label,
-              glyph: monthAwardGlyph(type),
-              selected: type == selected,
-              accent: monthAwardAccent(type),
-              onTap: () {
-                if (type == selected) return;
-                ActHaptics.light();
-                onChanged(type);
-              },
-            ),
-          ],
-        ],
+    final index = items.indexWhere((e) => e.$1 == selected);
+    final tone = monthAwardAccent(selected);
+    return Container(
+      height: _height,
+      padding: const EdgeInsets.all(_inset),
+      decoration: BoxDecoration(
+        color: a.cardFill,
+        borderRadius: BorderRadius.circular(AppRadii.lg),
+        border: Border.all(color: a.cardBorder),
+      ),
+      child: LayoutBuilder(
+        builder: (context, c) {
+          final slot = c.maxWidth / items.length;
+          return Stack(
+            children: [
+              if (index >= 0)
+                AnimatedPositioned(
+                  duration: AppMotion.gentle,
+                  curve: AppMotion.settle,
+                  left: slot * index,
+                  top: 0,
+                  bottom: 0,
+                  width: slot,
+                  child: AnimatedContainer(
+                    duration: AppMotion.gentle,
+                    curve: AppMotion.settle,
+                    decoration: BoxDecoration(
+                      color: Color.lerp(a.cardFill, tone, 0.18),
+                      borderRadius: BorderRadius.circular(AppRadii.md),
+                      border: Border.all(color: tone, width: 1.5),
+                      boxShadow: [
+                        BoxShadow(
+                          color: Colors.black.withValues(alpha: 0.16),
+                          blurRadius: 8,
+                          offset: const Offset(0, 2),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              Row(
+                children: [
+                  for (final (type, label) in items)
+                    Expanded(
+                      child: _AwardTab(
+                        label: label,
+                        glyph: monthAwardGlyph(type),
+                        selected: type == selected,
+                        tone: monthAwardAccent(type),
+                        onTap: () {
+                          if (type == selected) return;
+                          ActHaptics.light();
+                          onChanged(type);
+                        },
+                      ),
+                    ),
+                ],
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _AwardTab extends StatelessWidget {
+  final String label;
+  final CinematicGlyph glyph;
+  final bool selected;
+  final Color tone;
+  final VoidCallback onTap;
+
+  const _AwardTab({
+    required this.label,
+    required this.glyph,
+    required this.selected,
+    required this.tone,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    // Ícone sempre no tom do prêmio (dá para achar sem ler); o nome fica
+    // forte só na escolhida.
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: label,
+      excludeSemantics: true,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 2),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              AnimatedOpacity(
+                duration: AppMotion.quick,
+                opacity: selected ? 1 : 0.72,
+                child: CinematicIcon(
+                  glyph: glyph,
+                  size: AppMetrics.iconSm,
+                  accent: tone,
+                  framed: false,
+                ),
+              ),
+              const SizedBox(height: 3),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: AnimatedDefaultTextStyle(
+                  duration: AppMotion.quick,
+                  style: AppTypography.label(
+                    size: 12,
+                    letterSpacing: 0.1,
+                    weight: selected ? FontWeight.w900 : FontWeight.w700,
+                    color: selected ? a.text : a.textSecondary,
+                  ),
+                  child: Text(label, maxLines: 1),
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -4932,7 +5045,7 @@ class _OnlineSheetRow extends StatelessWidget {
           child: Row(
             children: [
               rank > 0
-                  ? _RankMark(rank: rank)
+                  ? CaravanRankMark(rank: rank)
                   : const SizedBox(width: 28, height: 28),
               const SizedBox(width: 10),
               UserAvatar(
@@ -5039,7 +5152,7 @@ class _StandingRow extends StatelessWidget {
         Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            _RankMark(rank: rank),
+            CaravanRankMark(rank: rank),
             if (placesUpToday > 0)
               Semantics(
                 label: context.l10n.leagueDriftUp(placesUpToday),
@@ -5068,7 +5181,7 @@ class _StandingRow extends StatelessWidget {
           ],
         ),
         const SizedBox(width: 10),
-        _MarkedAvatar(
+        CaravanMarkedAvatar(
           crown: rank == 1,
           plus: entry.plus,
           child: UserAvatar(
@@ -5171,72 +5284,6 @@ class _StandingRow extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppRadii.md),
         child: row,
       ),
-    );
-  }
-}
-
-/// Avatar da Caravana com as marcas: coroa em cima para quem lidera o mês
-/// (a coroa é de liderança) e o selo + do Peregrino+ no canto, pequeno —
-/// mostra quem apoia sem pesar mais que a posição.
-class _MarkedAvatar extends StatelessWidget {
-  final Widget child;
-  final bool crown;
-  final bool plus;
-
-  const _MarkedAvatar({
-    required this.child,
-    this.crown = false,
-    this.plus = false,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    if (!crown && !plus) return child;
-    final a = Appearance.of(context);
-    return Stack(
-      clipBehavior: Clip.none,
-      alignment: Alignment.center,
-      children: [
-        child,
-        if (crown)
-          Positioned(
-            top: -13,
-            child: Transform.rotate(
-              angle: -0.18,
-              child: CinematicIcon(
-                glyph: CinematicGlyph.crown,
-                size: 18,
-                accent: AppColors.medalGold,
-                framed: false,
-              ),
-            ),
-          ),
-        if (plus)
-          Positioned(
-            right: -3,
-            bottom: -3,
-            child: Semantics(
-              label: context.l10n.pilgrimBadge,
-              child: Container(
-                width: 17,
-                height: 17,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: AppRoles.reward,
-                  border: Border.all(color: a.cardFill, width: 1.5),
-                ),
-                child: const Center(
-                  child: CinematicIcon(
-                    glyph: AppGlyphs.plus,
-                    size: 11,
-                    accent: AppColors.inkOnAccent,
-                    framed: false,
-                  ),
-                ),
-              ),
-            ),
-          ),
-      ],
     );
   }
 }
@@ -5370,66 +5417,6 @@ BoxDecoration? _youRowDecoration(bool isUser, AppearanceStyle a) {
     borderRadius: BorderRadius.circular(AppRadii.md),
     border: Border.all(color: a.selected.withValues(alpha: 0.4)),
   );
-}
-
-class _RankMark extends StatelessWidget {
-  final int rank;
-
-  const _RankMark({required this.rank});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final medal = switch (rank) {
-      1 => AppColors.medalGold,
-      2 => AppColors.medalSilver,
-      3 => AppColors.medalBronze,
-      _ => null,
-    };
-
-    if (medal == null) {
-      return SizedBox(
-        width: 28,
-        height: 28,
-        child: Center(
-          child: Text(
-            '$rank',
-            textAlign: TextAlign.center,
-            style: AppTypography.title(
-              size: rank >= 10 ? 12 : 14,
-              color: a.textFaint,
-            ),
-          ),
-        ),
-      );
-    }
-
-    return Container(
-      width: 28,
-      height: 28,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: medal,
-        boxShadow: [
-          BoxShadow(
-            color: medal.withValues(alpha: 0.38),
-            blurRadius: 8,
-            offset: const Offset(0, 2),
-          ),
-        ],
-      ),
-      child: Center(
-        child: Text(
-          '$rank',
-          style: AppTypography.title(
-            size: 14,
-            weight: FontWeight.w900,
-            color: AppColors.medalInk,
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 class _AvatarCluster extends StatelessWidget {

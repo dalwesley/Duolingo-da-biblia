@@ -21,7 +21,9 @@ import '../widgets/book_finished_sheet.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/cloud_mascot.dart';
+import '../widgets/atlas_sheets.dart';
 import '../widgets/bible_note_tag.dart';
+import '../widgets/bible_verse_context.dart';
 import '../widgets/bible_scene_hook.dart';
 import '../widgets/bible_passage_picker.dart';
 import '../widgets/cinematic_icon.dart';
@@ -32,8 +34,6 @@ import '../widgets/ui_primitives.dart';
 import '../widgets/tts_voice_settings.dart';
 import '../widgets/verse_compare_sheet.dart';
 import '../widgets/verse_study_sheet.dart';
-import '../services/bible_study_service.dart';
-import '../utils/strong_text.dart';
 import '../services/subscription_service.dart';
 import 'support_screen.dart';
 
@@ -833,72 +833,6 @@ class _ChapterPageState extends State<_ChapterPage> {
   List<String>? _wordsFor;
   int _words = 0;
 
-  /// Palavras ligadas ao original, por versículo (vazio = desligado ou
-  /// tradução que não é em português — a ligação usa glosses em PT).
-  Map<int, List<VerseWordLink>> _links = const {};
-  String? _linksFor;
-
-  void _syncStrongLinks(bool enabled) {
-    final want = enabled
-        ? '${widget.bookIndex}:${widget.chapter}:${_verses.length}'
-        : null;
-    if (want == _linksFor) return;
-    _linksFor = want;
-    if (want == null) {
-      if (_links.isNotEmpty) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted) setState(() => _links = const {});
-        });
-      }
-      return;
-    }
-    final verses = _verses;
-    unawaited(() async {
-      try {
-        final byVerse = await BibleStudyService.instance.chapterTokens(
-          widget.bookIndex,
-          widget.chapter,
-        );
-        final defs = await BibleStudyService.instance.definitionsFor({
-          for (final ts in byVerse.values)
-            for (final t in ts) t.strong,
-        });
-        final out = <int, List<VerseWordLink>>{};
-        for (var i = 0; i < verses.length; i++) {
-          // A few ms per verse on a slow phone: hand the frame back between
-          // verses, or opening a chapter froze the reader.
-          await Future<void>.delayed(Duration.zero);
-          if (!mounted || _linksFor != want) return;
-          final tokens = byVerse[i + 1];
-          if (tokens == null || tokens.isEmpty) continue;
-          final links = verseStudyLinks(verses[i], tokens, definitions: defs);
-          if (links.isNotEmpty) out[i + 1] = links;
-        }
-        if (!mounted || _linksFor != want) return;
-        setState(() => _links = out);
-      } catch (_) {
-        // Banco de estudo indisponível: lê sem marcas.
-      }
-    }());
-  }
-
-  void _studyWord(int verse, int tokenPos) {
-    ActHaptics.tap();
-    unawaited(
-      showVerseStudySheet(
-        context,
-        bookIndex: widget.bookIndex,
-        bookName: _book.name,
-        chapter: widget.chapter,
-        verse: verse,
-        text: _verses[verse - 1],
-        source: 'bible_word',
-        onOpenRef: widget.onOpenRef,
-        initialTokenPos: tokenPos,
-      ),
-    );
-  }
-
   /// Selinho no versículo: o postal da cena, "Você esteve aqui".
   void _openPostcard(Postcard card) {
     ActHaptics.tap();
@@ -940,7 +874,6 @@ class _ChapterPageState extends State<_ChapterPage> {
       _verseKeys[i],
       postcard?.card.slug,
       pin,
-      _links[number],
     );
     final hit = _blocks[i];
     if (hit != null && hit.$1 == sig) return hit.$2;
@@ -961,8 +894,6 @@ class _ChapterPageState extends State<_ChapterPage> {
           ? null
           : () => _openPostcard(postcard.card),
       onTap: () => _openVerse(number),
-      links: _links[number] ?? const [],
-      onWordTap: (pos) => _studyWord(number, pos),
     );
     _blocks[i] = (sig, block);
     return block;
@@ -972,15 +903,6 @@ class _ChapterPageState extends State<_ChapterPage> {
   Widget build(BuildContext context) {
     final reading = widget.reading;
     final verses = _verses;
-    final strongMarks = context.select((ProgressService p) {
-      if (!p.bibleStrongMarks) return false;
-      final id = BibleService.effectiveId(
-        p.settings.bibleTranslationId,
-        context.l10n.localeName,
-      );
-      return BibleService.byId(id).language == 'pt';
-    });
-    _syncStrongLinks(strongMarks);
     final translationId = context.select(
       (ProgressService p) => BibleService.effectiveId(
         p.settings.bibleTranslationId,
@@ -1234,10 +1156,6 @@ class _VerseBlock extends StatelessWidget {
   final VoidCallback? onPostcardTap;
   final VoidCallback onTap;
 
-  /// Palavras ligadas ao original (Strong): marcadas e tocáveis.
-  final List<VerseWordLink> links;
-  final ValueChanged<int>? onWordTap;
-
   const _VerseBlock({
     super.key,
     required this.number,
@@ -1253,8 +1171,6 @@ class _VerseBlock extends StatelessWidget {
     this.pin = false,
     this.onPostcardTap,
     required this.onTap,
-    this.links = const [],
-    this.onWordTap,
   });
 
   @override
@@ -1364,8 +1280,6 @@ class _VerseBlock extends StatelessWidget {
       pin: pin,
       onPostcardTap: onPostcardTap,
       range: range,
-      links: links,
-      onWordTap: onWordTap,
       marker: marker,
     );
   }
@@ -1433,9 +1347,9 @@ class _VerseIndex extends StatelessWidget {
   }
 }
 
-/// Texto do versículo. Guarda os reconhecedores de toque das palavras
-/// ligadas ao original (precisam ser descartados).
-class _VerseText extends StatefulWidget {
+/// Texto do versículo: limpo, sem marcas de palavra. Original, Atlas e o
+/// resto moram no toque do versículo.
+class _VerseText extends StatelessWidget {
   final int number;
   final String text;
   final BibleReadingStyle reading;
@@ -1444,8 +1358,6 @@ class _VerseText extends StatefulWidget {
   final bool pin;
   final VoidCallback? onPostcardTap;
   final ({int start, int end})? range;
-  final List<VerseWordLink> links;
-  final ValueChanged<int>? onWordTap;
   final Color? marker;
 
   const _VerseText({
@@ -1457,92 +1369,28 @@ class _VerseText extends StatefulWidget {
     required this.pin,
     required this.onPostcardTap,
     required this.range,
-    required this.links,
-    required this.onWordTap,
     required this.marker,
   });
 
   @override
-  State<_VerseText> createState() => _VerseTextState();
-}
-
-class _VerseTextState extends State<_VerseText> {
-  final _taps = <TapGestureRecognizer>[];
-
-  void _clearTaps() {
-    for (final r in _taps) {
-      r.dispose();
-    }
-    _taps.clear();
-  }
-
-  @override
-  void dispose() {
-    _clearTaps();
-    super.dispose();
-  }
-
-  /// Texto com as palavras do original marcadas: texto na tinta normal,
-  /// só um sublinhado cheio na tinta de link do papel. Toque abre o Original já nessa palavra.
-  List<InlineSpan> _linked(TextStyle base) {
-    final reading = widget.reading;
-    final text = widget.text;
-    final tap = widget.onWordTap!;
-    // Traço cheio na cor de link: o de 50% sumia no papel escuro.
-    final marked = base.copyWith(
-      decoration: TextDecoration.underline,
-      decorationColor: reading.linkInk,
-      decorationThickness: 2,
-    );
-    final out = <InlineSpan>[];
-    var cursor = 0;
-    for (final l in widget.links) {
-      if (l.start < cursor || l.end > text.length) continue;
-      if (l.start > cursor) {
-        out.add(TextSpan(text: text.substring(cursor, l.start), style: base));
-      }
-      final r = TapGestureRecognizer()..onTap = () => tap(l.tokenPos);
-      _taps.add(r);
-      out.add(
-        TextSpan(
-          text: text.substring(l.start, l.end),
-          style: marked,
-          recognizer: r,
-        ),
-      );
-      cursor = l.end;
-    }
-    if (cursor < text.length) {
-      out.add(TextSpan(text: text.substring(cursor), style: base));
-    }
-    return out;
-  }
-
-  @override
   Widget build(BuildContext context) {
-    _clearTaps();
-    final reading = widget.reading;
-    final text = widget.text;
-    final postcard = widget.postcard;
-    // O postal marca na margem (ver _VerseBlock): o sublinhado é só do Strong.
+    final postcard = this.postcard;
+    // O postal marca na margem (ver _VerseBlock).
     // [marker] é o marca-texto: pinta a linha do texto, não um card.
-    final base = reading.verseStyle.copyWith(backgroundColor: widget.marker);
-    final r = widget.range;
+    final base = reading.verseStyle.copyWith(backgroundColor: marker);
+    final r = range;
     final valid = r != null && r.start >= 0 && r.end <= text.length;
-    // Lendo em voz alta, a marca da palavra falada manda.
-    final linked =
-        !valid && widget.links.isNotEmpty && widget.onWordTap != null;
     return Text.rich(
       TextSpan(
         children: [
-          if (widget.pin && postcard != null)
+          if (pin && postcard != null)
             WidgetSpan(
               alignment: PlaceholderAlignment.middle,
               child: Semantics(
                 button: true,
                 label: context.l10n.postcardYouWereHere,
                 child: GestureDetector(
-                  onTap: widget.onPostcardTap,
+                  onTap: onPostcardTap,
                   child: Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: Transform.rotate(
@@ -1556,14 +1404,12 @@ class _VerseTextState extends State<_VerseText> {
           WidgetSpan(
             alignment: PlaceholderAlignment.middle,
             child: _VerseIndex(
-              number: widget.number,
+              number: number,
               reading: reading,
-              speaking: widget.speaking,
+              speaking: speaking,
             ),
           ),
-          if (linked)
-            ..._linked(base)
-          else if (!valid)
+          if (!valid)
             TextSpan(text: text, style: base)
           else ...[
             TextSpan(text: text.substring(0, r.start), style: base),
@@ -1901,6 +1747,62 @@ class _ListenSpeed extends StatelessWidget {
 // ── Sheets ──────────────────────────────────────────────────────────────
 
 /// Painel no papel da leitura — a tinta clara some sobre o AppSheetPanel.
+/// Folha de papel alta (DraggableScrollableSheet): o papel ocupa a altura
+/// toda e o conteúdo rola com o arraste da folha.
+Widget _paperScrollSheet(
+  BibleReadingStyle reading,
+  ScrollController scroll,
+  Widget child, {
+  Color? wash,
+}) {
+  // [wash]: luz da cor do gênero descendo do topo do papel.
+  return DecoratedBox(
+    decoration: BoxDecoration(
+      color: reading.page,
+      gradient: wash == null
+          ? null
+          : LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              stops: const [0, 0.32],
+              colors: [
+                Color.alphaBlend(
+                  wash.withValues(alpha: reading.isDay ? 0.16 : 0.12),
+                  reading.page,
+                ),
+                reading.page,
+              ],
+            ),
+      borderRadius: const BorderRadius.vertical(
+        top: Radius.circular(AppRadii.sheet),
+      ),
+    ),
+    child: SafeArea(
+      top: false,
+      child: SingleChildScrollView(
+        controller: scroll,
+        padding: const EdgeInsets.fromLTRB(
+          AppSpace.screen,
+          AppSpace.sm,
+          AppSpace.screen,
+          AppSpace.xl,
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Padding(
+              padding: EdgeInsets.only(bottom: AppSpace.lg),
+              child: Center(child: SheetGrabber()),
+            ),
+            child,
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
 Widget _paperSheet(BibleReadingStyle reading, Widget child) {
   return DecoratedBox(
     decoration: BoxDecoration(
@@ -1951,98 +1853,88 @@ Future<void> _showVerseActions(
   var saved = progress.isVerseBookmarked(book.abbrev, chapter, verse);
   final note = progress.verseNote(book.abbrev, chapter, verse);
   var openNote = false;
+  // Seções do contexto (fichas de "Vá mais fundo" rolam até elas) e quanto
+  // há em cada uma, quando carregar.
+  final originalKey = GlobalKey();
+  final atlasKey = GlobalKey();
+  final refsKey = GlobalKey();
+  ({int entities, int refs})? found;
 
-  Widget action({
-    required CinematicGlyph glyph,
-    required String label,
-    String? detail,
-    Color? accent,
-    required VoidCallback onTap,
-  }) {
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(AppRadii.md),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 4),
-          child: Row(
-            children: [
-              CinematicIcon(
-                glyph: glyph,
-                size: AppMetrics.leadingIcon,
-                accent: accent ?? reading.inkMuted,
-              ),
-              const SizedBox(width: AppSpace.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      label,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.title(size: 14, color: reading.ink),
-                    ),
-                    if (detail != null)
-                      Text(
-                        detail,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: reading.metaStyle,
-                      ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
+  // Original do versículo inteiro, ou já numa palavra ([tokenPos]).
+  void openStudy(BuildContext ctx, int? tokenPos) {
+    Navigator.pop(ctx);
+    showVerseStudySheet(
+      context,
+      bookIndex: bookIndex,
+      bookName: book.name,
+      chapter: chapter,
+      verse: verse,
+      text: text,
+      source: tokenPos == null ? 'bible' : 'bible_word',
+      onOpenRef: onOpenRef,
+      initialTokenPos: tokenPos,
     );
   }
 
   await showAppSheet<void>(
     context,
     builder: (ctx) => StatefulBuilder(
-      builder: (ctx, setSheetState) => _paperSheet(
-        reading,
-        Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            SectionLabel(citation, color: reading.verseNumber),
-            const SizedBox(height: AppSpace.sm),
-            Text(
-              text,
-              maxLines: 4,
-              overflow: TextOverflow.ellipsis,
-              style: AppTypography.verse(
-                size: 18,
-                height: 1.4,
-                weight: FontWeight.w500,
-                color: reading.ink,
-              ),
-            ),
-            if (note != null) ...[
-              const SizedBox(height: AppSpace.md),
-              _NoteCard(
+      // Folha alta e arrastável: ações no topo, contexto do versículo
+      // (Atlas, original, referências) rolando embaixo.
+      builder: (ctx, setSheetState) => DraggableScrollableSheet(
+        expand: false,
+        initialChildSize: 0.78,
+        minChildSize: 0.4,
+        maxChildSize: 0.95,
+        builder: (ctx, scroll) => _paperScrollSheet(
+          reading,
+          scroll,
+          wash: verseTone(bookIndex),
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              // Gênero do livro na sua cor, citação, mapa (some sem lugar)
+              // e o versículo como citação destacada.
+              VerseSheetHero(
                 reading: reading,
-                note: note,
-                onTap: () {
-                  openNote = true;
-                  Navigator.pop(ctx);
-                },
+                bookIndex: bookIndex,
+                citation: citation,
+                text: text,
+                middle: BibleVerseMap(
+                  reading: reading,
+                  bookIndex: bookIndex,
+                  chapter: chapter,
+                  verse: verse,
+                ),
               ),
-            ],
-            const SizedBox(height: AppSpace.lg),
-            Row(
-              children: [
-                for (final q in [
-                  (
+              if (note != null) ...[
+                const SizedBox(height: AppSpace.lg),
+                _NoteCard(
+                  reading: reading,
+                  note: note,
+                  onTap: () {
+                    openNote = true;
+                    Navigator.pop(ctx);
+                  },
+                ),
+              ],
+              const SizedBox(height: AppSpace.xl),
+              // Três grupos de três fichas, como as arenas do Desafio.
+              VerseActionGroup(
+                reading: reading,
+                title: context.l10n.bibleVerseKeepTitle,
+                body: context.l10n.bibleVerseKeepBody,
+                tiles: [
+                  VerseActionTile(
                     glyph: CinematicGlyph.bookmark,
+                    hue: AppColors.coral,
                     label: saved
                         ? context.l10n.bibleVerseSaved
                         : context.l10n.bibleVerseSave,
+                    detail: saved
+                        ? context.l10n.bibleVerseSavedDetail
+                        : context.l10n.bibleVerseSaveDetail,
                     lit: saved,
                     onTap: () async {
                       final added = await progress.toggleBibleBookmark(
@@ -2054,22 +1946,26 @@ Future<void> _showVerseActions(
                       if (ctx.mounted) setSheetState(() => saved = added);
                     },
                   ),
-                  (
+                  VerseActionTile(
                     glyph: CinematicGlyph.pencil,
+                    hue: note?.tag?.color ?? AppColors.orchid,
                     label: note != null
                         ? context.l10n.bibleVerseNoted
                         : context.l10n.bibleVerseNote,
+                    detail: note != null
+                        ? context.l10n.bibleVerseNotedDetail
+                        : context.l10n.bibleVerseNoteDetail,
                     lit: note != null,
                     onTap: () {
-                      ActHaptics.tap();
                       openNote = true;
                       Navigator.pop(ctx);
                     },
                   ),
-                  (
+                  VerseActionTile(
                     glyph: CinematicGlyph.copy,
+                    hue: AppColors.sky,
                     label: context.l10n.bibleVerseCopy,
-                    lit: false,
+                    detail: context.l10n.bibleVerseCopyDetail,
                     onTap: () async {
                       await Clipboard.setData(
                         ClipboardData(text: '“$text” — $citation'),
@@ -2085,10 +1981,46 @@ Future<void> _showVerseActions(
                       }
                     },
                   ),
-                  (
+                ],
+              ),
+              const SizedBox(height: AppSpace.md),
+              VerseActionGroup(
+                reading: reading,
+                title: context.l10n.bibleVerseVoiceTitle,
+                body: context.l10n.bibleVerseVoiceBody,
+                tiles: [
+                  VerseActionTile(
+                    glyph: CinematicGlyph.echo,
+                    hue: AppColors.ice,
+                    label: context.l10n.bibleVerseListenShort,
+                    detail: context.l10n.bibleVerseListenDetail,
+                    onTap: () {
+                      Navigator.pop(ctx);
+                      onListenFrom();
+                    },
+                  ),
+                  VerseActionTile(
+                    glyph: CinematicGlyph.book,
+                    hue: AppColors.sprout,
+                    label: context.l10n.bibleVerseCompareShort,
+                    detail: context.l10n.bibleVerseCompareShortDetail,
+                    onTap: () {
+                      Navigator.pop(ctx);
+                      showVerseCompareSheet(
+                        context,
+                        bookIndex: bookIndex,
+                        bookName: book.name,
+                        chapter: chapter,
+                        verse: verse,
+                        onOpenRef: onOpenRef,
+                      );
+                    },
+                  ),
+                  VerseActionTile(
                     glyph: CinematicGlyph.share,
+                    hue: AppColors.cedar,
                     label: context.l10n.commonShare,
-                    lit: false,
+                    detail: context.l10n.bibleVerseShareDetail,
                     onTap: () async {
                       Navigator.pop(ctx);
                       await showShareVerseSheet(
@@ -2101,120 +2033,90 @@ Future<void> _showVerseActions(
                       );
                     },
                   ),
-                ]) ...[
-                  if (q.glyph != CinematicGlyph.bookmark)
-                    const SizedBox(width: AppSpace.sm),
-                  Expanded(
-                    child: Material(
-                      color: Colors.transparent,
-                      child: InkWell(
-                        onTap: q.onTap,
-                        borderRadius: BorderRadius.circular(AppRadii.md),
-                        child: Ink(
-                          padding: const EdgeInsets.symmetric(
-                            vertical: 12,
-                            horizontal: 4,
-                          ),
-                          decoration: BoxDecoration(
-                            color: q.lit
-                                ? reading.highlightFill
-                                : reading.chipFill.withValues(alpha: 0.7),
-                            borderRadius: BorderRadius.circular(AppRadii.md),
-                            border: Border.all(
-                              color: q.lit
-                                  ? reading.highlightBorder
-                                  : reading.pageBorder,
-                            ),
-                          ),
-                          child: Column(
-                            children: [
-                              CinematicIcon(
-                                glyph: q.glyph,
-                                size: AppMetrics.iconLg,
-                                accent: reading.ink,
-                                framed: false,
-                              ),
-                              const SizedBox(height: 6),
-                              // Quatro lado a lado: o rótulo encolhe, não quebra.
-                              FittedBox(
-                                fit: BoxFit.scaleDown,
-                                child: Text(
-                                  q.label,
-                                  maxLines: 1,
-                                  style: AppTypography.label(
-                                    size: 12,
-                                    color: reading.ink,
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
+                ],
+              ),
+              const SizedBox(height: AppSpace.xl),
+              // Índice do que vem embaixo: cada ficha rola até a sua seção
+              // e conta o que há nela (some o toque quando não há nada).
+              VerseActionGroup(
+                reading: reading,
+                title: context.l10n.bibleVerseDeepTitle,
+                body: context.l10n.bibleVerseDeepBody,
+                tiles: [
+                  VerseActionTile(
+                    glyph: CinematicGlyph.scroll,
+                    hue: AppColors.primary,
+                    label: context.l10n.bibleVerseOriginal,
+                    detail: context.l10n.bibleVerseOriginalDetail,
+                    onTap: () => _revealSection(originalKey),
+                  ),
+                  VerseActionTile(
+                    glyph: CinematicGlyph.compass,
+                    hue: AppColors.ember,
+                    label: context.l10n.atlasVerseSection,
+                    detail: found == null
+                        ? context.l10n.bibleVersePeopleDetail
+                        : context.l10n.bibleVersePeopleCount(found!.entities),
+                    enabled: found == null || found!.entities > 0,
+                    onTap: () => _revealSection(atlasKey),
+                  ),
+                  VerseActionTile(
+                    glyph: CinematicGlyph.link,
+                    hue: AppRoles.navBible,
+                    label: context.l10n.bibleVerseRefsShort,
+                    detail: found == null
+                        ? context.l10n.bibleVerseRefsDetail
+                        : context.l10n.bibleVerseRefsCount(found!.refs),
+                    enabled: found == null || found!.refs > 0,
+                    onTap: () => _revealSection(refsKey),
                   ),
                 ],
+              ),
+              const SizedBox(height: AppSpace.xl),
+              if (scene case final hook?) ...[
+                BibleSceneHookCard(
+                  reading: reading,
+                  scene: hook,
+                  onOpen: (slug) {
+                    Navigator.pop(ctx);
+                    if (context.mounted) {
+                      Navigator.of(
+                        context,
+                      ).pushNamed('/lesson', arguments: slug);
+                    }
+                  },
+                ),
+                const SizedBox(height: AppSpace.xl),
               ],
-            ),
-            const SizedBox(height: AppSpace.md),
-            if (scene case final hook?)
-              BibleSceneHookCard(
+              BibleVerseContext(
                 reading: reading,
-                scene: hook,
-                onOpen: (slug) {
+                bookIndex: bookIndex,
+                chapter: chapter,
+                verse: verse,
+                text: text,
+                onEntity: (entity) {
                   Navigator.pop(ctx);
-                  if (context.mounted) {
-                    Navigator.of(context).pushNamed('/lesson', arguments: slug);
+                  showAtlasEntitySheet(context, entity, source: 'bible_verse');
+                },
+                onWord: (pos) => openStudy(ctx, pos),
+                onAllOriginal: () => openStudy(ctx, null),
+                onOpenRef: (b, c, v) {
+                  Navigator.pop(ctx);
+                  onOpenRef(b, c, v);
+                },
+                originalKey: originalKey,
+                atlasKey: atlasKey,
+                refsKey: refsKey,
+                onFound: (entities, refs) {
+                  if (ctx.mounted) {
+                    setSheetState(
+                      () => found = (entities: entities, refs: refs),
+                    );
                   }
                 },
               ),
-            action(
-              glyph: CinematicGlyph.echo,
-              label: context.l10n.bibleVerseListenFromHere,
-              detail: context.l10n.bibleVerseListenFromHereDetail,
-              accent: reading.verseNumber,
-              onTap: () {
-                Navigator.pop(ctx);
-                onListenFrom();
-              },
-            ),
-            action(
-              glyph: CinematicGlyph.book,
-              label: context.l10n.bibleVerseCompare,
-              detail: context.l10n.bibleVerseCompareDetail,
-              accent: reading.verseNumber,
-              onTap: () {
-                Navigator.pop(ctx);
-                showVerseCompareSheet(
-                  context,
-                  bookIndex: bookIndex,
-                  bookName: book.name,
-                  chapter: chapter,
-                  verse: verse,
-                  onOpenRef: onOpenRef,
-                );
-              },
-            ),
-            action(
-              glyph: CinematicGlyph.scroll,
-              label: context.l10n.bibleVerseStudy,
-              detail: context.l10n.bibleVerseStudyDetail,
-              accent: reading.verseNumber,
-              onTap: () {
-                Navigator.pop(ctx);
-                showVerseStudySheet(
-                  context,
-                  bookIndex: bookIndex,
-                  bookName: book.name,
-                  chapter: chapter,
-                  verse: verse,
-                  text: text,
-                  source: 'bible',
-                  onOpenRef: onOpenRef,
-                );
-              },
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     ),
@@ -2230,6 +2132,18 @@ Future<void> _showVerseActions(
       text: text,
     );
   }
+}
+
+/// Rola a folha até a seção de [key] (no topo, com um respiro).
+void _revealSection(GlobalKey key) {
+  final target = key.currentContext;
+  if (target == null) return;
+  Scrollable.ensureVisible(
+    target,
+    duration: const Duration(milliseconds: 420),
+    curve: AppMotion.enter,
+    alignment: 0.02,
+  );
 }
 
 /// Último tema escolhido — a próxima anotação já nasce nele.
@@ -2485,7 +2399,11 @@ class _NoteCard extends StatelessWidget {
         child: Ink(
           padding: const EdgeInsets.all(AppSpace.md),
           decoration: BoxDecoration(
-            color: color.withValues(alpha: reading.isDay ? 0.12 : 0.2),
+            // Mesma superfície dos grupos da folha; o tema fica no fio.
+            color: Color.alphaBlend(
+              color.withValues(alpha: 0.08),
+              verseSheetSurface(reading),
+            ),
             borderRadius: BorderRadius.circular(AppRadii.md),
             border: Border(left: BorderSide(color: color, width: 3)),
           ),
@@ -2613,51 +2531,6 @@ Future<void> _showReadingSettings(BuildContext context) {
                       ],
                     ],
                   ),
-                  // Marcas do Strong: a ligação usa glosses em português.
-                  if (active.language == 'pt') ...[
-                    const SizedBox(height: AppSpace.xl),
-                    Row(
-                      children: [
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              SectionLabel(
-                                context.l10n.bibleReaderStrongMarks,
-                                color: a.sectionLabel,
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                context.l10n.bibleReaderStrongMarksBody,
-                                style: AppTypography.body(
-                                  size: 12,
-                                  height: 1.35,
-                                  color: a.textFaint,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const SizedBox(width: AppSpace.md),
-                        Switch.adaptive(
-                          value: progress.bibleStrongMarks,
-                          onChanged: (v) {
-                            ActHaptics.tap();
-                            unawaited(progress.setBibleStrongMarks(v));
-                          },
-                          activeThumbColor: AppRoles.selected,
-                          activeTrackColor: AppRoles.success,
-                          inactiveThumbColor: a.textSecondary,
-                          inactiveTrackColor: a.insetFill,
-                          trackOutlineColor: WidgetStateProperty.resolveWith(
-                            (states) => states.contains(WidgetState.selected)
-                                ? AppRoles.success
-                                : a.cardBorder,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ],
                   const SizedBox(height: AppSpace.xl),
                   SectionLabel(
                     context.l10n.bibleReaderVersion,

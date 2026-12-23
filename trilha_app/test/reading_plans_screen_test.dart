@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:trilha_app/data/chapter_art.dart';
 import 'package:trilha_app/models/bible_reading_plan.dart';
 import 'package:trilha_app/screens/reading_plans_screen.dart';
+import 'package:trilha_app/widgets/bible_map.dart';
 import 'package:trilha_app/services/bible_service.dart';
 import 'package:trilha_app/services/progress_service.dart';
 import 'package:trilha_app/services/subscription_service.dart';
@@ -124,15 +125,8 @@ void main() {
     expect(find.text('SEU PORQUÊ'), findsNothing);
     expect(tester.takeException(), isNull);
 
-    await tester.scrollUntilVisible(
-      find.text('Sua Bíblia'),
-      300,
-      scrollable: find.byType(Scrollable).first,
-    );
-    expect(
-      find.textContaining('Faltam 3 capítulos para terminar'),
-      findsOneWidget,
-    );
+    // O mapa mora na aba Lidos, não no plano.
+    expect(find.text('Sua Bíblia'), findsNothing);
     // Plano em andamento: sem troca de porquê aqui (encerra para trocar).
     expect(find.text('Ler por outro porquê'), findsNothing);
     expect(tester.takeException(), isNull);
@@ -247,5 +241,31 @@ void main() {
       await pump(tester, withReading(), child: hero());
       expect(find.text('FALLBACK'), findsOneWidget);
     });
+  });
+
+  testWidgets('Lidos pane shows count and next milestone', (tester) async {
+    tester.view.physicalSize = const Size(390, 844) * 3;
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final books = (await tester.runAsync(() => BibleService.instance.books()))!;
+    await tester.pumpWidget(
+      ChangeNotifierProvider<ProgressService>.value(
+        value: withReading(),
+        child: l10nApp(
+          Scaffold(
+            body: SingleChildScrollView(child: BibleMapPane(books: books)),
+          ),
+        ),
+      ),
+    );
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Sua Bíblia'), findsOneWidget);
+    expect(find.text('Leia um capítulo e ele acende aqui.'), findsNothing);
+    expect(find.textContaining('de 1189 capítulos lidos'), findsOneWidget);
+    expect(
+      find.textContaining('Faltam 3 capítulos para terminar'),
+      findsOneWidget,
+    );
+    expect(tester.takeException(), isNull);
   });
 }

@@ -1,52 +1,46 @@
 import 'dart:async';
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../cinematic/cinematic_resolver.dart';
-import '../data/trail_repository.dart';
 import '../models/trail.dart';
 import '../l10n/app_language.dart';
 import '../models/user_intent.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
 import '../services/league_service.dart';
-import '../services/notification_service.dart';
 import '../services/progress_service.dart';
 import '../services/sound_service.dart';
 import '../services/tilt_parallax.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
-import '../utils/trail_visuals.dart';
 import '../widgets/act_feel.dart';
-import '../widgets/cinematic_backdrop.dart';
 import '../widgets/brand_trail.dart';
-import '../widgets/cinematic_icon.dart';
 import '../widgets/genesis_hero.dart';
 import '../widgets/exercise_feedback_dialog.dart';
 import '../widgets/exercise_panel.dart';
 import '../widgets/genesis_hold.dart';
-import '../widgets/hero_card_atmosphere.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/cloud_mascot.dart';
-import '../widgets/anan_speech.dart';
 import '../widgets/ui_primitives.dart';
 import 'login_screen.dart';
 import 'main_shell.dart';
-import '../utils/app_glyphs.dart';
 
-/// Onboarding STWAY: da dor à primeira cena.
+/// Onboarding STWAY: da dor à primeira cena, em três telas.
 ///
-/// Abre com o prólogo (Gênesis 1:1–3, a luz). Depois:
-/// 1. Espelho da dor: a pessoa marca o que já aconteceu com ela.
-/// 2. Virada da culpa: o Anan diz que não é falta de fé e o que muda aqui
-///    para a dor marcada.
-/// 3. Demonstração: uma pergunta de verdade no palco (Gênesis 1:1).
-/// 4. Seu caminho: trilha de entrada pela dor, uma cena por dia, horário
-///    do lembrete e 7 dias para firmar (segurar).
+/// 1. Prólogo (Gênesis 1:1–3): passa sozinho, sem toque nem botão, e
+///    termina no Anan se apresentando; segue direto para a dor. "Já tenho
+///    conta" fica no topo, pequeno (antes era o único botão por 15–20 s e
+///    muita gente nova entrava por ele).
+/// 2. Espelho da dor: a pessoa marca onde está hoje.
+/// 3. Virada + demonstração na mesma tela: o título da virada e a linha do
+///    que muda aqui no topo, uma pergunta de verdade do palco embaixo. O
+///    acerto abre a 1ª cena ("Começar minha 1ª cena").
 ///
-/// Ao firmar, a Home abre a 1ª cena sozinha. Permissão de lembrete, conta
-/// e Peregrino+ ficam para depois da 1ª cena (celebração e Home).
+/// "Pular" vai direto à 1ª cena. Horário do lembrete, permissão de
+/// notificação ("Seu caminho"), conta e Peregrino+ ficam para depois da
+/// 1ª cena (celebração e Home).
 class OnboardingScreen extends StatefulWidget {
   /// Acabou de entrar pelo login e a conta ainda não passou pela
   /// introdução (conta nova via "Já tenho conta", ou conta criada que saiu
@@ -60,7 +54,7 @@ class OnboardingScreen extends StatefulWidget {
   State<OnboardingScreen> createState() => _OnboardingScreenState();
 }
 
-enum _Beat { origin, pain, turn, demo, path }
+enum _Beat { origin, pain, demo }
 
 /// A dor que pesa mais hoje. Cada uma é a porta de uma trilha de entrada
 /// (o motivo): uma escolha só.
@@ -177,22 +171,18 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   bool _transitioning = false;
   bool _landed = false;
 
-  /// O prólogo acendeu (a pessoa segurou até a luz): o botão aparece.
-  bool _originLit = false;
-
-  /// Pulou ("Pular") direto para o caminho, com os padrões.
+  /// Pulou ("Pular") direto para a 1ª cena, com os padrões.
   bool _skipped = false;
+
+  /// O prólogo terminou (a fala do Anan está na tela): o botão de seguir
+  /// aparece no rodapé. A pessoa lê no tempo dela.
+  bool _originSpoken = false;
 
   // Escolhas do onboarding (salvas em _finish).
   _Pain? _pain;
   bool _demoSolved = false;
   int _demoMisses = 0;
-  int _reminderHour = 20;
-  bool _hourTouched = false;
   final _startedAt = DateTime.now();
-
-  /// Mesmos horários da folha de lembrete da Home.
-  static const reminderHours = [7, 12, 20];
 
   /// Primeira meta curta, para ser cumprida.
   static const streakGoal = 7;
@@ -216,9 +206,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
       : (_pain ?? _Pain.stops).intent;
 
   static Duration _durationFor(_Beat beat) => switch (beat) {
-    _Beat.origin => const Duration(milliseconds: 6500),
-    // A virada tem três tempos: riscar a frase, a virada, o Anan.
-    _Beat.turn => const Duration(milliseconds: 4200),
+    _Beat.origin => const Duration(milliseconds: 3000),
     _ => const Duration(milliseconds: 1280),
   };
 
@@ -232,25 +220,12 @@ class _OnboardingScreenState extends State<OnboardingScreen>
       lit: 0.18,
       stars: 0.9,
     ),
-    _Beat.turn => TrailShot.rest.copyWith(
-      exposure: 0.95,
-      glow: 1,
-      lit: 0.3,
-      stars: 0.85,
-    ),
     _Beat.demo => TrailShot.rest.copyWith(
       exposure: 1,
-      glow: 0.7,
+      glow: 0.8,
       lit: 0.62,
       lamps: 1,
       stars: 0.8,
-    ),
-    _Beat.path => TrailShot.rest.copyWith(
-      exposure: 1,
-      glow: 1,
-      lit: 1,
-      lamps: 1,
-      stars: 0.75,
     ),
   };
 
@@ -279,14 +254,6 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         'misses': _demoMisses,
       }),
     );
-  }
-
-  void _pickHour(int hour) {
-    _hourTouched = true;
-    if (hour == _reminderHour) return;
-    ActHaptics.tap();
-    setState(() => _reminderHour = hour);
-    _logChoice('reminder_hour', hour);
   }
 
   void _openLogin() {
@@ -340,11 +307,6 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     _keepIntent =
         progress.lastMissionSlug != null || progress.trailChosenAt.isNotEmpty;
     _savedIntent = progress.settings.intent;
-    // Quem já escolheu um horário (rever introdução) mantém o dele.
-    if (progress.notificationsPrompted &&
-        reminderHours.contains(progress.settings.reminderHour)) {
-      _reminderHour = progress.settings.reminderHour;
-    }
 
     // Já está no cache da splash; o fundo repinta a cada quadro.
     BrandTrail.ensureLoaded().then((_) {}, onError: (_) {});
@@ -415,12 +377,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     await _cutTo(_index + 1);
   }
 
-  /// "Pular": o caminho, com os padrões.
-  void _skipToPath() {
+  /// "Pular": direto à 1ª cena, com os padrões (a dor marcada, se houver;
+  /// senão a trilha do hábito).
+  void _skip() {
     if (_finishing || _transitioning) return;
     _skipped = true;
     _logChoice('skip', _beat.name);
-    unawaited(_cutTo(_Beat.path.index));
+    unawaited(_finish());
   }
 
   Future<void> _cutTo(int index) async {
@@ -464,7 +427,6 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         'demo_solved': _demoSolved ? 1 : 0,
         'demo_misses': _demoMisses,
         'streak_goal': streakGoal,
-        'reminder_hour': _reminderHour,
         'intent': _intent.name,
         'seconds': DateTime.now().difference(_startedAt).inSeconds,
       }),
@@ -477,30 +439,15 @@ class _OnboardingScreenState extends State<OnboardingScreen>
       final backend = context.read<BackendService>();
       final league = context.read<LeagueService>();
       await progress.updateSettings(
-        progress.settings.copyWith(
-          streakGoal: streakGoal,
-          // Quem pulou sem ver a hora não escolheu: a folha do lembrete
-          // sugere pelo período em que a pessoa caminhou.
-          reminderHour: _skipped && !_hourTouched ? null : _reminderHour,
-          intent: _intent,
-        ),
+        progress.settings.copyWith(streakGoal: streakGoal, intent: _intent),
       );
-      // Firmou com hora escolhida → pede a notificação do sistema já aqui.
-      // Quem sai antes da 1ª cena nunca via a folha da celebração e ficava
-      // sem lembrete nem push. Recusou ou não deu para saber: a folha da
-      // 1ª cena pergunta de novo, com o porquê.
-      if (!_skipped && !progress.notificationsPrompted) {
-        final granted = await NotificationService.instance.requestOsPermission(
-          source: 'onboarding',
-        );
-        if (granted == true) {
-          await progress.markNotificationsPrompted(enabled: true);
-          await NotificationService.instance.syncFromProgress(progress);
-        }
-      }
+      // Horário e permissão de notificação vêm depois da 1ª cena ("Seu
+      // caminho", na celebração), com o porquê: pedir antes de a pessoa
+      // ver valor custava a entrada.
       await progress.setHasSeenOnboarding(true);
-      // Firmou → Home abre a 1ª cena sozinha (time-to-value).
-      progress.requestOpenFirstScene();
+      // Home abre a 1ª cena sozinha (time-to-value). Quem acertou a
+      // demonstração já viu um palco: a cena pula o guia de entrada.
+      progress.requestOpenFirstScene(afterDemo: _demoSolved);
       await backend.saveNow(progress, LeagueService.weekKey(), league: league);
 
       if (!mounted) return;
@@ -529,13 +476,6 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     }
   }
 
-  String _ctaLabel(AppLocalizations l10n) => switch (_beat) {
-    _Beat.origin => l10n.commonStart,
-    _Beat.turn => l10n.onboardingTurnCta,
-    _Beat.pain || _Beat.demo => l10n.commonContinue,
-    _Beat.path => l10n.onboardingPathCommit,
-  };
-
   /// A dor pede ao menos uma marcada; a demonstração, a resposta certa.
   bool get _canAdvance => switch (_beat) {
     _Beat.pain => _pain != null,
@@ -543,12 +483,17 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     _ => true,
   };
 
-  bool get _showSkip => _beat != _Beat.path && !_finishing;
+  /// No prólogo, quem não tem conta vê "Já tenho conta" no topo (no
+  /// lugar de "Pular"); com conta (rever introdução), "Pular".
+  bool get _topIsLogin =>
+      _beat == _Beat.origin && !context.read<BackendService>().isSignedIn;
 
-  double get _skipOpacity {
-    if (!_showSkip) return 0;
+  /// No prólogo o link do topo chega depois do texto das trevas, para não
+  /// disputar a abertura.
+  double get _topOpacity {
+    if (_finishing) return 0;
     if (_beat != _Beat.origin) return 1;
-    return ((_scene.value - 0.42) / 0.22).clamp(0.0, 1.0);
+    return ((_scene.value - 0.55) / 0.3).clamp(0.0, 1.0);
   }
 
   @override
@@ -590,13 +535,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                 fit: StackFit.expand,
                 children: [...previous, ?current],
               ),
-              child:
-                  _pain != null && (_beat == _Beat.pain || _beat == _Beat.turn)
-                  ? _PainWorld(
-                      key: ValueKey(_pain),
-                      art: _pain!.art,
-                      breath: _breath,
-                    )
+              child: _pain != null && _beat == _Beat.pain
+                  ? _PainWorld(key: ValueKey(_pain), art: _pain!.art)
                   : const SizedBox.shrink(key: ValueKey('trail')),
             ),
           ),
@@ -607,26 +547,32 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         children: [
           if (_beat == _Beat.origin)
             Positioned.fill(
+              // Sem botão: o prólogo passa sozinho e segue para a dor.
               child: GenesisHold(
-                onLit: () {
-                  if (mounted) setState(() => _originLit = true);
+                // Entre a barra do topo e o rodapé com o botão.
+                topInset: MediaQuery.paddingOf(context).top + 54,
+                bottomInset:
+                    MediaQuery.paddingOf(context).bottom +
+                    AppSpace.screen +
+                    CopperCta.height +
+                    16,
+                onSpoken: () {
+                  if (mounted) setState(() => _originSpoken = true);
                 },
               ),
             ),
           AnimatedBuilder(
             animation: _scene,
             builder: (context, _) {
-              // Na abertura, o botão só vem depois que a luz se abre.
-              // No prólogo o botão espera a luz; nos outros atos, entra
-              // junto com a cartela.
+              // No prólogo o botão chega quando o Anan termina de falar;
+              // na dor, junto com a cartela.
               final cta = _beat == _Beat.origin
-                  ? 1.0
+                  ? (_originSpoken ? 1.0 : 0.0)
                   : const Interval(
                       0.64,
                       0.94,
                       curve: AppMotion.enter,
                     ).transform(_scene.value);
-              final ctaLabel = _ctaLabel(l10n);
 
               return SafeArea(
                 child: Column(
@@ -646,11 +592,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                             ),
                             const SizedBox(width: 8),
                             Opacity(
-                              opacity: _skipOpacity,
+                              opacity: _topOpacity,
                               child: IgnorePointer(
-                                ignoring: _skipOpacity < 0.4 || _transitioning,
+                                ignoring: _topOpacity < 0.4 || _transitioning,
                                 child: GestureDetector(
-                                  onTap: _finishing ? null : _skipToPath,
+                                  onTap: _finishing
+                                      ? null
+                                      : (_topIsLogin ? _openLogin : _skip),
                                   behavior: HitTestBehavior.opaque,
                                   child: Padding(
                                     padding: const EdgeInsets.symmetric(
@@ -658,7 +606,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                                       vertical: 8,
                                     ),
                                     child: Text(
-                                      l10n.commonSkip,
+                                      _topIsLogin
+                                          ? l10n.onboardingHaveAccount
+                                          : l10n.commonSkip,
                                       style: AppTypography.body(
                                         size: 13,
                                         weight: FontWeight.w700,
@@ -674,8 +624,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       ),
                     ),
                     Expanded(child: _buildBeat()),
-                    // Na demonstração o ato real tem o próprio botão.
-                    if (_beat != _Beat.demo || _finishing)
+                    // Só a dor tem botão: o prólogo passa sozinho e a
+                    // demonstração tem o do próprio ato.
+                    // Na demonstração o "Abrindo…" fica no botão do painel.
+                    if (_beat != _Beat.demo)
                       Padding(
                         padding: const EdgeInsets.fromLTRB(
                           AppSpace.screen,
@@ -685,48 +637,26 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         ),
                         child: IgnorePointer(
                           ignoring: _transitioning || _finishing || cta < 0.45,
-                          child: Opacity(
+                          child: AnimatedOpacity(
                             opacity: _finishing ? 1 : cta,
-                            child: Transform.translate(
-                              offset: Offset(0, 18 * (1 - cta)),
-                              child: _beat == _Beat.path && !_finishing
-                                  ? _HoldCta(
-                                      label: ctaLabel,
-                                      holdingLabel: l10n.onboardingHolding,
-                                      onDone: _goNext,
-                                    )
-                                  : Column(
-                                      mainAxisSize: MainAxisSize.min,
-                                      children: [
-                                        if (_beat != _Beat.origin || _originLit)
-                                          _Arrive(
-                                            child: CopperCta(
-                                              label: _finishing
-                                                  ? l10n.onboardingOpening
-                                                  : ctaLabel,
-                                              busy: _finishing,
-                                              onTap: _finishing || !_canAdvance
-                                                  ? null
-                                                  : _goNext,
-                                            ),
-                                          ),
-                                        // Visitante: quem reinstalou não
-                                        // precisa refazer a 1ª cena.
-                                        if (_beat == _Beat.origin &&
-                                            !context
-                                                .read<BackendService>()
-                                                .isSignedIn) ...[
-                                          const SizedBox(height: AppSpace.xs),
-                                          TextCta(
-                                            label: l10n.onboardingHaveAccount,
-                                            color: Appearance.of(
-                                              context,
-                                            ).textFaint,
-                                            onTap: _openLogin,
-                                          ),
-                                        ],
-                                      ],
-                                    ),
+                            duration: _beat == _Beat.origin
+                                ? AppMotion.slow
+                                : Duration.zero,
+                            child: AnimatedSlide(
+                              offset: Offset(0, 0.35 * (1 - cta)),
+                              duration: _beat == _Beat.origin
+                                  ? AppMotion.slow
+                                  : Duration.zero,
+                              curve: AppMotion.enter,
+                              child: CopperCta(
+                                label: _finishing
+                                    ? l10n.onboardingOpening
+                                    : l10n.commonContinue,
+                                busy: _finishing,
+                                onTap: _finishing || !_canAdvance
+                                    ? null
+                                    : _goNext,
+                              ),
                             ),
                           ),
                         ),
@@ -763,21 +693,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         onPick: _pickPain,
         accountReady: widget.afterSignIn,
       ),
-      _Beat.turn => _TurnBeat(scene: _scene, breath: _breath, pain: _pain),
       _Beat.demo => _DemoBeat(
         key: ValueKey(_pain),
         scene: _scene,
         pain: _pain ?? _Pain.stops,
         onAnswer: _onDemo,
         onDone: _goNext,
-      ),
-      _Beat.path => _PathBeat(
-        scene: _scene,
-        breath: _breath,
-        intent: _intent,
-        hour: _reminderHour,
-        hours: reminderHours,
-        onHour: _pickHour,
+        opening: _finishing,
       ),
     };
   }
@@ -963,10 +885,7 @@ class _Reveal extends StatelessWidget {
 class _Stage extends StatelessWidget {
   final Widget child;
 
-  /// false = centraliza (prólogo em tela escura).
-  final bool lift;
-
-  const _Stage({required this.child, this.lift = true});
+  const _Stage({required this.child});
 
   @override
   Widget build(BuildContext context) {
@@ -978,11 +897,7 @@ class _Stage extends StatelessWidget {
           sliver: SliverFillRemaining(
             hasScrollBody: false,
             child: Column(
-              children: [
-                const Spacer(),
-                child,
-                Spacer(flex: lift ? 4 : 1),
-              ],
+              children: [const Spacer(), child, const Spacer(flex: 4)],
             ),
           ),
         ),
@@ -994,498 +909,6 @@ class _Stage extends StatelessWidget {
 // ---------------------------------------------------------------------------
 // Atos
 // ---------------------------------------------------------------------------
-
-/// Entra saindo da névoa: opacidade, desfoque e leve subida.
-class _Mist extends StatelessWidget {
-  final Animation<double> scene;
-  final double from;
-  final double to;
-  final double rise;
-  final Widget child;
-
-  const _Mist({
-    required this.scene,
-    required this.from,
-    required this.to,
-    required this.child,
-  }) : rise = 10;
-
-  @override
-  Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: scene,
-      builder: (context, child) {
-        final raw = ((scene.value - from) / (to - from)).clamp(0.0, 1.0);
-        final t = AppMotion.enter.transform(raw);
-        // Sem blur por frame — fade + rise bastam e mantêm 60fps.
-        final out = Transform.translate(
-          offset: Offset(0, rise * (1 - t)),
-          child: child,
-        );
-        return Opacity(opacity: t, child: out);
-      },
-      child: child,
-    );
-  }
-}
-
-class _Choice<T> {
-  final T value;
-  final String title;
-  final String caption;
-
-  const _Choice(this.value, this.title, this.caption);
-}
-
-/// Linha de escolhas: mesmos cantos do botão principal; borda fina, a
-/// marcada ganha borda ouro e fundo ouro 10%. O detalhe vem embaixo.
-class _ChoiceRow<T> extends StatelessWidget {
-  final String label;
-  final List<_Choice<T>> options;
-  final T selected;
-  final ValueChanged<T> onChanged;
-
-  const _ChoiceRow({
-    required this.label,
-    required this.options,
-    required this.selected,
-    required this.onChanged,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final current = options.where((o) => o.value == selected).firstOrNull;
-    return Column(
-      children: [
-        SectionLabel(label, color: a.textFaint),
-        const SizedBox(height: 10),
-        Row(
-          children: [
-            for (var i = 0; i < options.length; i++) ...[
-              if (i > 0) const SizedBox(width: 8),
-              Expanded(
-                child: _ChoicePill(
-                  choice: options[i],
-                  on: options[i].value == selected,
-                  onTap: () => onChanged(options[i].value),
-                ),
-              ),
-            ],
-          ],
-        ),
-        const SizedBox(height: 8),
-        AnimatedSwitcher(
-          duration: AppMotion.standard,
-          child: Text(
-            current?.caption ?? '',
-            key: ValueKey(current?.value),
-            style: AppTypography.body(
-              size: 13,
-              weight: FontWeight.w600,
-              color: a.textSecondary,
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class _ChoicePill<T> extends StatelessWidget {
-  final _Choice<T> choice;
-  final bool on;
-  final VoidCallback onTap;
-
-  const _ChoicePill({
-    required this.choice,
-    required this.on,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    // Seleção = contorno claro ([AppRoles.selected]), não ouro.
-    return Semantics(
-      button: true,
-      selected: on,
-      label: '${choice.title}, ${choice.caption}',
-      excludeSemantics: true,
-      child: AppSelectChip(
-        label: choice.title,
-        selected: on,
-        onTap: onTap,
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 14),
-        borderRadius: const BorderRadius.all(Radius.circular(AppRadii.md)),
-        fontSize: 14,
-        fontWeight: FontWeight.w700,
-      ),
-    );
-  }
-}
-
-/// Botão de compromisso: segurar para firmar.
-///
-/// Segurar é um gesto deliberado — a pessoa sente que assumiu algo, e
-/// compromisso assumido é o que faz voltar amanhã. Leitor de tela: toque
-/// simples firma direto. Mesmo formato do botão ouro do site.
-class _HoldCta extends StatefulWidget {
-  final String label;
-  final String holdingLabel;
-  final VoidCallback onDone;
-
-  const _HoldCta({
-    required this.label,
-    required this.holdingLabel,
-    required this.onDone,
-  });
-
-  @override
-  State<_HoldCta> createState() => _HoldCtaState();
-}
-
-class _HoldCtaState extends State<_HoldCta>
-    with SingleTickerProviderStateMixin {
-  late final AnimationController _hold = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 1100),
-  )..addListener(_onTick);
-  int _tick = 0;
-  bool _done = false;
-
-  void _onTick() {
-    // Vibração que cresce enquanto segura.
-    final step = (_hold.value * 4).floor();
-    if (_hold.status == AnimationStatus.forward && step > _tick) {
-      _tick = step;
-      ActHaptics.tap();
-    }
-    if (_hold.value >= 1 && !_done) {
-      _done = true;
-      ActHaptics.success();
-      widget.onDone();
-    }
-  }
-
-  void _start() {
-    if (_done) return;
-    ActHaptics.light();
-    _hold.forward();
-  }
-
-  void _cancel() {
-    if (_done) return;
-    _tick = 0;
-    _hold.animateBack(0, duration: AppMotion.standard, curve: AppMotion.enter);
-  }
-
-  @override
-  void dispose() {
-    _hold.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final radius = BorderRadius.circular(AppRadii.md);
-    return Semantics(
-      button: true,
-      label: widget.label,
-      excludeSemantics: true,
-      onTap: () {
-        if (_done) return;
-        _done = true;
-        widget.onDone();
-      },
-      child: GestureDetector(
-        onTapDown: (_) => _start(),
-        onTapUp: (_) => _cancel(),
-        onTapCancel: _cancel,
-        child: AnimatedBuilder(
-          animation: _hold,
-          builder: (context, _) {
-            final t = _hold.value;
-            final ink = t > 0.5 ? AppRoles.onAction : AppRoles.action;
-            return Transform.scale(
-              scale: 1 - 0.02 * t,
-              child: Container(
-                height: CopperCta.height,
-                decoration: BoxDecoration(
-                  color: AppRoles.action.withValues(alpha: 0.1),
-                  borderRadius: radius,
-                  border: Border.all(color: AppRoles.action, width: 1.4),
-                  boxShadow: AppMetrics.accentGlow(alpha: 0.12 + 0.3 * t),
-                ),
-                child: ClipRRect(
-                  borderRadius: radius,
-                  child: Stack(
-                    fit: StackFit.expand,
-                    children: [
-                      // Ouro enchendo da esquerda para a direita.
-                      FractionallySizedBox(
-                        alignment: Alignment.centerLeft,
-                        widthFactor: t,
-                        child: const ColoredBox(color: AppRoles.action),
-                      ),
-                      Center(
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            CinematicIcon(
-                              glyph: CinematicGlyph.lamp,
-                              size: AppMetrics.iconMd,
-                              accent: ink,
-                              framed: false,
-                            ),
-                            const SizedBox(width: 8),
-                            Flexible(
-                              child: FittedBox(
-                                fit: BoxFit.scaleDown,
-                                child: Text(
-                                  t > 0 ? widget.holdingLabel : widget.label,
-                                  maxLines: 1,
-                                  style: CopperCta.labelStyle(color: ink),
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            );
-          },
-        ),
-      ),
-    );
-  }
-}
-
-class _StreakPath extends StatelessWidget {
-  final int goal;
-  final Animation<double> breath;
-
-  const _StreakPath({required this.goal, required this.breath});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final dots = goal < 7 ? goal : 7;
-    return Column(
-      children: [
-        SizedBox(
-          height: 22,
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (var i = 0; i < dots; i++) ...[
-                if (i > 0)
-                  Container(width: 14, height: 1.5, color: a.textFaint),
-                if (i == 0)
-                  AnimatedBuilder(
-                    animation: breath,
-                    builder: (context, _) {
-                      final glow =
-                          0.6 + 0.4 * math.sin(breath.value * math.pi * 2);
-                      return Container(
-                        width: 18,
-                        height: 18,
-                        decoration: BoxDecoration(
-                          color: AppRoles.streak,
-                          shape: BoxShape.circle,
-                          boxShadow: [
-                            BoxShadow(
-                              color: AppRoles.streak.withValues(
-                                alpha: 0.6 * glow,
-                              ),
-                              blurRadius: 14 * glow,
-                            ),
-                          ],
-                        ),
-                      );
-                    },
-                  )
-                else
-                  Container(
-                    width: 10,
-                    height: 10,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      border: Border.all(color: a.textFaint, width: 1.4),
-                    ),
-                  ),
-              ],
-            ],
-          ),
-        ),
-        const SizedBox(height: 8),
-        SectionLabel(
-          context.l10n.onboardingDayOneOf(goal),
-          color: AppRoles.streak,
-        ),
-      ],
-    );
-  }
-}
-
-class _FirstMissionHero extends StatelessWidget {
-  final Animation<double> breath;
-  final UserIntent? intent;
-
-  const _FirstMissionHero({required this.breath, this.intent});
-
-  static const _genesis = 'genesis-1-11';
-
-  @override
-  Widget build(BuildContext context) {
-    // Prévia do cartão herói: arte escura fixa — tinta clara em qualquer look.
-    final a = AppearanceStyle.resolve(AppearanceMode.night);
-    // A mesma cena que a Home vai abrir: a 1ª da trilha do motivo.
-    final slug = intent?.entryTrailSlug ?? _genesis;
-    return FutureBuilder<Trail?>(
-      future: _trailOf(slug),
-      builder: (context, snap) => _hero(context, a, slug, snap.data),
-    );
-  }
-
-  /// Trilha do motivo, do catálogo (uma busca por slug).
-  static final _trails = <String, Future<Trail?>>{};
-  static Future<Trail?> _trailOf(String slug) =>
-      _trails[slug] ??= slug == _genesis
-      ? Future.value()
-      : TrailRepository().getTrailBySlug(slug);
-
-  Widget _hero(
-    BuildContext context,
-    AppearanceStyle a,
-    String slug,
-    Trail? entry,
-  ) {
-    final l10n = context.l10n;
-    final mission = entry?.modules.first.missions.first;
-    final title = mission?.localizedTitle ?? l10n.onboardingFirstSceneTitle;
-    final trailTitle = entry?.localizedTitle ?? l10n.settingsGenesisTitle;
-    final visuals = entry == null
-        ? TrailVisuals.forSlug(_genesis)
-        : TrailVisuals.forSlug(entry.slug, categoryId: entry.categoryId);
-    final world = CinematicResolver.ambientForHome(
-      trailSlug: entry == null ? _genesis : entry.slug,
-      missionTitle: title,
-      missionSlug: mission?.slug,
-    );
-    final style = HeroCardMoodStyle.of(HeroCardMood.alive, a);
-
-    return Appearance(
-      style: a,
-      mode: AppearanceMode.night,
-      child: Container(
-        width: double.infinity,
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(AppMetrics.heroRadius),
-          border: Border.all(color: style.border, width: style.borderWidth),
-          boxShadow: AppMetrics.cardShadow(elevated: true),
-        ),
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(AppMetrics.heroRadius - 0.5),
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              AnimatedBuilder(
-                animation: breath,
-                builder: (context, child) {
-                  final t = math.sin(breath.value * math.pi * 2);
-                  final drift = math.cos(breath.value * math.pi * 2);
-                  return Transform.scale(
-                    scale: 1.12 + 0.04 * t,
-                    child: Transform.translate(
-                      offset: Offset(8 * t, 10 * drift),
-                      child: child,
-                    ),
-                  );
-                },
-                child: HeroCardColorGrade(
-                  mood: HeroCardMood.alive,
-                  child: CinematicBackdrop(world: world),
-                ),
-              ),
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      Colors.black.withValues(alpha: 0.04),
-                      Colors.black.withValues(alpha: 0.22),
-                      Color.lerp(
-                        a.cardFill,
-                        Colors.black,
-                        0.28,
-                      )!.withValues(alpha: 0.88),
-                    ],
-                    stops: const [0.0, 0.38, 1.0],
-                  ),
-                ),
-              ),
-              const HeroCardAtmosphere(mood: HeroCardMood.alive),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(22, 20, 22, 22),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Wrap(
-                      spacing: 8,
-                      runSpacing: 6,
-                      children: [
-                        SoftBadge(
-                          text: trailTitle,
-                          glyph: visuals.glyph,
-                          accent: AppRoles.chrome,
-                          textColor: a.text,
-                        ),
-                        SoftBadge(
-                          text: l10n.onboardingLamps(
-                            ProgressService.normalQuestionCount +
-                                ProgressService.spareLamps,
-                          ),
-                          glyph: AppGlyphs.lamp,
-                          accent: AppRoles.chrome,
-                          textColor: a.text,
-                        ),
-                      ],
-                    ),
-                    const Spacer(),
-                    SectionLabel(l10n.homeHeroReady, color: style.label),
-                    const SizedBox(height: 10),
-                    Text(
-                      title,
-                      style: AppTypography.display(
-                        size: 28,
-                        height: 1.08,
-                        weight: FontWeight.w900,
-                        color: a.text,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      l10n.onboardingFirstSceneMeta,
-                      style: AppTypography.body(
-                        size: 14,
-                        weight: FontWeight.w600,
-                        color: a.textSecondary,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
 
 /// Espelho da dor: a pessoa escolhe a frase que mais pesa hoje. Cada card é
 /// uma janela para a trilha que a dor abre; escolher abre o card com uma
@@ -1595,9 +1018,10 @@ class _PainBeat extends StatelessWidget {
   }
 }
 
-/// Card da dor: janela para a pintura da trilha. Escolhido, a pintura
-/// acende, a borda vira ouro e o card abre uma linha sobre a trilha; os
-/// outros recuam um pouco.
+/// Card da dor: superfície sólida (não se mistura com o fundo, que é a
+/// mesma pintura) com uma janela para a pintura da trilha à direita.
+/// Escolhido, a janela abre o card inteiro, a borda vira ouro e o card
+/// abre uma linha sobre a trilha; os outros recuam.
 class _PainCard extends StatelessWidget {
   final String label;
   final String detail;
@@ -1619,6 +1043,9 @@ class _PainCard extends StatelessWidget {
 
   static const _shadow = [Shadow(color: Colors.black87, blurRadius: 8)];
 
+  /// Mais clara que o fundo escurecido, para o card se separar dele.
+  static const _surface = Color(0xFF1A2638);
+
   @override
   Widget build(BuildContext context) {
     final short = MediaQuery.sizeOf(context).height < 740;
@@ -1638,41 +1065,54 @@ class _PainCard extends StatelessWidget {
           duration: AppMotion.standard,
           curve: AppMotion.enter,
           child: AnimatedOpacity(
-            opacity: dimmed ? 0.82 : 1,
+            opacity: dimmed ? 0.72 : 1,
             duration: AppMotion.standard,
             child: AnimatedContainer(
               duration: AppMotion.standard,
               curve: AppMotion.enter,
               decoration: BoxDecoration(
-                color: AppColors.night,
+                color: _surface,
                 borderRadius: radius,
                 border: Border.all(
                   color: on
                       ? AppRoles.action
-                      : Colors.white.withValues(alpha: 0.12),
+                      : Colors.white.withValues(alpha: 0.2),
                   width: on ? 1.6 : 1,
                 ),
-                boxShadow: on ? AppMetrics.accentGlow(alpha: 0.35) : null,
+                // Sombra que destaca o card do fundo; escolhido, o brilho.
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: 0.5),
+                    blurRadius: 22,
+                    offset: const Offset(0, 10),
+                  ),
+                  if (on) ...AppMetrics.accentGlow(alpha: 0.35),
+                ],
               ),
               child: ClipRRect(
                 borderRadius: inner,
                 child: Stack(
                   children: [
+                    // A pintura: janela à direita; escolhido, o card todo.
                     Positioned.fill(
-                      child: AnimatedOpacity(
-                        opacity: on ? 1 : 0.8,
-                        duration: slow,
-                        curve: AppMotion.enter,
-                        child: Image.asset(
-                          art,
-                          fit: BoxFit.cover,
-                          alignment: const Alignment(0, -0.2),
-                          cacheWidth: _PainWorld.cacheWidth,
+                      child: Align(
+                        alignment: Alignment.centerRight,
+                        child: AnimatedFractionallySizedBox(
+                          duration: slow,
+                          curve: AppMotion.move,
+                          widthFactor: on ? 1 : 0.42,
+                          heightFactor: 1,
+                          child: Image.asset(
+                            art,
+                            fit: BoxFit.cover,
+                            alignment: const Alignment(0, -0.2),
+                            cacheWidth: _PainWorld.cacheWidth,
+                          ),
                         ),
                       ),
                     ),
-                    // Texto sempre legível: escuro à esquerda (e embaixo,
-                    // quando abre), a pintura respira à direita.
+                    // Texto sempre na superfície sólida: a pintura só
+                    // aparece de verdade à direita.
                     Positioned.fill(
                       child: AnimatedContainer(
                         duration: slow,
@@ -1681,17 +1121,13 @@ class _PainCard extends StatelessWidget {
                             begin: Alignment.centerLeft,
                             end: Alignment.centerRight,
                             colors: [
-                              AppColors.night.withValues(
-                                alpha: on ? 0.78 : 0.72,
-                              ),
-                              AppColors.night.withValues(
-                                alpha: on ? 0.4 : 0.32,
-                              ),
-                              AppColors.night.withValues(
-                                alpha: on ? 0.05 : 0.08,
-                              ),
+                              _surface,
+                              _surface.withValues(alpha: on ? 0.72 : 1),
+                              _surface.withValues(alpha: on ? 0.1 : 0),
                             ],
-                            stops: const [0.0, 0.62, 1.0],
+                            stops: on
+                                ? const [0.0, 0.55, 1.0]
+                                : const [0.0, 0.58, 0.9],
                           ),
                         ),
                       ),
@@ -1804,33 +1240,33 @@ class _Shine extends StatelessWidget {
   }
 }
 
-/// O lugar da dor escolhida: a pintura da trilha em tela cheia, escurecida
-/// para o texto, com um zoom lento no ritmo do fôlego.
+/// O lugar da dor escolhida: a pintura da trilha em tela cheia, desfocada
+/// e escurecida. Só clima: sem desfoque ela competia com os cards, que
+/// mostram a mesma pintura.
 class _PainWorld extends StatelessWidget {
   /// Mesma largura no card e no fundo: uma decodificação só por pintura.
   static const cacheWidth = 900;
 
   final String art;
-  final Animation<double> breath;
 
-  const _PainWorld({super.key, required this.art, required this.breath});
+  const _PainWorld({super.key, required this.art});
 
   @override
   Widget build(BuildContext context) {
     return Stack(
       fit: StackFit.expand,
       children: [
-        AnimatedBuilder(
-          animation: breath,
-          builder: (context, child) => Transform.scale(
-            scale: 1.08 + 0.03 * math.sin(breath.value * math.pi * 2),
-            child: child,
-          ),
-          child: Image.asset(
-            art,
-            fit: BoxFit.cover,
-            alignment: const Alignment(0, -0.3),
-            cacheWidth: cacheWidth,
+        // Parada: o desfoque não refaz a cada quadro.
+        Transform.scale(
+          scale: 1.12,
+          child: ImageFiltered(
+            imageFilter: ui.ImageFilter.blur(sigmaX: 18, sigmaY: 18),
+            child: Image.asset(
+              art,
+              fit: BoxFit.cover,
+              alignment: const Alignment(0, -0.3),
+              cacheWidth: cacheWidth,
+            ),
           ),
         ),
         DecoratedBox(
@@ -1839,10 +1275,10 @@ class _PainWorld extends StatelessWidget {
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
               colors: [
-                AppColors.primaryDark.withValues(alpha: 0.9),
-                AppColors.primaryDark.withValues(alpha: 0.74),
-                AppColors.primaryDark.withValues(alpha: 0.8),
-                AppColors.primaryDark.withValues(alpha: 0.97),
+                AppColors.primaryDark.withValues(alpha: 0.92),
+                AppColors.primaryDark.withValues(alpha: 0.84),
+                AppColors.primaryDark.withValues(alpha: 0.88),
+                AppColors.primaryDark.withValues(alpha: 0.98),
               ],
               stops: const [0.0, 0.32, 0.62, 1.0],
             ),
@@ -1853,174 +1289,18 @@ class _PainWorld extends StatelessWidget {
   }
 }
 
-/// Virada da culpa. Em três tempos, dentro do lugar da dor escolhida:
-/// a frase da pessoa volta e é riscada em ouro (a culpa sai); a virada
-/// entra palavra por palavra ("Não é falta de fé."); e o Anan chega numa
-/// luz quente, se apresenta e diz o que muda aqui para essa dor.
-class _TurnBeat extends StatelessWidget {
-  final Animation<double> scene;
-  final Animation<double> breath;
-  final _Pain? pain;
-
-  const _TurnBeat({
-    required this.scene,
-    required this.breath,
-    required this.pain,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final short = MediaQuery.sizeOf(context).height < 740;
-    final chosen = pain ?? _Pain.stops;
-    final title = chosen.turnTitle(l10n).split(' ');
-    final ananSize = short ? 92.0 : 112.0;
-
-    return _Stage(
-      lift: false,
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Wrap(
-            alignment: WrapAlignment.center,
-            spacing: 10,
-            children: [
-              for (var i = 0; i < title.length; i++)
-                _Mist(
-                  scene: scene,
-                  from: 0.26 + i * 0.035,
-                  to: 0.36 + i * 0.035,
-                  child: Text(
-                    title[i],
-                    style: AppTypography.display(
-                      size: short ? 28 : 33,
-                      height: 1.12,
-                      weight: FontWeight.w900,
-                      color: a.text,
-                    ),
-                  ),
-                ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          _Reveal(
-            scene: scene,
-            from: 0.42,
-            to: 0.56,
-            rise: 8,
-            child: Text(
-              chosen.why(l10n),
-              textAlign: TextAlign.center,
-              style: AppTypography.body(
-                size: 16,
-                height: 1.5,
-                weight: FontWeight.w600,
-                color: a.textSecondary,
-              ),
-            ),
-          ),
-          SizedBox(height: short ? 14 : 22),
-          // O Anan chega numa luz quente que respira atrás dele.
-          SizedBox(
-            height: ananSize * 1.05,
-            child: Stack(
-              alignment: Alignment.center,
-              clipBehavior: Clip.none,
-              children: [
-                AnimatedBuilder(
-                  animation: Listenable.merge([scene, breath]),
-                  builder: (context, _) {
-                    final rise = AppMotion.enter.transform(
-                      ((scene.value - 0.5) / 0.2).clamp(0.0, 1.0),
-                    );
-                    final pulse =
-                        0.82 + 0.18 * math.sin(breath.value * math.pi * 2);
-                    final d = ananSize * (1.2 + 1.3 * rise);
-                    return Container(
-                      width: d,
-                      height: d,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        gradient: RadialGradient(
-                          colors: [
-                            AppRoles.lamp.withValues(
-                              alpha: 0.34 * rise * pulse,
-                            ),
-                            AppRoles.lamp.withValues(alpha: 0.08 * rise),
-                            Colors.transparent,
-                          ],
-                          stops: const [0.0, 0.45, 1.0],
-                        ),
-                      ),
-                    );
-                  },
-                ),
-                _Reveal(
-                  scene: scene,
-                  from: 0.52,
-                  to: 0.68,
-                  rise: 18,
-                  scaleFrom: 0.8,
-                  child: CloudMascot(
-                    face: CloudFace.feliz,
-                    size: ananSize,
-                    reactDelay: const Duration(milliseconds: 2500),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: AppSpace.sm),
-          _Reveal(
-            scene: scene,
-            from: 0.62,
-            to: 0.78,
-            rise: 10,
-            scaleFrom: 0.94,
-            child: AnanSpeechBubble(
-              maxWidth: 380,
-              child: Column(
-                children: [
-                  Text(
-                    chosen.answer(l10n),
-                    textAlign: TextAlign.center,
-                    style: AppTypography.title(
-                      size: 17,
-                      height: 1.35,
-                      color: AnanSpeechBubble.ink,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  Container(height: 1, width: 48, color: AnanSpeechBubble.line),
-                  const SizedBox(height: 10),
-                  Text(
-                    l10n.onboardingTurnAnan,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.body(
-                      size: 13,
-                      height: 1.45,
-                      weight: FontWeight.w600,
-                      color: AnanSpeechBubble.muted,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// Demonstração: um ato de verdade, igual ao das cenas (o mesmo painel e o
-/// mesmo feedback), com um versículo da trilha da dor escolhida.
+/// Virada + demonstração: no topo, o título da virada ("não é falta de
+/// fé") e a linha do que muda aqui para a dor marcada; embaixo, um ato de
+/// verdade, igual ao das cenas (o mesmo painel e o mesmo feedback), com um
+/// versículo da trilha da dor. O acerto abre a 1ª cena.
 class _DemoBeat extends StatefulWidget {
   final Animation<double> scene;
   final _Pain pain;
   final ValueChanged<bool> onAnswer;
   final VoidCallback onDone;
+
+  /// A 1ª cena está abrindo: o botão do painel mostra "Abrindo…".
+  final bool opening;
 
   const _DemoBeat({
     super.key,
@@ -2028,6 +1308,7 @@ class _DemoBeat extends StatefulWidget {
     required this.pain,
     required this.onAnswer,
     required this.onDone,
+    this.opening = false,
   });
 
   @override
@@ -2118,18 +1399,59 @@ class _DemoBeatState extends State<_DemoBeat> {
   Widget build(BuildContext context) {
     final ex = _exercise!;
     final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final height = MediaQuery.sizeOf(context).height;
+    final short = height < 740;
     return Stack(
       children: [
         Column(
           children: [
-            const SizedBox(height: 6),
-            _Reveal(
-              scene: widget.scene,
-              from: 0.02,
-              to: 0.3,
-              child: SectionLabel(
-                context.l10n.onboardingDemoKicker,
-                color: a.textFaint,
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpace.screen,
+                4,
+                AppSpace.screen,
+                0,
+              ),
+              child: Column(
+                children: [
+                  _Reveal(
+                    scene: widget.scene,
+                    from: 0.0,
+                    to: 0.28,
+                    rise: 8,
+                    child: Text(
+                      widget.pain.turnTitle(l10n),
+                      textAlign: TextAlign.center,
+                      style: AppTypography.display(
+                        size: short ? 22 : 25,
+                        height: 1.12,
+                        weight: FontWeight.w900,
+                        color: a.text,
+                      ),
+                    ),
+                  ),
+                  // Tela muito baixa: só o título; o palco precisa do espaço.
+                  if (height >= 640) ...[
+                    const SizedBox(height: 6),
+                    _Reveal(
+                      scene: widget.scene,
+                      from: 0.08,
+                      to: 0.36,
+                      rise: 6,
+                      child: Text(
+                        widget.pain.answer(l10n),
+                        textAlign: TextAlign.center,
+                        style: AppTypography.body(
+                          size: 14,
+                          height: 1.4,
+                          weight: FontWeight.w600,
+                          color: a.textSecondary,
+                        ),
+                      ),
+                    ),
+                  ],
+                ],
               ),
             ),
             Expanded(
@@ -2147,6 +1469,8 @@ class _DemoBeatState extends State<_DemoBeat> {
                   accent: _accent,
                   index: 0,
                   total: 1,
+                  // Mesma pintura da trilha da dor, como o palco da cena.
+                  stageArt: widget.pain.art,
                 ),
               ),
             ),
@@ -2161,155 +1485,13 @@ class _DemoBeatState extends State<_DemoBeat> {
               isLast: false,
               accent: _accent,
               missionSlug: 'onboarding-demo',
+              continueLabel: context.l10n.onboardingDemoStart,
+              busy: widget.opening,
+              busyLabel: context.l10n.onboardingOpening,
               onContinue: _continue,
             ),
           ),
       ],
-    );
-  }
-}
-
-/// Seu caminho: a trilha de entrada da dor, uma cena por dia, 7 dias e o
-/// horário do lembrete. O botão de segurar (no rodapé) firma.
-class _PathBeat extends StatelessWidget {
-  final Animation<double> scene;
-  final Animation<double> breath;
-  final UserIntent intent;
-  final int hour;
-  final List<int> hours;
-  final ValueChanged<int> onHour;
-
-  const _PathBeat({
-    required this.scene,
-    required this.breath,
-    required this.intent,
-    required this.hour,
-    required this.hours,
-    required this.onHour,
-  });
-
-  static String _moment(AppLocalizations l10n, int h) => switch (h) {
-    < 11 => l10n.onboardingReminderMorning,
-    < 17 => l10n.onboardingReminderNoon,
-    _ => l10n.onboardingReminderNight,
-  };
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final short = MediaQuery.sizeOf(context).height < 740;
-
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpace.screen,
-        4,
-        AppSpace.screen,
-        0,
-      ),
-      child: Column(
-        children: [
-          _Reveal(
-            scene: scene,
-            from: 0.02,
-            to: 0.3,
-            rise: 10,
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                CloudMascot(
-                  face: CloudFace.sucesso,
-                  size: short ? 48 : 56,
-                  reactDelay: const Duration(milliseconds: 420),
-                ),
-                const SizedBox(width: 10),
-                Text(
-                  l10n.onboardingPathTitle,
-                  style: AppTypography.display(
-                    size: short ? 28 : 32,
-                    height: 1.05,
-                    weight: FontWeight.w900,
-                    color: a.text,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          SizedBox(height: short ? 10 : 14),
-          Expanded(
-            child: _Reveal(
-              scene: scene,
-              from: 0.12,
-              to: 0.5,
-              rise: 24,
-              scaleFrom: 0.97,
-              child: _FirstMissionHero(breath: breath, intent: intent),
-            ),
-          ),
-          SizedBox(height: short ? 12 : 16),
-          _Reveal(
-            scene: scene,
-            from: 0.3,
-            to: 0.6,
-            child: Column(
-              children: [
-                Text(
-                  l10n.onboardingPathPace,
-                  style: AppTypography.body(
-                    size: 14,
-                    weight: FontWeight.w700,
-                    color: a.textSecondary,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                _StreakPath(
-                  goal: _OnboardingScreenState.streakGoal,
-                  breath: breath,
-                ),
-              ],
-            ),
-          ),
-          SizedBox(height: short ? 12 : 18),
-          _Reveal(
-            scene: scene,
-            from: 0.44,
-            to: 0.76,
-            child: _ChoiceRow<int>(
-              label: l10n.onboardingPathWhen,
-              options: [
-                for (final h in hours)
-                  _Choice(h, l10n.reminderHour(h), _moment(l10n, h)),
-              ],
-              selected: hour,
-              onChanged: onHour,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// O botão chega subindo e aparecendo (no prólogo, quando a luz abre).
-class _Arrive extends StatelessWidget {
-  final Widget child;
-
-  const _Arrive({required this.child});
-
-  @override
-  Widget build(BuildContext context) {
-    return TweenAnimationBuilder<double>(
-      tween: Tween(begin: 0, end: 1),
-      duration: AppMotion.slow,
-      curve: AppMotion.enter,
-      builder: (context, t, child) => Opacity(
-        opacity: t,
-        child: Transform.translate(
-          offset: Offset(0, 18 * (1 - t)),
-          child: child,
-        ),
-      ),
-      child: child,
     );
   }
 }

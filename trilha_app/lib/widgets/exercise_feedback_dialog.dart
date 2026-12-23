@@ -63,6 +63,16 @@ class ExerciseFeedbackDialog extends StatefulWidget {
   /// versículo e check no fogo. Nulo = o painel de sempre.
   final Color? tone;
 
+  /// Rótulo do botão no acerto, no lugar de "Continuar". Com ele o painel
+  /// não avança sozinho: o botão é um passo que a pessoa dá (a demonstração
+  /// do onboarding abre a 1ª cena).
+  final String? continueLabel;
+
+  /// Botão em espera (a demonstração abrindo a 1ª cena): rótulo vira
+  /// [busyLabel], spinner no lugar da seta e toque desligado.
+  final bool busy;
+  final String? busyLabel;
+
   const ExerciseFeedbackDialog({
     super.key,
     required this.exercise,
@@ -85,6 +95,9 @@ class ExerciseFeedbackDialog extends StatefulWidget {
     this.willRequeue = false,
     this.mascot,
     this.tone,
+    this.continueLabel,
+    this.busy = false,
+    this.busyLabel,
   });
 
   @override
@@ -114,7 +127,8 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
   bool _held = false;
 
   /// O painel tem contagem (acerto com vidas) — mostra o check.
-  bool get _autoApplies => widget.isCorrect && !widget.outOfLamps;
+  bool get _autoApplies =>
+      widget.isCorrect && !widget.outOfLamps && widget.continueLabel == null;
 
   bool get _autoEnabled => _autoApplies && (_autoPref ?? true) && !_held;
   late final Animation<double> _scrim;
@@ -172,6 +186,13 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
         if (mounted) _loadVerse();
       });
     }
+  }
+
+  @override
+  void didUpdateWidget(covariant ExerciseFeedbackDialog oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    // A espera acabou sem sair daqui (falhou ao abrir): o botão volta.
+    if (oldWidget.busy && !widget.busy) _advanced = false;
   }
 
   @override
@@ -358,7 +379,7 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     final cta = outOfLamps
         ? l10n.feedbackEndPartial
         : isCorrect
-        ? l10n.commonContinue
+        ? widget.continueLabel ?? l10n.commonContinue
         : reveal
         ? l10n.commonContinue
         : l10n.commonTryAgain;
@@ -528,9 +549,12 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                   alignment: Alignment.centerRight,
                                   children: [
                                     CopperCta(
-                                      label: cta,
-                                      onTap: _advance,
-                                      trailing: _autoEnabled
+                                      label: widget.busy
+                                          ? widget.busyLabel ?? cta
+                                          : cta,
+                                      busy: widget.busy,
+                                      onTap: widget.busy ? null : _advance,
+                                      trailing: _autoEnabled || widget.busy
                                           ? null
                                           : isCorrect || reveal
                                           ? CinematicGlyph.forward

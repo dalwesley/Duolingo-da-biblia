@@ -975,6 +975,11 @@ class ProgressService extends ChangeNotifier {
   /// Após onboarding: Home abre a 1ª cena sozinha (só em memória).
   bool pendingOpenFirstScene = false;
 
+  /// Fez a demonstração do onboarding: a 1ª cena pula o guia de entrada
+  /// (o palco ela já viu) e vai direto ao guia da 1ª pergunta. Uma vez, só
+  /// em memória: reabriu o app antes, o guia inteiro volta.
+  bool skipSceneIntroGuide = false;
+
   /// Sheet "o gelo cobriu ontem" já foi mostrado neste aparelho.
   bool geloTeachSeen = false;
 
@@ -1816,6 +1821,7 @@ class ProgressService extends ChangeNotifier {
     sceneGuideSeen = false;
     _sceneGuideResetPending = false;
     pendingOpenFirstScene = false;
+    skipSceneIntroGuide = false;
     nextSceneTitle = null;
     nextSceneTease = null;
     lastInsight = null;
@@ -3369,9 +3375,19 @@ class ProgressService extends ChangeNotifier {
   }
 
   /// Marca para a Home abrir a 1ª cena após onboarding (não persiste).
-  void requestOpenFirstScene() {
+  /// [afterDemo]: a pessoa já fez a demonstração; a cena pula o guia de
+  /// entrada.
+  void requestOpenFirstScene({bool afterDemo = false}) {
     pendingOpenFirstScene = true;
+    if (afterDemo) skipSceneIntroGuide = true;
     notifyListeners();
+  }
+
+  /// Lê e apaga [skipSceneIntroGuide].
+  bool takeSkipSceneIntroGuide() {
+    if (!skipSceneIntroGuide) return false;
+    skipSceneIntroGuide = false;
+    return true;
   }
 
   bool takePendingOpenFirstScene() {
@@ -6251,6 +6267,7 @@ class ProgressService extends ChangeNotifier {
     strongTeachOffered = false;
     sceneGuideSeen = false;
     pendingOpenFirstScene = false;
+    skipSceneIntroGuide = false;
     nextSceneTitle = null;
     nextSceneTease = null;
     lastInsight = null;

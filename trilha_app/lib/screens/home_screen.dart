@@ -222,14 +222,51 @@ class _HomeScreenState extends State<HomeScreen>
     _fadeIn = AnimationController(vsync: this, duration: AppMotion.slow)
       ..forward();
     BootClock.mark('home montada');
+    ContentCatalogService.instance.trailsRevision.addListener(
+      _onTrailsRevision,
+    );
     _load();
   }
 
   @override
   void dispose() {
+    ContentCatalogService.instance.trailsRevision.removeListener(
+      _onTrailsRevision,
+    );
     if (HomeScreen._active == this) HomeScreen._active = null;
     _fadeIn.dispose();
     super.dispose();
+  }
+
+  bool _trailsReloadQueued = false;
+
+  /// Catálogo novo chegou da rede depois da lista do disco: a Home pede de
+  /// novo. Sem isso, a próxima cena e o cartão da trilha ficavam na ordem
+  /// antiga (ex.: cenas reordenadas no painel) e a cena aberta dali caía
+  /// em "bloqueada" na trava, que já olha a ordem nova.
+  void _onTrailsRevision() {
+    if (_trails == null || _trailsReloadQueued) return;
+    _trailsReloadQueued = true;
+    Future<void>.delayed(const Duration(milliseconds: 300), () async {
+      _trailsReloadQueued = false;
+      if (!mounted) return;
+      final fresh = await widget.repo.getTrails();
+      if (!mounted || _sameTrails(_trails, fresh)) return;
+      await _load();
+    });
+  }
+
+  static bool _sameTrails(List<Trail>? a, List<Trail> b) {
+    if (a == null || a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i].slug != b[i].slug) return false;
+      final x = a[i].missionSlugs, y = b[i].missionSlugs;
+      if (x.length != y.length) return false;
+      for (var j = 0; j < x.length; j++) {
+        if (x[j] != y[j]) return false;
+      }
+    }
+    return true;
   }
 
   Future<void> _load({bool forceRefresh = false}) async {

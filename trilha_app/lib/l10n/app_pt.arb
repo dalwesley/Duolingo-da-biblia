@@ -120,6 +120,123 @@
   "appReportIntro": "Conte o que aconteceu. A versão do app e o aparelho vão junto, para a gente conseguir reproduzir.",
   "appReportSent": "Relato enviado. Obrigado.",
   "appReportTitle": "Relatar um problema",
+  "atlasAlsoCalled": "Também: {names}",
+  "@atlasAlsoCalled": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "atlasAppears": "{count, plural, =1{Aparece em 1 versículo} other{Aparece em {count} versículos}}",
+  "@atlasAppears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "atlasAttribution": "Dados: STEPBible (Tyndale House) e OpenBible.info, CC BY 4.0. Mapa: Natural Earth.",
+  "atlasChild": "filho ou filha",
+  "atlasFamily": "Família",
+  "atlasFather": "pai",
+  "atlasFirstMention": "Primeira menção",
+  "atlasFound": "Você já encontrou nas cenas",
+  "atlasLinkedPeople": "Ligados a este lugar",
+  "@atlasLinkedPeople": {
+    "description": "Ficha de lugar: quem fundou ou morou ali"
+  },
+  "atlasMoreRefs": "+{count}",
+  "@atlasMoreRefs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "atlasMostCited": "Mais citados",
+  "atlasMother": "mãe",
+  "atlasNoResults": "Nenhum nome encontrado.",
+  "atlasOpen": "Abrir o Atlas",
+  "atlasPartner": "cônjuge",
+  "atlasPassageEmpty": "Este trecho não cita pessoas nem lugares pelo nome.",
+  "atlasPassageTitle": "Quem, onde e quando",
+  "@atlasPassageTitle": {
+    "description": "Folha do trecho: pessoas, lugares e época. Também é o botão na ajuda da cena"
+  },
+  "atlasPeople": "Personagens",
+  "atlasPerson": "Pessoa",
+  "atlasPlace": "Lugar",
+  "atlasPlaces": "Lugares",
+  "atlasPlacesOf": "Por onde passou",
+  "@atlasPlacesOf": {
+    "description": "Ficha de pessoa: mini mapa dos lugares mais ligados a ela"
+  },
+  "atlasReadLess": "Ler menos",
+  "atlasReadMore": "Ler mais",
+  "atlasSearchHint": "Buscar nome",
+  "atlasSibling": "irmão ou irmã",
+  "atlasSoonRow": "Linha do tempo e mapas: em breve",
+  "@atlasSoonRow": {
+    "description": "Última linha da tela Atlas; abre o aviso e a votação"
+  },
+  "atlasSubtitle": "Pessoas e lugares da Bíblia",
+  "atlasTitle": "Atlas",
+  "@atlasTitle": {
+    "description": "Atlas da Bíblia: pessoas e lugares"
+  },
+  "atlasTogether": "Aparece junto com",
+  "@atlasTogether": {
+    "description": "Ficha: quem e onde aparece nos mesmos versículos"
+  },
+  "atlasVerseSection": "Pessoas e lugares",
+  "@atlasVerseSection": {
+    "description": "Estudo do versículo: quem e onde o versículo nomeia (Atlas)"
+  },
+  "atlasVersesShort": "{count} vers.",
+  "@atlasVersesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "atlasWhen": "Quando",
+  "atlasWhere": "Onde",
+  "atlasWho": "Quem",
+  "atlasYearsAd": "c. {from}–{to} d.C.",
+  "@atlasYearsAd": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "atlasYearsBc": "c. {from}–{to} a.C.",
+  "@atlasYearsBc": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "atlasYearsCross": "c. {from} a.C.–{to} d.C.",
+  "@atlasYearsCross": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
   "authAccountDisabled": "Esta conta está suspensa ou inativa. Se acha que é um engano, fale com a equipe pelo site stway.com.br.",
   "authAccountExists": "Já existe uma conta com este e-mail usando outro método de login.",
   "authEnableProviders": "Ative os provedores no Firebase Console: Authentication → Sign-in method → Anonymous e/ou Google.",
@@ -388,8 +505,6 @@
   "bibleReaderReadTag": "lido",
   "bibleReaderSettings": "Ajustes de leitura",
   "bibleReaderStop": "Parar",
-  "bibleReaderStrongMarks": "Palavras do original",
-  "bibleReaderStrongMarksBody": "Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.",
   "bibleReaderSubtitle": "Capítulo {chapter} · {translation}",
   "@bibleReaderSubtitle": {
     "placeholders": {
@@ -495,17 +610,7 @@
       }
     }
   },
-  "bibleShelfSemantics": "Estante da Bíblia: {read} de {total} capítulos lidos",
-  "@bibleShelfSemantics": {
-    "placeholders": {
-      "read": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
+  "bibleTabRead": "Lidos",
   "bibleTabReading": "Planos",
   "bibleTapToClose": "Toque para fechar",
   "bibleTapToOpen": "Toque para abrir",
@@ -520,9 +625,11 @@
   },
   "bibleTranslationSoonTitle": "Tradução em breve",
   "bibleVerseCompare": "Comparar versões",
-  "bibleVerseCompareDetail": "Português, inglês, espanhol e o original",
+  "bibleVerseCompareShort": "Comparar",
+  "bibleVerseCompareShortDetail": "o versículo em outras versões",
   "bibleVerseCopied": "Versículo copiado",
   "bibleVerseCopy": "Copiar",
+  "bibleVerseCopyDetail": "texto com a referência",
   "bibleVerseCount": "{count, plural, =1{1 versículo} other{{count} versículos}}",
   "@bibleVerseCount": {
     "placeholders": {
@@ -531,12 +638,55 @@
       }
     }
   },
+  "bibleVerseDeepBody": "O que está por trás destas palavras.",
+  "bibleVerseDeepTitle": "Vá mais fundo",
+  "@bibleVerseDeepTitle": {
+    "description": "Folha do versículo: grupo Original/Pessoas e lugares/Referências"
+  },
+  "bibleVerseKeepBody": "Guarde, anote ou copie este versículo.",
+  "bibleVerseKeepTitle": "Fica com você",
+  "@bibleVerseKeepTitle": {
+    "description": "Folha do versículo: grupo Guardar/Anotar/Copiar"
+  },
+  "bibleVerseListenDetail": "a voz lê daqui em diante",
   "bibleVerseListenFromHere": "Ouvir daqui em diante",
-  "bibleVerseListenFromHereDetail": "Leitura em voz alta, versículo a versículo",
+  "bibleVerseListenShort": "Ouvir",
   "bibleVerseNote": "Anotar",
+  "bibleVerseNoteDetail": "um tema e o que te falou",
   "bibleVerseNoted": "Anotado",
+  "bibleVerseNotedDetail": "toque para ver a nota",
+  "bibleVerseOriginal": "No original",
+  "@bibleVerseOriginal": {
+    "description": "Folha do versículo: palavras do versículo ligadas ao hebraico/grego"
+  },
+  "bibleVerseOriginalAll": "Ver tudo",
+  "@bibleVerseOriginalAll": {
+    "description": "Folha do versículo: abre o original completo do versículo"
+  },
+  "bibleVerseOriginalDetail": "hebraico e grego, palavra a palavra",
+  "bibleVersePeopleCount": "{count, plural, =0{ninguém nomeado aqui} =1{1 nome neste versículo} other{{count} nomes neste versículo}}",
+  "@bibleVersePeopleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bibleVersePeopleDetail": "quem e onde o texto nomeia",
+  "bibleVerseRefsCount": "{count, plural, =0{nenhuma ligada} =1{1 passagem ligada} other{{count} passagens ligadas}}",
+  "@bibleVerseRefsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bibleVerseRefsDetail": "outras passagens ligadas",
+  "bibleVerseRefsShort": "Referências",
   "bibleVerseSave": "Guardar",
+  "bibleVerseSaveDetail": "volta nos seus guardados",
   "bibleVerseSaved": "Guardado",
+  "bibleVerseSavedDetail": "está nos seus guardados",
   "bibleVerseSemantics": "Versículo {number}. {text}",
   "@bibleVerseSemantics": {
     "placeholders": {
@@ -548,8 +698,13 @@
       }
     }
   },
+  "bibleVerseShareDetail": "um card para enviar",
   "bibleVerseStudy": "Ver no original",
-  "bibleVerseStudyDetail": "Originais, Strong, concordância e referências",
+  "bibleVerseVoiceBody": "Em voz alta, em outra versão ou num card.",
+  "bibleVerseVoiceTitle": "Ouça e leve adiante",
+  "@bibleVerseVoiceTitle": {
+    "description": "Folha do versículo: grupo Ouvir/Comparar/Compartilhar"
+  },
   "bibleVoiceEnglish": "inglês",
   "bibleVoicePortuguese": "português",
   "bibleVoiceSpanish": "espanhol",
@@ -627,7 +782,7 @@
       }
     }
   },
-  "broughtCount": "{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}",
+  "broughtCount": "{count, plural, =1{1 pessoa chegou pelo seu convite} other{{count} pessoas chegaram pelo seu convite}}",
   "@broughtCount": {
     "placeholders": {
       "count": {
@@ -635,7 +790,6 @@
       }
     }
   },
-  "broughtEmpty": "Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.",
   "broughtInvite": "Convidar alguém",
   "broughtMonthsEarned": "{count, plural, =1{Você já ganhou 1 mês de Peregrino+ por convites.} other{Você já ganhou {count} meses de Peregrino+ por convites.}}",
   "@broughtMonthsEarned": {
@@ -645,7 +799,7 @@
       }
     }
   },
-  "broughtNextMedal": "{current} de {target} para a próxima medalha Convite",
+  "broughtNextMedal": "{current} de {target} para a medalha {medal}",
   "@broughtNextMedal": {
     "placeholders": {
       "current": {
@@ -653,9 +807,14 @@
       },
       "target": {
         "type": "int"
+      },
+      "medal": {
+        "type": "String"
       }
     }
   },
+  "broughtPitch": "Chame alguém para caminhar na Palavra com você. Quem entrar pelo seu link aparece aqui.",
+  "broughtPitchTitle": "Ninguém caminha sozinho",
   "broughtPlusBadge": "Assinou",
   "broughtSeeAll": "Ver todos ({count})",
   "@broughtSeeAll": {
@@ -665,6 +824,16 @@
       }
     }
   },
+  "broughtTileMedalDetail": "{count, plural, =1{Medalha ao trazer 1 pessoa} other{Medalha ao trazer {count} pessoas}}",
+  "@broughtTileMedalDetail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "broughtTilePlusDetail": "1 mês grátis se a pessoa assinar",
+  "broughtTilePlusTitle": "Peregrino+",
   "broughtTitle": "Quem você trouxe",
   "broughtViaCompanion": "pela Companhia",
   "broughtViaGift": "pelo passe de trilha",
@@ -771,6 +940,61 @@
       }
     }
   },
+  "caravanBoardChaseChallenges": "{count, plural, =1{1 desafio até {name}} other{{count} desafios até {name}}}",
+  "@caravanBoardChaseChallenges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "caravanBoardChaseChapters": "{count, plural, =1{1 capítulo até {name}} other{{count} capítulos até {name}}}",
+  "@caravanBoardChaseChapters": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "caravanBoardChaseDays": "{count, plural, =1{1 dia até {name}} other{{count} dias até {name}}}",
+  "@caravanBoardChaseDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "caravanBoardChaseSteps": "{count, plural, =1{1 passo até {name}} other{{count} passos até {name}}}",
+  "@caravanBoardChaseSteps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "caravanBoardChaseTogether": "{count, plural, =1{1 dia juntos até {name}} other{{count} dias juntos até {name}}}",
+  "@caravanBoardChaseTogether": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "caravanBoardCompanion": "Companhia",
   "caravanBoardCompanionCta": "Chamar para a Companhia",
   "caravanBoardDays": "Dias",
@@ -779,6 +1003,18 @@
   "caravanBoardEmptyCompanion": "Nenhuma dupla caminhou junta ainda este mês. Chame alguém para a Companhia.",
   "caravanBoardEmptyReading": "Ninguém leu um capítulo ainda este mês.",
   "caravanBoardError": "Não deu para carregar este placar.",
+  "caravanBoardLeading": "Você vai na frente",
+  "caravanBoardPairAnd": "{a} e {b}",
+  "@caravanBoardPairAnd": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
   "caravanBoardPrizePodium": "No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.",
   "caravanBoardPrizeTitle": "No fechamento do mês, quem estiver na frente leva o título {title}.",
   "@caravanBoardPrizeTitle": {
@@ -791,6 +1027,7 @@
   "caravanBoardReading": "Leitura",
   "caravanBoardReadingCta": "Abrir a Bíblia",
   "caravanBoardSteps": "Passos",
+  "caravanBoardTiedLead": "Empate na frente: um dia a mais decide",
   "caravanBoardTogether": "{count, plural, =1{1 dia juntos} other{{count} dias juntos}}",
   "@caravanBoardTogether": {
     "placeholders": {
@@ -2199,16 +2436,13 @@
       }
     }
   },
-  "exploreSoonBody": "Estamos pensando em ferramentas para ver quando, onde e com quem cada cena aconteceu. Marque o que você mais quer usar: isso decide o que vem primeiro.",
-  "exploreSoonEntryBadge": "Em breve",
-  "exploreSoonEntryTitle": "Atlas: linha do tempo, lugares e personagens",
+  "exploreSoonBody": "Pessoas e lugares já estão no Atlas. Agora vêm a linha do tempo e os mapas. Marque o que você mais quer usar: isso decide o que vem primeiro.",
   "exploreSoonItemAtlas": "Mapas e lugares: cidades, viagens e onde cada cena aconteceu",
-  "exploreSoonItemCharacters": "Personagens: quem é quem, famílias e histórias",
   "exploreSoonItemTimeline": "Linha do tempo: reis, profetas e impérios lado a lado",
   "exploreSoonJoined": "Combinado! Avisaremos você quando abrir.",
-  "exploreSoonMeanwhile": "Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.",
+  "exploreSoonMeanwhile": "Enquanto isso, na Bíblia, toque num versículo e veja quem e onde ele cita, ou abra o Atlas para buscar um nome.",
   "exploreSoonPickHeader": "O que você quer usar?",
-  "exploreSoonTitle": "O Atlas da Bíblia está chegando",
+  "exploreSoonTitle": "Linha do tempo e mapas estão chegando",
   "familyAllWalkedToday": "A casa inteira caminhou hoje!",
   "familyAlreadyIn": "Você já está neste plano.",
   "familyEmptySeat": "Vaga livre",
@@ -3639,6 +3873,23 @@
   "@journeyPlusCtaDetail": {
     "description": "Segunda linha do botão da estação atual quando a cena pede o Peregrino+. A primeira é commonContinue."
   },
+  "journeyReadDone": "Você já leu {ref}",
+  "@journeyReadDone": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "journeyReadLead": "Cada lugar tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.",
+  "journeyReadRef": "Ler {ref}",
+  "@journeyReadRef": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
   "journeyScenesLeft": "{count, plural, =1{Falta 1 cena} other{Faltam {count} cenas}}",
   "@journeyScenesLeft": {
     "placeholders": {
@@ -4471,7 +4722,6 @@
     }
   },
   "lessonExitTitle": "Sair da cena?",
-  "lessonExploreSoonCta": "Onde e quando isso aconteceu?",
   "lessonFactsLabel": "O que o texto diz",
   "lessonGuideAnswersChoice": "Aqui você responde. Nesta, escolha uma das opções e toque em Verificar.",
   "@lessonGuideAnswersChoice": {
@@ -6343,19 +6593,10 @@
   "offlineNoInternet": "Sem internet no momento. Ligue o Wi‑Fi ou os dados e tente de novo.",
   "offlineTitle": "As cenas ainda não chegaram",
   "onboardingDarkVerse": "No princípio… havia trevas sobre a face do abismo.",
-  "onboardingDayOneOf": "Hoje  ·  dia 1 de {goal}",
-  "@onboardingDayOneOf": {
-    "placeholders": {
-      "goal": {
-        "type": "int"
-      }
-    }
-  },
   "onboardingDemoAnswer": "princípio",
   "onboardingDemoAnswerConfused": "entendimento",
   "onboardingDemoAnswerFar": "correu",
   "onboardingDemoAnswerPeace": "descanso",
-  "onboardingDemoKicker": "Experimente",
   "onboardingDemoOthers": "Deus|terra",
   "onboardingDemoOthersConfused": "abriu|Escrituras",
   "onboardingDemoOthersFar": "viu|abraçou",
@@ -6372,18 +6613,19 @@
   "onboardingDemoRightConfused": "Isso! Entender é presente dEle, e ler procurando abre caminho. É assim em cada cena.",
   "onboardingDemoRightFar": "Isso. O pai não esperou o filho chegar: correu. É Ele quem vem ao seu encontro.",
   "onboardingDemoRightPeace": "Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.",
+  "onboardingDemoStart": "Começar minha 1ª cena",
+  "@onboardingDemoStart": {
+    "description": "Botão do acerto na demonstração do onboarding: abre a 1ª cena"
+  },
   "onboardingDemoVerse": "No princípio, criou Deus os céus e a terra.",
   "onboardingDemoVerseConfused": "Então lhes abriu o entendimento para compreenderem as Escrituras.",
   "onboardingDemoVerseFar": "Vinha ele ainda longe, quando o pai o viu e, cheio de compaixão, correu e o abraçou.",
   "onboardingDemoVersePeace": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.",
   "onboardingDemoWrong": "Quase! Leia de novo com calma.",
-  "onboardingFirstSceneMeta": "Leia · responda · entenda  ·  ~3 min",
-  "onboardingFirstSceneTitle": "Quem criou o mundo?",
   "onboardingHaveAccount": "Já tenho conta",
   "@onboardingHaveAccount": {
     "description": "Link no 1º passo do onboarding para quem reinstalou entrar direto"
   },
-  "onboardingHolding": "Firmando…",
   "onboardingIntentHabitCaption": "todo dia",
   "onboardingIntentHabitTitle": "Criar uma sequência",
   "onboardingIntentKnowCaption": "de perto",
@@ -6392,18 +6634,8 @@
   "onboardingIntentPeaceTitle": "Paz no dia",
   "onboardingIntentUnderstandCaption": "de verdade",
   "onboardingIntentUnderstandTitle": "Entender a Bíblia",
-  "onboardingLamps": "{count} lâmpadas",
-  "@onboardingLamps": {
-    "description": "Selo da primeira cena: quantas lâmpadas (vidas) ela tem",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "onboardingLetThereBeLight": "E disse Deus: Haja luz.",
-  "onboardingLightAnan": "Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.",
-  "onboardingLightLine": "Todo caminho começa de onde você está.",
+  "onboardingLightAnan": "Eu sou o Anan. Vou caminhar com você.",
   "onboardingLightRef": "Salmo 119:105",
   "onboardingLightVerse": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
   "onboardingNameHint": "seu nome",
@@ -6412,8 +6644,8 @@
   "onboardingPainConfusedDetail": "Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.",
   "onboardingPainFar": "Me afastei de Deus",
   "onboardingPainFarDetail": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. Um primeiro passo de volta para Ele.",
-  "onboardingPainHint": "Me conta o que mais pesa. Eu começo daí com você.",
-  "onboardingPainHintAccountReady": "Sua conta está pronta. Me conta o que mais pesa, e eu começo daí com você.",
+  "onboardingPainHint": "Escolha a que mais parece com você. A gente começa por aí.",
+  "onboardingPainHintAccountReady": "Sua conta está pronta. Escolha a que mais parece com você, e a gente começa por aí.",
   "@onboardingPainHintAccountReady": {
     "description": "Dica na escolha da dor quando a pessoa entrou pelo login antes de fazer a introdução (conta nova)"
   },
@@ -6426,21 +6658,11 @@
     }
   },
   "onboardingPainPeace": "A ansiedade tira minha paz",
-  "onboardingPainPeaceDetail": "Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.",
+  "onboardingPainPeaceDetail": "Palavra para os dias de ansiedade: cenas curtas para respirar e confiar a Ele o seu dia. Depois, o Sermão do Monte.",
   "onboardingPainQuestion": "E você, onde está hoje?",
   "onboardingPainStops": "Começo a Bíblia e paro no meio",
   "onboardingPainStopsDetail": "Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.",
-  "onboardingPathCommit": "Segure para firmar 7 dias",
-  "onboardingPathPace": "1 cena por dia · ~3 min",
-  "onboardingPathTitle": "Seu caminho",
-  "onboardingPathWhen": "Quando você caminha?",
-  "onboardingReminderMorning": "Um lembrete de manhã",
-  "onboardingReminderNight": "Um lembrete à noite",
-  "onboardingReminderNoon": "Um lembrete ao meio-dia",
-  "onboardingTouchHold": "Toque e segure",
-  "onboardingTurnAnan": "Vem, eu te mostro como funciona.",
   "onboardingTurnConfused": "Aqui você lê respondendo, e cada erro vem explicado.",
-  "onboardingTurnCta": "Experimentar agora",
   "onboardingTurnFar": "Aqui você volta a conhecer quem Ele é, uma cena por dia.",
   "onboardingTurnPeace": "Aqui tem uma trilha feita para os dias de ansiedade.",
   "onboardingTurnStops": "Aqui é uma cena de 3 minutos por dia, e amanhã outra.",
@@ -8132,6 +8354,7 @@
       }
     }
   },
+  "plansMapEmpty": "Leia um capítulo e ele acende aqui.",
   "plansMapTitle": "Sua Bíblia",
   "plansMotiveCount": "{count, plural, =1{1 plano} other{{count} planos}}",
   "@plansMotiveCount": {
@@ -9137,6 +9360,21 @@
   "reminderMorning": "Manhã",
   "reminderNight": "Noite",
   "reminderNoon": "Meio-dia",
+  "reminderPathDay": "Dia {day} de {goal} feito  ·  1 cena por dia",
+  "@reminderPathDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderPathEyebrow": "Seu caminho",
+  "@reminderPathEyebrow": {
+    "description": "Rótulo da folha de lembrete depois da 1ª cena (firmar 7 dias)"
+  },
   "reminderPromptEyebrow": "Até amanhã",
   "@reminderPromptEyebrow": {
     "description": "Rótulo da folha de lembrete ao sair da 1ª cena"
@@ -11034,10 +11272,14 @@
   "whatsNew112AtlasTitle": "Atlas: pessoas e lugares",
   "whatsNew112GesturesBody": "Dois jeitos novos de responder: ligue as palavras na cena e carimbe os pares na Travessia.",
   "whatsNew112GesturesTitle": "Ponte de palavras e Ligar pares",
+  "whatsNew112JourneyBody": "Cada parada da Jornada tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.",
+  "whatsNew112JourneyTitle": "Jornada: leia onde aconteceu",
   "whatsNew112MemoryBody": "Monte o versículo peça por peça. Ele volta no dia certo para firmar, e cada revisão segura sua sequência.",
   "whatsNew112MemoryTitle": "Memorizar: até +160 passos por dia",
-  "whatsNew112MonthBody": "No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro. Placares de passos, dias, leitura e mais.",
-  "whatsNew112MonthTitle": "Fim de mês na Caravana",
+  "whatsNew112MonthBody": "Placares de passos, dias, leitura, Companhia e Desafio mostram quanto falta para alcançar quem vai na frente. No dia 2, o mês vira história: pódio, Constante e Guardião de cada livro.",
+  "whatsNew112MonthTitle": "Caravana: placares e fim de mês",
+  "whatsNew112ReaderBody": "Só o texto na tela. Toque num versículo para guardar, ouvir, comparar ou ver o original. O que você lê acende na aba Lidos.",
+  "whatsNew112ReaderTitle": "Leitor da Bíblia mais limpo",
   "whatsNew112ScenesBody": "Sem meta e sem limite por dia. A 1ª cena do dia ainda soma +10 por dia seguido no mês.",
   "whatsNew112ScenesTitle": "Toda cena nova vale 100%",
   "whatsNewEyebrow": "Novidades",

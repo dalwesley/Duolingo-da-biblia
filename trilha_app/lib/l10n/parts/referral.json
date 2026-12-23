@@ -84,26 +84,22 @@
     "en": "Who you brought",
     "es": "A quién trajiste"
   },
-  "broughtEmpty": {
-    "pt": "Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.",
-    "en": "No one yet. Everyone new who joins through your invite shows up here and counts toward the Invites medal.",
-    "es": "Nadie todavía. Cada persona nueva que entre por tu invitación aparece aquí y cuenta para la medalla Invitación."
-  },
   "broughtCount": {
-    "pt": "{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}",
-    "en": "{count, plural, =1{1 new person came through your invite} other{{count} new people came through your invite}}",
-    "es": "{count, plural, =1{1 persona nueva llegó por tu invitación} other{{count} personas nuevas llegaron por tu invitación}}",
+    "pt": "{count, plural, =1{1 pessoa chegou pelo seu convite} other{{count} pessoas chegaram pelo seu convite}}",
+    "en": "{count, plural, =1{1 person came through your invite} other{{count} people came through your invite}}",
+    "es": "{count, plural, =1{1 persona llegó por tu invitación} other{{count} personas llegaron por tu invitación}}",
     "placeholders": {
       "count": "int"
     }
   },
   "broughtNextMedal": {
-    "pt": "{current} de {target} para a próxima medalha Convite",
-    "en": "{current} of {target} to the next Invites medal",
-    "es": "{current} de {target} para la próxima medalla Invitación",
+    "pt": "{current} de {target} para a medalha {medal}",
+    "en": "{current} of {target} to the {medal} medal",
+    "es": "{current} de {target} para la medalla {medal}",
     "placeholders": {
       "current": "int",
-      "target": "int"
+      "target": "int",
+      "medal": "String"
     }
   },
   "broughtViaCompanion": {
@@ -151,5 +147,33 @@
     "pt": "Convidar alguém",
     "en": "Invite someone",
     "es": "Invitar a alguien"
+  },
+  "broughtPitchTitle": {
+    "pt": "Ninguém caminha sozinho",
+    "en": "No one walks alone",
+    "es": "Nadie camina solo"
+  },
+  "broughtPitch": {
+    "pt": "Chame alguém para caminhar na Palavra com você. Quem entrar pelo seu link aparece aqui.",
+    "en": "Call someone to walk through the Word with you. Whoever joins through your link shows up here.",
+    "es": "Llama a alguien para caminar en la Palabra contigo. Quien entre por tu enlace aparece aquí."
+  },
+  "broughtTileMedalDetail": {
+    "pt": "{count, plural, =1{Medalha ao trazer 1 pessoa} other{Medalha ao trazer {count} pessoas}}",
+    "en": "{count, plural, =1{Medal for bringing 1 person} other{Medal for bringing {count} people}}",
+    "es": "{count, plural, =1{Medalla al traer 1 persona} other{Medalla al traer {count} personas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "broughtTilePlusTitle": {
+    "pt": "Peregrino+",
+    "en": "Peregrino+",
+    "es": "Peregrino+"
+  },
+  "broughtTilePlusDetail": {
+    "pt": "1 mês grátis se a pessoa assinar",
+    "en": "1 free month if they subscribe",
+    "es": "1 mes gratis si se suscribe"
   }
 }

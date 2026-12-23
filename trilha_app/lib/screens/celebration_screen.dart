@@ -558,13 +558,18 @@ class _CelebrationScreenState extends State<CelebrationScreen>
   }
 
   Future<void> _offerRetentionPrompts() async {
+    // "Seu caminho" (dia 1 de 7, horário, notificação) vem antes da oferta
+    // Plus: firmar o hábito pesa mais na volta de amanhã que a venda, e
+    // quem fecha o paywall já tem o lembrete.
+    final progress = context.read<ProgressService>();
+    var shownSheet = !progress.notificationsPrompted;
+    await _askReminderOnce();
+    if (!mounted) return;
     await _offerFirstScenePlus();
     if (!mounted) return;
     if (_noProgress) return;
-    final progress = context.read<ProgressService>();
     final companions = context.read<CompanionService>();
     final hasPartner = companions.companions.any((c) => !c.awaitingPartner);
-    var shownSheet = false;
     // Companhia no 2º dia seguido — Friend Streak, não na 1ª missão.
     if (RemoteConfigService.instance.companionEnabled &&
         progress.streak >= 2 &&
@@ -592,9 +597,6 @@ class _CelebrationScreenState extends State<CelebrationScreen>
         );
       }
     }
-    if (!mounted) return;
-    if (!progress.notificationsPrompted) shownSheet = true;
-    await _askReminderOnce();
     if (!mounted || shownSheet) return;
     await _askStoreRatingIfDue();
   }
@@ -623,7 +625,11 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     if (_noProgress || widget.failed) return;
     final progress = context.read<ProgressService>();
     if (progress.notificationsPrompted) return;
-    await showReminderPromptSheet(context, source: 'celebration');
+    await showReminderPromptSheet(
+      context,
+      source: 'celebration',
+      showPath: true,
+    );
   }
 
   @override
@@ -727,7 +733,9 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           .then((awarded) async {
             // Cena gravada: agora a parada pode sair (a cena a mantinha até
             // aqui para um fechamento do app não perder tudo).
-            unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
+            unawaited(
+              SceneCheckpointService.instance.clear(widget.missionSlug),
+            );
             if (mounted) setState(() => _awardedSteps = awarded);
             if (!mounted) return;
             final l10n = context.l10n;

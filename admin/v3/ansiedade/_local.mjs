@@ -25,11 +25,13 @@ const REPO = join(DIR, '..', '..', '..');
 const L10N = JSON.parse(readFileSync(join(REPO, 'trilha_app', 'lib', 'l10n', 'parts', 'content_entry_trails.json'), 'utf8'));
 const pt = (key) => L10N[key]?.pt ?? null;
 
-// Espelho de `_anxiety` em entry_trails.dart (hookRef) + recorte de versos do pacote.
+// Cenas na ordem da trilha publicada (content_trails/ansiedade): desde
+// 2026-12-23 o Salmo 23 abre, porque Mt 6:25–30 (815 caracteres) assustava
+// quem chega pela ansiedade. Os slugs não mudam. hookRef + recorte de versos.
 const SCENES = [
-  { slug: 'dor-ansia-01', key: 'DorAnsia01', hookRef: 'Mateus 6:25–34', ranges: ['Mateus 6:19–34'] },
-  { slug: 'dor-ansia-02', key: 'DorAnsia02', hookRef: 'Filipenses 4:12–13', ranges: ['Filipenses 4:4–13'] },
   { slug: 'dor-ansia-03', key: 'DorAnsia03', hookRef: 'Salmo 23:1–3', ranges: ['Salmos 23:1–6'] },
+  { slug: 'dor-ansia-02', key: 'DorAnsia02', hookRef: 'Filipenses 4:12–13', ranges: ['Filipenses 4:4–13'] },
+  { slug: 'dor-ansia-01', key: 'DorAnsia01', hookRef: 'Mateus 6:25–34', ranges: ['Mateus 6:19–34'] },
   { slug: 'dor-ansia-04', key: 'DorAnsia04', hookRef: 'Mateus 6:9–11', ranges: ['Mateus 6:7–13'] },
   { slug: 'dor-ansia-05', key: 'DorAnsia05', hookRef: '1 Pedro 1:3–5', ranges: ['1 Pedro 1:3–9'] },
 ];

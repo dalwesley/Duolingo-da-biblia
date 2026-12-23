@@ -26,12 +26,12 @@ import '../services/bible_service.dart';
 import '../services/content_catalog_service.dart';
 import '../services/corner_service.dart';
 import '../services/progress_service.dart';
+import '../widgets/stage_lead_text.dart';
 import '../widgets/bonus_intro.dart';
 import '../services/room_service.dart';
 import '../services/session_composer.dart';
 import '../services/sound_service.dart';
 import '../services/subscription_service.dart';
-import 'coming_soon_screen.dart';
 import 'paywall_screen.dart';
 import '../theme/app_theme.dart';
 import '../utils/plus_access.dart';
@@ -72,6 +72,7 @@ import '../screens/main_shell.dart';
 import '../services/tts_service.dart';
 import '../widgets/set_piece.dart';
 import '../widgets/verse_study_sheet.dart';
+import '../widgets/atlas_sheets.dart';
 import '../widgets/stage_tag.dart';
 import '../screens/difficulty_picker_screen.dart';
 
@@ -831,7 +832,11 @@ class _LessonScreenState extends State<LessonScreen>
         ),
       );
     }
-    if (_guideOn && _phase == _Phase.intro) {
+    // Quem fez a demonstração do onboarding já viu um palco: a entrada
+    // fica sem guia; o da 1ª pergunta (passos, lâmpadas, gesto) continua.
+    if (_guideOn &&
+        _phase == _Phase.intro &&
+        !freshProgress.takeSkipSceneIntroGuide()) {
       unawaited(_runIntroGuide());
     }
   }
@@ -1309,6 +1314,13 @@ class _LessonScreenState extends State<LessonScreen>
       ),
     );
     TtsService.instance.stop();
+    if (exit == _HelpExit.atlas && mounted) {
+      await showAtlasPassageSheet(
+        context,
+        reference: board.reference,
+        source: 'lesson',
+      );
+    }
     if (exit == _HelpExit.deeper && study != null && mounted) {
       await showSceneStudySheet(
         context,
@@ -2634,7 +2646,7 @@ class _SegmentPop extends StatelessWidget {
 
 /// Como a folha do Anan foi fechada: "Para aprofundar" abre a folha do
 /// estudo da cena logo depois.
-enum _HelpExit { deeper }
+enum _HelpExit { deeper, atlas }
 
 /// Texto da cena no Anan: reler e aprofundar — um CTA ouro volta à pergunta.
 /// Pista mora no balão; ouvir, no palco; Strong, só na entrada da cena.
@@ -2730,20 +2742,15 @@ class _AnanHelpSheet extends StatelessWidget {
                 onTap: () => Navigator.pop(context, _HelpExit.deeper),
               ),
             ],
-            const SizedBox(height: AppSpace.md),
-            GhostCta(
-              label: context.l10n.lessonExploreSoonCta,
-              leading: CinematicGlyph.compass,
-              expanded: true,
-              onTap: () {
-                Navigator.pop(context);
-                openComingSoon(
-                  context,
-                  ComingSoonFeature.explore,
-                  source: 'lesson_passage',
-                );
-              },
-            ),
+            if (ref.isNotEmpty) ...[
+              const SizedBox(height: AppSpace.md),
+              GhostCta(
+                label: context.l10n.atlasPassageTitle,
+                leading: CinematicGlyph.compass,
+                expanded: true,
+                onTap: () => Navigator.pop(context, _HelpExit.atlas),
+              ),
+            ],
           ],
           const SizedBox(height: AppSpace.lg),
           CopperCta(
@@ -2952,9 +2959,9 @@ class _IntroPanel extends StatelessWidget {
                                   ], accent),
                             // Versículo como nos gestos: centrado, letra
                             // de leitura nítida (mesmo estilo do palco).
-                            child: Text(
-                              stageText,
-                              textAlign: TextAlign.center,
+                            // Texto longo abre pelos primeiros versículos.
+                            child: StageLeadText(
+                              text: stageText,
                               style: readingVerseStyle(a, 24),
                             ),
                           ),

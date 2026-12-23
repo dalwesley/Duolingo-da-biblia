@@ -78,13 +78,11 @@ class _ComingSoonScreenState extends State<ComingSoonScreen> {
   static const _exploreTools = [
     ('timeline', CinematicGlyph.hourglass),
     ('atlas', CinematicGlyph.mountain),
-    ('characters', CinematicGlyph.people),
   ];
 
   String _toolLabel(String id) => switch (id) {
     'timeline' => context.l10n.exploreSoonItemTimeline,
-    'atlas' => context.l10n.exploreSoonItemAtlas,
-    _ => context.l10n.exploreSoonItemCharacters,
+    _ => context.l10n.exploreSoonItemAtlas,
   };
 
   @override

@@ -71,6 +71,18 @@ class WhatsNew {
       l.whatsNew112AtlasTitle,
       l.whatsNew112AtlasBody,
     ),
+    (
+      CinematicGlyph.bookmark,
+      AppRoles.success,
+      l.whatsNew112ReaderTitle,
+      l.whatsNew112ReaderBody,
+    ),
+    (
+      CinematicGlyph.mountain,
+      AppRoles.navTrails,
+      l.whatsNew112JourneyTitle,
+      l.whatsNew112JourneyBody,
+    ),
     if (withPrevious) ...[
       // 1.1.1
       (

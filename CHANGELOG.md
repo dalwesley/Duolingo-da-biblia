@@ -35,13 +35,23 @@ O servidor desta versão já está no ar (funções e regras publicadas entre 17
 - Folha "Trilha nova" na Home quando sai trilha com `announceAt` (sem versão do app por trilha); com várias, pergunta "Por qual você começa?"
 - Bíblia: gancho para a cena no leitor e leitura mais calma por padrão
 - Home: carrossel no topo e cartões por dia em "Ainda pelo caminho"
+- Atlas na aba Bíblia: 784 pessoas e 411 lugares (TIPNR, CC BY 4.0) com nome no hebraico ou grego, transliteração, significado, minimapa (Natural Earth), "Por onde passou" e artigo longo nos 409 com 10+ versículos, referências tocáveis
+- Leitor da Bíblia: toque num versículo abre uma folha só com Guardar/Anotar/Copiar/Compartilhar, Ouvir, Comparar, card para enviar, "Pessoas e lugares" (Atlas), "No original" (palavras com Strong) e referências ligadas
+- Aba Lidos na Bíblia: mapa dos capítulos lidos com contagem e próximo marco
+- Jornada em tela cheia: o lugar de agora pintado no topo; cada parada tem o capítulo onde aconteceu ("Ler {ref}"), que acende na aba Lidos
 
 ### Changed
 - Passos sem meta e sem limite: toda cena nova vale 100%; a primeira cena do dia soma +10 × dias seguidos com cena nova no mês. Tarefas do dia e da semana saíram
 - Cena jogada pela Caminhada, grupo ou link conta só lá, nunca na trilha de origem
 - Meta da sequência passa para o próximo marco quando é alcançada
 - Abas segmentadas com 44 de altura (antes 52)
-- Novidades da versão: folha da 1.1.2 com Memorizar (até +160 passos por dia), Toda cena nova vale 100%, Ponte de palavras e Ligar pares (só com `word_bridge_enabled` ligado), Fim de mês na Caravana e Atlas; quem não viu a da 1.1.1 recebe Planos de leitura e Lâmpadas logo abaixo. As chaves da 1.1.0 saíram. O item do Atlas só vale se o Atlas entrar nesta versão (ainda fora do commit em 23/12)
+- Onboarding em 3 tempos: prólogo "Haja luz" passa sozinho (sem toque) e termina no Anan se apresentando; "Continuar" no rodapé só depois da fala; a demonstração abre a 1ª cena ("Começar minha 1ª cena"); "Seu caminho" (dia 1 de 7, horário, lembrete) vem antes da oferta do Plus. Ansiedade começa pelo Sl 23
+- Leitor da Bíblia sempre limpo: saíram o ajuste "Palavras do original" e os sublinhados nas palavras (o original fica na folha do versículo)
+- Placares da Caravana: "N passos (dias, capítulos...) até {nome}", "Você vai na frente" e empate explicado; placar vazio chama para a ação (Companhia, Desafio, Bíblia)
+- Cartão do convite: "Ninguém caminha sozinho", quantas pessoas chegaram, quanto falta para a medalha e "1 mês grátis se a pessoa assinar"
+- Palco da cena: texto longo começa pelos primeiros versículos
+- "Em breve" do Explorar: Atlas já chegou; a lista de espera passa a ser linha do tempo e mapas
+- Novidades da versão: folha da 1.1.2 com Memorizar (até +160 passos por dia), Toda cena nova vale 100%, Ponte de palavras e Ligar pares (só com `word_bridge_enabled` ligado), Caravana (placares e fim de mês), Atlas, leitor da Bíblia mais limpo e Jornada com capítulos; quem não viu a da 1.1.1 recebe Planos de leitura e Lâmpadas logo abaixo. As chaves da 1.1.0 saíram.
 
 ### Fixed
 - Sequência ao vivo, congelamento da semana e "descongelar"; nada de corrente de congelamentos

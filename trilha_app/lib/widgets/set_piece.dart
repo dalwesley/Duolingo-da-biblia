@@ -21,6 +21,10 @@ class SetPiece {
   final String? line;
   final CinematicGlyph glyph;
 
+  /// Pintura atrás do emblema (asset), que se desfaz na noite. Opcional:
+  /// a chegada da jornada mostra o lugar.
+  final String? art;
+
   /// Cor da luz do momento (papel: recompensa, sequência, estação…).
   final Color light;
   final String cta;
@@ -33,6 +37,7 @@ class SetPiece {
     required this.light,
     required this.cta,
     this.line,
+    this.art,
     this.sound = SetPieceSound.none,
   });
 }
@@ -215,6 +220,31 @@ class _SetPieceStageState extends State<_SetPieceStage>
                 ColoredBox(
                   color: AppColors.night.withValues(alpha: 0.97 * veil),
                 ),
+                if (piece.art case final art?)
+                  Positioned(
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    height: MediaQuery.sizeOf(context).height * 0.55,
+                    child: IgnorePointer(
+                      child: Opacity(
+                        opacity: 0.55 * light,
+                        child: ShaderMask(
+                          blendMode: BlendMode.dstIn,
+                          shaderCallback: (r) => const LinearGradient(
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                            colors: [Colors.black, Colors.transparent],
+                          ).createShader(r),
+                          child: Image.asset(
+                            art,
+                            fit: BoxFit.cover,
+                            errorBuilder: (_, _, _) => const SizedBox(),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
                 IgnorePointer(
                   child: CustomPaint(
                     painter: _LightPainter(

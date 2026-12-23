@@ -322,5 +322,26 @@
     "pt": "Nova parada da jornada",
     "en": "New stop on your journey",
     "es": "Nueva parada de la jornada"
+  },
+  "journeyReadRef": {
+    "pt": "Ler {ref}",
+    "en": "Read {ref}",
+    "es": "Leer {ref}",
+    "placeholders": {
+      "ref": "String"
+    }
+  },
+  "journeyReadDone": {
+    "pt": "Você já leu {ref}",
+    "en": "You've read {ref}",
+    "es": "Ya leíste {ref}",
+    "placeholders": {
+      "ref": "String"
+    }
+  },
+  "journeyReadLead": {
+    "pt": "Cada lugar tem o capítulo onde aconteceu. Ler acende ele na aba Lidos.",
+    "en": "Every place has the chapter where it happened. Reading it lights it up in the Read tab.",
+    "es": "Cada lugar tiene el capítulo donde ocurrió. Leerlo lo enciende en la pestaña Leídos."
   }
 }

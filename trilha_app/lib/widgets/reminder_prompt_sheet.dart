@@ -41,11 +41,14 @@ int suggestedReminderHour(int chosenHour, DateTime now) {
   return _HourOption.night.hour;
 }
 
-/// Pedido de lembrete — logo depois da 1ª cena, antes do postal, com o
-/// horário sugerido. [source] vai para os eventos do funil.
+/// Pedido de lembrete — logo depois da 1ª cena, antes do postal e da
+/// oferta Plus, com o horário sugerido. [source] vai para os eventos do
+/// funil. [showPath]: a folha abre como "Seu caminho" (dia N de 7 feito,
+/// uma cena por dia) — o compromisso que o onboarding não pede mais.
 Future<void> showReminderPromptSheet(
   BuildContext context, {
   String source = 'celebration',
+  bool showPath = false,
 }) async {
   final progress = context.read<ProgressService>();
   final suggested = suggestedReminderHour(
@@ -55,7 +58,15 @@ Future<void> showReminderPromptSheet(
   final choice = await showAppSheet<(bool enabled, int hour)>(
     context,
     isDismissible: true,
-    builder: (_) => _ReminderPromptSheet(initialHour: suggested),
+    builder: (_) => _ReminderPromptSheet(
+      initialHour: suggested,
+      path: showPath
+          ? (
+              day: progress.streak.clamp(1, progress.settings.streakGoal),
+              goal: progress.settings.streakGoal,
+            )
+          : null,
+    ),
   );
   if (progress.notificationsPrompted) return;
   final enabled = choice?.$1 == true;
@@ -100,7 +111,14 @@ class _ReminderPromptSheet extends StatefulWidget {
   /// Hora já marcada ao abrir; null usa a dos ajustes.
   final int? initialHour;
 
-  const _ReminderPromptSheet({this.fromSettings = false, this.initialHour});
+  /// "Seu caminho": dia feito e meta, em pontos acima do título.
+  final ({int day, int goal})? path;
+
+  const _ReminderPromptSheet({
+    this.fromSettings = false,
+    this.initialHour,
+    this.path,
+  });
 
   @override
   State<_ReminderPromptSheet> createState() => _ReminderPromptSheetState();
@@ -128,15 +146,32 @@ class _ReminderPromptSheetState extends State<_ReminderPromptSheet> {
       orElse: () => _hours.first,
     );
 
+    final path = widget.path;
+
     return AppSheetPanel(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
+          if (path != null) ...[
+            _PathDots(day: path.day, goal: path.goal),
+            const SizedBox(height: 8),
+            Text(
+              l10n.reminderPathDay(path.day, path.goal),
+              textAlign: TextAlign.center,
+              style: AppTypography.label(
+                size: 11,
+                letterSpacing: 0.6,
+                color: AppRoles.streak,
+              ),
+            ),
+            const SizedBox(height: 14),
+          ],
           AppSheetHeader(
             center: true,
-
             eyebrow: widget.fromSettings
                 ? l10n.reminderDailyEyebrow
+                : path != null
+                ? l10n.reminderPathEyebrow
                 : l10n.reminderPromptEyebrow,
             title: l10n.reminderTitle,
             subtitle: widget.fromSettings
@@ -214,6 +249,60 @@ class _HourChip extends StatelessWidget {
             option.echo(context.l10n),
             style: AppTypography.title(size: 16, color: a.text),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Os dias até firmar: os feitos acesos, o resto em contorno.
+class _PathDots extends StatelessWidget {
+  final int day;
+  final int goal;
+
+  const _PathDots({required this.day, required this.goal});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final dots = goal.clamp(1, 7);
+    return SizedBox(
+      height: 20,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var i = 0; i < dots; i++) ...[
+            if (i > 0)
+              Container(
+                width: 14,
+                height: 1.5,
+                color: i < day ? AppRoles.streak : a.textFaint,
+              ),
+            if (i < day)
+              Container(
+                width: 16,
+                height: 16,
+                decoration: BoxDecoration(
+                  color: AppRoles.streak,
+                  shape: BoxShape.circle,
+                  boxShadow: [
+                    BoxShadow(
+                      color: AppRoles.streak.withValues(alpha: 0.45),
+                      blurRadius: 10,
+                    ),
+                  ],
+                ),
+              )
+            else
+              Container(
+                width: 10,
+                height: 10,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  border: Border.all(color: a.textFaint, width: 1.4),
+                ),
+              ),
+          ],
         ],
       ),
     );

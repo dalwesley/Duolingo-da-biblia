@@ -13,26 +13,39 @@ import 'cloud_mascot.dart';
 import 'film_layers.dart';
 import 'genesis_hero.dart';
 
-/// Prólogo do onboarding: "Haja luz" com o dedo da pessoa.
+/// Prólogo do onboarding: "Haja luz", sem toque nem botão. Passa sozinho e
+/// termina no Anan se apresentando; a primeira coisa que a pessoa faz no
+/// app é marcar a dor (a fala do Anan leva à pergunta "E você, onde está
+/// hoje?").
 ///
 /// 1. Trevas. O celular pulsa como um coração e o texto entra letra a
 ///    letra: "No princípio… havia trevas sobre a face do abismo." Some.
-/// 2. Um ponto de luz pulsa no centro: "Toque e segure".
-/// 3. Segurando, "E disse Deus: Haja luz." aparece e a luz cresce devagar a
-///    partir do dedo; a vibração aumenta até a explosão. Soltou antes, tudo
-///    apaga e volta ao ponto.
-/// 4. Depois da explosão a luz se encolhe num brilho pequeno que percorre o
+/// 2. Um ponto de luz pulsa no centro e cresce sozinho; "E disse Deus:
+///    Haja luz." aparece com ele até a explosão.
+/// 3. Depois da explosão a luz se encolhe num brilho pequeno que percorre o
 ///    caminho do Stway: a trilha aparece só onde a luz passa. No fim o
-///    mundo abre e [onLit] avisa a tela (o botão de continuar aparece).
-/// 5. Onde a luz parou, o Anan nasce pequeno e cresce. No balão de cima
-///    ele diz Sl 119:105; no de baixo se apresenta e diz que vai guiar.
+///    mundo abre.
+/// 4. Onde a luz parou, o Anan nasce pequeno e vai ao seu lugar. Acima
+///    dele, Sl 119:105 num cartão (a Palavra, não fala do Anan); abaixo, o
+///    balão em que ele se apresenta. Com tudo na tela, [onSpoken] avisa a
+///    tela, que mostra o botão de seguir no rodapé: a pessoa lê no tempo
+///    dela.
 ///
-/// Leitor de tela: um toque acende direto. Com "reduzir movimento", sem
-/// letra a letra nem viagem da luz: segurar abre o mundo.
+/// Com "reduzir movimento", sem letra a letra nem viagem da luz.
 class GenesisHold extends StatefulWidget {
-  final VoidCallback onLit;
+  final VoidCallback? onSpoken;
 
-  const GenesisHold({super.key, required this.onLit});
+  /// Espaço que a tela ocupa embaixo (rodapé com o botão) e em cima (barra
+  /// do topo): o Anan e os textos ficam entre os dois.
+  final double bottomInset;
+  final double topInset;
+
+  const GenesisHold({
+    super.key,
+    this.onSpoken,
+    this.bottomInset = 0,
+    this.topInset = 0,
+  });
 
   @override
   State<GenesisHold> createState() => _GenesisHoldState();
@@ -64,21 +77,19 @@ class _GenesisHoldState extends State<GenesisHold>
   void initState() {
     super.initState();
     _type = AnimationController(vsync: this);
-    _hold = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 2800),
-    )..addListener(_onHold);
+    _hold = AnimationController(vsync: this, duration: _lightUp)
+      ..addListener(_onHold);
     _burst = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 1100),
+      duration: const Duration(milliseconds: 750),
     );
     _travel = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 3600),
+      duration: const Duration(milliseconds: 1400),
     );
     _open = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 1100),
+      duration: const Duration(milliseconds: 650),
     );
     _loop = AnimationController(
       vsync: this,
@@ -86,7 +97,7 @@ class _GenesisHoldState extends State<GenesisHold>
     )..repeat();
     _words = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 3400),
+      duration: const Duration(milliseconds: 3800),
     );
   }
 
@@ -99,13 +110,16 @@ class _GenesisHoldState extends State<GenesisHold>
     BrandTrail.ensureLoaded().then((_) {}, onError: (_) {});
     _startHeart();
     final chars = context.l10n.onboardingDarkVerse.characters.length;
-    _type.duration = Duration(milliseconds: _calm ? 1 : chars * 58);
+    _type.duration = Duration(milliseconds: _calm ? 1 : chars * 28);
     _type.forward().whenComplete(() {
-      _introTimer = Timer(Duration(milliseconds: _calm ? 1800 : 1500), () {
+      _introTimer = Timer(Duration(milliseconds: _calm ? 1400 : 650), () {
         if (!mounted) return;
         setState(() => _introOut = true);
-        _introTimer = Timer(const Duration(milliseconds: 700), () {
-          if (mounted) setState(() => _phase = _Phase.ready);
+        _introTimer = Timer(const Duration(milliseconds: 450), () {
+          if (!mounted) return;
+          setState(() => _phase = _Phase.ready);
+          // O ponto pulsa um instante e a luz sobe sozinha.
+          _introTimer = Timer(Duration(milliseconds: _calm ? 0 : 400), _rise);
         });
       });
     });
@@ -142,7 +156,10 @@ class _GenesisHoldState extends State<GenesisHold>
     _beat?.cancel();
   }
 
-  // Vibração que cresce enquanto segura: mais forte e mais perto.
+  /// Do toque até a explosão.
+  static const _lightUp = Duration(milliseconds: 1500);
+
+  // Vibração que cresce enquanto a luz sobe: mais forte e mais perto.
   void _onHold() {
     final v = _hold.value;
     if (_hold.status == AnimationStatus.forward && v >= _nextTick) {
@@ -158,32 +175,16 @@ class _GenesisHoldState extends State<GenesisHold>
     if (v >= 1 && _phase == _Phase.ready) _ignite();
   }
 
-  /// Dedos na tela: só o primeiro conduz; soltar um com outro ainda
-  /// encostado não apaga a luz.
-  final Set<int> _pointers = {};
-
-  void _down(int id, Offset at) {
-    _pointers.add(id);
-    if (_pointers.length > 1) return;
-    if (_phase != _Phase.ready) return;
+  /// A luz sobe do centro até a explosão.
+  void _rise() {
+    if (!mounted || _phase != _Phase.ready || _hold.value > 0) return;
     _stopHeart();
     _nextTick = 0;
-    setState(() => _finger = at);
+    if (_calm) {
+      _ignite();
+      return;
+    }
     _hold.forward();
-  }
-
-  void _move(Offset at) {
-    if (_phase != _Phase.ready || _hold.value == 0) return;
-    setState(() => _finger = at);
-  }
-
-  void _up(int id) {
-    _pointers.remove(id);
-    if (_pointers.isNotEmpty) return;
-    if (_phase != _Phase.ready) return;
-    // Soltou antes: a luz e o texto apagam; o ponto volta a pulsar.
-    _hold.animateBack(0, duration: const Duration(milliseconds: 420));
-    _startHeart();
   }
 
   Future<void> _ignite() async {
@@ -216,10 +217,13 @@ class _GenesisHoldState extends State<GenesisHold>
     } else {
       _words.forward();
     }
-    // O botão vem depois da ponte, para o texto ser lido primeiro.
-    _introTimer = Timer(Duration(milliseconds: _calm ? 0 : 2800), () {
-      if (mounted) widget.onLit();
-    });
+    // O botão de seguir vem quando a fala do Anan já está na tela.
+    _introTimer = Timer(
+      Duration(milliseconds: _calm ? 0 : _words.duration!.inMilliseconds),
+      () {
+        if (mounted) widget.onSpoken?.call();
+      },
+    );
   }
 
   @override
@@ -234,195 +238,252 @@ class _GenesisHoldState extends State<GenesisHold>
       color: AppColors.textOnDark,
     );
 
-    return Semantics(
-      button: _phase == _Phase.ready,
-      label: _phase == _Phase.ready ? l10n.onboardingTouchHold : null,
-      onTap: _phase == _Phase.ready ? _ignite : null,
-      child: Listener(
-        behavior: HitTestBehavior.opaque,
-        onPointerDown: (e) => _down(e.pointer, e.localPosition),
-        onPointerMove: (e) {
-          if (_pointers.isEmpty || e.pointer == _pointers.first) {
-            _move(e.localPosition);
-          }
-        },
-        onPointerUp: (e) => _up(e.pointer),
-        onPointerCancel: (e) => _up(e.pointer),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            RepaintBoundary(
-              child: AnimatedBuilder(
-                animation: Listenable.merge([
-                  _hold,
-                  _burst,
-                  _travel,
-                  _open,
-                  _loop,
-                ]),
-                builder: (context, _) => CustomPaint(
-                  painter: _DawnPainter(
-                    ready: _phase == _Phase.ready,
-                    hold: _hold.value,
-                    finger: _finger,
-                    burst: _burst.value,
-                    travel: _travel.value,
-                    open: _open.value,
-                    loop: _loop.value,
-                    world: _phase.index >= _Phase.burst.index,
-                    calm: _calm,
+    return IgnorePointer(
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          RepaintBoundary(
+            child: AnimatedBuilder(
+              animation: Listenable.merge([
+                _hold,
+                _burst,
+                _travel,
+                _open,
+                _loop,
+              ]),
+              builder: (context, _) => CustomPaint(
+                painter: _DawnPainter(
+                  ready: _phase == _Phase.ready,
+                  hold: _hold.value,
+                  finger: _finger,
+                  burst: _burst.value,
+                  travel: _travel.value,
+                  open: _open.value,
+                  loop: _loop.value,
+                  world: _phase.index >= _Phase.burst.index,
+                  calm: _calm,
+                ),
+                size: Size.infinite,
+              ),
+            ),
+          ),
+          // 1. Trevas: o texto letra a letra.
+          if (_phase == _Phase.dark)
+            Center(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 36),
+                child: AnimatedOpacity(
+                  opacity: _introOut ? 0 : 1,
+                  duration: const Duration(milliseconds: 650),
+                  child: AnimatedBuilder(
+                    animation: _type,
+                    builder: (context, _) {
+                      final all = l10n.onboardingDarkVerse.characters;
+                      final n = (all.length * _type.value).round();
+                      // O resto fica reservado (transparente): o texto
+                      // não pula de linha enquanto entra.
+                      return Text.rich(
+                        TextSpan(
+                          children: [
+                            TextSpan(text: all.take(n).toString()),
+                            TextSpan(
+                              text: all.skip(n).toString(),
+                              style: const TextStyle(color: Colors.transparent),
+                            ),
+                          ],
+                        ),
+                        textAlign: TextAlign.center,
+                        style: verseStyle,
+                      );
+                    },
                   ),
-                  size: Size.infinite,
                 ),
               ),
             ),
-            // 1. Trevas: o texto letra a letra.
-            if (_phase == _Phase.dark)
-              Center(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 36),
-                  child: AnimatedOpacity(
-                    opacity: _introOut ? 0 : 1,
-                    duration: const Duration(milliseconds: 650),
-                    child: AnimatedBuilder(
-                      animation: _type,
-                      builder: (context, _) {
-                        final all = l10n.onboardingDarkVerse.characters;
-                        final n = (all.length * _type.value).round();
-                        // O resto fica reservado (transparente): o texto
-                        // não pula de linha enquanto entra.
-                        return Text.rich(
-                          TextSpan(
-                            children: [
-                              TextSpan(text: all.take(n).toString()),
-                              TextSpan(
-                                text: all.skip(n).toString(),
-                                style: const TextStyle(
-                                  color: Colors.transparent,
-                                ),
-                              ),
-                            ],
-                          ),
+          // 5. Onde a luz parou o Anan nasce e fala: o versículo acima
+          // dele, ele se apresenta abaixo.
+          if (_phase == _Phase.lit)
+            _AnanBirth(
+              anim: _words,
+              top: widget.topInset,
+              bottom: widget.bottomInset,
+            ),
+          // 2. O ponto e, com a luz subindo, a Palavra.
+          if (_phase == _Phase.ready || _phase == _Phase.burst)
+            AnimatedBuilder(
+              animation: Listenable.merge([_hold, _burst]),
+              builder: (context, _) {
+                final h = _hold.value;
+                final word = (h / 0.18).clamp(0.0, 1.0);
+                // Sobre a luz forte a tinta escurece para continuar legível.
+                final ink = Color.lerp(
+                  AppColors.textOnDark,
+                  AppColors.inkOnAccent,
+                  ((h - 0.5) / 0.2).clamp(0.0, 1.0),
+                )!;
+                final out = 1 - _burst.value.clamp(0.0, 0.3) / 0.3;
+                return Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    Positioned(
+                      left: 32,
+                      right: 32,
+                      top: MediaQuery.sizeOf(context).height * 0.26,
+                      child: Opacity(
+                        opacity: word * out,
+                        child: Text(
+                          l10n.onboardingLetThereBeLight,
                           textAlign: TextAlign.center,
-                          style: verseStyle,
-                        );
-                      },
+                          style: AppTypography.display(
+                            size: short ? 34 : 40,
+                            height: 1.1,
+                            weight: FontWeight.w900,
+                            color: ink,
+                          ),
+                        ),
+                      ),
                     ),
-                  ),
-                ),
-              ),
-            // 5. Onde a luz parou o Anan nasce e fala: o versículo acima
-            // dele, ele se apresenta abaixo.
-            if (_phase == _Phase.lit) _AnanBirth(anim: _words, short: short),
-            // 2–3. O ponto, a instrução e, segurando, a Palavra.
-            if (_phase == _Phase.ready || _phase == _Phase.burst)
-              AnimatedBuilder(
-                animation: Listenable.merge([_hold, _burst]),
-                builder: (context, _) {
-                  final h = _hold.value;
-                  final word = (h / 0.18).clamp(0.0, 1.0);
-                  // Sobre a luz forte a tinta escurece para continuar legível.
-                  final ink = Color.lerp(
-                    AppColors.textOnDark,
-                    AppColors.inkOnAccent,
-                    ((h - 0.5) / 0.2).clamp(0.0, 1.0),
-                  )!;
-                  final out = 1 - _burst.value.clamp(0.0, 0.3) / 0.3;
-                  return Stack(
-                    fit: StackFit.expand,
-                    children: [
-                      Positioned(
-                        left: 32,
-                        right: 32,
-                        top: MediaQuery.sizeOf(context).height * 0.26,
-                        child: Opacity(
-                          opacity: word * out,
-                          child: Text(
-                            l10n.onboardingLetThereBeLight,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.display(
-                              size: short ? 34 : 40,
-                              height: 1.1,
-                              weight: FontWeight.w900,
-                              color: ink,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 0,
-                        right: 0,
-                        top: MediaQuery.sizeOf(context).height * 0.5 + 40,
-                        child: AnimatedOpacity(
-                          opacity: _phase == _Phase.ready && h == 0 ? 1 : 0,
-                          duration: const Duration(milliseconds: 300),
-                          child: Text(
-                            l10n.onboardingTouchHold,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.body(
-                              size: 15,
-                              weight: FontWeight.w700,
-                              color: AppColors.textMutedDark,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ],
-                  );
-                },
-              ),
-          ],
-        ),
+                  ],
+                );
+              },
+            ),
+        ],
       ),
     );
   }
 }
 
-/// O Anan nasce no fim da trilha, pequeno, cresce e vai ao centro; os
-/// balões entram depois dele.
-class _AnanBirth extends StatelessWidget {
+/// O Anan nasce no fim da trilha, pequeno, cresce e vai ao lugar dele, no
+/// meio da coluna: Sl 119:105 num cartão acima, a fala dele num balão
+/// abaixo. A coluna se mede depois do primeiro quadro; até lá o Anan fica
+/// onde a luz parou.
+class _AnanBirth extends StatefulWidget {
   final Animation<double> anim;
-  final bool short;
+  final double top;
+  final double bottom;
 
-  const _AnanBirth({required this.anim, required this.short});
+  const _AnanBirth({
+    required this.anim,
+    required this.top,
+    required this.bottom,
+  });
 
-  static const _gap = 16.0;
+  @override
+  State<_AnanBirth> createState() => _AnanBirthState();
+}
+
+class _AnanBirthState extends State<_AnanBirth> {
+  final _stack = GlobalKey();
+  final _slot = GlobalKey();
+  Offset? _slotCenter;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _measure());
+  }
+
+  void _measure() {
+    if (!mounted) return;
+    final stack = _stack.currentContext?.findRenderObject() as RenderBox?;
+    final slot = _slot.currentContext?.findRenderObject() as RenderBox?;
+    if (stack == null || slot == null || !slot.hasSize) return;
+    final at = slot.localToGlobal(slot.size.center(Offset.zero));
+    final center = stack.globalToLocal(at);
+    if (center != _slotCenter) setState(() => _slotCenter = center);
+  }
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final size = MediaQuery.sizeOf(context);
-    final mascot = short ? 76.0 : 92.0;
+    final short = size.height < 740;
+    final tiny = size.height < 640;
+    final mascot = tiny ? 84.0 : (short ? 100.0 : 120.0);
     final tall = mascot * CloudMascot.aspect;
+    final anim = widget.anim;
     final frame = BrandTrail.frame(size, GenesisHero.endShot);
-    final end =
+    final born =
         _trailPoint(frame, 1) ?? Offset(size.width / 2, size.height * 0.46);
-    final at = Offset(
-      end.dx,
-      end.dy.clamp(size.height * 0.4, size.height * 0.52),
-    );
-    final mid = size.width / 2;
+    final slot = _slotCenter ?? born;
+    // A coluna mudou de tamanho (girou, fonte): mede de novo.
+    WidgetsBinding.instance.addPostFrameCallback((_) => _measure());
 
     return Stack(
+      key: _stack,
       fit: StackFit.expand,
       children: [
+        Positioned.fill(
+          top: widget.top,
+          bottom: widget.bottom,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 22),
+            child: Center(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: SizedBox(
+                  width: size.width - 44,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      _Rise(
+                        anim: anim,
+                        from: 0.28,
+                        to: 0.5,
+                        child: _VerseCard(
+                          verse: l10n.onboardingLightVerse,
+                          reference: l10n.onboardingLightRef,
+                          size: tiny ? 21 : (short ? 24 : 27),
+                        ),
+                      ),
+                      SizedBox(height: tiny ? 14 : 22),
+                      SizedBox(key: _slot, width: mascot, height: tall),
+                      SizedBox(height: tiny ? 10 : 14),
+                      _Rise(
+                        anim: anim,
+                        from: 0.62,
+                        to: 0.86,
+                        child: AnanSpeechBubble(
+                          padding: const EdgeInsets.fromLTRB(22, 18, 22, 20),
+                          child: Text(
+                            l10n.onboardingLightAnan,
+                            textAlign: TextAlign.center,
+                            style: AppTypography.body(
+                              size: tiny ? 18 : (short ? 20 : 22),
+                              height: 1.35,
+                              weight: FontWeight.w800,
+                              color: AnanSpeechBubble.ink,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+        // O Anan, por cima da coluna: nasce onde a luz parou e vai ao lugar.
         AnimatedBuilder(
           animation: anim,
           builder: (context, child) {
-            final t = (anim.value / 0.32).clamp(0.0, 1.0);
+            final t = (anim.value / 0.3).clamp(0.0, 1.0);
             final grow = 0.12 + 0.88 * Curves.easeOutBack.transform(t);
-            final slide = AppMotion.move.transform(
-              ((anim.value - 0.1) / 0.25).clamp(0.0, 1.0),
+            final move = AppMotion.move.transform(
+              ((anim.value - 0.08) / 0.24).clamp(0.0, 1.0),
             );
-            final x = ui.lerpDouble(at.dx, mid, slide)!;
+            final at = Offset.lerp(born, slot, move)!;
             return Positioned(
-              left: x - mascot,
+              left: at.dx - mascot,
               top: at.dy - mascot,
               width: mascot * 2,
               height: mascot * 2,
-              child: Opacity(
-                opacity: (t * 3).clamp(0.0, 1.0),
-                child: Transform.scale(scale: grow, child: child),
+              child: IgnorePointer(
+                child: Opacity(
+                  opacity: (t * 3).clamp(0.0, 1.0),
+                  child: Transform.scale(scale: grow, child: child),
+                ),
               ),
             );
           },
@@ -449,86 +510,54 @@ class _AnanBirth extends StatelessWidget {
             ],
           ),
         ),
-        Positioned(
-          left: 24,
-          right: 24,
-          bottom: size.height - (at.dy - tall / 2 - _gap),
-          child: _Rise(
-            anim: anim,
-            from: 0.3,
-            to: 0.55,
-            child: AnanSpeechBubble(
-              tail: AnanTail.bottom,
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    l10n.onboardingLightVerse,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.verse(
-                      size: short ? 18 : 20,
-                      height: 1.4,
-                      weight: FontWeight.w500,
-                      fontStyle: FontStyle.italic,
-                      color: AnanSpeechBubble.ink,
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    l10n.onboardingLightRef,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.body(
-                      size: 12,
-                      weight: FontWeight.w800,
-                      color: AnanSpeechBubble.mark,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-        Positioned(
-          left: 24,
-          right: 24,
-          top: at.dy + tall / 2 + _gap,
-          child: _Rise(
-            anim: anim,
-            from: 0.62,
-            to: 0.9,
-            child: AnanSpeechBubble(
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    l10n.onboardingLightAnan,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.body(
-                      size: short ? 15 : 16,
-                      height: 1.4,
-                      weight: FontWeight.w700,
-                      color: AnanSpeechBubble.ink,
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    l10n.onboardingLightLine,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.body(
-                      size: 13,
-                      height: 1.35,
-                      weight: FontWeight.w600,
-                      color: AnanSpeechBubble.muted,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
       ],
+    );
+  }
+}
+
+/// Sl 119:105 em cartão claro, sem ponta: é a Palavra, não fala do Anan.
+class _VerseCard extends StatelessWidget {
+  final String verse;
+  final String reference;
+  final double size;
+
+  const _VerseCard({
+    required this.verse,
+    required this.reference,
+    required this.size,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return AnanSpeechBubble(
+      tail: AnanTail.none,
+      padding: const EdgeInsets.fromLTRB(24, 22, 24, 20),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            verse,
+            textAlign: TextAlign.center,
+            style: AppTypography.verse(
+              size: size,
+              height: 1.4,
+              weight: FontWeight.w500,
+              fontStyle: FontStyle.italic,
+              color: AnanSpeechBubble.ink,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Text(
+            reference.toUpperCase(),
+            textAlign: TextAlign.center,
+            style: AppTypography.label(
+              size: 12,
+              letterSpacing: 1.2,
+              color: AnanSpeechBubble.mark,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

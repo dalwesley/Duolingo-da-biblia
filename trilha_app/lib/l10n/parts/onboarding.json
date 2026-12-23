@@ -1,9 +1,4 @@
 {
-  "onboardingHolding": {
-    "pt": "Firmando…",
-    "en": "Committing…",
-    "es": "Fijando…"
-  },
   "onboardingOpening": {
     "pt": "Abrindo…",
     "en": "Opening…",
@@ -157,52 +152,10 @@
     "en": "Tap to choose",
     "es": "Toca para elegir"
   },
-  "onboardingReminderMorning": {
-    "pt": "Um lembrete de manhã",
-    "en": "A morning reminder",
-    "es": "Un recordatorio por la mañana"
-  },
-  "onboardingReminderNoon": {
-    "pt": "Um lembrete ao meio-dia",
-    "en": "A midday reminder",
-    "es": "Un recordatorio al mediodía"
-  },
-  "onboardingReminderNight": {
-    "pt": "Um lembrete à noite",
-    "en": "An evening reminder",
-    "es": "Un recordatorio por la noche"
-  },
   "onboardingNameHint": {
     "pt": "seu nome",
     "en": "your name",
     "es": "tu nombre"
-  },
-  "onboardingDayOneOf": {
-    "pt": "Hoje  ·  dia 1 de {goal}",
-    "en": "Today  ·  day 1 of {goal}",
-    "es": "Hoy  ·  día 1 de {goal}",
-    "placeholders": {
-      "goal": "int"
-    }
-  },
-  "onboardingLamps": {
-    "pt": "{count} lâmpadas",
-    "en": "{count} lamps",
-    "es": "{count} lámparas",
-    "placeholders": {
-      "count": "int"
-    },
-    "description": "Selo da primeira cena: quantas lâmpadas (vidas) ela tem"
-  },
-  "onboardingFirstSceneTitle": {
-    "pt": "Quem criou o mundo?",
-    "en": "Who created the world?",
-    "es": "¿Quién creó el mundo?"
-  },
-  "onboardingFirstSceneMeta": {
-    "pt": "Leia · responda · entenda  ·  ~3 min",
-    "en": "Read · answer · understand  ·  ~3 min",
-    "es": "Lee · responde · entiende  ·  ~3 min"
   },
   "onboardingHaveAccount": {
     "pt": "Já tenho conta",
@@ -216,15 +169,15 @@
     "es": "¿Y tú, dónde estás hoy?"
   },
   "onboardingPainHintAccountReady": {
-    "pt": "Sua conta está pronta. Me conta o que mais pesa, e eu começo daí com você.",
-    "en": "Your account is ready. Tell me what weighs most, and I'll start from there with you.",
-    "es": "Tu cuenta está lista. Cuéntame qué pesa más, y empiezo desde ahí contigo.",
+    "pt": "Sua conta está pronta. Escolha a que mais parece com você, e a gente começa por aí.",
+    "en": "Your account is ready. Pick the one that sounds most like you, and we'll start there.",
+    "es": "Tu cuenta está lista. Elige la que más se parece a ti, y empezamos por ahí.",
     "description": "Dica na escolha da dor quando a pessoa entrou pelo login antes de fazer a introdução (conta nova)"
   },
   "onboardingPainHint": {
-    "pt": "Me conta o que mais pesa. Eu começo daí com você.",
-    "en": "Tell me what weighs most. I'll start from there with you.",
-    "es": "Cuéntame qué pesa más. Empiezo desde ahí contigo."
+    "pt": "Escolha a que mais parece com você. A gente começa por aí.",
+    "en": "Pick the one that sounds most like you. We'll start there.",
+    "es": "Elige la que más se parece a ti. Empezamos por ahí."
   },
   "onboardingPainStops": {
     "pt": "Começo a Bíblia e paro no meio",
@@ -266,21 +219,6 @@
     "en": "Here there's a trail made for anxious days.",
     "es": "Aquí hay una ruta hecha para los días de ansiedad."
   },
-  "onboardingTurnAnan": {
-    "pt": "Vem, eu te mostro como funciona.",
-    "en": "Come, I'll show you how it works.",
-    "es": "Ven, te muestro cómo funciona."
-  },
-  "onboardingTurnCta": {
-    "pt": "Experimentar agora",
-    "en": "Try it now",
-    "es": "Probar ahora"
-  },
-  "onboardingDemoKicker": {
-    "pt": "Experimente",
-    "en": "Try it",
-    "es": "Pruébalo"
-  },
   "onboardingDemoQuestion": {
     "pt": "Quando Deus criou os céus e a terra?",
     "en": "When did God create the heavens and the earth?",
@@ -311,26 +249,6 @@
     "en": "That's it! You read looking for something, and the text stuck. Every scene is like this: 3 minutes.",
     "es": "¡Eso! Leíste buscando, y el texto se quedó. Cada escena es así: 3 minutos."
   },
-  "onboardingPathTitle": {
-    "pt": "Seu caminho",
-    "en": "Your path",
-    "es": "Tu camino"
-  },
-  "onboardingPathPace": {
-    "pt": "1 cena por dia · ~3 min",
-    "en": "1 scene a day · ~3 min",
-    "es": "1 escena al día · ~3 min"
-  },
-  "onboardingPathWhen": {
-    "pt": "Quando você caminha?",
-    "en": "When do you walk?",
-    "es": "¿Cuándo caminas?"
-  },
-  "onboardingPathCommit": {
-    "pt": "Segure para firmar 7 dias",
-    "en": "Hold to commit to 7 days",
-    "es": "Mantén pulsado para fijar 7 días"
-  },
   "onboardingPainStopsDetail": {
     "pt": "Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.",
     "en": "From Creation to Babel, in 3-minute scenes. One step a day, no marathon.",
@@ -347,9 +265,9 @@
     "es": "Quién es Dios, por lo que Él mismo revela. Después, Jesús en los Evangelios. Un primer paso de vuelta hacia Él."
   },
   "onboardingPainPeaceDetail": {
-    "pt": "Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.",
-    "en": "The Word for anxious days: short scenes to hand Him what weighs on you. Then the Sermon on the Mount.",
-    "es": "Palabra para los días de ansiedad: escenas cortas para entregarle lo que pesa. Después, el Sermón del Monte."
+    "pt": "Palavra para os dias de ansiedade: cenas curtas para respirar e confiar a Ele o seu dia. Depois, o Sermão do Monte.",
+    "en": "The Word for anxious days: short scenes to breathe and trust Him with your day. Then the Sermon on the Mount.",
+    "es": "Palabra para los días de ansiedad: escenas cortas para respirar y confiarle tu día. Después, el Sermón del Monte."
   },
   "onboardingDarkVerse": {
     "pt": "No princípio… havia trevas sobre a face do abismo.",
@@ -361,11 +279,6 @@
     "en": "And God said, “Let there be light.”",
     "es": "Y dijo Dios: Sea la luz."
   },
-  "onboardingTouchHold": {
-    "pt": "Toque e segure",
-    "en": "Touch and hold",
-    "es": "Toca y mantén"
-  },
   "onboardingLightVerse": {
     "pt": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
     "en": "Your word is a lamp to my feet and a light to my path.",
@@ -376,15 +289,10 @@
     "en": "Psalm 119:105",
     "es": "Salmo 119:105"
   },
-  "onboardingLightLine": {
-    "pt": "Todo caminho começa de onde você está.",
-    "en": "Every path starts where you are.",
-    "es": "Todo camino empieza donde estás."
-  },
   "onboardingLightAnan": {
-    "pt": "Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.",
-    "en": "I'm Anan, Hebrew for cloud, like the cloud in which God led His people in the desert. I'll walk with you.",
-    "es": "Soy Anan: en hebreo, nube, como la nube en la que Dios guiaba a su pueblo en el desierto. Voy a caminar contigo."
+    "pt": "Eu sou o Anan. Vou caminhar com você.",
+    "en": "I'm Anan. I'll walk with you.",
+    "es": "Soy Anan. Caminaré contigo."
   },
   "onboardingTurnTitleStops": {
     "pt": "Parar não é falta de fé.",
@@ -526,5 +434,11 @@
     "pt": "cansados|sobrecarregados",
     "en": "weary|burdened",
     "es": "cansados|agobiados"
+  },
+  "onboardingDemoStart": {
+    "pt": "Começar minha 1ª cena",
+    "en": "Start my first scene",
+    "es": "Empezar mi 1.ª escena",
+    "description": "Botão do acerto na demonstração do onboarding: abre a 1ª cena"
   }
 }

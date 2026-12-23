@@ -507,15 +507,23 @@ class _CompareBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final sand = a.ink(AppColors.sand);
     return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(16, 6, 16, AppSpace.lg + bottomInset),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // O original abre a página, solto; cada versão vem no seu poço,
-          // tingido de leve na cor da língua (a em leitura primeiro).
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 6),
+          // O original abre a página no seu próprio cartão (tom areia); cada
+          // versão vem no seu poço, tingido de leve na cor da língua (a em
+          // leitura primeiro).
+          Container(
+            padding: const EdgeInsets.fromLTRB(12, 14, 12, 6),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppRadii.scene),
+              color: sand.withValues(alpha: a.onDark ? 0.07 : 0.06),
+              border: Border.all(color: sand.withValues(alpha: 0.2)),
+            ),
             child: _OriginalBlock(
               future: original,
               verseText: _portugueseText(rows),
@@ -523,7 +531,7 @@ class _CompareBody extends StatelessWidget {
               onStudy: onStudy,
             ),
           ),
-          const SizedBox(height: AppSpace.lg),
+          const SizedBox(height: 10),
           for (var i = 0; i < rows.length; i++) ...[
             if (i > 0) const SizedBox(height: 10),
             _VersionBlock(row: rows[i], onCopy: onCopy),
@@ -715,7 +723,7 @@ class _OriginalBlock extends StatelessWidget {
                 child: _Tag(text: language.toUpperCase(), color: a.textFaint),
               ),
               if (o.hebrew) ...[
-                const SizedBox(height: 3),
+                // const SizedBox(height: 3),
                 Text(
                   context.l10n.bibleCompareRtlHint,
                   textAlign: TextAlign.center,
@@ -725,7 +733,7 @@ class _OriginalBlock extends StatelessWidget {
                   ).copyWith(fontStyle: FontStyle.italic),
                 ),
               ],
-              const SizedBox(height: 8),
+              const SizedBox(height: 12),
               Wrap(
                 alignment: WrapAlignment.center,
                 textDirection: o.hebrew ? TextDirection.rtl : TextDirection.ltr,

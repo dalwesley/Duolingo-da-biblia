@@ -324,6 +324,21 @@
     "es": "Hasta mañana",
     "description": "Rótulo da folha de lembrete ao sair da 1ª cena"
   },
+  "reminderPathEyebrow": {
+    "pt": "Seu caminho",
+    "en": "Your path",
+    "es": "Tu camino",
+    "description": "Rótulo da folha de lembrete depois da 1ª cena (firmar 7 dias)"
+  },
+  "reminderPathDay": {
+    "pt": "Dia {day} de {goal} feito  ·  1 cena por dia",
+    "en": "Day {day} of {goal} done  ·  1 scene a day",
+    "es": "Día {day} de {goal} hecho  ·  1 escena al día",
+    "placeholders": {
+      "day": "int",
+      "goal": "int"
+    }
+  },
   "reminderSubtitleSettings": {
     "pt": "Um aviso por dia, no horário que você escolher.",
     "en": "One reminder a day, at the time you choose.",

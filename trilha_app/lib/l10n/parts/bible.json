@@ -467,6 +467,11 @@
     "en": "Plans",
     "es": "Planes"
   },
+  "bibleTabRead": {
+    "pt": "Lidos",
+    "en": "Read",
+    "es": "Leídos"
+  },
   "bibleSectionBooksSemantics": {
     "pt": "{count, plural, =1{{title}, 1 livro} other{{title}, {count} livros}}",
     "en": "{count, plural, =1{{title}, 1 book} other{{title}, {count} books}}",
@@ -756,20 +761,10 @@
     "en": "Listen from here",
     "es": "Escuchar desde aquí"
   },
-  "bibleVerseListenFromHereDetail": {
-    "pt": "Leitura em voz alta, versículo a versículo",
-    "en": "Read aloud, verse by verse",
-    "es": "Lectura en voz alta, versículo a versículo"
-  },
   "bibleVerseStudy": {
     "pt": "Ver no original",
     "en": "See in the original",
     "es": "Ver en el original"
-  },
-  "bibleVerseStudyDetail": {
-    "pt": "Originais, Strong, concordância e referências",
-    "en": "Original languages, Strong's, concordance and references",
-    "es": "Idiomas originales, Strong, concordancia y referencias"
   },
   "bibleSceneHookChapter": {
     "description": "Sobrancelha do card no fim do capítulo, quando há uma cena ligada ao trecho.",
@@ -807,16 +802,6 @@
     "pt": "Papel",
     "en": "Paper",
     "es": "Papel"
-  },
-  "bibleReaderStrongMarks": {
-    "pt": "Palavras do original",
-    "en": "Original-language words",
-    "es": "Palabras del original"
-  },
-  "bibleReaderStrongMarksBody": {
-    "pt": "Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.",
-    "en": "Marks the words linked to the Hebrew and Greek. Tap one to see it in the original.",
-    "es": "Marca las palabras ligadas al hebreo y al griego. Toca una para verla en el original."
   },
   "bibleReaderVersion": {
     "pt": "Versão",
@@ -1156,15 +1141,6 @@
       "total": "int"
     }
   },
-  "bibleShelfSemantics": {
-    "pt": "Estante da Bíblia: {read} de {total} capítulos lidos",
-    "en": "Bible shelf: {read} of {total} chapters read",
-    "es": "Estante de la Biblia: {read} de {total} capítulos leídos",
-    "placeholders": {
-      "read": "int",
-      "total": "int"
-    }
-  },
   "planModeDaily": {
     "pt": "Tempo por dia",
     "en": "Time per day",
@@ -1230,5 +1206,136 @@
       "months": "String"
     },
     "description": "Prazo do plano: \"1 ano e 3 meses\""
+  },
+  "bibleVerseOriginal": {
+    "pt": "No original",
+    "en": "In the original",
+    "es": "En el original",
+    "description": "Folha do versículo: palavras do versículo ligadas ao hebraico/grego"
+  },
+  "bibleVerseOriginalAll": {
+    "pt": "Ver tudo",
+    "en": "See all",
+    "es": "Ver todo",
+    "description": "Folha do versículo: abre o original completo do versículo"
+  },
+  "bibleVerseKeepTitle": {
+    "pt": "Fica com você",
+    "en": "Keep it",
+    "es": "Quédate con él",
+    "description": "Folha do versículo: grupo Guardar/Anotar/Copiar"
+  },
+  "bibleVerseKeepBody": {
+    "pt": "Guarde, anote ou copie este versículo.",
+    "en": "Save, note or copy this verse.",
+    "es": "Guarda, anota o copia este versículo."
+  },
+  "bibleVerseSaveDetail": {
+    "pt": "volta nos seus guardados",
+    "en": "find it in your saved verses",
+    "es": "vuelve en tus guardados"
+  },
+  "bibleVerseSavedDetail": {
+    "pt": "está nos seus guardados",
+    "en": "in your saved verses",
+    "es": "está en tus guardados"
+  },
+  "bibleVerseNoteDetail": {
+    "pt": "um tema e o que te falou",
+    "en": "a theme and what spoke to you",
+    "es": "un tema y lo que te habló"
+  },
+  "bibleVerseNotedDetail": {
+    "pt": "toque para ver a nota",
+    "en": "tap to see your note",
+    "es": "toca para ver la nota"
+  },
+  "bibleVerseCopyDetail": {
+    "pt": "texto com a referência",
+    "en": "text with the reference",
+    "es": "texto con la referencia"
+  },
+  "bibleVerseVoiceTitle": {
+    "pt": "Ouça e leve adiante",
+    "en": "Hear it, pass it on",
+    "es": "Escúchalo y compártelo",
+    "description": "Folha do versículo: grupo Ouvir/Comparar/Compartilhar"
+  },
+  "bibleVerseVoiceBody": {
+    "pt": "Em voz alta, em outra versão ou num card.",
+    "en": "Out loud, in another version or on a card.",
+    "es": "En voz alta, en otra versión o en una tarjeta."
+  },
+  "bibleVerseListenShort": {
+    "pt": "Ouvir",
+    "en": "Listen",
+    "es": "Escuchar"
+  },
+  "bibleVerseListenDetail": {
+    "pt": "a voz lê daqui em diante",
+    "en": "read aloud from here on",
+    "es": "la voz lee desde aquí"
+  },
+  "bibleVerseCompareShort": {
+    "pt": "Comparar",
+    "en": "Compare",
+    "es": "Comparar"
+  },
+  "bibleVerseCompareShortDetail": {
+    "pt": "o versículo em outras versões",
+    "en": "this verse in other versions",
+    "es": "el versículo en otras versiones"
+  },
+  "bibleVerseShareDetail": {
+    "pt": "um card para enviar",
+    "en": "a card to send",
+    "es": "una tarjeta para enviar"
+  },
+  "bibleVerseDeepTitle": {
+    "pt": "Vá mais fundo",
+    "en": "Go deeper",
+    "es": "Ve más hondo",
+    "description": "Folha do versículo: grupo Original/Pessoas e lugares/Referências"
+  },
+  "bibleVerseDeepBody": {
+    "pt": "O que está por trás destas palavras.",
+    "en": "What lies behind these words.",
+    "es": "Lo que hay detrás de estas palabras."
+  },
+  "bibleVerseOriginalDetail": {
+    "pt": "hebraico e grego, palavra a palavra",
+    "en": "Hebrew and Greek, word by word",
+    "es": "hebreo y griego, palabra por palabra"
+  },
+  "bibleVersePeopleDetail": {
+    "pt": "quem e onde o texto nomeia",
+    "en": "who and where the text names",
+    "es": "quién y dónde nombra el texto"
+  },
+  "bibleVerseRefsShort": {
+    "pt": "Referências",
+    "en": "Cross-references",
+    "es": "Referencias"
+  },
+  "bibleVerseRefsDetail": {
+    "pt": "outras passagens ligadas",
+    "en": "other linked passages",
+    "es": "otros pasajes enlazados"
+  },
+  "bibleVersePeopleCount": {
+    "pt": "{count, plural, =0{ninguém nomeado aqui} =1{1 nome neste versículo} other{{count} nomes neste versículo}}",
+    "en": "{count, plural, =0{no one named here} =1{1 name in this verse} other{{count} names in this verse}}",
+    "es": "{count, plural, =0{nadie nombrado aquí} =1{1 nombre en este versículo} other{{count} nombres en este versículo}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "bibleVerseRefsCount": {
+    "pt": "{count, plural, =0{nenhuma ligada} =1{1 passagem ligada} other{{count} passagens ligadas}}",
+    "en": "{count, plural, =0{none linked} =1{1 linked passage} other{{count} linked passages}}",
+    "es": "{count, plural, =0{ninguno enlazado} =1{1 pasaje enlazado} other{{count} pasajes enlazados}}",
+    "placeholders": {
+      "count": "int"
+    }
   }
 }
