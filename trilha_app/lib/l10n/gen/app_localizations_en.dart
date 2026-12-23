@@ -9102,6 +9102,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Tell me what weighs most. I\'ll start from there with you.';
 
   @override
+  String get onboardingPainHintAccountReady =>
+      'Your account is ready. Tell me what weighs most, and I\'ll start from there with you.';
+
+  @override
   String onboardingPainOpens(String trail) {
     return 'You start with the $trail trail';
   }

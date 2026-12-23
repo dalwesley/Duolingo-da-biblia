@@ -48,7 +48,13 @@ import '../utils/app_glyphs.dart';
 /// Ao firmar, a Home abre a 1ª cena sozinha. Permissão de lembrete, conta
 /// e Peregrino+ ficam para depois da 1ª cena (celebração e Home).
 class OnboardingScreen extends StatefulWidget {
-  const OnboardingScreen({super.key});
+  /// Acabou de entrar pelo login e a conta ainda não passou pela
+  /// introdução (conta nova via "Já tenho conta", ou conta criada que saiu
+  /// antes de firmar). O prólogo já foi visto: começa na dor, com a conta
+  /// pronta. Sem isso a pessoa voltava ao começo e ia embora.
+  final bool afterSignIn;
+
+  const OnboardingScreen({super.key, this.afterSignIn = false});
 
   @override
   State<OnboardingScreen> createState() => _OnboardingScreenState();
@@ -166,7 +172,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   late final AnimationController _world;
   late final AnimationController _cut;
 
-  int _index = 0;
+  late int _index = widget.afterSignIn ? _Beat.pain.index : 0;
   bool _finishing = false;
   bool _transitioning = false;
   bool _landed = false;
@@ -197,8 +203,10 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   bool _keepIntent = false;
   UserIntent? _savedIntent;
 
-  TrailShot _fromWorld = GenesisHero.endShot;
-  TrailShot _toWorld = _worldFor(_Beat.origin);
+  late TrailShot _fromWorld = widget.afterSignIn
+      ? _worldFor(_Beat.pain)
+      : GenesisHero.endShot;
+  late TrailShot _toWorld = _worldFor(_beat);
 
   _Beat get _beat => _beats[_index];
 
@@ -285,9 +293,11 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     unawaited(
       AnalyticsService.instance.logEvent('onboarding_have_account', const {}),
     );
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => const LoginScreen()));
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => const LoginScreen(fromOnboarding: true),
+      ),
+    );
   }
 
   // Funil do onboarding: onde a pessoa para, o que escolhe, se conclui.
@@ -310,10 +320,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   void initState() {
     super.initState();
 
-    _scene = AnimationController(
-      vsync: this,
-      duration: _durationFor(_Beat.origin),
-    )..addListener(_onSceneTick);
+    _scene = AnimationController(vsync: this, duration: _durationFor(_beat))
+      ..addListener(_onSceneTick);
 
     // Loop começa em didChangeDependencies (respeita movimento reduzido).
     _breath = AnimationController(
@@ -753,6 +761,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         scene: _scene,
         selected: _pain,
         onPick: _pickPain,
+        accountReady: widget.afterSignIn,
       ),
       _Beat.turn => _TurnBeat(scene: _scene, breath: _breath, pain: _pain),
       _Beat.demo => _DemoBeat(
@@ -1487,10 +1496,15 @@ class _PainBeat extends StatelessWidget {
   final _Pain? selected;
   final ValueChanged<_Pain> onPick;
 
+  /// Entrou pelo login sem ter feito a introdução: diz que a conta está
+  /// pronta, no lugar da dica.
+  final bool accountReady;
+
   const _PainBeat({
     required this.scene,
     required this.selected,
     required this.onPick,
+    this.accountReady = false,
   });
 
   @override
@@ -1542,7 +1556,9 @@ class _PainBeat extends StatelessWidget {
             child: AnimatedSwitcher(
               duration: AppMotion.standard,
               child: Text(
-                l10n.onboardingPainHint,
+                accountReady
+                    ? l10n.onboardingPainHintAccountReady
+                    : l10n.onboardingPainHint,
                 textAlign: TextAlign.center,
                 style: AppTypography.body(
                   size: 14,

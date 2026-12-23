@@ -9141,6 +9141,10 @@ class AppLocalizationsEs extends AppLocalizations {
       'Cuéntame qué pesa más. Empiezo desde ahí contigo.';
 
   @override
+  String get onboardingPainHintAccountReady =>
+      'Tu cuenta está lista. Cuéntame qué pesa más, y empiezo desde ahí contigo.';
+
+  @override
   String onboardingPainOpens(String trail) {
     return 'Empiezas por la ruta $trail';
   }

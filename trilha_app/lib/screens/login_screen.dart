@@ -34,10 +34,16 @@ class LoginScreen extends StatefulWidget {
   /// "Agora não", que volta para onde ele estava. Vai para os eventos.
   final String? guestReason;
 
+  /// Aberta pelo "Já tenho conta" da introdução: a pessoa já viu o
+  /// prólogo. Se a conta ainda não fez a introdução (conta nova), volta
+  /// direto para a escolha da dor.
+  final bool fromOnboarding;
+
   const LoginScreen({
     super.key,
     this.afterGuestScene = false,
     this.guestReason,
+    this.fromOnboarding = false,
   });
 
   @override
@@ -168,7 +174,7 @@ class _LoginScreenState extends State<LoginScreen> {
     }
     final next = progress.hasSeenOnboarding
         ? const MainShell()
-        : const OnboardingScreen();
+        : OnboardingScreen(afterSignIn: widget.fromOnboarding);
     // Pode ter vindo por cima do onboarding ("Já tenho conta"): limpa a
     // pilha para o voltar não reabrir a introdução.
     Navigator.of(context).pushAndRemoveUntil(

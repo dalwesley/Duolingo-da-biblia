@@ -14102,6 +14102,12 @@ abstract class AppLocalizations {
   /// **'Me conta o que mais pesa. Eu começo daí com você.'**
   String get onboardingPainHint;
 
+  /// Dica na escolha da dor quando a pessoa entrou pelo login antes de fazer a introdução (conta nova)
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua conta está pronta. Me conta o que mais pesa, e eu começo daí com você.'**
+  String get onboardingPainHintAccountReady;
+
   /// No description provided for @onboardingPainOpens.
   ///
   /// In pt, this message translates to:
