@@ -165,3 +165,26 @@ test('forgetSeasonWalks: proof, reward, roster and day scenes gone; out of group
   assert.equal(db.docs.has(`${C}/scenes/q_1`), true);
   assert.equal(db.docs.has(`${C}/proof/q`), true);
 });
+
+test('settleCornersOfDeleted: a verified Desafio stays for the opponent, the rest goes', async () => {
+  const NOW = Date.parse('2026-12-20T15:00:00Z');
+  const base = { weekStart: '2026-12-14', participantIds: ['u1', 'b'], challengerId: 'u1', opponentId: 'b' };
+  const db = fakeDb({
+    'users/u1/server/sceneSteps': { scenes: { 'a@semente': { d: '2026-12-15', s: 50, at: 1 } } },
+    'corners/c1': { ...base, status: 'settled', challengerName: 'Ana', challengerPhotoUrl: 'x', challengerDoneAt: '2026-12-15T10:00:00', opponentDoneAt: '2026-12-16T10:00:00' },
+    'corners/c2': { ...base, status: 'settled', challengerDoneAt: '2026-12-17T10:00:00' }, // dia sem cena no registro
+    'corners/c3': { ...base, status: 'pending' },
+  });
+  const out = await A.settleCornersOfDeleted(db, 'u1', NOW);
+  assert.deepEqual(out, { kept: 1, deleted: 2 });
+  const c1 = db.docs.get('corners/c1');
+  assert.equal(c1.challengerServerDay, '2026-12-15');
+  assert.equal(c1.challengerName, 'Peregrino');
+  assert.equal(c1.challengerPhotoUrl, null);
+  assert.equal(db.docs.has('corners/c2'), false);
+  // O fechamento conta o Desafio do adversário com o dia guardado.
+  const M = require('./month_close');
+  const played = { scene: new Set(['2026-12-16']), fornalha: new Set() };
+  const done = M.challengesDone([c1], '2026-12', (id) => (id === 'b' ? played : null));
+  assert.equal(done.b, 1);
+});

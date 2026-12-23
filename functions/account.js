@@ -217,6 +217,55 @@ async function participantDocs(db, collection, uid) {
   return snap.docs.map((d) => d.ref);
 }
 
+/**
+ * Desafios de quem sai. Aceito em que o servidor viu o jogo dessa pessoa,
+ * num mês ainda vivo, fica: o adversário não perde o Desafio do mês (o
+ * fechamento lê o registro, que some com o perfil). O lado dela guarda só
+ * o dia conferido (`<lado>ServerDay`), sem nome nem foto. Os outros saem.
+ * Roda antes de o perfil sumir (lê o registro de cenas).
+ */
+async function settleCornersOfDeleted(db, uid, nowMs = Date.now()) {
+  const caravan = require('./caravan');
+  const monthClose = require('./month_close');
+  const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+  if (!snap.docs.length) return { kept: 0, deleted: 0 };
+  const [recordSnap, privSnap] = await Promise.all([
+    db.doc(`users/${uid}/server/sceneSteps`).get(),
+    db.doc(`users/${uid}/private/data`).get(),
+  ]);
+  const record = recordSnap.exists ? recordSnap.data() || {} : {};
+  const scenes = record.scenes || {};
+  const completedOn = caravan.trustedCompletedOn(
+    record,
+    privSnap.exists ? (privSnap.data() || {}).missionCompletedOn || {} : {},
+  );
+  let kept = 0;
+  const drop = [];
+  for (const doc of snap.docs) {
+    const c = monthClose.cornerOf(doc);
+    const side = c.challengerId === uid ? 'challenger' : c.opponentId === uid ? 'opponent' : null;
+    const other = side === 'challenger' ? c.opponentId : c.challengerId;
+    const month = String(c.fornalhaDay || c.weekStart || '').slice(0, 7);
+    let day = null;
+    if (side && other && other !== uid && monthClose.ACCEPTED.has(c.status) && /^\d{4}-\d{2}$/.test(month)) {
+      const played = monthClose.playedAround(scenes, completedOn, month);
+      day = monthClose.sideDay(c, side, (id) => (id === uid ? played : null));
+    }
+    if (day && caravan.liveMonth(day.slice(0, 7), nowMs)) {
+      await doc.ref.update({
+        [`${side}ServerDay`]: day,
+        [`${side}Name`]: 'Peregrino',
+        [`${side}PhotoUrl`]: null,
+      });
+      kept += 1;
+    } else {
+      drop.push(doc.ref);
+    }
+  }
+  await deleteRefs(db, drop);
+  return { kept, deleted: drop.length };
+}
+
 /** Passes de trilha que o uid deu (levam o nome dele). */
 async function trailGiftRefs(db, uid) {
   const snap = await db.collection('trailGifts').where('fromUid', '==', uid).get();
@@ -462,6 +511,9 @@ async function purgeUserData(db, uid, logger) {
       () =>
         db.doc(`${TOMBSTONES}/${uid}`).set({ deletedAt: FieldValue.serverTimestamp() }),
     ],
+    // Antes do perfil: lê o registro de cenas para guardar o Desafio do
+    // adversário.
+    ['esquinas', () => settleCornersOfDeleted(db, uid)],
     ['perfil', () => db.recursiveDelete(db.doc(`users/${uid}`))],
     // Saldo de meses ganhos por convite (referral.js). A marca de quem
     // convidou mora em users/{uid}/server e sai junto com o perfil.
@@ -486,7 +538,6 @@ async function purgeUserData(db, uid, logger) {
     ['fornalha', async () => deleteRefs(db, await fornalhaRefs(db, uid))],
     // Prova, prêmio e foto do Advento; sai dos grupos e duplas da foto.
     ['advento', () => forgetSeasonWalks(db, uid)],
-    ['esquinas', async () => deleteRefs(db, await participantDocs(db, 'corners', uid))],
     ['passes', async () => deleteRefs(db, await trailGiftRefs(db, uid))],
     ['passes recebidos', () => detachReceivedGifts(db, uid)],
     ['reconhecimentos', async () => deleteRefs(db, await sentRecognitionRefs(db, uid, logger))],
@@ -507,6 +558,7 @@ async function purgeUserData(db, uid, logger) {
 }
 
 module.exports = {
+  settleCornersOfDeleted,
   inviterPersonRef,
   purgeUserData,
   rankingRefs,

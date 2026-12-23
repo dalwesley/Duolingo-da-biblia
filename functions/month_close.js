@@ -379,6 +379,10 @@ function sideDay(c, side, playedOf) {
     if (day < caravan.addDays(created, -1)) return null;
     if (day > caravan.addDays(mondayOfDay(caravan.addDays(created, 1)), 6)) return null;
   }
+  // Conta apagada: o servidor guardou o dia conferido no Desafio antes de
+  // o registro sumir (account.settleCornersOfDeleted).
+  const kept = c[`${side}ServerDay`];
+  if (typeof kept === 'string' && kept) return kept === day ? day : null;
   const played = playedOf?.(uid);
   if (!played || !(fornalha ? played.fornalha : played.scene).has(day)) return null;
   return day;
@@ -698,6 +702,7 @@ const COMPANY_FIELDS = ['hostId', 'guestId', 'guestJoinedAt', 'createdAt', 'ende
 const CORNER_FIELDS = [
   'status', 'kind', 'fornalhaDay', 'weekStart',
   'challengerId', 'opponentId', 'challengerDoneAt', 'opponentDoneAt',
+  'challengerServerDay', 'opponentServerDay',
 ];
 
 /** Lê tudo o que o fechamento de [month] precisa. */
@@ -856,6 +861,7 @@ function winnerCopy(month, awards, lang) {
 }
 
 module.exports = {
+  ACCEPTED,
   SERVER_PODIUM_FROM,
   MAX_SCENE_STEPS,
   TITLES,

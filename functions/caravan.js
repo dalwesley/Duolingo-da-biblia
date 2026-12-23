@@ -24,7 +24,7 @@
  * [DAILY_SCENE_CAP]). O dia com pelo menos uma cena nova rende o prêmio de
  * constância: 10 × dias seguidos com cena no mês, sem teto, zerando no dia
  * 1. Revisar erros (`review:` no `sceneLog`) paga os 12 primeiros acertos do
- * dia. Memorizar (`memory:`, um versículo por entrada) paga até 240 passos
+ * dia. Memorizar (`memory:`, um versículo por entrada) paga até 160 passos
  * no dia. Prêmio, revisão e Memorizar vão para o pódio do modo principal.
  */
 
@@ -455,10 +455,25 @@ function judgeMemory(entry, { today, nowMs }) {
  * Junta as entradas novas de [log] ao [record] do servidor.
  * Devolve o registro novo (podado) e os meses que ganharam entrada.
  */
+/**
+ * Entradas de revisão e de Memorizar aceitas por dia: o pagamento já tem
+ * teto no mês ([monthTotals]); isto só segura o tamanho do registro (doc
+ * de 1 MiB), que chave nova sem fim faria estourar.
+ */
+const MAX_REVIEW_KEYS_PER_DAY = 30;
+const MAX_MEMORY_KEYS_PER_DAY = STEPS_RULES.memory.versesPerDay * 2;
+
 function acceptLog(record, log, { nowMs, index }) {
   const today = brDay(nowMs);
   const next = { ...(record || {}) };
   const months = new Set();
+  const perDay = new Map();
+  const dayKey = (kind, d) => `${kind}|${d}`;
+  for (const [key, e] of Object.entries(next)) {
+    const kind = isReviewKey(key) ? 'review' : isMemoryKey(key) ? 'memory' : null;
+    if (!kind || !e || typeof e.d !== 'string') continue;
+    perDay.set(dayKey(kind, e.d), (perDay.get(dayKey(kind, e.d)) || 0) + 1);
+  }
   if (log && typeof log === 'object') {
     let rejected = 0;
     for (const key of Object.keys(log).sort()) {
@@ -477,6 +492,13 @@ function acceptLog(record, log, { nowMs, index }) {
           ? judgeMemory(log[key], { today, nowMs })
           : judgeEntry(key, log[key], { today, index, nowMs });
       if (judged.x && ++rejected > MAX_REJECTED_PER_SAVE) continue;
+      const kind = isReviewKey(key) ? 'review' : isMemoryKey(key) ? 'memory' : null;
+      if (kind) {
+        const k = dayKey(kind, judged.d);
+        const cap = kind === 'review' ? MAX_REVIEW_KEYS_PER_DAY : MAX_MEMORY_KEYS_PER_DAY;
+        if ((perDay.get(k) || 0) >= cap) continue;
+        perDay.set(k, (perDay.get(k) || 0) + 1);
+      }
       next[key] = judged;
       if (liveMonth(judged.d.slice(0, 7), nowMs)) months.add(judged.d.slice(0, 7));
     }

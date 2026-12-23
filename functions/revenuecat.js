@@ -552,6 +552,31 @@ async function withAccountLookup(state, event, rc) {
 }
 
 /**
+ * Plus promocional da vaga numa família cujo titular está no teste grátis:
+ * o evento (e a consulta à conta) dizem "fora do teste", e gravar isso
+ * soltava a trava do passe de trilha que mirrorPlus pôs (plusInTrial).
+ * Vale o teste da família.
+ */
+async function withFamilyTrial(db, state, event) {
+  const f = state && state.fields;
+  if (!f || f.plusActive !== true || f.plusInTrial === true) return state;
+  const promo =
+    String((event && event.store) || '') === 'PROMOTIONAL' ||
+    String(f.plusProductId || '').startsWith('rc_promo');
+  if (!promo) return state;
+  try {
+    // Atrasado: family.js usa este módulo.
+    const family = require('./family');
+    const trial = await family.familyTrial(db, state.uid, {
+      productId: String(f.plusProductId || 'rc_promo'),
+    });
+    return trial ? { ...state, fields: { ...f, plusInTrial: true } } : state;
+  } catch (_) {
+    return state;
+  }
+}
+
+/**
  * Aplica um evento já conferido. Devolve null se o evento não muda nada;
  * senão o resumo para o log.
  */
@@ -569,6 +594,7 @@ async function applyEvent(db, event, { rc = null, allowSandbox = false, logger =
   const slot = pioneerSlotFromEvent(event);
   state = await withTransferLookup(state, event, rc);
   state = await withAccountLookup(state, event, rc);
+  state = await withFamilyTrial(db, state, event);
   if (!state && !slot) return null;
   let skipped = null;
   if (state && state.fields) {
@@ -595,6 +621,7 @@ async function applyEvent(db, event, { rc = null, allowSandbox = false, logger =
 
 module.exports = {
   applyEvent,
+  withFamilyTrial,
   withTransferLookup,
   withAccountLookup,
   TOMBSTONES,

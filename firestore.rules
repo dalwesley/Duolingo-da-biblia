@@ -615,13 +615,22 @@ service cloud.firestore {
           && !('closedAt' in getAfter(/databases/$(database)/documents/rooms/$(code)).data);
       }
 
+      // Contagem de membros (a function grava). Sem contagem: grupo antigo
+      // (de antes dela) passa; grupo novo ainda sem o primeiro membro
+      // contado não está formado.
+      function memberCountOf(data) {
+        return data.get('memberCount',
+          data.get('createdAt', null) is timestamp
+              && data.createdAt > timestamp.value('2026-12-23T18:00:00Z') ? 0 : 99);
+      }
+
       // Grupo de verdade só com 3 pessoas: propósito, estudo e leitura só
       // começam ou mudam com `memberCount` >= 3 (a function conta; sala
       // antiga sem contagem passa até o backfill). Tirar sempre pode.
       function formedOrSame(k) {
         return request.resource.data.get(k, null) == resource.data.get(k, null)
           || request.resource.data.get(k, null) == null
-          || resource.data.get('memberCount', 99) >= 3;
+          || memberCountOf(resource.data) >= 3;
       }
 
       // Abrir um grupo exige o código (convite, link ou QR); ninguém lista
@@ -632,6 +641,8 @@ service cloud.firestore {
       // líder do piloto (users/{uid}.groupsPilot).
       allow create: if isSignedIn()
         && !('memberCount' in request.resource.data)
+        // Propósito, estudo e leitura só com o grupo formado (formedOrSame).
+        && !request.resource.data.keys().hasAny(['plan', 'study', 'reading'])
         && request.resource.data.ownerId == request.auth.uid
         // Hora de criar é a do servidor: a janela de desfazer (apagar até 5
         // min depois) não se estica com data no futuro.
@@ -687,7 +698,7 @@ service cloud.firestore {
         allow read: if isSignedIn() && isRoomMember(request.auth.uid);
         allow create, update: if isSignedIn()
           && get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid
-          && get(/databases/$(database)/documents/rooms/$(code)).data.get('memberCount', 99) >= 3
+          && memberCountOf(get(/databases/$(database)/documents/rooms/$(code)).data) >= 3
           && isYmd(week)
           && request.resource.data.week == week
           && request.resource.data.closedBy == request.auth.uid
@@ -996,7 +1007,9 @@ service cloud.firestore {
         'challengerDoneAt', 'challengerCorrect', 'challengerTotal',
         'challengerDaySteps', 'challengerBonus', 'challengerDays',
         'opponentDoneAt', 'opponentCorrect', 'opponentTotal',
-        'opponentDaySteps', 'opponentBonus', 'opponentDays'
+        'opponentDaySteps', 'opponentBonus', 'opponentDays',
+        // Do servidor (conta apagada: dia conferido do lado dela).
+        'challengerServerDay', 'opponentServerDay'
       ];
     }
 
@@ -1166,6 +1179,10 @@ service cloud.firestore {
         && cornerSideShapeOk('opponent')
         && cornerIdentityOk()
         && lockedNameOk('challengerName') && lockedNameOk('opponentName')
+        && request.resource.data.get('challengerServerDay', null)
+          == resource.data.get('challengerServerDay', null)
+        && request.resource.data.get('opponentServerDay', null)
+          == resource.data.get('opponentServerDay', null)
         && request.resource.data.challengerId == resource.data.challengerId
         && request.resource.data.opponentId == resource.data.opponentId
         && request.resource.data.participantIds == resource.data.participantIds
@@ -1387,7 +1404,7 @@ service cloud.firestore {
         // servia para o servidor falhar ao aceitar.
         && (!('sceneLog' in request.resource.data)
             || (request.resource.data.sceneLog is map
-                && request.resource.data.sceneLog.size() <= 3000));
+                && request.resource.data.sceneLog.size() <= 5000));
     }
 
     // Passe de trilha (Peregrino+): quem assina libera 1 trilha por mês

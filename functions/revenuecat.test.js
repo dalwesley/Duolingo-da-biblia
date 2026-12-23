@@ -653,3 +653,29 @@ test('app_user_id que não é uid não grava e não derruba o webhook', async ()
   assert.equal(out, null);
   assert.equal(warned.length, 1);
 });
+
+test('withFamilyTrial: promotional seat in a family on trial keeps plusInTrial', async () => {
+  const R = require('./revenuecat');
+  const docs = {
+    'families/dono': { ownerUid: 'dono', active: true, inTrial: true, memberIds: ['m1'] },
+  };
+  const db = {
+    doc: (p) => ({ get: async () => ({ exists: p in docs, data: () => docs[p], get: (k) => docs[p]?.[k] }) }),
+    collection: (name) => ({
+      where: (f, op, v) => ({
+        limit: () => ({
+          get: async () => {
+            const hits = Object.entries(docs).filter(([k, d]) => k.startsWith(`${name}/`) && (d[f] || []).includes(v));
+            return { empty: !hits.length, docs: hits.map(([k, d]) => ({ id: k.split('/')[1], data: () => d, ref: { path: k } })) };
+          },
+        }),
+      }),
+    }),
+  };
+  const state = { uid: 'm1', fields: { plusActive: true, plusInTrial: false, plusProductId: 'rc_promo_x' } };
+  const out = await R.withFamilyTrial(db, state, { store: 'PROMOTIONAL' });
+  assert.equal(out.fields.plusInTrial, true);
+  // Assinatura própria: não mexe.
+  const own = { uid: 'm1', fields: { plusActive: true, plusInTrial: false, plusProductId: 'plus_annual' } };
+  assert.equal((await R.withFamilyTrial(db, own, { store: 'PLAY_STORE' })).fields.plusInTrial, false);
+});

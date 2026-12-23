@@ -698,6 +698,7 @@ async function onAccountDeleted(deps, uid) {
 }
 
 module.exports = {
+  familyTrial,
   FAMILY_PRODUCTS,
   GRACE_MS,
   FamilyError,

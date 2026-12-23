@@ -703,3 +703,17 @@ test('acceptLog keeps only a few rejected entries per save', () => {
   assert.equal(Object.keys(record).length, 51);
   assert.ok(record['real@semente'] && !record['real@semente'].x);
 });
+
+test('acceptLog keeps at most a few memory and review keys per day', () => {
+  const nowMs = Date.parse('2027-01-05T15:00:00Z');
+  const log = {};
+  for (let n = 0; n < 100; n++) {
+    log[`memory:2027-01-05:${n}`] = { d: '2027-01-05', s: 10 };
+    log[`review:2027-01-05:${n}`] = { d: '2027-01-05', c: 1, s: 5 };
+  }
+  const { record } = C.acceptLog({}, log, { nowMs, index: { steps: {}, multipliers: { semente: 1 } } });
+  const keys = Object.keys(record);
+  const { versesPerDay } = require('./steps_rules.json').memory;
+  assert.equal(keys.filter((k) => k.startsWith('memory:')).length, versesPerDay * 2);
+  assert.equal(keys.filter((k) => k.startsWith('review:')).length, 30);
+});
