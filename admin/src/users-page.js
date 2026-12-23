@@ -38,6 +38,9 @@ const FILTER_GROUPS = [
       { key: 'active7', label: 'Ativos 7 dias' },
       { key: 'gone', label: 'Sumiu', title: 'Ativa 3 dias ou mais (cena ou leitura) e não aparece há mais de 7' },
       { key: 'first', label: 'Parou na 1ª cena', title: 'No máximo 1 cena e conta com mais de 1 dia' },
+      { key: 'noIntro', label: 'Sem introdução', title: 'Criou a conta antes de terminar a introdução (ex.: "Já tenho conta") e não concluiu cena' },
+      { key: 'noQuiz', label: 'Antes das perguntas', title: 'Fez a introdução, não chegou às perguntas da 1ª cena e não concluiu cena' },
+      { key: 'leftScene', label: 'Largou a 1ª cena', title: 'Fez a introdução, chegou às perguntas da 1ª cena e não concluiu nenhuma' },
       { key: 'bible', label: 'Só Bíblia', title: 'Lê a Bíblia no app e nunca fez cena' },
       { key: 'advent', label: 'No Advento' },
       { key: 'fornalha', label: 'Jogou Fornalha', title: 'Jogou a Fornalha ao menos um dia' },
@@ -321,9 +324,30 @@ function nameCell(u) {
   return `${escapeHtml(displayName(u))}${pill}`;
 }
 
+/**
+ * Conta sem cena concluída: onde parou antes da 1ª. `hasSeenOnboarding`
+ * fica true ao firmar a introdução; `sceneGuideSeen` quando o guia da
+ * cena chega às perguntas (ou é pulado). Null = já concluiu cena.
+ */
+function noSceneStage(u) {
+  if (scenesDone(u)) return null;
+  if (u.hasSeenOnboarding === false) return 'noIntro';
+  if (u.hasSeenOnboarding !== true) return null;
+  return u.sceneGuideSeen === true ? 'leftScene' : 'noQuiz';
+}
+
+const NO_SCENE_TITLE = {
+  noIntro: 'Criou a conta antes de terminar a introdução',
+  noQuiz: 'Fez a introdução e não chegou às perguntas da 1ª cena',
+  leftScene: 'Chegou às perguntas da 1ª cena e não concluiu',
+};
+
 function scenesCell(u) {
   const n = scenesDone(u);
-  if (!n) return DASH;
+  if (!n) {
+    const stage = noSceneStage(u);
+    return stage ? `<span title="${escapeHtml(NO_SCENE_TITLE[stage])}">${DASH}</span>` : DASH;
+  }
   const title = u.lastMissionSlug ? ` title="Última cena: ${escapeHtml(u.lastMissionSlug)}"` : '';
   return `<span${title}>${n}</span>`;
 }
@@ -383,6 +407,8 @@ function rowTags(u, latestBuild) {
   if (activeDays(u) >= 3 && away != null && away > 7) tags.push('gone');
   const age = daysAgo(createdKey(u));
   if (scenesDone(u) <= 1 && age != null && age >= 1) tags.push('first');
+  const stage = noSceneStage(u);
+  if (stage) tags.push(stage);
   if (!scenesDone(u) && chaptersRead(u)) tags.push('bible');
   if (inAdvent(u)) tags.push('advent');
   if (fornalhaDays(u)) tags.push('fornalha');
