@@ -341,6 +341,12 @@ class ProgressService extends ChangeNotifier {
 
   /// Dias em branco recuperados pelo reparo (aparecem com chama na semana).
   List<String> repairedDates = [];
+
+  /// Dias em que só o Memorizar segurou a sequência (decisão 2026-12-23):
+  /// a chama acende, mas o dia não é caminhado — fica fora de [playDates]
+  /// (Companhia, Cordão, grupo, Desafio, medalhas). Dia que depois ganha
+  /// cena ou Fornalha entra em [playDates] e deixa de ser só segurado.
+  List<String> heldDates = [];
   String? weeklyWeek;
   List<String> claimedChests = [];
 
@@ -1748,6 +1754,7 @@ class ProgressService extends ChangeNotifier {
     playDates = [];
     frozenDates = [];
     repairedDates = [];
+    heldDates = [];
     streakFreezeAvailable = true;
     streakFreezeWeek = null;
     weeklyWeek = null;
@@ -2133,6 +2140,17 @@ class ProgressService extends ChangeNotifier {
   /// "review:YYYY-MM-DD:n" = { d, c (acertos pagos), s }.
   static const reviewLogPrefix = 'review:';
 
+  /// Chave nova do dia para revisão e Memorizar: a hora em ms. Contador
+  /// (1, 2, …) repetia a chave entre dois aparelhos offline, e o servidor
+  /// aceita cada chave uma vez só (o segundo aparelho pagava a mais).
+  String _dayLogKey(String prefix, String today) {
+    var ms = DateTime.now().millisecondsSinceEpoch;
+    while (sceneLog.containsKey('$prefix$today:$ms')) {
+      ms++;
+    }
+    return '$prefix$today:$ms';
+  }
+
   /// Cena sintética de "Revisar erros" (PracticeScreen).
   static const practiceMistakesSlug = 'practice-mistakes';
 
@@ -2328,8 +2346,9 @@ class ProgressService extends ChangeNotifier {
   /// entrega subir (os passos esperam o servidor, [recordFornalhaDay]).
   Future<void> markFornalhaPlayed() async {
     final before = lastPlayedDate;
+    final walkedBefore = walkedToday;
     _recordSession();
-    if (lastPlayedDate == before) return;
+    if (lastPlayedDate == before && walkedToday == walkedBefore) return;
     await _save();
     notifyListeners();
   }
@@ -2877,6 +2896,57 @@ class ProgressService extends ChangeNotifier {
   /// vale para os dois: nível mais alto e revisão mais adiante.
   static const _memoryDuePrefix = 'due:';
 
+  /// Hora (ms) da última passada de cada verso (`at:<id>`): no merge entre
+  /// aparelhos vale a passada mais nova, inteira (nível + revisão). O maior
+  /// nível desfazia a revisão que escorregou em outro aparelho.
+  static const _memoryAtPrefix = 'at:';
+
+  /// Junta [memoryScores] de dois aparelhos: por verso, o lado com a
+  /// passada mais nova (`at:`); lado sem hora (build antigo) perde para o
+  /// que tem; nenhum com hora: o maior nível e a revisão mais longe.
+  @visibleForTesting
+  static Map<String, int> mergeMemoryScores(
+    Map<String, int> local,
+    Map<String, int> cloud,
+  ) {
+    final ids = <String>{
+      for (final k in [...local.keys, ...cloud.keys])
+        if (k.startsWith(_memoryDuePrefix))
+          k.substring(_memoryDuePrefix.length)
+        else if (k.startsWith(_memoryAtPrefix))
+          k.substring(_memoryAtPrefix.length)
+        else
+          k,
+    };
+    final out = <String, int>{};
+    for (final id in ids) {
+      final due = '$_memoryDuePrefix$id';
+      final at = '$_memoryAtPrefix$id';
+      final la = local[at];
+      final ca = cloud[at];
+      Map<String, int>? winner;
+      if (la != null && (ca == null || la >= ca)) {
+        winner = local;
+      } else if (ca != null) {
+        winner = cloud;
+      }
+      if (winner != null) {
+        for (final k in [id, due, at]) {
+          final v = winner[k];
+          if (v != null) out[k] = v;
+        }
+        continue;
+      }
+      for (final k in [id, due]) {
+        final a = local[k];
+        final b = cloud[k];
+        if (a == null && b == null) continue;
+        out[k] = math.max(a ?? b!, b ?? a!);
+      }
+    }
+    return out;
+  }
+
   int? memoryDueDay(String id) => memoryScores['$_memoryDuePrefix$id'];
 
   /// Já passou pela escada (ou tem nota do baralho antigo).
@@ -2908,6 +2978,7 @@ class ProgressService extends ChangeNotifier {
       ...memoryScores,
       id: next,
       '$_memoryDuePrefix$id': MemoryLadder.today() + days,
+      '$_memoryAtPrefix$id': DateTime.now().millisecondsSinceEpoch,
     };
     final firm = next >= MemoryLadder.maxLevel && !memoryMastered.contains(id);
     if (firm) memoryMastered = [...memoryMastered, id];
@@ -2919,18 +2990,18 @@ class ProgressService extends ChangeNotifier {
     if (pay > 0) {
       final today = _todayKey();
       _gainDayRuleSteps(pay);
-      final n =
-          sceneLog.keys
-              .where((k) => k.startsWith('$memoryLogPrefix$today:'))
-              .length +
-          1;
       sceneLog = _pruneSceneLog({
         ...sceneLog,
-        '$memoryLogPrefix$today:$n': {'d': today, 's': pay, if (firm) 'm': 1},
+        _dayLogKey(memoryLogPrefix, today): {
+          'd': today,
+          's': pay,
+          if (firm) 'm': 1,
+        },
       });
     }
-    // Memorizar segura a sequência (não conta cena nem dia de constância).
-    _recordSession();
+    // Memorizar segura a sequência, mas não é dia caminhado (não conta
+    // cena, constância, Companhia, Cordão nem grupo).
+    _holdStreakOnly();
     await _save();
     notifyListeners();
     return (level: next, steps: pay);
@@ -2979,9 +3050,43 @@ class ProgressService extends ChangeNotifier {
     }
   }
 
-  void _recordSession() {
+  /// Segura a sequência de hoje sem marcar o dia como caminhado
+  /// (Memorizar). Ver [heldDates].
+  void _holdStreakOnly() {
     final today = _todayKey();
     if (lastPlayedDate == today) return;
+    _recordSession();
+    playDates = [
+      for (final d in playDates)
+        if (d != today) d,
+    ];
+    if (!heldDates.contains(today)) {
+      heldDates = [...heldDates, today];
+      if (heldDates.length > 30) {
+        heldDates = heldDates.sublist(heldDates.length - 30);
+      }
+    }
+  }
+
+  /// [day] teve só o Memorizar: segura a sequência, não é passo caminhado.
+  bool _heldOnly(String? day) =>
+      day != null && heldDates.contains(day) && !playDates.contains(day);
+
+  void _addPlayDate(String day) {
+    if (playDates.contains(day)) return;
+    playDates = [...playDates, day];
+    if (playDates.length > maxPlayDates) {
+      playDates = playDates.sublist(playDates.length - maxPlayDates);
+    }
+  }
+
+  void _recordSession() {
+    final today = _todayKey();
+    if (lastPlayedDate == today) {
+      // Dia que o Memorizar só segurou: agora caminhou de fato.
+      if (_heldOnly(today)) _addPlayDate(today);
+      return;
+    }
 
     _ensureStreakFreezeWeek();
     _ensureStreakRepairMonth();
@@ -3018,19 +3123,17 @@ class ProgressService extends ChangeNotifier {
 
     lastPlayedDate = today;
     missionsToday = 0;
-    if (!playDates.contains(today)) {
-      playDates = [...playDates, today];
-      if (playDates.length > maxPlayDates) {
-        playDates = playDates.sublist(playDates.length - maxPlayDates);
-      }
-    }
+    _addPlayDate(today);
   }
 
   bool playedOnDate(DateTime date) {
     final key = date.toIso8601String().substring(0, 10);
-    // Dia coberto pelo gelo não é passo caminhado.
+    // Dia coberto pelo gelo não é passo caminhado. Dia que o Memorizar
+    // segurou acende (é dia da sequência).
     if (frozenDates.contains(key)) return false;
-    return playDates.contains(key) || lastPlayedDate == key;
+    return playDates.contains(key) ||
+        lastPlayedDate == key ||
+        heldDates.contains(key);
   }
 
   bool wasFrozenOnDate(DateTime date) {
@@ -3051,7 +3154,8 @@ class ProgressService extends ChangeNotifier {
   /// De fato caminhou neste dia civil (não usa missionsToday residual de ontem).
   bool get walkedToday {
     _ensureMissionsDay();
-    return lastPlayedDate == _todayKey();
+    final today = _todayKey();
+    return lastPlayedDate == today && !_heldOnly(today);
   }
 
   /// O dia está garantido: pelo menos uma cena nova hoje (sequência e
@@ -3125,8 +3229,10 @@ class ProgressService extends ChangeNotifier {
   /// [lastPlayedDate] para o dia coberto; o público mostra o dia real).
   String? get lastWalkedDate {
     final last = lastPlayedDate;
-    if (last != null && !frozenDates.contains(last)) return last;
-    if (playDates.isEmpty) return last;
+    if (last != null && !frozenDates.contains(last) && !_heldOnly(last)) {
+      return last;
+    }
+    if (playDates.isEmpty) return _heldOnly(last) ? null : last;
     return playDates.reduce((a, b) => a.compareTo(b) >= 0 ? a : b);
   }
 
@@ -4306,14 +4412,13 @@ class ProgressService extends ChangeNotifier {
         final paid = correct.clamp(0, reviewAnswersLeftToday);
         if (paid > 0) {
           _gainDayRuleSteps(awarded);
-          final n =
-              sceneLog.keys
-                  .where((k) => k.startsWith('$reviewLogPrefix$today:'))
-                  .length +
-              1;
           sceneLog = _pruneSceneLog({
             ...sceneLog,
-            '$reviewLogPrefix$today:$n': {'d': today, 'c': paid, 's': awarded},
+            _dayLogKey(reviewLogPrefix, today): {
+              'd': today,
+              'c': paid,
+              's': awarded,
+            },
           });
         }
       } else {
@@ -4592,6 +4697,7 @@ class ProgressService extends ChangeNotifier {
       'streakFreezeWeek': streakFreezeWeek,
       'frozenDates': frozenDates,
       'repairedDates': repairedDates,
+      'heldDates': heldDates,
       'streakRepairAvailable': streakRepairAvailable,
       'streakRepairMonth': streakRepairMonth,
       'streakRepairPending': streakRepairPending,
@@ -5222,6 +5328,12 @@ class ProgressService extends ChangeNotifier {
         );
       }
       _unfreezePlayedDays();
+      if (data.containsKey('heldDates')) {
+        heldDates = _unionStringLists(
+          heldDates,
+          _asStringList(data['heldDates']),
+        );
+      }
       if (data.containsKey('repairedDates')) {
         repairedDates = _unionStringLists(
           repairedDates,
@@ -5453,7 +5565,7 @@ class ProgressService extends ChangeNotifier {
         );
       }
       if (data.containsKey('memoryScores')) {
-        memoryScores = _mergeIntMapsMax(
+        memoryScores = mergeMemoryScores(
           memoryScores,
           _asIntMap(data['memoryScores']),
         );
@@ -6122,6 +6234,7 @@ class ProgressService extends ChangeNotifier {
     playDates = [];
     frozenDates = [];
     repairedDates = [];
+    heldDates = [];
     seasonWalkDays = {};
     joinedWalks = [];
     streakFreezeAvailable = true;
@@ -6214,6 +6327,7 @@ class ProgressService extends ChangeNotifier {
     playDates = [];
     frozenDates = [];
     repairedDates = [];
+    heldDates = [];
     lastPlayedDate = null;
     lifetimeQuestionsCorrect = 0;
     lifetimeQuestionsAnswered = 0;

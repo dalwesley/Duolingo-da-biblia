@@ -304,7 +304,7 @@ class CaravanPilgrimProfile {
       steps: progress.steps,
       streak: progress.streakNow,
       bestStreak: progress.bestStreak,
-      lastWalkDate: progress.lastPlayedDate,
+      lastWalkDate: progress.lastWalkedDate,
       lastSeenDate: DateTime.now().toIso8601String().substring(0, 10),
       completedMissions: List<String>.from(progress.completedMissions),
       clearedTrailModes: Map<String, List<String>>.from(

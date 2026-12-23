@@ -164,9 +164,14 @@ void main() {
         expect(firmEntry['s'], firm.steps);
         // Memorizar não é cena: nada de cena do dia nem de ritmo.
         expect(p.scenesToday, 0);
-        // Segura a sequência.
+        // Segura a sequência, mas não é dia caminhado (decisão 2026-12-23:
+        // nada de Companhia, Cordão nem grupo).
         expect(p.streak, 1);
-        expect(p.walkedToday, isTrue);
+        expect(p.walkedToday, isFalse);
+        expect(p.isStreakAtRisk, isFalse);
+        expect(p.playDates, isEmpty);
+        expect(p.playedOnDate(DateTime.now()), isTrue);
+        expect(p.lastWalkedDate, isNull);
       },
     );
 
@@ -182,6 +187,47 @@ void main() {
         memoryEntries(p),
         lessThanOrEqualTo(StepsRules.memoryVersesPerDay),
       );
+    });
+
+    test('memory and review keys carry the time, not a per-device counter', () async {
+      final p = ProgressService();
+      await p.recordMemoryLadder('jo3_16', passed: true);
+      await p.recordMemoryLadder('sl23_1', passed: true);
+      final keys = p.sceneLog.keys
+          .where((k) => k.startsWith(ProgressService.memoryLogPrefix))
+          .toList();
+      expect(keys.toSet().length, 2);
+      for (final k in keys) {
+        expect(int.tryParse(k.split(':').last), greaterThan(1000000000000));
+      }
+    });
+
+    test('memoryScores merge keeps the newest pass of each verse', () {
+      // Escorregou no aparelho A (mais novo); B ainda tem o nível 4.
+      final a = {'v': 3, 'due:v': 101, 'at:v': 2000};
+      final b = {'v': 4, 'due:v': 114, 'at:v': 1000, 'w': 2, 'due:w': 105};
+      final merged = ProgressService.mergeMemoryScores(b, a);
+      expect(merged['v'], 3);
+      expect(merged['due:v'], 101);
+      expect(merged['at:v'], 2000);
+      // Verso sem hora nos dois: o maior, como antes.
+      expect(
+        ProgressService.mergeMemoryScores({'w': 2, 'due:w': 105}, {'w': 3})['w'],
+        3,
+      );
+      expect(merged['w'], 2);
+    });
+
+    test('a held day turns walked with a Fornalha, streak counted once', () async {
+      final p = ProgressService();
+      await p.recordMemoryLadder('jo3_16', passed: true);
+      expect(p.walkedToday, isFalse);
+      await p.markFornalhaPlayed();
+      final today = DateTime.now().toIso8601String().substring(0, 10);
+      expect(p.walkedToday, isTrue);
+      expect(p.playDates, [today]);
+      expect(p.lastWalkedDate, today);
+      expect(p.streak, 1);
     });
   });
 }

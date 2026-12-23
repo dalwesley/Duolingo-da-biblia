@@ -867,7 +867,7 @@ class _LeagueScreenState extends State<LeagueScreen>
         p.currentWeekSteps,
         p.currentMonthSteps,
         p.monthStartOfToday,
-        p.lastPlayedDate,
+        p.lastWalkedDate,
         p.settings.portraitStyle,
       ),
     );
@@ -933,7 +933,7 @@ class _LeagueScreenState extends State<LeagueScreen>
       name: progress.publicUserName,
       steps: progress.currentMonthSteps,
       isUser: true,
-      lastWalkDate: progress.lastPlayedDate,
+      lastWalkDate: progress.lastWalkedDate,
       lastSeenDate: today,
       photoUrl: backend.userPhotoUrl,
       portraitStyle: progress.settings.portraitStyle,
