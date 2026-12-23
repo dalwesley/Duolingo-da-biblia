@@ -420,6 +420,7 @@ async function activity(db, uid, push, safe) {
     // `o` = hora em que terminou no app; `at` = hora em que o servidor aceitou.
     const at = Number(e.o) || Number(e.at) || dayMs(e.d);
     const timed = Boolean(Number(e.o) || Number(e.at));
+    if (key.startsWith('reset:')) continue; // jogo de antes do "Apagar progresso"
     if (key.startsWith('fornalha:')) {
       push(at, 'fornalha', 'Jogou a Fornalha', { detail: `+${e.s || 0} passos`, timed });
       continue;

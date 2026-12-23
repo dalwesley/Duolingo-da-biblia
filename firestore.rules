@@ -247,6 +247,29 @@ service cloud.firestore {
                  == userData().get('photoUrl', '').trim());
     }
 
+    // Nome trocado pela moderação (`moderation/{uid}.nameLocked`, de
+    // functions/moderation.js): cópia do nome fora do perfil (membro de
+    // grupo, resposta, Companhia, Desafio, convite, passe, reconhecimento)
+    // só com o nome neutro. Conta sem moderação paga só um exists().
+    function moderationRef() {
+      return /databases/$(database)/documents/moderation/$(request.auth.uid);
+    }
+
+    function lockedNameValueOk(v) {
+      return !exists(moderationRef())
+        || !(get(moderationRef()).data.get('nameLocked', null) is string)
+        || v == get(moderationRef()).data.nameLocked;
+    }
+
+    // Campo [key] de nome: ausente, igual ao que já estava (cópia antiga,
+    // reescrita pelo servidor) ou o nome travado.
+    function lockedNameOk(key) {
+      return request.resource.data.get(key, null) == null
+        || (resource != null
+            && request.resource.data.get(key, null) == resource.data.get(key, null))
+        || lockedNameValueOk(request.resource.data.get(key, null));
+    }
+
     function ownRankingDelete(playerId) {
       return isSignedIn() && request.auth.uid == playerId;
     }
@@ -701,7 +724,8 @@ service cloud.firestore {
           && request.resource.data.text.size() > 0
           && request.resource.data.text.size() <= 280
           && request.resource.data.name is string
-          && request.resource.data.name.size() <= 80;
+          && request.resource.data.name.size() <= 80
+          && lockedNameOk('name');
         allow delete: if isSignedIn()
           && (request.auth.uid == uid
               || get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid);
@@ -774,7 +798,8 @@ service cloud.firestore {
           && (!('steps' in request.resource.data) || nonNegNum(request.resource.data.steps))
           && (('xp' in request.resource.data) || ('steps' in request.resource.data))
           && (!('xp' in request.resource.data) || !('steps' in request.resource.data)
-              || scoresEqual(request.resource.data.xp, request.resource.data.steps));
+              || scoresEqual(request.resource.data.xp, request.resource.data.steps))
+          && lockedNameOk('name');
       }
     }
 
@@ -800,6 +825,7 @@ service cloud.firestore {
              'guestFirstMissionDone', 'hostWalkDates', 'createdAt', 'updatedAt'
            ])
         && shortText('hostName', 120)
+        && lockedNameOk('hostName')
         && companyListsOk()
         && request.resource.data.get('guestId', null) == null
         && request.resource.data.get('sharedDays', 0) == 0
@@ -823,6 +849,7 @@ service cloud.firestore {
       allow update: if isSignedIn()
         && request.resource.data.keys().size() <= 40
         && shortText('hostName', 120) && shortText('guestName', 120)
+        && lockedNameOk('hostName') && lockedNameOk('guestName')
         && companyListsOk()
         && request.resource.data.get('createdAt', null)
           == resource.data.get('createdAt', null)
@@ -1037,8 +1064,11 @@ service cloud.firestore {
                 || (request.time < timestamp.value(resource.data.fornalhaDay + 'T03:00:00Z')
                       + duration.value(1, 'd')
                     // Quem já jogou o dia viu o placar do desafiante: aceitar
-                    // só depois de ganhar era aposta sem risco.
-                    && !exists(/databases/$(database)/documents/fornalha/$(resource.data.fornalhaDay)/players/$(request.auth.uid)))))
+                    // só depois de ganhar era aposta sem risco. Vale também
+                    // para quem só conferiu respostas (fornalhaCheck grava a
+                    // tentativa pergunta a pergunta antes do envio).
+                    && !exists(/databases/$(database)/documents/fornalha/$(resource.data.fornalhaDay)/players/$(request.auth.uid))
+                    && !exists(/databases/$(database)/documents/fornalha/$(resource.data.fornalhaDay)/attempts/$(request.auth.uid)))))
         || (resource.data.status == 'pending'
             && request.resource.data.status == 'declined')
         || (resource.data.status == 'active'
@@ -1108,6 +1138,7 @@ service cloud.firestore {
            ])
         && request.resource.data.opponentId.size() <= 128
         && shortText('challengerName', 120) && shortText('opponentName', 120)
+        && lockedNameOk('challengerName')
         && shortText('challengerPhotoUrl', 2048) && shortText('opponentPhotoUrl', 2048)
         && shortText('trailSlug', 120) && shortText('trailTitle', 200)
         && shortText('missionSlug', 160) && shortText('missionTitle', 200)
@@ -1134,6 +1165,7 @@ service cloud.firestore {
         && cornerSideShapeOk('challenger')
         && cornerSideShapeOk('opponent')
         && cornerIdentityOk()
+        && lockedNameOk('challengerName') && lockedNameOk('opponentName')
         && request.resource.data.challengerId == resource.data.challengerId
         && request.resource.data.opponentId == resource.data.opponentId
         && request.resource.data.participantIds == resource.data.participantIds
@@ -1201,6 +1233,7 @@ service cloud.firestore {
           && data.fromName is string
           && data.fromName.size() > 0
           && data.fromName.size() <= 120
+          && lockedNameValueOk(data.fromName)
           && data.toName is string
           && data.toName.size() > 0
           && data.toName.size() <= 120
@@ -1288,6 +1321,7 @@ service cloud.firestore {
           && data.fromName is string
           && data.fromName.size() > 0
           && data.fromName.size() <= 120
+          && lockedNameValueOk(data.fromName)
           && data.toName is string
           && data.toName.size() > 0
           && data.toName.size() <= 120
@@ -1403,6 +1437,7 @@ service cloud.firestore {
         && request.resource.data.fromUid == request.auth.uid
         && request.resource.data.fromName is string
         && request.resource.data.fromName.size() <= 40
+        && lockedNameValueOk(request.resource.data.fromName)
         && (request.resource.data.trailSlug == ''
             || giftTrailSlugOk(request.resource.data.trailSlug))
         && request.resource.data.month == giftMonthNow()
@@ -1558,6 +1593,7 @@ service cloud.firestore {
           && request.resource.data.fromName is string
           && request.resource.data.fromName.size() > 0
           && request.resource.data.fromName.size() <= 40
+          && lockedNameValueOk(request.resource.data.fromName)
           && request.resource.data.seen == false
           && request.resource.data.createdAt is timestamp
           && recognitionId == request.resource.data.fromUid

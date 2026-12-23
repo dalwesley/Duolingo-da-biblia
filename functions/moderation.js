@@ -306,6 +306,30 @@ async function enforcePhotoLock({ db, logger }, uid, before, after, nowMs = Date
 }
 
 /**
+ * Foto tirada pela moderação copiada fora do perfil (Desafio, convite de
+ * companhia): o app manda a foto do login, que a regra não confere. Só os
+ * campos que mudaram ([before] → [after]); [pairs] = [[uid, campo]].
+ * Devolve o patch ({ campo: null }) para o chamador gravar.
+ */
+async function removedPhotoPatch(db, before, after, pairs) {
+  const patch = {};
+  const removedOf = new Map();
+  for (const [uid, field] of pairs) {
+    const url = typeof after?.[field] === 'string' ? after[field].trim() : '';
+    if (typeof uid !== 'string' || !uid || !url) continue;
+    if (before && before[field] === after[field]) continue;
+    if (!removedOf.has(uid)) {
+      const state = await db.doc(`${STATE}/${uid}`).get();
+      removedOf.set(uid, state.exists ? state.get('photoRemovedUrls') : null);
+    }
+    const removed = removedOf.get(uid);
+    const key = photoKey(url);
+    if (Array.isArray(removed) && removed.some((r) => photoKey(r) === key)) patch[field] = null;
+  }
+  return patch;
+}
+
+/**
  * Sai dos placares ao vivo da Caravana (o fechamento do mês já deixa de
  * fora quem está suspenso ou inativado). Volta sozinho no próximo jogo
  * depois de reativado. Falha não desfaz a ação.
@@ -955,6 +979,7 @@ function serialize(obj) {
 }
 
 module.exports = {
+  removedPhotoPatch,
   moderate,
   liftExpired,
   expireManualPlus,

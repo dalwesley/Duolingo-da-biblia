@@ -269,17 +269,83 @@ test('syncProgress drops the record before a progress reset, once per mark', asy
   const res = await C.syncProgress(db, 'u1', old, {}, FV, NOW, { epoch: resetAt });
   assert.deepEqual(res.months, ['2026-11', '2026-12']);
   const rec = db.docs.get('users/u1/server/sceneSteps');
-  assert.deepEqual(Object.keys(rec.scenes), ['b@semente']);
+  // O jogo de antes do reset fica só como "jogou no dia" (Desafio e
+  // Companheiro de quem joga junto).
+  assert.deepEqual(Object.keys(rec.scenes).sort(), [
+    'b@semente',
+    'reset:2026-12-01:a@semente',
+    'reset:2026-12-01:fornalha:2026-12-01',
+    'reset:2026-12-01:legacy:a',
+  ]);
+  assert.equal(rec.scenes['reset:2026-12-01:a@semente'].k, 'scene');
+  assert.equal(rec.scenes['reset:2026-12-01:fornalha:2026-12-01'].k, 'fornalha');
   assert.deepEqual(rec.legacy, {});
   assert.equal(db.docs.get('users/u1/server/progressReset').epoch, resetAt);
   const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
   assert.deepEqual([row.scenes, row.steps, row.days], [1, 50, 1]);
+  assert.deepEqual(row.sceneDays, ['2026-12-01', '2026-12-02']);
   assert.equal(db.docs.has('caravanScenes/2026-11/walkers/u1'), false);
 
   // Mesma marca de novo: nada muda (a cena nova fica).
   const again = await C.syncProgress(db, 'u1', {}, {}, FV, NOW, { epoch: resetAt });
   assert.deepEqual(again.months, []);
-  assert.deepEqual(Object.keys(db.docs.get('users/u1/server/sceneSteps').scenes), ['b@semente']);
+  assert.equal(Object.keys(db.docs.get('users/u1/server/sceneSteps').scenes).length, 4);
+
+  // Outro aparelho reenvia o log velho: a cena tirada não volta a contar.
+  await C.syncProgress(db, 'u1', {}, {
+    sceneLog: { 'a@semente': { d: '2026-12-01', c: 5, t: 5, s: 50, v: 2 } },
+  }, FV, NOW, { epoch: resetAt });
+  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['a@semente'], undefined);
+  assert.equal(db.docs.get('caravanScenes/2026-12/walkers/u1').scenes, 1);
+
+  // Replay de verdade (terminou depois do corte, mesmo dia) conta.
+  await C.syncProgress(db, 'u1', {}, {
+    sceneLog: { 'a@semente': { d: '2026-12-01', c: 5, t: 5, s: 50, v: 2, o: NOW - 500 } },
+  }, FV, NOW, { epoch: resetAt });
+  assert.ok(db.docs.get('users/u1/server/sceneSteps').scenes['a@semente']);
+});
+
+test('reset: the played days stay for the partner and the opponent', () => {
+  const record = {
+    'reset:2026-12-01:a@semente': { d: '2026-12-01', at: 1, k: 'scene', r: 5 },
+    'reset:2026-12-03:fornalha:2026-12-03': { d: '2026-12-03', at: 1, k: 'fornalha', r: 5 },
+    'reset:2026-12-04:b@semente': { d: '2026-12-04', at: 1, k: 'scene', late: true, r: 5 },
+  };
+  assert.deepEqual(C.sceneDayList(record, {}, '2026-12'), ['2026-12-01']);
+  const t = C.monthTotals(record, {}, '2026-12');
+  assert.deepEqual([t.steps, t.days], [0, 0]);
+  assert.equal(C.monthScenes(record, {}, '2026-12'), 0);
+  const played = require('./month_close').playedAround(record, {}, '2026-12');
+  assert.deepEqual([...played.scene].sort(), ['2026-12-01', '2026-12-04']);
+  assert.deepEqual([...played.fornalha], ['2026-12-03']);
+  // Chave "reset:" mandada pelo aparelho não entra.
+  const { record: next } = C.acceptLog({}, { 'reset:2026-12-01:x@semente': { d: '2026-12-01', k: 'scene' } }, {
+    nowMs: NOW, index: { steps: {}, multipliers: { semente: 1 } },
+  });
+  assert.deepEqual(next, {});
+});
+
+test('reset: a new mark applies even if smaller; closed month is left alone', async () => {
+  C.resetIndexCache();
+  const old = Date.parse('2026-11-20T15:00:00Z');
+  const db = fakeDb({
+    'content_meta/catalog': { version: 7 },
+    'content_trails/t': { modules: [{ missions: [{ slug: 'a', xpReward: 50 }] }] },
+    'users/u1/server/progressReset': { epoch: NOW + 2 * 86400000 }, // relógio adiantado antes
+    'users/u1/server/sceneSteps': {
+      scenes: {
+        'a@semente': { d: '2026-11-20', s: 50, at: old },
+        'b@semente': { d: '2026-12-01', s: 50, at: old },
+      },
+    },
+    'caravanMonths/2026-11': { month: '2026-11' },
+    'caravanScenes/2026-11/walkers/u1': { scenes: 1, steps: 50, days: 1 },
+  });
+  const res = await C.syncProgress(db, 'u1', {}, {}, FV, NOW, { epoch: NOW - 1000 });
+  assert.deepEqual(res.months, ['2026-12']);
+  assert.equal(db.docs.get('users/u1/server/progressReset').epoch, NOW - 1000);
+  // Novembro já fechou: a linha fica como estava.
+  assert.equal(db.docs.get('caravanScenes/2026-11/walkers/u1').scenes, 1);
 });
 
 test('dropBeforeReset keeps entries from the cut on and lists live months', () => {

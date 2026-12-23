@@ -383,6 +383,23 @@ async function repairPending(db, rc, logger, { limit = 25 } = {}) {
       logger?.warn?.('plus: revogar pendente falhou de novo', { uid, error: e.message });
     }
   }
+  const grant = await db.collection(PLUS_STATE).where('plusGrantPending', '==', true).limit(limit).get();
+  for (const d of grant.docs) {
+    const uid = d.id;
+    try {
+      const fam = (await familyOfMember(db, uid))?.data();
+      const until = fam && Number(fam.expiresAtMs);
+      // Ainda membro de família ativa e no prazo: concede até a data dela.
+      if (fam && fam.active === true && fam.ownerUid !== uid && until > Date.now()) {
+        await grantUntil(rc, uid, until + GRACE_MS);
+      }
+      await d.ref.set({ plusGrantPending: FieldValue.delete() }, { merge: true });
+      await mirrorPlus(db, rc, uid, logger);
+      fixed += 1;
+    } catch (e) {
+      logger?.warn?.('família: conceder pendente falhou de novo', { uid, error: e.message });
+    }
+  }
   const restore = await db.collection(PLUS_STATE).where('plusRestorePending', '==', true).limit(limit).get();
   for (const d of restore.docs) {
     const uid = d.id;
@@ -406,6 +423,9 @@ async function grantMember(db, rc, uid, expiresAtMs, logger) {
     return true;
   } catch (e) {
     logger?.error?.('família: falha ao conceder', { uid, error: e.message });
+    // A loja não reenvia (o webhook já respondeu): repairPending tenta de
+    // novo de hora em hora com a data da família.
+    await markPlus(db, uid, { plusGrantPending: true });
     return false;
   }
 }
@@ -420,13 +440,31 @@ async function applyFamilyEvent(db, rc, event, logger, { allowSandbox = false } 
   const action = familyActionFromEvent(event, { allowSandbox });
   if (!action) return null;
   const ref = db.doc(`${FAMILIES}/${action.uid}`);
+  // Ordem da loja: evento reenviado (retentativa) chega depois de um mais
+  // novo. Mais velho que o último aplicado nesta família não mexe nela.
+  const at = typeof event.event_timestamp_ms === 'number' ? event.event_timestamp_ms : null;
+  const staleFor = (snap) => {
+    const last = snap.exists ? snap.get('lastEventAtMs') : undefined;
+    return at != null && typeof last === 'number' && at < last;
+  };
+  const markAt = (snap) => {
+    const last = snap.exists ? snap.get('lastEventAtMs') : undefined;
+    if (at == null) return typeof last === 'number' ? { lastEventAtMs: last } : {};
+    return { lastEventAtMs: typeof last === 'number' ? Math.max(last, at) : at };
+  };
 
   if (action.kind === 'pause') {
     const members = await db.runTransaction(async (tx) => {
       const snap = await tx.get(ref);
       if (!snap.exists) return null;
+      if (staleFor(snap)) return null;
       if (snap.get('active') !== true) return [];
-      tx.set(ref, { active: false, pausedAt: FieldValue.serverTimestamp(), updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+      tx.set(ref, {
+        active: false,
+        ...markAt(snap),
+        pausedAt: FieldValue.serverTimestamp(),
+        updatedAt: FieldValue.serverTimestamp(),
+      }, { merge: true });
       return Object.keys(snap.get('members') || {});
     });
     if (members == null) return null;
@@ -440,6 +478,7 @@ async function applyFamilyEvent(db, rc, event, logger, { allowSandbox = false } 
     const tomb = await tx.get(db.doc(`${TOMBSTONES}/${action.uid}`));
     if (tomb.exists) return null;
     const snap = await tx.get(ref);
+    if (staleFor(snap)) return null;
     const prev = snap.exists ? snap.data() : {};
     const seats = action.upgradeOnly ? Math.max(prev.seats || 0, action.seats) : action.seats;
     const members = { ...(prev.members || {}) };
@@ -460,6 +499,7 @@ async function applyFamilyEvent(db, rc, event, logger, { allowSandbox = false } 
         inviteCode: prev.inviteCode || newCode(),
         members,
         memberIds: Object.keys(members),
+        ...markAt(snap),
         createdAt: prev.createdAt || FieldValue.serverTimestamp(),
         updatedAt: FieldValue.serverTimestamp(),
       },

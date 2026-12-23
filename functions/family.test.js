@@ -454,3 +454,51 @@ test('app_user_id que não é uid ("a/b", vazio, longo) não mexe em família', 
   }
   assert.equal(F.familyActionFromEvent(purchase({ app_user_id: 'AbC_09-z' })).uid, 'AbC_09-z');
 });
+
+test('evento da loja fora de ordem não mexe na família', async () => {
+  const base = {
+    ownerUid: 'dono', seats: 2, active: true, expiresAtMs: future, inviteCode: 'ABCDEF',
+    members: { m1: { joinedAtMs: 1 } }, memberIds: ['m1'],
+  };
+  // Recompra (T2) já aplicada; EXPIRATION velho (T1) reenviado depois.
+  const db = fakeDb({ 'families/dono': { ...base, lastEventAtMs: 2000 } });
+  const rc = fakeRc();
+  const out = await F.applyFamilyEvent(db, rc, purchase({ type: 'EXPIRATION', event_timestamp_ms: 1000 }), log);
+  assert.equal(out, null);
+  assert.equal(db.store.get('families/dono').active, true);
+  assert.deepEqual(rc.calls, []);
+
+  // Reembolso (T2) pausou; RENEWAL velho (T1) reenviado não reativa.
+  const db2 = fakeDb({ 'families/dono': { ...base, active: false, lastEventAtMs: 2000 } });
+  const rc2 = fakeRc();
+  await F.applyFamilyEvent(db2, rc2, purchase({ type: 'RENEWAL', event_timestamp_ms: 1000 }), log);
+  assert.equal(db2.store.get('families/dono').active, false);
+  assert.deepEqual(rc2.calls, []);
+
+  // Evento novo aplica e guarda a hora.
+  await F.applyFamilyEvent(db2, rc2, purchase({ type: 'RENEWAL', event_timestamp_ms: 3000 }), log);
+  assert.equal(db2.store.get('families/dono').active, true);
+  assert.equal(db2.store.get('families/dono').lastEventAtMs, 3000);
+});
+
+test('conceder que falha marca plusGrantPending e a passada concede até a data da família', async () => {
+  const db = fakeDb({
+    'families/dono': {
+      ownerUid: 'dono', seats: 2, active: true, expiresAtMs: future, inviteCode: 'ABCDEF',
+      members: { m1: { joinedAtMs: 1 } }, memberIds: ['m1'],
+    },
+  });
+  const rc = fakeRc();
+  let down = true;
+  const grant = rc.grantUntil;
+  rc.grantUntil = async (uid, end) => {
+    if (down) throw new Error('timeout');
+    return grant(uid, end);
+  };
+  await F.applyFamilyEvent(db, rc, purchase({ type: 'RENEWAL' }), log);
+  assert.equal(db.store.get('plusState/m1').plusGrantPending, true);
+  down = false;
+  assert.equal(await F.repairPending(db, rc, log), 1);
+  assert.deepEqual(rc.calls, [['grant', 'm1', future + F.GRACE_MS]]);
+  assert.notEqual(db.store.get('plusState/m1').plusGrantPending, true);
+});

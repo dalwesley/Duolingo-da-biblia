@@ -140,6 +140,7 @@ function recordSince(record) {
   let first = null;
   for (const [key, e] of Object.entries(record || {})) {
     if (isFornalhaKey(key) || !e || !Number.isFinite(e.at)) continue;
+    if (isResetKey(key) && e.k !== 'scene') continue;
     const day = brDay(e.at);
     if (first == null || day < first) first = day;
   }
@@ -461,7 +462,12 @@ function acceptLog(record, log, { nowMs, index }) {
   if (log && typeof log === 'object') {
     let rejected = 0;
     for (const key of Object.keys(log).sort()) {
-      if (key in next || isFornalhaKey(key)) continue;
+      if (key in next || isFornalhaKey(key) || isResetKey(key)) continue;
+      // Cena que o "Apagar progresso" já tirou (outro aparelho ou backup
+      // reenviando o log velho): não volta a contar. Replay depois do
+      // reset tem dia novo ou hora de fim (`o`) depois do corte.
+      const twin = resetTwin(next, key, log[key]);
+      if (twin) continue;
       // Chave absurda nem entra: o registro (doc de 1 MiB) não pode ser
       // inchado por um mapa de lixo até a transação falhar.
       if (key.length > MAX_LOG_KEY) continue;
@@ -519,7 +525,7 @@ function monthTotals(record, completedOn, month) {
   const memories = {};
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (e.x) continue;
+    if (e.x || isResetKey(key)) continue;
     if (isFornalhaKey(key)) {
       fornalha.push(e);
       continue;
@@ -632,9 +638,37 @@ function isMemoryKey(key) {
   return typeof key === 'string' && key.startsWith(MEMORY_PREFIX);
 }
 
-/** Entrada que é cena (nem Fornalha, nem revisão, nem Memorizar). */
+/**
+ * Jogo de antes de um "Apagar progresso": "reset:YYYY-MM-DD:<chave>" =
+ * { d, at, k: 'scene'|'fornalha', late?, r: corte }. Não conta nada para
+ * a própria pessoa (passos, cenas, dias, pódio); continua valendo como
+ * "jogou naquele dia" para quem joga junto (Desafio, Companheiro).
+ */
+const RESET_PREFIX = 'reset:';
+function isResetKey(key) {
+  return typeof key === 'string' && key.startsWith(RESET_PREFIX);
+}
+
+/** Entrada que é cena (nem Fornalha, nem revisão, nem Memorizar, nem reset). */
 function isSceneKey(key) {
-  return !isFornalhaKey(key) && !isReviewKey(key) && !isMemoryKey(key);
+  return !isFornalhaKey(key) && !isReviewKey(key) && !isMemoryKey(key) && !isResetKey(key);
+}
+
+/** Jogo do dia [e.d] (cena ou Fornalha) no registro, inclusive o de antes de um reset. */
+function playedKind(key, e) {
+  if (isResetKey(key)) return e.k === 'scene' || e.k === 'fornalha' ? e.k : null;
+  if (isFornalhaKey(key)) return 'fornalha';
+  return isSceneKey(key) ? 'scene' : null;
+}
+
+/** Entrada de reset da mesma cena no mesmo dia, se [entry] é o jogo velho. */
+function resetTwin(record, key, entry) {
+  const d = entry && typeof entry === 'object' && isDay(entry.d) ? entry.d : null;
+  if (!d) return null;
+  const twin = record[`${RESET_PREFIX}${d}:${key}`];
+  if (!twin || typeof twin !== 'object') return null;
+  if (isInt(entry.o, 0, 1e13) && Number.isFinite(twin.r) && entry.o >= twin.r) return null;
+  return twin;
 }
 
 /**
@@ -645,7 +679,7 @@ function sceneDayList(record, completedOn, month) {
   const days = new Set();
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (!isSceneKey(key) || e.late) continue;
+    if (playedKind(key, e) !== 'scene' || e.late) continue;
     days.add(e.d);
   }
   for (const d of legacyDays(record, completedOn, month)) days.add(d);
@@ -669,7 +703,10 @@ function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue, { of
   const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
   const scenes = monthScenes(record, completedOn, month);
   const t = monthTotals(record, completedOn, month);
-  if (off || (scenes === 0 && t.steps === 0)) {
+  const sceneDays = sceneDayList(record, completedOn, month);
+  // Linha só com dias de antes de um reset fica (zerada): o parceiro cruza
+  // esses dias no placar da Companhia.
+  if (off || (scenes === 0 && t.steps === 0 && sceneDays.length === 0)) {
     tx.delete(ref);
     return;
   }
@@ -684,7 +721,7 @@ function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue, { of
     review: t.review,
     memory: t.memory,
     // Dias com cena: o filtro Companhia cruza os dias dos dois da dupla.
-    sceneDays: sceneDayList(record, completedOn, month),
+    sceneDays,
     updatedAt: FieldValue.serverTimestamp(),
   });
 }
@@ -774,28 +811,58 @@ function catalogKnows(slug) {
  * "Apagar progresso" no app grava uma marca nova (`progressEpoch`, ms). O
  * registro do servidor só cresce, então sem isto a linha do mês na Caravana
  * (cenas, passos, dias, Fornalha) ficava cheia com a jornada zerada. Tira
- * de [map] o que o servidor aceitou antes de [cutoffMs]; devolve o mapa e
- * os meses vivos que perderam entrada.
+ * de [map] o que o servidor aceitou antes de [cutoffMs]. O jogo tirado
+ * (cena ou Fornalha) fica como entrada de reset ([RESET_PREFIX]): não conta
+ * para a pessoa, mas o parceiro e o adversário não perdem o Desafio nem os
+ * dias de Companheiro. [legacy]: o mapa é `sceneSteps.legacy` (slug →
+ * { d, at, late? }). Devolve o que fica, as entradas de reset e os meses
+ * vivos que perderam entrada.
  */
-function dropBeforeReset(map, cutoffMs, nowMs = Date.now()) {
+function dropBeforeReset(map, cutoffMs, nowMs = Date.now(), { legacy = false } = {}) {
   const kept = {};
+  const moved = {};
   const months = new Set();
   for (const [key, e] of Object.entries(map && typeof map === 'object' ? map : {})) {
+    if (!legacy && isResetKey(key)) {
+      kept[key] = e;
+      continue;
+    }
     if (e && typeof e === 'object' && Number(e.at) >= cutoffMs) {
       kept[key] = e;
       continue;
     }
     const d = e && typeof e.d === 'string' ? e.d : '';
-    if (isDay(d) && liveMonth(d.slice(0, 7), nowMs)) months.add(d.slice(0, 7));
+    if (!isDay(d)) continue;
+    if (liveMonth(d.slice(0, 7), nowMs)) months.add(d.slice(0, 7));
+    const kind = legacy ? 'scene' : playedKind(key, e);
+    if (!kind || e.x) continue;
+    const name = legacy ? `legacy:${key}` : key;
+    moved[`${RESET_PREFIX}${d}:${name}`] = {
+      d,
+      at: Number.isFinite(e.at) ? e.at : cutoffMs,
+      k: kind,
+      ...(e.late === true ? { late: true } : {}),
+      r: cutoffMs,
+    };
   }
-  return { kept, months: [...months] };
+  return { kept, moved, months: [...months] };
+}
+
+/** Mês com fechamento gravado (`caravanMonths/{mês}`): o reset não mexe nele. */
+async function closedMonths(db, months) {
+  const out = new Set();
+  await Promise.all(months.map(async (m) => {
+    if ((await db.doc(`caravanMonths/${m}`).get()).exists) out.add(m);
+  }));
+  return out;
 }
 
 /**
  * [epoch]: marca do último "Apagar progresso" da conta (0 = nunca). Vale
- * uma vez por marca (`users/{uid}/server/progressReset`). Corte no menor
- * entre a marca e agora: relógio adiantado no aparelho não apaga as cenas
- * jogadas depois do reset.
+ * uma vez por marca (`users/{uid}/server/progressReset`); marca diferente
+ * da aplicada vale de novo (relógio adiantado gravou uma marca no futuro e
+ * o reset seguinte, com hora certa, tem marca menor). Corte no menor entre
+ * a marca e agora: relógio adiantado não apaga as cenas jogadas depois.
  */
 async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now(), { epoch = 0 } = {}) {
   const sceneMonths = changedMonths(
@@ -808,7 +875,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   let resetPending = false;
   if (Number.isFinite(epoch) && epoch > 0) {
     const done = await resetRef.get();
-    resetPending = !done.exists || !(Number(done.data().epoch) >= epoch);
+    resetPending = !done.exists || Number(done.data().epoch) !== epoch;
   }
   if (sceneMonths.length === 0 && !hasNewLog && !resetPending) return { months: [] };
 
@@ -824,24 +891,33 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   }
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
   const off = await offBoards(db, uid);
+  // Reset não reescreve mês já fechado (a meta do mês seguinte lê a soma).
+  const today0 = brDay(nowMs);
+  const closed = resetPending
+    ? await closedMonths(db, [previousMonthStart(today0).slice(0, 7), today0.slice(0, 7)])
+    : new Set();
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(recordRef);
     const resetSnap = resetPending ? await tx.get(resetRef) : null;
     let record = snap.exists ? snap.data().scenes || {} : {};
     let oldLegacy = snap.exists ? snap.data().legacy : null;
     const months = new Set(sceneMonths);
-    if (resetSnap && !(resetSnap.exists && Number(resetSnap.data().epoch) >= epoch)) {
+    if (resetSnap && !(resetSnap.exists && Number(resetSnap.data().epoch) === epoch)) {
       const cutoff = Math.min(epoch, nowMs);
       const scenes = dropBeforeReset(record, cutoff, nowMs);
-      const old = dropBeforeReset(oldLegacy, cutoff, nowMs);
-      record = scenes.kept;
+      const old = dropBeforeReset(oldLegacy, cutoff, nowMs, { legacy: true });
+      record = { ...scenes.kept, ...scenes.moved, ...old.moved };
       oldLegacy = old.kept;
-      for (const m of [...scenes.months, ...old.months]) months.add(m);
+      const today = brDay(nowMs);
       // Linha que veio só do mapa antigo (sem entrada no registro) também
       // é recontada: o mês de agora e o anterior.
-      const today = brDay(nowMs);
-      months.add(today.slice(0, 7));
-      months.add(previousMonthStart(today).slice(0, 7));
+      const touched = [
+        ...scenes.months,
+        ...old.months,
+        today.slice(0, 7),
+        previousMonthStart(today).slice(0, 7),
+      ];
+      for (const m of touched) if (!closed.has(m)) months.add(m);
       tx.set(resetRef, { epoch, appliedAt: FieldValue.serverTimestamp() });
     }
     const legacy = acceptLegacy(
@@ -884,6 +960,8 @@ module.exports = {
   isReviewKey,
   isMemoryKey,
   isSceneKey,
+  isResetKey,
+  playedKind,
   scenesByMonth,
   monthScenes,
   changedMonths,

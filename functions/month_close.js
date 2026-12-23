@@ -323,8 +323,10 @@ function playedDays(record, completedOn, month) {
   const fornalha = new Set();
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || e.x || !caravan.isDay(e.d) || !e.d.startsWith(month)) continue;
-    if (caravan.isFornalhaKey(key)) fornalha.add(e.d);
-    else if (caravan.isSceneKey(key)) scene.add(e.d);
+    // Jogo de antes de um "Apagar progresso" também: o Desafio é dos dois.
+    const kind = caravan.playedKind(key, e);
+    if (kind === 'fornalha') fornalha.add(e.d);
+    else if (kind === 'scene') scene.add(e.d);
   }
   for (const [, day] of caravan.legacyCompleted(record, completedOn, month)) scene.add(day);
   return { scene, fornalha };

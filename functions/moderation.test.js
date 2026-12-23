@@ -712,3 +712,19 @@ test('liftExpired: banida entre a consulta e a troca continua banida e desligada
   assert.equal(db.docs.get('moderation/u1').state, 'banned');
   assert.deepEqual(auth.calls.at(-1), ['updateUser', 'u1', { disabled: true }]);
 });
+
+test('removedPhotoPatch: only changed fields with a removed photo of that uid', async () => {
+  const M = require('./moderation');
+  const docs = {
+    'moderation/a': { photoRemovedUrls: ['https://lh3.googleusercontent.com/x=s96-c'] },
+  };
+  const db = { doc: (p) => ({ get: async () => ({ exists: p in docs, get: (f) => docs[p]?.[f] }) }) };
+  const after = {
+    challengerPhotoUrl: 'https://lh3.googleusercontent.com/x=s400-c',
+    opponentPhotoUrl: 'https://lh3.googleusercontent.com/y',
+  };
+  const pairs = [['a', 'challengerPhotoUrl'], ['b', 'opponentPhotoUrl']];
+  assert.deepEqual(await M.removedPhotoPatch(db, null, after, pairs), { challengerPhotoUrl: null });
+  // Sem mudança no campo: nada a ler nem tirar.
+  assert.deepEqual(await M.removedPhotoPatch(db, after, after, pairs), {});
+});

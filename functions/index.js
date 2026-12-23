@@ -398,6 +398,18 @@ exports.onCompanionInvite = functions.firestore
     const after = change.after.exists ? change.after.data() : null;
     if (!after || after.status !== 'pending') return;
     const before = change.before.exists ? change.before.data() : null;
+    // Foto que a moderação tirou não volta pelo convite.
+    try {
+      const patch = await moderation.removedPhotoPatch(getFirestore(), before, after, [
+        [after.fromUid, 'fromPhotoUrl'],
+      ]);
+      if (Object.keys(patch).length) {
+        await change.after.ref.update(patch);
+        after.fromPhotoUrl = null;
+      }
+    } catch (err) {
+      logger.warn('convite de companhia: conferir foto tirada falhou', { err: err.message });
+    }
     if (before && before.status === 'pending' && before.toUid === after.toUid) {
       return;
     }
@@ -862,6 +874,8 @@ exports.revenueCatWebhook = functions
         allowSandbox: process.env.REVENUECAT_ALLOW_SANDBOX === '1',
       });
       await referralFromEvent(getFirestore(), event);
+      // Ordem dos eventos da família: family.js (lastEventAtMs no doc dela;
+      // a marca do titular mistura a assinatura individual).
       const fam = await familyFromEvent(getFirestore(), event);
       await stamp(out || fam ? 'ok' : 'ignored', event);
       if (!out) {
@@ -901,7 +915,9 @@ const family = require('./family');
 /**
  * Depois do estado Plus gravado: compra, renovação ou fim de um plano de
  * família cria, estende ou pausa `families/{titular}` e o Plus dos
- * membros. Falha aqui só loga (o principal já foi gravado).
+ * membros. Falha na transação da família devolve erro (500): a loja
+ * reenvia o evento (o resto do webhook é idempotente). Concessão que falha
+ * por membro fica marcada (plusGrantPending) para o reparo de hora em hora.
  */
 async function familyFromEvent(db, event) {
   const rc = referralRc();
@@ -912,7 +928,7 @@ async function familyFromEvent(db, event) {
     });
   } catch (e) {
     logger.error('família: falha no webhook', { error: e.message });
-    return null;
+    throw e;
   }
 }
 
@@ -1454,6 +1470,18 @@ exports.onCornerBoards = functions.firestore
   .onWrite(async (change) => {
     const before = change.before.exists ? change.before.data() : null;
     const after = change.after.exists ? change.after.data() : null;
+    // Foto que a moderação tirou não volta pelo Desafio.
+    if (after) {
+      try {
+        const patch = await moderation.removedPhotoPatch(getFirestore(), before, after, [
+          [after.challengerId, 'challengerPhotoUrl'],
+          [after.opponentId, 'opponentPhotoUrl'],
+        ]);
+        if (Object.keys(patch).length) await change.after.ref.update(patch);
+      } catch (err) {
+        logger.warn('desafio: conferir foto tirada falhou', { err: err.message });
+      }
+    }
     // Desafio Fornalha: o placar que vale é o que o servidor corrigiu.
     if (after?.kind === 'fornalha') {
       try {
