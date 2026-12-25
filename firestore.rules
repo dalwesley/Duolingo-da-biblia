@@ -1528,6 +1528,20 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Códigos de Peregrino+ (functions/plus_codes.js): só o servidor.
+    match /plusCodeCampaigns/{id} {
+      allow read, write: if false;
+    }
+    match /plusCodes/{code} {
+      allow read, write: if false;
+    }
+    match /plusCodeRedemptions/{id} {
+      allow read, write: if false;
+    }
+    match /plusCodeAttempts/{uid} {
+      allow read, write: if false;
+    }
+
     // Bolsa pastoral (painel): só o servidor.
     match /pastorGrants/{uid} {
       allow read, write: if false;

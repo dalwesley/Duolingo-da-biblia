@@ -39,6 +39,8 @@ import '../widgets/profile_hero.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/relic_panel.dart';
 import '../widgets/top_bar.dart';
+import '../services/plus_code_service.dart';
+import '../widgets/plus_code.dart';
 import '../widgets/trail_gift.dart';
 import '../widgets/ui_primitives.dart';
 import 'bible_screen.dart';
@@ -403,14 +405,18 @@ class _MeScreenState extends State<MeScreen> {
       if (sub.isPeregrinoPlus)
         pad(TrailGiftMonthCard(canGive: sub.canShareTrailGift))
       else
-        // Passe de trilha recebido por link: quem instalou depois cola a
-        // mensagem ou digita o código.
+        // Passe de trilha ou código de Peregrino+: cola a mensagem ou
+        // digita o código.
         pad(
           ProfileSection(
             accent: AppRoles.reward,
             glyph: CinematicGlyph.gift,
-            title: context.l10n.trailGiftProfileTitle,
-            caption: context.l10n.trailGiftProfileCaption,
+            title: PlusCodeService.available
+                ? context.l10n.inviteHaveCodeTitle
+                : context.l10n.trailGiftProfileTitle,
+            caption: PlusCodeService.available
+                ? context.l10n.plusCodeProfileCaption
+                : context.l10n.trailGiftProfileCaption,
             trailing: CinematicIcon(
               glyph: CinematicGlyph.chevron,
               size: AppMetrics.chipIcon,
@@ -419,7 +425,7 @@ class _MeScreenState extends State<MeScreen> {
             ),
             onTap: () {
               ActHaptics.tap();
-              enterTrailGiftCode(context);
+              enterCode(context);
             },
           ),
         ),

@@ -49,6 +49,7 @@ class InviteDeepLinkService extends ChangeNotifier {
   String? _pendingWebPurchaseLink;
   String? _pendingTrailGiftCode;
   String? _pendingFamilyCode;
+  String? _pendingPlusCode;
   String? _pendingInviteLinkCode;
   bool _wantJuntosTab = false;
   bool _wantCompanhiaTab = false;
@@ -118,6 +119,49 @@ class InviteDeepLinkService extends ChangeNotifier {
   static String? cleanInviteLinkCode(String? raw) {
     final code = raw?.trim().toUpperCase() ?? '';
     return RegExp(r'^[A-HJ-NP-Z2-9]{7}$').hasMatch(code) ? code : null;
+  }
+
+  /// Código de Peregrino+ digitado sem conta. Fica no disco até o login.
+  String? get pendingPlusCode => _pendingPlusCode;
+  static const _prefsPlusCode = 'plus_code.pending';
+
+  Future<void> _loadPendingPlusCode() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      _pendingPlusCode ??= prefs.getString(_prefsPlusCode);
+    } catch (_) {}
+  }
+
+  void holdPlusCode(String code) {
+    _pendingPlusCode = code;
+    unawaited(
+      SharedPreferences.getInstance().then(
+        (p) => p.setString(_prefsPlusCode, code),
+      ),
+    );
+  }
+
+  String? takePendingPlusCode() {
+    final code = _pendingPlusCode;
+    if (code == null) return null;
+    _pendingPlusCode = null;
+    unawaited(
+      SharedPreferences.getInstance().then((p) => p.remove(_prefsPlusCode)),
+    );
+    return code;
+  }
+
+  /// Código de Peregrino+ (`PLUS-7K4M9Q`) sozinho ou dentro de uma mensagem.
+  /// Sozinho, o traço é opcional; na mensagem ele é exigido, para "plus
+  /// alguma coisa" não virar código.
+  static String? findPlusCode(String? raw) {
+    final text = raw?.trim().toUpperCase() ?? '';
+    final match =
+        RegExp(r'^PLUS[-\s]?([A-HJ-NP-Z2-9]{6})$').firstMatch(text) ??
+        RegExp(
+          r'(?<![A-Z0-9])PLUS-([A-HJ-NP-Z2-9]{6})(?![A-Z0-9])',
+        ).firstMatch(text);
+    return match == null ? null : 'PLUS-${match.group(1)}';
   }
 
   /// Convite de família aberto sem conta: espera o login.
@@ -396,6 +440,7 @@ $juntosHttpsUrl
 
   Future<void> init() async {
     await _loadPendingInviteLink();
+    await _loadPendingPlusCode();
     await _loadPendingCompanion();
     try {
       final initial = await _appLinks.getInitialLink();

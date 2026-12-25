@@ -30,7 +30,7 @@ import '../widgets/app_segmented_tabs.dart';
 import '../widgets/plus_perks.dart';
 import '../widgets/stway_brand.dart';
 import '../widgets/tilt_star_sky.dart';
-import '../widgets/trail_gift.dart';
+import '../widgets/plus_code.dart';
 import '../utils/app_glyphs.dart';
 import '../widgets/ui_primitives.dart';
 import 'trail_map_screen.dart';
@@ -1960,10 +1960,11 @@ class _LegalLinks extends StatelessWidget {
           onTap: sub.loading ? null : () => _restore(context),
           color: a.text,
         ),
-        // Passe de trilha recebido antes de instalar o app.
+        // Passe de trilha recebido antes de instalar o app, ou código de
+        // Peregrino+ dado pela equipe.
         TextCta(
           label: l10n.inviteHaveCodeTitle,
-          onTap: () => enterTrailGiftCode(context),
+          onTap: () => enterCode(context),
           color: a.text,
         ),
         TextCta(

@@ -17528,6 +17528,102 @@ abstract class AppLocalizations {
   /// **'Problema no pagamento do Peregrino+'**
   String get plusBillingHomeTitle;
 
+  /// No description provided for @plusCodeAlready.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já ganhou nesta ação.'**
+  String get plusCodeAlready;
+
+  /// No description provided for @plusCodeCancelled.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este código não vale mais.'**
+  String get plusCodeCancelled;
+
+  /// No description provided for @plusCodeCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Usar código'**
+  String get plusCodeCta;
+
+  /// No description provided for @plusCodeDoneBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'É um presente: não pede cartão e não renova sozinho.'**
+  String get plusCodeDoneBody;
+
+  /// No description provided for @plusCodeDoneTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+ liberado'**
+  String get plusCodeDoneTitle;
+
+  /// No description provided for @plusCodeDoneTitleUntil.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+ liberado até {date}'**
+  String plusCodeDoneTitleUntil(String date);
+
+  /// No description provided for @plusCodeExpired.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este código venceu.'**
+  String get plusCodeExpired;
+
+  /// No description provided for @plusCodeExpiredOn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este código venceu em {date}.'**
+  String plusCodeExpiredOn(String date);
+
+  /// No description provided for @plusCodeFailed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não foi possível liberar agora. Tente de novo com o mesmo código.'**
+  String get plusCodeFailed;
+
+  /// No description provided for @plusCodeHasPlus.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já tem o Peregrino+. O código continua valendo para outra pessoa.'**
+  String get plusCodeHasPlus;
+
+  /// No description provided for @plusCodeInvalid.
+  ///
+  /// In pt, this message translates to:
+  /// **'Código não encontrado. Confira as letras.'**
+  String get plusCodeInvalid;
+
+  /// No description provided for @plusCodeNeedsAccount.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entre na sua conta para usar o código.'**
+  String get plusCodeNeedsAccount;
+
+  /// No description provided for @plusCodeProfileCaption.
+  ///
+  /// In pt, this message translates to:
+  /// **'Passe de trilha ou Peregrino+'**
+  String get plusCodeProfileCaption;
+
+  /// No description provided for @plusCodeSheetSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cole a mensagem que você recebeu ou digite o código.'**
+  String get plusCodeSheetSubtitle;
+
+  /// No description provided for @plusCodeTooMany.
+  ///
+  /// In pt, this message translates to:
+  /// **'Muitas tentativas. Espere uma hora e tente de novo.'**
+  String get plusCodeTooMany;
+
+  /// No description provided for @plusCodeUsed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este código já foi usado.'**
+  String get plusCodeUsed;
+
   /// No description provided for @plusEndedHomeBody.
   ///
   /// In pt, this message translates to:

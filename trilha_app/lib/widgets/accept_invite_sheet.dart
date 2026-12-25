@@ -13,11 +13,14 @@ import 'ui_primitives.dart';
 /// Sheet para aceitar convite: colar código (clipboard), digitar ou escanear QR.
 ///
 /// [extract] lê o código de um texto (link, mensagem colada); o padrão é o
-/// da companhia. [subtitle] troca a frase; [scan] false esconde o QR.
+/// da companhia. [subtitle] troca a frase; [ctaLabel], o botão; [scan] false
+/// esconde o QR; [maxLength] null aceita a mensagem inteira colada.
 Future<String?> showAcceptInviteSheet(
   BuildContext context, {
   String? initialCode,
   String? subtitle,
+  String? ctaLabel,
+  int? maxLength = 8,
   String? Function(String?) extract =
       InviteDeepLinkService.extractCompanionCode,
   bool scan = true,
@@ -27,6 +30,8 @@ Future<String?> showAcceptInviteSheet(
     builder: (ctx) => _AcceptInviteSheet(
       initialCode: initialCode,
       subtitle: subtitle,
+      ctaLabel: ctaLabel,
+      maxLength: maxLength,
       extract: extract,
       scan: scan,
     ),
@@ -36,12 +41,16 @@ Future<String?> showAcceptInviteSheet(
 class _AcceptInviteSheet extends StatefulWidget {
   final String? initialCode;
   final String? subtitle;
+  final String? ctaLabel;
+  final int? maxLength;
   final String? Function(String?) extract;
   final bool scan;
 
   const _AcceptInviteSheet({
     this.initialCode,
     this.subtitle,
+    this.ctaLabel,
+    this.maxLength,
     required this.extract,
     required this.scan,
   });
@@ -88,6 +97,18 @@ class _AcceptInviteSheetState extends State<_AcceptInviteSheet> {
     }
   }
 
+  /// Mensagem colada no campo: fica só o código. Quem digita letra a letra
+  /// não passa por aqui (código não tem espaço).
+  void _onChanged(String text) {
+    if (!text.trim().contains(RegExp(r'\s'))) return;
+    final code = _extract(text);
+    if (code == null || code == text) return;
+    _controller.value = TextEditingValue(
+      text: code,
+      selection: TextSelection.collapsed(offset: code.length),
+    );
+  }
+
   void _submit([String? raw]) {
     final code =
         _extract(raw ?? _controller.text) ??
@@ -129,7 +150,8 @@ class _AcceptInviteSheetState extends State<_AcceptInviteSheet> {
             autofocus: _controller.text.isEmpty,
             textCapitalization: TextCapitalization.characters,
             textAlign: TextAlign.center,
-            maxLength: 8,
+            maxLength: widget.maxLength,
+            onChanged: _onChanged,
             style: inviteCodeStyle(a),
             decoration: InputDecoration(
               counterText: '',
@@ -167,7 +189,7 @@ class _AcceptInviteSheetState extends State<_AcceptInviteSheet> {
           ],
           const SizedBox(height: AppSpace.md),
           CopperCta(
-            label: context.l10n.inviteJoinCta,
+            label: widget.ctaLabel ?? context.l10n.inviteJoinCta,
             onTap: () => _submit(),
             trailing: null,
             dense: true,

@@ -11560,6 +11560,64 @@ class AppLocalizationsEn extends AppLocalizations {
   String get plusBillingHomeTitle => 'Payment problem with Pilgrim+';
 
   @override
+  String get plusCodeAlready =>
+      'You already redeemed a code from this giveaway.';
+
+  @override
+  String get plusCodeCancelled => 'This code is no longer valid.';
+
+  @override
+  String get plusCodeCta => 'Use code';
+
+  @override
+  String get plusCodeDoneBody =>
+      'It\'s a gift: no card needed, and it won\'t renew on its own.';
+
+  @override
+  String get plusCodeDoneTitle => 'Peregrino+ unlocked';
+
+  @override
+  String plusCodeDoneTitleUntil(String date) {
+    return 'Peregrino+ unlocked until $date';
+  }
+
+  @override
+  String get plusCodeExpired => 'This code has expired.';
+
+  @override
+  String plusCodeExpiredOn(String date) {
+    return 'This code expired on $date.';
+  }
+
+  @override
+  String get plusCodeFailed =>
+      'Couldn\'t unlock it right now. Try again with the same code.';
+
+  @override
+  String get plusCodeHasPlus =>
+      'You already have Peregrino+. The code still works for someone else.';
+
+  @override
+  String get plusCodeInvalid => 'Code not found. Check the letters.';
+
+  @override
+  String get plusCodeNeedsAccount => 'Sign in to use the code.';
+
+  @override
+  String get plusCodeProfileCaption => 'Trail pass or Peregrino+';
+
+  @override
+  String get plusCodeSheetSubtitle =>
+      'Paste the message you received or type the code.';
+
+  @override
+  String get plusCodeTooMany =>
+      'Too many attempts. Wait an hour and try again.';
+
+  @override
+  String get plusCodeUsed => 'This code has already been used.';
+
+  @override
   String get plusEndedHomeBody =>
       'Your reviews, guided plans, the Panorama and season trails are waiting. The whole Bible, chapter by chapter, stays free, as always.';
 

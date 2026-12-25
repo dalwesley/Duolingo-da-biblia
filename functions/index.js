@@ -1290,6 +1290,31 @@ exports.onAuthUserDelete = functions
   });
 
 const moderation = require('./moderation');
+const plusCodes = require('./plus_codes');
+
+/** "Tenho um código" no app: libera o Peregrino+ (ver plus_codes.js). */
+exports.redeemPlusCode = functions
+  .region('us-central1')
+  .runWith({ secrets: [revenueCatSecretKey], timeoutSeconds: 60 })
+  .https.onCall(async (data, context) => {
+    // Visitante (login anônimo) perderia o Plus junto com o aparelho.
+    if (!context.auth || context.auth.token?.firebase?.sign_in_provider === 'anonymous') {
+      throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.', { reason: 'account' });
+    }
+    try {
+      return await plusCodes.redeem(
+        { db: getFirestore(), revenueCat: referralRc(), logger },
+        context.auth.uid,
+        data?.code,
+      );
+    } catch (e) {
+      if (e instanceof plusCodes.PlusCodeError) {
+        throw new functions.https.HttpsError(e.code, e.message, { reason: e.reason, ...e.extra });
+      }
+      logger.error('código de Plus: falhou', { error: e.message });
+      throw new functions.https.HttpsError('internal', 'Falhou. Tente de novo.', { reason: 'unavailable' });
+    }
+  });
 
 /** Painel admin: ver e moderar uma conta (ver moderation.js). */
 exports.moderateUser = functions

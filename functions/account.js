@@ -16,6 +16,7 @@
 const { FieldValue } = require('firebase-admin/firestore');
 const { TOMBSTONES } = require('./revenuecat');
 const { handOffRoom } = require('./room_heir');
+const plusCodes = require('./plus_codes');
 
 const TIERS = ['0', '1', '2', '3', '4'];
 
@@ -527,6 +528,8 @@ async function purgeUserData(db, uid, logger) {
     ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
     // Detalhes da assinatura (revenuecat.splitPlus) e Plus manual do painel.
     ['plus', () => Promise.all([db.doc(`plusState/${uid}`).delete(), db.doc(`manualPlusGrants/${uid}`).delete()])],
+    // Códigos de Plus resgatados e tentativas (plus_codes.js).
+    ['códigos de Plus', () => plusCodes.forget(db, uid)],
     // Contagem de convites de Desafio do dia (corner_push.inviteGate).
     ['convites do dia', () => db.doc(`cornerInviteLog/${uid}`).delete()],
     ['fechamentos', () => scrubMonthCloses(db, uid)],

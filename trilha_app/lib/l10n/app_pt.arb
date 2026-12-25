@@ -8541,6 +8541,36 @@
   "plusBillingHomeAction": "Ver meu plano",
   "plusBillingHomeBody": "A loja não conseguiu cobrar. Atualize o pagamento para não perder o acesso quando o plano vencer.",
   "plusBillingHomeTitle": "Problema no pagamento do Peregrino+",
+  "plusCodeAlready": "Você já ganhou nesta ação.",
+  "plusCodeCancelled": "Este código não vale mais.",
+  "plusCodeCta": "Usar código",
+  "plusCodeDoneBody": "É um presente: não pede cartão e não renova sozinho.",
+  "plusCodeDoneTitle": "Peregrino+ liberado",
+  "plusCodeDoneTitleUntil": "Peregrino+ liberado até {date}",
+  "@plusCodeDoneTitleUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "plusCodeExpired": "Este código venceu.",
+  "plusCodeExpiredOn": "Este código venceu em {date}.",
+  "@plusCodeExpiredOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "plusCodeFailed": "Não foi possível liberar agora. Tente de novo com o mesmo código.",
+  "plusCodeHasPlus": "Você já tem o Peregrino+. O código continua valendo para outra pessoa.",
+  "plusCodeInvalid": "Código não encontrado. Confira as letras.",
+  "plusCodeNeedsAccount": "Entre na sua conta para usar o código.",
+  "plusCodeProfileCaption": "Passe de trilha ou Peregrino+",
+  "plusCodeSheetSubtitle": "Cole a mensagem que você recebeu ou digite o código.",
+  "plusCodeTooMany": "Muitas tentativas. Espere uma hora e tente de novo.",
+  "plusCodeUsed": "Este código já foi usado.",
   "plusEndedHomeBody": "Suas revisões, planos guiados, o Panorama e as trilhas da estação estão esperando. A Bíblia inteira, capítulo a capítulo, continua grátis, como sempre.",
   "plusEndedHomeTitle": "Seu Peregrino+ acabou",
   "plusGraceHomeBody": "Você ainda tem alguns dias de acesso enquanto a loja confirma. Abra para conferir seu plano.",

@@ -47,6 +47,7 @@ import '../widgets/main_bottom_nav.dart';
 import '../widgets/shell_tab_scope.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/family_plan.dart';
+import '../widgets/plus_code.dart';
 import '../widgets/trail_gift.dart';
 import '../widgets/ui_primitives.dart';
 import '../widgets/set_piece.dart';
@@ -340,6 +341,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     );
     // Passe aberto antes do login (ou na partida a frio) espera a conta.
     unawaited(_redeemTrailGiftIfPending());
+    unawaited(_redeemPlusCodeIfPending());
     unawaited(_joinFamilyIfPending());
     unawaited(_claimInviteLinkIfPending());
     // Aviso da equipe ou nome trocado pela moderação (uma vez por sessão).
@@ -356,6 +358,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     _openFornalhaIfPending();
     unawaited(_redeemWebPurchaseIfPending());
     unawaited(_redeemTrailGiftIfPending());
+    unawaited(_redeemPlusCodeIfPending());
     unawaited(_joinFamilyIfPending());
     unawaited(_claimInviteLinkIfPending());
   }
@@ -438,6 +441,17 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     final code = links.takePendingTrailGiftCode();
     if (code == null) return;
     await redeemTrailGiftLink(context, code);
+  }
+
+  /// Código de Peregrino+ digitado como visitante: resgata com a conta.
+  Future<void> _redeemPlusCodeIfPending() async {
+    final links = InviteDeepLinkService.instance;
+    if (links.pendingPlusCode == null) return;
+    final backend = context.read<BackendService>();
+    if (!backend.isActive || GuestGate.isGuest(context)) return;
+    final code = links.takePendingPlusCode();
+    if (code == null) return;
+    await redeemPlusCode(context, code);
   }
 
   /// Peregrino+ comprado no site: o link de resgate liga a compra à conta.

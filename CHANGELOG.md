@@ -39,6 +39,7 @@ O servidor desta versão já está no ar (funções e regras publicadas entre 17
 - Leitor da Bíblia: toque num versículo abre uma folha só com Guardar/Anotar/Copiar/Compartilhar, Ouvir, Comparar, card para enviar, "Pessoas e lugares" (Atlas), "No original" (palavras com Strong) e referências ligadas
 - Aba Lidos na Bíblia: mapa dos capítulos lidos com contagem e próximo marco
 - Jornada em tela cheia: o lugar de agora pintado no topo; cada parada tem o capítulo onde aconteceu ("Ler {ref}"), que acende na aba Lidos
+- "Tenho um código" (Perfil e tela do Plus, só Android): além do passe de trilha, aceita código de Peregrino+ (`PLUS-XXXXXX`), sem cartão e sem renovação. Função `redeemPlusCode` e página Códigos no painel (criar lote, copiar mensagem, marcar enviado, ver resgates, cancelar). Servidor desta parte ainda não publicado
 
 ### Changed
 - Passos sem meta e sem limite: toda cena nova vale 100%; a primeira cena do dia soma +10 × dias seguidos com cena nova no mês. Tarefas do dia e da semana saíram

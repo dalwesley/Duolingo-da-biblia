@@ -7,6 +7,7 @@ import { renderReportsPage } from './reports-page.js';
 import { renderStudiesPage } from './studies-page.js';
 import { renderUsersPage } from './users-page.js';
 import { renderRevenuePage } from './revenue-page.js';
+import { renderCodesPage } from './codes-page.js';
 import { renderLearningPage } from './learning-page.js';
 import { renderFlagsPage } from './flags-page.js';
 import { renderContentPage } from './content-page.js';
@@ -51,6 +52,7 @@ const NAV = [
   { route: 'reports', label: 'Relatos', icon: '⚑', hint: 'Denúncias, erros e sugestões' },
   { route: 'users', label: 'Suporte', icon: '👤', hint: 'Conta, Plus e passes' },
   { route: 'revenue', label: 'Assinaturas', icon: '💳', hint: 'Plus e webhook RevenueCat' },
+  { route: 'codes', label: 'Códigos', icon: '🎟️', hint: 'Peregrino+ de presente' },
   { route: 'flags', label: 'Flags', icon: '🚩', hint: 'Remote Config do app' },
   { route: 'import', label: 'Importar', icon: '↕️', hint: 'Backup em lote' },
 ];
@@ -232,6 +234,7 @@ async function renderPage() {
   if (route === 'import') return renderImportPage(page);
   if (route === 'users') return renderUsersPage(page);
   if (route === 'revenue') return renderRevenuePage(page);
+  if (route === 'codes') return renderCodesPage(page);
   if (route === 'learning') return renderLearningPage(page);
   if (route === 'flags') return renderFlagsPage(page);
   if (route === 'content') return renderContentPage(page, navigate);

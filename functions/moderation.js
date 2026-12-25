@@ -15,6 +15,7 @@
  *                o perfil público não guarda mais e-mail)
  *   ops / advent / timeline   leituras do painel (admin_insights.js)
  *   message      push da equipe para uma lista de contas (team_message.js)
+ *   plusCodes*   códigos de Peregrino+ (plus_codes.js)
  *   teamMessages mensagens da equipe que uma conta recebeu
  *   warn         aviso por push (fica no histórico mesmo sem push)
  *   rename       nome neutro no perfil, placares, grupos e companhias
@@ -43,6 +44,7 @@ const {
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 const family = require('./family');
+const plusCodes = require('./plus_codes');
 const { PLUS_STATE } = require('./revenuecat');
 
 const ACTIONS = new Set(['info', 'warn', 'rename', 'removePhoto', 'suspend', 'ban', 'reactivate']);
@@ -449,6 +451,14 @@ async function moderate(deps, caller, input) {
   }
   if (action === 'roomPlusOn' || action === 'roomPlusOff') {
     return setRoomPlus(deps, caller, input, action === 'roomPlusOn');
+  }
+  if (action.startsWith('plusCodes')) {
+    try {
+      return await plusCodes.admin(db, caller, action, input);
+    } catch (e) {
+      if (e instanceof plusCodes.PlusCodeError) throw new ModerationError(e.code, e.message);
+      throw e;
+    }
   }
   if (action === 'message') {
     try {
