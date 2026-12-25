@@ -1,0 +1,87 @@
+/* Recado de Natal. Duas versões: carta estática (padrão) e filme (html.filme). */
+:root {
+  --noite: #050a1f;
+  --marfim: #fdf3dc;
+  --ouro: #f7bb01;
+  --tinta: #17204d;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Nunito", system-ui, sans-serif;
+  --h: 100vh;
+  --f: clamp(28px, min(10.4vw, 9vh), 92px);
+}
+@supports (height: 1svh) {
+  :root { --h: 100svh; --f: clamp(28px, min(10.4vw, 9svh), 92px); }
+}
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+html { background: var(--noite); -webkit-text-size-adjust: 100%; }
+body { font-family: var(--serif); font-weight: 600; color: var(--marfim); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+.i { font-style: italic; }
+h1, h2 { font-weight: 600; text-wrap: balance; }
+.dica, #som, #globo { display: none; }
+
+.acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; font: 700 16px/1.2 var(--sans); }
+.acoes button, .acoes a { font: inherit; min-height: 48px; padding: 0 22px; border-radius: 99px; border: 0; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; background: rgba(253, 243, 220, .14); color: var(--marfim); }
+.acoes #enviar { background: var(--ouro); color: #201500; }
+button:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+#aviso { font: 600 15px/1.3 var(--sans); min-height: 1.3em; margin-top: 8px; }
+
+/* ── Carta ── */
+html:not(.filme) :is(#cena, #luzes, #trilho, #rever) { display: none; }
+html:not(.filme) body { font-size: clamp(22px, 5.6vw, 30px); line-height: 1.3; }
+html:not(.filme) :is(.noite, .manha) { padding: 12vh max(24px, calc(50vw - 17em)); }
+html:not(.filme) .noite { background: linear-gradient(#050a1f, #0c1a48); }
+html:not(.filme) .manha { background: linear-gradient(#f8d3ab, #fdeccb); color: var(--tinta); }
+html:not(.filme) .ato + .ato { margin-top: .9em; }
+html:not(.filme) .acoes { justify-content: flex-start; margin-top: 1.6em; }
+
+/* ── Filme ── */
+.filme #cena, .filme #luzes { position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; }
+.filme #recado { position: fixed; left: 0; right: 0; top: 0; height: var(--h); overflow: hidden; pointer-events: none; font-size: var(--f); line-height: 1.02; letter-spacing: -.012em; }
+.filme .c { position: absolute; left: 50%; top: 50%; width: min(90vw, 9.2em); translate: -50% -50%; text-align: center; text-wrap: balance; visibility: hidden; font-size: 1em; }
+.filme .c.g { font-size: 1.2em; }
+.filme .c.gg { font-size: 1.75em; }
+.filme .noite .c { text-shadow: 0 0 .5em rgba(5, 10, 31, .75); }
+.filme .manha .c, .filme .c.dia { color: var(--tinta); text-shadow: 0 0 .4em rgba(255, 244, 222, .95), 0 0 .9em rgba(255, 244, 222, .8); }
+.filme .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.filme .v { display: block; position: relative; perspective: 11em; }
+.filme .p, .filme .l { display: inline-block; position: relative; transform-style: preserve-3d; }
+.filme .p { white-space: nowrap; }
+.filme .l { will-change: transform, opacity; }
+.filme #capa .c { font-size: min(1.02em, 9vw); line-height: 1.08; width: 100%; }
+/* abertura: a rolagem só destrava depois que o globo é agitado */
+.filme.trancado, .filme.trancado body { overflow: hidden; }
+.filme.trancado { overscroll-behavior: none; }
+.filme #globo { display: block; position: fixed; left: 0; top: 0; width: 100%; height: var(--h); border: 0; padding: 0; background: none; color: var(--marfim); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.filme #globo:active { cursor: grabbing; }
+.filme #globo:focus-visible { outline-offset: -8px; }
+.filme:not(.trancado) #globo { visibility: hidden; } /* não display:none: as letras precisam ser medidas ao girar a tela */
+.filme #agite { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; text-align: center; font: 600 min(17vw, calc(var(--h) * .17))/1 var(--serif); letter-spacing: -.01em; text-shadow: 0 0 .35em rgba(8, 18, 60, .95), 0 0 .8em rgba(8, 18, 60, .8); }
+.filme #como { transition: opacity .4s; text-align: center; white-space: nowrap; }
+.filme.nevando #como, .filme:not(.trancado) #como { opacity: 0; }
+.filme #sacuda { opacity: 0; transition: opacity .4s; }
+.filme #dica, .filme #como { color: var(--tinta); }
+.filme.trancado #dica { visibility: hidden; }
+.filme .v.ecos { position: absolute; inset: 0; }
+
+/* lista de planos: folha de caderno em 3D */
+.filme #planos { position: absolute; left: 50%; top: 50%; width: min(84vw, 8.6em); translate: -50% -50%; padding: 1.1em .7em .9em 1.25em; background: linear-gradient(90deg, transparent 0 .78em, #e59a8c .78em .81em, transparent .81em), repeating-linear-gradient(#fffaf0 0 1.16em, #c9d6ea 1.16em 1.19em); color: var(--tinta); box-shadow: 0 .4em 1.2em rgba(0, 0, 0, .45); visibility: hidden; font-size: .84em; line-height: 1.19; border-radius: 3px; }
+.filme #planos .c { position: relative; left: auto; top: auto; translate: none; width: auto; display: block; text-align: left; text-shadow: none; color: inherit; margin-top: .3em; }
+.filme #planos .c::before { content: ""; position: absolute; left: -1.05em; top: .34em; width: .34em; height: .6em; border: solid #c8452f; border-width: 0 .09em .09em 0; rotate: 42deg; opacity: var(--ok, 0); scale: var(--ok, 0); }
+
+.filme .dica { display: flex; align-items: center; gap: .45em; position: fixed; left: 50%; translate: -50% 0; bottom: calc(26px + env(safe-area-inset-bottom)); font: 700 17px/1 var(--sans); pointer-events: none; }
+.dica svg { width: 20px; height: 20px; fill: none; stroke: var(--ouro); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; animation: desce 1.5s ease-in-out infinite; }
+@keyframes desce { 50% { transform: translateY(5px); } }
+.filme #som { display: grid; place-items: center; position: fixed; right: calc(12px + env(safe-area-inset-right)); top: calc(12px + env(safe-area-inset-top)); width: 48px; height: 48px; border: 0; border-radius: 50%; background: rgba(5, 10, 31, .5); color: #fff; cursor: pointer; }
+#som svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#som[aria-pressed="false"] .onda, #som[aria-pressed="true"] .mudo { display: none; }
+
+.filme #fim { position: absolute; inset: 0; text-align: center; }
+.filme .votos > * { visibility: hidden; }
+.filme .acoes { opacity: 0; }
+.filme .votos { position: absolute; left: 0; right: 0; top: calc(var(--h) * .73); translate: 0 -50%; text-shadow: 0 0 .5em rgba(5, 10, 31, .8); }
+.filme .votos h2 { font-size: min(1.6em, 13vh); line-height: 1; }
+.filme .votos p { font-size: .72em; margin-top: .18em; }
+.filme .acoes { position: absolute; left: 12px; right: 12px; top: calc(var(--h) * .845); }
+.filme .vivo .acoes { pointer-events: auto; }
+.filme #aviso { position: absolute; left: 0; right: 0; bottom: 6px; margin: 0; letter-spacing: 0; }
+@media (max-height: 480px) { .filme .votos { top: 68%; } .filme .acoes { top: 84%; } }

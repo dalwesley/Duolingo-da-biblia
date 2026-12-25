@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Um recado de Natal da Família Alves Duarte</title>
+  <meta name="description" content="Então é Natal... e o que você fez? Um recado da Família Alves Duarte para você." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#050a1f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Um recado de Natal da Família Alves Duarte" />
+  <meta property="og:description" content="Então é Natal... e o que você fez? Abra e role devagar." />
+  <meta property="og:image" content="https://stway.com.br/natal/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Stway" />
+  <meta property="og:url" content="https://stway.com.br/natal" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://stway.com.br/natal" />
+  <link rel="icon" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/natal/natal.css?v=10" />
+  <!-- Sem JS ou com "reduzir movimento", a página é uma carta comum, só texto. -->
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('filme');</script>
+</head>
+<body>
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <canvas id="luzes" aria-hidden="true"></canvas>
+  <div id="trilho" aria-hidden="true"></div>
+
+  <!--
+    .ato = um cenário (o id liga ao desenho em cenarios.js / natal.js).
+    .c   = uma fala curta; nunca duas na tela, salvo onde o ato pede.
+    data-fx = como a fala entra e sai · data-y = altura do centro (%)
+    data-antes / data-depois = respiro sem texto · data-dura = duração da fala
+    (tudo em unidades de rolagem; ver TELA em natal.js)
+  -->
+  <main id="recado">
+    <div class="noite">
+      <header class="ato" id="capa">
+        <h1 class="c dia" data-fx="atravessa" data-dura="1">Um recado <br />de Natal da <br />Família Alves Duarte</h1>
+      </header>
+      <p class="ato" id="musica" data-fx="onda" data-antes=".45">
+        <span class="c">Uma das músicas</span> <span class="c">que vem à mente no Natal</span> <span class="c">diz muito sobre</span> <span class="c">o que vivemos hoje.</span>
+      </p>
+      <p class="ato" id="ciclo" data-fx="giro" data-antes=".3">
+        <span class="c">Um ciclo infinito</span> <span class="c">de términos</span> <span class="c">e recomeços.</span>
+      </p>
+      <p class="ato" id="anos" data-fx="tunel" data-antes=".5" data-depois=".5">
+        <span class="c" data-dura="1.5">Os anos passam,</span>
+      </p>
+      <p class="ato" id="estacoes" data-fx="brota">
+        <span class="c" data-dura="3.2">as estações mudam,</span>
+      </p>
+      <p class="ato" id="planos" data-fx="lista" data-antes=".3" data-depois=".7">
+        <span class="c">fazemos planos,</span> <span class="c">estabelecemos metas,</span> <span class="c">prometemos fazer diferente...</span>
+      </p>
+      <p class="ato" id="conta" data-fx="onda">
+        <span class="c">e, quando nos damos conta,</span> <span class="c">estamos novamente</span> <span class="c">diante da mesma música:</span>
+      </p>
+      <p class="ato i" id="letra" data-fx="letreiro">
+        <span class="c" data-dura="1.5">Então é Natal... e o que você fez?</span>
+        <span class="c" data-dura="1.8">O ano termina e começa outra vez...</span>
+      </p>
+      <p class="ato" id="salomao" data-fx="foco">
+        <span class="c">Em Eclesiastes 1:9,</span> <span class="c">Salomão escreve:</span>
+      </p>
+      <blockquote class="ato i" id="sol" data-fx="nascente">
+        <span class="c">“O que foi</span> <span class="c">é o que há de ser;</span> <span class="c">e o que se fez,</span> <span class="c">isso se tornará a fazer;</span> <span class="c">nada há, pois, novo</span> <span class="c" data-dura="1">debaixo do sol.”</span>
+      </blockquote>
+      <p class="ato" id="familiar" data-fx="eco">
+        <span class="c" data-dura="1">Parece familiar, não é?</span>
+      </p>
+      <p class="ato" id="mas" data-fx="tomba" data-antes=".2" data-depois="1.1">
+        <span class="c">Mas existe algo</span> <span class="c">que muda completamente</span> <span class="c">essa perspectiva:</span>
+      </p>
+      <p class="ato" id="onatal" data-fx="luzes" data-depois=".2">
+        <span class="c" data-dura="1.5">o Natal.</span>
+      </p>
+      <p class="ato" id="galatas" data-fx="foco" data-antes=".3">
+        <span class="c">Gálatas 4:4 diz:</span>
+      </p>
+      <blockquote class="ato i" id="plenitude" data-fx="areia">
+        <span class="c">“Vindo, porém,</span> <span class="c" data-dura="1.1">a plenitude do tempo,</span> <span class="c">Deus enviou</span> <span class="c">seu Filho...”</span>
+      </blockquote>
+      <p class="ato" id="presos" data-fx="solta" data-antes=".5" data-depois=".5">
+        <span class="c">O Natal nos lembra</span> <span class="c">que Deus não nos deixou presos</span> <span class="c">a um ciclo infinito</span> <span class="c">de tentativas e recomeços.</span>
+      </p>
+      <p class="ato" id="belem" data-fx="respira" data-y="44" data-antes=".5">
+        <span class="c">Na plenitude do tempo,</span> <span class="c">Ele entrou</span> <span class="c" data-dura="1">na história.</span>
+      </p>
+      <p class="ato" id="portal" data-fx="respira" data-y="44" data-depois=".9">
+        <span class="c">Jesus não veio simplesmente</span> <span class="c">para inaugurar mais um ano.</span> <span class="c">Veio para inaugurar</span> <span class="c">uma nova realidade.</span>
+      </p>
+      <p class="ato" id="vencer" data-fx="areia" data-antes=".3" data-depois=".2">
+        <span class="c">Ele veio para vencer</span> <span class="c">o pecado e a morte</span> <span class="c">e nos oferecer</span> <span class="c gg" data-fx="atravessa" data-dura="1">vida eterna.</span>
+      </p>
+      <p class="ato" id="apocalipse" data-fx="foco">
+        <span class="c">Por isso, Apocalipse 21:5 anuncia:</span>
+      </p>
+      <blockquote class="ato i" id="novas" data-depois=".1">
+        <span class="c" data-fx="foco">“Eis que faço</span> <span class="c gg dia" data-fx="explode" data-antes=".6" data-dura="1.1">novas</span> <span class="c dia" data-fx="explode">todas as coisas.”</span>
+      </blockquote>
+    </div>
+
+    <div class="manha">
+      <p class="ato" id="mensagem" data-fx="solta">
+        <span class="c">Essa é uma das grandes mensagens do Natal:</span> <span class="c">não estamos condenados</span> <span class="c">a viver repetindo</span> <span class="c">os mesmos ciclos.</span>
+      </p>
+      <p class="ato" id="comeco" data-fx="sobe" data-antes=".2">
+        <span class="c">Em Cristo,</span> <span class="c">existe um novo começo</span> <span class="c">que não depende da virada do calendário,</span> <span class="c">mas da obra de Deus em nós,</span> <span class="c">renovando a nossa mente</span> <span class="c">e transformando a nossa vida.</span>
+      </p>
+      <p class="ato" id="calendario" data-fx="vira" data-antes=".3">
+        <span class="c">Porque o calendário</span> <span class="c">vai continuar virando.</span> <span class="c">Os anos vão continuar passando.</span>
+      </p>
+    </div>
+
+    <div class="noite">
+      <p class="ato" id="esperanca" data-fx="respira" data-antes=".6">
+        <span class="c">Mas a esperança do Natal</span> <span class="c">permanece:</span>
+      </p>
+      <p class="ato" id="encontro" data-fx="atravessa" data-depois=".3">
+        <span class="c" data-dura="1.1">Deus veio ao nosso encontro.</span>
+      </p>
+      <p class="ato" id="farol" data-fx="farol">
+        <span class="c">Mais do que perguntar</span> <span class="c">o que fizemos com mais um ano,</span> <span class="c">talvez devêssemos perguntar:</span>
+        <span class="c">o que temos feito com Aquele</span> <span class="c" data-dura="1">que veio ao mundo para nos dar vida?</span>
+      </p>
+      <p class="ato" id="centro" data-fx="foco" data-antes=".4">
+        <span class="c">Que Cristo seja</span> <span class="c">não apenas lembrado</span> <span class="c">no fim de mais um ano,</span> <span class="c">mas o centro</span> <span class="c">de uma vida verdadeiramente nova.</span>
+      </p>
+      <p class="ato" id="virada" data-fx="explode" data-y="58" data-antes=".4" data-depois=".3">
+        <span class="c">E, enquanto o ano termina</span> <span class="c">e outro começa,</span> <span class="c">fica a pergunta</span> <span class="c">daquela música:</span>
+      </p>
+      <p class="ato i" id="pergunta" data-fx="onda" data-antes=".4">
+        <span class="c g">Então é Natal...</span> <span class="c g" data-dura="1.2">e o que você fez?</span>
+      </p>
+
+      <section class="ato" id="fim">
+        <div class="votos">
+          <h2>Feliz Natal</h2>
+          <p>Família Alves Duarte</p>
+        </div>
+        <div class="acoes">
+          <button type="button" id="enviar">Enviar para alguém</button>
+          <button type="button" id="rever" class="leve">Ver de novo</button>
+          <a href="/">Conheça o Stway</a>
+        </div>
+        <p id="aviso" role="status"></p>
+      </section>
+    </div>
+  </main>
+  <button type="button" id="globo" aria-describedby="como"><span id="agite">Agite pra <br />começar</span></button>
+  <p class="dica" id="como">Arraste ou toque na tela</p>
+  <p class="dica" id="sacuda" aria-hidden="true"></p>
+  <p class="dica" id="dica" aria-hidden="true">Role devagar <svg viewBox="0 0 24 24"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" /></svg></p>
+  <button type="button" id="som" aria-pressed="false" aria-label="Música">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" /><path class="onda" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" /><path class="mudo" d="m15.5 9.5 5 5m0-5-5 5" /></svg>
+  </button>
+  <script type="module" src="/natal/natal.js?v=10"></script>
+</body>
+</html>
