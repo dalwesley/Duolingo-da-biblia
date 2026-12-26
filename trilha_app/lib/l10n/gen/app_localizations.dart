@@ -23575,30 +23575,6 @@ abstract class AppLocalizations {
   /// **'Cena anterior'**
   String get weeklyReviewTodayPrev;
 
-  /// No description provided for @whatsNew111LampsBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Todo erro apaga uma, até no tentar de novo. Cada lâmpada acesa no fim da cena vale +5 passos.'**
-  String get whatsNew111LampsBody;
-
-  /// No description provided for @whatsNew111LampsTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Lâmpadas: +5 passos cada'**
-  String get whatsNew111LampsTitle;
-
-  /// No description provided for @whatsNew111PlansBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Escolha pelo seu porquê e leia o capítulo do dia, na aba Bíblia.'**
-  String get whatsNew111PlansBody;
-
-  /// No description provided for @whatsNew111PlansTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Planos de leitura'**
-  String get whatsNew111PlansTitle;
-
   /// No description provided for @whatsNew112AtlasBody.
   ///
   /// In pt, this message translates to:
@@ -23682,6 +23658,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Toda cena nova vale 100%'**
   String get whatsNew112ScenesTitle;
+
+  /// No description provided for @whatsNew114CodeBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ganhou um código? No Perfil, ele libera uma trilha ou o Peregrino+, sem cartão e sem renovação.'**
+  String get whatsNew114CodeBody;
+
+  /// No description provided for @whatsNew114CodeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tenho um código'**
+  String get whatsNew114CodeTitle;
+
+  /// No description provided for @whatsNew114CompanionBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chame alguém para caminhar já depois da sua cena. No dia em que os dois fazem a cena, o cordão cresce e os dois ganham.'**
+  String get whatsNew114CompanionBody;
+
+  /// No description provided for @whatsNew114CompanionTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Companhia: +{steps} passos por dia'**
+  String whatsNew114CompanionTitle(int steps);
 
   /// No description provided for @whatsNewEyebrow.
   ///

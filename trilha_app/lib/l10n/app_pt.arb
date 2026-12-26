@@ -11288,10 +11288,6 @@
     }
   },
   "weeklyReviewTodayPrev": "Cena anterior",
-  "whatsNew111LampsBody": "Todo erro apaga uma, até no tentar de novo. Cada lâmpada acesa no fim da cena vale +5 passos.",
-  "whatsNew111LampsTitle": "Lâmpadas: +5 passos cada",
-  "whatsNew111PlansBody": "Escolha pelo seu porquê e leia o capítulo do dia, na aba Bíblia.",
-  "whatsNew111PlansTitle": "Planos de leitura",
   "whatsNew112AtlasBody": "Na aba Bíblia, veja quem é quem e onde fica, com mapa. Ou toque num versículo durante a leitura.",
   "whatsNew112AtlasTitle": "Atlas: pessoas e lugares",
   "whatsNew112GesturesBody": "Dois jeitos novos de responder: ligue as palavras na cena e carimbe os pares na Travessia.",
@@ -11306,6 +11302,17 @@
   "whatsNew112ReaderTitle": "Leitor da Bíblia mais limpo",
   "whatsNew112ScenesBody": "Sem meta e sem limite por dia. A 1ª cena do dia ainda soma +10 por dia seguido no mês.",
   "whatsNew112ScenesTitle": "Toda cena nova vale 100%",
+  "whatsNew114CodeBody": "Ganhou um código? No Perfil, ele libera uma trilha ou o Peregrino+, sem cartão e sem renovação.",
+  "whatsNew114CodeTitle": "Tenho um código",
+  "whatsNew114CompanionBody": "Chame alguém para caminhar já depois da sua cena. No dia em que os dois fazem a cena, o cordão cresce e os dois ganham.",
+  "whatsNew114CompanionTitle": "Companhia: +{steps} passos por dia",
+  "@whatsNew114CompanionTitle": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "whatsNewEyebrow": "Novidades",
   "whatsNewTitle": "Olhe o que chegou no caminho",
   "widgetBackToTrail": "Volte para a trilha",

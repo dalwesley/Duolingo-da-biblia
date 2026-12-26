@@ -23,6 +23,17 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 - Trilhas `-cap` refeitas (rodadas até 5), conferidas, embaralhadas e validadas; `questions_v3`/`studies_v3` juntados para Rute, Ester, Esdras, Neemias, Gênesis, Números, Deuteronômio, Jeremias, 1 Samuel e Levítico
 - `admin/scripts/_v3_junk.mjs`: novas checagens de qualidade (dica genérica com palavra entre aspas, dica de Ordenar que lista as peças ou diz a última, dica que repete a pergunta, V/F que copia o versículo). Notas de correção para o Grok em `admin/v3/_grok`
 
+## [1.1.4] — não publicada (build 10104, Android e iOS)
+
+### Changed
+- Card da estação na Home: com o Advento encerrado, mostra "Nova trilha especial a caminho" em vez de contar quase um ano até o Advento seguinte. Nome e contagem regressiva voltam 21 dias antes da abertura
+- Campo de código (convite, passe de trilha e Plus): letras sempre em maiúsculas, digitadas ou coladas; link colado fica como veio
+- Novidades da versão: folha da 1.1.4 com "Tenho um código" (só Android) e Companhia (+5 passos por dia, só com `companion_enabled` ligado). Quem não viu a da 1.1.2 recebe as novidades dela logo abaixo. As chaves da 1.1.1 saíram. Sem nada para mostrar, a folha não abre
+
+### Admin e site
+- Página Códigos: caixa de "enviado" mais clara
+- Site: mensagem de Natal para a família em `/natal`
+
 ## [1.1.3] — não publicada (build 10103, Android e iOS)
 
 ### Added
@@ -30,7 +41,6 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 
 ### Changed
 - Convite de Companhia aparece uma vez já na saída da 1ª cena (com conta), depois do lembrete; antes só com 2 dias seguidos. Quem cria o convite não vê a oferta do Plus nessa mesma saída: ela fica para a próxima. Evento `companion_prompt` (`invited`, `scenes`)
-- Card da estação na Home: com o Advento encerrado, mostra "Nova trilha especial a caminho" em vez de contar quase um ano até o Advento seguinte. Nome e contagem regressiva voltam 21 dias antes da abertura
 
 ## [1.1.2] — 2026-12-23 (build 10102; Android na Play Store)
 

@@ -5,6 +5,8 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../l10n/app_language.dart';
+import '../models/steps_rules.g.dart';
+import '../services/plus_code_service.dart';
 import '../services/progress_service.dart';
 import '../services/remote_config_service.dart';
 import '../theme/app_theme.dart';
@@ -23,12 +25,12 @@ import 'ui_primitives.dart';
 class WhatsNew {
   WhatsNew._();
 
-  static const _release = '1.1.2';
+  static const _release = '1.1.4';
   static const _key = 'whats_new_seen';
 
-  /// Folha anterior. Quem não a viu (veio de 1.1.0 ou antes) recebe as
+  /// Folha anterior (a 1.1.3 não teve). Quem não a viu (1.1.1 ou antes) recebe as
   /// novidades dela depois das desta versão.
-  static const _previous = '1.1.1';
+  static const _previous = '1.1.2';
 
   // Cada item: ícone, cor (ícone e cartão), título curto e uma linha.
   // Recompensa em passos sempre no título ou na linha.
@@ -39,63 +41,66 @@ class WhatsNew {
     required bool withPrevious,
     required RemoteConfigService rc,
   }) => [
-    // 1.1.2
-    (
-      CinematicGlyph.seed,
-      AppRoles.presence,
-      l.whatsNew112MemoryTitle,
-      l.whatsNew112MemoryBody,
-    ),
-    (
-      CinematicGlyph.path,
-      AppRoles.reward,
-      l.whatsNew112ScenesTitle,
-      l.whatsNew112ScenesBody,
-    ),
-    if (rc.wordBridgeEnabled)
+    // 1.1.4
+    // No iPhone o campo aceita só o passe de trilha: nada novo a anunciar.
+    if (PlusCodeService.available)
       (
-        CinematicGlyph.link,
-        AppRoles.comprehension,
-        l.whatsNew112GesturesTitle,
-        l.whatsNew112GesturesBody,
+        CinematicGlyph.gift,
+        AppRoles.reward,
+        l.whatsNew114CodeTitle,
+        l.whatsNew114CodeBody,
       ),
-    (
-      CinematicGlyph.podium,
-      AppRoles.navTogether,
-      l.whatsNew112MonthTitle,
-      l.whatsNew112MonthBody,
-    ),
-    (
-      CinematicGlyph.compass,
-      AppRoles.navBible,
-      l.whatsNew112AtlasTitle,
-      l.whatsNew112AtlasBody,
-    ),
-    (
-      CinematicGlyph.bookmark,
-      AppRoles.success,
-      l.whatsNew112ReaderTitle,
-      l.whatsNew112ReaderBody,
-    ),
-    (
-      CinematicGlyph.mountain,
-      AppRoles.navTrails,
-      l.whatsNew112JourneyTitle,
-      l.whatsNew112JourneyBody,
-    ),
+    if (rc.companionEnabled)
+      (
+        CinematicGlyph.people,
+        AppRoles.navTogether,
+        l.whatsNew114CompanionTitle(StepsRules.companionCordDayReward),
+        l.whatsNew114CompanionBody,
+      ),
     if (withPrevious) ...[
-      // 1.1.1
+      // 1.1.2
       (
-        CinematicGlyph.book,
-        AppRoles.navBible,
-        l.whatsNew111PlansTitle,
-        l.whatsNew111PlansBody,
+        CinematicGlyph.seed,
+        AppRoles.presence,
+        l.whatsNew112MemoryTitle,
+        l.whatsNew112MemoryBody,
       ),
       (
-        CinematicGlyph.lamp,
-        AppRoles.lamp,
-        l.whatsNew111LampsTitle,
-        l.whatsNew111LampsBody,
+        CinematicGlyph.path,
+        AppRoles.reward,
+        l.whatsNew112ScenesTitle,
+        l.whatsNew112ScenesBody,
+      ),
+      if (rc.wordBridgeEnabled)
+        (
+          CinematicGlyph.link,
+          AppRoles.comprehension,
+          l.whatsNew112GesturesTitle,
+          l.whatsNew112GesturesBody,
+        ),
+      (
+        CinematicGlyph.podium,
+        AppRoles.navTogether,
+        l.whatsNew112MonthTitle,
+        l.whatsNew112MonthBody,
+      ),
+      (
+        CinematicGlyph.compass,
+        AppRoles.navBible,
+        l.whatsNew112AtlasTitle,
+        l.whatsNew112AtlasBody,
+      ),
+      (
+        CinematicGlyph.bookmark,
+        AppRoles.success,
+        l.whatsNew112ReaderTitle,
+        l.whatsNew112ReaderBody,
+      ),
+      (
+        CinematicGlyph.mountain,
+        AppRoles.navTrails,
+        l.whatsNew112JourneyTitle,
+        l.whatsNew112JourneyBody,
       ),
     ],
   ];
@@ -154,7 +159,15 @@ class WhatsNew {
     await prefs.setString(_key, _release);
     if (seen == null && !walked) return;
     if (!context.mounted) return;
-    await _open(context, withPrevious: seen != _previous);
+    final withPrevious = seen != _previous;
+    // Tudo atrás de flag desligada: melhor nada do que uma folha vazia.
+    final items = _items(
+      context.l10n,
+      withPrevious: withPrevious,
+      rc: context.read<RemoteConfigService>(),
+    );
+    if (items.isEmpty) return;
+    await _open(context, withPrevious: withPrevious);
   }
 }
 

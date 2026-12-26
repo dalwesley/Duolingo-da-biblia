@@ -15557,20 +15557,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get weeklyReviewTodayPrev => 'Escena anterior';
 
   @override
-  String get whatsNew111LampsBody =>
-      'Cada error apaga una, incluso al intentar de nuevo. Cada lámpara encendida al final de la escena vale +5 pasos.';
-
-  @override
-  String get whatsNew111LampsTitle => 'Lámparas: +5 pasos cada una';
-
-  @override
-  String get whatsNew111PlansBody =>
-      'Elige por tu porqué y lee el capítulo del día, en la pestaña Biblia.';
-
-  @override
-  String get whatsNew111PlansTitle => 'Planes de lectura';
-
-  @override
   String get whatsNew112AtlasBody =>
       'En la pestaña Biblia, mira quién es quién y dónde queda, con mapa. O toca un versículo mientras lees.';
 
@@ -15618,6 +15604,22 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get whatsNew112ScenesTitle => 'Cada escena nueva vale 100%';
+
+  @override
+  String get whatsNew114CodeBody =>
+      '¿Recibiste un código? En tu Perfil, activa una ruta o Peregrino+, sin tarjeta y sin renovación.';
+
+  @override
+  String get whatsNew114CodeTitle => 'Tengo un código';
+
+  @override
+  String get whatsNew114CompanionBody =>
+      'Invita a alguien a caminar justo después de tu escena. El día que los dos hacen la escena, el cordón crece y los dos ganan.';
+
+  @override
+  String whatsNew114CompanionTitle(int steps) {
+    return 'Compañía: +$steps pasos por día';
+  }
 
   @override
   String get whatsNewEyebrow => 'Novedades';
