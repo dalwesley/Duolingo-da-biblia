@@ -30,6 +30,7 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 
 ### Changed
 - Convite de Companhia aparece uma vez já na saída da 1ª cena (com conta), depois do lembrete; antes só com 2 dias seguidos. Quem cria o convite não vê a oferta do Plus nessa mesma saída: ela fica para a próxima. Evento `companion_prompt` (`invited`, `scenes`)
+- Card da estação na Home: com o Advento encerrado, mostra "Nova trilha especial a caminho" em vez de contar quase um ano até o Advento seguinte. Nome e contagem regressiva voltam 21 dias antes da abertura
 
 ## [1.1.2] — 2026-12-23 (build 10102; Android na Play Store)
 

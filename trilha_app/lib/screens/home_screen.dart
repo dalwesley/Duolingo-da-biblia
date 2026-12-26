@@ -1855,7 +1855,7 @@ class _HomeScreenState extends State<HomeScreen>
                           topGap: AppSpace.section,
                         ),
                       ),
-                      // Estação fechada: a contagem até a próxima. Aberta, o
+                      // Estação fechada: a espera ou a contagem. Aberta, o
                       // dia dela é uma linha de "Ainda pelo caminho".
                       if (!seasonOpen) ...[
                         const SizedBox(height: AppSpace.section),

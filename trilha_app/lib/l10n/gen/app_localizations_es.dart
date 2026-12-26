@@ -13567,6 +13567,13 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
+  String get seasonWaitingBody =>
+      'Espera un poco: aparecerá aquí cuando esté por abrir.';
+
+  @override
+  String get seasonWaitingTitle => 'Una nueva ruta especial en camino';
+
+  @override
   String get seasonWalkAdvento2026Day01Insight => 'Dios se acercó';
 
   @override

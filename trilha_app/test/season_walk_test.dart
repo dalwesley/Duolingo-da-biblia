@@ -151,7 +151,15 @@ void main() {
       expect(c.start, start);
     });
 
-    test('after Christmas the Home counts down to next Advent', () {
+    test('after Christmas the Home card waits, with no countdown', () {
+      final c = SeasonWalkCatalog.current(DateTime(2026, 12, 26));
+      bool counts(DateTime d) => SeasonWalkTogetherCard.visibleOn(c, d);
+      expect(counts(DateTime(2026, 12, 26)), isFalse);
+      expect(counts(c.start.subtract(const Duration(days: 22))), isFalse);
+      expect(counts(c.start.subtract(const Duration(days: 21))), isTrue);
+    });
+
+    test('after Christmas the next campaign is next Advent', () {
       final c = SeasonWalkCatalog.current(DateTime(2026, 12, 26));
       expect(c.start, LiturgicalCalendar.adventStart(2027));
       expect(c.id, 'advento-2027');

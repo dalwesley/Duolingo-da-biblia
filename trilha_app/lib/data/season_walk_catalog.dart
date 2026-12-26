@@ -16,6 +16,10 @@ class SeasonWalkCatalog {
     SeasonWalkKind.lent => 'assets/art/journey_oracao.jpg',
   };
 
+  /// Arte do card enquanto a próxima estação está longe: a estrada que sobe
+  /// até a cidade. Não é a de nenhuma estação, para não sugerir qual vem.
+  static const waitingArt = 'assets/art/journey_panorama.jpg';
+
   /// Nome da trilha no teaser de dia bloqueado (curiosidade, sem spoiler da cena).
   /// EN/ES vêm do overlay; PT cai no rótulo canônico do banco.
   static String trailTeaser(String slug) {

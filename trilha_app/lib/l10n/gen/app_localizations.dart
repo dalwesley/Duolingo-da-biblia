@@ -20492,6 +20492,18 @@ abstract class AppLocalizations {
   /// **'Hoje: {insight}'**
   String seasonTodayInsight(String insight);
 
+  /// No description provided for @seasonWaitingBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aguarde: ela aparece aqui quando estiver perto de abrir.'**
+  String get seasonWaitingBody;
+
+  /// No description provided for @seasonWaitingTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nova trilha especial a caminho'**
+  String get seasonWaitingTitle;
+
   /// No description provided for @seasonWalkAdvento2026Day01Insight.
   ///
   /// In pt, this message translates to:

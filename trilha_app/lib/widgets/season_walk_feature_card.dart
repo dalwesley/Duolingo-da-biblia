@@ -25,7 +25,9 @@ import 'ui_primitives.dart';
 /// Card destaque da Caminhada sazonal na Home — fora de "Mais para hoje".
 ///
 /// Mesmo espírito do fluxo de Trilhas: paisagem, título grande. Fica sempre
-/// na Home: antes do início, cadeado e contagem regressiva até a abertura;
+/// na Home: longe da próxima estação, só o aviso de que uma nova trilha
+/// especial vem aí (sem nome, data nem toque); a partir de
+/// [SeasonWalkTogetherCard.leadDays] dias antes, cadeado e contagem regressiva;
 /// durante a temporada, o dia, o progresso e a próxima medalha da estação
 /// (o cofre sazonal mora aqui — sem linha própria em "Mais para hoje").
 class SeasonWalkFeatureCard extends StatefulWidget {
@@ -121,6 +123,9 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
     );
     final dayIndex = campaign.dayIndexOn(today);
     final running = dayIndex != null;
+    // Uma estação acabou e a próxima está longe: não anuncia o ano que vem.
+    final waiting = !SeasonWalkTogetherCard.visibleOn(campaign, today);
+    final title = waiting ? l10n.seasonWaitingTitle : campaign.title;
     final daysUntil = SeasonWalkTogetherCard.daysUntilStart(campaign, today);
     final accent = LiturgicalCalendar.accentOf(
       campaign.kind == SeasonWalkKind.advent
@@ -130,7 +135,9 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
     final status = running
         ? l10n.walkTogetherDayOf(dayIndex, campaign.length)
         : l10n.walkTogetherStartsIn(daysUntil);
-    final pitch = running
+    final pitch = waiting
+        ? l10n.seasonWaitingBody
+        : running
         ? campaign.subtitle
         : l10n.walkTogetherPitch(campaign.length);
     final progress = running
@@ -156,14 +163,14 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
     final ink = morning ? a : AppearanceStyle.resolve(AppearanceMode.night);
 
     return Semantics(
-      button: true,
-      label: [campaign.title, status, pitch, ?medalLine].join('. '),
+      button: !waiting,
+      label: [title, if (!waiting) status, pitch, ?medalLine].join('. '),
       excludeSemantics: true,
       child: GestureDetector(
-        onTapDown: (_) => setState(() => _pressed = true),
-        onTapUp: (_) => setState(() => _pressed = false),
-        onTapCancel: () => setState(() => _pressed = false),
-        onTap: () => _open(campaign, today),
+        onTapDown: waiting ? null : (_) => setState(() => _pressed = true),
+        onTapUp: waiting ? null : (_) => setState(() => _pressed = false),
+        onTapCancel: waiting ? null : () => setState(() => _pressed = false),
+        onTap: waiting ? null : () => _open(campaign, today),
         child: AnimatedScale(
           scale: _pressed ? 0.985 : 1,
           duration: AppMotion.quick,
@@ -182,15 +189,15 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                 children: [
                   Positioned.fill(
                     child: Image.asset(
-                      SeasonWalkCatalog.artAsset(campaign.kind),
+                      waiting
+                          ? SeasonWalkCatalog.waitingArt
+                          : SeasonWalkCatalog.artAsset(campaign.kind),
                       fit: BoxFit.cover,
-                      alignment: const Alignment(-0.35, 0),
+                      // Na espera, a cidade no fim da estrada fica à direita.
+                      alignment: Alignment(waiting ? 1 : -0.35, 0),
                       cacheWidth:
                           (MediaQuery.sizeOf(context).width *
                                   MediaQuery.devicePixelRatioOf(context))
-                              .round(),
-                      cacheHeight:
-                          (220 * MediaQuery.devicePixelRatioOf(context))
                               .round(),
                     ),
                   ),
@@ -263,7 +270,7 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               SectionLabel(
-                                campaign.isGift
+                                campaign.isGift && !waiting
                                     ? '${l10n.walkTogetherKicker} · '
                                           '${l10n.seasonGiftTag}'
                                     : l10n.walkTogetherKicker,
@@ -273,7 +280,7 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                               ),
                               const SizedBox(height: 4),
                               Text(
-                                campaign.title,
+                                title,
                                 maxLines: 2,
                                 overflow: TextOverflow.ellipsis,
                                 style: AppTypography.display(
@@ -294,7 +301,7 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                                     color: ink.text,
                                   ),
                                 )
-                              else
+                              else if (!waiting)
                                 SeasonCountdown(
                                   opens: campaign.start,
                                   seasonToday: today,
@@ -305,7 +312,7 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                                     if (mounted) setState(() {});
                                   },
                                 ),
-                              const SizedBox(height: 4),
+                              if (!waiting) const SizedBox(height: 4),
                               Text(
                                 pitch,
                                 maxLines: 2,
@@ -316,44 +323,45 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                                   color: ink.textSecondary,
                                 ),
                               ),
-                              FutureBuilder<SeasonWalkPulse?>(
-                                future: _pulseFor(campaign.id),
-                                builder: (context, snap) {
-                                  final line = _pulseLine(
-                                    snap.data,
-                                    running: running,
-                                  );
-                                  if (line == null) {
-                                    return const SizedBox.shrink();
-                                  }
-                                  return Padding(
-                                    padding: const EdgeInsets.only(top: 6),
-                                    child: Row(
-                                      children: [
-                                        CinematicIcon(
-                                          glyph: CinematicGlyph.people,
-                                          size: 14,
-                                          accent: accent,
-                                          framed: false,
-                                        ),
-                                        const SizedBox(width: 6),
-                                        Expanded(
-                                          child: Text(
-                                            line,
-                                            maxLines: 1,
-                                            overflow: TextOverflow.ellipsis,
-                                            style: AppTypography.body(
-                                              size: 12,
-                                              weight: FontWeight.w700,
-                                              color: ink.text,
+                              if (!waiting)
+                                FutureBuilder<SeasonWalkPulse?>(
+                                  future: _pulseFor(campaign.id),
+                                  builder: (context, snap) {
+                                    final line = _pulseLine(
+                                      snap.data,
+                                      running: running,
+                                    );
+                                    if (line == null) {
+                                      return const SizedBox.shrink();
+                                    }
+                                    return Padding(
+                                      padding: const EdgeInsets.only(top: 6),
+                                      child: Row(
+                                        children: [
+                                          CinematicIcon(
+                                            glyph: CinematicGlyph.people,
+                                            size: 14,
+                                            accent: accent,
+                                            framed: false,
+                                          ),
+                                          const SizedBox(width: 6),
+                                          Expanded(
+                                            child: Text(
+                                              line,
+                                              maxLines: 1,
+                                              overflow: TextOverflow.ellipsis,
+                                              style: AppTypography.body(
+                                                size: 12,
+                                                weight: FontWeight.w700,
+                                                color: ink.text,
+                                              ),
                                             ),
                                           ),
-                                        ),
-                                      ],
-                                    ),
-                                  );
-                                },
-                              ),
+                                        ],
+                                      ),
+                                    );
+                                  },
+                                ),
                               if (progress != null) ...[
                                 const SizedBox(height: 10),
                                 AppProgressBar(
@@ -398,29 +406,33 @@ class _SeasonWalkFeatureCardState extends State<SeasonWalkFeatureCard> {
                         ),
                         const SizedBox(width: 14),
                         // Selo translúcido: cadeado até abrir, seta depois.
-                        Container(
-                          width: 44,
-                          height: 44,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: ink.text.withValues(alpha: 0.12),
-                            border: Border.all(
-                              color: ink.text.withValues(alpha: 0.22),
+                        // Na espera não há o que abrir: só o respiro da pintura.
+                        if (waiting)
+                          const SizedBox(width: 44)
+                        else
+                          Container(
+                            width: 44,
+                            height: 44,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: ink.text.withValues(alpha: 0.12),
+                              border: Border.all(
+                                color: ink.text.withValues(alpha: 0.22),
+                              ),
+                            ),
+                            alignment: Alignment.center,
+                            child: Opacity(
+                              opacity: 0.8,
+                              child: CinematicIcon(
+                                glyph: running
+                                    ? CinematicGlyph.forward
+                                    : CinematicGlyph.lock,
+                                size: AppMetrics.iconMd,
+                                accent: ink.text,
+                                framed: false,
+                              ),
                             ),
                           ),
-                          alignment: Alignment.center,
-                          child: Opacity(
-                            opacity: 0.8,
-                            child: CinematicIcon(
-                              glyph: running
-                                  ? CinematicGlyph.forward
-                                  : CinematicGlyph.lock,
-                              size: AppMetrics.iconMd,
-                              accent: ink.text,
-                              framed: false,
-                            ),
-                          ),
-                        ),
                       ],
                     ),
                   ),
