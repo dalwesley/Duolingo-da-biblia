@@ -87,6 +87,13 @@ void main() {
     );
     await tester.tap(find.text('abrir'));
     await tester.pumpAndSettle();
+    String shown() =>
+        tester.widget<TextField>(find.byType(TextField)).controller!.text;
+    await tester.enterText(find.byType(TextField), 'plus-7k4');
+    expect(shown(), 'PLUS-7K4');
+    // Link não muda: o caminho diferencia maiúsculas.
+    await tester.enterText(find.byType(TextField), 'stway://passe/ab23cd45');
+    expect(shown(), 'stway://passe/ab23cd45');
     await tester.enterText(
       find.byType(TextField),
       'Obrigado por participar! Seu código: PLUS-7K4M9Q',

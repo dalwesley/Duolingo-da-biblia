@@ -38,6 +38,24 @@ Future<String?> showAcceptInviteSheet(
   );
 }
 
+/// Código aparece sempre em maiúsculas, digitado ou colado. Texto com link
+/// fica como veio: o caminho do link diferencia maiúsculas.
+class _UpperCaseCode extends TextInputFormatter {
+  const _UpperCaseCode();
+
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) {
+    if (newValue.text.contains('/')) return newValue;
+    final upper = newValue.text.toUpperCase();
+    // "ß" vira "SS": tamanho diferente deixaria o cursor fora do lugar.
+    if (upper.length != newValue.text.length) return newValue;
+    return newValue.copyWith(text: upper);
+  }
+}
+
 class _AcceptInviteSheet extends StatefulWidget {
   final String? initialCode;
   final String? subtitle;
@@ -151,6 +169,7 @@ class _AcceptInviteSheetState extends State<_AcceptInviteSheet> {
             textCapitalization: TextCapitalization.characters,
             textAlign: TextAlign.center,
             maxLength: widget.maxLength,
+            inputFormatters: const [_UpperCaseCode()],
             onChanged: _onChanged,
             style: inviteCodeStyle(a),
             decoration: InputDecoration(
