@@ -148,7 +148,7 @@ async function renderDetail(root, id) {
         <td>${x.n}</td>
         <td><code>${x.code}</code></td>
         <td>${uses}</td>
-        <td><label><input type="checkbox" data-sent="${x.code}" ${x.sentMs ? 'checked' : ''} /> ${x.sentMs ? dayTime(x.sentMs) : 'Não'}</label></td>
+        <td><label><input type="checkbox" data-sent="${x.code}" ${x.sentMs ? 'checked' : ''} /> ${x.sentMs ? `Enviado em ${dayTime(x.sentMs)}` : 'Marcar como enviado'}</label></td>
         <td>${open && !full ? `<button type="button" class="btn btn-secondary btn-sm" data-copy="${x.code}">Copiar mensagem</button>` : ''}</td>
       </tr>`;
   };
