@@ -55,6 +55,13 @@ class AnalyticsService {
   Future<void> logInviteInstall(String via) =>
       _log('invite_install', {'via': via});
 
+  /// Convite de Companhia na saída da cena. [invited]: criou o convite;
+  /// [scenes]: quantas cenas a pessoa já tinha feito.
+  Future<void> logCompanionPrompt({
+    required bool invited,
+    required int scenes,
+  }) => _log('companion_prompt', {'invited': invited, 'scenes': scenes});
+
   /// Pulso de retenção (D1/D7) — toda abertura, com ou sem conta.
   Future<void> logRetentionPulse({
     required int daysSinceFirstOpen,

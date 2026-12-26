@@ -557,6 +557,47 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     );
   }
 
+  /// Convite de Companhia, uma vez só, já na 1ª cena: quem caminha com
+  /// alguém volta mais. Visitante espera ter conta (o convite precisa dela).
+  /// Null: a folha não apareceu; true: o convite foi criado.
+  Future<bool?> _offerCompanion() async {
+    final progress = context.read<ProgressService>();
+    final companions = context.read<CompanionService>();
+    if (!companionInviteDue(
+      enabled: RemoteConfigService.instance.companionEnabled,
+      signedIn: !_isGuest,
+      sceneCounted: !_noProgress,
+      alreadyOffered: progress.companionInviteOffered,
+      hasCompanion: companions.companions.isNotEmpty,
+    )) {
+      return null;
+    }
+    final code = await showCompanionInvitePromptSheet(
+      context,
+      dayTwo: progress.streak >= 2,
+    );
+    final created = code != null && code.isNotEmpty;
+    unawaited(
+      AnalyticsService.instance.logCompanionPrompt(
+        invited: created,
+        scenes: progress.playedMissions.length,
+      ),
+    );
+    if (!mounted || !created) return created;
+    final invite = companions.companions
+        .where((c) => c.code == code)
+        .firstOrNull;
+    await showInviteQrSheet(
+      context,
+      code: code,
+      title: context.l10n.celebrationInviteTitle,
+      subtitle: context.l10n.celebrationInviteSubtitle,
+      inviterName: progress.publicUserName,
+      trailGift: invite?.giftCode != null,
+    );
+    return true;
+  }
+
   Future<void> _offerRetentionPrompts() async {
     // "Seu caminho" (dia 1 de 7, horário, notificação) vem antes da oferta
     // Plus: firmar o hábito pesa mais na volta de amanhã que a venda, e
@@ -565,38 +606,13 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     var shownSheet = !progress.notificationsPrompted;
     await _askReminderOnce();
     if (!mounted) return;
-    await _offerFirstScenePlus();
+    final invited = await _offerCompanion();
     if (!mounted) return;
+    shownSheet = shownSheet || invited != null;
+    // Quem acabou de chamar alguém sai com o convite na mão: a oferta Plus
+    // fica para a próxima saída de cena.
+    if (invited != true) await _offerFirstScenePlus();
     if (_noProgress) return;
-    final companions = context.read<CompanionService>();
-    final hasPartner = companions.companions.any((c) => !c.awaitingPartner);
-    // Companhia no 2º dia seguido — Friend Streak, não na 1ª missão.
-    if (RemoteConfigService.instance.companionEnabled &&
-        progress.streak >= 2 &&
-        !progress.companionInviteOffered &&
-        !hasPartner &&
-        companions.companions.isEmpty) {
-      shownSheet = true;
-      final code = await showCompanionInvitePromptSheet(
-        context,
-        tomorrowTitle: _hook?.title,
-        dayTwo: true,
-      );
-      if (!mounted) return;
-      if (code != null && code.isNotEmpty) {
-        final invite = companions.companions
-            .where((c) => c.code == code)
-            .firstOrNull;
-        await showInviteQrSheet(
-          context,
-          code: code,
-          title: context.l10n.celebrationInviteTitle,
-          subtitle: context.l10n.celebrationInviteSubtitle,
-          inviterName: progress.publicUserName,
-          trailGift: invite?.giftCode != null,
-        );
-      }
-    }
     if (!mounted || shownSheet) return;
     await _askStoreRatingIfDue();
   }

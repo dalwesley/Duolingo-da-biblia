@@ -3412,12 +3412,6 @@ abstract class AppLocalizations {
   /// **'Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +{steps} passos por dia para os dois, com bônus todo mês.'**
   String companionSheetPromptBodyDay2(int steps);
 
-  /// No description provided for @companionSheetPromptBodyTomorrow.
-  ///
-  /// In pt, this message translates to:
-  /// **'Amanhã: {scene}. Chame alguém para chegar junto.'**
-  String companionSheetPromptBodyTomorrow(String scene);
-
   /// No description provided for @companionSheetPromptTitle.
   ///
   /// In pt, this message translates to:

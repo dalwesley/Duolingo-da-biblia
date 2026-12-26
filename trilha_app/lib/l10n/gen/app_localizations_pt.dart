@@ -2263,11 +2263,6 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String companionSheetPromptBodyTomorrow(String scene) {
-    return 'Amanhã: $scene. Chame alguém para chegar junto.';
-  }
-
-  @override
   String get companionSheetPromptTitle => 'Chame alguém para caminhar';
 
   @override

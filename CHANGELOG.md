@@ -23,9 +23,17 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 - Trilhas `-cap` refeitas (rodadas até 5), conferidas, embaralhadas e validadas; `questions_v3`/`studies_v3` juntados para Rute, Ester, Esdras, Neemias, Gênesis, Números, Deuteronômio, Jeremias, 1 Samuel e Levítico
 - `admin/scripts/_v3_junk.mjs`: novas checagens de qualidade (dica genérica com palavra entre aspas, dica de Ordenar que lista as peças ou diz a última, dica que repete a pergunta, V/F que copia o versículo). Notas de correção para o Grok em `admin/v3/_grok`
 
-## [1.1.2] — não publicada (build 10102, Android e iOS)
+## [1.1.3] — não publicada (build 10103, Android e iOS)
 
-O servidor desta versão já está no ar (funções e regras publicadas entre 17 e 23/12). Depois da publicação, `minBuild` vai para 10102; daí em diante, `PUBLIC_KEY=false` em `functions/fornalha.js` e a lista de `users` só para admin (ver memória do projeto).
+### Added
+- "Tenho um código" (Perfil e tela do Plus, só Android): além do passe de trilha, aceita código de Peregrino+ (`PLUS-XXXXXX`), sem cartão e sem renovação. Função `redeemPlusCode` e página Códigos no painel (criar lote, copiar mensagem, marcar enviado, ver resgates, cancelar). Servidor e painel no ar desde 25/12
+
+### Changed
+- Convite de Companhia aparece uma vez já na saída da 1ª cena (com conta), depois do lembrete; antes só com 2 dias seguidos. Quem cria o convite não vê a oferta do Plus nessa mesma saída: ela fica para a próxima. Evento `companion_prompt` (`invited`, `scenes`)
+
+## [1.1.2] — 2026-12-23 (build 10102; Android na Play Store)
+
+O servidor desta versão já está no ar (funções e regras publicadas entre 17 e 23/12). Depois da adoção, `minBuild` vai para 10102; daí em diante, `PUBLIC_KEY=false` em `functions/fornalha.js` e a lista de `users` só para admin (ver memória do projeto).
 
 ### Added
 - Memorizar refeito ("Monte o versículo"): escada por versículo (ler com Ouvir, montar com um terço e dois terços das palavras escondidas, só iniciais, cartão de lembrar), revisão espaçada (1/3/7/14/30 dias, firme volta em 60) e tela final do Anan. Cada versículo paga ao fechar: novo 30 (firmou) ou 10 (aprendendo), revisão 15 ou 5, +50 na primeira vez que fica firme; teto de 160 passos e 16 versículos por dia. Conta no ranking e segura a sequência, mas não é dia caminhado (não conta para Companhia, Cordão, baú do grupo, Desafio nem medalhas)
@@ -39,7 +47,6 @@ O servidor desta versão já está no ar (funções e regras publicadas entre 17
 - Leitor da Bíblia: toque num versículo abre uma folha só com Guardar/Anotar/Copiar/Compartilhar, Ouvir, Comparar, card para enviar, "Pessoas e lugares" (Atlas), "No original" (palavras com Strong) e referências ligadas
 - Aba Lidos na Bíblia: mapa dos capítulos lidos com contagem e próximo marco
 - Jornada em tela cheia: o lugar de agora pintado no topo; cada parada tem o capítulo onde aconteceu ("Ler {ref}"), que acende na aba Lidos
-- "Tenho um código" (Perfil e tela do Plus, só Android): além do passe de trilha, aceita código de Peregrino+ (`PLUS-XXXXXX`), sem cartão e sem renovação. Função `redeemPlusCode` e página Códigos no painel (criar lote, copiar mensagem, marcar enviado, ver resgates, cancelar). Servidor e painel no ar desde 25/12
 
 ### Changed
 - Passos sem meta e sem limite: toda cena nova vale 100%; a primeira cena do dia soma +10 × dias seguidos com cena nova no mês. Tarefas do dia e da semana saíram

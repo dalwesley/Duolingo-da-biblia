@@ -54,14 +54,6 @@
       "steps": "int"
     }
   },
-  "companionSheetPromptBodyTomorrow": {
-    "pt": "Amanhã: {scene}. Chame alguém para chegar junto.",
-    "en": "Tomorrow: {scene}. Invite someone to get there together.",
-    "es": "Mañana: {scene}. Invita a alguien para llegar juntos.",
-    "placeholders": {
-      "scene": "String"
-    }
-  },
   "companionSheetPromptBodyDay2": {
     "pt": "Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +{steps} passos por dia para os dois, com bônus todo mês.",
     "en": "Two streak days. Walk with one person — not three hundred. Every day together the cord grows: +{steps} steps a day for both, with a bonus every month.",
